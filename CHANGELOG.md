@@ -2,6 +2,22 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## 0.9.4
+
+> Pinned values, Open as, a bigger save manager, slot copy, Search everything, 13 interface languages and many data-safety fixes
+
+- Values list: pin values and a Common edits group; File > Open as opens a file as another game; the save review has tick boxes with Tick all and Untick all
+- Save manager: whole-folder backups, Check backups, Export and Import backups, and a Backup space window with age cleanup and a size limit
+- Copy a slot for Final Fantasy VII, Super Mario 64, Ocarina of Time, A Link to the Past, Super Metroid, Chrono Trigger and Final Fantasy VI; found saves show who is in each one; an Xbox app save can be copied to the Steam version
+- Ready-made presets, backup, restore and apply commands on the command line, portable mode and Open with
+- Search everything (Ctrl+K); a Popular group and a genre filter when finding a game's saves; the theme can follow the system and the window size is remembered
+- New interface languages: Russian, Korean, Traditional Chinese, Italian, Polish and Turkish (13 in all), with each language's own number style
+- Number boxes group digits, do quick maths and show the real limits beside the box; header card shows last saved and play time
+- Attack on Titan 2: Max button for the gifts
+- Browser version: save back to the opened file in Chrome and Edge, work offline after the first visit and show loading progress
+- Data safety: a same-size rewrite of the open save is detected by a hash and asked about before saving; the first-save .bak stays whole; Save anyway keeps asking after a failure; settings are written through a checked temporary file; slot copy refuses a damaged source; copying to the Steam version never writes through a link into the Xbox app's folders; unsaved changes are never dropped when backing up and starting a new game
+- Layout: every game screen is checked for fit, tabs lay out when their data changes, dialogs stay inside a phone-width window and translated names fit
+
 ## 0.9.3
 
 > Attack on Titan 2 Another Mode EXP and a first-launch update question
