@@ -28,10 +28,10 @@ const ITEM_STRIDE1: usize = 0x30;
 const FUNDS2: usize = P + 0x114D74;
 const WINGS2: usize = P + 0x247A4C;
 /// Base supplies ("Consumable Base Materials", spent on base upgrades): a u32 in the player's profile
-/// record, matched to 440, 240 and 40 read in the game from three saves of one playthrough. The 99,999
-/// cap is the one game is believed to use; a value above it is left alone.
+/// record, matched to 440, 240 and 40 read in the game from three saves of one playthrough. The 999,999
+/// cap is a six-figure limit (99,999 was set in the game and kept); a value above it is left alone.
 const SUPPLIES2: usize = P + 0x274D58;
-const SUPPLIES_MAX2: i64 = 99_999;
+const SUPPLIES_MAX2: i64 = 999_999;
 const EXP2: usize = P + 0x22C6B8;
 /// Player level, stored one lower than shown (0 = level 1).
 const LEVEL2: usize = P + 0x22C6BC;
@@ -642,8 +642,8 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view.pointer("/Resources/Regiment funds").unwrap(), 12_345);
         doc.set("/Resources/Wings of Freedom", 999.into()).unwrap();
-        doc.set("/Resources/Base supplies", 99_999.into()).unwrap();
-        assert!(doc.set("/Resources/Base supplies", 100_000.into()).is_err());
+        doc.set("/Resources/Base supplies", 999_999.into()).unwrap();
+        assert!(doc.set("/Resources/Base supplies", 1_000_000.into()).is_err());
         assert!(doc.set("/Resources/Wings of Freedom", 1000.into()).is_err());
         // The friendship level isn't editable: the game must reach it itself.
         assert!(doc.view.pointer("/Friendship").is_none());
@@ -679,7 +679,7 @@ mod tests {
         assert_eq!(&q[MATERIALS2 + 6 * GIFT_STRIDE2..][..4], &[3, 0, 0x21, 0]);
         assert_eq!(&q[MATERIALS2 + 53 * GIFT_STRIDE2..][..4], &[0, 0, 0x0D, 0]);
         assert_eq!(&q[FRIENDS2..][..2], &1000u16.to_le_bytes());
-        assert_eq!(w32(&q, SUPPLIES2), 99_999);
+        assert_eq!(w32(&q, SUPPLIES2), 999_999);
     }
 
     /// Camaraderie: a pair is listed once, edited in both characters' records, and only when both
