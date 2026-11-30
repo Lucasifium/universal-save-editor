@@ -2,6 +2,14 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## 0.9.5
+
+> Attack on Titan 2 camaraderie XP, base supplies and bigger gift limits
+
+- Attack on Titan 2: camaraderie XP can be edited for each pair of soldiers
+- Attack on Titan 2: base supplies can be edited, up to 999,999
+- Attack on Titan 2: gifts go up to 999 and the Max button sets 999
+
 ## 0.9.4
 
 > Pinned values, Open as, a bigger save manager, slot copy, Search everything, 13 interface languages and many data-safety fixes
