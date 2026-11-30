@@ -1,16 +1,16 @@
 {
-    "version": "0.9.4",
+    "version": "0.9.5",
     "description": "Free, offline save editor and save manager for PC games, with backups and restore.",
     "homepage": "https://universalsaveeditor.com/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.4/UniversalSaveEditor-0.9.4-windows-x64.exe#/UniversalSaveEditor.exe",
-            "hash": "7f64dc929272a82597a6e370a777679d789e97381acae6586543143d8f0d5ad7"
+            "url": "https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.5/UniversalSaveEditor-0.9.5-windows-x64.exe#/UniversalSaveEditor.exe",
+            "hash": "70d7e34a7ca17c9c3a62025276fc86a521425c612205cfa6b00774e094d4e622"
         },
         "arm64": {
-            "url": "https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.4/UniversalSaveEditor-0.9.4-windows-arm64.exe#/UniversalSaveEditor.exe",
-            "hash": "cca30368295abaa859d6b4daf9ece233f30e06ee81ab63cdd3e98673545f3126"
+            "url": "https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.5/UniversalSaveEditor-0.9.5-windows-arm64.exe#/UniversalSaveEditor.exe",
+            "hash": "610c4daab1af43bf2b5269f1ac93793e8c9bbb166be35659fe8dd11e750e1ebe"
         }
     },
     "bin": "UniversalSaveEditor.exe",
