@@ -460,8 +460,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let at = GIFTS2 + i * GIFT_STRIDE2;
             // A gift row the game has set up (flag 0x01, or 0x41) is listed even at 0: giving it a
             // quantity is all the game needs to show it.
-            if w16(&p, at) <= 99 && (w16(&p, at) != 0 || matches!(p[at + 2], 0x01 | 0x41)) {
-                b.ranged(&["Gifts", &format!("Gift {:02}", i + 1)], at, Kind::U16, 0, 99);
+            if w16(&p, at) <= 999 && (w16(&p, at) != 0 || matches!(p[at + 2], 0x01 | 0x41)) {
+                b.ranged(&["Gifts", &format!("Gift {:02}", i + 1)], at, Kind::U16, 0, 999);
             }
         }
         Ok(b.finish(KIND2, Checksum::Repack(pack)).with_note(crate::i18n::tx("Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again. Camaraderie XP only fills the bar: the game pays a rank-up's rewards (Regiment Funds, Skill Points) itself, so a rank you only set here may give none. Rank 1 begins at 10 XP and the top rank at 150.")))
@@ -630,7 +630,7 @@ mod tests {
         assert!(looks(&d));
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
-        doc.set("/Gifts/Gift 04", 99.into()).unwrap();
+        doc.set("/Gifts/Gift 04", 999.into()).unwrap();
         assert_eq!(doc.view.pointer("/Gifts/Gift 10").unwrap(), 0);
         assert!(doc.view.pointer("/Gifts/Gift 11").is_none());
         // An all-zero row is not a material layout the game writes, so it stays hidden.
@@ -655,7 +655,7 @@ mod tests {
         assert!(doc.set("/Player/Level", 121.into()).is_err());
         doc.set("/Player/Experience", 605_770.into()).unwrap();
         assert!(doc.set("/Player/Experience", 605_771.into()).is_err());
-        assert!(doc.set("/Gifts/Gift 04", 100.into()).is_err());
+        assert!(doc.set("/Gifts/Gift 04", 1000.into()).is_err());
         // Friendship points: Hannes's 9,999 is past the game's 1,000, so only Eren's are listed.
         assert!(doc.view.pointer("/Friendship points/Hannes").is_none());
         assert_eq!(doc.view.pointer("/Friendship points/Eren Jaeger").unwrap(), 40);
@@ -760,7 +760,7 @@ mod tests {
             println!("{f}: {} {}", t.kind_name, t.view);
             assert_eq!(t.to_bytes().unwrap(), raw, "{f}: unchanged round trip");
             let first = t.kind_name == KIND1;
-            let (path_, hi) = if first { ("/Resources/Funds", 99_999_999) } else { ("/Gifts/Gift 01", 99) };
+            let (path_, hi) = if first { ("/Resources/Funds", 99_999_999) } else { ("/Gifts/Gift 01", 999) };
             t.set(path_, (hi - 1).into()).unwrap();
             let out = t.to_bytes().unwrap();
             assert_eq!(out.len(), raw.len());
