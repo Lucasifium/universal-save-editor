@@ -27,6 +27,11 @@ const ITEM_ROWS1: usize = 81;
 const ITEM_STRIDE1: usize = 0x30;
 const FUNDS2: usize = P + 0x114D74;
 const WINGS2: usize = P + 0x247A4C;
+/// Base supplies ("Consumable Base Materials", spent on base upgrades): a u32 in the player's profile
+/// record, matched to 440, 240 and 40 read in the game from three saves of one playthrough. The 999
+/// cap is the one every other count in the game shares; a value above it is left alone.
+const SUPPLIES2: usize = P + 0x274D58;
+const SUPPLIES_MAX2: i64 = 999;
 const EXP2: usize = P + 0x22C6B8;
 /// Player level, stored one lower than shown (0 = level 1).
 const LEVEL2: usize = P + 0x22C6BC;
@@ -394,6 +399,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         if w32(&p, WINGS2) <= 999 {
             b.ranged(&["Resources", "Wings of Freedom"], WINGS2, Kind::U32, 0, 999);
         }
+        if i64::from(w32(&p, SUPPLIES2)) <= SUPPLIES_MAX2 {
+            b.ranged(&["Resources", "Base supplies"], SUPPLIES2, Kind::U32, 0, SUPPLIES_MAX2);
+        }
         if p[LEVEL2] < 120 {
             b.bits(&["Player", "Level"], LEVEL2, Kind::U8, 0, 8, 1, 1, 120);
         }
@@ -634,6 +642,8 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view.pointer("/Resources/Regiment funds").unwrap(), 12_345);
         doc.set("/Resources/Wings of Freedom", 999.into()).unwrap();
+        doc.set("/Resources/Base supplies", 999.into()).unwrap();
+        assert!(doc.set("/Resources/Base supplies", 1000.into()).is_err());
         assert!(doc.set("/Resources/Wings of Freedom", 1000.into()).is_err());
         // The friendship level isn't editable: the game must reach it itself.
         assert!(doc.view.pointer("/Friendship").is_none());
@@ -669,6 +679,7 @@ mod tests {
         assert_eq!(&q[MATERIALS2 + 6 * GIFT_STRIDE2..][..4], &[3, 0, 0x21, 0]);
         assert_eq!(&q[MATERIALS2 + 53 * GIFT_STRIDE2..][..4], &[0, 0, 0x0D, 0]);
         assert_eq!(&q[FRIENDS2..][..2], &1000u16.to_le_bytes());
+        assert_eq!(w32(&q, SUPPLIES2), 999);
     }
 
     /// Camaraderie: a pair is listed once, edited in both characters' records, and only when both

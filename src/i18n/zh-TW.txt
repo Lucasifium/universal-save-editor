@@ -29972,8 +29972,8 @@ Peaceful
 atwin0000.dat from Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA. Your funds and the quantity of every item you own; the stream cipher and word checksum are handled.
 = 來自 Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA 的 atwin0000.dat。資金以及你擁有的每件物品的數量；流加密和字總和檢查碼會自動處理。
 
-Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 99 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers.
-= 來自 Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA 的 Attack on Titan2_AOT2_PK_WIN0000.dat（Final Battle）。兵團資金、自由之翼（最多 999）、玩家等級（最高 120）和經驗值、每個角色的另一模式經驗值（最高 472,000，帶最大化按鈕；等級由遊戲自動提升）、訓練場每項訓練的訓練點數（最多 3,000，每 100 點一級）、巨人研究室的等級（最高 10）和經驗值（最多 33,000）、你遇到過的每個角色的友好度點數（最多 1,000）、每種製作材料，包括你還沒有的（顯示名稱，每種最多 999，帶最大化材料按鈕）、已裝備的技能以及每件禮物，包括你還沒有的（顯示名稱，每件最多 99）；流加密和字總和檢查碼會自動處理。 情誼:每對已開啟情誼的士兵的經驗值(最高150),會同時寫入兩名士兵。
+Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 99 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999).
+= 來自 Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA 的 Attack on Titan2_AOT2_PK_WIN0000.dat（Final Battle）。兵團資金、自由之翼（最多 999）、玩家等級（最高 120）和經驗值、每個角色的另一模式經驗值（最高 472,000，帶最大化按鈕；等級由遊戲自動提升）、訓練場每項訓練的訓練點數（最多 3,000，每 100 點一級）、巨人研究室的等級（最高 10）和經驗值（最多 33,000）、你遇到過的每個角色的友好度點數（最多 1,000）、每種製作材料，包括你還沒有的（顯示名稱，每種最多 999，帶最大化材料按鈕）、已裝備的技能以及每件禮物，包括你還沒有的（顯示名稱，每件最多 99）；流加密和字總和檢查碼會自動處理。 情誼:每對已開啟情誼的士兵的經驗值(最高150),會同時寫入兩名士兵。基地物資(最多999)。
 
 Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again. Camaraderie XP only fills the bar: the game pays a rank-up's rewards (Regiment Funds, Skill Points) itself, so a rank you only set here may give none. Rank 1 begins at 10 XP and the top rank at 150.
 = 請先關閉遊戲。訓練點數、研究室和友好度點數只會填滿進度條：不是遊戲自己達到的等級不會給予其獎勵（屬性、技能、任務或對話），所以請在遊戲中升級。所有材料和禮物都會列出；給你沒有的填入數量即可新增。裝備技能時不會檢查你的 SP。流加密和字總和檢查碼會重新寫入。 情誼經驗值只會填滿進度條:升級的獎勵(兵團資金、技能點)由遊戲自己發放,因此僅在這裡設定的等級可能不會給出獎勵。等級1從10經驗值開始,最高等級為150。
@@ -30004,6 +30004,9 @@ Items (you own)
 
 Regiment funds
 = 兵團資金
+
+Base supplies
+= 基地物資
 
 Wings of Freedom
 = 自由之翼
