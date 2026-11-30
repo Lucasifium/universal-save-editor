@@ -119,6 +119,56 @@ const FRIEND_NAMES2: [(usize, &str); 39] = [
     (48, "Merchant Association Boss"),
 ];
 
+/// Camaraderie: one 0x80-byte record per character (numbered like the friendship list for 0-36,
+/// 37 = the player, 47 = Nifa). A record holds 0xFF at +0x1A once camaraderie is open for that
+/// character, then one u16 per partner from +0x1C (partner number 0..=49): the pair's XP, 150 at
+/// the top rank. A pair is stored in both characters' records. Rank 1 starts at 10 XP, rank 2 at
+/// 30 and rank 4 at 100 (checked against the in-game bars); the rank itself isn't stored here.
+const CAM2: usize = P + 0x273100;
+const CAM_STRIDE2: usize = 0x80;
+const CAM_FLAG2: usize = 0x1A;
+const CAM_PARTNERS2: usize = 0x1C;
+const CAM_RECORDS2: usize = 56;
+const CAM_PARTNER_COUNT2: usize = 50;
+const CAM_MAX2: u16 = 150;
+const CAM_PLAYER2: usize = 37;
+const CAM_NIFA2: usize = 47;
+
+fn cam_name(id: usize) -> String {
+    match id {
+        CAM_PLAYER2 => "Player".to_string(),
+        CAM_NIFA2 => "Nifa".to_string(),
+        // Only 0-36 are known to share the friendship list's numbering (47 is Nifa here, not the pastor).
+        _ => FRIEND_NAMES2.iter().take(CHAR_COUNT2).find(|(n, _)| *n == id).map_or_else(|| format!("Character {id}"), |(_, name)| name.to_string()),
+    }
+}
+
+/// The camaraderie pairs both characters have open, as (offset in the first's record, in the second's, name).
+fn cam_pairs(p: &[u8]) -> Vec<(usize, usize, String)> {
+    let open = |id: usize| p[CAM2 + id * CAM_STRIDE2 + CAM_FLAG2] == 0xFF;
+    let mut out = vec![];
+    for a in 0..CAM_PARTNER_COUNT2 {
+        for b in a + 1..CAM_PARTNER_COUNT2 {
+            if !open(a) || !open(b) {
+                continue;
+            }
+            let x = CAM2 + a * CAM_STRIDE2 + CAM_PARTNERS2 + 2 * b;
+            let y = CAM2 + b * CAM_STRIDE2 + CAM_PARTNERS2 + 2 * a;
+            // Both copies must agree and stay within the game's top, or the pair is left alone.
+            if w16(p, x) != w16(p, y) || w16(p, x) > CAM_MAX2 {
+                continue;
+            }
+            // Pairs without XP are listed only for the player, so a quiet game isn't buried in zeros.
+            if w16(p, x) == 0 && a != CAM_PLAYER2 && b != CAM_PLAYER2 {
+                continue;
+            }
+            let (first, second) = if b == CAM_PLAYER2 { (b, a) } else { (a, b) };
+            out.push((x, y, format!("{} & {}", cam_name(first), cam_name(second))));
+        }
+    }
+    out
+}
+
 /// Training Field courses, one 0x50-byte record each: u32 training points, then the training
 /// level (one per 100 points). Matched by training once in each course in the game and comparing
 /// the save before and after; a completed save holds 3,000 points and level 30 in each.
@@ -386,6 +436,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&["Friendship points", name], at, Kind::U16, 0, 1000);
             }
         }
+        if p.len() >= CAM2 + CAM_RECORDS2 * CAM_STRIDE2 {
+            for (x, y, name) in cam_pairs(&p) {
+                let path = ["Camaraderie", name.as_str()];
+                if b.ranged(&path, x, Kind::U16, 0, i64::from(CAM_MAX2)).is_some() {
+                    b.mirror(&path, y);
+                }
+            }
+        }
         for (bit, name) in SKILL_BITS2 {
             super::retro::flag(&mut b, &["Skills", name, "Equipped"], SKILLS2 + bit / 8, (bit % 8) as u32);
         }
@@ -398,7 +456,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 b.ranged(&["Gifts", &format!("Gift {:02}", i + 1)], at, Kind::U16, 0, 99);
             }
         }
-        Ok(b.finish(KIND2, Checksum::Repack(pack)).with_note(crate::i18n::tx("Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again.")))
+        Ok(b.finish(KIND2, Checksum::Repack(pack)).with_note(crate::i18n::tx("Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again. Camaraderie XP only fills the bar: the game pays a rank-up's rewards (Regiment Funds, Skill Points) itself, so a rank you only set here may give none. Rank 1 begins at 10 XP and the top rank at 150.")))
     }
 }
 
@@ -611,6 +669,45 @@ mod tests {
         assert_eq!(&q[MATERIALS2 + 6 * GIFT_STRIDE2..][..4], &[3, 0, 0x21, 0]);
         assert_eq!(&q[MATERIALS2 + 53 * GIFT_STRIDE2..][..4], &[0, 0, 0x0D, 0]);
         assert_eq!(&q[FRIENDS2..][..2], &1000u16.to_le_bytes());
+    }
+
+    /// Camaraderie: a pair is listed once, edited in both characters' records, and only when both
+    /// characters have camaraderie open and the two copies agree.
+    #[test]
+    fn second_game_camaraderie() {
+        let rec = |id: usize| CAM2 + id * CAM_STRIDE2;
+        let slot = |a: usize, b: usize| rec(a) + CAM_PARTNERS2 + 2 * b;
+        let mut p = blank(false);
+        for id in [1usize, 2, 37, 47, 48] {
+            p[rec(id) + CAM_FLAG2] = 0xFF;
+        }
+        for (a, b, xp) in [(1usize, 37usize, 22u16), (37, 47, 10)] {
+            p[slot(a, b)..slot(a, b) + 2].copy_from_slice(&xp.to_le_bytes());
+            p[slot(b, a)..slot(b, a) + 2].copy_from_slice(&xp.to_le_bytes());
+        }
+        // A pair whose other character hasn't opened camaraderie, and one whose copies disagree.
+        p[slot(1, 8)..slot(1, 8) + 2].copy_from_slice(&5u16.to_le_bytes());
+        p[slot(1, 47)..slot(1, 47) + 2].copy_from_slice(&7u16.to_le_bytes());
+        pack(&mut p);
+        let mut doc = parse(&p).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), p);
+        // The player's pairs with no XP yet are still listed (with either side's id); two other
+        // characters' empty pair isn't.
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Armin Arlelt").unwrap(), 0);
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Character 48").unwrap(), 0);
+        assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Armin Arlelt").is_none());
+        assert!(doc.view.pointer("/Camaraderie/Nifa & Character 48").is_none());
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Mikasa Ackermann").unwrap(), 22);
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Nifa").unwrap(), 10);
+        assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Sasha Braus").is_none());
+        assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Nifa").is_none());
+        doc.set("/Camaraderie/Player & Mikasa Ackermann", 149.into()).unwrap();
+        assert!(doc.set("/Camaraderie/Player & Mikasa Ackermann", 151.into()).is_err());
+        let out = doc.to_bytes().unwrap();
+        let (q, _) = unpack(&out).unwrap();
+        assert_eq!(w16(&q, slot(1, 37)), 149);
+        assert_eq!(w16(&q, slot(37, 1)), 149);
+        assert_eq!(w16(&q, slot(37, 47)), 10);
     }
 
     #[test]
