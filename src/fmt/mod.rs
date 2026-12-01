@@ -151,6 +151,7 @@ mod ree_names;
 pub(crate) mod er_items;
 mod sekiro_items;
 pub mod gvas;
+pub mod gvas_pal;
 pub mod gff;
 pub mod kotor;
 pub mod nwn;

@@ -32935,3 +32935,92 @@ Droughts (days)
 Badtides (days)
 = Złe przypływy (dni)
 
+
+# Palworld world screen
+
+Players
+= Gracze
+
+Pals
+= Pale
+
+No players in this world yet.
+= W tym świecie nie ma jeszcze graczy.
+
+No Pals in this world yet.
+= W tym świecie nie ma jeszcze Pali.
+
+Player {0}
+= Gracz {0}
+
+Unused stat points
+= Nieprzydzielone punkty statystyk
+
+Stat points spent
+= Wydane punkty statystyk
+
+Extra stat points
+= Dodatkowe punkty statystyk
+
+Capture rate
+= Szansa schwytania
+
+Work speed
+= Szybkość pracy
+
+Hunger reduction
+= Mniejszy głód
+
+Swim speed
+= Szybkość pływania
+
+Food decay reduction
+= Wolniejsze psucie jedzenia
+
+Jump power
+= Siła skoku
+
+Glide speed
+= Szybkość szybowania
+
+Climb speed
+= Szybkość wspinaczki
+
+Status resistance
+= Odporność na stany
+
+EXP bonus
+= Premia PD
+
+Rainbow passive chance
+= Szansa na tęczową pasywkę
+
+Movement speed
+= Szybkość ruchu
+
+Sphere homing
+= Naprowadzanie sfery
+
+Stamina use reduction
+= Mniejsze zużycie wytrzymałości
+
+name or passive
+= nazwa lub pasywka
+
+Showing {0} of {1}; type in the filter to find the rest.
+= Pokazano {0} z {1}; wpisz coś w filtrze, aby znaleźć resztę.
+
+Pick a Pal to edit it.
+= Wybierz Pala do edycji.
+
+Talents (IVs)
+= Talenty (IV)
+
+Passive skills
+= Umiejętności pasywne
+
+This Pal has no passive skills, and the save has no list to add them to.
+= Ten Pal nie ma umiejętności pasywnych, a zapis nie ma listy, do której można je dodać.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Podniesienie poziomu nie daje punktów statystyk, które gra przyznaje przy awansie: dodaj je w Nieprzydzielone punkty statystyk.

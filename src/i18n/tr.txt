@@ -32935,3 +32935,92 @@ Droughts (days)
 Badtides (days)
 = Kötü gelgitler (gün)
 
+
+# Palworld world screen
+
+Players
+= Oyuncular
+
+Pals
+= Pal'ler
+
+No players in this world yet.
+= Bu dünyada henüz oyuncu yok.
+
+No Pals in this world yet.
+= Bu dünyada henüz Pal yok.
+
+Player {0}
+= Oyuncu {0}
+
+Unused stat points
+= Kullanılmamış stat puanları
+
+Stat points spent
+= Harcanan stat puanları
+
+Extra stat points
+= Ek stat puanları
+
+Capture rate
+= Yakalama oranı
+
+Work speed
+= Çalışma hızı
+
+Hunger reduction
+= Daha az açlık
+
+Swim speed
+= Yüzme hızı
+
+Food decay reduction
+= Daha yavaş yemek bozulması
+
+Jump power
+= Zıplama gücü
+
+Glide speed
+= Süzülme hızı
+
+Climb speed
+= Tırmanma hızı
+
+Status resistance
+= Durum direnci
+
+EXP bonus
+= EXP bonusu
+
+Rainbow passive chance
+= Gökkuşağı pasif şansı
+
+Movement speed
+= Hareket hızı
+
+Sphere homing
+= Küre güdümü
+
+Stamina use reduction
+= Daha az dayanıklılık harcama
+
+name or passive
+= ad veya pasif
+
+Showing {0} of {1}; type in the filter to find the rest.
+= {1} içinden {0} gösteriliyor; kalanları bulmak için filtreye yazın.
+
+Pick a Pal to edit it.
+= Düzenlemek için bir Pal seçin.
+
+Talents (IVs)
+= Yetenekler (IV)
+
+Passive skills
+= Pasif beceriler
+
+This Pal has no passive skills, and the save has no list to add them to.
+= Bu Pal'in pasif becerisi yok ve kayıtta ekleneceği bir liste de yok.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Seviyeyi yükseltmek, oyunun seviye atlarken verdiği stat puanlarını vermez: bunları Kullanılmamış stat puanlarına ekleyin.

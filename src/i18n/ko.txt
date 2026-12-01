@@ -32935,3 +32935,92 @@ Droughts (days)
 Badtides (days)
 = 배드타이드(일)
 
+
+# Palworld world screen
+
+Players
+= 플레이어
+
+Pals
+= 팰
+
+No players in this world yet.
+= 이 월드에는 아직 플레이어가 없습니다.
+
+No Pals in this world yet.
+= 이 월드에는 아직 팰이 없습니다.
+
+Player {0}
+= 플레이어 {0}
+
+Unused stat points
+= 남은 스탯 포인트
+
+Stat points spent
+= 사용한 스탯 포인트
+
+Extra stat points
+= 추가 스탯 포인트
+
+Capture rate
+= 포획률
+
+Work speed
+= 작업 속도
+
+Hunger reduction
+= 배고픔 감소
+
+Swim speed
+= 수영 속도
+
+Food decay reduction
+= 음식 부패 감소
+
+Jump power
+= 점프력
+
+Glide speed
+= 활공 속도
+
+Climb speed
+= 등반 속도
+
+Status resistance
+= 상태 이상 저항
+
+EXP bonus
+= 경험치 보너스
+
+Rainbow passive chance
+= 무지개 패시브 확률
+
+Movement speed
+= 이동 속도
+
+Sphere homing
+= 스피어 유도
+
+Stamina use reduction
+= 스태미나 소모 감소
+
+name or passive
+= 이름 또는 패시브
+
+Showing {0} of {1}; type in the filter to find the rest.
+= {1}개 중 {0}개 표시 중입니다. 나머지는 필터에 입력해 찾으세요.
+
+Pick a Pal to edit it.
+= 편집할 팰을 고르세요.
+
+Talents (IVs)
+= 개체값 (IV)
+
+Passive skills
+= 패시브 스킬
+
+This Pal has no passive skills, and the save has no list to add them to.
+= 이 팰은 패시브 스킬이 없고, 세이브에도 추가할 목록이 없습니다.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= 레벨을 올려도 레벨업 때 게임이 주는 스탯 포인트는 생기지 않습니다. 남은 스탯 포인트에 직접 더하세요.

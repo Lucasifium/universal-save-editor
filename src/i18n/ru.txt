@@ -32935,3 +32935,92 @@ Droughts (days)
 Badtides (days)
 = Плохие приливы (дни)
 
+
+# Palworld world screen
+
+Players
+= Игроки
+
+Pals
+= Палы
+
+No players in this world yet.
+= В этом мире пока нет игроков.
+
+No Pals in this world yet.
+= В этом мире пока нет палов.
+
+Player {0}
+= Игрок {0}
+
+Unused stat points
+= Свободные очки характеристик
+
+Stat points spent
+= Потраченные очки характеристик
+
+Extra stat points
+= Дополнительные очки характеристик
+
+Capture rate
+= Шанс поимки
+
+Work speed
+= Скорость работы
+
+Hunger reduction
+= Меньше голода
+
+Swim speed
+= Скорость плавания
+
+Food decay reduction
+= Медленнее портится еда
+
+Jump power
+= Сила прыжка
+
+Glide speed
+= Скорость планирования
+
+Climb speed
+= Скорость лазания
+
+Status resistance
+= Сопротивление эффектам
+
+EXP bonus
+= Бонус опыта
+
+Rainbow passive chance
+= Шанс радужного пассива
+
+Movement speed
+= Скорость передвижения
+
+Sphere homing
+= Наведение сферы
+
+Stamina use reduction
+= Меньше расход выносливости
+
+name or passive
+= имя или пассив
+
+Showing {0} of {1}; type in the filter to find the rest.
+= Показано {0} из {1}; введите текст в фильтр, чтобы найти остальных.
+
+Pick a Pal to edit it.
+= Выберите пала для правки.
+
+Talents (IVs)
+= Таланты (IV)
+
+Passive skills
+= Пассивные навыки
+
+This Pal has no passive skills, and the save has no list to add them to.
+= У этого пала нет пассивных навыков, и в сохранении нет списка, куда их добавить.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Повышение уровня не даёт очков характеристик, которые игра выдаёт за уровень: добавьте их в «Свободные очки характеристик».

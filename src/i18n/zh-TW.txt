@@ -32986,3 +32986,92 @@ Droughts (days)
 Badtides (days)
 = 惡潮（天）
 
+
+# Palworld world screen
+
+Players
+= 玩家
+
+Pals
+= 帕魯
+
+No players in this world yet.
+= 這個世界還沒有玩家。
+
+No Pals in this world yet.
+= 這個世界還沒有帕魯。
+
+Player {0}
+= 玩家 {0}
+
+Unused stat points
+= 未分配屬性點
+
+Stat points spent
+= 已分配屬性點
+
+Extra stat points
+= 額外屬性點
+
+Capture rate
+= 捕獲率
+
+Work speed
+= 工作速度
+
+Hunger reduction
+= 飢餓減緩
+
+Swim speed
+= 游泳速度
+
+Food decay reduction
+= 食物腐壞減緩
+
+Jump power
+= 跳躍力
+
+Glide speed
+= 滑翔速度
+
+Climb speed
+= 攀爬速度
+
+Status resistance
+= 異常狀態抗性
+
+EXP bonus
+= 經驗加成
+
+Rainbow passive chance
+= 彩虹詞條機率
+
+Movement speed
+= 移動速度
+
+Sphere homing
+= 帕魯球追蹤
+
+Stamina use reduction
+= 耐力消耗減少
+
+name or passive
+= 名稱或詞條
+
+Showing {0} of {1}; type in the filter to find the rest.
+= 顯示 {1} 個中的 {0} 個；在篩選框中輸入以找到其餘的。
+
+Pick a Pal to edit it.
+= 選擇一隻帕魯進行編輯。
+
+Talents (IVs)
+= 個體值 (IV)
+
+Passive skills
+= 被動技能
+
+This Pal has no passive skills, and the save has no list to add them to.
+= 這隻帕魯沒有被動技能，存檔裡也沒有可新增的清單。
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= 提高等級不會獲得遊戲升級時發放的屬性點：請把它們加到未分配屬性點。
