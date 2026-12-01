@@ -32645,3 +32645,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = それは開いているセーブデータです。別の名前でエクスポートしてください。デコードしたデータはゲームが読み込めるファイルではありません。
+
+# Stormworks
+Advanced vehicles
+= 高度な乗り物
+
+Creative menu
+= クリエイティブメニュー
+
+Date and time
+= 日付と時刻
+
+Fast travel
+= ファストトラベル
+
+First person
+= 一人称視点
+
+First person in vehicles
+= 乗り物内での一人称視点
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= ゲーム画面：scene.xml のお金、ミッション数、日付と時刻、難易度とゲームモードのスイッチ（プレーンな XML をその場で編集。全ての乗り物を含むためファイルが大きくなることがあります）。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Infinite stock
+= 無限の在庫
+
+Limited fuel
+= 燃料制限
+
+Loot found
+= 見つけた戦利品
+
+Missions failed
+= 失敗したミッション
+
+NPC damage
+= NPCのダメージ
+
+Player damage
+= プレイヤーのダメージ
+
+Sharks
+= サメ
+
+Starting money
+= 初期資金
+
+Teleport vehicle
+= 乗り物をテレポート
+
+Unlock all components
+= 全パーツを解放
+
+Unlock all islands
+= 全ての島を解放
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= %APPDATA%\Stormworks\saves\<セーブ名> の scene.xml。お金、ミッション数、日付と時刻、難易度とゲームモードのスイッチを編集できます。乗り物、解放済みパーツ、ミッションはツリーに残ります（ファイルが大きくなることがあります）。先にゲームを終了してください。

@@ -401,6 +401,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Stellar Blade", "soulslike"),
     ("Stellaris", "strategy"),
     ("Stoneshard", "rpg"),
+    ("Stormworks: Build and Rescue", "simulation"),
     ("Stranded Deep", "survival"),
     ("Street Fighter 6", "action"),
     ("Streets of Rogue", "roguelike"),

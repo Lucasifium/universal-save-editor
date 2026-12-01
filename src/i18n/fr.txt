@@ -32574,3 +32574,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = C'est la sauvegarde ouverte. Exportez sous un autre nom : les données décodées ne sont pas un fichier que le jeu peut charger.
+
+# Stormworks
+Advanced vehicles
+= Véhicules avancés
+
+Creative menu
+= Menu créatif
+
+Date and time
+= Date et heure
+
+Fast travel
+= Voyage rapide
+
+First person
+= Première personne
+
+First person in vehicles
+= Première personne dans les véhicules
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= Écran de jeu : argent, nombre de missions, date et heure, et réglages de difficulté et de mode de jeu de scene.xml (XML simple, modifié sur place ; le fichier peut être volumineux car il contient tous les véhicules). Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+Infinite stock
+= Stock infini
+
+Limited fuel
+= Carburant limité
+
+Loot found
+= Butin trouvé
+
+Missions failed
+= Missions échouées
+
+NPC damage
+= Dégâts aux PNJ
+
+Player damage
+= Dégâts au joueur
+
+Sharks
+= Requins
+
+Starting money
+= Argent de départ
+
+Teleport vehicle
+= Téléporter le véhicule
+
+Unlock all components
+= Débloquer tous les composants
+
+Unlock all islands
+= Débloquer toutes les îles
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= scene.xml dans %APPDATA%\Stormworks\saves\<nom de la sauvegarde>. Votre argent, le nombre de missions, la date et l'heure, et les réglages de difficulté et de mode de jeu. Les véhicules, composants débloqués et missions restent dans l'Arbre (le fichier peut être volumineux). Fermez d'abord le jeu.

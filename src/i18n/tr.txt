@@ -32568,3 +32568,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Bu, açık olan kayıt. Başka bir adla dışa aktarın: çözülmüş veriler oyunun yükleyebileceği bir dosya değildir.
+
+# Stormworks
+Advanced vehicles
+= Gelişmiş araçlar
+
+Creative menu
+= Yaratıcı menü
+
+Date and time
+= Tarih ve saat
+
+Fast travel
+= Hızlı seyahat
+
+First person
+= Birinci şahıs
+
+First person in vehicles
+= Araçlarda birinci şahıs
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= Oyun ekranı: scene.xml içindeki para, görev sayıları, tarih ve saat ile zorluk ve oyun modu anahtarları (düz XML, yerinde düzenlenir; dosya her aracı içerdiği için büyük olabilir). Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Infinite stock
+= Sınırsız stok
+
+Limited fuel
+= Sınırlı yakıt
+
+Loot found
+= Bulunan ganimet
+
+Missions failed
+= Başarısız görevler
+
+NPC damage
+= NPC hasarı
+
+Player damage
+= Oyuncu hasarı
+
+Sharks
+= Köpekbalıkları
+
+Starting money
+= Başlangıç parası
+
+Teleport vehicle
+= Aracı ışınla
+
+Unlock all components
+= Tüm bileşenlerin kilidini aç
+
+Unlock all islands
+= Tüm adaların kilidini aç
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= %APPDATA%\Stormworks\saves\<kayıt adı> içindeki scene.xml. Paranız, görev sayıları, tarih ve saat ile zorluk ve oyun modu anahtarları. Araçlar, açılmış bileşenler ve görevler Ağaç'ta kalır (dosya büyük olabilir). Önce oyunu kapatın.

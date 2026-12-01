@@ -457,7 +457,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (40)</summary>
+<summary><strong>S</strong> (41)</summary>
 
 | Game | Screen |
 |---|---|
@@ -494,6 +494,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Stellar Blade | *Eve*: health, shield, stamina, the Beta, Burst and Tachy gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels; the save's CRC-32 is written again (checked on a real early-game save, not yet tried in the game) |
 | Stellaris | *Empire*: energy, minerals, food, alloys, consumer goods, influence and unity up front, and every resource in the stockpile. Ironman saves are text like any other Stellaris save and open the same way (checked on saves with the ironman flag set; no save from a real ironman campaign has been tried yet); the game may stop awarding achievements for an edited campaign |
 | Stoneshard | *Character*: level, experience, ability points, unspent attribute points and the six attributes of a character's `data.sav`, which is unpacked (zlib) and packed again with its MD5 (the salt comes from the save's folder names, so open it from its own folder). Built from the published layout; not yet tried on a real save |
+| Stormworks: Build and Rescue | *Career*: money, missions completed and failed, loot found; the date and time; the difficulty and game mode switches, from the career's `scene.xml` (plain XML, edited in place; vehicles and unlocked components stay in the Tree; checked on a public save, not yet tried in the game) |
 | Stranded Deep | *Survivor*: health, food, water, sleep, the five skills and the day count (checked on a public save, not yet tried in the game) |
 | Streets of Rogue | *Unlocks*: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and what it costs, from `GameUnlocks.dat` (checked on a public unlocks file, not yet tried in the game) |
 | Subnautica 2 | *Survival*: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game) |

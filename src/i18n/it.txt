@@ -32568,3 +32568,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Questo è il salvataggio aperto. Esporta con un altro nome: i dati decodificati non sono un file che il gioco può caricare.
+
+# Stormworks
+Advanced vehicles
+= Veicoli avanzati
+
+Creative menu
+= Menu creativo
+
+Date and time
+= Data e ora
+
+Fast travel
+= Viaggio rapido
+
+First person
+= Prima persona
+
+First person in vehicles
+= Prima persona nei veicoli
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= Schermata di gioco: denaro, conteggio delle missioni, data e ora, e gli interruttori di difficoltà e modalità di gioco da scene.xml (XML semplice, modificato sul posto; il file può essere grande perché contiene ogni veicolo). Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Infinite stock
+= Scorte infinite
+
+Limited fuel
+= Carburante limitato
+
+Loot found
+= Bottino trovato
+
+Missions failed
+= Missioni fallite
+
+NPC damage
+= Danni agli PNG
+
+Player damage
+= Danni al giocatore
+
+Sharks
+= Squali
+
+Starting money
+= Denaro iniziale
+
+Teleport vehicle
+= Teletrasporta veicolo
+
+Unlock all components
+= Sblocca tutti i componenti
+
+Unlock all islands
+= Sblocca tutte le isole
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= scene.xml da %APPDATA%\Stormworks\saves\<nome del salvataggio>. Il tuo denaro, il conteggio delle missioni, data e ora, e gli interruttori di difficoltà e modalità di gioco. Veicoli, componenti sbloccati e missioni restano nell'Albero (il file può essere grande). Chiudi prima il gioco.

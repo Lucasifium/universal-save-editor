@@ -32568,3 +32568,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = To jest otwarty zapis. Wyeksportuj pod inną nazwą: zdekodowane dane nie są plikiem, który gra potrafi wczytać.
+
+# Stormworks
+Advanced vehicles
+= Zaawansowane pojazdy
+
+Creative menu
+= Menu kreatywne
+
+Date and time
+= Data i godzina
+
+Fast travel
+= Szybka podróż
+
+First person
+= Widok z pierwszej osoby
+
+First person in vehicles
+= Widok z pierwszej osoby w pojazdach
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= Ekran gry: pieniądze, liczba misji, data i godzina oraz przełączniki trudności i trybu gry z pliku scene.xml (zwykły XML, edytowany w miejscu; plik może być duży, bo zawiera każdy pojazd). Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Infinite stock
+= Nieskończone zapasy
+
+Limited fuel
+= Ograniczone paliwo
+
+Loot found
+= Znalezione łupy
+
+Missions failed
+= Nieudane misje
+
+NPC damage
+= Obrażenia NPC
+
+Player damage
+= Obrażenia gracza
+
+Sharks
+= Rekiny
+
+Starting money
+= Pieniądze na start
+
+Teleport vehicle
+= Teleportacja pojazdu
+
+Unlock all components
+= Odblokuj wszystkie komponenty
+
+Unlock all islands
+= Odblokuj wszystkie wyspy
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= scene.xml z %APPDATA%\Stormworks\saves\<nazwa zapisu>. Twoje pieniądze, liczba misji, data i godzina oraz przełączniki trudności i trybu gry. Pojazdy, odblokowane komponenty i misje pozostają w Drzewie (plik może być duży). Najpierw zamknij grę.

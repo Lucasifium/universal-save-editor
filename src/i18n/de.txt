@@ -32567,3 +32567,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Das ist der geöffnete Spielstand. Exportiere unter einem anderen Namen: Die decodierten Daten sind keine Datei, die das Spiel laden kann.
+
+# Stormworks
+Advanced vehicles
+= Erweiterte Fahrzeuge
+
+Creative menu
+= Kreativmenü
+
+Date and time
+= Datum und Uhrzeit
+
+Fast travel
+= Schnellreise
+
+First person
+= Ego-Perspektive
+
+First person in vehicles
+= Ego-Perspektive in Fahrzeugen
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= Spielbildschirm: Geld, Missionszähler, Datum und Uhrzeit sowie die Schalter für Schwierigkeit und Spielmodus aus der scene.xml (reines XML, direkt bearbeitet; die Datei kann groß sein, weil sie jedes Fahrzeug enthält). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+Infinite stock
+= Unbegrenzter Vorrat
+
+Limited fuel
+= Begrenzter Treibstoff
+
+Loot found
+= Gefundene Beute
+
+Missions failed
+= Gescheiterte Missionen
+
+NPC damage
+= NPC-Schaden
+
+Player damage
+= Spielerschaden
+
+Sharks
+= Haie
+
+Starting money
+= Startgeld
+
+Teleport vehicle
+= Fahrzeug teleportieren
+
+Unlock all components
+= Alle Komponenten freischalten
+
+Unlock all islands
+= Alle Inseln freischalten
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= scene.xml aus %APPDATA%\Stormworks\saves\<Spielstandname>. Dein Geld, die Missionszähler, Datum und Uhrzeit sowie die Schalter für Schwierigkeit und Spielmodus. Fahrzeuge, freigeschaltete Komponenten und Missionen bleiben im Baum (die Datei kann groß sein). Spiel vorher schließen.

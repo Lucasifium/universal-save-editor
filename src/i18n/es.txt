@@ -32560,3 +32560,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Esa es la partida que está abierta. Exporta con otro nombre: los datos decodificados no son un archivo que el juego pueda cargar.
+
+# Stormworks
+Advanced vehicles
+= Vehículos avanzados
+
+Creative menu
+= Menú creativo
+
+Date and time
+= Fecha y hora
+
+Fast travel
+= Viaje rápido
+
+First person
+= Primera persona
+
+First person in vehicles
+= Primera persona en vehículos
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= Pantalla de juego: dinero, el recuento de misiones, la fecha y la hora, y los ajustes de dificultad y modo de juego de scene.xml (XML simple, editado en el sitio; el archivo puede ser grande porque contiene todos los vehículos). Probado con una partida pública, aún no en el juego
+
+Infinite stock
+= Existencias infinitas
+
+Limited fuel
+= Combustible limitado
+
+Loot found
+= Botín encontrado
+
+Missions failed
+= Misiones fallidas
+
+NPC damage
+= Daño a PNJ
+
+Player damage
+= Daño al jugador
+
+Sharks
+= Tiburones
+
+Starting money
+= Dinero inicial
+
+Teleport vehicle
+= Teletransportar vehículo
+
+Unlock all components
+= Desbloquear todos los componentes
+
+Unlock all islands
+= Desbloquear todas las islas
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= scene.xml de %APPDATA%\Stormworks\saves\<nombre de la partida>. Tu dinero, el recuento de misiones, la fecha y la hora, y los ajustes de dificultad y modo de juego. Los vehículos, componentes desbloqueados y misiones quedan en el Árbol (el archivo puede ser grande). Cierra el juego antes.

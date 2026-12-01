@@ -32568,3 +32568,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Это открытое сохранение. Экспортируйте под другим именем: декодированные данные — не тот файл, который игра сможет загрузить.
+
+# Stormworks
+Advanced vehicles
+= Продвинутые транспортные средства
+
+Creative menu
+= Творческое меню
+
+Date and time
+= Дата и время
+
+Fast travel
+= Быстрое перемещение
+
+First person
+= Вид от первого лица
+
+First person in vehicles
+= Вид от первого лица в транспорте
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= Экран игры: деньги, число заданий, дата и время, а также переключатели сложности и режима игры из scene.xml (обычный XML, правится на месте; файл может быть большим, так как содержит все транспортные средства). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Infinite stock
+= Бесконечные запасы
+
+Limited fuel
+= Ограниченное топливо
+
+Loot found
+= Найденная добыча
+
+Missions failed
+= Проваленные задания
+
+NPC damage
+= Урон по NPC
+
+Player damage
+= Урон по игроку
+
+Sharks
+= Акулы
+
+Starting money
+= Стартовые деньги
+
+Teleport vehicle
+= Телепортация транспорта
+
+Unlock all components
+= Открыть все компоненты
+
+Unlock all islands
+= Открыть все острова
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= scene.xml из %APPDATA%\Stormworks\saves\<имя сохранения>. Ваши деньги, число заданий, дата и время, а также переключатели сложности и режима игры. Транспорт, открытые компоненты и задания остаются в Дереве (файл может быть большим). Сначала закройте игру.

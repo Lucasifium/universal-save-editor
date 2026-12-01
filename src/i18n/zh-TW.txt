@@ -32619,3 +32619,61 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = 這是目前開啟的存檔。請用其他名稱匯出：解碼後的資料不是遊戲能讀取的檔案。
+
+# Stormworks
+Advanced vehicles
+= 進階載具
+
+Creative menu
+= 創意選單
+
+Date and time
+= 日期和時間
+
+Fast travel
+= 快速旅行
+
+First person
+= 第一人稱
+
+First person in vehicles
+= 載具內第一人稱
+
+Game screen: money, the mission counts, the date and time, and the difficulty and game mode switches from scene.xml (plain XML, edited in place; the file can be large because it holds every vehicle). Checked on a public save, not yet tried in the game
+= 遊戲介面：scene.xml 中的金錢、任務數量、日期和時間，以及難度和遊戲模式開關（純 XML，原地編輯；檔案包含所有載具，可能很大）。已在公開存檔上檢查，尚未在遊戲中試過
+
+Infinite stock
+= 無限庫存
+
+Limited fuel
+= 燃料有限
+
+Loot found
+= 找到的戰利品
+
+Missions failed
+= 失敗的任務
+
+NPC damage
+= NPC 傷害
+
+Player damage
+= 玩家傷害
+
+Sharks
+= 鯊魚
+
+Starting money
+= 初始資金
+
+Teleport vehicle
+= 傳送載具
+
+Unlock all components
+= 解鎖所有零件
+
+Unlock all islands
+= 解鎖所有島嶼
+
+scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
+= %APPDATA%\Stormworks\saves\<存檔名> 中的 scene.xml。你的金錢、任務數量、日期和時間，以及難度和遊戲模式開關。載具、已解鎖零件和任務在「樹」中（檔案可能很大）。請先關閉遊戲。
