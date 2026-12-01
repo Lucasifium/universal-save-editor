@@ -321,6 +321,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Neverwinter Nights: Enhanced Edition", "rpg"),
     ("NieR Replicant ver.1.22474487139...", "rpg"),
     ("NieR:Automata", "rpg"),
+    ("Ni no Kuni: Wrath of the White Witch Remastered", "rpg"),
     ("Nine Sols", "soulslike"),
     ("Noita", "roguelike"),
     ("Nuclear Throne", "roguelike"),

@@ -36056,3 +36056,19 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = ゲーム画面: フランチャイズファイル内の全選手の能力値、年齢、プロ年数、背番号、身長、体重をポジショングループ別に表示（総合は表示のみ、ゲームが計算します）。ファイルはゲームと同じ方法で展開・再圧縮されます。契約、チーム、資金は読み込みません。公開されているフランチャイズファイルで確認済み、ゲーム内ではまだ未確認
+
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= 先にゲームを閉じてください。このゲームの Steam クラウド同期をオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターと使い魔のレベル、HP、MP、6 つのステータス。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<アカウント>\798460\remote の savedata00 とその他のスロット。各キャラクターと使い魔のレベル、HP、MP、6 つのステータス。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
+
+Trick
+= トリック
+
+Toughness
+= タフネス

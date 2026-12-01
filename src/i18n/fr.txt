@@ -35985,3 +35985,19 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = Écran du jeu : notes, âge, années chez les pros, numéro de maillot, taille et poids de chaque joueur d'un fichier de franchise, par groupe de postes (la note générale est seulement affichée, le jeu la calcule). Le fichier est décompressé puis recompressé comme le jeu l'écrit. Contrats, équipes et argent ne sont pas lus. Vérifié sur des fichiers de franchise publics, pas encore essayé dans le jeu
+
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= Fermez d'abord le jeu. Désactivez la synchronisation Steam Cloud pour le jeu, sinon la copie du cloud peut remplacer une sauvegarde modifiée.
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= Écran de jeu : niveau, PV, PM et six stats de chaque personnage et familier. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= savedata00 et ses emplacements de Steam\userdata\<compte>\798460\remote. Niveau, PV, PM et six stats de chaque personnage et familier. Désactivez Steam Cloud pour le jeu avant de modifier, et fermez le jeu.
+
+Trick
+= Astuce
+
+Toughness
+= Robustesse

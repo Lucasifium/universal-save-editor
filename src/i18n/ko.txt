@@ -35979,3 +35979,19 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = 게임 화면: 프랜차이즈 파일에 있는 모든 선수의 능력치, 나이, 프로 연차, 등번호, 키, 몸무게를 포지션 그룹별로 표시(종합은 표시만 되며 게임이 계산합니다). 파일은 게임이 쓰는 방식대로 풀고 다시 압축합니다. 계약, 팀, 자금은 읽지 않습니다. 공개된 프랜차이즈 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= 먼저 게임을 종료하세요. 이 게임의 Steam 클라우드 동기화를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= 게임 화면: 각 캐릭터와 사역마의 레벨, HP, MP, 능력치 6종. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<계정>\798460\remote의 savedata00 및 다른 슬롯. 각 캐릭터와 사역마의 레벨, HP, MP, 능력치 6종. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
+
+Trick
+= 트릭
+
+Toughness
+= 강인함

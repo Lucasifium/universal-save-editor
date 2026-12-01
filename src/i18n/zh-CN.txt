@@ -36029,3 +36029,19 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = 游戏界面：经营模式文件中每名球员的能力值、年龄、职业年数、球衣号码、身高和体重，按位置分组（总评只作显示，由游戏计算）。文件按游戏的写法解压并重新压缩。不读取合同、球队和资金。已用公开的经营模式文件核对，尚未在游戏中试过
+
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= 请先关闭游戏。请关闭该游戏的 Steam 云同步，否则云端副本可能会覆盖已编辑的存档。
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= 游戏界面：每个角色和使魔的等级、HP、MP 和六项属性。已在公开存档上检查，尚未在游戏中测试
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= 位于 Steam\userdata\<账号>\798460\remote 的 savedata00 及其他存档位。每个角色和使魔的等级、HP、MP 和六项属性。编辑前请关闭该游戏的 Steam 云同步，并关闭游戏。
+
+Trick
+= 技巧
+
+Toughness
+= 韧性

@@ -310,6 +310,7 @@ pub mod wukong;
 pub mod ysf;
 pub mod gust;
 pub mod wo4;
+pub mod ninokuni;
 pub mod sw4ii;
 pub mod aot;
 pub mod dw7xl;
@@ -964,6 +965,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wo4::looks(d) {
         if let Ok(t) = wo4::parse(d) {
+            return Some(t);
+        }
+    }
+    if ninokuni::looks(d) {
+        if let Ok(t) = ninokuni::parse(d) {
             return Some(t);
         }
     }

@@ -10655,6 +10655,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [Phantom-Blade-0-SaveToolkit (PBZSaveGame.sav slot sealing, as facts to check the layout)](https://github.com/Dxian998/Phantom-Blade-0-SaveToolkit) | Dxian998 | Unlicense |
 | [titanquest2-editor (Titan Quest II GrimSaveGameData block layout and property names)](https://github.com/huy4vn/titanquest2-editor) | huy4vn | MIT |
 | [madden-franchise (README description of Madden franchise files: tables, records, strings and the free-record chain; its two public test files used for checks only, not included)](https://github.com/bep713/madden-franchise) | bep713 | No licence file: facts from its README only. No code, schema files, field-name lists or table data from it were used; the table layout and which field is which were worked out from the test files' own values and public player facts (ages, heights, weights, jersey numbers, years in the league, EA's published ratings) |
+| [NiNoKuni (Ni no Kuni character record: the stat offsets and their ranges, from the Switch editor; the PC record start and stride found on a public PC save)](https://github.com/turtle-insect/NiNoKuni) | turtle-insect | GPL-3.0 |
 
 ## Metal Gear Solid V save variable names
 
