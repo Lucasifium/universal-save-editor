@@ -33235,3 +33235,88 @@ Reflexes
 
 Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
 = Spielbildschirm: die Finanzen und die sechs Werte jedes Soldaten (Zeiteinheiten, Gesundheit, Stärke, Treffsicherheit, Reflexe, Tapferkeit), direkt geändert; nur das Spiel von 2014, nicht Xenonauts 2. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+# Mount & Blade: Warband
+Crossbows
+= Armbrüste
+
+Engineer
+= Ingenieurwesen
+
+Horse Archery
+= Berittenes Bogenschießen
+
+Inventory Management
+= Inventarverwaltung
+
+Ironflesh
+= Eisenhaut
+
+Looting
+= Plündern
+
+One-handed weapons
+= Einhandwaffen
+
+Path-finding
+= Pfadfinden
+
+Persuasion
+= Überzeugungskraft
+
+Polearms
+= Stangenwaffen
+
+Power Draw
+= Kraftvoller Zug
+
+Power Strike
+= Kraftvoller Schlag
+
+Power Throw
+= Kraftvoller Wurf
+
+Prisoner Management
+= Gefangenenverwaltung
+
+Skills (0 to 10)
+= Fertigkeiten (0 bis 10)
+
+Spotting
+= Späher
+
+Surgery
+= Chirurgie
+
+Tactics
+= Taktik
+
+Tracking
+= Spurenlesen
+
+Trade
+= Handel
+
+Two-handed weapons
+= Zweihandwaffen
+
+Weapon Master
+= Waffenmeister
+
+Weapon points
+= Waffenpunkte
+
+Weapon proficiencies
+= Waffenfertigkeiten
+
+Wound Treatment
+= Wundbehandlung
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (Native für das Grundspiel)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Gold, Erfahrung, unverteilte Punkte, Attribute, Waffenfertigkeiten und Fertigkeiten deines Charakters und der Helden in deiner Gruppe, direkt geändert (Gefährten nach dem Native-Modul benannt). Der ganze Spielstand wird gelesen und muss dort enden, wo seine Einträge enden. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= sg00.sav bis sg08.sav aus Documents\Mount&Blade Warband Savegames\<module>. Dein Gold, Erfahrung, unverteilte Punkte, Attribute, Waffenfertigkeiten und Fertigkeiten, und dasselbe für die Helden in deiner Gruppe (Gefährten sind nach dem Native-Modul benannt). Jede Zahl wird direkt geändert. Nur Einzelspieler-Spielstände. Spiel vorher schließen.

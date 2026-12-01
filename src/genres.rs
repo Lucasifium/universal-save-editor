@@ -308,6 +308,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Moonlighter", "roguelike"),
     ("Mortal Shell", "soulslike"),
     ("Mortal Shell II", "soulslike"),
+    ("Mount & Blade: Warband", "rpg"),
     ("Mutant Year Zero: Road to Eden", "strategy"),
     ("My Hero One's Justice", "action"),
     ("My Hero One's Justice 2", "action"),
