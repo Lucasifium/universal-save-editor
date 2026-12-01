@@ -176,6 +176,7 @@ pub mod nightreign;
 pub mod ninesols;
 pub mod mhw;
 pub mod sdtd;
+pub mod pbz;
 pub mod veilguard;
 pub mod tunic;
 pub mod xenonauts;

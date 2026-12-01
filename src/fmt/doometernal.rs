@@ -31,7 +31,7 @@ fn key(steam: u64, name: &str) -> ([u8; 16], Vec<u8>) {
 }
 
 /// Multiplication in GF(2^128) as GCM defines it (blocks read big-endian).
-fn gmul(x: u128, y: u128) -> u128 {
+pub(crate) fn gmul(x: u128, y: u128) -> u128 {
     let mut z = 0u128;
     let mut v = y;
     for i in 0..128 {
@@ -43,7 +43,7 @@ fn gmul(x: u128, y: u128) -> u128 {
     z
 }
 
-fn ghash(h: u128, aad: &[u8], ct: &[u8]) -> u128 {
+pub(crate) fn ghash(h: u128, aad: &[u8], ct: &[u8]) -> u128 {
     let mut x = 0u128;
     for part in [aad, ct] {
         for c in part.chunks(16) {

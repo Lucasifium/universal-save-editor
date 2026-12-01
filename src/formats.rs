@@ -172,6 +172,8 @@ pub enum Layer {
     AtomicHeart(Arc<fmt::atomic_heart::Layout>),
     /// Deathloop `save.dloop`: a checksummed header and the JSON state as one Oodle stream.
     Deathloop(Arc<fmt::deathloop::Layout>),
+    /// Phantom Blade Zero `PBZSaveGame.sav`: AES-GCM sealed slots of JSON (zlib or Oodle).
+    Pbz(Arc<fmt::pbz::Layout>),
     /// Red Dead Redemption (PC, PS4, Switch): AES records with a CRC-32.
     Rdr1,
     /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
@@ -479,6 +481,7 @@ impl Layer {
             Layer::Sn2(_) => "Subnautica 2 save (compressed blocks)".into(),
             Layer::AtomicHeart(_) => "Atomic Heart save (compressed blocks, SHA-1)".into(),
             Layer::Deathloop(_) => "Deathloop save (compressed, checksum)".into(),
+            Layer::Pbz(_) => "Phantom Blade Zero save (encrypted slots)".into(),
             Layer::Rdr1 => "Red Dead Redemption save encryption (CRC-32)".into(),
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
@@ -1224,6 +1227,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Sn2(l) => fmt::sn2::pack(l, &data)?,
         Layer::AtomicHeart(l) => fmt::atomic_heart::pack(l, &data)?,
         Layer::Deathloop(l) => fmt::deathloop::pack(l, &data)?,
+        Layer::Pbz(l) => fmt::pbz::pack(l, &data)?,
         Layer::Rdr1 => fmt::rdr::pack_1(&data)?,
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
         Layer::PalworldOodle => {
@@ -2181,6 +2185,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(p) = fmt::rdr::unpack_2(data) {
             ctx.hint = Some("Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.".into());
             return Some((Layer::Rdr2, p));
+        }
+    }
+    if fmt::pbz::looks(data) {
+        match fmt::pbz::unpack(data) {
+            Ok((l, p)) => return Some((Layer::Pbz(Arc::new(l)), p)),
+            Err(e) => {
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                return None;
+            }
         }
     }
     if fmt::deathloop::looks(data) {

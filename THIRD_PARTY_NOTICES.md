@@ -10651,6 +10651,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [warbend (Mount & Blade: Warband save record layout, from the M&B modding wiki's Savegame page)](https://github.com/int19h/warbend) | Pavel Minaev | MIT; record list ported to Rust |
 | [bw_save_game (Dragon Age: The Veilguard .csav layout: header, compressed parts, checksum seed and value types; its test saves used for checks only, not included)](https://github.com/timniederhausen/bw_save_game) | Tim Niederhausen | GPL-3.0 (layout facts, code written fresh) |
 | [Elden-Ring-Nightreign-Save-Editor (NR0000.sl2 slot key, checksum and the offsets of the name, Murks, Sigs and inventory)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari (Copyright (c) 2024 Ahmed) | MIT |
+| [phantom-blade-zero-save-format (PBZSaveGame.sav layout: slot directory, AES-GCM key tables and slot codecs)](https://github.com/fancydirty/phantom-blade-zero-save-format) | Phantom Blade Zero Saves Contributors | MIT |
+| [Phantom-Blade-0-SaveToolkit (PBZSaveGame.sav slot sealing, as facts to check the layout)](https://github.com/Dxian998/Phantom-Blade-0-SaveToolkit) | Dxian998 | Unlicense |
 
 ## Metal Gear Solid V save variable names
 

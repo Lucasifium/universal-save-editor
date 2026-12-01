@@ -348,6 +348,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Persona 4 Golden", "rpg"),
     ("Persona 5 Royal", "rpg"),
     ("Persona 5 Strikers", "action"),
+    ("Phantom Blade Zero", "action"),
     ("Phasmophobia", "shooter"),
     ("Phoenix Wright: Ace Attorney Trilogy", "action"),
     ("Pizza Tower", "action"),

@@ -33373,3 +33373,19 @@ NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every chara
 
 Sigs
 = Sigs
+
+# Phantom Blade Zero
+Dust
+= Pył
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Ekran gry: pył, pozostałe dni i Duchowy Cień każdego zapisu w pliku. Zaszyfrowane sloty są otwierane i ponownie pieczętowane; sloty spakowane Oodle wymagają kopii instalowanej przez grę. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav z <biblioteka Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID>. Pył, pozostałe dni i Duchowy Cień każdego zapisu w pliku (autozapisy i zapisy ręczne). Gra pakuje większość zapisów za pomocą Oodle: edytor używa kopii, którą gra instaluje na tym komputerze, odnajdywanej automatycznie. Broń, przedmioty i reszta pozostają w Drzewie. Steam Cloud może przywrócić stary plik. Najpierw zamknij grę.
+
+Remaining days
+= Pozostałe dni
+
+Spirit Shadow
+= Duchowy Cień

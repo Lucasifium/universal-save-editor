@@ -33373,3 +33373,19 @@ NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every chara
 
 Sigs
 = Sig
+
+# Phantom Blade Zero
+Dust
+= Toz
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Oyun ekranı: dosyadaki her kaydın tozu, kalan günleri ve Ruh Gölgesi. Şifreli yuvalar açılır ve yeniden mühürlenir; Oodle ile paketlenmiş yuvalar oyunun kurduğu kopyaya ihtiyaç duyar. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam kütüphanesi>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID> içindeki PBZSaveGame.sav. Dosyadaki her kaydın (otomatik ve elle kayıtlar) tozu, kalan günleri ve Ruh Gölgesi. Oyun çoğu kaydı Oodle ile paketler: düzenleyici, oyunun bu bilgisayara kurduğu kopyayı kendiliğinden bulup kullanır. Silahlar, eşyalar ve geri kalanı Ağaç'ta kalır. Steam Cloud eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Remaining days
+= Kalan günler
+
+Spirit Shadow
+= Ruh Gölgesi
