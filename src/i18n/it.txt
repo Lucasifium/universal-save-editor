@@ -32660,3 +32660,97 @@ flags.sav (the .bak files are the game's backups)
 
 flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
 = flags.sav da AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (i file .bak accanto sono i backup del gioco). Il tuo oro, livello, esperienza, punti abilità e numero di morti; oro, livello, esperienza e punti abilità vengono cambiati in entrambi i punti in cui il gioco li conserva. I flag del gioco (porte, oggetti, boss) restano nell'Albero. Chiudi prima il gioco.
+
+# TUNIC
+A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
+= Un file .tunic da AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Il tuo denaro e le pile che porti, la salute e la magia perse dall'ultimo riposo e la macchia di sangue. Tutti i flag del gioco (forzieri, porte, pagine) restano nell'Albero. Chiudi prima il gioco.
+
+Antidotes
+= Antidoti
+
+Attack (Tooth)
+= Attacco (Dente)
+
+Bait
+= Esca
+
+Blue hexagons
+= Esagoni blu
+
+Bombs and keys
+= Bombe e chiavi
+
+Defence (Effigy)
+= Difesa (Effigie)
+
+Firebombs
+= Bombe incendiarie
+
+Firecrackers
+= Petardi
+
+Flask containers
+= Contenitori di fiasca
+
+Flask shards
+= Frammenti di fiasca
+
+Fox
+= Volpe
+
+Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves, not yet tried in the game
+= Schermata di gioco: denaro e le pile che porti (fiasche, bacche, bombe, chiavi, offerte), la salute e la magia perse dall'ultimo riposo e il tempo di gioco da un file .tunic (righe di testo semplice, modificate sul posto). Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Green hexagons
+= Esagoni verdi
+
+Health (Flower)
+= Salute (Fiore)
+
+Health berries
+= Bacche di salute
+
+Health flasks
+= Fiasche di salute
+
+Health lost
+= Salute persa
+
+House keys
+= Chiavi della casa
+
+Ice bombs
+= Bombe di ghiaccio
+
+Ivy
+= Edera
+
+Magic (Mushroom)
+= Magia (Fungo)
+
+Magic berries
+= Bacche di magia
+
+Magic lost
+= Magia persa
+
+Money in the bloodstain
+= Denaro nella macchia di sangue
+
+Offerings
+= Offerte
+
+Peppers
+= Peperoni
+
+Potion efficiency (Ash)
+= Efficacia pozioni (Cenere)
+
+Red hexagons
+= Esagoni rossi
+
+Red vault keys
+= Chiavi rosse del caveau
+
+Stamina (Feather)
+= Resistenza (Piuma)

@@ -32666,3 +32666,97 @@ flags.sav (the .bak files are the game's backups)
 
 flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
 = flags.sav dans AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (les fichiers .bak à côté sont les sauvegardes du jeu). Votre or, niveau, expérience, points de compétence et nombre de morts ; l'or, le niveau, l'expérience et les points de compétence sont modifiés aux deux endroits où le jeu les garde. Les indicateurs du jeu (portes, objets, boss) restent dans l'Arbre. Fermez d'abord le jeu.
+
+# TUNIC
+A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
+= Un fichier .tunic dans AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Votre argent et les piles que vous portez, la santé et la magie perdues depuis le dernier repos et la tache de sang. Tous les indicateurs du jeu (coffres, portes, pages) restent dans l'Arbre. Fermez d'abord le jeu.
+
+Antidotes
+= Antidotes
+
+Attack (Tooth)
+= Attaque (Dent)
+
+Bait
+= Appât
+
+Blue hexagons
+= Hexagones bleus
+
+Bombs and keys
+= Bombes et clés
+
+Defence (Effigy)
+= Défense (Effigie)
+
+Firebombs
+= Bombes incendiaires
+
+Firecrackers
+= Pétards
+
+Flask containers
+= Contenants de fiole
+
+Flask shards
+= Éclats de fiole
+
+Fox
+= Renard
+
+Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves, not yet tried in the game
+= Écran de jeu : argent et piles que vous portez (fioles, baies, bombes, clés, offrandes), santé et magie perdues depuis le dernier repos et temps de jeu d'un fichier .tunic (lignes de texte simples, modifiées sur place). Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
+
+Green hexagons
+= Hexagones verts
+
+Health (Flower)
+= Santé (Fleur)
+
+Health berries
+= Baies de santé
+
+Health flasks
+= Fioles de santé
+
+Health lost
+= Santé perdue
+
+House keys
+= Clés de maison
+
+Ice bombs
+= Bombes de glace
+
+Ivy
+= Lierre
+
+Magic (Mushroom)
+= Magie (Champignon)
+
+Magic berries
+= Baies de magie
+
+Magic lost
+= Magie perdue
+
+Money in the bloodstain
+= Argent dans la tache de sang
+
+Offerings
+= Offrandes
+
+Peppers
+= Piments
+
+Potion efficiency (Ash)
+= Efficacité des potions (Cendre)
+
+Red hexagons
+= Hexagones rouges
+
+Red vault keys
+= Clés rouges de chambre forte
+
+Stamina (Feather)
+= Endurance (Plume)

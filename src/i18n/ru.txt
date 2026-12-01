@@ -32660,3 +32660,97 @@ flags.sav (the .bak files are the game's backups)
 
 flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
 = flags.sav из AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (файлы .bak рядом — резервные копии самой игры). Ваше золото, уровень, опыт, очки навыков и число смертей; золото, уровень, опыт и очки навыков меняются в обоих местах, где игра их хранит. Флаги игры (двери, предметы, боссы) остаются в Дереве. Сначала закройте игру.
+
+# TUNIC
+A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
+= Файл .tunic из AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES. Ваши деньги и стопки, которые вы носите, здоровье и магия, потерянные с последнего отдыха, и пятно крови. Все флаги игры (сундуки, двери, страницы) остаются в Дереве. Сначала закройте игру.
+
+Antidotes
+= Противоядия
+
+Attack (Tooth)
+= Атака (Зуб)
+
+Bait
+= Приманка
+
+Blue hexagons
+= Синие шестиугольники
+
+Bombs and keys
+= Бомбы и ключи
+
+Defence (Effigy)
+= Защита (Идол)
+
+Firebombs
+= Огненные бомбы
+
+Firecrackers
+= Петарды
+
+Flask containers
+= Вместилища для фляг
+
+Flask shards
+= Осколки фляги
+
+Fox
+= Лис
+
+Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves, not yet tried in the game
+= Экран игры: деньги и стопки, которые вы носите (фляги, ягоды, бомбы, ключи, подношения), здоровье и магия, потерянные с последнего отдыха, и время игры из файла .tunic (простые текстовые строки, правятся на месте). Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Green hexagons
+= Зелёные шестиугольники
+
+Health (Flower)
+= Здоровье (Цветок)
+
+Health berries
+= Ягоды здоровья
+
+Health flasks
+= Фляги здоровья
+
+Health lost
+= Потерянное здоровье
+
+House keys
+= Ключи от дома
+
+Ice bombs
+= Ледяные бомбы
+
+Ivy
+= Плющ
+
+Magic (Mushroom)
+= Магия (Гриб)
+
+Magic berries
+= Ягоды магии
+
+Magic lost
+= Потерянная магия
+
+Money in the bloodstain
+= Деньги в пятне крови
+
+Offerings
+= Подношения
+
+Peppers
+= Перцы
+
+Potion efficiency (Ash)
+= Эффективность зелий (Пепел)
+
+Red hexagons
+= Красные шестиугольники
+
+Red vault keys
+= Красные ключи от хранилища
+
+Stamina (Feather)
+= Выносливость (Перо)

@@ -32711,3 +32711,97 @@ flags.sav (the .bak files are the game's backups)
 
 flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
 = AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> 中的 flags.sav（旁邊的 .bak 是遊戲自帶的備份）。你的金幣、等級、經驗、技能點和死亡次數；金幣、等級、經驗和技能點會在遊戲儲存它們的兩處同時修改。遊戲的標記（門、物品、首領）在「樹」中。請先關閉遊戲。
+
+# TUNIC
+A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
+= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES 中的 .tunic 檔案。你的金錢和攜帶的物品堆疊、自上次休息以來損失的生命和魔力，以及血跡。遊戲的所有標記（寶箱、門、書頁）都在「樹」中。請先關閉遊戲。
+
+Antidotes
+= 解毒劑
+
+Attack (Tooth)
+= 攻擊（牙齒）
+
+Bait
+= 誘餌
+
+Blue hexagons
+= 藍色六邊形
+
+Bombs and keys
+= 炸彈和鑰匙
+
+Defence (Effigy)
+= 防禦（雕像）
+
+Firebombs
+= 火焰彈
+
+Firecrackers
+= 爆竹
+
+Flask containers
+= 藥瓶容器
+
+Flask shards
+= 藥瓶碎片
+
+Fox
+= 狐狸
+
+Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves, not yet tried in the game
+= 遊戲介面：.tunic 檔案中的金錢、你攜帶的物品堆疊（藥瓶、漿果、炸彈、鑰匙、供品）、自上次休息以來損失的生命和魔力，以及遊戲時間（純文字行，原地編輯）。已在公開存檔上檢查，尚未在遊戲中試過
+
+Green hexagons
+= 綠色六邊形
+
+Health (Flower)
+= 生命（花）
+
+Health berries
+= 生命漿果
+
+Health flasks
+= 生命藥瓶
+
+Health lost
+= 已損失生命
+
+House keys
+= 房屋鑰匙
+
+Ice bombs
+= 冰凍彈
+
+Ivy
+= 常春藤
+
+Magic (Mushroom)
+= 魔力（蘑菇）
+
+Magic berries
+= 魔力漿果
+
+Magic lost
+= 已損失魔力
+
+Money in the bloodstain
+= 血跡中的金錢
+
+Offerings
+= 供品
+
+Peppers
+= 辣椒
+
+Potion efficiency (Ash)
+= 藥水效率（灰燼）
+
+Red hexagons
+= 紅色六邊形
+
+Red vault keys
+= 紅色寶庫鑰匙
+
+Stamina (Feather)
+= 耐力（羽毛）

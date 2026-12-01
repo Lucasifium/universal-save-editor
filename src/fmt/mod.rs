@@ -167,6 +167,7 @@ pub mod essentials;
 pub mod marshal;
 pub mod msgpack;
 pub mod ninesols;
+pub mod tunic;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
@@ -1609,6 +1610,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     }
     if let Some(doc) = es3::parse(text) {
         return Some(doc);
+    }
+    if tunic::looks(text) {
+        if let Ok(doc) = tunic::parse(text) {
+            return Some(doc);
+        }
     }
     if sii::looks(text) {
         if let Ok(doc) = sii::parse(text) {

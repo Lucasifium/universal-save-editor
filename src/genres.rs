@@ -460,6 +460,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Trails in the Sky 1st Chapter", "rpg"),
     ("Trails to Azure / Ao no Kiseki KAI", "rpg"),
     ("Travellers Rest", "simulation"),
+    ("TUNIC", "action"),
     ("Tyranny", "rpg"),
     ("ULTRAKILL", "shooter"),
     ("Underrail", "rpg"),

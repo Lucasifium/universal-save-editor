@@ -32660,3 +32660,97 @@ flags.sav (the .bak files are the game's backups)
 
 flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
 = AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> içindeki flags.sav (yanındaki .bak dosyaları oyunun kendi yedekleridir). Altınınız, seviyeniz, deneyiminiz, yetenek puanlarınız ve ölüm sayınız; altın, seviye, deneyim ve yetenek puanları oyunun tuttuğu iki yerde de değiştirilir. Oyunun bayrakları (kapılar, eşyalar, patronlar) Ağaç'ta kalır. Önce oyunu kapatın.
+
+# TUNIC
+A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
+= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES içindeki bir .tunic dosyası. Paranız ve taşıdığınız yığınlar, son dinlenmeden beri kaybedilen sağlık ve büyü ile kan lekesi. Oyunun tüm bayrakları (sandıklar, kapılar, sayfalar) Ağaç'ta kalır. Önce oyunu kapatın.
+
+Antidotes
+= Panzehirler
+
+Attack (Tooth)
+= Saldırı (Diş)
+
+Bait
+= Yem
+
+Blue hexagons
+= Mavi altıgenler
+
+Bombs and keys
+= Bombalar ve anahtarlar
+
+Defence (Effigy)
+= Savunma (Heykel)
+
+Firebombs
+= Ateş bombaları
+
+Firecrackers
+= Havai fişekler
+
+Flask containers
+= Şişe kapları
+
+Flask shards
+= Şişe parçaları
+
+Fox
+= Tilki
+
+Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves, not yet tried in the game
+= Oyun ekranı: bir .tunic dosyasından para ve taşıdığınız yığınlar (şişeler, meyveler, bombalar, anahtarlar, adaklar), son dinlenmeden beri kaybedilen sağlık ve büyü ile oynama süresi (düz metin satırları, yerinde düzenlenir). Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Green hexagons
+= Yeşil altıgenler
+
+Health (Flower)
+= Sağlık (Çiçek)
+
+Health berries
+= Sağlık meyveleri
+
+Health flasks
+= Sağlık şişeleri
+
+Health lost
+= Kaybedilen sağlık
+
+House keys
+= Ev anahtarları
+
+Ice bombs
+= Buz bombaları
+
+Ivy
+= Sarmaşık
+
+Magic (Mushroom)
+= Büyü (Mantar)
+
+Magic berries
+= Büyü meyveleri
+
+Magic lost
+= Kaybedilen büyü
+
+Money in the bloodstain
+= Kan lekesindeki para
+
+Offerings
+= Adaklar
+
+Peppers
+= Biberler
+
+Potion efficiency (Ash)
+= İksir verimi (Kül)
+
+Red hexagons
+= Kırmızı altıgenler
+
+Red vault keys
+= Kırmızı kasa anahtarları
+
+Stamina (Feather)
+= Dayanıklılık (Tüy)

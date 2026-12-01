@@ -32737,3 +32737,97 @@ flags.sav (the .bak files are the game's backups)
 
 flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
 = AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> の flags.sav（隣の .bak ファイルはゲーム自身のバックアップです）。ゴールド、レベル、経験値、スキルポイント、死亡回数を編集できます。ゴールド、レベル、経験値、スキルポイントはゲームが保持する両方の場所で変更されます。ゲームのフラグ（扉、アイテム、ボス）はツリーに残ります。先にゲームを終了してください。
+
+# TUNIC
+A .tunic file from AppData\\LocalLow\\Andrew Shouldice\\Secret Legend\\SAVES. Your money and the stacks you carry, the health and magic lost since the last rest and the bloodstain. Every flag the game keeps (chests, doors, pages) stays in the Tree. Close the game first.
+= AppData\LocalLow\Andrew Shouldice\Secret Legend\SAVES の .tunic ファイル。お金と所持しているスタック、最後の休憩以降に失った体力と魔力、血痕を編集できます。ゲームの全てのフラグ（宝箱、扉、ページ）はツリーに残ります。先にゲームを終了してください。
+
+Antidotes
+= 解毒剤
+
+Attack (Tooth)
+= 攻撃（歯）
+
+Bait
+= 餌
+
+Blue hexagons
+= 青い六角形
+
+Bombs and keys
+= 爆弾と鍵
+
+Defence (Effigy)
+= 防御（偶像）
+
+Firebombs
+= 火炎瓶
+
+Firecrackers
+= 爆竹
+
+Flask containers
+= フラスコの容器
+
+Flask shards
+= フラスコのかけら
+
+Fox
+= キツネ
+
+Game screen: money and the stacks you carry (flasks, berries, bombs, keys, offerings), the health and magic lost since the last rest and the play time from a .tunic file (plain text lines, edited in place). Checked on public saves, not yet tried in the game
+= ゲーム画面：.tunic ファイルのお金、所持しているスタック（フラスコ、ベリー、爆弾、鍵、供物）、最後の休憩以降に失った体力と魔力、プレイ時間（プレーンテキストの行をその場で編集）。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Green hexagons
+= 緑の六角形
+
+Health (Flower)
+= 体力（花）
+
+Health berries
+= 体力のベリー
+
+Health flasks
+= 回復フラスコ
+
+Health lost
+= 失った体力
+
+House keys
+= 家の鍵
+
+Ice bombs
+= 氷の爆弾
+
+Ivy
+= アイビー
+
+Magic (Mushroom)
+= 魔力（キノコ）
+
+Magic berries
+= 魔力のベリー
+
+Magic lost
+= 失った魔力
+
+Money in the bloodstain
+= 血痕にあるお金
+
+Offerings
+= 供物
+
+Peppers
+= トウガラシ
+
+Potion efficiency (Ash)
+= ポーション効率（灰）
+
+Red hexagons
+= 赤い六角形
+
+Red vault keys
+= 赤い金庫の鍵
+
+Stamina (Feather)
+= スタミナ（羽根）
