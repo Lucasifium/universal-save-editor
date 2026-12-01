@@ -87,6 +87,8 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 /// Put edited slots back where `orig` had encrypted strings.
 fn close_value(orig: &Value, new: &Value) -> Result<Value, String> {
     Ok(match (orig, new) {
+        // A slot that couldn't be opened stays the same string: keep it as it was.
+        (Value::String(s), Value::String(n)) if s.starts_with(PREFIX) && s == n => orig.clone(),
         (Value::String(s), _) if s.starts_with(PREFIX) => {
             let (salt, plain) = decrypt(s).ok_or("a save slot could not be read again")?;
             let before: Value = serde_json::from_slice(&plain).map_err(|e| e.to_string())?;
@@ -150,6 +152,24 @@ mod tests {
         assert_eq!(raw["autoSlot"], orig["autoSlot"], "an unchanged slot keeps its string");
         assert_ne!(raw["slots"][0], orig["slots"][0]);
         assert!(open(br#"{"slots":["plain"]}"#).is_none());
+    }
+
+    #[test]
+    fn an_unreadable_slot_is_kept() {
+        let good = encrypt(b"saltsalt", br#"{"player":{"credit":5}}"#);
+        let bad = format!("{PREFIX}U2FsdGVkX1+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=");
+        let file = format!(r#"{{"slots":["{good}"],"autoSlot":"{good}","globals":"{bad}","lastSlot":0}}"#).into_bytes();
+        let plain = open(&file).unwrap();
+        let mut v: Value = serde_json::from_slice(&plain).unwrap();
+        assert_eq!(v["globals"], Value::from(bad.as_str()));
+        assert_eq!(pack(&plain, &file).unwrap(), file);
+        *v.pointer_mut("/autoSlot/player/credit").unwrap() = Value::from(9);
+        let out = pack(&serde_json::to_vec(&v).unwrap(), &file).unwrap();
+        let back: Value = serde_json::from_slice(&open(&out).unwrap()).unwrap();
+        assert_eq!(back.pointer("/autoSlot/player/credit"), Some(&Value::from(9)));
+        assert_eq!(back["globals"], Value::from(bad.as_str()));
+        *v.pointer_mut("/globals").unwrap() = Value::from("changed");
+        assert!(pack(&serde_json::to_vec(&v).unwrap(), &file).is_err());
     }
 
     #[test]

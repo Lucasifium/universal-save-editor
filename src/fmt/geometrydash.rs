@@ -62,7 +62,11 @@ pub fn pack(plain: &[u8], original: &[u8]) -> Result<Vec<u8>, String> {
 
 /// Is this text a Geometry Dash property list (short tags in a `gjver` plist)?
 pub fn looks(text: &str) -> bool {
-    let head = &text[..text.len().min(400)];
+    let mut end = text.len().min(400);
+    while !text.is_char_boundary(end) {
+        end -= 1;
+    }
+    let head = &text[..end];
     head.contains("<plist") && head.contains("gjver") && (head.contains("<k>") || head.contains("<key>"))
 }
 
@@ -302,6 +306,14 @@ mod tests {
         assert!(out.contains("<k>6</k><s>9999</s><k>13</k><s>0</s><k>14</k><s>7</s>"));
         assert!(out.contains("<i>46</i>") && out.contains("Player &amp; Co"));
         assert_eq!(parse(&out).unwrap().view.pointer("/GS_value/6"), Some(&Value::from(9999)));
+    }
+
+    #[test]
+    fn non_ascii_text_near_the_head_is_fine() {
+        let t = format!("<?xml version='1.0'?><root>{}</root>", "\u{e9}".repeat(300));
+        assert!(t.len() > 400 && !t.is_char_boundary(400));
+        assert!(!looks(&t));
+        assert!(crate::fmt::parse_text(&t, "xml").is_some());
     }
 
     #[test]
