@@ -337,11 +337,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (24)</summary>
+<summary><strong>M</strong> (25)</summary>
 
 | Game | Screen |
 |---|---|
 | Mad Max | *Road warrior*: scrap, from `GameSave01.sav` to `GameSave10.sav` (the scrambling is undone and redone and the check value kept valid; checked on a public save, not yet tried in the game; switch Steam Cloud off for the game) |
+| Madden NFL 25 and 26 | *Roster*: every player's ratings (throwing, running, catching, blocking, pass rush, coverage, kicking and the physical ones), age, years pro, jersey number, height and weight from a `CAREER-<name>` franchise file, in tables by position group; overall is shown only (the game works it out). The file is unpacked and packed again the way the game writes it; contracts, teams and money are not read, and other Madden years are refused rather than guessed (checked on public franchise files, not yet tried in the game) |
 | Magicraft | *Wizard*: magic crystals, ancient blood, chaos cores, the permanent upgrade levels, deaths and play time, from `WorldData0.Json` (its XOR key is removed and put back; checked on a public save, not yet tried in the game) |
 | Maneater | *Shark*: shark level, play time and story progress, from `_<Steam id>_maneater_save_0.sav` to `_2.sav` (checked on a public save, not yet tried in the game) |
 | Mass Effect (2008) and Legendary Edition ME1 | *Shepard*: level, experience, talent points and power ranks; credits, medi-gel, omni-gel and grenades; each squad member's level, talent points and talents. Legendary Edition saves also show origin, reputation, difficulty and the inventory, and a *Story* panel of about 100 named story flags and numbers to change (who is in the party, Wrex, the Council, romances, mission outcomes) |

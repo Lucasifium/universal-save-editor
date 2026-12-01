@@ -33220,3 +33220,166 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Ekran gry: poziom gracza, niewydane punkty umiejętności i pięć atrybutów z pliku gracza .ttp (odczytywany i zmieniany na miejscu jest tylko blok postępów, więc reszta pliku zostaje bez zmian). Sprawdzone na publicznych plikach gracza z wersji od 1.0 do 2.x, jeszcze nie w grze
+
+# Madden NFL screen
+Players
+= Zawodnicy
+
+Overall
+= Ogólna
+
+Acceleration
+= Przyspieszenie
+
+Throw power
+= Siła rzutu
+
+Throw accuracy short
+= Celność rzutu krótkiego
+
+Throw accuracy mid
+= Celność rzutu średniego
+
+Throw accuracy deep
+= Celność rzutu długiego
+
+Throw on the run
+= Rzut w biegu
+
+Throw under pressure
+= Rzut pod presją
+
+Play action
+= Play action
+
+Break sack
+= Unikanie sacka
+
+Carrying
+= Trzymanie piłki
+
+Break tackle
+= Zrywanie szarży
+
+Trucking
+= Taranowanie
+
+Juke move
+= Zwód
+
+Spin move
+= Obrót
+
+Stiff arm
+= Odepchnięcie
+
+Ball carrier vision
+= Wizja z piłką
+
+Catching
+= Łapanie
+
+Catch in traffic
+= Łapanie w tłoku
+
+Spectacular catch
+= Efektowne łapanie
+
+Short route running
+= Krótkie trasy
+
+Medium route running
+= Średnie trasy
+
+Deep route running
+= Długie trasy
+
+Release
+= Wyjście
+
+Run block
+= Blok biegowy
+
+Run block power
+= Blok biegowy (siła)
+
+Run block finesse
+= Blok biegowy (technika)
+
+Pass block
+= Blok podaniowy
+
+Pass block power
+= Blok podaniowy (siła)
+
+Pass block finesse
+= Blok podaniowy (technika)
+
+Impact blocking
+= Blok uderzeniowy
+
+Tackle
+= Szarża
+
+Hit power
+= Siła uderzenia
+
+Power moves
+= Ruchy siłowe
+
+Finesse moves
+= Ruchy techniczne
+
+Block shedding
+= Zrywanie bloku
+
+Pursuit
+= Pościg
+
+Play recognition
+= Rozpoznawanie zagrań
+
+Man coverage
+= Krycie indywidualne
+
+Zone coverage
+= Krycie strefowe
+
+Press
+= Pressing
+
+Kick power
+= Siła kopnięcia
+
+Kick accuracy
+= Celność kopnięcia
+
+Quarterbacks
+= Rozgrywający
+
+Running backs
+= Biegacze
+
+Receivers
+= Skrzydłowi
+
+Offensive line
+= Linia ofensywna
+
+Defensive line
+= Linia defensywna
+
+Linebackers
+= Wspomagający
+
+Defensive backs
+= Obrońcy
+
+Kickers, punters and snappers
+= Kopacze, punterzy i snapperzy
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> z Documents\Madden NFL 26\saves (lub Madden NFL 25). Oceny, wiek, lata w lidze, numer na koszulce, wzrost i waga zawodników; ocenę ogólną wylicza gra, jest tylko wyświetlana. Tylko pliki franczyzy (Ultimate Team i franczyzy online są na serwerach EA). Najpierw zamknij grę.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Ekran gry: oceny, wiek, lata w lidze, numer na koszulce, wzrost i waga każdego zawodnika z pliku franczyzy, według grup pozycji (ocena ogólna jest tylko wyświetlana, wylicza ją gra). Plik jest rozpakowywany i pakowany ponownie tak, jak zapisuje go gra. Kontrakty, drużyny i pieniądze nie są odczytywane. Sprawdzone na publicznych plikach franczyzy, jeszcze nie wypróbowane w grze

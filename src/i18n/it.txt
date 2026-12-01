@@ -33220,3 +33220,166 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Schermata di gioco: il livello del giocatore, i punti abilità non spesi e i cinque attributi da un file giocatore .ttp (si legge solo il blocco dei progressi, modificato sul posto, quindi il resto del file resta com'era). Verificato su file giocatore pubblici delle versioni da 1.0 a 2.x, non ancora provato nel gioco
+
+# Madden NFL screen
+Players
+= Giocatori
+
+Overall
+= Complessivo
+
+Acceleration
+= Accelerazione
+
+Throw power
+= Potenza di lancio
+
+Throw accuracy short
+= Precisione lancio corto
+
+Throw accuracy mid
+= Precisione lancio medio
+
+Throw accuracy deep
+= Precisione lancio lungo
+
+Throw on the run
+= Lancio in corsa
+
+Throw under pressure
+= Lancio sotto pressione
+
+Play action
+= Play action
+
+Break sack
+= Evitare il sack
+
+Carrying
+= Protezione palla
+
+Break tackle
+= Rompere il placcaggio
+
+Trucking
+= Sfondamento
+
+Juke move
+= Finta
+
+Spin move
+= Giravolta
+
+Stiff arm
+= Braccio teso
+
+Ball carrier vision
+= Visione del portatore
+
+Catching
+= Ricezione
+
+Catch in traffic
+= Ricezione in mezzo agli avversari
+
+Spectacular catch
+= Ricezione spettacolare
+
+Short route running
+= Tracce corte
+
+Medium route running
+= Tracce medie
+
+Deep route running
+= Tracce lunghe
+
+Release
+= Partenza
+
+Run block
+= Blocco sulla corsa
+
+Run block power
+= Blocco sulla corsa (potenza)
+
+Run block finesse
+= Blocco sulla corsa (tecnica)
+
+Pass block
+= Blocco sul passaggio
+
+Pass block power
+= Blocco sul passaggio (potenza)
+
+Pass block finesse
+= Blocco sul passaggio (tecnica)
+
+Impact blocking
+= Blocco d'impatto
+
+Tackle
+= Placcaggio
+
+Hit power
+= Potenza d'impatto
+
+Power moves
+= Mosse di potenza
+
+Finesse moves
+= Mosse tecniche
+
+Block shedding
+= Liberarsi dal blocco
+
+Pursuit
+= Inseguimento
+
+Play recognition
+= Lettura del gioco
+
+Man coverage
+= Copertura a uomo
+
+Zone coverage
+= Copertura a zona
+
+Press
+= Pressione
+
+Kick power
+= Potenza di calcio
+
+Kick accuracy
+= Precisione di calcio
+
+Quarterbacks
+= Quarterback
+
+Running backs
+= Running back
+
+Receivers
+= Ricevitori
+
+Offensive line
+= Linea offensiva
+
+Defensive line
+= Linea difensiva
+
+Linebackers
+= Linebacker
+
+Defensive backs
+= Difensori arretrati
+
+Kickers, punters and snappers
+= Kicker, punter e snapper
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> da Documents\Madden NFL 26\saves (o Madden NFL 25). Valutazioni, età, anni da professionista, numero di maglia, altezza e peso dei giocatori; il complessivo lo calcola il gioco ed è solo mostrato. Solo file di franchigia (Ultimate Team e le franchigie online sono sui server di EA). Chiudi prima il gioco.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Schermata del gioco: valutazioni, età, anni da professionista, numero di maglia, altezza e peso di ogni giocatore di un file di franchigia, per gruppo di ruolo (il complessivo è solo mostrato, lo calcola il gioco). Il file viene decompresso e ricompresso come lo scrive il gioco. Contratti, squadre e denaro non vengono letti. Verificato su file di franchigia pubblici, non ancora provato nel gioco

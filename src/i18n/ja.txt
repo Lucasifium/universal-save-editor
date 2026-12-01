@@ -33297,3 +33297,166 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み、ゲーム内では未確認
+
+# Madden NFL screen
+Players
+= 選手
+
+Overall
+= 総合
+
+Acceleration
+= 加速力
+
+Throw power
+= スロー力
+
+Throw accuracy short
+= 短距離パス精度
+
+Throw accuracy mid
+= 中距離パス精度
+
+Throw accuracy deep
+= 長距離パス精度
+
+Throw on the run
+= ランニングスロー
+
+Throw under pressure
+= プレッシャー下のスロー
+
+Play action
+= プレーアクション
+
+Break sack
+= サック回避
+
+Carrying
+= ボール保持
+
+Break tackle
+= タックル突破
+
+Trucking
+= トラッキング
+
+Juke move
+= ジューク
+
+Spin move
+= スピン
+
+Stiff arm
+= スティフアーム
+
+Ball carrier vision
+= ボールキャリアの視野
+
+Catching
+= キャッチ
+
+Catch in traffic
+= 競り合いのキャッチ
+
+Spectacular catch
+= スーパーキャッチ
+
+Short route running
+= ショートルート
+
+Medium route running
+= ミディアムルート
+
+Deep route running
+= ディープルート
+
+Release
+= リリース
+
+Run block
+= ランブロック
+
+Run block power
+= ランブロック（パワー）
+
+Run block finesse
+= ランブロック（技術）
+
+Pass block
+= パスブロック
+
+Pass block power
+= パスブロック（パワー）
+
+Pass block finesse
+= パスブロック（技術）
+
+Impact blocking
+= インパクトブロック
+
+Tackle
+= タックル
+
+Hit power
+= ヒットパワー
+
+Power moves
+= パワームーブ
+
+Finesse moves
+= フィネスムーブ
+
+Block shedding
+= ブロック回避
+
+Pursuit
+= 追跡
+
+Play recognition
+= プレー認識
+
+Man coverage
+= マンカバー
+
+Zone coverage
+= ゾーンカバー
+
+Press
+= プレス
+
+Kick power
+= キック力
+
+Kick accuracy
+= キック精度
+
+Quarterbacks
+= クォーターバック
+
+Running backs
+= ランニングバック
+
+Receivers
+= レシーバー
+
+Offensive line
+= オフェンスライン
+
+Defensive line
+= ディフェンスライン
+
+Linebackers
+= ラインバッカー
+
+Defensive backs
+= ディフェンシブバック
+
+Kickers, punters and snappers
+= キッカー、パンター、ロングスナッパー
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves（または Madden NFL 25）の CAREER-<name>。選手の能力値、年齢、プロ年数、背番号、身長、体重。総合はゲームが計算するため表示のみ。フランチャイズファイルのみ（Ultimate Team とオンラインフランチャイズは EA のサーバー上にあります）。先にゲームを終了してください。
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= ゲーム画面: フランチャイズファイル内の全選手の能力値、年齢、プロ年数、背番号、身長、体重をポジショングループ別に表示（総合は表示のみ、ゲームが計算します）。ファイルはゲームと同じ方法で展開・再圧縮されます。契約、チーム、資金は読み込みません。公開されているフランチャイズファイルで確認済み、ゲーム内ではまだ未確認

@@ -33270,3 +33270,166 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = 游戏界面：玩家 .ttp 文件中的玩家等级、未使用的技能点和五项属性（只读取并原地修改进度块，文件其余部分保持不变）。已在 1.0 到 2.x 版本的公开玩家文件上检查，尚未在游戏中试过
+
+# Madden NFL screen
+Players
+= 球员
+
+Overall
+= 总评
+
+Acceleration
+= 加速
+
+Throw power
+= 传球力量
+
+Throw accuracy short
+= 短传准度
+
+Throw accuracy mid
+= 中传准度
+
+Throw accuracy deep
+= 长传准度
+
+Throw on the run
+= 移动中传球
+
+Throw under pressure
+= 受压传球
+
+Play action
+= 假跑真传
+
+Break sack
+= 摆脱擒杀
+
+Carrying
+= 持球
+
+Break tackle
+= 破擒抱
+
+Trucking
+= 冲撞
+
+Juke move
+= 晃人
+
+Spin move
+= 转身
+
+Stiff arm
+= 推挡
+
+Ball carrier vision
+= 持球视野
+
+Catching
+= 接球
+
+Catch in traffic
+= 人群中接球
+
+Spectacular catch
+= 精彩接球
+
+Short route running
+= 短线路跑
+
+Medium route running
+= 中线路跑
+
+Deep route running
+= 长线路跑
+
+Release
+= 起步摆脱
+
+Run block
+= 跑阻
+
+Run block power
+= 跑阻力量
+
+Run block finesse
+= 跑阻技巧
+
+Pass block
+= 传阻
+
+Pass block power
+= 传阻力量
+
+Pass block finesse
+= 传阻技巧
+
+Impact blocking
+= 冲击阻挡
+
+Tackle
+= 擒抱
+
+Hit power
+= 撞击力量
+
+Power moves
+= 力量技巧
+
+Finesse moves
+= 技巧动作
+
+Block shedding
+= 摆脱阻挡
+
+Pursuit
+= 追击
+
+Play recognition
+= 战术识别
+
+Man coverage
+= 人盯人防守
+
+Zone coverage
+= 区域防守
+
+Press
+= 贴身干扰
+
+Kick power
+= 踢球力量
+
+Kick accuracy
+= 踢球准度
+
+Quarterbacks
+= 四分卫
+
+Running backs
+= 跑卫
+
+Receivers
+= 接球手
+
+Offensive line
+= 进攻锋线
+
+Defensive line
+= 防守锋线
+
+Linebackers
+= 线卫
+
+Defensive backs
+= 防守后卫
+
+Kickers, punters and snappers
+= 踢球手、弃踢手和长开球手
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves（或 Madden NFL 25）中的 CAREER-<name>。球员的各项能力值、年龄、职业年数、球衣号码、身高和体重；总评由游戏计算，只作显示。仅限经营模式文件（Ultimate Team 和在线经营模式保存在 EA 的服务器上）。请先关闭游戏。
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= 游戏界面：经营模式文件中每名球员的能力值、年龄、职业年数、球衣号码、身高和体重，按位置分组（总评只作显示，由游戏计算）。文件按游戏的写法解压并重新压缩。不读取合同、球队和资金。已用公开的经营模式文件核对，尚未在游戏中试过
