@@ -430,7 +430,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (22)</summary>
+<summary><strong>R</strong> (23)</summary>
 
 | Game | Screen |
 |---|---|
@@ -445,6 +445,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Resident Evil 5 | *BSAA*: money and exchange points (Steam `savedata.bin`); the save is decrypted and its checksum made again for you (checked on a public save, not yet tried in the game) |
 | Resident Evil 7: Biohazard | *Ethan*: rank points, restarts, play time and Ethan's health; the counts of the items Ethan and Mia carry and of the item box, by the game's item names (`data000.bin` and `dataNNNslot.bin`; decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
 | Resident Evil Requiem (and RE Engine games with the same layout) | *Slot*: health of the player and other characters, inventory counts (with the ammo or contents they hold), save count |
+| Resident Evil Village | *Ethan*: lei, rank points, health, deaths, lei spent, items crafted and the stack size of every inventory item, by the game's item codes (`data000.bin` and `dataNNNSlot.bin`); a second *CP* screen for `data00-1.bin`: CP and the number of clears (decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
 | RimWorld | *Colony*: every colonist's skills (level and passion, modded passions included) and every silver stack, plus steel, plasteel, components, gold, uranium, wood, cloth, medicine, chemfuel and the other stockpiled resources stack by stack, edited in place even in 100+ MB saves |
 | Risk of Rain 2 | *Survivor*: Lunar coins, coins collected, runs played and play time of a profile `.xml`; unlocks, discovered items and the logbook are in the Tree. checked on a public profile, not yet tried in the game |
 | Road 96 | *Road*: money, energy and karma (and their values before the current stop), from the plain JSON `context.sav` (checked on a public save, not yet tried in the game) |

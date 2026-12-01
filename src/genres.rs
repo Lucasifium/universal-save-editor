@@ -359,6 +359,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Resident Evil 5", "action"),
     ("Resident Evil 7: Biohazard", "action"),
     ("Resident Evil Requiem", "action"),
+    ("Resident Evil Village", "action"),
     ("RimWorld", "simulation"),
     ("Risk of Rain 2", "roguelike"),
     ("Risk of Rain Returns", "roguelike"),

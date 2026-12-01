@@ -32631,3 +32631,19 @@ Game screen: rank points, restarts, play time and Ethan's health, and the items 
 
 data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
 = data000.bin (la sauvegarde auto) et dataNNNslot.bin dans Steam\userdata\<account>\418370\remote\win64_save. La clé du jeu l'ouvre et sa somme de contrôle est refaite à l'enregistrement ; elle reste liée au compte qui l'a créée. Points de rang, redémarrages et santé d'Ethan, et les quantités des objets que portent Ethan et Mia et de la malle, par les noms d'objet du jeu. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.
+
+# Resident Evil Village
+Lei spent
+= Lei dépensés
+
+Items crafted
+= Objets fabriqués
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Écran de jeu : lei, points de rang, santé, morts, lei dépensés, objets fabriqués et la taille des piles de l'inventaire ; un second écran pour data00-1.bin modifie les CP et le nombre de parties terminées. La sauvegarde est déchiffrée avec la clé du jeu et sa somme de contrôle refaite à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (la sauvegarde auto) et dataNNNSlot.bin dans Steam\userdata\<account>\1196590\remote\win64_save (les CP et les parties terminées sont dans data00-1.bin, qui s'ouvre sur son propre écran). La clé du jeu l'ouvre et sa somme de contrôle est refaite à l'enregistrement ; elle reste liée au compte qui l'a créée. Lei, points de rang, records et la taille des piles de l'inventaire, par les codes d'objet du jeu. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data00-1.bin dans Steam\userdata\<account>\1196590\remote\win64_save : les CP de la boutique de contenu bonus et le nombre de parties terminées, communs à tous les emplacements. La clé du jeu l'ouvre et sa somme de contrôle est refaite à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.

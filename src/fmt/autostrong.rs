@@ -236,6 +236,8 @@ mod tests {
     /// A value in a synthetic save.
     pub(crate) enum Node {
         U32(u32),
+        /// A 16-byte value (a GUID), aligned to 16 from the file start.
+        Guid([u8; 16]),
         Object(Vec<(&'static str, Node)>),
         Objects(Vec<Vec<(&'static str, Node)>>),
     }
@@ -251,6 +253,14 @@ mod tests {
                     p(d, 8);
                     p(d, 4);
                     p(d, *n);
+                }
+                Node::Guid(g) => {
+                    p(d, 0x10);
+                    p(d, 16);
+                    while d.len() % 16 != 0 {
+                        d.push(0);
+                    }
+                    d.extend(g);
                 }
                 Node::Object(o) => {
                     p(d, 0x11);
@@ -343,6 +353,53 @@ mod tests {
             ],
         );
         check_screen(&file, "Resident Evil 7: Biohazard", "/#05114cb5/RestartCount", 45, 0);
+    }
+
+    #[test]
+    fn village_screen() {
+        use Node::*;
+        let inventory = [0x74, 0xFD, 0xC7, 0x2D, 0xBD, 0xF7, 0x02, 0x03, 0x15, 0x74, 0x94, 0x9C, 0xE9, 0xE5, 0x2C, 0x4A];
+        let rank = [0xBD, 0xFC, 0xE7, 0x3A, 0x2E, 0xAE, 0x50, 0x0F, 0x25, 0x52, 0x14, 0xAC, 0x80, 0xCE, 0x1F, 0x02];
+        let file = synthetic(
+            3,
+            0x7c41_6083,
+            &[(
+                "SaveList",
+                Objects(vec![
+                    vec![("SaveGuid", Guid(rank)), ("rankPoint", U32(3000))],
+                    vec![
+                        ("SaveGuid", Guid(inventory)),
+                        ("money", U32(1500)),
+                        ("datas", Objects(vec![vec![("work", Object(vec![("ItemID", U32(7)), ("StackSize", U32(3))]))]])),
+                    ],
+                ]),
+            )],
+        );
+        let money = "/#7c416083/SaveList/=74 FD C7 2D BD F7 02 03 15 74 94 9C E9 E5 2C 4A/money";
+        check_screen(&file, "Resident Evil Village", money, 1500, 99_999);
+        let stack = "/#7c416083/SaveList/=74 FD C7 2D BD F7 02 03 15 74 94 9C E9 E5 2C 4A/datas/0/work/StackSize";
+        check_screen(&file, "Resident Evil Village", stack, 3, 10);
+    }
+
+    #[test]
+    fn village_system_screen() {
+        use Node::*;
+        let empty = || vec![("Version", U32(1))];
+        let file = synthetic(
+            3,
+            0xe1d9_97cd,
+            &[(
+                "SystemSaveList",
+                Objects(vec![
+                    empty(),
+                    empty(),
+                    vec![("CountOfGameClears", U32(2))],
+                    empty(),
+                    vec![("CP", U32(45_000))],
+                ]),
+            )],
+        );
+        check_screen(&file, "Resident Evil Village (system data)", "/#e1d997cd/SystemSaveList/4/CP", 45_000, 120_000);
     }
 
     /// Research aid: AUTOSTRONG_SAVE (a real save) decrypts, parses and encrypts back byte for byte.
