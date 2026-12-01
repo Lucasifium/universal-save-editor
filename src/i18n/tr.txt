@@ -33343,3 +33343,25 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames içindeki ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav ve NGPDataSaveSlot.sav ayrıdır). Parlaklık, kredi, üç öz, istihbarat ve sahip olduğunuz her reaktifin sayısı. Kaydederken iki sıkıştırma katmanı ve kaydın iki sağlama toplamı yeniden oluşturulur. Kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Önce oyunu kapatın.
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 - slot_05) progress.sav. Rupi, kalp, dayanıklılık, pil, midilli puanları ile malzeme ve ok miktarları. Silahlar, zırhlar, yiyecekler ve anahtar eşyalar düzenlenmez. Düzenlenmiş kayıtla çevrimiçi oynamak konsolun yasaklanmasına yol açabilir.
+
+Battery size
+= Pil boyutu
+
+Pony points
+= Midilli puanları
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Sahip olduğunuz her malzemeyi (meyve, mantar, bitki, balık, böcek, canavar parçaları, cevher, mücevher ve Zonai parçaları) oyunun sınırına çıkarır: 999, Zonait için 999999. Yiyecekler, oklar, silahlar, zırhlar ve anahtar eşyalara dokunulmaz.
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar, yiyecekler, anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce gösterilir.
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (yuva klasörü başına bir tane, caption.sav ve ekran görüntüsüyle)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Oyun ekranı: rupi, azami kalp, dayanıklılık ve pil, midilli puanları ile malzeme (oyunun sınırlarına kadar "Üretim malzemelerini en üste çıkar" düğmesiyle) ve ok miktarları, adlarıyla. Her oyun sürümünün şifresi çözülmüş Switch kayıtları. Silahlar, zırhlar, yiyecekler ve anahtar eşyalara dokunulmaz. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+

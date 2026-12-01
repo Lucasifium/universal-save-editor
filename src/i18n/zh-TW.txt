@@ -33394,3 +33394,25 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名稱>.sav 和自動存檔（UserProfile.sav 和 NGPDataSaveSlot.sav 是另外的檔案）。光彩、信用點、三種精華、情報，以及你擁有的每種試劑的數量。儲存時會重新產生兩層壓縮和存檔的兩個校驗和。英雄等級、友誼和卡牌不會被編輯。請先關閉遊戲。
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= 來自已解密的 Switch 轉儲或模擬器存檔資料夾(slot_00 至 slot_05)的 progress.sav。盧比、心數、耐力、電池、小馬點數以及材料和箭的數量。不會編輯武器、護甲、食物和關鍵道具。使用修改過的存檔進行線上遊戲可能導致主機被封鎖。
+
+Battery size
+= 電池容量
+
+Pony points
+= 小馬點數
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= 將你已有的每種材料(水果、蘑菇、植物、魚、昆蟲、怪物零件、礦石、寶石和佐納烏零件)提高到遊戲上限:999,佐納礦為 999999。食物、箭、武器、護甲和關鍵道具保持不變。
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= 請先關閉遊戲或模擬器。不會編輯武器、護甲、食物、關鍵道具和地圖。道具名稱以英文顯示。
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav（每個存檔位資料夾一個，附帶 caption.sav 和截圖）
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= 遊戲畫面：盧比、最大心數、耐力和電池、小馬點數,以及按名稱列出的材料(帶有提高到遊戲上限的「製作材料拉滿」按鈕)和箭的數量。支援任何遊戲版本的已解密 Switch 存檔。武器、護甲、食物和關鍵道具保持不變。已在公開存檔上檢查，尚未在遊戲中試過
+

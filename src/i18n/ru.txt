@@ -33343,3 +33343,25 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = ManualSave_<n>__<имя>.sav и автосохранения из Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav и NGPDataSaveSlot.sav — отдельные файлы). Глянец, кредиты, три эссенции, разведданные и количество каждого вашего реагента. Оба слоя сжатия и две контрольные суммы сохранения создаются заново при сохранении. Уровни героев, дружба и карты не редактируются. Сначала закройте игру.
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (от slot_00 до slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Оружие, броня, еда и ключевые предметы не редактируются. Онлайн-игра с изменённым сохранением может привести к бану консоли.
+
+Battery size
+= Размер батареи
+
+Pony points
+= Очки пони
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Повышает все материалы, которые у вас уже есть (фрукты, грибы, растения, рыбу, насекомых, части монстров, руду, самоцветы и детали Зонай), до предела игры: 999, а для зонита 999999. Еда, стрелы, оружие, броня и ключевые предметы не затрагиваются.
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= Сначала закройте игру или эмулятор. Оружие, броня, еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (по одному в папке каждого слота, вместе с caption.sav и скриншотом)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, а также количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям. Расшифрованные сохранения Switch любой версии игры. Оружие, броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не опробовано
+

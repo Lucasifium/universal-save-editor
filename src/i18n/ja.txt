@@ -33420,3 +33420,25 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames にある ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav と NGPDataSaveSlot.sav は別ファイル）。グロス、クレジット、3種類のエッセンス、インテル、所持している各試薬の数。保存時に2層の圧縮とセーブの2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。先にゲームを閉じてください。
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= 復号済みのSwitchダンプ、またはエミュレーターのセーブフォルダー(slot_00～slot_05)のprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数量。武器、防具、料理、キーアイテムは編集しません。編集したセーブでオンラインプレイをすると、本体がBANされる可能性があります。
+
+Battery size
+= バッテリーの大きさ
+
+Pony points
+= ポニーポイント
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= すでに持っている素材(果物、キノコ、植物、魚、虫、モンスターの素材、鉱石、宝石、ゾナウの部品)をゲームの上限(ゾナニウムは999999、それ以外は999)にします。料理、矢、武器、防具、キーアイテムはそのままです。
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= 先にゲームまたはエミュレーターを閉じてください。武器、防具、料理、キーアイテム、マップは編集しません。アイテム名は英語で表示されます。
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面：ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「クラフト素材を最大に」ボタン付き)と矢の数量を名前付きで表示。どのバージョンの復号済みSwitchセーブにも対応。武器、防具、料理、キーアイテムはそのままです。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+

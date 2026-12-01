@@ -450,6 +450,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("The Legend of Heroes: Trails in the Sky the 3rd", "rpg"),
     ("The Legend of Heroes: Trails of Cold Steel", "rpg"),
     ("The Legend of Zelda: Breath of the Wild", "action"),
+    ("The Legend of Zelda: Tears of the Kingdom", "action"),
     ("The Long Dark", "survival"),
     ("The Long Drive", "survival"),
     ("The Messenger", "action"),

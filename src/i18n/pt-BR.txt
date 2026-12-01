@@ -33309,3 +33309,25 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = ManualSave_<n>__<nome>.sav e os salvamentos automáticos de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav e NGPDataSaveSlot.sav são separados). Brilho, créditos, as três essências, informações e a quantidade de cada reagente que você tem. As duas camadas comprimidas e as duas somas de verificação do save são refeitas ao salvar. Níveis dos heróis, amizade e cartas não são editados. Feche o jogo antes.
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= progress.sav de um dump de Switch descriptografado ou da pasta de saves de um emulador (slot_00 a slot_05). Rupias, corações, vigor, bateria, pontos de pônei e as quantidades de materiais e flechas. Armas, armaduras, comida e itens-chave não são editados. Jogar online com um save editado pode fazer o console ser banido.
+
+Battery size
+= Tamanho da bateria
+
+Pony points
+= Pontos de pônei
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Aumenta cada material que você já tem (frutas, cogumelos, plantas, peixes, insetos, partes de monstros, minérios, gemas e peças zonai) até o limite do jogo: 999, ou 999999 para zonaíta. Comida, flechas, armas, armaduras e itens-chave não são alterados.
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= Feche o jogo ou o emulador primeiro. Armas, armaduras, comida, itens-chave e o mapa não são editados. Os nomes dos itens aparecem em inglês.
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (um por pasta de slot, com caption.sav e a captura de tela)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Tela do jogo: rupias, corações máximos, vigor e bateria, pontos de pônei e as quantidades de materiais (com um botão "Materiais de criação no máximo" até os limites do jogo) e flechas, por nome. Saves descriptografados do Switch de qualquer versão do jogo. Armas, armaduras, comida e itens-chave não são alterados. Verificado em um save público, ainda não testado no jogo
+

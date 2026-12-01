@@ -761,11 +761,12 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>Switch</strong> (2)</summary>
+<summary><strong>Switch</strong> (3)</summary>
 
 | Game | Screen |
 |---|---|
 | Super Smash Bros. Ultimate | *Main*: gold, tickets, hammers, snacks, SP and the spirit board item counts (Switch `system_data.bin`; checked on a public save, not yet tried in the game) |
+| The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits: 999, or 999999 for Zonaite) and arrows by name (decrypted Switch `progress.sav`, any game version; checked on a public save, not yet tried in the game) |
 | Xenoblade Chronicles 3 | *Party*: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles by id (Switch saves from an emulator or a dump; checked on a public save, not yet tried in the game) |
 
 </details>
