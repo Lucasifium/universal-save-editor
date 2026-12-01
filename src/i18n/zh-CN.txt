@@ -33408,3 +33408,19 @@ A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower
 
 Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
 = 游戏界面：每个已用存档位的硬币、青蛙硬币、花朵点数、星之碎片，以及每位队员的等级、经验、HP 和属性。已在公开存档上检查，尚未在游戏中试过
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= 闪耀精灵
+
+Star Power
+= 星之力
+
+Star Power (max)
+= 星之力(最大)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= GameCube 的 .gci 存档(139,328 字节)。每个已用存档位：硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力。
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力；存档位的两个校验和会重新计算。已在公开存档上检查，尚未在游戏中试过

@@ -33358,3 +33358,19 @@ A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower
 
 Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
 = Oyun ekranı: kullanılan her slot için paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Parlak Yıldızlar
+
+Star Power
+= Yıldız gücü
+
+Star Power (max)
+= Yıldız gücü (azami)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Bir GameCube .gci kaydı (139.328 bayt). Kullanılan her slot için: paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü; slotun iki sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi

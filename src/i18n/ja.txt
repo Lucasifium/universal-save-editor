@@ -33435,3 +33435,19 @@ A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower
 
 Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
 = ゲーム画面：使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= シャインシンボル
+
+Star Power
+= スターパワー
+
+Star Power (max)
+= スターパワー(最大)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= ゲームキューブの .gci セーブ(139,328バイト)。使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。スロットの2つのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません

@@ -177,6 +177,7 @@ pub mod mhw;
 pub mod sdtd;
 pub mod tunic;
 pub mod xenonauts;
+pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
 pub mod warband;
@@ -800,6 +801,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if smrpg::looks(d) {
         if let Ok(t) = smrpg::parse(d) {
+            return Some(t);
+        }
+    }
+    if ttyd::looks(d) {
+        if let Ok(t) = ttyd::parse(d) {
             return Some(t);
         }
     }

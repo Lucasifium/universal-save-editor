@@ -33324,3 +33324,19 @@ A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower
 
 Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
 = Tela do jogo: para cada slot usado, moedas, moedas de sapo, pontos de flor e pedaços de estrela, além do nível, da experiência, do HP e dos atributos de cada membro do grupo. Verificado em um save público, ainda não testado no jogo
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Estrelas brilhantes
+
+Star Power
+= Poder estelar
+
+Star Power (max)
+= Poder estelar (máx.)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Um save .gci de GameCube (139.328 bytes). Para cada slot usado: moedas, estrelas brilhantes, pedaços de estrela, nível do Mario, pontos de estrela, HP, FP, BP e poder estelar.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Tela do jogo: para cada slot usado, moedas, estrelas brilhantes, pedaços de estrela, nível do Mario, pontos de estrela, HP, FP, BP e poder estelar; as duas somas de verificação do slot são recalculadas. Verificado em saves públicos, ainda não testado no jogo
