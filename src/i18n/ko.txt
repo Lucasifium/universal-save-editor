@@ -33353,8 +33353,8 @@ Battery size
 Pony points
 = 포니 포인트
 
-Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
-= 이미 가지고 있는 모든 재료(과일, 버섯, 식물, 물고기, 곤충, 몬스터 부위, 광석, 보석, 조나우 부품)를 게임의 한도(조나이트는 999999, 그 외는 999)까지 올립니다. 음식, 화살, 무기, 방어구, 핵심 아이템은 그대로 둡니다.
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= 이미 가지고 있는 모든 재료(과일, 버섯, 식물, 물고기, 곤충, 몬스터 부위, 광석, 보석)를 게임의 한도(조나이트는 999999, 그 외는 999)까지 올립니다. 음식, 화살, 무기, 방어구, 핵심 아이템은 그대로 둡니다.
 
 Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
 = 먼저 게임 또는 에뮬레이터를 종료하세요. 무기, 방어구, 음식, 핵심 아이템, 지도는 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.

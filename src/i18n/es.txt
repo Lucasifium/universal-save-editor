@@ -33345,8 +33345,8 @@ Battery size
 Pony points
 = Puntos de poni
 
-Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
-= Sube cada material que ya tienes (fruta, setas, plantas, peces, insectos, partes de monstruo, minerales, gemas y piezas zonnan) al límite del juego: 999, o 999999 para la zonnanita. La comida, las flechas, las armas, las armaduras y los objetos clave no se tocan.
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Sube cada material que ya tienes (fruta, setas, plantas, peces, insectos, partes de monstruo, minerales y gemas) al límite del juego: 999, o 999999 para la zonnanita. La comida, las flechas, las armas, las armaduras y los objetos clave no se tocan.
 
 Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
 = Cierra primero el juego o el emulador. Las armas, armaduras, la comida, los objetos clave y el mapa no se editan. Los nombres de los objetos aparecen en inglés.

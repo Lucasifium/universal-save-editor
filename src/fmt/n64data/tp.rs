@@ -5,12 +5,12 @@ use crate::fmt::fields::Kind;
 
 pub const SLOT: &[F] = &[
     F { path: &["General", "Death count"], at: 0x41fa, kind: Kind::U16, shift: 0, width: 16, be: true, max: 9999, opts: &[] },
-    F { path: &["General", "Health (quarter hearts)"], at: 0x404a, kind: Kind::U16, shift: 0, width: 16, be: true, max: -1, opts: &[] },
+    F { path: &["General", "Health (quarter hearts)"], at: 0x404a, kind: Kind::U16, shift: 0, width: 16, be: true, max: 80, opts: &[] },
     F { path: &["General", "Max health (5 per heart, heart pieces included)"], at: 0x4048, kind: Kind::U16, shift: 0, width: 16, be: true, max: 100, opts: &[] },
-    F { path: &["General", "Rupees"], at: 0x404c, kind: Kind::U16, shift: 0, width: 16, be: true, max: -1, opts: &[] },
+    F { path: &["General", "Rupees"], at: 0x404c, kind: Kind::U16, shift: 0, width: 16, be: true, max: 1000, opts: &[] },
     F { path: &["General", "Wallet"], at: 0x4061, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("Wallet (300)", 0), ("Big Wallet (600)", 1), ("Giant Wallet (1000)", 2)] },
-    F { path: &["General", "Lantern oil"], at: 0x4050, kind: Kind::U16, shift: 0, width: 16, be: true, max: -1, opts: &[] },
-    F { path: &["General", "Max lantern oil"], at: 0x404e, kind: Kind::U16, shift: 0, width: 16, be: true, max: -1, opts: &[] },
+    F { path: &["General", "Lantern oil"], at: 0x4050, kind: Kind::U16, shift: 0, width: 16, be: true, max: 65000, opts: &[] },
+    F { path: &["General", "Max lantern oil"], at: 0x404e, kind: Kind::U16, shift: 0, width: 16, be: true, max: 65000, opts: &[] },
     F { path: &["General", "Form"], at: 0x4066, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("Human", 0), ("Wolf", 1)] },
     F { path: &["Equipment", "Sword"], at: 0x405c, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("Ordon Sword", 40), ("Master Sword", 41), ("Wooden Sword", 63), ("Master Sword (Light)", 73), ("-", 255)] },
     F { path: &["Equipment", "Shield"], at: 0x405d, kind: Kind::U8, shift: 0, width: 8, be: false, max: -1, opts: &[("Ordon Shield", 42), ("Wooden Shield", 43), ("Hylian Shield", 44), ("-", 255)] },

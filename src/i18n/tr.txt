@@ -33353,8 +33353,8 @@ Battery size
 Pony points
 = Midilli puanları
 
-Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore, gems and Zonai parts) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
-= Sahip olduğunuz her malzemeyi (meyve, mantar, bitki, balık, böcek, canavar parçaları, cevher, mücevher ve Zonai parçaları) oyunun sınırına çıkarır: 999, Zonait için 999999. Yiyecekler, oklar, silahlar, zırhlar ve anahtar eşyalara dokunulmaz.
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Sahip olduğunuz her malzemeyi (meyve, mantar, bitki, balık, böcek, canavar parçaları, cevher ve mücevher) oyunun sınırına çıkarır: 999, Zonait için 999999. Yiyecekler, oklar, silahlar, zırhlar ve anahtar eşyalara dokunulmaz.
 
 Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
 = Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar, yiyecekler, anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce gösterilir.
