@@ -16,7 +16,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [mhrise-save-editor (Monster Hunter Rise "Citrus" save layer and its curve table, ported)](https://github.com/ChevalGrand/mhrise-save-editor) | ChevalGrand | MIT |
 | [KatanaSaveDataResigner (Koei Tecmo Nioh, Wo Long, Fatal Frame II and Stranger of Paradise encryption and checksums, ported; its test files used for checks only)](https://github.com/mi5hmash/KatanaSaveDataResigner) | Michał Gębicki | MIT |
 | [LimebrellaSharp (Resident Evil 4 "Lime" save layer, ported)](https://github.com/mi5hmash/LimebrellaSharp) | Michał Gębicki | MIT |
-| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
+| [AutostrongSharp ("Autostrong" save layer; the Devil May Cry 5 key from its game profile, ported; public Devil May Cry 5 sample save from savegame.pro used for checks only, not included)](https://github.com/mi5hmash/AutostrongSharp) | Michał Gębicki | MIT |
 | [oni-save-parser (Oxygen Not Included save layout)](https://github.com/RoboPhred/oni-save-parser) | RoboPhred | MIT |
 | [Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout)](https://github.com/gibbed/Gibbed.MassEffect3) | Rick (gibbed) | Zlib |
 | [rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums)](https://github.com/plyrthn/rgg_save_tool_py) | James and contributors | MIT |
@@ -57,7 +57,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Eternity Keeper (Pillars of Eternity save reading: the binary object format and the declared type of each game class's fields, ported to Rust in src/fmt/pillars.rs; its public fixture saves were used for checks only, not included)](https://github.com/ktully/eternity-keeper) | the Eternity Keeper authors (2015) | GPL-3.0 |
 | [Underrail Save Editor (global.dat wrapper and the names of the player object's members; facts only, no code; the fixture saves of the respec editor were used for checks only, not included)](https://github.com/Chromdioxyde/underrail-save-editor) | Chromdioxyde | GPL-3.0 |
 | [project-zomboid-save-editor (Project Zomboid players.db player record layout; facts only, no code; the sample database was used for checks only, not included)](https://github.com/alexjthomson/project-zomboid-save-editor) | alexjthomson | no licence given, so facts only (file layout), credited |
-| [ree-save-editor (RE Engine save layout; the Resident Evil 2, 3, 7 and Village "Autostrong" Blowfish keys and file layout, ported)](https://github.com/kvasszn/ree-save-editor) | kvasszn | GPL-3.0 |
+| [ree-save-editor (RE Engine save layout; the Resident Evil 2, 3, 7 and Village "Autostrong" Blowfish keys and file layout, ported; public Resident Evil 2, 3, 7 and Village sample saves from savegame.pro used for checks only, not included)](https://github.com/kvasszn/ree-save-editor) | kvasszn | GPL-3.0 |
 | [civ6-save-parser (Civilization VI save layout, ported)](https://github.com/pydt/civ6-save-parser) | Mike Rosack and playyourdamnturn.com | MIT |
 | [halbu (Diablo II character layout, skill names)](https://github.com/feored/halbu) | feor | MIT |
 | [d2s (Diablo II save layout)](https://github.com/dschu012/d2s) | dschu012 | facts only (file layouts, ids and names), credited |

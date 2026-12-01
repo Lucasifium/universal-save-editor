@@ -354,6 +354,38 @@ mod tests {
         check_screen(&file, "Resident Evil 3 (2020)", "/#7c416083/GameSaveDataList/@3066583330/NemesisDownCount", 5, 9);
     }
 
+    /// RE2 and RE3 share a root and a layout; each opens on its own screen whatever key it came with.
+    #[test]
+    fn re2_and_re3_screens_do_not_overlap() {
+        use crate::formats::{decode_with, Content, Options};
+        use Node::*;
+        let re2 = || {
+            vec![(
+                "GameSaveDataList",
+                Objects(vec![
+                    vec![("SaveTimes", U32(3)), ("Hash", U32(3_746_915_109))],
+                    vec![("StartTimeOfRecord054", U32(0)), ("Hash", U32(3_066_583_330))],
+                ]),
+            )]
+        };
+        let re3 = || {
+            vec![(
+                "GameSaveDataList",
+                Objects(vec![
+                    vec![("SaveTimes", U32(3)), ("Hash", U32(3_746_915_109))],
+                    vec![("NemesisDownCount", U32(0)), ("Hash", U32(3_066_583_330))],
+                ]),
+            )]
+        };
+        for game in [0, 1] {
+            for (fields, want) in [(re2(), "Resident Evil 2 (2019)"), (re3(), "Resident Evil 3 (2020)")] {
+                let file = synthetic(game, 0x7c41_6083, &fields);
+                let Content::Tree(doc) = decode_with(&file, &Options::default()).content else { panic!() };
+                assert_eq!(crate::game_ui::detect(&doc.kind_name, &doc.view).and_then(|g| g.name()), Some(want));
+            }
+        }
+    }
+
     #[test]
     fn re7_screen() {
         use Node::*;

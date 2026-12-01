@@ -59,6 +59,8 @@ const FILE_HEADER: usize = 16;
 const ARRAY: i32 = -1;
 const ENUM: i32 = 1;
 const BOOL: i32 = 2;
+const S8: i32 = 3;
+const U8: i32 = 4;
 const F32: i32 = 11;
 const F64: i32 = 12;
 const STRING: i32 = 0xF;
@@ -212,7 +214,7 @@ impl Reader<'_> {
         }
         // Big byte arrays (pictures: Devil May Cry 5 keeps 24 stickers of 512 KB) stay as they are
         // in the file; one editable value per byte would take gigabytes.
-        if !classes && size == 1 && !matches!(member, STRING | STRUCT | ARRAY | CLASS) && len > BIG_BYTES {
+        if !classes && size == 1 && matches!(member, S8 | U8) && len > BIG_BYTES {
             self.take(len)?;
             self.align(4);
             return Ok(Value::String(format!("<{len} bytes of data>")));
