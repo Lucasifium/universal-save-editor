@@ -32880,7 +32880,6 @@ Red goo destroyed
 Bricks destroyed
 = 摧毀的磚塊
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = 遊戲畫面：每個變異體的遊玩局數、勝利、死亡和擊殺。純 JSON，寫回時不保留遊戲原有的空格；編輯前請關閉 Steam 雲端存檔。已在公開存檔上驗證，尚未在遊戲中試過
@@ -32890,7 +32889,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = 變異體
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32923,7 +32921,6 @@ Baba Yaga cat
 Garden cat
 = 花園的貓
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = 遊戲畫面：每個角色的經驗、經驗債務和死亡或放棄標記（Characters.json），以及帳號的點數、奇異物質、退款代幣和授權（Profile.json）。該遊戲以連線為主：只編輯離線或單人存檔。依據遊戲開源編輯器記錄的結構製作；未找到這些檔案的公開存檔，因此僅在自製檔案上測試過
@@ -32943,7 +32940,6 @@ Abandoned
 Account resources
 = 帳號資源
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = 遊戲畫面：每名士兵的生命值、命中率、力量、移動力和技能點，以及小隊規模。一般的虛幻引擎存檔直接原地編輯。已在公開存檔上驗證，尚未在遊戲中試過
@@ -32956,7 +32952,6 @@ Movement
 
 Roster size
 = 小隊規模
-
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
@@ -35732,6 +35727,99 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = 遊戲畫面：每個存檔位的生命、星星碎片、金幣、死亡次數、飢餓的星之精靈、能量星之門,以及按世界劃分的每顆能量星和彗星獎章。可開啟 Wii 上已解密的 GameData.bin;獲得新能量星時世界地圖會標記為已解鎖,並重新計算檔案的校驗值。已在公開存檔上檢查，尚未在遊戲中試過
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games 中的 <存檔>.csav。魯克的等級、經驗值和技能點，存檔中已有的同伴技能點，魯克擁有的貨幣和製作材料，以及存檔列表中顯示的等級（請與等級一起修改）。數字和開關原地編輯；文字和 ID 唯讀，其他內容都在「樹」中。雲端存檔（EA 應用程式、Steam）可能會恢復舊檔案。請先關閉遊戲。
+
+Bellara
+= 貝拉拉
+
+Companion skill points
+= 同伴技能點
+
+Currencies and materials
+= 貨幣和材料
+
+Davrin
+= 達夫林
+
+Emmrich
+= 埃默里克
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= 遊戲介面：魯克的等級、經驗值和技能點，存檔中有的同伴技能點，貨幣和製作材料，以及存檔列表中顯示的等級。打包的存檔會被開啟、原地編輯並重寫校驗和。已在公開存檔上檢查，尚未在遊戲中試過
+
+Harding
+= 哈丁
+
+Level shown in the save list
+= 存檔列表中顯示的等級
+
+Lucanis
+= 盧卡尼斯
+
+Neve
+= 涅芙
+
+Rook
+= 魯克
+
+Taash
+= 塔什
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 遊戲介面：每個角色的暗痕和印記，以及遺物數量。加密的存檔會被開啟並重寫校驗和。修改過的存檔在連線時可能導致帳號被封禁（Easy Anti-Cheat）：只為離線遊玩而修改。已在公開存檔上檢查，尚未在遊戲中試過
+
+Murks
+= 暗痕
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。存檔中每個角色的暗痕和印記；會顯示遺物數量。如果連線遊玩，修改過的數值或物品可能導致帳號被封禁（Easy Anti-Cheat）：只修改離線遊玩的存檔，並在之後繼續離線遊玩。遺物、器皿和存檔的其餘部分保持不變。請先關閉遊戲。
+
+Sigs
+= 印記
+
+# Phantom Blade Zero
+Dust
+= 塵
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= 遊戲介面：檔案中每個存檔的塵、剩餘天數和靈影。加密的槽位會被開啟並重新封裝；用 Oodle 壓縮的槽位需要遊戲安裝的副本。已在公開存檔上檢查，尚未在遊戲中試過
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam 庫>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID> 中的 PBZSaveGame.sav。檔案中每個存檔（自動存檔和手動存檔）的塵、剩餘天數和靈影。遊戲用 Oodle 壓縮大多數存檔：編輯器會自動找到並使用遊戲安裝在這台電腦上的副本。武器、物品和其餘內容留在「樹」中。Steam 雲端可能會恢復舊檔案。請先關閉遊戲。
+
+Remaining days
+= 剩餘天數
+
+Spirit Shadow
+= 靈影
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames 中的 <英雄>_Data_Player.sav（搶先體驗版存檔；之後的遊戲更新可能會改變其結構）。等級、等級進度、獲得和已花費的屬性點，以及攜帶的金幣和夜之餘燼。仍為 0 的屬性不在存檔中，無法在這裡提高。未花費的點數等於獲得的點數減去已花費的點數。儲存後請刪除同一資料夾中的 Saving.sav，否則遊戲可能會改為載入其 .bak 副本（遊戲會寫入新的 Saving.sav）。技能點在英雄的 _Data_PlayerLocal.sav 中。請先關閉遊戲。
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames 中的 <英雄>_Data_PlayerLocal.sav（搶先體驗版存檔；之後的遊戲更新可能會改變其結構）。尚未花費的技能點；投入每個專精和技能的點數在「樹」中。英雄一個都沒有的點數類型不在存檔中，無法在這裡提高。儲存後請刪除同一資料夾中的 Saving.sav，否則遊戲可能會改為載入其 .bak 副本。等級和屬性在英雄的 _Data_Player.sav 中。請先關閉遊戲。
+
+Active skill points
+= 主動技能點
+
+Attribute points earned
+= 獲得的屬性點
+
+Attribute points spent
+= 已花費的屬性點
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= 遊戲介面：等級、等級進度、屬性點、攜帶的金幣和夜之餘燼（_Data_Player.sav），以及可花費的技能點（_Data_PlayerLocal.sav）。搶先體驗版存檔；儲存後請刪除 Saving.sav。已在公開存檔上檢查，尚未在遊戲中試過
+
+Level progress
+= 等級進度
+
+Points to spend
+= 可花費的點數
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = 解鎖本體食譜書
@@ -35774,7 +35862,6 @@ Map fragments
 
 New Game+ cycle
 = 週目（NG+）
-
 
 # Palworld world screen
 
@@ -35864,3 +35951,166 @@ This Pal has no passive skills, and the save has no list to add them to.
 
 Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
 = 提高等級不會獲得遊戲升級時發放的屬性點：請把它們加到未分配屬性點。
+
+# Madden NFL screen
+Players
+= 球員
+
+Overall
+= 總評
+
+Acceleration
+= 加速
+
+Throw power
+= 傳球力量
+
+Throw accuracy short
+= 短傳準度
+
+Throw accuracy mid
+= 中傳準度
+
+Throw accuracy deep
+= 長傳準度
+
+Throw on the run
+= 移動中傳球
+
+Throw under pressure
+= 受壓傳球
+
+Play action
+= 假跑真傳
+
+Break sack
+= 擺脫擒殺
+
+Carrying
+= 持球
+
+Break tackle
+= 破擒抱
+
+Trucking
+= 衝撞
+
+Juke move
+= 晃人
+
+Spin move
+= 轉身
+
+Stiff arm
+= 推擋
+
+Ball carrier vision
+= 持球視野
+
+Catching
+= 接球
+
+Catch in traffic
+= 人群中接球
+
+Spectacular catch
+= 精彩接球
+
+Short route running
+= 短線路跑
+
+Medium route running
+= 中線路跑
+
+Deep route running
+= 長線路跑
+
+Release
+= 起步擺脫
+
+Run block
+= 跑阻
+
+Run block power
+= 跑阻力量
+
+Run block finesse
+= 跑阻技巧
+
+Pass block
+= 傳阻
+
+Pass block power
+= 傳阻力量
+
+Pass block finesse
+= 傳阻技巧
+
+Impact blocking
+= 衝擊阻擋
+
+Tackle
+= 擒抱
+
+Hit power
+= 撞擊力量
+
+Power moves
+= 力量技巧
+
+Finesse moves
+= 技巧動作
+
+Block shedding
+= 擺脫阻擋
+
+Pursuit
+= 追擊
+
+Play recognition
+= 戰術識別
+
+Man coverage
+= 人盯人防守
+
+Zone coverage
+= 區域防守
+
+Press
+= 貼身干擾
+
+Kick power
+= 踢球力量
+
+Kick accuracy
+= 踢球準度
+
+Quarterbacks
+= 四分衛
+
+Running backs
+= 跑衛
+
+Receivers
+= 接球員
+
+Offensive line
+= 進攻鋒線
+
+Defensive line
+= 防守鋒線
+
+Linebackers
+= 線衛
+
+Defensive backs
+= 防守後衛
+
+Kickers, punters and snappers
+= 踢球員、棄踢員和長開球員
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves（或 Madden NFL 25）中的 CAREER-<name>。球員的各項能力值、年齡、職業年數、球衣號碼、身高和體重；總評由遊戲計算，只作顯示。僅限經營模式檔案（Ultimate Team 和線上經營模式存放在 EA 的伺服器上）。請先關閉遊戲。
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= 遊戲畫面：經營模式檔案中每名球員的能力值、年齡、職業年數、球衣號碼、身高和體重，按位置分組（總評只作顯示，由遊戲計算）。檔案按遊戲的寫法解壓並重新壓縮。不讀取合約、球隊和資金。已用公開的經營模式檔案核對，尚未在遊戲中試過

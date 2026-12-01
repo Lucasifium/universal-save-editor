@@ -10651,6 +10651,12 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [MHWISaveEditor (Monster Hunter: World Iceborne slot layout: hunter, pouch and box offsets, as facts only)](https://github.com/EnderHDMC/MHWISaveEditor) | EnderHDMC | no licence (facts only) |
 | [xed (Xenonauts soldier record: the order of the six stats after the flag name)](https://github.com/pkunk/xed) | Alex B (pkunk) | MIT; layout facts used, code written fresh |
 | [warbend (Mount & Blade: Warband save record layout, from the M&B modding wiki's Savegame page)](https://github.com/int19h/warbend) | Pavel Minaev | MIT; record list ported to Rust |
+| [bw_save_game (Dragon Age: The Veilguard .csav layout: header, compressed parts, checksum seed and value types; its test saves used for checks only, not included)](https://github.com/timniederhausen/bw_save_game) | Tim Niederhausen | GPL-3.0 (layout facts, code written fresh) |
+| [Elden-Ring-Nightreign-Save-Editor (NR0000.sl2 slot key, checksum and the offsets of the name, Murks, Sigs and inventory)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari (Copyright (c) 2024 Ahmed) | MIT |
+| [phantom-blade-zero-save-format (PBZSaveGame.sav layout: slot directory, AES-GCM key tables and slot codecs)](https://github.com/fancydirty/phantom-blade-zero-save-format) | Phantom Blade Zero Saves Contributors | MIT |
+| [Phantom-Blade-0-SaveToolkit (PBZSaveGame.sav slot sealing, as facts to check the layout)](https://github.com/Dxian998/Phantom-Blade-0-SaveToolkit) | Dxian998 | Unlicense |
+| [titanquest2-editor (Titan Quest II GrimSaveGameData block layout and property names)](https://github.com/huy4vn/titanquest2-editor) | huy4vn | MIT |
+| [madden-franchise (README description of Madden franchise files: tables, records, strings and the free-record chain; its two public test files used for checks only, not included)](https://github.com/bep713/madden-franchise) | bep713 | No licence file: facts from its README only. No code, schema files, field-name lists or table data from it were used; the table layout and which field is which were worked out from the test files' own values and public player facts (ages, heights, weights, jersey numbers, years in the league, EA's published ratings) |
 
 ## Metal Gear Solid V save variable names
 

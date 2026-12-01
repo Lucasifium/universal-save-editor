@@ -32829,7 +32829,6 @@ Red goo destroyed
 Bricks destroyed
 = Mattoni distrutti
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = Schermata Gioco: partite, vittorie, morti e uccisioni di ogni mutante. JSON semplice, riscritto senza la spaziatura del gioco; disattiva Steam Cloud prima di modificare. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -32839,7 +32838,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = Mutanti
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32872,7 +32870,6 @@ Baba Yaga cat
 Garden cat
 = Gatto del giardino
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = Schermate Gioco: esperienza, debito di esperienza e indicatori morto o abbandonato di ogni personaggio (Characters.json), e crediti, esotici, gettoni di rimborso e licenze dell'account (Profile.json). Il gioco è pensato per l'online: modifica solo salvataggi offline o in singolo. Costruito sulla struttura documentata dall'editor open source del gioco; non è stato trovato alcun salvataggio pubblico di questi file, quindi sono provati solo su file inventati
@@ -32892,7 +32889,6 @@ Abandoned
 Account resources
 = Risorse dell'account
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = Schermata Gioco: salute, precisione, forza, movimento e punti abilità di ogni soldato, e la dimensione della squadra. Il salvataggio Unreal semplice viene modificato sul posto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -32905,7 +32901,6 @@ Movement
 
 Roster size
 = Dimensione della squadra
-
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
@@ -35681,6 +35676,99 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Schermata del gioco: per ogni slot le vite, i frammenti di stella, le monete, le morti, i Lumas affamati, i cancelli delle Power Star, e ogni Power Star e medaglia cometa per mondo. Apre un GameData.bin decifrato della Wii; con una nuova Power Star la mappa del mondo viene segnata come sbloccata e il controllo del file viene ricalcolato. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <salvataggio>.csav da Documents\BioWare\Dragon Age The Veilguard\save games. Livello, esperienza e punti abilità di Rook e i punti abilità dei compagni quando il salvataggio li contiene già, le valute e i materiali di creazione di Rook, e il livello mostrato nell'elenco dei salvataggi (cambialo insieme al livello). Numeri e interruttori si modificano sul posto; testi e id restano in sola lettura, e tutto il resto è nell'Albero. I salvataggi cloud (app EA, Steam) possono riportare il vecchio file. Chiudi prima il gioco.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Punti abilità dei compagni
+
+Currencies and materials
+= Valute e materiali
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Schermata del gioco: livello, esperienza e punti abilità di Rook e quelli dei compagni quando il salvataggio li contiene, le valute e i materiali di creazione, e il livello mostrato nell'elenco dei salvataggi. Il salvataggio compresso viene aperto, modificato sul posto e i suoi checksum riscritti. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Harding
+= Harding
+
+Level shown in the save list
+= Livello mostrato nell'elenco dei salvataggi
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Schermata del gioco: Murks e Sigs di ogni personaggio, con il numero di reliquie. Il salvataggio cifrato viene aperto e i suoi checksum riscritti. I salvataggi modificati possono far bannare un account online (Easy Anti-Cheat): modifica solo per giocare offline. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Murks
+= Murks
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 da %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs di ogni personaggio nel salvataggio; viene mostrato il numero di reliquie. Statistiche o oggetti modificati possono far bannare l'account se giochi online (Easy Anti-Cheat): modifica solo salvataggi che giochi offline, e gioca offline anche dopo. Reliquie, ricettacoli e il resto del salvataggio restano come sono. Chiudi prima il gioco.
+
+Sigs
+= Sigs
+
+# Phantom Blade Zero
+Dust
+= Polvere
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Schermata del gioco: polvere, giorni rimanenti e Ombra Spirituale di ogni salvataggio nel file. Gli slot cifrati vengono aperti e sigillati di nuovo; quelli compressi con Oodle richiedono la copia installata dal gioco. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav da <libreria Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<ID Steam>. Polvere, giorni rimanenti e Ombra Spirituale di ogni salvataggio nel file (salvataggi automatici e manuali). Il gioco comprime la maggior parte dei salvataggi con Oodle: l'editor usa la copia che il gioco installa su questo computer, trovata automaticamente. Armi, oggetti e il resto restano nell'Albero. Steam Cloud può riportare il vecchio file. Chiudi prima il gioco.
+
+Remaining days
+= Giorni rimanenti
+
+Spirit Shadow
+= Ombra Spirituale
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <eroe>_Data_Player.sav da %LOCALAPPDATA%\TQ2\Saved\SaveGames (salvataggi dell'Accesso anticipato; un aggiornamento successivo del gioco può cambiarne la struttura). Livello, progresso del livello, i punti attributo guadagnati e spesi, e l'oro e le Braci della Notte portati. Un attributo ancora a 0 non è nel salvataggio e non si può aumentare qui. I punti non spesi sono quelli guadagnati meno quelli spesi. Dopo il salvataggio elimina Saving.sav nella stessa cartella, altrimenti il gioco potrebbe caricare la sua copia .bak (scrive un nuovo Saving.sav). I punti abilità sono nel _Data_PlayerLocal.sav dell'eroe. Chiudi prima il gioco.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <eroe>_Data_PlayerLocal.sav da %LOCALAPPDATA%\TQ2\Saved\SaveGames (salvataggi dell'Accesso anticipato; un aggiornamento successivo del gioco può cambiarne la struttura). I punti abilità ancora da spendere; i punti messi in ogni maestria e abilità sono nell'Albero. Un tipo di punto di cui l'eroe non ne ha nessuno non è nel salvataggio e non si può aumentare qui. Dopo il salvataggio elimina Saving.sav nella stessa cartella, altrimenti il gioco potrebbe caricare la sua copia .bak. Livello e attributi sono nel _Data_Player.sav dell'eroe. Chiudi prima il gioco.
+
+Active skill points
+= Punti abilità attiva
+
+Attribute points earned
+= Punti attributo guadagnati
+
+Attribute points spent
+= Punti attributo spesi
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Schermate del gioco: livello, progresso del livello, punti attributo e l'oro e le Braci della Notte portati (_Data_Player.sav), e i punti abilità da spendere (_Data_PlayerLocal.sav). Salvataggi dell'Accesso anticipato; elimina Saving.sav dopo il salvataggio. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Level progress
+= Progresso del livello
+
+Points to spend
+= Punti da spendere
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = Sblocca i libri di cucina del gioco base
@@ -35723,7 +35811,6 @@ Map fragments
 
 New Game+ cycle
 = Ciclo di Nuova partita+
-
 
 # Palworld world screen
 
@@ -35813,3 +35900,166 @@ This Pal has no passive skills, and the save has no list to add them to.
 
 Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
 = Alzare il livello non dà i punti statistica che il gioco assegna a ogni livello: aggiungili in Punti statistica non spesi.
+
+# Madden NFL screen
+Players
+= Giocatori
+
+Overall
+= Complessivo
+
+Acceleration
+= Accelerazione
+
+Throw power
+= Potenza di lancio
+
+Throw accuracy short
+= Precisione lancio corto
+
+Throw accuracy mid
+= Precisione lancio medio
+
+Throw accuracy deep
+= Precisione lancio lungo
+
+Throw on the run
+= Lancio in corsa
+
+Throw under pressure
+= Lancio sotto pressione
+
+Play action
+= Play action
+
+Break sack
+= Evitare il sack
+
+Carrying
+= Protezione palla
+
+Break tackle
+= Rompere il placcaggio
+
+Trucking
+= Sfondamento
+
+Juke move
+= Finta
+
+Spin move
+= Giravolta
+
+Stiff arm
+= Braccio teso
+
+Ball carrier vision
+= Visione del portatore
+
+Catching
+= Ricezione
+
+Catch in traffic
+= Ricezione in mezzo agli avversari
+
+Spectacular catch
+= Ricezione spettacolare
+
+Short route running
+= Tracce corte
+
+Medium route running
+= Tracce medie
+
+Deep route running
+= Tracce lunghe
+
+Release
+= Partenza
+
+Run block
+= Blocco sulla corsa
+
+Run block power
+= Blocco sulla corsa (potenza)
+
+Run block finesse
+= Blocco sulla corsa (tecnica)
+
+Pass block
+= Blocco sul passaggio
+
+Pass block power
+= Blocco sul passaggio (potenza)
+
+Pass block finesse
+= Blocco sul passaggio (tecnica)
+
+Impact blocking
+= Blocco d'impatto
+
+Tackle
+= Placcaggio
+
+Hit power
+= Potenza d'impatto
+
+Power moves
+= Mosse di potenza
+
+Finesse moves
+= Mosse tecniche
+
+Block shedding
+= Liberarsi dal blocco
+
+Pursuit
+= Inseguimento
+
+Play recognition
+= Lettura del gioco
+
+Man coverage
+= Copertura a uomo
+
+Zone coverage
+= Copertura a zona
+
+Press
+= Pressione
+
+Kick power
+= Potenza di calcio
+
+Kick accuracy
+= Precisione di calcio
+
+Quarterbacks
+= Quarterback
+
+Running backs
+= Running back
+
+Receivers
+= Ricevitori
+
+Offensive line
+= Linea offensiva
+
+Defensive line
+= Linea difensiva
+
+Linebackers
+= Linebacker
+
+Defensive backs
+= Difensori arretrati
+
+Kickers, punters and snappers
+= Kicker, punter e snapper
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> da Documents\Madden NFL 26\saves (o Madden NFL 25). Valutazioni, età, anni da professionista, numero di maglia, altezza e peso dei giocatori; il complessivo lo calcola il gioco ed è solo mostrato. Solo file di franchigia (Ultimate Team e le franchigie online sono sui server di EA). Chiudi prima il gioco.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Schermata del gioco: valutazioni, età, anni da professionista, numero di maglia, altezza e peso di ogni giocatore di un file di franchigia, per gruppo di ruolo (il complessivo è solo mostrato, lo calcola il gioco). Il file viene decompresso e ricompresso come lo scrive il gioco. Contratti, squadre e denaro non vengono letti. Verificato su file di franchigia pubblici, non ancora provato nel gioco

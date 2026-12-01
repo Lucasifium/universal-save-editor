@@ -69,6 +69,7 @@ pub mod dontstarve;
 pub mod geometrydash;
 pub mod crosscode;
 pub mod rainworld;
+pub mod madden;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
@@ -175,9 +176,12 @@ pub mod luabins;
 pub mod essentials;
 pub mod marshal;
 pub mod msgpack;
+pub mod nightreign;
 pub mod ninesols;
 pub mod mhw;
 pub mod sdtd;
+pub mod pbz;
+pub mod veilguard;
 pub mod tunic;
 pub mod xenonauts;
 pub mod warband;
@@ -407,6 +411,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if madden::looks(d) {
+        if let Ok(t) = madden::parse(d) {
+            return Some(t);
+        }
+    }
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
             return Some(t);
@@ -419,6 +428,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mhw::looks(d) {
         if let Ok(t) = mhw::parse(d) {
+            return Some(t);
+        }
+    }
+    if veilguard::looks(d) {
+        if let Ok(t) = veilguard::parse(d) {
+            return Some(t);
+        }
+    }
+    if nightreign::looks(d) {
+        if let Ok(t) = nightreign::parse(d) {
             return Some(t);
         }
     }

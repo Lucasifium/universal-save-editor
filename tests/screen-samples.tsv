@@ -486,3 +486,9 @@ Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl
 Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
 Mount & Blade: Warband	sample	public saves from a save-sharing site (two Native campaigns)
 Marvel's Midnight Suns	sample	public save from a save-sharing repository
+Dragon Age: The Veilguard	sample	public saves from an open-source editor's test data
+Elden Ring Nightreign	sample	public save from an open-source tool's test data
+Phantom Blade Zero	sample	public save from a save-sharing site
+Titan Quest II	sample	public saves from a save-sharing site
+Titan Quest II (skills)	sample	public saves from a save-sharing site
+Madden NFL 25 and 26	sample	public franchise files CAREER-25COMPRESS and CAREER-26COMPRESS from the tests/data folder of the bep713/madden-franchise repository (used for checks only, not included)
