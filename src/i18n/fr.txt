@@ -33205,26 +33205,20 @@ Hunter 2
 Hunter 3
 = Chasseur 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
-= Écran du jeu : les zénis et points de recherche de chaque chasseur et les piles des caisses d'objets, de munitions, de matériaux et de joyaux, depuis SAVEDATA1000 (les deux couches de chiffrement sont retirées puis remises avec leurs signatures ; sauvegardes d'avant et depuis Iceborne). Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save, not yet tried in the game
+= Écran du jeu : les zénis et points de recherche de chaque chasseur et les piles des caisses d'objets, de munitions, de matériaux et de joyaux, depuis SAVEDATA1000 (le chiffrement est retiré puis remis avec sa signature). Sauvegardes d'avant Iceborne seulement : celles écrites depuis Iceborne ne sont pas encore prises en charge. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 HR points
 = Points de RC
 
-MR points
-= Points de RM
-
 Hunter rank
 = Rang de chasseur
-
-Master rank
-= Rang de maître
 
 Zenny
 = Zénis
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= SAVEDATA1000 dans Steam\userdata\<account>\582010\remote, d'avant ou depuis Iceborne (déchiffré, puis rechiffré et signé à l'enregistrement). Les zénis et points de recherche de chaque chasseur et les piles des caisses d'objets, de munitions, de matériaux et de joyaux (de 1 à 9 999). Rangs, sacoches, équipement et le reste restent dans l'Arbre. Fermez d'abord le jeu et laissez Steam Cloud finir la synchronisation, sinon il peut remettre sa propre copie. Les autres joueurs voient votre chasseur en ligne : gardez des valeurs que le jeu pourrait donner.
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 dans Steam\userdata\<account>\582010\remote, d'avant Iceborne (déchiffré, puis rechiffré et signé à l'enregistrement) ; les sauvegardes écrites depuis Iceborne ne sont pas encore prises en charge. Les zénis et points de recherche de chaque chasseur et les piles des caisses d'objets, de munitions, de matériaux et de joyaux (de 1 à 9 999). Rangs, sacoches, équipement et le reste restent dans l'Arbre. Fermez d'abord le jeu et laissez Steam Cloud finir la synchronisation, sinon il peut remettre sa propre copie. Les autres joueurs voient votre chasseur en ligne : gardez des valeurs que le jeu pourrait donner.
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.

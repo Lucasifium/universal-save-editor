@@ -33249,26 +33249,20 @@ Hunter 2
 Hunter 3
 = 猎人 3
 
-Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
-= 游戏界面：SAVEDATA1000 中每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（两层加密和签名会被解开并在保存时重新加上；支持冰原之前和之后的存档）。已在公开存档上检查，尚未在游戏中试过
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save, not yet tried in the game
+= 游戏界面：SAVEDATA1000 中每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（加密和签名会被解开并在保存时重新加上）。仅支持冰原之前的存档，冰原之后写入的存档暂不支持。已在公开存档上检查，尚未在游戏中试过
 
 HR points
 = HR 点数
 
-MR points
-= MR 点数
-
 Hunter rank
 = 猎人等级
-
-Master rank
-= 大师等级
 
 Zenny
 = 金币
 
-SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
-= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前或之后的存档（读取时解密，保存时重新加密并签名）。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999）。等级、道具袋、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存档（读取时解密，保存时重新加密并签名）；冰原之后写入的存档暂不支持。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999）。等级、道具袋、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
 
 # 7 Days to Die
 <id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
