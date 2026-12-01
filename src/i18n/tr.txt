@@ -32628,3 +32628,23 @@ Baba Yaga cat
 Garden cat
 = Bahçe kedisi
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= Oyun ekranları: her karakterin deneyimi, deneyim borcu ve ölü veya terk edilmiş işaretleri (Characters.json) ile hesabın kredileri, egzotikleri, iade jetonları ve lisansları (Profile.json). Oyun önce çevrimiçi tasarlanmıştır: yalnızca çevrimdışı veya tek kişilik kayıtları düzenleyin. Oyunun açık kaynaklı düzenleyicisinin belgelediği düzene göre yapıldı; bu dosyaların herkese açık bir kaydı bulunamadığı için yalnızca uydurma dosyalarda denendi
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> içinden Characters.json (her karakter dosyanın içinde metin olarak durur; aynı biçimde açılır ve geri yazılır). Deneyim, deneyim borcu, ölü ve terk edilmiş. Yetenekler ve teknoloji ağacı Ağaç'ta kalır. Oyun önce çevrimiçi tasarlanmıştır: yalnızca çevrimdışı veya tek kişilik karakterleri düzenleyin. Önce oyunu kapatın.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> içinden Profile.json. Krediler, egzotikler, iade jetonları ve lisanslar. Atölye kilit açmaları Ağaç'ta kalır. Oyun önce çevrimiçi tasarlanmıştır: yalnızca çevrimdışı veya tek kişilik profilleri düzenleyin. Önce oyunu kapatın.
+
+Experience debt
+= Deneyim borcu
+
+Abandoned
+= Terk edilmiş
+
+Account resources
+= Hesap kaynakları
+

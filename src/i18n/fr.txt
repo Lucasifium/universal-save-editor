@@ -32634,3 +32634,23 @@ Baba Yaga cat
 Garden cat
 = Chat du jardin
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= Écrans de jeu : expérience, dette d’expérience et indicateurs mort ou abandonné de chaque personnage (Characters.json), et crédits, exotiques, jetons de remboursement et licences du compte (Profile.json). Le jeu est conçu pour le en ligne : ne modifiez que des sauvegardes hors ligne ou en solo. Construit d’après la structure que documente l’éditeur open source du jeu ; aucune sauvegarde publique de ces fichiers n’a été trouvée, ils n’ont donc été testés que sur des fichiers fabriqués
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= Characters.json de %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (chaque personnage est du texte dans le fichier ; il est ouvert et réécrit de la même façon). Expérience, dette d’expérience, mort et abandonné. Talents et arbre technologique sont dans l’Arbre. Le jeu est conçu pour le en ligne : ne modifiez que des personnages hors ligne ou en solo. Fermez d’abord le jeu.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= Profile.json de %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Crédits, exotiques, jetons de remboursement et licences. Les déblocages de l’atelier sont dans l’Arbre. Le jeu est conçu pour le en ligne : ne modifiez que des profils hors ligne ou en solo. Fermez d’abord le jeu.
+
+Experience debt
+= Dette d’expérience
+
+Abandoned
+= Abandonné
+
+Account resources
+= Ressources du compte
+

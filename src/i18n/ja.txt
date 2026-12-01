@@ -32705,3 +32705,23 @@ Baba Yaga cat
 Garden cat
 = 庭の猫
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= ゲーム画面：各キャラクターの経験値、経験値負債、死亡・放棄フラグ（Characters.json）と、アカウントのクレジット、エキゾチック、返金トークン、ライセンス（Profile.json）。このゲームはオンライン前提です。オフラインまたはソロのセーブだけを編集してください。ゲームのオープンソースエディターが公開しているレイアウトに基づいており、これらのファイルの公開セーブは見つからなかったため、作成したファイルでのみテストしています
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> の Characters.json（各キャラクターはファイル内のテキストで、開いたときと同じ形で書き戻します）。経験値、経験値負債、死亡、放棄。タレントとテックツリーはツリーにあります。このゲームはオンライン前提です。オフラインまたはソロのキャラクターだけを編集してください。先にゲームを終了してください。
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> の Profile.json。クレジット、エキゾチック、返金トークン、ライセンス。ワークショップのアンロックはツリーにあります。このゲームはオンライン前提です。オフラインまたはソロのプロフィールだけを編集してください。先にゲームを終了してください。
+
+Experience debt
+= 経験値負債
+
+Abandoned
+= 放棄
+
+Account resources
+= アカウントのリソース
+

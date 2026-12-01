@@ -32628,3 +32628,23 @@ Baba Yaga cat
 Garden cat
 = Gatto del giardino
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= Schermate Gioco: esperienza, debito di esperienza e indicatori morto o abbandonato di ogni personaggio (Characters.json), e crediti, esotici, gettoni di rimborso e licenze dell'account (Profile.json). Il gioco è pensato per l'online: modifica solo salvataggi offline o in singolo. Costruito sulla struttura documentata dall'editor open source del gioco; non è stato trovato alcun salvataggio pubblico di questi file, quindi sono provati solo su file inventati
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= Characters.json da %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (ogni personaggio è testo dentro il file; viene aperto e riscritto allo stesso modo). Esperienza, debito di esperienza, morto e abbandonato. Talenti e albero tecnologico restano nell'Albero. Il gioco è pensato per l'online: modifica solo personaggi offline o in singolo. Chiudi prima il gioco.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= Profile.json da %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Crediti, esotici, gettoni di rimborso e licenze. Gli sblocchi dell'officina restano nell'Albero. Il gioco è pensato per l'online: modifica solo profili offline o in singolo. Chiudi prima il gioco.
+
+Experience debt
+= Debito di esperienza
+
+Abandoned
+= Abbandonato
+
+Account resources
+= Risorse dell'account
+

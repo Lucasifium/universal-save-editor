@@ -32628,3 +32628,23 @@ Baba Yaga cat
 Garden cat
 = Кошка из сада
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= Экраны игры: опыт, долг по опыту и отметки «мёртв» или «брошен» у каждого персонажа (Characters.json), а также кредиты, экзотика, жетоны возврата и лицензии аккаунта (Profile.json). Игра рассчитана на онлайн: правьте только офлайн- или одиночные сохранения. Сделано по структуре, описанной в открытом редакторе игры; публичных сохранений этих файлов найти не удалось, поэтому проверено только на выдуманных файлах
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= Characters.json из %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (каждый персонаж хранится в файле как текст; он открывается и записывается обратно так же). Опыт, долг по опыту, мёртв и брошен. Таланты и дерево технологий остаются в дереве. Игра рассчитана на онлайн: правьте только офлайн- или одиночных персонажей. Сначала закройте игру.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= Profile.json из %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Кредиты, экзотика, жетоны возврата и лицензии. Разблокировки мастерской остаются в дереве. Игра рассчитана на онлайн: правьте только офлайн- или одиночные профили. Сначала закройте игру.
+
+Experience debt
+= Долг по опыту
+
+Abandoned
+= Брошен
+
+Account resources
+= Ресурсы аккаунта
+

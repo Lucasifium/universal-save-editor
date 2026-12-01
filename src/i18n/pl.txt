@@ -32628,3 +32628,23 @@ Baba Yaga cat
 Garden cat
 = Kot z ogrodu
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= Ekrany Gra: doświadczenie, dług doświadczenia i znaczniki martwy lub porzucony każdej postaci (Characters.json) oraz kredyty, egzotyki, żetony zwrotu i licencje konta (Profile.json). Gra jest nastawiona na tryb online: edytuj tylko zapisy offline lub solo. Zbudowane na układzie opisanym przez otwartoźródłowy edytor gry; nie znaleziono publicznego zapisu tych plików, więc przetestowano je tylko na wymyślonych plikach
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= Characters.json z %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (każda postać jest tekstem w pliku; jest otwierana i zapisywana z powrotem w ten sam sposób). Doświadczenie, dług doświadczenia, martwy i porzucony. Talenty i drzewko technologii pozostają w Drzewie. Gra jest nastawiona na tryb online: edytuj tylko postacie offline lub solo. Najpierw zamknij grę.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= Profile.json z %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Kredyty, egzotyki, żetony zwrotu i licencje. Odblokowania warsztatu pozostają w Drzewie. Gra jest nastawiona na tryb online: edytuj tylko profile offline lub solo. Najpierw zamknij grę.
+
+Experience debt
+= Dług doświadczenia
+
+Abandoned
+= Porzucony
+
+Account resources
+= Zasoby konta
+

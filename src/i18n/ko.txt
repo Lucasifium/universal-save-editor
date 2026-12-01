@@ -32628,3 +32628,23 @@ Baba Yaga cat
 Garden cat
 = 정원의 고양이
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= 게임 화면: 각 캐릭터의 경험치, 경험치 부채, 사망·포기 표시(Characters.json)와 계정의 크레딧, 이그조틱, 환불 토큰, 라이선스(Profile.json)를 편집합니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 세이브만 편집하세요. 게임의 오픈 소스 에디터가 문서화한 구조를 바탕으로 만들었으며, 이 파일들의 공개 세이브는 찾지 못해 직접 만든 파일로만 시험했습니다
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>의 Characters.json입니다 (각 캐릭터는 파일 안의 텍스트이며, 열었을 때와 같은 형태로 다시 저장합니다). 경험치, 경험치 부채, 사망, 포기를 편집합니다. 재능과 기술 트리는 트리에 남아 있습니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 캐릭터만 편집하세요. 먼저 게임을 종료하세요.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>의 Profile.json입니다. 크레딧, 이그조틱, 환불 토큰, 라이선스를 편집합니다. 워크숍 잠금 해제는 트리에 남아 있습니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 프로필만 편집하세요. 먼저 게임을 종료하세요.
+
+Experience debt
+= 경험치 부채
+
+Abandoned
+= 포기
+
+Account resources
+= 계정 자원
+

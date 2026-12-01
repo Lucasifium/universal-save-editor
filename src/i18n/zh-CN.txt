@@ -32678,3 +32678,23 @@ Baba Yaga cat
 Garden cat
 = 花园的猫
 
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= 游戏界面：每个角色的经验、经验债务和死亡或放弃标记（Characters.json），以及账号的信用点、奇异物质、退款代币和许可证（Profile.json）。该游戏以联网为主：只编辑离线或单人存档。依据游戏开源编辑器记录的结构制作；未找到这些文件的公开存档，因此仅在自制文件上测试过
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> 中的 Characters.json（每个角色在文件中都是一段文本，打开后会以同样方式写回）。经验、经验债务、死亡和放弃。天赋和科技树在“树”中。该游戏以联网为主：只编辑离线或单人角色。请先关闭游戏。
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> 中的 Profile.json。信用点、奇异物质、退款代币和许可证。工坊解锁项在“树”中。该游戏以联网为主：只编辑离线或单人档案。请先关闭游戏。
+
+Experience debt
+= 经验债务
+
+Abandoned
+= 已放弃
+
+Account resources
+= 账号资源
+
