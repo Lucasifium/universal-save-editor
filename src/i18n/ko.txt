@@ -33365,3 +33365,193 @@ progress.sav (one per slot folder, with caption.sav and the screenshot)
 Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
 = 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 이름별 재료(게임 한도까지 올리는 "제작 재료 최대로" 버튼 포함)와 화살의 수량. 모든 게임 버전의 복호화된 Switch 저장 파일. 무기, 방어구, 음식, 핵심 아이템은 그대로 둡니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
 
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= 에뮬레이터의 8 KiB .sav 저장 파일(Wii U 버추얼 콘솔 덤프도 가능). 슬롯별로 체력, 하트 조각, 루피와 지갑, 폭탄과 화살 및 주머니, 아이템, 병, 퀘스트 아이템, 호랑이 두루마리, 던전 열쇠, 옵션.
+
+Slot 1: General
+= 슬롯 1: 일반
+
+Slot 1: Items
+= 슬롯 1: 아이템
+
+Slot 1: Quest items
+= 슬롯 1: 퀘스트 아이템
+
+Slot 1: Dungeon keys
+= 슬롯 1: 던전 열쇠
+
+Slot 1: Options
+= 슬롯 1: 옵션
+
+Slot 2: General
+= 슬롯 2: 일반
+
+Slot 2: Items
+= 슬롯 2: 아이템
+
+Slot 2: Quest items
+= 슬롯 2: 퀘스트 아이템
+
+Slot 2: Dungeon keys
+= 슬롯 2: 던전 열쇠
+
+Slot 2: Options
+= 슬롯 2: 옵션
+
+Slot 3: General
+= 슬롯 3: 일반
+
+Slot 3: Items
+= 슬롯 3: 아이템
+
+Slot 3: Quest items
+= 슬롯 3: 퀘스트 아이템
+
+Slot 3: Dungeon keys
+= 슬롯 3: 던전 열쇠
+
+Slot 3: Options
+= 슬롯 3: 옵션
+
+Slain monsters
+= 처치한 몬스터
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= 폭탄 수
+
+Bomb bag
+= 폭탄 주머니
+
+Arrow count
+= 화살 수
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= 메시지 속도
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= 먼저 에뮬레이터를 종료하세요. 체력은 하트의 8분의 1 단위이므로 24는 하트 3개입니다. 저장 데이터는 파일 안에 두 번 들어 있으며, 두 사본과 편집한 슬롯의 검사값이 모두 기록됩니다. 이벤트 플래그는 편집하지 않습니다.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= 게임 화면: 세 슬롯 각각의 체력, 하트 조각, 루피와 지갑, 폭탄과 화살 및 주머니, 아이템, 병, 퀘스트 아이템, 호랑이 두루마리, 던전 열쇠, 옵션. 에뮬레이터와 Wii U 버추얼 콘솔의 8 KiB .sav를 열며, 파일의 두 번째 사본과 각 슬롯의 검사값도 기록됩니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+

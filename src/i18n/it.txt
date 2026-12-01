@@ -33365,3 +33365,193 @@ progress.sav (one per slot folder, with caption.sav and the screenshot)
 Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
 = Schermata del gioco: rupie, cuori massimi, resistenza e batteria, punti pony e quantità di materiali (con un pulsante «Materiali di creazione al massimo» fino ai limiti del gioco) e frecce, per nome. Salvataggi Switch decifrati di qualsiasi versione del gioco. Armi, armature, cibo e oggetti chiave non vengono toccati. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= Un salvataggio .sav da 8 KiB di un emulatore (va bene anche un dump della Virtual Console di Wii U). Per slot: salute, pezzi di cuore, rupie e borsellino, bombe e frecce con le loro borse, gli oggetti, le bottiglie, gli oggetti missione, le pergamene della tigre e le chiavi del dungeon, e le opzioni.
+
+Slot 1: General
+= Slot 1: Generale
+
+Slot 1: Items
+= Slot 1: Oggetti
+
+Slot 1: Quest items
+= Slot 1: Oggetti missione
+
+Slot 1: Dungeon keys
+= Slot 1: Chiavi del dungeon
+
+Slot 1: Options
+= Slot 1: Opzioni
+
+Slot 2: General
+= Slot 2: Generale
+
+Slot 2: Items
+= Slot 2: Oggetti
+
+Slot 2: Quest items
+= Slot 2: Oggetti missione
+
+Slot 2: Dungeon keys
+= Slot 2: Chiavi del dungeon
+
+Slot 2: Options
+= Slot 2: Opzioni
+
+Slot 3: General
+= Slot 3: Generale
+
+Slot 3: Items
+= Slot 3: Oggetti
+
+Slot 3: Quest items
+= Slot 3: Oggetti missione
+
+Slot 3: Dungeon keys
+= Slot 3: Chiavi del dungeon
+
+Slot 3: Options
+= Slot 3: Opzioni
+
+Slain monsters
+= Mostri sconfitti
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= Numero di bombe
+
+Bomb bag
+= Sacca delle bombe
+
+Arrow count
+= Numero di frecce
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= Velocità dei messaggi
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= Chiudi prima l'emulatore. La salute è in ottavi di cuore, quindi 24 sono tre cuori. Il salvataggio è presente due volte nel file; vengono scritte entrambe le copie e il controllo di ogni slot modificato. I flag degli eventi non vengono modificati.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= Schermata del gioco: per ciascuno dei tre slot, salute, pezzi di cuore, rupie e borsellino, bombe e frecce con le loro borse, gli oggetti, le bottiglie, gli oggetti missione, le pergamene della tigre e le chiavi del dungeon, e le opzioni. Apre il .sav da 8 KiB degli emulatori e della Virtual Console di Wii U; vengono scritti anche la seconda copia del file e il controllo di ogni slot. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+

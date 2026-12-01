@@ -33442,3 +33442,193 @@ progress.sav (one per slot folder, with caption.sav and the screenshot)
 Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
 = ゲーム画面：ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「クラフト素材を最大に」ボタン付き)と矢の数量を名前付きで表示。どのバージョンの復号済みSwitchセーブにも対応。武器、防具、料理、キーアイテムはそのままです。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= エミュレーターの8 KiBの.savセーブデータ(Wii Uバーチャルコンソールのダンプも可)。スロットごとに、体力、ハートのかけら、ルピーと財布、ばくだんと矢とその袋、アイテム、ビン、クエストアイテム、虎の巻物、ダンジョンの鍵、オプション。
+
+Slot 1: General
+= スロット 1: 全般
+
+Slot 1: Items
+= スロット 1: アイテム
+
+Slot 1: Quest items
+= スロット 1: クエストアイテム
+
+Slot 1: Dungeon keys
+= スロット 1: ダンジョンの鍵
+
+Slot 1: Options
+= スロット 1: オプション
+
+Slot 2: General
+= スロット 2: 全般
+
+Slot 2: Items
+= スロット 2: アイテム
+
+Slot 2: Quest items
+= スロット 2: クエストアイテム
+
+Slot 2: Dungeon keys
+= スロット 2: ダンジョンの鍵
+
+Slot 2: Options
+= スロット 2: オプション
+
+Slot 3: General
+= スロット 3: 全般
+
+Slot 3: Items
+= スロット 3: アイテム
+
+Slot 3: Quest items
+= スロット 3: クエストアイテム
+
+Slot 3: Dungeon keys
+= スロット 3: ダンジョンの鍵
+
+Slot 3: Options
+= スロット 3: オプション
+
+Slain monsters
+= 倒したモンスター
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= 爆弾の数
+
+Bomb bag
+= ばくだん袋
+
+Arrow count
+= 矢の数
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= メッセージ速度
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= 先にエミュレーターを閉じてください。体力はハートの8分の1単位なので、24はハート3個分です。セーブはファイル内に2つあり、両方のコピーと編集したスロットのチェック値が書き込まれます。イベントフラグは編集しません。
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= ゲーム画面：3つのスロットそれぞれの体力、ハートのかけら、ルピーと財布、ばくだんと矢とその袋、アイテム、ビン、クエストアイテム、虎の巻物、ダンジョンの鍵、オプション。エミュレーターとWii Uバーチャルコンソールの8 KiBの.savを開きます。ファイル内の2つ目のコピーと各スロットのチェック値も書き込まれます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+

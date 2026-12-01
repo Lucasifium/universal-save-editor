@@ -33415,3 +33415,193 @@ progress.sav (one per slot folder, with caption.sav and the screenshot)
 Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
 = 游戏界面：卢比、最大心数、耐力和电池、小马积分,以及按名称列出的材料(带有提高到游戏上限的“制作材料拉满”按钮)和箭的数量。支持任何游戏版本的已解密 Switch 存档。武器、护甲、食物和关键道具保持不变。已在公开存档上检查，尚未在游戏中试过
 
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= 模拟器的 8 KiB .sav 存档(Wii U 虚拟主机转储也可以)。每个存档位:体力、心之碎片、卢比和钱包、炸弹和箭矢及其袋子、道具、瓶子、任务道具、虎之卷轴、迷宫钥匙以及选项。
+
+Slot 1: General
+= 存档位 1: 常规
+
+Slot 1: Items
+= 存档位 1: 物品
+
+Slot 1: Quest items
+= 存档位 1: 任务道具
+
+Slot 1: Dungeon keys
+= 存档位 1: 迷宫钥匙
+
+Slot 1: Options
+= 存档位 1: 选项
+
+Slot 2: General
+= 存档位 2: 常规
+
+Slot 2: Items
+= 存档位 2: 物品
+
+Slot 2: Quest items
+= 存档位 2: 任务道具
+
+Slot 2: Dungeon keys
+= 存档位 2: 迷宫钥匙
+
+Slot 2: Options
+= 存档位 2: 选项
+
+Slot 3: General
+= 存档位 3: 常规
+
+Slot 3: Items
+= 存档位 3: 物品
+
+Slot 3: Quest items
+= 存档位 3: 任务道具
+
+Slot 3: Dungeon keys
+= 存档位 3: 迷宫钥匙
+
+Slot 3: Options
+= 存档位 3: 选项
+
+Slain monsters
+= 击败的怪物
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= 炸弹数量
+
+Bomb bag
+= 炸弹袋
+
+Arrow count
+= 箭矢数量
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= 信息速度
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= 请先关闭模拟器。体力以八分之一颗心为单位,所以 24 等于三颗心。存档在文件中保存了两份;两份副本以及每个已编辑存档位的校验值都会写入。不会编辑事件标记。
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= 游戏界面：三个存档位各自的体力、心之碎片、卢比和钱包、炸弹和箭矢及其袋子、道具、瓶子、任务道具、虎之卷轴、迷宫钥匙以及选项。可打开模拟器和 Wii U 虚拟主机的 8 KiB .sav;文件中的第二份副本和每个存档位的校验值也会写入。已在公开存档上检查，尚未在游戏中试过
+

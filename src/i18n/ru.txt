@@ -33365,3 +33365,193 @@ progress.sav (one per slot folder, with caption.sav and the screenshot)
 Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
 = Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, а также количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям. Расшифрованные сохранения Switch любой версии игры. Оружие, броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не опробовано
 
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= Сохранение .sav размером 8 КиБ из эмулятора (подойдёт и дамп виртуальной консоли Wii U). Для каждого слота: здоровье, части сердец, рупии и кошелёк, бомбы и стрелы с их сумками, предметы, бутылки, квестовые предметы, свитки тигра, ключи подземелий и настройки.
+
+Slot 1: General
+= Слот 1: Общее
+
+Slot 1: Items
+= Слот 1: Предметы
+
+Slot 1: Quest items
+= Слот 1: Квестовые предметы
+
+Slot 1: Dungeon keys
+= Слот 1: Ключи подземелий
+
+Slot 1: Options
+= Слот 1: Параметры
+
+Slot 2: General
+= Слот 2: Общее
+
+Slot 2: Items
+= Слот 2: Предметы
+
+Slot 2: Quest items
+= Слот 2: Квестовые предметы
+
+Slot 2: Dungeon keys
+= Слот 2: Ключи подземелий
+
+Slot 2: Options
+= Слот 2: Параметры
+
+Slot 3: General
+= Слот 3: Общее
+
+Slot 3: Items
+= Слот 3: Предметы
+
+Slot 3: Quest items
+= Слот 3: Квестовые предметы
+
+Slot 3: Dungeon keys
+= Слот 3: Ключи подземелий
+
+Slot 3: Options
+= Слот 3: Параметры
+
+Slain monsters
+= Побеждено монстров
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= Количество бомб
+
+Bomb bag
+= Сумка для бомб
+
+Arrow count
+= Количество стрел
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= Скорость сообщений
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= Сначала закройте эмулятор. Здоровье считается в восьмых долях сердца, так что 24 — это три сердца. Сохранение хранится в файле дважды; записываются обе копии и контрольная сумма каждого изменённого слота. Флаги событий не редактируются.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого из трёх слотов здоровье, части сердец, рупии и кошелёк, бомбы и стрелы с их сумками, предметы, бутылки, квестовые предметы, свитки тигра, ключи подземелий и настройки. Открывает .sav размером 8 КиБ из эмуляторов и виртуальной консоли Wii U; также записываются вторая копия в файле и контрольная сумма каждого слота. Проверено на публичном сохранении, в игре пока не опробовано
+

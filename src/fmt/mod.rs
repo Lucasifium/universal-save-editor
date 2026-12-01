@@ -266,6 +266,7 @@ pub mod kh2;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
+pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
 pub mod xc3;
@@ -860,6 +861,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if c2ar::looks(d) {
         if let Ok(t) = c2ar::parse(d) {
+            return Some(t);
+        }
+    }
+    if minishcap::looks(d) {
+        if let Ok(t) = minishcap::parse(d) {
             return Some(t);
         }
     }

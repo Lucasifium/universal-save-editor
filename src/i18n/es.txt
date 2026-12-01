@@ -33357,3 +33357,193 @@ progress.sav (one per slot folder, with caption.sav and the screenshot)
 Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
 = Pantalla del juego: rupias, corazones máximos, aguante y batería, puntos de poni y las cantidades de materiales (con un botón «Materiales de fabricación al máximo» hasta los límites del juego) y flechas, por nombre. Partidas descifradas de Switch de cualquier versión del juego. Las armas, armaduras, la comida y los objetos clave no se tocan. Comprobado con una partida guardada pública, aún no probado en el juego
 
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= Una partida .sav de 8 KiB de un emulador (también sirve un volcado de la consola virtual de Wii U). Por ranura: salud, piezas de corazón, rupias y monedero, bombas y flechas con sus bolsas, los objetos, botellas, objetos de misión, pergaminos del tigre y llaves de mazmorra, y las opciones.
+
+Slot 1: General
+= Ranura 1: General
+
+Slot 1: Items
+= Ranura 1: Objetos
+
+Slot 1: Quest items
+= Ranura 1: Objetos de misión
+
+Slot 1: Dungeon keys
+= Ranura 1: Llaves de mazmorra
+
+Slot 1: Options
+= Ranura 1: Opciones
+
+Slot 2: General
+= Ranura 2: General
+
+Slot 2: Items
+= Ranura 2: Objetos
+
+Slot 2: Quest items
+= Ranura 2: Objetos de misión
+
+Slot 2: Dungeon keys
+= Ranura 2: Llaves de mazmorra
+
+Slot 2: Options
+= Ranura 2: Opciones
+
+Slot 3: General
+= Ranura 3: General
+
+Slot 3: Items
+= Ranura 3: Objetos
+
+Slot 3: Quest items
+= Ranura 3: Objetos de misión
+
+Slot 3: Dungeon keys
+= Ranura 3: Llaves de mazmorra
+
+Slot 3: Options
+= Ranura 3: Opciones
+
+Slain monsters
+= Monstruos derrotados
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= Cantidad de bombas
+
+Bomb bag
+= Bolsa de bombas
+
+Arrow count
+= Cantidad de flechas
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= Velocidad del texto
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= Cierra primero el emulador. La salud va en octavos de corazón, así que 24 son tres corazones. La partida está dos veces en el archivo; se escriben ambas copias y la comprobación de cada ranura editada. Los indicadores de eventos no se editan.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= Pantalla del juego: para cada una de las tres ranuras, salud, piezas de corazón, rupias y monedero, bombas y flechas con sus bolsas, los objetos, botellas, objetos de misión, pergaminos del tigre y llaves de mazmorra, y las opciones. Abre el .sav de 8 KiB de los emuladores y de la consola virtual de Wii U; también se escriben la segunda copia del archivo y la comprobación de cada ranura. Comprobado con una partida guardada pública, aún no probado en el juego
+
