@@ -35693,3 +35693,47 @@ Each item's count. Only items V already has are listed; items without a known na
 
 V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
 = V 的歐元，以及 V 的物品欄和儲物箱中所有可堆疊的物品（製作組件、彈藥、消耗品等）。其他數值：請用你知道的數字進行數值搜尋。
+
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= 解鎖本體食譜書
+
+Unlock Shadow of the Erdtree cookbooks
+= 解鎖 Shadow of the Erdtree 食譜書
+
+Unlock every whetblade
+= 解鎖所有磨刀石
+
+Reveal base game map
+= 顯示本體地圖
+
+Reveal Land of Shadow map
+= 顯示影之地地圖
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= 只會修改首領標記：戰鬥消失，獎勵與劇情步驟不會發生。等待首領的任務可能會卡住。
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= 勾選的食譜書視為已閱讀，其配方已學會。書本身不會加入你的物品。
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= 勾選的磨刀石在你攜帶磨刀小刀時可在賜福處選擇。
+
+Ticked map pieces are shown on your map.
+= 勾選的地圖碎片會顯示在你的地圖上。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= 新名字會在你載入並儲存角色後顯示於遊戲中；在此之前角色清單可能仍顯示舊名字。最多 16 個字元。
+
+Cookbooks
+= 食譜書
+
+Whetblades
+= 磨刀石
+
+Map fragments
+= 地圖碎片
+
+New Game+ cycle
+= 週目（NG+）
+

@@ -35642,3 +35642,47 @@ Each item's count. Only items V already has are listed; items without a known na
 
 V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
 = Gli eurodollari di V e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa la ricerca valori con un numero che conosci.
+
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Sblocca i libri di cucina del gioco base
+
+Unlock Shadow of the Erdtree cookbooks
+= Sblocca i libri di cucina di Shadow of the Erdtree
+
+Unlock every whetblade
+= Sblocca tutte le cote
+
+Reveal base game map
+= Rivela la mappa del gioco base
+
+Reveal Land of Shadow map
+= Rivela la mappa della Terra delle Ombre
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Viene cambiato solo il flag del boss: lo scontro scompare e ricompense e passaggi della storia non avvengono. Le missioni che aspettano un boss possono bloccarsi.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= Un libro di cucina spuntato conta come letto, quindi le sue ricette sono note. Il libro in sé non viene aggiunto ai tuoi oggetti.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= Una cote spuntata può essere scelta a un Sito della Grazia quando porti con te il Coltello da affilare.
+
+Ticked map pieces are shown on your map.
+= I pezzi di mappa spuntati vengono mostrati sulla tua mappa.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Un nuovo nome compare nel gioco dopo aver caricato e salvato il personaggio; fino ad allora l'elenco dei personaggi può mostrare il vecchio. Fino a 16 caratteri.
+
+Cookbooks
+= Libri di cucina
+
+Whetblades
+= Cote
+
+Map fragments
+= Frammenti di mappa
+
+New Game+ cycle
+= Ciclo di Nuova partita+
+

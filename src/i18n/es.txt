@@ -35634,3 +35634,47 @@ Each item's count. Only items V already has are listed; items without a known na
 
 V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
 = Los eurodólares de V y cada objeto apilable (componentes de fabricación, munición, consumibles y el resto) del inventario de V y del alijo. Otros valores: usa la búsqueda de valores con un número que conozcas.
+
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Desbloquear libros de cocina del juego base
+
+Unlock Shadow of the Erdtree cookbooks
+= Desbloquear libros de cocina de Shadow of the Erdtree
+
+Unlock every whetblade
+= Desbloquear todas las piedras de afilar
+
+Reveal base game map
+= Revelar el mapa del juego base
+
+Reveal Land of Shadow map
+= Revelar el mapa de la Tierra de las Sombras
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Solo se cambia la marca del jefe: el combate desaparece y no se dan sus recompensas ni avances de historia. Las misiones que esperan a un jefe pueden quedarse atascadas.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= Un libro de cocina marcado cuenta como leído, así que sus recetas son conocidas. El libro en sí no se añade a tus objetos.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= Una piedra de afilar marcada se puede elegir en un Sitio de la Gracia cuando llevas el Cuchillo de afilar.
+
+Ticked map pieces are shown on your map.
+= Las partes del mapa marcadas se muestran en tu mapa.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Un nombre nuevo aparece en el juego cuando cargas y guardas el personaje; la lista de personajes puede mostrar el anterior hasta entonces. Hasta 16 caracteres.
+
+Cookbooks
+= Libros de cocina
+
+Whetblades
+= Piedras de afilar
+
+Map fragments
+= Fragmentos de mapa
+
+New Game+ cycle
+= Ciclo de Nueva Partida+
+
