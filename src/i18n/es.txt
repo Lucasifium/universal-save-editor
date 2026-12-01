@@ -33062,3 +33062,85 @@ Game screen (world session file): days passed and the days into and left in the 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = El archivo numerado más reciente de Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves para el fragmento de las cuevas). Los días pasados y los días transcurridos y restantes de la estación del mundo. Los archivos propios de los jugadores (salud, inventario) no se editan, y el archivo .meta junto a la partida conserva el día antiguo para la lista de servidores hasta que el juego vuelva a guardar. Detén antes el servidor (o el juego).
 
+# Resident Evil 2 (2019)
+Counterattacks
+= Contraataques
+
+Healing items used
+= Objetos curativos usados
+
+Inventory 1
+= Inventario 1
+
+Inventory 2
+= Inventario 2
+
+Item box opened
+= Baúl abierto
+
+Rank points
+= Puntos de rango
+
+Shots that hit
+= Disparos acertados
+
+Special weapons used
+= Armas especiales usadas
+
+Times hurt
+= Veces herido
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Pantalla de juego: veces guardado, tiempo de juego, rango y puntos de rango, enemigos eliminados, disparos y aciertos, objetos curativos usados y otros récords, y las cantidades del inventario y del baúl (objetos por los códigos del juego). La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (el autoguardado) y dataNNNslot.bin en Steam\userdata\<account>\883710\remote\win64_save. La clave del juego la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Récords, rango y tiempo de juego, y las cantidades del inventario y del baúl. Los objetos aparecen con los códigos del juego (objeto y luego arma). Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (el autoguardado) y dataNNNSlot.bin en Steam\userdata\<account>\952060\remote\win64_save. La clave del juego la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Récords, rango y tiempo de juego, y las cantidades del inventario y del baúl. Los objetos aparecen con los códigos del juego (objeto y luego arma). Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.
+
+Emergency dodges
+= Esquivas de emergencia
+
+Nemesis downed
+= Némesis derribado
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Pantalla de juego: veces guardado, tiempo de juego, rango y puntos de rango, enemigos eliminados, veces que Némesis fue derribado, esquivas de emergencia, muertes y otros récords, y las cantidades del inventario y del baúl (objetos por los códigos del juego). La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego
+
+# Resident Evil 7: Biohazard
+Restarts
+= Reinicios
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Pantalla de juego: puntos de rango, reinicios, tiempo de juego y salud de Ethan, y los objetos que llevan Ethan y Mia y los del baúl, por los nombres de objeto del juego. La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (el autoguardado) y dataNNNslot.bin en Steam\userdata\<account>\418370\remote\win64_save. La clave del juego la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Puntos de rango, reinicios y salud de Ethan, y las cantidades de los objetos que llevan Ethan y Mia y del baúl, por los nombres de objeto del juego. Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.
+
+# Resident Evil Village
+Lei spent
+= Lei gastados
+
+Items crafted
+= Objetos fabricados
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Pantalla de juego: lei, puntos de rango, salud, muertes, lei gastados, objetos fabricados y el tamaño de las pilas del inventario; una segunda pantalla para data00-1.bin edita los CP y el número de partidas completadas. La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (el autoguardado) y dataNNNSlot.bin en Steam\userdata\<account>\1196590\remote\win64_save (los CP y las partidas completadas están en data00-1.bin, que se abre en su propia pantalla). La clave del juego la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Lei, puntos de rango, récords y el tamaño de las pilas del inventario, por los códigos de objeto del juego. Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data00-1.bin en Steam\userdata\<account>\1196590\remote\win64_save: los CP de la tienda de contenido extra y el número de partidas completadas, comunes a todas las ranuras. La clave del juego lo abre y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.
+
+# Devil May Cry 5
+Gold orbs
+= Orbes dorados
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin en Steam\userdata\<account>\601150\remote\win64_save. La propia clave de la partida la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Orbes rojos y dorados. El juego tiene funciones en línea (orbes vendidos en su tienda, clasificaciones del Bloody Palace): edita sin conexión y mantén las partidas editadas lejos de ellas. Comprobado con una partida pública, aún no probado en el juego. Cierra el juego y desactiva Steam Cloud para él antes.
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= Pantalla del juego: orbes rojos y dorados. La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar; edita sin conexión (el juego tiene funciones en línea). Comprobado con una partida pública, aún no probado en el juego

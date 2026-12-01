@@ -91,6 +91,7 @@ There is also a browser version on the project website. There is no ready-made A
 ## Supported games
 
 590+ (597) games, with a screen of their own for the most popular ones and a value editor for the rest. See the full list with what each screen edits in **[GAMES.md](GAMES.md)**, or find your game on the [website](https://universalsaveeditor.com/#games), which has a page for each one.
+590+ (598) games, with a screen of their own for the most popular ones and a value editor for the rest. See the full list with what each screen edits in **[GAMES.md](GAMES.md)**, or find your game on the [website](https://universalsaveeditor.com/#games), which has a page for each one.
 
 The website's pages for Ren'Py, RPG Maker (MV / MZ and XP / VX / Ace) and Unity games carry a guide to where that engine keeps its saves and what the values mean.
 
@@ -213,7 +214,8 @@ the data is unpacked first and packed again on save: Cyberpunk 2077 and The Witc
 chunks), XCOM 2 / War of the Chosen (LZO chunks, both checksums updated), Mass Effect 1
 Legendary Edition (zlib, checksum updated), Civilization V (zlib, in 64 KiB chunks), Dying Light (gzip), Ubisoft `.save.z` (zlib), BioShock Infinite (Unreal Engine 3 zlib chunks, MD5 updated), BioShock Remastered (zlib blocks, each packed back into its own space), Control (CRC-32 updated) and Cairn (the files inside each slot pack; the newest save, the one the game continues from, opens first; the pack's size fields are kept right when a save grows). Other RE Engine
 games (Resident Evil 4 from 2023, with its older "Lime" encryption; Monster Hunter Rise on Steam, with its "Citrus" encryption; Resident Evil Requiem, Dragon's Dogma 2, Monster Hunter Wilds and Stories 3, Pragmata,
-Dead Rising Deluxe Remaster, Kunitsu-Gami) decrypt and open with their values.
+Dead Rising Deluxe Remaster, Kunitsu-Gami) decrypt and open with their values, and so do the
+older ones with the game's own key ("Autostrong": Resident Evil 2 and 3 from 2019 and 2020, Resident Evil 7 and Village, Devil May Cry 5), whose checksum is made again on save.
 
 **JSON saves with a key built into the game**: Megabonk (AES), Eiyuden Chronicle: Hundred Heroes
 (Triple-DES), Suikoden I & II HD Remaster (AES with a salt, which is kept), Bounty of One, Idle Slayer

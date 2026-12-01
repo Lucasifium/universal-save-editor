@@ -33070,3 +33070,85 @@ Game screen (world session file): days passed and the days into and left in the 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Najnowszy numerowany plik w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves dla sharda jaskiń). Minione dni świata oraz dni za tobą i do końca pory roku. Własne pliki graczy (zdrowie, ekwipunek) nie są edytowane, a plik .meta obok zapisu zachowuje stary dzień na liście serwerów, dopóki gra znów nie zapisze. Najpierw zatrzymaj serwer (lub grę).
 
+# Resident Evil 2 (2019)
+Counterattacks
+= Kontrataki
+
+Healing items used
+= Użyte przedmioty lecznicze
+
+Inventory 1
+= Ekwipunek 1
+
+Inventory 2
+= Ekwipunek 2
+
+Item box opened
+= Otwarcia skrzyni
+
+Rank points
+= Punkty rangi
+
+Shots that hit
+= Celne strzały
+
+Special weapons used
+= Użyte bronie specjalne
+
+Times hurt
+= Razy zraniony
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Ekran gry: liczba zapisów, czas gry, ranga i punkty rangi, zabici wrogowie, oddane i celne strzały, użyte przedmioty lecznicze i inne statystyki oraz ilości w ekwipunku i skrzyni (przedmioty według kodów gry). Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNslot.bin w Steam\userdata\<account>\883710\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Statystyki, ranga i czas gry oraz ilości w ekwipunku i skrzyni. Przedmioty są pokazane kodami gry (przedmiot, potem broń). Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNSlot.bin w Steam\userdata\<account>\952060\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Statystyki, ranga i czas gry oraz ilości w ekwipunku i skrzyni. Przedmioty są pokazane kodami gry (przedmiot, potem broń). Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+Emergency dodges
+= Uniki awaryjne
+
+Nemesis downed
+= Powalenia Nemesis
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Ekran gry: liczba zapisów, czas gry, ranga i punkty rangi, zabici wrogowie, powalenia Nemesis, uniki awaryjne, śmierci i inne statystyki oraz ilości w ekwipunku i skrzyni (przedmioty według kodów gry). Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+# Resident Evil 7: Biohazard
+Restarts
+= Restarty
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Ekran gry: punkty rangi, restarty, czas gry i zdrowie Ethana oraz przedmioty, które niosą Ethan i Mia, i te w skrzyni, według nazw przedmiotów z gry. Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNslot.bin w Steam\userdata\<account>\418370\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Punkty rangi, restarty i zdrowie Ethana oraz ilości przedmiotów, które niosą Ethan i Mia, i w skrzyni, według nazw przedmiotów z gry. Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+# Resident Evil Village
+Lei spent
+= Wydane leje
+
+Items crafted
+= Wytworzone przedmioty
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Ekran gry: leje, punkty rangi, zdrowie, śmierci, wydane leje, wytworzone przedmioty i wielkości stosów w ekwipunku; drugi ekran dla data00-1.bin edytuje CP i liczbę ukończeń. Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNSlot.bin w Steam\userdata\<account>\1196590\remote\win64_save (CP i ukończenia są w data00-1.bin, który otwiera się na własnym ekranie). Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Leje, punkty rangi, statystyki i wielkości stosów w ekwipunku, według kodów przedmiotów z gry. Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data00-1.bin w Steam\userdata\<account>\1196590\remote\win64_save: CP do sklepu z dodatkową zawartością i liczba ukończeń, wspólne dla wszystkich slotów. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+# Devil May Cry 5
+Gold orbs
+= Złote kule
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin w Steam\userdata\<account>\601150\remote\win64_save. Własny klucz zapisu go otwiera, a suma kontrolna jest tworzona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Czerwone i złote kule. Gra ma funkcje sieciowe (kule sprzedawane w sklepie, rankingi Bloody Palace): edytuj offline i trzymaj edytowane zapisy z dala od nich. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= Ekran gry: czerwone i złote kule. Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna tworzona od nowa przy zapisie; edytuj offline (gra ma funkcje sieciowe). Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze

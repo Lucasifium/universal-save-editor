@@ -131,6 +131,7 @@ mod ds3_items;
 mod er_equip;
 mod er_flags;
 pub mod slot_copy;
+pub mod autostrong;
 pub mod citrus;
 pub mod lime;
 pub mod mandarin;
@@ -1540,6 +1541,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             t.kind_name = ffr::KIND.into();
         }
         return Some(t);
+    }
+    if autostrong::is_plain(d) {
+        if let Ok(t) = ree::parse_at(d, 0x20) {
+            return Some(t);
+        }
     }
     if ree::looks(d) {
         if let Ok(t) = ree::parse(d) {

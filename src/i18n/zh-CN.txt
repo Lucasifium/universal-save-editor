@@ -33120,3 +33120,85 @@ Game screen (world session file): days passed and the days into and left in the 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中编号最新的文件（洞穴分片为 Caves）。世界的已过天数，以及本季已过和剩余天数。玩家自己的文件（生命值、物品栏）不会被编辑，存档旁的 .meta 文件会在游戏再次保存前为服务器列表保留旧的天数。请先停止服务器（或游戏）。
 
+# Resident Evil 2 (2019)
+Counterattacks
+= 反击
+
+Healing items used
+= 使用的回复道具
+
+Inventory 1
+= 物品栏 1
+
+Inventory 2
+= 物品栏 2
+
+Item box opened
+= 打开道具箱次数
+
+Rank points
+= 等级点数
+
+Shots that hit
+= 命中次数
+
+Special weapons used
+= 使用特殊武器
+
+Times hurt
+= 受伤次数
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、开枪与命中次数、使用回复道具等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品以游戏代码列出（物品，然后是武器）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品以游戏代码列出（物品，然后是武器）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+Emergency dodges
+= 紧急回避
+
+Nemesis downed
+= 击倒追踪者
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、击倒追踪者次数、紧急回避、死亡次数等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+# Resident Evil 7: Biohazard
+Restarts
+= 重新开始次数
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：等级点数、重新开始次数、游戏时间和伊森的体力，以及伊森与米娅携带的物品和道具箱中的物品（以游戏内的物品名显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\418370\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。等级点数、重新开始次数和伊森的体力，以及伊森与米娅携带的物品和道具箱中物品的数量（以游戏内的物品名显示）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+# Resident Evil Village
+Lei spent
+= 花费的列伊
+
+Items crafted
+= 制作的物品
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：列伊、等级点数、体力、死亡次数、花费的列伊、制作的物品数以及物品栏中的堆叠数量；data00-1.bin 的第二个界面可编辑 CP 和通关次数。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin（CP 和通关次数在 data00-1.bin 中，会在单独的界面打开）。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。列伊、等级点数、记录以及物品栏中的堆叠数量（以游戏的物品代码显示）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save 中的 data00-1.bin：额外内容商店的 CP 和通关次数，所有存档位共用。用游戏自带的密钥打开，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+# Devil May Cry 5
+Gold orbs
+= 金色魔石
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\601150\remote\win64_save 中的 data000.bin。用存档自己的密钥打开，保存时重新生成校验和；它仍与创建它的账号绑定。红色和金色魔石。游戏有在线功能（商店出售的魔石、血宫排行榜）：请离线编辑，且不要让修改过的存档接触这些功能。已用公开存档检查，尚未在游戏中试过。请先关闭游戏并为它关闭 Steam 云。
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= 游戏界面：红色和金色魔石。存档用游戏的密钥解密，保存时重新生成校验和；请离线编辑（游戏有在线功能）。已用公开存档检查，尚未在游戏中试过

@@ -33070,3 +33070,85 @@ Game screen (world session file): days passed and the days into and left in the 
 The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Oyuncuların kendi dosyaları (sağlık, envanter) düzenlenmez ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
 
+# Resident Evil 2 (2019)
+Counterattacks
+= Karşı saldırılar
+
+Healing items used
+= Kullanılan iyileştirme eşyaları
+
+Inventory 1
+= Envanter 1
+
+Inventory 2
+= Envanter 2
+
+Item box opened
+= Eşya sandığı açıldı
+
+Rank points
+= Rütbe puanı
+
+Shots that hit
+= İsabet eden atışlar
+
+Special weapons used
+= Kullanılan özel silahlar
+
+Times hurt
+= Yaralanma sayısı
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kayıt sayısı, oynama süresi, rütbe ve rütbe puanı, öldürülen düşmanlar, atılan ve isabet eden atışlar, kullanılan iyileştirme eşyaları ve diğer kayıtlar, envanter ile eşya sandığındaki miktarlar (eşyalar oyunun kodlarıyla). Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNslot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Kayıtlar, rütbe ve oynama süresi, envanter ile eşya sandığındaki miktarlar. Eşyalar oyunun kodlarıyla (eşya, sonra silah) listelenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNSlot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Kayıtlar, rütbe ve oynama süresi, envanter ile eşya sandığındaki miktarlar. Eşyalar oyunun kodlarıyla (eşya, sonra silah) listelenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+Emergency dodges
+= Acil kaçınmalar
+
+Nemesis downed
+= Nemesis yere serildi
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kayıt sayısı, oynama süresi, rütbe ve rütbe puanı, öldürülen düşmanlar, Nemesis'in yere serilmesi, acil kaçınmalar, ölümler ve diğer kayıtlar, envanter ile eşya sandığındaki miktarlar (eşyalar oyunun kodlarıyla). Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+# Resident Evil 7: Biohazard
+Restarts
+= Yeniden başlatmalar
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: rütbe puanı, yeniden başlatmalar, oynama süresi ve Ethan'ın sağlığı, ayrıca Ethan ile Mia'nın taşıdığı ve eşya sandığındaki eşyalar, oyunun eşya adlarıyla. Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\418370\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNslot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Rütbe puanı, yeniden başlatmalar ve Ethan'ın sağlığı, Ethan ile Mia'nın taşıdığı ve eşya sandığındaki eşyaların miktarları, oyunun eşya adlarıyla. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+# Resident Evil Village
+Lei spent
+= Harcanan ley
+
+Items crafted
+= Üretilen eşyalar
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: ley, rütbe puanı, sağlık, ölümler, harcanan ley, üretilen eşyalar ve envanterdeki yığın boyutları; data00-1.bin için ikinci bir ekran CP'yi ve bitirme sayısını düzenler. Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNSlot.bin (CP ve bitirmeler, kendi ekranında açılan data00-1.bin içindedir). Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Ley, rütbe puanı, kayıtlar ve envanterdeki yığın boyutları, oyunun eşya kodlarıyla. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save içindeki data00-1.bin: Ekstra İçerik dükkânının CP'si ve bitirme sayısı, tüm yuvalar için ortak. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+# Devil May Cry 5
+Gold orbs
+= Altın küreler
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\601150\remote\win64_save içindeki data000.bin. Kaydın kendi anahtarı onu açar ve sağlama toplamı kayıtta yeniden oluşturulur; onu oluşturan hesaba bağlı kalır. Kırmızı ve altın küreler. Oyunun çevrim içi özellikleri var (mağazada satılan küreler, Bloody Palace sıralamaları): çevrim dışı düzenleyin ve düzenlenmiş kayıtları bunlardan uzak tutun. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= Oyun ekranı: kırmızı ve altın küreler. Kayıt oyunun anahtarıyla çözülür ve sağlama toplamı kayıtta yeniden oluşturulur; çevrim dışı düzenleyin (oyunun çevrim içi özellikleri var). Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi

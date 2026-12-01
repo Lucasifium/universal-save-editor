@@ -289,7 +289,12 @@ Red Dead Redemption 2	none	no public save found
 RenPy	none	no public save found
 Repo	sample	public fixture from the R.E.P.O-Save-Editor repository
 Resident Evil	sample	public fixture from the game-tools-collection repository
+Resident Evil 2 (2019)	sample	public save from savegame.pro (pc-resident-evil-2-2019-savegame)
+Resident Evil 3 (2020)	sample	public save from savegame.pro (pc-resident-evil-3-savegame)
 Resident Evil 5	sample	public fixture from the Savegames repository
+Resident Evil 7: Biohazard	sample	public save from savegame.pro (pc-resident-evil-7-biohazard-savegame)
+Resident Evil Village	sample	public save from savegame.pro (pc-resident-evil-village-savegame)
+Resident Evil Village (system data)	sample	public save from savegame.pro (pc-resident-evil-village-savegame, data00-1.bin)
 RimWorld	none	no public save found
 Risk of Rain 2	none	no public save found
 Road Redemption	none	no public save found
@@ -464,3 +469,4 @@ Nine Sols	sample	public save from a save-sharing repository (one slot)
 TUNIC	sample	public saves from a save-sharing repository (two saves)
 Stacklands	sample	public save from a save-archive repository (one run)
 Ghostrunner	sample	public save from a save-sharing site
+Devil May Cry 5	sample	public save from savegame.pro (pc-devil-may-cry-5-savegame)
