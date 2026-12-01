@@ -36072,3 +36072,43 @@ data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 re
 
 Lucre
 = Lucre
+
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= 请先关闭游戏。请仅在离线时编辑：Nioh 2 有联机模式，被编辑的数值可能会被标记。存档会自动解密并重新加密。
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 游戏界面：阿弥陀（Amrita）、金币、等级、八项属性，以及每种武器、忍术和阴阳术熟练度的经验。存档会解密并重新加密。请仅在离线时编辑。已在公开存档上检查，尚未在游戏中测试
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= 位于 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿弥陀（Amrita）、金币、等级、八项属性，以及每种武器、忍术和阴阳术熟练度的经验。请仅在离线时编辑，并先关闭游戏。
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= 双刀
+
+Hatchet
+= 手斧
+
+Onmyo magic
+= 阴阳术
+
+Proficiency experience
+= 熟练度经验
+
+Samurai
+= 武士

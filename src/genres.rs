@@ -324,6 +324,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("NieR:Automata", "rpg"),
     ("Ni no Kuni: Wrath of the White Witch Remastered", "rpg"),
     ("Nine Sols", "soulslike"),
+    ("Nioh 2", "soulslike"),
     ("Noita", "roguelike"),
     ("Nuclear Throne", "roguelike"),
     ("Octopath Traveler", "rpg"),

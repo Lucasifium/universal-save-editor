@@ -36028,3 +36028,43 @@ data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 re
 
 Lucre
 = Lucre
+
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= Fermez d'abord le jeu. Modifiez seulement hors ligne : Nioh 2 a un mode en ligne et les valeurs modifiées peuvent être signalées. La sauvegarde est déchiffrée puis rechiffrée pour vous.
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Écran de jeu : amrita, or, niveau, les huit attributs et l'expérience de chaque maîtrise d'arme, de ninjutsu et d'onmyo. La sauvegarde est déchiffrée puis rechiffrée. Modifiez seulement hors ligne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00. Amrita, or, niveau, les huit attributs et l'expérience de chaque maîtrise d'arme, de ninjutsu et d'onmyo. Modifiez seulement hors ligne et fermez d'abord le jeu.
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= Épées doubles
+
+Hatchet
+= Hachette
+
+Onmyo magic
+= Magie onmyo
+
+Proficiency experience
+= Expérience de maîtrise
+
+Samurai
+= Samouraï

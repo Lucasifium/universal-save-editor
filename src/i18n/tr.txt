@@ -36022,3 +36022,43 @@ data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 re
 
 Lucre
 = Lucre
+
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= Önce oyunu kapatın. Yalnızca çevrimdışı düzenleyin: Nioh 2'de çevrimiçi oyun vardır ve düzenlenen değerler işaretlenebilir. Kayıt sizin için çözülür ve yeniden şifrelenir.
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Oyun ekranı: amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Kayıt çözülür ve yeniden şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<kimlik>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= Çift kılıç
+
+Hatchet
+= Balta
+
+Onmyo magic
+= Onmyo büyüsü
+
+Proficiency experience
+= Ustalık deneyimi
+
+Samurai
+= Samuray
