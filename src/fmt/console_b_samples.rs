@@ -8,7 +8,7 @@ mod samples {
     #[ignore]
     fn real_saves() {
         let Ok(dir) = std::env::var("SAVE_SAMPLES") else { return };
-        let kinds = [crate::fmt::smrpg::KIND, crate::fmt::ttyd::KIND];
+        let kinds = [crate::fmt::smrpg::KIND, crate::fmt::ttyd::KIND, crate::fmt::aria::KIND];
         let mut n = 0;
         for e in std::fs::read_dir(dir).unwrap().flatten() {
             let d = std::fs::read(e.path()).unwrap();

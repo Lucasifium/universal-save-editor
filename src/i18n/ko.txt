@@ -33374,3 +33374,10 @@ A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, S
 
 Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
 = 게임 화면: 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워. 슬롯의 체크섬 두 개가 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종을 다루며, 레벨과 골드는 세이브 미리보기에도 기록됩니다.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종(레벨과 골드는 미리보기에도 반영). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다

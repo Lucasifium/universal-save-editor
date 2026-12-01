@@ -33425,3 +33425,10 @@ A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, S
 
 Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：每個已用存檔位的硬幣、閃耀精靈、星之碎片、瑪利歐的等級、星星點數、HP、FP、BP 與星之力；存檔位的兩個校驗和會重新計算。已在公開存檔上檢查，尚未在遊戲中試過
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBA 模擬器的 .sav 存檔。每個已用存檔位：等級、經驗、金幣、HP、MP 與四項屬性；等級和金幣也會寫入存檔預覽。
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= 遊戲畫面：每個已用存檔位的等級、經驗、金幣、HP、MP 與四項屬性(等級和金幣同時寫入預覽)。已在公開存檔上檢查，尚未在遊戲中試過

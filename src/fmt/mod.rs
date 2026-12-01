@@ -177,6 +177,7 @@ pub mod mhw;
 pub mod sdtd;
 pub mod tunic;
 pub mod xenonauts;
+pub mod aria;
 pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
@@ -806,6 +807,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ttyd::looks(d) {
         if let Ok(t) = ttyd::parse(d) {
+            return Some(t);
+        }
+    }
+    if aria::looks(d) {
+        if let Ok(t) = aria::parse(d) {
             return Some(t);
         }
     }
