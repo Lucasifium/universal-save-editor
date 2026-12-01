@@ -175,6 +175,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("For The King", "rpg"),
     ("Forspoken", "action"),
     ("Gas Station Simulator", "simulation"),
+    ("Gears Tactics", "strategy"),
     ("Generation Zero", "shooter"),
     ("Gestalt: Steam & Cinder", "action"),
     ("Ghost of Tsushima Director's Cut", "action"),

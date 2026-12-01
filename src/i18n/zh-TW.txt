@@ -32699,3 +32699,17 @@ Abandoned
 Account resources
 = 帳號資源
 
+
+# Gears Tactics screen
+Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
+= 遊戲畫面：每名士兵的生命值、命中率、力量、移動力和技能點，以及小隊規模。一般的虛幻引擎存檔直接原地編輯。已在公開存檔上驗證，尚未在遊戲中試過
+
+geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\GearGame\Saved\SaveGames 中的 geargamesavegame_slot_<n>。每名士兵的生命值、命中率（倍率：0.6 即 60%）、力量、移動力和技能點，以及小隊規模。名字、技能和裝備在「樹」中。請先關閉遊戲。
+
+Movement
+= 移動力
+
+Roster size
+= 小隊規模
+

@@ -32654,3 +32654,17 @@ Abandoned
 Account resources
 = Ressources du compte
 
+
+# Gears Tactics screen
+Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
+= Écran de jeu : santé, précision, force, mouvement et points de compétence de chaque soldat, et la taille de l’escouade. La sauvegarde Unreal simple est modifiée sur place. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
+= geargamesavegame_slot_<n> de %LOCALAPPDATA%\GearGame\Saved\SaveGames. Santé, précision (un multiplicateur : 0.6 vaut 60 %), force, mouvement et points de compétence de chaque soldat, et la taille de l’escouade. Noms, compétences et équipement sont dans l’Arbre. Fermez d’abord le jeu.
+
+Movement
+= Mouvement
+
+Roster size
+= Taille de l’escouade
+

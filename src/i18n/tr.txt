@@ -32648,3 +32648,17 @@ Abandoned
 Account resources
 = Hesap kaynakları
 
+
+# Gears Tactics screen
+Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her askerin sağlığı, isabeti, gücü, hareketi ve yetenek puanları ile birliğin boyutu. Düz Unreal kaydı yerinde düzenlenir. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
+
+geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\GearGame\Saved\SaveGames içinden geargamesavegame_slot_<n>. Her askerin sağlığı, isabeti (bir çarpan: 0.6 yüzde 60 demektir), gücü, hareketi ve yetenek puanları ile birliğin boyutu. İsimler, beceriler ve teçhizat Ağaç'ta kalır. Önce oyunu kapatın.
+
+Movement
+= Hareket
+
+Roster size
+= Birlik boyutu
+
