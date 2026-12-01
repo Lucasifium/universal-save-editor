@@ -5,7 +5,9 @@
 use super::fields::{Builder, Kind};
 
 pub mod bk;
+pub mod galaxy;
 pub mod lm;
+pub mod melee;
 pub mod bt;
 pub mod dk;
 pub mod mm;

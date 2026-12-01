@@ -390,6 +390,9 @@ The Legend of Zelda: Tears of the Kingdom	sample	public sample save from the sav
 The Legend of Zelda: The Minish Cap	sample	public fixture from the game-tools-collection repository (its slots are fresh test slots)
 The Legend of Zelda: The Wind Waker	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Twilight Princess	sample	public fixture from the game-tools-collection repository (slots 2 and 3 are test slots)
+Super Smash Bros. Melee	sample	public fixture from the game-tools-collection repository (a blank save)
+Super Mario Galaxy	sample	public fixture from the game-tools-collection repository (slot 4 is a fresh test slot)
+Super Mario Galaxy 2	sample	public fixture from the game-tools-collection repository (one slot in use, fresh)
 The Long Drive	none	no public save found
 The Messenger	none	no public save found
 Thief Simulator	none	no public save found

@@ -33727,3 +33727,1941 @@ Close the emulator first. Health is in quarter hearts, so 12 is three hearts; ma
 Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
 = 遊戲畫面：三個存檔位各自的心、盧比和錢包、裝備、道具、瓶子和炸彈袋、箭矢和種子以及光之淚。可開啟 NTSC、PAL 和日版光碟的 .gci;每個已編輯存檔位的校驗和會重新計算,所持標記會跟隨所選的劍、盾和服裝。已在公開存檔上檢查，尚未在遊戲中試過
 
+# Super Smash Bros. Melee
+A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited.
+= GameCube 的 .gci 存檔(NTSC、PAL 或日版)。金幣以及解鎖內容:挑戰者、舞台和模式。不會編輯獎盃和記錄。
+
+Unlocked challengers
+= 已解鎖的挑戰者
+
+Unlocked modes
+= 已解鎖的模式
+
+Coins (stored as tenths: 10 per coin)
+= 金幣(以十分之一儲存:每枚 10)
+
+Mewtwo
+= Mewtwo
+
+Marth
+= Marth
+
+Mr. Game & Watch
+= Mr. Game & Watch
+
+Dr. Mario
+= Dr. Mario
+
+Falco
+= Falco
+
+Young Link
+= Young Link
+
+Pichu
+= Pichu
+
+Roy
+= Roy
+
+Flat Zone
+= Flat Zone
+
+Brinstar Depths
+= Brinstar Depths
+
+Fourside
+= Fourside
+
+Big Blue
+= Big Blue
+
+Poké Floats
+= Poké Floats
+
+Mushroom Kingdom II
+= Mushroom Kingdom II
+
+Battlefield
+= Battlefield
+
+Final Destination
+= Final Destination
+
+Dream Land N64
+= Dream Land N64
+
+Yoshi's Island N64
+= Yoshi's Island N64
+
+Kongo Jungle N64
+= Kongo Jungle N64
+
+All-Star
+= All-Star
+
+Score Display
+= 分數顯示
+
+Random Stage
+= 隨機舞台
+
+Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
+= 請先關閉模擬器。檔案在每個編號為 1 的區塊中都保存了存檔;編輯會寫入所有這些區塊,並重新計算每個區塊的校驗值。不會編輯獎盃、記錄和檔案的其餘部分。
+
+Game screen: the coins and what is unlocked: challengers, stages and modes. Opens the .gci of the NTSC, PAL and Japanese discs; the save blocks are unscrambled to edit and scrambled again, and every block's check is made again. Trophies and records are left out. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金幣以及解鎖內容:挑戰者、舞台和模式。可開啟 NTSC、PAL 和日版光碟的 .gci;存檔區塊會先解擾以便編輯,儲存時再次加擾,並重新計算每個區塊的校驗值。不含獎盃和記錄。已在公開存檔上檢查，尚未在遊戲中試過
+
+# Wii
+Dolphin keeps Wii saves in its User\Wii\title folder, in a folder named after the game (00010000 and the game ID) with the file in its data folder. The Wii and Dolphin keep GameData.bin encrypted: only a decrypted copy works, for example one exported with a Wii save manager
+= Dolphin 把 Wii 存檔放在其 User\Wii\title 資料夾中,位於以遊戲命名的資料夾內(00010000 加遊戲 ID),檔案在其 data 資料夾裡。Wii 和 Dolphin 會加密保存 GameData.bin:只有解密後的副本可用,例如用 Wii 存檔管理器匯出的
+
+# Super Mario Galaxy
+A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= 《超級瑪利歐銀河》的 Wii GameData.bin(已解密)。每個存檔位中瑪利歐和路易吉各自的:星星碎片、死亡次數、飢餓的星之精靈,以及按傳送門劃分的每顆能量星。
+
+A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= 《超級瑪利歐銀河 2》的 Wii GameData.bin(已解密)。每個存檔位:生命、星星碎片、金幣、死亡次數、飢餓的星之精靈、能量星之門,以及按世界劃分的每顆能量星和彗星獎章。
+
+Slot 1: Mario: General
+= 存檔位 1: 馬力歐: 常規
+
+Slot 1: Mario: Hungry Lumas
+= 存檔位 1: 馬力歐: 飢餓的星之精靈
+
+Slot 1: Mario: Gate
+= 存檔位 1: 馬力歐: Gate
+
+Slot 1: Mario: Terrace
+= 存檔位 1: 馬力歐: Terrace
+
+Slot 1: Mario: Fountain
+= 存檔位 1: 馬力歐: Fountain
+
+Slot 1: Mario: Kitchen
+= 存檔位 1: 馬力歐: Kitchen
+
+Slot 1: Mario: Bedroom
+= 存檔位 1: 馬力歐: Bedroom
+
+Slot 1: Mario: Engine Room
+= 存檔位 1: 馬力歐: Engine Room
+
+Slot 1: Mario: Garden
+= 存檔位 1: 馬力歐: Garden
+
+Slot 1: Mario: Planet of Trials
+= 存檔位 1: 馬力歐: Planet of Trials
+
+Slot 1: Mario: Center of the Universe
+= 存檔位 1: 馬力歐: Center of the Universe
+
+Slot 1: Luigi: General
+= 存檔位 1: 路易吉: 常規
+
+Slot 1: Luigi: Hungry Lumas
+= 存檔位 1: 路易吉: 飢餓的星之精靈
+
+Slot 1: Luigi: Gate
+= 存檔位 1: 路易吉: Gate
+
+Slot 1: Luigi: Terrace
+= 存檔位 1: 路易吉: Terrace
+
+Slot 1: Luigi: Fountain
+= 存檔位 1: 路易吉: Fountain
+
+Slot 1: Luigi: Kitchen
+= 存檔位 1: 路易吉: Kitchen
+
+Slot 1: Luigi: Bedroom
+= 存檔位 1: 路易吉: Bedroom
+
+Slot 1: Luigi: Engine Room
+= 存檔位 1: 路易吉: Engine Room
+
+Slot 1: Luigi: Garden
+= 存檔位 1: 路易吉: Garden
+
+Slot 1: Luigi: Planet of Trials
+= 存檔位 1: 路易吉: Planet of Trials
+
+Slot 1: Luigi: Center of the Universe
+= 存檔位 1: 路易吉: Center of the Universe
+
+Slot 2: Mario: General
+= 存檔位 2: 馬力歐: 常規
+
+Slot 2: Mario: Hungry Lumas
+= 存檔位 2: 馬力歐: 飢餓的星之精靈
+
+Slot 2: Mario: Gate
+= 存檔位 2: 馬力歐: Gate
+
+Slot 2: Mario: Terrace
+= 存檔位 2: 馬力歐: Terrace
+
+Slot 2: Mario: Fountain
+= 存檔位 2: 馬力歐: Fountain
+
+Slot 2: Mario: Kitchen
+= 存檔位 2: 馬力歐: Kitchen
+
+Slot 2: Mario: Bedroom
+= 存檔位 2: 馬力歐: Bedroom
+
+Slot 2: Mario: Engine Room
+= 存檔位 2: 馬力歐: Engine Room
+
+Slot 2: Mario: Garden
+= 存檔位 2: 馬力歐: Garden
+
+Slot 2: Mario: Planet of Trials
+= 存檔位 2: 馬力歐: Planet of Trials
+
+Slot 2: Mario: Center of the Universe
+= 存檔位 2: 馬力歐: Center of the Universe
+
+Slot 2: Luigi: General
+= 存檔位 2: 路易吉: 常規
+
+Slot 2: Luigi: Hungry Lumas
+= 存檔位 2: 路易吉: 飢餓的星之精靈
+
+Slot 2: Luigi: Gate
+= 存檔位 2: 路易吉: Gate
+
+Slot 2: Luigi: Terrace
+= 存檔位 2: 路易吉: Terrace
+
+Slot 2: Luigi: Fountain
+= 存檔位 2: 路易吉: Fountain
+
+Slot 2: Luigi: Kitchen
+= 存檔位 2: 路易吉: Kitchen
+
+Slot 2: Luigi: Bedroom
+= 存檔位 2: 路易吉: Bedroom
+
+Slot 2: Luigi: Engine Room
+= 存檔位 2: 路易吉: Engine Room
+
+Slot 2: Luigi: Garden
+= 存檔位 2: 路易吉: Garden
+
+Slot 2: Luigi: Planet of Trials
+= 存檔位 2: 路易吉: Planet of Trials
+
+Slot 2: Luigi: Center of the Universe
+= 存檔位 2: 路易吉: Center of the Universe
+
+Slot 3: Mario: General
+= 存檔位 3: 馬力歐: 常規
+
+Slot 3: Mario: Hungry Lumas
+= 存檔位 3: 馬力歐: 飢餓的星之精靈
+
+Slot 3: Mario: Gate
+= 存檔位 3: 馬力歐: Gate
+
+Slot 3: Mario: Terrace
+= 存檔位 3: 馬力歐: Terrace
+
+Slot 3: Mario: Fountain
+= 存檔位 3: 馬力歐: Fountain
+
+Slot 3: Mario: Kitchen
+= 存檔位 3: 馬力歐: Kitchen
+
+Slot 3: Mario: Bedroom
+= 存檔位 3: 馬力歐: Bedroom
+
+Slot 3: Mario: Engine Room
+= 存檔位 3: 馬力歐: Engine Room
+
+Slot 3: Mario: Garden
+= 存檔位 3: 馬力歐: Garden
+
+Slot 3: Mario: Planet of Trials
+= 存檔位 3: 馬力歐: Planet of Trials
+
+Slot 3: Mario: Center of the Universe
+= 存檔位 3: 馬力歐: Center of the Universe
+
+Slot 3: Luigi: General
+= 存檔位 3: 路易吉: 常規
+
+Slot 3: Luigi: Hungry Lumas
+= 存檔位 3: 路易吉: 飢餓的星之精靈
+
+Slot 3: Luigi: Gate
+= 存檔位 3: 路易吉: Gate
+
+Slot 3: Luigi: Terrace
+= 存檔位 3: 路易吉: Terrace
+
+Slot 3: Luigi: Fountain
+= 存檔位 3: 路易吉: Fountain
+
+Slot 3: Luigi: Kitchen
+= 存檔位 3: 路易吉: Kitchen
+
+Slot 3: Luigi: Bedroom
+= 存檔位 3: 路易吉: Bedroom
+
+Slot 3: Luigi: Engine Room
+= 存檔位 3: 路易吉: Engine Room
+
+Slot 3: Luigi: Garden
+= 存檔位 3: 路易吉: Garden
+
+Slot 3: Luigi: Planet of Trials
+= 存檔位 3: 路易吉: Planet of Trials
+
+Slot 3: Luigi: Center of the Universe
+= 存檔位 3: 路易吉: Center of the Universe
+
+Slot 4: Mario: General
+= 槽位4: 馬力歐: 常規
+
+Slot 4: Mario: Hungry Lumas
+= 槽位4: 馬力歐: 飢餓的星之精靈
+
+Slot 4: Mario: Gate
+= 槽位4: 馬力歐: Gate
+
+Slot 4: Mario: Terrace
+= 槽位4: 馬力歐: Terrace
+
+Slot 4: Mario: Fountain
+= 槽位4: 馬力歐: Fountain
+
+Slot 4: Mario: Kitchen
+= 槽位4: 馬力歐: Kitchen
+
+Slot 4: Mario: Bedroom
+= 槽位4: 馬力歐: Bedroom
+
+Slot 4: Mario: Engine Room
+= 槽位4: 馬力歐: Engine Room
+
+Slot 4: Mario: Garden
+= 槽位4: 馬力歐: Garden
+
+Slot 4: Mario: Planet of Trials
+= 槽位4: 馬力歐: Planet of Trials
+
+Slot 4: Mario: Center of the Universe
+= 槽位4: 馬力歐: Center of the Universe
+
+Slot 4: Luigi: General
+= 槽位4: 路易吉: 常規
+
+Slot 4: Luigi: Hungry Lumas
+= 槽位4: 路易吉: 飢餓的星之精靈
+
+Slot 4: Luigi: Gate
+= 槽位4: 路易吉: Gate
+
+Slot 4: Luigi: Terrace
+= 槽位4: 路易吉: Terrace
+
+Slot 4: Luigi: Fountain
+= 槽位4: 路易吉: Fountain
+
+Slot 4: Luigi: Kitchen
+= 槽位4: 路易吉: Kitchen
+
+Slot 4: Luigi: Bedroom
+= 槽位4: 路易吉: Bedroom
+
+Slot 4: Luigi: Engine Room
+= 槽位4: 路易吉: Engine Room
+
+Slot 4: Luigi: Garden
+= 槽位4: 路易吉: Garden
+
+Slot 4: Luigi: Planet of Trials
+= 槽位4: 路易吉: Planet of Trials
+
+Slot 4: Luigi: Center of the Universe
+= 槽位4: 路易吉: Center of the Universe
+
+Slot 5: Mario: General
+= 槽位5: 馬力歐: 常規
+
+Slot 5: Mario: Hungry Lumas
+= 槽位5: 馬力歐: 飢餓的星之精靈
+
+Slot 5: Mario: Gate
+= 槽位5: 馬力歐: Gate
+
+Slot 5: Mario: Terrace
+= 槽位5: 馬力歐: Terrace
+
+Slot 5: Mario: Fountain
+= 槽位5: 馬力歐: Fountain
+
+Slot 5: Mario: Kitchen
+= 槽位5: 馬力歐: Kitchen
+
+Slot 5: Mario: Bedroom
+= 槽位5: 馬力歐: Bedroom
+
+Slot 5: Mario: Engine Room
+= 槽位5: 馬力歐: Engine Room
+
+Slot 5: Mario: Garden
+= 槽位5: 馬力歐: Garden
+
+Slot 5: Mario: Planet of Trials
+= 槽位5: 馬力歐: Planet of Trials
+
+Slot 5: Mario: Center of the Universe
+= 槽位5: 馬力歐: Center of the Universe
+
+Slot 5: Luigi: General
+= 槽位5: 路易吉: 常規
+
+Slot 5: Luigi: Hungry Lumas
+= 槽位5: 路易吉: 飢餓的星之精靈
+
+Slot 5: Luigi: Gate
+= 槽位5: 路易吉: Gate
+
+Slot 5: Luigi: Terrace
+= 槽位5: 路易吉: Terrace
+
+Slot 5: Luigi: Fountain
+= 槽位5: 路易吉: Fountain
+
+Slot 5: Luigi: Kitchen
+= 槽位5: 路易吉: Kitchen
+
+Slot 5: Luigi: Bedroom
+= 槽位5: 路易吉: Bedroom
+
+Slot 5: Luigi: Engine Room
+= 槽位5: 路易吉: Engine Room
+
+Slot 5: Luigi: Garden
+= 槽位5: 路易吉: Garden
+
+Slot 5: Luigi: Planet of Trials
+= 槽位5: 路易吉: Planet of Trials
+
+Slot 5: Luigi: Center of the Universe
+= 槽位5: 路易吉: Center of the Universe
+
+Slot 6: Mario: General
+= 槽位6: 馬力歐: 常規
+
+Slot 6: Mario: Hungry Lumas
+= 槽位6: 馬力歐: 飢餓的星之精靈
+
+Slot 6: Mario: Gate
+= 槽位6: 馬力歐: Gate
+
+Slot 6: Mario: Terrace
+= 槽位6: 馬力歐: Terrace
+
+Slot 6: Mario: Fountain
+= 槽位6: 馬力歐: Fountain
+
+Slot 6: Mario: Kitchen
+= 槽位6: 馬力歐: Kitchen
+
+Slot 6: Mario: Bedroom
+= 槽位6: 馬力歐: Bedroom
+
+Slot 6: Mario: Engine Room
+= 槽位6: 馬力歐: Engine Room
+
+Slot 6: Mario: Garden
+= 槽位6: 馬力歐: Garden
+
+Slot 6: Mario: Planet of Trials
+= 槽位6: 馬力歐: Planet of Trials
+
+Slot 6: Mario: Center of the Universe
+= 槽位6: 馬力歐: Center of the Universe
+
+Slot 6: Luigi: General
+= 槽位6: 路易吉: 常規
+
+Slot 6: Luigi: Hungry Lumas
+= 槽位6: 路易吉: 飢餓的星之精靈
+
+Slot 6: Luigi: Gate
+= 槽位6: 路易吉: Gate
+
+Slot 6: Luigi: Terrace
+= 槽位6: 路易吉: Terrace
+
+Slot 6: Luigi: Fountain
+= 槽位6: 路易吉: Fountain
+
+Slot 6: Luigi: Kitchen
+= 槽位6: 路易吉: Kitchen
+
+Slot 6: Luigi: Bedroom
+= 槽位6: 路易吉: Bedroom
+
+Slot 6: Luigi: Engine Room
+= 槽位6: 路易吉: Engine Room
+
+Slot 6: Luigi: Garden
+= 槽位6: 路易吉: Garden
+
+Slot 6: Luigi: Planet of Trials
+= 槽位6: 路易吉: Planet of Trials
+
+Slot 6: Luigi: Center of the Universe
+= 槽位6: 路易吉: Center of the Universe
+
+Slot 1: Hungry Lumas
+= 存檔位 1: 飢餓的星之精靈
+
+Slot 1: Power Star Gates
+= 存檔位 1: 能量星之門
+
+Slot 1: World 1
+= 存檔位 1: 世界 1
+
+Slot 1: World 2
+= 存檔位 1: 世界 2
+
+Slot 1: World 3
+= 存檔位 1: 世界 3
+
+Slot 1: World 4
+= 存檔位 1: 世界 4
+
+Slot 1: World 5
+= 存檔位 1: 世界 5
+
+Slot 1: World 6
+= 存檔位 1: 世界 6
+
+Slot 1: World S
+= 存檔位 1: World S
+
+Slot 2: Hungry Lumas
+= 存檔位 2: 飢餓的星之精靈
+
+Slot 2: Power Star Gates
+= 存檔位 2: 能量星之門
+
+Slot 2: World 1
+= 存檔位 2: 世界 1
+
+Slot 2: World 2
+= 存檔位 2: 世界 2
+
+Slot 2: World 3
+= 存檔位 2: 世界 3
+
+Slot 2: World 4
+= 存檔位 2: 世界 4
+
+Slot 2: World 5
+= 存檔位 2: 世界 5
+
+Slot 2: World 6
+= 存檔位 2: 世界 6
+
+Slot 2: World S
+= 存檔位 2: World S
+
+Slot 3: Hungry Lumas
+= 存檔位 3: 飢餓的星之精靈
+
+Slot 3: Power Star Gates
+= 存檔位 3: 能量星之門
+
+Slot 3: World 1
+= 存檔位 3: 世界 1
+
+Slot 3: World 2
+= 存檔位 3: 世界 2
+
+Slot 3: World 3
+= 存檔位 3: 世界 3
+
+Slot 3: World 4
+= 存檔位 3: 世界 4
+
+Slot 3: World 5
+= 存檔位 3: 世界 5
+
+Slot 3: World 6
+= 存檔位 3: 世界 6
+
+Slot 3: World S
+= 存檔位 3: World S
+
+Star Bits
+= 星星碎片
+
+Game cleared
+= 已通關
+
+Sweet Sweet Galaxy
+= Sweet Sweet Galaxy
+
+Sling Pod Galaxy
+= Sling Pod Galaxy
+
+Drip Drop Galaxy
+= Drip Drop Galaxy
+
+Bigmouth Galaxy
+= Bigmouth Galaxy
+
+Sand Spiral Galaxy
+= Sand Spiral Galaxy
+
+Boo's Boneyard Galaxy
+= Boo's Boneyard Galaxy
+
+Snow Cap Galaxy
+= Snow Cap Galaxy
+
+Power Star: Gateway Galaxy - Grand Star Rescue
+= 能量星: Gateway Galaxy - Grand Star Rescue
+
+Power Star: Gateway Galaxy - Gateway's Purple Coins
+= 能量星: Gateway Galaxy - Gateway's Purple Coins
+
+Power Star: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+= 能量星: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+
+Power Star: Good Egg Galaxy - Dino Piranha
+= 能量星: Good Egg Galaxy - Dino Piranha
+
+Power Star: Good Egg Galaxy - A Snack of Cosmic Proportions
+= 能量星: Good Egg Galaxy - A Snack of Cosmic Proportions
+
+Power Star: Good Egg Galaxy - King Kaliente's Battle Fleet
+= 能量星: Good Egg Galaxy - King Kaliente's Battle Fleet
+
+Power Star: Good Egg Galaxy - Dino Piranha Speed Run
+= 能量星: Good Egg Galaxy - Dino Piranha Speed Run
+
+Power Star: Good Egg Galaxy - Purple Coin Omelet
+= 能量星: Good Egg Galaxy - Purple Coin Omelet
+
+Power Star: Good Egg Galaxy - Luigi on the Roof
+= 能量星: Good Egg Galaxy - Luigi on the Roof
+
+Power Star: Honeyhive Galaxy - Bee Mario Takes Flight
+= 能量星: Honeyhive Galaxy - Bee Mario Takes Flight
+
+Power Star: Honeyhive Galaxy - Trouble on the Tower
+= 能量星: Honeyhive Galaxy - Trouble on the Tower
+
+Power Star: Honeyhive Galaxy - Big Bad Bugaboom
+= 能量星: Honeyhive Galaxy - Big Bad Bugaboom
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+= 能量星: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+
+Power Star: Honeyhive Galaxy - The Honeyhive's Purple Coins
+= 能量星: Honeyhive Galaxy - The Honeyhive's Purple Coins
+
+Power Star: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+= 能量星: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+
+Power Star: Loopdeeloop Galaxy - Surfing 101
+= 能量星: Loopdeeloop Galaxy - Surfing 101
+
+Power Star: Flipswitch Galaxy - Painting the Planet Yellow
+= 能量星: Flipswitch Galaxy - Painting the Planet Yellow
+
+Power Star: Sweet Sweet Galaxy - Rocky Road
+= 能量星: Sweet Sweet Galaxy - Rocky Road
+
+Power Star: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+= 能量星: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+
+Power Star: Space Junk Galaxy - Pull Star Path
+= 能量星: Space Junk Galaxy - Pull Star Path
+
+Power Star: Space Junk Galaxy - Kamella's Airship Attack
+= 能量星: Space Junk Galaxy - Kamella's Airship Attack
+
+Power Star: Space Junk Galaxy - Tarantox's Tangled Web
+= 能量星: Space Junk Galaxy - Tarantox's Tangled Web
+
+Power Star: Space Junk Galaxy - Pull Star Path Speed Run
+= 能量星: Space Junk Galaxy - Pull Star Path Speed Run
+
+Power Star: Space Junk Galaxy - Purple Coin Spacewalk
+= 能量星: Space Junk Galaxy - Purple Coin Spacewalk
+
+Power Star: Space Junk Galaxy - Yoshi's Unexpected Appearance
+= 能量星: Space Junk Galaxy - Yoshi's Unexpected Appearance
+
+Power Star: Battlerock Galaxy - Battlerock Barrage
+= 能量星: Battlerock Galaxy - Battlerock Barrage
+
+Power Star: Battlerock Galaxy - Breaking into the Battlerock
+= 能量星: Battlerock Galaxy - Breaking into the Battlerock
+
+Power Star: Battlerock Galaxy - Topmaniac and the Topman Tribe
+= 能量星: Battlerock Galaxy - Topmaniac and the Topman Tribe
+
+Power Star: Battlerock Galaxy - Topmaniac's Daredevil Run
+= 能量星: Battlerock Galaxy - Topmaniac's Daredevil Run
+
+Power Star: Battlerock Galaxy - Purple Coins on the Battlerock
+= 能量星: Battlerock Galaxy - Purple Coins on the Battlerock
+
+Power Star: Battlerock Galaxy - Battlerock's Garbage Dump
+= 能量星: Battlerock Galaxy - Battlerock's Garbage Dump
+
+Power Star: Battlerock Galaxy - Luigi under the Saucer
+= 能量星: Battlerock Galaxy - Luigi under the Saucer
+
+Power Star: Rolling Green Galaxy - Rolling in the Clouds
+= 能量星: Rolling Green Galaxy - Rolling in the Clouds
+
+Power Star: Hurry-Scurry Galaxy - Shrinking Satellite
+= 能量星: Hurry-Scurry Galaxy - Shrinking Satellite
+
+Power Star: Sling Pod Galaxy - A Very Sticky Situation
+= 能量星: Sling Pod Galaxy - A Very Sticky Situation
+
+Power Star: Bowser's Star Reactor - The Fiery Stronghold
+= 能量星: Bowser's Star Reactor - The Fiery Stronghold
+
+Power Star: Beach Bowl Galaxy - Sunken Treasure
+= 能量星: Beach Bowl Galaxy - Sunken Treasure
+
+Power Star: Beach Bowl Galaxy - Passing the Swim Test
+= 能量星: Beach Bowl Galaxy - Passing the Swim Test
+
+Power Star: Beach Bowl Galaxy - The Secret Undersea Cavern
+= 能量星: Beach Bowl Galaxy - The Secret Undersea Cavern
+
+Power Star: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+= 能量星: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+
+Power Star: Beach Bowl Galaxy - Beachcombing for Purple Coins
+= 能量星: Beach Bowl Galaxy - Beachcombing for Purple Coins
+
+Power Star: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+= 能量星: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+
+Power Star: Ghostly Galaxy - Luigi and the Haunted Mansion
+= 能量星: Ghostly Galaxy - Luigi and the Haunted Mansion
+
+Power Star: Ghostly Galaxy - A Very Spooky Sprint
+= 能量星: Ghostly Galaxy - A Very Spooky Sprint
+
+Power Star: Ghostly Galaxy - Beware of Bouldergeist
+= 能量星: Ghostly Galaxy - Beware of Bouldergeist
+
+Power Star: Ghostly Galaxy - Bouldergeist's Daredevil Run
+= 能量星: Ghostly Galaxy - Bouldergeist's Daredevil Run
+
+Power Star: Ghostly Galaxy - Purple Coins in the Bone Pen
+= 能量星: Ghostly Galaxy - Purple Coins in the Bone Pen
+
+Power Star: Ghostly Galaxy - Matter Splatter Mansion
+= 能量星: Ghostly Galaxy - Matter Splatter Mansion
+
+Power Star: Bubble Breeze Galaxy - Through the Poison Swamp
+= 能量星: Bubble Breeze Galaxy - Through the Poison Swamp
+
+Power Star: Buoy Base Galaxy - The Floating Fortress
+= 能量星: Buoy Base Galaxy - The Floating Fortress
+
+Power Star: Buoy Base Galaxy - The Secret of Buoy Base
+= 能量星: Buoy Base Galaxy - The Secret of Buoy Base
+
+Power Star: Drip Drop Galaxy - Giant Eel Outbreak
+= 能量星: Drip Drop Galaxy - Giant Eel Outbreak
+
+Power Star: Bowser Jr.'s Airship Armada - Sinking the Airships
+= 能量星: Bowser Jr.'s Airship Armada - Sinking the Airships
+
+Power Star: Gusty Garden Galaxy - Bunnies in the Wind
+= 能量星: Gusty Garden Galaxy - Bunnies in the Wind
+
+Power Star: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+= 能量星: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+
+Power Star: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+= 能量星: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+
+Power Star: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+= 能量星: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+
+Power Star: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+= 能量星: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+
+Power Star: Gusty Garden Galaxy - The Golden Chomp
+= 能量星: Gusty Garden Galaxy - The Golden Chomp
+
+Power Star: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+= 能量星: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+
+Power Star: Freezeflame Galaxy - Freezeflame's Blistering Core
+= 能量星: Freezeflame Galaxy - Freezeflame's Blistering Core
+
+Power Star: Freezeflame Galaxy - Hot and Cold Collide
+= 能量星: Freezeflame Galaxy - Hot and Cold Collide
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Mario Race
+= 能量星: Freezeflame Galaxy - Frosty Cosmic Mario Race
+
+Power Star: Freezeflame Galaxy - Purple Coins on the Summit
+= 能量星: Freezeflame Galaxy - Purple Coins on the Summit
+
+Power Star: Freezeflame Galaxy - Conquering the Summit
+= 能量星: Freezeflame Galaxy - Conquering the Summit
+
+Power Star: Dusty Dune Galaxy - Soaring on the Desert Winds
+= 能量星: Dusty Dune Galaxy - Soaring on the Desert Winds
+
+Power Star: Dusty Dune Galaxy - Blasting through the Sand
+= 能量星: Dusty Dune Galaxy - Blasting through the Sand
+
+Power Star: Dusty Dune Galaxy - Sunbaked Sand Castle
+= 能量星: Dusty Dune Galaxy - Sunbaked Sand Castle
+
+Power Star: Dusty Dune Galaxy - Sandblast Speed Run
+= 能量星: Dusty Dune Galaxy - Sandblast Speed Run
+
+Power Star: Dusty Dune Galaxy - Purple Coins in the Desert
+= 能量星: Dusty Dune Galaxy - Purple Coins in the Desert
+
+Power Star: Dusty Dune Galaxy - Bullet Bill on Your Back
+= 能量星: Dusty Dune Galaxy - Bullet Bill on Your Back
+
+Power Star: Dusty Dune Galaxy - Treasure of the Pyramid
+= 能量星: Dusty Dune Galaxy - Treasure of the Pyramid
+
+Power Star: Honeyclimb Galaxy - Scaling the Sticky Wall
+= 能量星: Honeyclimb Galaxy - Scaling the Sticky Wall
+
+Power Star: Bigmouth Galaxy - Bigmouth's Gold Bait
+= 能量星: Bigmouth Galaxy - Bigmouth's Gold Bait
+
+Power Star: Bowser's Dark Matter Plant - Darkness on the Horizon
+= 能量星: Bowser's Dark Matter Plant - Darkness on the Horizon
+
+Power Star: Gold Leaf Galaxy - Star Bunnies on the Hunt
+= 能量星: Gold Leaf Galaxy - Star Bunnies on the Hunt
+
+Power Star: Gold Leaf Galaxy - Cataquack to the Skies
+= 能量星: Gold Leaf Galaxy - Cataquack to the Skies
+
+Power Star: Gold Leaf Galaxy - When It Rains, It Pours
+= 能量星: Gold Leaf Galaxy - When It Rains, It Pours
+
+Power Star: Gold Leaf Galaxy - Cosmic Mario Forest Race
+= 能量星: Gold Leaf Galaxy - Cosmic Mario Forest Race
+
+Power Star: Gold Leaf Galaxy - Purple Coins in the Woods
+= 能量星: Gold Leaf Galaxy - Purple Coins in the Woods
+
+Power Star: Gold Leaf Galaxy - The Bell on the Big Tree
+= 能量星: Gold Leaf Galaxy - The Bell on the Big Tree
+
+Power Star: Sea Slide Galaxy - Going after Guppy
+= 能量星: Sea Slide Galaxy - Going after Guppy
+
+Power Star: Sea Slide Galaxy - Faster Than a Speeding Penguin
+= 能量星: Sea Slide Galaxy - Faster Than a Speeding Penguin
+
+Power Star: Sea Slide Galaxy - The Silver Stars of Sea Slide
+= 能量星: Sea Slide Galaxy - The Silver Stars of Sea Slide
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Mario Race
+= 能量星: Sea Slide Galaxy - Underwater Cosmic Mario Race
+
+Power Star: Sea Slide Galaxy - Purple Coins by the Seaside
+= 能量星: Sea Slide Galaxy - Purple Coins by the Seaside
+
+Power Star: Sea Slide Galaxy - Hurry, He's Hungry
+= 能量星: Sea Slide Galaxy - Hurry, He's Hungry
+
+Power Star: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+= 能量星: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+
+Power Star: Toy Time Galaxy - Mario Meets Mario
+= 能量星: Toy Time Galaxy - Mario Meets Mario
+
+Power Star: Toy Time Galaxy - Bouncing Down Cake Lane
+= 能量星: Toy Time Galaxy - Bouncing Down Cake Lane
+
+Power Star: Toy Time Galaxy - Fast Foes of Toy Time
+= 能量星: Toy Time Galaxy - Fast Foes of Toy Time
+
+Power Star: Toy Time Galaxy - Luigi's Purple Coins
+= 能量星: Toy Time Galaxy - Luigi's Purple Coins
+
+Power Star: Toy Time Galaxy - The Flipswitch Chain
+= 能量星: Toy Time Galaxy - The Flipswitch Chain
+
+Power Star: Bonefin Galaxy - Kingfin's Fearsome Waters
+= 能量星: Bonefin Galaxy - Kingfin's Fearsome Waters
+
+Power Star: Sand Spiral Galaxy - Choosing a Favorite Snack
+= 能量星: Sand Spiral Galaxy - Choosing a Favorite Snack
+
+Power Star: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+= 能量星: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+
+Power Star: Deep Dark Galaxy - The Underground Ghost Ship
+= 能量星: Deep Dark Galaxy - The Underground Ghost Ship
+
+Power Star: Deep Dark Galaxy - Bubble Blastoff
+= 能量星: Deep Dark Galaxy - Bubble Blastoff
+
+Power Star: Deep Dark Galaxy - Guppy and the Underground Lake
+= 能量星: Deep Dark Galaxy - Guppy and the Underground Lake
+
+Power Star: Deep Dark Galaxy - Ghost Ship Daredevil Run
+= 能量星: Deep Dark Galaxy - Ghost Ship Daredevil Run
+
+Power Star: Deep Dark Galaxy - Plunder the Purple Coins
+= 能量星: Deep Dark Galaxy - Plunder the Purple Coins
+
+Power Star: Deep Dark Galaxy - Boo in a Box
+= 能量星: Deep Dark Galaxy - Boo in a Box
+
+Power Star: Dreadnought Galaxy - Infiltrating the Dreadnought
+= 能量星: Dreadnought Galaxy - Infiltrating the Dreadnought
+
+Power Star: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+= 能量星: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+
+Power Star: Dreadnought Galaxy - Revenge of the Topman Tribe
+= 能量星: Dreadnought Galaxy - Revenge of the Topman Tribe
+
+Power Star: Dreadnought Galaxy - Topman Tribe Speed Run
+= 能量星: Dreadnought Galaxy - Topman Tribe Speed Run
+
+Power Star: Dreadnought Galaxy - Battlestation's Purple Coins
+= 能量星: Dreadnought Galaxy - Battlestation's Purple Coins
+
+Power Star: Dreadnought Galaxy - Dreadnought's Garbage Dump
+= 能量星: Dreadnought Galaxy - Dreadnought's Garbage Dump
+
+Power Star: Matter Splatter Galaxy - Watch Your Step
+= 能量星: Matter Splatter Galaxy - Watch Your Step
+
+Power Star: Melty Molten Galaxy - The Sinking Lava Spire
+= 能量星: Melty Molten Galaxy - The Sinking Lava Spire
+
+Power Star: Melty Molten Galaxy - Through the Meteor Storm
+= 能量星: Melty Molten Galaxy - Through the Meteor Storm
+
+Power Star: Melty Molten Galaxy - Fiery Dino Piranha
+= 能量星: Melty Molten Galaxy - Fiery Dino Piranha
+
+Power Star: Melty Molten Galaxy - Lava Spire Daredevil Run
+= 能量星: Melty Molten Galaxy - Lava Spire Daredevil Run
+
+Power Star: Melty Molten Galaxy - Red-Hot Purple Coins
+= 能量星: Melty Molten Galaxy - Red-Hot Purple Coins
+
+Power Star: Melty Molten Galaxy - Burning Tide
+= 能量星: Melty Molten Galaxy - Burning Tide
+
+Power Star: Snow Cap Galaxy - Star Bunnies in the Snow
+= 能量星: Snow Cap Galaxy - Star Bunnies in the Snow
+
+Power Star: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+= 能量星: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+
+Power Star: Bubble Blast Galaxy - The Electric Labyrinth
+= 能量星: Bubble Blast Galaxy - The Electric Labyrinth
+
+Power Star: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+= 能量星: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+
+Power Star: Grand Finale - The Star Festival
+= 能量星: Grand Finale - The Star Festival
+
+Power Star: Bowser Galaxy Reactor - The Fate of the Universe
+= 能量星: Bowser Galaxy Reactor - The Fate of the Universe
+
+Power Star: Honeyhive Galaxy - Bee Luigi Takes Flight
+= 能量星: Honeyhive Galaxy - Bee Luigi Takes Flight
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+= 能量星: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+= 能量星: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+
+Power Star: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+= 能量星: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+= 能量星: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+
+Power Star: Toy Time Galaxy - Luigi Meets Mario
+= 能量星: Toy Time Galaxy - Luigi Meets Mario
+
+World map unlocked
+= 世界地圖已解鎖
+
+Green Comets
+= Green Comets
+
+Grandmaster Galaxy unlocked
+= 大師星系已解鎖
+
+World 1
+= 世界 1
+
+World 2
+= 世界 2
+
+World 3
+= 世界 3
+
+World 4
+= 世界 4
+
+World 5
+= 世界 5
+
+World 6
+= 世界 6
+
+World S
+= World S
+
+3 Power Stars gate open
+= 3 顆能量星之門已開
+
+7 Power Stars gate open
+= 7 顆能量星之門已開
+
+16 Power Stars gate open
+= 16 顆能量星之門已開
+
+28 Power Stars gate open
+= 28 顆能量星之門已開
+
+40 Power Stars gate open
+= 40 顆能量星之門已開
+
+55 Power Stars gate open
+= 55 顆能量星之門已開
+
+60 Power Stars gate open
+= 60 顆能量星之門已開
+
+65 Power Stars gate open
+= 65 顆能量星之門已開
+
+70 Power Stars gate open
+= 70 顆能量星之門已開
+
+75 Power Stars gate open
+= 75 顆能量星之門已開
+
+80 Power Stars gate open
+= 80 顆能量星之門已開
+
+90 Power Stars gate open
+= 90 顆能量星之門已開
+
+100 Power Stars gate open
+= 100 顆能量星之門已開
+
+110 Power Stars gate open
+= 110 顆能量星之門已開
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+= 能量星: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+
+Power Star: Sky Station Galaxy - Storming the Sky Fleet
+= 能量星: Sky Station Galaxy - Storming the Sky Fleet
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Speed Run
+= 能量星: Sky Station Galaxy - Peewee Piranha's Speed Run
+
+Power Star: Sky Station Galaxy - Green Star 1
+= 能量星: Sky Station Galaxy - Green Star 1
+
+Power Star: Sky Station Galaxy - Green Star 2
+= 能量星: Sky Station Galaxy - Green Star 2
+
+Power Star: Sky Station Galaxy - Green Star 3
+= 能量星: Sky Station Galaxy - Green Star 3
+
+Comet Medal: Sky Station Galaxy
+= 彗星獎章: Sky Station Galaxy
+
+Power Star: Yoshi Star Galaxy - Saddle Up with Yoshi
+= 能量星: Yoshi Star Galaxy - Saddle Up with Yoshi
+
+Power Star: Yoshi Star Galaxy - Spiny Control
+= 能量星: Yoshi Star Galaxy - Spiny Control
+
+Power Star: Yoshi Star Galaxy - Spiny Rainbow Romp
+= 能量星: Yoshi Star Galaxy - Spiny Rainbow Romp
+
+Power Star: Yoshi Star Galaxy - Green Star 1
+= 能量星: Yoshi Star Galaxy - Green Star 1
+
+Power Star: Yoshi Star Galaxy - Green Star 2
+= 能量星: Yoshi Star Galaxy - Green Star 2
+
+Power Star: Yoshi Star Galaxy - Green Star 3
+= 能量星: Yoshi Star Galaxy - Green Star 3
+
+Comet Medal: Yoshi Star Galaxy
+= 彗星獎章: Yoshi Star Galaxy
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Planet
+= 能量星: Spin-Dig Galaxy - Digga-Leg's Planet
+
+Power Star: Spin-Dig Galaxy - Silver Stars Down Deep
+= 能量星: Spin-Dig Galaxy - Silver Stars Down Deep
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+= 能量星: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+
+Power Star: Spin-Dig Galaxy - Green Star 1
+= 能量星: Spin-Dig Galaxy - Green Star 1
+
+Power Star: Spin-Dig Galaxy - Green Star 2
+= 能量星: Spin-Dig Galaxy - Green Star 2
+
+Power Star: Spin-Dig Galaxy - Green Star 3
+= 能量星: Spin-Dig Galaxy - Green Star 3
+
+Comet Medal: Spin-Dig Galaxy
+= 彗星獎章: Spin-Dig Galaxy
+
+Power Star: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+= 能量星: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+
+Power Star: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+= 能量星: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+
+Power Star: Fluffy Bluff Galaxy - Every Planet Has Its Price
+= 能量星: Fluffy Bluff Galaxy - Every Planet Has Its Price
+
+Power Star: Fluffy Bluff Galaxy - Green Star 1
+= 能量星: Fluffy Bluff Galaxy - Green Star 1
+
+Power Star: Fluffy Bluff Galaxy - Green Star 2
+= 能量星: Fluffy Bluff Galaxy - Green Star 2
+
+Power Star: Fluffy Bluff Galaxy - Green Star 3
+= 能量星: Fluffy Bluff Galaxy - Green Star 3
+
+Comet Medal: Fluffy Bluff Galaxy
+= 彗星獎章: Fluffy Bluff Galaxy
+
+Power Star: Flip-Swap Galaxy - Think Before You Shake
+= 能量星: Flip-Swap Galaxy - Think Before You Shake
+
+Power Star: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+= 能量星: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+
+Power Star: Flip-Swap Galaxy - Green Star 1
+= 能量星: Flip-Swap Galaxy - Green Star 1
+
+Power Star: Flip-Swap Galaxy - Green Star 2
+= 能量星: Flip-Swap Galaxy - Green Star 2
+
+Comet Medal: Flip-Swap Galaxy
+= 彗星獎章: Flip-Swap Galaxy
+
+Power Star: Rightside Down Galaxy - Breaking the Laws of Gravity
+= 能量星: Rightside Down Galaxy - Breaking the Laws of Gravity
+
+Power Star: Rightside Down Galaxy - The Great Crate Incinerator
+= 能量星: Rightside Down Galaxy - The Great Crate Incinerator
+
+Power Star: Rightside Down Galaxy - Green Star 1
+= 能量星: Rightside Down Galaxy - Green Star 1
+
+Power Star: Rightside Down Galaxy - Green Star 2
+= 能量星: Rightside Down Galaxy - Green Star 2
+
+Comet Medal: Rightside Down Galaxy
+= 彗星獎章: Rightside Down Galaxy
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+= 能量星: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+= 能量星: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 1
+= 能量星: Bowser Jr.'s Fiery Flotilla - Green Star 1
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 2
+= 能量星: Bowser Jr.'s Fiery Flotilla - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fiery Flotilla
+= 彗星獎章: Bowser Jr.'s Fiery Flotilla
+
+Power Star: Puzzle Plank Galaxy - The Puzzling Picture Block
+= 能量星: Puzzle Plank Galaxy - The Puzzling Picture Block
+
+Power Star: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+= 能量星: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+
+Power Star: Puzzle Plank Galaxy - Bugaboom's Back
+= 能量星: Puzzle Plank Galaxy - Bugaboom's Back
+
+Power Star: Puzzle Plank Galaxy - Green Star 1
+= 能量星: Puzzle Plank Galaxy - Green Star 1
+
+Power Star: Puzzle Plank Galaxy - Green Star 2
+= 能量星: Puzzle Plank Galaxy - Green Star 2
+
+Power Star: Puzzle Plank Galaxy - Green Star 3
+= 能量星: Puzzle Plank Galaxy - Green Star 3
+
+Comet Medal: Puzzle Plank Galaxy
+= 彗星獎章: Puzzle Plank Galaxy
+
+Power Star: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+= 能量星: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+
+Power Star: Hightail Falls Galaxy - Hightail Falls Speed Run
+= 能量星: Hightail Falls Galaxy - Hightail Falls Speed Run
+
+Power Star: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+= 能量星: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+
+Power Star: Hightail Falls Galaxy - Green Star 1
+= 能量星: Hightail Falls Galaxy - Green Star 1
+
+Power Star: Hightail Falls Galaxy - Green Star 2
+= 能量星: Hightail Falls Galaxy - Green Star 2
+
+Power Star: Hightail Falls Galaxy - Green Star 3
+= 能量星: Hightail Falls Galaxy - Green Star 3
+
+Comet Medal: Hightail Falls Galaxy
+= 彗星獎章: Hightail Falls Galaxy
+
+Power Star: Boulder Bowl Galaxy - Rock and Rollodillo
+= 能量星: Boulder Bowl Galaxy - Rock and Rollodillo
+
+Power Star: Boulder Bowl Galaxy - Rolling Crabber Romp
+= 能量星: Boulder Bowl Galaxy - Rolling Crabber Romp
+
+Power Star: Boulder Bowl Galaxy - C'mere, Goomba
+= 能量星: Boulder Bowl Galaxy - C'mere, Goomba
+
+Power Star: Boulder Bowl Galaxy - Green Star 1
+= 能量星: Boulder Bowl Galaxy - Green Star 1
+
+Power Star: Boulder Bowl Galaxy - Green Star 2
+= 能量星: Boulder Bowl Galaxy - Green Star 2
+
+Power Star: Boulder Bowl Galaxy - Green Star 3
+= 能量星: Boulder Bowl Galaxy - Green Star 3
+
+Comet Medal: Boulder Bowl Galaxy
+= 彗星獎章: Boulder Bowl Galaxy
+
+Power Star: Cosmic Cove Galaxy - Twin Falls Hideaway
+= 能量星: Cosmic Cove Galaxy - Twin Falls Hideaway
+
+Power Star: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+= 能量星: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+
+Power Star: Cosmic Cove Galaxy - Catch That Star Bunny
+= 能量星: Cosmic Cove Galaxy - Catch That Star Bunny
+
+Power Star: Cosmic Cove Galaxy - Green Star 1
+= 能量星: Cosmic Cove Galaxy - Green Star 1
+
+Power Star: Cosmic Cove Galaxy - Green Star 2
+= 能量星: Cosmic Cove Galaxy - Green Star 2
+
+Power Star: Cosmic Cove Galaxy - Green Star 3
+= 能量星: Cosmic Cove Galaxy - Green Star 3
+
+Comet Medal: Cosmic Cove Galaxy
+= 彗星獎章: Cosmic Cove Galaxy
+
+Power Star: Wild Glide Galaxy - Fluzzard's First Flight
+= 能量星: Wild Glide Galaxy - Fluzzard's First Flight
+
+Power Star: Wild Glide Galaxy - Jungle Fluzzard Race
+= 能量星: Wild Glide Galaxy - Jungle Fluzzard Race
+
+Power Star: Wild Glide Galaxy - Green Star 1
+= 能量星: Wild Glide Galaxy - Green Star 1
+
+Power Star: Wild Glide Galaxy - Green Star 2
+= 能量星: Wild Glide Galaxy - Green Star 2
+
+Comet Medal: Wild Glide Galaxy
+= 彗星獎章: Wild Glide Galaxy
+
+Power Star: Honeybloom Galaxy - Bumble Beginnings
+= 能量星: Honeybloom Galaxy - Bumble Beginnings
+
+Power Star: Honeybloom Galaxy - The Secret Wall Jump
+= 能量星: Honeybloom Galaxy - The Secret Wall Jump
+
+Power Star: Honeybloom Galaxy - Green Star 1
+= 能量星: Honeybloom Galaxy - Green Star 1
+
+Power Star: Honeybloom Galaxy - Green Star 2
+= 能量星: Honeybloom Galaxy - Green Star 2
+
+Comet Medal: Honeybloom Galaxy
+= 彗星獎章: Honeybloom Galaxy
+
+Power Star: Bowser's Lava Lair - Bowser's Big Lava Power Party
+= 能量星: Bowser's Lava Lair - Bowser's Big Lava Power Party
+
+Power Star: Bowser's Lava Lair - Lava Lair Speed Run
+= 能量星: Bowser's Lava Lair - Lava Lair Speed Run
+
+Power Star: Bowser's Lava Lair - Green Star 1
+= 能量星: Bowser's Lava Lair - Green Star 1
+
+Power Star: Bowser's Lava Lair - Green Star 2
+= 能量星: Bowser's Lava Lair - Green Star 2
+
+Comet Medal: Bowser's Lava Lair
+= 彗星獎章: Bowser's Lava Lair
+
+Power Star: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+= 能量星: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Big Slide
+= 能量星: Tall Trunk Galaxy - Tall Trunk's Big Slide
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+= 能量星: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+
+Power Star: Tall Trunk Galaxy - Green Star 1
+= 能量星: Tall Trunk Galaxy - Green Star 1
+
+Power Star: Tall Trunk Galaxy - Green Star 2
+= 能量星: Tall Trunk Galaxy - Green Star 2
+
+Power Star: Tall Trunk Galaxy - Green Star 3
+= 能量星: Tall Trunk Galaxy - Green Star 3
+
+Comet Medal: Tall Trunk Galaxy
+= 彗星獎章: Tall Trunk Galaxy
+
+Power Star: Cloudy Court Galaxy - Head in the Clouds
+= 能量星: Cloudy Court Galaxy - Head in the Clouds
+
+Power Star: Cloudy Court Galaxy - The Shadow Lining
+= 能量星: Cloudy Court Galaxy - The Shadow Lining
+
+Power Star: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+= 能量星: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+
+Power Star: Cloudy Court Galaxy - Green Star 1
+= 能量星: Cloudy Court Galaxy - Green Star 1
+
+Power Star: Cloudy Court Galaxy - Green Star 2
+= 能量星: Cloudy Court Galaxy - Green Star 2
+
+Power Star: Cloudy Court Galaxy - Green Star 3
+= 能量星: Cloudy Court Galaxy - Green Star 3
+
+Comet Medal: Cloudy Court Galaxy
+= 彗星獎章: Cloudy Court Galaxy
+
+Power Star: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+= 能量星: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+
+Power Star: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+= 能量星: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+
+Power Star: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+= 能量星: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+
+Power Star: Haunty Halls Galaxy - Green Star 1
+= 能量星: Haunty Halls Galaxy - Green Star 1
+
+Power Star: Haunty Halls Galaxy - Green Star 2
+= 能量星: Haunty Halls Galaxy - Green Star 2
+
+Power Star: Haunty Halls Galaxy - Green Star 3
+= 能量星: Haunty Halls Galaxy - Green Star 3
+
+Comet Medal: Haunty Halls Galaxy
+= 彗星獎章: Haunty Halls Galaxy
+
+Power Star: Freezy Flake Galaxy - Bowser on Ice
+= 能量星: Freezy Flake Galaxy - Bowser on Ice
+
+Power Star: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+= 能量星: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+
+Power Star: Freezy Flake Galaxy - The Chimp's Skating Challenge
+= 能量星: Freezy Flake Galaxy - The Chimp's Skating Challenge
+
+Power Star: Freezy Flake Galaxy - Green Star 1
+= 能量星: Freezy Flake Galaxy - Green Star 1
+
+Power Star: Freezy Flake Galaxy - Green Star 2
+= 能量星: Freezy Flake Galaxy - Green Star 2
+
+Power Star: Freezy Flake Galaxy - Green Star 3
+= 能量星: Freezy Flake Galaxy - Green Star 3
+
+Comet Medal: Freezy Flake Galaxy
+= 彗星獎章: Freezy Flake Galaxy
+
+Power Star: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+= 能量星: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+
+Power Star: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+= 能量星: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 1
+= 能量星: Rolling Masterpiece Galaxy - Green Star 1
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 2
+= 能量星: Rolling Masterpiece Galaxy - Green Star 2
+
+Comet Medal: Rolling Masterpiece Galaxy
+= 彗星獎章: Rolling Masterpiece Galaxy
+
+Power Star: Beat Block Galaxy - Step to the Beep
+= 能量星: Beat Block Galaxy - Step to the Beep
+
+Power Star: Beat Block Galaxy - Silver Stars in Double Time
+= 能量星: Beat Block Galaxy - Silver Stars in Double Time
+
+Power Star: Beat Block Galaxy - Green Star 1
+= 能量星: Beat Block Galaxy - Green Star 1
+
+Power Star: Beat Block Galaxy - Green Star 2
+= 能量星: Beat Block Galaxy - Green Star 2
+
+Comet Medal: Beat Block Galaxy
+= 彗星獎章: Beat Block Galaxy
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+= 能量星: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+= 能量星: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 1
+= 能量星: Bowser Jr.'s Fearsome Fleet - Green Star 1
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 2
+= 能量星: Bowser Jr.'s Fearsome Fleet - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fearsome Fleet
+= 彗星獎章: Bowser Jr.'s Fearsome Fleet
+
+Power Star: Supermassive Galaxy - Huge Trouble with Big Wigglers
+= 能量星: Supermassive Galaxy - Huge Trouble with Big Wigglers
+
+Power Star: Supermassive Galaxy - Big Wigglers Speed Run
+= 能量星: Supermassive Galaxy - Big Wigglers Speed Run
+
+Power Star: Supermassive Galaxy - In Full Bloom
+= 能量星: Supermassive Galaxy - In Full Bloom
+
+Power Star: Supermassive Galaxy - Green Star 1
+= 能量星: Supermassive Galaxy - Green Star 1
+
+Power Star: Supermassive Galaxy - Green Star 2
+= 能量星: Supermassive Galaxy - Green Star 2
+
+Power Star: Supermassive Galaxy - Green Star 3
+= 能量星: Supermassive Galaxy - Green Star 3
+
+Comet Medal: Supermassive Galaxy
+= 彗星獎章: Supermassive Galaxy
+
+Power Star: Flipsville Galaxy - Flip-Flopping in Flipsville
+= 能量星: Flipsville Galaxy - Flip-Flopping in Flipsville
+
+Power Star: Flipsville Galaxy - Flipsville's New Digs
+= 能量星: Flipsville Galaxy - Flipsville's New Digs
+
+Power Star: Flipsville Galaxy - Purple Coin Spin Speed Run
+= 能量星: Flipsville Galaxy - Purple Coin Spin Speed Run
+
+Power Star: Flipsville Galaxy - Green Star 1
+= 能量星: Flipsville Galaxy - Green Star 1
+
+Power Star: Flipsville Galaxy - Green Star 2
+= 能量星: Flipsville Galaxy - Green Star 2
+
+Power Star: Flipsville Galaxy - Green Star 3
+= 能量星: Flipsville Galaxy - Green Star 3
+
+Comet Medal: Flipsville Galaxy
+= 彗星獎章: Flipsville Galaxy
+
+Power Star: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+= 能量星: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+
+Power Star: Starshine Beach Galaxy - Climbing the Cloudy Tower
+= 能量星: Starshine Beach Galaxy - Climbing the Cloudy Tower
+
+Power Star: Starshine Beach Galaxy - Purple Coin Beach Dash
+= 能量星: Starshine Beach Galaxy - Purple Coin Beach Dash
+
+Power Star: Starshine Beach Galaxy - Green Star 1
+= 能量星: Starshine Beach Galaxy - Green Star 1
+
+Power Star: Starshine Beach Galaxy - Green Star 2
+= 能量星: Starshine Beach Galaxy - Green Star 2
+
+Power Star: Starshine Beach Galaxy - Green Star 3
+= 能量星: Starshine Beach Galaxy - Green Star 3
+
+Comet Medal: Starshine Beach Galaxy
+= 彗星獎章: Starshine Beach Galaxy
+
+Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold
+= 能量星: Chompworks Galaxy - Where the Chomps are Made of Gold
+
+Power Star: Chompworks Galaxy - Spring Into the Chompworks
+= 能量星: Chompworks Galaxy - Spring Into the Chompworks
+
+Power Star: Chompworks Galaxy - Cosmic Clones in the Chompworks
+= 能量星: Chompworks Galaxy - Cosmic Clones in the Chompworks
+
+Power Star: Chompworks Galaxy - Green Star 1
+= 能量星: Chompworks Galaxy - Green Star 1
+
+Power Star: Chompworks Galaxy - Green Star 2
+= 能量星: Chompworks Galaxy - Green Star 2
+
+Power Star: Chompworks Galaxy - Green Star 3
+= 能量星: Chompworks Galaxy - Green Star 3
+
+Comet Medal: Chompworks Galaxy
+= 彗星獎章: Chompworks Galaxy
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+= 能量星: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+= 能量星: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+
+Power Star: Sweet Mystery Galaxy - Green Star 1
+= 能量星: Sweet Mystery Galaxy - Green Star 1
+
+Power Star: Sweet Mystery Galaxy - Green Star 2
+= 能量星: Sweet Mystery Galaxy - Green Star 2
+
+Comet Medal: Sweet Mystery Galaxy
+= 彗星獎章: Sweet Mystery Galaxy
+
+Power Star: Honeyhop Galaxy - The Sweetest Silver Stars
+= 能量星: Honeyhop Galaxy - The Sweetest Silver Stars
+
+Power Star: Honeyhop Galaxy - The Chimp's Score Challenge
+= 能量星: Honeyhop Galaxy - The Chimp's Score Challenge
+
+Power Star: Honeyhop Galaxy - Green Star 1
+= 能量星: Honeyhop Galaxy - Green Star 1
+
+Power Star: Honeyhop Galaxy - Green Star 2
+= 能量星: Honeyhop Galaxy - Green Star 2
+
+Comet Medal: Honeyhop Galaxy
+= 彗星獎章: Honeyhop Galaxy
+
+Power Star: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+= 能量星: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+
+Power Star: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+= 能量星: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 1
+= 能量星: Bowser's Gravity Gauntlet - Green Star 1
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 2
+= 能量星: Bowser's Gravity Gauntlet - Green Star 2
+
+Comet Medal: Bowser's Gravity Gauntlet
+= 彗星獎章: Bowser's Gravity Gauntlet
+
+Power Star: Space Storm Galaxy - Follow Me, Bob-omb
+= 能量星: Space Storm Galaxy - Follow Me, Bob-omb
+
+Power Star: Space Storm Galaxy - To the Top of Topman's Tower
+= 能量星: Space Storm Galaxy - To the Top of Topman's Tower
+
+Power Star: Space Storm Galaxy - C'mere, Topman
+= 能量星: Space Storm Galaxy - C'mere, Topman
+
+Power Star: Space Storm Galaxy - Green Star 1
+= 能量星: Space Storm Galaxy - Green Star 1
+
+Power Star: Space Storm Galaxy - Green Star 2
+= 能量星: Space Storm Galaxy - Green Star 2
+
+Power Star: Space Storm Galaxy - Green Star 3
+= 能量星: Space Storm Galaxy - Green Star 3
+
+Comet Medal: Space Storm Galaxy
+= 彗星獎章: Space Storm Galaxy
+
+Power Star: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+= 能量星: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+
+Power Star: Slipsand Galaxy - Sailing the Sandy Seas
+= 能量星: Slipsand Galaxy - Sailing the Sandy Seas
+
+Power Star: Slipsand Galaxy - Squizzard's Daredevil Run
+= 能量星: Slipsand Galaxy - Squizzard's Daredevil Run
+
+Power Star: Slipsand Galaxy - Green Star 1
+= 能量星: Slipsand Galaxy - Green Star 1
+
+Power Star: Slipsand Galaxy - Green Star 2
+= 能量星: Slipsand Galaxy - Green Star 2
+
+Power Star: Slipsand Galaxy - Green Star 3
+= 能量星: Slipsand Galaxy - Green Star 3
+
+Comet Medal: Slipsand Galaxy
+= 彗星獎章: Slipsand Galaxy
+
+Power Star: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+= 能量星: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+
+Power Star: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+= 能量星: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+
+Power Star: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+= 能量星: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+
+Power Star: Shiverburn Galaxy - Green Star 1
+= 能量星: Shiverburn Galaxy - Green Star 1
+
+Power Star: Shiverburn Galaxy - Green Star 2
+= 能量星: Shiverburn Galaxy - Green Star 2
+
+Power Star: Shiverburn Galaxy - Green Star 3
+= 能量星: Shiverburn Galaxy - Green Star 3
+
+Comet Medal: Shiverburn Galaxy
+= 彗星獎章: Shiverburn Galaxy
+
+Power Star: Boo Moon Galaxy - Silver Stars Pop-Up
+= 能量星: Boo Moon Galaxy - Silver Stars Pop-Up
+
+Power Star: Boo Moon Galaxy - Haunting the Howling Tower
+= 能量星: Boo Moon Galaxy - Haunting the Howling Tower
+
+Power Star: Boo Moon Galaxy - The Star in the Sinking Swamp
+= 能量星: Boo Moon Galaxy - The Star in the Sinking Swamp
+
+Power Star: Boo Moon Galaxy - Green Star 1
+= 能量星: Boo Moon Galaxy - Green Star 1
+
+Power Star: Boo Moon Galaxy - Green Star 2
+= 能量星: Boo Moon Galaxy - Green Star 2
+
+Power Star: Boo Moon Galaxy - Green Star 3
+= 能量星: Boo Moon Galaxy - Green Star 3
+
+Comet Medal: Boo Moon Galaxy
+= 彗星獎章: Boo Moon Galaxy
+
+Power Star: Upside Dizzy Galaxy - A Walk on the Weird Side
+= 能量星: Upside Dizzy Galaxy - A Walk on the Weird Side
+
+Power Star: Upside Dizzy Galaxy - Burning Upside Dizzy
+= 能量星: Upside Dizzy Galaxy - Burning Upside Dizzy
+
+Power Star: Upside Dizzy Galaxy - Green Star 1
+= 能量星: Upside Dizzy Galaxy - Green Star 1
+
+Power Star: Upside Dizzy Galaxy - Green Star 2
+= 能量星: Upside Dizzy Galaxy - Green Star 2
+
+Comet Medal: Upside Dizzy Galaxy
+= 彗星獎章: Upside Dizzy Galaxy
+
+Power Star: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+= 能量星: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+
+Power Star: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+= 能量星: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+
+Power Star: Fleet Glide Galaxy - Green Star 1
+= 能量星: Fleet Glide Galaxy - Green Star 1
+
+Power Star: Fleet Glide Galaxy - Green Star 2
+= 能量星: Fleet Glide Galaxy - Green Star 2
+
+Comet Medal: Fleet Glide Galaxy
+= 彗星獎章: Fleet Glide Galaxy
+
+Power Star: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+= 能量星: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+
+Power Star: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+= 能量星: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 1
+= 能量星: Bowser Jr.'s Boom Bunker - Green Star 1
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 2
+= 能量星: Bowser Jr.'s Boom Bunker - Green Star 2
+
+Comet Medal: Bowser Jr.'s Boom Bunker
+= 彗星獎章: Bowser Jr.'s Boom Bunker
+
+Power Star: Melty Monster Galaxy - The Magnificent Magma Sea
+= 能量星: Melty Monster Galaxy - The Magnificent Magma Sea
+
+Power Star: Melty Monster Galaxy - A Stroll Down Rolling Lane
+= 能量星: Melty Monster Galaxy - A Stroll Down Rolling Lane
+
+Power Star: Melty Monster Galaxy - The Chimp's Bowling Challenge
+= 能量星: Melty Monster Galaxy - The Chimp's Bowling Challenge
+
+Power Star: Melty Monster Galaxy - Green Star 1
+= 能量星: Melty Monster Galaxy - Green Star 1
+
+Power Star: Melty Monster Galaxy - Green Star 2
+= 能量星: Melty Monster Galaxy - Green Star 2
+
+Power Star: Melty Monster Galaxy - Green Star 3
+= 能量星: Melty Monster Galaxy - Green Star 3
+
+Comet Medal: Melty Monster Galaxy
+= 彗星獎章: Melty Monster Galaxy
+
+Power Star: Clockwork Ruins Galaxy - Time for Adventure
+= 能量星: Clockwork Ruins Galaxy - Time for Adventure
+
+Power Star: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+= 能量星: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+
+Power Star: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+= 能量星: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+
+Power Star: Clockwork Ruins Galaxy - Green Star 1
+= 能量星: Clockwork Ruins Galaxy - Green Star 1
+
+Power Star: Clockwork Ruins Galaxy - Green Star 2
+= 能量星: Clockwork Ruins Galaxy - Green Star 2
+
+Power Star: Clockwork Ruins Galaxy - Green Star 3
+= 能量星: Clockwork Ruins Galaxy - Green Star 3
+
+Comet Medal: Clockwork Ruins Galaxy
+= 彗星獎章: Clockwork Ruins Galaxy
+
+Power Star: Throwback Galaxy - Return of the Whomp King
+= 能量星: Throwback Galaxy - Return of the Whomp King
+
+Power Star: Throwback Galaxy - Silver Stars in the Whomp Fortress
+= 能量星: Throwback Galaxy - Silver Stars in the Whomp Fortress
+
+Power Star: Throwback Galaxy - Whomp Silver Star Speed Run
+= 能量星: Throwback Galaxy - Whomp Silver Star Speed Run
+
+Power Star: Throwback Galaxy - Green Star 1
+= 能量星: Throwback Galaxy - Green Star 1
+
+Power Star: Throwback Galaxy - Green Star 2
+= 能量星: Throwback Galaxy - Green Star 2
+
+Power Star: Throwback Galaxy - Green Star 3
+= 能量星: Throwback Galaxy - Green Star 3
+
+Comet Medal: Throwback Galaxy
+= 彗星獎章: Throwback Galaxy
+
+Power Star: Battle Belt Galaxy - Mini-Planet Mega-Run
+= 能量星: Battle Belt Galaxy - Mini-Planet Mega-Run
+
+Power Star: Battle Belt Galaxy - Mini-Planet Daredevil Run
+= 能量星: Battle Belt Galaxy - Mini-Planet Daredevil Run
+
+Power Star: Battle Belt Galaxy - Snacktime for Gobblegut
+= 能量星: Battle Belt Galaxy - Snacktime for Gobblegut
+
+Power Star: Battle Belt Galaxy - Green Star 1
+= 能量星: Battle Belt Galaxy - Green Star 1
+
+Power Star: Battle Belt Galaxy - Green Star 2
+= 能量星: Battle Belt Galaxy - Green Star 2
+
+Power Star: Battle Belt Galaxy - Green Star 3
+= 能量星: Battle Belt Galaxy - Green Star 3
+
+Comet Medal: Battle Belt Galaxy
+= 彗星獎章: Battle Belt Galaxy
+
+Power Star: Flash Black Galaxy - Jumping Around in the Dark
+= 能量星: Flash Black Galaxy - Jumping Around in the Dark
+
+Power Star: Flash Black Galaxy - Dark Octo-Army Romp
+= 能量星: Flash Black Galaxy - Dark Octo-Army Romp
+
+Power Star: Flash Black Galaxy - Green Star 1
+= 能量星: Flash Black Galaxy - Green Star 1
+
+Power Star: Flash Black Galaxy - Green Star 2
+= 能量星: Flash Black Galaxy - Green Star 2
+
+Comet Medal: Flash Black Galaxy
+= 彗星獎章: Flash Black Galaxy
+
+Power Star: Slimy Spring Galaxy - The Deep Shell Well
+= 能量星: Slimy Spring Galaxy - The Deep Shell Well
+
+Power Star: Slimy Spring Galaxy - The Chimp's Coin Challenge
+= 能量星: Slimy Spring Galaxy - The Chimp's Coin Challenge
+
+Power Star: Slimy Spring Galaxy - Green Star 1
+= 能量星: Slimy Spring Galaxy - Green Star 1
+
+Power Star: Slimy Spring Galaxy - Green Star 2
+= 能量星: Slimy Spring Galaxy - Green Star 2
+
+Comet Medal: Slimy Spring Galaxy
+= 彗星獎章: Slimy Spring Galaxy
+
+Power Star: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+= 能量星: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+
+Power Star: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+= 能量星: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+
+Power Star: Bowser's Galaxy Generator - Green Star 1
+= 能量星: Bowser's Galaxy Generator - Green Star 1
+
+Power Star: Bowser's Galaxy Generator - Green Star 2
+= 能量星: Bowser's Galaxy Generator - Green Star 2
+
+Comet Medal: Bowser's Galaxy Generator
+= 彗星獎章: Bowser's Galaxy Generator
+
+Power Star: Mario Squared Galaxy - Make Mario a Star
+= 能量星: Mario Squared Galaxy - Make Mario a Star
+
+Power Star: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+= 能量星: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+
+Power Star: Mario Squared Galaxy - Green Star 1
+= 能量星: Mario Squared Galaxy - Green Star 1
+
+Power Star: Mario Squared Galaxy - Green Star 2
+= 能量星: Mario Squared Galaxy - Green Star 2
+
+Comet Medal: Mario Squared Galaxy
+= 彗星獎章: Mario Squared Galaxy
+
+Power Star: Rolling Coaster Galaxy - The Rainbow Road Roll
+= 能量星: Rolling Coaster Galaxy - The Rainbow Road Roll
+
+Power Star: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+= 能量星: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+
+Power Star: Rolling Coaster Galaxy - Green Star 1
+= 能量星: Rolling Coaster Galaxy - Green Star 1
+
+Power Star: Rolling Coaster Galaxy - Green Star 2
+= 能量星: Rolling Coaster Galaxy - Green Star 2
+
+Comet Medal: Rolling Coaster Galaxy
+= 彗星獎章: Rolling Coaster Galaxy
+
+Power Star: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+= 能量星: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+
+Power Star: Twisty Trials Galaxy - Turning Turning Double Time
+= 能量星: Twisty Trials Galaxy - Turning Turning Double Time
+
+Power Star: Twisty Trials Galaxy - Green Star 1
+= 能量星: Twisty Trials Galaxy - Green Star 1
+
+Power Star: Twisty Trials Galaxy - Green Star 2
+= 能量星: Twisty Trials Galaxy - Green Star 2
+
+Comet Medal: Twisty Trials Galaxy
+= 彗星獎章: Twisty Trials Galaxy
+
+Power Star: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+= 能量星: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+
+Power Star: Stone Cyclone Galaxy - Tox Box Speed Run
+= 能量星: Stone Cyclone Galaxy - Tox Box Speed Run
+
+Power Star: Stone Cyclone Galaxy - Green Star 1
+= 能量星: Stone Cyclone Galaxy - Green Star 1
+
+Power Star: Stone Cyclone Galaxy - Green Star 2
+= 能量星: Stone Cyclone Galaxy - Green Star 2
+
+Comet Medal: Stone Cyclone Galaxy
+= 彗星獎章: Stone Cyclone Galaxy
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown
+= 能量星: Boss Blitz Galaxy - Throwback Throwdown
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+= 能量星: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+
+Power Star: Boss Blitz Galaxy - Green Star 1
+= 能量星: Boss Blitz Galaxy - Green Star 1
+
+Power Star: Boss Blitz Galaxy - Green Star 2
+= 能量星: Boss Blitz Galaxy - Green Star 2
+
+Comet Medal: Boss Blitz Galaxy
+= 彗星獎章: Boss Blitz Galaxy
+
+Power Star: Flip-Out Galaxy - Wicked Wall Jumps
+= 能量星: Flip-Out Galaxy - Wicked Wall Jumps
+
+Power Star: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+= 能量星: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+
+Power Star: Flip-Out Galaxy - Green Star 1
+= 能量星: Flip-Out Galaxy - Green Star 1
+
+Power Star: Flip-Out Galaxy - Green Star 2
+= 能量星: Flip-Out Galaxy - Green Star 2
+
+Comet Medal: Flip-Out Galaxy
+= 彗星獎章: Flip-Out Galaxy
+
+Power Star: Grandmaster Galaxy - The Ultimate Test
+= 能量星: Grandmaster Galaxy - The Ultimate Test
+
+Power Star: Grandmaster Galaxy - The Perfect Run
+= 能量星: Grandmaster Galaxy - The Perfect Run
+
+Comet Medal: Grandmaster Galaxy
+= 彗星獎章: Grandmaster Galaxy
+
+Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.
+= 請先關閉模擬器。只有已解密的 GameData.bin 才能使用。每顆能量星還會在第二份副本中保存,這份副本也會寫入,並重新計算檔案的校驗值。
+
+Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
+= 請先關閉模擬器。只有已解密的 GameData.bin 才能使用。修改能量星時也會把世界地圖標記為已解鎖,並重新計算檔案的校驗值。
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. Opens a decrypted GameData.bin of the Wii; each Power Star's second copy is written too and the file's check is made again. Checked on a public save, not yet tried in the game
+= 遊戲畫面：每個存檔位中瑪利歐和路易吉各自的星星碎片、死亡次數、飢餓的星之精靈,以及按傳送門劃分的每顆能量星。可開啟 Wii 上已解密的 GameData.bin;每顆能量星的第二份副本也會寫入,並重新計算檔案的校驗值。已在公開存檔上檢查，尚未在遊戲中試過
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
+= 遊戲畫面：每個存檔位的生命、星星碎片、金幣、死亡次數、飢餓的星之精靈、能量星之門,以及按世界劃分的每顆能量星和彗星獎章。可開啟 Wii 上已解密的 GameData.bin;獲得新能量星時世界地圖會標記為已解鎖,並重新計算檔案的校驗值。已在公開存檔上檢查，尚未在遊戲中試過
+
