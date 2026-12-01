@@ -33329,3 +33329,25 @@ DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save 
 
 Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
 = Tela do jogo: Zeni, medalhas TP, e o nível, a experiência, os pontos de atributo e os seis atributos de cada personagem personalizado. O save criptografado é aberto e criptografado de novo com as somas do cabeçalho e o MD5. Verificado em um save público, ainda não testado no jogo. Os modos online verificam sua conta, então edite apenas offline
+
+# Disgaea PC
+HIT
+= PRE
+
+RES
+= RES
+
+HP now
+= PV atuais
+
+SP now
+= PM atuais
+
+Close the game first. The packed save is opened and packed again for you.
+= Feche o jogo primeiro. O save compactado é aberto e compactado de novo por você.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= SAVE<n>.DAT de Documents\Disgaea PC. O nível, a experiência, o PV e o PM atuais de cada personagem, os oito atributos como a tela do personagem os mostra (equipamento incluído) e o mana. O save é compactado de novo com os códigos próprios do jogo, então o tamanho do arquivo pode mudar. Feche o jogo primeiro.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Tela do jogo: o nível, a experiência, o PV e o PM atuais, os oito atributos e o mana de cada personagem. A compressão própria do save é descompactada e compactada de novo. Verificado em saves públicos, ainda não testado no jogo

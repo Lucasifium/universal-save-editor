@@ -33362,3 +33362,25 @@ DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save 
 
 Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
 = Spielansicht: Zeni, TP-Medaillen sowie Level, Erfahrung, Attributpunkte und sechs Attribute jedes eigenen Charakters. Der verschlüsselte Spielstand wird geöffnet und mit seinen Kopfsummen und der MD5 wieder verschlüsselt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet. Die Online-Modi prüfen dein Konto, daher nur offline bearbeiten
+
+# Disgaea PC
+HIT
+= Treffer
+
+RES
+= Resistenz
+
+HP now
+= Aktuelle HP
+
+SP now
+= Aktuelle SP
+
+Close the game first. The packed save is opened and packed again for you.
+= Spiel zuerst schließen. Der gepackte Spielstand wird für dich entpackt und wieder gepackt.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= SAVE<n>.DAT aus Documents\Disgaea PC. Level, Erfahrung, aktuelle HP und SP jedes Charakters, die acht Werte wie im Charakterbildschirm (mit Ausrüstung) und Mana. Der Spielstand wird mit den eigenen Codes des Spiels neu gepackt, die Dateigröße kann sich ändern. Spiel vorher schließen.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Spielansicht: Level, Erfahrung, aktuelle HP und SP, die acht Werte und Mana jedes Charakters. Die eigene Kompression des Spielstands wird entpackt und wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet

@@ -10652,6 +10652,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [Sophie2SaveEditor (Atelier Sophie 2 and Ryza save envelope: bit shuffle, keyed streams, sums and compressions, ported)](https://github.com/Tartarshia/Sophie2SaveEditor) | Tartarshia and contributors | MIT |
 | [Universal Koei Tecmo Save Editor (Atelier Ryza and Ryza 2 node layout and the Cole word, facts; code written fresh)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 | [XV2-Tools (Dragon Ball Xenoverse 2 save cipher, keys, header sums and the account and custom-character offsets, ported)](https://github.com/LazyBone152/XV2-Tools) | LazyBone152 | MIT |
+| [disgaea-pc-tools (Disgaea PC save XOR, YKCMP_V1 compression and the character layout, ported)](https://github.com/Xkeeper0/disgaea-pc-tools) | Xkeeper0 | MIT |
+| [disgaeareporter (Disgaea PC save field names and header words, as facts only)](https://github.com/Herringway/disgaeareporter) | Herringway | BSL-1.0 (facts only) |
 
 ## Metal Gear Solid V save variable names
 

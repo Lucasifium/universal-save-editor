@@ -33363,3 +33363,25 @@ DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save 
 
 Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
 = 게임 화면: 제니, TP 메달, 각 커스텀 캐릭터의 레벨, 경험치, 능력 포인트와 여섯 가지 능력치. 암호화된 세이브를 열고 헤더 합계와 MD5와 함께 다시 암호화합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다. 온라인 모드는 계정을 확인하므로 오프라인에서만 편집하십시오
+
+# Disgaea PC
+HIT
+= 명중
+
+RES
+= 저항
+
+HP now
+= 현재 HP
+
+SP now
+= 현재 SP
+
+Close the game first. The packed save is opened and packed again for you.
+= 먼저 게임을 종료하십시오. 압축된 세이브는 자동으로 풀고 다시 압축합니다.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC의 SAVE<n>.DAT. 각 캐릭터의 레벨, 경험치, 현재 HP와 SP, 캐릭터 화면에 표시되는 여덟 가지 능력치(장비 포함), 마나. 세이브는 게임 고유의 코드로 다시 압축되므로 파일 크기가 달라질 수 있습니다. 먼저 게임을 종료하십시오.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= 게임 화면: 각 캐릭터의 레벨, 경험치, 현재 HP와 SP, 여덟 가지 능력치, 마나. 세이브 고유의 압축을 풀고 다시 압축합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다

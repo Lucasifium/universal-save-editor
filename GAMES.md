@@ -102,7 +102,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (46)</summary>
+<summary><strong>D</strong> (47)</summary>
 
 | Game | Screen |
 |---|---|
@@ -132,6 +132,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Devil May Cry HD Collection (Devil May Cry 1) | *Slots*: red, yellow and blue orbs and play time of each used slot of the Devil May Cry 1 save `dmc1.sav` (checked on a public save, not yet tried in the game; Devil May Cry 2 and 3 saves open as hex) |
 | Diablo II, Diablo II: Resurrected | *Character*: level, experience, gold and stash gold; the four attributes, stat and skill points; life, mana and stamina (base values); points in every skill; *Waypoints*: every waypoint in Normal, Nightmare and Hell, with an open-all button |
 | Disco Elysium | *Detective*: money, level, experience, skill points to spend, health and morale, the four attributes and all 24 skills from a `.ntwtf.zip` save (the zip is repacked with its other files kept). checked on public saves, not yet tried in the game |
+| Disgaea PC | *Characters*: each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The XOR and `YKCMP_V1` compression are undone and applied again (the file can change in size; checked on public saves, not yet tried in the game) |
 | Dishonored | *Corvo*: coins (the save's zlib chunks are unpacked and packed again; the coin count is found by its surroundings and offered only when one record fits; checked on 11 real saves, the coin edit tried in the game; runes, rewire tools and elixirs not located yet) |
 | Dishonored 2 | *Bonecharms*: Raw Whalebone with a Max crafting materials button, runes, and crossbow bolts, pistol bullets, grenades, spring razors and stun mines up to what the player can carry; `checkpoint.dat` is unpacked and packed again with its check value (checked on real saves and tried in the game) |
 | Divinity: Original Sin 2 Definitive Edition | Each player character's experience, vitality, attributes, unspent points and gold, and the stack size of every item each carries (not inside bags); *Add items*: any kind of item found in an inventory in the save can be added to a chosen character's bag (as a copy of one the game made, entered in the save's item, inventory and entity records; keys, containers and story items left out). The package is packed again with its checksum on save. Not yet tried in the game |

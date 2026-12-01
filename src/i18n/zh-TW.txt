@@ -33414,3 +33414,25 @@ DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save 
 
 Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
 = 遊戲畫面：Zeni、TP 獎章，以及每個自創角色的等級、經驗、屬性點和六項屬性。加密存檔會被開啟，並連同檔頭總和與 MD5 重新加密。已在公開存檔上檢查，尚未在遊戲中測試。線上模式會檢查你的帳號，請只在離線狀態下編輯
+
+# Disgaea PC
+HIT
+= 命中
+
+RES
+= 抗性
+
+HP now
+= 目前 HP
+
+SP now
+= 目前 SP
+
+Close the game first. The packed save is opened and packed again for you.
+= 請先關閉遊戲。壓縮的存檔會自動解開並重新壓縮。
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= 位於 Documents\Disgaea PC 的 SAVE<n>.DAT。每個角色的等級、經驗、目前 HP 和 SP、角色畫面顯示的八項能力值（含裝備）以及魔那。存檔會用遊戲自己的編碼重新壓縮，所以檔案大小可能改變。請先關閉遊戲。
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= 遊戲畫面：每個角色的等級、經驗、目前 HP 和 SP、八項能力值以及魔那。存檔自帶的壓縮會被解開並重新壓縮。已在公開存檔上檢查，尚未在遊戲中測試

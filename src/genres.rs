@@ -116,6 +116,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Diablo II (Lord of Destruction 1.10+)", "rpg"),
     ("Diablo II: Resurrected", "rpg"),
     ("Disco Elysium", "rpg"),
+    ("Disgaea PC", "strategy"),
     ("Dishonored", "action"),
     ("Dishonored 2 / Death of the Outsider", "action"),
     ("Divinity: Original Sin 2 Definitive Edition", "rpg"),

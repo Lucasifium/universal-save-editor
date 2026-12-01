@@ -33440,3 +33440,25 @@ DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save 
 
 Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
 = ゲーム画面：ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化されたセーブを開き、ヘッダーの合計値と MD5 とともに再び暗号化します。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインモードはアカウントを確認するため、編集はオフラインでのみ行ってください
+
+# Disgaea PC
+HIT
+= 命中
+
+RES
+= 抵抗
+
+HP now
+= 現在のHP
+
+SP now
+= 現在のSP
+
+Close the game first. The packed save is opened and packed again for you.
+= 先にゲームを終了してください。圧縮されたセーブは自動的に展開され、再び圧縮されます。
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC の SAVE<n>.DAT。各キャラクターのレベル、経験値、現在の HP と SP、キャラクター画面に表示される 8 つの能力値（装備込み）、マナ。セーブはゲーム自身の符号で再圧縮されるため、ファイルサイズが変わることがあります。先にゲームを終了してください。
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= ゲーム画面：各キャラクターのレベル、経験値、現在の HP と SP、8 つの能力値、マナ。セーブ独自の圧縮は展開され、再び圧縮されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
