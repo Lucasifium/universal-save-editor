@@ -32800,3 +32800,22 @@ Visited the island
 
 save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
 = AppData\LocalLow\sokpop\Stacklands içindeki save_0.sav. Mevcut oyunun ayı, görevleri ve zorluk seçenekleri ile sayaçlar. Tahtadaki kartlar (bir madeni para bir altın karttır), bulunan kartlar ve başarımlar Ağaç'ta kalır. Önce oyunu kapatın.
+
+# Ghostrunner
+Can select
+= Seçilebilir
+
+Deaths this run
+= Bu oyundaki ölümler
+
+Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree). Checked on a public save, not yet tried in the game
+= Oyun ekranı: Ghostrunner.sav içindeki her bölüm ve kısmın en iyi ölüm sayıları ve süreleri ile açılmış yetenekler (bir Unreal kaydı; oyunda para birimi yoktur, bu yüzden geliştirmeler, kılıçlar ve koleksiyon ürünleri Ağaç'ta kalır). Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> içindeki Ghostrunner.sav (yanındaki ayar ve başarım dosyaları ayrıdır). Her bölüm ve kısmın en iyi ölüm sayıları ve süreleri ile açılmış yetenekler. Oyunda para birimi yoktur. Geliştirmeler, kılıçlar ve koleksiyon ürünleri Ağaç'ta kalır. Önce oyunu kapatın.
+
+Least deaths
+= En az ölüm
+
+Time this run
+= Bu oyundaki süre

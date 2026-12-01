@@ -32792,3 +32792,22 @@ Visited the island
 
 save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
 = save_0.sav de AppData\LocalLow\sokpop\Stacklands. La luna, las misiones y las opciones de dificultad de la partida actual, y los contadores. Las cartas del tablero (una moneda es una carta de oro), las cartas encontradas y los logros quedan en el Árbol. Cierra el juego antes.
+
+# Ghostrunner
+Can select
+= Se puede elegir
+
+Deaths this run
+= Muertes en esta partida
+
+Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree). Checked on a public save, not yet tried in the game
+= Pantalla de juego: las mejores muertes y tiempos de cada nivel y parte, y qué habilidades están desbloqueadas, de Ghostrunner.sav (una partida de Unreal; el juego no tiene moneda, así que las mejoras, las espadas y los coleccionables quedan en el Árbol). Probado con una partida pública, aún no en el juego
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
+= Ghostrunner.sav de %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<ID de Steam> (los archivos de ajustes y logros de al lado son aparte). Las mejores muertes y tiempos de cada nivel y parte, y qué habilidades están desbloqueadas. El juego no tiene moneda. Las mejoras, las espadas y los coleccionables quedan en el Árbol. Cierra el juego antes.
+
+Least deaths
+= Menos muertes
+
+Time this run
+= Tiempo en esta partida

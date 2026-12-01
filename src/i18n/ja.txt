@@ -32877,3 +32877,22 @@ Visited the island
 
 save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
 = AppData\LocalLow\sokpop\Stacklands の save_0.sav。現在のランの月、クエスト、難易度オプション、カウンターを編集できます。盤面のカード（コインは金カード 1 枚）、見つけたカード、実績はツリーに残ります。先にゲームを終了してください。
+
+# Ghostrunner
+Can select
+= 選択可能
+
+Deaths this run
+= 今回の死亡数
+
+Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：Ghostrunner.sav の各レベルとパートのベスト死亡数とタイム、解放済みのアビリティ（Unreal のセーブ。ゲームに通貨はないため、アップグレード、剣、収集品はツリーに残ります）。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> の Ghostrunner.sav（隣の設定ファイルと実績ファイルは別のファイルです）。各レベルとパートのベスト死亡数とタイム、解放済みのアビリティを編集できます。ゲームに通貨はありません。アップグレード、剣、収集品はツリーに残ります。先にゲームを終了してください。
+
+Least deaths
+= 最少死亡数
+
+Time this run
+= 今回のタイム

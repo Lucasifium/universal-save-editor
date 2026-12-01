@@ -32850,3 +32850,22 @@ Visited the island
 
 save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
 = AppData\LocalLow\sokpop\Stacklands 中的 save_0.sav。当前一局的月数、任务和难度选项，以及计数器。桌面上的卡牌（一枚硬币是一张金币卡）、已发现的卡牌和成就在“树”中。请先关闭游戏。
+
+# Ghostrunner
+Can select
+= 可选择
+
+Deaths this run
+= 本次死亡次数
+
+Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree). Checked on a public save, not yet tried in the game
+= 游戏界面：Ghostrunner.sav 中每个关卡和章节的最少死亡次数与最佳用时，以及已解锁的能力（Unreal 存档；游戏没有货币，因此升级、剑和收集品在“树”中）。已在公开存档上检查，尚未在游戏中试过
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> 中的 Ghostrunner.sav（旁边的设置和成就文件是独立的）。每个关卡和章节的最少死亡次数与最佳用时，以及已解锁的能力。游戏没有货币。升级、剑和收集品在“树”中。请先关闭游戏。
+
+Least deaths
+= 最少死亡次数
+
+Time this run
+= 本次用时

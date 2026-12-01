@@ -177,6 +177,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Generation Zero", "shooter"),
     ("Gestalt: Steam & Cinder", "action"),
     ("Ghost of Tsushima Director's Cut", "action"),
+    ("Ghostrunner", "action"),
     ("Gladiator Guild Manager", "simulation"),
     ("God of War (2018)", "action"),
     ("God of War Ragnarök", "action"),

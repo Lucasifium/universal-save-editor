@@ -32800,3 +32800,22 @@ Visited the island
 
 save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
 = AppData\LocalLow\sokpop\Stacklands의 save_0.sav입니다. 현재 진행의 달, 퀘스트, 난이도 옵션과 카운터를 편집합니다. 판 위의 카드(동전은 금 카드 한 장), 발견한 카드, 업적은 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+
+# Ghostrunner
+Can select
+= 선택 가능
+
+Deaths this run
+= 이번 플레이 사망 횟수
+
+Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree). Checked on a public save, not yet tried in the game
+= 게임 화면: Ghostrunner.sav의 각 레벨과 파트의 최소 사망 횟수와 최고 기록, 해금된 능력(Unreal 세이브이며, 게임에 화폐가 없어 업그레이드, 검, 수집품은 트리에 남아 있습니다). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID>의 Ghostrunner.sav입니다(옆의 설정 및 업적 파일은 별개입니다). 각 레벨과 파트의 최소 사망 횟수와 최고 기록, 해금된 능력을 편집합니다. 게임에는 화폐가 없습니다. 업그레이드, 검, 수집품은 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+
+Least deaths
+= 최소 사망 횟수
+
+Time this run
+= 이번 플레이 시간

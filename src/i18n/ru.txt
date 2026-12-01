@@ -32800,3 +32800,22 @@ Visited the island
 
 save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
 = save_0.sav из AppData\LocalLow\sokpop\Stacklands. Луна, задания и параметры сложности текущего забега, а также счётчики. Карты на столе (монета — это одна золотая карта), найденные карты и достижения остаются в Дереве. Сначала закройте игру.
+
+# Ghostrunner
+Can select
+= Можно выбрать
+
+Deaths this run
+= Смертей в этом прохождении
+
+Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree). Checked on a public save, not yet tried in the game
+= Экран игры: лучшее число смертей и время каждого уровня и части, а также открытые способности из Ghostrunner.sav (сохранение Unreal; в игре нет валюты, поэтому улучшения, мечи и коллекционные предметы остаются в Дереве). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
+= Ghostrunner.sav из %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<Steam ID> (файлы настроек и достижений рядом — отдельные). Лучшее число смертей и время каждого уровня и части, а также открытые способности. В игре нет валюты. Улучшения, мечи и коллекционные предметы остаются в Дереве. Сначала закройте игру.
+
+Least deaths
+= Наименьшее число смертей
+
+Time this run
+= Время в этом прохождении

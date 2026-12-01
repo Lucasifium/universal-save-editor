@@ -32806,3 +32806,22 @@ Visited the island
 
 save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
 = save_0.sav dans AppData\LocalLow\sokpop\Stacklands. La lune, les quêtes et les options de difficulté de la partie en cours, et les compteurs. Les cartes du plateau (une pièce est une carte d'or), les cartes trouvées et les succès restent dans l'Arbre. Fermez d'abord le jeu.
+
+# Ghostrunner
+Can select
+= Sélectionnable
+
+Deaths this run
+= Morts dans cette partie
+
+Game screen: the best deaths and times of every level and part, and which abilities are unlocked, from Ghostrunner.sav (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree). Checked on a public save, not yet tried in the game
+= Écran de jeu : les meilleurs nombres de morts et temps de chaque niveau et partie, et les capacités débloquées, de Ghostrunner.sav (une sauvegarde Unreal ; le jeu n'a pas de monnaie, donc les améliorations, les épées et les objets à collectionner restent dans l'Arbre). Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+Ghostrunner.sav from %LOCALAPPDATA%\\Ghostrunner\\Saved\\SaveGames\\<Steam id> (the settings and achievements files beside it are separate). The best deaths and times of each level and part, and which abilities are unlocked. The game has no currency. Upgrades, swords and collectibles stay in the Tree. Close the game first.
+= Ghostrunner.sav dans %LOCALAPPDATA%\Ghostrunner\Saved\SaveGames\<ID Steam> (les fichiers de réglages et de succès à côté sont séparés). Les meilleurs nombres de morts et temps de chaque niveau et partie, et les capacités débloquées. Le jeu n'a pas de monnaie. Les améliorations, les épées et les objets à collectionner restent dans l'Arbre. Fermez d'abord le jeu.
+
+Least deaths
+= Moins de morts
+
+Time this run
+= Temps de cette partie
