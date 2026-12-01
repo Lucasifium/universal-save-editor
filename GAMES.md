@@ -98,7 +98,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (43)</summary>
+<summary><strong>D</strong> (44)</summary>
 
 | Game | Screen |
 |---|---|
@@ -124,6 +124,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Destroy All Humans! (2020) | Crypto's DNA, the currency for weapon, saucer and ability upgrades. Checked on a public save, not yet tried in the game |
 | Deus Ex (2000) | JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Not yet tried in the game |
 | Deus Ex: Mankind Divided | *Adam*: credits, Praxis kits, crafting parts (with a **Max crafting materials** button) and each ammo stack, with total experience and progress to the next Praxis kit shown (checked on real saves and in the game; close the game and turn Steam Cloud off for it first, or Steam may bring the old save back) |
+| Devil May Cry 5 | *Orbs*: red and gold orbs of `data000.bin`; the save is decrypted with the game's key and its checksum made again on save (checked on a public save, not yet tried in the game; the game has online features, so edit offline) |
 | Devil May Cry HD Collection (Devil May Cry 1) | *Slots*: red, yellow and blue orbs and play time of each used slot of the Devil May Cry 1 save `dmc1.sav` (checked on a public save, not yet tried in the game; Devil May Cry 2 and 3 saves open as hex) |
 | Diablo II, Diablo II: Resurrected | *Character*: level, experience, gold and stash gold; the four attributes, stat and skill points; life, mana and stamina (base values); points in every skill; *Waypoints*: every waypoint in Normal, Nightmare and Hell, with an open-all button |
 | Disco Elysium | *Detective*: money, level, experience, skill points to spend, health and morale, the four attributes and all 24 skills from a `.ntwtf.zip` save (the zip is repacked with its other files kept). checked on public saves, not yet tried in the game |

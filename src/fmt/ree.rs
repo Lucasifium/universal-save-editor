@@ -66,6 +66,8 @@ const STRUCT: i32 = 0x10;
 const CLASS: i32 = 0x11;
 /// Not a type in the file: a 16-byte "hidden" number (see `hidden_number`).
 const HIDDEN: i32 = -0x48;
+/// Byte arrays longer than this are shown as a size, not value by value.
+const BIG_BYTES: usize = 4096;
 
 /// An editable number in the file: where, its type and its size in bytes.
 #[derive(Clone, Copy, Debug)]
@@ -207,6 +209,13 @@ impl Reader<'_> {
         }
         if classes && self.d.get(self.pos..self.pos + 4) == Some(&[0xEE, 0xFF, 0xEE, 0xFF][..]) {
             self.pos += 4 + 4 * len;
+        }
+        // Big byte arrays (pictures: Devil May Cry 5 keeps 24 stickers of 512 KB) stay as they are
+        // in the file; one editable value per byte would take gigabytes.
+        if !classes && size == 1 && !matches!(member, STRING | STRUCT | ARRAY | CLASS) && len > BIG_BYTES {
+            self.take(len)?;
+            self.align(4);
+            return Ok(Value::String(format!("<{len} bytes of data>")));
         }
         let mut out = Vec::with_capacity(len.min(4096));
         for i in 0..len {

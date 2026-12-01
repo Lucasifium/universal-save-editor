@@ -238,6 +238,8 @@ mod tests {
         U32(u32),
         /// A 16-byte value (a GUID), aligned to 16 from the file start.
         Guid([u8; 16]),
+        /// An array of this many zero bytes (type 4, unsigned 8-bit).
+        Bytes(usize),
         Object(Vec<(&'static str, Node)>),
         Objects(Vec<Vec<(&'static str, Node)>>),
     }
@@ -261,6 +263,17 @@ mod tests {
                         d.push(0);
                     }
                     d.extend(g);
+                }
+                Node::Bytes(n) => {
+                    p(d, u32::MAX);
+                    p(d, 4);
+                    p(d, 1);
+                    p(d, *n as u32);
+                    p(d, 0);
+                    d.resize(d.len() + n, 0);
+                    while d.len() % 4 != 0 {
+                        d.push(0);
+                    }
                 }
                 Node::Object(o) => {
                     p(d, 0x11);
@@ -400,6 +413,25 @@ mod tests {
             )],
         );
         check_screen(&file, "Resident Evil Village (system data)", "/#e1d997cd/SystemSaveList/4/CP", 45_000, 120_000);
+    }
+
+    #[test]
+    fn dmc5_screen() {
+        use Node::*;
+        let file = synthetic(
+            4,
+            0x0511_4cb5,
+            &[("Data", Bytes(10)), ("RedOrbCount", U32(52_000)), ("Data", Bytes(5000)), ("GoldOrbCount", U32(3))],
+        );
+        check_screen(&file, "Devil May Cry 5", "/#05114cb5/GoldOrbCount", 3, 10);
+        check_screen(&file, "Devil May Cry 5", "/#05114cb5/RedOrbCount", 52_000, 999_999);
+        // A picture-sized byte array is kept whole instead of one value per byte.
+        let crate::formats::Content::Tree(doc) = crate::formats::decode_with(&file, &Default::default()).content else {
+            panic!()
+        };
+        let root = &doc.view["#05114cb5"];
+        assert_eq!(root["Data"].as_array().map(Vec::len), Some(10));
+        assert_eq!(root.as_object().unwrap().values().filter(|v| *v == "<5000 bytes of data>").count(), 1);
     }
 
     /// Research aid: AUTOSTRONG_SAVE (a real save) decrypts, parses and encrypts back byte for byte.

@@ -32641,3 +32641,13 @@ data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\11
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
 = Steam\userdata\<account>\1196590\remote\win64_save의 data00-1.bin: 엑스트라 콘텐츠 상점의 CP와 클리어 횟수(모든 슬롯 공용). 게임 키로 열리고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+# Devil May Cry 5
+Gold orbs
+= 골드 오브
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\601150\remote\win64_save 의 data000.bin. 세이브 자체의 키로 열고 저장할 때 체크섬을 다시 만듭니다. 만든 계정에 묶인 채로 남습니다. 레드 오브와 골드 오브. 이 게임에는 온라인 기능(상점에서 파는 오브, 블러디 팰리스 순위)이 있습니다. 오프라인에서 편집하고 편집한 세이브는 그 기능에 쓰지 마세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= 게임 화면: 레드 오브와 골드 오브. 세이브는 게임의 키로 복호화되고 저장할 때 체크섬을 다시 만듭니다. 오프라인에서 편집하세요(게임에 온라인 기능이 있습니다). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음

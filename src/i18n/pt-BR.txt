@@ -32607,3 +32607,13 @@ data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\11
 
 data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
 = data00-1.bin em Steam\userdata\<account>\1196590\remote\win64_save: os CP da loja de conteúdo extra e o número de zeradas, comuns a todos os slots. A chave do jogo o abre e o checksum é refeito ao salvar. Verificado em saves públicos, ainda não testado no jogo. Feche o jogo antes e desative o Steam Cloud para ele.
+
+# Devil May Cry 5
+Gold orbs
+= Orbes dourados
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin em Steam\userdata\<account>\601150\remote\win64_save. A própria chave do save o abre e sua soma de verificação é refeita ao salvar; ele continua ligado à conta que o criou. Orbes vermelhos e dourados. O jogo tem recursos online (orbes vendidos na loja, rankings do Bloody Palace): edite offline e mantenha saves editados longe deles. Verificado em um save público, ainda não testado no jogo. Feche o jogo e desative o Steam Cloud para ele antes.
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= Tela do jogo: orbes vermelhos e dourados. O save é descriptografado com a chave do jogo e sua soma de verificação refeita ao salvar; edite offline (o jogo tem recursos online). Verificado em um save público, ainda não testado no jogo

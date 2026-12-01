@@ -106,6 +106,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Deus Ex (2000)", "action"),
     ("Deus Ex: Human Revolution", "action"),
     ("Deus Ex: Mankind Divided", "action"),
+    ("Devil May Cry 5", "action"),
     ("Devil May Cry HD Collection (Devil May Cry 1)", "action"),
     ("Diablo II (Lord of Destruction 1.10+)", "rpg"),
     ("Diablo II: Resurrected", "rpg"),
