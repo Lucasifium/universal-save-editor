@@ -131,7 +131,7 @@ impl App {
         let open = if list.iter().any(|s| s.title == self.game_section) { self.game_section.clone() } else { list.first().map(|s| s.title.clone()).unwrap_or_default() };
         // Some(Some(title)): that section; Some(None): Advanced.
         let mut pick: Option<Option<String>> = None;
-        let mut tab = |ui: &mut egui::Ui, title: &str, selected: bool, edited: bool, tip: &str| -> bool {
+        let tab = |ui: &mut egui::Ui, title: &str, selected: bool, edited: bool, tip: &str| -> bool {
             let mut r = ui.selectable_label(selected, title);
             if edited {
                 ui.painter().circle_filled(r.rect.right_top() + egui::vec2(-3.0, 4.0), 3.0, theme::MODIFIED);

@@ -231,6 +231,7 @@ fn player(d: &[u8]) -> Option<Player> {
     Some(Player { gold: 0, health: 4, mana: 8, age: 12, child_age: 13, spell: 14, class: 15, item: 16, trait_a: 17, trait_b: 18, name: name.to_string(), after_name: after, len_front: front_end })
 }
 
+#[cfg(test)]
 pub fn looks_player(d: &[u8]) -> bool {
     player(d).is_some()
 }
@@ -250,6 +251,7 @@ fn manor_ok(d: &[u8]) -> bool {
     (0..32).all(|i| i32_at(d, 140 + i * 4).is_some_and(|v| (0..=1000).contains(&v)))
 }
 
+#[cfg(test)]
 pub fn looks_manor(d: &[u8]) -> bool {
     manor_ok(d)
 }

@@ -27460,8 +27460,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton 的游戏界面：credits、技能点、生物电能量、各身体部位的生命值、弹药、医疗包及其他物品数量、技能和增强等级（游戏中未记录的数值无法设置）。编辑尚未在游戏中测试
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= 以个人资料版本 33 至 37 保存的角色的游戏界面：生命值、耐力、技能、物品堆叠（金币即 Coins）、品质和耐久度，会重新写入 SHA-512，并带有“制作材料拉满”按钮，可将你携带的木材、石头、矿石、金属、兽皮及其他普通材料补满至堆叠上限，Boss 掉落物、召唤物品和钥匙碎片则不受影响；更新的角色以只读方式打开。尚未在游戏中测试
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= 以个人资料版本 33 至 47（包括当前游戏版本） 保存的角色的游戏界面：生命值、耐力、技能、物品堆叠（金币即 Coins）、品质和耐久度，会重新写入 SHA-512，并带有“制作材料拉满”按钮，可将你携带的木材、石头、矿石、金属、兽皮及其他普通材料补满至堆叠上限，Boss 掉落物、召唤物品和钥匙碎片则不受影响；结构无法识别的角色以只读方式打开。尚未在游戏中测试
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao 花园文件的游戏界面：每只 Chao 的等级和各项属性（游泳、飞行、跑步、力量、体力、幸运、智力）的点数；花园的校验和会重新写入。主存档（rings、emblems）暂不支持编辑。已在公开存档上检查，尚未在游戏中测试
@@ -36115,3 +36115,285 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = 位于 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位队员的等级和总经验。其他属性不会根据等级重新计算。请先关闭游戏。
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= 游戏界面：SF_SAVE_GAME<n>.sav 中的格林姆、名称、游戏时间、已完成任务和航行距离（游戏的 Odin Serializer 数据；数字和文本就地修改，物品保留在树中）。已在公开存档上检查，尚未在游戏中试过
+
+Glims
+= 格林姆
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav（SF_SAVE_GAME_BACKUP<n>.sav 是游戏的备份）
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer 中的 SF_SAVE_GAME<n>.sav（旁边的 SF_SAVE_GAME_BACKUP<n>.sav 是游戏自带的备份）。你的格林姆、名称、游戏时间和已完成任务。物品、灵魂和船的其余部分存放在游戏的物品哈希和嵌套数据块中，因此以只读方式保留在树中。请先关闭游戏。
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg（旁边的 .hsg.meta 是单独的文件）
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> 中的 <name>.hsg（包着游戏二进制数据的 gzip 文件；旁边的 .hsg.meta 是单独的文件）。你的现金、需求、幸福度和日期。企业、员工、物品和技能保留在树中。请先关闭游戏。
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= 游戏界面：.hsg 存档中的金钱、精力、饥饿、幸福度和日期（包着游戏 Odin Serializer 数据的 gzip；改动的数字就地修改，文件会重新压缩）。已在公开的抢先体验存档上检查，尚未在游戏中试过
+
+# BALL x PIT
+Elevator level
+= 电梯等级
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= 游戏界面：meta1.yankai 中农场的金钱、大米、木材和石头，日期，以及每个角色的等级、经验和解锁（游戏的 Odin Serializer 数据；只重写你改动的数字）。已在公开的 1.301 版存档上检查，尚未在游戏中试过
+
+Homestead
+= 农场
+
+Rice
+= 大米
+
+War room level
+= 作战室等级
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai（meta1_backup.yankai 是游戏的第二份副本）
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT 中的 meta1.yankai（meta1_backup.yankai 是游戏的第二份副本；如果游戏加载的是它，请把两个文件改成一样）。农场的资源、日期，以及每个角色的等级和经验。格式会随更新而变化，编辑器读不了的文件会保持原样。请先关闭游戏。
+
+# Dakar Desert Rally
+Dakar Points
+= 达喀尔点数
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> 中的 DakarDR<name>Slot.sav。你的达喀尔点数、等级和经验。生涯栏位（车辆、车队、零件、赛段成绩）很大，保留在树中。存档超过 20 MB，需要足够的可用内存才能以树的形式打开。请先关闭游戏。
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= 游戏界面：DakarDRSave1Slot.sav 中的达喀尔点数、玩家等级和经验（虚幻引擎存档；生涯栏位保留在树中，20 MB 的文件需要足够的可用内存才能以树的形式打开）。已在公开存档上检查，尚未在游戏中试过
+
+Player name
+= 玩家名称
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= 战役已解锁
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= 游戏界面：WWE2KBATTLEGROUNDS.sav 中列出的每位摔跤手的战役是否已解锁（虚幻引擎存档；已解锁的摔跤手、服装和场馆列表保留在树中，游戏没有货币）。已在公开存档上检查，尚未在游戏中试过
+
+Offline wrestlers
+= 离线摔跤手
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames 中的 WWE2KBATTLEGROUNDS.sav。存档中列出的每位摔跤手的战役是否已解锁。已解锁的内容游戏以列表保存（摔跤手、服装、场馆、强化道具），且游戏没有货币，因此保留在树中。请先关闭游戏。
+
+Wrestlers
+= 摔跤手
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 请先关闭模拟器。游戏的校验和会在保存时重新计算；此界面未显示的内容保持不变。
+
+Frog Coins
+= 青蛙硬币
+
+Flower points
+= 花朵点数
+
+Flower points (max)
+= 花朵点数(最大)
+
+Magic Attack
+= 魔法攻击
+
+Magic Defense
+= 魔法防御
+
+Slot 1 party
+= 存档位 1：队伍
+
+Slot 2 party
+= 存档位 2：队伍
+
+Slot 3 party
+= 存档位 3：队伍
+
+Slot 4 party
+= 槽位4：队伍
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNES 模拟器的 .srm / .sav 存档。每个已用存档位：硬币、青蛙硬币、花朵点数、星之碎片，以及每位队员的等级、经验、HP 和属性。
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= 游戏界面：每个已用存档位的硬币、青蛙硬币、花朵点数、星之碎片，以及每位队员的等级、经验、HP 和属性。已在公开存档上检查，尚未在游戏中试过
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= 闪耀精灵
+
+Star Power
+= 星之力
+
+Star Power (max)
+= 星之力(最大)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= GameCube 的 .gci 存档(139,328 字节)。每个已用存档位：硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力。
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力；存档位的两个校验和会重新计算。已在公开存档上检查，尚未在游戏中试过
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBA 模拟器的 .sav 存档。每个已用存档位：等级、经验、金币、HP、MP 和四项属性；等级和金币也会写入存档预览。
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的等级、经验、金币、HP、MP 和四项属性(等级和金币同时写入预览)。已在公开存档上检查，尚未在游戏中试过
+
+# Advance Wars
+COs
+= 指挥官
+
+Battle maps
+= 战斗地图
+
+Special maps
+= 特殊地图
+
+Vs. maps
+= 对战地图
+
+Pre-deployed maps
+= 预部署地图
+
+3-player maps
+= 3人地图
+
+4-player maps
+= 4人地图
+
+War Room maps
+= 作战室地图
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBA 模拟器的 .sav 存档。最新存档的硬币和点数、已解锁的指挥官以及已解锁的战斗地图组。
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= 游戏界面：最新存档的硬币和点数、已解锁的指挥官和战斗地图组；扇区的校验和会重新计算。已在公开存档上检查，尚未在游戏中试过
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= 力量／魔力
+
+Slot 1 units
+= 存档位 1：单位
+
+Slot 2 units
+= 存档位 2：单位
+
+Slot 3 units
+= 存档位 3：单位
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= GBA 模拟器的 .sav 存档。每个已用存档位：资金，以及每个单位的等级、经验、最大 HP 和属性。中断存档带有单位的独立副本，要看到修改请重新开始该章节。
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= 游戏界面：每个已用存档位的资金，以及每个单位的等级、经验、最大 HP、力量／魔力、技巧、速度、幸运、防御和魔防；存档位的校验和会重新计算。已在公开存档上检查，尚未在游戏中试过
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= 莫古利点数
+
+Attack Points
+= 攻击点数
+
+Dark Points
+= 黑暗点数
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBA 模拟器的 .sav 存档(Kingdom Hearts: Chain of Memories)。每个已用存档位：等级、经验、HP，以及索拉的 CP 和莫古利点数，或里库的攻击点数和黑暗点数；等级也会写入存档预览。
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的等级、经验、HP，索拉的 CP 和莫古利点数，里库的攻击点数和黑暗点数。每个已编辑存档位的校验会重新生成；卡片和物品保持不变。已在公开存档上检查，尚未在游戏中试过
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= 奥术卡牌
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= 卡牌阶级为 0 到 3（超过 III 阶，游戏会把存档标记为作弊）。只列出存档中已有的卡牌。
+
+Chambers cleared
+= 通关房间数
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= 装备各纪念品时通关的房间数；游戏据此计算其阶级。
+
+Fish caught
+= 已钓到的鱼
+
+Gift points with each character; the game works the relationship rank out from them.
+= 与每个角色的礼物点数；游戏据此计算关系阶级。
+
+Highest rank
+= 最高阶级
+
+Keepsake
+= 纪念品
+
+Keepsakes
+= 纪念品
+
+Received
+= 已获得
+
+Relationships
+= 关系
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 当数值超过游戏自身的上限时，游戏会永久把存档标记为作弊，因此这些输入框停在游戏检查的上限处。
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 誓约阶级为 0 到各誓约的最高阶级。只列出存档中已有的誓约。
+
+Vows
+= 誓约
+

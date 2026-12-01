@@ -426,7 +426,7 @@ fn readable_on(c: Color32, dark: bool, v: &egui::Visuals) -> Color32 {
 pub fn mark_selected(ui: &egui::Ui, r: &egui::Response, selected: bool) {
     if selected {
         let y = r.rect.bottom() - 1.0;
-        ui.painter().hline(r.rect.x_range(), y, egui::Stroke::new(2.0, ui.visuals().strong_text_color()));
+        ui.painter().hline(r.rect.x_range(), y, egui::Stroke::new(2.0_f32, ui.visuals().strong_text_color()));
     }
 }
 

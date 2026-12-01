@@ -7,7 +7,7 @@ use std::io;
 use std::path::Path;
 
 #[cfg(not(target_arch = "wasm32"))]
-pub use std::fs::{copy, read, read_to_string, remove_file, write};
+pub use std::fs::{read, read_to_string, remove_file, write};
 
 #[cfg(not(target_arch = "wasm32"))]
 pub fn exists(p: &Path) -> bool {
