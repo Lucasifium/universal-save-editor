@@ -1362,11 +1362,58 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 // ------------------------------------------------------------------ Cyberpunk 2077
 
 pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
+    use crate::fmt::cyberpunk::{AMMO, COMPONENTS, CONSUMABLES, OTHER, QUEST};
     let accent = Color32::from_rgb(230, 210, 40);
     hero(ui, accent, "Cyberpunk 2077", "V", |ui| {
         cx.tile(ui, "Eurodollars", "/V/Eurodollars", accent);
+        if cx.get("/Stash/Eurodollars").is_some() {
+            cx.tile(ui, "Eurodollars in the stash", "/Stash/Eurodollars", accent);
+        }
     });
-    ui.weak(tr("The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know."));
+    let groups = [COMPONENTS, AMMO, CONSUMABLES, OTHER, QUEST];
+    let owners: Vec<String> = ["V", "Stash"]
+        .into_iter()
+        .filter(|o| groups.iter().any(|g| matches!(cx.get(&join(&join("", o), g)), Some(Value::Object(m)) if !m.is_empty())))
+        .map(String::from)
+        .collect();
+    if owners.is_empty() {
+        ui.weak(tr("V's inventory has no stackable items in this save. Other values: use Value search with a number you know."));
+        return;
+    }
+    panel(ui, "Inventory", |ui| {
+        let labels: Vec<String> = owners.iter().map(|o| if o == "V" { tr("V's inventory").to_string() } else { tr("Stash").to_string() }).collect();
+        let o = if owners.len() > 1 { tabs(ui, "cp_owner", &labels) } else { 0 };
+        let base = join("", &owners[o]);
+        let present: Vec<String> = groups
+            .iter()
+            .filter(|g| matches!(cx.get(&join(&base, g)), Some(Value::Object(m)) if !m.is_empty()))
+            .map(|g| g.to_string())
+            .collect();
+        if present.is_empty() {
+            ui.weak(tr("No stackable items here."));
+            return;
+        }
+        let t = tabs(ui, &format!("cp_group{o}"), &present);
+        let list = join(&base, &present[t]);
+        let q = filter_box(ui, "cp_items_q", tr("item name"));
+        let mut rows: Vec<(String, String)> = match cx.get(&list) {
+            Some(Value::Object(m)) => m.keys().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&list, k))).collect(),
+            _ => vec![],
+        };
+        rows.sort_by_key(|(k, _)| k.to_lowercase());
+        egui::ScrollArea::vertical().show_list(ui, ("cp_items_s", o, t), 380.0, |ui| value_rows(ui, cx, &format!("cp_it{o}_{t}"), &rows));
+        match present[t].as_str() {
+            COMPONENTS => super::crafting::offer(super::Game::Cyberpunk, ui, cx),
+            AMMO => {
+                ui.weak(tr("V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo."));
+            }
+            QUEST => {
+                ui.weak(tr("Shown only: the story checks for these, so their counts aren't changed."));
+            }
+            _ => {}
+        }
+        ui.weak(tr("Each item's count. Only items V already has are listed; items without a known name are shown by their game id."));
+    });
 }
 
 // ------------------------------------------------------------------ Kenshi

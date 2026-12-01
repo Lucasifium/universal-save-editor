@@ -10976,9 +10976,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = Son tarih oyun dakikasıyla sayılır: bir gün 1.080'dir, yani 3.240 tam üç gündür.
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= V'nin kendi envanterindeki eddie'ler. Bu kayıttaki her şey Hex görünümünde: bildiğiniz bir sayıyla Değer arama'yı kullanın.
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = Gelişim menüsünde harcadığınız beş deneyim türü, kaydın tuttuğu sırayla.
 
@@ -29876,9 +29873,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Bu karakter Starbound'un erken erişim sürümünden (1.0 öncesi) geliyor; oyun yüklerken onu dönüştürür ve ekran yalnızca o eski düzenin sahip olduğunu gösterir.
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V'nin euro dolarları, oyuncunun kendi envanterinden. Diğer değerler: bildiğiniz bir sayıyla Değer arama'yı kullanın.
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = Değişkenler Lua adlarının hash'iyle adlandırılır; Oyuncu ekranının kullandığı birkaçının adı vardır. \n         Kaydın MD5'i ve şifrelemesi kaydederken yeniden yapılır. Önce Steam Cloud'u kapatın ve yalnızca yedek kopyayı değil, oyunun okuduğu dosyayı (PC sürümü için 311340\remote içinde) düzenleyin.
 
@@ -32935,3 +32929,37 @@ Droughts (days)
 Badtides (days)
 = Kötü gelgitler (gün)
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= Üretim bileşenleri
+
+Other items
+= Diğer eşyalar
+
+Quest items
+= Görev eşyaları
+
+V's inventory
+= V'nin envanteri
+
+Eurodollars in the stash
+= Depodaki eurodolarlar
+
+No stackable items here.
+= Burada yığılabilen eşya yok.
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= Bu kayıtta V'nin envanterinde yığılabilen eşya yok. Diğer değerler: bildiğiniz bir sayıyla Değer aramasını kullanın.
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= V en fazla 1.000 tabanca ve ağır mermisi, 200 pompalı tüfek ve 100 keskin nişancı mermisi taşır.
+
+Shown only: the story checks for these, so their counts aren't changed.
+= Yalnızca gösterilir: hikâye bunları kontrol eder, bu yüzden sayıları değiştirilmez.
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= Her eşyanın sayısı. Yalnızca V'de zaten olan eşyalar listelenir; adı bilinmeyen eşyalar oyun kimliğiyle gösterilir.
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V'nin eurodolarları ve V'nin envanterinde ve depoda yığılabilen her eşya (üretim bileşenleri, mermi, tüketilebilirler ve geri kalanı). Diğer değerler: bildiğiniz bir sayıyla Değer aramasını kullanın.

@@ -11069,9 +11069,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = 期限はゲーム内の分で数えます。1日は1,080なので、3,240で丸3日です。
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= Vのインベントリ内のエディです。このセーブの他の内容はHexビューにあります。分かっている数値で値検索を使ってください。
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = 成長メニューで使う5種類の経験値です。セーブに保存されている順に並んでいます。
 
@@ -29960,9 +29957,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = このキャラクターは Starbound の早期アクセス版（1.0より前）のものです。ゲームは読み込み時に変換し、画面にはその古いレイアウトにある内容だけが表示されます。
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V のユーロダラー（プレイヤー自身のインベントリから）。その他の値は、分かっている数値で「値の検索」を使ってください。
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = 変数は Lua 名のハッシュで名付けられており、プレイヤー画面で使われる少数のものには名前が付いています。\nセーブの MD5 と暗号化は保存時にやり直されます。先に Steam Cloud をオフにし、バックアップコピーだけでなく、ゲームが読むファイル（PC 版では 311340\\remote 内）を編集してください。
 
@@ -33012,3 +33006,37 @@ Droughts (days)
 Badtides (days)
 = バッドタイド（日数）
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= クラフト用部品
+
+Other items
+= その他のアイテム
+
+Quest items
+= クエストアイテム
+
+V's inventory
+= Vの所持品
+
+Eurodollars in the stash
+= スタッシュ内のエディー
+
+No stackable items here.
+= ここにはスタックできるアイテムがありません。
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= このセーブのVの所持品には、スタックできるアイテムがありません。その他の値：知っている数値で値の検索を使ってください。
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= Vが持てるのは、ハンドガン弾とヘビー弾が最大1,000、ショットガン弾が200、スナイパー弾が100です。
+
+Shown only: the story checks for these, so their counts aren't changed.
+= 表示のみ：ストーリーがこれらを確認するため、個数は変更しません。
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= 各アイテムの個数。Vがすでに持っているアイテムだけが表示されます。名前が不明なアイテムはゲーム内IDで表示されます。
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vのエディーと、Vの所持品とスタッシュにあるスタックできるすべてのアイテム（クラフト用部品、弾薬、消耗品など）。その他の値：知っている数値で値の検索を使ってください。

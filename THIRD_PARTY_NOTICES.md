@@ -6,6 +6,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
+| [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
 | [PKHeX (Pokémon Generation IV–IX save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |

@@ -94,7 +94,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cult of the Lamb | *Cult*: the Lamb's level, XP, hearts and fervour; cult faith, level, shrine and doctrine levels; the inventory and storage by item name, with a **Max crafting materials** button that fills lumber, stone, bones, grass, planks, stone blocks, gold nuggets and bars, crystal shards, spider silk and shells to 999 (an estimate), leaving coins, food, seeds, gifts, necklaces and boss items alone (checked on a public sample save, not yet tried in the game) |
 | Cuphead | *Inkwell Isle*: coins and deaths for both players, Djimmi's wishes, expert mode, the filters, Boatman and the other unlocks (checked on a public sample save, not yet tried in the game) |
 | Cyberdimension Neptunia: 4 Goddesses Online | Money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game |
-| Cyberpunk 2077 | *V*: eurodollars, from V's own inventory (found through the save's section table; the table's position is updated when the save is repacked) |
+| Cyberpunk 2077 | V's eurodollars and every item that stacks in V's inventory and the stash, by name: crafting components (item, upgrade and quickhack, every tier) with a Max crafting materials button (9,999 each, an estimate as the game states no limit), ammo (up to the game's carry limits), consumables and grenades, and other stackable items; quest items are shown only (found through the save's section table; the table's position is updated when the save is repacked). Checked on public saves, not yet tried in the game |
 
 </details>
 

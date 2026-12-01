@@ -10976,9 +10976,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = Срок отсчитывается во внутриигровых минутах: в сутках их 1 080, так что 3 240 — это полные трое суток.
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= Eddies в собственном инвентаре V. Всё остальное в этом сохранении находится в просмотре Hex: используйте Поиск значения с известным вам числом.
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = Пять видов опыта, которые вы тратите в меню Growth, в том порядке, в каком их хранит сохранение.
 
@@ -29876,9 +29873,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Этот персонаж взят из версии Starbound с ранним доступом (до 1.0); игра преобразует его при загрузке, а на экране показано только то, что есть в старой структуре.
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= Евродоллары V из собственного инвентаря игрока. Другие значения: используйте поиск значений с известным вам числом.
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = Переменные названы по хешу их имени в Lua; несколько переменных, которые использует экран игрока, названы по-человечески. \n         MD5 и шифрование сохранения переделываются при сохранении. Сначала отключите Steam Cloud и редактируйте файл, который читает игра (в 311340\remote для версии для ПК), а не только резервную копию.
 
@@ -32935,3 +32929,37 @@ Droughts (days)
 Badtides (days)
 = Плохие приливы (дни)
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= Компоненты для создания
+
+Other items
+= Другие предметы
+
+Quest items
+= Сюжетные предметы
+
+V's inventory
+= Инвентарь Ви
+
+Eurodollars in the stash
+= Евродоллары в тайнике
+
+No stackable items here.
+= Здесь нет складываемых предметов.
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= В этом сохранении в инвентаре Ви нет складываемых предметов. Другие значения: воспользуйтесь поиском значения по известному вам числу.
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= Ви носит не больше 1000 патронов для пистолетов и тяжёлых, 200 для дробовиков и 100 снайперских.
+
+Shown only: the story checks for these, so their counts aren't changed.
+= Только для просмотра: сюжет проверяет эти предметы, поэтому их количество не меняется.
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= Количество каждого предмета. Показаны только предметы, которые у Ви уже есть; предметы без известного названия показаны по игровому идентификатору.
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Евродоллары Ви и все складываемые предметы (компоненты для создания, патроны, расходники и остальное) в инвентаре Ви и в тайнике. Другие значения: воспользуйтесь поиском значения по известному вам числу.

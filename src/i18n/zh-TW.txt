@@ -11045,9 +11045,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = 期限以遊戲內分鐘計算：一天為 1,080，因此 3,240 即整整三天。
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= V 自己背包中的 eddies。此存檔的其他內容都在 Hex 檢視中：請用已知數字進行數值搜尋。
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = 在成長選單中消耗的五種經驗，按存檔儲存的順序排列。
 
@@ -29927,9 +29924,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = 此角色來自 Starbound 的搶先體驗版本（1.0 之前）；遊戲載入時會轉換它，畫面只顯示舊版結構所包含的內容。
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V 的歐元，來自玩家自己的物品欄。其他數值：請用「數值搜尋」輸入你已知的數字。
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = 變數以其 Lua 名稱的雜湊命名；玩家畫面用到的少數變數有名稱。\n         儲存時會重做存檔的 MD5 和加密。請先關閉 Steam Cloud，並編輯遊戲讀取的檔案（PC 版在 311340\\remote 中），而不只是備份副本。
 
@@ -32986,3 +32980,37 @@ Droughts (days)
 Badtides (days)
 = 惡潮（天）
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= 製作組件
+
+Other items
+= 其他物品
+
+Quest items
+= 任務物品
+
+V's inventory
+= V 的物品欄
+
+Eurodollars in the stash
+= 儲物箱中的歐元
+
+No stackable items here.
+= 這裡沒有可堆疊的物品。
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= 此存檔中 V 的物品欄沒有可堆疊的物品。其他數值：請用你知道的數字進行數值搜尋。
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= V 最多攜帶 1,000 發手槍彈和重型彈藥、200 發霰彈和 100 發狙擊彈。
+
+Shown only: the story checks for these, so their counts aren't changed.
+= 僅顯示：劇情會檢查這些物品，因此不會變更其數量。
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= 每件物品的數量。只列出 V 已有的物品；名稱未知的物品以遊戲內 ID 顯示。
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V 的歐元，以及 V 的物品欄和儲物箱中所有可堆疊的物品（製作組件、彈藥、消耗品等）。其他數值：請用你知道的數字進行數值搜尋。

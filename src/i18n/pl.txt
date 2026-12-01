@@ -10976,9 +10976,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = Termin liczy minuty w grze: doba to 1080, więc 3240 to pełne trzy dni.
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= Eddies w ekwipunku V. Wszystko inne w tym zapisie znajdziesz w widoku Hex: użyj wyszukiwania wartości z liczbą, którą znasz.
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = Pięć rodzajów doświadczenia wydawanych w menu Rozwój, w kolejności, w jakiej zapis je przechowuje.
 
@@ -29876,9 +29873,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Ta postać pochodzi z wersji Starbound we wczesnym dostępie (przed 1.0); gra konwertuje ją przy wczytywaniu, a ekran pokazuje tylko to, co ma ten starszy układ.
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= Eurodolary V z własnego ekwipunku gracza. Inne wartości: użyj Wyszukiwania wartości z liczbą, którą znasz.
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = Zmienne są nazwane haszem ich nazwy w Lua; nieliczne używane przez ekran Gracz mają nazwy. \n         MD5 i szyfrowanie zapisu są wykonywane ponownie przy zapisie. Najpierw wyłącz Steam Cloud i edytuj plik, który czyta gra (w 311340\remote dla wersji PC), a nie tylko kopię zapasową.
 
@@ -32935,3 +32929,37 @@ Droughts (days)
 Badtides (days)
 = Złe przypływy (dni)
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= Komponenty rzemieślnicze
+
+Other items
+= Inne przedmioty
+
+Quest items
+= Przedmioty fabularne
+
+V's inventory
+= Ekwipunek V
+
+Eurodollars in the stash
+= Eurodolary w schowku
+
+No stackable items here.
+= Brak tu przedmiotów, które się kumulują.
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= Ekwipunek V nie ma w tym zapisie przedmiotów, które się kumulują. Inne wartości: użyj wyszukiwania wartości z liczbą, którą znasz.
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= V nosi najwyżej 1000 amunicji do pistoletów i ciężkiej, 200 do strzelb i 100 snajperskiej.
+
+Shown only: the story checks for these, so their counts aren't changed.
+= Tylko do podglądu: fabuła sprawdza te przedmioty, więc ich liczby nie są zmieniane.
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= Liczba każdego przedmiotu. Widać tylko przedmioty, które V już ma; te bez znanej nazwy pokazano z ich identyfikatorem w grze.
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Eurodolary V i każdy przedmiot, który się kumuluje (komponenty rzemieślnicze, amunicja, przedmioty użytkowe i reszta) w ekwipunku V i w schowku. Inne wartości: użyj wyszukiwania wartości z liczbą, którą znasz.

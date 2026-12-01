@@ -10979,9 +10979,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = Die Frist zählt Spielminuten: Ein Tag hat 1.080, also sind 3.240 die vollen drei Tage.
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= Die Eddies in V's eigenem Inventar. Alles andere in diesem Spielstand finden Sie in der Hex-Ansicht: Nutzen Sie die Wertesuche mit einer Zahl, die Sie kennen.
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = Die fünf Erfahrungsarten, die Sie im Wachstumsmenü ausgeben, in der Reihenfolge, in der der Spielstand sie speichert.
 
@@ -29882,9 +29879,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Dieser Charakter stammt aus einer Early-Access-Version von Starbound (vor 1.0); das Spiel konvertiert ihn beim Laden, und der Bildschirm zeigt nur, was dieses ältere Layout enthält.
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V's Eurodollar, aus dem eigenen Inventar des Spielers. Andere Werte: die Wertsuche mit einer bekannten Zahl nutzen.
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = Variablen werden nach dem Hash ihres Lua-Namens benannt; die wenigen, die der Spielerbildschirm nutzt, haben Namen. \n         MD5 und Verschlüsselung des Spielstands werden beim Speichern neu erstellt. Zuerst Steam Cloud ausschalten und die Datei bearbeiten, die das Spiel liest (in 311340\\remote bei der PC-Version), nicht nur die Sicherungskopie.
 
@@ -32934,3 +32928,37 @@ Droughts (days)
 Badtides (days)
 = Schlechtfluten (Tage)
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= Herstellungskomponenten
+
+Other items
+= Andere Gegenstände
+
+Quest items
+= Questgegenstände
+
+V's inventory
+= Vs Inventar
+
+Eurodollars in the stash
+= Eurodollar im Lager
+
+No stackable items here.
+= Hier gibt es keine stapelbaren Gegenstände.
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= Vs Inventar enthält in diesem Spielstand keine stapelbaren Gegenstände. Andere Werte: Nutzen Sie die Wertesuche mit einer Zahl, die Sie kennen.
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= V trägt höchstens 1.000 Pistolen- und schwere Munition, 200 Schrot- und 100 Scharfschützenmunition.
+
+Shown only: the story checks for these, so their counts aren't changed.
+= Nur angezeigt: Die Story prüft auf diese Gegenstände, daher werden ihre Anzahlen nicht geändert.
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= Die Anzahl jedes Gegenstands. Aufgeführt sind nur Gegenstände, die V bereits hat; Gegenstände ohne bekannten Namen erscheinen mit ihrer Spiel-ID.
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vs Eurodollar und jeder stapelbare Gegenstand (Herstellungskomponenten, Munition, Verbrauchsgüter und der Rest) in Vs Inventar und im Lager. Andere Werte: Nutzen Sie die Wertesuche mit einer Zahl, die Sie kennen.
