@@ -36150,6 +36150,243 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav in %LOCALAPPDATA%\Mana\Saved\SaveGames. I Lucre e livello ed esperienza totale di ogni membro del gruppo. Le altre statistiche non vengono ricalcolate dal livello. Chiudere prima il gioco.
 
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Schermata di gioco: Glims, nome, tempo di gioco, missioni completate e distanza percorsa da SF_SAVE_GAME<n>.sav (i dati Odin Serializer del gioco; numeri e testo vengono modificati sul posto, gli oggetti restano nell'Albero). Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Glims
+= Glims
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav è il backup del gioco)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav da AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav accanto è il backup del gioco). I tuoi Glims, nome, tempo di gioco e missioni completate. Oggetti, spiriti e il resto della barca sono negli hash degli oggetti e nei blocchi annidati del gioco, quindi restano nell'Albero in sola lettura. Chiudi prima il gioco.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (il .hsg.meta accanto è separato)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg da AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> (un file gzip attorno ai dati binari del gioco; il .hsg.meta accanto è separato). I tuoi soldi, i bisogni, la felicità e il giorno. Attività, dipendenti, oggetti e abilità restano nell'Albero. Chiudi prima il gioco.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Schermata di gioco: soldi, energia, fame, felicità e giorno da un salvataggio .hsg (gzip attorno ai dati Odin Serializer del gioco; i numeri che cambi vengono modificati sul posto e il file viene ricompresso). Verificato su un salvataggio pubblico in accesso anticipato, non ancora provato nel gioco
+
+# BALL x PIT
+Elevator level
+= Livello dell'ascensore
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Schermata di gioco: soldi, riso, legno e pietra della tenuta, il giorno, e livello, esperienza e sblocco di ogni personaggio da meta1.yankai (i dati Odin Serializer del gioco; vengono riscritti solo i numeri che cambi). Verificato su un salvataggio pubblico della versione 1.301, non ancora provato nel gioco
+
+Homestead
+= Tenuta
+
+Rice
+= Riso
+
+War room level
+= Livello della sala di guerra
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai è la seconda copia del gioco)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai da AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai è la seconda copia del gioco; modifica entrambi allo stesso modo se il gioco carica quello). Le risorse della tua tenuta, il giorno, e livello ed esperienza di ogni personaggio. Il formato cambia tra gli aggiornamenti; un file che l'editor non sa leggere viene lasciato com'è. Chiudi prima il gioco.
+
+# Dakar Desert Rally
+Dakar Points
+= Punti Dakar
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav da %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. I tuoi Punti Dakar, livello ed esperienza. Gli slot di carriera (veicoli, squadre, pezzi, risultati delle tappe) sono grandi e restano nell'Albero. Il salvataggio supera i 20 MB e serve molta memoria libera per aprirlo come albero. Chiudi prima il gioco.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Schermata di gioco: Punti Dakar, livello del giocatore ed esperienza da DakarDRSave1Slot.sav (un salvataggio Unreal; gli slot di carriera restano nell'Albero e il file da 20 MB richiede molta memoria libera per aprirsi come albero). Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Player name
+= Nome del giocatore
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Campagna sbloccata
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Schermata di gioco: se la campagna è sbloccata per ogni wrestler elencato nel salvataggio, da WWE2KBATTLEGROUNDS.sav (un salvataggio Unreal; le liste di wrestler, outfit e arene sbloccati restano nell'Albero e il gioco non ha valuta). Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Offline wrestlers
+= Wrestler offline
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav da %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames. Se la campagna è sbloccata per ogni wrestler elencato nel salvataggio. Ciò che è sbloccato il gioco lo tiene in liste (wrestler, outfit, arene, potenziamenti) e non ha valuta, quindi restano nell'Albero. Chiudi prima il gioco.
+
+Wrestlers
+= Wrestler
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Chiudi prima l'emulatore. Le somme di controllo del gioco vengono ricalcolate al salvataggio; ciò che questa schermata non mostra resta invariato.
+
+Frog Coins
+= Monete rana
+
+Flower points
+= Punti fiore
+
+Flower points (max)
+= Punti fiore (max)
+
+Magic Attack
+= Attacco magico
+
+Magic Defense
+= Difesa magica
+
+Slot 1 party
+= Slot 1: Squadra
+
+Slot 2 party
+= Slot 2: Squadra
+
+Slot 3 party
+= Slot 3: Squadra
+
+Slot 4 party
+= Slot 4: Squadra
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Un salvataggio .srm / .sav di un emulatore SNES. Per ogni slot in uso: monete, monete rana, punti fiore e Pezzi di Stella, più livello, esperienza, PV e statistiche di ogni membro del gruppo.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Schermata di gioco: per ogni slot in uso monete, monete rana, punti fiore e Pezzi di Stella, più livello, esperienza, PV e statistiche di ogni membro del gruppo. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Stelle splendenti
+
+Star Power
+= Potere stellare
+
+Star Power (max)
+= Potere stellare (max)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Un salvataggio .gci di GameCube (139.328 byte). Per ogni slot in uso: monete, stelle splendenti, Pezzi di Stella, livello di Mario, Punti Stella, PV, PF, PB e potere stellare.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Schermata di gioco: per ogni slot in uso monete, stelle splendenti, Pezzi di Stella, livello di Mario, Punti Stella, PV, PF, PB e potere stellare; le due somme di controllo dello slot vengono ricalcolate. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= Un salvataggio .sav di un emulatore GBA. Per ogni slot in uso: livello, esperienza, oro, PV, PM e le quattro statistiche; livello e oro vengono scritti anche nell'anteprima del salvataggio.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= Schermata di gioco: per ogni slot in uso livello, esperienza, oro, PV, PM e le quattro statistiche (livello e oro anche nell'anteprima). Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# Advance Wars
+COs
+= CO
+
+Battle maps
+= Mappe di battaglia
+
+Special maps
+= Mappe speciali
+
+Vs. maps
+= Mappe Vs.
+
+Pre-deployed maps
+= Mappe pre-schierate
+
+3-player maps
+= Mappe per 3 giocatori
+
+4-player maps
+= Mappe per 4 giocatori
+
+War Room maps
+= Mappe della War Room
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Un salvataggio .sav di un emulatore GBA. Monete e punti del salvataggio più recente, i CO sbloccati e i gruppi di mappe di battaglia sbloccati.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Schermata di gioco: monete e punti del salvataggio più recente, CO e gruppi di mappe di battaglia sbloccati; la somma di controllo del settore viene ricalcolata. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Forza / Magia
+
+Slot 1 units
+= Slot 1: Unità
+
+Slot 2 units
+= Slot 2: Unità
+
+Slot 3 units
+= Slot 3: Unità
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Un salvataggio .sav di un emulatore GBA. Per ogni slot in uso: i fondi e livello, esperienza, PV massimi e statistiche di ogni unità. Un capitolo sospeso conserva una propria copia delle unità: riavvia il capitolo per vedere le modifiche.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Schermata di gioco: per ogni slot in uso i fondi e livello, esperienza, PV massimi, forza / magia, abilità, velocità, fortuna, difesa e resistenza di ogni unità; la somma di controllo dello slot viene ricalcolata. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Punti Mogu
+
+Attack Points
+= Punti attacco
+
+Dark Points
+= Punti oscurità
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Un salvataggio .sav di un emulatore GBA (Kingdom Hearts: Chain of Memories). Per ogni slot in uso: livello, esperienza, PV e, per Sora, i CP e i punti Mogu, oppure per Riku i punti attacco e oscurità; il livello viene scritto anche nell'anteprima del salvataggio.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Schermata di gioco: per ogni slot in uso livello, esperienza, PV, i CP e i punti Mogu di Sora, i punti attacco e oscurità di Riku. I controlli di ogni slot modificato vengono rifatti; carte e oggetti restano invariati. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
 # src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
 Arcana

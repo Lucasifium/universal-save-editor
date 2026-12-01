@@ -36150,6 +36150,243 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames의 SDAT<nn>.sav. Lucre와 각 파티원의 레벨 및 총 경험치. 다른 능력치는 레벨에 맞춰 다시 계산되지 않습니다. 먼저 게임을 종료하십시오.
 
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= 게임 화면: SF_SAVE_GAME<n>.sav의 글림, 이름, 플레이 시간, 완료한 의뢰, 이동 거리 (게임의 Odin Serializer 데이터이며, 숫자와 텍스트는 제자리에서 바뀌고 아이템은 트리에 남습니다). 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Glims
+= 글림
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav는 게임의 백업입니다)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer의 SF_SAVE_GAME<n>.sav (옆의 SF_SAVE_GAME_BACKUP<n>.sav는 게임 자체 백업입니다). 글림, 이름, 플레이 시간, 완료한 의뢰. 아이템, 영혼, 배의 나머지는 게임의 아이템 해시와 중첩 블록에 들어 있어 트리에서 읽기 전용으로 남습니다. 먼저 게임을 닫으세요.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (옆의 .hsg.meta는 별도 파일입니다)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id>의 <name>.hsg (게임의 바이너리 데이터를 감싼 gzip 파일이며, 옆의 .hsg.meta는 별도 파일입니다). 돈, 욕구, 행복도, 날짜. 사업체, 직원, 아이템, 스킬은 트리에 남습니다. 먼저 게임을 닫으세요.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= 게임 화면: .hsg 저장 파일의 돈, 에너지, 배고픔, 행복도, 날짜 (게임의 Odin Serializer 데이터를 감싼 gzip이며, 바꾼 숫자는 제자리에서 바뀌고 파일은 다시 압축됩니다). 공개된 앞서 해보기 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+# BALL x PIT
+Elevator level
+= 엘리베이터 레벨
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= 게임 화면: meta1.yankai의 농장 돈, 쌀, 나무, 돌, 날짜, 각 캐릭터의 레벨, 경험치, 해금 (게임의 Odin Serializer 데이터이며, 바꾼 숫자만 다시 기록됩니다). 공개된 1.301 버전 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Homestead
+= 농장
+
+Rice
+= 쌀
+
+War room level
+= 작전실 레벨
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai는 게임의 두 번째 사본입니다)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT의 meta1.yankai (meta1_backup.yankai는 게임의 두 번째 사본이며, 게임이 그것을 불러오면 둘 다 똑같이 수정하세요). 농장 자원, 날짜, 각 캐릭터의 레벨과 경험치. 형식은 업데이트마다 바뀌며, 편집기가 읽을 수 없는 파일은 그대로 둡니다. 먼저 게임을 닫으세요.
+
+# Dakar Desert Rally
+Dakar Points
+= 다카르 포인트
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>의 DakarDR<name>Slot.sav. 다카르 포인트, 레벨, 경험치. 커리어 슬롯(차량, 팀, 부품, 스테이지 결과)은 크기 때문에 트리에 남습니다. 저장 파일이 20MB가 넘어 트리로 열려면 여유 메모리가 충분해야 합니다. 먼저 게임을 닫으세요.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= 게임 화면: DakarDRSave1Slot.sav의 다카르 포인트, 플레이어 레벨, 경험치 (언리얼 저장 파일이며, 커리어 슬롯은 트리에 남고 20MB 파일을 트리로 열려면 여유 메모리가 충분해야 합니다). 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Player name
+= 플레이어 이름
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= 캠페인 해금
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= 게임 화면: WWE2KBATTLEGROUNDS.sav에 나열된 각 레슬러의 캠페인 해금 여부 (언리얼 저장 파일이며, 해금된 레슬러, 의상, 경기장 목록은 트리에 남고 게임에는 화폐가 없습니다). 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Offline wrestlers
+= 오프라인 레슬러
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames의 WWE2KBATTLEGROUNDS.sav. 저장 파일에 나열된 각 레슬러의 캠페인 해금 여부. 게임은 해금 내용을 목록(레슬러, 의상, 경기장, 파워업)으로 보관하며 화폐가 없으므로 트리에 남습니다. 먼저 게임을 닫으세요.
+
+Wrestlers
+= 레슬러
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 먼저 에뮬레이터를 닫으세요. 게임의 체크섬은 저장할 때 다시 계산되며, 이 화면에 표시되지 않는 부분은 그대로 유지됩니다.
+
+Frog Coins
+= 개구리 코인
+
+Flower points
+= 플라워 포인트
+
+Flower points (max)
+= 플라워 포인트 (최대)
+
+Magic Attack
+= 마법 공격
+
+Magic Defense
+= 마법 방어
+
+Slot 1 party
+= 슬롯 1: 파티
+
+Slot 2 party
+= 슬롯 2: 파티
+
+Slot 3 party
+= 슬롯 3: 파티
+
+Slot 4 party
+= 슬롯 4: 파티
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNES 에뮬레이터의 .srm / .sav 세이브입니다. 사용 중인 슬롯마다 코인, 개구리 코인, 플라워 포인트, Star Pieces, 각 파티원의 레벨, 경험치, HP, 능력치를 다룹니다.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 코인, 개구리 코인, 플라워 포인트, Star Pieces, 각 파티원의 레벨, 경험치, HP, 능력치. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= 샤인 스프라이트
+
+Star Power
+= 스타 파워
+
+Star Power (max)
+= 스타 파워 (최대)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= 게임큐브 .gci 세이브(139,328바이트)입니다. 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워를 다룹니다.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워. 슬롯의 체크섬 두 개가 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종을 다루며, 레벨과 골드는 세이브 미리보기에도 기록됩니다.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종(레벨과 골드는 미리보기에도 반영). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Advance Wars
+COs
+= CO
+
+Battle maps
+= 배틀 맵
+
+Special maps
+= 스페셜 맵
+
+Vs. maps
+= 대전 맵
+
+Pre-deployed maps
+= 사전 배치 맵
+
+3-player maps
+= 3인용 맵
+
+4-player maps
+= 4인용 맵
+
+War Room maps
+= 작전실 맵
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBA 에뮬레이터의 .sav 세이브입니다. 가장 최근 세이브의 코인과 포인트, 해금된 CO, 해금된 배틀 맵 그룹을 다룹니다.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹. 섹터의 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= 힘 / 마력
+
+Slot 1 units
+= 슬롯 1: 유닛
+
+Slot 2 units
+= 슬롯 2: 유닛
+
+Slot 3 units
+= 슬롯 3: 유닛
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 능력치를 다룹니다. 중단 저장은 유닛의 사본을 따로 가지므로, 변경을 보려면 챕터를 다시 시작하세요.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 힘 / 마력, 기술, 속도, 행운, 수비, 마방. 슬롯의 체크가 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= 모그리 포인트
+
+Attack Points
+= 공격 포인트
+
+Dark Points
+= 다크 포인트
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBA 에뮬레이터의 .sav 세이브(킹덤 하츠 체인 오브 메모리즈)입니다. 사용 중인 슬롯마다 레벨, 경험치, HP, 소라의 CP와 모그리 포인트 또는 리쿠의 공격 포인트와 다크 포인트를 다룹니다. 레벨은 세이브 미리보기에도 기록됩니다.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, HP, 소라의 CP와 모그리 포인트, 리쿠의 공격 포인트와 다크 포인트. 편집한 슬롯의 체크는 다시 계산되며 카드와 아이템은 그대로 둡니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 # src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
 Arcana
