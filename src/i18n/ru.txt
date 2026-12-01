@@ -32673,3 +32673,22 @@ Game screen: credits, level, experience and skill points of the auto save, and c
 cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
 = cc.save из %LOCALAPPDATA%\CrossCode (шифрование каждого слота снимается и накладывается снова за вас; слоты, которые вы не меняете, сохраняют свои байты). Кредиты, уровень, опыт и очки навыков автосохранения, с которого продолжается игра, а также кредиты, уровень и опыт каждого слота. Сначала закройте игру.
 
+# Rain World screen
+Current slugcat
+= Текущий слизнекот
+
+Karma (0 to 9)
+= Карма (от 0 до 9)
+
+Karma cap (0 to 9)
+= Предел кармы (от 0 до 9)
+
+Karma flower (0 or 1)
+= Цветок кармы (0 или 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= Экран игры: цикл, еда, карма, предел кармы и цветок кармы кампании каждого слизнекота; солёная контрольная сумма сохранения пересчитывается, а файл сохраняет свой размер. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= sav из %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Цикл, еда, карма, предел кармы и цветок кармы кампании каждого слизнекота; контрольная сумма пересчитывается. Меняется только основная копия (резервная копия в том же файле сохраняет старые значения). Сначала закройте игру.
+

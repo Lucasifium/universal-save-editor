@@ -32750,3 +32750,22 @@ Game screen: credits, level, experience and skill points of the auto save, and c
 cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
 = %LOCALAPPDATA%\CrossCode の cc.save(各セーブスロットの暗号化は自動で解除して掛け直します。変更しないスロットは元のバイトのままです)。ゲームが続きから始めるオートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。先にゲームを閉じてください。
 
+# Rain World screen
+Current slugcat
+= 現在のスラグキャット
+
+Karma (0 to 9)
+= カルマ(0〜9)
+
+Karma cap (0 to 9)
+= カルマ上限(0〜9)
+
+Karma flower (0 or 1)
+= カルマの花(0か1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= ゲーム画面: 各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのソルト付きチェックサムは作り直され、ファイルのサイズは変わりません。公開セーブで確認済み、ゲーム内では未確認
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのチェックサムは作り直されます。変更されるのはメインのコピーだけです(同じファイル内のバックアップは古い値のままです)。先にゲームを閉じてください。
+

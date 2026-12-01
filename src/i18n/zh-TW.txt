@@ -32724,3 +32724,22 @@ Game screen: credits, level, experience and skill points of the auto save, and c
 cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
 = %LOCALAPPDATA%\CrossCode 中的 cc.save（每個存檔槽的加密會自動解除並重新加上；你不改動的存檔槽保留原有位元組）。遊戲繼續時所用自動存檔的信用點、等級、經驗和技能點，以及每個存檔槽的信用點、等級和經驗。請先關閉遊戲。
 
+# Rain World screen
+Current slugcat
+= 目前蛞蝓貓
+
+Karma (0 to 9)
+= 業力（0 到 9）
+
+Karma cap (0 to 9)
+= 業力上限（0 到 9）
+
+Karma flower (0 or 1)
+= 業力之花（0 或 1）
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= 遊戲畫面：每隻蛞蝓貓戰役的輪迴、食物、業力、業力上限和業力之花；存檔的加鹽校驗和會重新計算，檔案大小保持不變。已用公開存檔檢查，尚未在遊戲中測試
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 中的 sav。每隻蛞蝓貓戰役的輪迴、食物、業力、業力上限和業力之花；存檔的校驗和會重新計算。只修改主副本（同一檔案中的備份副本保留舊值）。請先關閉遊戲。
+

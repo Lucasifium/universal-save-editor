@@ -32679,3 +32679,22 @@ Game screen: credits, level, experience and skill points of the auto save, and c
 cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
 = cc.save dans %LOCALAPPDATA%\CrossCode (le chiffrement de chaque emplacement est retiré puis remis pour vous ; les emplacements que vous ne modifiez pas gardent leurs octets). Crédits, niveau, expérience et points de compétence de la sauvegarde automatique depuis laquelle le jeu reprend, et crédits, niveau et expérience de chaque emplacement. Fermez le jeu avant.
 
+# Rain World screen
+Current slugcat
+= Slugcat actuel
+
+Karma (0 to 9)
+= Karma (0 à 9)
+
+Karma cap (0 to 9)
+= Plafond de karma (0 à 9)
+
+Karma flower (0 or 1)
+= Fleur de karma (0 ou 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= Écran du jeu : le cycle, la nourriture, le karma, le plafond de karma et la fleur de karma de la campagne de chaque slugcat ; la somme de contrôle salée de la sauvegarde est recalculée et le fichier garde sa taille. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= sav dans %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Le cycle, la nourriture, le karma, le plafond de karma et la fleur de karma de la campagne de chaque slugcat ; la somme de contrôle est recalculée. Seule la copie principale change (la copie de secours du même fichier garde les anciennes valeurs). Fermez le jeu avant.
+

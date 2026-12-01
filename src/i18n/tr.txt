@@ -32673,3 +32673,22 @@ Game screen: credits, level, experience and skill points of the auto save, and c
 cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
 = %LOCALAPPDATA%\CrossCode içindeki cc.save (her kayıt yuvasının şifrelemesi sizin için açılır ve yeniden uygulanır; değiştirmediğiniz yuvalar baytlarını korur). Oyunun devam ettiği otomatik kaydın kredileri, seviyesi, deneyimi ve yetenek puanları ile her kayıt yuvasının kredileri, seviyesi ve deneyimi. Önce oyunu kapatın.
 
+# Rain World screen
+Current slugcat
+= Geçerli slugcat
+
+Karma (0 to 9)
+= Karma (0-9)
+
+Karma cap (0 to 9)
+= Karma sınırı (0-9)
+
+Karma flower (0 or 1)
+= Karma çiçeği (0 veya 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= Oyun ekranı: her slugcat kampanyasının döngüsü, yiyeceği, karması, karma sınırı ve karma çiçeği; kaydın tuzlu sağlama toplamı yeniden hesaplanır ve dosya boyutunu korur. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World içindeki sav. Her slugcat kampanyasının döngüsü, yiyeceği, karması, karma sınırı ve karma çiçeği; kaydın sağlama toplamı yeniden hesaplanır. Yalnızca ana kopya değişir (aynı dosyadaki yedek kopya eski değerleri korur). Önce oyunu kapatın.
+

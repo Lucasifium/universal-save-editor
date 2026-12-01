@@ -68,6 +68,7 @@ pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
 pub mod crosscode;
+pub mod rainworld;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
@@ -379,6 +380,11 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if rainworld::looks(d) {
+        if let Ok(t) = rainworld::parse(d) {
+            return Some(t);
+        }
+    }
     if witcher2::looks(d) {
         if let Ok(t) = witcher2::parse(d) {
             return Some(t);

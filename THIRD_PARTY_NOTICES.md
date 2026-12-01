@@ -10632,6 +10632,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [GD-Save-Tools (Geometry Dash save layers: XOR 11, base64, gzip)](https://github.com/Wyliemaster/GD-Save-Tools) | Wyliemaster | MIT; layout facts used, code written fresh |
 | [gmdkit (Geometry Dash plist tags and the GS_value statistic numbers)](https://github.com/UHDanke/gmdkit) | HDanke | MIT; facts used, code written fresh |
 | [cc_save_crypto (CrossCode save slot encryption: prefix, passphrase, OpenSSL key derivation)](https://github.com/CCDirectLink/cc_save_crypto) | C2DL | MIT; code reimplemented |
+| [rain-world-save-editor (Rain World save checksum and its salt)](https://github.com/rostok/rain-world-save-editor) | rostok | MIT; salt and layout facts used, code written fresh |
 
 ## Metal Gear Solid V save variable names
 

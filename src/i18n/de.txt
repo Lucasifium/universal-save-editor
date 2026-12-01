@@ -32672,3 +32672,22 @@ Game screen: credits, level, experience and skill points of the auto save, and c
 cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
 = cc.save aus %LOCALAPPDATA%\CrossCode (die Verschlüsselung jedes Speicherplatzes wird für dich entfernt und wiederhergestellt; Plätze, die du nicht änderst, behalten ihre Bytes). Credits, Stufe, Erfahrung und Fertigkeitspunkte des automatischen Spielstands, mit dem das Spiel weitermacht, sowie Credits, Stufe und Erfahrung jedes Speicherplatzes. Spiel vorher schließen.
 
+# Rain World screen
+Current slugcat
+= Aktuelle Slugcat
+
+Karma (0 to 9)
+= Karma (0 bis 9)
+
+Karma cap (0 to 9)
+= Karma-Obergrenze (0 bis 9)
+
+Karma flower (0 or 1)
+= Karmablume (0 oder 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Zyklus, Nahrung, Karma, Karma-Obergrenze und Karmablume der Kampagne jeder Slugcat; die gesalzene Prüfsumme des Spielstands wird neu berechnet und die Datei behält ihre Größe. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= sav aus %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Zyklus, Nahrung, Karma, Karma-Obergrenze und Karmablume der Kampagne jeder Slugcat; die Prüfsumme des Spielstands wird neu berechnet. Nur die Hauptkopie wird geändert (die Sicherungskopie in derselben Datei behält die alten Werte). Spiel vorher schließen.
+

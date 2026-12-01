@@ -32673,3 +32673,22 @@ Game screen: credits, level, experience and skill points of the auto save, and c
 cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
 = cc.save da %LOCALAPPDATA%\CrossCode (la cifratura di ogni slot viene tolta e rimessa per te; gli slot che non cambi conservano i loro byte). Crediti, livello, esperienza e punti abilità del salvataggio automatico da cui il gioco riprende, e crediti, livello ed esperienza di ogni slot. Chiudi prima il gioco.
 
+# Rain World screen
+Current slugcat
+= Slugcat attuale
+
+Karma (0 to 9)
+= Karma (da 0 a 9)
+
+Karma cap (0 to 9)
+= Limite karma (da 0 a 9)
+
+Karma flower (0 or 1)
+= Fiore del karma (0 o 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= Schermata del gioco: ciclo, cibo, karma, limite karma e fiore del karma della campagna di ogni slugcat; il checksum con sale del salvataggio viene rifatto e il file mantiene la sua dimensione. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= sav da %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Ciclo, cibo, karma, limite karma e fiore del karma della campagna di ogni slugcat; il checksum viene rifatto. Cambia solo la copia principale (la copia di riserva nello stesso file mantiene i vecchi valori). Chiudi prima il gioco.
+

@@ -351,6 +351,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Quasimorph", "roguelike"),
     ("R.E.P.O.", "shooter"),
     ("Raft", "survival"),
+    ("Rain World", "survival"),
     ("Ready or Not", "shooter"),
     ("Red Dead Redemption", "action"),
     ("Red Dead Redemption 2", "action"),
