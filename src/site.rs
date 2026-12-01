@@ -70,6 +70,7 @@ fn search_name(name: &str) -> String {
     match n {
         "Terraria" if name.contains("worlds") => "Terraria world".into(),
         "Terraria" => "Terraria character".into(),
+        "ICARUS" if name.contains("account") => "ICARUS account".into(),
         _ => n.to_string(),
     }
 }

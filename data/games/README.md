@@ -34,6 +34,7 @@ path = "/Stash"                     # pointer of the array or object holding the
 shape = "array"                     # array | map | records
 id_key = "ItemId"                   # array: the key naming each item
 qty_keys = ["Count"]                # array: the count's key, then keys of copies kept equal to it
+# empty = ["0"]                     # array: ids that mark an unused slot (fixed-size boxes); not shown
 # records: qty_key = "Count"        # an object of records keyed by id
 # map: nothing more (an object of name: count)
 names = [                           # [id, name]; ids without a name show as "Item <id>"
@@ -60,7 +61,11 @@ cols = [["Level", "/Level"]]        # editable columns: [heading, pointer inside
 
 Pointers are JSON pointers into the decoded save (`/a/b/0/c`). Two extra steps help with
 shapes that change order between saves: `/@123` selects the array entry whose `_Hash` is 123
-(RE Engine saves), and `/=name` selects the entry whose `key` is `name`.
+(RE Engine saves), and `/=name` selects the entry whose `key` is `name`. `/**/name` finds the
+first object at any depth (depth first, in file order) that holds `name` and steps into it, for
+saves that keep their parts in lists whose order and nesting change (RE Engine managers);
+`/**/?name/other` stops at that object and takes its `other` instead, to reach a field whose
+own name also appears elsewhere.
 
 ### Rules
 

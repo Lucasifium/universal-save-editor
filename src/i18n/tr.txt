@@ -27310,12 +27310,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Sizin için şifresi çözülür (AES, kaydın MD5 değeri yeniden hesaplanarak) ve slot, bölüm ve oynama süresi gösterilerek açılır; değerleri Değer arama ile düzenleyin. Gerçek bir kayıtta henüz denenmedi
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi; düzenlemeler oyunda henüz denenmedi); her değer Ağaç'ta
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (katman test dosyalarında denetlendi; henüz hiçbir gerçek kayıt denenmedi); değerler Ağaç'ta
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (katman, Monster Hunter Rise'ın kullandığıyla aynıdır; gerçek bir kayıtta henüz denenmedi); değerler Ağaç'ta
 
@@ -33215,6 +33209,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Oyun ekranı: bir oyuncu .ttp dosyasından oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (yalnızca ilerleme bloğu okunup yerinde değiştirilir, dosyanın geri kalanı olduğu gibi kalır). 1.0 ile 2.x sürümlerinin herkese açık oyuncu dosyalarında denetlendi, oyunda henüz denenmedi
 
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin, konum: Steam\userdata\<account>\2246340\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile her avcının eşya sandığındaki eşyalar. Avcı rütbesi oyun yüklenirken puanlardan belirlenir. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Item box: hunter 1
+= Eşya sandığı: avcı 1
+
+Item box: hunter 2
+= Eşya sandığı: avcı 2
+
+Item box: hunter 3
+= Eşya sandığı: avcı 3
+
+Hunters
+= Avcılar
+
+Guild Points
+= Lonca puanı
+
+Hunter Rank points
+= Avcı rütbesi puanı
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (her biri bir avcı), konum: Steam\userdata\<account>\1446780\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları ve eşya sandığı. Görev ilerlemenin açtığından yüksek bir rütbeyi oyun yüklerken yeniden düşürür. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Kamura Points
+= Kamura puanı
+
+Ranks
+= Rütbeler
+
+Hunter Rank
+= Avcı rütbesi
+
+Master Rank
+= Usta rütbesi
+
+Master Rank points
+= Usta rütbesi puanı
+
+Anomaly Research level
+= Anomali araştırma seviyesi
+
+Anomaly Research points
+= Anomali araştırma puanı
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (otomatik kayıt) veya data0NNSlot.bin, konum: Steam\userdata\<account>\2050650\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Peseta, spinel ve evrak çantasındaki eşyaların sayısı. Silahlar listelenmez. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Pesetas
+= Peseta
+
+Spinels
+= Spinel
+
+Attaché case
+= Evrak çantası
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (son kayıt) veya data001Slot.bin (han kaydı), konum: Steam\userdata\<account>\2054970\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Altın ve yarık kristalleri. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= Oyun ekranı: altın ve yarık kristalleri. Steam hesabınla çözülür (normal ve sıkıştırılmış kayıtlar) ve kaydederken yeniden şifrelenir. Oyunun alan adlarından yapıldı; denetlemek için henüz herkese açık kayıt yok, oyunda henüz denenmedi
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Oyun ekranı: zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları ve adlarıyla eşya sandığı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir; 2023 güncellemesinden önceki şifresiz kayıtlar da açılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= Oyun ekranı: her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile adlarıyla her avcının eşya sandığı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir şablon kayıtta denetlendi, oyunda henüz denenmedi
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Oyun ekranı: peseta, spinel ve evrak çantasındaki eşyaların sayısı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi). Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
 = %USERPROFILE%\Documents\Xenonauts (klasör başlatıcıdan değiştirilebilir)
@@ -35643,6 +35710,99 @@ Each item's count. Only items V already has are listed; items without a known na
 V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
 = V'nin eurodolarları ve V'nin envanterinde ve depoda yığılabilen her eşya (üretim bileşenleri, mermi, tüketilebilirler ve geri kalanı). Diğer değerler: bildiğiniz bir sayıyla Değer aramasını kullanın.
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games içindeki <kayıt>.csav. Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta zaten bulunan yoldaşların yetenek puanları, Rook'un sahip olduğu para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye (seviyeyle birlikte değiştirin). Sayılar ve anahtarlar yerinde düzenlenir; metinler ve kimlikler salt okunurdur, geri kalan her şey Ağaç'tadır. Bulut kayıtları (EA uygulaması, Steam) eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Yoldaş yetenek puanları
+
+Currencies and materials
+= Para birimleri ve malzemeler
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Harding
+= Harding
+
+Level shown in the save list
+= Kayıt listesinde gösterilen seviye
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her karakterin Murk ve Sig miktarı ile kalıntı sayısı. Şifreli kayıt açılır ve sağlama toplamları yeniden yazılır. Düzenlenmiş kayıtlar çevrim içi hesabın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oyun için düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Murks
+= Murk
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> içindeki NR0000.sl2. Kayıttaki her karakterin Murk ve Sig miktarı; kalıntı sayısı gösterilir. Düzenlenmiş değerler veya eşyalar çevrim içi oynarsanız hesabınızın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oynadığınız kayıtları düzenleyin ve sonrasında da çevrim dışı oynayın. Kalıntılar, kaplar ve kaydın geri kalanı olduğu gibi kalır. Önce oyunu kapatın.
+
+Sigs
+= Sig
+
+# Phantom Blade Zero
+Dust
+= Toz
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Oyun ekranı: dosyadaki her kaydın tozu, kalan günleri ve Ruh Gölgesi. Şifreli yuvalar açılır ve yeniden mühürlenir; Oodle ile paketlenmiş yuvalar oyunun kurduğu kopyaya ihtiyaç duyar. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam kütüphanesi>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID> içindeki PBZSaveGame.sav. Dosyadaki her kaydın (otomatik ve elle kayıtlar) tozu, kalan günleri ve Ruh Gölgesi. Oyun çoğu kaydı Oodle ile paketler: düzenleyici, oyunun bu bilgisayara kurduğu kopyayı kendiliğinden bulup kullanır. Silahlar, eşyalar ve geri kalanı Ağaç'ta kalır. Steam Cloud eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Remaining days
+= Kalan günler
+
+Spirit Shadow
+= Ruh Gölgesi
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_Player.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Seviye, seviye ilerlemesi, kazanılan ve harcanan nitelik puanları ile taşınan altın ve Gecenin Közleri. Hâlâ 0 olan bir nitelik kayıtta yoktur ve burada yükseltilemez. Harcanmamış puanlar, kazanılanlardan harcananlar çıkarılarak bulunur. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir (yeni bir Saving.sav yazar). Yetenek puanları kahramanın _Data_PlayerLocal.sav dosyasındadır. Önce oyunu kapatın.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_PlayerLocal.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Henüz harcanmamış yetenek puanları; her ustalığa ve yeteneğe verilen puanlar Ağaç'tadır. Kahramanın hiç sahip olmadığı bir puan türü kayıtta yoktur ve burada yükseltilemez. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir. Seviye ve nitelikler kahramanın _Data_Player.sav dosyasındadır. Önce oyunu kapatın.
+
+Active skill points
+= Aktif yetenek puanları
+
+Attribute points earned
+= Kazanılan nitelik puanları
+
+Attribute points spent
+= Harcanan nitelik puanları
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Oyun ekranları: seviye, seviye ilerlemesi, nitelik puanları ile taşınan altın ve Gecenin Közleri (_Data_Player.sav) ve harcanacak yetenek puanları (_Data_PlayerLocal.sav). Erken Erişim kayıtları; kaydettikten sonra Saving.sav dosyasını silin. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Level progress
+= Seviye ilerlemesi
+
+Points to spend
+= Harcanacak puanlar
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = Ana oyunun yemek kitaplarının kilidini aç
@@ -35686,3 +35846,251 @@ Map fragments
 New Game+ cycle
 = Yeni Oyun+ döngüsü
 
+# Madden NFL screen
+Players
+= Oyuncular
+
+Overall
+= Genel
+
+Acceleration
+= İvmelenme
+
+Throw power
+= Atış gücü
+
+Throw accuracy short
+= Kısa pas isabeti
+
+Throw accuracy mid
+= Orta pas isabeti
+
+Throw accuracy deep
+= Uzun pas isabeti
+
+Throw on the run
+= Koşarken atış
+
+Throw under pressure
+= Baskı altında atış
+
+Play action
+= Play action
+
+Break sack
+= Sack'ten kurtulma
+
+Carrying
+= Top taşıma
+
+Break tackle
+= Tackle kırma
+
+Trucking
+= Ezip geçme
+
+Juke move
+= Çalım
+
+Spin move
+= Dönüş
+
+Stiff arm
+= Kolla itme
+
+Ball carrier vision
+= Top taşıyıcı görüşü
+
+Catching
+= Top tutma
+
+Catch in traffic
+= Kalabalıkta top tutma
+
+Spectacular catch
+= Muhteşem top tutma
+
+Short route running
+= Kısa rota koşusu
+
+Medium route running
+= Orta rota koşusu
+
+Deep route running
+= Uzun rota koşusu
+
+Release
+= Çıkış
+
+Run block
+= Koşu bloğu
+
+Run block power
+= Koşu bloğu (güç)
+
+Run block finesse
+= Koşu bloğu (teknik)
+
+Pass block
+= Pas bloğu
+
+Pass block power
+= Pas bloğu (güç)
+
+Pass block finesse
+= Pas bloğu (teknik)
+
+Impact blocking
+= Darbeli blok
+
+Tackle
+= Tackle
+
+Hit power
+= Vuruş gücü
+
+Power moves
+= Güç hareketleri
+
+Finesse moves
+= Teknik hareketler
+
+Block shedding
+= Bloktan kurtulma
+
+Pursuit
+= Takip
+
+Play recognition
+= Oyun okuma
+
+Man coverage
+= Adam adama savunma
+
+Zone coverage
+= Alan savunması
+
+Press
+= Pres
+
+Kick power
+= Vuruş gücü (tekme)
+
+Kick accuracy
+= Vuruş isabeti
+
+Quarterbacks
+= Oyun kurucular
+
+Running backs
+= Koşucular
+
+Receivers
+= Alıcılar
+
+Offensive line
+= Hücum hattı
+
+Defensive line
+= Savunma hattı
+
+Linebackers
+= Linebacker'lar
+
+Defensive backs
+= Savunma arkası
+
+Kickers, punters and snappers
+= Vuruşçular, punter'lar ve snapper'lar
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves (veya Madden NFL 25) içindeki CAREER-<name>. Oyuncuların reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu; genel reytingi oyun hesaplar ve yalnızca gösterilir. Yalnızca franchise dosyaları (Ultimate Team ve çevrimiçi franchise'lar EA'nın sunucularındadır). Önce oyunu kapatın.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Oyun ekranı: bir franchise dosyasındaki her oyuncunun reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu, pozisyon gruplarına göre (genel reyting yalnızca gösterilir, oyun hesaplar). Dosya oyunun yazdığı şekilde açılır ve yeniden paketlenir. Sözleşmeler, takımlar ve para okunmaz. Herkese açık franchise dosyalarıyla denendi, oyunda henüz denenmedi
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Önce oyunu kapatın. Paketlenmiş kayıt sizin için açılır ve yeniden paketlenir; eşya kaliteleri ve tarifler değiştirilmez.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza içindeki GameData<n>\data.dat (2019 orijinal oyunu; Ryza 2 ve 3'ün kendi girişleri var). Cole; kayıt yuvasının önizlemesi de birlikte güncellenir. Eşya kaliteleri ve tarifler olduğu gibi bırakılır. Önce oyunu kapatın.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Oyun ekranı (2019 orijinal sürümü): Cole. Paketlenmiş, sağlama toplamlı kayıt açılır ve geri yazılır; yükleme menüsündeki önizleme de birlikte güncellenir. Eşya kaliteleri ve tarifler olduğu gibi bırakılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza 2 içindeki GameData<n>\data.dat ve AutoSave\data.dat (2020 orijinal oyunu). Cole; kayıt yuvasının önizlemesi de birlikte güncellenir. Eşya kaliteleri, tarifler ve simya ağacı olduğu gibi bırakılır. Önce oyunu kapatın.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Oyun ekranı (2020 orijinal sürümü): Cole. Paketlenmiş, sağlama toplamlı kayıt açılır ve geri yazılır; yükleme menüsündeki önizleme de birlikte güncellenir. Eşya kaliteleri, tarifler ve simya ağacı olduğu gibi bırakılır. Herkese açık bir otomatik kayıtta denetlendi, oyunda henüz denenmedi
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TP madalyaları
+
+Ki
+= Ki
+
+Basic attack
+= Temel saldırı
+
+Strike supers
+= Vuruş süperleri
+
+Ki blast supers
+= Ki topu süperleri
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Önce oyunu kapatın ve yalnızca çevrimdışı düzenleyin: çevrimiçi modlar hesabınızı denetler. Şifreleme ve başlık toplamları sizin için yeniden yapılır.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= Steam\userdata\<id>\454650\remote\DBXV2 içindeki DBXV2.sav (1.0 sürümünün şifreli kaydı; sonraki sürümler aynı ofsetleri kullanır). Zeni, TP madalyaları ve her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Şifreleme ve başlık toplamları sizin için yeniden yapılır. Yalnızca çevrimdışı düzenleyin: çevrimiçi modlar hesabınızı denetler. Önce oyunu kapatın.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Oyun ekranı: Zeni, TP madalyaları ve her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Şifreli kayıt açılır ve başlık toplamları ile MD5 ile birlikte yeniden şifrelenir. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi. Çevrimiçi modlar hesabınızı denetler, bu yüzden yalnızca çevrimdışı düzenleyin
+
+# Disgaea PC
+HIT
+= İsabet
+
+RES
+= Direnç
+
+HP now
+= Mevcut HP
+
+SP now
+= Mevcut SP
+
+Close the game first. The packed save is opened and packed again for you.
+= Önce oyunu kapatın. Paketlenmiş kayıt sizin için açılır ve yeniden paketlenir.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC içindeki SAVE<n>.DAT. Her karakterin seviyesi, deneyimi, mevcut HP ve SP'si, karakter ekranının gösterdiği sekiz değer (ekipman dahil) ve mana. Kayıt oyunun kendi kodlarıyla yeniden paketlenir, bu yüzden dosya boyutu değişebilir. Önce oyunu kapatın.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: her karakterin seviyesi, deneyimi, mevcut HP ve SP'si, sekiz değeri ve manası. Kaydın kendi sıkıştırması açılır ve yeniden sıkıştırılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Önce oyunu kapatın. Kaydın yanındaki .savslot dosyasındaki MD5 sizin için yeniden yazılır.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Oyun ekranı: krediler ile her grup üyesinin seviyesi, deneyimi, HP ve SP'si. Kaydın yanındaki .savslot içindeki MD5 güncel tutulur. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= Documents\Neptunia ReBirth1 içindeki dataNNNN.sav ve yanındaki dataNNNN.savslot. Krediler ile her grup üyesinin seviyesi, deneyimi, HP ve SP'si. .savslot dosyasındaki MD5 sizin için yeniden yazılır. Önce oyunu kapatın.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav ve DAT.sav otomatik kayıt ve ayarlardır)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.

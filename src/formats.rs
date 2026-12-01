@@ -172,6 +172,8 @@ pub enum Layer {
     AtomicHeart(Arc<fmt::atomic_heart::Layout>),
     /// Deathloop `save.dloop`: a checksummed header and the JSON state as one Oodle stream.
     Deathloop(Arc<fmt::deathloop::Layout>),
+    /// Phantom Blade Zero `PBZSaveGame.sav`: AES-GCM sealed slots of JSON (zlib or Oodle).
+    Pbz(Arc<fmt::pbz::Layout>),
     /// Red Dead Redemption (PC, PS4, Switch): AES records with a CRC-32.
     Rdr1,
     /// Red Dead Redemption 2 (PC): AES `RSAV` data with a checksum per frame.
@@ -295,6 +297,9 @@ pub enum Layer {
     /// Capcom RE Engine "Autostrong" encryption (Resident Evil 2, 3, 7, Village, Devil May
     /// Cry 5): one key per game (index into `autostrong::GAMES`), checksum written again.
     Autostrong { game: usize },
+    /// Capcom RE Engine save that isn't encrypted (`DSSS`, flags 0: Monster Hunter Rise before
+    /// its 2023 update): the MurmurHash3 at the end, written again.
+    DsssPlain,
     /// Borderlands 4: AES-256-ECB under the Steam account's key around zlib, Adler-32 and length.
     Bl4 { user: Vec<u8> },
     /// Samurai Warriors 5: AES-128-CBC keyed by the Steam account number, the IV seed kept.
@@ -479,6 +484,7 @@ impl Layer {
             Layer::Sn2(_) => "Subnautica 2 save (compressed blocks)".into(),
             Layer::AtomicHeart(_) => "Atomic Heart save (compressed blocks, SHA-1)".into(),
             Layer::Deathloop(_) => "Deathloop save (compressed, checksum)".into(),
+            Layer::Pbz(_) => "Phantom Blade Zero save (encrypted slots)".into(),
             Layer::Rdr1 => "Red Dead Redemption save encryption (CRC-32)".into(),
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
             Layer::Ff9 => "Final Fantasy IX save encryption".into(),
@@ -538,6 +544,7 @@ impl Layer {
             Layer::Mandarin { game, .. } => format!("{} save encryption", fmt::mandarin::GAMES[*game].title),
             Layer::Lime { .. } => "Resident Evil 4 save encryption".into(),
             Layer::Autostrong { game } => format!("{} save encryption", fmt::autostrong::GAMES[*game].title),
+            Layer::DsssPlain => "Capcom save checksum".into(),
             Layer::Bl4 { .. } => "Borderlands 4 save encryption".into(),
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
@@ -1224,6 +1231,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Sn2(l) => fmt::sn2::pack(l, &data)?,
         Layer::AtomicHeart(l) => fmt::atomic_heart::pack(l, &data)?,
         Layer::Deathloop(l) => fmt::deathloop::pack(l, &data)?,
+        Layer::Pbz(l) => fmt::pbz::pack(l, &data)?,
         Layer::Rdr1 => fmt::rdr::pack_1(&data)?,
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
         Layer::PalworldOodle => {
@@ -1267,6 +1275,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Mandarin { original, game, user } => fmt::mandarin::encrypt(&data, original, &fmt::mandarin::GAMES[*game], *user)?,
         Layer::Lime { original, user } => fmt::lime::encrypt(&data, original, *user)?,
         Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
+        Layer::DsssPlain => fmt::ree::seal_plain(&data)?,
         Layer::Bl4 { user } => fmt::bl4::encrypt(&data, user)?,
         Layer::Sw5 { account, seed } => fmt::sw5::encrypt(&data, *account, *seed)?,
         Layer::Sow { user } => fmt::sow::encrypt(&data, *user),
@@ -1876,6 +1885,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::lime::looks(data) {
         return peel_lime(data, ctx);
     }
+    if fmt::ree::plain_dsss_sealed(data) {
+        return Some((Layer::DsssPlain, data[..data.len() - 4].to_vec()));
+    }
     if fmt::autostrong::looks(data) {
         let Some(game) = fmt::autostrong::find_game(data) else {
             ctx.hint = Some("This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.".into());
@@ -2182,6 +2194,15 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if let Some(p) = fmt::rdr::unpack_2(data) {
             ctx.hint = Some("Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.".into());
             return Some((Layer::Rdr2, p));
+        }
+    }
+    if fmt::pbz::looks(data) {
+        match fmt::pbz::unpack(data) {
+            Ok((l, p)) => return Some((Layer::Pbz(Arc::new(l)), p)),
+            Err(e) => {
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                return None;
+            }
         }
     }
     if fmt::deathloop::looks(data) {
@@ -4072,6 +4093,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
             }
         }
     }
+    // Hyperdimension Neptunia Re;Birth1: dataNNNN.savslot beside dataNNNN.sav holds the MD5.
+    out.extend(fmt::neptunia::companions(path, bytes));
     // Neverwinter Nights: player.bic beside a module save holds the same player.
     out.extend(fmt::nwn::companions(path, bytes));
     // LEGO Star Wars (2005): CODE.BIN beside LSW.BIN holds the stud count.

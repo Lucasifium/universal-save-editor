@@ -27310,12 +27310,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Odszyfrowane dla Ciebie (AES, z ponownie obliczonym MD5 zapisu) i otwarte z pokazanym slotem, rozdziałem i czasem gry; edytuj wartości za pomocą Wyszukiwania wartości. Jeszcze nie wypróbowano na prawdziwym zapisie
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Odszyfrowane Twoim kontem Steam i szyfrowane ponownie przy zapisie (sprawdzono bajt po bajcie na publicznym pliku testowym; edycje jeszcze nie wypróbowane w grze); każda wartość w Drzewie
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Odszyfrowane Twoim kontem Steam i szyfrowane ponownie przy zapisie (warstwa sprawdzona na plikach testowych; żaden prawdziwy zapis nie był jeszcze próbowany); wartości w Drzewie
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Odszyfrowane Twoim kontem Steam i szyfrowane ponownie przy zapisie (warstwa jest taka sama jak w Monster Hunter Rise; jeszcze nie wypróbowano na prawdziwym zapisie); wartości w Drzewie
 
@@ -33215,6 +33209,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Ekran gry: poziom gracza, niewydane punkty umiejętności i pięć atrybutów z pliku gracza .ttp (odczytywany i zmieniany na miejscu jest tylko blok postępów, więc reszta pliku zostaje bez zmian). Sprawdzone na publicznych plikach gracza z wersji od 1.0 do 2.x, jeszcze nie w grze
 
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin z Steam\userdata\<account>\2246340\remote\win64_save (otwierany kontem Steam i ponownie szyfrowany przy zapisie). Zenny, punkty gildii i punkty rangi łowcy każdego łowcy oraz przedmioty w skrzyni przedmiotów każdego łowcy. Ranga łowcy wynika z punktów przy wczytaniu gry. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+Item box: hunter 1
+= Skrzynia przedmiotów: łowca 1
+
+Item box: hunter 2
+= Skrzynia przedmiotów: łowca 2
+
+Item box: hunter 3
+= Skrzynia przedmiotów: łowca 3
+
+Hunters
+= Łowcy
+
+Guild Points
+= Punkty gildii
+
+Hunter Rank points
+= Punkty rangi łowcy
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (po jednym łowcy) z Steam\userdata\<account>\1446780\remote\win64_save (otwierane kontem Steam i ponownie szyfrowane przy zapisie). Zenny, punkty Kamury, ranga łowcy, ranga mistrzowska i poziom badań anomalii wraz z punktami oraz skrzynia przedmiotów. Rangę wyższą niż odblokowana postępem zadań gra obniża z powrotem przy wczytaniu. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+Kamura Points
+= Punkty Kamury
+
+Ranks
+= Rangi
+
+Hunter Rank
+= Ranga łowcy
+
+Master Rank
+= Ranga mistrzowska
+
+Master Rank points
+= Punkty rangi mistrzowskiej
+
+Anomaly Research level
+= Poziom badań anomalii
+
+Anomaly Research points
+= Punkty badań anomalii
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (autozapis) lub data0NNSlot.bin z Steam\userdata\<account>\2050650\remote\win64_save (otwierany kontem Steam i ponownie szyfrowany przy zapisie). Pesety, spinele i liczba przedmiotów w walizce. Broń nie jest wyświetlana. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+Pesetas
+= Pesety
+
+Spinels
+= Spinele
+
+Attaché case
+= Walizka
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (ostatni zapis) lub data001Slot.bin (zapis z gospody) z Steam\userdata\<account>\2054970\remote\win64_save (otwierany kontem Steam i ponownie szyfrowany przy zapisie). Złoto i kryształy szczeliny. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= Ekran gry: złoto i kryształy szczeliny. Odszyfrowywany kontem Steam (zwykłe i skompresowane zapisy) i ponownie szyfrowany przy zapisie. Zbudowany z nazw pól gry; brak jeszcze publicznego zapisu do sprawdzenia, jeszcze nie testowany w grze
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Ekran gry: zenny, punkty Kamury, ranga łowcy, ranga mistrzowska i poziom badań anomalii wraz z punktami oraz skrzynia przedmiotów z nazwami. Odszyfrowywany kontem Steam i ponownie szyfrowany przy zapisie; otwierają się też niezaszyfrowane zapisy sprzed aktualizacji z 2023 roku. Sprawdzony na publicznym zapisie, jeszcze nie testowany w grze
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= Ekran gry: zenny, punkty gildii i punkty rangi łowcy każdego łowcy oraz skrzynia przedmiotów każdego łowcy z nazwami. Odszyfrowywany kontem Steam i ponownie szyfrowany przy zapisie. Sprawdzony na publicznym zapisie-szablonie, jeszcze nie testowany w grze
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Ekran gry: pesety, spinele i liczba przedmiotów w walizce. Odszyfrowywany kontem Steam i ponownie szyfrowany przy zapisie (sprawdzone bajt po bajcie na publicznym pliku testowym). Sprawdzony na publicznym zapisie, jeszcze nie testowany w grze
+
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
 = %USERPROFILE%\Documents\Xenonauts (folder można zmienić w launcherze)
@@ -35643,6 +35710,99 @@ Each item's count. Only items V already has are listed; items without a known na
 V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
 = Eurodolary V i każdy przedmiot, który się kumuluje (komponenty rzemieślnicze, amunicja, przedmioty użytkowe i reszta) w ekwipunku V i w schowku. Inne wartości: użyj wyszukiwania wartości z liczbą, którą znasz.
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <zapis>.csav z Documents\BioWare\Dragon Age The Veilguard\save games. Poziom, doświadczenie i punkty umiejętności Rooka oraz punkty umiejętności towarzyszy, jeśli zapis już je zawiera, waluty i materiały rzemieślnicze Rooka oraz poziom pokazywany na liście zapisów (zmieniaj go razem z poziomem). Liczby i przełączniki są edytowane w miejscu; teksty i identyfikatory są tylko do odczytu, a cała reszta jest w Drzewie. Zapisy w chmurze (aplikacja EA, Steam) mogą przywrócić stary plik. Najpierw zamknij grę.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Punkty umiejętności towarzyszy
+
+Currencies and materials
+= Waluty i materiały
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Ekran gry: poziom, doświadczenie i punkty umiejętności Rooka oraz punkty umiejętności towarzyszy, jeśli zapis je zawiera, waluty i materiały rzemieślnicze oraz poziom pokazywany na liście zapisów. Spakowany zapis jest otwierany, edytowany w miejscu, a jego sumy kontrolne zapisywane ponownie. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+Harding
+= Harding
+
+Level shown in the save list
+= Poziom pokazywany na liście zapisów
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Ekran gry: Murks i Sigs każdej postaci wraz z liczbą reliktów. Zaszyfrowany zapis jest otwierany, a jego sumy kontrolne zapisywane ponownie. Edytowane zapisy mogą skończyć się banem na konto online (Easy Anti-Cheat): edytuj tylko do gry offline. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Murks
+= Murks
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 z %APPDATA%\Nightreign\<Steam ID>. Murks i Sigs każdej postaci w zapisie; pokazywana jest liczba reliktów. Edytowane statystyki lub przedmioty mogą spowodować bana na konto, jeśli grasz online (Easy Anti-Cheat): edytuj tylko zapisy, w które grasz offline, i graj potem offline. Relikty, naczynia i reszta zapisu pozostają bez zmian. Najpierw zamknij grę.
+
+Sigs
+= Sigs
+
+# Phantom Blade Zero
+Dust
+= Pył
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Ekran gry: pył, pozostałe dni i Duchowy Cień każdego zapisu w pliku. Zaszyfrowane sloty są otwierane i ponownie pieczętowane; sloty spakowane Oodle wymagają kopii instalowanej przez grę. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav z <biblioteka Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID>. Pył, pozostałe dni i Duchowy Cień każdego zapisu w pliku (autozapisy i zapisy ręczne). Gra pakuje większość zapisów za pomocą Oodle: edytor używa kopii, którą gra instaluje na tym komputerze, odnajdywanej automatycznie. Broń, przedmioty i reszta pozostają w Drzewie. Steam Cloud może przywrócić stary plik. Najpierw zamknij grę.
+
+Remaining days
+= Pozostałe dni
+
+Spirit Shadow
+= Duchowy Cień
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <bohater>_Data_Player.sav z %LOCALAPPDATA%\TQ2\Saved\SaveGames (zapisy z wczesnego dostępu; późniejsza aktualizacja gry może zmienić ich układ). Poziom, postęp poziomu, zdobyte i wydane punkty atrybutów oraz noszone złoto i Żar Nocy. Atrybutu, który wciąż ma 0, nie ma w zapisie i nie można go tu podnieść. Niewydane punkty to zdobyte minus wydane. Po zapisaniu usuń Saving.sav z tego samego folderu, inaczej gra może wczytać zamiast tego swoją kopię .bak (zapisuje nowy Saving.sav). Punkty umiejętności są w pliku _Data_PlayerLocal.sav bohatera. Najpierw zamknij grę.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <bohater>_Data_PlayerLocal.sav z %LOCALAPPDATA%\TQ2\Saved\SaveGames (zapisy z wczesnego dostępu; późniejsza aktualizacja gry może zmienić ich układ). Punkty umiejętności do wydania; punkty włożone w każdą biegłość i umiejętność są w Drzewie. Rodzaju punktów, których bohater nie ma wcale, nie ma w zapisie i nie można go tu podnieść. Po zapisaniu usuń Saving.sav z tego samego folderu, inaczej gra może wczytać zamiast tego swoją kopię .bak. Poziom i atrybuty są w pliku _Data_Player.sav bohatera. Najpierw zamknij grę.
+
+Active skill points
+= Punkty umiejętności aktywnych
+
+Attribute points earned
+= Zdobyte punkty atrybutów
+
+Attribute points spent
+= Wydane punkty atrybutów
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Ekrany gry: poziom, postęp poziomu, punkty atrybutów oraz noszone złoto i Żar Nocy (_Data_Player.sav) i punkty umiejętności do wydania (_Data_PlayerLocal.sav). Zapisy z wczesnego dostępu; po zapisaniu usuń Saving.sav. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+Level progress
+= Postęp poziomu
+
+Points to spend
+= Punkty do wydania
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = Odblokuj książki kucharskie z podstawowej gry
@@ -35686,3 +35846,251 @@ Map fragments
 New Game+ cycle
 = Cykl Nowej gry+
 
+# Madden NFL screen
+Players
+= Zawodnicy
+
+Overall
+= Ogólna
+
+Acceleration
+= Przyspieszenie
+
+Throw power
+= Siła rzutu
+
+Throw accuracy short
+= Celność rzutu krótkiego
+
+Throw accuracy mid
+= Celność rzutu średniego
+
+Throw accuracy deep
+= Celność rzutu długiego
+
+Throw on the run
+= Rzut w biegu
+
+Throw under pressure
+= Rzut pod presją
+
+Play action
+= Play action
+
+Break sack
+= Unikanie sacka
+
+Carrying
+= Trzymanie piłki
+
+Break tackle
+= Zrywanie szarży
+
+Trucking
+= Taranowanie
+
+Juke move
+= Zwód
+
+Spin move
+= Obrót
+
+Stiff arm
+= Odepchnięcie
+
+Ball carrier vision
+= Wizja z piłką
+
+Catching
+= Łapanie
+
+Catch in traffic
+= Łapanie w tłoku
+
+Spectacular catch
+= Efektowne łapanie
+
+Short route running
+= Krótkie trasy
+
+Medium route running
+= Średnie trasy
+
+Deep route running
+= Długie trasy
+
+Release
+= Wyjście
+
+Run block
+= Blok biegowy
+
+Run block power
+= Blok biegowy (siła)
+
+Run block finesse
+= Blok biegowy (technika)
+
+Pass block
+= Blok podaniowy
+
+Pass block power
+= Blok podaniowy (siła)
+
+Pass block finesse
+= Blok podaniowy (technika)
+
+Impact blocking
+= Blok uderzeniowy
+
+Tackle
+= Szarża
+
+Hit power
+= Siła uderzenia
+
+Power moves
+= Ruchy siłowe
+
+Finesse moves
+= Ruchy techniczne
+
+Block shedding
+= Zrywanie bloku
+
+Pursuit
+= Pościg
+
+Play recognition
+= Rozpoznawanie zagrań
+
+Man coverage
+= Krycie indywidualne
+
+Zone coverage
+= Krycie strefowe
+
+Press
+= Pressing
+
+Kick power
+= Siła kopnięcia
+
+Kick accuracy
+= Celność kopnięcia
+
+Quarterbacks
+= Rozgrywający
+
+Running backs
+= Biegacze
+
+Receivers
+= Skrzydłowi
+
+Offensive line
+= Linia ofensywna
+
+Defensive line
+= Linia defensywna
+
+Linebackers
+= Wspomagający
+
+Defensive backs
+= Obrońcy
+
+Kickers, punters and snappers
+= Kopacze, punterzy i snapperzy
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> z Documents\Madden NFL 26\saves (lub Madden NFL 25). Oceny, wiek, lata w lidze, numer na koszulce, wzrost i waga zawodników; ocenę ogólną wylicza gra, jest tylko wyświetlana. Tylko pliki franczyzy (Ultimate Team i franczyzy online są na serwerach EA). Najpierw zamknij grę.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Ekran gry: oceny, wiek, lata w lidze, numer na koszulce, wzrost i waga każdego zawodnika z pliku franczyzy, według grup pozycji (ocena ogólna jest tylko wyświetlana, wylicza ją gra). Plik jest rozpakowywany i pakowany ponownie tak, jak zapisuje go gra. Kontrakty, drużyny i pieniądze nie są odczytywane. Sprawdzone na publicznych plikach franczyzy, jeszcze nie wypróbowane w grze
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Najpierw zamknij grę. Spakowany zapis jest za ciebie rozpakowywany i pakowany ponownie; jakość przedmiotów i receptury nie są zmieniane.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat z Documents\KoeiTecmo\Atelier Ryza (oryginalna gra z 2019; Ryza 2 i 3 mają własne wpisy). Cole, a podgląd miejsca zapisu jest aktualizowany razem z nim. Jakość przedmiotów i receptury pozostają bez zmian. Najpierw zamknij grę.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Ekran gry (oryginalne wydanie z 2019): Cole. Spakowany zapis z sumami kontrolnymi jest otwierany i zapisywany z powrotem, a podgląd w menu wczytywania jest aktualizowany razem z nim; jakość przedmiotów i receptury pozostają bez zmian. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= GameData<n>\data.dat i AutoSave\data.dat z Documents\KoeiTecmo\Atelier Ryza 2 (oryginalna gra z 2020). Cole, a podgląd miejsca zapisu jest aktualizowany razem z nim. Jakość przedmiotów, receptury i drzewo alchemii pozostają bez zmian. Najpierw zamknij grę.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Ekran gry (oryginalne wydanie z 2020): Cole. Spakowany zapis z sumami kontrolnymi jest otwierany i zapisywany z powrotem, a podgląd w menu wczytywania jest aktualizowany razem z nim; jakość przedmiotów, receptury i drzewo alchemii pozostają bez zmian. Sprawdzono na publicznym autozapisie, jeszcze nie wypróbowano w grze
+
+# Dragon Ball Xenoverse 2
+TP medals
+= Medale TP
+
+Ki
+= Ki
+
+Basic attack
+= Atak podstawowy
+
+Strike supers
+= Supery wręcz
+
+Ki blast supers
+= Supery z kul ki
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Najpierw zamknij grę i edytuj tylko offline: tryby online sprawdzają twoje konto. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= DBXV2.sav z Steam\userdata\<id>\454650\remote\DBXV2 (zaszyfrowany zapis wersji 1.0; późniejsze wersje używają tych samych przesunięć). Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo. Edytuj tylko offline: tryby online sprawdzają twoje konto. Najpierw zamknij grę.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Ekran gry: Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Zaszyfrowany zapis jest otwierany i szyfrowany ponownie z sumami nagłówka i MD5. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze. Tryby online sprawdzają twoje konto, więc edytuj tylko offline
+
+# Disgaea PC
+HIT
+= Celność
+
+RES
+= Odporność
+
+HP now
+= Bieżące HP
+
+SP now
+= Bieżące SP
+
+Close the game first. The packed save is opened and packed again for you.
+= Najpierw zamknij grę. Spakowany zapis jest za ciebie rozpakowywany i pakowany ponownie.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= SAVE<n>.DAT z Documents\Disgaea PC. Poziom, doświadczenie, bieżące HP i SP każdej postaci, osiem statystyk tak, jak pokazuje je ekran postaci (z wyposażeniem) oraz mana. Zapis jest pakowany ponownie własnymi kodami gry, więc rozmiar pliku może się zmienić. Najpierw zamknij grę.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Ekran gry: poziom, doświadczenie, bieżące HP i SP, osiem statystyk i mana każdej postaci. Własna kompresja zapisu jest rozpakowywana i pakowana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Najpierw zamknij grę. Suma MD5 w pliku .savslot obok zapisu jest za ciebie zapisywana ponownie.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Ekran gry: kredyty oraz poziom, doświadczenie, HP i SP każdego członka drużyny. Suma MD5 w .savslot obok zapisu jest aktualizowana. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= dataNNNN.sav z Documents\Neptunia ReBirth1 wraz z dataNNNN.savslot obok. Kredyty oraz poziom, doświadczenie, HP i SP każdego członka drużyny. Suma MD5 w pliku .savslot jest za ciebie zapisywana ponownie. Najpierw zamknij grę.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Ekran gry: Lucre oraz poziom i całkowite doświadczenie każdego członka drużyny. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav i DAT.sav to autozapis i ustawienia)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav z %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre oraz poziom i całkowite doświadczenie każdego członka drużyny. Pozostałe statystyki nie są przeliczane na podstawie poziomu. Najpierw zamknij grę.
