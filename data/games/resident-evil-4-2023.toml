@@ -1,0 +1,48 @@
+name = "Resident Evil 4 (2023)"
+tab = "Inventory"
+accent = [170, 60, 50]
+kind = "RE Engine save"
+markers = ["/**/PTAS", "/**/SpinelCount", "/**/InventorySaveDatas"]
+subtitle = '''data000.bin (autosave) or data0NNSlot.bin from Steam\userdata\<account>\2050650\remote\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.'''
+tiles = [
+    ["Pesetas", "/**/PTAS"],
+    ["Spinels", "/**/SpinelCount"],
+]
+
+[[sections]]
+title = "Wallet"
+rows = [
+    ["Pesetas", "/**/PTAS"],
+    ["Spinels", "/**/SpinelCount"],
+]
+
+[[lists]]
+title = "Attaché case"
+path = "/**/InventorySaveDatas/0/InventoryItems"
+shape = "array"
+id_key = "/Item/_ItemId"
+qty_keys = ["/Item/_CurrentItemCount"]
+empty = ["-1", "0"]
+names = [
+    ["112800000", "Handgun Ammo"],
+    ["112801600", "Magnum Ammo"],
+    ["112803200", "Shotgun Ammo"],
+    ["112804800", "Rifle Ammo"],
+    ["114400000", "Green Herb"],
+    ["114401600", "Red Herb"],
+    ["114408000", "Mixed Herb (G+R)"],
+    ["114416000", "First Aid Spray"],
+    ["117600000", "Gunpowder"],
+    ["117606400", "Resources (S)"],
+    ["119244800", "Small Key"],
+    ["119286400", "Silver Token"],
+    ["119288000", "Gold Token"],
+    ["124001600", "Boot Knife"],
+    ["274835456", "SG-09 R"],
+    ["274995456", "W-870"],
+    ["276435456", "Combat Knife"],
+    ["276438656", "Kitchen Knife"],
+    ["277075456", "Hand Grenade"],
+    ["277078656", "Flash Grenade"],
+    ["116003200", "High-power Scope"],
+]

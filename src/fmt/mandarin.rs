@@ -340,6 +340,16 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() > HEADER + FOOTER && d.starts_with(MAGIC) && d[4..8] == [2, 0, 0, 0] && matches!(d[8], 0x10 | 0x18)
 }
 
+/// Whether the data is deflated first: the file's own flag says so (Dragon's Dogma 2 has
+/// written both kinds across its updates); the game's profile decides only for a file too
+/// short to have a header.
+fn compressed(d: &[u8], game: &Game) -> bool {
+    match d.get(8) {
+        Some(&f) if d.starts_with(MAGIC) => f == 0x18,
+        _ => game.compressed,
+    }
+}
+
 fn plain_len(d: &[u8]) -> usize {
     u64::from_le_bytes(d[d.len() - 12..d.len() - 4].try_into().unwrap()) as usize
 }
@@ -347,7 +357,7 @@ fn plain_len(d: &[u8]) -> usize {
 /// Cheap check of a user id against a file, without decrypting it: the first 8 bytes of
 /// the masked slice header are the fixed first half of the wrapped key.
 pub fn id_matches(d: &[u8], game: &Game, user: u64) -> bool {
-    if !looks(d) || (d[8] == 0x18) != game.compressed {
+    if !looks(d) {
         return false;
     }
     let mut state = game.seed;
@@ -396,7 +406,7 @@ pub fn decrypt(d: &[u8], game: &Game, user: u64) -> Option<Vec<u8>> {
         return None;
     }
     let out: Vec<u8> = plain.concat();
-    if game.compressed {
+    if compressed(d, game) {
         let mut plain = vec![];
         flate2::read::DeflateDecoder::new(out.get(24..)?).read_to_end(&mut plain).ok()?;
         return Some(plain);
@@ -408,7 +418,7 @@ pub fn decrypt(d: &[u8], game: &Game, user: u64) -> Option<Vec<u8>> {
 /// and the footer's random bytes, so an unchanged save comes back byte for byte.
 pub fn encrypt(plain: &[u8], like: &[u8], game: &Game, user: u64) -> Result<Vec<u8>, String> {
     let packed;
-    let data = if game.compressed {
+    let data = if compressed(like, game) {
         let mut e = flate2::write::DeflateEncoder::new(Vec::new(), flate2::Compression::best());
         e.write_all(plain).map_err(|e| e.to_string())?;
         let c = e.finish().map_err(|e| e.to_string())?;
@@ -564,6 +574,37 @@ mod tests {
             assert_eq!(decrypt(&again, &game, user).unwrap(), plain, "{file}: re-encrypted");
             println!("{file}: OK ({} bytes)", got.len());
         }
+    }
+
+    #[test]
+    fn compression_follows_the_file() {
+        // A Dragon's Dogma 2 save written deflated (flag 0x18), although its profile says plain.
+        let game = GAMES.iter().find(|g| g.app == "2054970").unwrap();
+        let user = user_id(game, 4242);
+        let plain: Vec<u8> = (0..30_000u32).map(|i| (i % 13) as u8).collect();
+        for flag in [0x10u8, 0x18] {
+            let mut like = vec![0u8; HEADER + FOOTER + 16];
+            like[..16].copy_from_slice(&[b'D', b'S', b'S', b'S', 2, 0, 0, 0, flag, 0, 0, 0, 0, 0, 0, 0]);
+            let file = encrypt(&plain, &like, game, user).unwrap();
+            assert_eq!(file[8], flag);
+            assert!(id_matches(&file, game, user));
+            assert_eq!(decrypt(&file, game, user).unwrap(), plain, "flag {flag:#x}");
+            assert_eq!(find_key(&file, "", &[4242]).map(|(g, u)| (g.app, u)), Some(("2054970", user)));
+        }
+    }
+
+    /// Research aid: decrypts MANDARIN_USER_FILE with the raw user id MANDARIN_USER (as
+    /// another tool's test file needs) and writes the data next to it as .dec.
+    #[test]
+    #[ignore]
+    fn raw_user_file() {
+        let p = std::path::PathBuf::from(std::env::var("MANDARIN_USER_FILE").expect("MANDARIN_USER_FILE"));
+        let user: u64 = std::env::var("MANDARIN_USER").expect("MANDARIN_USER").parse().unwrap();
+        let d = std::fs::read(&p).unwrap();
+        let game = GAMES.iter().find(|g| p.to_string_lossy().contains(g.app)).expect("game folder");
+        let plain = decrypt(&d, game, user).expect("decrypt");
+        std::fs::write(p.with_extension("dec"), &plain).unwrap();
+        assert_eq!(decrypt(&encrypt(&plain, &d, game, user).unwrap(), game, user).unwrap(), plain);
     }
 
     /// Research aid: decrypts MANDARIN_SAVE (found the way the app does) and writes the

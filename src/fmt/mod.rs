@@ -69,6 +69,7 @@ pub mod dontstarve;
 pub mod geometrydash;
 pub mod crosscode;
 pub mod rainworld;
+pub mod madden;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
@@ -151,8 +152,9 @@ mod rimworld;
 mod oni;
 pub mod oni_map;
 pub mod owlcat;
-mod ree;
+pub(crate) mod ree;
 mod ree_names;
+mod ree_names_more;
 pub(crate) mod er_items;
 mod sekiro_items;
 pub mod gvas;
@@ -173,9 +175,12 @@ pub mod luabins;
 pub mod essentials;
 pub mod marshal;
 pub mod msgpack;
+pub mod nightreign;
 pub mod ninesols;
 pub mod mhw;
 pub mod sdtd;
+pub mod pbz;
+pub mod veilguard;
 pub mod tunic;
 pub mod xenonauts;
 pub mod warband;
@@ -265,6 +270,8 @@ pub mod crash;
 pub mod kh2;
 pub mod sm64;
 pub mod botw;
+pub mod totk;
+pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
 pub mod xc3;
@@ -276,6 +283,9 @@ pub mod gex64;
 pub mod gcsave;
 pub mod sunshine;
 pub mod luigi;
+pub mod galaxy;
+pub mod melee;
+pub mod twilight;
 pub mod windwaker;
 pub mod goldeneye;
 pub mod banjokazooie;
@@ -400,6 +410,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if madden::looks(d) {
+        if let Ok(t) = madden::parse(d) {
+            return Some(t);
+        }
+    }
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
             return Some(t);
@@ -412,6 +427,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mhw::looks(d) {
         if let Ok(t) = mhw::parse(d) {
+            return Some(t);
+        }
+    }
+    if veilguard::looks(d) {
+        if let Ok(t) = veilguard::parse(d) {
+            return Some(t);
+        }
+    }
+    if nightreign::looks(d) {
+        if let Ok(t) = nightreign::parse(d) {
             return Some(t);
         }
     }
@@ -862,6 +887,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if minishcap::looks(d) {
+        if let Ok(t) = minishcap::parse(d) {
+            return Some(t);
+        }
+    }
+    if totk::looks(d) {
+        if let Ok(t) = totk::parse(d) {
+            return Some(t);
+        }
+    }
     if botw::looks(d) {
         if let Ok(t) = botw::parse(d) {
             return Some(t);
@@ -959,6 +994,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ysf::looks(d) {
         if let Ok(t) = ysf::parse(d) {
+            return Some(t);
+        }
+    }
+    if galaxy::looks(d) {
+        if let Ok(t) = galaxy::parse(d) {
+            return Some(t);
+        }
+    }
+    if melee::looks(d) {
+        if let Ok(t) = melee::parse(d) {
+            return Some(t);
+        }
+    }
+    if twilight::looks(d) {
+        if let Ok(t) = twilight::parse(d) {
             return Some(t);
         }
     }
@@ -1574,6 +1624,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if autostrong::is_plain(d) {
         if let Ok(t) = ree::parse_at(d, 0x20) {
+            return Some(t);
+        }
+    }
+    if ree::is_plain_dsss(d) {
+        if let Ok(t) = ree::parse_at(d, ree::PLAIN_DSSS_HEADER) {
             return Some(t);
         }
     }

@@ -53,6 +53,9 @@ pub struct ListDef {
     /// `array`: the count's key first, then keys of copies kept equal to it.
     #[serde(default)]
     pub qty_keys: Vec<String>,
+    /// `array`: ids that mark an unused slot; those entries are not shown.
+    #[serde(default)]
+    pub empty: Vec<String>,
     /// `records`: the key holding each record's count.
     #[serde(default)]
     pub qty_key: Option<String>,
@@ -128,8 +131,8 @@ impl Def {
         for l in &self.lists {
             let ok = match l.shape.as_str() {
                 "array" => l.id_key.is_some() && !l.qty_keys.is_empty() && l.qty_key.is_none(),
-                "map" => l.id_key.is_none() && l.qty_keys.is_empty() && l.qty_key.is_none(),
-                "records" => l.qty_key.is_some() && l.id_key.is_none() && l.qty_keys.is_empty(),
+                "map" => l.id_key.is_none() && l.qty_keys.is_empty() && l.qty_key.is_none() && l.empty.is_empty(),
+                "records" => l.qty_key.is_some() && l.id_key.is_none() && l.qty_keys.is_empty() && l.empty.is_empty(),
                 _ => false,
             };
             if !ok {
@@ -157,7 +160,7 @@ impl Def {
                         title: leak(&l.title),
                         path: leak(&l.path),
                         shape: match l.shape.as_str() {
-                            "array" => Shape::Array { id_key: leak(l.id_key.as_deref().unwrap_or("")), qty_keys: leak_strs(&l.qty_keys) },
+                            "array" => Shape::Array { id_key: leak(l.id_key.as_deref().unwrap_or("")), qty_keys: leak_strs(&l.qty_keys), empty: leak_strs(&l.empty) },
                             "map" => Shape::Map,
                             _ => Shape::Records { qty_key: leak(l.qty_key.as_deref().unwrap_or("")) },
                         },
@@ -202,10 +205,10 @@ impl Def {
                 .lists
                 .iter()
                 .map(|l| {
-                    let (shape, id_key, qty_keys, qty_key) = match &l.shape {
-                        Shape::Array { id_key, qty_keys } => ("array", Some(id_key.to_string()), strs(qty_keys), None),
-                        Shape::Map => ("map", None, vec![], None),
-                        Shape::Records { qty_key } => ("records", None, vec![], Some(qty_key.to_string())),
+                    let (shape, id_key, qty_keys, empty, qty_key) = match &l.shape {
+                        Shape::Array { id_key, qty_keys, empty } => ("array", Some(id_key.to_string()), strs(qty_keys), strs(empty), None),
+                        Shape::Map => ("map", None, vec![], vec![], None),
+                        Shape::Records { qty_key } => ("records", None, vec![], vec![], Some(qty_key.to_string())),
                     };
                     ListDef {
                         title: l.title.into(),
@@ -213,6 +216,7 @@ impl Def {
                         shape: shape.into(),
                         id_key,
                         qty_keys,
+                        empty,
                         qty_key,
                         names: pairs(l.names),
                         max: l.max.as_ref().map(|m| MaxDef { ids: strs(m.ids), cap: m.cap, caps: m.caps.iter().map(|(i, c)| (i.to_string(), *c)).collect(), estimate: m.estimate, about: m.about.into() }),
@@ -256,6 +260,9 @@ impl Def {
             }
             if !l.qty_keys.is_empty() {
                 o.push_str(&format!("qty_keys = {}\n", list(&l.qty_keys)));
+            }
+            if !l.empty.is_empty() {
+                o.push_str(&format!("empty = {}\n", list(&l.empty)));
             }
             if let Some(k) = &l.qty_key {
                 o.push_str(&format!("qty_key = {}\n", q(k)));

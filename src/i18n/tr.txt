@@ -27313,12 +27313,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Sizin için şifresi çözülür (AES, kaydın MD5 değeri yeniden hesaplanarak) ve slot, bölüm ve oynama süresi gösterilerek açılır; değerleri Değer arama ile düzenleyin. Gerçek bir kayıtta henüz denenmedi
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi; düzenlemeler oyunda henüz denenmedi); her değer Ağaç'ta
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (katman test dosyalarında denetlendi; henüz hiçbir gerçek kayıt denenmedi); değerler Ağaç'ta
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (katman, Monster Hunter Rise'ın kullandığıyla aynıdır; gerçek bir kayıtta henüz denenmedi); değerler Ağaç'ta
 
@@ -33221,6 +33215,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Oyun ekranı: bir oyuncu .ttp dosyasından oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (yalnızca ilerleme bloğu okunup yerinde değiştirilir, dosyanın geri kalanı olduğu gibi kalır). 1.0 ile 2.x sürümlerinin herkese açık oyuncu dosyalarında denetlendi, oyunda henüz denenmedi
 
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin, konum: Steam\userdata\<account>\2246340\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile her avcının eşya sandığındaki eşyalar. Avcı rütbesi oyun yüklenirken puanlardan belirlenir. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Item box: hunter 1
+= Eşya sandığı: avcı 1
+
+Item box: hunter 2
+= Eşya sandığı: avcı 2
+
+Item box: hunter 3
+= Eşya sandığı: avcı 3
+
+Hunters
+= Avcılar
+
+Guild Points
+= Lonca puanı
+
+Hunter Rank points
+= Avcı rütbesi puanı
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (her biri bir avcı), konum: Steam\userdata\<account>\1446780\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları ve eşya sandığı. Görev ilerlemenin açtığından yüksek bir rütbeyi oyun yüklerken yeniden düşürür. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Kamura Points
+= Kamura puanı
+
+Ranks
+= Rütbeler
+
+Hunter Rank
+= Avcı rütbesi
+
+Master Rank
+= Usta rütbesi
+
+Master Rank points
+= Usta rütbesi puanı
+
+Anomaly Research level
+= Anomali araştırma seviyesi
+
+Anomaly Research points
+= Anomali araştırma puanı
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (otomatik kayıt) veya data0NNSlot.bin, konum: Steam\userdata\<account>\2050650\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Peseta, spinel ve evrak çantasındaki eşyaların sayısı. Silahlar listelenmez. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Pesetas
+= Peseta
+
+Spinels
+= Spinel
+
+Attaché case
+= Evrak çantası
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (son kayıt) veya data001Slot.bin (han kaydı), konum: Steam\userdata\<account>\2054970\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Altın ve yarık kristalleri. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= Oyun ekranı: altın ve yarık kristalleri. Steam hesabınla çözülür (normal ve sıkıştırılmış kayıtlar) ve kaydederken yeniden şifrelenir. Oyunun alan adlarından yapıldı; denetlemek için henüz herkese açık kayıt yok, oyunda henüz denenmedi
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Oyun ekranı: zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları ve adlarıyla eşya sandığı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir; 2023 güncellemesinden önceki şifresiz kayıtlar da açılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= Oyun ekranı: her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile adlarıyla her avcının eşya sandığı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir şablon kayıtta denetlendi, oyunda henüz denenmedi
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Oyun ekranı: peseta, spinel ve evrak çantasındaki eşyaların sayısı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi). Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
 = %USERPROFILE%\Documents\Xenonauts (klasör başlatıcıdan değiştirilebilir)
@@ -33343,3 +33410,2572 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames içindeki ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav ve NGPDataSaveSlot.sav ayrıdır). Parlaklık, kredi, üç öz, istihbarat ve sahip olduğunuz her reaktifin sayısı. Kaydederken iki sıkıştırma katmanı ve kaydın iki sağlama toplamı yeniden oluşturulur. Kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Önce oyunu kapatın.
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 - slot_05) progress.sav. Rupi, kalp, dayanıklılık, pil, midilli puanları ile malzeme ve ok miktarları. Silahlar, zırhlar, yiyecekler ve anahtar eşyalar düzenlenmez. Düzenlenmiş kayıtla çevrimiçi oynamak konsolun yasaklanmasına yol açabilir.
+
+Battery size
+= Pil boyutu
+
+Pony points
+= Midilli puanları
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Sahip olduğunuz her malzemeyi (meyve, mantar, bitki, balık, böcek, canavar parçaları, cevher ve mücevher) oyunun sınırına çıkarır: 999, Zonait için 999999. Yiyecekler, oklar, silahlar, zırhlar ve anahtar eşyalara dokunulmaz.
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar, yiyecekler, anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce gösterilir.
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (yuva klasörü başına bir tane, caption.sav ve ekran görüntüsüyle)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Oyun ekranı: rupi, azami kalp, dayanıklılık ve pil, midilli puanları ile malzeme (oyunun sınırlarına kadar "Üretim malzemelerini en üste çıkar" düğmesiyle) ve ok miktarları, adlarıyla. Her oyun sürümünün şifresi çözülmüş Switch kayıtları. Silahlar, zırhlar, yiyecekler ve anahtar eşyalara dokunulmaz. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= Bir emülatörün 8 KiB'lık .sav kaydı (Wii U Sanal Konsol dökümü de olur). Her yuva için: sağlık, kalp parçaları, rupi ve cüzdan, bombalar ve oklar ile çantaları, eşyalar, şişeler, görev eşyaları, kaplan parşömenleri ve zindan anahtarları ile seçenekler.
+
+Slot 1: General
+= Slot 1: Genel
+
+Slot 1: Items
+= Slot 1: Eşyalar
+
+Slot 1: Quest items
+= Slot 1: Görev eşyaları
+
+Slot 1: Dungeon keys
+= Slot 1: Zindan anahtarları
+
+Slot 1: Options
+= Slot 1: Seçenekler
+
+Slot 2: General
+= Slot 2: Genel
+
+Slot 2: Items
+= Slot 2: Eşyalar
+
+Slot 2: Quest items
+= Slot 2: Görev eşyaları
+
+Slot 2: Dungeon keys
+= Slot 2: Zindan anahtarları
+
+Slot 2: Options
+= Slot 2: Seçenekler
+
+Slot 3: General
+= Slot 3: Genel
+
+Slot 3: Items
+= Slot 3: Eşyalar
+
+Slot 3: Quest items
+= Slot 3: Görev eşyaları
+
+Slot 3: Dungeon keys
+= Slot 3: Zindan anahtarları
+
+Slot 3: Options
+= Slot 3: Seçenekler
+
+Slain monsters
+= Yenilen canavarlar
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= Bomba sayısı
+
+Bomb bag
+= Bomba çantası
+
+Arrow count
+= Ok sayısı
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= Mesaj hızı
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= Önce emülatörü kapatın. Sağlık kalbin sekizde biri cinsinden tutulur, yani 24 üç kalptir. Kayıt dosyada iki kez bulunur; her iki kopya ve düzenlenen her yuvanın sağlama değeri yazılır. Olay bayrakları düzenlenmez.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= Oyun ekranı: üç yuvanın her biri için sağlık, kalp parçaları, rupi ve cüzdan, bombalar ve oklar ile çantaları, eşyalar, şişeler, görev eşyaları, kaplan parşömenleri ve zindan anahtarları ile seçenekler. Emülatörlerin ve Wii U Sanal Konsolu'nun 8 KiB'lık .sav dosyasını açar; dosyadaki ikinci kopya ve her yuvanın sağlama değeri de yazılır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= Bir GameCube .gci kaydı (NTSC, PAL veya Japon). Her yuva için: kalpler, rupi ve cüzdan, ekipman, eşyalar, şişeler ve bomba çantaları, oklar ve tohumlar ile ışık gözyaşları.
+
+Slot 1: Equipment
+= Slot 1: Teçhizat
+
+Slot 1: Quantities
+= Slot 1: Miktarlar
+
+Slot 1: Light springs
+= Yuva 1: Işık pınarları
+
+Slot 2: Equipment
+= Slot 2: Teçhizat
+
+Slot 2: Quantities
+= Slot 2: Miktarlar
+
+Slot 2: Light springs
+= Yuva 2: Işık pınarları
+
+Slot 3: Equipment
+= Slot 3: Teçhizat
+
+Slot 3: Quantities
+= Slot 3: Miktarlar
+
+Slot 3: Light springs
+= Yuva 3: Işık pınarları
+
+Death count
+= Ölüm sayısı
+
+Max health (5 per heart, heart pieces included)
+= Azami sağlık (kalp başına 5, kalp parçaları dahil)
+
+Lantern oil
+= Fener yağı
+
+Max lantern oil
+= Azami fener yağı
+
+Form
+= Biçim
+
+Scent
+= Koku
+
+Gale Boomerang
+= Kasırga Bumerangı
+
+Lantern
+= Fener
+
+Spinner
+= Döner
+
+Hawkeye
+= Şahin Gözü
+
+Ball and Chain
+= Gülle ve Zincir
+
+Slingshot
+= Sapan
+
+Clawshot
+= Pençe Atar
+
+Fishing Rod
+= Olta
+
+Ilia's memory item
+= Ilia'nın anı eşyası
+
+Ancient Sky Book
+= Kadim Gök Kitabı
+
+Ooccoo
+= Ooccoo
+
+Letter item
+= Mektup eşyası
+
+Bomb bag 1
+= Bomba çantası 1
+
+Bomb bag 2
+= Bomba çantası 2
+
+Bomb bag 3
+= Bomba çantası 3
+
+Slingshot seeds
+= Sapan tohumları
+
+Bomb bag 1 count
+= Bomba çantası 1 sayısı
+
+Bomb bag 2 count
+= Bomba çantası 2 sayısı
+
+Bomb bag 3 count
+= Bomba çantası 3 sayısı
+
+Faron: Tears of Light
+= Faron: Işık Gözyaşları
+
+Eldin: Tears of Light
+= Eldin: Işık Gözyaşları
+
+Lanayru: Tears of Light
+= Lanayru: Işık Gözyaşları
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= Önce emülatörü kapatın. Sağlık kalbin dörtte biri cinsinden tutulur, yani 12 üç kalptir; azami sağlık kalp başına 5 sayılır. Seçtiğiniz kılıç, kalkan veya giysi sahip olunmuş olarak da işaretlenir. Düzenlenen her yuvanın sağlaması yeniden hesaplanır.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= Oyun ekranı: üç yuvanın her biri için kalpler, rupi ve cüzdan, ekipman, eşyalar, şişeler ve bomba çantaları, oklar ve tohumlar ile ışık gözyaşları. NTSC, PAL ve Japon disklerinin .gci dosyasını açar; düzenlenen her yuvanın sağlaması yeniden hesaplanır ve sahiplik bayrakları seçtiğiniz kılıç, kalkan ve giysiyi izler. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+# Super Smash Bros. Melee
+A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited.
+= Bir GameCube .gci kaydı (NTSC, PAL veya Japon). Madeni paralar ve açılanlar: rakipler, sahneler ve modlar. Kupalar ve rekorlar düzenlenmez.
+
+Unlocked challengers
+= Açılan rakipler
+
+Unlocked modes
+= Açılan modlar
+
+Coins (stored as tenths: 10 per coin)
+= Madeni paralar (onda bir olarak saklanır: para başına 10)
+
+Mewtwo
+= Mewtwo
+
+Marth
+= Marth
+
+Mr. Game & Watch
+= Mr. Game & Watch
+
+Dr. Mario
+= Dr. Mario
+
+Falco
+= Falco
+
+Young Link
+= Young Link
+
+Pichu
+= Pichu
+
+Roy
+= Roy
+
+Flat Zone
+= Flat Zone
+
+Brinstar Depths
+= Brinstar Depths
+
+Fourside
+= Fourside
+
+Big Blue
+= Big Blue
+
+Poké Floats
+= Poké Floats
+
+Mushroom Kingdom II
+= Mushroom Kingdom II
+
+Battlefield
+= Battlefield
+
+Final Destination
+= Final Destination
+
+Dream Land N64
+= Dream Land N64
+
+Yoshi's Island N64
+= Yoshi's Island N64
+
+Kongo Jungle N64
+= Kongo Jungle N64
+
+All-Star
+= All-Star
+
+Score Display
+= Skor gösterimi
+
+Random Stage
+= Rastgele sahne
+
+Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
+= Önce emülatörü kapatın. Dosya kaydı numarası 1 olan her blokta tutar; bir düzenleme hepsine yazılır ve her bloğun sağlaması yeniden hesaplanır. Kupalar, rekorlar ve dosyanın geri kalanı düzenlenmez.
+
+Game screen: the coins and what is unlocked: challengers, stages and modes. Opens the .gci of the NTSC, PAL and Japanese discs; the save blocks are unscrambled to edit and scrambled again, and every block's check is made again. Trophies and records are left out. Checked on a public save, not yet tried in the game
+= Oyun ekranı: madeni paralar ve açılanlar: rakipler, sahneler ve modlar. NTSC, PAL ve Japon disklerinin .gci dosyasını açar; kayıt blokları düzenlemek için çözülür ve yeniden karıştırılır, her bloğun sağlaması yeniden hesaplanır. Kupalar ve rekorlar kapsam dışıdır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+# Wii
+Dolphin keeps Wii saves in its User\Wii\title folder, in a folder named after the game (00010000 and the game ID) with the file in its data folder. The Wii and Dolphin keep GameData.bin encrypted: only a decrypted copy works, for example one exported with a Wii save manager
+= Dolphin, Wii kayıtlarını User\Wii\title klasöründe, oyunun adını taşıyan bir klasörde (00010000 ve oyun kimliği) tutar; dosya onun data klasöründedir. Wii ve Dolphin GameData.bin dosyasını şifreli tutar: yalnızca çözülmüş bir kopya çalışır, örneğin bir Wii kayıt yöneticisiyle dışa aktarılmış olan
+
+# Super Mario Galaxy
+A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Super Mario Galaxy'nin Wii için çözülmüş GameData.bin dosyası. Her yuva ile Mario ve Luigi için: Yıldız Parçaları, ölümler, Aç Lumalar ve portal başına her Güç Yıldızı.
+
+A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Super Mario Galaxy 2'nin Wii için çözülmüş GameData.bin dosyası. Her yuva için: canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası.
+
+Slot 1: Mario: General
+= Slot 1: Mario: Genel
+
+Slot 1: Mario: Hungry Lumas
+= Slot 1: Mario: Aç Lumalar
+
+Slot 1: Mario: Gate
+= Slot 1: Mario: Gate
+
+Slot 1: Mario: Terrace
+= Slot 1: Mario: Terrace
+
+Slot 1: Mario: Fountain
+= Slot 1: Mario: Fountain
+
+Slot 1: Mario: Kitchen
+= Slot 1: Mario: Kitchen
+
+Slot 1: Mario: Bedroom
+= Slot 1: Mario: Bedroom
+
+Slot 1: Mario: Engine Room
+= Slot 1: Mario: Engine Room
+
+Slot 1: Mario: Garden
+= Slot 1: Mario: Garden
+
+Slot 1: Mario: Planet of Trials
+= Slot 1: Mario: Planet of Trials
+
+Slot 1: Mario: Center of the Universe
+= Slot 1: Mario: Center of the Universe
+
+Slot 1: Luigi: General
+= Slot 1: Luigi: Genel
+
+Slot 1: Luigi: Hungry Lumas
+= Slot 1: Luigi: Aç Lumalar
+
+Slot 1: Luigi: Gate
+= Slot 1: Luigi: Gate
+
+Slot 1: Luigi: Terrace
+= Slot 1: Luigi: Terrace
+
+Slot 1: Luigi: Fountain
+= Slot 1: Luigi: Fountain
+
+Slot 1: Luigi: Kitchen
+= Slot 1: Luigi: Kitchen
+
+Slot 1: Luigi: Bedroom
+= Slot 1: Luigi: Bedroom
+
+Slot 1: Luigi: Engine Room
+= Slot 1: Luigi: Engine Room
+
+Slot 1: Luigi: Garden
+= Slot 1: Luigi: Garden
+
+Slot 1: Luigi: Planet of Trials
+= Slot 1: Luigi: Planet of Trials
+
+Slot 1: Luigi: Center of the Universe
+= Slot 1: Luigi: Center of the Universe
+
+Slot 2: Mario: General
+= Slot 2: Mario: Genel
+
+Slot 2: Mario: Hungry Lumas
+= Slot 2: Mario: Aç Lumalar
+
+Slot 2: Mario: Gate
+= Slot 2: Mario: Gate
+
+Slot 2: Mario: Terrace
+= Slot 2: Mario: Terrace
+
+Slot 2: Mario: Fountain
+= Slot 2: Mario: Fountain
+
+Slot 2: Mario: Kitchen
+= Slot 2: Mario: Kitchen
+
+Slot 2: Mario: Bedroom
+= Slot 2: Mario: Bedroom
+
+Slot 2: Mario: Engine Room
+= Slot 2: Mario: Engine Room
+
+Slot 2: Mario: Garden
+= Slot 2: Mario: Garden
+
+Slot 2: Mario: Planet of Trials
+= Slot 2: Mario: Planet of Trials
+
+Slot 2: Mario: Center of the Universe
+= Slot 2: Mario: Center of the Universe
+
+Slot 2: Luigi: General
+= Slot 2: Luigi: Genel
+
+Slot 2: Luigi: Hungry Lumas
+= Slot 2: Luigi: Aç Lumalar
+
+Slot 2: Luigi: Gate
+= Slot 2: Luigi: Gate
+
+Slot 2: Luigi: Terrace
+= Slot 2: Luigi: Terrace
+
+Slot 2: Luigi: Fountain
+= Slot 2: Luigi: Fountain
+
+Slot 2: Luigi: Kitchen
+= Slot 2: Luigi: Kitchen
+
+Slot 2: Luigi: Bedroom
+= Slot 2: Luigi: Bedroom
+
+Slot 2: Luigi: Engine Room
+= Slot 2: Luigi: Engine Room
+
+Slot 2: Luigi: Garden
+= Slot 2: Luigi: Garden
+
+Slot 2: Luigi: Planet of Trials
+= Slot 2: Luigi: Planet of Trials
+
+Slot 2: Luigi: Center of the Universe
+= Slot 2: Luigi: Center of the Universe
+
+Slot 3: Mario: General
+= Slot 3: Mario: Genel
+
+Slot 3: Mario: Hungry Lumas
+= Slot 3: Mario: Aç Lumalar
+
+Slot 3: Mario: Gate
+= Slot 3: Mario: Gate
+
+Slot 3: Mario: Terrace
+= Slot 3: Mario: Terrace
+
+Slot 3: Mario: Fountain
+= Slot 3: Mario: Fountain
+
+Slot 3: Mario: Kitchen
+= Slot 3: Mario: Kitchen
+
+Slot 3: Mario: Bedroom
+= Slot 3: Mario: Bedroom
+
+Slot 3: Mario: Engine Room
+= Slot 3: Mario: Engine Room
+
+Slot 3: Mario: Garden
+= Slot 3: Mario: Garden
+
+Slot 3: Mario: Planet of Trials
+= Slot 3: Mario: Planet of Trials
+
+Slot 3: Mario: Center of the Universe
+= Slot 3: Mario: Center of the Universe
+
+Slot 3: Luigi: General
+= Slot 3: Luigi: Genel
+
+Slot 3: Luigi: Hungry Lumas
+= Slot 3: Luigi: Aç Lumalar
+
+Slot 3: Luigi: Gate
+= Slot 3: Luigi: Gate
+
+Slot 3: Luigi: Terrace
+= Slot 3: Luigi: Terrace
+
+Slot 3: Luigi: Fountain
+= Slot 3: Luigi: Fountain
+
+Slot 3: Luigi: Kitchen
+= Slot 3: Luigi: Kitchen
+
+Slot 3: Luigi: Bedroom
+= Slot 3: Luigi: Bedroom
+
+Slot 3: Luigi: Engine Room
+= Slot 3: Luigi: Engine Room
+
+Slot 3: Luigi: Garden
+= Slot 3: Luigi: Garden
+
+Slot 3: Luigi: Planet of Trials
+= Slot 3: Luigi: Planet of Trials
+
+Slot 3: Luigi: Center of the Universe
+= Slot 3: Luigi: Center of the Universe
+
+Slot 4: Mario: General
+= Slot 4: Mario: Genel
+
+Slot 4: Mario: Hungry Lumas
+= Slot 4: Mario: Aç Lumalar
+
+Slot 4: Mario: Gate
+= Slot 4: Mario: Gate
+
+Slot 4: Mario: Terrace
+= Slot 4: Mario: Terrace
+
+Slot 4: Mario: Fountain
+= Slot 4: Mario: Fountain
+
+Slot 4: Mario: Kitchen
+= Slot 4: Mario: Kitchen
+
+Slot 4: Mario: Bedroom
+= Slot 4: Mario: Bedroom
+
+Slot 4: Mario: Engine Room
+= Slot 4: Mario: Engine Room
+
+Slot 4: Mario: Garden
+= Slot 4: Mario: Garden
+
+Slot 4: Mario: Planet of Trials
+= Slot 4: Mario: Planet of Trials
+
+Slot 4: Mario: Center of the Universe
+= Slot 4: Mario: Center of the Universe
+
+Slot 4: Luigi: General
+= Slot 4: Luigi: Genel
+
+Slot 4: Luigi: Hungry Lumas
+= Slot 4: Luigi: Aç Lumalar
+
+Slot 4: Luigi: Gate
+= Slot 4: Luigi: Gate
+
+Slot 4: Luigi: Terrace
+= Slot 4: Luigi: Terrace
+
+Slot 4: Luigi: Fountain
+= Slot 4: Luigi: Fountain
+
+Slot 4: Luigi: Kitchen
+= Slot 4: Luigi: Kitchen
+
+Slot 4: Luigi: Bedroom
+= Slot 4: Luigi: Bedroom
+
+Slot 4: Luigi: Engine Room
+= Slot 4: Luigi: Engine Room
+
+Slot 4: Luigi: Garden
+= Slot 4: Luigi: Garden
+
+Slot 4: Luigi: Planet of Trials
+= Slot 4: Luigi: Planet of Trials
+
+Slot 4: Luigi: Center of the Universe
+= Slot 4: Luigi: Center of the Universe
+
+Slot 5: Mario: General
+= Slot 5: Mario: Genel
+
+Slot 5: Mario: Hungry Lumas
+= Slot 5: Mario: Aç Lumalar
+
+Slot 5: Mario: Gate
+= Slot 5: Mario: Gate
+
+Slot 5: Mario: Terrace
+= Slot 5: Mario: Terrace
+
+Slot 5: Mario: Fountain
+= Slot 5: Mario: Fountain
+
+Slot 5: Mario: Kitchen
+= Slot 5: Mario: Kitchen
+
+Slot 5: Mario: Bedroom
+= Slot 5: Mario: Bedroom
+
+Slot 5: Mario: Engine Room
+= Slot 5: Mario: Engine Room
+
+Slot 5: Mario: Garden
+= Slot 5: Mario: Garden
+
+Slot 5: Mario: Planet of Trials
+= Slot 5: Mario: Planet of Trials
+
+Slot 5: Mario: Center of the Universe
+= Slot 5: Mario: Center of the Universe
+
+Slot 5: Luigi: General
+= Slot 5: Luigi: Genel
+
+Slot 5: Luigi: Hungry Lumas
+= Slot 5: Luigi: Aç Lumalar
+
+Slot 5: Luigi: Gate
+= Slot 5: Luigi: Gate
+
+Slot 5: Luigi: Terrace
+= Slot 5: Luigi: Terrace
+
+Slot 5: Luigi: Fountain
+= Slot 5: Luigi: Fountain
+
+Slot 5: Luigi: Kitchen
+= Slot 5: Luigi: Kitchen
+
+Slot 5: Luigi: Bedroom
+= Slot 5: Luigi: Bedroom
+
+Slot 5: Luigi: Engine Room
+= Slot 5: Luigi: Engine Room
+
+Slot 5: Luigi: Garden
+= Slot 5: Luigi: Garden
+
+Slot 5: Luigi: Planet of Trials
+= Slot 5: Luigi: Planet of Trials
+
+Slot 5: Luigi: Center of the Universe
+= Slot 5: Luigi: Center of the Universe
+
+Slot 6: Mario: General
+= Slot 6: Mario: Genel
+
+Slot 6: Mario: Hungry Lumas
+= Slot 6: Mario: Aç Lumalar
+
+Slot 6: Mario: Gate
+= Slot 6: Mario: Gate
+
+Slot 6: Mario: Terrace
+= Slot 6: Mario: Terrace
+
+Slot 6: Mario: Fountain
+= Slot 6: Mario: Fountain
+
+Slot 6: Mario: Kitchen
+= Slot 6: Mario: Kitchen
+
+Slot 6: Mario: Bedroom
+= Slot 6: Mario: Bedroom
+
+Slot 6: Mario: Engine Room
+= Slot 6: Mario: Engine Room
+
+Slot 6: Mario: Garden
+= Slot 6: Mario: Garden
+
+Slot 6: Mario: Planet of Trials
+= Slot 6: Mario: Planet of Trials
+
+Slot 6: Mario: Center of the Universe
+= Slot 6: Mario: Center of the Universe
+
+Slot 6: Luigi: General
+= Slot 6: Luigi: Genel
+
+Slot 6: Luigi: Hungry Lumas
+= Slot 6: Luigi: Aç Lumalar
+
+Slot 6: Luigi: Gate
+= Slot 6: Luigi: Gate
+
+Slot 6: Luigi: Terrace
+= Slot 6: Luigi: Terrace
+
+Slot 6: Luigi: Fountain
+= Slot 6: Luigi: Fountain
+
+Slot 6: Luigi: Kitchen
+= Slot 6: Luigi: Kitchen
+
+Slot 6: Luigi: Bedroom
+= Slot 6: Luigi: Bedroom
+
+Slot 6: Luigi: Engine Room
+= Slot 6: Luigi: Engine Room
+
+Slot 6: Luigi: Garden
+= Slot 6: Luigi: Garden
+
+Slot 6: Luigi: Planet of Trials
+= Slot 6: Luigi: Planet of Trials
+
+Slot 6: Luigi: Center of the Universe
+= Slot 6: Luigi: Center of the Universe
+
+Slot 1: Hungry Lumas
+= Slot 1: Aç Lumalar
+
+Slot 1: Power Star Gates
+= Slot 1: Güç Yıldızı Kapıları
+
+Slot 1: World 1
+= Slot 1: Dünya 1
+
+Slot 1: World 2
+= Slot 1: Dünya 2
+
+Slot 1: World 3
+= Slot 1: Dünya 3
+
+Slot 1: World 4
+= Slot 1: Dünya 4
+
+Slot 1: World 5
+= Slot 1: Dünya 5
+
+Slot 1: World 6
+= Slot 1: Dünya 6
+
+Slot 1: World S
+= Slot 1: World S
+
+Slot 2: Hungry Lumas
+= Slot 2: Aç Lumalar
+
+Slot 2: Power Star Gates
+= Slot 2: Güç Yıldızı Kapıları
+
+Slot 2: World 1
+= Slot 2: Dünya 1
+
+Slot 2: World 2
+= Slot 2: Dünya 2
+
+Slot 2: World 3
+= Slot 2: Dünya 3
+
+Slot 2: World 4
+= Slot 2: Dünya 4
+
+Slot 2: World 5
+= Slot 2: Dünya 5
+
+Slot 2: World 6
+= Slot 2: Dünya 6
+
+Slot 2: World S
+= Slot 2: World S
+
+Slot 3: Hungry Lumas
+= Slot 3: Aç Lumalar
+
+Slot 3: Power Star Gates
+= Slot 3: Güç Yıldızı Kapıları
+
+Slot 3: World 1
+= Slot 3: Dünya 1
+
+Slot 3: World 2
+= Slot 3: Dünya 2
+
+Slot 3: World 3
+= Slot 3: Dünya 3
+
+Slot 3: World 4
+= Slot 3: Dünya 4
+
+Slot 3: World 5
+= Slot 3: Dünya 5
+
+Slot 3: World 6
+= Slot 3: Dünya 6
+
+Slot 3: World S
+= Slot 3: World S
+
+Star Bits
+= Yıldız Parçaları
+
+Game cleared
+= Oyun tamamlandı
+
+Sweet Sweet Galaxy
+= Sweet Sweet Galaxy
+
+Sling Pod Galaxy
+= Sling Pod Galaxy
+
+Drip Drop Galaxy
+= Drip Drop Galaxy
+
+Bigmouth Galaxy
+= Bigmouth Galaxy
+
+Sand Spiral Galaxy
+= Sand Spiral Galaxy
+
+Boo's Boneyard Galaxy
+= Boo's Boneyard Galaxy
+
+Snow Cap Galaxy
+= Snow Cap Galaxy
+
+Power Star: Gateway Galaxy - Grand Star Rescue
+= Güç Yıldızı: Gateway Galaxy - Grand Star Rescue
+
+Power Star: Gateway Galaxy - Gateway's Purple Coins
+= Güç Yıldızı: Gateway Galaxy - Gateway's Purple Coins
+
+Power Star: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+= Güç Yıldızı: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+
+Power Star: Good Egg Galaxy - Dino Piranha
+= Güç Yıldızı: Good Egg Galaxy - Dino Piranha
+
+Power Star: Good Egg Galaxy - A Snack of Cosmic Proportions
+= Güç Yıldızı: Good Egg Galaxy - A Snack of Cosmic Proportions
+
+Power Star: Good Egg Galaxy - King Kaliente's Battle Fleet
+= Güç Yıldızı: Good Egg Galaxy - King Kaliente's Battle Fleet
+
+Power Star: Good Egg Galaxy - Dino Piranha Speed Run
+= Güç Yıldızı: Good Egg Galaxy - Dino Piranha Speed Run
+
+Power Star: Good Egg Galaxy - Purple Coin Omelet
+= Güç Yıldızı: Good Egg Galaxy - Purple Coin Omelet
+
+Power Star: Good Egg Galaxy - Luigi on the Roof
+= Güç Yıldızı: Good Egg Galaxy - Luigi on the Roof
+
+Power Star: Honeyhive Galaxy - Bee Mario Takes Flight
+= Güç Yıldızı: Honeyhive Galaxy - Bee Mario Takes Flight
+
+Power Star: Honeyhive Galaxy - Trouble on the Tower
+= Güç Yıldızı: Honeyhive Galaxy - Trouble on the Tower
+
+Power Star: Honeyhive Galaxy - Big Bad Bugaboom
+= Güç Yıldızı: Honeyhive Galaxy - Big Bad Bugaboom
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+= Güç Yıldızı: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+
+Power Star: Honeyhive Galaxy - The Honeyhive's Purple Coins
+= Güç Yıldızı: Honeyhive Galaxy - The Honeyhive's Purple Coins
+
+Power Star: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+= Güç Yıldızı: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+
+Power Star: Loopdeeloop Galaxy - Surfing 101
+= Güç Yıldızı: Loopdeeloop Galaxy - Surfing 101
+
+Power Star: Flipswitch Galaxy - Painting the Planet Yellow
+= Güç Yıldızı: Flipswitch Galaxy - Painting the Planet Yellow
+
+Power Star: Sweet Sweet Galaxy - Rocky Road
+= Güç Yıldızı: Sweet Sweet Galaxy - Rocky Road
+
+Power Star: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+= Güç Yıldızı: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+
+Power Star: Space Junk Galaxy - Pull Star Path
+= Güç Yıldızı: Space Junk Galaxy - Pull Star Path
+
+Power Star: Space Junk Galaxy - Kamella's Airship Attack
+= Güç Yıldızı: Space Junk Galaxy - Kamella's Airship Attack
+
+Power Star: Space Junk Galaxy - Tarantox's Tangled Web
+= Güç Yıldızı: Space Junk Galaxy - Tarantox's Tangled Web
+
+Power Star: Space Junk Galaxy - Pull Star Path Speed Run
+= Güç Yıldızı: Space Junk Galaxy - Pull Star Path Speed Run
+
+Power Star: Space Junk Galaxy - Purple Coin Spacewalk
+= Güç Yıldızı: Space Junk Galaxy - Purple Coin Spacewalk
+
+Power Star: Space Junk Galaxy - Yoshi's Unexpected Appearance
+= Güç Yıldızı: Space Junk Galaxy - Yoshi's Unexpected Appearance
+
+Power Star: Battlerock Galaxy - Battlerock Barrage
+= Güç Yıldızı: Battlerock Galaxy - Battlerock Barrage
+
+Power Star: Battlerock Galaxy - Breaking into the Battlerock
+= Güç Yıldızı: Battlerock Galaxy - Breaking into the Battlerock
+
+Power Star: Battlerock Galaxy - Topmaniac and the Topman Tribe
+= Güç Yıldızı: Battlerock Galaxy - Topmaniac and the Topman Tribe
+
+Power Star: Battlerock Galaxy - Topmaniac's Daredevil Run
+= Güç Yıldızı: Battlerock Galaxy - Topmaniac's Daredevil Run
+
+Power Star: Battlerock Galaxy - Purple Coins on the Battlerock
+= Güç Yıldızı: Battlerock Galaxy - Purple Coins on the Battlerock
+
+Power Star: Battlerock Galaxy - Battlerock's Garbage Dump
+= Güç Yıldızı: Battlerock Galaxy - Battlerock's Garbage Dump
+
+Power Star: Battlerock Galaxy - Luigi under the Saucer
+= Güç Yıldızı: Battlerock Galaxy - Luigi under the Saucer
+
+Power Star: Rolling Green Galaxy - Rolling in the Clouds
+= Güç Yıldızı: Rolling Green Galaxy - Rolling in the Clouds
+
+Power Star: Hurry-Scurry Galaxy - Shrinking Satellite
+= Güç Yıldızı: Hurry-Scurry Galaxy - Shrinking Satellite
+
+Power Star: Sling Pod Galaxy - A Very Sticky Situation
+= Güç Yıldızı: Sling Pod Galaxy - A Very Sticky Situation
+
+Power Star: Bowser's Star Reactor - The Fiery Stronghold
+= Güç Yıldızı: Bowser's Star Reactor - The Fiery Stronghold
+
+Power Star: Beach Bowl Galaxy - Sunken Treasure
+= Güç Yıldızı: Beach Bowl Galaxy - Sunken Treasure
+
+Power Star: Beach Bowl Galaxy - Passing the Swim Test
+= Güç Yıldızı: Beach Bowl Galaxy - Passing the Swim Test
+
+Power Star: Beach Bowl Galaxy - The Secret Undersea Cavern
+= Güç Yıldızı: Beach Bowl Galaxy - The Secret Undersea Cavern
+
+Power Star: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+= Güç Yıldızı: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+
+Power Star: Beach Bowl Galaxy - Beachcombing for Purple Coins
+= Güç Yıldızı: Beach Bowl Galaxy - Beachcombing for Purple Coins
+
+Power Star: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+= Güç Yıldızı: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+
+Power Star: Ghostly Galaxy - Luigi and the Haunted Mansion
+= Güç Yıldızı: Ghostly Galaxy - Luigi and the Haunted Mansion
+
+Power Star: Ghostly Galaxy - A Very Spooky Sprint
+= Güç Yıldızı: Ghostly Galaxy - A Very Spooky Sprint
+
+Power Star: Ghostly Galaxy - Beware of Bouldergeist
+= Güç Yıldızı: Ghostly Galaxy - Beware of Bouldergeist
+
+Power Star: Ghostly Galaxy - Bouldergeist's Daredevil Run
+= Güç Yıldızı: Ghostly Galaxy - Bouldergeist's Daredevil Run
+
+Power Star: Ghostly Galaxy - Purple Coins in the Bone Pen
+= Güç Yıldızı: Ghostly Galaxy - Purple Coins in the Bone Pen
+
+Power Star: Ghostly Galaxy - Matter Splatter Mansion
+= Güç Yıldızı: Ghostly Galaxy - Matter Splatter Mansion
+
+Power Star: Bubble Breeze Galaxy - Through the Poison Swamp
+= Güç Yıldızı: Bubble Breeze Galaxy - Through the Poison Swamp
+
+Power Star: Buoy Base Galaxy - The Floating Fortress
+= Güç Yıldızı: Buoy Base Galaxy - The Floating Fortress
+
+Power Star: Buoy Base Galaxy - The Secret of Buoy Base
+= Güç Yıldızı: Buoy Base Galaxy - The Secret of Buoy Base
+
+Power Star: Drip Drop Galaxy - Giant Eel Outbreak
+= Güç Yıldızı: Drip Drop Galaxy - Giant Eel Outbreak
+
+Power Star: Bowser Jr.'s Airship Armada - Sinking the Airships
+= Güç Yıldızı: Bowser Jr.'s Airship Armada - Sinking the Airships
+
+Power Star: Gusty Garden Galaxy - Bunnies in the Wind
+= Güç Yıldızı: Gusty Garden Galaxy - Bunnies in the Wind
+
+Power Star: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+= Güç Yıldızı: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+
+Power Star: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+= Güç Yıldızı: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+
+Power Star: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+= Güç Yıldızı: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+
+Power Star: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+= Güç Yıldızı: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+
+Power Star: Gusty Garden Galaxy - The Golden Chomp
+= Güç Yıldızı: Gusty Garden Galaxy - The Golden Chomp
+
+Power Star: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+= Güç Yıldızı: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+
+Power Star: Freezeflame Galaxy - Freezeflame's Blistering Core
+= Güç Yıldızı: Freezeflame Galaxy - Freezeflame's Blistering Core
+
+Power Star: Freezeflame Galaxy - Hot and Cold Collide
+= Güç Yıldızı: Freezeflame Galaxy - Hot and Cold Collide
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Mario Race
+= Güç Yıldızı: Freezeflame Galaxy - Frosty Cosmic Mario Race
+
+Power Star: Freezeflame Galaxy - Purple Coins on the Summit
+= Güç Yıldızı: Freezeflame Galaxy - Purple Coins on the Summit
+
+Power Star: Freezeflame Galaxy - Conquering the Summit
+= Güç Yıldızı: Freezeflame Galaxy - Conquering the Summit
+
+Power Star: Dusty Dune Galaxy - Soaring on the Desert Winds
+= Güç Yıldızı: Dusty Dune Galaxy - Soaring on the Desert Winds
+
+Power Star: Dusty Dune Galaxy - Blasting through the Sand
+= Güç Yıldızı: Dusty Dune Galaxy - Blasting through the Sand
+
+Power Star: Dusty Dune Galaxy - Sunbaked Sand Castle
+= Güç Yıldızı: Dusty Dune Galaxy - Sunbaked Sand Castle
+
+Power Star: Dusty Dune Galaxy - Sandblast Speed Run
+= Güç Yıldızı: Dusty Dune Galaxy - Sandblast Speed Run
+
+Power Star: Dusty Dune Galaxy - Purple Coins in the Desert
+= Güç Yıldızı: Dusty Dune Galaxy - Purple Coins in the Desert
+
+Power Star: Dusty Dune Galaxy - Bullet Bill on Your Back
+= Güç Yıldızı: Dusty Dune Galaxy - Bullet Bill on Your Back
+
+Power Star: Dusty Dune Galaxy - Treasure of the Pyramid
+= Güç Yıldızı: Dusty Dune Galaxy - Treasure of the Pyramid
+
+Power Star: Honeyclimb Galaxy - Scaling the Sticky Wall
+= Güç Yıldızı: Honeyclimb Galaxy - Scaling the Sticky Wall
+
+Power Star: Bigmouth Galaxy - Bigmouth's Gold Bait
+= Güç Yıldızı: Bigmouth Galaxy - Bigmouth's Gold Bait
+
+Power Star: Bowser's Dark Matter Plant - Darkness on the Horizon
+= Güç Yıldızı: Bowser's Dark Matter Plant - Darkness on the Horizon
+
+Power Star: Gold Leaf Galaxy - Star Bunnies on the Hunt
+= Güç Yıldızı: Gold Leaf Galaxy - Star Bunnies on the Hunt
+
+Power Star: Gold Leaf Galaxy - Cataquack to the Skies
+= Güç Yıldızı: Gold Leaf Galaxy - Cataquack to the Skies
+
+Power Star: Gold Leaf Galaxy - When It Rains, It Pours
+= Güç Yıldızı: Gold Leaf Galaxy - When It Rains, It Pours
+
+Power Star: Gold Leaf Galaxy - Cosmic Mario Forest Race
+= Güç Yıldızı: Gold Leaf Galaxy - Cosmic Mario Forest Race
+
+Power Star: Gold Leaf Galaxy - Purple Coins in the Woods
+= Güç Yıldızı: Gold Leaf Galaxy - Purple Coins in the Woods
+
+Power Star: Gold Leaf Galaxy - The Bell on the Big Tree
+= Güç Yıldızı: Gold Leaf Galaxy - The Bell on the Big Tree
+
+Power Star: Sea Slide Galaxy - Going after Guppy
+= Güç Yıldızı: Sea Slide Galaxy - Going after Guppy
+
+Power Star: Sea Slide Galaxy - Faster Than a Speeding Penguin
+= Güç Yıldızı: Sea Slide Galaxy - Faster Than a Speeding Penguin
+
+Power Star: Sea Slide Galaxy - The Silver Stars of Sea Slide
+= Güç Yıldızı: Sea Slide Galaxy - The Silver Stars of Sea Slide
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Mario Race
+= Güç Yıldızı: Sea Slide Galaxy - Underwater Cosmic Mario Race
+
+Power Star: Sea Slide Galaxy - Purple Coins by the Seaside
+= Güç Yıldızı: Sea Slide Galaxy - Purple Coins by the Seaside
+
+Power Star: Sea Slide Galaxy - Hurry, He's Hungry
+= Güç Yıldızı: Sea Slide Galaxy - Hurry, He's Hungry
+
+Power Star: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+= Güç Yıldızı: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+
+Power Star: Toy Time Galaxy - Mario Meets Mario
+= Güç Yıldızı: Toy Time Galaxy - Mario Meets Mario
+
+Power Star: Toy Time Galaxy - Bouncing Down Cake Lane
+= Güç Yıldızı: Toy Time Galaxy - Bouncing Down Cake Lane
+
+Power Star: Toy Time Galaxy - Fast Foes of Toy Time
+= Güç Yıldızı: Toy Time Galaxy - Fast Foes of Toy Time
+
+Power Star: Toy Time Galaxy - Luigi's Purple Coins
+= Güç Yıldızı: Toy Time Galaxy - Luigi's Purple Coins
+
+Power Star: Toy Time Galaxy - The Flipswitch Chain
+= Güç Yıldızı: Toy Time Galaxy - The Flipswitch Chain
+
+Power Star: Bonefin Galaxy - Kingfin's Fearsome Waters
+= Güç Yıldızı: Bonefin Galaxy - Kingfin's Fearsome Waters
+
+Power Star: Sand Spiral Galaxy - Choosing a Favorite Snack
+= Güç Yıldızı: Sand Spiral Galaxy - Choosing a Favorite Snack
+
+Power Star: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+= Güç Yıldızı: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+
+Power Star: Deep Dark Galaxy - The Underground Ghost Ship
+= Güç Yıldızı: Deep Dark Galaxy - The Underground Ghost Ship
+
+Power Star: Deep Dark Galaxy - Bubble Blastoff
+= Güç Yıldızı: Deep Dark Galaxy - Bubble Blastoff
+
+Power Star: Deep Dark Galaxy - Guppy and the Underground Lake
+= Güç Yıldızı: Deep Dark Galaxy - Guppy and the Underground Lake
+
+Power Star: Deep Dark Galaxy - Ghost Ship Daredevil Run
+= Güç Yıldızı: Deep Dark Galaxy - Ghost Ship Daredevil Run
+
+Power Star: Deep Dark Galaxy - Plunder the Purple Coins
+= Güç Yıldızı: Deep Dark Galaxy - Plunder the Purple Coins
+
+Power Star: Deep Dark Galaxy - Boo in a Box
+= Güç Yıldızı: Deep Dark Galaxy - Boo in a Box
+
+Power Star: Dreadnought Galaxy - Infiltrating the Dreadnought
+= Güç Yıldızı: Dreadnought Galaxy - Infiltrating the Dreadnought
+
+Power Star: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+= Güç Yıldızı: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+
+Power Star: Dreadnought Galaxy - Revenge of the Topman Tribe
+= Güç Yıldızı: Dreadnought Galaxy - Revenge of the Topman Tribe
+
+Power Star: Dreadnought Galaxy - Topman Tribe Speed Run
+= Güç Yıldızı: Dreadnought Galaxy - Topman Tribe Speed Run
+
+Power Star: Dreadnought Galaxy - Battlestation's Purple Coins
+= Güç Yıldızı: Dreadnought Galaxy - Battlestation's Purple Coins
+
+Power Star: Dreadnought Galaxy - Dreadnought's Garbage Dump
+= Güç Yıldızı: Dreadnought Galaxy - Dreadnought's Garbage Dump
+
+Power Star: Matter Splatter Galaxy - Watch Your Step
+= Güç Yıldızı: Matter Splatter Galaxy - Watch Your Step
+
+Power Star: Melty Molten Galaxy - The Sinking Lava Spire
+= Güç Yıldızı: Melty Molten Galaxy - The Sinking Lava Spire
+
+Power Star: Melty Molten Galaxy - Through the Meteor Storm
+= Güç Yıldızı: Melty Molten Galaxy - Through the Meteor Storm
+
+Power Star: Melty Molten Galaxy - Fiery Dino Piranha
+= Güç Yıldızı: Melty Molten Galaxy - Fiery Dino Piranha
+
+Power Star: Melty Molten Galaxy - Lava Spire Daredevil Run
+= Güç Yıldızı: Melty Molten Galaxy - Lava Spire Daredevil Run
+
+Power Star: Melty Molten Galaxy - Red-Hot Purple Coins
+= Güç Yıldızı: Melty Molten Galaxy - Red-Hot Purple Coins
+
+Power Star: Melty Molten Galaxy - Burning Tide
+= Güç Yıldızı: Melty Molten Galaxy - Burning Tide
+
+Power Star: Snow Cap Galaxy - Star Bunnies in the Snow
+= Güç Yıldızı: Snow Cap Galaxy - Star Bunnies in the Snow
+
+Power Star: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+= Güç Yıldızı: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+
+Power Star: Bubble Blast Galaxy - The Electric Labyrinth
+= Güç Yıldızı: Bubble Blast Galaxy - The Electric Labyrinth
+
+Power Star: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+= Güç Yıldızı: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+
+Power Star: Grand Finale - The Star Festival
+= Güç Yıldızı: Grand Finale - The Star Festival
+
+Power Star: Bowser Galaxy Reactor - The Fate of the Universe
+= Güç Yıldızı: Bowser Galaxy Reactor - The Fate of the Universe
+
+Power Star: Honeyhive Galaxy - Bee Luigi Takes Flight
+= Güç Yıldızı: Honeyhive Galaxy - Bee Luigi Takes Flight
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+= Güç Yıldızı: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+= Güç Yıldızı: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+
+Power Star: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+= Güç Yıldızı: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+= Güç Yıldızı: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+
+Power Star: Toy Time Galaxy - Luigi Meets Mario
+= Güç Yıldızı: Toy Time Galaxy - Luigi Meets Mario
+
+World map unlocked
+= Dünya haritası açık
+
+Green Comets
+= Green Comets
+
+Grandmaster Galaxy unlocked
+= Büyük Usta Galaksisi açık
+
+World 1
+= Dünya 1
+
+World 2
+= Dünya 2
+
+World 3
+= Dünya 3
+
+World 4
+= Dünya 4
+
+World 5
+= Dünya 5
+
+World 6
+= Dünya 6
+
+World S
+= World S
+
+3 Power Stars gate open
+= 3 Güç Yıldızı kapısı açık
+
+7 Power Stars gate open
+= 7 Güç Yıldızı kapısı açık
+
+16 Power Stars gate open
+= 16 Güç Yıldızı kapısı açık
+
+28 Power Stars gate open
+= 28 Güç Yıldızı kapısı açık
+
+40 Power Stars gate open
+= 40 Güç Yıldızı kapısı açık
+
+55 Power Stars gate open
+= 55 Güç Yıldızı kapısı açık
+
+60 Power Stars gate open
+= 60 Güç Yıldızı kapısı açık
+
+65 Power Stars gate open
+= 65 Güç Yıldızı kapısı açık
+
+70 Power Stars gate open
+= 70 Güç Yıldızı kapısı açık
+
+75 Power Stars gate open
+= 75 Güç Yıldızı kapısı açık
+
+80 Power Stars gate open
+= 80 Güç Yıldızı kapısı açık
+
+90 Power Stars gate open
+= 90 Güç Yıldızı kapısı açık
+
+100 Power Stars gate open
+= 100 Güç Yıldızı kapısı açık
+
+110 Power Stars gate open
+= 110 Güç Yıldızı kapısı açık
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+= Güç Yıldızı: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+
+Power Star: Sky Station Galaxy - Storming the Sky Fleet
+= Güç Yıldızı: Sky Station Galaxy - Storming the Sky Fleet
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Speed Run
+= Güç Yıldızı: Sky Station Galaxy - Peewee Piranha's Speed Run
+
+Power Star: Sky Station Galaxy - Green Star 1
+= Güç Yıldızı: Sky Station Galaxy - Green Star 1
+
+Power Star: Sky Station Galaxy - Green Star 2
+= Güç Yıldızı: Sky Station Galaxy - Green Star 2
+
+Power Star: Sky Station Galaxy - Green Star 3
+= Güç Yıldızı: Sky Station Galaxy - Green Star 3
+
+Comet Medal: Sky Station Galaxy
+= Kuyruklu Yıldız Madalyası: Sky Station Galaxy
+
+Power Star: Yoshi Star Galaxy - Saddle Up with Yoshi
+= Güç Yıldızı: Yoshi Star Galaxy - Saddle Up with Yoshi
+
+Power Star: Yoshi Star Galaxy - Spiny Control
+= Güç Yıldızı: Yoshi Star Galaxy - Spiny Control
+
+Power Star: Yoshi Star Galaxy - Spiny Rainbow Romp
+= Güç Yıldızı: Yoshi Star Galaxy - Spiny Rainbow Romp
+
+Power Star: Yoshi Star Galaxy - Green Star 1
+= Güç Yıldızı: Yoshi Star Galaxy - Green Star 1
+
+Power Star: Yoshi Star Galaxy - Green Star 2
+= Güç Yıldızı: Yoshi Star Galaxy - Green Star 2
+
+Power Star: Yoshi Star Galaxy - Green Star 3
+= Güç Yıldızı: Yoshi Star Galaxy - Green Star 3
+
+Comet Medal: Yoshi Star Galaxy
+= Kuyruklu Yıldız Madalyası: Yoshi Star Galaxy
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Planet
+= Güç Yıldızı: Spin-Dig Galaxy - Digga-Leg's Planet
+
+Power Star: Spin-Dig Galaxy - Silver Stars Down Deep
+= Güç Yıldızı: Spin-Dig Galaxy - Silver Stars Down Deep
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+= Güç Yıldızı: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+
+Power Star: Spin-Dig Galaxy - Green Star 1
+= Güç Yıldızı: Spin-Dig Galaxy - Green Star 1
+
+Power Star: Spin-Dig Galaxy - Green Star 2
+= Güç Yıldızı: Spin-Dig Galaxy - Green Star 2
+
+Power Star: Spin-Dig Galaxy - Green Star 3
+= Güç Yıldızı: Spin-Dig Galaxy - Green Star 3
+
+Comet Medal: Spin-Dig Galaxy
+= Kuyruklu Yıldız Madalyası: Spin-Dig Galaxy
+
+Power Star: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+= Güç Yıldızı: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+
+Power Star: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+= Güç Yıldızı: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+
+Power Star: Fluffy Bluff Galaxy - Every Planet Has Its Price
+= Güç Yıldızı: Fluffy Bluff Galaxy - Every Planet Has Its Price
+
+Power Star: Fluffy Bluff Galaxy - Green Star 1
+= Güç Yıldızı: Fluffy Bluff Galaxy - Green Star 1
+
+Power Star: Fluffy Bluff Galaxy - Green Star 2
+= Güç Yıldızı: Fluffy Bluff Galaxy - Green Star 2
+
+Power Star: Fluffy Bluff Galaxy - Green Star 3
+= Güç Yıldızı: Fluffy Bluff Galaxy - Green Star 3
+
+Comet Medal: Fluffy Bluff Galaxy
+= Kuyruklu Yıldız Madalyası: Fluffy Bluff Galaxy
+
+Power Star: Flip-Swap Galaxy - Think Before You Shake
+= Güç Yıldızı: Flip-Swap Galaxy - Think Before You Shake
+
+Power Star: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+= Güç Yıldızı: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+
+Power Star: Flip-Swap Galaxy - Green Star 1
+= Güç Yıldızı: Flip-Swap Galaxy - Green Star 1
+
+Power Star: Flip-Swap Galaxy - Green Star 2
+= Güç Yıldızı: Flip-Swap Galaxy - Green Star 2
+
+Comet Medal: Flip-Swap Galaxy
+= Kuyruklu Yıldız Madalyası: Flip-Swap Galaxy
+
+Power Star: Rightside Down Galaxy - Breaking the Laws of Gravity
+= Güç Yıldızı: Rightside Down Galaxy - Breaking the Laws of Gravity
+
+Power Star: Rightside Down Galaxy - The Great Crate Incinerator
+= Güç Yıldızı: Rightside Down Galaxy - The Great Crate Incinerator
+
+Power Star: Rightside Down Galaxy - Green Star 1
+= Güç Yıldızı: Rightside Down Galaxy - Green Star 1
+
+Power Star: Rightside Down Galaxy - Green Star 2
+= Güç Yıldızı: Rightside Down Galaxy - Green Star 2
+
+Comet Medal: Rightside Down Galaxy
+= Kuyruklu Yıldız Madalyası: Rightside Down Galaxy
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+= Güç Yıldızı: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+= Güç Yıldızı: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 1
+= Güç Yıldızı: Bowser Jr.'s Fiery Flotilla - Green Star 1
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 2
+= Güç Yıldızı: Bowser Jr.'s Fiery Flotilla - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fiery Flotilla
+= Kuyruklu Yıldız Madalyası: Bowser Jr.'s Fiery Flotilla
+
+Power Star: Puzzle Plank Galaxy - The Puzzling Picture Block
+= Güç Yıldızı: Puzzle Plank Galaxy - The Puzzling Picture Block
+
+Power Star: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+= Güç Yıldızı: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+
+Power Star: Puzzle Plank Galaxy - Bugaboom's Back
+= Güç Yıldızı: Puzzle Plank Galaxy - Bugaboom's Back
+
+Power Star: Puzzle Plank Galaxy - Green Star 1
+= Güç Yıldızı: Puzzle Plank Galaxy - Green Star 1
+
+Power Star: Puzzle Plank Galaxy - Green Star 2
+= Güç Yıldızı: Puzzle Plank Galaxy - Green Star 2
+
+Power Star: Puzzle Plank Galaxy - Green Star 3
+= Güç Yıldızı: Puzzle Plank Galaxy - Green Star 3
+
+Comet Medal: Puzzle Plank Galaxy
+= Kuyruklu Yıldız Madalyası: Puzzle Plank Galaxy
+
+Power Star: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+= Güç Yıldızı: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+
+Power Star: Hightail Falls Galaxy - Hightail Falls Speed Run
+= Güç Yıldızı: Hightail Falls Galaxy - Hightail Falls Speed Run
+
+Power Star: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+= Güç Yıldızı: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+
+Power Star: Hightail Falls Galaxy - Green Star 1
+= Güç Yıldızı: Hightail Falls Galaxy - Green Star 1
+
+Power Star: Hightail Falls Galaxy - Green Star 2
+= Güç Yıldızı: Hightail Falls Galaxy - Green Star 2
+
+Power Star: Hightail Falls Galaxy - Green Star 3
+= Güç Yıldızı: Hightail Falls Galaxy - Green Star 3
+
+Comet Medal: Hightail Falls Galaxy
+= Kuyruklu Yıldız Madalyası: Hightail Falls Galaxy
+
+Power Star: Boulder Bowl Galaxy - Rock and Rollodillo
+= Güç Yıldızı: Boulder Bowl Galaxy - Rock and Rollodillo
+
+Power Star: Boulder Bowl Galaxy - Rolling Crabber Romp
+= Güç Yıldızı: Boulder Bowl Galaxy - Rolling Crabber Romp
+
+Power Star: Boulder Bowl Galaxy - C'mere, Goomba
+= Güç Yıldızı: Boulder Bowl Galaxy - C'mere, Goomba
+
+Power Star: Boulder Bowl Galaxy - Green Star 1
+= Güç Yıldızı: Boulder Bowl Galaxy - Green Star 1
+
+Power Star: Boulder Bowl Galaxy - Green Star 2
+= Güç Yıldızı: Boulder Bowl Galaxy - Green Star 2
+
+Power Star: Boulder Bowl Galaxy - Green Star 3
+= Güç Yıldızı: Boulder Bowl Galaxy - Green Star 3
+
+Comet Medal: Boulder Bowl Galaxy
+= Kuyruklu Yıldız Madalyası: Boulder Bowl Galaxy
+
+Power Star: Cosmic Cove Galaxy - Twin Falls Hideaway
+= Güç Yıldızı: Cosmic Cove Galaxy - Twin Falls Hideaway
+
+Power Star: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+= Güç Yıldızı: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+
+Power Star: Cosmic Cove Galaxy - Catch That Star Bunny
+= Güç Yıldızı: Cosmic Cove Galaxy - Catch That Star Bunny
+
+Power Star: Cosmic Cove Galaxy - Green Star 1
+= Güç Yıldızı: Cosmic Cove Galaxy - Green Star 1
+
+Power Star: Cosmic Cove Galaxy - Green Star 2
+= Güç Yıldızı: Cosmic Cove Galaxy - Green Star 2
+
+Power Star: Cosmic Cove Galaxy - Green Star 3
+= Güç Yıldızı: Cosmic Cove Galaxy - Green Star 3
+
+Comet Medal: Cosmic Cove Galaxy
+= Kuyruklu Yıldız Madalyası: Cosmic Cove Galaxy
+
+Power Star: Wild Glide Galaxy - Fluzzard's First Flight
+= Güç Yıldızı: Wild Glide Galaxy - Fluzzard's First Flight
+
+Power Star: Wild Glide Galaxy - Jungle Fluzzard Race
+= Güç Yıldızı: Wild Glide Galaxy - Jungle Fluzzard Race
+
+Power Star: Wild Glide Galaxy - Green Star 1
+= Güç Yıldızı: Wild Glide Galaxy - Green Star 1
+
+Power Star: Wild Glide Galaxy - Green Star 2
+= Güç Yıldızı: Wild Glide Galaxy - Green Star 2
+
+Comet Medal: Wild Glide Galaxy
+= Kuyruklu Yıldız Madalyası: Wild Glide Galaxy
+
+Power Star: Honeybloom Galaxy - Bumble Beginnings
+= Güç Yıldızı: Honeybloom Galaxy - Bumble Beginnings
+
+Power Star: Honeybloom Galaxy - The Secret Wall Jump
+= Güç Yıldızı: Honeybloom Galaxy - The Secret Wall Jump
+
+Power Star: Honeybloom Galaxy - Green Star 1
+= Güç Yıldızı: Honeybloom Galaxy - Green Star 1
+
+Power Star: Honeybloom Galaxy - Green Star 2
+= Güç Yıldızı: Honeybloom Galaxy - Green Star 2
+
+Comet Medal: Honeybloom Galaxy
+= Kuyruklu Yıldız Madalyası: Honeybloom Galaxy
+
+Power Star: Bowser's Lava Lair - Bowser's Big Lava Power Party
+= Güç Yıldızı: Bowser's Lava Lair - Bowser's Big Lava Power Party
+
+Power Star: Bowser's Lava Lair - Lava Lair Speed Run
+= Güç Yıldızı: Bowser's Lava Lair - Lava Lair Speed Run
+
+Power Star: Bowser's Lava Lair - Green Star 1
+= Güç Yıldızı: Bowser's Lava Lair - Green Star 1
+
+Power Star: Bowser's Lava Lair - Green Star 2
+= Güç Yıldızı: Bowser's Lava Lair - Green Star 2
+
+Comet Medal: Bowser's Lava Lair
+= Kuyruklu Yıldız Madalyası: Bowser's Lava Lair
+
+Power Star: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+= Güç Yıldızı: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Big Slide
+= Güç Yıldızı: Tall Trunk Galaxy - Tall Trunk's Big Slide
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+= Güç Yıldızı: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+
+Power Star: Tall Trunk Galaxy - Green Star 1
+= Güç Yıldızı: Tall Trunk Galaxy - Green Star 1
+
+Power Star: Tall Trunk Galaxy - Green Star 2
+= Güç Yıldızı: Tall Trunk Galaxy - Green Star 2
+
+Power Star: Tall Trunk Galaxy - Green Star 3
+= Güç Yıldızı: Tall Trunk Galaxy - Green Star 3
+
+Comet Medal: Tall Trunk Galaxy
+= Kuyruklu Yıldız Madalyası: Tall Trunk Galaxy
+
+Power Star: Cloudy Court Galaxy - Head in the Clouds
+= Güç Yıldızı: Cloudy Court Galaxy - Head in the Clouds
+
+Power Star: Cloudy Court Galaxy - The Shadow Lining
+= Güç Yıldızı: Cloudy Court Galaxy - The Shadow Lining
+
+Power Star: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+= Güç Yıldızı: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+
+Power Star: Cloudy Court Galaxy - Green Star 1
+= Güç Yıldızı: Cloudy Court Galaxy - Green Star 1
+
+Power Star: Cloudy Court Galaxy - Green Star 2
+= Güç Yıldızı: Cloudy Court Galaxy - Green Star 2
+
+Power Star: Cloudy Court Galaxy - Green Star 3
+= Güç Yıldızı: Cloudy Court Galaxy - Green Star 3
+
+Comet Medal: Cloudy Court Galaxy
+= Kuyruklu Yıldız Madalyası: Cloudy Court Galaxy
+
+Power Star: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+= Güç Yıldızı: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+
+Power Star: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+= Güç Yıldızı: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+
+Power Star: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+= Güç Yıldızı: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+
+Power Star: Haunty Halls Galaxy - Green Star 1
+= Güç Yıldızı: Haunty Halls Galaxy - Green Star 1
+
+Power Star: Haunty Halls Galaxy - Green Star 2
+= Güç Yıldızı: Haunty Halls Galaxy - Green Star 2
+
+Power Star: Haunty Halls Galaxy - Green Star 3
+= Güç Yıldızı: Haunty Halls Galaxy - Green Star 3
+
+Comet Medal: Haunty Halls Galaxy
+= Kuyruklu Yıldız Madalyası: Haunty Halls Galaxy
+
+Power Star: Freezy Flake Galaxy - Bowser on Ice
+= Güç Yıldızı: Freezy Flake Galaxy - Bowser on Ice
+
+Power Star: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+= Güç Yıldızı: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+
+Power Star: Freezy Flake Galaxy - The Chimp's Skating Challenge
+= Güç Yıldızı: Freezy Flake Galaxy - The Chimp's Skating Challenge
+
+Power Star: Freezy Flake Galaxy - Green Star 1
+= Güç Yıldızı: Freezy Flake Galaxy - Green Star 1
+
+Power Star: Freezy Flake Galaxy - Green Star 2
+= Güç Yıldızı: Freezy Flake Galaxy - Green Star 2
+
+Power Star: Freezy Flake Galaxy - Green Star 3
+= Güç Yıldızı: Freezy Flake Galaxy - Green Star 3
+
+Comet Medal: Freezy Flake Galaxy
+= Kuyruklu Yıldız Madalyası: Freezy Flake Galaxy
+
+Power Star: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+= Güç Yıldızı: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+
+Power Star: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+= Güç Yıldızı: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 1
+= Güç Yıldızı: Rolling Masterpiece Galaxy - Green Star 1
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 2
+= Güç Yıldızı: Rolling Masterpiece Galaxy - Green Star 2
+
+Comet Medal: Rolling Masterpiece Galaxy
+= Kuyruklu Yıldız Madalyası: Rolling Masterpiece Galaxy
+
+Power Star: Beat Block Galaxy - Step to the Beep
+= Güç Yıldızı: Beat Block Galaxy - Step to the Beep
+
+Power Star: Beat Block Galaxy - Silver Stars in Double Time
+= Güç Yıldızı: Beat Block Galaxy - Silver Stars in Double Time
+
+Power Star: Beat Block Galaxy - Green Star 1
+= Güç Yıldızı: Beat Block Galaxy - Green Star 1
+
+Power Star: Beat Block Galaxy - Green Star 2
+= Güç Yıldızı: Beat Block Galaxy - Green Star 2
+
+Comet Medal: Beat Block Galaxy
+= Kuyruklu Yıldız Madalyası: Beat Block Galaxy
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+= Güç Yıldızı: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+= Güç Yıldızı: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 1
+= Güç Yıldızı: Bowser Jr.'s Fearsome Fleet - Green Star 1
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 2
+= Güç Yıldızı: Bowser Jr.'s Fearsome Fleet - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fearsome Fleet
+= Kuyruklu Yıldız Madalyası: Bowser Jr.'s Fearsome Fleet
+
+Power Star: Supermassive Galaxy - Huge Trouble with Big Wigglers
+= Güç Yıldızı: Supermassive Galaxy - Huge Trouble with Big Wigglers
+
+Power Star: Supermassive Galaxy - Big Wigglers Speed Run
+= Güç Yıldızı: Supermassive Galaxy - Big Wigglers Speed Run
+
+Power Star: Supermassive Galaxy - In Full Bloom
+= Güç Yıldızı: Supermassive Galaxy - In Full Bloom
+
+Power Star: Supermassive Galaxy - Green Star 1
+= Güç Yıldızı: Supermassive Galaxy - Green Star 1
+
+Power Star: Supermassive Galaxy - Green Star 2
+= Güç Yıldızı: Supermassive Galaxy - Green Star 2
+
+Power Star: Supermassive Galaxy - Green Star 3
+= Güç Yıldızı: Supermassive Galaxy - Green Star 3
+
+Comet Medal: Supermassive Galaxy
+= Kuyruklu Yıldız Madalyası: Supermassive Galaxy
+
+Power Star: Flipsville Galaxy - Flip-Flopping in Flipsville
+= Güç Yıldızı: Flipsville Galaxy - Flip-Flopping in Flipsville
+
+Power Star: Flipsville Galaxy - Flipsville's New Digs
+= Güç Yıldızı: Flipsville Galaxy - Flipsville's New Digs
+
+Power Star: Flipsville Galaxy - Purple Coin Spin Speed Run
+= Güç Yıldızı: Flipsville Galaxy - Purple Coin Spin Speed Run
+
+Power Star: Flipsville Galaxy - Green Star 1
+= Güç Yıldızı: Flipsville Galaxy - Green Star 1
+
+Power Star: Flipsville Galaxy - Green Star 2
+= Güç Yıldızı: Flipsville Galaxy - Green Star 2
+
+Power Star: Flipsville Galaxy - Green Star 3
+= Güç Yıldızı: Flipsville Galaxy - Green Star 3
+
+Comet Medal: Flipsville Galaxy
+= Kuyruklu Yıldız Madalyası: Flipsville Galaxy
+
+Power Star: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+= Güç Yıldızı: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+
+Power Star: Starshine Beach Galaxy - Climbing the Cloudy Tower
+= Güç Yıldızı: Starshine Beach Galaxy - Climbing the Cloudy Tower
+
+Power Star: Starshine Beach Galaxy - Purple Coin Beach Dash
+= Güç Yıldızı: Starshine Beach Galaxy - Purple Coin Beach Dash
+
+Power Star: Starshine Beach Galaxy - Green Star 1
+= Güç Yıldızı: Starshine Beach Galaxy - Green Star 1
+
+Power Star: Starshine Beach Galaxy - Green Star 2
+= Güç Yıldızı: Starshine Beach Galaxy - Green Star 2
+
+Power Star: Starshine Beach Galaxy - Green Star 3
+= Güç Yıldızı: Starshine Beach Galaxy - Green Star 3
+
+Comet Medal: Starshine Beach Galaxy
+= Kuyruklu Yıldız Madalyası: Starshine Beach Galaxy
+
+Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold
+= Güç Yıldızı: Chompworks Galaxy - Where the Chomps are Made of Gold
+
+Power Star: Chompworks Galaxy - Spring Into the Chompworks
+= Güç Yıldızı: Chompworks Galaxy - Spring Into the Chompworks
+
+Power Star: Chompworks Galaxy - Cosmic Clones in the Chompworks
+= Güç Yıldızı: Chompworks Galaxy - Cosmic Clones in the Chompworks
+
+Power Star: Chompworks Galaxy - Green Star 1
+= Güç Yıldızı: Chompworks Galaxy - Green Star 1
+
+Power Star: Chompworks Galaxy - Green Star 2
+= Güç Yıldızı: Chompworks Galaxy - Green Star 2
+
+Power Star: Chompworks Galaxy - Green Star 3
+= Güç Yıldızı: Chompworks Galaxy - Green Star 3
+
+Comet Medal: Chompworks Galaxy
+= Kuyruklu Yıldız Madalyası: Chompworks Galaxy
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+= Güç Yıldızı: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+= Güç Yıldızı: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+
+Power Star: Sweet Mystery Galaxy - Green Star 1
+= Güç Yıldızı: Sweet Mystery Galaxy - Green Star 1
+
+Power Star: Sweet Mystery Galaxy - Green Star 2
+= Güç Yıldızı: Sweet Mystery Galaxy - Green Star 2
+
+Comet Medal: Sweet Mystery Galaxy
+= Kuyruklu Yıldız Madalyası: Sweet Mystery Galaxy
+
+Power Star: Honeyhop Galaxy - The Sweetest Silver Stars
+= Güç Yıldızı: Honeyhop Galaxy - The Sweetest Silver Stars
+
+Power Star: Honeyhop Galaxy - The Chimp's Score Challenge
+= Güç Yıldızı: Honeyhop Galaxy - The Chimp's Score Challenge
+
+Power Star: Honeyhop Galaxy - Green Star 1
+= Güç Yıldızı: Honeyhop Galaxy - Green Star 1
+
+Power Star: Honeyhop Galaxy - Green Star 2
+= Güç Yıldızı: Honeyhop Galaxy - Green Star 2
+
+Comet Medal: Honeyhop Galaxy
+= Kuyruklu Yıldız Madalyası: Honeyhop Galaxy
+
+Power Star: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+= Güç Yıldızı: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+
+Power Star: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+= Güç Yıldızı: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 1
+= Güç Yıldızı: Bowser's Gravity Gauntlet - Green Star 1
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 2
+= Güç Yıldızı: Bowser's Gravity Gauntlet - Green Star 2
+
+Comet Medal: Bowser's Gravity Gauntlet
+= Kuyruklu Yıldız Madalyası: Bowser's Gravity Gauntlet
+
+Power Star: Space Storm Galaxy - Follow Me, Bob-omb
+= Güç Yıldızı: Space Storm Galaxy - Follow Me, Bob-omb
+
+Power Star: Space Storm Galaxy - To the Top of Topman's Tower
+= Güç Yıldızı: Space Storm Galaxy - To the Top of Topman's Tower
+
+Power Star: Space Storm Galaxy - C'mere, Topman
+= Güç Yıldızı: Space Storm Galaxy - C'mere, Topman
+
+Power Star: Space Storm Galaxy - Green Star 1
+= Güç Yıldızı: Space Storm Galaxy - Green Star 1
+
+Power Star: Space Storm Galaxy - Green Star 2
+= Güç Yıldızı: Space Storm Galaxy - Green Star 2
+
+Power Star: Space Storm Galaxy - Green Star 3
+= Güç Yıldızı: Space Storm Galaxy - Green Star 3
+
+Comet Medal: Space Storm Galaxy
+= Kuyruklu Yıldız Madalyası: Space Storm Galaxy
+
+Power Star: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+= Güç Yıldızı: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+
+Power Star: Slipsand Galaxy - Sailing the Sandy Seas
+= Güç Yıldızı: Slipsand Galaxy - Sailing the Sandy Seas
+
+Power Star: Slipsand Galaxy - Squizzard's Daredevil Run
+= Güç Yıldızı: Slipsand Galaxy - Squizzard's Daredevil Run
+
+Power Star: Slipsand Galaxy - Green Star 1
+= Güç Yıldızı: Slipsand Galaxy - Green Star 1
+
+Power Star: Slipsand Galaxy - Green Star 2
+= Güç Yıldızı: Slipsand Galaxy - Green Star 2
+
+Power Star: Slipsand Galaxy - Green Star 3
+= Güç Yıldızı: Slipsand Galaxy - Green Star 3
+
+Comet Medal: Slipsand Galaxy
+= Kuyruklu Yıldız Madalyası: Slipsand Galaxy
+
+Power Star: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+= Güç Yıldızı: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+
+Power Star: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+= Güç Yıldızı: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+
+Power Star: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+= Güç Yıldızı: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+
+Power Star: Shiverburn Galaxy - Green Star 1
+= Güç Yıldızı: Shiverburn Galaxy - Green Star 1
+
+Power Star: Shiverburn Galaxy - Green Star 2
+= Güç Yıldızı: Shiverburn Galaxy - Green Star 2
+
+Power Star: Shiverburn Galaxy - Green Star 3
+= Güç Yıldızı: Shiverburn Galaxy - Green Star 3
+
+Comet Medal: Shiverburn Galaxy
+= Kuyruklu Yıldız Madalyası: Shiverburn Galaxy
+
+Power Star: Boo Moon Galaxy - Silver Stars Pop-Up
+= Güç Yıldızı: Boo Moon Galaxy - Silver Stars Pop-Up
+
+Power Star: Boo Moon Galaxy - Haunting the Howling Tower
+= Güç Yıldızı: Boo Moon Galaxy - Haunting the Howling Tower
+
+Power Star: Boo Moon Galaxy - The Star in the Sinking Swamp
+= Güç Yıldızı: Boo Moon Galaxy - The Star in the Sinking Swamp
+
+Power Star: Boo Moon Galaxy - Green Star 1
+= Güç Yıldızı: Boo Moon Galaxy - Green Star 1
+
+Power Star: Boo Moon Galaxy - Green Star 2
+= Güç Yıldızı: Boo Moon Galaxy - Green Star 2
+
+Power Star: Boo Moon Galaxy - Green Star 3
+= Güç Yıldızı: Boo Moon Galaxy - Green Star 3
+
+Comet Medal: Boo Moon Galaxy
+= Kuyruklu Yıldız Madalyası: Boo Moon Galaxy
+
+Power Star: Upside Dizzy Galaxy - A Walk on the Weird Side
+= Güç Yıldızı: Upside Dizzy Galaxy - A Walk on the Weird Side
+
+Power Star: Upside Dizzy Galaxy - Burning Upside Dizzy
+= Güç Yıldızı: Upside Dizzy Galaxy - Burning Upside Dizzy
+
+Power Star: Upside Dizzy Galaxy - Green Star 1
+= Güç Yıldızı: Upside Dizzy Galaxy - Green Star 1
+
+Power Star: Upside Dizzy Galaxy - Green Star 2
+= Güç Yıldızı: Upside Dizzy Galaxy - Green Star 2
+
+Comet Medal: Upside Dizzy Galaxy
+= Kuyruklu Yıldız Madalyası: Upside Dizzy Galaxy
+
+Power Star: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+= Güç Yıldızı: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+
+Power Star: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+= Güç Yıldızı: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+
+Power Star: Fleet Glide Galaxy - Green Star 1
+= Güç Yıldızı: Fleet Glide Galaxy - Green Star 1
+
+Power Star: Fleet Glide Galaxy - Green Star 2
+= Güç Yıldızı: Fleet Glide Galaxy - Green Star 2
+
+Comet Medal: Fleet Glide Galaxy
+= Kuyruklu Yıldız Madalyası: Fleet Glide Galaxy
+
+Power Star: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+= Güç Yıldızı: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+
+Power Star: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+= Güç Yıldızı: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 1
+= Güç Yıldızı: Bowser Jr.'s Boom Bunker - Green Star 1
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 2
+= Güç Yıldızı: Bowser Jr.'s Boom Bunker - Green Star 2
+
+Comet Medal: Bowser Jr.'s Boom Bunker
+= Kuyruklu Yıldız Madalyası: Bowser Jr.'s Boom Bunker
+
+Power Star: Melty Monster Galaxy - The Magnificent Magma Sea
+= Güç Yıldızı: Melty Monster Galaxy - The Magnificent Magma Sea
+
+Power Star: Melty Monster Galaxy - A Stroll Down Rolling Lane
+= Güç Yıldızı: Melty Monster Galaxy - A Stroll Down Rolling Lane
+
+Power Star: Melty Monster Galaxy - The Chimp's Bowling Challenge
+= Güç Yıldızı: Melty Monster Galaxy - The Chimp's Bowling Challenge
+
+Power Star: Melty Monster Galaxy - Green Star 1
+= Güç Yıldızı: Melty Monster Galaxy - Green Star 1
+
+Power Star: Melty Monster Galaxy - Green Star 2
+= Güç Yıldızı: Melty Monster Galaxy - Green Star 2
+
+Power Star: Melty Monster Galaxy - Green Star 3
+= Güç Yıldızı: Melty Monster Galaxy - Green Star 3
+
+Comet Medal: Melty Monster Galaxy
+= Kuyruklu Yıldız Madalyası: Melty Monster Galaxy
+
+Power Star: Clockwork Ruins Galaxy - Time for Adventure
+= Güç Yıldızı: Clockwork Ruins Galaxy - Time for Adventure
+
+Power Star: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+= Güç Yıldızı: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+
+Power Star: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+= Güç Yıldızı: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+
+Power Star: Clockwork Ruins Galaxy - Green Star 1
+= Güç Yıldızı: Clockwork Ruins Galaxy - Green Star 1
+
+Power Star: Clockwork Ruins Galaxy - Green Star 2
+= Güç Yıldızı: Clockwork Ruins Galaxy - Green Star 2
+
+Power Star: Clockwork Ruins Galaxy - Green Star 3
+= Güç Yıldızı: Clockwork Ruins Galaxy - Green Star 3
+
+Comet Medal: Clockwork Ruins Galaxy
+= Kuyruklu Yıldız Madalyası: Clockwork Ruins Galaxy
+
+Power Star: Throwback Galaxy - Return of the Whomp King
+= Güç Yıldızı: Throwback Galaxy - Return of the Whomp King
+
+Power Star: Throwback Galaxy - Silver Stars in the Whomp Fortress
+= Güç Yıldızı: Throwback Galaxy - Silver Stars in the Whomp Fortress
+
+Power Star: Throwback Galaxy - Whomp Silver Star Speed Run
+= Güç Yıldızı: Throwback Galaxy - Whomp Silver Star Speed Run
+
+Power Star: Throwback Galaxy - Green Star 1
+= Güç Yıldızı: Throwback Galaxy - Green Star 1
+
+Power Star: Throwback Galaxy - Green Star 2
+= Güç Yıldızı: Throwback Galaxy - Green Star 2
+
+Power Star: Throwback Galaxy - Green Star 3
+= Güç Yıldızı: Throwback Galaxy - Green Star 3
+
+Comet Medal: Throwback Galaxy
+= Kuyruklu Yıldız Madalyası: Throwback Galaxy
+
+Power Star: Battle Belt Galaxy - Mini-Planet Mega-Run
+= Güç Yıldızı: Battle Belt Galaxy - Mini-Planet Mega-Run
+
+Power Star: Battle Belt Galaxy - Mini-Planet Daredevil Run
+= Güç Yıldızı: Battle Belt Galaxy - Mini-Planet Daredevil Run
+
+Power Star: Battle Belt Galaxy - Snacktime for Gobblegut
+= Güç Yıldızı: Battle Belt Galaxy - Snacktime for Gobblegut
+
+Power Star: Battle Belt Galaxy - Green Star 1
+= Güç Yıldızı: Battle Belt Galaxy - Green Star 1
+
+Power Star: Battle Belt Galaxy - Green Star 2
+= Güç Yıldızı: Battle Belt Galaxy - Green Star 2
+
+Power Star: Battle Belt Galaxy - Green Star 3
+= Güç Yıldızı: Battle Belt Galaxy - Green Star 3
+
+Comet Medal: Battle Belt Galaxy
+= Kuyruklu Yıldız Madalyası: Battle Belt Galaxy
+
+Power Star: Flash Black Galaxy - Jumping Around in the Dark
+= Güç Yıldızı: Flash Black Galaxy - Jumping Around in the Dark
+
+Power Star: Flash Black Galaxy - Dark Octo-Army Romp
+= Güç Yıldızı: Flash Black Galaxy - Dark Octo-Army Romp
+
+Power Star: Flash Black Galaxy - Green Star 1
+= Güç Yıldızı: Flash Black Galaxy - Green Star 1
+
+Power Star: Flash Black Galaxy - Green Star 2
+= Güç Yıldızı: Flash Black Galaxy - Green Star 2
+
+Comet Medal: Flash Black Galaxy
+= Kuyruklu Yıldız Madalyası: Flash Black Galaxy
+
+Power Star: Slimy Spring Galaxy - The Deep Shell Well
+= Güç Yıldızı: Slimy Spring Galaxy - The Deep Shell Well
+
+Power Star: Slimy Spring Galaxy - The Chimp's Coin Challenge
+= Güç Yıldızı: Slimy Spring Galaxy - The Chimp's Coin Challenge
+
+Power Star: Slimy Spring Galaxy - Green Star 1
+= Güç Yıldızı: Slimy Spring Galaxy - Green Star 1
+
+Power Star: Slimy Spring Galaxy - Green Star 2
+= Güç Yıldızı: Slimy Spring Galaxy - Green Star 2
+
+Comet Medal: Slimy Spring Galaxy
+= Kuyruklu Yıldız Madalyası: Slimy Spring Galaxy
+
+Power Star: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+= Güç Yıldızı: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+
+Power Star: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+= Güç Yıldızı: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+
+Power Star: Bowser's Galaxy Generator - Green Star 1
+= Güç Yıldızı: Bowser's Galaxy Generator - Green Star 1
+
+Power Star: Bowser's Galaxy Generator - Green Star 2
+= Güç Yıldızı: Bowser's Galaxy Generator - Green Star 2
+
+Comet Medal: Bowser's Galaxy Generator
+= Kuyruklu Yıldız Madalyası: Bowser's Galaxy Generator
+
+Power Star: Mario Squared Galaxy - Make Mario a Star
+= Güç Yıldızı: Mario Squared Galaxy - Make Mario a Star
+
+Power Star: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+= Güç Yıldızı: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+
+Power Star: Mario Squared Galaxy - Green Star 1
+= Güç Yıldızı: Mario Squared Galaxy - Green Star 1
+
+Power Star: Mario Squared Galaxy - Green Star 2
+= Güç Yıldızı: Mario Squared Galaxy - Green Star 2
+
+Comet Medal: Mario Squared Galaxy
+= Kuyruklu Yıldız Madalyası: Mario Squared Galaxy
+
+Power Star: Rolling Coaster Galaxy - The Rainbow Road Roll
+= Güç Yıldızı: Rolling Coaster Galaxy - The Rainbow Road Roll
+
+Power Star: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+= Güç Yıldızı: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+
+Power Star: Rolling Coaster Galaxy - Green Star 1
+= Güç Yıldızı: Rolling Coaster Galaxy - Green Star 1
+
+Power Star: Rolling Coaster Galaxy - Green Star 2
+= Güç Yıldızı: Rolling Coaster Galaxy - Green Star 2
+
+Comet Medal: Rolling Coaster Galaxy
+= Kuyruklu Yıldız Madalyası: Rolling Coaster Galaxy
+
+Power Star: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+= Güç Yıldızı: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+
+Power Star: Twisty Trials Galaxy - Turning Turning Double Time
+= Güç Yıldızı: Twisty Trials Galaxy - Turning Turning Double Time
+
+Power Star: Twisty Trials Galaxy - Green Star 1
+= Güç Yıldızı: Twisty Trials Galaxy - Green Star 1
+
+Power Star: Twisty Trials Galaxy - Green Star 2
+= Güç Yıldızı: Twisty Trials Galaxy - Green Star 2
+
+Comet Medal: Twisty Trials Galaxy
+= Kuyruklu Yıldız Madalyası: Twisty Trials Galaxy
+
+Power Star: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+= Güç Yıldızı: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+
+Power Star: Stone Cyclone Galaxy - Tox Box Speed Run
+= Güç Yıldızı: Stone Cyclone Galaxy - Tox Box Speed Run
+
+Power Star: Stone Cyclone Galaxy - Green Star 1
+= Güç Yıldızı: Stone Cyclone Galaxy - Green Star 1
+
+Power Star: Stone Cyclone Galaxy - Green Star 2
+= Güç Yıldızı: Stone Cyclone Galaxy - Green Star 2
+
+Comet Medal: Stone Cyclone Galaxy
+= Kuyruklu Yıldız Madalyası: Stone Cyclone Galaxy
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown
+= Güç Yıldızı: Boss Blitz Galaxy - Throwback Throwdown
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+= Güç Yıldızı: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+
+Power Star: Boss Blitz Galaxy - Green Star 1
+= Güç Yıldızı: Boss Blitz Galaxy - Green Star 1
+
+Power Star: Boss Blitz Galaxy - Green Star 2
+= Güç Yıldızı: Boss Blitz Galaxy - Green Star 2
+
+Comet Medal: Boss Blitz Galaxy
+= Kuyruklu Yıldız Madalyası: Boss Blitz Galaxy
+
+Power Star: Flip-Out Galaxy - Wicked Wall Jumps
+= Güç Yıldızı: Flip-Out Galaxy - Wicked Wall Jumps
+
+Power Star: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+= Güç Yıldızı: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+
+Power Star: Flip-Out Galaxy - Green Star 1
+= Güç Yıldızı: Flip-Out Galaxy - Green Star 1
+
+Power Star: Flip-Out Galaxy - Green Star 2
+= Güç Yıldızı: Flip-Out Galaxy - Green Star 2
+
+Comet Medal: Flip-Out Galaxy
+= Kuyruklu Yıldız Madalyası: Flip-Out Galaxy
+
+Power Star: Grandmaster Galaxy - The Ultimate Test
+= Güç Yıldızı: Grandmaster Galaxy - The Ultimate Test
+
+Power Star: Grandmaster Galaxy - The Perfect Run
+= Güç Yıldızı: Grandmaster Galaxy - The Perfect Run
+
+Comet Medal: Grandmaster Galaxy
+= Kuyruklu Yıldız Madalyası: Grandmaster Galaxy
+
+Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.
+= Önce emülatörü kapatın. Yalnızca çözülmüş bir GameData.bin çalışır. Her Güç Yıldızı ayrıca ikinci bir kopyada da tutulur ve o da yazılır; dosyanın sağlaması yeniden hesaplanır.
+
+Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
+= Önce emülatörü kapatın. Yalnızca çözülmüş bir GameData.bin çalışır. Bir Güç Yıldızını değiştirmek dünya haritasını da açık olarak işaretler; dosyanın sağlaması yeniden hesaplanır.
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. Opens a decrypted GameData.bin of the Wii; each Power Star's second copy is written too and the file's check is made again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her yuva ile Mario ve Luigi için Yıldız Parçaları, ölümler, Aç Lumalar ve portal başına her Güç Yıldızı. Wii'nin çözülmüş GameData.bin dosyasını açar; her Güç Yıldızının ikinci kopyası da yazılır ve dosyanın sağlaması yeniden hesaplanır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Wii'nin çözülmüş GameData.bin dosyasını açar; yeni bir Güç Yıldızıyla dünya haritası açık işaretlenir ve dosyanın sağlaması yeniden hesaplanır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games içindeki <kayıt>.csav. Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta zaten bulunan yoldaşların yetenek puanları, Rook'un sahip olduğu para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye (seviyeyle birlikte değiştirin). Sayılar ve anahtarlar yerinde düzenlenir; metinler ve kimlikler salt okunurdur, geri kalan her şey Ağaç'tadır. Bulut kayıtları (EA uygulaması, Steam) eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Yoldaş yetenek puanları
+
+Currencies and materials
+= Para birimleri ve malzemeler
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Harding
+= Harding
+
+Level shown in the save list
+= Kayıt listesinde gösterilen seviye
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her karakterin Murk ve Sig miktarı ile kalıntı sayısı. Şifreli kayıt açılır ve sağlama toplamları yeniden yazılır. Düzenlenmiş kayıtlar çevrim içi hesabın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oyun için düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Murks
+= Murk
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> içindeki NR0000.sl2. Kayıttaki her karakterin Murk ve Sig miktarı; kalıntı sayısı gösterilir. Düzenlenmiş değerler veya eşyalar çevrim içi oynarsanız hesabınızın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oynadığınız kayıtları düzenleyin ve sonrasında da çevrim dışı oynayın. Kalıntılar, kaplar ve kaydın geri kalanı olduğu gibi kalır. Önce oyunu kapatın.
+
+Sigs
+= Sig
+
+# Phantom Blade Zero
+Dust
+= Toz
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Oyun ekranı: dosyadaki her kaydın tozu, kalan günleri ve Ruh Gölgesi. Şifreli yuvalar açılır ve yeniden mühürlenir; Oodle ile paketlenmiş yuvalar oyunun kurduğu kopyaya ihtiyaç duyar. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam kütüphanesi>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID> içindeki PBZSaveGame.sav. Dosyadaki her kaydın (otomatik ve elle kayıtlar) tozu, kalan günleri ve Ruh Gölgesi. Oyun çoğu kaydı Oodle ile paketler: düzenleyici, oyunun bu bilgisayara kurduğu kopyayı kendiliğinden bulup kullanır. Silahlar, eşyalar ve geri kalanı Ağaç'ta kalır. Steam Cloud eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Remaining days
+= Kalan günler
+
+Spirit Shadow
+= Ruh Gölgesi
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_Player.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Seviye, seviye ilerlemesi, kazanılan ve harcanan nitelik puanları ile taşınan altın ve Gecenin Közleri. Hâlâ 0 olan bir nitelik kayıtta yoktur ve burada yükseltilemez. Harcanmamış puanlar, kazanılanlardan harcananlar çıkarılarak bulunur. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir (yeni bir Saving.sav yazar). Yetenek puanları kahramanın _Data_PlayerLocal.sav dosyasındadır. Önce oyunu kapatın.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_PlayerLocal.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Henüz harcanmamış yetenek puanları; her ustalığa ve yeteneğe verilen puanlar Ağaç'tadır. Kahramanın hiç sahip olmadığı bir puan türü kayıtta yoktur ve burada yükseltilemez. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir. Seviye ve nitelikler kahramanın _Data_Player.sav dosyasındadır. Önce oyunu kapatın.
+
+Active skill points
+= Aktif yetenek puanları
+
+Attribute points earned
+= Kazanılan nitelik puanları
+
+Attribute points spent
+= Harcanan nitelik puanları
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Oyun ekranları: seviye, seviye ilerlemesi, nitelik puanları ile taşınan altın ve Gecenin Közleri (_Data_Player.sav) ve harcanacak yetenek puanları (_Data_PlayerLocal.sav). Erken Erişim kayıtları; kaydettikten sonra Saving.sav dosyasını silin. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Level progress
+= Seviye ilerlemesi
+
+Points to spend
+= Harcanacak puanlar
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Ana oyunun yemek kitaplarının kilidini aç
+
+Unlock Shadow of the Erdtree cookbooks
+= Shadow of the Erdtree yemek kitaplarının kilidini aç
+
+Unlock every whetblade
+= Tüm bileme taşlarının kilidini aç
+
+Reveal base game map
+= Ana oyun haritasını göster
+
+Reveal Land of Shadow map
+= Gölge Diyarı haritasını göster
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Yalnızca patron işareti değişir: savaş ortadan kalkar, ödüller ve hikâye adımları gerçekleşmez. Bir patronu bekleyen görevler takılabilir.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= İşaretli bir yemek kitabı okunmuş sayılır, yani tarifleri bilinir. Kitabın kendisi eşyalarına eklenmez.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= İşaretli bir bileme taşı, Bileme Bıçağı sende olduğunda bir Zarafet Noktası'nda seçilebilir.
+
+Ticked map pieces are shown on your map.
+= İşaretli harita parçaları haritanda gösterilir.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Yeni isim, karakteri yükleyip kaydettiğinde oyunda görünür; o zamana kadar karakter listesi eskisini gösterebilir. En fazla 16 karakter.
+
+Cookbooks
+= Yemek kitapları
+
+Whetblades
+= Bileme taşları
+
+Map fragments
+= Harita parçaları
+
+New Game+ cycle
+= Yeni Oyun+ döngüsü
+
+# Madden NFL screen
+Players
+= Oyuncular
+
+Overall
+= Genel
+
+Acceleration
+= İvmelenme
+
+Throw power
+= Atış gücü
+
+Throw accuracy short
+= Kısa pas isabeti
+
+Throw accuracy mid
+= Orta pas isabeti
+
+Throw accuracy deep
+= Uzun pas isabeti
+
+Throw on the run
+= Koşarken atış
+
+Throw under pressure
+= Baskı altında atış
+
+Play action
+= Play action
+
+Break sack
+= Sack'ten kurtulma
+
+Carrying
+= Top taşıma
+
+Break tackle
+= Tackle kırma
+
+Trucking
+= Ezip geçme
+
+Juke move
+= Çalım
+
+Spin move
+= Dönüş
+
+Stiff arm
+= Kolla itme
+
+Ball carrier vision
+= Top taşıyıcı görüşü
+
+Catching
+= Top tutma
+
+Catch in traffic
+= Kalabalıkta top tutma
+
+Spectacular catch
+= Muhteşem top tutma
+
+Short route running
+= Kısa rota koşusu
+
+Medium route running
+= Orta rota koşusu
+
+Deep route running
+= Uzun rota koşusu
+
+Release
+= Çıkış
+
+Run block
+= Koşu bloğu
+
+Run block power
+= Koşu bloğu (güç)
+
+Run block finesse
+= Koşu bloğu (teknik)
+
+Pass block
+= Pas bloğu
+
+Pass block power
+= Pas bloğu (güç)
+
+Pass block finesse
+= Pas bloğu (teknik)
+
+Impact blocking
+= Darbeli blok
+
+Tackle
+= Tackle
+
+Hit power
+= Vuruş gücü
+
+Power moves
+= Güç hareketleri
+
+Finesse moves
+= Teknik hareketler
+
+Block shedding
+= Bloktan kurtulma
+
+Pursuit
+= Takip
+
+Play recognition
+= Oyun okuma
+
+Man coverage
+= Adam adama savunma
+
+Zone coverage
+= Alan savunması
+
+Press
+= Pres
+
+Kick power
+= Vuruş gücü (tekme)
+
+Kick accuracy
+= Vuruş isabeti
+
+Quarterbacks
+= Oyun kurucular
+
+Running backs
+= Koşucular
+
+Receivers
+= Alıcılar
+
+Offensive line
+= Hücum hattı
+
+Defensive line
+= Savunma hattı
+
+Linebackers
+= Linebacker'lar
+
+Defensive backs
+= Savunma arkası
+
+Kickers, punters and snappers
+= Vuruşçular, punter'lar ve snapper'lar
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves (veya Madden NFL 25) içindeki CAREER-<name>. Oyuncuların reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu; genel reytingi oyun hesaplar ve yalnızca gösterilir. Yalnızca franchise dosyaları (Ultimate Team ve çevrimiçi franchise'lar EA'nın sunucularındadır). Önce oyunu kapatın.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Oyun ekranı: bir franchise dosyasındaki her oyuncunun reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu, pozisyon gruplarına göre (genel reyting yalnızca gösterilir, oyun hesaplar). Dosya oyunun yazdığı şekilde açılır ve yeniden paketlenir. Sözleşmeler, takımlar ve para okunmaz. Herkese açık franchise dosyalarıyla denendi, oyunda henüz denenmedi

@@ -58,7 +58,7 @@ const RULES: &[Rule] = &[
     },
     Rule {
         kind: "elden ring",
-        keys: &["runes", "level", "quantity", "count", "vigor", "mind", "endurance", "strength", "dexterity", "intelligence", "faith", "arcane"],
+        keys: &["runes", "murks", "sigs", "level", "quantity", "count", "vigor", "mind", "endurance", "strength", "dexterity", "intelligence", "faith", "arcane"],
         not: &[],
         note: "Edited stats or items can get an account banned if you play online. Edit offline saves only, and play offline (without Easy Anti-Cheat) afterwards.",
     },
@@ -128,6 +128,7 @@ mod tests {
         assert!(note("JSON", "/player/name").is_none());
         assert!(note("JSON", "/player/goldMax").is_none(), "limits aren't amounts");
         assert!(note("Elden Ring character", "/stats/vigor").unwrap().contains("banned"));
+        assert!(note("Elden Ring Nightreign save", "/Characters/0/Murks").unwrap().contains("banned"));
         assert!(note("JSON", "/stats/vigor").is_none(), "the ban note is for the From Software games");
         assert!(note("JSON", "/SteamID").unwrap().contains("account"));
         assert!(note("JSON", "/items/3").is_none());

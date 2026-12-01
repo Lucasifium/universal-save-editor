@@ -5,7 +5,9 @@
 use super::fields::{Builder, Kind};
 
 pub mod bk;
+pub mod galaxy;
 pub mod lm;
+pub mod melee;
 pub mod bt;
 pub mod dk;
 pub mod mm;
@@ -14,6 +16,8 @@ pub mod oot;
 pub mod sms;
 pub mod smash64;
 pub mod ww;
+pub mod tmc;
+pub mod tp;
 
 /// One value: where it is, which bits of it, and its names (a drop-down) or its highest value.
 pub struct F {

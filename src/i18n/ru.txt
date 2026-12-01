@@ -27313,12 +27313,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Расшифровывается для вас (AES, с пересчётом MD5 сохранения) и открывается с показом слота, главы и времени игры; значения редактируются через поиск значений. На настоящем сохранении ещё не пробовалось
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении (проверено побайтово на публичном тестовом файле; правки в игре ещё не пробовались); все значения в дереве
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении (слой проверен на тестовых файлах; настоящие сохранения ещё не пробовались); значения в дереве
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении (слой тот же, что использует Monster Hunter Rise; на настоящем сохранении ещё не пробовалось); значения в дереве
 
@@ -33221,6 +33215,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Экран игры: уровень игрока, неизрасходованные очки навыков и пять атрибутов из файла игрока .ttp (читается и правится на месте только блок прогресса, остальная часть файла не меняется). Проверено на общедоступных файлах игрока версий 1.0–2.x, в игре ещё не опробовано
 
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin из Steam\userdata\<account>\2246340\remote\win64_save (открывается вашей учётной записью Steam и снова шифруется при сохранении). Зенни, очки гильдии и очки ранга охотника каждого охотника, а также предметы в ящике предметов каждого охотника. Ранг охотника вычисляется из очков при загрузке игры. Сначала закройте игру и отключите для неё Steam Cloud.
+
+Item box: hunter 1
+= Ящик предметов: охотник 1
+
+Item box: hunter 2
+= Ящик предметов: охотник 2
+
+Item box: hunter 3
+= Ящик предметов: охотник 3
+
+Hunters
+= Охотники
+
+Guild Points
+= Очки гильдии
+
+Hunter Rank points
+= Очки ранга охотника
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (по одному охотнику) из Steam\userdata\<account>\1446780\remote\win64_save (открываются вашей учётной записью Steam и снова шифруются при сохранении). Зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов. Ранг выше открытого прогрессом заданий игра при загрузке снова понижает. Сначала закройте игру и отключите для неё Steam Cloud.
+
+Kamura Points
+= Очки Камуры
+
+Ranks
+= Ранги
+
+Hunter Rank
+= Ранг охотника
+
+Master Rank
+= Мастер-ранг
+
+Master Rank points
+= Очки мастер-ранга
+
+Anomaly Research level
+= Уровень исследования аномалий
+
+Anomaly Research points
+= Очки исследования аномалий
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (автосохранение) или data0NNSlot.bin из Steam\userdata\<account>\2050650\remote\win64_save (открывается вашей учётной записью Steam и снова шифруется при сохранении). Песеты, шпинели и количество предметов в кейсе. Оружие не показывается. Сначала закройте игру и отключите для неё Steam Cloud.
+
+Pesetas
+= Песеты
+
+Spinels
+= Шпинели
+
+Attaché case
+= Кейс
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (последнее сохранение) или data001Slot.bin (сохранение в гостинице) из Steam\userdata\<account>\2054970\remote\win64_save (открывается вашей учётной записью Steam и снова шифруется при сохранении). Золото и кристаллы разлома. Сначала закройте игру и отключите для неё Steam Cloud.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= Экран игры: золото и кристаллы разлома. Расшифровывается вашей учётной записью Steam (обычные и сжатые сохранения) и снова шифруется при сохранении. Построен по именам полей игры; публичного сохранения для проверки пока нет, в игре ещё не проверялся
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Экран игры: зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении; открываются и незашифрованные сохранения до обновления 2023 года. Проверен на публичном сохранении, в игре ещё не проверялся
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= Экран игры: зенни, очки гильдии и очки ранга охотника каждого охотника, а также ящик предметов каждого охотника с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении. Проверен на публичном сохранении-шаблоне, в игре ещё не проверялся
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Экран игры: песеты, шпинели и количество предметов в кейсе. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении (проверено побайтно на публичном тестовом файле). Проверен на публичном сохранении, в игре ещё не проверялся
+
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
 = %USERPROFILE%\Documents\Xenonauts (папку можно сменить в лаунчере)
@@ -33343,3 +33410,2572 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = ManualSave_<n>__<имя>.sav и автосохранения из Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav и NGPDataSaveSlot.sav — отдельные файлы). Глянец, кредиты, три эссенции, разведданные и количество каждого вашего реагента. Оба слоя сжатия и две контрольные суммы сохранения создаются заново при сохранении. Уровни героев, дружба и карты не редактируются. Сначала закройте игру.
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (от slot_00 до slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Оружие, броня, еда и ключевые предметы не редактируются. Онлайн-игра с изменённым сохранением может привести к бану консоли.
+
+Battery size
+= Размер батареи
+
+Pony points
+= Очки пони
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Повышает все материалы, которые у вас уже есть (фрукты, грибы, растения, рыбу, насекомых, части монстров, руду и самоцветы), до предела игры: 999, а для зонита 999999. Еда, стрелы, оружие, броня и ключевые предметы не затрагиваются.
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= Сначала закройте игру или эмулятор. Оружие, броня, еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (по одному в папке каждого слота, вместе с caption.sav и скриншотом)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, а также количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям. Расшифрованные сохранения Switch любой версии игры. Оружие, броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не опробовано
+
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= Сохранение .sav размером 8 КиБ из эмулятора (подойдёт и дамп виртуальной консоли Wii U). Для каждого слота: здоровье, части сердец, рупии и кошелёк, бомбы и стрелы с их сумками, предметы, бутылки, квестовые предметы, свитки тигра, ключи подземелий и настройки.
+
+Slot 1: General
+= Слот 1: Общее
+
+Slot 1: Items
+= Слот 1: Предметы
+
+Slot 1: Quest items
+= Слот 1: Квестовые предметы
+
+Slot 1: Dungeon keys
+= Слот 1: Ключи подземелий
+
+Slot 1: Options
+= Слот 1: Параметры
+
+Slot 2: General
+= Слот 2: Общее
+
+Slot 2: Items
+= Слот 2: Предметы
+
+Slot 2: Quest items
+= Слот 2: Квестовые предметы
+
+Slot 2: Dungeon keys
+= Слот 2: Ключи подземелий
+
+Slot 2: Options
+= Слот 2: Параметры
+
+Slot 3: General
+= Слот 3: Общее
+
+Slot 3: Items
+= Слот 3: Предметы
+
+Slot 3: Quest items
+= Слот 3: Квестовые предметы
+
+Slot 3: Dungeon keys
+= Слот 3: Ключи подземелий
+
+Slot 3: Options
+= Слот 3: Параметры
+
+Slain monsters
+= Побеждено монстров
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= Количество бомб
+
+Bomb bag
+= Сумка для бомб
+
+Arrow count
+= Количество стрел
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= Скорость сообщений
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= Сначала закройте эмулятор. Здоровье считается в восьмых долях сердца, так что 24 — это три сердца. Сохранение хранится в файле дважды; записываются обе копии и контрольная сумма каждого изменённого слота. Флаги событий не редактируются.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого из трёх слотов здоровье, части сердец, рупии и кошелёк, бомбы и стрелы с их сумками, предметы, бутылки, квестовые предметы, свитки тигра, ключи подземелий и настройки. Открывает .sav размером 8 КиБ из эмуляторов и виртуальной консоли Wii U; также записываются вторая копия в файле и контрольная сумма каждого слота. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= Сохранение .gci для GameCube (NTSC, PAL или японское). Для каждого слота: сердца, рупии и кошелёк, снаряжение, предметы, бутылки и сумки для бомб, стрелы и семена, слёзы света.
+
+Slot 1: Equipment
+= Слот 1: Снаряжение
+
+Slot 1: Quantities
+= Слот 1: Количества
+
+Slot 1: Light springs
+= Слот 1: Источники света
+
+Slot 2: Equipment
+= Слот 2: Снаряжение
+
+Slot 2: Quantities
+= Слот 2: Количества
+
+Slot 2: Light springs
+= Слот 2: Источники света
+
+Slot 3: Equipment
+= Слот 3: Снаряжение
+
+Slot 3: Quantities
+= Слот 3: Количества
+
+Slot 3: Light springs
+= Слот 3: Источники света
+
+Death count
+= Число смертей
+
+Max health (5 per heart, heart pieces included)
+= Макс. здоровье (5 на сердце, включая части сердец)
+
+Lantern oil
+= Масло для лампы
+
+Max lantern oil
+= Макс. масло для лампы
+
+Form
+= Облик
+
+Scent
+= Запах
+
+Gale Boomerang
+= Бумеранг бури
+
+Lantern
+= Лампа
+
+Spinner
+= Вертушка
+
+Hawkeye
+= Соколиный глаз
+
+Ball and Chain
+= Шар на цепи
+
+Slingshot
+= Рогатка
+
+Clawshot
+= Крюк-кошка
+
+Fishing Rod
+= Удочка
+
+Ilia's memory item
+= Предмет из памяти Илии
+
+Ancient Sky Book
+= Древняя книга небес
+
+Ooccoo
+= Оока
+
+Letter item
+= Предмет из письма
+
+Bomb bag 1
+= Сумка для бомб 1
+
+Bomb bag 2
+= Сумка для бомб 2
+
+Bomb bag 3
+= Сумка для бомб 3
+
+Slingshot seeds
+= Семена для рогатки
+
+Bomb bag 1 count
+= Сумка для бомб 1: количество
+
+Bomb bag 2 count
+= Сумка для бомб 2: количество
+
+Bomb bag 3 count
+= Сумка для бомб 3: количество
+
+Faron: Tears of Light
+= Faron: слёзы света
+
+Eldin: Tears of Light
+= Eldin: слёзы света
+
+Lanayru: Tears of Light
+= Lanayru: слёзы света
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= Сначала закройте эмулятор. Здоровье считается в четвертях сердца, так что 12 — это три сердца; максимальное здоровье считается по 5 на сердце. Выбранные меч, щит или одежда также отмечаются как полученные. Контрольная сумма каждого изменённого слота пересчитывается.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого из трёх слотов сердца, рупии и кошелёк, снаряжение, предметы, бутылки и сумки для бомб, стрелы и семена, слёзы света. Открывает .gci дисков NTSC, PAL и японского; контрольная сумма каждого изменённого слота пересчитывается, а флаги владения следуют за выбранными мечом, щитом и одеждой. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Super Smash Bros. Melee
+A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited.
+= Сохранение .gci для GameCube (NTSC, PAL или японское). Монеты и открытое: соперники, арены и режимы. Трофеи и рекорды не редактируются.
+
+Unlocked challengers
+= Открытые соперники
+
+Unlocked modes
+= Открытые режимы
+
+Coins (stored as tenths: 10 per coin)
+= Монеты (хранятся в десятых: 10 за монету)
+
+Mewtwo
+= Mewtwo
+
+Marth
+= Marth
+
+Mr. Game & Watch
+= Mr. Game & Watch
+
+Dr. Mario
+= Dr. Mario
+
+Falco
+= Falco
+
+Young Link
+= Young Link
+
+Pichu
+= Pichu
+
+Roy
+= Roy
+
+Flat Zone
+= Flat Zone
+
+Brinstar Depths
+= Brinstar Depths
+
+Fourside
+= Fourside
+
+Big Blue
+= Big Blue
+
+Poké Floats
+= Poké Floats
+
+Mushroom Kingdom II
+= Mushroom Kingdom II
+
+Battlefield
+= Battlefield
+
+Final Destination
+= Final Destination
+
+Dream Land N64
+= Dream Land N64
+
+Yoshi's Island N64
+= Yoshi's Island N64
+
+Kongo Jungle N64
+= Kongo Jungle N64
+
+All-Star
+= All-Star
+
+Score Display
+= Показ счёта
+
+Random Stage
+= Случайная арена
+
+Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
+= Сначала закройте эмулятор. Файл хранит сохранение в каждом блоке с номером 1; правка записывается во все, а контрольная сумма каждого блока пересчитывается. Трофеи, рекорды и остальная часть файла не редактируются.
+
+Game screen: the coins and what is unlocked: challengers, stages and modes. Opens the .gci of the NTSC, PAL and Japanese discs; the save blocks are unscrambled to edit and scrambled again, and every block's check is made again. Trophies and records are left out. Checked on a public save, not yet tried in the game
+= Экран игры: монеты и открытое: соперники, арены и режимы. Открывает .gci дисков NTSC, PAL и японского; блоки сохранения расшифровываются для правки и шифруются снова, а контрольная сумма каждого блока пересчитывается. Трофеи и рекорды не затрагиваются. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Wii
+Dolphin keeps Wii saves in its User\Wii\title folder, in a folder named after the game (00010000 and the game ID) with the file in its data folder. The Wii and Dolphin keep GameData.bin encrypted: only a decrypted copy works, for example one exported with a Wii save manager
+= Dolphin хранит сохранения Wii в папке User\Wii\title, в папке с именем игры (00010000 и ID игры), а файл лежит в её подпапке data. Wii и Dolphin хранят GameData.bin в зашифрованном виде: работает только расшифрованная копия, например экспортированная менеджером сохранений Wii
+
+# Super Mario Galaxy
+A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Расшифрованный GameData.bin для Wii из Super Mario Galaxy. Для каждого слота, для Марио и Луиджи: звёздные осколки, смерти, Голодные Лумы и каждая Силовая звезда по порталам.
+
+A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Расшифрованный GameData.bin для Wii из Super Mario Galaxy 2. Для каждого слота: жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам.
+
+Slot 1: Mario: General
+= Слот 1: Mario: Общее
+
+Slot 1: Mario: Hungry Lumas
+= Слот 1: Mario: Голодные Лумы
+
+Slot 1: Mario: Gate
+= Слот 1: Mario: Gate
+
+Slot 1: Mario: Terrace
+= Слот 1: Mario: Terrace
+
+Slot 1: Mario: Fountain
+= Слот 1: Mario: Fountain
+
+Slot 1: Mario: Kitchen
+= Слот 1: Mario: Kitchen
+
+Slot 1: Mario: Bedroom
+= Слот 1: Mario: Bedroom
+
+Slot 1: Mario: Engine Room
+= Слот 1: Mario: Engine Room
+
+Slot 1: Mario: Garden
+= Слот 1: Mario: Garden
+
+Slot 1: Mario: Planet of Trials
+= Слот 1: Mario: Planet of Trials
+
+Slot 1: Mario: Center of the Universe
+= Слот 1: Mario: Center of the Universe
+
+Slot 1: Luigi: General
+= Слот 1: Luigi: Общее
+
+Slot 1: Luigi: Hungry Lumas
+= Слот 1: Luigi: Голодные Лумы
+
+Slot 1: Luigi: Gate
+= Слот 1: Luigi: Gate
+
+Slot 1: Luigi: Terrace
+= Слот 1: Luigi: Terrace
+
+Slot 1: Luigi: Fountain
+= Слот 1: Luigi: Fountain
+
+Slot 1: Luigi: Kitchen
+= Слот 1: Luigi: Kitchen
+
+Slot 1: Luigi: Bedroom
+= Слот 1: Luigi: Bedroom
+
+Slot 1: Luigi: Engine Room
+= Слот 1: Luigi: Engine Room
+
+Slot 1: Luigi: Garden
+= Слот 1: Luigi: Garden
+
+Slot 1: Luigi: Planet of Trials
+= Слот 1: Luigi: Planet of Trials
+
+Slot 1: Luigi: Center of the Universe
+= Слот 1: Luigi: Center of the Universe
+
+Slot 2: Mario: General
+= Слот 2: Mario: Общее
+
+Slot 2: Mario: Hungry Lumas
+= Слот 2: Mario: Голодные Лумы
+
+Slot 2: Mario: Gate
+= Слот 2: Mario: Gate
+
+Slot 2: Mario: Terrace
+= Слот 2: Mario: Terrace
+
+Slot 2: Mario: Fountain
+= Слот 2: Mario: Fountain
+
+Slot 2: Mario: Kitchen
+= Слот 2: Mario: Kitchen
+
+Slot 2: Mario: Bedroom
+= Слот 2: Mario: Bedroom
+
+Slot 2: Mario: Engine Room
+= Слот 2: Mario: Engine Room
+
+Slot 2: Mario: Garden
+= Слот 2: Mario: Garden
+
+Slot 2: Mario: Planet of Trials
+= Слот 2: Mario: Planet of Trials
+
+Slot 2: Mario: Center of the Universe
+= Слот 2: Mario: Center of the Universe
+
+Slot 2: Luigi: General
+= Слот 2: Luigi: Общее
+
+Slot 2: Luigi: Hungry Lumas
+= Слот 2: Luigi: Голодные Лумы
+
+Slot 2: Luigi: Gate
+= Слот 2: Luigi: Gate
+
+Slot 2: Luigi: Terrace
+= Слот 2: Luigi: Terrace
+
+Slot 2: Luigi: Fountain
+= Слот 2: Luigi: Fountain
+
+Slot 2: Luigi: Kitchen
+= Слот 2: Luigi: Kitchen
+
+Slot 2: Luigi: Bedroom
+= Слот 2: Luigi: Bedroom
+
+Slot 2: Luigi: Engine Room
+= Слот 2: Luigi: Engine Room
+
+Slot 2: Luigi: Garden
+= Слот 2: Luigi: Garden
+
+Slot 2: Luigi: Planet of Trials
+= Слот 2: Luigi: Planet of Trials
+
+Slot 2: Luigi: Center of the Universe
+= Слот 2: Luigi: Center of the Universe
+
+Slot 3: Mario: General
+= Слот 3: Mario: Общее
+
+Slot 3: Mario: Hungry Lumas
+= Слот 3: Mario: Голодные Лумы
+
+Slot 3: Mario: Gate
+= Слот 3: Mario: Gate
+
+Slot 3: Mario: Terrace
+= Слот 3: Mario: Terrace
+
+Slot 3: Mario: Fountain
+= Слот 3: Mario: Fountain
+
+Slot 3: Mario: Kitchen
+= Слот 3: Mario: Kitchen
+
+Slot 3: Mario: Bedroom
+= Слот 3: Mario: Bedroom
+
+Slot 3: Mario: Engine Room
+= Слот 3: Mario: Engine Room
+
+Slot 3: Mario: Garden
+= Слот 3: Mario: Garden
+
+Slot 3: Mario: Planet of Trials
+= Слот 3: Mario: Planet of Trials
+
+Slot 3: Mario: Center of the Universe
+= Слот 3: Mario: Center of the Universe
+
+Slot 3: Luigi: General
+= Слот 3: Luigi: Общее
+
+Slot 3: Luigi: Hungry Lumas
+= Слот 3: Luigi: Голодные Лумы
+
+Slot 3: Luigi: Gate
+= Слот 3: Luigi: Gate
+
+Slot 3: Luigi: Terrace
+= Слот 3: Luigi: Terrace
+
+Slot 3: Luigi: Fountain
+= Слот 3: Luigi: Fountain
+
+Slot 3: Luigi: Kitchen
+= Слот 3: Luigi: Kitchen
+
+Slot 3: Luigi: Bedroom
+= Слот 3: Luigi: Bedroom
+
+Slot 3: Luigi: Engine Room
+= Слот 3: Luigi: Engine Room
+
+Slot 3: Luigi: Garden
+= Слот 3: Luigi: Garden
+
+Slot 3: Luigi: Planet of Trials
+= Слот 3: Luigi: Planet of Trials
+
+Slot 3: Luigi: Center of the Universe
+= Слот 3: Luigi: Center of the Universe
+
+Slot 4: Mario: General
+= Слот 4: Mario: Общее
+
+Slot 4: Mario: Hungry Lumas
+= Слот 4: Mario: Голодные Лумы
+
+Slot 4: Mario: Gate
+= Слот 4: Mario: Gate
+
+Slot 4: Mario: Terrace
+= Слот 4: Mario: Terrace
+
+Slot 4: Mario: Fountain
+= Слот 4: Mario: Fountain
+
+Slot 4: Mario: Kitchen
+= Слот 4: Mario: Kitchen
+
+Slot 4: Mario: Bedroom
+= Слот 4: Mario: Bedroom
+
+Slot 4: Mario: Engine Room
+= Слот 4: Mario: Engine Room
+
+Slot 4: Mario: Garden
+= Слот 4: Mario: Garden
+
+Slot 4: Mario: Planet of Trials
+= Слот 4: Mario: Planet of Trials
+
+Slot 4: Mario: Center of the Universe
+= Слот 4: Mario: Center of the Universe
+
+Slot 4: Luigi: General
+= Слот 4: Luigi: Общее
+
+Slot 4: Luigi: Hungry Lumas
+= Слот 4: Luigi: Голодные Лумы
+
+Slot 4: Luigi: Gate
+= Слот 4: Luigi: Gate
+
+Slot 4: Luigi: Terrace
+= Слот 4: Luigi: Terrace
+
+Slot 4: Luigi: Fountain
+= Слот 4: Luigi: Fountain
+
+Slot 4: Luigi: Kitchen
+= Слот 4: Luigi: Kitchen
+
+Slot 4: Luigi: Bedroom
+= Слот 4: Luigi: Bedroom
+
+Slot 4: Luigi: Engine Room
+= Слот 4: Luigi: Engine Room
+
+Slot 4: Luigi: Garden
+= Слот 4: Luigi: Garden
+
+Slot 4: Luigi: Planet of Trials
+= Слот 4: Luigi: Planet of Trials
+
+Slot 4: Luigi: Center of the Universe
+= Слот 4: Luigi: Center of the Universe
+
+Slot 5: Mario: General
+= Слот 5: Mario: Общее
+
+Slot 5: Mario: Hungry Lumas
+= Слот 5: Mario: Голодные Лумы
+
+Slot 5: Mario: Gate
+= Слот 5: Mario: Gate
+
+Slot 5: Mario: Terrace
+= Слот 5: Mario: Terrace
+
+Slot 5: Mario: Fountain
+= Слот 5: Mario: Fountain
+
+Slot 5: Mario: Kitchen
+= Слот 5: Mario: Kitchen
+
+Slot 5: Mario: Bedroom
+= Слот 5: Mario: Bedroom
+
+Slot 5: Mario: Engine Room
+= Слот 5: Mario: Engine Room
+
+Slot 5: Mario: Garden
+= Слот 5: Mario: Garden
+
+Slot 5: Mario: Planet of Trials
+= Слот 5: Mario: Planet of Trials
+
+Slot 5: Mario: Center of the Universe
+= Слот 5: Mario: Center of the Universe
+
+Slot 5: Luigi: General
+= Слот 5: Luigi: Общее
+
+Slot 5: Luigi: Hungry Lumas
+= Слот 5: Luigi: Голодные Лумы
+
+Slot 5: Luigi: Gate
+= Слот 5: Luigi: Gate
+
+Slot 5: Luigi: Terrace
+= Слот 5: Luigi: Terrace
+
+Slot 5: Luigi: Fountain
+= Слот 5: Luigi: Fountain
+
+Slot 5: Luigi: Kitchen
+= Слот 5: Luigi: Kitchen
+
+Slot 5: Luigi: Bedroom
+= Слот 5: Luigi: Bedroom
+
+Slot 5: Luigi: Engine Room
+= Слот 5: Luigi: Engine Room
+
+Slot 5: Luigi: Garden
+= Слот 5: Luigi: Garden
+
+Slot 5: Luigi: Planet of Trials
+= Слот 5: Luigi: Planet of Trials
+
+Slot 5: Luigi: Center of the Universe
+= Слот 5: Luigi: Center of the Universe
+
+Slot 6: Mario: General
+= Слот 6: Mario: Общее
+
+Slot 6: Mario: Hungry Lumas
+= Слот 6: Mario: Голодные Лумы
+
+Slot 6: Mario: Gate
+= Слот 6: Mario: Gate
+
+Slot 6: Mario: Terrace
+= Слот 6: Mario: Terrace
+
+Slot 6: Mario: Fountain
+= Слот 6: Mario: Fountain
+
+Slot 6: Mario: Kitchen
+= Слот 6: Mario: Kitchen
+
+Slot 6: Mario: Bedroom
+= Слот 6: Mario: Bedroom
+
+Slot 6: Mario: Engine Room
+= Слот 6: Mario: Engine Room
+
+Slot 6: Mario: Garden
+= Слот 6: Mario: Garden
+
+Slot 6: Mario: Planet of Trials
+= Слот 6: Mario: Planet of Trials
+
+Slot 6: Mario: Center of the Universe
+= Слот 6: Mario: Center of the Universe
+
+Slot 6: Luigi: General
+= Слот 6: Luigi: Общее
+
+Slot 6: Luigi: Hungry Lumas
+= Слот 6: Luigi: Голодные Лумы
+
+Slot 6: Luigi: Gate
+= Слот 6: Luigi: Gate
+
+Slot 6: Luigi: Terrace
+= Слот 6: Luigi: Terrace
+
+Slot 6: Luigi: Fountain
+= Слот 6: Luigi: Fountain
+
+Slot 6: Luigi: Kitchen
+= Слот 6: Luigi: Kitchen
+
+Slot 6: Luigi: Bedroom
+= Слот 6: Luigi: Bedroom
+
+Slot 6: Luigi: Engine Room
+= Слот 6: Luigi: Engine Room
+
+Slot 6: Luigi: Garden
+= Слот 6: Luigi: Garden
+
+Slot 6: Luigi: Planet of Trials
+= Слот 6: Luigi: Planet of Trials
+
+Slot 6: Luigi: Center of the Universe
+= Слот 6: Luigi: Center of the Universe
+
+Slot 1: Hungry Lumas
+= Слот 1: Голодные Лумы
+
+Slot 1: Power Star Gates
+= Слот 1: Врата Силовых звёзд
+
+Slot 1: World 1
+= Слот 1: Мир 1
+
+Slot 1: World 2
+= Слот 1: Мир 2
+
+Slot 1: World 3
+= Слот 1: Мир 3
+
+Slot 1: World 4
+= Слот 1: Мир 4
+
+Slot 1: World 5
+= Слот 1: Мир 5
+
+Slot 1: World 6
+= Слот 1: Мир 6
+
+Slot 1: World S
+= Слот 1: World S
+
+Slot 2: Hungry Lumas
+= Слот 2: Голодные Лумы
+
+Slot 2: Power Star Gates
+= Слот 2: Врата Силовых звёзд
+
+Slot 2: World 1
+= Слот 2: Мир 1
+
+Slot 2: World 2
+= Слот 2: Мир 2
+
+Slot 2: World 3
+= Слот 2: Мир 3
+
+Slot 2: World 4
+= Слот 2: Мир 4
+
+Slot 2: World 5
+= Слот 2: Мир 5
+
+Slot 2: World 6
+= Слот 2: Мир 6
+
+Slot 2: World S
+= Слот 2: World S
+
+Slot 3: Hungry Lumas
+= Слот 3: Голодные Лумы
+
+Slot 3: Power Star Gates
+= Слот 3: Врата Силовых звёзд
+
+Slot 3: World 1
+= Слот 3: Мир 1
+
+Slot 3: World 2
+= Слот 3: Мир 2
+
+Slot 3: World 3
+= Слот 3: Мир 3
+
+Slot 3: World 4
+= Слот 3: Мир 4
+
+Slot 3: World 5
+= Слот 3: Мир 5
+
+Slot 3: World 6
+= Слот 3: Мир 6
+
+Slot 3: World S
+= Слот 3: World S
+
+Star Bits
+= Звёздные осколки
+
+Game cleared
+= Игра пройдена
+
+Sweet Sweet Galaxy
+= Sweet Sweet Galaxy
+
+Sling Pod Galaxy
+= Sling Pod Galaxy
+
+Drip Drop Galaxy
+= Drip Drop Galaxy
+
+Bigmouth Galaxy
+= Bigmouth Galaxy
+
+Sand Spiral Galaxy
+= Sand Spiral Galaxy
+
+Boo's Boneyard Galaxy
+= Boo's Boneyard Galaxy
+
+Snow Cap Galaxy
+= Snow Cap Galaxy
+
+Power Star: Gateway Galaxy - Grand Star Rescue
+= Силовая звезда: Gateway Galaxy - Grand Star Rescue
+
+Power Star: Gateway Galaxy - Gateway's Purple Coins
+= Силовая звезда: Gateway Galaxy - Gateway's Purple Coins
+
+Power Star: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+= Силовая звезда: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+
+Power Star: Good Egg Galaxy - Dino Piranha
+= Силовая звезда: Good Egg Galaxy - Dino Piranha
+
+Power Star: Good Egg Galaxy - A Snack of Cosmic Proportions
+= Силовая звезда: Good Egg Galaxy - A Snack of Cosmic Proportions
+
+Power Star: Good Egg Galaxy - King Kaliente's Battle Fleet
+= Силовая звезда: Good Egg Galaxy - King Kaliente's Battle Fleet
+
+Power Star: Good Egg Galaxy - Dino Piranha Speed Run
+= Силовая звезда: Good Egg Galaxy - Dino Piranha Speed Run
+
+Power Star: Good Egg Galaxy - Purple Coin Omelet
+= Силовая звезда: Good Egg Galaxy - Purple Coin Omelet
+
+Power Star: Good Egg Galaxy - Luigi on the Roof
+= Силовая звезда: Good Egg Galaxy - Luigi on the Roof
+
+Power Star: Honeyhive Galaxy - Bee Mario Takes Flight
+= Силовая звезда: Honeyhive Galaxy - Bee Mario Takes Flight
+
+Power Star: Honeyhive Galaxy - Trouble on the Tower
+= Силовая звезда: Honeyhive Galaxy - Trouble on the Tower
+
+Power Star: Honeyhive Galaxy - Big Bad Bugaboom
+= Силовая звезда: Honeyhive Galaxy - Big Bad Bugaboom
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+= Силовая звезда: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+
+Power Star: Honeyhive Galaxy - The Honeyhive's Purple Coins
+= Силовая звезда: Honeyhive Galaxy - The Honeyhive's Purple Coins
+
+Power Star: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+= Силовая звезда: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+
+Power Star: Loopdeeloop Galaxy - Surfing 101
+= Силовая звезда: Loopdeeloop Galaxy - Surfing 101
+
+Power Star: Flipswitch Galaxy - Painting the Planet Yellow
+= Силовая звезда: Flipswitch Galaxy - Painting the Planet Yellow
+
+Power Star: Sweet Sweet Galaxy - Rocky Road
+= Силовая звезда: Sweet Sweet Galaxy - Rocky Road
+
+Power Star: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+= Силовая звезда: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+
+Power Star: Space Junk Galaxy - Pull Star Path
+= Силовая звезда: Space Junk Galaxy - Pull Star Path
+
+Power Star: Space Junk Galaxy - Kamella's Airship Attack
+= Силовая звезда: Space Junk Galaxy - Kamella's Airship Attack
+
+Power Star: Space Junk Galaxy - Tarantox's Tangled Web
+= Силовая звезда: Space Junk Galaxy - Tarantox's Tangled Web
+
+Power Star: Space Junk Galaxy - Pull Star Path Speed Run
+= Силовая звезда: Space Junk Galaxy - Pull Star Path Speed Run
+
+Power Star: Space Junk Galaxy - Purple Coin Spacewalk
+= Силовая звезда: Space Junk Galaxy - Purple Coin Spacewalk
+
+Power Star: Space Junk Galaxy - Yoshi's Unexpected Appearance
+= Силовая звезда: Space Junk Galaxy - Yoshi's Unexpected Appearance
+
+Power Star: Battlerock Galaxy - Battlerock Barrage
+= Силовая звезда: Battlerock Galaxy - Battlerock Barrage
+
+Power Star: Battlerock Galaxy - Breaking into the Battlerock
+= Силовая звезда: Battlerock Galaxy - Breaking into the Battlerock
+
+Power Star: Battlerock Galaxy - Topmaniac and the Topman Tribe
+= Силовая звезда: Battlerock Galaxy - Topmaniac and the Topman Tribe
+
+Power Star: Battlerock Galaxy - Topmaniac's Daredevil Run
+= Силовая звезда: Battlerock Galaxy - Topmaniac's Daredevil Run
+
+Power Star: Battlerock Galaxy - Purple Coins on the Battlerock
+= Силовая звезда: Battlerock Galaxy - Purple Coins on the Battlerock
+
+Power Star: Battlerock Galaxy - Battlerock's Garbage Dump
+= Силовая звезда: Battlerock Galaxy - Battlerock's Garbage Dump
+
+Power Star: Battlerock Galaxy - Luigi under the Saucer
+= Силовая звезда: Battlerock Galaxy - Luigi under the Saucer
+
+Power Star: Rolling Green Galaxy - Rolling in the Clouds
+= Силовая звезда: Rolling Green Galaxy - Rolling in the Clouds
+
+Power Star: Hurry-Scurry Galaxy - Shrinking Satellite
+= Силовая звезда: Hurry-Scurry Galaxy - Shrinking Satellite
+
+Power Star: Sling Pod Galaxy - A Very Sticky Situation
+= Силовая звезда: Sling Pod Galaxy - A Very Sticky Situation
+
+Power Star: Bowser's Star Reactor - The Fiery Stronghold
+= Силовая звезда: Bowser's Star Reactor - The Fiery Stronghold
+
+Power Star: Beach Bowl Galaxy - Sunken Treasure
+= Силовая звезда: Beach Bowl Galaxy - Sunken Treasure
+
+Power Star: Beach Bowl Galaxy - Passing the Swim Test
+= Силовая звезда: Beach Bowl Galaxy - Passing the Swim Test
+
+Power Star: Beach Bowl Galaxy - The Secret Undersea Cavern
+= Силовая звезда: Beach Bowl Galaxy - The Secret Undersea Cavern
+
+Power Star: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+= Силовая звезда: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+
+Power Star: Beach Bowl Galaxy - Beachcombing for Purple Coins
+= Силовая звезда: Beach Bowl Galaxy - Beachcombing for Purple Coins
+
+Power Star: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+= Силовая звезда: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+
+Power Star: Ghostly Galaxy - Luigi and the Haunted Mansion
+= Силовая звезда: Ghostly Galaxy - Luigi and the Haunted Mansion
+
+Power Star: Ghostly Galaxy - A Very Spooky Sprint
+= Силовая звезда: Ghostly Galaxy - A Very Spooky Sprint
+
+Power Star: Ghostly Galaxy - Beware of Bouldergeist
+= Силовая звезда: Ghostly Galaxy - Beware of Bouldergeist
+
+Power Star: Ghostly Galaxy - Bouldergeist's Daredevil Run
+= Силовая звезда: Ghostly Galaxy - Bouldergeist's Daredevil Run
+
+Power Star: Ghostly Galaxy - Purple Coins in the Bone Pen
+= Силовая звезда: Ghostly Galaxy - Purple Coins in the Bone Pen
+
+Power Star: Ghostly Galaxy - Matter Splatter Mansion
+= Силовая звезда: Ghostly Galaxy - Matter Splatter Mansion
+
+Power Star: Bubble Breeze Galaxy - Through the Poison Swamp
+= Силовая звезда: Bubble Breeze Galaxy - Through the Poison Swamp
+
+Power Star: Buoy Base Galaxy - The Floating Fortress
+= Силовая звезда: Buoy Base Galaxy - The Floating Fortress
+
+Power Star: Buoy Base Galaxy - The Secret of Buoy Base
+= Силовая звезда: Buoy Base Galaxy - The Secret of Buoy Base
+
+Power Star: Drip Drop Galaxy - Giant Eel Outbreak
+= Силовая звезда: Drip Drop Galaxy - Giant Eel Outbreak
+
+Power Star: Bowser Jr.'s Airship Armada - Sinking the Airships
+= Силовая звезда: Bowser Jr.'s Airship Armada - Sinking the Airships
+
+Power Star: Gusty Garden Galaxy - Bunnies in the Wind
+= Силовая звезда: Gusty Garden Galaxy - Bunnies in the Wind
+
+Power Star: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+= Силовая звезда: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+
+Power Star: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+= Силовая звезда: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+
+Power Star: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+= Силовая звезда: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+
+Power Star: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+= Силовая звезда: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+
+Power Star: Gusty Garden Galaxy - The Golden Chomp
+= Силовая звезда: Gusty Garden Galaxy - The Golden Chomp
+
+Power Star: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+= Силовая звезда: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+
+Power Star: Freezeflame Galaxy - Freezeflame's Blistering Core
+= Силовая звезда: Freezeflame Galaxy - Freezeflame's Blistering Core
+
+Power Star: Freezeflame Galaxy - Hot and Cold Collide
+= Силовая звезда: Freezeflame Galaxy - Hot and Cold Collide
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Mario Race
+= Силовая звезда: Freezeflame Galaxy - Frosty Cosmic Mario Race
+
+Power Star: Freezeflame Galaxy - Purple Coins on the Summit
+= Силовая звезда: Freezeflame Galaxy - Purple Coins on the Summit
+
+Power Star: Freezeflame Galaxy - Conquering the Summit
+= Силовая звезда: Freezeflame Galaxy - Conquering the Summit
+
+Power Star: Dusty Dune Galaxy - Soaring on the Desert Winds
+= Силовая звезда: Dusty Dune Galaxy - Soaring on the Desert Winds
+
+Power Star: Dusty Dune Galaxy - Blasting through the Sand
+= Силовая звезда: Dusty Dune Galaxy - Blasting through the Sand
+
+Power Star: Dusty Dune Galaxy - Sunbaked Sand Castle
+= Силовая звезда: Dusty Dune Galaxy - Sunbaked Sand Castle
+
+Power Star: Dusty Dune Galaxy - Sandblast Speed Run
+= Силовая звезда: Dusty Dune Galaxy - Sandblast Speed Run
+
+Power Star: Dusty Dune Galaxy - Purple Coins in the Desert
+= Силовая звезда: Dusty Dune Galaxy - Purple Coins in the Desert
+
+Power Star: Dusty Dune Galaxy - Bullet Bill on Your Back
+= Силовая звезда: Dusty Dune Galaxy - Bullet Bill on Your Back
+
+Power Star: Dusty Dune Galaxy - Treasure of the Pyramid
+= Силовая звезда: Dusty Dune Galaxy - Treasure of the Pyramid
+
+Power Star: Honeyclimb Galaxy - Scaling the Sticky Wall
+= Силовая звезда: Honeyclimb Galaxy - Scaling the Sticky Wall
+
+Power Star: Bigmouth Galaxy - Bigmouth's Gold Bait
+= Силовая звезда: Bigmouth Galaxy - Bigmouth's Gold Bait
+
+Power Star: Bowser's Dark Matter Plant - Darkness on the Horizon
+= Силовая звезда: Bowser's Dark Matter Plant - Darkness on the Horizon
+
+Power Star: Gold Leaf Galaxy - Star Bunnies on the Hunt
+= Силовая звезда: Gold Leaf Galaxy - Star Bunnies on the Hunt
+
+Power Star: Gold Leaf Galaxy - Cataquack to the Skies
+= Силовая звезда: Gold Leaf Galaxy - Cataquack to the Skies
+
+Power Star: Gold Leaf Galaxy - When It Rains, It Pours
+= Силовая звезда: Gold Leaf Galaxy - When It Rains, It Pours
+
+Power Star: Gold Leaf Galaxy - Cosmic Mario Forest Race
+= Силовая звезда: Gold Leaf Galaxy - Cosmic Mario Forest Race
+
+Power Star: Gold Leaf Galaxy - Purple Coins in the Woods
+= Силовая звезда: Gold Leaf Galaxy - Purple Coins in the Woods
+
+Power Star: Gold Leaf Galaxy - The Bell on the Big Tree
+= Силовая звезда: Gold Leaf Galaxy - The Bell on the Big Tree
+
+Power Star: Sea Slide Galaxy - Going after Guppy
+= Силовая звезда: Sea Slide Galaxy - Going after Guppy
+
+Power Star: Sea Slide Galaxy - Faster Than a Speeding Penguin
+= Силовая звезда: Sea Slide Galaxy - Faster Than a Speeding Penguin
+
+Power Star: Sea Slide Galaxy - The Silver Stars of Sea Slide
+= Силовая звезда: Sea Slide Galaxy - The Silver Stars of Sea Slide
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Mario Race
+= Силовая звезда: Sea Slide Galaxy - Underwater Cosmic Mario Race
+
+Power Star: Sea Slide Galaxy - Purple Coins by the Seaside
+= Силовая звезда: Sea Slide Galaxy - Purple Coins by the Seaside
+
+Power Star: Sea Slide Galaxy - Hurry, He's Hungry
+= Силовая звезда: Sea Slide Galaxy - Hurry, He's Hungry
+
+Power Star: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+= Силовая звезда: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+
+Power Star: Toy Time Galaxy - Mario Meets Mario
+= Силовая звезда: Toy Time Galaxy - Mario Meets Mario
+
+Power Star: Toy Time Galaxy - Bouncing Down Cake Lane
+= Силовая звезда: Toy Time Galaxy - Bouncing Down Cake Lane
+
+Power Star: Toy Time Galaxy - Fast Foes of Toy Time
+= Силовая звезда: Toy Time Galaxy - Fast Foes of Toy Time
+
+Power Star: Toy Time Galaxy - Luigi's Purple Coins
+= Силовая звезда: Toy Time Galaxy - Luigi's Purple Coins
+
+Power Star: Toy Time Galaxy - The Flipswitch Chain
+= Силовая звезда: Toy Time Galaxy - The Flipswitch Chain
+
+Power Star: Bonefin Galaxy - Kingfin's Fearsome Waters
+= Силовая звезда: Bonefin Galaxy - Kingfin's Fearsome Waters
+
+Power Star: Sand Spiral Galaxy - Choosing a Favorite Snack
+= Силовая звезда: Sand Spiral Galaxy - Choosing a Favorite Snack
+
+Power Star: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+= Силовая звезда: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+
+Power Star: Deep Dark Galaxy - The Underground Ghost Ship
+= Силовая звезда: Deep Dark Galaxy - The Underground Ghost Ship
+
+Power Star: Deep Dark Galaxy - Bubble Blastoff
+= Силовая звезда: Deep Dark Galaxy - Bubble Blastoff
+
+Power Star: Deep Dark Galaxy - Guppy and the Underground Lake
+= Силовая звезда: Deep Dark Galaxy - Guppy and the Underground Lake
+
+Power Star: Deep Dark Galaxy - Ghost Ship Daredevil Run
+= Силовая звезда: Deep Dark Galaxy - Ghost Ship Daredevil Run
+
+Power Star: Deep Dark Galaxy - Plunder the Purple Coins
+= Силовая звезда: Deep Dark Galaxy - Plunder the Purple Coins
+
+Power Star: Deep Dark Galaxy - Boo in a Box
+= Силовая звезда: Deep Dark Galaxy - Boo in a Box
+
+Power Star: Dreadnought Galaxy - Infiltrating the Dreadnought
+= Силовая звезда: Dreadnought Galaxy - Infiltrating the Dreadnought
+
+Power Star: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+= Силовая звезда: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+
+Power Star: Dreadnought Galaxy - Revenge of the Topman Tribe
+= Силовая звезда: Dreadnought Galaxy - Revenge of the Topman Tribe
+
+Power Star: Dreadnought Galaxy - Topman Tribe Speed Run
+= Силовая звезда: Dreadnought Galaxy - Topman Tribe Speed Run
+
+Power Star: Dreadnought Galaxy - Battlestation's Purple Coins
+= Силовая звезда: Dreadnought Galaxy - Battlestation's Purple Coins
+
+Power Star: Dreadnought Galaxy - Dreadnought's Garbage Dump
+= Силовая звезда: Dreadnought Galaxy - Dreadnought's Garbage Dump
+
+Power Star: Matter Splatter Galaxy - Watch Your Step
+= Силовая звезда: Matter Splatter Galaxy - Watch Your Step
+
+Power Star: Melty Molten Galaxy - The Sinking Lava Spire
+= Силовая звезда: Melty Molten Galaxy - The Sinking Lava Spire
+
+Power Star: Melty Molten Galaxy - Through the Meteor Storm
+= Силовая звезда: Melty Molten Galaxy - Through the Meteor Storm
+
+Power Star: Melty Molten Galaxy - Fiery Dino Piranha
+= Силовая звезда: Melty Molten Galaxy - Fiery Dino Piranha
+
+Power Star: Melty Molten Galaxy - Lava Spire Daredevil Run
+= Силовая звезда: Melty Molten Galaxy - Lava Spire Daredevil Run
+
+Power Star: Melty Molten Galaxy - Red-Hot Purple Coins
+= Силовая звезда: Melty Molten Galaxy - Red-Hot Purple Coins
+
+Power Star: Melty Molten Galaxy - Burning Tide
+= Силовая звезда: Melty Molten Galaxy - Burning Tide
+
+Power Star: Snow Cap Galaxy - Star Bunnies in the Snow
+= Силовая звезда: Snow Cap Galaxy - Star Bunnies in the Snow
+
+Power Star: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+= Силовая звезда: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+
+Power Star: Bubble Blast Galaxy - The Electric Labyrinth
+= Силовая звезда: Bubble Blast Galaxy - The Electric Labyrinth
+
+Power Star: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+= Силовая звезда: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+
+Power Star: Grand Finale - The Star Festival
+= Силовая звезда: Grand Finale - The Star Festival
+
+Power Star: Bowser Galaxy Reactor - The Fate of the Universe
+= Силовая звезда: Bowser Galaxy Reactor - The Fate of the Universe
+
+Power Star: Honeyhive Galaxy - Bee Luigi Takes Flight
+= Силовая звезда: Honeyhive Galaxy - Bee Luigi Takes Flight
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+= Силовая звезда: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+= Силовая звезда: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+
+Power Star: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+= Силовая звезда: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+= Силовая звезда: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+
+Power Star: Toy Time Galaxy - Luigi Meets Mario
+= Силовая звезда: Toy Time Galaxy - Luigi Meets Mario
+
+World map unlocked
+= Карта мира открыта
+
+Green Comets
+= Green Comets
+
+Grandmaster Galaxy unlocked
+= Галактика Грандмастера открыта
+
+World 1
+= Мир 1
+
+World 2
+= Мир 2
+
+World 3
+= Мир 3
+
+World 4
+= Мир 4
+
+World 5
+= Мир 5
+
+World 6
+= Мир 6
+
+World S
+= World S
+
+3 Power Stars gate open
+= Врата на 3 звёзд открыты
+
+7 Power Stars gate open
+= Врата на 7 звёзд открыты
+
+16 Power Stars gate open
+= Врата на 16 звёзд открыты
+
+28 Power Stars gate open
+= Врата на 28 звёзд открыты
+
+40 Power Stars gate open
+= Врата на 40 звёзд открыты
+
+55 Power Stars gate open
+= Врата на 55 звёзд открыты
+
+60 Power Stars gate open
+= Врата на 60 звёзд открыты
+
+65 Power Stars gate open
+= Врата на 65 звёзд открыты
+
+70 Power Stars gate open
+= Врата на 70 звёзд открыты
+
+75 Power Stars gate open
+= Врата на 75 звёзд открыты
+
+80 Power Stars gate open
+= Врата на 80 звёзд открыты
+
+90 Power Stars gate open
+= Врата на 90 звёзд открыты
+
+100 Power Stars gate open
+= Врата на 100 звёзд открыты
+
+110 Power Stars gate open
+= Врата на 110 звёзд открыты
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+= Силовая звезда: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+
+Power Star: Sky Station Galaxy - Storming the Sky Fleet
+= Силовая звезда: Sky Station Galaxy - Storming the Sky Fleet
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Speed Run
+= Силовая звезда: Sky Station Galaxy - Peewee Piranha's Speed Run
+
+Power Star: Sky Station Galaxy - Green Star 1
+= Силовая звезда: Sky Station Galaxy - Green Star 1
+
+Power Star: Sky Station Galaxy - Green Star 2
+= Силовая звезда: Sky Station Galaxy - Green Star 2
+
+Power Star: Sky Station Galaxy - Green Star 3
+= Силовая звезда: Sky Station Galaxy - Green Star 3
+
+Comet Medal: Sky Station Galaxy
+= Медаль кометы: Sky Station Galaxy
+
+Power Star: Yoshi Star Galaxy - Saddle Up with Yoshi
+= Силовая звезда: Yoshi Star Galaxy - Saddle Up with Yoshi
+
+Power Star: Yoshi Star Galaxy - Spiny Control
+= Силовая звезда: Yoshi Star Galaxy - Spiny Control
+
+Power Star: Yoshi Star Galaxy - Spiny Rainbow Romp
+= Силовая звезда: Yoshi Star Galaxy - Spiny Rainbow Romp
+
+Power Star: Yoshi Star Galaxy - Green Star 1
+= Силовая звезда: Yoshi Star Galaxy - Green Star 1
+
+Power Star: Yoshi Star Galaxy - Green Star 2
+= Силовая звезда: Yoshi Star Galaxy - Green Star 2
+
+Power Star: Yoshi Star Galaxy - Green Star 3
+= Силовая звезда: Yoshi Star Galaxy - Green Star 3
+
+Comet Medal: Yoshi Star Galaxy
+= Медаль кометы: Yoshi Star Galaxy
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Planet
+= Силовая звезда: Spin-Dig Galaxy - Digga-Leg's Planet
+
+Power Star: Spin-Dig Galaxy - Silver Stars Down Deep
+= Силовая звезда: Spin-Dig Galaxy - Silver Stars Down Deep
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+= Силовая звезда: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+
+Power Star: Spin-Dig Galaxy - Green Star 1
+= Силовая звезда: Spin-Dig Galaxy - Green Star 1
+
+Power Star: Spin-Dig Galaxy - Green Star 2
+= Силовая звезда: Spin-Dig Galaxy - Green Star 2
+
+Power Star: Spin-Dig Galaxy - Green Star 3
+= Силовая звезда: Spin-Dig Galaxy - Green Star 3
+
+Comet Medal: Spin-Dig Galaxy
+= Медаль кометы: Spin-Dig Galaxy
+
+Power Star: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+= Силовая звезда: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+
+Power Star: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+= Силовая звезда: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+
+Power Star: Fluffy Bluff Galaxy - Every Planet Has Its Price
+= Силовая звезда: Fluffy Bluff Galaxy - Every Planet Has Its Price
+
+Power Star: Fluffy Bluff Galaxy - Green Star 1
+= Силовая звезда: Fluffy Bluff Galaxy - Green Star 1
+
+Power Star: Fluffy Bluff Galaxy - Green Star 2
+= Силовая звезда: Fluffy Bluff Galaxy - Green Star 2
+
+Power Star: Fluffy Bluff Galaxy - Green Star 3
+= Силовая звезда: Fluffy Bluff Galaxy - Green Star 3
+
+Comet Medal: Fluffy Bluff Galaxy
+= Медаль кометы: Fluffy Bluff Galaxy
+
+Power Star: Flip-Swap Galaxy - Think Before You Shake
+= Силовая звезда: Flip-Swap Galaxy - Think Before You Shake
+
+Power Star: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+= Силовая звезда: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+
+Power Star: Flip-Swap Galaxy - Green Star 1
+= Силовая звезда: Flip-Swap Galaxy - Green Star 1
+
+Power Star: Flip-Swap Galaxy - Green Star 2
+= Силовая звезда: Flip-Swap Galaxy - Green Star 2
+
+Comet Medal: Flip-Swap Galaxy
+= Медаль кометы: Flip-Swap Galaxy
+
+Power Star: Rightside Down Galaxy - Breaking the Laws of Gravity
+= Силовая звезда: Rightside Down Galaxy - Breaking the Laws of Gravity
+
+Power Star: Rightside Down Galaxy - The Great Crate Incinerator
+= Силовая звезда: Rightside Down Galaxy - The Great Crate Incinerator
+
+Power Star: Rightside Down Galaxy - Green Star 1
+= Силовая звезда: Rightside Down Galaxy - Green Star 1
+
+Power Star: Rightside Down Galaxy - Green Star 2
+= Силовая звезда: Rightside Down Galaxy - Green Star 2
+
+Comet Medal: Rightside Down Galaxy
+= Медаль кометы: Rightside Down Galaxy
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+= Силовая звезда: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+= Силовая звезда: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 1
+= Силовая звезда: Bowser Jr.'s Fiery Flotilla - Green Star 1
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 2
+= Силовая звезда: Bowser Jr.'s Fiery Flotilla - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fiery Flotilla
+= Медаль кометы: Bowser Jr.'s Fiery Flotilla
+
+Power Star: Puzzle Plank Galaxy - The Puzzling Picture Block
+= Силовая звезда: Puzzle Plank Galaxy - The Puzzling Picture Block
+
+Power Star: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+= Силовая звезда: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+
+Power Star: Puzzle Plank Galaxy - Bugaboom's Back
+= Силовая звезда: Puzzle Plank Galaxy - Bugaboom's Back
+
+Power Star: Puzzle Plank Galaxy - Green Star 1
+= Силовая звезда: Puzzle Plank Galaxy - Green Star 1
+
+Power Star: Puzzle Plank Galaxy - Green Star 2
+= Силовая звезда: Puzzle Plank Galaxy - Green Star 2
+
+Power Star: Puzzle Plank Galaxy - Green Star 3
+= Силовая звезда: Puzzle Plank Galaxy - Green Star 3
+
+Comet Medal: Puzzle Plank Galaxy
+= Медаль кометы: Puzzle Plank Galaxy
+
+Power Star: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+= Силовая звезда: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+
+Power Star: Hightail Falls Galaxy - Hightail Falls Speed Run
+= Силовая звезда: Hightail Falls Galaxy - Hightail Falls Speed Run
+
+Power Star: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+= Силовая звезда: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+
+Power Star: Hightail Falls Galaxy - Green Star 1
+= Силовая звезда: Hightail Falls Galaxy - Green Star 1
+
+Power Star: Hightail Falls Galaxy - Green Star 2
+= Силовая звезда: Hightail Falls Galaxy - Green Star 2
+
+Power Star: Hightail Falls Galaxy - Green Star 3
+= Силовая звезда: Hightail Falls Galaxy - Green Star 3
+
+Comet Medal: Hightail Falls Galaxy
+= Медаль кометы: Hightail Falls Galaxy
+
+Power Star: Boulder Bowl Galaxy - Rock and Rollodillo
+= Силовая звезда: Boulder Bowl Galaxy - Rock and Rollodillo
+
+Power Star: Boulder Bowl Galaxy - Rolling Crabber Romp
+= Силовая звезда: Boulder Bowl Galaxy - Rolling Crabber Romp
+
+Power Star: Boulder Bowl Galaxy - C'mere, Goomba
+= Силовая звезда: Boulder Bowl Galaxy - C'mere, Goomba
+
+Power Star: Boulder Bowl Galaxy - Green Star 1
+= Силовая звезда: Boulder Bowl Galaxy - Green Star 1
+
+Power Star: Boulder Bowl Galaxy - Green Star 2
+= Силовая звезда: Boulder Bowl Galaxy - Green Star 2
+
+Power Star: Boulder Bowl Galaxy - Green Star 3
+= Силовая звезда: Boulder Bowl Galaxy - Green Star 3
+
+Comet Medal: Boulder Bowl Galaxy
+= Медаль кометы: Boulder Bowl Galaxy
+
+Power Star: Cosmic Cove Galaxy - Twin Falls Hideaway
+= Силовая звезда: Cosmic Cove Galaxy - Twin Falls Hideaway
+
+Power Star: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+= Силовая звезда: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+
+Power Star: Cosmic Cove Galaxy - Catch That Star Bunny
+= Силовая звезда: Cosmic Cove Galaxy - Catch That Star Bunny
+
+Power Star: Cosmic Cove Galaxy - Green Star 1
+= Силовая звезда: Cosmic Cove Galaxy - Green Star 1
+
+Power Star: Cosmic Cove Galaxy - Green Star 2
+= Силовая звезда: Cosmic Cove Galaxy - Green Star 2
+
+Power Star: Cosmic Cove Galaxy - Green Star 3
+= Силовая звезда: Cosmic Cove Galaxy - Green Star 3
+
+Comet Medal: Cosmic Cove Galaxy
+= Медаль кометы: Cosmic Cove Galaxy
+
+Power Star: Wild Glide Galaxy - Fluzzard's First Flight
+= Силовая звезда: Wild Glide Galaxy - Fluzzard's First Flight
+
+Power Star: Wild Glide Galaxy - Jungle Fluzzard Race
+= Силовая звезда: Wild Glide Galaxy - Jungle Fluzzard Race
+
+Power Star: Wild Glide Galaxy - Green Star 1
+= Силовая звезда: Wild Glide Galaxy - Green Star 1
+
+Power Star: Wild Glide Galaxy - Green Star 2
+= Силовая звезда: Wild Glide Galaxy - Green Star 2
+
+Comet Medal: Wild Glide Galaxy
+= Медаль кометы: Wild Glide Galaxy
+
+Power Star: Honeybloom Galaxy - Bumble Beginnings
+= Силовая звезда: Honeybloom Galaxy - Bumble Beginnings
+
+Power Star: Honeybloom Galaxy - The Secret Wall Jump
+= Силовая звезда: Honeybloom Galaxy - The Secret Wall Jump
+
+Power Star: Honeybloom Galaxy - Green Star 1
+= Силовая звезда: Honeybloom Galaxy - Green Star 1
+
+Power Star: Honeybloom Galaxy - Green Star 2
+= Силовая звезда: Honeybloom Galaxy - Green Star 2
+
+Comet Medal: Honeybloom Galaxy
+= Медаль кометы: Honeybloom Galaxy
+
+Power Star: Bowser's Lava Lair - Bowser's Big Lava Power Party
+= Силовая звезда: Bowser's Lava Lair - Bowser's Big Lava Power Party
+
+Power Star: Bowser's Lava Lair - Lava Lair Speed Run
+= Силовая звезда: Bowser's Lava Lair - Lava Lair Speed Run
+
+Power Star: Bowser's Lava Lair - Green Star 1
+= Силовая звезда: Bowser's Lava Lair - Green Star 1
+
+Power Star: Bowser's Lava Lair - Green Star 2
+= Силовая звезда: Bowser's Lava Lair - Green Star 2
+
+Comet Medal: Bowser's Lava Lair
+= Медаль кометы: Bowser's Lava Lair
+
+Power Star: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+= Силовая звезда: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Big Slide
+= Силовая звезда: Tall Trunk Galaxy - Tall Trunk's Big Slide
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+= Силовая звезда: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+
+Power Star: Tall Trunk Galaxy - Green Star 1
+= Силовая звезда: Tall Trunk Galaxy - Green Star 1
+
+Power Star: Tall Trunk Galaxy - Green Star 2
+= Силовая звезда: Tall Trunk Galaxy - Green Star 2
+
+Power Star: Tall Trunk Galaxy - Green Star 3
+= Силовая звезда: Tall Trunk Galaxy - Green Star 3
+
+Comet Medal: Tall Trunk Galaxy
+= Медаль кометы: Tall Trunk Galaxy
+
+Power Star: Cloudy Court Galaxy - Head in the Clouds
+= Силовая звезда: Cloudy Court Galaxy - Head in the Clouds
+
+Power Star: Cloudy Court Galaxy - The Shadow Lining
+= Силовая звезда: Cloudy Court Galaxy - The Shadow Lining
+
+Power Star: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+= Силовая звезда: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+
+Power Star: Cloudy Court Galaxy - Green Star 1
+= Силовая звезда: Cloudy Court Galaxy - Green Star 1
+
+Power Star: Cloudy Court Galaxy - Green Star 2
+= Силовая звезда: Cloudy Court Galaxy - Green Star 2
+
+Power Star: Cloudy Court Galaxy - Green Star 3
+= Силовая звезда: Cloudy Court Galaxy - Green Star 3
+
+Comet Medal: Cloudy Court Galaxy
+= Медаль кометы: Cloudy Court Galaxy
+
+Power Star: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+= Силовая звезда: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+
+Power Star: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+= Силовая звезда: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+
+Power Star: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+= Силовая звезда: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+
+Power Star: Haunty Halls Galaxy - Green Star 1
+= Силовая звезда: Haunty Halls Galaxy - Green Star 1
+
+Power Star: Haunty Halls Galaxy - Green Star 2
+= Силовая звезда: Haunty Halls Galaxy - Green Star 2
+
+Power Star: Haunty Halls Galaxy - Green Star 3
+= Силовая звезда: Haunty Halls Galaxy - Green Star 3
+
+Comet Medal: Haunty Halls Galaxy
+= Медаль кометы: Haunty Halls Galaxy
+
+Power Star: Freezy Flake Galaxy - Bowser on Ice
+= Силовая звезда: Freezy Flake Galaxy - Bowser on Ice
+
+Power Star: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+= Силовая звезда: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+
+Power Star: Freezy Flake Galaxy - The Chimp's Skating Challenge
+= Силовая звезда: Freezy Flake Galaxy - The Chimp's Skating Challenge
+
+Power Star: Freezy Flake Galaxy - Green Star 1
+= Силовая звезда: Freezy Flake Galaxy - Green Star 1
+
+Power Star: Freezy Flake Galaxy - Green Star 2
+= Силовая звезда: Freezy Flake Galaxy - Green Star 2
+
+Power Star: Freezy Flake Galaxy - Green Star 3
+= Силовая звезда: Freezy Flake Galaxy - Green Star 3
+
+Comet Medal: Freezy Flake Galaxy
+= Медаль кометы: Freezy Flake Galaxy
+
+Power Star: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+= Силовая звезда: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+
+Power Star: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+= Силовая звезда: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 1
+= Силовая звезда: Rolling Masterpiece Galaxy - Green Star 1
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 2
+= Силовая звезда: Rolling Masterpiece Galaxy - Green Star 2
+
+Comet Medal: Rolling Masterpiece Galaxy
+= Медаль кометы: Rolling Masterpiece Galaxy
+
+Power Star: Beat Block Galaxy - Step to the Beep
+= Силовая звезда: Beat Block Galaxy - Step to the Beep
+
+Power Star: Beat Block Galaxy - Silver Stars in Double Time
+= Силовая звезда: Beat Block Galaxy - Silver Stars in Double Time
+
+Power Star: Beat Block Galaxy - Green Star 1
+= Силовая звезда: Beat Block Galaxy - Green Star 1
+
+Power Star: Beat Block Galaxy - Green Star 2
+= Силовая звезда: Beat Block Galaxy - Green Star 2
+
+Comet Medal: Beat Block Galaxy
+= Медаль кометы: Beat Block Galaxy
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+= Силовая звезда: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+= Силовая звезда: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 1
+= Силовая звезда: Bowser Jr.'s Fearsome Fleet - Green Star 1
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 2
+= Силовая звезда: Bowser Jr.'s Fearsome Fleet - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fearsome Fleet
+= Медаль кометы: Bowser Jr.'s Fearsome Fleet
+
+Power Star: Supermassive Galaxy - Huge Trouble with Big Wigglers
+= Силовая звезда: Supermassive Galaxy - Huge Trouble with Big Wigglers
+
+Power Star: Supermassive Galaxy - Big Wigglers Speed Run
+= Силовая звезда: Supermassive Galaxy - Big Wigglers Speed Run
+
+Power Star: Supermassive Galaxy - In Full Bloom
+= Силовая звезда: Supermassive Galaxy - In Full Bloom
+
+Power Star: Supermassive Galaxy - Green Star 1
+= Силовая звезда: Supermassive Galaxy - Green Star 1
+
+Power Star: Supermassive Galaxy - Green Star 2
+= Силовая звезда: Supermassive Galaxy - Green Star 2
+
+Power Star: Supermassive Galaxy - Green Star 3
+= Силовая звезда: Supermassive Galaxy - Green Star 3
+
+Comet Medal: Supermassive Galaxy
+= Медаль кометы: Supermassive Galaxy
+
+Power Star: Flipsville Galaxy - Flip-Flopping in Flipsville
+= Силовая звезда: Flipsville Galaxy - Flip-Flopping in Flipsville
+
+Power Star: Flipsville Galaxy - Flipsville's New Digs
+= Силовая звезда: Flipsville Galaxy - Flipsville's New Digs
+
+Power Star: Flipsville Galaxy - Purple Coin Spin Speed Run
+= Силовая звезда: Flipsville Galaxy - Purple Coin Spin Speed Run
+
+Power Star: Flipsville Galaxy - Green Star 1
+= Силовая звезда: Flipsville Galaxy - Green Star 1
+
+Power Star: Flipsville Galaxy - Green Star 2
+= Силовая звезда: Flipsville Galaxy - Green Star 2
+
+Power Star: Flipsville Galaxy - Green Star 3
+= Силовая звезда: Flipsville Galaxy - Green Star 3
+
+Comet Medal: Flipsville Galaxy
+= Медаль кометы: Flipsville Galaxy
+
+Power Star: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+= Силовая звезда: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+
+Power Star: Starshine Beach Galaxy - Climbing the Cloudy Tower
+= Силовая звезда: Starshine Beach Galaxy - Climbing the Cloudy Tower
+
+Power Star: Starshine Beach Galaxy - Purple Coin Beach Dash
+= Силовая звезда: Starshine Beach Galaxy - Purple Coin Beach Dash
+
+Power Star: Starshine Beach Galaxy - Green Star 1
+= Силовая звезда: Starshine Beach Galaxy - Green Star 1
+
+Power Star: Starshine Beach Galaxy - Green Star 2
+= Силовая звезда: Starshine Beach Galaxy - Green Star 2
+
+Power Star: Starshine Beach Galaxy - Green Star 3
+= Силовая звезда: Starshine Beach Galaxy - Green Star 3
+
+Comet Medal: Starshine Beach Galaxy
+= Медаль кометы: Starshine Beach Galaxy
+
+Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold
+= Силовая звезда: Chompworks Galaxy - Where the Chomps are Made of Gold
+
+Power Star: Chompworks Galaxy - Spring Into the Chompworks
+= Силовая звезда: Chompworks Galaxy - Spring Into the Chompworks
+
+Power Star: Chompworks Galaxy - Cosmic Clones in the Chompworks
+= Силовая звезда: Chompworks Galaxy - Cosmic Clones in the Chompworks
+
+Power Star: Chompworks Galaxy - Green Star 1
+= Силовая звезда: Chompworks Galaxy - Green Star 1
+
+Power Star: Chompworks Galaxy - Green Star 2
+= Силовая звезда: Chompworks Galaxy - Green Star 2
+
+Power Star: Chompworks Galaxy - Green Star 3
+= Силовая звезда: Chompworks Galaxy - Green Star 3
+
+Comet Medal: Chompworks Galaxy
+= Медаль кометы: Chompworks Galaxy
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+= Силовая звезда: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+= Силовая звезда: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+
+Power Star: Sweet Mystery Galaxy - Green Star 1
+= Силовая звезда: Sweet Mystery Galaxy - Green Star 1
+
+Power Star: Sweet Mystery Galaxy - Green Star 2
+= Силовая звезда: Sweet Mystery Galaxy - Green Star 2
+
+Comet Medal: Sweet Mystery Galaxy
+= Медаль кометы: Sweet Mystery Galaxy
+
+Power Star: Honeyhop Galaxy - The Sweetest Silver Stars
+= Силовая звезда: Honeyhop Galaxy - The Sweetest Silver Stars
+
+Power Star: Honeyhop Galaxy - The Chimp's Score Challenge
+= Силовая звезда: Honeyhop Galaxy - The Chimp's Score Challenge
+
+Power Star: Honeyhop Galaxy - Green Star 1
+= Силовая звезда: Honeyhop Galaxy - Green Star 1
+
+Power Star: Honeyhop Galaxy - Green Star 2
+= Силовая звезда: Honeyhop Galaxy - Green Star 2
+
+Comet Medal: Honeyhop Galaxy
+= Медаль кометы: Honeyhop Galaxy
+
+Power Star: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+= Силовая звезда: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+
+Power Star: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+= Силовая звезда: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 1
+= Силовая звезда: Bowser's Gravity Gauntlet - Green Star 1
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 2
+= Силовая звезда: Bowser's Gravity Gauntlet - Green Star 2
+
+Comet Medal: Bowser's Gravity Gauntlet
+= Медаль кометы: Bowser's Gravity Gauntlet
+
+Power Star: Space Storm Galaxy - Follow Me, Bob-omb
+= Силовая звезда: Space Storm Galaxy - Follow Me, Bob-omb
+
+Power Star: Space Storm Galaxy - To the Top of Topman's Tower
+= Силовая звезда: Space Storm Galaxy - To the Top of Topman's Tower
+
+Power Star: Space Storm Galaxy - C'mere, Topman
+= Силовая звезда: Space Storm Galaxy - C'mere, Topman
+
+Power Star: Space Storm Galaxy - Green Star 1
+= Силовая звезда: Space Storm Galaxy - Green Star 1
+
+Power Star: Space Storm Galaxy - Green Star 2
+= Силовая звезда: Space Storm Galaxy - Green Star 2
+
+Power Star: Space Storm Galaxy - Green Star 3
+= Силовая звезда: Space Storm Galaxy - Green Star 3
+
+Comet Medal: Space Storm Galaxy
+= Медаль кометы: Space Storm Galaxy
+
+Power Star: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+= Силовая звезда: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+
+Power Star: Slipsand Galaxy - Sailing the Sandy Seas
+= Силовая звезда: Slipsand Galaxy - Sailing the Sandy Seas
+
+Power Star: Slipsand Galaxy - Squizzard's Daredevil Run
+= Силовая звезда: Slipsand Galaxy - Squizzard's Daredevil Run
+
+Power Star: Slipsand Galaxy - Green Star 1
+= Силовая звезда: Slipsand Galaxy - Green Star 1
+
+Power Star: Slipsand Galaxy - Green Star 2
+= Силовая звезда: Slipsand Galaxy - Green Star 2
+
+Power Star: Slipsand Galaxy - Green Star 3
+= Силовая звезда: Slipsand Galaxy - Green Star 3
+
+Comet Medal: Slipsand Galaxy
+= Медаль кометы: Slipsand Galaxy
+
+Power Star: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+= Силовая звезда: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+
+Power Star: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+= Силовая звезда: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+
+Power Star: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+= Силовая звезда: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+
+Power Star: Shiverburn Galaxy - Green Star 1
+= Силовая звезда: Shiverburn Galaxy - Green Star 1
+
+Power Star: Shiverburn Galaxy - Green Star 2
+= Силовая звезда: Shiverburn Galaxy - Green Star 2
+
+Power Star: Shiverburn Galaxy - Green Star 3
+= Силовая звезда: Shiverburn Galaxy - Green Star 3
+
+Comet Medal: Shiverburn Galaxy
+= Медаль кометы: Shiverburn Galaxy
+
+Power Star: Boo Moon Galaxy - Silver Stars Pop-Up
+= Силовая звезда: Boo Moon Galaxy - Silver Stars Pop-Up
+
+Power Star: Boo Moon Galaxy - Haunting the Howling Tower
+= Силовая звезда: Boo Moon Galaxy - Haunting the Howling Tower
+
+Power Star: Boo Moon Galaxy - The Star in the Sinking Swamp
+= Силовая звезда: Boo Moon Galaxy - The Star in the Sinking Swamp
+
+Power Star: Boo Moon Galaxy - Green Star 1
+= Силовая звезда: Boo Moon Galaxy - Green Star 1
+
+Power Star: Boo Moon Galaxy - Green Star 2
+= Силовая звезда: Boo Moon Galaxy - Green Star 2
+
+Power Star: Boo Moon Galaxy - Green Star 3
+= Силовая звезда: Boo Moon Galaxy - Green Star 3
+
+Comet Medal: Boo Moon Galaxy
+= Медаль кометы: Boo Moon Galaxy
+
+Power Star: Upside Dizzy Galaxy - A Walk on the Weird Side
+= Силовая звезда: Upside Dizzy Galaxy - A Walk on the Weird Side
+
+Power Star: Upside Dizzy Galaxy - Burning Upside Dizzy
+= Силовая звезда: Upside Dizzy Galaxy - Burning Upside Dizzy
+
+Power Star: Upside Dizzy Galaxy - Green Star 1
+= Силовая звезда: Upside Dizzy Galaxy - Green Star 1
+
+Power Star: Upside Dizzy Galaxy - Green Star 2
+= Силовая звезда: Upside Dizzy Galaxy - Green Star 2
+
+Comet Medal: Upside Dizzy Galaxy
+= Медаль кометы: Upside Dizzy Galaxy
+
+Power Star: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+= Силовая звезда: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+
+Power Star: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+= Силовая звезда: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+
+Power Star: Fleet Glide Galaxy - Green Star 1
+= Силовая звезда: Fleet Glide Galaxy - Green Star 1
+
+Power Star: Fleet Glide Galaxy - Green Star 2
+= Силовая звезда: Fleet Glide Galaxy - Green Star 2
+
+Comet Medal: Fleet Glide Galaxy
+= Медаль кометы: Fleet Glide Galaxy
+
+Power Star: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+= Силовая звезда: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+
+Power Star: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+= Силовая звезда: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 1
+= Силовая звезда: Bowser Jr.'s Boom Bunker - Green Star 1
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 2
+= Силовая звезда: Bowser Jr.'s Boom Bunker - Green Star 2
+
+Comet Medal: Bowser Jr.'s Boom Bunker
+= Медаль кометы: Bowser Jr.'s Boom Bunker
+
+Power Star: Melty Monster Galaxy - The Magnificent Magma Sea
+= Силовая звезда: Melty Monster Galaxy - The Magnificent Magma Sea
+
+Power Star: Melty Monster Galaxy - A Stroll Down Rolling Lane
+= Силовая звезда: Melty Monster Galaxy - A Stroll Down Rolling Lane
+
+Power Star: Melty Monster Galaxy - The Chimp's Bowling Challenge
+= Силовая звезда: Melty Monster Galaxy - The Chimp's Bowling Challenge
+
+Power Star: Melty Monster Galaxy - Green Star 1
+= Силовая звезда: Melty Monster Galaxy - Green Star 1
+
+Power Star: Melty Monster Galaxy - Green Star 2
+= Силовая звезда: Melty Monster Galaxy - Green Star 2
+
+Power Star: Melty Monster Galaxy - Green Star 3
+= Силовая звезда: Melty Monster Galaxy - Green Star 3
+
+Comet Medal: Melty Monster Galaxy
+= Медаль кометы: Melty Monster Galaxy
+
+Power Star: Clockwork Ruins Galaxy - Time for Adventure
+= Силовая звезда: Clockwork Ruins Galaxy - Time for Adventure
+
+Power Star: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+= Силовая звезда: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+
+Power Star: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+= Силовая звезда: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+
+Power Star: Clockwork Ruins Galaxy - Green Star 1
+= Силовая звезда: Clockwork Ruins Galaxy - Green Star 1
+
+Power Star: Clockwork Ruins Galaxy - Green Star 2
+= Силовая звезда: Clockwork Ruins Galaxy - Green Star 2
+
+Power Star: Clockwork Ruins Galaxy - Green Star 3
+= Силовая звезда: Clockwork Ruins Galaxy - Green Star 3
+
+Comet Medal: Clockwork Ruins Galaxy
+= Медаль кометы: Clockwork Ruins Galaxy
+
+Power Star: Throwback Galaxy - Return of the Whomp King
+= Силовая звезда: Throwback Galaxy - Return of the Whomp King
+
+Power Star: Throwback Galaxy - Silver Stars in the Whomp Fortress
+= Силовая звезда: Throwback Galaxy - Silver Stars in the Whomp Fortress
+
+Power Star: Throwback Galaxy - Whomp Silver Star Speed Run
+= Силовая звезда: Throwback Galaxy - Whomp Silver Star Speed Run
+
+Power Star: Throwback Galaxy - Green Star 1
+= Силовая звезда: Throwback Galaxy - Green Star 1
+
+Power Star: Throwback Galaxy - Green Star 2
+= Силовая звезда: Throwback Galaxy - Green Star 2
+
+Power Star: Throwback Galaxy - Green Star 3
+= Силовая звезда: Throwback Galaxy - Green Star 3
+
+Comet Medal: Throwback Galaxy
+= Медаль кометы: Throwback Galaxy
+
+Power Star: Battle Belt Galaxy - Mini-Planet Mega-Run
+= Силовая звезда: Battle Belt Galaxy - Mini-Planet Mega-Run
+
+Power Star: Battle Belt Galaxy - Mini-Planet Daredevil Run
+= Силовая звезда: Battle Belt Galaxy - Mini-Planet Daredevil Run
+
+Power Star: Battle Belt Galaxy - Snacktime for Gobblegut
+= Силовая звезда: Battle Belt Galaxy - Snacktime for Gobblegut
+
+Power Star: Battle Belt Galaxy - Green Star 1
+= Силовая звезда: Battle Belt Galaxy - Green Star 1
+
+Power Star: Battle Belt Galaxy - Green Star 2
+= Силовая звезда: Battle Belt Galaxy - Green Star 2
+
+Power Star: Battle Belt Galaxy - Green Star 3
+= Силовая звезда: Battle Belt Galaxy - Green Star 3
+
+Comet Medal: Battle Belt Galaxy
+= Медаль кометы: Battle Belt Galaxy
+
+Power Star: Flash Black Galaxy - Jumping Around in the Dark
+= Силовая звезда: Flash Black Galaxy - Jumping Around in the Dark
+
+Power Star: Flash Black Galaxy - Dark Octo-Army Romp
+= Силовая звезда: Flash Black Galaxy - Dark Octo-Army Romp
+
+Power Star: Flash Black Galaxy - Green Star 1
+= Силовая звезда: Flash Black Galaxy - Green Star 1
+
+Power Star: Flash Black Galaxy - Green Star 2
+= Силовая звезда: Flash Black Galaxy - Green Star 2
+
+Comet Medal: Flash Black Galaxy
+= Медаль кометы: Flash Black Galaxy
+
+Power Star: Slimy Spring Galaxy - The Deep Shell Well
+= Силовая звезда: Slimy Spring Galaxy - The Deep Shell Well
+
+Power Star: Slimy Spring Galaxy - The Chimp's Coin Challenge
+= Силовая звезда: Slimy Spring Galaxy - The Chimp's Coin Challenge
+
+Power Star: Slimy Spring Galaxy - Green Star 1
+= Силовая звезда: Slimy Spring Galaxy - Green Star 1
+
+Power Star: Slimy Spring Galaxy - Green Star 2
+= Силовая звезда: Slimy Spring Galaxy - Green Star 2
+
+Comet Medal: Slimy Spring Galaxy
+= Медаль кометы: Slimy Spring Galaxy
+
+Power Star: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+= Силовая звезда: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+
+Power Star: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+= Силовая звезда: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+
+Power Star: Bowser's Galaxy Generator - Green Star 1
+= Силовая звезда: Bowser's Galaxy Generator - Green Star 1
+
+Power Star: Bowser's Galaxy Generator - Green Star 2
+= Силовая звезда: Bowser's Galaxy Generator - Green Star 2
+
+Comet Medal: Bowser's Galaxy Generator
+= Медаль кометы: Bowser's Galaxy Generator
+
+Power Star: Mario Squared Galaxy - Make Mario a Star
+= Силовая звезда: Mario Squared Galaxy - Make Mario a Star
+
+Power Star: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+= Силовая звезда: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+
+Power Star: Mario Squared Galaxy - Green Star 1
+= Силовая звезда: Mario Squared Galaxy - Green Star 1
+
+Power Star: Mario Squared Galaxy - Green Star 2
+= Силовая звезда: Mario Squared Galaxy - Green Star 2
+
+Comet Medal: Mario Squared Galaxy
+= Медаль кометы: Mario Squared Galaxy
+
+Power Star: Rolling Coaster Galaxy - The Rainbow Road Roll
+= Силовая звезда: Rolling Coaster Galaxy - The Rainbow Road Roll
+
+Power Star: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+= Силовая звезда: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+
+Power Star: Rolling Coaster Galaxy - Green Star 1
+= Силовая звезда: Rolling Coaster Galaxy - Green Star 1
+
+Power Star: Rolling Coaster Galaxy - Green Star 2
+= Силовая звезда: Rolling Coaster Galaxy - Green Star 2
+
+Comet Medal: Rolling Coaster Galaxy
+= Медаль кометы: Rolling Coaster Galaxy
+
+Power Star: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+= Силовая звезда: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+
+Power Star: Twisty Trials Galaxy - Turning Turning Double Time
+= Силовая звезда: Twisty Trials Galaxy - Turning Turning Double Time
+
+Power Star: Twisty Trials Galaxy - Green Star 1
+= Силовая звезда: Twisty Trials Galaxy - Green Star 1
+
+Power Star: Twisty Trials Galaxy - Green Star 2
+= Силовая звезда: Twisty Trials Galaxy - Green Star 2
+
+Comet Medal: Twisty Trials Galaxy
+= Медаль кометы: Twisty Trials Galaxy
+
+Power Star: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+= Силовая звезда: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+
+Power Star: Stone Cyclone Galaxy - Tox Box Speed Run
+= Силовая звезда: Stone Cyclone Galaxy - Tox Box Speed Run
+
+Power Star: Stone Cyclone Galaxy - Green Star 1
+= Силовая звезда: Stone Cyclone Galaxy - Green Star 1
+
+Power Star: Stone Cyclone Galaxy - Green Star 2
+= Силовая звезда: Stone Cyclone Galaxy - Green Star 2
+
+Comet Medal: Stone Cyclone Galaxy
+= Медаль кометы: Stone Cyclone Galaxy
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown
+= Силовая звезда: Boss Blitz Galaxy - Throwback Throwdown
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+= Силовая звезда: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+
+Power Star: Boss Blitz Galaxy - Green Star 1
+= Силовая звезда: Boss Blitz Galaxy - Green Star 1
+
+Power Star: Boss Blitz Galaxy - Green Star 2
+= Силовая звезда: Boss Blitz Galaxy - Green Star 2
+
+Comet Medal: Boss Blitz Galaxy
+= Медаль кометы: Boss Blitz Galaxy
+
+Power Star: Flip-Out Galaxy - Wicked Wall Jumps
+= Силовая звезда: Flip-Out Galaxy - Wicked Wall Jumps
+
+Power Star: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+= Силовая звезда: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+
+Power Star: Flip-Out Galaxy - Green Star 1
+= Силовая звезда: Flip-Out Galaxy - Green Star 1
+
+Power Star: Flip-Out Galaxy - Green Star 2
+= Силовая звезда: Flip-Out Galaxy - Green Star 2
+
+Comet Medal: Flip-Out Galaxy
+= Медаль кометы: Flip-Out Galaxy
+
+Power Star: Grandmaster Galaxy - The Ultimate Test
+= Силовая звезда: Grandmaster Galaxy - The Ultimate Test
+
+Power Star: Grandmaster Galaxy - The Perfect Run
+= Силовая звезда: Grandmaster Galaxy - The Perfect Run
+
+Comet Medal: Grandmaster Galaxy
+= Медаль кометы: Grandmaster Galaxy
+
+Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.
+= Сначала закройте эмулятор. Работает только расшифрованный GameData.bin. Каждая Силовая звезда хранится ещё и во второй копии, которая тоже записывается, а контрольная сумма файла пересчитывается.
+
+Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
+= Сначала закройте эмулятор. Работает только расшифрованный GameData.bin. Изменение Силовой звезды также отмечает карту мира как открытую, а контрольная сумма файла пересчитывается.
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. Opens a decrypted GameData.bin of the Wii; each Power Star's second copy is written too and the file's check is made again. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого слота, для Марио и Луиджи звёздные осколки, смерти, Голодные Лумы и каждая Силовая звезда по порталам. Открывает расшифрованный GameData.bin от Wii; вторая копия каждой Силовой звезды тоже записывается, а контрольная сумма файла пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого слота жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам. Открывает расшифрованный GameData.bin от Wii; с новой Силовой звездой карта мира отмечается как открытая, а контрольная сумма файла пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <сохранение>.csav из Documents\BioWare\Dragon Age The Veilguard\save games. Уровень, опыт и очки навыков Рука и очки навыков спутников, если они уже есть в сохранении, валюты и материалы для крафта Рука, а также уровень в списке сохранений (меняйте его вместе с уровнем). Числа и переключатели меняются на месте; текст и идентификаторы только для чтения, всё остальное — в Дереве. Облачные сохранения (приложение EA, Steam) могут вернуть старый файл. Сначала закройте игру.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Очки навыков спутников
+
+Currencies and materials
+= Валюты и материалы
+
+Davrin
+= Даврин
+
+Emmrich
+= Эммрих
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Harding
+= Хардинг
+
+Level shown in the save list
+= Уровень в списке сохранений
+
+Lucanis
+= Луканис
+
+Neve
+= Нив
+
+Rook
+= Рук
+
+Taash
+= Тааш
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Экран игры: мурки и сиги каждого персонажа и число реликвий. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Murks
+= Мурки
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа в сохранении; показывается число реликвий. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Реликвии, сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
+
+Sigs
+= Сиги
+
+# Phantom Blade Zero
+Dust
+= Пыль
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Экран игры: пыль, оставшиеся дни и Тень духа каждого сохранения в файле. Зашифрованные слоты открываются и запечатываются снова; для слотов, сжатых Oodle, нужна копия, которую устанавливает игра. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav из <библиотека Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID>. Пыль, оставшиеся дни и Тень духа каждого сохранения в файле (автосохранения и ручные). Игра сжимает большинство сохранений с помощью Oodle: редактор использует копию, которую игра устанавливает на этот компьютер, и находит её сам. Оружие, предметы и остальное остаются в Дереве. Steam Cloud может вернуть старый файл. Сначала закройте игру.
+
+Remaining days
+= Осталось дней
+
+Spirit Shadow
+= Тень духа
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <герой>_Data_Player.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Уровень, прогресс уровня, заработанные и потраченные очки характеристик, а также золото и Угли ночи при себе. Характеристики, которая всё ещё равна 0, нет в сохранении, и здесь её не поднять. Свободные очки — это заработанные минус потраченные. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak (она пишет новый Saving.sav). Очки навыков находятся в файле _Data_PlayerLocal.sav героя. Сначала закройте игру.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <герой>_Data_PlayerLocal.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Ещё не потраченные очки навыков; очки, вложенные в каждое мастерство и навык, находятся в Дереве. Вида очков, которых у героя нет совсем, нет в сохранении, и здесь его не поднять. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak. Уровень и характеристики находятся в файле _Data_Player.sav героя. Сначала закройте игру.
+
+Active skill points
+= Очки активных навыков
+
+Attribute points earned
+= Заработанные очки характеристик
+
+Attribute points spent
+= Потраченные очки характеристик
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Экраны игры: уровень, прогресс уровня, очки характеристик, золото и Угли ночи при себе (_Data_Player.sav) и очки навыков к распределению (_Data_PlayerLocal.sav). Сохранения раннего доступа; после сохранения удалите Saving.sav. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Level progress
+= Прогресс уровня
+
+Points to spend
+= Очки к распределению
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Открыть кулинарные книги основной игры
+
+Unlock Shadow of the Erdtree cookbooks
+= Открыть кулинарные книги Shadow of the Erdtree
+
+Unlock every whetblade
+= Открыть все точильные камни
+
+Reveal base game map
+= Открыть карту основной игры
+
+Reveal Land of Shadow map
+= Открыть карту Земли Теней
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Меняется только флаг босса: схватка пропадает, награды и сюжетные шаги не происходят. Задания, которые ждут босса, могут застрять.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= Отмеченная кулинарная книга считается прочитанной, её рецепты известны. Сама книга в предметы не добавляется.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= Отмеченный точильный камень можно выбрать у Места благодати, если у вас есть Точильный нож.
+
+Ticked map pieces are shown on your map.
+= Отмеченные части карты показываются на вашей карте.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Новое имя появится в игре после загрузки и сохранения персонажа; до этого список персонажей может показывать старое. До 16 символов.
+
+Cookbooks
+= Кулинарные книги
+
+Whetblades
+= Точильные камни
+
+Map fragments
+= Части карты
+
+New Game+ cycle
+= Цикл Новой игры+
+
+# Madden NFL screen
+Players
+= Игроки
+
+Overall
+= Общий
+
+Acceleration
+= Ускорение
+
+Throw power
+= Сила броска
+
+Throw accuracy short
+= Точность короткого броска
+
+Throw accuracy mid
+= Точность среднего броска
+
+Throw accuracy deep
+= Точность дальнего броска
+
+Throw on the run
+= Бросок на бегу
+
+Throw under pressure
+= Бросок под давлением
+
+Play action
+= Плей-экшн
+
+Break sack
+= Уход от сэка
+
+Carrying
+= Удержание мяча
+
+Break tackle
+= Прорыв захвата
+
+Trucking
+= Таран
+
+Juke move
+= Финт
+
+Spin move
+= Разворот
+
+Stiff arm
+= Отталкивание рукой
+
+Ball carrier vision
+= Видение с мячом
+
+Catching
+= Ловля
+
+Catch in traffic
+= Ловля в борьбе
+
+Spectacular catch
+= Эффектная ловля
+
+Short route running
+= Короткие маршруты
+
+Medium route running
+= Средние маршруты
+
+Deep route running
+= Дальние маршруты
+
+Release
+= Освобождение
+
+Run block
+= Блок на выносе
+
+Run block power
+= Блок на выносе (сила)
+
+Run block finesse
+= Блок на выносе (техника)
+
+Pass block
+= Пасовый блок
+
+Pass block power
+= Пасовый блок (сила)
+
+Pass block finesse
+= Пасовый блок (техника)
+
+Impact blocking
+= Силовой блок
+
+Tackle
+= Захват
+
+Hit power
+= Сила удара
+
+Power moves
+= Силовые приёмы
+
+Finesse moves
+= Технические приёмы
+
+Block shedding
+= Сброс блока
+
+Pursuit
+= Преследование
+
+Play recognition
+= Чтение игры
+
+Man coverage
+= Персональная опека
+
+Zone coverage
+= Зонная опека
+
+Press
+= Прессинг
+
+Kick power
+= Сила удара ногой
+
+Kick accuracy
+= Точность удара ногой
+
+Quarterbacks
+= Квотербеки
+
+Running backs
+= Раннинбеки
+
+Receivers
+= Ресиверы
+
+Offensive line
+= Линия нападения
+
+Defensive line
+= Линия защиты
+
+Linebackers
+= Лайнбекеры
+
+Defensive backs
+= Защитники
+
+Kickers, punters and snappers
+= Кикеры, пантеры и снэпперы
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> из Documents\Madden NFL 26\saves (или Madden NFL 25). Рейтинги, возраст, годы в лиге, игровой номер, рост и вес игроков; общий рейтинг считает сама игра, он только показывается. Только файлы франшизы (Ultimate Team и онлайн-франшизы хранятся на серверах EA). Сначала закройте игру.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Экран игры: рейтинги, возраст, годы в лиге, игровой номер, рост и вес каждого игрока из файла франшизы, по группам позиций (общий рейтинг только показывается, его считает игра). Файл распаковывается и запаковывается так же, как его пишет игра. Контракты, команды и деньги не читаются. Проверено на публичных файлах франшизы, в игре ещё не проверялось

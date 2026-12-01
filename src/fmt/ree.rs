@@ -8,11 +8,12 @@
 //! a count and whether the members are values or classes (classes may be preceded by
 //! 0xFFEEFFEE and one class hash per member). Everything is 4-byte aligned between fields.
 //! Names are MurmurHash3 (x86, 32-bit, seed 0xFFFFFFFF) of the UTF-8 name; the ones known
-//! are in `ree_names`. Layout as documented by kvasszn's ree-save-editor.
+//! are in `ree_names` and `ree_names_more`. Layout as documented by kvasszn's ree-save-editor.
 //!
 //! Numbers, flags and enums are edited where they are, so the file never changes size.
 
 use super::ree_names::NAMES;
+use super::ree_names_more::MORE_NAMES;
 use crate::tree::{esc, int_in, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -50,7 +51,7 @@ pub fn name_hash(name: &str) -> u32 {
 
 fn name(hash: u32) -> String {
     static N: OnceLock<HashMap<u32, &'static str>> = OnceLock::new();
-    let names = N.get_or_init(|| NAMES.iter().map(|n| (name_hash(n), *n)).collect());
+    let names = N.get_or_init(|| NAMES.iter().chain(MORE_NAMES).map(|n| (name_hash(n), *n)).collect());
     names.get(&hash).map_or_else(|| format!("#{hash:08x}"), |n| n.to_string())
 }
 
@@ -377,6 +378,32 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     doc(d, read(d)?)
 }
 
+/// An RE Engine save written without encryption (`DSSS`, version 2, flags 0; Monster Hunter
+/// Rise before its 2023 update): a 12-byte header, the objects, and a MurmurHash3 of
+/// everything before it.
+const PLAIN_DSSS: &[u8; 12] = b"DSSS\x02\0\0\0\0\0\0\0";
+pub const PLAIN_DSSS_HEADER: usize = 12;
+
+/// The data of a plain DSSS file once its checksum is taken off.
+pub fn is_plain_dsss(d: &[u8]) -> bool {
+    d.len() >= PLAIN_DSSS_HEADER + 8 && d.starts_with(PLAIN_DSSS) && looks(&d[PLAIN_DSSS_HEADER..])
+}
+
+/// A whole plain DSSS file, checksum included and right.
+pub fn plain_dsss_sealed(d: &[u8]) -> bool {
+    d.len() >= PLAIN_DSSS_HEADER + 12 && d.starts_with(PLAIN_DSSS) && murmur3(&d[..d.len() - 4], 0xFFFF_FFFF).to_le_bytes() == d[d.len() - 4..]
+}
+
+/// The file for plain DSSS data: the checksum put back on the end.
+pub fn seal_plain(d: &[u8]) -> Result<Vec<u8>, String> {
+    if !is_plain_dsss(d) {
+        return Err("not a plain Capcom save".into());
+    }
+    let mut out = d.to_vec();
+    out.extend(murmur3(d, 0xFFFF_FFFF).to_le_bytes());
+    Ok(out)
+}
+
 /// A whole decrypted file whose objects start at `start` (the older "Autostrong" saves:
 /// the bytes before it are the file's header, kept as they are).
 pub fn parse_at(d: &[u8], start: usize) -> Result<TreeDoc, String> {
@@ -451,6 +478,27 @@ mod tests {
         assert!(doc.set("/_System/Values/1", Value::from(1i64 << 40)).is_err());
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view, doc.view);
+    }
+
+    #[test]
+    fn plain_dsss_files() {
+        // DSSS, version 2, flags 0, the objects, then the checksum of everything before it.
+        let mut data = PLAIN_DSSS.to_vec();
+        data.extend(sample());
+        assert!(is_plain_dsss(&data));
+        let file = seal_plain(&data).unwrap();
+        assert!(plain_dsss_sealed(&file));
+        assert!(!plain_dsss_sealed(&data), "no checksum yet");
+        let mut bad = file.clone();
+        bad[20] ^= 1;
+        assert!(!plain_dsss_sealed(&bad));
+        let mut doc = parse_at(&data, PLAIN_DSSS_HEADER).unwrap();
+        assert_eq!(doc.view["_System"]["Money"], 1500);
+        doc.set("/_System/Money", Value::from(7)).unwrap();
+        let again = seal_plain(&doc.to_bytes().unwrap()).unwrap();
+        assert!(plain_dsss_sealed(&again));
+        assert_eq!(parse_at(&again[..again.len() - 4], PLAIN_DSSS_HEADER).unwrap().view["_System"]["Money"], 7);
+        assert!(seal_plain(&sample()).is_err());
     }
 
     /// Research aid: parses RE_SAVE (a decrypted save) and lists the unknown names.
