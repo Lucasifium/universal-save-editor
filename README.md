@@ -339,6 +339,11 @@ The games with a screen of their own are listed under *Game screens* above.
 | Madden NFL 25 and 26 | `CAREER-<name>` franchise files (`FBCHUNKS` header, zlib, `FrTk` tables with bit-packed records) | public sample files, round-trip tests |
 | Don't Starve Together | world session files (plain Lua `savedata` statements) | public samples |
 | Xenonauts | `.sav` (`onex` binary stream; funds and soldier stats patched in place) | public samples |
+| Atelier Ryza and Ryza 2 | `GameData<n>\data.dat`, `AutoSave\data.dat` (shuffled, keyed and compressed tagged tree; Cole patched in place) | public samples |
+| Dragon Ball Xenoverse 2 | `DBXV2.sav` (AES-256-CTR with a second key inside, MD5 and header sums; zeni, TP medals and custom characters patched in place) | public samples |
+| Disgaea PC | `SAVE<n>.DAT` (XOR with a per-file key, `YKCMP_V1` byte compression; characters patched, then packed again) | public samples |
+| Hyperdimension Neptunia Re;Birth1 | `dataNNNN.sav` (plain data; credits and party stats patched, the MD5 in `dataNNNN.savslot` redone) | public samples |
+| Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, level and total experience patched) | public samples |
 | Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) | public samples |
 | Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
 
