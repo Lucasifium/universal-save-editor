@@ -33321,3 +33321,25 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module>의 sg00.sav~sg08.sav. 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술, 그리고 파티 내 영웅들의 같은 값 (동료 이름은 Native 모듈 기준). 모든 숫자는 그 자리에서 바뀝니다. 싱글플레이 세이브만. 먼저 게임을 닫으세요.
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav, NGPDataSaveSlot.sav, LegalDocsCache.sav 제외)
+
+Attack essence
+= 공격 에센스
+
+Gloss
+= 글로스
+
+Heroic essence
+= 영웅 에센스
+
+Skill essence
+= 스킬 에센스
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= 게임 화면: 글로스, 크레딧, 공격·스킬·영웅 에센스, 정보, 모든 시약의 개수. 저장할 때 세이브의 두 압축 층과 두 체크섬을 다시 만들며, 영웅 레벨, 우정, 카드는 편집하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames의 ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav와 NGPDataSaveSlot.sav는 별도). 글로스, 크레딧, 세 가지 에센스, 정보, 가진 모든 시약의 개수. 저장할 때 두 압축 층과 세이브의 두 체크섬을 다시 만듭니다. 영웅 레벨, 우정, 카드는 편집하지 않습니다. 먼저 게임을 종료하세요.

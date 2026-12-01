@@ -33321,3 +33321,25 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module> içindeki sg00.sav - sg08.sav. Altının, deneyimin, harcanmamış puanların, niteliklerin, silah ustalıkların ve becerilerin, ve grubundaki kahramanlar için aynısı (yoldaşlar Native modülüne göre adlandırılır). Her sayı yerinde değiştirilir. Yalnızca tek oyunculu kayıtlar. Önce oyunu kapatın.
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav, NGPDataSaveSlot.sav ve LegalDocsCache.sav değil)
+
+Attack essence
+= Saldırı özü
+
+Gloss
+= Parlaklık
+
+Heroic essence
+= Kahramanlık özü
+
+Skill essence
+= Beceri özü
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= Oyun ekranı: parlaklık, kredi, saldırı, beceri ve kahramanlık özü, istihbarat ve her reaktifin sayısı. Kaydederken kaydın iki sıkıştırma katmanı ve iki sağlama toplamı yeniden oluşturulur; kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames içindeki ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav ve NGPDataSaveSlot.sav ayrıdır). Parlaklık, kredi, üç öz, istihbarat ve sahip olduğunuz her reaktifin sayısı. Kaydederken iki sıkıştırma katmanı ve kaydın iki sağlama toplamı yeniden oluşturulur. Kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Önce oyunu kapatın.

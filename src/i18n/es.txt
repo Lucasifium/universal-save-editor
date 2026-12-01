@@ -33313,3 +33313,25 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav a sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Tu oro, experiencia, puntos sin gastar, atributos, competencia con armas y habilidades, y lo mismo para los héroes de tu grupo (los compañeros llevan los nombres del módulo Native). Cada número se cambia en su sitio. Solo partidas de un jugador. Cierra el juego antes.
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<nombre>.sav y los guardados automáticos (no UserProfile.sav, NGPDataSaveSlot.sav ni LegalDocsCache.sav)
+
+Attack essence
+= Esencia de ataque
+
+Gloss
+= Brillo
+
+Heroic essence
+= Esencia heroica
+
+Skill essence
+= Esencia de habilidad
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= Pantalla del juego: brillo, créditos, esencia de ataque, de habilidad y heroica, información y la cantidad de cada reactivo. Las dos capas comprimidas de la partida y sus dos sumas de comprobación se rehacen al guardar; los niveles de los héroes, la amistad y las cartas no se editan. Comprobado con una partida pública, aún no probado en el juego
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= ManualSave_<n>__<nombre>.sav y los guardados automáticos de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav y NGPDataSaveSlot.sav son aparte). Brillo, créditos, las tres esencias, información y la cantidad de cada reactivo que tienes. Las dos capas comprimidas y las dos sumas de comprobación de la partida se rehacen al guardar. Los niveles de los héroes, la amistad y las cartas no se editan. Cierra el juego antes.

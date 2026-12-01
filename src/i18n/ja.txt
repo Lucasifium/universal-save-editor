@@ -33398,3 +33398,25 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module> の sg00.sav〜sg08.sav。ゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキル、そしてパーティー内の英雄の同じ値(仲間の名前は Native モジュールのもの)。すべての数値はその場で変更されます。シングルプレイのセーブのみ。先にゲームを閉じてください。
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav、NGPDataSaveSlot.sav、LegalDocsCache.sav は除く）
+
+Attack essence
+= 攻撃のエッセンス
+
+Gloss
+= グロス
+
+Heroic essence
+= ヒロイックのエッセンス
+
+Skill essence
+= スキルのエッセンス
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= ゲーム画面：グロス、クレジット、攻撃・スキル・ヒロイックのエッセンス、インテル、各試薬の数。保存時にセーブの2層の圧縮と2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。公開セーブで確認済み、ゲーム内では未確認
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames にある ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav と NGPDataSaveSlot.sav は別ファイル）。グロス、クレジット、3種類のエッセンス、インテル、所持している各試薬の数。保存時に2層の圧縮とセーブの2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。先にゲームを閉じてください。

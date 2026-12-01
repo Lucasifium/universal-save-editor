@@ -279,6 +279,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Mad Max", "action"),
     ("Magicraft", "roguelike"),
     ("Maneater", "action"),
+    ("Marvel's Midnight Suns", "strategy"),
     ("Marvel's Spider-Man 2", "action"),
     ("Marvel's Spider-Man Remastered", "action"),
     ("Marvel's Spider-Man: Miles Morales", "action"),

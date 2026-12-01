@@ -33372,3 +33372,25 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = 來自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金幣、經驗、未用點數、屬性、武器熟練度與技能,以及隊伍中英雄的相同數值(同伴依 Native 模組命名)。每個數字都原地修改。僅限單人存檔。請先關閉遊戲。
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<名稱>.sav 和自動存檔（不包括 UserProfile.sav、NGPDataSaveSlot.sav 和 LegalDocsCache.sav）
+
+Attack essence
+= 攻擊精華
+
+Gloss
+= 光彩
+
+Heroic essence
+= 英雄精華
+
+Skill essence
+= 技能精華
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= 遊戲畫面：光彩、信用點、攻擊、技能和英雄精華、情報以及每種試劑的數量。儲存時會重新產生存檔的兩層壓縮和兩個校驗和；英雄等級、友誼和卡牌不會被編輯。已在公開存檔上檢查，尚未在遊戲中試過
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名稱>.sav 和自動存檔（UserProfile.sav 和 NGPDataSaveSlot.sav 是另外的檔案）。光彩、信用點、三種精華、情報，以及你擁有的每種試劑的數量。儲存時會重新產生兩層壓縮和存檔的兩個校驗和。英雄等級、友誼和卡牌不會被編輯。請先關閉遊戲。
