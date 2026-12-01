@@ -32594,3 +32594,16 @@ Game screen: times saved, play time, rank and rank points, enemies killed, shots
 
 data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
 = data000.bin (el autoguardado) y dataNNNslot.bin en Steam\userdata\<account>\883710\remote\win64_save. La clave del juego la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Récords, rango y tiempo de juego, y las cantidades del inventario y del baúl. Los objetos aparecen con los códigos del juego (objeto y luego arma). Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (el autoguardado) y dataNNNSlot.bin en Steam\userdata\<account>\952060\remote\win64_save. La clave del juego la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Récords, rango y tiempo de juego, y las cantidades del inventario y del baúl. Los objetos aparecen con los códigos del juego (objeto y luego arma). Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.
+
+Emergency dodges
+= Esquivas de emergencia
+
+Nemesis downed
+= Némesis derribado
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Pantalla de juego: veces guardado, tiempo de juego, rango y puntos de rango, enemigos eliminados, veces que Némesis fue derribado, esquivas de emergencia, muertes y otros récords, y las cantidades del inventario y del baúl (objetos por los códigos del juego). La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego

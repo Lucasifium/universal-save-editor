@@ -309,6 +309,23 @@ mod tests {
         check_screen(&file, "Resident Evil 2 (2019)", "/#7c416083/GameSaveDataList/@3746915109/SaveTimes", 40, 12);
     }
 
+    #[test]
+    fn re3_screen() {
+        use Node::*;
+        let file = synthetic(
+            1,
+            0x7c41_6083,
+            &[(
+                "GameSaveDataList",
+                Objects(vec![
+                    vec![("SaveTimes", U32(7)), ("DeadCount", U32(2)), ("Hash", U32(3_746_915_109))],
+                    vec![("NemesisDownCount", U32(5)), ("Hash", U32(3_066_583_330))],
+                ]),
+            )],
+        );
+        check_screen(&file, "Resident Evil 3 (2020)", "/#7c416083/GameSaveDataList/@3066583330/NemesisDownCount", 5, 9);
+    }
+
     /// Research aid: AUTOSTRONG_SAVE (a real save) decrypts, parses and encrypts back byte for byte.
     #[test]
     #[ignore]
