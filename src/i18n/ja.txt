@@ -33458,3 +33458,61 @@ A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP a
 
 Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
 = ゲーム画面：使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値(レベルとゴールドはプレビューにも反映)。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Advance Wars
+COs
+= CO
+
+Battle maps
+= バトルマップ
+
+Special maps
+= スペシャルマップ
+
+Vs. maps
+= 対戦マップ
+
+Pre-deployed maps
+= 配置済みマップ
+
+3-player maps
+= 3人用マップ
+
+4-player maps
+= 4人用マップ
+
+War Room maps
+= 作戦室マップ
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBAエミュレーターの .sav セーブ。最新のセーブのコインとポイント、解放済みのCO、解放済みのバトルマップのグループ。
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ。セクターのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません

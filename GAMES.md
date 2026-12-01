@@ -781,10 +781,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (3)</summary>
+<summary><strong>GBA</strong> (4)</summary>
 
 | Game | Screen |
 |---|---|
+| Advance Wars | *Save* (GBA emulator `.sav` flash saves): the newest save's coins and points, the unlocked COs and the unlocked groups of battle maps (the sector's check is made again; checked against public saves, not yet tried in the game) |
 | Castlevania: Aria of Sorrow | *Slots* (GBA emulator `.sav` saves): level, experience, gold, HP, MP and the four stats of each used slot, with the level and gold also written to the save preview (checked against public saves, not yet tried in the game) |
 | Golden Sun | *Party*: every file in the flash with its coins; each party member's level, experience, HP / PP, base stats and items; the Djinn grid, where each Djinni can be given to a character (set or on standby) or taken away, with the game's own counts kept in step (checked on public sample saves); a *Story* panel with the choices the password carries into The Lost Age (saved Hammet, beat Colosso, Hsu died, beat Deadbeard, returned to Vale or to the Vault). Checksums kept right. Not yet tried in the game |
 | Golden Sun: The Lost Age | *Party*: every file in the flash with its coins; each party member's level, experience, HP / PP, base stats and items; all 72 Djinn, each to give to a character (set or on standby) or take away (checked on public sample saves). Checksums kept right. Not yet tried in the game |

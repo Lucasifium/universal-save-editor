@@ -177,6 +177,7 @@ pub mod mhw;
 pub mod sdtd;
 pub mod tunic;
 pub mod xenonauts;
+pub mod advancewars;
 pub mod aria;
 pub mod ttyd;
 pub mod smrpg;
@@ -812,6 +813,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if aria::looks(d) {
         if let Ok(t) = aria::parse(d) {
+            return Some(t);
+        }
+    }
+    if advancewars::looks(d) {
+        if let Ok(t) = advancewars::parse(d) {
             return Some(t);
         }
     }

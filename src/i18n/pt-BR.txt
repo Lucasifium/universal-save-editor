@@ -33347,3 +33347,61 @@ A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP a
 
 Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
 = Tela do jogo: para cada slot usado, nível, experiência, ouro, HP, MP e os quatro atributos (o nível e o ouro também na prévia do save). Verificado em saves públicos, ainda não testado no jogo
+
+# Advance Wars
+COs
+= COs
+
+Battle maps
+= Mapas de batalha
+
+Special maps
+= Mapas especiais
+
+Vs. maps
+= Mapas Vs.
+
+Pre-deployed maps
+= Mapas pré-posicionados
+
+3-player maps
+= Mapas para 3 jogadores
+
+4-player maps
+= Mapas para 4 jogadores
+
+War Room maps
+= Mapas da sala de guerra
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Um save .sav de um emulador de GBA. As moedas e os pontos do save mais recente, os COs desbloqueados e os grupos de mapas de batalha desbloqueados.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Tela do jogo: as moedas e os pontos do save mais recente, os COs e os grupos de mapas de batalha desbloqueados; a soma de verificação do setor é recalculada. Verificado em saves públicos, ainda não testado no jogo

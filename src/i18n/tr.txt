@@ -33381,3 +33381,61 @@ A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP a
 
 Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
 = Oyun ekranı: kullanılan her slot için seviye, deneyim, altın, HP, MP ve dört nitelik (seviye ve altın önizlemede de). Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Advance Wars
+COs
+= KO'lar
+
+Battle maps
+= Savaş haritaları
+
+Special maps
+= Özel haritalar
+
+Vs. maps
+= Vs. haritaları
+
+Pre-deployed maps
+= Önceden yerleştirilmiş haritalar
+
+3-player maps
+= 3 oyunculu haritalar
+
+4-player maps
+= 4 oyunculu haritalar
+
+War Room maps
+= Savaş Odası haritaları
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Bir GBA emülatörünün .sav kaydı. En yeni kaydın paraları ve puanları, açılmış KO'lar ve açılmış savaş haritası grupları.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: en yeni kaydın paraları ve puanları, açılmış KO'lar ve savaş haritası grupları; sektörün sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi

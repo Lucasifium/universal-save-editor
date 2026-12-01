@@ -33432,3 +33432,61 @@ A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP a
 
 Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
 = 遊戲畫面：每個已用存檔位的等級、經驗、金幣、HP、MP 與四項屬性(等級和金幣同時寫入預覽)。已在公開存檔上檢查，尚未在遊戲中試過
+
+# Advance Wars
+COs
+= 指揮官
+
+Battle maps
+= 戰鬥地圖
+
+Special maps
+= 特殊地圖
+
+Vs. maps
+= 對戰地圖
+
+Pre-deployed maps
+= 預部署地圖
+
+3-player maps
+= 3人地圖
+
+4-player maps
+= 4人地圖
+
+War Room maps
+= 作戰室地圖
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBA 模擬器的 .sav 存檔。最新存檔的硬幣和點數、已解鎖的指揮官以及已解鎖的戰鬥地圖組。
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= 遊戲畫面：最新存檔的硬幣和點數、已解鎖的指揮官和戰鬥地圖組；磁區的校驗和會重新計算。已在公開存檔上檢查，尚未在遊戲中試過

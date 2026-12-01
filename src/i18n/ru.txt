@@ -33381,3 +33381,61 @@ A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP a
 
 Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
 = Экран игры: для каждого занятого слота уровень, опыт, золото, HP, MP и четыре характеристики (уровень и золото также в предпросмотре сохранения). Проверено на публичных сохранениях, в игре пока не опробовано
+
+# Advance Wars
+COs
+= КО
+
+Battle maps
+= Карты сражений
+
+Special maps
+= Особые карты
+
+Vs. maps
+= Карты Vs.
+
+Pre-deployed maps
+= Карты с готовой расстановкой
+
+3-player maps
+= Карты на 3 игроков
+
+4-player maps
+= Карты на 4 игроков
+
+War Room maps
+= Карты штаба
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Сохранение .sav эмулятора GBA. Монеты и очки самого нового сохранения, открытые КО и открытые группы карт сражений.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Экран игры: монеты и очки самого нового сохранения, открытые КО и группы карт сражений; контрольная сумма сектора пересчитывается. Проверено на публичных сохранениях, в игре пока не опробовано

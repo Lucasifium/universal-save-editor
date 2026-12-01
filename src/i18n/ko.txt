@@ -33381,3 +33381,61 @@ A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP a
 
 Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
 = 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종(레벨과 골드는 미리보기에도 반영). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Advance Wars
+COs
+= CO
+
+Battle maps
+= 배틀 맵
+
+Special maps
+= 스페셜 맵
+
+Vs. maps
+= 대전 맵
+
+Pre-deployed maps
+= 사전 배치 맵
+
+3-player maps
+= 3인용 맵
+
+4-player maps
+= 4인용 맵
+
+War Room maps
+= 작전실 맵
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBA 에뮬레이터의 .sav 세이브입니다. 가장 최근 세이브의 코인과 포인트, 해금된 CO, 해금된 배틀 맵 그룹을 다룹니다.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹. 섹터의 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
