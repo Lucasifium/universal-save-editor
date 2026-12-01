@@ -383,7 +383,11 @@ impl Builder {
 }
 
 fn gunzip(d: &[u8], len: usize) -> Result<Vec<u8>, String> {
-    let mut out = Vec::with_capacity(len.min(1 << 28));
+    // A declared size past 256 MiB is damage, not a save: refuse it before allocating.
+    if len > 256 << 20 {
+        return Err("the save says its data is larger than any save".into());
+    }
+    let mut out = Vec::with_capacity(len);
     flate2::read::GzDecoder::new(d).take(len as u64 + 1).read_to_end(&mut out).map_err(|e| format!("the save's data doesn't unpack ({e})"))?;
     if out.len() != len {
         return Err("the save's data has the wrong size".into());

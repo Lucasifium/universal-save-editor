@@ -531,6 +531,21 @@ impl P<'_> {
         }
         self.props(ptr, sizes, Some(end)).map(Value::Object)
     }
+    /// Whether the next bytes start a Titan Quest II block: a name, a class path and a byte size
+    /// that fits before `end`. The position is left where it was.
+    fn looks_like_blocks(&mut self, n: usize, end: usize) -> bool {
+        let at = self.pos;
+        let ok = n > 0
+            && (|| -> Result<bool, String> {
+                let name = self.fstring()?;
+                let class = self.fstring()?;
+                let size = self.i32()?;
+                Ok(!name.is_empty() && class.starts_with('/') && size >= 0 && self.pos + size as usize <= end)
+            })()
+            .unwrap_or(false);
+        self.pos = at;
+        ok
+    }
     fn array(&mut self, inner: &str, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
         let n = self.i32()?;
         if n < 0 {
@@ -552,7 +567,9 @@ impl P<'_> {
                 let mut chain = sizes.to_vec();
                 chain.push(size_off);
                 let each = if n > 0 { total / n } else { 0 };
-                if st == "SaveGameData" {
+                // Only Titan Quest II's `m_SerializedSaveGameData/DataArray` holds named blocks; any
+                // other game's `SaveGameData` struct array is read as ordinary property lists.
+                if st == "SaveGameData" && ptr.ends_with("/m_SerializedSaveGameData/DataArray") && self.looks_like_blocks(n, end) {
                     // Titan Quest II: each element is a named block (name, class, byte size, one
                     // flag byte, then a property list). The name becomes the element's `key`.
                     for i in 0..n {
@@ -927,6 +944,35 @@ pub(crate) mod tests {
         v.extend(fs("None"));
         v.extend(0i32.to_le_bytes());
         v
+    }
+
+    /// A struct array of `SaveGameData` in another game (not Titan Quest II's data array) is read
+    /// as ordinary property lists, as before the Titan Quest II blocks were added.
+    #[test]
+    fn other_save_game_data_arrays_stay_property_lists() {
+        let mut v = sample();
+        v.truncate(v.len() - 13);
+        let mut elems = vec![];
+        for x in [5i32, 9] {
+            elems.extend(prop("Level", "IntProperty", &[], &x.to_le_bytes(), false));
+            elems.extend(fs("None"));
+        }
+        let mut inner = 2i32.to_le_bytes().to_vec();
+        inner.extend(fs("Slots"));
+        inner.extend(fs("StructProperty"));
+        inner.extend((elems.len() as i32).to_le_bytes());
+        inner.extend(0i32.to_le_bytes());
+        inner.extend(fs("SaveGameData"));
+        inner.extend([0u8; 16]);
+        inner.push(0);
+        inner.extend(elems);
+        v.extend(prop("Slots", "ArrayProperty", &fs("StructProperty"), &inner, false));
+        v.extend(fs("None"));
+        v.extend(0i32.to_le_bytes());
+        let t = parse(&v).unwrap();
+        assert_eq!(t.view.pointer("/Slots/0/Level"), Some(&serde_json::json!(5)));
+        assert_eq!(t.view.pointer("/Slots/1/Level"), Some(&serde_json::json!(9)));
+        assert!(t.view.pointer("/Slots/0/key").is_none());
     }
 
     #[test]

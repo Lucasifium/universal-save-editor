@@ -123,6 +123,9 @@ pub struct Layout {
     slots: Vec<Slot>,
 }
 
+/// The largest slot size believed before allocating for it (real slots are far smaller).
+const MAX_SLOT: usize = 256 << 20;
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 12 + 36 && d.starts_with(b"PBZS") && d[4] == 3 && d[12..18] == SEAL[..6]
 }
@@ -156,6 +159,9 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
         let rec = dir.get(pos..pos + 14).ok_or_else(bad)?;
         let (codec, flag) = (rec[0], rec[1]);
         let raw = le32(rec, 2).ok_or_else(bad)?;
+        if raw > MAX_SLOT {
+            return Err(format!("the slot {name} says it is larger than any save ({raw} bytes)"));
+        }
         let (off, size) = (le32(rec, 6).ok_or_else(bad)?, le32(rec, 10).ok_or_else(bad)?);
         pos += 14;
         let sealed = d.get(base + off..base + off + size).ok_or_else(bad)?.to_vec();
@@ -167,11 +173,17 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
                 if prefixed { plain[2..].to_vec() } else { plain }
             }
             1 => {
-                let mut out = Vec::with_capacity(raw.min(1 << 28));
+                let mut out = Vec::with_capacity(raw);
                 flate2::read::ZlibDecoder::new(&plain[..]).take(raw as u64 + 1).read_to_end(&mut out).map_err(|_| format!("the slot {name} doesn't unpack"))?;
+                if out.len() != raw {
+                    return Err(format!("the slot {name} unpacks to the wrong size"));
+                }
                 out
             }
-            2 => crate::oodle::decompress(&plain, raw).ok_or("this save is packed with a compression library")?,
+            // Only a missing Oodle library gets the wording that brings up the install hint; a
+            // slot that Oodle can't unpack is damaged.
+            2 if crate::oodle::location().is_none() => return Err("this save is packed with a compression library".into()),
+            2 => crate::oodle::decompress(&plain, raw).ok_or_else(|| format!("the slot {name} doesn't unpack (damaged)"))?,
             c => return Err(format!("the slot {name} uses a packing this editor doesn't know ({c})")),
         };
         let value: Value = serde_json::from_slice(&text).map_err(|_| format!("the slot {name} isn't JSON"))?;
