@@ -27319,12 +27319,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Für Sie entschlüsselt (AES, mit neu berechnetem MD5 des Spielstands) und geöffnet, mit Slot, Kapitel und Spielzeit; Werte mit der Wertsuche bearbeiten. An einem echten Spielstand noch nicht getestet
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Mit Ihrem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (Byte für Byte an einer öffentlichen Testdatei geprüft; Änderungen noch nicht im Spiel getestet); alle Werte im Baum
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Mit Ihrem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (die Schicht ist an Testdateien geprüft; bisher wurde kein echter Spielstand getestet); Werte im Baum
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Mit Ihrem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (die Schicht ist dieselbe wie bei Monster Hunter Rise; an einem echten Spielstand noch nicht getestet); Werte im Baum
 
@@ -33219,3 +33213,77 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Spielbildschirm: Spielerstufe, freie Skillpunkte und die fünf Attribute aus einer Spielerdatei .ttp (nur der Fortschrittsblock wird gelesen und an Ort und Stelle geändert, der Rest der Datei bleibt, wie er war). An öffentlichen Spielerdateien der Spielversionen 1.0 bis 2.x geprüft, noch nicht im Spiel ausprobiert
+
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin aus Steam\userdata\<account>\2246340\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers sowie die Gegenstände in der Itemkiste jedes Jägers. Der Jägerrang ergibt sich beim Laden aus den Punkten. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+
+Item box: hunter 1
+= Itemkiste: Jäger 1
+
+Item box: hunter 2
+= Itemkiste: Jäger 2
+
+Item box: hunter 3
+= Itemkiste: Jäger 3
+
+Hunters
+= Jäger
+
+Guild Points
+= Gildenpunkte
+
+Hunter Rank points
+= Jägerrang-Punkte
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (je ein Jäger) aus Steam\userdata\<account>\1446780\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste. Ein Rang über dem, was dein Questfortschritt freigeschaltet hat, wird vom Spiel beim Laden wieder gesenkt. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+
+Kamura Points
+= Kamura-Punkte
+
+Ranks
+= Ränge
+
+Hunter Rank
+= Jägerrang
+
+Master Rank
+= Meisterrang
+
+Master Rank points
+= Meisterrang-Punkte
+
+Anomaly Research level
+= Anomalieforschungsstufe
+
+Anomaly Research points
+= Anomalieforschungspunkte
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (automatischer Spielstand) oder data0NNSlot.bin aus Steam\userdata\<account>\2050650\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Peseten, Spinelle und die Anzahl der Gegenstände im Aktenkoffer. Waffen werden nicht aufgeführt. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+
+Pesetas
+= Peseten
+
+Spinels
+= Spinelle
+
+Attaché case
+= Aktenkoffer
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (der letzte Spielstand) oder data001Slot.bin (der Gasthaus-Spielstand) aus Steam\userdata\<account>\2054970\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Gold und Riftkristalle. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= Spielbildschirm: Gold und Riftkristalle. Mit deinem Steam-Konto entschlüsselt (normale und komprimierte Spielstände) und beim Speichern wieder verschlüsselt. Aus den Feldnamen des Spiels gebaut; noch kein öffentlicher Spielstand zum Prüfen, noch nicht im Spiel getestet
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste mit Gegenstandsnamen. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt; unverschlüsselte Spielstände von vor dem Update 2023 öffnen sich ebenfalls. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= Spielbildschirm: Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers sowie die Itemkiste jedes Jägers mit Gegenstandsnamen. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt. An einem öffentlichen Vorlagen-Spielstand geprüft, noch nicht im Spiel getestet
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Spielbildschirm: Peseten, Spinelle und die Anzahl der Gegenstände im Aktenkoffer. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (Byte für Byte an einer öffentlichen Testdatei geprüft). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+

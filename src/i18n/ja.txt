@@ -27403,12 +27403,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Déchiffrée pour vous (AES, avec le MD5 de la sauvegarde recalculé) et ouverte avec son emplacement, son chapitre et son temps de jeu affichés ; modifiez les valeurs avec la Recherche de valeur. Pas encore essayé sur une vraie sauvegarde
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Déchiffrée avec votre compte Steam et rechiffrée à l'enregistrement (vérifié octet par octet sur un fichier de test public ; modifications pas encore essayées dans le jeu) ; chaque valeur dans l'Arbre
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Déchiffrée avec votre compte Steam et rechiffrée à l'enregistrement (la couche est vérifiée sur des fichiers de test ; aucune vraie sauvegarde n'a encore été essayée) ; valeurs dans l'Arbre
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Déchiffrée avec votre compte Steam et rechiffrée à l'enregistrement (la couche est celle de Monster Hunter Rise ; pas encore essayé sur une vraie sauvegarde) ; valeurs dans l'Arbre
 
@@ -33297,3 +33291,77 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み、ゲーム内では未確認
+
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin（場所：Steam\userdata\<account>\2246340\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。各ハンターのゼニー、ギルドポイント、ハンターランクポイントと、各ハンターのアイテムボックスの中身。ハンターランクはゲームの読み込み時にポイントから決まります。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+
+Item box: hunter 1
+= アイテムボックス：ハンター1
+
+Item box: hunter 2
+= アイテムボックス：ハンター2
+
+Item box: hunter 3
+= アイテムボックス：ハンター3
+
+Hunters
+= ハンター
+
+Guild Points
+= ギルドポイント
+
+Hunter Rank points
+= ハンターランクポイント
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（1ファイルにハンター1人。場所：Steam\userdata\<account>\1446780\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテムボックス。クエストの進行で解放された上限を超えるランクは、読み込み時にゲームが下げ直します。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+
+Kamura Points
+= カムラポイント
+
+Ranks
+= ランク
+
+Hunter Rank
+= ハンターランク
+
+Master Rank
+= マスターランク
+
+Master Rank points
+= マスターランクポイント
+
+Anomaly Research level
+= 傀異研究レベル
+
+Anomaly Research points
+= 傀異研究ポイント
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin（オートセーブ）または data0NNSlot.bin（場所：Steam\userdata\<account>\2050650\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ペセタ、スピネル、アタッシュケース内のアイテムの個数。武器は表示されません。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+
+Pesetas
+= ペセタ
+
+Spinels
+= スピネル
+
+Attaché case
+= アタッシュケース
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin（最後のセーブ）または data001Slot.bin（宿屋のセーブ）（場所：Steam\userdata\<account>\2054970\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ゴールドとリムクリスタル。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= ゲーム画面：ゴールドとリムクリスタル。Steamアカウントで復号し（通常と圧縮のセーブ）、保存時に再び暗号化します。ゲームのフィールド名から作成。確認できる公開セーブはまだなく、ゲーム内では未確認
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= ゲーム画面：ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテム名つきのアイテムボックス。Steamアカウントで復号し、保存時に再び暗号化します。暗号化されていない2023年のアップデート以前のセーブも開けます。公開セーブで確認済み、ゲーム内では未確認
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイントと、アイテム名つきの各ハンターのアイテムボックス。Steamアカウントで復号し、保存時に再び暗号化します。公開されているひな形セーブで確認済み、ゲーム内では未確認
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= ゲーム画面：ペセタ、スピネル、アタッシュケース内のアイテムの個数。Steamアカウントで復号し、保存時に再び暗号化します（公開テストファイルで1バイト単位で確認済み）。公開セーブで確認済み、ゲーム内では未確認
+
