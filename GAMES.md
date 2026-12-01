@@ -361,7 +361,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (7)</summary>
+<summary><strong>N</strong> (8)</summary>
 
 | Game | Screen |
 |---|---|
@@ -372,6 +372,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | NieR:Automata | Money, experience (with the level it gives), item and material counts (99 each), weapon levels (1–4) and a *Max crafting materials* button for the Materials list; no checksum (checked on a real save, not yet tried in the game) |
 | No Man's Sky | *Currencies*: units, nanites and quicksilver. *Exosuit inventory*, *Exosuit cargo*, *Freighter inventory* and *Storage container 1* and *2*: the amount in every stack, with a **Max crafting materials** button per container that raises the raw materials you hold (elements, refined metals, plants; story items, salvage and junk are left alone) to the limit stored with each stack. The save's LZ4 chunks are unpacked with the scrambled key names shown, and packed again; the `mf_` file beside it is made to agree (checked on a public save, not yet tried in the game) |
 | Noita | *Player*: gold, gold spent, health and maximum health (the game shows 25 times the stored value) from `player.xml`; wands, spells and perks are in the Tree. checked on a public save, not yet tried in the game |
+| Nuclear Throne | *Mutants*: each mutant's runs, wins, deaths and kills from `nuclearthrone.sav` (plain JSON, written back without the game's spacing; checked on a public save, not yet tried in the game) |
 
 </details>
 

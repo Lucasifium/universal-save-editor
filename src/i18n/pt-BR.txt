@@ -32551,3 +32551,14 @@ Red goo destroyed
 Bricks destroyed
 = Tijolos destruídos
 
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= Tela do jogo: partidas, vitórias, mortes e abates de cada mutante. JSON simples, regravado sem o espaçamento do jogo; desligue o Steam Cloud antes de editar. Verificado em um save público, ainda não testado no jogo
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= nuclearthrone.sav de %LOCALAPPDATA%\nuclearthrone (não o backup ao lado; desligue o Steam Cloud do jogo, ou ele pode restaurar o save antigo). Partidas, vitórias, mortes e abates de cada mutante. Desbloqueios e coroas ficam na Árvore. Feche o jogo antes.
+
+Mutants
+= Mutantes
+

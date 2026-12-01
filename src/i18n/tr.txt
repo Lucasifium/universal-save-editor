@@ -32585,3 +32585,14 @@ Red goo destroyed
 Bricks destroyed
 = Yok edilen tuğlalar
 
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her mutantın koşuları, galibiyetleri, ölümleri ve öldürmeleri. Düz JSON; oyunun boşlukları olmadan geri yazılır; düzenlemeden önce Steam Cloud'u kapatın. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone içinden nuclearthrone.sav (yanındaki yedek değil; oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri getirebilir). Her mutantın koşuları, galibiyetleri, ölümleri ve öldürmeleri. Kilit açmalar ve taçlar Ağaç'ta kalır. Önce oyunu kapatın.
+
+Mutants
+= Mutantlar
+

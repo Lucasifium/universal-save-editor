@@ -32662,3 +32662,14 @@ Red goo destroyed
 Bricks destroyed
 = 破壊したレンガ
 
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= ゲーム画面：各ミュータントのラン数、勝利数、死亡数、撃破数。プレーンな JSON で、ゲーム本来の空白なしで書き戻します。編集前に Steam クラウドをオフにしてください。公開セーブで確認済み、ゲーム内ではまだ未確認
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone の nuclearthrone.sav（隣にあるバックアップではありません。このゲームの Steam クラウドをオフにしないと、古いセーブに戻されることがあります）。各ミュータントのラン数、勝利数、死亡数、撃破数。アンロックと王冠はツリーにあります。先にゲームを終了してください。
+
+Mutants
+= ミュータント
+

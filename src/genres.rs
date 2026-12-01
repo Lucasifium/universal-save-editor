@@ -307,6 +307,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("NieR Replicant ver.1.22474487139...", "rpg"),
     ("NieR:Automata", "rpg"),
     ("Noita", "roguelike"),
+    ("Nuclear Throne", "roguelike"),
     ("Octopath Traveler", "rpg"),
     ("Octopath Traveler II", "rpg"),
     ("Okami HD", "action"),

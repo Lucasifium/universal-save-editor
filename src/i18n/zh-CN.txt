@@ -32635,3 +32635,14 @@ Red goo destroyed
 Bricks destroyed
 = 摧毁的砖块
 
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= 游戏界面：每个变异体的游玩局数、胜利、死亡和击杀。纯 JSON，写回时不保留游戏原有的空格；编辑前请关闭 Steam 云存档。已在公开存档上验证，尚未在游戏中试过
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone 中的 nuclearthrone.sav（不是旁边的备份；请为该游戏关闭 Steam 云存档，否则它可能恢复旧存档）。每个变异体的游玩局数、胜利、死亡和击杀。解锁项和王冠在“树”中。请先关闭游戏。
+
+Mutants
+= 变异体
+
