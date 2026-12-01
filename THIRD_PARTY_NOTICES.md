@@ -10646,6 +10646,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [mhw-save-editor (Monster Hunter: World item names, `src/fmt/data/mhw_items.tsv`)](https://github.com/Emanem/mhw-save-editor) | Emanem | GPL-3.0 |
 | [7daystodie-SaveDoctor (7 Days to Die player file layout: the progression block)](https://github.com/gamerpaddy/7daystodie-SaveDoctor) | gamerpaddy | Unlicense (layout facts, code written fresh) |
 | [7D2DProfileEditor (7 Days to Die progression records)](https://github.com/RussDev7/7D2DProfileEditor) | RussDev7 | GPL-3.0 (layout facts, code written fresh) |
+| [MHWISaveEditor (Monster Hunter: World Iceborne slot layout: hunter, pouch and box offsets, as facts only)](https://github.com/EnderHDMC/MHWISaveEditor) | EnderHDMC | no licence (facts only) |
+| [xed (Xenonauts soldier record: the order of the six stats after the flag name)](https://github.com/pkunk/xed) | Alex B (pkunk) | MIT; layout facts used, code written fresh |
+| [warbend (Mount & Blade: Warband save record layout, from the M&B modding wiki's Savegame page)](https://github.com/int19h/warbend) | Pavel Minaev | MIT; record list ported to Rust |
 
 ## Metal Gear Solid V save variable names
 

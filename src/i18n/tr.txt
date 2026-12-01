@@ -33220,3 +33220,104 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Oyun ekranı: bir oyuncu .ttp dosyasından oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (yalnızca ilerleme bloğu okunup yerinde değiştirilir, dosyanın geri kalanı olduğu gibi kalır). 1.0 ile 2.x sürümlerinin herkese açık oyuncu dosyalarında denetlendi, oyunda henüz denenmedi
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (klasör başlatıcıdan değiştirilebilir)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Documents\Xenonauts içindeki bir .sav dosyası (2014 oyunu; Xenonauts 2 ve Community Edition kayıtları okunmaz). Fonlar ve her askerin altı özelliği, yerinde değiştirilir. Kara görevi sırasında değil, Geoscape'te alınmış bir kaydı düzenleyin. Önce oyunu kapatın.
+
+Game date
+= Oyun tarihi
+
+Reflexes
+= Refleksler
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= Oyun ekranı: fonlar ve her askerin altı özelliği (zaman birimi, sağlık, güç, isabet, refleksler, cesaret), yerinde değiştirilir; yalnızca 2014 oyunu, Xenonauts 2 değil. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+# Mount & Blade: Warband
+Crossbows
+= Arbaletler
+
+Engineer
+= Mühendislik
+
+Horse Archery
+= Atlı okçuluk
+
+Inventory Management
+= Envanter yönetimi
+
+Ironflesh
+= Demir ten
+
+Looting
+= Yağma
+
+One-handed weapons
+= Tek elli silahlar
+
+Path-finding
+= Yol bulma
+
+Persuasion
+= İkna
+
+Polearms
+= Mızraklı silahlar
+
+Power Draw
+= Güçlü çekiş
+
+Power Strike
+= Güçlü vuruş
+
+Power Throw
+= Güçlü atış
+
+Prisoner Management
+= Esir yönetimi
+
+Skills (0 to 10)
+= Beceriler (0 ile 10 arası)
+
+Spotting
+= Gözcülük
+
+Surgery
+= Cerrahi
+
+Tactics
+= Taktik
+
+Tracking
+= İz sürme
+
+Trade
+= Ticaret
+
+Two-handed weapons
+= Çift elli silahlar
+
+Weapon Master
+= Silah ustası
+
+Weapon points
+= Silah puanları
+
+Weapon proficiencies
+= Silah ustalıkları
+
+Wound Treatment
+= Yara tedavisi
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (ana oyun için Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Oyun ekranı: karakterinin ve grubundaki kahramanların altını, deneyimi, harcanmamış puanları, nitelikleri, silah ustalıkları ve becerileri, yerinde değiştirilir (yoldaşlar Native modülüne göre adlandırılır). Kaydın tamamı okunur ve kayıtlarının bittiği yerde bitmelidir. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module> içindeki sg00.sav - sg08.sav. Altının, deneyimin, harcanmamış puanların, niteliklerin, silah ustalıkların ve becerilerin, ve grubundaki kahramanlar için aynısı (yoldaşlar Native modülüne göre adlandırılır). Her sayı yerinde değiştirilir. Yalnızca tek oyunculu kayıtlar. Önce oyunu kapatın.

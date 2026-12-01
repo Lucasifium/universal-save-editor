@@ -33297,3 +33297,104 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み、ゲーム内では未確認
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts(フォルダーはランチャーで変更できます)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Documents\Xenonauts の .sav ファイル(2014年のゲーム。Xenonauts 2 と Community Edition のセーブは読みません)。資金と各兵士の6つの能力値をその場で変更します。地上任務中ではなく、ジオスケープで作ったセーブを編集してください。先にゲームを閉じてください。
+
+Game date
+= ゲーム内日付
+
+Reflexes
+= 反応
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= ゲーム画面: 資金と各兵士の6つの能力値(TU、体力、筋力、命中、反応、勇気)をその場で変更。2014年のゲームのみで、Xenonauts 2 は対象外。公開セーブで確認済み、ゲーム内では未確認
+
+# Mount & Blade: Warband
+Crossbows
+= クロスボウ
+
+Engineer
+= 工学
+
+Horse Archery
+= 騎射
+
+Inventory Management
+= 在庫管理
+
+Ironflesh
+= 鉄の肉体
+
+Looting
+= 略奪
+
+One-handed weapons
+= 片手武器
+
+Path-finding
+= 道案内
+
+Persuasion
+= 説得
+
+Polearms
+= 長柄武器
+
+Power Draw
+= 強弓
+
+Power Strike
+= 強打
+
+Power Throw
+= 強投
+
+Prisoner Management
+= 捕虜管理
+
+Skills (0 to 10)
+= スキル(0〜10)
+
+Spotting
+= 索敵
+
+Surgery
+= 外科
+
+Tactics
+= 戦術
+
+Tracking
+= 追跡
+
+Trade
+= 交易
+
+Two-handed weapons
+= 両手武器
+
+Weapon Master
+= 武器の達人
+
+Weapon points
+= 武器ポイント
+
+Weapon proficiencies
+= 武器熟練度
+
+Wound Treatment
+= 傷の手当て
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module>(本編は Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= ゲーム画面: 主人公とパーティー内の英雄のゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキルをその場で変更(仲間の名前は Native モジュールのもの)。セーブ全体を読み、記録の終わりでファイルが終わる必要があります。公開セーブで確認済み、ゲーム内では未確認
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module> の sg00.sav〜sg08.sav。ゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキル、そしてパーティー内の英雄の同じ値(仲間の名前は Native モジュールのもの)。すべての数値はその場で変更されます。シングルプレイのセーブのみ。先にゲームを閉じてください。

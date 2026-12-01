@@ -33220,3 +33220,104 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Schermata di gioco: il livello del giocatore, i punti abilità non spesi e i cinque attributi da un file giocatore .ttp (si legge solo il blocco dei progressi, modificato sul posto, quindi il resto del file resta com'era). Verificato su file giocatore pubblici delle versioni da 1.0 a 2.x, non ancora provato nel gioco
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (la cartella si può cambiare nel launcher)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Un file .sav da Documents\Xenonauts (il gioco del 2014; i salvataggi di Xenonauts 2 e della Community Edition non vengono letti). I fondi e le sei statistiche di ogni soldato, modificati sul posto. Modifica un salvataggio fatto sul Geoscape, non durante una missione a terra. Chiudi prima il gioco.
+
+Game date
+= Data di gioco
+
+Reflexes
+= Riflessi
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= Schermata del gioco: i fondi e le sei statistiche di ogni soldato (unità di tempo, salute, forza, precisione, riflessi, coraggio), modificati sul posto; solo il gioco del 2014, non Xenonauts 2. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# Mount & Blade: Warband
+Crossbows
+= Balestre
+
+Engineer
+= Ingegneria
+
+Horse Archery
+= Tiro a cavallo
+
+Inventory Management
+= Gestione dell'inventario
+
+Ironflesh
+= Pelle di ferro
+
+Looting
+= Saccheggio
+
+One-handed weapons
+= Armi a una mano
+
+Path-finding
+= Orientamento
+
+Persuasion
+= Persuasione
+
+Polearms
+= Armi in asta
+
+Power Draw
+= Tiro potente
+
+Power Strike
+= Colpo potente
+
+Power Throw
+= Lancio potente
+
+Prisoner Management
+= Gestione dei prigionieri
+
+Skills (0 to 10)
+= Abilità (da 0 a 10)
+
+Spotting
+= Avvistamento
+
+Surgery
+= Chirurgia
+
+Tactics
+= Tattica
+
+Tracking
+= Tracciamento
+
+Trade
+= Commercio
+
+Two-handed weapons
+= Armi a due mani
+
+Weapon Master
+= Maestro d'armi
+
+Weapon points
+= Punti armi
+
+Weapon proficiencies
+= Competenze nelle armi
+
+Wound Treatment
+= Cura delle ferite
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (Native per il gioco base)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Schermata del gioco: oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità del tuo personaggio e degli eroi del tuo gruppo, modificati sul posto (compagni chiamati come nel modulo Native). Viene letto l'intero salvataggio, che deve finire dove finiscono i suoi record. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità, e lo stesso per gli eroi del tuo gruppo (i compagni hanno i nomi del modulo Native). Ogni numero viene modificato sul posto. Solo salvataggi in singolo. Chiudi prima il gioco.

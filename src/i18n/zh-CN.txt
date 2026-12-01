@@ -33270,3 +33270,104 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = 游戏界面：玩家 .ttp 文件中的玩家等级、未使用的技能点和五项属性（只读取并原地修改进度块，文件其余部分保持不变）。已在 1.0 到 2.x 版本的公开玩家文件上检查，尚未在游戏中试过
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts(可在启动器中更改文件夹)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= 来自 Documents\Xenonauts 的 .sav 文件(2014 年的游戏;不读取 Xenonauts 2 和 Community Edition 的存档)。资金和每名士兵的六项属性,原地修改。请编辑在地球视图(Geoscape)中保存的存档,而不是地面任务中的存档。请先关闭游戏。
+
+Game date
+= 游戏日期
+
+Reflexes
+= 反应
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= 游戏界面:资金和每名士兵的六项属性(时间单位、生命、力量、命中、反应、勇气),原地修改;仅限 2014 年的游戏,不含 Xenonauts 2。已在公开存档上检查,尚未在游戏中试过
+
+# Mount & Blade: Warband
+Crossbows
+= 弩
+
+Engineer
+= 工程学
+
+Horse Archery
+= 骑射
+
+Inventory Management
+= 物品管理
+
+Ironflesh
+= 铁骨
+
+Looting
+= 掠夺
+
+One-handed weapons
+= 单手武器
+
+Path-finding
+= 寻路
+
+Persuasion
+= 说服
+
+Polearms
+= 长杆武器
+
+Power Draw
+= 强弓
+
+Power Strike
+= 强击
+
+Power Throw
+= 强投
+
+Prisoner Management
+= 俘虏管理
+
+Skills (0 to 10)
+= 技能(0 到 10)
+
+Spotting
+= 侦察
+
+Surgery
+= 手术
+
+Tactics
+= 战术
+
+Tracking
+= 追踪
+
+Trade
+= 交易
+
+Two-handed weapons
+= 双手武器
+
+Weapon Master
+= 武器大师
+
+Weapon points
+= 武器点数
+
+Weapon proficiencies
+= 武器熟练度
+
+Wound Treatment
+= 伤口处理
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module>(基础游戏为 Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 游戏界面:你的角色和队伍中英雄的金币、经验、未用点数、属性、武器熟练度和技能,原地修改(同伴按 Native 模组命名)。会读取整个存档,文件必须在记录结束处结束。已在公开存档上检查,尚未在游戏中试过
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= 来自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金币、经验、未用点数、属性、武器熟练度和技能,以及队伍中英雄的同样数值(同伴按 Native 模组命名)。每个数字都原地修改。仅限单人存档。请先关闭游戏。

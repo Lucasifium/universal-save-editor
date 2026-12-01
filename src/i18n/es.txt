@@ -33212,3 +33212,104 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Pantalla del juego: el nivel del jugador, los puntos de habilidad sin gastar y los cinco atributos de un archivo de jugador .ttp (solo se lee el bloque de progreso y se modifica en su sitio, así que el resto del archivo queda igual). Comprobado con archivos de jugador públicos de las versiones 1.0 a 2.x, aún no probado en el juego
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (la carpeta se puede cambiar en el lanzador)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Un archivo .sav de Documents\Xenonauts (el juego de 2014; no se leen partidas de Xenonauts 2 ni de la Community Edition). Los fondos y las seis estadísticas de cada soldado, cambiados en su sitio. Edita una partida guardada en el Geoscape, no durante una misión terrestre. Cierra el juego antes.
+
+Game date
+= Fecha de la partida
+
+Reflexes
+= Reflejos
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= Pantalla del juego: los fondos y las seis estadísticas de cada soldado (unidades de tiempo, salud, fuerza, precisión, reflejos, valentía), cambiados en su sitio; solo el juego de 2014, no Xenonauts 2. Comprobado con partidas públicas, aún no probado en el juego
+
+# Mount & Blade: Warband
+Crossbows
+= Ballestas
+
+Engineer
+= Ingeniería
+
+Horse Archery
+= Arquería a caballo
+
+Inventory Management
+= Gestión de inventario
+
+Ironflesh
+= Piel de hierro
+
+Looting
+= Saqueo
+
+One-handed weapons
+= Armas de una mano
+
+Path-finding
+= Orientación
+
+Persuasion
+= Persuasión
+
+Polearms
+= Armas de asta
+
+Power Draw
+= Tensado potente
+
+Power Strike
+= Golpe potente
+
+Power Throw
+= Lanzamiento potente
+
+Prisoner Management
+= Gestión de prisioneros
+
+Skills (0 to 10)
+= Habilidades (0 a 10)
+
+Spotting
+= Avistamiento
+
+Surgery
+= Cirugía
+
+Tactics
+= Táctica
+
+Tracking
+= Rastreo
+
+Trade
+= Comercio
+
+Two-handed weapons
+= Armas a dos manos
+
+Weapon Master
+= Maestro de armas
+
+Weapon points
+= Puntos de armas
+
+Weapon proficiencies
+= Competencia con armas
+
+Wound Treatment
+= Tratamiento de heridas
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (Native para el juego base)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Pantalla del juego: oro, experiencia, puntos sin gastar, atributos, competencia con armas y habilidades de tu personaje y de los héroes de tu grupo, cambiados en su sitio (los compañeros llevan los nombres del módulo Native). Se lee la partida entera y debe terminar donde terminan sus registros. Comprobado con partidas públicas, aún no probado en el juego
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= sg00.sav a sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Tu oro, experiencia, puntos sin gastar, atributos, competencia con armas y habilidades, y lo mismo para los héroes de tu grupo (los compañeros llevan los nombres del módulo Native). Cada número se cambia en su sitio. Solo partidas de un jugador. Cierra el juego antes.

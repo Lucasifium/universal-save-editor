@@ -33220,3 +33220,104 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Экран игры: уровень игрока, неизрасходованные очки навыков и пять атрибутов из файла игрока .ttp (читается и правится на месте только блок прогресса, остальная часть файла не меняется). Проверено на общедоступных файлах игрока версий 1.0–2.x, в игре ещё не опробовано
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (папку можно сменить в лаунчере)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Файл .sav из Documents\Xenonauts (игра 2014 года; сохранения Xenonauts 2 и Community Edition не читаются). Средства и шесть характеристик каждого солдата, изменяются на месте. Редактируйте сохранение, сделанное на глобальной карте, а не во время наземной миссии. Сначала закройте игру.
+
+Game date
+= Дата в игре
+
+Reflexes
+= Реакция
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= Экран игры: средства и шесть характеристик каждого солдата (очки времени, здоровье, сила, меткость, реакция, храбрость), изменяются на месте; только игра 2014 года, не Xenonauts 2. Проверено на общедоступных сохранениях, в игре ещё не опробовано
+
+# Mount & Blade: Warband
+Crossbows
+= Арбалеты
+
+Engineer
+= Инженерия
+
+Horse Archery
+= Стрельба верхом
+
+Inventory Management
+= Управление инвентарём
+
+Ironflesh
+= Железная кожа
+
+Looting
+= Мародёрство
+
+One-handed weapons
+= Одноручное оружие
+
+Path-finding
+= Поиск пути
+
+Persuasion
+= Убеждение
+
+Polearms
+= Древковое оружие
+
+Power Draw
+= Мощный выстрел
+
+Power Strike
+= Мощный удар
+
+Power Throw
+= Мощный бросок
+
+Prisoner Management
+= Управление пленными
+
+Skills (0 to 10)
+= Навыки (от 0 до 10)
+
+Spotting
+= Обзор
+
+Surgery
+= Хирургия
+
+Tactics
+= Тактика
+
+Tracking
+= Выслеживание
+
+Trade
+= Торговля
+
+Two-handed weapons
+= Двуручное оружие
+
+Weapon Master
+= Мастер оружия
+
+Weapon points
+= Очки владения оружием
+
+Weapon proficiencies
+= Владение оружием
+
+Wound Treatment
+= Лечение ран
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (Native для основной игры)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Экран игры: золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки вашего персонажа и героев в отряде, изменяются на месте (спутники названы по модулю Native). Сохранение читается целиком и должно заканчиваться там, где заканчиваются его записи. Проверено на общедоступных сохранениях, в игре ещё не опробовано
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= sg00.sav — sg08.sav из Documents\Mount&Blade Warband Savegames\<module>. Ваше золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки, и то же для героев в отряде (спутники названы по модулю Native). Каждое число меняется на месте. Только одиночные сохранения. Сначала закройте игру.
