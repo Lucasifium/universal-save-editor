@@ -33381,3 +33381,10 @@ GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019
 
 Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
 = 游戏界面（2019 年原版）：Cole。带校验的压缩存档会被打开并写回，读取菜单中的预览同步更新；物品品质和配方保持不变。已在公开存档上检查，尚未在游戏中测试
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= 位于 Documents\KoeiTecmo\Atelier Ryza 2 的 GameData<n>\data.dat 和 AutoSave\data.dat（2020 年原版游戏）。Cole，存档栏位的预览会同步更新。物品品质、配方和炼金树保持不变。请先关闭游戏。
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= 游戏界面（2020 年原版）：Cole。带校验的压缩存档会被打开并写回，读取菜单中的预览同步更新；物品品质、配方和炼金树保持不变。已在公开自动存档上检查，尚未在游戏中测试

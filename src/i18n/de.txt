@@ -33330,3 +33330,10 @@ GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019
 
 Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
 = Spielansicht (Originalversion von 2019): Cole. Der gepackte Spielstand mit Prüfsummen wird geöffnet und zurückgeschrieben, die Vorschau im Lademenü wird mitgeführt; Gegenstandsqualitäten und Rezepte bleiben unangetastet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= GameData<n>\data.dat und AutoSave\data.dat aus Documents\KoeiTecmo\Atelier Ryza 2 (das Originalspiel von 2020). Cole, die Vorschau des Speicherplatzes wird mitgeführt. Gegenstandsqualitäten, Rezepte und der Alchemiebaum bleiben unangetastet. Spiel vorher schließen.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Spielansicht (Originalversion von 2020): Cole. Der gepackte Spielstand mit Prüfsummen wird geöffnet und zurückgeschrieben, die Vorschau im Lademenü wird mitgeführt; Gegenstandsqualitäten, Rezepte und der Alchemiebaum bleiben unangetastet. An einem öffentlichen Autosave geprüft, noch nicht im Spiel getestet

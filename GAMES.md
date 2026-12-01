@@ -9,7 +9,7 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
-<summary><strong>A</strong> (35)</summary>
+<summary><strong>A</strong> (36)</summary>
 
 | Game | Screen |
 |---|---|
@@ -41,6 +41,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Assassin's Creed Unity | *Arno*: francs and Creed Points, smoke bombs, berserk darts, medicine, bullets, cherry bombs and stun grenades. The save is unscrambled (the key for your account is worked out from the file itself), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game; close the game and turn cloud saves off in Ubisoft Connect first |
 | ASTLIBRA Revision | Gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy). The save's two checksums are written again. Checked on public saves, not yet tried in the game |
 | Atelier Firis: The Alchemist and the Mysterious Journey | *Resources*: Cole (original 2017 release; item qualities and recipes are left alone; checked on a public save, not yet tried in the game) |
+| Atelier Ryza 2: Lost Legends & the Secret Fairy | *Resources*: Cole, with the save slot's preview kept in step (original 2020 release; the packed `data.dat` is opened and written back; item qualities, recipes and the alchemy tree are left alone; checked on a public autosave, not yet tried in the game) |
 | Atelier Ryza: Ever Darkness & the Secret Hideout | *Resources*: Cole, with the save slot's preview kept in step (original 2019 release; the packed `data.dat` is opened and written back; item qualities and recipes are left alone; checked on a public save, not yet tried in the game) |
 | Atelier Sophie: The Alchemist of the Mysterious Book | *Resources*: Cole and Tess exchange tickets (original 2017 release; item qualities and recipes are left alone; checked on a public save, not yet tried in the game) |
 | ATOM RPG | *Party*: every party member's level, experience, seven attributes, seventeen skills and free skill, stat and perk points; each member's inventory with counts (the player's rubles are the Money item). The gzip packing is handled for you (checked on a public save, not yet tried in the game) |
