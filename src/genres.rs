@@ -407,6 +407,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Schedule I", "simulation"),
     ("Sea of Stars", "rpg"),
     ("Sekiro: Shadows Die Twice", "soulslike"),
+    ("Shadow of the Tomb Raider", "action"),
     ("Shadow Warrior 2", "shooter"),
     ("Shape of Dreams", "roguelike"),
     ("Sid Meier's Civilization VII", "strategy"),
