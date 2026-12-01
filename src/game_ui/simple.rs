@@ -425,15 +425,16 @@ fn set_count(cx: &mut GameCtx, l: &List, count_path: &str, v: Value) {
     cx.set(count_path, v);
 }
 
-/// Attack on Titan 2's "Equip all skills" button: ticks every skill's Equipped flag in the save
-/// being edited (one save file is one slot). It stays greyed out once every skill is equipped.
-/// Whether a table row named `name` is shown under `only`: names starting with `!` are left out
-/// (empty slots, say), and any other names, when there are some, are the only rows shown.
-fn only_keeps(only: &[&str], name: &str) -> bool {
+/// Whether a table row is shown under `only`, given its names (its id and the name it is shown
+/// with): names starting with `!` are left out (empty slots, say), and any other names, when
+/// there are some, are the only rows shown.
+fn only_keeps(only: &[&str], names: &[&str]) -> bool {
     let mut keep = only.iter().filter(|o| !o.starts_with('!')).peekable();
-    !only.iter().any(|o| o.strip_prefix('!') == Some(name)) && (keep.peek().is_none() || keep.any(|o| *o == name))
+    !only.iter().any(|o| o.strip_prefix('!').is_some_and(|x| names.contains(&x))) && (keep.peek().is_none() || keep.any(|o| names.contains(o)))
 }
 
+/// Attack on Titan 2's "Equip all skills" button: ticks every skill's Equipped flag in the save
+/// being edited (one save file is one slot). It stays greyed out once every skill is equipped.
 fn equip_all_skills(ui: &Ui, cx: &mut GameCtx, t_path: &str, rows: &[(String, String)]) {
     let off: Vec<String> = rows
         .iter()
@@ -618,7 +619,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         t.name.iter().filter_map(|k| cx.text(&resolve(cx.root, &cell_path(t_path, key, k)))).collect::<Vec<_>>().join(" ")
                     }
                 };
-                let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(_, (key, key_name))| only_keeps(t.only, &row_name(cx, key, key_name))).map(|(r, (key, key_name))| (r, key, key_name)).collect();
+                let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(_, (key, key_name))| {
+                        // `only` may give the row's id or the name it is shown with.
+                        let raw = row_name(cx, key, key_name);
+                        let shown = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
+                        let shown = t.names.iter().find(|(id, _)| *id == shown).map_or(shown, |(_, n)| n.to_string());
+                        only_keeps(t.only, &[&raw, &shown])
+                    }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 let n = rows.len();
                 if n == 0 {
                     continue;
@@ -868,10 +875,12 @@ pub(crate) mod tests {
 
     #[test]
     fn only_shows_named_rows_and_leaves_out_bang_rows() {
-        assert!(only_keeps(&[], "anything"));
-        assert!(only_keeps(&["a", "b"], "a") && !only_keeps(&["a", "b"], "c"));
-        assert!(!only_keeps(&["!0 -1"], "0 -1") && only_keeps(&["!0 -1"], "0 8"));
-        assert!(only_keeps(&["a", "!b"], "a") && !only_keeps(&["a", "!b"], "b") && !only_keeps(&["a", "!b"], "c"));
+        assert!(only_keeps(&[], &["anything"]));
+        assert!(only_keeps(&["a", "b"], &["a"]) && !only_keeps(&["a", "b"], &["c"]));
+        assert!(!only_keeps(&["!0 -1"], &["0 -1"]) && only_keeps(&["!0 -1"], &["0 8"]));
+        assert!(only_keeps(&["a", "!b"], &["a"]) && !only_keeps(&["a", "!b"], &["b"]) && !only_keeps(&["a", "!b"], &["c"]));
+        // A row listed by the name it is shown with (an id with a name table).
+        assert!(only_keeps(&["Roubles"], &["5449016a4bdc2d6f028b456f", "Roubles"]));
     }
 
     /// Resident Evil 2 and 3 keep every inventory and item box slot, empty ones as item 0 and
