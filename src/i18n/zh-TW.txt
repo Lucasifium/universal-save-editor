@@ -32713,3 +32713,26 @@ Movement
 Roster size
 = 小隊規模
 
+
+# Timberborn screen
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
+= 遊戲畫面：科技點數，以及溫和季節、乾旱和惡潮的持續天數。.timber 壓縮檔會被開啟，其餘內容保持不變並重新打包。已在公開的地圖檔上驗證，尚未在遊戲中試過
+
+<settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
+= Documents\Timberborn\Saves\<settlement> 中的 <settlement>.timber（zip 壓縮檔；編輯 world.json，其餘內容保持不變）。科技點數和季節長度（天數）。庫存、海狸和地圖在「樹」中。請保留原檔案：遊戲更新後存檔可能無法載入。請先關閉遊戲。
+
+Science points
+= 科技點數
+
+Minimum
+= 最小值
+
+Temperate seasons (days)
+= 溫和季節（天）
+
+Droughts (days)
+= 乾旱（天）
+
+Badtides (days)
+= 惡潮（天）
+

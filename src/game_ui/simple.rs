@@ -13,6 +13,8 @@ use serde_json::Value;
 mod choices;
 pub mod families;
 mod defs;
+#[cfg(test)]
+mod new_game_tests;
 mod new_specs;
 mod hardpc_specs;
 mod ps_specs;

@@ -32739,3 +32739,26 @@ Movement
 Roster size
 = 部隊の人数
 
+
+# Timberborn screen
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
+= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。公開されたマップファイルで確認済み、ゲーム内ではまだ未確認
+
+<settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
+= Documents\Timberborn\Saves\<settlement> の <settlement>.timber（zip ファイル。world.json を編集し、残りはそのまま保ちます）。科学ポイントと季節の長さ（日数）。備蓄、ビーバー、マップはツリーにあります。元のファイルは残しておいてください。ゲームの更新後にセーブが読み込めなくなることがあります。先にゲームを終了してください。
+
+Science points
+= 科学ポイント
+
+Minimum
+= 最小
+
+Temperate seasons (days)
+= 温暖な季節（日数）
+
+Droughts (days)
+= 干ばつ（日数）
+
+Badtides (days)
+= バッドタイド（日数）
+

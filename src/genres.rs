@@ -446,6 +446,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("theHunter: Call of the Wild", "simulation"),
     ("Thief Simulator", "simulation"),
     ("Thymesia", "soulslike"),
+    ("Timberborn", "simulation"),
     ("Tiny Tina's Wonderlands", "shooter"),
     ("Titan Quest Anniversary Edition", "rpg"),
     ("Tokyo Xtreme Racer (2025)", "simulation"),
