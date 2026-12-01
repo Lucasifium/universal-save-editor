@@ -258,6 +258,8 @@ pub enum Layer {
     HyperLightDrifter { head: Arc<Vec<u8>>, json: Arc<Vec<u8>> },
     /// Don't Starve: `KLEI     1D`, base64, a 16-byte header and a zlib stream of Lua text.
     DontStarve,
+    /// Geometry Dash `.dat`: XOR 11, URL-safe base64, gzip; the original file is kept for its gzip header.
+    GeometryDash { original: Arc<Vec<u8>> },
     /// Mad Max: XOR key, integrity value kept by carrying its difference; the decoded file is kept to rebuild the save.
     MadMax { plain: Arc<Vec<u8>> },
     /// Every byte one less than the real one (Aliens: Fireteam Elite).
@@ -510,6 +512,7 @@ impl Layer {
             Layer::Payday2 { .. } => "PAYDAY 2 save encryption and blocks".into(),
             Layer::HyperLightDrifter { .. } => "Hyper Light Drifter header and base64".into(),
             Layer::DontStarve => "Don't Starve save (base64, zlib)".into(),
+            Layer::GeometryDash { .. } => "Geometry Dash save (XOR, base64, gzip)".into(),
             Layer::MadMax { .. } => "Mad Max save encryption".into(),
             Layer::Shifted => "Every byte one less (Aliens: Fireteam Elite)".into(),
             Layer::CookieClicker { .. } => "Cookie Clicker save text (base64)".into(),
@@ -1234,6 +1237,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Payday2 { plain } => fmt::payday2::pack(plain, &data)?,
         Layer::HyperLightDrifter { head, json } => fmt::hld::pack(head, json, &data),
         Layer::DontStarve => fmt::dontstarve::pack(&data),
+        Layer::GeometryDash { original } => fmt::geometrydash::pack(&data, original)?,
         Layer::MadMax { plain } => fmt::madmax::pack(plain, &data)?,
         Layer::Shifted => fmt::shifted::pack(&data),
         Layer::CookieClicker { wrap, plain } => fmt::cookieclicker::pack(wrap, plain, &data),
@@ -2255,6 +2259,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(text) = fmt::dontstarve::open(data) {
         return Some((Layer::DontStarve, text));
+    }
+    if let Some(text) = fmt::geometrydash::open(data) {
+        return Some((Layer::GeometryDash { original: Arc::new(data.to_vec()) }, text));
     }
     if let Some((head, json)) = fmt::hld::open(data) {
         return Some((Layer::HyperLightDrifter { head: Arc::new(head), json: Arc::new(json.clone()) }, json));

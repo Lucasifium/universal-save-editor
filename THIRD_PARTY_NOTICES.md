@@ -10629,6 +10629,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [astlibra-save-editor (ASTLIBRA Revision save layout: level, experience, gold and force offsets, and the two CRC-32 blocks)](https://github.com/qazmlpok/astlibra-save-editor) | qazmlpok | MIT; layout facts used, no code copied |
 | [Dead-Space-2-PC-Save-Editor (Dead Space 2 save block tags, item ids and checksum routines, as facts only; the code here is written fresh)](https://github.com/VakhtinAndrey/Dead-Space-2-PC-Save-Editor) | VakhtinAndrey | GPL-2.0 (facts only) |
 | [save-editor-tools (Horizon editors: Just Cause 2 value records and header copies)](https://github.com/unknownv2/save-editor-tools) | unknownv2 | Unlicense |
+| [GD-Save-Tools (Geometry Dash save layers: XOR 11, base64, gzip)](https://github.com/Wyliemaster/GD-Save-Tools) | Wyliemaster | MIT; layout facts used, code written fresh |
+| [gmdkit (Geometry Dash plist tags and the GS_value statistic numbers)](https://github.com/UHDanke/gmdkit) | HDanke | MIT; facts used, code written fresh |
 
 ## Metal Gear Solid V save variable names
 

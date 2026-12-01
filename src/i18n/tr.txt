@@ -32568,3 +32568,92 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Bu, açık olan kayıt. Başka bir adla dışa aktarın: çözülmüş veriler oyunun yükleyebileceği bir dosya değildir.
+
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= Oyun ekranı: yıldızlar, aylar, paralar, küreler, elmaslar, anahtarlar, parçalar ve oyun sayaçları. XOR, base64 ve gzip katmanları kaydederken açılır ve yeniden uygulanır. Düzenlemeler yalnızca çevrimdışı geçerlidir: çevrimiçi hesap kendi sayılarını tutar. Herkese açık bir kayıtla denetlendi, oyunda henüz denenmedi
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash içindeki CCGameManager.dat (XOR, base64 ve gzip katmanları sizin için açılır ve yeniden uygulanır). Yıldızlar, aylar, paralar, küreler, elmaslar, anahtarlar, parçalar ve oyun sayaçları. Düzenlemeler yalnızca çevrimdışı geçerlidir: çevrimiçi hesabınız kendi sayılarını tutar, oyun ayarlarında hesabı kaydetmek veya yüklemek bu değerlerin üzerine yazabilir ve sıralamalar yıldızı veya parası değiştirilmiş hesapları kaldırabilir. Önce oyunu kapatın.
+
+Moons
+= Aylar
+
+Secret coins
+= Gizli paralar
+
+User coins
+= Kullanıcı paraları
+
+Official levels completed
+= Tamamlanan resmi bölümler
+
+Online levels completed
+= Tamamlanan çevrimiçi bölümler
+
+Demons completed
+= Tamamlanan demon bölümleri
+
+Insane levels completed
+= Tamamlanan Insane bölümleri
+
+Daily levels completed
+= Tamamlanan günlük bölümler
+
+Map packs completed
+= Tamamlanan harita paketleri
+
+Gauntlets completed
+= Tamamlanan gauntlet'ler
+
+Total orbs collected
+= Toplanan toplam küre
+
+Demon keys
+= Demon anahtarları
+
+Gold keys
+= Altın anahtarlar
+
+Fire shards
+= Ateş parçaları
+
+Ice shards
+= Buz parçaları
+
+Poison shards
+= Zehir parçaları
+
+Shadow shards
+= Gölge parçaları
+
+Lava shards
+= Lav parçaları
+
+Earth shards
+= Toprak parçaları
+
+Blood shards
+= Kan parçaları
+
+Light shards
+= Işık parçaları
+
+Soul shards
+= Ruh parçaları
+
+Diamond shards
+= Elmas parçaları
+
+Attempts
+= Denemeler
+
+Liked levels
+= Beğenilen bölümler
+
+Rated levels
+= Puanlanan bölümler
+
+Players destroyed
+= Yok edilen oyuncular
+

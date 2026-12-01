@@ -32618,3 +32618,92 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = 这是当前打开的存档。请用其他名称导出：解码后的数据不是游戏能读取的文件。
+
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= 游戏界面：星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。保存时会去掉并重新加上 XOR、base64 和 gzip 层。修改仅在离线时有效：在线账号保留自己的数值。已用公开存档检查，尚未在游戏中测试
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash 中的 CCGameManager.dat（会自动去掉并重新加上 XOR、base64 和 gzip 层）。星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。修改仅在离线时有效：在线账号保留自己的数值，在游戏设置中保存或加载账号可能会覆盖这些值，排行榜也可能移除星星或金币被改过的账号。请先关闭游戏。
+
+Moons
+= 月亮
+
+Secret coins
+= 秘密金币
+
+User coins
+= 用户金币
+
+Official levels completed
+= 已完成官方关卡
+
+Online levels completed
+= 已完成在线关卡
+
+Demons completed
+= 已完成恶魔关卡
+
+Insane levels completed
+= 已完成疯狂关卡
+
+Daily levels completed
+= 已完成每日关卡
+
+Map packs completed
+= 已完成地图包
+
+Gauntlets completed
+= 已完成挑战关卡组
+
+Total orbs collected
+= 累计收集法球
+
+Demon keys
+= 恶魔钥匙
+
+Gold keys
+= 金钥匙
+
+Fire shards
+= 火焰碎片
+
+Ice shards
+= 冰霜碎片
+
+Poison shards
+= 毒素碎片
+
+Shadow shards
+= 暗影碎片
+
+Lava shards
+= 熔岩碎片
+
+Earth shards
+= 大地碎片
+
+Blood shards
+= 鲜血碎片
+
+Light shards
+= 光明碎片
+
+Soul shards
+= 灵魂碎片
+
+Diamond shards
+= 钻石碎片
+
+Attempts
+= 尝试次数
+
+Liked levels
+= 点赞的关卡
+
+Rated levels
+= 评分的关卡
+
+Players destroyed
+= 摧毁的玩家
+

@@ -66,6 +66,7 @@ pub mod potion;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
+pub mod geometrydash;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
@@ -1652,6 +1653,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
         return xml::parse_named(text, "Amnesia save").ok();
     }
     if t.starts_with('<') {
+        if geometrydash::looks(t) {
+            if let Ok(doc) = geometrydash::parse(text) {
+                return Some(doc);
+            }
+        }
         if t.contains("<plist") {
             if let Ok(doc) = plistf::parse(text.as_bytes()) {
                 return Some(doc);

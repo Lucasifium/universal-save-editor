@@ -32568,3 +32568,92 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = To jest otwarty zapis. Wyeksportuj pod inną nazwą: zdekodowane dane nie są plikiem, który gra potrafi wczytać.
+
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= Ekran gry: gwiazdki, księżyce, monety, kule, diamenty, klucze, odłamki i liczniki gry. Warstwy XOR, base64 i gzip są zdejmowane i zakładane ponownie przy zapisie. Zmiany działają tylko offline: konto online zachowuje własne wartości. Sprawdzono na publicznym zapisie, jeszcze nie w grze
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat z %LOCALAPPDATA%\GeometryDash (warstwy XOR, base64 i gzip są zdejmowane i zakładane ponownie za ciebie). Gwiazdki, księżyce, monety, kule, diamenty, klucze, odłamki i liczniki gry. Zmiany działają tylko offline: twoje konto online zachowuje własne wartości, zapisanie lub wczytanie konta w ustawieniach gry może je nadpisać, a rankingi mogą usuwać konta ze zmienionymi gwiazdkami lub monetami. Najpierw zamknij grę.
+
+Moons
+= Księżyce
+
+Secret coins
+= Sekretne monety
+
+User coins
+= Monety użytkowników
+
+Official levels completed
+= Ukończone oficjalne poziomy
+
+Online levels completed
+= Ukończone poziomy online
+
+Demons completed
+= Ukończone demony
+
+Insane levels completed
+= Ukończone poziomy Insane
+
+Daily levels completed
+= Ukończone poziomy dnia
+
+Map packs completed
+= Ukończone paczki map
+
+Gauntlets completed
+= Ukończone gauntlety
+
+Total orbs collected
+= Zebrane kule łącznie
+
+Demon keys
+= Klucze demona
+
+Gold keys
+= Złote klucze
+
+Fire shards
+= Odłamki ognia
+
+Ice shards
+= Odłamki lodu
+
+Poison shards
+= Odłamki trucizny
+
+Shadow shards
+= Odłamki cienia
+
+Lava shards
+= Odłamki lawy
+
+Earth shards
+= Odłamki ziemi
+
+Blood shards
+= Odłamki krwi
+
+Light shards
+= Odłamki światła
+
+Soul shards
+= Odłamki duszy
+
+Diamond shards
+= Odłamki diamentu
+
+Attempts
+= Próby
+
+Liked levels
+= Polubione poziomy
+
+Rated levels
+= Ocenione poziomy
+
+Players destroyed
+= Zniszczeni gracze
+

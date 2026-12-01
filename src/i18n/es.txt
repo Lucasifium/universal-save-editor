@@ -32560,3 +32560,92 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Esa es la partida que está abierta. Exporta con otro nombre: los datos decodificados no son un archivo que el juego pueda cargar.
+
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= Pantalla del juego: estrellas, lunas, monedas, orbes, diamantes, llaves, fragmentos y contadores de juego. Las capas XOR, base64 y gzip se quitan y se vuelven a poner al guardar. Los cambios son solo sin conexión: la cuenta en línea conserva sus propios números. Comprobado con una partida pública, aún no probado en el juego
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat de %LOCALAPPDATA%\GeometryDash (las capas XOR, base64 y gzip se quitan y se vuelven a poner por ti). Estrellas, lunas, monedas, orbes, diamantes, llaves, fragmentos y contadores de juego. Los cambios son solo sin conexión: tu cuenta en línea conserva sus propios números, guardar o cargar la cuenta en los ajustes del juego puede sobrescribir estos valores, y las clasificaciones pueden quitar cuentas con estrellas o monedas cambiadas. Cierra el juego antes.
+
+Moons
+= Lunas
+
+Secret coins
+= Monedas secretas
+
+User coins
+= Monedas de usuario
+
+Official levels completed
+= Niveles oficiales completados
+
+Online levels completed
+= Niveles en línea completados
+
+Demons completed
+= Demons completados
+
+Insane levels completed
+= Niveles Insane completados
+
+Daily levels completed
+= Niveles diarios completados
+
+Map packs completed
+= Paquetes de mapas completados
+
+Gauntlets completed
+= Gauntlets completados
+
+Total orbs collected
+= Orbes reunidos en total
+
+Demon keys
+= Llaves de demonio
+
+Gold keys
+= Llaves doradas
+
+Fire shards
+= Fragmentos de fuego
+
+Ice shards
+= Fragmentos de hielo
+
+Poison shards
+= Fragmentos de veneno
+
+Shadow shards
+= Fragmentos de sombra
+
+Lava shards
+= Fragmentos de lava
+
+Earth shards
+= Fragmentos de tierra
+
+Blood shards
+= Fragmentos de sangre
+
+Light shards
+= Fragmentos de luz
+
+Soul shards
+= Fragmentos de alma
+
+Diamond shards
+= Fragmentos de diamante
+
+Attempts
+= Intentos
+
+Liked levels
+= Niveles con me gusta
+
+Rated levels
+= Niveles valorados
+
+Players destroyed
+= Jugadores destruidos
+

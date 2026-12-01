@@ -32568,3 +32568,92 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Это открытое сохранение. Экспортируйте под другим именем: декодированные данные — не тот файл, который игра сможет загрузить.
+
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= Экран игры: звёзды, луны, монеты, сферы, алмазы, ключи, осколки и счётчики игры. Слои XOR, base64 и gzip снимаются и накладываются снова при сохранении. Правки действуют только офлайн: онлайн-аккаунт хранит свои числа. Проверено на публичном сохранении, в игре ещё не опробовано
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat из %LOCALAPPDATA%\GeometryDash (слои XOR, base64 и gzip снимаются и накладываются снова за вас). Звёзды, луны, монеты, сферы, алмазы, ключи, осколки и счётчики игры. Правки действуют только офлайн: ваш онлайн-аккаунт хранит свои числа, сохранение или загрузка аккаунта в настройках игры может перезаписать эти значения, а таблицы лидеров могут удалять аккаунты с изменёнными звёздами или монетами. Сначала закройте игру.
+
+Moons
+= Луны
+
+Secret coins
+= Секретные монеты
+
+User coins
+= Пользовательские монеты
+
+Official levels completed
+= Пройдено официальных уровней
+
+Online levels completed
+= Пройдено онлайн-уровней
+
+Demons completed
+= Пройдено демонов
+
+Insane levels completed
+= Пройдено уровней Insane
+
+Daily levels completed
+= Пройдено ежедневных уровней
+
+Map packs completed
+= Пройдено наборов карт
+
+Gauntlets completed
+= Пройдено испытаний (Gauntlet)
+
+Total orbs collected
+= Всего собрано сфер
+
+Demon keys
+= Демонические ключи
+
+Gold keys
+= Золотые ключи
+
+Fire shards
+= Осколки огня
+
+Ice shards
+= Осколки льда
+
+Poison shards
+= Осколки яда
+
+Shadow shards
+= Осколки тени
+
+Lava shards
+= Осколки лавы
+
+Earth shards
+= Осколки земли
+
+Blood shards
+= Осколки крови
+
+Light shards
+= Осколки света
+
+Soul shards
+= Осколки души
+
+Diamond shards
+= Алмазные осколки
+
+Attempts
+= Попытки
+
+Liked levels
+= Понравившиеся уровни
+
+Rated levels
+= Оценённые уровни
+
+Players destroyed
+= Уничтожено игроков
+

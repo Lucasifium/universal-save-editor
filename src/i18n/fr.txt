@@ -32574,3 +32574,92 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = C'est la sauvegarde ouverte. Exportez sous un autre nom : les données décodées ne sont pas un fichier que le jeu peut charger.
+
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= Écran du jeu : étoiles, lunes, pièces, orbes, diamants, clés, éclats et compteurs de jeu. Les couches XOR, base64 et gzip sont retirées puis remises à l'enregistrement. Les modifications sont hors ligne uniquement : le compte en ligne garde ses propres valeurs. Vérifié sur une sauvegarde publique, pas encore essayé en jeu
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat dans %LOCALAPPDATA%\GeometryDash (les couches XOR, base64 et gzip sont retirées puis remises pour vous). Étoiles, lunes, pièces, orbes, diamants, clés, éclats et compteurs de jeu. Les modifications sont hors ligne uniquement : votre compte en ligne garde ses propres valeurs, enregistrer ou charger le compte dans les paramètres du jeu peut écraser ces valeurs, et les classements peuvent retirer les comptes dont les étoiles ou pièces ont été modifiées. Fermez le jeu avant.
+
+Moons
+= Lunes
+
+Secret coins
+= Pièces secrètes
+
+User coins
+= Pièces d'utilisateur
+
+Official levels completed
+= Niveaux officiels terminés
+
+Online levels completed
+= Niveaux en ligne terminés
+
+Demons completed
+= Demons terminés
+
+Insane levels completed
+= Niveaux Insane terminés
+
+Daily levels completed
+= Niveaux quotidiens terminés
+
+Map packs completed
+= Packs de cartes terminés
+
+Gauntlets completed
+= Gauntlets terminés
+
+Total orbs collected
+= Orbes récoltés au total
+
+Demon keys
+= Clés de démon
+
+Gold keys
+= Clés en or
+
+Fire shards
+= Éclats de feu
+
+Ice shards
+= Éclats de glace
+
+Poison shards
+= Éclats de poison
+
+Shadow shards
+= Éclats d'ombre
+
+Lava shards
+= Éclats de lave
+
+Earth shards
+= Éclats de terre
+
+Blood shards
+= Éclats de sang
+
+Light shards
+= Éclats de lumière
+
+Soul shards
+= Éclats d'âme
+
+Diamond shards
+= Éclats de diamant
+
+Attempts
+= Tentatives
+
+Liked levels
+= Niveaux aimés
+
+Rated levels
+= Niveaux notés
+
+Players destroyed
+= Joueurs détruits
+

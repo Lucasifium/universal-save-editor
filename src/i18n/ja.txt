@@ -32645,3 +32645,92 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = それは開いているセーブデータです。別の名前でエクスポートしてください。デコードしたデータはゲームが読み込めるファイルではありません。
+
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= ゲーム画面: スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。XOR・base64・gzip の層は保存時に外して付け直します。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持します。公開セーブで確認済み、ゲーム内では未確認
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash の CCGameManager.dat(XOR・base64・gzip の層は自動で外して付け直します)。スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持し、ゲーム設定でアカウントのセーブやロードをするとこれらの値が上書きされることがあります。スターやコインを変えたアカウントはランキングから削除される場合があります。先にゲームを閉じてください。
+
+Moons
+= ムーン
+
+Secret coins
+= シークレットコイン
+
+User coins
+= ユーザーコイン
+
+Official levels completed
+= クリアした公式レベル
+
+Online levels completed
+= クリアしたオンラインレベル
+
+Demons completed
+= クリアしたデーモン
+
+Insane levels completed
+= クリアしたインセインレベル
+
+Daily levels completed
+= クリアしたデイリーレベル
+
+Map packs completed
+= クリアしたマップパック
+
+Gauntlets completed
+= クリアしたガントレット
+
+Total orbs collected
+= 集めたオーブの合計
+
+Demon keys
+= デーモンキー
+
+Gold keys
+= ゴールドキー
+
+Fire shards
+= 炎のシャード
+
+Ice shards
+= 氷のシャード
+
+Poison shards
+= 毒のシャード
+
+Shadow shards
+= 影のシャード
+
+Lava shards
+= 溶岩のシャード
+
+Earth shards
+= 大地のシャード
+
+Blood shards
+= 血のシャード
+
+Light shards
+= 光のシャード
+
+Soul shards
+= 魂のシャード
+
+Diamond shards
+= ダイヤモンドのシャード
+
+Attempts
+= 挑戦回数
+
+Liked levels
+= 高評価したレベル
+
+Rated levels
+= 評価したレベル
+
+Players destroyed
+= 破壊したプレイヤー
+
