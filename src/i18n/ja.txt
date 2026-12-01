@@ -32734,3 +32734,19 @@ Rated levels
 Players destroyed
 = 破壊したプレイヤー
 
+# CrossCode screen
+Experience (1,000 per level)
+= 経験値(1レベルあたり1,000)
+
+Neutral
+= ニュートラル
+
+Wave
+= ウェーブ
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= ゲーム画面: オートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。各スロットのパスフレーズ暗号化は保存時に解除して掛け直し、変更のないスロットは元のバイトのままです。公開セーブで確認済み、ゲーム内では未確認
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode の cc.save(各セーブスロットの暗号化は自動で解除して掛け直します。変更しないスロットは元のバイトのままです)。ゲームが続きから始めるオートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。先にゲームを閉じてください。
+

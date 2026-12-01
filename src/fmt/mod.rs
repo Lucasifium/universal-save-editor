@@ -67,6 +67,7 @@ pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
 pub mod geometrydash;
+pub mod crosscode;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;

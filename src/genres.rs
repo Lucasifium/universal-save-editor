@@ -71,6 +71,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Core Keeper", "survival"),
     ("Craftopia", "survival"),
     ("Crisis Core: Final Fantasy VII Reunion", "rpg"),
+    ("CrossCode", "rpg"),
     ("Crusader Kings II", "strategy"),
     ("Crusader Kings III", "strategy"),
     ("Cult of the Lamb", "roguelike"),

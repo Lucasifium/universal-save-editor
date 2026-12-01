@@ -32657,3 +32657,19 @@ Rated levels
 Players destroyed
 = 파괴한 플레이어
 
+# CrossCode screen
+Experience (1,000 per level)
+= 경험치 (레벨당 1,000)
+
+Neutral
+= 중립
+
+Wave
+= 파동
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= 게임 화면: 자동 저장의 크레딧, 레벨, 경험치, 스킬 포인트와 각 저장 슬롯의 크레딧, 레벨, 경험치. 각 슬롯의 암호문 암호화는 저장할 때 풀었다가 다시 적용하며, 바꾸지 않은 슬롯은 원래 바이트를 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode 의 cc.save (각 저장 슬롯의 암호화는 자동으로 풀었다가 다시 적용하며, 바꾸지 않은 슬롯은 원래 바이트를 유지합니다). 게임이 이어서 시작하는 자동 저장의 크레딧, 레벨, 경험치, 스킬 포인트와 각 저장 슬롯의 크레딧, 레벨, 경험치. 먼저 게임을 닫으세요.
+

@@ -32657,3 +32657,19 @@ Rated levels
 Players destroyed
 = Yok edilen oyuncular
 
+# CrossCode screen
+Experience (1,000 per level)
+= Deneyim (seviye başına 1.000)
+
+Neutral
+= Nötr
+
+Wave
+= Dalga
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= Oyun ekranı: otomatik kaydın kredileri, seviyesi, deneyimi ve yetenek puanları ile her kayıt yuvasının kredileri, seviyesi ve deneyimi. Her yuvanın parola şifrelemesi kaydederken açılır ve yeniden uygulanır; değişmeyen yuvalar baytlarını korur. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode içindeki cc.save (her kayıt yuvasının şifrelemesi sizin için açılır ve yeniden uygulanır; değiştirmediğiniz yuvalar baytlarını korur). Oyunun devam ettiği otomatik kaydın kredileri, seviyesi, deneyimi ve yetenek puanları ile her kayıt yuvasının kredileri, seviyesi ve deneyimi. Önce oyunu kapatın.
+

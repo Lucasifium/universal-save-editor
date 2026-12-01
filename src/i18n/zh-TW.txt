@@ -32708,3 +32708,19 @@ Rated levels
 Players destroyed
 = 摧毀的玩家
 
+# CrossCode screen
+Experience (1,000 per level)
+= 經驗（每級 1,000）
+
+Neutral
+= 中性
+
+Wave
+= 波動
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= 遊戲畫面：自動存檔的信用點、等級、經驗和技能點，以及每個存檔槽的信用點、等級和經驗。儲存時會解除並重新加上每個存檔槽的口令加密；未改動的存檔槽保留原有位元組。已用公開存檔檢查，尚未在遊戲中測試
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode 中的 cc.save（每個存檔槽的加密會自動解除並重新加上；你不改動的存檔槽保留原有位元組）。遊戲繼續時所用自動存檔的信用點、等級、經驗和技能點，以及每個存檔槽的信用點、等級和經驗。請先關閉遊戲。
+

@@ -32657,3 +32657,19 @@ Rated levels
 Players destroyed
 = Giocatori distrutti
 
+# CrossCode screen
+Experience (1,000 per level)
+= Esperienza (1.000 per livello)
+
+Neutral
+= Neutro
+
+Wave
+= Onda
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= Schermata del gioco: crediti, livello, esperienza e punti abilità del salvataggio automatico, e crediti, livello ed esperienza di ogni slot. La cifratura con passphrase di ogni slot viene tolta e rimessa al salvataggio; gli slot non modificati conservano i loro byte. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= cc.save da %LOCALAPPDATA%\CrossCode (la cifratura di ogni slot viene tolta e rimessa per te; gli slot che non cambi conservano i loro byte). Crediti, livello, esperienza e punti abilità del salvataggio automatico da cui il gioco riprende, e crediti, livello ed esperienza di ogni slot. Chiudi prima il gioco.
+

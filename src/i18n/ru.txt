@@ -32657,3 +32657,19 @@ Rated levels
 Players destroyed
 = Уничтожено игроков
 
+# CrossCode screen
+Experience (1,000 per level)
+= Опыт (1000 на уровень)
+
+Neutral
+= Нейтральный
+
+Wave
+= Волна
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= Экран игры: кредиты, уровень, опыт и очки навыков автосохранения, а также кредиты, уровень и опыт каждого слота. Шифрование каждого слота по парольной фразе снимается и накладывается снова при сохранении; неизменённые слоты сохраняют свои байты. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= cc.save из %LOCALAPPDATA%\CrossCode (шифрование каждого слота снимается и накладывается снова за вас; слоты, которые вы не меняете, сохраняют свои байты). Кредиты, уровень, опыт и очки навыков автосохранения, с которого продолжается игра, а также кредиты, уровень и опыт каждого слота. Сначала закройте игру.
+
