@@ -35681,3 +35681,46 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Wii'nin çözülmüş GameData.bin dosyasını açar; yeni bir Güç Yıldızıyla dünya haritası açık işaretlenir ve dosyanın sağlaması yeniden hesaplanır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
 
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Ana oyunun yemek kitaplarının kilidini aç
+
+Unlock Shadow of the Erdtree cookbooks
+= Shadow of the Erdtree yemek kitaplarının kilidini aç
+
+Unlock every whetblade
+= Tüm bileme taşlarının kilidini aç
+
+Reveal base game map
+= Ana oyun haritasını göster
+
+Reveal Land of Shadow map
+= Gölge Diyarı haritasını göster
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Yalnızca patron işareti değişir: savaş ortadan kalkar, ödüller ve hikâye adımları gerçekleşmez. Bir patronu bekleyen görevler takılabilir.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= İşaretli bir yemek kitabı okunmuş sayılır, yani tarifleri bilinir. Kitabın kendisi eşyalarına eklenmez.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= İşaretli bir bileme taşı, Bileme Bıçağı sende olduğunda bir Zarafet Noktası'nda seçilebilir.
+
+Ticked map pieces are shown on your map.
+= İşaretli harita parçaları haritanda gösterilir.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Yeni isim, karakteri yükleyip kaydettiğinde oyunda görünür; o zamana kadar karakter listesi eskisini gösterebilir. En fazla 16 karakter.
+
+Cookbooks
+= Yemek kitapları
+
+Whetblades
+= Bileme taşları
+
+Map fragments
+= Harita parçaları
+
+New Game+ cycle
+= Yeni Oyun+ döngüsü
+

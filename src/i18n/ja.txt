@@ -35758,3 +35758,46 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= 本編の料理書を解放
+
+Unlock Shadow of the Erdtree cookbooks
+= Shadow of the Erdtree の料理書を解放
+
+Unlock every whetblade
+= すべての砥石を解放
+
+Reveal base game map
+= 本編のマップを開示
+
+Reveal Land of Shadow map
+= 影の地のマップを開示
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= 変更されるのはボスのフラグだけです。戦闘は発生せず、報酬やストーリーの進行も起こりません。ボスを待つクエストは進まなくなることがあります。
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= チェックした料理書は読んだ扱いになり、レシピが使えます。本そのものは持ち物に追加されません。
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= チェックした砥石は、砥石のナイフを持っていれば祝福で選べます。
+
+Ticked map pieces are shown on your map.
+= チェックしたマップの断片はマップに表示されます。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= 新しい名前は、キャラクターを読み込んで保存するとゲーム内に反映されます。それまでキャラクター一覧には古い名前が残ることがあります。最大16文字。
+
+Cookbooks
+= 料理書
+
+Whetblades
+= 砥石
+
+Map fragments
+= マップの断片
+
+New Game+ cycle
+= 周回(NG+)
+
