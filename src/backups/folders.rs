@@ -445,7 +445,9 @@ mod tests {
     }
 
     fn guard() -> std::sync::MutexGuard<'static, ()> {
-        LOCK.lock().unwrap_or_else(|e| e.into_inner())
+        let g = LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        super::super::tests::set_app_dir(None);
+        g
     }
 
     /// A save folder of a few files, one in a sub-folder.

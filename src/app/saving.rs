@@ -340,7 +340,11 @@ impl App {
             d.baseline = check.content;
             self.model_from_baseline = false;
             self.dirty = true;
-            self.fail(tr("Saved, but changes made while saving aren't in the file yet. Save again to keep them."));
+            let later = tr("Saved, but changes made while saving aren't in the file yet. Save again to keep them.");
+            self.fail(match &warning {
+                Some(w) => format!("{w} {later}"),
+                None => later.to_string(),
+            });
             return false;
         }
         let signed = check.layers.iter().any(|l| matches!(l, Layer::RenpyZip { signed: true, .. }));

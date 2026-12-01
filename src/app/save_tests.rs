@@ -1492,10 +1492,16 @@ fn a_save_is_not_written_when_no_folder_can_take_its_backup() {
     // Next to the save is blocked, and the app's own folder can't be made.
     std::fs::write(s.0.join(crate::backups::BESIDE), b"blocked").unwrap();
     std::fs::write(s.0.join("app"), b"a file, not a folder").unwrap();
+    struct AppDirReset;
+    impl Drop for AppDirReset {
+        fn drop(&mut self) {
+            crate::backups::tests::set_app_dir(None);
+        }
+    }
+    let _a = AppDirReset;
     crate::backups::tests::set_app_dir(Some(Some(s.0.join("app"))));
     app.apply_edit("/gold".into(), json!(2), 0.0);
     app.save_to(&path);
-    crate::backups::tests::set_app_dir(None);
     assert_eq!(std::fs::read(&path).unwrap(), original, "the save on disk wasn't changed");
     assert!(app.dirty, "the changes are still here");
     assert_eq!(app.status_kind, StatusKind::Err);
