@@ -1696,6 +1696,11 @@ pub(crate) fn bethesda_cp1252(b: u8) -> char {
     bethesda::cp1252(b)
 }
 
+/// Text in the player's Windows code page: UTF-8, Windows-1251 for Cyrillic, else Windows-1252.
+pub(crate) fn bethesda_legacy_text(b: &[u8]) -> String {
+    bethesda::legacy_text(b)
+}
+
 /// Character to Windows-1252 byte, if it has one.
 pub(crate) fn bethesda_cp1252_encode(c: char) -> Option<u8> {
     if (c as u32) < 0x80 || (0xA0..=0xFF).contains(&(c as u32)) {

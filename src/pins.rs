@@ -66,6 +66,7 @@ impl Pins {
         self.games.get(game).map(Vec::as_slice).unwrap_or(&[])
     }
 
+    #[cfg(test)]
     pub fn is_pinned(&self, game: &str, ptr: &str) -> bool {
         self.of(game).iter().any(|p| p == ptr)
     }
