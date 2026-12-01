@@ -35979,3 +35979,89 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = Ekran gry: oceny, wiek, lata w lidze, numer na koszulce, wzrost i waga każdego zawodnika z pliku franczyzy, według grup pozycji (ocena ogólna jest tylko wyświetlana, wylicza ją gra). Plik jest rozpakowywany i pakowany ponownie tak, jak zapisuje go gra. Kontrakty, drużyny i pieniądze nie są odczytywane. Sprawdzone na publicznych plikach franczyzy, jeszcze nie wypróbowane w grze
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Najpierw zamknij grę. Spakowany zapis jest za ciebie rozpakowywany i pakowany ponownie; jakość przedmiotów i receptury nie są zmieniane.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat z Documents\KoeiTecmo\Atelier Ryza (oryginalna gra z 2019; Ryza 2 i 3 mają własne wpisy). Cole, a podgląd miejsca zapisu jest aktualizowany razem z nim. Jakość przedmiotów i receptury pozostają bez zmian. Najpierw zamknij grę.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Ekran gry (oryginalne wydanie z 2019): Cole. Spakowany zapis z sumami kontrolnymi jest otwierany i zapisywany z powrotem, a podgląd w menu wczytywania jest aktualizowany razem z nim; jakość przedmiotów i receptury pozostają bez zmian. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= GameData<n>\data.dat i AutoSave\data.dat z Documents\KoeiTecmo\Atelier Ryza 2 (oryginalna gra z 2020). Cole, a podgląd miejsca zapisu jest aktualizowany razem z nim. Jakość przedmiotów, receptury i drzewo alchemii pozostają bez zmian. Najpierw zamknij grę.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Ekran gry (oryginalne wydanie z 2020): Cole. Spakowany zapis z sumami kontrolnymi jest otwierany i zapisywany z powrotem, a podgląd w menu wczytywania jest aktualizowany razem z nim; jakość przedmiotów, receptury i drzewo alchemii pozostają bez zmian. Sprawdzono na publicznym autozapisie, jeszcze nie wypróbowano w grze
+
+# Dragon Ball Xenoverse 2
+TP medals
+= Medale TP
+
+Ki
+= Ki
+
+Basic attack
+= Atak podstawowy
+
+Strike supers
+= Supery wręcz
+
+Ki blast supers
+= Supery z kul ki
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Najpierw zamknij grę i edytuj tylko offline: tryby online sprawdzają twoje konto. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= DBXV2.sav z Steam\userdata\<id>\454650\remote\DBXV2 (zaszyfrowany zapis wersji 1.0; późniejsze wersje używają tych samych przesunięć). Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Szyfrowanie i sumy nagłówka są za ciebie obliczane na nowo. Edytuj tylko offline: tryby online sprawdzają twoje konto. Najpierw zamknij grę.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Ekran gry: Zeni, medale TP oraz poziom, doświadczenie, punkty atrybutów i sześć atrybutów każdej własnej postaci. Zaszyfrowany zapis jest otwierany i szyfrowany ponownie z sumami nagłówka i MD5. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze. Tryby online sprawdzają twoje konto, więc edytuj tylko offline
+
+# Disgaea PC
+HIT
+= Celność
+
+RES
+= Odporność
+
+HP now
+= Bieżące HP
+
+SP now
+= Bieżące SP
+
+Close the game first. The packed save is opened and packed again for you.
+= Najpierw zamknij grę. Spakowany zapis jest za ciebie rozpakowywany i pakowany ponownie.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= SAVE<n>.DAT z Documents\Disgaea PC. Poziom, doświadczenie, bieżące HP i SP każdej postaci, osiem statystyk tak, jak pokazuje je ekran postaci (z wyposażeniem) oraz mana. Zapis jest pakowany ponownie własnymi kodami gry, więc rozmiar pliku może się zmienić. Najpierw zamknij grę.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Ekran gry: poziom, doświadczenie, bieżące HP i SP, osiem statystyk i mana każdej postaci. Własna kompresja zapisu jest rozpakowywana i pakowana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Najpierw zamknij grę. Suma MD5 w pliku .savslot obok zapisu jest za ciebie zapisywana ponownie.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Ekran gry: kredyty oraz poziom, doświadczenie, HP i SP każdego członka drużyny. Suma MD5 w .savslot obok zapisu jest aktualizowana. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= dataNNNN.sav z Documents\Neptunia ReBirth1 wraz z dataNNNN.savslot obok. Kredyty oraz poziom, doświadczenie, HP i SP każdego członka drużyny. Suma MD5 w pliku .savslot jest za ciebie zapisywana ponownie. Najpierw zamknij grę.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Ekran gry: Lucre oraz poziom i całkowite doświadczenie każdego członka drużyny. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav i DAT.sav to autozapis i ustawienia)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav z %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre oraz poziom i całkowite doświadczenie każdego członka drużyny. Pozostałe statystyki nie są przeliczane na podstawie poziomu. Najpierw zamknij grę.

@@ -35979,3 +35979,89 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = Oyun ekranı: bir franchise dosyasındaki her oyuncunun reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu, pozisyon gruplarına göre (genel reyting yalnızca gösterilir, oyun hesaplar). Dosya oyunun yazdığı şekilde açılır ve yeniden paketlenir. Sözleşmeler, takımlar ve para okunmaz. Herkese açık franchise dosyalarıyla denendi, oyunda henüz denenmedi
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Önce oyunu kapatın. Paketlenmiş kayıt sizin için açılır ve yeniden paketlenir; eşya kaliteleri ve tarifler değiştirilmez.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza içindeki GameData<n>\data.dat (2019 orijinal oyunu; Ryza 2 ve 3'ün kendi girişleri var). Cole; kayıt yuvasının önizlemesi de birlikte güncellenir. Eşya kaliteleri ve tarifler olduğu gibi bırakılır. Önce oyunu kapatın.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Oyun ekranı (2019 orijinal sürümü): Cole. Paketlenmiş, sağlama toplamlı kayıt açılır ve geri yazılır; yükleme menüsündeki önizleme de birlikte güncellenir. Eşya kaliteleri ve tarifler olduğu gibi bırakılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza 2 içindeki GameData<n>\data.dat ve AutoSave\data.dat (2020 orijinal oyunu). Cole; kayıt yuvasının önizlemesi de birlikte güncellenir. Eşya kaliteleri, tarifler ve simya ağacı olduğu gibi bırakılır. Önce oyunu kapatın.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Oyun ekranı (2020 orijinal sürümü): Cole. Paketlenmiş, sağlama toplamlı kayıt açılır ve geri yazılır; yükleme menüsündeki önizleme de birlikte güncellenir. Eşya kaliteleri, tarifler ve simya ağacı olduğu gibi bırakılır. Herkese açık bir otomatik kayıtta denetlendi, oyunda henüz denenmedi
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TP madalyaları
+
+Ki
+= Ki
+
+Basic attack
+= Temel saldırı
+
+Strike supers
+= Vuruş süperleri
+
+Ki blast supers
+= Ki topu süperleri
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Önce oyunu kapatın ve yalnızca çevrimdışı düzenleyin: çevrimiçi modlar hesabınızı denetler. Şifreleme ve başlık toplamları sizin için yeniden yapılır.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= Steam\userdata\<id>\454650\remote\DBXV2 içindeki DBXV2.sav (1.0 sürümünün şifreli kaydı; sonraki sürümler aynı ofsetleri kullanır). Zeni, TP madalyaları ve her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Şifreleme ve başlık toplamları sizin için yeniden yapılır. Yalnızca çevrimdışı düzenleyin: çevrimiçi modlar hesabınızı denetler. Önce oyunu kapatın.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Oyun ekranı: Zeni, TP madalyaları ve her özel karakterin seviyesi, deneyimi, nitelik puanları ve altı niteliği. Şifreli kayıt açılır ve başlık toplamları ile MD5 ile birlikte yeniden şifrelenir. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi. Çevrimiçi modlar hesabınızı denetler, bu yüzden yalnızca çevrimdışı düzenleyin
+
+# Disgaea PC
+HIT
+= İsabet
+
+RES
+= Direnç
+
+HP now
+= Mevcut HP
+
+SP now
+= Mevcut SP
+
+Close the game first. The packed save is opened and packed again for you.
+= Önce oyunu kapatın. Paketlenmiş kayıt sizin için açılır ve yeniden paketlenir.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC içindeki SAVE<n>.DAT. Her karakterin seviyesi, deneyimi, mevcut HP ve SP'si, karakter ekranının gösterdiği sekiz değer (ekipman dahil) ve mana. Kayıt oyunun kendi kodlarıyla yeniden paketlenir, bu yüzden dosya boyutu değişebilir. Önce oyunu kapatın.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: her karakterin seviyesi, deneyimi, mevcut HP ve SP'si, sekiz değeri ve manası. Kaydın kendi sıkıştırması açılır ve yeniden sıkıştırılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Önce oyunu kapatın. Kaydın yanındaki .savslot dosyasındaki MD5 sizin için yeniden yazılır.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Oyun ekranı: krediler ile her grup üyesinin seviyesi, deneyimi, HP ve SP'si. Kaydın yanındaki .savslot içindeki MD5 güncel tutulur. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= Documents\Neptunia ReBirth1 içindeki dataNNNN.sav ve yanındaki dataNNNN.savslot. Krediler ile her grup üyesinin seviyesi, deneyimi, HP ve SP'si. .savslot dosyasındaki MD5 sizin için yeniden yazılır. Önce oyunu kapatın.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav ve DAT.sav otomatik kayıt ve ayarlardır)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
