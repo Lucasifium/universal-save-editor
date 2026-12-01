@@ -138,7 +138,7 @@ impl App {
                             theme::card(ui, |ui| {
                                 ui.label(RichText::new(trf("{0} values changed together", &[&list.len()])).strong());
                                 ui.weak(tr("Made by one button. Revert puts all of them back."));
-                                egui::CollapsingHeader::new(tr("Show values")).id_source(("change_group", gid)).show(ui, |ui| {
+                                egui::CollapsingHeader::new(tr("Show values")).id_salt(("change_group", gid)).show(ui, |ui| {
                                     for p in list.iter().take(CHANGES_SHOWN) {
                                         let name = self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(on_game, self.model.rows[i].name())).unwrap_or_else(|| (*p).clone());
                                         let old = bv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());

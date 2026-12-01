@@ -27399,8 +27399,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Pantalla del juego para JC Denton: créditos, puntos de habilidad, energía bioeléctrica, salud por parte del cuerpo, munición, botiquines y cantidades de otros objetos, niveles de habilidad y de aumento (los valores que el juego omitió no se pueden establecer). Las ediciones aún no se han probado en el juego
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Pantalla del juego para personajes guardados con las versiones de perfil 33 a 37: salud, resistencia, habilidades, pilas de objetos (el oro es Coins), calidad y durabilidad, con el SHA-512 reescrito, y un botón «Materiales de fabricación al máximo» que llena hasta el tamaño de su pila la madera, la piedra, los minerales, los metales, las pieles y otros materiales simples que lleva, sin tocar los botines de jefes, los objetos de invocación ni los fragmentos de llave; los personajes más nuevos se abren en solo lectura. Aún no probado en el juego
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= Pantalla del juego para personajes guardados con las versiones de perfil 33 a 47 (también las versiones actuales del juego): salud, resistencia, habilidades, pilas de objetos (el oro es Coins), calidad y durabilidad, con el SHA-512 reescrito, y un botón «Materiales de fabricación al máximo» que llena hasta el tamaño de su pila la madera, la piedra, los minerales, los metales, las pieles y otros materiales simples que lleva, sin tocar los botines de jefes, los objetos de invocación ni los fragmentos de llave; un personaje con una estructura desconocida se abre en solo lectura. Aún no probado en el juego
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Pantalla del juego para el archivo del jardín Chao: el nivel y los puntos de cada estadística (nadar, volar, correr, poder, resistencia, suerte, inteligencia) de cada Chao; se reescribe la suma de verificación del jardín. La partida principal (anillos, emblemas) aún no se edita. Comprobado con una partida pública, aún no probado en el juego
@@ -36086,3 +36086,285 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Los Lucre y el nivel y la experiencia total de cada miembro del grupo. Las demás características no se recalculan a partir del nivel. Cierra el juego primero.
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Pantalla del juego: Glims, nombre, tiempo de juego, encargos hechos y distancia recorrida de SF_SAVE_GAME<n>.sav (los datos Odin Serializer del juego; los números y el texto se cambian en su sitio, los objetos quedan en el Árbol). Comprobado con una partida pública, aún no probado en el juego
+
+Glims
+= Glims
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav es la copia del juego)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav de AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav de al lado es la copia de seguridad del propio juego). Tus Glims, nombre, tiempo de juego y encargos hechos. Los objetos, espíritus y el resto del barco están en los hashes de objetos y bloques anidados del juego, así que quedan en el Árbol, solo lectura. Cierra el juego antes.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (el .hsg.meta de al lado es independiente)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg de AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> (un archivo gzip alrededor de los datos binarios del juego; el .hsg.meta de al lado es independiente). Tu dinero, necesidades, felicidad y el día. Negocios, empleados, objetos y habilidades quedan en el Árbol. Cierra el juego antes.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Pantalla del juego: dinero, energía, hambre, felicidad y el día de una partida .hsg (gzip alrededor de los datos Odin Serializer del juego; los números que cambies se modifican en su sitio y el archivo se comprime de nuevo). Comprobado con una partida pública de acceso anticipado, aún no probado en el juego
+
+# BALL x PIT
+Elevator level
+= Nivel del ascensor
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Pantalla del juego: dinero, arroz, madera y piedra de la granja, el día, y nivel, experiencia y desbloqueo de cada personaje de meta1.yankai (los datos Odin Serializer del juego; solo se reescriben los números que cambies). Comprobado con una partida pública de la versión 1.301, aún no probado en el juego
+
+Homestead
+= Granja
+
+Rice
+= Arroz
+
+War room level
+= Nivel de la sala de guerra
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai es la segunda copia del juego)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai de AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai es la segunda copia del juego; edita las dos igual si el juego carga esa). Los recursos de tu granja, el día, y el nivel y la experiencia de cada personaje. El formato cambia entre actualizaciones; un archivo que el editor no pueda leer se deja intacto. Cierra el juego antes.
+
+# Dakar Desert Rally
+Dakar Points
+= Puntos Dakar
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav de %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Tus Puntos Dakar, nivel y experiencia. Las ranuras de carrera (vehículos, equipos, piezas, resultados de etapas) son grandes y quedan en el Árbol. La partida pesa más de 20 MB, así que necesita mucha memoria libre para abrirse como árbol. Cierra el juego antes.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Pantalla del juego: Puntos Dakar, nivel del jugador y experiencia de DakarDRSave1Slot.sav (una partida de Unreal; las ranuras de carrera quedan en el Árbol y el archivo de 20 MB necesita mucha memoria libre para abrirse como árbol). Comprobado con una partida pública, aún no probado en el juego
+
+Player name
+= Nombre del jugador
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Campaña desbloqueada
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Pantalla del juego: si la campaña está desbloqueada para cada luchador que lista la partida, de WWE2KBATTLEGROUNDS.sav (una partida de Unreal; las listas de luchadores, atuendos y arenas desbloqueados quedan en el Árbol, y el juego no tiene moneda). Comprobado con una partida pública, aún no probado en el juego
+
+Offline wrestlers
+= Luchadores sin conexión
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav de %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames. Si la campaña está desbloqueada para cada luchador que lista la partida. Lo desbloqueado el juego lo guarda en listas (luchadores, atuendos, arenas, potenciadores) y no tiene moneda, así que quedan en el Árbol. Cierra el juego antes.
+
+Wrestlers
+= Luchadores
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Cierra antes el emulador. Las sumas de control del juego se recalculan al guardar; lo que esta pantalla no muestra se deja como está.
+
+Frog Coins
+= Monedas rana
+
+Flower points
+= Puntos de flor
+
+Flower points (max)
+= Puntos de flor (máx.)
+
+Magic Attack
+= Ataque mágico
+
+Magic Defense
+= Defensa mágica
+
+Slot 1 party
+= Ranura 1: Grupo
+
+Slot 2 party
+= Ranura 2: Grupo
+
+Slot 3 party
+= Ranura 3: Grupo
+
+Slot 4 party
+= Ranura 4: Grupo
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Un guardado .srm / .sav de un emulador de SNES. Por cada ranura usada: monedas, monedas rana, puntos de flor y fragmentos estelares, y el nivel, la experiencia, los PS y las estadísticas de cada miembro del grupo.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Pantalla del juego: por cada ranura usada, monedas, monedas rana, puntos de flor y fragmentos estelares, y el nivel, la experiencia, los PS y las estadísticas de cada miembro del grupo. Comprobado con un guardado público, aún no probado en el juego
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Estrellas brillantes
+
+Star Power
+= Poder estelar
+
+Star Power (max)
+= Poder estelar (máx.)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Un guardado .gci de GameCube (139 328 bytes). Por cada ranura usada: monedas, estrellas brillantes, fragmentos estelares, nivel de Mario, puntos estelares, PS, PF, PB y poder estelar.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Pantalla del juego: por cada ranura usada, monedas, estrellas brillantes, fragmentos estelares, nivel de Mario, puntos estelares, PS, PF, PB y poder estelar; las dos sumas de control de la ranura se recalculan. Comprobado con guardados públicos, aún no probado en el juego
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= Un guardado .sav de un emulador de GBA. Por cada ranura usada: nivel, experiencia, oro, PS, PM y las cuatro estadísticas; el nivel y el oro también se escriben en la vista previa de la ranura.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= Pantalla del juego: por cada ranura usada, nivel, experiencia, oro, PS, PM y las cuatro estadísticas (el nivel y el oro también en la vista previa). Comprobado con guardados públicos, aún no probado en el juego
+
+# Advance Wars
+COs
+= COs
+
+Battle maps
+= Mapas de batalla
+
+Special maps
+= Mapas especiales
+
+Vs. maps
+= Mapas Vs.
+
+Pre-deployed maps
+= Mapas con despliegue previo
+
+3-player maps
+= Mapas para 3 jugadores
+
+4-player maps
+= Mapas para 4 jugadores
+
+War Room maps
+= Mapas de la sala de guerra
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Un guardado .sav de un emulador de GBA. Las monedas y los puntos del guardado más reciente, los COs desbloqueados y los grupos de mapas de batalla desbloqueados.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Pantalla del juego: las monedas y los puntos del guardado más reciente, los COs y los grupos de mapas de batalla desbloqueados; la suma de control del sector se recalcula. Comprobado con guardados públicos, aún no probado en el juego
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Fuerza / Magia
+
+Slot 1 units
+= Ranura 1: Unidades
+
+Slot 2 units
+= Ranura 2: Unidades
+
+Slot 3 units
+= Ranura 3: Unidades
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Un guardado .sav de un emulador de GBA. Por cada ranura usada: los fondos y el nivel, la experiencia, los PS máximos y las estadísticas de cada unidad. Un capítulo suspendido guarda su propia copia de las unidades: reinicia el capítulo para ver los cambios.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Pantalla del juego: por cada ranura usada, los fondos y el nivel, la experiencia, los PS máximos, la fuerza / magia, la habilidad, la velocidad, la suerte, la defensa y la resistencia de cada unidad; la suma de control de la ranura se recalcula. Comprobado con un guardado público, aún no probado en el juego
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Puntos Moguri
+
+Attack Points
+= Puntos de ataque
+
+Dark Points
+= Puntos oscuros
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Un guardado .sav de un emulador de GBA (Kingdom Hearts: Chain of Memories). Por cada ranura usada: nivel, experiencia, PS y, para Sora, los CP y los puntos Moguri o, para Riku, los puntos de ataque y oscuros; el nivel también se escribe en la vista previa del guardado.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Pantalla del juego: por cada ranura usada, nivel, experiencia, PS, los CP y puntos Moguri de Sora y los puntos de ataque y oscuros de Riku. Las comprobaciones de cada ranura editada se rehacen; las cartas y los objetos se dejan como están. Comprobado con guardados públicos, aún no probado en el juego
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Arcanos
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Los rangos de las cartas van de 0 a 3 (el juego marca la partida como con trampas por encima del rango III). Solo se listan las cartas que la partida ya tiene.
+
+Chambers cleared
+= Cámaras superadas
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Cámaras superadas con cada recuerdo equipado; el juego calcula su rango a partir de esta cuenta.
+
+Fish caught
+= Peces capturados
+
+Gift points with each character; the game works the relationship rank out from them.
+= Puntos de regalo con cada personaje; el juego calcula de ahí el rango de la relación.
+
+Highest rank
+= Rango máximo
+
+Keepsake
+= Recuerdo
+
+Keepsakes
+= Recuerdos
+
+Received
+= Recibido
+
+Relationships
+= Relaciones
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= El juego marca una partida como con trampas para siempre cuando un valor supera su propio límite, así que estas casillas se detienen en los límites que el juego comprueba.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Los rangos de los votos van de 0 hasta el rango máximo de cada voto. Solo se listan los votos que la partida ya tiene.
+
+Vows
+= Votos
+

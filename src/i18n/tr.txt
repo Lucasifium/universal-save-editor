@@ -27394,8 +27394,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton için oyun ekranı: krediler, yetenek puanları, biyoelektrik enerji, vücut bölümü başına sağlık, cephane, tıbbi kitler ve diğer eşya sayıları, yetenek ve geliştirme seviyeleri (oyunun dışarıda bıraktığı değerler ayarlanamaz). Düzenlemeler oyunda henüz denenmedi
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= 33 ile 37 arası profil sürümleriyle kaydedilen karakterler için oyun ekranı: sağlık, dayanıklılık, yetenekler, eşya yığınları (altın Coins'tir), kalite ve dayanıklılık, SHA-512 yeniden yazılarak, ve taşıdığınız odun, taş, cevher, maden, post ve diğer sıradan malzemeleri yığın boyutuna dolduran, patron ganimetlerine, çağırma eşyalarına ve anahtar parçalarına dokunmayan Üretim malzemelerini en üste çıkar düğmesi; daha yeni karakterler salt okunur açılır. Oyunda henüz denenmedi
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= 33 ile 47 arası (güncel oyun sürümleri dahil) profil sürümleriyle kaydedilen karakterler için oyun ekranı: sağlık, dayanıklılık, yetenekler, eşya yığınları (altın Coins'tir), kalite ve dayanıklılık, SHA-512 yeniden yazılarak, ve taşıdığınız odun, taş, cevher, maden, post ve diğer sıradan malzemeleri yığın boyutuna dolduran, patron ganimetlerine, çağırma eşyalarına ve anahtar parçalarına dokunmayan Üretim malzemelerini en üste çıkar düğmesi; yapısı tanınmayan bir karakter salt okunur açılır. Oyunda henüz denenmedi
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao bahçesi dosyası için oyun ekranı: her Chao'nun her istatistiğinin (yüzme, uçma, koşma, güç, dayanıklılık, şans, zekâ) seviyesi ve puanları; bahçenin sağlama toplamı yeniden yazılır. Ana kayıt (halkalar, amblemler) henüz düzenlenmiyor. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -36094,3 +36094,285 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Oyun ekranı: SF_SAVE_GAME<n>.sav dosyasından Glim, ad, oynama süresi, tamamlanan görevler ve kat edilen mesafe (oyunun Odin Serializer verisi; sayılar ve metin yerinde değiştirilir, eşyalar Ağaç'ta kalır). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Glims
+= Glim
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav oyunun yedeğidir)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav, AppData\LocalLow\Thunder Lotus Games\Spiritfarer içinde (yanındaki SF_SAVE_GAME_BACKUP<n>.sav oyunun kendi yedeğidir). Glim'leriniz, adınız, oynama süreniz ve tamamlanan görevleriniz. Eşyalar, ruhlar ve teknenin geri kalanı oyunun eşya karmalarında ve iç içe bloklarında durur; bu yüzden Ağaç'ta salt okunur kalır. Önce oyunu kapatın.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (yanındaki .hsg.meta ayrı bir dosyadır)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg, AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> içinde (oyunun ikili verisini saran bir gzip dosyası; yanındaki .hsg.meta ayrı bir dosyadır). Paranız, ihtiyaçlarınız, mutluluğunuz ve gün. İşletmeler, çalışanlar, eşyalar ve beceriler Ağaç'ta kalır. Önce oyunu kapatın.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Oyun ekranı: bir .hsg kaydından para, enerji, açlık, mutluluk ve gün (oyunun Odin Serializer verisini saran gzip; değiştirdiğiniz sayılar yerinde yazılır ve dosya yeniden sıkıştırılır). Herkese açık bir erken erişim kaydıyla denendi, oyunda henüz denenmedi
+
+# BALL x PIT
+Elevator level
+= Asansör seviyesi
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Oyun ekranı: meta1.yankai dosyasından çiftliğin parası, pirinci, odunu ve taşı, gün ile her karakterin seviyesi, deneyimi ve kilidi (oyunun Odin Serializer verisi; yalnızca değiştirdiğiniz sayılar yeniden yazılır). Herkese açık 1.301 sürümü kaydıyla denendi, oyunda henüz denenmedi
+
+Homestead
+= Çiftlik
+
+Rice
+= Pirinç
+
+War room level
+= Savaş odası seviyesi
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai oyunun ikinci kopyasıdır)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai, AppData\LocalLow\Kenny Sun\BALL x PIT içinde (meta1_backup.yankai oyunun ikinci kopyasıdır; oyun onu yüklüyorsa ikisini de aynı şekilde düzenleyin). Çiftliğinizin kaynakları, gün ve her karakterin seviyesi ile deneyimi. Biçim güncellemeler arasında değişir; düzenleyicinin okuyamadığı dosyaya dokunulmaz. Önce oyunu kapatın.
+
+# Dakar Desert Rally
+Dakar Points
+= Dakar Puanları
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav, %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> içinde. Dakar puanlarınız, seviyeniz ve deneyiminiz. Kariyer yuvaları (araçlar, takımlar, parçalar, etap sonuçları) büyüktür ve Ağaç'ta kalır. Kayıt 20 MB'tan büyüktür; ağaç olarak açmak için bol boş bellek gerekir. Önce oyunu kapatın.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Oyun ekranı: DakarDRSave1Slot.sav dosyasından Dakar puanları, oyuncu seviyesi ve deneyim (bir Unreal kaydı; kariyer yuvaları Ağaç'ta kalır ve 20 MB'lık dosyanın ağaç olarak açılması için bol boş bellek gerekir). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Player name
+= Oyuncu adı
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Kampanya açık
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Oyun ekranı: WWE2KBATTLEGROUNDS.sav dosyasından kayıtta listelenen her güreşçi için kampanyanın açık olup olmadığı (bir Unreal kaydı; açılan güreşçi, kıyafet ve arena listeleri Ağaç'ta kalır, oyunda para birimi yoktur). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Offline wrestlers
+= Çevrimdışı güreşçiler
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav, %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames içinde. Kayıtta listelenen her güreşçi için kampanyanın açık olup olmadığı. Oyun açılanları listelerde (güreşçiler, kıyafetler, arenalar, güçlendirmeler) tutar ve para birimi yoktur; bunlar Ağaç'ta kalır. Önce oyunu kapatın.
+
+Wrestlers
+= Güreşçiler
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Önce emülatörü kapatın. Oyunun sağlama toplamları kaydederken yeniden hesaplanır; bu ekranın göstermediği her şey olduğu gibi kalır.
+
+Frog Coins
+= Kurbağa paraları
+
+Flower points
+= Çiçek puanları
+
+Flower points (max)
+= Çiçek puanları (azami)
+
+Magic Attack
+= Büyü saldırısı
+
+Magic Defense
+= Büyü savunması
+
+Slot 1 party
+= Slot 1: Takım
+
+Slot 2 party
+= Slot 2: Takım
+
+Slot 3 party
+= Slot 3: Takım
+
+Slot 4 party
+= Slot 4: Takım
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Bir SNES emülatörünün .srm / .sav kaydı. Kullanılan her slot için: paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Parlak Yıldızlar
+
+Star Power
+= Yıldız gücü
+
+Star Power (max)
+= Yıldız gücü (azami)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Bir GameCube .gci kaydı (139.328 bayt). Kullanılan her slot için: paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü; slotun iki sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: seviye, deneyim, altın, HP, MP ve dört nitelik; seviye ve altın kaydın önizlemesine de yazılır.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için seviye, deneyim, altın, HP, MP ve dört nitelik (seviye ve altın önizlemede de). Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Advance Wars
+COs
+= KO'lar
+
+Battle maps
+= Savaş haritaları
+
+Special maps
+= Özel haritalar
+
+Vs. maps
+= Vs. haritaları
+
+Pre-deployed maps
+= Önceden yerleştirilmiş haritalar
+
+3-player maps
+= 3 oyunculu haritalar
+
+4-player maps
+= 4 oyunculu haritalar
+
+War Room maps
+= Savaş Odası haritaları
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Bir GBA emülatörünün .sav kaydı. En yeni kaydın paraları ve puanları, açılmış KO'lar ve açılmış savaş haritası grupları.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: en yeni kaydın paraları ve puanları, açılmış KO'lar ve savaş haritası grupları; sektörün sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Güç / Büyü
+
+Slot 1 units
+= Slot 1: Birimler
+
+Slot 2 units
+= Slot 2: Birimler
+
+Slot 3 units
+= Slot 3: Birimler
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: fonlar ile her birimin seviyesi, deneyimi, azami HP'si ve nitelikleri. Askıya alınmış bölüm birimlerin kendi kopyasını tutar: değişiklikleri görmek için bölümü yeniden başlatın.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için fonlar ile her birimin seviyesi, deneyimi, azami HP'si, gücü / büyüsü, becerisi, hızı, şansı, savunması ve direnci; slotun sağlama toplamı yeniden hesaplanır. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Moogle puanları
+
+Attack Points
+= Saldırı puanları
+
+Dark Points
+= Karanlık puanları
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Bir GBA emülatörünün .sav kaydı (Kingdom Hearts: Chain of Memories). Kullanılan her slot için: seviye, deneyim, HP ile Sora'nın CP'si ve Moogle puanları ya da Riku'nun saldırı ve karanlık puanları; seviye kayıt önizlemesine de yazılır.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için seviye, deneyim, HP, Sora'nın CP'si ve Moogle puanları, Riku'nun saldırı ve karanlık puanları. Düzenlenen her slotun kontrolleri yeniden yapılır; kartlar ve eşyalar olduğu gibi kalır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Arkana
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Kart rütbeleri 0'dan 3'e kadardır (III. rütbenin üstünde oyun kaydı hileli olarak işaretler). Yalnızca kayıtta zaten bulunan kartlar listelenir.
+
+Chambers cleared
+= Tamamlanan odalar
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Her hatıra kuşanılıyken tamamlanan odalar; oyun rütbesini bu sayıdan hesaplar.
+
+Fish caught
+= Yakalanan balıklar
+
+Gift points with each character; the game works the relationship rank out from them.
+= Her karakterle olan hediye puanları; oyun ilişki rütbesini bunlardan hesaplar.
+
+Highest rank
+= En yüksek rütbe
+
+Keepsake
+= Hatıra
+
+Keepsakes
+= Hatıralar
+
+Received
+= Alındı
+
+Relationships
+= İlişkiler
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= Bir değer oyunun kendi sınırını aştığında oyun kaydı kalıcı olarak hileli işaretler; bu yüzden bu kutular oyunun denetlediği sınırlarda durur.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Yemin rütbeleri 0'dan her yeminin en yüksek rütbesine kadardır. Yalnızca kayıtta zaten bulunan yeminler listelenir.
+
+Vows
+= Yeminler
+

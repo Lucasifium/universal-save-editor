@@ -27484,8 +27484,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Écran de jeu pour JC Denton : crédits, points de compétence, énergie bioélectrique, santé par partie du corps, munitions, nombre de trousses de soin et d'autres objets, niveaux de compétences et d'augmentations (les valeurs que le jeu a omises ne peuvent pas être définies). Les modifications n'ont pas encore été essayées dans le jeu
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Écran de jeu pour les personnages sauvegardés avec les versions de profil 33 à 37 : santé, endurance, compétences, piles d'objets (l'or est Coins), qualité et durabilité, avec le SHA-512 réécrit, et un bouton Matériaux d'artisanat au maximum qui remplit au maximum de leur pile le bois, la pierre, les minerais, les métaux, les peaux et les autres matériaux ordinaires que vous portez, en laissant intacts les butins de boss, les objets d'invocation et les fragments de clé ; les personnages plus récents s'ouvrent en lecture seule. Pas encore essayé dans le jeu
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= プロフィールバージョン 33～47（現行のゲームバージョンを含む）で保存されたキャラクター用のゲーム画面。体力、スタミナ、スキル、アイテムのスタック（ゴールドは Coins）、品質と耐久度を編集でき、SHA-512 は書き直されます。「クラフト素材を最大に」ボタンは、所持している木材、石、鉱石、金属、毛皮などの通常素材をスタック上限まで増やし、ボスのドロップ、召喚アイテム、鍵の欠片はそのままにします。構造を認識できないキャラクターは読み取り専用で開きます。ゲーム内ではまだ試していません
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Écran de jeu pour le fichier du jardin des Chao : le niveau et les points de chaque stat (nage, vol, course, force, endurance, chance, intelligence) de chaque Chao ; la somme de contrôle du jardin est réécrite. La sauvegarde principale (anneaux, emblèmes) n'est pas encore modifiable. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -36171,3 +36171,285 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：SF_SAVE_GAME<n>.sav のグリム、名前、プレイ時間、完了した依頼、移動距離（ゲームの Odin Serializer データで、数値とテキストはその場で書き換え、アイテムはツリーに残ります）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Glims
+= グリム
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav（SF_SAVE_GAME_BACKUP<n>.sav はゲームのバックアップです）
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer の SF_SAVE_GAME<n>.sav（隣の SF_SAVE_GAME_BACKUP<n>.sav はゲーム自身のバックアップです）。グリム、名前、プレイ時間、完了した依頼。アイテム、精霊、船のその他はゲームのアイテムハッシュと入れ子のブロックにあるため、ツリーに読み取り専用で残ります。先にゲームを閉じてください。
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg（隣の .hsg.meta は別のファイルです）
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> の <name>.hsg（ゲームのバイナリデータを包んだ gzip ファイルで、隣の .hsg.meta は別のファイルです）。所持金、欲求、幸福度、日付。事業、従業員、アイテム、スキルはツリーに残ります。先にゲームを閉じてください。
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= ゲーム画面：.hsg セーブの所持金、エネルギー、空腹、幸福度、日付（ゲームの Odin Serializer データを包んだ gzip で、変更した数値はその場で書き換え、ファイルは再圧縮されます）。公開されたアーリーアクセスのセーブで確認済み、ゲーム内ではまだ試していません
+
+# BALL x PIT
+Elevator level
+= エレベーターのレベル
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= ゲーム画面：meta1.yankai の農場の所持金、米、木材、石、日付、各キャラクターのレベル、経験値、解放（ゲームの Odin Serializer データで、変更した数値だけを書き直します）。公開されたバージョン 1.301 のセーブで確認済み、ゲーム内ではまだ試していません
+
+Homestead
+= 農場
+
+Rice
+= 米
+
+War room level
+= 作戦室のレベル
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです）
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT の meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです。ゲームがそちらを読み込む場合は両方を同じように編集してください）。農場の資源、日付、各キャラクターのレベルと経験値。形式はアップデートで変わり、エディターが読めないファイルはそのままにします。先にゲームを閉じてください。
+
+# Dakar Desert Rally
+Dakar Points
+= ダカールポイント
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> の DakarDR<name>Slot.sav。ダカールポイント、レベル、経験値。キャリアスロット（車両、チーム、パーツ、ステージ結果）は大きいためツリーに残ります。セーブは 20 MB を超えるので、ツリーで開くには空きメモリが十分に必要です。先にゲームを閉じてください。
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残り、20 MB のファイルをツリーで開くには空きメモリが十分に必要です）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Player name
+= プレイヤー名
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= キャンペーン解放
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= ゲーム画面：WWE2KBATTLEGROUNDS.sav に載っている各レスラーのキャンペーン解放の有無（Unreal のセーブで、解放済みのレスラー、衣装、アリーナの一覧はツリーに残り、ゲームに通貨はありません）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Offline wrestlers
+= オフラインのレスラー
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames の WWE2KBATTLEGROUNDS.sav。セーブに載っている各レスラーのキャンペーン解放の有無。解放済みの内容はゲームが一覧（レスラー、衣装、アリーナ、パワーアップ）として持ち、通貨はないため、それらはツリーに残ります。先にゲームを閉じてください。
+
+Wrestlers
+= レスラー
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 先にエミュレーターを閉じてください。ゲームのチェックサムは保存時に計算し直され、この画面に表示されない部分はそのままです。
+
+Frog Coins
+= カエルコイン
+
+Flower points
+= フラワーポイント
+
+Flower points (max)
+= フラワーポイント(最大)
+
+Magic Attack
+= 魔法攻撃
+
+Magic Defense
+= 魔法防御
+
+Slot 1 party
+= スロット 1：パーティ
+
+Slot 2 party
+= スロット 2：パーティ
+
+Slot 3 party
+= スロット 3：パーティ
+
+Slot 4 party
+= スロット4：パーティ
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNESエミュレーターの .srm / .sav セーブ。使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= シャインシンボル
+
+Star Power
+= スターパワー
+
+Star Power (max)
+= スターパワー(最大)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= ゲームキューブの .gci セーブ(139,328バイト)。使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。スロットの2つのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値。レベルとゴールドはセーブのプレビューにも書き込まれます。
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値(レベルとゴールドはプレビューにも反映)。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Advance Wars
+COs
+= CO
+
+Battle maps
+= バトルマップ
+
+Special maps
+= スペシャルマップ
+
+Vs. maps
+= 対戦マップ
+
+Pre-deployed maps
+= 配置済みマップ
+
+3-player maps
+= 3人用マップ
+
+4-player maps
+= 4人用マップ
+
+War Room maps
+= 作戦室マップ
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBAエミュレーターの .sav セーブ。最新のセーブのコインとポイント、解放済みのCO、解放済みのバトルマップのグループ。
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ。セクターのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= 力／魔力
+
+Slot 1 units
+= スロット 1：ユニット
+
+Slot 2 units
+= スロット 2：ユニット
+
+Slot 3 units
+= スロット 3：ユニット
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、能力値。中断セーブにはユニットの別コピーがあるため、変更を反映するにはチャプターをやり直してください。
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防。スロットのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= モーグリポイント
+
+Attack Points
+= アタックポイント
+
+Dark Points
+= ダークポイント
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBAエミュレーターの .sav セーブ(キングダム ハーツ チェイン オブ メモリーズ)。使用中のスロットごとに、レベル、経験値、HP、ソラのCPとモーグリポイント、またはリクのアタックポイントとダークポイント。レベルはセーブのプレビューにも書き込まれます。
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、レベル、経験値、HP、ソラのCPとモーグリポイント、リクのアタックポイントとダークポイント。編集したスロットのチェックは作り直され、カードとアイテムはそのままです。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= アルカナ
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= カードのランクは0〜3です（ランクIIIを超えると、ゲームはセーブデータを不正改造済みとして記録します）。セーブデータにすでにあるカードだけが表示されます。
+
+Chambers cleared
+= クリアした部屋
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= それぞれの形見を装備してクリアした部屋の数。ゲームはこの数からランクを求めます。
+
+Fish caught
+= 釣った魚
+
+Gift points with each character; the game works the relationship rank out from them.
+= 各キャラクターへのギフトポイント。ゲームはこの値から関係ランクを求めます。
+
+Highest rank
+= 最高ランク
+
+Keepsake
+= 形見
+
+Keepsakes
+= 形見
+
+Received
+= 入手済み
+
+Relationships
+= 関係
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 値がゲーム自身の上限を超えると、ゲームはセーブデータを恒久的に不正改造済みとして記録します。そのため、これらの欄はゲームが確認する上限で止まります。
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 誓いのランクは0から各誓いの最高ランクまでです。セーブデータにすでにある誓いだけが表示されます。
+
+Vows
+= 誓い
+

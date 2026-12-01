@@ -70,7 +70,8 @@ fn search_name(name: &str) -> String {
     match n {
         "Terraria" if name.contains("worlds") => "Terraria world".into(),
         "Terraria" => "Terraria character".into(),
-        "ICARUS" if name.contains("account") => "ICARUS account".into(),
+        // A second entry for the same game's other save folder gets a page name of its own.
+        _ if name.ends_with(" (account)") || name.ends_with(" (skills)") => format!("{n} {}", name.rsplit('(').next().unwrap_or("").trim_end_matches(')')),
         _ => n.to_string(),
     }
 }
@@ -1921,6 +1922,50 @@ fn pages_have_a_skip_link_to_their_content() {
         assert!(skip < html.find("<header>").unwrap_or(0), "{path}: the skip link comes after the menu");
         assert_eq!(html.matches("<main id=\"main\"").count(), 1, "{path}: no target for the skip link");
         assert!(!html.contains("href=\"#main\">Skip to content") || path.split('/').next().is_some_and(|d| !lang::LANGS.iter().any(|l| l.dir == d)), "{path}: skip link not translated");
+    }
+}
+
+/// Every "N+ (M)" in a text, as (N, M).
+fn bracketed_counts(text: &str) -> Vec<(usize, usize)> {
+    let b = text.as_bytes();
+    let mut found = Vec::new();
+    for (i, _) in text.match_indices("+ (") {
+        let start = b[..i].iter().rposition(|c| !c.is_ascii_digit()).map_or(0, |k| k + 1);
+        let end = text[i + 3..].find(')').map(|k| i + 3 + k);
+        if let (Ok(n), Some(Ok(m))) = (text[start..i].parse(), end.map(|e| text[i + 3..e].parse())) {
+            found.push((n, m));
+        }
+    }
+    found
+}
+
+#[test]
+fn readme_games_and_cargo_state_the_same_game_count() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    for f in ["README.md", "GAMES.md", "Cargo.toml"] {
+        let text = std::fs::read_to_string(root.join(f)).unwrap();
+        let counts = bracketed_counts(&text);
+        if f != "GAMES.md" {
+            assert!(!counts.is_empty(), "{f} states no game count");
+        }
+        for (n, m) in counts {
+            assert_eq!((n, m), (GAMES.len() / 10 * 10, GAMES.len()), "{f} states an old game count: run `cargo test build_site -- --ignored`");
+        }
+    }
+    // The bare phrase the README used to carry without "PC" must not come back with another number.
+    let readme = std::fs::read_to_string(root.join("README.md")).unwrap();
+    assert!(!readme.contains("+ (") || readme.matches("PC games").count() >= readme.matches("+ (").count(), "a game count in the README is not followed by \"PC games\", so it isn't kept current");
+}
+
+#[test]
+fn pages_bracketed_counts_match_the_catalog() {
+    let rows = readme_rows();
+    let mut pages = lang::pages(&[], &rows);
+    pages.push(("save-manager/".into(), page("t", "d", "save-manager/", &save_manager_body(), "{}")));
+    for (path, html) in &pages {
+        for (n, m) in bracketed_counts(html) {
+            assert_eq!((n, m), (GAMES.len() / 10 * 10, GAMES.len()), "{path}: states an old game count");
+        }
     }
 }
 

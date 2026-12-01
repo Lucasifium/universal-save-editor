@@ -278,10 +278,12 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
         return None;
     }
     add_items(&mut b, &l, plain);
-    if pkg.version == 10 {
+    // The first game writes LSF version 2 (its package may be an older version too); Original Sin 2 writes 3 or later.
+    let dos1 = pkg.version == 10 || lsf::version(plain) == Some(2);
+    if dos1 {
         b.info(&["Save", "Game"], "Divinity: Original Sin Enhanced Edition");
     }
-    Some(b.finish_with(if pkg.version == 10 { DOS1 } else { DOS2 }, Checksum::None, Some(add_post)))
+    Some(b.finish_with(if dos1 { DOS1 } else { DOS2 }, Checksum::None, Some(add_post)))
 }
 
 fn bg3(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
@@ -530,6 +532,7 @@ fn bg3_carried(b: &mut Builder, plain: &[u8]) -> bool {
 pub(crate) mod tests {
     use super::*;
     use crate::fmt::lsf::tests::build as lsf_build;
+    use crate::fmt::lsf::tests::build_version as lsf_build_version;
     use crate::fmt::lspk::tests::build as pkg_build;
 
     fn i32v(v: i32) -> Vec<u8> {
@@ -546,6 +549,12 @@ pub(crate) mod tests {
 
     /// A small DOS2 world: one player (made-up "Testa") with a coin stack, one NPC.
     pub(crate) fn dos2_save() -> Vec<u8> {
+        dos_save(3)
+    }
+
+    /// The same world as `dos2_save`, with the given LSF version in its game data.
+    fn dos_save(lsf_version: u32) -> Vec<u8> {
+        let lsf_build = |n: &[(&str, i32, Vec<(&str, u32, Vec<u8>)>)], p: bool| lsf_build_version(lsf_version, n, p);
         let mut nodes: Vec<(&str, i32, Vec<(&str, u32, Vec<u8>)>)> = vec![
             ("Characters", -1, vec![]),
             ("CharacterFactory", 0, vec![]),
@@ -572,6 +581,19 @@ pub(crate) mod tests {
         let globals = lsf_build(&nodes, true);
         let meta = lsf_build(&[("MetaData", -1, vec![]), ("MetaData", 0, vec![("Level", 22, s("TestRegion"))])], true);
         pkg_build(13, &[("globals.lsf", &globals), ("meta.lsf", &meta), ("test.png", b"png")], 0x21)
+    }
+
+    #[test]
+    fn original_sin_1_saves_are_told_apart_by_their_lsf_version() {
+        for (version, kind, title) in [(2, DOS1, "Divinity: Original Sin Enhanced Edition"), (3, DOS2, "")] {
+            let d = crate::formats::decode(&dos_save(version));
+            let crate::formats::Content::Tree(t) = &d.content else { panic!("not read") };
+            assert_eq!(t.kind_name, kind);
+            assert_eq!(t.view.pointer("/Save/Game").and_then(Value::as_str).unwrap_or(""), title);
+            // Both open on the shared party screen and read the same party.
+            assert_eq!(crate::game_ui::detect(&t.kind_name, &t.view), Some(crate::game_ui::Game::Dos2));
+            assert_eq!(t.view.pointer("/Party/Testa/Experience"), Some(&json!(3350)));
+        }
     }
 
     #[test]

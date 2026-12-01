@@ -829,6 +829,9 @@ pub(crate) mod tests {
     /// Thymesia's items hold long Unreal class paths; the table must stay inside a phone screen.
     #[test]
     fn thymesia_items_fit_at_phone_width() {
+        // The language is shared by every test: another test's language would change the text widths.
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         let i = all().iter().position(|s| s.name == "Thymesia").unwrap();
         let s = &all()[i];
         let mut root = synthetic(s);

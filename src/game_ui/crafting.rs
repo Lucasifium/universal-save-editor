@@ -915,7 +915,8 @@ fn valheim(cx: &GameCtx) -> Vec<Stack> {
         };
         let Some(&cap) = caps.get(prefab) else { continue };
         let p = format!("/Inventory/{}/Stack", pointer_escape(&k));
-        if let Some(have) = cx.int(&p) {
+        // A packed record that stores no stack (a single item) has nothing to raise.
+        if let Some(have) = cx.int(&p).filter(|_| cx.can_edit(&p)) {
             out.push(Stack { paths: vec![p], name: prefab.to_string(), have, cap, create: vec![] });
         }
     }
