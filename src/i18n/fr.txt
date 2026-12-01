@@ -33327,3 +33327,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav à sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Votre or, expérience, points non dépensés, attributs, maîtrises d'armes et compétences, et de même pour les héros de votre groupe (les compagnons portent les noms du module Native). Chaque nombre est modifié sur place. Sauvegardes solo uniquement. Fermez d'abord le jeu.
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Fermez d'abord le jeu. La sauvegarde compressée est ouverte puis recompressée pour vous ; les qualités d'objets et les recettes ne sont pas modifiées.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat de Documents\KoeiTecmo\Atelier Ryza (le jeu original de 2019 ; Ryza 2 et 3 ont leurs propres entrées). Les Cole, avec l'aperçu de l'emplacement de sauvegarde mis à jour en même temps. Les qualités d'objets et les recettes sont laissées intactes. Fermez d'abord le jeu.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Écran de jeu (version originale de 2019) : Cole. La sauvegarde compressée et protégée par des sommes de contrôle est ouverte puis réécrite, avec l'aperçu du menu de chargement mis à jour en même temps ; les qualités d'objets et les recettes sont laissées intactes. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu

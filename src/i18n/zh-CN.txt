@@ -33371,3 +33371,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = 来自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金币、经验、未用点数、属性、武器熟练度和技能,以及队伍中英雄的同样数值(同伴按 Native 模组命名)。每个数字都原地修改。仅限单人存档。请先关闭游戏。
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= 请先关闭游戏。压缩的存档会自动解开并重新压缩；物品品质和配方保持不变。
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= 位于 Documents\KoeiTecmo\Atelier Ryza 的 GameData<n>\data.dat（2019 年原版游戏；Ryza 2 和 3 有各自的条目）。Cole，存档栏位的预览会同步更新。物品品质和配方保持不变。请先关闭游戏。
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= 游戏界面（2019 年原版）：Cole。带校验的压缩存档会被打开并写回，读取菜单中的预览同步更新；物品品质和配方保持不变。已在公开存档上检查，尚未在游戏中测试

@@ -33321,3 +33321,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module> içindeki sg00.sav - sg08.sav. Altının, deneyimin, harcanmamış puanların, niteliklerin, silah ustalıkların ve becerilerin, ve grubundaki kahramanlar için aynısı (yoldaşlar Native modülüne göre adlandırılır). Her sayı yerinde değiştirilir. Yalnızca tek oyunculu kayıtlar. Önce oyunu kapatın.
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Önce oyunu kapatın. Paketlenmiş kayıt sizin için açılır ve yeniden paketlenir; eşya kaliteleri ve tarifler değiştirilmez.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza içindeki GameData<n>\data.dat (2019 orijinal oyunu; Ryza 2 ve 3'ün kendi girişleri var). Cole; kayıt yuvasının önizlemesi de birlikte güncellenir. Eşya kaliteleri ve tarifler olduğu gibi bırakılır. Önce oyunu kapatın.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Oyun ekranı (2019 orijinal sürümü): Cole. Paketlenmiş, sağlama toplamlı kayıt açılır ve geri yazılır; yükleme menüsündeki önizleme de birlikte güncellenir. Eşya kaliteleri ve tarifler olduğu gibi bırakılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi

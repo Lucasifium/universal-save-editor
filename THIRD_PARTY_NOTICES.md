@@ -10649,6 +10649,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [MHWISaveEditor (Monster Hunter: World Iceborne slot layout: hunter, pouch and box offsets, as facts only)](https://github.com/EnderHDMC/MHWISaveEditor) | EnderHDMC | no licence (facts only) |
 | [xed (Xenonauts soldier record: the order of the six stats after the flag name)](https://github.com/pkunk/xed) | Alex B (pkunk) | MIT; layout facts used, code written fresh |
 | [warbend (Mount & Blade: Warband save record layout, from the M&B modding wiki's Savegame page)](https://github.com/int19h/warbend) | Pavel Minaev | MIT; record list ported to Rust |
+| [Sophie2SaveEditor (Atelier Sophie 2 and Ryza save envelope: bit shuffle, keyed streams, sums and compressions, ported)](https://github.com/Tartarshia/Sophie2SaveEditor) | Tartarshia and contributors | MIT |
+| [Universal Koei Tecmo Save Editor (Atelier Ryza and Ryza 2 node layout and the Cole word, facts; code written fresh)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
 
 ## Metal Gear Solid V save variable names
 

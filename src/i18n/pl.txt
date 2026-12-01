@@ -33321,3 +33321,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav do sg08.sav z Documents\Mount&Blade Warband Savegames\<module>. Twoje złoto, doświadczenie, niewydane punkty, atrybuty, biegłość w broni i umiejętności, oraz to samo dla bohaterów w drużynie (towarzysze mają nazwy z modułu Native). Każda liczba jest zmieniana w miejscu. Tylko zapisy gry jednoosobowej. Najpierw zamknij grę.
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Najpierw zamknij grę. Spakowany zapis jest za ciebie rozpakowywany i pakowany ponownie; jakość przedmiotów i receptury nie są zmieniane.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat z Documents\KoeiTecmo\Atelier Ryza (oryginalna gra z 2019; Ryza 2 i 3 mają własne wpisy). Cole, a podgląd miejsca zapisu jest aktualizowany razem z nim. Jakość przedmiotów i receptury pozostają bez zmian. Najpierw zamknij grę.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Ekran gry (oryginalne wydanie z 2019): Cole. Spakowany zapis z sumami kontrolnymi jest otwierany i zapisywany z powrotem, a podgląd w menu wczytywania jest aktualizowany razem z nim; jakość przedmiotów i receptury pozostają bez zmian. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze

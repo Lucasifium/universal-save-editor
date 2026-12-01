@@ -33321,3 +33321,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità, e lo stesso per gli eroi del tuo gruppo (i compagni hanno i nomi del modulo Native). Ogni numero viene modificato sul posto. Solo salvataggi in singolo. Chiudi prima il gioco.
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Chiudere prima il gioco. Il salvataggio compresso viene aperto e ricompresso per te; le qualità degli oggetti e le ricette non vengono toccate.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat da Documents\KoeiTecmo\Atelier Ryza (il gioco originale del 2019; Ryza 2 e 3 hanno voci proprie). Cole, con l'anteprima dello slot aggiornata insieme. Le qualità degli oggetti e le ricette restano invariate. Chiudere prima il gioco.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Schermata del gioco (versione originale del 2019): Cole. Il salvataggio compresso e con checksum viene aperto e riscritto con l'anteprima del menu di caricamento aggiornata insieme; le qualità degli oggetti e le ricette restano invariate. Verificato su un salvataggio pubblico, non ancora provato nel gioco

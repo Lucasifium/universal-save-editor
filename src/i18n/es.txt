@@ -33313,3 +33313,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav a sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Tu oro, experiencia, puntos sin gastar, atributos, competencia con armas y habilidades, y lo mismo para los héroes de tu grupo (los compañeros llevan los nombres del módulo Native). Cada número se cambia en su sitio. Solo partidas de un jugador. Cierra el juego antes.
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Cierra el juego primero. La partida comprimida se abre y se vuelve a comprimir por ti; las calidades de objetos y las recetas no se tocan.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat de Documents\KoeiTecmo\Atelier Ryza (el juego original de 2019; Ryza 2 y 3 tienen sus propias entradas). Cole, con la vista previa de la ranura de guardado actualizada a la vez. Las calidades de objetos y las recetas se dejan intactas. Cierra el juego primero.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Pantalla del juego (lanzamiento original de 2019): Cole. La partida comprimida y con sumas de verificación se abre y se vuelve a escribir con la vista previa del menú de carga actualizada a la vez; las calidades de objetos y las recetas se dejan intactas. Comprobado con una partida pública, aún no probado en el juego

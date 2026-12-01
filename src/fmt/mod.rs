@@ -298,6 +298,7 @@ pub mod isaac;
 pub mod wukong;
 pub mod ysf;
 pub mod gust;
+pub mod ryza;
 pub mod wo4;
 pub mod sw4ii;
 pub mod aot;
@@ -953,6 +954,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gust::looks(d) {
         if let Ok(t) = gust::parse(d) {
+            return Some(t);
+        }
+    }
+    if ryza::looks(d) {
+        if let Ok(t) = ryza::parse(d) {
             return Some(t);
         }
     }

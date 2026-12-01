@@ -33320,3 +33320,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav bis sg08.sav aus Documents\Mount&Blade Warband Savegames\<module>. Dein Gold, Erfahrung, unverteilte Punkte, Attribute, Waffenfertigkeiten und Fertigkeiten, und dasselbe für die Helden in deiner Gruppe (Gefährten sind nach dem Native-Modul benannt). Jede Zahl wird direkt geändert. Nur Einzelspieler-Spielstände. Spiel vorher schließen.
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Spiel zuerst schließen. Der gepackte Spielstand wird für dich entpackt und wieder gepackt; Gegenstandsqualitäten und Rezepte werden nicht verändert.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat aus Documents\KoeiTecmo\Atelier Ryza (das Originalspiel von 2019; Ryza 2 und 3 haben eigene Einträge). Cole, die Vorschau des Speicherplatzes wird mitgeführt. Gegenstandsqualitäten und Rezepte bleiben unangetastet. Spiel vorher schließen.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Spielansicht (Originalversion von 2019): Cole. Der gepackte Spielstand mit Prüfsummen wird geöffnet und zurückgeschrieben, die Vorschau im Lademenü wird mitgeführt; Gegenstandsqualitäten und Rezepte bleiben unangetastet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet

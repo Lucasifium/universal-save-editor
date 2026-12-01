@@ -33287,3 +33287,13 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav a sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Seu ouro, experiência, pontos não gastos, atributos, proficiências com armas e perícias, e o mesmo para os heróis do seu grupo (os companheiros têm os nomes do módulo Native). Cada número é alterado no lugar. Só saves de um jogador. Feche o jogo antes.
+
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Feche o jogo primeiro. O save compactado é aberto e compactado de novo por você; as qualidades dos itens e as receitas não são alteradas.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat de Documents\KoeiTecmo\Atelier Ryza (o jogo original de 2019; Ryza 2 e 3 têm entradas próprias). Cole, com a pré-visualização do slot de save atualizada junto. As qualidades dos itens e as receitas ficam intactas. Feche o jogo primeiro.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Tela do jogo (lançamento original de 2019): Cole. O save compactado e com checksum é aberto e gravado de volta, com a pré-visualização do menu de carregamento atualizada junto; as qualidades dos itens e as receitas ficam intactas. Verificado em um save público, ainda não testado no jogo

@@ -25,6 +25,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Assassin's Creed Unity", "action"),
     ("Astroneer", "survival"),
     ("Atelier Firis: The Alchemist and the Mysterious Journey", "rpg"),
+    ("Atelier Ryza: Ever Darkness & the Secret Hideout", "rpg"),
     ("Atelier Sophie: The Alchemist of the Mysterious Book", "rpg"),
     ("ATOM RPG", "rpg"),
     ("Atomic Heart", "shooter"),
