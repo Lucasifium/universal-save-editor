@@ -33457,3 +33457,31 @@ A GBA emulator's .sav save. Per used slot: the funds and each unit's level, expe
 
 Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
 = Spielbildschirm: pro benutztem Spielstand die Mittel und Stufe, Erfahrung, maximale HP, Stärke / Magie, Geschick, Tempo, Glück, Verteidigung und Resistenz jeder Einheit; die Prüfsumme des Spielstands wird neu berechnet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Mogry-Punkte
+
+Attack Points
+= Angriffspunkte
+
+Dark Points
+= Dunkelpunkte
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Eine .sav-Datei eines GBA-Emulators (Kingdom Hearts: Chain of Memories). Pro benutztem Spielstand: Stufe, Erfahrung, HP sowie bei Sora CP und Mogry-Punkte oder bei Riku Angriffs- und Dunkelpunkte; die Stufe wird auch in die Speichervorschau geschrieben.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Spielbildschirm: pro benutztem Spielstand Stufe, Erfahrung, HP, bei Sora CP und Mogry-Punkte, bei Riku Angriffs- und Dunkelpunkte. Die Prüfsummen jedes bearbeiteten Spielstands werden neu berechnet; Karten und Gegenstände bleiben unverändert. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert

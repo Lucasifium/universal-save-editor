@@ -8,7 +8,7 @@ mod samples {
     #[ignore]
     fn real_saves() {
         let Ok(dir) = std::env::var("SAVE_SAMPLES") else { return };
-        let kinds = [crate::fmt::smrpg::KIND, crate::fmt::ttyd::KIND, crate::fmt::aria::KIND, crate::fmt::advancewars::KIND, crate::fmt::fe7::KIND];
+        let kinds = [crate::fmt::aria::KIND, crate::fmt::ttyd::KIND, crate::fmt::advancewars::KIND, crate::fmt::fe7::KIND, crate::fmt::smrpg::KIND, crate::fmt::khcom::KIND];
         let mut n = 0;
         for e in std::fs::read_dir(dir).unwrap().flatten() {
             let d = std::fs::read(e.path()).unwrap();
@@ -39,6 +39,11 @@ mod samples {
             let raw = std::fs::read(e.path()).unwrap();
             let dec = crate::formats::decode(&raw);
             println!("{:?}: {}", e.file_name(), crate::formats::describe(&dec.layers, &dec.content));
+            if let Some(c) = crate::fmt::memcard::Ps2Card::open(&raw) {
+                for f in c.files(&raw).unwrap_or_default() {
+                    println!("  {} {}", f.name, f.len);
+                }
+            }
         }
     }
 }

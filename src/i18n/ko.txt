@@ -33458,3 +33458,31 @@ A GBA emulator's .sav save. Per used slot: the funds and each unit's level, expe
 
 Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
 = 게임 화면: 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 힘 / 마력, 기술, 속도, 행운, 수비, 마방. 슬롯의 체크가 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= 모그리 포인트
+
+Attack Points
+= 공격 포인트
+
+Dark Points
+= 다크 포인트
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBA 에뮬레이터의 .sav 세이브(킹덤 하츠 체인 오브 메모리즈)입니다. 사용 중인 슬롯마다 레벨, 경험치, HP, 소라의 CP와 모그리 포인트 또는 리쿠의 공격 포인트와 다크 포인트를 다룹니다. 레벨은 세이브 미리보기에도 기록됩니다.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, HP, 소라의 CP와 모그리 포인트, 리쿠의 공격 포인트와 다크 포인트. 편집한 슬롯의 체크는 다시 계산되며 카드와 아이템은 그대로 둡니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다

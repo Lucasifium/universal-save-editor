@@ -781,7 +781,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (5)</summary>
+<summary><strong>GBA</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
@@ -790,6 +790,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Fire Emblem: The Blazing Blade | *Slots* (GBA emulator `.sav` saves): the funds and every unit's level, experience, maximum HP and stats of each used slot (the slot's check is made again; checked against a public save, not yet tried in the game) |
 | Golden Sun | *Party*: every file in the flash with its coins; each party member's level, experience, HP / PP, base stats and items; the Djinn grid, where each Djinni can be given to a character (set or on standby) or taken away, with the game's own counts kept in step (checked on public sample saves); a *Story* panel with the choices the password carries into The Lost Age (saved Hammet, beat Colosso, Hsu died, beat Deadbeard, returned to Vale or to the Vault). Checksums kept right. Not yet tried in the game |
 | Golden Sun: The Lost Age | *Party*: every file in the flash with its coins; each party member's level, experience, HP / PP, base stats and items; all 72 Djinn, each to give to a character (set or on standby) or take away (checked on public sample saves). Checksums kept right. Not yet tried in the game |
+| Kingdom Hearts: Chain of Memories | *Slots* (GBA emulator `.sav` saves): level, experience, HP, Sora's CP and Moogle Points and Riku's Attack and Dark Points of each used slot (each edited slot's checks are made again; checked against public saves, not yet tried in the game) |
 
 </details>
 

@@ -33508,3 +33508,31 @@ A GBA emulator's .sav save. Per used slot: the funds and each unit's level, expe
 
 Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
 = 游戏界面：每个已用存档位的资金，以及每个单位的等级、经验、最大 HP、力量／魔力、技巧、速度、幸运、防御和魔防；存档位的校验和会重新计算。已在公开存档上检查，尚未在游戏中试过
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= 莫古利点数
+
+Attack Points
+= 攻击点数
+
+Dark Points
+= 黑暗点数
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBA 模拟器的 .sav 存档(Kingdom Hearts: Chain of Memories)。每个已用存档位：等级、经验、HP，以及索拉的 CP 和莫古利点数，或里库的攻击点数和黑暗点数；等级也会写入存档预览。
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的等级、经验、HP，索拉的 CP 和莫古利点数，里库的攻击点数和黑暗点数。每个已编辑存档位的校验会重新生成；卡片和物品保持不变。已在公开存档上检查，尚未在游戏中试过

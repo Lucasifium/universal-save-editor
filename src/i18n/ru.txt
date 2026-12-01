@@ -33458,3 +33458,31 @@ A GBA emulator's .sav save. Per used slot: the funds and each unit's level, expe
 
 Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
 = Экран игры: для каждого занятого слота средства, а также уровень, опыт, максимум HP, сила / магия, мастерство, скорость, удача, защита и сопротивление каждого юнита; контрольная сумма слота пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Очки муглов
+
+Attack Points
+= Очки атаки
+
+Dark Points
+= Очки тьмы
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Сохранение .sav эмулятора GBA (Kingdom Hearts: Chain of Memories). Для каждого занятого слота: уровень, опыт, HP, а также CP и очки муглов у Соры или очки атаки и тьмы у Рику; уровень также записывается в превью сохранения.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Экран игры: для каждого занятого слота уровень, опыт, HP, CP и очки муглов Соры, очки атаки и тьмы Рику. Контрольные суммы каждого изменённого слота пересчитываются; карты и предметы остаются как есть. Проверено на публичных сохранениях, в игре пока не опробовано

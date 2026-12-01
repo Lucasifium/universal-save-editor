@@ -33458,3 +33458,31 @@ A GBA emulator's .sav save. Per used slot: the funds and each unit's level, expe
 
 Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
 = Oyun ekranı: kullanılan her slot için fonlar ile her birimin seviyesi, deneyimi, azami HP'si, gücü / büyüsü, becerisi, hızı, şansı, savunması ve direnci; slotun sağlama toplamı yeniden hesaplanır. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Moogle puanları
+
+Attack Points
+= Saldırı puanları
+
+Dark Points
+= Karanlık puanları
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Bir GBA emülatörünün .sav kaydı (Kingdom Hearts: Chain of Memories). Kullanılan her slot için: seviye, deneyim, HP ile Sora'nın CP'si ve Moogle puanları ya da Riku'nun saldırı ve karanlık puanları; seviye kayıt önizlemesine de yazılır.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için seviye, deneyim, HP, Sora'nın CP'si ve Moogle puanları, Riku'nun saldırı ve karanlık puanları. Düzenlenen her slotun kontrolleri yeniden yapılır; kartlar ve eşyalar olduğu gibi kalır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi

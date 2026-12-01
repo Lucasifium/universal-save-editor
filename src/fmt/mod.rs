@@ -177,6 +177,7 @@ pub mod mhw;
 pub mod sdtd;
 pub mod tunic;
 pub mod xenonauts;
+pub mod khcom;
 pub mod fe7;
 pub mod advancewars;
 pub mod aria;
@@ -824,6 +825,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if fe7::looks(d) {
         if let Ok(t) = fe7::parse(d) {
+            return Some(t);
+        }
+    }
+    if khcom::looks(d) {
+        if let Ok(t) = khcom::parse(d) {
             return Some(t);
         }
     }

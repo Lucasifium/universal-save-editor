@@ -33424,3 +33424,31 @@ A GBA emulator's .sav save. Per used slot: the funds and each unit's level, expe
 
 Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
 = Tela do jogo: para cada slot usado, os fundos e o nível, a experiência, o HP máximo, a força / magia, a habilidade, a velocidade, a sorte, a defesa e a resistência de cada unidade; a soma de verificação do slot é recalculada. Verificado em um save público, ainda não testado no jogo
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Pontos Moogle
+
+Attack Points
+= Pontos de ataque
+
+Dark Points
+= Pontos sombrios
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Um save .sav de um emulador de GBA (Kingdom Hearts: Chain of Memories). Para cada slot usado: nível, experiência, HP e, para Sora, CP e pontos Moogle ou, para Riku, pontos de ataque e sombrios; o nível também é gravado na prévia do save.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Tela do jogo: para cada slot usado, nível, experiência, HP, CP e pontos Moogle de Sora, pontos de ataque e sombrios de Riku. As verificações de cada slot editado são refeitas; cartas e itens ficam como estão. Verificado em saves públicos, ainda não testado no jogo
