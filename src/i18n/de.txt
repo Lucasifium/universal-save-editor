@@ -36008,3 +36008,16 @@ saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already 
 # The Legend of Heroes: Trails of Cold Steel IV
 saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
 = saveNNN.dat aus Saved Games\FALCOM\ed8_psv4 (autosave00.dat ist der Autosave). Die Anzahl jedes Gegenstands, der schon im Beutel ist, nach Gegenstandsnummer: die Namen der Gegenstände stehen nicht im Spielstand. Spiel vorher schließen.
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Spiel zuerst schließen. Die Prüfsumme des Spielstands wird für dich neu geschrieben. Steam Cloud für das Spiel ausschalten, sonst kann die Cloud-Kopie einen bearbeiteten Spielstand ersetzen.
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= Spielansicht: deine Lucre. Die Prüfsumme des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= data_000_NNNN.bin aus Documents\Legend of Mana\Steam\<Steam-ID> (die Neuauflage von 2021). Deine Lucre. Die Prüfsumme des Spielstands wird für dich neu geschrieben. Vor dem Bearbeiten Steam Cloud für das Spiel ausschalten und das Spiel schließen.
+
+Lucre
+= Lucre

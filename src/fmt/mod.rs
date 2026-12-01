@@ -311,6 +311,7 @@ pub mod ysf;
 pub mod gust;
 pub mod wo4;
 pub mod ninokuni;
+pub mod legendofmana;
 pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
@@ -966,6 +967,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wo4::looks(d) {
         if let Ok(t) = wo4::parse(d) {
+            return Some(t);
+        }
+    }
+    if legendofmana::looks(d) {
+        if let Ok(t) = legendofmana::parse(d) {
             return Some(t);
         }
     }

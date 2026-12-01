@@ -36009,3 +36009,16 @@ saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already 
 # The Legend of Heroes: Trails of Cold Steel IV
 saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
 = Saved Games\FALCOM\ed8_psv4의 saveNNN.dat(autosave00.dat는 자동 저장). 이미 가방에 있는 각 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 저장되어 있지 않습니다. 먼저 게임을 종료하세요.
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 먼저 게임을 종료하세요. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 이 게임의 Steam 클라우드를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= 게임 화면: 보유 루크. 저장 파일의 체크섬이 다시 기록됩니다. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Documents\Legend of Mana\Steam\<Steam ID>의 data_000_NNNN.bin(2021년 리마스터). 보유 루크. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
+
+Lucre
+= Lucre

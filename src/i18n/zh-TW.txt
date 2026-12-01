@@ -36060,3 +36060,16 @@ saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already 
 # The Legend of Heroes: Trails of Cold Steel IV
 saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
 = 位於 Saved Games\FALCOM\ed8_psv4 的 saveNNN.dat（autosave00.dat 為自動存檔）。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 請先關閉遊戲。存檔的檢查碼會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= 遊戲畫面：你的 Lucre。存檔的檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= 位於 Documents\Legend of Mana\Steam\<Steam ID> 的 data_000_NNNN.bin（2021 年重製版）。你的 Lucre。存檔的檢查碼會自動重新寫入。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
+
+Lucre
+= Lucre

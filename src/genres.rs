@@ -243,6 +243,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Kunitsu-Gami: Path of the Goddess", "action"),
     ("Last Epoch", "rpg"),
     ("Legend of Grimrock", "rpg"),
+    ("Legend of Mana", "rpg"),
     ("Legends of Kingdom Rush", "strategy"),
     ("LEGO Batman 2: DC Super Heroes", "action"),
     ("LEGO Batman 3: Beyond Gotham", "action"),
