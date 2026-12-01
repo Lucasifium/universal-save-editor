@@ -33271,3 +33271,19 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = 遊戲畫面：玩家 .ttp 檔案中的玩家等級、未使用的技能點和五項屬性（只讀取並原地修改進度區塊，檔案其餘部分保持不變）。已在 1.0 到 2.x 版本的公開玩家檔案上檢查，尚未在遊戲中試過
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts(可在啟動器中變更資料夾)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= 來自 Documents\Xenonauts 的 .sav 檔案(2014 年的遊戲;不讀取 Xenonauts 2 和 Community Edition 的存檔)。資金與每名士兵的六項屬性,原地修改。請編輯在地球視圖(Geoscape)中儲存的存檔,而不是地面任務中的存檔。請先關閉遊戲。
+
+Game date
+= 遊戲日期
+
+Reflexes
+= 反應
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= 遊戲畫面:資金與每名士兵的六項屬性(時間單位、生命、力量、命中、反應、勇氣),原地修改;僅限 2014 年的遊戲,不含 Xenonauts 2。已在公開存檔上檢查,尚未在遊戲中試過

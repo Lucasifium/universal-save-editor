@@ -632,7 +632,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>X</strong> (6)</summary>
+<summary><strong>X</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
@@ -642,6 +642,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | X4: Foundations | The player's credits, written to all three places the save keeps them (info line, player faction account, statistics); the rest of the XML tree is open for editing. Opens `.xml.gz` saves directly and packs them again. |
 | XCOM 2 | *HQ*: supplies, intel, alloys, elerium and the other HQ resources; every soldier's rank, kills, missions, ability points and stats (HP, aim, mobility, will, hacking, defense, dodge, psi, armour, shield, sight); storage counts by the game's item name. Unpacked and packed again on save. Not yet tried in the game |
 | XCOM: Enemy Unknown / Within | *HQ*: money; every soldier's rank, XP, kills, HP, aim, mobility and will (the fallen listed last); storage counts. Every saved object's numbers are in *Values* |
+| Xenonauts | *Organisation*: the funds (both places the save keeps them) and each soldier's time units, health, strength, accuracy, reflexes and bravery, changed in place in the `.sav` (the 2014 game; checked on public saves, not yet tried in the game) |
 
 </details>
 

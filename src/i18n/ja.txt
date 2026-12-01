@@ -33297,3 +33297,19 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み、ゲーム内では未確認
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts(フォルダーはランチャーで変更できます)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Documents\Xenonauts の .sav ファイル(2014年のゲーム。Xenonauts 2 と Community Edition のセーブは読みません)。資金と各兵士の6つの能力値をその場で変更します。地上任務中ではなく、ジオスケープで作ったセーブを編集してください。先にゲームを閉じてください。
+
+Game date
+= ゲーム内日付
+
+Reflexes
+= 反応
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= ゲーム画面: 資金と各兵士の6つの能力値(TU、体力、筋力、命中、反応、勇気)をその場で変更。2014年のゲームのみで、Xenonauts 2 は対象外。公開セーブで確認済み、ゲーム内では未確認
