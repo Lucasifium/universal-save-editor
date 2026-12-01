@@ -35691,3 +35691,96 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games の <セーブ>.csav。ルークのレベル、経験値、スキルポイント、セーブに既にある仲間のスキルポイント、ルークが持つ通貨とクラフト素材、セーブ一覧に表示されるレベル（レベルと一緒に変更してください）。数値とスイッチはその場で編集され、テキストと ID は読み取り専用で、それ以外はツリーにあります。クラウドセーブ（EA アプリ、Steam）が古いファイルを戻すことがあります。先にゲームを終了してください。
+
+Bellara
+= Bellara
+
+Companion skill points
+= 仲間のスキルポイント
+
+Currencies and materials
+= 通貨と素材
+
+Davrin
+= ダヴリン
+
+Emmrich
+= エムリック
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。公開セーブで確認済み、ゲーム内では未確認
+
+Harding
+= ハーディング
+
+Level shown in the save list
+= セーブ一覧に表示されるレベル
+
+Lucanis
+= ルカニス
+
+Neve
+= ネーヴ
+
+Rook
+= ルーク
+
+Taash
+= ターシュ
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターのマークスとシグス、遺物の数。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
+
+Murks
+= マークス
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> の NR0000.sl2。セーブ内の各キャラクターのマークスとシグス。遺物の数が表示されます。編集した数値やアイテムでオンラインプレイするとアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶセーブだけを編集し、その後もオフラインで遊んでください。遺物、器などセーブの残りはそのままです。先にゲームを終了してください。
+
+Sigs
+= シグス
+
+# Phantom Blade Zero
+Dust
+= ダスト
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= ゲーム画面: ファイル内の各セーブのダスト、残り日数、スピリットシャドウ。暗号化されたスロットを開いて再び封印します。Oodle で圧縮されたスロットにはゲームがインストールするコピーが必要です。公開セーブで確認済み、ゲーム内では未確認
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam ライブラリ>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID> の PBZSaveGame.sav。ファイル内の各セーブ（オートセーブと手動セーブ）のダスト、残り日数、スピリットシャドウ。ゲームはほとんどのセーブを Oodle で圧縮します。エディターはゲームがこのコンピューターにインストールしたコピーを自動で見つけて使います。武器、アイテムなどはツリーに残ります。Steam クラウドが古いファイルを戻すことがあります。先にゲームを終了してください。
+
+Remaining days
+= 残り日数
+
+Spirit Shadow
+= スピリットシャドウ
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames の <ヒーロー>_Data_Player.sav（早期アクセスのセーブ。今後のゲーム更新で構造が変わる可能性があります）。レベル、レベルの進行度、獲得した属性ポイントと使用した属性ポイント、所持しているゴールドと夜の残り火。まだ 0 の属性はセーブになく、ここでは上げられません。未使用ポイントは獲得ポイントから使用ポイントを引いた数です。保存後、同じフォルダーの Saving.sav を削除してください。そうしないとゲームが代わりに .bak コピーを読み込むことがあります（ゲームは新しい Saving.sav を書きます）。スキルポイントはヒーローの _Data_PlayerLocal.sav にあります。先にゲームを終了してください。
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames の <ヒーロー>_Data_PlayerLocal.sav（早期アクセスのセーブ。今後のゲーム更新で構造が変わる可能性があります）。まだ使っていないスキルポイント。各マスタリーとスキルに振ったポイントはツリーにあります。ヒーローが 1 つも持っていない種類のポイントはセーブになく、ここでは上げられません。保存後、同じフォルダーの Saving.sav を削除してください。そうしないとゲームが代わりに .bak コピーを読み込むことがあります。レベルと属性はヒーローの _Data_Player.sav にあります。先にゲームを終了してください。
+
+Active skill points
+= アクティブスキルポイント
+
+Attribute points earned
+= 獲得した属性ポイント
+
+Attribute points spent
+= 使用した属性ポイント
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= ゲーム画面: レベル、レベルの進行度、属性ポイント、所持しているゴールドと夜の残り火（_Data_Player.sav）、使えるスキルポイント（_Data_PlayerLocal.sav）。早期アクセスのセーブです。保存後に Saving.sav を削除してください。公開セーブで確認済み、ゲーム内では未確認
+
+Level progress
+= レベルの進行度
+
+Points to spend
+= 使えるポイント

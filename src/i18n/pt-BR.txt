@@ -35580,3 +35580,96 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Tela do jogo: para cada slot as vidas, fragmentos de estrela, moedas, mortes, as Lumas famintas, os portões das Power Stars, e cada Power Star e medalha cometa por mundo. Abre um GameData.bin descriptografado do Wii; com uma nova Power Star o mapa-múndi é marcado como desbloqueado e a verificação do arquivo é recalculada. Verificado em um save público, ainda não testado no jogo
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <save>.csav de Documents\BioWare\Dragon Age The Veilguard\save games. Nível, experiência e pontos de habilidade de Rook e os pontos de habilidade dos companheiros quando o save já os contém, as moedas e materiais de criação de Rook, e o nível mostrado na lista de saves (mude-o junto com o nível). Números e chaves são editados no lugar; textos e ids ficam somente leitura, e todo o resto está na Árvore. Saves na nuvem (app EA, Steam) podem trazer o arquivo antigo de volta. Feche o jogo antes.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Pontos de habilidade dos companheiros
+
+Currencies and materials
+= Moedas e materiais
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Tela do jogo: nível, experiência e pontos de habilidade de Rook e os dos companheiros quando o save os contém, as moedas e materiais de criação, e o nível mostrado na lista de saves. O save compactado é aberto, editado no lugar e suas somas de verificação reescritas. Verificado em saves públicos, ainda não testado no jogo
+
+Harding
+= Harding
+
+Level shown in the save list
+= Nível mostrado na lista de saves
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Tela do jogo: Murks e Sigs de cada personagem, com o número de relíquias. O save criptografado é aberto e suas somas de verificação reescritas. Saves editados podem fazer a conta ser banida online (Easy Anti-Cheat): edite só para jogar offline. Verificado em um save público, ainda não testado no jogo
+
+Murks
+= Murks
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 de %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs de cada personagem do save; o número de relíquias é mostrado. Atributos ou itens editados podem fazer sua conta ser banida se você jogar online (Easy Anti-Cheat): edite só saves que você joga offline, e jogue offline depois. Relíquias, recipientes e o resto do save ficam como estão. Feche o jogo antes.
+
+Sigs
+= Sigs
+
+# Phantom Blade Zero
+Dust
+= Poeira
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Tela do jogo: poeira, dias restantes e Sombra Espiritual de cada save do arquivo. Os slots criptografados são abertos e selados de novo; os compactados com Oodle precisam da cópia que o jogo instala. Verificado em um save público, ainda não testado no jogo
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav de <biblioteca Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<ID Steam>. Poeira, dias restantes e Sombra Espiritual de cada save do arquivo (saves automáticos e manuais). O jogo compacta a maioria dos saves com Oodle: o editor usa a cópia que o jogo instala neste computador, encontrada automaticamente. Armas, itens e o resto ficam na Árvore. O Steam Cloud pode trazer o arquivo antigo de volta. Feche o jogo antes.
+
+Remaining days
+= Dias restantes
+
+Spirit Shadow
+= Sombra Espiritual
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <herói>_Data_Player.sav de %LOCALAPPDATA%\TQ2\Saved\SaveGames (saves do Acesso Antecipado; uma atualização futura do jogo pode mudar a estrutura). Nível, progresso do nível, os pontos de atributo ganhos e gastos, e o ouro e as Brasas da Noite carregados. Um atributo ainda em 0 não está no save e não pode ser aumentado aqui. Os pontos não gastos são os ganhos menos os gastos. Depois de salvar, apague o Saving.sav na mesma pasta, ou o jogo pode carregar a cópia .bak no lugar (ele grava um novo Saving.sav). Os pontos de habilidade estão no _Data_PlayerLocal.sav do herói. Feche o jogo antes.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <herói>_Data_PlayerLocal.sav de %LOCALAPPDATA%\TQ2\Saved\SaveGames (saves do Acesso Antecipado; uma atualização futura do jogo pode mudar a estrutura). Os pontos de habilidade ainda por gastar; os pontos colocados em cada maestria e habilidade estão na Árvore. Um tipo de ponto que o herói não tem nenhum não está no save e não pode ser aumentado aqui. Depois de salvar, apague o Saving.sav na mesma pasta, ou o jogo pode carregar a cópia .bak no lugar. Nível e atributos estão no _Data_Player.sav do herói. Feche o jogo antes.
+
+Active skill points
+= Pontos de habilidade ativa
+
+Attribute points earned
+= Pontos de atributo ganhos
+
+Attribute points spent
+= Pontos de atributo gastos
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Telas do jogo: nível, progresso do nível, pontos de atributo e o ouro e as Brasas da Noite carregados (_Data_Player.sav), e os pontos de habilidade a gastar (_Data_PlayerLocal.sav). Saves do Acesso Antecipado; apague o Saving.sav depois de salvar. Verificado em saves públicos, ainda não testado no jogo
+
+Level progress
+= Progresso do nível
+
+Points to spend
+= Pontos a gastar

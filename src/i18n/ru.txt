@@ -35614,3 +35614,96 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Экран игры: для каждого слота жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам. Открывает расшифрованный GameData.bin от Wii; с новой Силовой звездой карта мира отмечается как открытая, а контрольная сумма файла пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <сохранение>.csav из Documents\BioWare\Dragon Age The Veilguard\save games. Уровень, опыт и очки навыков Рука и очки навыков спутников, если они уже есть в сохранении, валюты и материалы для крафта Рука, а также уровень в списке сохранений (меняйте его вместе с уровнем). Числа и переключатели меняются на месте; текст и идентификаторы только для чтения, всё остальное — в Дереве. Облачные сохранения (приложение EA, Steam) могут вернуть старый файл. Сначала закройте игру.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Очки навыков спутников
+
+Currencies and materials
+= Валюты и материалы
+
+Davrin
+= Даврин
+
+Emmrich
+= Эммрих
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Harding
+= Хардинг
+
+Level shown in the save list
+= Уровень в списке сохранений
+
+Lucanis
+= Луканис
+
+Neve
+= Нив
+
+Rook
+= Рук
+
+Taash
+= Тааш
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Экран игры: мурки и сиги каждого персонажа и число реликвий. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Murks
+= Мурки
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа в сохранении; показывается число реликвий. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Реликвии, сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
+
+Sigs
+= Сиги
+
+# Phantom Blade Zero
+Dust
+= Пыль
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Экран игры: пыль, оставшиеся дни и Тень духа каждого сохранения в файле. Зашифрованные слоты открываются и запечатываются снова; для слотов, сжатых Oodle, нужна копия, которую устанавливает игра. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav из <библиотека Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID>. Пыль, оставшиеся дни и Тень духа каждого сохранения в файле (автосохранения и ручные). Игра сжимает большинство сохранений с помощью Oodle: редактор использует копию, которую игра устанавливает на этот компьютер, и находит её сам. Оружие, предметы и остальное остаются в Дереве. Steam Cloud может вернуть старый файл. Сначала закройте игру.
+
+Remaining days
+= Осталось дней
+
+Spirit Shadow
+= Тень духа
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <герой>_Data_Player.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Уровень, прогресс уровня, заработанные и потраченные очки характеристик, а также золото и Угли ночи при себе. Характеристики, которая всё ещё равна 0, нет в сохранении, и здесь её не поднять. Свободные очки — это заработанные минус потраченные. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak (она пишет новый Saving.sav). Очки навыков находятся в файле _Data_PlayerLocal.sav героя. Сначала закройте игру.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <герой>_Data_PlayerLocal.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Ещё не потраченные очки навыков; очки, вложенные в каждое мастерство и навык, находятся в Дереве. Вида очков, которых у героя нет совсем, нет в сохранении, и здесь его не поднять. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak. Уровень и характеристики находятся в файле _Data_Player.sav героя. Сначала закройте игру.
+
+Active skill points
+= Очки активных навыков
+
+Attribute points earned
+= Заработанные очки характеристик
+
+Attribute points spent
+= Потраченные очки характеристик
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Экраны игры: уровень, прогресс уровня, очки характеристик, золото и Угли ночи при себе (_Data_Player.sav) и очки навыков к распределению (_Data_PlayerLocal.sav). Сохранения раннего доступа; после сохранения удалите Saving.sav. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Level progress
+= Прогресс уровня
+
+Points to spend
+= Очки к распределению

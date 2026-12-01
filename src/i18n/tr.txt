@@ -35614,3 +35614,96 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Wii'nin çözülmüş GameData.bin dosyasını açar; yeni bir Güç Yıldızıyla dünya haritası açık işaretlenir ve dosyanın sağlaması yeniden hesaplanır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games içindeki <kayıt>.csav. Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta zaten bulunan yoldaşların yetenek puanları, Rook'un sahip olduğu para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye (seviyeyle birlikte değiştirin). Sayılar ve anahtarlar yerinde düzenlenir; metinler ve kimlikler salt okunurdur, geri kalan her şey Ağaç'tadır. Bulut kayıtları (EA uygulaması, Steam) eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Yoldaş yetenek puanları
+
+Currencies and materials
+= Para birimleri ve malzemeler
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Harding
+= Harding
+
+Level shown in the save list
+= Kayıt listesinde gösterilen seviye
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her karakterin Murk ve Sig miktarı ile kalıntı sayısı. Şifreli kayıt açılır ve sağlama toplamları yeniden yazılır. Düzenlenmiş kayıtlar çevrim içi hesabın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oyun için düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Murks
+= Murk
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> içindeki NR0000.sl2. Kayıttaki her karakterin Murk ve Sig miktarı; kalıntı sayısı gösterilir. Düzenlenmiş değerler veya eşyalar çevrim içi oynarsanız hesabınızın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oynadığınız kayıtları düzenleyin ve sonrasında da çevrim dışı oynayın. Kalıntılar, kaplar ve kaydın geri kalanı olduğu gibi kalır. Önce oyunu kapatın.
+
+Sigs
+= Sig
+
+# Phantom Blade Zero
+Dust
+= Toz
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Oyun ekranı: dosyadaki her kaydın tozu, kalan günleri ve Ruh Gölgesi. Şifreli yuvalar açılır ve yeniden mühürlenir; Oodle ile paketlenmiş yuvalar oyunun kurduğu kopyaya ihtiyaç duyar. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam kütüphanesi>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID> içindeki PBZSaveGame.sav. Dosyadaki her kaydın (otomatik ve elle kayıtlar) tozu, kalan günleri ve Ruh Gölgesi. Oyun çoğu kaydı Oodle ile paketler: düzenleyici, oyunun bu bilgisayara kurduğu kopyayı kendiliğinden bulup kullanır. Silahlar, eşyalar ve geri kalanı Ağaç'ta kalır. Steam Cloud eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Remaining days
+= Kalan günler
+
+Spirit Shadow
+= Ruh Gölgesi
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_Player.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Seviye, seviye ilerlemesi, kazanılan ve harcanan nitelik puanları ile taşınan altın ve Gecenin Közleri. Hâlâ 0 olan bir nitelik kayıtta yoktur ve burada yükseltilemez. Harcanmamış puanlar, kazanılanlardan harcananlar çıkarılarak bulunur. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir (yeni bir Saving.sav yazar). Yetenek puanları kahramanın _Data_PlayerLocal.sav dosyasındadır. Önce oyunu kapatın.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_PlayerLocal.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Henüz harcanmamış yetenek puanları; her ustalığa ve yeteneğe verilen puanlar Ağaç'tadır. Kahramanın hiç sahip olmadığı bir puan türü kayıtta yoktur ve burada yükseltilemez. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir. Seviye ve nitelikler kahramanın _Data_Player.sav dosyasındadır. Önce oyunu kapatın.
+
+Active skill points
+= Aktif yetenek puanları
+
+Attribute points earned
+= Kazanılan nitelik puanları
+
+Attribute points spent
+= Harcanan nitelik puanları
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Oyun ekranları: seviye, seviye ilerlemesi, nitelik puanları ile taşınan altın ve Gecenin Közleri (_Data_Player.sav) ve harcanacak yetenek puanları (_Data_PlayerLocal.sav). Erken Erişim kayıtları; kaydettikten sonra Saving.sav dosyasını silin. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Level progress
+= Seviye ilerlemesi
+
+Points to spend
+= Harcanacak puanlar

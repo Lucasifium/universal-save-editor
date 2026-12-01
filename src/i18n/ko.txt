@@ -35614,3 +35614,96 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = 게임 화면: 슬롯별 목숨, 스타 조각, 코인, 사망 횟수, 배고픈 치코, 파워 스타 문, 월드별 파워 스타와 코멧 메달. Wii의 복호화된 GameData.bin을 열며, 새 파워 스타를 넣으면 월드맵이 해금된 것으로 표시되고 파일의 검사값을 다시 계산합니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games의 <세이브>.csav입니다. 루크의 레벨, 경험치, 스킬 포인트와 세이브에 이미 있는 동료의 스킬 포인트, 루크가 가진 화폐와 제작 재료, 세이브 목록에 표시되는 레벨(레벨과 함께 바꾸세요)을 편집합니다. 숫자와 스위치는 제자리에서 편집되고 텍스트와 ID는 읽기 전용이며 나머지는 트리에 있습니다. 클라우드 세이브(EA 앱, Steam)가 이전 파일을 되돌릴 수 있습니다. 먼저 게임을 종료하세요.
+
+Bellara
+= Bellara
+
+Companion skill points
+= 동료 스킬 포인트
+
+Currencies and materials
+= 화폐와 재료
+
+Davrin
+= 다브린
+
+Emmrich
+= 엠릭
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= 게임 화면: 루크의 레벨, 경험치, 스킬 포인트와 세이브에 있는 동료의 스킬 포인트, 화폐와 제작 재료, 세이브 목록에 표시되는 레벨. 압축된 세이브를 열어 제자리에서 편집하고 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Harding
+= 하딩
+
+Level shown in the save list
+= 세이브 목록에 표시되는 레벨
+
+Lucanis
+= 루카니스
+
+Neve
+= 네브
+
+Rook
+= 루크
+
+Taash
+= 타쉬
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 게임 화면: 모든 캐릭터의 머크와 시그, 유물 개수. 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Murks
+= 머크
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID>의 NR0000.sl2입니다. 세이브 안 모든 캐릭터의 머크와 시그를 편집하며 유물 개수가 표시됩니다. 수정한 능력치나 아이템으로 온라인에서 플레이하면 계정이 정지될 수 있습니다(Easy Anti-Cheat). 오프라인으로 플레이하는 세이브만 편집하고 이후에도 오프라인으로 플레이하세요. 유물, 그릇 등 세이브의 나머지는 그대로 유지됩니다. 먼저 게임을 종료하세요.
+
+Sigs
+= 시그
+
+# Phantom Blade Zero
+Dust
+= 먼지
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= 게임 화면: 파일 안 모든 세이브의 먼지, 남은 일수, 영혼 그림자. 암호화된 슬롯을 열고 다시 봉인합니다. Oodle로 압축된 슬롯에는 게임이 설치하는 사본이 필요합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam 라이브러리>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID>의 PBZSaveGame.sav입니다. 파일 안 모든 세이브(자동 저장과 수동 저장)의 먼지, 남은 일수, 영혼 그림자를 편집합니다. 게임은 대부분의 세이브를 Oodle로 압축합니다. 편집기는 게임이 이 컴퓨터에 설치한 사본을 자동으로 찾아 사용합니다. 무기, 아이템 등은 트리에 남아 있습니다. Steam 클라우드가 이전 파일을 되돌릴 수 있습니다. 먼저 게임을 종료하세요.
+
+Remaining days
+= 남은 일수
+
+Spirit Shadow
+= 영혼 그림자
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames의 <영웅>_Data_Player.sav입니다(앞서 해보기 세이브이며, 이후 게임 업데이트로 구조가 바뀔 수 있습니다). 레벨, 레벨 진행도, 얻은 속성 포인트와 사용한 속성 포인트, 가지고 있는 골드와 밤의 잉걸불을 편집합니다. 아직 0인 속성은 세이브에 없어 여기서 올릴 수 없습니다. 남은 포인트는 얻은 포인트에서 사용한 포인트를 뺀 값입니다. 저장한 뒤 같은 폴더의 Saving.sav를 삭제하세요. 그러지 않으면 게임이 대신 .bak 사본을 불러올 수 있습니다(게임이 새 Saving.sav를 씁니다). 스킬 포인트는 영웅의 _Data_PlayerLocal.sav에 있습니다. 먼저 게임을 종료하세요.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames의 <영웅>_Data_PlayerLocal.sav입니다(앞서 해보기 세이브이며, 이후 게임 업데이트로 구조가 바뀔 수 있습니다). 아직 사용하지 않은 스킬 포인트를 편집합니다. 각 마스터리와 스킬에 넣은 포인트는 트리에 있습니다. 영웅이 하나도 갖고 있지 않은 종류의 포인트는 세이브에 없어 여기서 올릴 수 없습니다. 저장한 뒤 같은 폴더의 Saving.sav를 삭제하세요. 그러지 않으면 게임이 대신 .bak 사본을 불러올 수 있습니다. 레벨과 속성은 영웅의 _Data_Player.sav에 있습니다. 먼저 게임을 종료하세요.
+
+Active skill points
+= 액티브 스킬 포인트
+
+Attribute points earned
+= 얻은 속성 포인트
+
+Attribute points spent
+= 사용한 속성 포인트
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= 게임 화면: 레벨, 레벨 진행도, 속성 포인트, 가지고 있는 골드와 밤의 잉걸불(_Data_Player.sav), 사용할 스킬 포인트(_Data_PlayerLocal.sav). 앞서 해보기 세이브이며 저장한 뒤 Saving.sav를 삭제하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Level progress
+= 레벨 진행도
+
+Points to spend
+= 사용할 포인트
