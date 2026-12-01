@@ -172,6 +172,7 @@ pub mod luabins;
 pub mod essentials;
 pub mod marshal;
 pub mod msgpack;
+pub mod nightreign;
 pub mod ninesols;
 pub mod mhw;
 pub mod sdtd;
@@ -417,6 +418,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if veilguard::looks(d) {
         if let Ok(t) = veilguard::parse(d) {
+            return Some(t);
+        }
+    }
+    if nightreign::looks(d) {
+        if let Ok(t) = nightreign::parse(d) {
             return Some(t);
         }
     }

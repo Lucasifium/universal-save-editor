@@ -33411,3 +33411,16 @@ Rook
 
 Taash
 = 塔什
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 遊戲介面：每個角色的暗痕和印記，以及遺物數量。加密的存檔會被開啟並重寫校驗和。修改過的存檔在連線時可能導致帳號被封禁（Easy Anti-Cheat）：只為離線遊玩而修改。已在公開存檔上檢查，尚未在遊戲中試過
+
+Murks
+= 暗痕
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。存檔中每個角色的暗痕和印記；會顯示遺物數量。如果連線遊玩，修改過的數值或物品可能導致帳號被封禁（Easy Anti-Cheat）：只修改離線遊玩的存檔，並在之後繼續離線遊玩。遺物、器皿和存檔的其餘部分保持不變。請先關閉遊戲。
+
+Sigs
+= 印記

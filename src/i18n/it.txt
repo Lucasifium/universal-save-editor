@@ -33360,3 +33360,16 @@ Rook
 
 Taash
 = Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Schermata del gioco: Murks e Sigs di ogni personaggio, con il numero di reliquie. Il salvataggio cifrato viene aperto e i suoi checksum riscritti. I salvataggi modificati possono far bannare un account online (Easy Anti-Cheat): modifica solo per giocare offline. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Murks
+= Murks
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 da %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs di ogni personaggio nel salvataggio; viene mostrato il numero di reliquie. Statistiche o oggetti modificati possono far bannare l'account se giochi online (Easy Anti-Cheat): modifica solo salvataggi che giochi offline, e gioca offline anche dopo. Reliquie, ricettacoli e il resto del salvataggio restano come sono. Chiudi prima il gioco.
+
+Sigs
+= Sigs

@@ -140,6 +140,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Dynasty Warriors 8: Xtreme Legends Complete Edition", "action"),
     ("Eiyuden Chronicle: Hundred Heroes", "rpg"),
     ("Elden Ring", "rpg"),
+    ("Elden Ring Nightreign", "rpg"),
     ("ENDER LILIES: Quietus of the Knights", "soulslike"),
     ("Enderal: Forgotten Stories (Special Edition)", "rpg"),
     ("Enter the Gungeon", "roguelike"),
