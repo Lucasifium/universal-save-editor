@@ -179,7 +179,11 @@ impl App {
                             show_game = Some(Some(r.game));
                         }
                         ui.with_layout(egui::Layout::left_to_right(egui::Align::Center), |ui| {
-                            let link = ui.link(RichText::new(&r.name).strong()).on_hover_text(r.newest.path.display().to_string());
+                            // A link that truncates, so a long name on a phone stops short of the button.
+                            let color = ui.visuals().hyperlink_color;
+                            let link = ui.add(egui::Label::new(RichText::new(&r.name).strong().color(color)).truncate().sense(egui::Sense::click()));
+                            let link = if link.hovered() { link.on_hover_cursor(egui::CursorIcon::PointingHand) } else { link };
+                            let link = link.on_hover_text(r.newest.path.display().to_string());
                             if link.clicked() {
                                 open = Some(r.newest.path.clone());
                                 opened_game = Some(r.game);
