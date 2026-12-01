@@ -27487,8 +27487,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Écran de jeu pour JC Denton : crédits, points de compétence, énergie bioélectrique, santé par partie du corps, munitions, nombre de trousses de soin et d'autres objets, niveaux de compétences et d'augmentations (les valeurs que le jeu a omises ne peuvent pas être définies). Les modifications n'ont pas encore été essayées dans le jeu
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Écran de jeu pour les personnages sauvegardés avec les versions de profil 33 à 37 : santé, endurance, compétences, piles d'objets (l'or est Coins), qualité et durabilité, avec le SHA-512 réécrit, et un bouton Matériaux d'artisanat au maximum qui remplit au maximum de leur pile le bois, la pierre, les minerais, les métaux, les peaux et les autres matériaux ordinaires que vous portez, en laissant intacts les butins de boss, les objets d'invocation et les fragments de clé ; les personnages plus récents s'ouvrent en lecture seule. Pas encore essayé dans le jeu
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= プロフィールバージョン 33～47（現行のゲームバージョンを含む）で保存されたキャラクター用のゲーム画面。体力、スタミナ、スキル、アイテムのスタック（ゴールドは Coins）、品質と耐久度を編集でき、SHA-512 は書き直されます。「クラフト素材を最大に」ボタンは、所持している木材、石、鉱石、金属、毛皮などの通常素材をスタック上限まで増やし、ボスのドロップ、召喚アイテム、鍵の欠片はそのままにします。構造を認識できないキャラクターは読み取り専用で開きます。ゲーム内ではまだ試していません
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Écran de jeu pour le fichier du jardin des Chao : le niveau et les points de chaque stat (nage, vol, course, force, endurance, chance, intelligence) de chaque Chao ; la somme de contrôle du jardin est réécrite. La sauvegarde principale (anneaux, emblèmes) n'est pas encore modifiable. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -36140,3 +36140,134 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = ゲーム画面: フランチャイズファイル内の全選手の能力値、年齢、プロ年数、背番号、身長、体重をポジショングループ別に表示（総合は表示のみ、ゲームが計算します）。ファイルはゲームと同じ方法で展開・再圧縮されます。契約、チーム、資金は読み込みません。公開されているフランチャイズファイルで確認済み、ゲーム内ではまだ未確認
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= 先にゲームを終了してください。圧縮されたセーブは自動的に展開され、再び圧縮されます。アイテムの品質とレシピは変更されません。
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza の GameData<n>\data.dat（2019 年のオリジナル版。Ryza 2 と 3 は別項目です）。コール。セーブスロットのプレビューも一緒に更新します。アイテムの品質とレシピは変更しません。先にゲームを終了してください。
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面（2019 年のオリジナル版）：コール。圧縮されチェックサム付きのセーブを開いて書き戻し、ロード画面のプレビューも一緒に更新します。アイテムの品質とレシピは変更しません。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza 2 の GameData<n>\data.dat と AutoSave\data.dat（2020 年のオリジナル版）。コール。セーブスロットのプレビューも一緒に更新します。アイテムの品質、レシピ、錬金ツリーは変更しません。先にゲームを終了してください。
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= ゲーム画面（2020 年のオリジナル版）：コール。圧縮されチェックサム付きのセーブを開いて書き戻し、ロード画面のプレビューも一緒に更新します。アイテムの品質、レシピ、錬金ツリーは変更しません。公開オートセーブで確認済みで、ゲーム内ではまだ試していません
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TPメダル
+
+Ki
+= 気
+
+Basic attack
+= 基本攻撃
+
+Strike supers
+= 打撃技
+
+Ki blast supers
+= 気弾技
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= 先にゲームを終了し、オフラインでのみ編集してください。オンラインモードはアカウントを確認します。暗号化とヘッダーの合計値は自動的にやり直されます。
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= Steam\userdata\<id>\454650\remote\DBXV2 の DBXV2.sav（バージョン 1.0 の暗号化セーブ。以降のバージョンも同じオフセットを使います）。ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化とヘッダーの合計値は自動的にやり直されます。編集はオフラインでのみ行ってください。オンラインモードはアカウントを確認します。先にゲームを終了してください。
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= ゲーム画面：ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化されたセーブを開き、ヘッダーの合計値と MD5 とともに再び暗号化します。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインモードはアカウントを確認するため、編集はオフラインでのみ行ってください
+
+# Disgaea PC
+HIT
+= 命中
+
+RES
+= 抵抗
+
+HP now
+= 現在のHP
+
+SP now
+= 現在のSP
+
+Close the game first. The packed save is opened and packed again for you.
+= 先にゲームを終了してください。圧縮されたセーブは自動的に展開され、再び圧縮されます。
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC の SAVE<n>.DAT。各キャラクターのレベル、経験値、現在の HP と SP、キャラクター画面に表示される 8 つの能力値（装備込み）、マナ。セーブはゲーム自身の符号で再圧縮されるため、ファイルサイズが変わることがあります。先にゲームを終了してください。
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= ゲーム画面：各キャラクターのレベル、経験値、現在の HP と SP、8 つの能力値、マナ。セーブ独自の圧縮は展開され、再び圧縮されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= 先にゲームを終了してください。セーブの隣の .savslot ファイルに記録された MD5 は自動的に書き直されます。
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= ゲーム画面：クレジットと、各パーティメンバーのレベル、経験値、HP、SP。セーブの隣の .savslot 内の MD5 も合わせて更新されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= Documents\Neptunia ReBirth1 の dataNNNN.sav と、その隣の dataNNNN.savslot。クレジットと、各パーティメンバーのレベル、経験値、HP、SP。.savslot に記録された MD5 は自動的に書き直されます。先にゲームを終了してください。
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= ゲーム画面：ルクと、各パーティメンバーのレベルおよび総経験値。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Lucre
+= ルク
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav（ADAT.sav と DAT.sav はオートセーブと設定）
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。
+
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= アルカナ
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= カードのランクは0〜3です（ランクIIIを超えると、ゲームはセーブデータを不正改造済みとして記録します）。セーブデータにすでにあるカードだけが表示されます。
+
+Chambers cleared
+= クリアした部屋
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= それぞれの形見を装備してクリアした部屋の数。ゲームはこの数からランクを求めます。
+
+Fish caught
+= 釣った魚
+
+Gift points with each character; the game works the relationship rank out from them.
+= 各キャラクターへのギフトポイント。ゲームはこの値から関係ランクを求めます。
+
+Highest rank
+= 最高ランク
+
+Keepsake
+= 形見
+
+Keepsakes
+= 形見
+
+Received
+= 入手済み
+
+Relationships
+= 関係
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 値がゲーム自身の上限を超えると、ゲームはセーブデータを恒久的に不正改造済みとして記録します。そのため、これらの欄はゲームが確認する上限で止まります。
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 誓いのランクは0から各誓いの最高ランクまでです。セーブデータにすでにある誓いだけが表示されます。
+
+Vows
+= 誓い
+

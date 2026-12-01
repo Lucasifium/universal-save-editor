@@ -27460,8 +27460,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton 的游戏界面：credits、技能点、生物电能量、各身体部位的生命值、弹药、医疗包及其他物品数量、技能和增强等级（游戏中未记录的数值无法设置）。编辑尚未在游戏中测试
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= 以个人资料版本 33 至 37 保存的角色的游戏界面：生命值、耐力、技能、物品堆叠（金币即 Coins）、品质和耐久度，会重新写入 SHA-512，并带有“制作材料拉满”按钮，可将你携带的木材、石头、矿石、金属、兽皮及其他普通材料补满至堆叠上限，Boss 掉落物、召唤物品和钥匙碎片则不受影响；更新的角色以只读方式打开。尚未在游戏中测试
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= 以个人资料版本 33 至 47（包括当前游戏版本） 保存的角色的游戏界面：生命值、耐力、技能、物品堆叠（金币即 Coins）、品质和耐久度，会重新写入 SHA-512，并带有“制作材料拉满”按钮，可将你携带的木材、石头、矿石、金属、兽皮及其他普通材料补满至堆叠上限，Boss 掉落物、召唤物品和钥匙碎片则不受影响；结构无法识别的角色以只读方式打开。尚未在游戏中测试
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao 花园文件的游戏界面：每只 Chao 的等级和各项属性（游泳、飞行、跑步、力量、体力、幸运、智力）的点数；花园的校验和会重新写入。主存档（rings、emblems）暂不支持编辑。已在公开存档上检查，尚未在游戏中测试
@@ -36113,3 +36113,134 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = 游戏界面：经营模式文件中每名球员的能力值、年龄、职业年数、球衣号码、身高和体重，按位置分组（总评只作显示，由游戏计算）。文件按游戏的写法解压并重新压缩。不读取合同、球队和资金。已用公开的经营模式文件核对，尚未在游戏中试过
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= 请先关闭游戏。压缩的存档会自动解开并重新压缩；物品品质和配方保持不变。
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= 位于 Documents\KoeiTecmo\Atelier Ryza 的 GameData<n>\data.dat（2019 年原版游戏；Ryza 2 和 3 有各自的条目）。Cole，存档栏位的预览会同步更新。物品品质和配方保持不变。请先关闭游戏。
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= 游戏界面（2019 年原版）：Cole。带校验的压缩存档会被打开并写回，读取菜单中的预览同步更新；物品品质和配方保持不变。已在公开存档上检查，尚未在游戏中测试
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= 位于 Documents\KoeiTecmo\Atelier Ryza 2 的 GameData<n>\data.dat 和 AutoSave\data.dat（2020 年原版游戏）。Cole，存档栏位的预览会同步更新。物品品质、配方和炼金树保持不变。请先关闭游戏。
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= 游戏界面（2020 年原版）：Cole。带校验的压缩存档会被打开并写回，读取菜单中的预览同步更新；物品品质、配方和炼金树保持不变。已在公开自动存档上检查，尚未在游戏中测试
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TP 奖章
+
+Ki
+= 气
+
+Basic attack
+= 基础攻击
+
+Strike supers
+= 打击必杀技
+
+Ki blast supers
+= 气功波必杀技
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= 请先关闭游戏，并且只在离线状态下编辑：在线模式会检查你的账号。加密和文件头校验和会自动重新生成。
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= 位于 Steam\userdata\<id>\454650\remote\DBXV2 的 DBXV2.sav（1.0 版的加密存档；之后的版本使用相同偏移）。Zeni、TP 奖章，以及每个自创角色的等级、经验、属性点和六项属性。加密和文件头校验和会自动重新生成。只在离线状态下编辑：在线模式会检查你的账号。请先关闭游戏。
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= 游戏界面：Zeni、TP 奖章，以及每个自创角色的等级、经验、属性点和六项属性。加密存档会被打开，并连同文件头校验和与 MD5 重新加密。已在公开存档上检查，尚未在游戏中测试。在线模式会检查你的账号，请只在离线状态下编辑
+
+# Disgaea PC
+HIT
+= 命中
+
+RES
+= 抗性
+
+HP now
+= 当前 HP
+
+SP now
+= 当前 SP
+
+Close the game first. The packed save is opened and packed again for you.
+= 请先关闭游戏。压缩的存档会自动解开并重新压缩。
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= 位于 Documents\Disgaea PC 的 SAVE<n>.DAT。每个角色的等级、经验、当前 HP 和 SP、角色界面显示的八项能力值（含装备）以及魔那。存档会用游戏自己的编码重新压缩，所以文件大小可能改变。请先关闭游戏。
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= 游戏界面：每个角色的等级、经验、当前 HP 和 SP、八项能力值以及魔那。存档自带的压缩会被解开并重新压缩。已在公开存档上检查，尚未在游戏中测试
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= 请先关闭游戏。存档旁 .savslot 文件中的 MD5 会自动重新写入。
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= 游戏界面：点数（credits）以及每位队员的等级、经验、HP 和 SP。存档旁 .savslot 中的 MD5 会同步更新。已在公开存档上检查，尚未在游戏中测试
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= 位于 Documents\Neptunia ReBirth1 的 dataNNNN.sav 及其旁边的 dataNNNN.savslot。点数（credits）以及每位队员的等级、经验、HP 和 SP。.savslot 文件中的 MD5 会自动重新写入。请先关闭游戏。
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= 游戏界面：Lucre 以及每位队员的等级和总经验。已在公开存档上检查，尚未在游戏中测试
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav（ADAT.sav 和 DAT.sav 是自动存档和设置）
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= 位于 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位队员的等级和总经验。其他属性不会根据等级重新计算。请先关闭游戏。
+
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= 奥术卡牌
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= 卡牌阶级为 0 到 3（超过 III 阶，游戏会把存档标记为作弊）。只列出存档中已有的卡牌。
+
+Chambers cleared
+= 通关房间数
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= 装备各纪念品时通关的房间数；游戏据此计算其阶级。
+
+Fish caught
+= 已钓到的鱼
+
+Gift points with each character; the game works the relationship rank out from them.
+= 与每个角色的礼物点数；游戏据此计算关系阶级。
+
+Highest rank
+= 最高阶级
+
+Keepsake
+= 纪念品
+
+Keepsakes
+= 纪念品
+
+Received
+= 已获得
+
+Relationships
+= 关系
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 当数值超过游戏自身的上限时，游戏会永久把存档标记为作弊，因此这些输入框停在游戏检查的上限处。
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 誓约阶级为 0 到各誓约的最高阶级。只列出存档中已有的誓约。
+
+Vows
+= 誓约
+

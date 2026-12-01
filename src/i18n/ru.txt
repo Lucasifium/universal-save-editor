@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Экран игры для JC Denton: кредиты, очки навыков, биоэлектрическая энергия, здоровье по частям тела, боеприпасы, аптечки и количества прочих предметов, уровни навыков и аугментаций (значения, которые игра пропустила, задать нельзя). Правки в игре ещё не пробовались
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 37: здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; более новые персонажи открываются только для чтения. В игре ещё не пробовалось
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 47 (включая текущие версии игры): здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; персонаж с нераспознанной структурой открывается только для чтения. В игре ещё не пробовалось
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Экран игры для файла сада Chao: уровень и очки каждой характеристики (плавание, полёт, бег, сила, выносливость, удача, интеллект) у каждого Chao; контрольная сумма сада переписывается. Основное сохранение (кольца, эмблемы) пока не редактируется. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -36063,3 +36063,134 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = Экран игры: рейтинги, возраст, годы в лиге, игровой номер, рост и вес каждого игрока из файла франшизы, по группам позиций (общий рейтинг только показывается, его считает игра). Файл распаковывается и запаковывается так же, как его пишет игра. Контракты, команды и деньги не читаются. Проверено на публичных файлах франшизы, в игре ещё не проверялось
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Сначала закройте игру. Сжатое сохранение распаковывается и упаковывается обратно за вас; качество предметов и рецепты не затрагиваются.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat из Documents\KoeiTecmo\Atelier Ryza (оригинальная игра 2019 года; у Ryza 2 и 3 свои записи). Коул; превью слота сохранения обновляется вместе с ним. Качество предметов и рецепты не затрагиваются. Сначала закройте игру.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Экран игры (оригинальный выпуск 2019 года): Коул. Сжатое сохранение с контрольными суммами открывается и записывается обратно, превью в меню загрузки обновляется вместе с ним; качество предметов и рецепты не затрагиваются. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= GameData<n>\data.dat и AutoSave\data.dat из Documents\KoeiTecmo\Atelier Ryza 2 (оригинальная игра 2020 года). Коул; превью слота сохранения обновляется вместе с ним. Качество предметов, рецепты и дерево алхимии не затрагиваются. Сначала закройте игру.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Экран игры (оригинальный выпуск 2020 года): Коул. Сжатое сохранение с контрольными суммами открывается и записывается обратно, превью в меню загрузки обновляется вместе с ним; качество предметов, рецепты и дерево алхимии не затрагиваются. Проверено на публичном автосохранении, в игре ещё не пробовалось
+
+# Dragon Ball Xenoverse 2
+TP medals
+= Медали TP
+
+Ki
+= Ки
+
+Basic attack
+= Базовая атака
+
+Strike supers
+= Суперы ближнего боя
+
+Ki blast supers
+= Суперы с выстрелами ки
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Сначала закройте игру и редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Шифрование и суммы заголовка пересчитываются за вас.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= DBXV2.sav из Steam\userdata\<id>\454650\remote\DBXV2 (зашифрованное сохранение версии 1.0; более поздние версии используют те же смещения). Зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Шифрование и суммы заголовка пересчитываются за вас. Редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Сначала закройте игру.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Экран игры: зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Зашифрованное сохранение открывается и шифруется заново вместе с суммами заголовка и MD5. Проверено на публичном сохранении, в игре ещё не пробовалось. Онлайн-режимы проверяют ваш аккаунт, поэтому редактируйте только офлайн
+
+# Disgaea PC
+HIT
+= Меткость
+
+RES
+= Стойкость
+
+HP now
+= Текущее HP
+
+SP now
+= Текущее SP
+
+Close the game first. The packed save is opened and packed again for you.
+= Сначала закройте игру. Сжатое сохранение распаковывается и упаковывается обратно за вас.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= SAVE<n>.DAT из Documents\Disgaea PC. Уровень, опыт, текущие HP и SP каждого персонажа, восемь характеристик так, как их показывает экран персонажа (с учётом экипировки), и мана. Сохранение упаковывается заново собственными кодами игры, поэтому размер файла может измениться. Сначала закройте игру.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Экран игры: уровень, опыт, текущие HP и SP, восемь характеристик и мана каждого персонажа. Собственное сжатие сохранения распаковывается и применяется заново. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Сначала закройте игру. MD5 в файле .savslot рядом с сохранением записывается заново за вас.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Экран игры: кредиты, а также уровень, опыт, HP и SP каждого участника отряда. MD5 в .savslot рядом с сохранением обновляется. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= dataNNNN.sav из Documents\Neptunia ReBirth1 и dataNNNN.savslot рядом с ним. Кредиты, а также уровень, опыт, HP и SP каждого участника отряда. MD5 в файле .savslot записывается заново за вас. Сначала закройте игру.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Экран игры: Lucre, а также уровень и общий опыт каждого участника отряда. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav и DAT.sav — автосохранение и настройки)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, а также уровень и общий опыт каждого участника отряда. Остальные характеристики по уровню не пересчитываются. Сначала закройте игру.
+
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Аркана
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Ранги карт — от 0 до 3 (выше ранга III игра помечает сохранение как читерское). Показаны только карты, которые уже есть в сохранении.
+
+Chambers cleared
+= Пройдено залов
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Залы, пройденные с каждой надетой памятной вещью; игра вычисляет её ранг по этому числу.
+
+Fish caught
+= Пойманная рыба
+
+Gift points with each character; the game works the relationship rank out from them.
+= Очки подарков у каждого персонажа; игра вычисляет по ним ранг отношений.
+
+Highest rank
+= Максимальный ранг
+
+Keepsake
+= Памятная вещь
+
+Keepsakes
+= Памятные вещи
+
+Received
+= Получено
+
+Relationships
+= Отношения
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= Если значение выходит за собственный предел игры, она навсегда помечает сохранение как читерское, поэтому эти поля ограничены пределами, которые проверяет игра.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Ранги обетов — от 0 до наивысшего ранга каждого обета. Показаны только обеты, которые уже есть в сохранении.
+
+Vows
+= Обеты
+

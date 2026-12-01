@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Schermata del gioco per JC Denton: crediti, punti abilità, energia bioelettrica, salute per parte del corpo, munizioni, kit medici e altri conteggi di oggetti, livelli di abilità e potenziamenti (i valori omessi dal gioco non possono essere impostati). Le modifiche non sono ancora state provate nel gioco
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Schermata del gioco per i personaggi salvati con le versioni di profilo da 33 a 37: salute, resistenza, abilità, pile di oggetti (l'oro è Coins), qualità e durabilità, con lo SHA-512 riscritto, e un pulsante Materiali di creazione al massimo che porta legno, pietra, minerali, metalli, pelli e altri materiali semplici che trasporti alla dimensione della pila, lasciando invariati i drop dei boss, gli oggetti di evocazione e i frammenti di chiave; i personaggi più recenti si aprono in sola lettura. Non ancora provato nel gioco
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= Schermata del gioco per i personaggi salvati con le versioni di profilo da 33 a 47 (comprese le versioni attuali del gioco): salute, resistenza, abilità, pile di oggetti (l'oro è Coins), qualità e durabilità, con lo SHA-512 riscritto, e un pulsante Materiali di creazione al massimo che porta legno, pietra, minerali, metalli, pelli e altri materiali semplici che trasporti alla dimensione della pila, lasciando invariati i drop dei boss, gli oggetti di evocazione e i frammenti di chiave; un personaggio con una struttura non riconosciuta si apre in sola lettura. Non ancora provato nel gioco
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Schermata del gioco per il file del giardino dei Chao: il livello e i punti di ogni statistica (nuoto, volo, corsa, forza, resistenza, fortuna, intelligenza) di ogni Chao; il checksum del giardino viene riscritto. Il salvataggio principale (anelli, emblemi) non è ancora modificabile. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -36063,3 +36063,134 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = Schermata del gioco: valutazioni, età, anni da professionista, numero di maglia, altezza e peso di ogni giocatore di un file di franchigia, per gruppo di ruolo (il complessivo è solo mostrato, lo calcola il gioco). Il file viene decompresso e ricompresso come lo scrive il gioco. Contratti, squadre e denaro non vengono letti. Verificato su file di franchigia pubblici, non ancora provato nel gioco
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Chiudere prima il gioco. Il salvataggio compresso viene aperto e ricompresso per te; le qualità degli oggetti e le ricette non vengono toccate.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat da Documents\KoeiTecmo\Atelier Ryza (il gioco originale del 2019; Ryza 2 e 3 hanno voci proprie). Cole, con l'anteprima dello slot aggiornata insieme. Le qualità degli oggetti e le ricette restano invariate. Chiudere prima il gioco.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Schermata del gioco (versione originale del 2019): Cole. Il salvataggio compresso e con checksum viene aperto e riscritto con l'anteprima del menu di caricamento aggiornata insieme; le qualità degli oggetti e le ricette restano invariate. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= GameData<n>\data.dat e AutoSave\data.dat da Documents\KoeiTecmo\Atelier Ryza 2 (il gioco originale del 2020). Cole, con l'anteprima dello slot aggiornata insieme. Le qualità degli oggetti, le ricette e l'albero dell'alchimia restano invariati. Chiudere prima il gioco.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Schermata del gioco (versione originale del 2020): Cole. Il salvataggio compresso e con checksum viene aperto e riscritto con l'anteprima del menu di caricamento aggiornata insieme; le qualità degli oggetti, le ricette e l'albero dell'alchimia restano invariati. Verificato su un salvataggio automatico pubblico, non ancora provato nel gioco
+
+# Dragon Ball Xenoverse 2
+TP medals
+= Medaglie TP
+
+Ki
+= Ki
+
+Basic attack
+= Attacco base
+
+Strike supers
+= Super da colpo
+
+Ki blast supers
+= Super a sfera di ki
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Chiudere prima il gioco e modificare solo offline: le modalità online controllano il tuo account. La cifratura e le somme dell'intestazione vengono rifatte per te.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= DBXV2.sav da Steam\userdata\<id>\454650\remote\DBXV2 (il salvataggio cifrato della versione 1.0; le versioni successive usano gli stessi offset). Zeni, medaglie TP, e livello, esperienza, punti attributo e sei attributi di ogni personaggio personalizzato. La cifratura e le somme dell'intestazione vengono rifatte per te. Modificare solo offline: le modalità online controllano il tuo account. Chiudere prima il gioco.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Schermata del gioco: Zeni, medaglie TP, e livello, esperienza, punti attributo e sei attributi di ogni personaggio personalizzato. Il salvataggio cifrato viene aperto e cifrato di nuovo con le somme dell'intestazione e l'MD5. Verificato su un salvataggio pubblico, non ancora provato nel gioco. Le modalità online controllano il tuo account, quindi modifica solo offline
+
+# Disgaea PC
+HIT
+= PRE
+
+RES
+= RES
+
+HP now
+= PV attuali
+
+SP now
+= PM attuali
+
+Close the game first. The packed save is opened and packed again for you.
+= Chiudere prima il gioco. Il salvataggio compresso viene aperto e ricompresso per te.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= SAVE<n>.DAT in Documents\Disgaea PC. Livello, esperienza, PV e PM attuali di ogni personaggio, le otto statistiche come le mostra la schermata del personaggio (equipaggiamento incluso) e il mana. Il salvataggio viene ricompresso con i codici propri del gioco, quindi la dimensione del file può cambiare. Chiudere prima il gioco.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Schermata del gioco: livello, esperienza, PV e PM attuali, le otto statistiche e il mana di ogni personaggio. La compressione propria del salvataggio viene decompressa e ricompressa. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Chiudere prima il gioco. L'MD5 nel file .savslot accanto al salvataggio viene riscritto per te.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Schermata del gioco: i crediti e livello, esperienza, PV e PM di ogni membro del gruppo. L'MD5 nel .savslot accanto al salvataggio resta allineato. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= dataNNNN.sav in Documents\Neptunia ReBirth1, con il dataNNNN.savslot accanto. I crediti e livello, esperienza, PV e PM di ogni membro del gruppo. L'MD5 nel file .savslot viene riscritto per te. Chiudere prima il gioco.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Schermata del gioco: i Lucre e livello ed esperienza totale di ogni membro del gruppo. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav e DAT.sav sono il salvataggio automatico e le impostazioni)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav in %LOCALAPPDATA%\Mana\Saved\SaveGames. I Lucre e livello ed esperienza totale di ogni membro del gruppo. Le altre statistiche non vengono ricalcolate dal livello. Chiudere prima il gioco.
+
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Arcani
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= I ranghi delle carte vanno da 0 a 3 (il gioco segna il salvataggio come truccato oltre il rango III). Sono elencate solo le carte che il salvataggio ha già.
+
+Chambers cleared
+= Camere completate
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Camere completate con ciascun ricordo equipaggiato; il gioco ne ricava il rango da questo conteggio.
+
+Fish caught
+= Pesci pescati
+
+Gift points with each character; the game works the relationship rank out from them.
+= Punti regalo con ogni personaggio; il gioco ne ricava il rango della relazione.
+
+Highest rank
+= Rango massimo
+
+Keepsake
+= Ricordo
+
+Keepsakes
+= Ricordi
+
+Received
+= Ricevuto
+
+Relationships
+= Relazioni
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= Il gioco segna un salvataggio come truccato per sempre quando un valore supera il proprio limite, quindi queste caselle si fermano ai limiti che il gioco controlla.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= I ranghi dei voti vanno da 0 al rango massimo di ciascun voto. Sono elencati solo i voti che il salvataggio ha già.
+
+Vows
+= Voti
+

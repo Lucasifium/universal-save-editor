@@ -313,6 +313,8 @@ fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (infinity::tests::sample(), "BALDUR.gam"),
         (xcom2::tests::sample(), "save_1"),
         (valheim::tests::synthetic(37), "hero.fch"),
+        (valheim::tests::synthetic_packed(), "hero.fch"),
+        (luabins::tests::hades2_sample(), "Profile1.sav"),
         (half_life::tests::goldsrc(), "save.sav"),
         (half_life::tests::source(), "save.sav"),
         (sims1::tests::synthetic(), "User00000.iff"),

@@ -207,6 +207,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Valheim Wiki (material prefab names and stack sizes)](https://valheim.fandom.com/) | Valheim Wiki contributors | facts only (ids and stack sizes), credited |
 | [valheim-save-tools (Valheim character layout by version)](https://github.com/Kakoen/valheim-save-tools) | Kakoen | facts only (file layouts, ids and names), credited |
 | [valheim-character-editor (newer Valheim layouts, skill ids)](https://github.com/bkaznowski/valheim-character-editor) | bkaznowski | facts only (file layouts, ids and names), credited |
+| [Norn (Valheim character layout from profile 38 to 47: version gates, the packed item record, the list of item names that the item hashes are looked up in)](https://github.com/jensbrak/Norn) | jensbrak | GPL-3.0 (layout and item names ported with credit; its test characters used for checks only, not included) |
+| [hades-save-editor (Hades and Hades II names of Arcana cards, keepsakes, vows, fish and characters; the limits Hades II checks on every save)](https://github.com/Dospacite/hades-save-editor) | Dospacite | MIT; its example saves used for checks only, not included |
 | [obababot (Golden Sun save layout; item, class and Djinn name tables)](https://github.com/Dyrati/obababot) | Dyrati | MIT |
 | [Golden Sun Password Transfer (story event flag numbers)](https://github.com/Dyrati/Golden-Sun-Password-Transfer) | Dyrati | MIT |
 | [golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum)](https://github.com/Hambaka/golden_sun_save_converter) | Hambaka | MIT |
@@ -276,6 +278,7 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo, Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported): Copyright (c) Norbyte. Licensed under MIT.
 - valheim-fch-editor (Valheim character layout, skill ids): Copyright (c) 2021 cQuaid. Licensed under MIT.
+- hades-save-editor (Hades and Hades II names and the limits Hades II checks): Copyright (c) 2024-2026 Dospacite. Licensed under MIT.
 - obababot (Golden Sun save layout; item, class and Djinn name tables): Copyright (c) 2020 Dyrati. Licensed under MIT.
 - Golden Sun Password Transfer (story event flag numbers): Copyright (c) 2023 Dyrati. Licensed under MIT.
 - golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum): Copyright (c) 2022 Hambaka. Licensed under MIT.
@@ -10657,6 +10660,13 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [Phantom-Blade-0-SaveToolkit (PBZSaveGame.sav slot sealing, as facts to check the layout)](https://github.com/Dxian998/Phantom-Blade-0-SaveToolkit) | Dxian998 | Unlicense |
 | [titanquest2-editor (Titan Quest II GrimSaveGameData block layout and property names)](https://github.com/huy4vn/titanquest2-editor) | huy4vn | MIT |
 | [madden-franchise (README description of Madden franchise files: tables, records, strings and the free-record chain; its two public test files used for checks only, not included)](https://github.com/bep713/madden-franchise) | bep713 | No licence file: facts from its README only. No code, schema files, field-name lists or table data from it were used; the table layout and which field is which were worked out from the test files' own values and public player facts (ages, heights, weights, jersey numbers, years in the league, EA's published ratings) |
+| [Sophie2SaveEditor (Atelier Sophie 2 and Ryza save envelope: bit shuffle, keyed streams, sums and compressions, ported)](https://github.com/Tartarshia/Sophie2SaveEditor) | Tartarshia and contributors | MIT |
+| [Universal Koei Tecmo Save Editor (Atelier Ryza and Ryza 2 node layout and the Cole word, facts; code written fresh)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
+| [XV2-Tools (Dragon Ball Xenoverse 2 save cipher, keys, header sums and the account and custom-character offsets, ported)](https://github.com/LazyBone152/XV2-Tools) | LazyBone152 | MIT |
+| [disgaea-pc-tools (Disgaea PC save XOR, YKCMP_V1 compression and the character layout, ported)](https://github.com/Xkeeper0/disgaea-pc-tools) | Xkeeper0 | MIT |
+| [disgaeareporter (Disgaea PC save field names and header words, as facts only)](https://github.com/Herringway/disgaeareporter) | Herringway | BSL-1.0 (facts only) |
+| [Neptunia Re;Birth1 save notes (the credits, character record and savslot MD5 offsets, as facts only; no licence stated)](https://github.com/AnzoDK) | AnzoDK | no licence (facts only) |
+| [ToM_GVAS_Converter (Trials of Mana save: which node holds Lucre, as facts only; no licence stated)](https://github.com/uawha/ToM_GVAS_Converter) | uawha | no licence (facts only) |
 
 ## Metal Gear Solid V save variable names
 

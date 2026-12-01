@@ -492,3 +492,9 @@ Phantom Blade Zero	sample	public save from a save-sharing site
 Titan Quest II	sample	public saves from a save-sharing site
 Titan Quest II (skills)	sample	public saves from a save-sharing site
 Madden NFL 25 and 26	sample	public franchise files CAREER-25COMPRESS and CAREER-26COMPRESS from the tests/data folder of the bep713/madden-franchise repository (used for checks only, not included)
+Atelier Ryza: Ever Darkness & the Secret Hideout	sample	public save from savegame.pro (pc-atelier-ryza-ever-darkness-the-secret-hideout-savegame)
+Atelier Ryza 2: Lost Legends & the Secret Fairy	sample	public autosave from savegame.pro (pc-atelier-ryza-2-lost-legends-the-secret-fairy-savegame)
+Dragon Ball Xenoverse 2	sample	public save from savegame.pro (pc-dragon-ball-xenoverse-2-savegame)
+Disgaea PC	sample	public saves from a save-tools repository (four early-game saves with screenshots)
+Hyperdimension Neptunia Re;Birth1	sample	public saves from savegame.pro (pc-hyperdimension-neptunia-rebirth1-savegame)
+Trials of Mana	sample	public saves from savegame.pro (pc-trials-of-mana-savegame)

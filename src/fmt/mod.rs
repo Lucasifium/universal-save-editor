@@ -172,6 +172,7 @@ pub mod antimatter;
 pub mod nested;
 pub mod lua;
 pub mod moai;
+pub mod hades_data;
 pub mod luabins;
 pub mod essentials;
 pub mod marshal;
@@ -310,6 +311,10 @@ pub mod isaac;
 pub mod wukong;
 pub mod ysf;
 pub mod gust;
+pub mod ryza;
+pub mod disgaea;
+pub mod xenoverse2;
+pub mod neptunia;
 pub mod wo4;
 pub mod sw4ii;
 pub mod aot;
@@ -990,6 +995,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gust::looks(d) {
         if let Ok(t) = gust::parse(d) {
+            return Some(t);
+        }
+    }
+    if ryza::looks(d) {
+        if let Ok(t) = ryza::parse(d) {
+            return Some(t);
+        }
+    }
+    if disgaea::looks(d) {
+        if let Ok(t) = disgaea::parse(d) {
+            return Some(t);
+        }
+    }
+    if neptunia::looks(d) {
+        if let Ok(t) = neptunia::parse(d) {
+            return Some(t);
+        }
+    }
+    if xenoverse2::looks(d) {
+        if let Ok(t) = xenoverse2::parse(d) {
             return Some(t);
         }
     }
