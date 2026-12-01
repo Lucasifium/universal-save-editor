@@ -478,6 +478,16 @@ TUNIC	sample	public saves from a save-sharing repository (two saves)
 Stacklands	sample	public save from a save-archive repository (one run)
 Ghostrunner	sample	public save from a save-sharing site
 Devil May Cry 5	sample	public save from savegame.pro (pc-devil-may-cry-5-savegame)
+Dragon's Dogma 2	none	no public save found (built from the game's field names)
+Monster Hunter Rise	sample	public save from savegame.pro (pc-monster-hunter-rise-savegame, an unencrypted save from before the 2023 update)
+Monster Hunter Wilds	sample	the public empty-hunter template save in the ree-save-editor repository (assets/mhwilds)
+Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl.xUnit/Resources)
 Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
 Mount & Blade: Warband	sample	public saves from a save-sharing site (two Native campaigns)
 Marvel's Midnight Suns	sample	public save from a save-sharing repository
+Dragon Age: The Veilguard	sample	public saves from an open-source editor's test data
+Elden Ring Nightreign	sample	public save from an open-source tool's test data
+Phantom Blade Zero	sample	public save from a save-sharing site
+Titan Quest II	sample	public saves from a save-sharing site
+Titan Quest II (skills)	sample	public saves from a save-sharing site
+Madden NFL 25 and 26	sample	public franchise files CAREER-25COMPRESS and CAREER-26COMPRESS from the tests/data folder of the bep713/madden-franchise repository (used for checks only, not included)

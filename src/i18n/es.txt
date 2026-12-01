@@ -27318,12 +27318,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Descifrado por usted (AES, con el MD5 de la partida recalculado) y abierto mostrando su ranura, capítulo y tiempo de juego; edite los valores con la Búsqueda de valores. Aún no probado con una partida real
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Descifrado con su cuenta de Steam y cifrado de nuevo al guardar (comprobado byte a byte con un archivo de prueba público; ediciones aún no probadas en el juego); todos los valores en el Árbol
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Descifrado con su cuenta de Steam y cifrado de nuevo al guardar (la capa se ha comprobado con archivos de prueba; aún no se ha probado ninguna partida real); valores en el Árbol
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Descifrado con su cuenta de Steam y cifrado de nuevo al guardar (la capa es la que usa Monster Hunter Rise; aún no probado con una partida real); valores en el Árbol
 
@@ -33213,6 +33207,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Pantalla del juego: el nivel del jugador, los puntos de habilidad sin gastar y los cinco atributos de un archivo de jugador .ttp (solo se lee el bloque de progreso y se modifica en su sitio, así que el resto del archivo queda igual). Comprobado con archivos de jugador públicos de las versiones 1.0 a 2.x, aún no probado en el juego
 
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin de Steam\userdata\<account>\2246340\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). El zenny, los Puntos del Gremio y los puntos de rango de cazador de cada cazador, y los objetos de la caja de objetos de cada cazador. El rango de cazador se deduce de los puntos al cargar el juego. Cierra el juego y desactiva Steam Cloud para el juego antes.
+
+Item box: hunter 1
+= Caja de objetos: cazador 1
+
+Item box: hunter 2
+= Caja de objetos: cazador 2
+
+Item box: hunter 3
+= Caja de objetos: cazador 3
+
+Hunters
+= Cazadores
+
+Guild Points
+= Puntos del Gremio
+
+Hunter Rank points
+= Puntos de RC
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (un cazador cada uno) de Steam\userdata\<account>\1446780\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). Zenny, Puntos Kamura, rango de cazador, rango maestro y nivel de investigación de anomalías con sus puntos, y la caja de objetos. Un rango por encima de lo que ha desbloqueado tu progreso de misiones lo vuelve a bajar el juego al cargar. Cierra el juego y desactiva Steam Cloud para el juego antes.
+
+Kamura Points
+= Puntos Kamura
+
+Ranks
+= Rangos
+
+Hunter Rank
+= Rango de cazador
+
+Master Rank
+= Rango maestro
+
+Master Rank points
+= Puntos de rango maestro
+
+Anomaly Research level
+= Nivel de investigación de anomalías
+
+Anomaly Research points
+= Puntos de investigación de anomalías
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (guardado automático) o data0NNSlot.bin de Steam\userdata\<account>\2050650\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). Pesetas, espinelas y la cantidad de cada objeto del maletín. Las armas no aparecen. Cierra el juego y desactiva Steam Cloud para el juego antes.
+
+Pesetas
+= Pesetas
+
+Spinels
+= Espinelas
+
+Attaché case
+= Maletín
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (el último guardado) o data001Slot.bin (el guardado de la posada) de Steam\userdata\<account>\2054970\remote\win64_save (se abre con tu cuenta de Steam y se vuelve a cifrar al guardar). Oro y cristales de la fisura. Cierra el juego y desactiva Steam Cloud para el juego antes.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= Pantalla del juego: oro y cristales de la fisura. Se descifra con tu cuenta de Steam (partidas normales y comprimidas) y se vuelve a cifrar al guardar. Hecha a partir de los nombres de campo del juego; aún no hay partida pública para comprobarla, aún no probada en el juego
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Pantalla del juego: zenny, Puntos Kamura, rango de cazador, rango maestro y nivel de investigación de anomalías con sus puntos, y la caja de objetos con nombres. Se descifra con tu cuenta de Steam y se vuelve a cifrar al guardar; también se abren las partidas anteriores a la actualización de 2023, que no están cifradas. Comprobada en una partida pública, aún no probada en el juego
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= Pantalla del juego: el zenny, los Puntos del Gremio y los puntos de rango de cazador de cada cazador, y la caja de objetos de cada cazador con nombres. Se descifra con tu cuenta de Steam y se vuelve a cifrar al guardar. Comprobada en una partida plantilla pública, aún no probada en el juego
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Pantalla del juego: pesetas, espinelas y la cantidad de cada objeto del maletín. Se descifra con tu cuenta de Steam y se vuelve a cifrar al guardar (comprobado byte a byte con un archivo de prueba público). Comprobada en una partida pública, aún no probada en el juego
+
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
 = %USERPROFILE%\Documents\Xenonauts (la carpeta se puede cambiar en el lanzador)
@@ -35606,6 +35673,99 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Pantalla del juego: para cada ranura las vidas, bits estelares, monedas, muertes, las Lumas hambrientas, las puertas de Power Stars, y cada Power Star y medalla cometa por mundo. Abre un GameData.bin descifrado de la Wii; con una Power Star nueva se marca el mapa del mundo como desbloqueado y se recalcula la comprobación del archivo. Comprobado con una partida guardada pública, aún no probado en el juego
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <partida>.csav de Documents\BioWare\Dragon Age The Veilguard\save games. El nivel, la experiencia y los puntos de habilidad de Rook y los puntos de habilidad de los compañeros cuando la partida ya los guarda, las monedas y materiales de fabricación que tiene Rook, y el nivel que se muestra en la lista de partidas (cámbialo junto con el nivel). Los números y los interruptores se editan en su sitio; el texto y los ids son de solo lectura, y todo lo demás está en el Árbol. Las partidas en la nube (app de EA, Steam) pueden recuperar el archivo antiguo. Cierra el juego antes.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Puntos de habilidad de los compañeros
+
+Currencies and materials
+= Monedas y materiales
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el nivel, la experiencia y los puntos de habilidad de Rook y los de los compañeros cuando la partida los guarda, las monedas y materiales de fabricación, y el nivel que se muestra en la lista de partidas. La partida empaquetada se abre, se edita en su sitio y se reescriben sus sumas de comprobación. Probado con partidas públicas, aún no en el juego
+
+Harding
+= Harding
+
+Level shown in the save list
+= Nivel mostrado en la lista de partidas
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Pantalla del juego: los Murks y Sigs de cada personaje, con el número de reliquias. La partida cifrada se abre y se reescriben sus sumas de comprobación. Las partidas editadas pueden hacer que se bloquee la cuenta en línea (Easy Anti-Cheat): edita solo para jugar sin conexión. Probado con una partida pública, aún no en el juego
+
+Murks
+= Murks
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 de %APPDATA%\Nightreign\<ID de Steam>. Los Murks y Sigs de cada personaje de la partida; se muestra el número de reliquias. Los valores u objetos editados pueden hacer que se bloquee tu cuenta si juegas en línea (Easy Anti-Cheat): edita solo partidas que juegues sin conexión, y juega sin conexión después. Las reliquias, los recipientes y el resto de la partida quedan como están. Cierra el juego antes.
+
+Sigs
+= Sigs
+
+# Phantom Blade Zero
+Dust
+= Polvo
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Pantalla del juego: el polvo, los días restantes y la Sombra Espiritual de cada partida del archivo. Las ranuras cifradas se abren y se vuelven a sellar; las empaquetadas con Oodle necesitan la copia que instala el juego. Probado con una partida pública, aún no en el juego
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav de <biblioteca de Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<ID de Steam>. El polvo, los días restantes y la Sombra Espiritual de cada partida del archivo (autoguardados y guardados manuales). El juego empaqueta la mayoría de las partidas con Oodle: el editor usa la copia que el juego instala en este ordenador, que encuentra solo. Las armas, los objetos y el resto quedan en el Árbol. Steam Cloud puede recuperar el archivo antiguo. Cierra el juego antes.
+
+Remaining days
+= Días restantes
+
+Spirit Shadow
+= Sombra Espiritual
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <héroe>_Data_Player.sav de %LOCALAPPDATA%\TQ2\Saved\SaveGames (partidas de Acceso anticipado; una actualización posterior del juego puede cambiar su estructura). Nivel, progreso de nivel, los puntos de atributo ganados y gastados, y el oro y las Ascuas de la Noche que llevas. Un atributo que sigue en 0 no está en la partida y no se puede subir aquí. Los puntos sin gastar son los ganados menos los gastados. Después de guardar, borra Saving.sav en la misma carpeta, o el juego puede cargar su copia .bak en su lugar (escribe un Saving.sav nuevo). Los puntos de habilidad están en el _Data_PlayerLocal.sav del héroe. Cierra el juego antes.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <héroe>_Data_PlayerLocal.sav de %LOCALAPPDATA%\TQ2\Saved\SaveGames (partidas de Acceso anticipado; una actualización posterior del juego puede cambiar su estructura). Los puntos de habilidad que quedan por gastar; los puntos puestos en cada maestría y habilidad están en el Árbol. Un tipo de punto del que el héroe no tiene ninguno no está en la partida y no se puede subir aquí. Después de guardar, borra Saving.sav en la misma carpeta, o el juego puede cargar su copia .bak en su lugar. El nivel y los atributos están en el _Data_Player.sav del héroe. Cierra el juego antes.
+
+Active skill points
+= Puntos de habilidad activa
+
+Attribute points earned
+= Puntos de atributo ganados
+
+Attribute points spent
+= Puntos de atributo gastados
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Pantallas del juego: nivel, progreso de nivel, puntos de atributo y el oro y las Ascuas de la Noche que llevas (_Data_Player.sav), y los puntos de habilidad por gastar (_Data_PlayerLocal.sav). Partidas de Acceso anticipado; borra Saving.sav después de guardar. Probado con partidas públicas, aún no en el juego
+
+Level progress
+= Progreso de nivel
+
+Points to spend
+= Puntos por gastar
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = Desbloquear libros de cocina del juego base
@@ -35649,3 +35809,165 @@ Map fragments
 New Game+ cycle
 = Ciclo de Nueva Partida+
 
+# Madden NFL screen
+Players
+= Jugadores
+
+Overall
+= General
+
+Acceleration
+= Aceleración
+
+Throw power
+= Potencia de lanzamiento
+
+Throw accuracy short
+= Precisión de pase corto
+
+Throw accuracy mid
+= Precisión de pase medio
+
+Throw accuracy deep
+= Precisión de pase largo
+
+Throw on the run
+= Pase en carrera
+
+Throw under pressure
+= Pase bajo presión
+
+Play action
+= Play action
+
+Break sack
+= Evitar captura
+
+Carrying
+= Protección del balón
+
+Break tackle
+= Romper placaje
+
+Trucking
+= Arrollar
+
+Juke move
+= Finta
+
+Spin move
+= Giro
+
+Stiff arm
+= Brazo rígido
+
+Ball carrier vision
+= Visión del portador
+
+Catching
+= Recepción
+
+Catch in traffic
+= Recepción con marca
+
+Spectacular catch
+= Recepción espectacular
+
+Short route running
+= Rutas cortas
+
+Medium route running
+= Rutas medias
+
+Deep route running
+= Rutas profundas
+
+Release
+= Salida
+
+Run block
+= Bloqueo de carrera
+
+Run block power
+= Bloqueo de carrera (potencia)
+
+Run block finesse
+= Bloqueo de carrera (técnica)
+
+Pass block
+= Bloqueo de pase
+
+Pass block power
+= Bloqueo de pase (potencia)
+
+Pass block finesse
+= Bloqueo de pase (técnica)
+
+Impact blocking
+= Bloqueo de impacto
+
+Tackle
+= Placaje
+
+Hit power
+= Potencia de golpe
+
+Power moves
+= Movimientos de fuerza
+
+Finesse moves
+= Movimientos técnicos
+
+Block shedding
+= Zafarse del bloqueo
+
+Pursuit
+= Persecución
+
+Play recognition
+= Lectura del juego
+
+Man coverage
+= Cobertura individual
+
+Zone coverage
+= Cobertura en zona
+
+Press
+= Presión
+
+Kick power
+= Potencia de patada
+
+Kick accuracy
+= Precisión de patada
+
+Quarterbacks
+= Mariscales de campo
+
+Running backs
+= Corredores
+
+Receivers
+= Receptores
+
+Offensive line
+= Línea ofensiva
+
+Defensive line
+= Línea defensiva
+
+Linebackers
+= Apoyadores
+
+Defensive backs
+= Defensivos secundarios
+
+Kickers, punters and snappers
+= Pateadores, despejadores y centros largos
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> de Documents\Madden NFL 26\saves (o Madden NFL 25). Valoraciones, edad, años como profesional, dorsal, altura y peso de los jugadores; la media general la calcula el juego y solo se muestra. Solo archivos de franquicia (Ultimate Team y las franquicias en línea están en los servidores de EA). Cierra el juego antes.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Pantalla del juego: valoraciones, edad, años como profesional, dorsal, altura y peso de cada jugador de un archivo de franquicia, por grupo de posición (la media general solo se muestra, la calcula el juego). El archivo se descomprime y se vuelve a comprimir como lo escribe el juego. No se leen contratos, equipos ni dinero. Comprobado con archivos de franquicia públicos, aún no probado en el juego
