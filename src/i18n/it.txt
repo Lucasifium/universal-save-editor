@@ -35765,3 +35765,19 @@ Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot
 
 Player name
 = Nome del giocatore
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Campagna sbloccata
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Schermata di gioco: se la campagna è sbloccata per ogni wrestler elencato nel salvataggio, da WWE2KBATTLEGROUNDS.sav (un salvataggio Unreal; le liste di wrestler, outfit e arene sbloccati restano nell'Albero e il gioco non ha valuta). Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Offline wrestlers
+= Wrestler offline
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav da %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames. Se la campagna è sbloccata per ogni wrestler elencato nel salvataggio. Ciò che è sbloccato il gioco lo tiene in liste (wrestler, outfit, arene, potenziamenti) e non ha valuta, quindi restano nell'Albero. Chiudi prima il gioco.
+
+Wrestlers
+= Wrestler

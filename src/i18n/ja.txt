@@ -35842,3 +35842,19 @@ Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot
 
 Player name
 = プレイヤー名
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= キャンペーン解放
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= ゲーム画面：WWE2KBATTLEGROUNDS.sav に載っている各レスラーのキャンペーン解放の有無（Unreal のセーブで、解放済みのレスラー、衣装、アリーナの一覧はツリーに残り、ゲームに通貨はありません）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Offline wrestlers
+= オフラインのレスラー
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames の WWE2KBATTLEGROUNDS.sav。セーブに載っている各レスラーのキャンペーン解放の有無。解放済みの内容はゲームが一覧（レスラー、衣装、アリーナ、パワーアップ）として持ち、通貨はないため、それらはツリーに残ります。先にゲームを閉じてください。
+
+Wrestlers
+= レスラー

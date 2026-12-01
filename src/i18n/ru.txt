@@ -35765,3 +35765,19 @@ Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot
 
 Player name
 = Имя игрока
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Кампания открыта
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Экран игры: открыта ли кампания для каждого рестлера из сохранения, из WWE2KBATTLEGROUNDS.sav (сохранение Unreal; списки открытых рестлеров, нарядов и арен остаются в Дереве, у игры нет валюты). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Offline wrestlers
+= Рестлеры офлайн
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav из %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames. Открыта ли кампания для каждого рестлера из сохранения. Открытое игра хранит списками (рестлеры, наряды, арены, усиления), валюты в ней нет, поэтому они остаются в Дереве. Сначала закройте игру.
+
+Wrestlers
+= Рестлеры

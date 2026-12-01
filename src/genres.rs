@@ -516,6 +516,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Wasteland 3", "rpg"),
     ("Watch Dogs 2", "action"),
     ("West of Loathing", "rpg"),
+    ("WWE 2K Battlegrounds", "action"),
     ("Wizard of Legend", "roguelike"),
     ("Wolcen: Lords of Mayhem", "rpg"),
     ("Workshop Simulator", "simulation"),

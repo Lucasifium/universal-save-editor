@@ -35815,3 +35815,19 @@ Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot
 
 Player name
 = 玩家名称
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= 战役已解锁
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= 游戏界面：WWE2KBATTLEGROUNDS.sav 中列出的每位摔跤手的战役是否已解锁（虚幻引擎存档；已解锁的摔跤手、服装和场馆列表保留在树中，游戏没有货币）。已在公开存档上检查，尚未在游戏中试过
+
+Offline wrestlers
+= 离线摔跤手
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames 中的 WWE2KBATTLEGROUNDS.sav。存档中列出的每位摔跤手的战役是否已解锁。已解锁的内容游戏以列表保存（摔跤手、服装、场馆、强化道具），且游戏没有货币，因此保留在树中。请先关闭游戏。
+
+Wrestlers
+= 摔跤手

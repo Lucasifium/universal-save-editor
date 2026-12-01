@@ -35765,3 +35765,19 @@ Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot
 
 Player name
 = Oyuncu adı
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Kampanya açık
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Oyun ekranı: WWE2KBATTLEGROUNDS.sav dosyasından kayıtta listelenen her güreşçi için kampanyanın açık olup olmadığı (bir Unreal kaydı; açılan güreşçi, kıyafet ve arena listeleri Ağaç'ta kalır, oyunda para birimi yoktur). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Offline wrestlers
+= Çevrimdışı güreşçiler
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav, %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames içinde. Kayıtta listelenen her güreşçi için kampanyanın açık olup olmadığı. Oyun açılanları listelerde (güreşçiler, kıyafetler, arenalar, güçlendirmeler) tutar ve para birimi yoktur; bunlar Ağaç'ta kalır. Önce oyunu kapatın.
+
+Wrestlers
+= Güreşçiler
