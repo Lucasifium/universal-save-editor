@@ -35614,3 +35614,46 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Schermata del gioco: per ogni slot le vite, i frammenti di stella, le monete, le morti, i Lumas affamati, i cancelli delle Power Star, e ogni Power Star e medaglia cometa per mondo. Apre un GameData.bin decifrato della Wii; con una nuova Power Star la mappa del mondo viene segnata come sbloccata e il controllo del file viene ricalcolato. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Sblocca i libri di cucina del gioco base
+
+Unlock Shadow of the Erdtree cookbooks
+= Sblocca i libri di cucina di Shadow of the Erdtree
+
+Unlock every whetblade
+= Sblocca tutte le cote
+
+Reveal base game map
+= Rivela la mappa del gioco base
+
+Reveal Land of Shadow map
+= Rivela la mappa della Terra delle Ombre
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Viene cambiato solo il flag del boss: lo scontro scompare e ricompense e passaggi della storia non avvengono. Le missioni che aspettano un boss possono bloccarsi.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= Un libro di cucina spuntato conta come letto, quindi le sue ricette sono note. Il libro in sé non viene aggiunto ai tuoi oggetti.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= Una cote spuntata può essere scelta a un Sito della Grazia quando porti con te il Coltello da affilare.
+
+Ticked map pieces are shown on your map.
+= I pezzi di mappa spuntati vengono mostrati sulla tua mappa.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Un nuovo nome compare nel gioco dopo aver caricato e salvato il personaggio; fino ad allora l'elenco dei personaggi può mostrare il vecchio. Fino a 16 caratteri.
+
+Cookbooks
+= Libri di cucina
+
+Whetblades
+= Cote
+
+Map fragments
+= Frammenti di mappa
+
+New Game+ cycle
+= Ciclo di Nuova partita+
+

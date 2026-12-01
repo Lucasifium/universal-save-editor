@@ -35665,3 +35665,46 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = 遊戲畫面：每個存檔位的生命、星星碎片、金幣、死亡次數、飢餓的星之精靈、能量星之門,以及按世界劃分的每顆能量星和彗星獎章。可開啟 Wii 上已解密的 GameData.bin;獲得新能量星時世界地圖會標記為已解鎖,並重新計算檔案的校驗值。已在公開存檔上檢查，尚未在遊戲中試過
 
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= 解鎖本體食譜書
+
+Unlock Shadow of the Erdtree cookbooks
+= 解鎖 Shadow of the Erdtree 食譜書
+
+Unlock every whetblade
+= 解鎖所有磨刀石
+
+Reveal base game map
+= 顯示本體地圖
+
+Reveal Land of Shadow map
+= 顯示影之地地圖
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= 只會修改首領標記：戰鬥消失，獎勵與劇情步驟不會發生。等待首領的任務可能會卡住。
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= 勾選的食譜書視為已閱讀，其配方已學會。書本身不會加入你的物品。
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= 勾選的磨刀石在你攜帶磨刀小刀時可在賜福處選擇。
+
+Ticked map pieces are shown on your map.
+= 勾選的地圖碎片會顯示在你的地圖上。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= 新名字會在你載入並儲存角色後顯示於遊戲中；在此之前角色清單可能仍顯示舊名字。最多 16 個字元。
+
+Cookbooks
+= 食譜書
+
+Whetblades
+= 磨刀石
+
+Map fragments
+= 地圖碎片
+
+New Game+ cycle
+= 週目（NG+）
+
