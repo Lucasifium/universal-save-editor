@@ -529,7 +529,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (49)</summary>
+<summary><strong>T</strong> (50)</summary>
 
 | Game | Screen |
 |---|---|
