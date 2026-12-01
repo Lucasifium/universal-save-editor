@@ -479,6 +479,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Titan Quest II", "rpg"),
     ("Titan Quest II (skills)", "rpg"),
     ("Tokyo Xtreme Racer (2025)", "simulation"),
+    ("Tomb Raider (2013)", "action"),
     ("Tooth and Tail", "strategy"),
     ("Torchlight II", "rpg"),
     ("Torchlight III", "rpg"),
