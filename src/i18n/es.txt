@@ -33431,3 +33431,22 @@ A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs
 
 Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
 = Pantalla del juego: las monedas y los puntos del guardado más reciente, los COs y los grupos de mapas de batalla desbloqueados; la suma de control del sector se recalcula. Comprobado con guardados públicos, aún no probado en el juego
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Fuerza / Magia
+
+Slot 1 units
+= Ranura 1: Unidades
+
+Slot 2 units
+= Ranura 2: Unidades
+
+Slot 3 units
+= Ranura 3: Unidades
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Un guardado .sav de un emulador de GBA. Por cada ranura usada: los fondos y el nivel, la experiencia, los PS máximos y las estadísticas de cada unidad. Un capítulo suspendido guarda su propia copia de las unidades: reinicia el capítulo para ver los cambios.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Pantalla del juego: por cada ranura usada, los fondos y el nivel, la experiencia, los PS máximos, la fuerza / magia, la habilidad, la velocidad, la suerte, la defensa y la resistencia de cada unidad; la suma de control de la ranura se recalcula. Comprobado con un guardado público, aún no probado en el juego

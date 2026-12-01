@@ -33439,3 +33439,22 @@ A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs
 
 Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
 = Schermata di gioco: monete e punti del salvataggio più recente, CO e gruppi di mappe di battaglia sbloccati; la somma di controllo del settore viene ricalcolata. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Forza / Magia
+
+Slot 1 units
+= Slot 1: Unità
+
+Slot 2 units
+= Slot 2: Unità
+
+Slot 3 units
+= Slot 3: Unità
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Un salvataggio .sav di un emulatore GBA. Per ogni slot in uso: i fondi e livello, esperienza, PV massimi e statistiche di ogni unità. Un capitolo sospeso conserva una propria copia delle unità: riavvia il capitolo per vedere le modifiche.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Schermata di gioco: per ogni slot in uso i fondi e livello, esperienza, PV massimi, forza / magia, abilità, velocità, fortuna, difesa e resistenza di ogni unità; la somma di controllo dello slot viene ricalcolata. Verificato su un salvataggio pubblico, non ancora provato nel gioco

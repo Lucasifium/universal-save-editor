@@ -33439,3 +33439,22 @@ A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs
 
 Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
 = Oyun ekranı: en yeni kaydın paraları ve puanları, açılmış KO'lar ve savaş haritası grupları; sektörün sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Güç / Büyü
+
+Slot 1 units
+= Slot 1: Birimler
+
+Slot 2 units
+= Slot 2: Birimler
+
+Slot 3 units
+= Slot 3: Birimler
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: fonlar ile her birimin seviyesi, deneyimi, azami HP'si ve nitelikleri. Askıya alınmış bölüm birimlerin kendi kopyasını tutar: değişiklikleri görmek için bölümü yeniden başlatın.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için fonlar ile her birimin seviyesi, deneyimi, azami HP'si, gücü / büyüsü, becerisi, hızı, şansı, savunması ve direnci; slotun sağlama toplamı yeniden hesaplanır. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi

@@ -33490,3 +33490,22 @@ A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs
 
 Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：最新存檔的硬幣和點數、已解鎖的指揮官和戰鬥地圖組；磁區的校驗和會重新計算。已在公開存檔上檢查，尚未在遊戲中試過
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= 力量／魔力
+
+Slot 1 units
+= 存檔位 1：單位
+
+Slot 2 units
+= 存檔位 2：單位
+
+Slot 3 units
+= 存檔位 3：單位
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= GBA 模擬器的 .sav 存檔。每個已用存檔位：資金，以及每個單位的等級、經驗、最大 HP 與屬性。中斷存檔帶有單位的獨立副本，要看到修改請重新開始該章節。
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= 遊戲畫面：每個已用存檔位的資金，以及每個單位的等級、經驗、最大 HP、力量／魔力、技巧、速度、幸運、防禦與魔防；存檔位的校驗和會重新計算。已在公開存檔上檢查，尚未在遊戲中試過
