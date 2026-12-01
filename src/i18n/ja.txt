@@ -35784,3 +35784,16 @@ Level progress
 
 Points to spend
 = 使えるポイント
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：SF_SAVE_GAME<n>.sav のグリム、名前、プレイ時間、完了した依頼、移動距離（ゲームの Odin Serializer データで、数値とテキストはその場で書き換え、アイテムはツリーに残ります）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Glims
+= グリム
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav（SF_SAVE_GAME_BACKUP<n>.sav はゲームのバックアップです）
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer の SF_SAVE_GAME<n>.sav（隣の SF_SAVE_GAME_BACKUP<n>.sav はゲーム自身のバックアップです）。グリム、名前、プレイ時間、完了した依頼。アイテム、精霊、船のその他はゲームのアイテムハッシュと入れ子のブロックにあるため、ツリーに読み取り専用で残ります。先にゲームを閉じてください。

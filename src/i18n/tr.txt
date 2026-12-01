@@ -35707,3 +35707,16 @@ Level progress
 
 Points to spend
 = Harcanacak puanlar
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Oyun ekranı: SF_SAVE_GAME<n>.sav dosyasından Glim, ad, oynama süresi, tamamlanan görevler ve kat edilen mesafe (oyunun Odin Serializer verisi; sayılar ve metin yerinde değiştirilir, eşyalar Ağaç'ta kalır). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Glims
+= Glim
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav oyunun yedeğidir)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav, AppData\LocalLow\Thunder Lotus Games\Spiritfarer içinde (yanındaki SF_SAVE_GAME_BACKUP<n>.sav oyunun kendi yedeğidir). Glim'leriniz, adınız, oynama süreniz ve tamamlanan görevleriniz. Eşyalar, ruhlar ve teknenin geri kalanı oyunun eşya karmalarında ve iç içe bloklarında durur; bu yüzden Ağaç'ta salt okunur kalır. Önce oyunu kapatın.

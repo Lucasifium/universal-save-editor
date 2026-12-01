@@ -415,6 +415,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Sons of the Forest", "survival"),
     ("Space Engineers", "simulation"),
     ("Space Haven", "simulation"),
+    ("Spiritfarer", "simulation"),
     ("Split Fiction", "action"),
     ("Stacklands", "survival"),
     ("Star Wars Jedi: Fallen Order", "soulslike"),

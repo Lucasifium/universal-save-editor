@@ -35699,3 +35699,16 @@ Level progress
 
 Points to spend
 = Puntos por gastar
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Pantalla del juego: Glims, nombre, tiempo de juego, encargos hechos y distancia recorrida de SF_SAVE_GAME<n>.sav (los datos Odin Serializer del juego; los números y el texto se cambian en su sitio, los objetos quedan en el Árbol). Comprobado con una partida pública, aún no probado en el juego
+
+Glims
+= Glims
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav es la copia del juego)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav de AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav de al lado es la copia de seguridad del propio juego). Tus Glims, nombre, tiempo de juego y encargos hechos. Los objetos, espíritus y el resto del barco están en los hashes de objetos y bloques anidados del juego, así que quedan en el Árbol, solo lectura. Cierra el juego antes.

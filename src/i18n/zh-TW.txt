@@ -35758,3 +35758,16 @@ Level progress
 
 Points to spend
 = 可花費的點數
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= 遊戲畫面：SF_SAVE_GAME<n>.sav 中的格林姆、名稱、遊玩時間、已完成任務和航行距離（遊戲的 Odin Serializer 資料；數字和文字就地修改，物品保留在樹中）。已在公開存檔上檢查，尚未在遊戲中試過
+
+Glims
+= 格林姆
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav（SF_SAVE_GAME_BACKUP<n>.sav 是遊戲的備份）
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer 中的 SF_SAVE_GAME<n>.sav（旁邊的 SF_SAVE_GAME_BACKUP<n>.sav 是遊戲自帶的備份）。你的格林姆、名稱、遊玩時間和已完成任務。物品、靈魂和船的其餘部分存放在遊戲的物品雜湊和巢狀資料區塊中，因此以唯讀方式保留在樹中。請先關閉遊戲。
