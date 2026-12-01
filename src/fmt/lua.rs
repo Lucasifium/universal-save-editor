@@ -310,9 +310,159 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     Ok(TreeDoc::new(root, p.editable, "Lua table", Box::new(backend)))
 }
 
+/// A Don't Starve Together session file (the world of a shard): `local savedata = {}`, then
+/// `tablefunctions["x_fn"] = function() return { ... } end` definitions and assignments
+/// `savedata["a"]["b"] = tablefunctions["x_fn"]()` (or `= {}`), ending in `return savedata`.
+pub fn looks_dst_session(text: &str) -> bool {
+    // The game ends the file with a NUL byte.
+    text.trim_start().starts_with("local savedata = {}") && text.trim_end_matches(|c: char| c.is_whitespace() || c == '\0').ends_with("return savedata")
+}
+
+impl P<'_> {
+    fn keyword(&mut self, w: &str) -> bool {
+        self.ws();
+        let b = w.as_bytes();
+        let after = self.s.get(self.i + b.len()).copied();
+        if self.s[self.i..].starts_with(b) && !after.is_some_and(|c| c.is_ascii_alphanumeric() || c == b'_') {
+            self.i += b.len();
+            true
+        } else {
+            false
+        }
+    }
+
+    /// `["key"]["key"]…` after a name.
+    fn index_chain(&mut self) -> Result<Vec<String>, String> {
+        let mut keys = vec![];
+        loop {
+            self.ws();
+            if self.s.get(self.i) != Some(&b'[') {
+                return Ok(keys);
+            }
+            self.i += 1;
+            self.ws();
+            if !matches!(self.s.get(self.i), Some(b'"' | b'\'')) {
+                return Err("expected a quoted key".into());
+            }
+            keys.push(self.string()?);
+            if !self.eat(b']') {
+                return Err("expected ]".into());
+            }
+        }
+    }
+}
+
+pub fn parse_dst_session(text: &str) -> Result<TreeDoc, String> {
+    if !looks_dst_session(text) {
+        return Err("not a Don't Starve Together session".into());
+    }
+    let s = text.as_bytes();
+    let mut p = P { s, i: 0, spans: vec![], editable: HashMap::new(), depth: 0 };
+    let mut root = Map::new();
+    let mut pending: HashMap<String, (Value, HashMap<String, usize>)> = HashMap::new();
+    loop {
+        p.ws();
+        if p.i >= s.len() {
+            return Err("the file ends before `return savedata`".into());
+        }
+        if p.keyword("local") {
+            p.ws();
+            let name = p.ident().ok_or("expected a name")?;
+            if !p.eat(b'=') || !p.eat(b'{') || !p.eat(b'}') {
+                return Err(format!("unexpected value for {name}"));
+            }
+            continue;
+        }
+        if p.keyword("return") {
+            p.ws();
+            if p.ident().as_deref() != Some("savedata") {
+                return Err("unexpected return".into());
+            }
+            while p.i < s.len() && (s[p.i].is_ascii_whitespace() || s[p.i] == 0) {
+                p.i += 1;
+            }
+            if p.i != s.len() {
+                return Err("unexpected text after `return savedata`".into());
+            }
+            break;
+        }
+        let name = p.ident().ok_or("expected a statement")?;
+        let keys = p.index_chain()?;
+        if !p.eat(b'=') {
+            return Err("expected =".into());
+        }
+        match name.as_str() {
+            "tablefunctions" => {
+                let [key] = &keys[..] else { return Err("unexpected function name".into()) };
+                if !p.keyword("function") || !p.eat(b'(') || !p.eat(b')') || !p.keyword("return") {
+                    return Err("expected function() return".into());
+                }
+                p.ws();
+                if s.get(p.i) != Some(&b'{') {
+                    return Err("expected a table".into());
+                }
+                let outer = std::mem::take(&mut p.editable);
+                let v = p.table("")?;
+                let leaves = std::mem::replace(&mut p.editable, outer);
+                if !p.keyword("end") {
+                    return Err("expected end".into());
+                }
+                pending.insert(key.clone(), (v, leaves));
+            }
+            "savedata" => {
+                if keys.is_empty() {
+                    return Err("savedata replaced".into());
+                }
+                let ptr = keys.iter().fold(String::new(), |acc, k| child(&acc, k));
+                p.ws();
+                let v = if p.s.get(p.i) == Some(&b'{') {
+                    p.table(&ptr)?
+                } else {
+                    if p.ident().as_deref() != Some("tablefunctions") {
+                        return Err("expected a table function".into());
+                    }
+                    let fk = p.index_chain()?;
+                    let [fk] = &fk[..] else { return Err("unexpected function name".into()) };
+                    if !p.eat(b'(') || !p.eat(b')') {
+                        return Err("expected ()".into());
+                    }
+                    let (v, leaves) = pending.remove(fk).ok_or("a table function is used before it is defined")?;
+                    for (k, id) in leaves {
+                        p.editable.insert(format!("{ptr}{k}"), id);
+                    }
+                    v
+                };
+                let mut at = &mut root;
+                for k in &keys[..keys.len() - 1] {
+                    let e = at.entry(k.clone()).or_insert_with(|| Value::Object(Map::new()));
+                    at = e.as_object_mut().ok_or("a value is used as a table")?;
+                }
+                at.insert(keys[keys.len() - 1].clone(), v);
+            }
+            _ => return Err(format!("unexpected statement {name}")),
+        }
+    }
+    let backend = LuaBackend { raw: text.to_string(), spans: p.spans };
+    Ok(TreeDoc::new(Value::Object(root), p.editable, "Don't Starve Together session", Box::new(backend)))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn dst_session() {
+        let t = "local savedata = {}\nlocal tablefunctions = {}\ntablefunctions[\"meta_fn\"] = function()\nreturn {level_id=\"SURVIVAL_TOGETHER\",seed=5}\nend\nsavedata[\"meta\"] = tablefunctions[\"meta_fn\"]()\nsavedata[\"ents\"] = {}\ntablefunctions[\"ents_tree_fn\"] = function()\nreturn {{x=1.5,z=-2},{x=3,z=4}}\nend\nsavedata[\"ents\"][\"tree\"] = tablefunctions[\"ents_tree_fn\"]()\ntablefunctions[\"world_network_fn\"] = function()\nreturn {persistdata={clock={cycles=23,phase=\"night\"}}}\nend\nsavedata[\"world_network\"] = tablefunctions[\"world_network_fn\"]()\nreturn savedata\n\0";
+        let mut doc = parse_dst_session(t).unwrap();
+        assert_eq!(doc.view.pointer("/world_network/persistdata/clock/cycles"), Some(&Value::from(23)));
+        assert_eq!(doc.view.pointer("/ents/tree/2/x"), Some(&Value::from(3)));
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        doc.set("/world_network/persistdata/clock/cycles", Value::from(100)).unwrap();
+        doc.set("/ents/tree/1/z", Value::from(7)).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("clock={cycles=100,phase=\"night\"}") && out.contains("{{x=1.5,z=7},{x=3,z=4}}"));
+        assert!(parse_dst_session(&t.replace("return savedata\n\0", "")).is_err());
+    }
 
     #[test]
     fn a_global_assignment_holds_the_whole_file() {

@@ -75,7 +75,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (16)</summary>
+<summary><strong>C</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
@@ -90,6 +90,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and every hero's and outsider's level from the Steam version's save (the base64 and deflate packing is handled). checked on a public save, not yet tried in the game |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building, in the text from Options > Export save (checked on a public save, not yet tried in the game) |
 | Core Keeper | *Character*: skill experience (mining, running, melee, vitality, crafting, ranged, gardening, fishing, cooking, magic, summoning), ancient coins, maximum health and the inventory counts, from the plain-JSON character file (checked on a public save, not yet tried in the game) |
+| CrossCode | *Lea*: credits, level, experience and the five elements' skill points of the auto save, and credits, level and experience of every save slot, from `cc.save`; each slot's passphrase encryption is undone and redone, and slots you don't change keep their bytes (checked on public saves, not yet tried in the game) |
 | Crusader Kings II | *Empire*: the ruler's wealth, prestige, piety and attributes. Ironman (binary) saves are edited in place, dates included (checked on a save converted to the binary layout; no save from a real ironman campaign has been tried yet) |
 | Cult of the Lamb | *Cult*: the Lamb's level, XP, hearts and fervour; cult faith, level, shrine and doctrine levels; the inventory and storage by item name, with a **Max crafting materials** button that fills lumber, stone, bones, grass, planks, stone blocks, gold nuggets and bars, crystal shards, spider silk and shells to 999 (an estimate), leaving coins, food, seeds, gifts, necklaces and boss items alone (checked on a public sample save, not yet tried in the game) |
 | Cuphead | *Inkwell Isle*: coins and deaths for both players, Djimmi's wishes, expert mode, the filters, Boatman and the other unlocks (checked on a public sample save, not yet tried in the game) |
@@ -99,7 +100,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (43)</summary>
+<summary><strong>D</strong> (44)</summary>
 
 | Game | Screen |
 |---|---|
@@ -133,6 +134,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Divinity: Original Sin 2 Definitive Edition | Each player character's experience, vitality, attributes, unspent points and gold, and the stack size of every item each carries (not inside bags); *Add items*: any kind of item found in an inventory in the save can be added to a chosen character's bag (as a copy of one the game made, entered in the save's item, inventory and entity records; keys, containers and story items left out). The package is packed again with its checksum on save. Not yet tried in the game |
 | Divinity: Original Sin Enhanced Edition | *Party*: each party member's experience, vitality, gold and item stack sizes, on the Original Sin 2 screen; the `.lsv` package is unpacked and packed again (checked on a public save, not yet tried in the game) |
 | Don't Starve | *Survivor*: health, hunger, sanity, temperature, time alive and the day count, from `survival_N` (the base64 and zlib wrapper is removed and put back and the Lua text inside edited by name; `profile` opens as JSON; checked on a public save, not yet tried in the game) |
+| Don't Starve Together | *World*: the days passed and the days into and left in the season, from the world's session file (`Cluster_N\Master\save\session\<id>\0000000NNN`, Caves too); the plain Lua text is edited in place. Players' own files are not edited (checked on public saves, not yet tried in the game) |
 | Door Kickers | *Squad*: the squad's experience, each trooper's experience, kills, injuries and mission results, plus the doctrine points and the stars used (checked on a public save, not yet tried in the game) |
 | Dragon Age: Origins, Awakening | Party money; the Warden's and followers' level, experience, attributes and unspent points, approval, and backpack stack sizes. Tried on saves from one playthrough; Awakening saves not yet tried |
 | Dragon Quest Builders 2 | *Builder*: level, experience, hit points, attack and defence; *Mini medals*; *Equipment*; *Pockets* and *Bag*: item ids and quantities, from `CMNDAT.BIN` (the zlib data is opened and re-sealed; island files not opened; checked on a public save, not yet tried in the game) |
@@ -196,7 +198,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (16)</summary>
+<summary><strong>G</strong> (17)</summary>
 
 | Game | Screen |
 |---|---|
@@ -204,6 +206,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Gas Station Simulator | *Station*: the player's and the station's money, fuel income and purchases, popularity level, gas station level and quest progress, from `GameSave_N.sav` / `AutoSaveN.sav` (plain Unreal GVAS; checked on public saves, not yet tried in the game) |
 | Gears Tactics | *Squad*: each soldier's health, accuracy, strength, movement and ability points, and the roster size from `geargamesavegame_slot_<n>` (the plain Unreal save is edited in place; checked on a public save, not yet tried in the game) |
 | Generation Zero | *Characters*: skill points, experience, level, inventory amounts, the crafting resource store and safehouse storage with Max crafting materials, from `savegame` (checked on a public save, not yet tried in the game; the cap is an estimate) |
+| Geometry Dash | *Profile*: stars, moons, secret and user coins, levels completed, orbs, diamonds, demon and gold keys, the eleven kinds of shards and play counts (jumps, attempts) from `CCGameManager.dat`; the XOR, base64 and gzip layers are undone and redone. Edits are offline only: the online account keeps its own numbers and can overwrite them on a sync (checked on a public save, not yet tried in the game) |
 | Ghost of Tsushima Director's Cut | *Jin Sakai*: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides, with a **Max crafting materials** button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown. The save's checksum is made again (checked on public saves, not yet tried in the game; charms, gear levels and the difficulty are kept in a part of the save that isn't decoded yet) |
 | Ghostrunner | *Levels*: the best deaths and times of every level and part, and which abilities are unlocked, from `Ghostrunner.sav` (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree; checked on a public save, not yet tried in the game) |
 | Gladiator Guild Manager | *Guild*: gold, wood, iron, stone, mana crystals, loan and the day (checked on a public save, not yet tried in the game) |
@@ -436,12 +439,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (19)</summary>
+<summary><strong>R</strong> (20)</summary>
 
 | Game | Screen |
 |---|---|
 | R.E.P.O. | Level, money, lives, the charging station and total haul; each player's health and upgrades; the items in the truck and bought in total (`<save>.es3`); decrypted and encrypted again on save (checked on a public save, not yet tried in the game) |
 | Raft | *World*: the day, time played, time of day, weather and radio tower flag of a world `.rgd`, the game mode (Normal, Easy, Peaceful, Hardcore), the amount of every stack in every storage box with a Max crafting materials button, and the learned and researched items. A second *Player* screen opens `RGD_Users.rgd` (in the `Player` folder): health, hunger and thirst, and the hotbar and inventory by item name in every world, with a **Max crafting materials** button for the plain materials you carry (planks, palm leaves, scrap, plastic, rope, stone and the like, to the stack size of 20; tools, food and blueprints are left alone). .NET BinaryFormatter, read and written in place; the rest opens for Tree editing; the player screen was checked on a real save, not yet tried in the game |
+| Rain World | *Campaigns*: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign from `sav`; the salted checksum is made again and the file keeps its size, and the backup copy inside the file is left as it was (checked on public saves, not yet tried in the game) |
 | Ready or Not | *Operations*: the best rating, best time and times completed of every mission, from `LevelStats.sav` (plain Unreal GVAS; the roster and unlock tags open for Tree editing; checked on a public save, not yet tried in the game) |
 | Red Dead Redemption (PC; the PS4 and Switch release uses the same format) | *John*: money, honor, fame and the Dead Eye meter; *Consumables*: snake oil, moonshine, chewing tobacco, medicine, tonics, bait, apples and horse pills; weapons, horses and kit are listed as owned. Story, Hardcore and Undead Nightmare saves; the save is decrypted and encrypted again with its CRC-32 (checked on real saves, not yet tried in the game) |
 | Red Dead Redemption 2 (PC, story mode) | *Arthur*: cash, honor (its saved statistic kept in step), the health, stamina and Dead Eye cores and XP, weight and saved health; *Camp*: camp funds; the satchel's ammunition, consumables, herbs and provisions, with a Max crafting materials button for herbs, feathers and animal fat (99, the Legend of the East satchel's stack size); horses' dirt and hunger; 17 statistics; the clock; bounties are shown. Supplies the satchel lacks can be added (experimental: the save grows). *Challenges*: the rank (0 to 10) of the nine story challenges. *Compendium*: studied/discovered ticks for animals, plants, fish and horses, and owned ticks for weapons and equipment. Every checksum is written again and the save encrypted (checked on real saves, not yet tried in the game) |

@@ -32934,4 +32934,139 @@ Droughts (days)
 
 Badtides (days)
 = Złe przypływy (dni)
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= Ekran gry: gwiazdki, księżyce, monety, kule, diamenty, klucze, odłamki i liczniki gry. Warstwy XOR, base64 i gzip są zdejmowane i zakładane ponownie przy zapisie. Zmiany działają tylko offline: konto online zachowuje własne wartości. Sprawdzono na publicznym zapisie, jeszcze nie w grze
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat z %LOCALAPPDATA%\GeometryDash (warstwy XOR, base64 i gzip są zdejmowane i zakładane ponownie za ciebie). Gwiazdki, księżyce, monety, kule, diamenty, klucze, odłamki i liczniki gry. Zmiany działają tylko offline: twoje konto online zachowuje własne wartości, zapisanie lub wczytanie konta w ustawieniach gry może je nadpisać, a rankingi mogą usuwać konta ze zmienionymi gwiazdkami lub monetami. Najpierw zamknij grę.
+
+Moons
+= Księżyce
+
+Secret coins
+= Sekretne monety
+
+User coins
+= Monety użytkowników
+
+Official levels completed
+= Ukończone oficjalne poziomy
+
+Online levels completed
+= Ukończone poziomy online
+
+Demons completed
+= Ukończone demony
+
+Insane levels completed
+= Ukończone poziomy Insane
+
+Daily levels completed
+= Ukończone poziomy dnia
+
+Map packs completed
+= Ukończone paczki map
+
+Gauntlets completed
+= Ukończone gauntlety
+
+Total orbs collected
+= Zebrane kule łącznie
+
+Demon keys
+= Klucze demona
+
+Gold keys
+= Złote klucze
+
+Fire shards
+= Odłamki ognia
+
+Ice shards
+= Odłamki lodu
+
+Poison shards
+= Odłamki trucizny
+
+Shadow shards
+= Odłamki cienia
+
+Lava shards
+= Odłamki lawy
+
+Earth shards
+= Odłamki ziemi
+
+Blood shards
+= Odłamki krwi
+
+Light shards
+= Odłamki światła
+
+Soul shards
+= Odłamki duszy
+
+Diamond shards
+= Odłamki diamentu
+
+Attempts
+= Próby
+
+Liked levels
+= Polubione poziomy
+
+Rated levels
+= Ocenione poziomy
+
+Players destroyed
+= Zniszczeni gracze
+
+# CrossCode screen
+Experience (1,000 per level)
+= Doświadczenie (1000 na poziom)
+
+Neutral
+= Neutralny
+
+Wave
+= Fala
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= Ekran gry: kredyty, poziom, doświadczenie i punkty umiejętności autozapisu oraz kredyty, poziom i doświadczenie każdego slotu. Szyfrowanie hasłem każdego slotu jest zdejmowane i zakładane ponownie przy zapisie; niezmienione sloty zachowują swoje bajty. Sprawdzono na publicznych zapisach, jeszcze nie w grze
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= cc.save z %LOCALAPPDATA%\CrossCode (szyfrowanie każdego slotu jest zdejmowane i zakładane ponownie za ciebie; sloty, których nie zmieniasz, zachowują swoje bajty). Kredyty, poziom, doświadczenie i punkty umiejętności autozapisu, od którego gra kontynuuje, oraz kredyty, poziom i doświadczenie każdego slotu. Najpierw zamknij grę.
+
+# Rain World screen
+Current slugcat
+= Obecny slugcat
+
+Karma (0 to 9)
+= Karma (0 do 9)
+
+Karma cap (0 to 9)
+= Limit karmy (0 do 9)
+
+Karma flower (0 or 1)
+= Kwiat karmy (0 lub 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= Ekran gry: cykl, jedzenie, karma, limit karmy i kwiat karmy kampanii każdego slugcata; solona suma kontrolna zapisu jest liczona od nowa, a plik zachowuje rozmiar. Sprawdzono na publicznych zapisach, jeszcze nie w grze
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= sav z %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Cykl, jedzenie, karma, limit karmy i kwiat karmy kampanii każdego slugcata; suma kontrolna zapisu jest liczona od nowa. Zmienia się tylko główna kopia (kopia zapasowa w tym samym pliku zachowuje stare wartości). Najpierw zamknij grę.
+
+# Don't Starve Together screen
+Days into the season
+= Dni pory roku za tobą
+
+Days left in the season
+= Dni do końca pory roku
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Ekran gry (plik sesji świata): minione dni oraz dni za tobą i do końca pory roku. Tekst Lua jest edytowany w miejscu. Sprawdzono na publicznych zapisach, jeszcze nie w grze
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Najnowszy numerowany plik w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves dla sharda jaskiń). Minione dni świata oraz dni za tobą i do końca pory roku. Własne pliki graczy (zdrowie, ekwipunek) nie są edytowane, a plik .meta obok zapisu zachowuje stary dzień na liście serwerów, dopóki gra znów nie zapisze. Najpierw zatrzymaj serwer (lub grę).
 

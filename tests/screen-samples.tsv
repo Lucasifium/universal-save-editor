@@ -59,6 +59,7 @@ Cookie Clicker	none	no public save found
 Core Keeper	sample	public fixture from the core-keeper-save-editor repository
 Crash Bandicoot	sample	public fixture from the game-tools-collection repository
 Crash Team Racing	sample	public fixture from the game-tools-collection repository
+CrossCode	sample	public saves from savegame.pro, decrypted with the game's fixed passphrase
 Cult of the Lamb	sample	public fixture from the Cult-of-the-Lamb-Save-Editor repository
 Cuphead	sample	public fixture from the savefiles repository
 Cyberdimension Neptunia: 4 Goddesses Online	none	no public save found
@@ -93,6 +94,7 @@ Disco Elysium	none	no public save found
 Dishonored	none	no public save found
 Dishonored 2	none	no public save found
 Don't Starve	sample	public fixture from the StrongARM-Ports repository
+Don't Starve Together	sample	public world session files (Master and Caves) from the simonmysun dont_starve_together-save repository
 Donkey Kong 64	sample	public fixture from the game-tools-collection repository
 Door Kickers	none	no public save found
 Dos2	sample	public practice/speedrun save pack
@@ -140,6 +142,7 @@ Game Dev Tycoon	none	no public save found
 Gas Station Simulator	none	no public save found
 Gears Tactics	sample	public saves from a save-editor repository
 Generation Zero	none	no public save found
+Geometry Dash	sample	public CCGameManager.dat from the gmdkit repository (a fresh profile, all counters 0)
 Gestalt: Steam & Cinder	none	no public save found
 Gex 64: Enter the Gecko	sample	public fixture from the game-tools-collection repository
 Ghost of Tsushima	none	no public save found
@@ -277,6 +280,7 @@ Prison Architect	none	no public save found
 Project Warlock	none	no public save found
 RPG Maker XP game	sample	public fixture from the rpgmaker-save-editor repository
 Raft	none	no public save found
+Rain World	sample	public saves from the QuitoTactico GAMES repository (both XML layouts)
 Rayman	sample	public fixture from the game-tools-collection repository
 ReSlot	none	no public save found
 Ready or Not	none	no public save found

@@ -10635,6 +10635,10 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [gears_tactics_save_editor (Gears Tactics save layout: soldier stat fields and roster size)](https://github.com/gregoryprosper/gears_tactics_save_editor) | gregoryprosper | MIT (layout facts, code reimplemented) |
 | [icarus-save-editor (ICARUS Characters.json and Profile.json layout)](https://github.com/N30Z/icarus-save-editor) | N30Z | MIT (layout facts, code reimplemented) |
 | [avsg (Axiom Verge save encryption: the fixed AES key and IV; code reimplemented)](https://github.com/phyber/avsg) | phyber | MIT |
+| [GD-Save-Tools (Geometry Dash save layers: XOR 11, base64, gzip)](https://github.com/Wyliemaster/GD-Save-Tools) | Wyliemaster | MIT; layout facts used, code written fresh |
+| [gmdkit (Geometry Dash plist tags and the GS_value statistic numbers)](https://github.com/UHDanke/gmdkit) | HDanke | MIT; facts used, code written fresh |
+| [cc_save_crypto (CrossCode save slot encryption: prefix, passphrase, OpenSSL key derivation)](https://github.com/CCDirectLink/cc_save_crypto) | C2DL | MIT; code reimplemented |
+| [rain-world-save-editor (Rain World save checksum and its salt)](https://github.com/rostok/rain-world-save-editor) | rostok | MIT; salt and layout facts used, code written fresh |
 
 ## Metal Gear Solid V save variable names
 

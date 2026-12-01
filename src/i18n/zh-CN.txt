@@ -32984,4 +32984,139 @@ Droughts (days)
 
 Badtides (days)
 = 恶潮（天）
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= 游戏界面：星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。保存时会去掉并重新加上 XOR、base64 和 gzip 层。修改仅在离线时有效：在线账号保留自己的数值。已用公开存档检查，尚未在游戏中测试
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash 中的 CCGameManager.dat（会自动去掉并重新加上 XOR、base64 和 gzip 层）。星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。修改仅在离线时有效：在线账号保留自己的数值，在游戏设置中保存或加载账号可能会覆盖这些值，排行榜也可能移除星星或金币被改过的账号。请先关闭游戏。
+
+Moons
+= 月亮
+
+Secret coins
+= 秘密金币
+
+User coins
+= 用户金币
+
+Official levels completed
+= 已完成官方关卡
+
+Online levels completed
+= 已完成在线关卡
+
+Demons completed
+= 已完成恶魔关卡
+
+Insane levels completed
+= 已完成疯狂关卡
+
+Daily levels completed
+= 已完成每日关卡
+
+Map packs completed
+= 已完成地图包
+
+Gauntlets completed
+= 已完成挑战关卡组
+
+Total orbs collected
+= 累计收集法球
+
+Demon keys
+= 恶魔钥匙
+
+Gold keys
+= 金钥匙
+
+Fire shards
+= 火焰碎片
+
+Ice shards
+= 冰霜碎片
+
+Poison shards
+= 毒素碎片
+
+Shadow shards
+= 暗影碎片
+
+Lava shards
+= 熔岩碎片
+
+Earth shards
+= 大地碎片
+
+Blood shards
+= 鲜血碎片
+
+Light shards
+= 光明碎片
+
+Soul shards
+= 灵魂碎片
+
+Diamond shards
+= 钻石碎片
+
+Attempts
+= 尝试次数
+
+Liked levels
+= 点赞的关卡
+
+Rated levels
+= 评分的关卡
+
+Players destroyed
+= 摧毁的玩家
+
+# CrossCode screen
+Experience (1,000 per level)
+= 经验（每级 1,000）
+
+Neutral
+= 中性
+
+Wave
+= 波动
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= 游戏界面：自动存档的信用点、等级、经验和技能点，以及每个存档槽的信用点、等级和经验。保存时会解除并重新加上每个存档槽的口令加密；未改动的存档槽保留原有字节。已用公开存档检查，尚未在游戏中测试
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode 中的 cc.save（每个存档槽的加密会自动解除并重新加上；你不改动的存档槽保留原有字节）。游戏继续时所用自动存档的信用点、等级、经验和技能点，以及每个存档槽的信用点、等级和经验。请先关闭游戏。
+
+# Rain World screen
+Current slugcat
+= 当前蛞蝓猫
+
+Karma (0 to 9)
+= 业力（0 到 9）
+
+Karma cap (0 to 9)
+= 业力上限（0 到 9）
+
+Karma flower (0 or 1)
+= 业力之花（0 或 1）
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= 游戏界面：每只蛞蝓猫战役的轮回、食物、业力、业力上限和业力之花；存档的加盐校验和会重新计算，文件大小保持不变。已用公开存档检查，尚未在游戏中测试
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 中的 sav。每只蛞蝓猫战役的轮回、食物、业力、业力上限和业力之花；存档的校验和会重新计算。只修改主副本（同一文件中的备份副本保留旧值）。请先关闭游戏。
+
+# Don't Starve Together screen
+Days into the season
+= 本季已过天数
+
+Days left in the season
+= 本季剩余天数
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= 游戏界面（世界会话文件）：已过天数，以及本季已过和剩余天数。Lua 文本就地编辑。已用公开存档检查，尚未在游戏中测试
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中编号最新的文件（洞穴分片为 Caves）。世界的已过天数，以及本季已过和剩余天数。玩家自己的文件（生命值、物品栏）不会被编辑，存档旁的 .meta 文件会在游戏再次保存前为服务器列表保留旧的天数。请先停止服务器（或游戏）。
 

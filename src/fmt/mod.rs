@@ -66,6 +66,9 @@ pub mod potion;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
+pub mod geometrydash;
+pub mod crosscode;
+pub mod rainworld;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
@@ -381,6 +384,11 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if rainworld::looks(d) {
+        if let Ok(t) = rainworld::parse(d) {
+            return Some(t);
+        }
+    }
     if witcher2::looks(d) {
         if let Ok(t) = witcher2::parse(d) {
             return Some(t);
@@ -1654,6 +1662,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
             return Some(doc);
         }
     }
+    if lua::looks_dst_session(t) {
+        if let Ok(doc) = lua::parse_dst_session(text) {
+            return Some(doc);
+        }
+    }
     if lua::looks(t) {
         if let Ok(doc) = lua::parse(text) {
             return Some(doc);
@@ -1671,6 +1684,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
         return xml::parse_named(text, "Amnesia save").ok();
     }
     if t.starts_with('<') {
+        if geometrydash::looks(t) {
+            if let Ok(doc) = geometrydash::parse(text) {
+                return Some(doc);
+            }
+        }
         if t.contains("<plist") {
             if let Ok(doc) = plistf::parse(text.as_bytes()) {
                 return Some(doc);

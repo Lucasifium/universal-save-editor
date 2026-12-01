@@ -32940,4 +32940,139 @@ Droughts (days)
 
 Badtides (days)
 = Marées néfastes (jours)
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= Écran du jeu : étoiles, lunes, pièces, orbes, diamants, clés, éclats et compteurs de jeu. Les couches XOR, base64 et gzip sont retirées puis remises à l'enregistrement. Les modifications sont hors ligne uniquement : le compte en ligne garde ses propres valeurs. Vérifié sur une sauvegarde publique, pas encore essayé en jeu
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= CCGameManager.dat dans %LOCALAPPDATA%\GeometryDash (les couches XOR, base64 et gzip sont retirées puis remises pour vous). Étoiles, lunes, pièces, orbes, diamants, clés, éclats et compteurs de jeu. Les modifications sont hors ligne uniquement : votre compte en ligne garde ses propres valeurs, enregistrer ou charger le compte dans les paramètres du jeu peut écraser ces valeurs, et les classements peuvent retirer les comptes dont les étoiles ou pièces ont été modifiées. Fermez le jeu avant.
+
+Moons
+= Lunes
+
+Secret coins
+= Pièces secrètes
+
+User coins
+= Pièces d'utilisateur
+
+Official levels completed
+= Niveaux officiels terminés
+
+Online levels completed
+= Niveaux en ligne terminés
+
+Demons completed
+= Demons terminés
+
+Insane levels completed
+= Niveaux Insane terminés
+
+Daily levels completed
+= Niveaux quotidiens terminés
+
+Map packs completed
+= Packs de cartes terminés
+
+Gauntlets completed
+= Gauntlets terminés
+
+Total orbs collected
+= Orbes récoltés au total
+
+Demon keys
+= Clés de démon
+
+Gold keys
+= Clés en or
+
+Fire shards
+= Éclats de feu
+
+Ice shards
+= Éclats de glace
+
+Poison shards
+= Éclats de poison
+
+Shadow shards
+= Éclats d'ombre
+
+Lava shards
+= Éclats de lave
+
+Earth shards
+= Éclats de terre
+
+Blood shards
+= Éclats de sang
+
+Light shards
+= Éclats de lumière
+
+Soul shards
+= Éclats d'âme
+
+Diamond shards
+= Éclats de diamant
+
+Attempts
+= Tentatives
+
+Liked levels
+= Niveaux aimés
+
+Rated levels
+= Niveaux notés
+
+Players destroyed
+= Joueurs détruits
+
+# CrossCode screen
+Experience (1,000 per level)
+= Expérience (1 000 par niveau)
+
+Neutral
+= Neutre
+
+Wave
+= Onde
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= Écran du jeu : crédits, niveau, expérience et points de compétence de la sauvegarde automatique, et crédits, niveau et expérience de chaque emplacement. Le chiffrement par phrase secrète de chaque emplacement est retiré puis remis à l'enregistrement ; les emplacements inchangés gardent leurs octets. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= cc.save dans %LOCALAPPDATA%\CrossCode (le chiffrement de chaque emplacement est retiré puis remis pour vous ; les emplacements que vous ne modifiez pas gardent leurs octets). Crédits, niveau, expérience et points de compétence de la sauvegarde automatique depuis laquelle le jeu reprend, et crédits, niveau et expérience de chaque emplacement. Fermez le jeu avant.
+
+# Rain World screen
+Current slugcat
+= Slugcat actuel
+
+Karma (0 to 9)
+= Karma (0 à 9)
+
+Karma cap (0 to 9)
+= Plafond de karma (0 à 9)
+
+Karma flower (0 or 1)
+= Fleur de karma (0 ou 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= Écran du jeu : le cycle, la nourriture, le karma, le plafond de karma et la fleur de karma de la campagne de chaque slugcat ; la somme de contrôle salée de la sauvegarde est recalculée et le fichier garde sa taille. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= sav dans %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Le cycle, la nourriture, le karma, le plafond de karma et la fleur de karma de la campagne de chaque slugcat ; la somme de contrôle est recalculée. Seule la copie principale change (la copie de secours du même fichier garde les anciennes valeurs). Fermez le jeu avant.
+
+# Don't Starve Together screen
+Days into the season
+= Jours écoulés dans la saison
+
+Days left in the season
+= Jours restants dans la saison
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Écran du jeu (fichier de session du monde) : jours écoulés et jours passés et restants dans la saison. Le texte Lua est modifié sur place. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Le fichier numéroté le plus récent dans Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves pour le fragment des grottes). Les jours écoulés et les jours passés et restants dans la saison du monde. Les fichiers propres aux joueurs (santé, inventaire) ne sont pas modifiés, et le fichier .meta à côté de la sauvegarde garde l'ancien jour pour la liste des serveurs jusqu'à ce que le jeu enregistre de nouveau. Arrêtez d'abord le serveur (ou le jeu).
 

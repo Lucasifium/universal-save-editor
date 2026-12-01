@@ -33011,4 +33011,139 @@ Droughts (days)
 
 Badtides (days)
 = バッドタイド（日数）
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= ゲーム画面: スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。XOR・base64・gzip の層は保存時に外して付け直します。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持します。公開セーブで確認済み、ゲーム内では未確認
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash の CCGameManager.dat(XOR・base64・gzip の層は自動で外して付け直します)。スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持し、ゲーム設定でアカウントのセーブやロードをするとこれらの値が上書きされることがあります。スターやコインを変えたアカウントはランキングから削除される場合があります。先にゲームを閉じてください。
+
+Moons
+= ムーン
+
+Secret coins
+= シークレットコイン
+
+User coins
+= ユーザーコイン
+
+Official levels completed
+= クリアした公式レベル
+
+Online levels completed
+= クリアしたオンラインレベル
+
+Demons completed
+= クリアしたデーモン
+
+Insane levels completed
+= クリアしたインセインレベル
+
+Daily levels completed
+= クリアしたデイリーレベル
+
+Map packs completed
+= クリアしたマップパック
+
+Gauntlets completed
+= クリアしたガントレット
+
+Total orbs collected
+= 集めたオーブの合計
+
+Demon keys
+= デーモンキー
+
+Gold keys
+= ゴールドキー
+
+Fire shards
+= 炎のシャード
+
+Ice shards
+= 氷のシャード
+
+Poison shards
+= 毒のシャード
+
+Shadow shards
+= 影のシャード
+
+Lava shards
+= 溶岩のシャード
+
+Earth shards
+= 大地のシャード
+
+Blood shards
+= 血のシャード
+
+Light shards
+= 光のシャード
+
+Soul shards
+= 魂のシャード
+
+Diamond shards
+= ダイヤモンドのシャード
+
+Attempts
+= 挑戦回数
+
+Liked levels
+= 高評価したレベル
+
+Rated levels
+= 評価したレベル
+
+Players destroyed
+= 破壊したプレイヤー
+
+# CrossCode screen
+Experience (1,000 per level)
+= 経験値(1レベルあたり1,000)
+
+Neutral
+= ニュートラル
+
+Wave
+= ウェーブ
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= ゲーム画面: オートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。各スロットのパスフレーズ暗号化は保存時に解除して掛け直し、変更のないスロットは元のバイトのままです。公開セーブで確認済み、ゲーム内では未確認
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode の cc.save(各セーブスロットの暗号化は自動で解除して掛け直します。変更しないスロットは元のバイトのままです)。ゲームが続きから始めるオートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。先にゲームを閉じてください。
+
+# Rain World screen
+Current slugcat
+= 現在のスラグキャット
+
+Karma (0 to 9)
+= カルマ(0〜9)
+
+Karma cap (0 to 9)
+= カルマ上限(0〜9)
+
+Karma flower (0 or 1)
+= カルマの花(0か1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= ゲーム画面: 各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのソルト付きチェックサムは作り直され、ファイルのサイズは変わりません。公開セーブで確認済み、ゲーム内では未確認
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのチェックサムは作り直されます。変更されるのはメインのコピーだけです(同じファイル内のバックアップは古い値のままです)。先にゲームを閉じてください。
+
+# Don't Starve Together screen
+Days into the season
+= 季節の経過日数
+
+Days left in the season
+= 季節の残り日数
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。Lua テキストはその場で編集します。公開セーブで確認済み、ゲーム内では未確認
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は編集されません。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
 
