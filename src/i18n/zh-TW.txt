@@ -36056,3 +36056,7 @@ Game screen: how many of every item is in the bag, by item number (the save does
 
 saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
 = 位於 Saved Games\FALCOM\ed8_psv3 的 saveNNN.dat。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= 位於 Saved Games\FALCOM\ed8_psv4 的 saveNNN.dat（autosave00.dat 為自動存檔）。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。

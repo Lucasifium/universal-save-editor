@@ -36082,3 +36082,7 @@ Game screen: how many of every item is in the bag, by item number (the save does
 
 saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
 = Saved Games\FALCOM\ed8_psv3 の saveNNN.dat。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv4 の saveNNN.dat（autosave00.dat はオートセーブ）。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。

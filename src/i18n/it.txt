@@ -36005,3 +36005,7 @@ Game screen: how many of every item is in the bag, by item number (the save does
 
 saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
 = saveNNN.dat da Saved Games\FALCOM\ed8_psv3. La quantità di ogni oggetto già nella borsa, per numero di oggetto: i nomi degli oggetti non sono nel salvataggio. Chiudi prima il gioco.
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= saveNNN.dat da Saved Games\FALCOM\ed8_psv4 (autosave00.dat è il salvataggio automatico). La quantità di ogni oggetto già nella borsa, per numero di oggetto: i nomi degli oggetti non sono nel salvataggio. Chiudi prima il gioco.
