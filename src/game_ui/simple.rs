@@ -50,7 +50,9 @@ pub struct Section {
 pub enum Shape {
     /// An array of objects: `id_key` names the item, `qty_keys[0]` is the count the screen
     /// edits and the others (a reserved or unreserved copy) are kept equal to it.
-    Array { id_key: &'static str, qty_keys: &'static [&'static str] },
+    /// `empty` lists ids that mark an unused slot (a fixed-size item box); those entries are
+    /// left off the screen.
+    Array { id_key: &'static str, qty_keys: &'static [&'static str], empty: &'static [&'static str] },
     /// An object of `name: count` (the name is the id).
     Map,
     /// An object of records keyed by id, each holding its count under `qty_key`.
@@ -132,23 +134,71 @@ pub fn tab_label(i: u16) -> &'static str {
     all()[i as usize].tab
 }
 
-/// Resolves `@<hash>` steps in a spec pointer: inside an array of managers that each carry a
-/// `_Hash` (RE Engine saves, whose lists change order between saves), `@123` means the entry
-/// whose `_Hash` is 123.
+/// The keys an RE Engine manager keeps its hash under (newer games `_Hash`, older ones `Hash`).
+static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
+
+/// Resolves the extra steps in a spec pointer.
+///
+/// - `@<hash>`: inside an array of managers that each carry a `_Hash` or `Hash` (RE Engine
+///   saves, whose lists change order between saves), the entry whose hash is that number.
+/// - `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
+///   `SaveGuid`) is that name or number.
+/// - `**`: the first object at any depth below (depth first, in file order) that holds the
+///   next step; `**/?name` stops at that object, so `/**/?_RankPoint/_Rank` is the `_Rank`
+///   next to a `_RankPoint`. RE Engine saves keep their managers in lists whose order and
+///   nesting differ between games, versions and saves; a field with a distinctive name is
+///   found wherever it is.
 pub fn resolve(root: &Value, p: &str) -> String {
-    if !p.contains("/@") && !p.contains("/=") {
+    if !p.contains("/@") && !p.contains("/=") && !p.contains("/**/") {
         return p.to_string();
     }
+    if p.contains("/**/") {
+        return deep::resolve_cached(root, p);
+    }
+    resolve_steps(root, p)
+}
+
+fn resolve_steps(root: &Value, p: &str) -> String {
     let mut out = String::new();
     let mut cur = Some(root);
-    for seg in p.split('/').skip(1) {
+    let segs: Vec<&str> = p.split('/').skip(1).collect();
+    let mut i = 0;
+    while i < segs.len() {
+        let seg = segs[i];
+        if seg == "**" {
+            let Some(next) = segs.get(i + 1) else { return "/\u{0}no such entry".to_string() };
+            // `**/?name`: stop at the object holding `name` instead of stepping into it, so a
+            // sibling can be named next (two objects with a field of the same name).
+            let (key, stop) = match next.strip_prefix('?') {
+                Some(k) => (k, true),
+                None => (*next, false),
+            };
+            let key = key.replace("~1", "/").replace("~0", "~");
+            let Some((path, found)) = cur.and_then(|c| deep::find(c, &key, 0)) else {
+                return "/\u{0}no such entry".to_string();
+            };
+            for k in path {
+                out.push('/');
+                out.push_str(&k);
+            }
+            cur = Some(found);
+            i += if stop { 2 } else { 1 };
+            continue;
+        }
         let seg = match (seg.strip_prefix('@').and_then(|h| h.parse::<u64>().ok()), cur) {
-            (Some(h), Some(Value::Array(a))) => match a.iter().position(|e| e.get("_Hash").and_then(Value::as_u64) == Some(h)) {
+            (Some(h), Some(Value::Array(a))) => match a.iter().position(|e| HASH_KEYS.iter().any(|k| e.get(*k).and_then(Value::as_u64) == Some(h))) {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
             },
-            // `=name`: the entry whose `key` (or XML `key` / `identifier` attribute) is that name (database tables of key/data rows).
-            (None, Some(Value::Array(a))) if seg.starts_with('=') => match a.iter().position(|e| ["key", "Key", "@key", "@identifier", "@xsi:type"].iter().any(|k| e.get(*k).and_then(Value::as_str) == Some(&seg[1..]))) {
+            // `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
+            // `SaveGuid`) is that name or number (database tables of key/data rows).
+            (None, Some(Value::Array(a))) if seg.starts_with('=') => match a.iter().position(|e| {
+                ["key", "Key", "@key", "@identifier", "@xsi:type", "SaveGuid"].iter().any(|k| match e.get(*k) {
+                    Some(Value::String(t)) => t == &seg[1..],
+                    Some(n @ Value::Number(_)) => n.to_string() == seg[1..],
+                    _ => false,
+                })
+            }) {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
             },
@@ -161,8 +211,103 @@ pub fn resolve(root: &Value, p: &str) -> String {
         };
         out.push('/');
         out.push_str(&seg);
+        i += 1;
     }
     out
+}
+
+/// The `**` step: a depth-first search, cached per save because screens resolve their
+/// pointers on every frame and an RE Engine save holds tens of thousands of values.
+mod deep {
+    use serde_json::Value;
+    use std::cell::RefCell;
+    use std::collections::HashMap;
+
+    /// Deeper than any save seen; keeps a malformed tree from running away.
+    const MAX_DEPTH: usize = 64;
+
+    /// The escaped steps from `v` to the first object (`v` itself included) holding `key`,
+    /// and that object.
+    pub(super) fn find<'a>(v: &'a Value, key: &str, depth: usize) -> Option<(Vec<String>, &'a Value)> {
+        if depth > MAX_DEPTH {
+            return None;
+        }
+        match v {
+            Value::Object(m) => {
+                if m.contains_key(key) {
+                    return Some((vec![], v));
+                }
+                m.iter().find_map(|(k, c)| {
+                    find(c, key, depth + 1).map(|(mut p, f)| {
+                        p.insert(0, crate::json_view::pointer_escape(k));
+                        (p, f)
+                    })
+                })
+            }
+            Value::Array(a) => a.iter().enumerate().find_map(|(i, c)| {
+                find(c, key, depth + 1).map(|(mut p, f)| {
+                    p.insert(0, i.to_string());
+                    (p, f)
+                })
+            }),
+            _ => None,
+        }
+    }
+
+    /// What tells one save from another at the same address, and a save before and after an
+    /// entry is added: the names and sizes of everything in its first few levels (a few
+    /// hundred values even in the largest save, against the whole tree a search walks).
+    fn fingerprint(root: &Value) -> (usize, u64) {
+        use std::hash::{Hash, Hasher};
+        fn walk(v: &Value, depth: usize, h: &mut std::collections::hash_map::DefaultHasher, n: &mut usize) {
+            *n += 1;
+            match v {
+                Value::Object(o) => {
+                    o.len().hash(h);
+                    if depth < 3 {
+                        for (k, c) in o {
+                            k.hash(h);
+                            walk(c, depth + 1, h, n);
+                        }
+                    }
+                }
+                Value::Array(a) => {
+                    a.len().hash(h);
+                    if depth < 3 {
+                        a.iter().for_each(|c| walk(c, depth + 1, h, n));
+                    }
+                }
+                _ => {}
+            }
+        }
+        let mut h = std::collections::hash_map::DefaultHasher::new();
+        let mut n = 0;
+        walk(root, 0, &mut h, &mut n);
+        (n, h.finish())
+    }
+
+    thread_local! {
+        static CACHE: RefCell<HashMap<(usize, (usize, u64), String), String>> = RefCell::new(HashMap::new());
+    }
+
+    pub(super) fn resolve_cached(root: &Value, p: &str) -> String {
+        let key = (root as *const Value as usize, fingerprint(root), p.to_string());
+        if let Some(hit) = CACHE.with(|c| c.borrow().get(&key).cloned()) {
+            // A found pointer must still lead somewhere (values change, structure rarely).
+            if hit.starts_with("/\u{0}") || root.pointer(&hit).is_some() {
+                return hit;
+            }
+        }
+        let out = super::resolve_steps(root, p);
+        CACHE.with(|c| {
+            let mut c = c.borrow_mut();
+            if c.len() > 4096 {
+                c.clear();
+            }
+            c.insert(key, out.clone());
+        });
+        out
+    }
 }
 
 /// A table row's pointer; an empty key is the table's own element (a single row).
@@ -211,7 +356,7 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
     let l_path = path.as_str();
     let Some(v) = cx.get(l_path) else { return vec![] };
     match (&l.shape, v) {
-        (Shape::Array { id_key, qty_keys }, Value::Array(a)) => a
+        (Shape::Array { id_key, qty_keys, empty }, Value::Array(a)) => a
             .iter()
             .enumerate()
             .filter_map(|(i, e)| {
@@ -219,6 +364,9 @@ fn entries(cx: &GameCtx, l: &List) -> Vec<(String, String)> {
                     Value::String(s) => s.clone(),
                     n => n.as_i64().map(|n| n.to_string()).or_else(|| n.as_f64().map(|f| f.to_string()))?,
                 };
+                if empty.contains(&id.as_str()) {
+                    return None;
+                }
                 field(e, qty_keys[0])?.as_f64()?;
                 Some((id, qty_path(l_path, i, qty_keys[0])))
             })
@@ -619,7 +767,7 @@ pub(crate) mod tests {
             let mut ids: Vec<&str> = l.max.as_ref().map_or(vec![], |m| m.ids.to_vec());
             ids.push("999999");
             match &l.shape {
-                Shape::Array { id_key, qty_keys } => {
+                Shape::Array { id_key, qty_keys, .. } => {
                     let arr: Vec<Value> = ids
                         .iter()
                         .map(|id| {
@@ -718,6 +866,30 @@ pub(crate) mod tests {
             assert_eq!(root.pointer(&resolve(root, "/m/@5/x")).and_then(Value::as_i64), Some(1));
         }
         assert!(a.pointer(&resolve(&a, "/m/@7/x")).is_none());
+    }
+
+    #[test]
+    fn deep_steps_find_a_field_wherever_it_sits() {
+        let a = json!({"S": {"Managers": [{"_Hash": 1, "Other": 3}, {"_Hash": 2, "MoneySave": {"_Gold": 50}}]}});
+        let b = json!({"S": {"MoneySave": {"_Gold": 70}, "x/y": [{"Deep": {"MoneySave": {"_Gold": 1}}}]}});
+        assert_eq!(resolve(&a, "/**/MoneySave/_Gold"), "/S/Managers/1/MoneySave/_Gold");
+        assert_eq!(a.pointer(&resolve(&a, "/**/MoneySave/_Gold")).and_then(Value::as_i64), Some(50));
+        assert_eq!(b.pointer(&resolve(&b, "/**/MoneySave/_Gold")).and_then(Value::as_i64), Some(70));
+        assert_eq!(resolve(&b, "/S/x~1y/**/MoneySave/_Gold"), "/S/x~1y/0/Deep/MoneySave/_Gold");
+        assert!(a.pointer(&resolve(&a, "/**/Nowhere/x")).is_none());
+        let r = json!({"Card": {"_Rank": 1}, "Progress": [{"_Rank": 7, "_RankPoint": 70}]});
+        assert_eq!(resolve(&r, "/**/?_RankPoint/_Rank"), "/Progress/0/_Rank");
+        assert_eq!(resolve(&r, "/**/_Rank"), "/Card/_Rank");
+        // Found again from the cache, and a changed value is still read.
+        let mut c = a.clone();
+        *c.pointer_mut("/S/Managers/1/MoneySave/_Gold").unwrap() = json!(9);
+        assert_eq!(c.pointer(&resolve(&c, "/**/MoneySave/_Gold")).and_then(Value::as_i64), Some(9));
+        assert_eq!(c.pointer(&resolve(&c, "/**/MoneySave/_Gold")).and_then(Value::as_i64), Some(9));
+        // Not found, then the save gains the object: found (the cache keys on the structure).
+        let mut d = json!({"S": {"Managers": [{"_Hash": 1}]}});
+        assert!(d.pointer(&resolve(&d, "/**/MoneySave/_Gold")).is_none());
+        d["S"]["Managers"].as_array_mut().unwrap().push(json!({"MoneySave": {"_Gold": 4}}));
+        assert_eq!(d.pointer(&resolve(&d, "/**/MoneySave/_Gold")).and_then(Value::as_i64), Some(4));
     }
 
     /// The table-driven screens in every language: translated text must not be cut off at the
@@ -831,7 +1003,7 @@ pub(crate) mod tests {
                 }
                 let arr = after.pointer(l.path).unwrap();
                 match &l.shape {
-                    Shape::Array { id_key, qty_keys } => {
+                    Shape::Array { id_key, qty_keys, .. } => {
                         for e in arr.as_array().unwrap() {
                             let id = match field(e, id_key).unwrap() { Value::String(s) => s.clone(), n => n.to_string() };
                             let cap = m.caps.iter().find(|(c, _)| *c == id).map_or(m.cap, |(_, c)| *c);

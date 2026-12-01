@@ -1,6 +1,7 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+7 Days to Die	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 ASTLIBRA Revision	none	no public save found
 ATOM RPG	none	no public save found
 Aliens: Fireteam Elite	none	no public save found
@@ -59,6 +60,7 @@ Cookie Clicker	none	no public save found
 Core Keeper	sample	public fixture from the core-keeper-save-editor repository
 Crash Bandicoot	sample	public fixture from the game-tools-collection repository
 Crash Team Racing	sample	public fixture from the game-tools-collection repository
+CrossCode	sample	public saves from savegame.pro, decrypted with the game's fixed passphrase
 Cult of the Lamb	sample	public fixture from the Cult-of-the-Lamb-Save-Editor repository
 Cuphead	sample	public fixture from the savefiles repository
 Cyberdimension Neptunia: 4 Goddesses Online	none	no public save found
@@ -93,6 +95,7 @@ Disco Elysium	none	no public save found
 Dishonored	none	no public save found
 Dishonored 2	none	no public save found
 Don't Starve	sample	public fixture from the StrongARM-Ports repository
+Don't Starve Together	sample	public world session files (Master and Caves) from the simonmysun dont_starve_together-save repository
 Donkey Kong 64	sample	public fixture from the game-tools-collection repository
 Door Kickers	none	no public save found
 Dos2	sample	public practice/speedrun save pack
@@ -140,6 +143,7 @@ Game Dev Tycoon	none	no public save found
 Gas Station Simulator	none	no public save found
 Gears Tactics	sample	public saves from a save-editor repository
 Generation Zero	none	no public save found
+Geometry Dash	sample	public CCGameManager.dat from the gmdkit repository (a fresh profile, all counters 0)
 Gestalt: Steam & Cinder	none	no public save found
 Gex 64: Enter the Gecko	sample	public fixture from the game-tools-collection repository
 Ghost of Tsushima	none	no public save found
@@ -222,6 +226,7 @@ Mgsv	sample	public practice/speedrun save pack
 Minecraft	sample	public fixture from the hematite_nbt repository
 Minecraft Dungeons	none	no public save found
 Mon Bazou	none	no public save found
+Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
 Monster Train 2	none	no public save found
 Moonlighter	none	no public save found
 Mortal Shell	none	no public save found
@@ -278,6 +283,7 @@ Prison Architect	none	no public save found
 Project Warlock	none	no public save found
 RPG Maker XP game	sample	public fixture from the rpgmaker-save-editor repository
 Raft	none	no public save found
+Rain World	sample	public saves from the QuitoTactico GAMES repository (both XML layouts)
 Rayman	sample	public fixture from the game-tools-collection repository
 ReSlot	none	no public save found
 Ready or Not	none	no public save found
@@ -286,7 +292,12 @@ Red Dead Redemption 2	none	no public save found
 RenPy	none	no public save found
 Repo	sample	public fixture from the R.E.P.O-Save-Editor repository
 Resident Evil	sample	public fixture from the game-tools-collection repository
+Resident Evil 2 (2019)	sample	public save from savegame.pro (pc-resident-evil-2-2019-savegame)
+Resident Evil 3 (2020)	sample	public save from savegame.pro (pc-resident-evil-3-savegame)
 Resident Evil 5	sample	public fixture from the Savegames repository
+Resident Evil 7: Biohazard	sample	public save from savegame.pro (pc-resident-evil-7-biohazard-savegame)
+Resident Evil Village	sample	public save from savegame.pro (pc-resident-evil-village-savegame)
+Resident Evil Village (system data)	sample	public save from savegame.pro (pc-resident-evil-village-savegame, data00-1.bin)
 RimWorld	none	no public save found
 Risk of Rain 2	none	no public save found
 Road Redemption	none	no public save found
@@ -376,7 +387,13 @@ The Legend of Zelda: A Link to the Past	sample	public fixture from the game-tool
 The Legend of Zelda: Breath of the Wild	none	no public save found
 The Legend of Zelda: Majora's Mask	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Ocarina of Time	sample	public fixture from the game-tools-collection repository
+The Legend of Zelda: Tears of the Kingdom	sample	public sample save from the savegame-editors repository (game version 1.1.x)
+The Legend of Zelda: The Minish Cap	sample	public fixture from the game-tools-collection repository (its slots are fresh test slots)
 The Legend of Zelda: The Wind Waker	sample	public fixture from the game-tools-collection repository
+The Legend of Zelda: Twilight Princess	sample	public fixture from the game-tools-collection repository (slots 2 and 3 are test slots)
+Super Smash Bros. Melee	sample	public fixture from the game-tools-collection repository (a blank save)
+Super Mario Galaxy	sample	public fixture from the game-tools-collection repository (slot 4 is a fresh test slot)
+Super Mario Galaxy 2	sample	public fixture from the game-tools-collection repository (one slot in use, fresh)
 The Long Drive	none	no public save found
 The Messenger	none	no public save found
 Thief Simulator	none	no public save found
@@ -461,3 +478,11 @@ Nine Sols	sample	public save from a save-sharing repository (one slot)
 TUNIC	sample	public saves from a save-sharing repository (two saves)
 Stacklands	sample	public save from a save-archive repository (one run)
 Ghostrunner	sample	public save from a save-sharing site
+Devil May Cry 5	sample	public save from savegame.pro (pc-devil-may-cry-5-savegame)
+Dragon's Dogma 2	none	no public save found (built from the game's field names)
+Monster Hunter Rise	sample	public save from savegame.pro (pc-monster-hunter-rise-savegame, an unencrypted save from before the 2023 update)
+Monster Hunter Wilds	sample	the public empty-hunter template save in the ree-save-editor repository (assets/mhwilds)
+Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl.xUnit/Resources)
+Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
+Mount & Blade: Warband	sample	public saves from a save-sharing site (two Native campaigns)
+Marvel's Midnight Suns	sample	public save from a save-sharing repository

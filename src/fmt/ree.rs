@@ -8,11 +8,12 @@
 //! a count and whether the members are values or classes (classes may be preceded by
 //! 0xFFEEFFEE and one class hash per member). Everything is 4-byte aligned between fields.
 //! Names are MurmurHash3 (x86, 32-bit, seed 0xFFFFFFFF) of the UTF-8 name; the ones known
-//! are in `ree_names`. Layout as documented by kvasszn's ree-save-editor.
+//! are in `ree_names` and `ree_names_more`. Layout as documented by kvasszn's ree-save-editor.
 //!
 //! Numbers, flags and enums are edited where they are, so the file never changes size.
 
 use super::ree_names::NAMES;
+use super::ree_names_more::MORE_NAMES;
 use crate::tree::{esc, int_in, unique_key, Backend, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -50,7 +51,7 @@ pub fn name_hash(name: &str) -> u32 {
 
 fn name(hash: u32) -> String {
     static N: OnceLock<HashMap<u32, &'static str>> = OnceLock::new();
-    let names = N.get_or_init(|| NAMES.iter().map(|n| (name_hash(n), *n)).collect());
+    let names = N.get_or_init(|| NAMES.iter().chain(MORE_NAMES).map(|n| (name_hash(n), *n)).collect());
     names.get(&hash).map_or_else(|| format!("#{hash:08x}"), |n| n.to_string())
 }
 
@@ -59,6 +60,8 @@ const FILE_HEADER: usize = 16;
 const ARRAY: i32 = -1;
 const ENUM: i32 = 1;
 const BOOL: i32 = 2;
+const S8: i32 = 3;
+const U8: i32 = 4;
 const F32: i32 = 11;
 const F64: i32 = 12;
 const STRING: i32 = 0xF;
@@ -66,6 +69,8 @@ const STRUCT: i32 = 0x10;
 const CLASS: i32 = 0x11;
 /// Not a type in the file: a 16-byte "hidden" number (see `hidden_number`).
 const HIDDEN: i32 = -0x48;
+/// Byte arrays longer than this are shown as a size, not value by value.
+const BIG_BYTES: usize = 4096;
 
 /// An editable number in the file: where, its type and its size in bytes.
 #[derive(Clone, Copy, Debug)]
@@ -90,6 +95,10 @@ struct Reader<'a> {
     editable: HashMap<String, usize>,
     /// Name hashes seen and how many times (for the "unknown names" research aid).
     seen: HashMap<u32, usize>,
+    /// Where `d` starts in the whole file (value alignment counts from the file's start).
+    base: usize,
+    /// Whether 16-byte values may be Capcom's hidden numbers (the newer games only).
+    hidden: bool,
 }
 
 impl Reader<'_> {
@@ -103,8 +112,8 @@ impl Reader<'_> {
     /// `(offset + size - 1) & !(size - 1)` — for sizes like 24 that isn't a plain alignment.
     fn align_value(&mut self, size: usize) {
         if size > 1 {
-            let at = self.pos + FILE_HEADER;
-            self.pos = ((at + size - 1) & !(size - 1)) - FILE_HEADER;
+            let at = self.pos + self.base;
+            self.pos = ((at + size - 1) & !(size - 1)) - self.base;
         }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
@@ -162,9 +171,10 @@ impl Reader<'_> {
         match ty {
             STRUCT => {
                 self.align_value(size.max(1));
+                let hidden = self.hidden;
                 let at = self.pos;
                 let b = self.take(size)?;
-                if let Some((v, key)) = hidden_number(b) {
+                if let Some((v, key)) = hidden_number(b).filter(|_| hidden) {
                     self.editable.insert(ptr.to_string(), self.leaves.len());
                     self.leaves.push(Leaf { at, ty: HIDDEN, size, key });
                     return Ok(Value::from(v));
@@ -202,6 +212,13 @@ impl Reader<'_> {
         }
         if classes && self.d.get(self.pos..self.pos + 4) == Some(&[0xEE, 0xFF, 0xEE, 0xFF][..]) {
             self.pos += 4 + 4 * len;
+        }
+        // Big byte arrays (pictures: Devil May Cry 5 keeps 24 stickers of 512 KB) stay as they are
+        // in the file; one editable value per byte would take gigabytes.
+        if !classes && size == 1 && matches!(member, S8 | U8) && len > BIG_BYTES {
+            self.take(len)?;
+            self.align(4);
+            return Ok(Value::String(format!("<{len} bytes of data>")));
         }
         let mut out = Vec::with_capacity(len.min(4096));
         for i in 0..len {
@@ -244,8 +261,15 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() >= 24 && matches!(u(4), Some(1..=4096)) && matches!(u(16).map(|t| t as i32), Some(-1..=0x11))
 }
 
-fn read(d: &[u8]) -> Result<(Value, Vec<Leaf>, HashMap<String, usize>, HashMap<u32, usize>), String> {
-    let mut r = Reader { d, pos: 0, leaves: vec![], editable: HashMap::new(), seen: HashMap::new() };
+type Parsed = (Value, Vec<Leaf>, HashMap<String, usize>, HashMap<u32, usize>);
+
+fn read(d: &[u8]) -> Result<Parsed, String> {
+    read_from(d, 0, FILE_HEADER, true)
+}
+
+/// Reads the objects from `start` to the end of `d`; `base` is where `d` starts in the file.
+fn read_from(d: &[u8], start: usize, base: usize, hidden: bool) -> Result<Parsed, String> {
+    let mut r = Reader { d, pos: start, leaves: vec![], editable: HashMap::new(), seen: HashMap::new(), base, hidden };
     let mut root = Map::new();
     while r.pos + 8 <= d.len() {
         let h = r.u32()?;
@@ -351,7 +375,45 @@ fn hidden_number(b: &[u8]) -> Option<(u64, u32)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (view, leaves, editable, _) = read(d)?;
+    doc(d, read(d)?)
+}
+
+/// An RE Engine save written without encryption (`DSSS`, version 2, flags 0; Monster Hunter
+/// Rise before its 2023 update): a 12-byte header, the objects, and a MurmurHash3 of
+/// everything before it.
+const PLAIN_DSSS: &[u8; 12] = b"DSSS\x02\0\0\0\0\0\0\0";
+pub const PLAIN_DSSS_HEADER: usize = 12;
+
+/// The data of a plain DSSS file once its checksum is taken off.
+pub fn is_plain_dsss(d: &[u8]) -> bool {
+    d.len() >= PLAIN_DSSS_HEADER + 8 && d.starts_with(PLAIN_DSSS) && looks(&d[PLAIN_DSSS_HEADER..])
+}
+
+/// A whole plain DSSS file, checksum included and right.
+pub fn plain_dsss_sealed(d: &[u8]) -> bool {
+    d.len() >= PLAIN_DSSS_HEADER + 12 && d.starts_with(PLAIN_DSSS) && murmur3(&d[..d.len() - 4], 0xFFFF_FFFF).to_le_bytes() == d[d.len() - 4..]
+}
+
+/// The file for plain DSSS data: the checksum put back on the end.
+pub fn seal_plain(d: &[u8]) -> Result<Vec<u8>, String> {
+    if !is_plain_dsss(d) {
+        return Err("not a plain Capcom save".into());
+    }
+    let mut out = d.to_vec();
+    out.extend(murmur3(d, 0xFFFF_FFFF).to_le_bytes());
+    Ok(out)
+}
+
+/// A whole decrypted file whose objects start at `start` (the older "Autostrong" saves:
+/// the bytes before it are the file's header, kept as they are).
+pub fn parse_at(d: &[u8], start: usize) -> Result<TreeDoc, String> {
+    if d.len() < start + 8 {
+        return Err("not an RE Engine save".into());
+    }
+    doc(d, read_from(d, start, 0, false)?)
+}
+
+fn doc(d: &[u8], (view, leaves, editable, _): Parsed) -> Result<TreeDoc, String> {
     let backend = ReeBackend { data: std::sync::Arc::new(d.to_vec()), leaves };
     Ok(TreeDoc::new(view, editable, "RE Engine save", Box::new(backend)).with_note(
         crate::i18n::tx("Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \
@@ -416,6 +478,27 @@ mod tests {
         assert!(doc.set("/_System/Values/1", Value::from(1i64 << 40)).is_err());
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view, doc.view);
+    }
+
+    #[test]
+    fn plain_dsss_files() {
+        // DSSS, version 2, flags 0, the objects, then the checksum of everything before it.
+        let mut data = PLAIN_DSSS.to_vec();
+        data.extend(sample());
+        assert!(is_plain_dsss(&data));
+        let file = seal_plain(&data).unwrap();
+        assert!(plain_dsss_sealed(&file));
+        assert!(!plain_dsss_sealed(&data), "no checksum yet");
+        let mut bad = file.clone();
+        bad[20] ^= 1;
+        assert!(!plain_dsss_sealed(&bad));
+        let mut doc = parse_at(&data, PLAIN_DSSS_HEADER).unwrap();
+        assert_eq!(doc.view["_System"]["Money"], 1500);
+        doc.set("/_System/Money", Value::from(7)).unwrap();
+        let again = seal_plain(&doc.to_bytes().unwrap()).unwrap();
+        assert!(plain_dsss_sealed(&again));
+        assert_eq!(parse_at(&again[..again.len() - 4], PLAIN_DSSS_HEADER).unwrap().view["_System"]["Money"], 7);
+        assert!(seal_plain(&sample()).is_err());
     }
 
     /// Research aid: parses RE_SAVE (a decrypted save) and lists the unknown names.

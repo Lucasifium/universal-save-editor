@@ -3,7 +3,7 @@
 > **Free, and it always will be.** No price, no ads, no account, no paid version, no online service, no
 > rate limits. If anyone is charging you for this, it isn't from here.
 
-An offline save editor and save manager for 600+ (605) PC games (edit saves, and back up, name and restore them): Cairn, Terraria (characters and a world map editor),
+An offline save editor and save manager for 620+ (625) PC games (edit saves, and back up, name and restore them): Cairn, Terraria (characters and a world map editor),
 Oxygen Not Included, RimWorld, Stardew Valley, Onimusha: Way of the Sword, Elden Ring, Dark Souls,
 Cyberpunk 2077, the Persona, Yakuza and Final Fantasy games, Ren'Py visual novels, RPG Maker games
 and more (see the [full list](GAMES.md)). Written in Rust (egui). Nothing is uploaded anywhere, and there are
@@ -90,7 +90,8 @@ There is also a browser version on the project website. There is no ready-made A
 
 ## Supported games
 
-590+ (593) games, with a screen of their own for the most popular ones and a value editor for the rest. See the full list with what each screen edits in **[GAMES.md](GAMES.md)**, or find your game on the [website](https://universalsaveeditor.com/#games), which has a page for each one.
+590+ (597) games, with a screen of their own for the most popular ones and a value editor for the rest. See the full list with what each screen edits in **[GAMES.md](GAMES.md)**, or find your game on the [website](https://universalsaveeditor.com/#games), which has a page for each one.
+590+ (598) games, with a screen of their own for the most popular ones and a value editor for the rest. See the full list with what each screen edits in **[GAMES.md](GAMES.md)**, or find your game on the [website](https://universalsaveeditor.com/#games), which has a page for each one.
 
 The website's pages for Ren'Py, RPG Maker (MV / MZ and XP / VX / Ace) and Unity games carry a guide to where that engine keeps its saves and what the values mean.
 
@@ -121,7 +122,7 @@ binary and stays an ironman save. It isn't converted to a normal one.
 
 ## Find my game's saves
 
-*Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every one of the 600+ (605) PC games the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
+*Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every one of the 620+ (625) PC games the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
 
 The start page lists **Your games**, newest first, each one click away from its newest save. Games found on this computer come first (*Only games found here* hides the rest), then a short *Popular* list of well-known games, then every game under its first letter; a genre drop-down (RPG, Soulslike, Shooter, Strategy and so on) narrows the list, and typing a name opens the letters that hold it. Until a game is picked, the right-hand side says how the window works. Each game has a badge for how far the editor goes with it: *Screen* (a screen of its own), *Values* (every value by name) or *Hex* (hex view and value search). Found folders are remembered and checked first; the whole computer (every fixed drive; USB and network drives only if turned on in Settings) is searched on the first start, about once a week, and whenever you press *Search again*.
 
@@ -213,7 +214,8 @@ the data is unpacked first and packed again on save: Cyberpunk 2077 and The Witc
 chunks), XCOM 2 / War of the Chosen (LZO chunks, both checksums updated), Mass Effect 1
 Legendary Edition (zlib, checksum updated), Civilization V (zlib, in 64 KiB chunks), Dying Light (gzip), Ubisoft `.save.z` (zlib), BioShock Infinite (Unreal Engine 3 zlib chunks, MD5 updated), BioShock Remastered (zlib blocks, each packed back into its own space), Control (CRC-32 updated) and Cairn (the files inside each slot pack; the newest save, the one the game continues from, opens first; the pack's size fields are kept right when a save grows). Other RE Engine
 games (Resident Evil 4 from 2023, with its older "Lime" encryption; Monster Hunter Rise on Steam, with its "Citrus" encryption; Resident Evil Requiem, Dragon's Dogma 2, Monster Hunter Wilds and Stories 3, Pragmata,
-Dead Rising Deluxe Remaster, Kunitsu-Gami) decrypt and open with their values.
+Dead Rising Deluxe Remaster, Kunitsu-Gami) decrypt and open with their values, and so do the
+older ones with the game's own key ("Autostrong": Resident Evil 2 and 3 from 2019 and 2020, Resident Evil 7 and Village, Devil May Cry 5), whose checksum is made again on save.
 
 **JSON saves with a key built into the game**: Megabonk (AES), Eiyuden Chronicle: Hundred Heroes
 (Triple-DES), Suikoden I & II HD Remaster (AES with a salt, which is kept), Bounty of One, Idle Slayer
@@ -324,10 +326,19 @@ The games with a screen of their own are listed under *Game screens* above.
 | Twine / SugarCube | exported saves (LZString) | round-trip tests |
 | Barotrauma | `.save` (gzip file bundle) | sample saves |
 | TUNIC | `.tunic` (plain text lines, a name and a value each) | sample saves, round-trip tests |
+| 7 Days to Die | `Player/<id>.ttp` (the progression block, found by structure and patched in place) | public player files (1.0 to 2.x), round-trip tests |
+| Monster Hunter: World | `SAVEDATA1000` from before Iceborne (Blowfish with SHA-1 signature; saves since Iceborne not supported yet) | a public save (byte-identical re-encryption), round-trip tests |
 | Nine Sols | `flags.sav` (raw deflate over MessagePack with a JSON slot summary) | sample save, round-trip tests |
 | Gears Tactics | `geargamesavegame_slot_<n>` (old-layout Unreal GVAS) | public samples |
 | Split Fiction | `SaveData.Split` (tab-indented text flags and counters) | public samples |
+| Marvel's Midnight Suns | `.sav` (`ADOC` header, zlib chunks inside zlib chunks, a game-state history of Unreal properties, FNV-1a checksums) | public sample, round-trip tests |
 | Axiom Verge | `Save<n>.sav` (AES-128-CBC XML, fixed key) | public sample |
+| Geometry Dash | `CCGameManager.dat` (XOR 11, base64, gzip, short-tag plist) | public sample |
+| CrossCode | `cc.save` (JSON with AES-256-CBC slots, OpenSSL passphrase key) | public samples |
+| Rain World | `sav` (DataContract XML, MD5 with a salt) | public samples |
+| Don't Starve Together | world session files (plain Lua `savedata` statements) | public samples |
+| Xenonauts | `.sav` (`onex` binary stream; funds and soldier stats patched in place) | public samples |
+| Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) | public samples |
 | Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
 
 **Data formats**: JSON, XML (span-patched, keeps formatting), INI/CFG, TOML (keeps comments),

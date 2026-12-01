@@ -1405,3 +1405,42 @@ fn decode_digest() {
         println!("DIGEST\t{line}\t{}", r.unwrap_or_else(|_| "PANIC".into()));
     }
 }
+
+/// Research aid: Elden Ring event-flag packs, name and New Game+ edits, saved through the
+/// archive and read back (checksum checked by `bnd4_open`).
+#[test]
+#[ignore]
+fn er_flag_pack_save() {
+    let path = std::env::var("SAVE_EDITOR_ER").expect("SAVE_EDITOR_ER");
+    let raw = std::fs::read(&path).unwrap();
+    let mut file = raw.clone();
+    for e in crate::fmt::containers::bnd4_entries(&raw).unwrap() {
+        let Some((plain, key, iv)) = crate::fmt::containers::bnd4_open(&raw, &e) else { continue };
+        let Ok(mut doc) = crate::fmt::fromsoft::parse(&plain) else { continue };
+        assert_eq!(doc.to_bytes().unwrap(), plain, "{} must round-trip", e.name);
+        let count = |doc: &crate::tree::TreeDoc, s: &str| doc.view[s].as_object().map_or((0, 0), |m| (m.values().filter(|v| v == &&Value::Bool(true)).count(), m.len()));
+        println!("{}: name {} ng {:?} graces {:?} bosses {:?} cookbooks {:?} whetblades {:?} maps {:?}", e.name, doc.view["Character"]["Name"], doc.view["Character"].get("New Game+ cycle"),
+            count(&doc, "Sites of Grace"), count(&doc, "Bosses defeated"), count(&doc, "Cookbooks"), count(&doc, "Whetblades"), count(&doc, "Map fragments"));
+        for s in ["Cookbooks", "Whetblades", "Map fragments"] {
+            let keys: Vec<String> = doc.view[s].as_object().map(|m| m.keys().cloned().collect()).unwrap_or_default();
+            for k in keys {
+                doc.set(&format!("/{s}/{}", k.replace('~', "~0").replace('/', "~1")), Value::Bool(true)).unwrap();
+            }
+        }
+        doc.set("/Character/Name", Value::from("Test Name")).unwrap();
+        assert!(doc.set("/Character/Name", Value::from("12345678901234567")).is_err());
+        if doc.view["Character"].get("New Game+ cycle").is_some() {
+            doc.set("/Character/New Game+ cycle", Value::from(3)).unwrap();
+            assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
+        }
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), plain.len());
+        let changed = (0..out.len()).filter(|&i| out[i] != plain[i]).count();
+        file = crate::fmt::containers::bnd4_replace(&file, &e.name, &out, key, &iv).unwrap();
+        let ent = crate::fmt::containers::bnd4_entries(&file).unwrap().into_iter().find(|x| x.name == e.name).unwrap();
+        let (again, _, _) = crate::fmt::containers::bnd4_open(&file, &ent).expect("checksum ok after the edit");
+        let back = crate::fmt::fromsoft::parse(&again).unwrap();
+        assert_eq!(back.view, doc.view, "{}: reads back", e.name);
+        println!("  -> {changed} bytes changed; after: name {} ng {:?} cookbooks {:?} maps {:?}", back.view["Character"]["Name"], back.view["Character"].get("New Game+ cycle"), count(&back, "Cookbooks"), count(&back, "Map fragments"));
+    }
+}

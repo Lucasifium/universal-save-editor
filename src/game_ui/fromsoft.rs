@@ -176,6 +176,12 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                 }
                 ui.add_space(4.0);
                 ui.weak(tr("Worked out by the game from your attributes when it loads."));
+                if g == Game::EldenRing && cx.get("/Character/Name").is_some() {
+                    ui.add_space(8.0);
+                    let rows: Vec<(&str, &str)> = [("Name", "/Character/Name"), (tr("New Game+ cycle"), "/Character/New Game+ cycle")].into_iter().filter(|(_, p)| cx.get(p).is_some()).collect();
+                    egui_grid(ui, cx, &rows);
+                    ui.weak(tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters."));
+                }
             }
         });
     };
@@ -448,9 +454,9 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     });
 }
 
-/// Elden Ring: Sites of Grace and bosses, as ticks.
+/// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades and map fragments, as ticks.
 fn progress(ui: &mut Ui, cx: &mut GameCtx) {
-    let lists = ["Sites of Grace", "Bosses defeated"];
+    let lists = ["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments"];
     if cx.get(lists[0]).is_none() && cx.get(&format!("/{}", lists[0])).is_none() {
         return;
     }
@@ -468,15 +474,42 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                     cx.set(&format!("{base}/{}", pointer_escape(k)), serde_json::Value::Bool(true));
                 }
             };
-            if t == 0 {
-                if super::quick_button(ui, tr("Unlock base game graces"), "") {
-                    tick(cx, &|k| !dlc.contains(k));
+            let dlc_extra: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_extras().collect();
+            match t {
+                0 => {
+                    if super::quick_button(ui, tr("Unlock base game graces"), "") {
+                        tick(cx, &|k| !dlc.contains(k));
+                    }
+                    if super::quick_button(ui, tr("Unlock Shadow of the Erdtree graces"), tr("Only useful if you own the DLC")) {
+                        tick(cx, &|k| dlc.contains(k));
+                    }
                 }
-                if super::quick_button(ui, tr("Unlock Shadow of the Erdtree graces"), tr("Only useful if you own the DLC")) {
-                    tick(cx, &|k| dlc.contains(k));
+                1 => {
+                    if super::quick_button(ui, tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given.")) {
+                        tick(cx, &|_| true);
+                    }
                 }
-            } else if super::quick_button(ui, tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given.")) {
-                tick(cx, &|_| true);
+                2 => {
+                    if super::quick_button(ui, tr("Unlock base game cookbooks"), "") {
+                        tick(cx, &|k| !dlc_extra.contains(k));
+                    }
+                    if super::quick_button(ui, tr("Unlock Shadow of the Erdtree cookbooks"), tr("Only useful if you own the DLC")) {
+                        tick(cx, &|k| dlc_extra.contains(k));
+                    }
+                }
+                3 => {
+                    if super::quick_button(ui, tr("Unlock every whetblade"), "") {
+                        tick(cx, &|_| true);
+                    }
+                }
+                _ => {
+                    if super::quick_button(ui, tr("Reveal base game map"), "") {
+                        tick(cx, &|k| !dlc_extra.contains(k));
+                    }
+                    if super::quick_button(ui, tr("Reveal Land of Shadow map"), tr("Only useful if you own the DLC")) {
+                        tick(cx, &|k| dlc_extra.contains(k));
+                    }
+                }
             }
         });
         egui::ScrollArea::vertical().show_list(ui, ("er_progress", t), 320.0, |ui| {
@@ -489,7 +522,13 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        ui.weak(tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."));
+        ui.weak(match t {
+            0 => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
+            1 => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
+            2 => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
+            3 => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
+            _ => tr("Ticked map pieces are shown on your map."),
+        });
     });
 }
 

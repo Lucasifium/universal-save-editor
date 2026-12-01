@@ -262,6 +262,10 @@ pub enum Layer {
     HyperLightDrifter { head: Arc<Vec<u8>>, json: Arc<Vec<u8>> },
     /// Don't Starve: `KLEI     1D`, base64, a 16-byte header and a zlib stream of Lua text.
     DontStarve,
+    /// Geometry Dash `.dat`: XOR 11, URL-safe base64, gzip; the original file is kept for its gzip header.
+    GeometryDash { original: Arc<Vec<u8>> },
+    /// CrossCode `cc.save`: JSON whose slots are passphrase-encrypted JSON strings; the original keeps unchanged slots' bytes.
+    CrossCode { original: Arc<Vec<u8>> },
     /// Mad Max: XOR key, integrity value kept by carrying its difference; the decoded file is kept to rebuild the save.
     MadMax { plain: Arc<Vec<u8>> },
     /// Every byte one less than the real one (Aliens: Fireteam Elite).
@@ -288,6 +292,12 @@ pub enum Layer {
     /// Capcom RE Engine "Lime" encryption (Resident Evil 4, 2023): the file it came from (for
     /// its key banks) and the user id.
     Lime { original: Arc<Vec<u8>>, user: u64 },
+    /// Capcom RE Engine "Autostrong" encryption (Resident Evil 2, 3, 7, Village, Devil May
+    /// Cry 5): one key per game (index into `autostrong::GAMES`), checksum written again.
+    Autostrong { game: usize },
+    /// Capcom RE Engine save that isn't encrypted (`DSSS`, flags 0: Monster Hunter Rise before
+    /// its 2023 update): the MurmurHash3 at the end, written again.
+    DsssPlain,
     /// Borderlands 4: AES-256-ECB under the Steam account's key around zlib, Adler-32 and length.
     Bl4 { user: Vec<u8> },
     /// Samurai Warriors 5: AES-128-CBC keyed by the Steam account number, the IV seed kept.
@@ -516,6 +526,8 @@ impl Layer {
             Layer::Payday2 { .. } => "PAYDAY 2 save encryption and blocks".into(),
             Layer::HyperLightDrifter { .. } => "Hyper Light Drifter header and base64".into(),
             Layer::DontStarve => "Don't Starve save (base64, zlib)".into(),
+            Layer::GeometryDash { .. } => "Geometry Dash save (XOR, base64, gzip)".into(),
+            Layer::CrossCode { .. } => "CrossCode save encryption".into(),
             Layer::MadMax { .. } => "Mad Max save encryption".into(),
             Layer::Shifted => "Every byte one less (Aliens: Fireteam Elite)".into(),
             Layer::CookieClicker { .. } => "Cookie Clicker save text (base64)".into(),
@@ -528,6 +540,8 @@ impl Layer {
             Layer::NestedJson { paths, .. } => format!("JSON inside JSON strings ({})", paths.len()),
             Layer::Mandarin { game, .. } => format!("{} save encryption", fmt::mandarin::GAMES[*game].title),
             Layer::Lime { .. } => "Resident Evil 4 save encryption".into(),
+            Layer::Autostrong { game } => format!("{} save encryption", fmt::autostrong::GAMES[*game].title),
+            Layer::DsssPlain => "Capcom save checksum".into(),
             Layer::Bl4 { .. } => "Borderlands 4 save encryption".into(),
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
@@ -1242,6 +1256,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Payday2 { plain } => fmt::payday2::pack(plain, &data)?,
         Layer::HyperLightDrifter { head, json } => fmt::hld::pack(head, json, &data),
         Layer::DontStarve => fmt::dontstarve::pack(&data),
+        Layer::GeometryDash { original } => fmt::geometrydash::pack(&data, original)?,
+        Layer::CrossCode { original } => fmt::crosscode::pack(&data, original)?,
         Layer::MadMax { plain } => fmt::madmax::pack(plain, &data)?,
         Layer::Shifted => fmt::shifted::pack(&data),
         Layer::CookieClicker { wrap, plain } => fmt::cookieclicker::pack(wrap, plain, &data),
@@ -1254,6 +1270,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::NestedJson { paths, pretty } => fmt::nested::close(&data, paths, *pretty)?,
         Layer::Mandarin { original, game, user } => fmt::mandarin::encrypt(&data, original, &fmt::mandarin::GAMES[*game], *user)?,
         Layer::Lime { original, user } => fmt::lime::encrypt(&data, original, *user)?,
+        Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
+        Layer::DsssPlain => fmt::ree::seal_plain(&data)?,
         Layer::Bl4 { user } => fmt::bl4::encrypt(&data, user)?,
         Layer::Sw5 { account, seed } => fmt::sw5::encrypt(&data, *account, *seed)?,
         Layer::Sow { user } => fmt::sow::encrypt(&data, *user),
@@ -1653,7 +1671,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         ctx.hint = Some("Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.".into());
         return Some((Layer::Astroneer, body));
     }
-    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) {
+    // Midnight Suns saves use the same chunks but have a screen of their own.
+    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) && !fmt::midnight_suns::looks(data) {
         if let Some((info, body)) = fmt::uepack::sat_open(data) {
             ctx.hint = Some(if info.r2 {
                 "Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.".into()
@@ -1861,6 +1880,17 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if fmt::lime::looks(data) {
         return peel_lime(data, ctx);
+    }
+    if fmt::ree::plain_dsss_sealed(data) {
+        return Some((Layer::DsssPlain, data[..data.len() - 4].to_vec()));
+    }
+    if fmt::autostrong::looks(data) {
+        let Some(game) = fmt::autostrong::find_game(data) else {
+            ctx.hint = Some("This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.".into());
+            return None;
+        };
+        let plain = fmt::autostrong::decrypt(data, game)?;
+        return Some((Layer::Autostrong { game }, plain));
     }
     if let Some(name) = ctx.opts.path.as_ref().and_then(|p| p.file_name()).map(|n| n.to_string_lossy().to_string()).filter(|n| fmt::doometernal::maybe(data, n)) {
         if let Some((steam, nonce, plain)) = fmt::doometernal::find(data, &name, &ree_accounts(ctx)) {
@@ -2263,6 +2293,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(text) = fmt::dontstarve::open(data) {
         return Some((Layer::DontStarve, text));
+    }
+    if let Some(text) = fmt::geometrydash::open(data) {
+        return Some((Layer::GeometryDash { original: Arc::new(data.to_vec()) }, text));
+    }
+    if let Some(json) = fmt::crosscode::open(data) {
+        return Some((Layer::CrossCode { original: Arc::new(data.to_vec()) }, json));
     }
     if let Some((head, json)) = fmt::hld::open(data) {
         return Some((Layer::HyperLightDrifter { head: Arc::new(head), json: Arc::new(json.clone()) }, json));

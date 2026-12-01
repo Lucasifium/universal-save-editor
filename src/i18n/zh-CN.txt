@@ -27376,12 +27376,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = 会为你解密（AES，并重新计算存档的 MD5），打开后显示其存档位、章节和游戏时间；可通过数值搜索编辑数值。尚未在真实存档上测试
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= 使用你的 Steam 账户解密，保存时重新加密（已在公开测试文件上逐字节检查；编辑尚未在游戏中测试）；所有数值都在树状视图中
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= 使用你的 Steam 账户解密，保存时重新加密（该加密层已在测试文件上检查；尚未在真实存档上测试）；数值显示在树状视图中
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = 使用你的 Steam 账户解密，保存时重新加密（该加密层与 Monster Hunter Rise 所用的相同；尚未在真实存档上测试）；数值显示在树状视图中
 
@@ -32984,6 +32978,2801 @@ Droughts (days)
 
 Badtides (days)
 = 恶潮（天）
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= 游戏界面：星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。保存时会去掉并重新加上 XOR、base64 和 gzip 层。修改仅在离线时有效：在线账号保留自己的数值。已用公开存档检查，尚未在游戏中测试
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash 中的 CCGameManager.dat（会自动去掉并重新加上 XOR、base64 和 gzip 层）。星星、月亮、金币、法球、钻石、钥匙、碎片和游玩次数。修改仅在离线时有效：在线账号保留自己的数值，在游戏设置中保存或加载账号可能会覆盖这些值，排行榜也可能移除星星或金币被改过的账号。请先关闭游戏。
+
+Moons
+= 月亮
+
+Secret coins
+= 秘密金币
+
+User coins
+= 用户金币
+
+Official levels completed
+= 已完成官方关卡
+
+Online levels completed
+= 已完成在线关卡
+
+Demons completed
+= 已完成恶魔关卡
+
+Insane levels completed
+= 已完成疯狂关卡
+
+Daily levels completed
+= 已完成每日关卡
+
+Map packs completed
+= 已完成地图包
+
+Gauntlets completed
+= 已完成挑战关卡组
+
+Total orbs collected
+= 累计收集法球
+
+Demon keys
+= 恶魔钥匙
+
+Gold keys
+= 金钥匙
+
+Fire shards
+= 火焰碎片
+
+Ice shards
+= 冰霜碎片
+
+Poison shards
+= 毒素碎片
+
+Shadow shards
+= 暗影碎片
+
+Lava shards
+= 熔岩碎片
+
+Earth shards
+= 大地碎片
+
+Blood shards
+= 鲜血碎片
+
+Light shards
+= 光明碎片
+
+Soul shards
+= 灵魂碎片
+
+Diamond shards
+= 钻石碎片
+
+Attempts
+= 尝试次数
+
+Liked levels
+= 点赞的关卡
+
+Rated levels
+= 评分的关卡
+
+Players destroyed
+= 摧毁的玩家
+
+# CrossCode screen
+Experience (1,000 per level)
+= 经验（每级 1,000）
+
+Neutral
+= 中性
+
+Wave
+= 波动
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= 游戏界面：自动存档的信用点、等级、经验和技能点，以及每个存档槽的信用点、等级和经验。保存时会解除并重新加上每个存档槽的口令加密；未改动的存档槽保留原有字节。已用公开存档检查，尚未在游戏中测试
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode 中的 cc.save（每个存档槽的加密会自动解除并重新加上；你不改动的存档槽保留原有字节）。游戏继续时所用自动存档的信用点、等级、经验和技能点，以及每个存档槽的信用点、等级和经验。请先关闭游戏。
+
+# Rain World screen
+Current slugcat
+= 当前蛞蝓猫
+
+Karma (0 to 9)
+= 业力（0 到 9）
+
+Karma cap (0 to 9)
+= 业力上限（0 到 9）
+
+Karma flower (0 or 1)
+= 业力之花（0 或 1）
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= 游戏界面：每只蛞蝓猫战役的轮回、食物、业力、业力上限和业力之花；存档的加盐校验和会重新计算，文件大小保持不变。已用公开存档检查，尚未在游戏中测试
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 中的 sav。每只蛞蝓猫战役的轮回、食物、业力、业力上限和业力之花；存档的校验和会重新计算。只修改主副本（同一文件中的备份副本保留旧值）。请先关闭游戏。
+
+# Don't Starve Together screen
+Days into the season
+= 本季已过天数
+
+Days left in the season
+= 本季剩余天数
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= 游戏界面（世界会话文件）：已过天数，以及本季已过和剩余天数。Lua 文本就地编辑。已用公开存档检查，尚未在游戏中测试
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中编号最新的文件（洞穴分片为 Caves）。世界的已过天数，以及本季已过和剩余天数。玩家自己的文件（生命值、物品栏）不会被编辑，存档旁的 .meta 文件会在游戏再次保存前为服务器列表保留旧的天数。请先停止服务器（或游戏）。
+
+# Resident Evil 2 (2019)
+Counterattacks
+= 反击
+
+Healing items used
+= 使用的回复道具
+
+Inventory 1
+= 物品栏 1
+
+Inventory 2
+= 物品栏 2
+
+Item box opened
+= 打开道具箱次数
+
+Rank points
+= 等级点数
+
+Shots that hit
+= 命中次数
+
+Special weapons used
+= 使用特殊武器
+
+Times hurt
+= 受伤次数
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、开枪与命中次数、使用回复道具等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品以游戏代码列出（物品，然后是武器）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品以游戏代码列出（物品，然后是武器）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+Emergency dodges
+= 紧急回避
+
+Nemesis downed
+= 击倒追踪者
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、击倒追踪者次数、紧急回避、死亡次数等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+# Resident Evil 7: Biohazard
+Restarts
+= 重新开始次数
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：等级点数、重新开始次数、游戏时间和伊森的体力，以及伊森与米娅携带的物品和道具箱中的物品（以游戏内的物品名显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\418370\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。等级点数、重新开始次数和伊森的体力，以及伊森与米娅携带的物品和道具箱中物品的数量（以游戏内的物品名显示）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+# Resident Evil Village
+Lei spent
+= 花费的列伊
+
+Items crafted
+= 制作的物品
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：列伊、等级点数、体力、死亡次数、花费的列伊、制作的物品数以及物品栏中的堆叠数量；data00-1.bin 的第二个界面可编辑 CP 和通关次数。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNSlot.bin（CP 和通关次数在 data00-1.bin 中，会在单独的界面打开）。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。列伊、等级点数、记录以及物品栏中的堆叠数量（以游戏的物品代码显示）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save 中的 data00-1.bin：额外内容商店的 CP 和通关次数，所有存档位共用。用游戏自带的密钥打开，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。
+
+# Devil May Cry 5
+Gold orbs
+= 金色魔石
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\601150\remote\win64_save 中的 data000.bin。用存档自己的密钥打开，保存时重新生成校验和；它仍与创建它的账号绑定。红色和金色魔石。游戏有在线功能（商店出售的魔石、血宫排行榜）：请离线编辑，且不要让修改过的存档接触这些功能。已用公开存档检查，尚未在游戏中试过。请先关闭游戏并为它关闭 Steam 云。
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= 游戏界面：红色和金色魔石。存档用游戏的密钥解密，保存时重新生成校验和；请离线编辑（游戏有在线功能）。已用公开存档检查，尚未在游戏中试过
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= 弹药箱（猎人 1）
+
+Ammo box (hunter 2)
+= 弹药箱（猎人 2）
+
+Ammo box (hunter 3)
+= 弹药箱（猎人 3）
+
+Decoration box (hunter 1)
+= 装饰品箱（猎人 1）
+
+Decoration box (hunter 2)
+= 装饰品箱（猎人 2）
+
+Decoration box (hunter 3)
+= 装饰品箱（猎人 3）
+
+Item box (hunter 1)
+= 道具箱（猎人 1）
+
+Item box (hunter 2)
+= 道具箱（猎人 2）
+
+Item box (hunter 3)
+= 道具箱（猎人 3）
+
+Material box (hunter 1)
+= 素材箱（猎人 1）
+
+Material box (hunter 2)
+= 素材箱（猎人 2）
+
+Material box (hunter 3)
+= 素材箱（猎人 3）
+
+Hunter 1
+= 猎人 1
+
+Hunter 2
+= 猎人 2
+
+Hunter 3
+= 猎人 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save, not yet tried in the game
+= 游戏界面：SAVEDATA1000 中每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（加密和签名会被解开并在保存时重新加上）。仅支持冰原之前的存档，冰原之后写入的存档暂不支持。已在公开存档上检查，尚未在游戏中试过
+
+HR points
+= HR 点数
+
+Hunter rank
+= 猎人等级
+
+Zenny
+= 金币
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前的存档（读取时解密，保存时重新加密并签名）；冰原之后写入的存档暂不支持。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999）。等级、道具袋、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player 中的 <id>.ttp（服务器上则在其 Saves 文件夹中）。玩家等级、未使用的技能点和五项属性（1 到 10），从进度块读取；已在 1.0 到 2.x 版本的玩家文件（文件版本 55 和 57）上检查。天赋、书籍、物品栏等留在树中。请先关闭游戏或停止服务器；在使用 EasyAntiCheat 的服务器上只修改你自己的世界。
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= 游戏界面：玩家 .ttp 文件中的玩家等级、未使用的技能点和五项属性（只读取并原地修改进度块，文件其余部分保持不变）。已在 1.0 到 2.x 版本的公开玩家文件上检查，尚未在游戏中试过
+
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin，位于 Steam\userdata\<account>\2246340\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。每位猎人的金钱（Zenny）、公会点数和猎人等级点数，以及每位猎人物品箱中的物品。猎人等级会在游戏读取时由点数决定。请先关闭游戏，并为该游戏关闭 Steam 云。
+
+Item box: hunter 1
+= 物品箱：猎人 1
+
+Item box: hunter 2
+= 物品箱：猎人 2
+
+Item box: hunter 3
+= 物品箱：猎人 3
+
+Hunters
+= 猎人
+
+Guild Points
+= 公会点数
+
+Hunter Rank points
+= 猎人等级点数
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（每个文件一位猎人），位于 Steam\userdata\<account>\1446780\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及物品箱。高于任务进度已解锁上限的等级，会在游戏读取时被游戏降回。请先关闭游戏，并为该游戏关闭 Steam 云。
+
+Kamura Points
+= 炎火点数
+
+Ranks
+= 等级
+
+Hunter Rank
+= 猎人等级
+
+Master Rank
+= 大师等级
+
+Master Rank points
+= 大师等级点数
+
+Anomaly Research level
+= 傀异研究等级
+
+Anomaly Research points
+= 傀异研究点数
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin（自动存档）或 data0NNSlot.bin，位于 Steam\userdata\<account>\2050650\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。比塞塔、尖晶石和手提箱中各物品的数量。不列出武器。请先关闭游戏，并为该游戏关闭 Steam 云。
+
+Pesetas
+= 比塞塔
+
+Spinels
+= 尖晶石
+
+Attaché case
+= 手提箱
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin（最近的存档）或 data001Slot.bin（旅馆存档），位于 Steam\userdata\<account>\2054970\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。金币和裂隙水晶。请先关闭游戏，并为该游戏关闭 Steam 云。
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= 游戏界面：金币和裂隙水晶。用你的 Steam 账户解密（普通和压缩存档），保存时重新加密。根据游戏的字段名制作；尚无公开存档可供核对，尚未在游戏中测试
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= 游戏界面：金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及带物品名的物品箱。用你的 Steam 账户解密，保存时重新加密；2023 年更新之前未加密的存档也能打开。已在公开存档上核对，尚未在游戏中测试
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= 游戏界面：每位猎人的金钱（Zenny）、公会点数和猎人等级点数，以及每位猎人带物品名的物品箱。用你的 Steam 账户解密，保存时重新加密。已在一个公开的模板存档上核对，尚未在游戏中测试
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= 游戏界面：比塞塔、尖晶石和手提箱中各物品的数量。用你的 Steam 账户解密，保存时重新加密（已在一个公开测试文件上逐字节核对）。已在公开存档上核对，尚未在游戏中测试
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts(可在启动器中更改文件夹)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= 来自 Documents\Xenonauts 的 .sav 文件(2014 年的游戏;不读取 Xenonauts 2 和 Community Edition 的存档)。资金和每名士兵的六项属性,原地修改。请编辑在地球视图(Geoscape)中保存的存档,而不是地面任务中的存档。请先关闭游戏。
+
+Game date
+= 游戏日期
+
+Reflexes
+= 反应
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= 游戏界面:资金和每名士兵的六项属性(时间单位、生命、力量、命中、反应、勇气),原地修改;仅限 2014 年的游戏,不含 Xenonauts 2。已在公开存档上检查,尚未在游戏中试过
+
+# Mount & Blade: Warband
+Crossbows
+= 弩
+
+Engineer
+= 工程学
+
+Horse Archery
+= 骑射
+
+Inventory Management
+= 物品管理
+
+Ironflesh
+= 铁骨
+
+Looting
+= 掠夺
+
+One-handed weapons
+= 单手武器
+
+Path-finding
+= 寻路
+
+Persuasion
+= 说服
+
+Polearms
+= 长杆武器
+
+Power Draw
+= 强弓
+
+Power Strike
+= 强击
+
+Power Throw
+= 强投
+
+Prisoner Management
+= 俘虏管理
+
+Skills (0 to 10)
+= 技能(0 到 10)
+
+Spotting
+= 侦察
+
+Surgery
+= 手术
+
+Tactics
+= 战术
+
+Tracking
+= 追踪
+
+Trade
+= 交易
+
+Two-handed weapons
+= 双手武器
+
+Weapon Master
+= 武器大师
+
+Weapon points
+= 武器点数
+
+Weapon proficiencies
+= 武器熟练度
+
+Wound Treatment
+= 伤口处理
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module>(基础游戏为 Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 游戏界面:你的角色和队伍中英雄的金币、经验、未用点数、属性、武器熟练度和技能,原地修改(同伴按 Native 模组命名)。会读取整个存档,文件必须在记录结束处结束。已在公开存档上检查,尚未在游戏中试过
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= 来自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金币、经验、未用点数、属性、武器熟练度和技能,以及队伍中英雄的同样数值(同伴按 Native 模组命名)。每个数字都原地修改。仅限单人存档。请先关闭游戏。
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<名称>.sav 和自动存档（不包括 UserProfile.sav、NGPDataSaveSlot.sav 和 LegalDocsCache.sav）
+
+Attack essence
+= 攻击精华
+
+Gloss
+= 光彩
+
+Heroic essence
+= 英雄精华
+
+Skill essence
+= 技能精华
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= 游戏界面：光彩、信用点、攻击、技能和英雄精华、情报以及每种试剂的数量。保存时会重新生成存档的两层压缩和两个校验和；英雄等级、友谊和卡牌不会被编辑。已在公开存档上检查，尚未在游戏中试过
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名称>.sav 和自动存档（UserProfile.sav 和 NGPDataSaveSlot.sav 是单独的文件）。光彩、信用点、三种精华、情报，以及你拥有的每种试剂的数量。保存时会重新生成两层压缩和存档的两个校验和。英雄等级、友谊和卡牌不会被编辑。请先关闭游戏。
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心数、耐力、电池、小马积分以及材料和箭的数量。不会编辑武器、护甲、食物和关键道具。使用修改过的存档进行在线游戏可能导致主机被封禁。
+
+Battery size
+= 电池容量
+
+Pony points
+= 小马积分
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= 将你已有的每种材料(水果、蘑菇、植物、鱼、昆虫、怪物零件、矿石和宝石)提高到游戏上限:999,佐纳矿为 999999。食物、箭、武器、护甲和关键道具保持不变。
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= 请先关闭游戏或模拟器。不会编辑武器、护甲、食物、关键道具和地图。道具名称以英文显示。
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav（每个存档位文件夹一个，附带 caption.sav 和截图）
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= 游戏界面：卢比、最大心数、耐力和电池、小马积分,以及按名称列出的材料(带有提高到游戏上限的“制作材料拉满”按钮)和箭的数量。支持任何游戏版本的已解密 Switch 存档。武器、护甲、食物和关键道具保持不变。已在公开存档上检查，尚未在游戏中试过
+
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= 模拟器的 8 KiB .sav 存档(Wii U 虚拟主机转储也可以)。每个存档位:体力、心之碎片、卢比和钱包、炸弹和箭矢及其袋子、道具、瓶子、任务道具、虎之卷轴、迷宫钥匙以及选项。
+
+Slot 1: General
+= 存档位 1: 常规
+
+Slot 1: Items
+= 存档位 1: 物品
+
+Slot 1: Quest items
+= 存档位 1: 任务道具
+
+Slot 1: Dungeon keys
+= 存档位 1: 迷宫钥匙
+
+Slot 1: Options
+= 存档位 1: 选项
+
+Slot 2: General
+= 存档位 2: 常规
+
+Slot 2: Items
+= 存档位 2: 物品
+
+Slot 2: Quest items
+= 存档位 2: 任务道具
+
+Slot 2: Dungeon keys
+= 存档位 2: 迷宫钥匙
+
+Slot 2: Options
+= 存档位 2: 选项
+
+Slot 3: General
+= 存档位 3: 常规
+
+Slot 3: Items
+= 存档位 3: 物品
+
+Slot 3: Quest items
+= 存档位 3: 任务道具
+
+Slot 3: Dungeon keys
+= 存档位 3: 迷宫钥匙
+
+Slot 3: Options
+= 存档位 3: 选项
+
+Slain monsters
+= 击败的怪物
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= 炸弹数量
+
+Bomb bag
+= 炸弹袋
+
+Arrow count
+= 箭矢数量
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= 信息速度
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= 请先关闭模拟器。体力以八分之一颗心为单位,所以 24 等于三颗心。存档在文件中保存了两份;两份副本以及每个已编辑存档位的校验值都会写入。不会编辑事件标记。
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= 游戏界面：三个存档位各自的体力、心之碎片、卢比和钱包、炸弹和箭矢及其袋子、道具、瓶子、任务道具、虎之卷轴、迷宫钥匙以及选项。可打开模拟器和 Wii U 虚拟主机的 8 KiB .sav;文件中的第二份副本和每个存档位的校验值也会写入。已在公开存档上检查，尚未在游戏中试过
+
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= GameCube 的 .gci 存档(NTSC、PAL 或日版)。每个存档位:心、卢比和钱包、装备、道具、瓶子和炸弹袋、箭矢和种子以及光之泪。
+
+Slot 1: Equipment
+= 存档位 1: 装备
+
+Slot 1: Quantities
+= 存档位 1: 数量
+
+Slot 1: Light springs
+= 存档位 1:光之泉
+
+Slot 2: Equipment
+= 存档位 2: 装备
+
+Slot 2: Quantities
+= 存档位 2: 数量
+
+Slot 2: Light springs
+= 存档位 2:光之泉
+
+Slot 3: Equipment
+= 存档位 3: 装备
+
+Slot 3: Quantities
+= 存档位 3: 数量
+
+Slot 3: Light springs
+= 存档位 3:光之泉
+
+Death count
+= 死亡次数
+
+Max health (5 per heart, heart pieces included)
+= 最大体力(每颗心 5,含心之碎片)
+
+Lantern oil
+= 提灯油
+
+Max lantern oil
+= 提灯油上限
+
+Form
+= 形态
+
+Scent
+= 气味
+
+Gale Boomerang
+= 旋风回旋镖
+
+Lantern
+= 提灯
+
+Spinner
+= 旋转器
+
+Hawkeye
+= 鹰眼
+
+Ball and Chain
+= 铁球
+
+Slingshot
+= 弹弓
+
+Clawshot
+= 钩爪
+
+Fishing Rod
+= 钓竿
+
+Ilia's memory item
+= 莉雅的回忆物品
+
+Ancient Sky Book
+= 古代天空文字书
+
+Ooccoo
+= 乌卡
+
+Letter item
+= 信件物品
+
+Bomb bag 1
+= 炸弹袋 1
+
+Bomb bag 2
+= 炸弹袋 2
+
+Bomb bag 3
+= 炸弹袋 3
+
+Slingshot seeds
+= 弹弓种子
+
+Bomb bag 1 count
+= 炸弹袋 1 数量
+
+Bomb bag 2 count
+= 炸弹袋 2 数量
+
+Bomb bag 3 count
+= 炸弹袋 3 数量
+
+Faron: Tears of Light
+= Faron:光之泪
+
+Eldin: Tears of Light
+= Eldin:光之泪
+
+Lanayru: Tears of Light
+= Lanayru:光之泪
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= 请先关闭模拟器。体力以四分之一颗心为单位,所以 12 等于三颗心,最大体力每颗心按 5 计算。新选择的剑、盾或服装也会标记为已获得。每个已编辑存档位的校验和会重新计算。
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= 游戏界面：三个存档位各自的心、卢比和钱包、装备、道具、瓶子和炸弹袋、箭矢和种子以及光之泪。可打开 NTSC、PAL 和日版光盘的 .gci;每个已编辑存档位的校验和会重新计算,所持标记会跟随所选的剑、盾和服装。已在公开存档上检查，尚未在游戏中试过
+
+# Super Smash Bros. Melee
+A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited.
+= GameCube 的 .gci 存档(NTSC、PAL 或日版)。金币以及解锁内容:挑战者、舞台和模式。不会编辑奖杯和记录。
+
+Unlocked challengers
+= 已解锁的挑战者
+
+Unlocked modes
+= 已解锁的模式
+
+Coins (stored as tenths: 10 per coin)
+= 金币(以十分之一保存:每枚 10)
+
+Mewtwo
+= Mewtwo
+
+Marth
+= Marth
+
+Mr. Game & Watch
+= Mr. Game & Watch
+
+Dr. Mario
+= Dr. Mario
+
+Falco
+= Falco
+
+Young Link
+= Young Link
+
+Pichu
+= Pichu
+
+Roy
+= Roy
+
+Flat Zone
+= Flat Zone
+
+Brinstar Depths
+= Brinstar Depths
+
+Fourside
+= Fourside
+
+Big Blue
+= Big Blue
+
+Poké Floats
+= Poké Floats
+
+Mushroom Kingdom II
+= Mushroom Kingdom II
+
+Battlefield
+= Battlefield
+
+Final Destination
+= Final Destination
+
+Dream Land N64
+= Dream Land N64
+
+Yoshi's Island N64
+= Yoshi's Island N64
+
+Kongo Jungle N64
+= Kongo Jungle N64
+
+All-Star
+= All-Star
+
+Score Display
+= 分数显示
+
+Random Stage
+= 随机舞台
+
+Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
+= 请先关闭模拟器。文件在每个编号为 1 的块中都保存了存档;编辑会写入所有这些块,并重新计算每个块的校验值。不会编辑奖杯、记录和文件的其余部分。
+
+Game screen: the coins and what is unlocked: challengers, stages and modes. Opens the .gci of the NTSC, PAL and Japanese discs; the save blocks are unscrambled to edit and scrambled again, and every block's check is made again. Trophies and records are left out. Checked on a public save, not yet tried in the game
+= 游戏界面：金币以及解锁内容:挑战者、舞台和模式。可打开 NTSC、PAL 和日版光盘的 .gci;存档块会先解扰以便编辑,保存时再次加扰,并重新计算每个块的校验值。不含奖杯和记录。已在公开存档上检查，尚未在游戏中试过
+
+# Wii
+Dolphin keeps Wii saves in its User\Wii\title folder, in a folder named after the game (00010000 and the game ID) with the file in its data folder. The Wii and Dolphin keep GameData.bin encrypted: only a decrypted copy works, for example one exported with a Wii save manager
+= Dolphin 把 Wii 存档放在其 User\Wii\title 文件夹中,位于以游戏命名的文件夹内(00010000 加游戏 ID),文件在其 data 文件夹里。Wii 和 Dolphin 会加密保存 GameData.bin:只有解密后的副本可用,例如用 Wii 存档管理器导出的
+
+# Super Mario Galaxy
+A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= 《超级马力欧银河》的 Wii GameData.bin(已解密)。每个存档位中马力欧和路易吉各自的:星星碎片、死亡次数、饥饿的星之精灵,以及按传送门划分的每颗能量星。
+
+A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= 《超级马力欧银河 2》的 Wii GameData.bin(已解密)。每个存档位:生命、星星碎片、金币、死亡次数、饥饿的星之精灵、能量星之门,以及按世界划分的每颗能量星和彗星奖章。
+
+Slot 1: Mario: General
+= 存档位 1: 马力欧: 常规
+
+Slot 1: Mario: Hungry Lumas
+= 存档位 1: 马力欧: 饥饿的星之精灵
+
+Slot 1: Mario: Gate
+= 存档位 1: 马力欧: Gate
+
+Slot 1: Mario: Terrace
+= 存档位 1: 马力欧: Terrace
+
+Slot 1: Mario: Fountain
+= 存档位 1: 马力欧: Fountain
+
+Slot 1: Mario: Kitchen
+= 存档位 1: 马力欧: Kitchen
+
+Slot 1: Mario: Bedroom
+= 存档位 1: 马力欧: Bedroom
+
+Slot 1: Mario: Engine Room
+= 存档位 1: 马力欧: Engine Room
+
+Slot 1: Mario: Garden
+= 存档位 1: 马力欧: Garden
+
+Slot 1: Mario: Planet of Trials
+= 存档位 1: 马力欧: Planet of Trials
+
+Slot 1: Mario: Center of the Universe
+= 存档位 1: 马力欧: Center of the Universe
+
+Slot 1: Luigi: General
+= 存档位 1: 路易吉: 常规
+
+Slot 1: Luigi: Hungry Lumas
+= 存档位 1: 路易吉: 饥饿的星之精灵
+
+Slot 1: Luigi: Gate
+= 存档位 1: 路易吉: Gate
+
+Slot 1: Luigi: Terrace
+= 存档位 1: 路易吉: Terrace
+
+Slot 1: Luigi: Fountain
+= 存档位 1: 路易吉: Fountain
+
+Slot 1: Luigi: Kitchen
+= 存档位 1: 路易吉: Kitchen
+
+Slot 1: Luigi: Bedroom
+= 存档位 1: 路易吉: Bedroom
+
+Slot 1: Luigi: Engine Room
+= 存档位 1: 路易吉: Engine Room
+
+Slot 1: Luigi: Garden
+= 存档位 1: 路易吉: Garden
+
+Slot 1: Luigi: Planet of Trials
+= 存档位 1: 路易吉: Planet of Trials
+
+Slot 1: Luigi: Center of the Universe
+= 存档位 1: 路易吉: Center of the Universe
+
+Slot 2: Mario: General
+= 存档位 2: 马力欧: 常规
+
+Slot 2: Mario: Hungry Lumas
+= 存档位 2: 马力欧: 饥饿的星之精灵
+
+Slot 2: Mario: Gate
+= 存档位 2: 马力欧: Gate
+
+Slot 2: Mario: Terrace
+= 存档位 2: 马力欧: Terrace
+
+Slot 2: Mario: Fountain
+= 存档位 2: 马力欧: Fountain
+
+Slot 2: Mario: Kitchen
+= 存档位 2: 马力欧: Kitchen
+
+Slot 2: Mario: Bedroom
+= 存档位 2: 马力欧: Bedroom
+
+Slot 2: Mario: Engine Room
+= 存档位 2: 马力欧: Engine Room
+
+Slot 2: Mario: Garden
+= 存档位 2: 马力欧: Garden
+
+Slot 2: Mario: Planet of Trials
+= 存档位 2: 马力欧: Planet of Trials
+
+Slot 2: Mario: Center of the Universe
+= 存档位 2: 马力欧: Center of the Universe
+
+Slot 2: Luigi: General
+= 存档位 2: 路易吉: 常规
+
+Slot 2: Luigi: Hungry Lumas
+= 存档位 2: 路易吉: 饥饿的星之精灵
+
+Slot 2: Luigi: Gate
+= 存档位 2: 路易吉: Gate
+
+Slot 2: Luigi: Terrace
+= 存档位 2: 路易吉: Terrace
+
+Slot 2: Luigi: Fountain
+= 存档位 2: 路易吉: Fountain
+
+Slot 2: Luigi: Kitchen
+= 存档位 2: 路易吉: Kitchen
+
+Slot 2: Luigi: Bedroom
+= 存档位 2: 路易吉: Bedroom
+
+Slot 2: Luigi: Engine Room
+= 存档位 2: 路易吉: Engine Room
+
+Slot 2: Luigi: Garden
+= 存档位 2: 路易吉: Garden
+
+Slot 2: Luigi: Planet of Trials
+= 存档位 2: 路易吉: Planet of Trials
+
+Slot 2: Luigi: Center of the Universe
+= 存档位 2: 路易吉: Center of the Universe
+
+Slot 3: Mario: General
+= 存档位 3: 马力欧: 常规
+
+Slot 3: Mario: Hungry Lumas
+= 存档位 3: 马力欧: 饥饿的星之精灵
+
+Slot 3: Mario: Gate
+= 存档位 3: 马力欧: Gate
+
+Slot 3: Mario: Terrace
+= 存档位 3: 马力欧: Terrace
+
+Slot 3: Mario: Fountain
+= 存档位 3: 马力欧: Fountain
+
+Slot 3: Mario: Kitchen
+= 存档位 3: 马力欧: Kitchen
+
+Slot 3: Mario: Bedroom
+= 存档位 3: 马力欧: Bedroom
+
+Slot 3: Mario: Engine Room
+= 存档位 3: 马力欧: Engine Room
+
+Slot 3: Mario: Garden
+= 存档位 3: 马力欧: Garden
+
+Slot 3: Mario: Planet of Trials
+= 存档位 3: 马力欧: Planet of Trials
+
+Slot 3: Mario: Center of the Universe
+= 存档位 3: 马力欧: Center of the Universe
+
+Slot 3: Luigi: General
+= 存档位 3: 路易吉: 常规
+
+Slot 3: Luigi: Hungry Lumas
+= 存档位 3: 路易吉: 饥饿的星之精灵
+
+Slot 3: Luigi: Gate
+= 存档位 3: 路易吉: Gate
+
+Slot 3: Luigi: Terrace
+= 存档位 3: 路易吉: Terrace
+
+Slot 3: Luigi: Fountain
+= 存档位 3: 路易吉: Fountain
+
+Slot 3: Luigi: Kitchen
+= 存档位 3: 路易吉: Kitchen
+
+Slot 3: Luigi: Bedroom
+= 存档位 3: 路易吉: Bedroom
+
+Slot 3: Luigi: Engine Room
+= 存档位 3: 路易吉: Engine Room
+
+Slot 3: Luigi: Garden
+= 存档位 3: 路易吉: Garden
+
+Slot 3: Luigi: Planet of Trials
+= 存档位 3: 路易吉: Planet of Trials
+
+Slot 3: Luigi: Center of the Universe
+= 存档位 3: 路易吉: Center of the Universe
+
+Slot 4: Mario: General
+= 槽位4: 马力欧: 常规
+
+Slot 4: Mario: Hungry Lumas
+= 槽位4: 马力欧: 饥饿的星之精灵
+
+Slot 4: Mario: Gate
+= 槽位4: 马力欧: Gate
+
+Slot 4: Mario: Terrace
+= 槽位4: 马力欧: Terrace
+
+Slot 4: Mario: Fountain
+= 槽位4: 马力欧: Fountain
+
+Slot 4: Mario: Kitchen
+= 槽位4: 马力欧: Kitchen
+
+Slot 4: Mario: Bedroom
+= 槽位4: 马力欧: Bedroom
+
+Slot 4: Mario: Engine Room
+= 槽位4: 马力欧: Engine Room
+
+Slot 4: Mario: Garden
+= 槽位4: 马力欧: Garden
+
+Slot 4: Mario: Planet of Trials
+= 槽位4: 马力欧: Planet of Trials
+
+Slot 4: Mario: Center of the Universe
+= 槽位4: 马力欧: Center of the Universe
+
+Slot 4: Luigi: General
+= 槽位4: 路易吉: 常规
+
+Slot 4: Luigi: Hungry Lumas
+= 槽位4: 路易吉: 饥饿的星之精灵
+
+Slot 4: Luigi: Gate
+= 槽位4: 路易吉: Gate
+
+Slot 4: Luigi: Terrace
+= 槽位4: 路易吉: Terrace
+
+Slot 4: Luigi: Fountain
+= 槽位4: 路易吉: Fountain
+
+Slot 4: Luigi: Kitchen
+= 槽位4: 路易吉: Kitchen
+
+Slot 4: Luigi: Bedroom
+= 槽位4: 路易吉: Bedroom
+
+Slot 4: Luigi: Engine Room
+= 槽位4: 路易吉: Engine Room
+
+Slot 4: Luigi: Garden
+= 槽位4: 路易吉: Garden
+
+Slot 4: Luigi: Planet of Trials
+= 槽位4: 路易吉: Planet of Trials
+
+Slot 4: Luigi: Center of the Universe
+= 槽位4: 路易吉: Center of the Universe
+
+Slot 5: Mario: General
+= 槽位5: 马力欧: 常规
+
+Slot 5: Mario: Hungry Lumas
+= 槽位5: 马力欧: 饥饿的星之精灵
+
+Slot 5: Mario: Gate
+= 槽位5: 马力欧: Gate
+
+Slot 5: Mario: Terrace
+= 槽位5: 马力欧: Terrace
+
+Slot 5: Mario: Fountain
+= 槽位5: 马力欧: Fountain
+
+Slot 5: Mario: Kitchen
+= 槽位5: 马力欧: Kitchen
+
+Slot 5: Mario: Bedroom
+= 槽位5: 马力欧: Bedroom
+
+Slot 5: Mario: Engine Room
+= 槽位5: 马力欧: Engine Room
+
+Slot 5: Mario: Garden
+= 槽位5: 马力欧: Garden
+
+Slot 5: Mario: Planet of Trials
+= 槽位5: 马力欧: Planet of Trials
+
+Slot 5: Mario: Center of the Universe
+= 槽位5: 马力欧: Center of the Universe
+
+Slot 5: Luigi: General
+= 槽位5: 路易吉: 常规
+
+Slot 5: Luigi: Hungry Lumas
+= 槽位5: 路易吉: 饥饿的星之精灵
+
+Slot 5: Luigi: Gate
+= 槽位5: 路易吉: Gate
+
+Slot 5: Luigi: Terrace
+= 槽位5: 路易吉: Terrace
+
+Slot 5: Luigi: Fountain
+= 槽位5: 路易吉: Fountain
+
+Slot 5: Luigi: Kitchen
+= 槽位5: 路易吉: Kitchen
+
+Slot 5: Luigi: Bedroom
+= 槽位5: 路易吉: Bedroom
+
+Slot 5: Luigi: Engine Room
+= 槽位5: 路易吉: Engine Room
+
+Slot 5: Luigi: Garden
+= 槽位5: 路易吉: Garden
+
+Slot 5: Luigi: Planet of Trials
+= 槽位5: 路易吉: Planet of Trials
+
+Slot 5: Luigi: Center of the Universe
+= 槽位5: 路易吉: Center of the Universe
+
+Slot 6: Mario: General
+= 槽位6: 马力欧: 常规
+
+Slot 6: Mario: Hungry Lumas
+= 槽位6: 马力欧: 饥饿的星之精灵
+
+Slot 6: Mario: Gate
+= 槽位6: 马力欧: Gate
+
+Slot 6: Mario: Terrace
+= 槽位6: 马力欧: Terrace
+
+Slot 6: Mario: Fountain
+= 槽位6: 马力欧: Fountain
+
+Slot 6: Mario: Kitchen
+= 槽位6: 马力欧: Kitchen
+
+Slot 6: Mario: Bedroom
+= 槽位6: 马力欧: Bedroom
+
+Slot 6: Mario: Engine Room
+= 槽位6: 马力欧: Engine Room
+
+Slot 6: Mario: Garden
+= 槽位6: 马力欧: Garden
+
+Slot 6: Mario: Planet of Trials
+= 槽位6: 马力欧: Planet of Trials
+
+Slot 6: Mario: Center of the Universe
+= 槽位6: 马力欧: Center of the Universe
+
+Slot 6: Luigi: General
+= 槽位6: 路易吉: 常规
+
+Slot 6: Luigi: Hungry Lumas
+= 槽位6: 路易吉: 饥饿的星之精灵
+
+Slot 6: Luigi: Gate
+= 槽位6: 路易吉: Gate
+
+Slot 6: Luigi: Terrace
+= 槽位6: 路易吉: Terrace
+
+Slot 6: Luigi: Fountain
+= 槽位6: 路易吉: Fountain
+
+Slot 6: Luigi: Kitchen
+= 槽位6: 路易吉: Kitchen
+
+Slot 6: Luigi: Bedroom
+= 槽位6: 路易吉: Bedroom
+
+Slot 6: Luigi: Engine Room
+= 槽位6: 路易吉: Engine Room
+
+Slot 6: Luigi: Garden
+= 槽位6: 路易吉: Garden
+
+Slot 6: Luigi: Planet of Trials
+= 槽位6: 路易吉: Planet of Trials
+
+Slot 6: Luigi: Center of the Universe
+= 槽位6: 路易吉: Center of the Universe
+
+Slot 1: Hungry Lumas
+= 存档位 1: 饥饿的星之精灵
+
+Slot 1: Power Star Gates
+= 存档位 1: 能量星之门
+
+Slot 1: World 1
+= 存档位 1: 世界 1
+
+Slot 1: World 2
+= 存档位 1: 世界 2
+
+Slot 1: World 3
+= 存档位 1: 世界 3
+
+Slot 1: World 4
+= 存档位 1: 世界 4
+
+Slot 1: World 5
+= 存档位 1: 世界 5
+
+Slot 1: World 6
+= 存档位 1: 世界 6
+
+Slot 1: World S
+= 存档位 1: World S
+
+Slot 2: Hungry Lumas
+= 存档位 2: 饥饿的星之精灵
+
+Slot 2: Power Star Gates
+= 存档位 2: 能量星之门
+
+Slot 2: World 1
+= 存档位 2: 世界 1
+
+Slot 2: World 2
+= 存档位 2: 世界 2
+
+Slot 2: World 3
+= 存档位 2: 世界 3
+
+Slot 2: World 4
+= 存档位 2: 世界 4
+
+Slot 2: World 5
+= 存档位 2: 世界 5
+
+Slot 2: World 6
+= 存档位 2: 世界 6
+
+Slot 2: World S
+= 存档位 2: World S
+
+Slot 3: Hungry Lumas
+= 存档位 3: 饥饿的星之精灵
+
+Slot 3: Power Star Gates
+= 存档位 3: 能量星之门
+
+Slot 3: World 1
+= 存档位 3: 世界 1
+
+Slot 3: World 2
+= 存档位 3: 世界 2
+
+Slot 3: World 3
+= 存档位 3: 世界 3
+
+Slot 3: World 4
+= 存档位 3: 世界 4
+
+Slot 3: World 5
+= 存档位 3: 世界 5
+
+Slot 3: World 6
+= 存档位 3: 世界 6
+
+Slot 3: World S
+= 存档位 3: World S
+
+Star Bits
+= 星星碎片
+
+Game cleared
+= 已通关
+
+Sweet Sweet Galaxy
+= Sweet Sweet Galaxy
+
+Sling Pod Galaxy
+= Sling Pod Galaxy
+
+Drip Drop Galaxy
+= Drip Drop Galaxy
+
+Bigmouth Galaxy
+= Bigmouth Galaxy
+
+Sand Spiral Galaxy
+= Sand Spiral Galaxy
+
+Boo's Boneyard Galaxy
+= Boo's Boneyard Galaxy
+
+Snow Cap Galaxy
+= Snow Cap Galaxy
+
+Power Star: Gateway Galaxy - Grand Star Rescue
+= 能量星: Gateway Galaxy - Grand Star Rescue
+
+Power Star: Gateway Galaxy - Gateway's Purple Coins
+= 能量星: Gateway Galaxy - Gateway's Purple Coins
+
+Power Star: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+= 能量星: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+
+Power Star: Good Egg Galaxy - Dino Piranha
+= 能量星: Good Egg Galaxy - Dino Piranha
+
+Power Star: Good Egg Galaxy - A Snack of Cosmic Proportions
+= 能量星: Good Egg Galaxy - A Snack of Cosmic Proportions
+
+Power Star: Good Egg Galaxy - King Kaliente's Battle Fleet
+= 能量星: Good Egg Galaxy - King Kaliente's Battle Fleet
+
+Power Star: Good Egg Galaxy - Dino Piranha Speed Run
+= 能量星: Good Egg Galaxy - Dino Piranha Speed Run
+
+Power Star: Good Egg Galaxy - Purple Coin Omelet
+= 能量星: Good Egg Galaxy - Purple Coin Omelet
+
+Power Star: Good Egg Galaxy - Luigi on the Roof
+= 能量星: Good Egg Galaxy - Luigi on the Roof
+
+Power Star: Honeyhive Galaxy - Bee Mario Takes Flight
+= 能量星: Honeyhive Galaxy - Bee Mario Takes Flight
+
+Power Star: Honeyhive Galaxy - Trouble on the Tower
+= 能量星: Honeyhive Galaxy - Trouble on the Tower
+
+Power Star: Honeyhive Galaxy - Big Bad Bugaboom
+= 能量星: Honeyhive Galaxy - Big Bad Bugaboom
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+= 能量星: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+
+Power Star: Honeyhive Galaxy - The Honeyhive's Purple Coins
+= 能量星: Honeyhive Galaxy - The Honeyhive's Purple Coins
+
+Power Star: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+= 能量星: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+
+Power Star: Loopdeeloop Galaxy - Surfing 101
+= 能量星: Loopdeeloop Galaxy - Surfing 101
+
+Power Star: Flipswitch Galaxy - Painting the Planet Yellow
+= 能量星: Flipswitch Galaxy - Painting the Planet Yellow
+
+Power Star: Sweet Sweet Galaxy - Rocky Road
+= 能量星: Sweet Sweet Galaxy - Rocky Road
+
+Power Star: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+= 能量星: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+
+Power Star: Space Junk Galaxy - Pull Star Path
+= 能量星: Space Junk Galaxy - Pull Star Path
+
+Power Star: Space Junk Galaxy - Kamella's Airship Attack
+= 能量星: Space Junk Galaxy - Kamella's Airship Attack
+
+Power Star: Space Junk Galaxy - Tarantox's Tangled Web
+= 能量星: Space Junk Galaxy - Tarantox's Tangled Web
+
+Power Star: Space Junk Galaxy - Pull Star Path Speed Run
+= 能量星: Space Junk Galaxy - Pull Star Path Speed Run
+
+Power Star: Space Junk Galaxy - Purple Coin Spacewalk
+= 能量星: Space Junk Galaxy - Purple Coin Spacewalk
+
+Power Star: Space Junk Galaxy - Yoshi's Unexpected Appearance
+= 能量星: Space Junk Galaxy - Yoshi's Unexpected Appearance
+
+Power Star: Battlerock Galaxy - Battlerock Barrage
+= 能量星: Battlerock Galaxy - Battlerock Barrage
+
+Power Star: Battlerock Galaxy - Breaking into the Battlerock
+= 能量星: Battlerock Galaxy - Breaking into the Battlerock
+
+Power Star: Battlerock Galaxy - Topmaniac and the Topman Tribe
+= 能量星: Battlerock Galaxy - Topmaniac and the Topman Tribe
+
+Power Star: Battlerock Galaxy - Topmaniac's Daredevil Run
+= 能量星: Battlerock Galaxy - Topmaniac's Daredevil Run
+
+Power Star: Battlerock Galaxy - Purple Coins on the Battlerock
+= 能量星: Battlerock Galaxy - Purple Coins on the Battlerock
+
+Power Star: Battlerock Galaxy - Battlerock's Garbage Dump
+= 能量星: Battlerock Galaxy - Battlerock's Garbage Dump
+
+Power Star: Battlerock Galaxy - Luigi under the Saucer
+= 能量星: Battlerock Galaxy - Luigi under the Saucer
+
+Power Star: Rolling Green Galaxy - Rolling in the Clouds
+= 能量星: Rolling Green Galaxy - Rolling in the Clouds
+
+Power Star: Hurry-Scurry Galaxy - Shrinking Satellite
+= 能量星: Hurry-Scurry Galaxy - Shrinking Satellite
+
+Power Star: Sling Pod Galaxy - A Very Sticky Situation
+= 能量星: Sling Pod Galaxy - A Very Sticky Situation
+
+Power Star: Bowser's Star Reactor - The Fiery Stronghold
+= 能量星: Bowser's Star Reactor - The Fiery Stronghold
+
+Power Star: Beach Bowl Galaxy - Sunken Treasure
+= 能量星: Beach Bowl Galaxy - Sunken Treasure
+
+Power Star: Beach Bowl Galaxy - Passing the Swim Test
+= 能量星: Beach Bowl Galaxy - Passing the Swim Test
+
+Power Star: Beach Bowl Galaxy - The Secret Undersea Cavern
+= 能量星: Beach Bowl Galaxy - The Secret Undersea Cavern
+
+Power Star: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+= 能量星: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+
+Power Star: Beach Bowl Galaxy - Beachcombing for Purple Coins
+= 能量星: Beach Bowl Galaxy - Beachcombing for Purple Coins
+
+Power Star: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+= 能量星: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+
+Power Star: Ghostly Galaxy - Luigi and the Haunted Mansion
+= 能量星: Ghostly Galaxy - Luigi and the Haunted Mansion
+
+Power Star: Ghostly Galaxy - A Very Spooky Sprint
+= 能量星: Ghostly Galaxy - A Very Spooky Sprint
+
+Power Star: Ghostly Galaxy - Beware of Bouldergeist
+= 能量星: Ghostly Galaxy - Beware of Bouldergeist
+
+Power Star: Ghostly Galaxy - Bouldergeist's Daredevil Run
+= 能量星: Ghostly Galaxy - Bouldergeist's Daredevil Run
+
+Power Star: Ghostly Galaxy - Purple Coins in the Bone Pen
+= 能量星: Ghostly Galaxy - Purple Coins in the Bone Pen
+
+Power Star: Ghostly Galaxy - Matter Splatter Mansion
+= 能量星: Ghostly Galaxy - Matter Splatter Mansion
+
+Power Star: Bubble Breeze Galaxy - Through the Poison Swamp
+= 能量星: Bubble Breeze Galaxy - Through the Poison Swamp
+
+Power Star: Buoy Base Galaxy - The Floating Fortress
+= 能量星: Buoy Base Galaxy - The Floating Fortress
+
+Power Star: Buoy Base Galaxy - The Secret of Buoy Base
+= 能量星: Buoy Base Galaxy - The Secret of Buoy Base
+
+Power Star: Drip Drop Galaxy - Giant Eel Outbreak
+= 能量星: Drip Drop Galaxy - Giant Eel Outbreak
+
+Power Star: Bowser Jr.'s Airship Armada - Sinking the Airships
+= 能量星: Bowser Jr.'s Airship Armada - Sinking the Airships
+
+Power Star: Gusty Garden Galaxy - Bunnies in the Wind
+= 能量星: Gusty Garden Galaxy - Bunnies in the Wind
+
+Power Star: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+= 能量星: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+
+Power Star: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+= 能量星: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+
+Power Star: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+= 能量星: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+
+Power Star: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+= 能量星: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+
+Power Star: Gusty Garden Galaxy - The Golden Chomp
+= 能量星: Gusty Garden Galaxy - The Golden Chomp
+
+Power Star: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+= 能量星: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+
+Power Star: Freezeflame Galaxy - Freezeflame's Blistering Core
+= 能量星: Freezeflame Galaxy - Freezeflame's Blistering Core
+
+Power Star: Freezeflame Galaxy - Hot and Cold Collide
+= 能量星: Freezeflame Galaxy - Hot and Cold Collide
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Mario Race
+= 能量星: Freezeflame Galaxy - Frosty Cosmic Mario Race
+
+Power Star: Freezeflame Galaxy - Purple Coins on the Summit
+= 能量星: Freezeflame Galaxy - Purple Coins on the Summit
+
+Power Star: Freezeflame Galaxy - Conquering the Summit
+= 能量星: Freezeflame Galaxy - Conquering the Summit
+
+Power Star: Dusty Dune Galaxy - Soaring on the Desert Winds
+= 能量星: Dusty Dune Galaxy - Soaring on the Desert Winds
+
+Power Star: Dusty Dune Galaxy - Blasting through the Sand
+= 能量星: Dusty Dune Galaxy - Blasting through the Sand
+
+Power Star: Dusty Dune Galaxy - Sunbaked Sand Castle
+= 能量星: Dusty Dune Galaxy - Sunbaked Sand Castle
+
+Power Star: Dusty Dune Galaxy - Sandblast Speed Run
+= 能量星: Dusty Dune Galaxy - Sandblast Speed Run
+
+Power Star: Dusty Dune Galaxy - Purple Coins in the Desert
+= 能量星: Dusty Dune Galaxy - Purple Coins in the Desert
+
+Power Star: Dusty Dune Galaxy - Bullet Bill on Your Back
+= 能量星: Dusty Dune Galaxy - Bullet Bill on Your Back
+
+Power Star: Dusty Dune Galaxy - Treasure of the Pyramid
+= 能量星: Dusty Dune Galaxy - Treasure of the Pyramid
+
+Power Star: Honeyclimb Galaxy - Scaling the Sticky Wall
+= 能量星: Honeyclimb Galaxy - Scaling the Sticky Wall
+
+Power Star: Bigmouth Galaxy - Bigmouth's Gold Bait
+= 能量星: Bigmouth Galaxy - Bigmouth's Gold Bait
+
+Power Star: Bowser's Dark Matter Plant - Darkness on the Horizon
+= 能量星: Bowser's Dark Matter Plant - Darkness on the Horizon
+
+Power Star: Gold Leaf Galaxy - Star Bunnies on the Hunt
+= 能量星: Gold Leaf Galaxy - Star Bunnies on the Hunt
+
+Power Star: Gold Leaf Galaxy - Cataquack to the Skies
+= 能量星: Gold Leaf Galaxy - Cataquack to the Skies
+
+Power Star: Gold Leaf Galaxy - When It Rains, It Pours
+= 能量星: Gold Leaf Galaxy - When It Rains, It Pours
+
+Power Star: Gold Leaf Galaxy - Cosmic Mario Forest Race
+= 能量星: Gold Leaf Galaxy - Cosmic Mario Forest Race
+
+Power Star: Gold Leaf Galaxy - Purple Coins in the Woods
+= 能量星: Gold Leaf Galaxy - Purple Coins in the Woods
+
+Power Star: Gold Leaf Galaxy - The Bell on the Big Tree
+= 能量星: Gold Leaf Galaxy - The Bell on the Big Tree
+
+Power Star: Sea Slide Galaxy - Going after Guppy
+= 能量星: Sea Slide Galaxy - Going after Guppy
+
+Power Star: Sea Slide Galaxy - Faster Than a Speeding Penguin
+= 能量星: Sea Slide Galaxy - Faster Than a Speeding Penguin
+
+Power Star: Sea Slide Galaxy - The Silver Stars of Sea Slide
+= 能量星: Sea Slide Galaxy - The Silver Stars of Sea Slide
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Mario Race
+= 能量星: Sea Slide Galaxy - Underwater Cosmic Mario Race
+
+Power Star: Sea Slide Galaxy - Purple Coins by the Seaside
+= 能量星: Sea Slide Galaxy - Purple Coins by the Seaside
+
+Power Star: Sea Slide Galaxy - Hurry, He's Hungry
+= 能量星: Sea Slide Galaxy - Hurry, He's Hungry
+
+Power Star: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+= 能量星: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+
+Power Star: Toy Time Galaxy - Mario Meets Mario
+= 能量星: Toy Time Galaxy - Mario Meets Mario
+
+Power Star: Toy Time Galaxy - Bouncing Down Cake Lane
+= 能量星: Toy Time Galaxy - Bouncing Down Cake Lane
+
+Power Star: Toy Time Galaxy - Fast Foes of Toy Time
+= 能量星: Toy Time Galaxy - Fast Foes of Toy Time
+
+Power Star: Toy Time Galaxy - Luigi's Purple Coins
+= 能量星: Toy Time Galaxy - Luigi's Purple Coins
+
+Power Star: Toy Time Galaxy - The Flipswitch Chain
+= 能量星: Toy Time Galaxy - The Flipswitch Chain
+
+Power Star: Bonefin Galaxy - Kingfin's Fearsome Waters
+= 能量星: Bonefin Galaxy - Kingfin's Fearsome Waters
+
+Power Star: Sand Spiral Galaxy - Choosing a Favorite Snack
+= 能量星: Sand Spiral Galaxy - Choosing a Favorite Snack
+
+Power Star: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+= 能量星: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+
+Power Star: Deep Dark Galaxy - The Underground Ghost Ship
+= 能量星: Deep Dark Galaxy - The Underground Ghost Ship
+
+Power Star: Deep Dark Galaxy - Bubble Blastoff
+= 能量星: Deep Dark Galaxy - Bubble Blastoff
+
+Power Star: Deep Dark Galaxy - Guppy and the Underground Lake
+= 能量星: Deep Dark Galaxy - Guppy and the Underground Lake
+
+Power Star: Deep Dark Galaxy - Ghost Ship Daredevil Run
+= 能量星: Deep Dark Galaxy - Ghost Ship Daredevil Run
+
+Power Star: Deep Dark Galaxy - Plunder the Purple Coins
+= 能量星: Deep Dark Galaxy - Plunder the Purple Coins
+
+Power Star: Deep Dark Galaxy - Boo in a Box
+= 能量星: Deep Dark Galaxy - Boo in a Box
+
+Power Star: Dreadnought Galaxy - Infiltrating the Dreadnought
+= 能量星: Dreadnought Galaxy - Infiltrating the Dreadnought
+
+Power Star: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+= 能量星: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+
+Power Star: Dreadnought Galaxy - Revenge of the Topman Tribe
+= 能量星: Dreadnought Galaxy - Revenge of the Topman Tribe
+
+Power Star: Dreadnought Galaxy - Topman Tribe Speed Run
+= 能量星: Dreadnought Galaxy - Topman Tribe Speed Run
+
+Power Star: Dreadnought Galaxy - Battlestation's Purple Coins
+= 能量星: Dreadnought Galaxy - Battlestation's Purple Coins
+
+Power Star: Dreadnought Galaxy - Dreadnought's Garbage Dump
+= 能量星: Dreadnought Galaxy - Dreadnought's Garbage Dump
+
+Power Star: Matter Splatter Galaxy - Watch Your Step
+= 能量星: Matter Splatter Galaxy - Watch Your Step
+
+Power Star: Melty Molten Galaxy - The Sinking Lava Spire
+= 能量星: Melty Molten Galaxy - The Sinking Lava Spire
+
+Power Star: Melty Molten Galaxy - Through the Meteor Storm
+= 能量星: Melty Molten Galaxy - Through the Meteor Storm
+
+Power Star: Melty Molten Galaxy - Fiery Dino Piranha
+= 能量星: Melty Molten Galaxy - Fiery Dino Piranha
+
+Power Star: Melty Molten Galaxy - Lava Spire Daredevil Run
+= 能量星: Melty Molten Galaxy - Lava Spire Daredevil Run
+
+Power Star: Melty Molten Galaxy - Red-Hot Purple Coins
+= 能量星: Melty Molten Galaxy - Red-Hot Purple Coins
+
+Power Star: Melty Molten Galaxy - Burning Tide
+= 能量星: Melty Molten Galaxy - Burning Tide
+
+Power Star: Snow Cap Galaxy - Star Bunnies in the Snow
+= 能量星: Snow Cap Galaxy - Star Bunnies in the Snow
+
+Power Star: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+= 能量星: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+
+Power Star: Bubble Blast Galaxy - The Electric Labyrinth
+= 能量星: Bubble Blast Galaxy - The Electric Labyrinth
+
+Power Star: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+= 能量星: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+
+Power Star: Grand Finale - The Star Festival
+= 能量星: Grand Finale - The Star Festival
+
+Power Star: Bowser Galaxy Reactor - The Fate of the Universe
+= 能量星: Bowser Galaxy Reactor - The Fate of the Universe
+
+Power Star: Honeyhive Galaxy - Bee Luigi Takes Flight
+= 能量星: Honeyhive Galaxy - Bee Luigi Takes Flight
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+= 能量星: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+= 能量星: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+
+Power Star: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+= 能量星: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+= 能量星: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+
+Power Star: Toy Time Galaxy - Luigi Meets Mario
+= 能量星: Toy Time Galaxy - Luigi Meets Mario
+
+World map unlocked
+= 世界地图已解锁
+
+Green Comets
+= Green Comets
+
+Grandmaster Galaxy unlocked
+= 大师星系已解锁
+
+World 1
+= 世界 1
+
+World 2
+= 世界 2
+
+World 3
+= 世界 3
+
+World 4
+= 世界 4
+
+World 5
+= 世界 5
+
+World 6
+= 世界 6
+
+World S
+= World S
+
+3 Power Stars gate open
+= 3 颗能量星之门已开
+
+7 Power Stars gate open
+= 7 颗能量星之门已开
+
+16 Power Stars gate open
+= 16 颗能量星之门已开
+
+28 Power Stars gate open
+= 28 颗能量星之门已开
+
+40 Power Stars gate open
+= 40 颗能量星之门已开
+
+55 Power Stars gate open
+= 55 颗能量星之门已开
+
+60 Power Stars gate open
+= 60 颗能量星之门已开
+
+65 Power Stars gate open
+= 65 颗能量星之门已开
+
+70 Power Stars gate open
+= 70 颗能量星之门已开
+
+75 Power Stars gate open
+= 75 颗能量星之门已开
+
+80 Power Stars gate open
+= 80 颗能量星之门已开
+
+90 Power Stars gate open
+= 90 颗能量星之门已开
+
+100 Power Stars gate open
+= 100 颗能量星之门已开
+
+110 Power Stars gate open
+= 110 颗能量星之门已开
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+= 能量星: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+
+Power Star: Sky Station Galaxy - Storming the Sky Fleet
+= 能量星: Sky Station Galaxy - Storming the Sky Fleet
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Speed Run
+= 能量星: Sky Station Galaxy - Peewee Piranha's Speed Run
+
+Power Star: Sky Station Galaxy - Green Star 1
+= 能量星: Sky Station Galaxy - Green Star 1
+
+Power Star: Sky Station Galaxy - Green Star 2
+= 能量星: Sky Station Galaxy - Green Star 2
+
+Power Star: Sky Station Galaxy - Green Star 3
+= 能量星: Sky Station Galaxy - Green Star 3
+
+Comet Medal: Sky Station Galaxy
+= 彗星奖章: Sky Station Galaxy
+
+Power Star: Yoshi Star Galaxy - Saddle Up with Yoshi
+= 能量星: Yoshi Star Galaxy - Saddle Up with Yoshi
+
+Power Star: Yoshi Star Galaxy - Spiny Control
+= 能量星: Yoshi Star Galaxy - Spiny Control
+
+Power Star: Yoshi Star Galaxy - Spiny Rainbow Romp
+= 能量星: Yoshi Star Galaxy - Spiny Rainbow Romp
+
+Power Star: Yoshi Star Galaxy - Green Star 1
+= 能量星: Yoshi Star Galaxy - Green Star 1
+
+Power Star: Yoshi Star Galaxy - Green Star 2
+= 能量星: Yoshi Star Galaxy - Green Star 2
+
+Power Star: Yoshi Star Galaxy - Green Star 3
+= 能量星: Yoshi Star Galaxy - Green Star 3
+
+Comet Medal: Yoshi Star Galaxy
+= 彗星奖章: Yoshi Star Galaxy
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Planet
+= 能量星: Spin-Dig Galaxy - Digga-Leg's Planet
+
+Power Star: Spin-Dig Galaxy - Silver Stars Down Deep
+= 能量星: Spin-Dig Galaxy - Silver Stars Down Deep
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+= 能量星: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+
+Power Star: Spin-Dig Galaxy - Green Star 1
+= 能量星: Spin-Dig Galaxy - Green Star 1
+
+Power Star: Spin-Dig Galaxy - Green Star 2
+= 能量星: Spin-Dig Galaxy - Green Star 2
+
+Power Star: Spin-Dig Galaxy - Green Star 3
+= 能量星: Spin-Dig Galaxy - Green Star 3
+
+Comet Medal: Spin-Dig Galaxy
+= 彗星奖章: Spin-Dig Galaxy
+
+Power Star: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+= 能量星: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+
+Power Star: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+= 能量星: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+
+Power Star: Fluffy Bluff Galaxy - Every Planet Has Its Price
+= 能量星: Fluffy Bluff Galaxy - Every Planet Has Its Price
+
+Power Star: Fluffy Bluff Galaxy - Green Star 1
+= 能量星: Fluffy Bluff Galaxy - Green Star 1
+
+Power Star: Fluffy Bluff Galaxy - Green Star 2
+= 能量星: Fluffy Bluff Galaxy - Green Star 2
+
+Power Star: Fluffy Bluff Galaxy - Green Star 3
+= 能量星: Fluffy Bluff Galaxy - Green Star 3
+
+Comet Medal: Fluffy Bluff Galaxy
+= 彗星奖章: Fluffy Bluff Galaxy
+
+Power Star: Flip-Swap Galaxy - Think Before You Shake
+= 能量星: Flip-Swap Galaxy - Think Before You Shake
+
+Power Star: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+= 能量星: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+
+Power Star: Flip-Swap Galaxy - Green Star 1
+= 能量星: Flip-Swap Galaxy - Green Star 1
+
+Power Star: Flip-Swap Galaxy - Green Star 2
+= 能量星: Flip-Swap Galaxy - Green Star 2
+
+Comet Medal: Flip-Swap Galaxy
+= 彗星奖章: Flip-Swap Galaxy
+
+Power Star: Rightside Down Galaxy - Breaking the Laws of Gravity
+= 能量星: Rightside Down Galaxy - Breaking the Laws of Gravity
+
+Power Star: Rightside Down Galaxy - The Great Crate Incinerator
+= 能量星: Rightside Down Galaxy - The Great Crate Incinerator
+
+Power Star: Rightside Down Galaxy - Green Star 1
+= 能量星: Rightside Down Galaxy - Green Star 1
+
+Power Star: Rightside Down Galaxy - Green Star 2
+= 能量星: Rightside Down Galaxy - Green Star 2
+
+Comet Medal: Rightside Down Galaxy
+= 彗星奖章: Rightside Down Galaxy
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+= 能量星: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+= 能量星: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 1
+= 能量星: Bowser Jr.'s Fiery Flotilla - Green Star 1
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 2
+= 能量星: Bowser Jr.'s Fiery Flotilla - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fiery Flotilla
+= 彗星奖章: Bowser Jr.'s Fiery Flotilla
+
+Power Star: Puzzle Plank Galaxy - The Puzzling Picture Block
+= 能量星: Puzzle Plank Galaxy - The Puzzling Picture Block
+
+Power Star: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+= 能量星: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+
+Power Star: Puzzle Plank Galaxy - Bugaboom's Back
+= 能量星: Puzzle Plank Galaxy - Bugaboom's Back
+
+Power Star: Puzzle Plank Galaxy - Green Star 1
+= 能量星: Puzzle Plank Galaxy - Green Star 1
+
+Power Star: Puzzle Plank Galaxy - Green Star 2
+= 能量星: Puzzle Plank Galaxy - Green Star 2
+
+Power Star: Puzzle Plank Galaxy - Green Star 3
+= 能量星: Puzzle Plank Galaxy - Green Star 3
+
+Comet Medal: Puzzle Plank Galaxy
+= 彗星奖章: Puzzle Plank Galaxy
+
+Power Star: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+= 能量星: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+
+Power Star: Hightail Falls Galaxy - Hightail Falls Speed Run
+= 能量星: Hightail Falls Galaxy - Hightail Falls Speed Run
+
+Power Star: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+= 能量星: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+
+Power Star: Hightail Falls Galaxy - Green Star 1
+= 能量星: Hightail Falls Galaxy - Green Star 1
+
+Power Star: Hightail Falls Galaxy - Green Star 2
+= 能量星: Hightail Falls Galaxy - Green Star 2
+
+Power Star: Hightail Falls Galaxy - Green Star 3
+= 能量星: Hightail Falls Galaxy - Green Star 3
+
+Comet Medal: Hightail Falls Galaxy
+= 彗星奖章: Hightail Falls Galaxy
+
+Power Star: Boulder Bowl Galaxy - Rock and Rollodillo
+= 能量星: Boulder Bowl Galaxy - Rock and Rollodillo
+
+Power Star: Boulder Bowl Galaxy - Rolling Crabber Romp
+= 能量星: Boulder Bowl Galaxy - Rolling Crabber Romp
+
+Power Star: Boulder Bowl Galaxy - C'mere, Goomba
+= 能量星: Boulder Bowl Galaxy - C'mere, Goomba
+
+Power Star: Boulder Bowl Galaxy - Green Star 1
+= 能量星: Boulder Bowl Galaxy - Green Star 1
+
+Power Star: Boulder Bowl Galaxy - Green Star 2
+= 能量星: Boulder Bowl Galaxy - Green Star 2
+
+Power Star: Boulder Bowl Galaxy - Green Star 3
+= 能量星: Boulder Bowl Galaxy - Green Star 3
+
+Comet Medal: Boulder Bowl Galaxy
+= 彗星奖章: Boulder Bowl Galaxy
+
+Power Star: Cosmic Cove Galaxy - Twin Falls Hideaway
+= 能量星: Cosmic Cove Galaxy - Twin Falls Hideaway
+
+Power Star: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+= 能量星: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+
+Power Star: Cosmic Cove Galaxy - Catch That Star Bunny
+= 能量星: Cosmic Cove Galaxy - Catch That Star Bunny
+
+Power Star: Cosmic Cove Galaxy - Green Star 1
+= 能量星: Cosmic Cove Galaxy - Green Star 1
+
+Power Star: Cosmic Cove Galaxy - Green Star 2
+= 能量星: Cosmic Cove Galaxy - Green Star 2
+
+Power Star: Cosmic Cove Galaxy - Green Star 3
+= 能量星: Cosmic Cove Galaxy - Green Star 3
+
+Comet Medal: Cosmic Cove Galaxy
+= 彗星奖章: Cosmic Cove Galaxy
+
+Power Star: Wild Glide Galaxy - Fluzzard's First Flight
+= 能量星: Wild Glide Galaxy - Fluzzard's First Flight
+
+Power Star: Wild Glide Galaxy - Jungle Fluzzard Race
+= 能量星: Wild Glide Galaxy - Jungle Fluzzard Race
+
+Power Star: Wild Glide Galaxy - Green Star 1
+= 能量星: Wild Glide Galaxy - Green Star 1
+
+Power Star: Wild Glide Galaxy - Green Star 2
+= 能量星: Wild Glide Galaxy - Green Star 2
+
+Comet Medal: Wild Glide Galaxy
+= 彗星奖章: Wild Glide Galaxy
+
+Power Star: Honeybloom Galaxy - Bumble Beginnings
+= 能量星: Honeybloom Galaxy - Bumble Beginnings
+
+Power Star: Honeybloom Galaxy - The Secret Wall Jump
+= 能量星: Honeybloom Galaxy - The Secret Wall Jump
+
+Power Star: Honeybloom Galaxy - Green Star 1
+= 能量星: Honeybloom Galaxy - Green Star 1
+
+Power Star: Honeybloom Galaxy - Green Star 2
+= 能量星: Honeybloom Galaxy - Green Star 2
+
+Comet Medal: Honeybloom Galaxy
+= 彗星奖章: Honeybloom Galaxy
+
+Power Star: Bowser's Lava Lair - Bowser's Big Lava Power Party
+= 能量星: Bowser's Lava Lair - Bowser's Big Lava Power Party
+
+Power Star: Bowser's Lava Lair - Lava Lair Speed Run
+= 能量星: Bowser's Lava Lair - Lava Lair Speed Run
+
+Power Star: Bowser's Lava Lair - Green Star 1
+= 能量星: Bowser's Lava Lair - Green Star 1
+
+Power Star: Bowser's Lava Lair - Green Star 2
+= 能量星: Bowser's Lava Lair - Green Star 2
+
+Comet Medal: Bowser's Lava Lair
+= 彗星奖章: Bowser's Lava Lair
+
+Power Star: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+= 能量星: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Big Slide
+= 能量星: Tall Trunk Galaxy - Tall Trunk's Big Slide
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+= 能量星: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+
+Power Star: Tall Trunk Galaxy - Green Star 1
+= 能量星: Tall Trunk Galaxy - Green Star 1
+
+Power Star: Tall Trunk Galaxy - Green Star 2
+= 能量星: Tall Trunk Galaxy - Green Star 2
+
+Power Star: Tall Trunk Galaxy - Green Star 3
+= 能量星: Tall Trunk Galaxy - Green Star 3
+
+Comet Medal: Tall Trunk Galaxy
+= 彗星奖章: Tall Trunk Galaxy
+
+Power Star: Cloudy Court Galaxy - Head in the Clouds
+= 能量星: Cloudy Court Galaxy - Head in the Clouds
+
+Power Star: Cloudy Court Galaxy - The Shadow Lining
+= 能量星: Cloudy Court Galaxy - The Shadow Lining
+
+Power Star: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+= 能量星: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+
+Power Star: Cloudy Court Galaxy - Green Star 1
+= 能量星: Cloudy Court Galaxy - Green Star 1
+
+Power Star: Cloudy Court Galaxy - Green Star 2
+= 能量星: Cloudy Court Galaxy - Green Star 2
+
+Power Star: Cloudy Court Galaxy - Green Star 3
+= 能量星: Cloudy Court Galaxy - Green Star 3
+
+Comet Medal: Cloudy Court Galaxy
+= 彗星奖章: Cloudy Court Galaxy
+
+Power Star: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+= 能量星: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+
+Power Star: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+= 能量星: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+
+Power Star: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+= 能量星: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+
+Power Star: Haunty Halls Galaxy - Green Star 1
+= 能量星: Haunty Halls Galaxy - Green Star 1
+
+Power Star: Haunty Halls Galaxy - Green Star 2
+= 能量星: Haunty Halls Galaxy - Green Star 2
+
+Power Star: Haunty Halls Galaxy - Green Star 3
+= 能量星: Haunty Halls Galaxy - Green Star 3
+
+Comet Medal: Haunty Halls Galaxy
+= 彗星奖章: Haunty Halls Galaxy
+
+Power Star: Freezy Flake Galaxy - Bowser on Ice
+= 能量星: Freezy Flake Galaxy - Bowser on Ice
+
+Power Star: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+= 能量星: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+
+Power Star: Freezy Flake Galaxy - The Chimp's Skating Challenge
+= 能量星: Freezy Flake Galaxy - The Chimp's Skating Challenge
+
+Power Star: Freezy Flake Galaxy - Green Star 1
+= 能量星: Freezy Flake Galaxy - Green Star 1
+
+Power Star: Freezy Flake Galaxy - Green Star 2
+= 能量星: Freezy Flake Galaxy - Green Star 2
+
+Power Star: Freezy Flake Galaxy - Green Star 3
+= 能量星: Freezy Flake Galaxy - Green Star 3
+
+Comet Medal: Freezy Flake Galaxy
+= 彗星奖章: Freezy Flake Galaxy
+
+Power Star: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+= 能量星: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+
+Power Star: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+= 能量星: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 1
+= 能量星: Rolling Masterpiece Galaxy - Green Star 1
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 2
+= 能量星: Rolling Masterpiece Galaxy - Green Star 2
+
+Comet Medal: Rolling Masterpiece Galaxy
+= 彗星奖章: Rolling Masterpiece Galaxy
+
+Power Star: Beat Block Galaxy - Step to the Beep
+= 能量星: Beat Block Galaxy - Step to the Beep
+
+Power Star: Beat Block Galaxy - Silver Stars in Double Time
+= 能量星: Beat Block Galaxy - Silver Stars in Double Time
+
+Power Star: Beat Block Galaxy - Green Star 1
+= 能量星: Beat Block Galaxy - Green Star 1
+
+Power Star: Beat Block Galaxy - Green Star 2
+= 能量星: Beat Block Galaxy - Green Star 2
+
+Comet Medal: Beat Block Galaxy
+= 彗星奖章: Beat Block Galaxy
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+= 能量星: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+= 能量星: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 1
+= 能量星: Bowser Jr.'s Fearsome Fleet - Green Star 1
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 2
+= 能量星: Bowser Jr.'s Fearsome Fleet - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fearsome Fleet
+= 彗星奖章: Bowser Jr.'s Fearsome Fleet
+
+Power Star: Supermassive Galaxy - Huge Trouble with Big Wigglers
+= 能量星: Supermassive Galaxy - Huge Trouble with Big Wigglers
+
+Power Star: Supermassive Galaxy - Big Wigglers Speed Run
+= 能量星: Supermassive Galaxy - Big Wigglers Speed Run
+
+Power Star: Supermassive Galaxy - In Full Bloom
+= 能量星: Supermassive Galaxy - In Full Bloom
+
+Power Star: Supermassive Galaxy - Green Star 1
+= 能量星: Supermassive Galaxy - Green Star 1
+
+Power Star: Supermassive Galaxy - Green Star 2
+= 能量星: Supermassive Galaxy - Green Star 2
+
+Power Star: Supermassive Galaxy - Green Star 3
+= 能量星: Supermassive Galaxy - Green Star 3
+
+Comet Medal: Supermassive Galaxy
+= 彗星奖章: Supermassive Galaxy
+
+Power Star: Flipsville Galaxy - Flip-Flopping in Flipsville
+= 能量星: Flipsville Galaxy - Flip-Flopping in Flipsville
+
+Power Star: Flipsville Galaxy - Flipsville's New Digs
+= 能量星: Flipsville Galaxy - Flipsville's New Digs
+
+Power Star: Flipsville Galaxy - Purple Coin Spin Speed Run
+= 能量星: Flipsville Galaxy - Purple Coin Spin Speed Run
+
+Power Star: Flipsville Galaxy - Green Star 1
+= 能量星: Flipsville Galaxy - Green Star 1
+
+Power Star: Flipsville Galaxy - Green Star 2
+= 能量星: Flipsville Galaxy - Green Star 2
+
+Power Star: Flipsville Galaxy - Green Star 3
+= 能量星: Flipsville Galaxy - Green Star 3
+
+Comet Medal: Flipsville Galaxy
+= 彗星奖章: Flipsville Galaxy
+
+Power Star: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+= 能量星: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+
+Power Star: Starshine Beach Galaxy - Climbing the Cloudy Tower
+= 能量星: Starshine Beach Galaxy - Climbing the Cloudy Tower
+
+Power Star: Starshine Beach Galaxy - Purple Coin Beach Dash
+= 能量星: Starshine Beach Galaxy - Purple Coin Beach Dash
+
+Power Star: Starshine Beach Galaxy - Green Star 1
+= 能量星: Starshine Beach Galaxy - Green Star 1
+
+Power Star: Starshine Beach Galaxy - Green Star 2
+= 能量星: Starshine Beach Galaxy - Green Star 2
+
+Power Star: Starshine Beach Galaxy - Green Star 3
+= 能量星: Starshine Beach Galaxy - Green Star 3
+
+Comet Medal: Starshine Beach Galaxy
+= 彗星奖章: Starshine Beach Galaxy
+
+Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold
+= 能量星: Chompworks Galaxy - Where the Chomps are Made of Gold
+
+Power Star: Chompworks Galaxy - Spring Into the Chompworks
+= 能量星: Chompworks Galaxy - Spring Into the Chompworks
+
+Power Star: Chompworks Galaxy - Cosmic Clones in the Chompworks
+= 能量星: Chompworks Galaxy - Cosmic Clones in the Chompworks
+
+Power Star: Chompworks Galaxy - Green Star 1
+= 能量星: Chompworks Galaxy - Green Star 1
+
+Power Star: Chompworks Galaxy - Green Star 2
+= 能量星: Chompworks Galaxy - Green Star 2
+
+Power Star: Chompworks Galaxy - Green Star 3
+= 能量星: Chompworks Galaxy - Green Star 3
+
+Comet Medal: Chompworks Galaxy
+= 彗星奖章: Chompworks Galaxy
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+= 能量星: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+= 能量星: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+
+Power Star: Sweet Mystery Galaxy - Green Star 1
+= 能量星: Sweet Mystery Galaxy - Green Star 1
+
+Power Star: Sweet Mystery Galaxy - Green Star 2
+= 能量星: Sweet Mystery Galaxy - Green Star 2
+
+Comet Medal: Sweet Mystery Galaxy
+= 彗星奖章: Sweet Mystery Galaxy
+
+Power Star: Honeyhop Galaxy - The Sweetest Silver Stars
+= 能量星: Honeyhop Galaxy - The Sweetest Silver Stars
+
+Power Star: Honeyhop Galaxy - The Chimp's Score Challenge
+= 能量星: Honeyhop Galaxy - The Chimp's Score Challenge
+
+Power Star: Honeyhop Galaxy - Green Star 1
+= 能量星: Honeyhop Galaxy - Green Star 1
+
+Power Star: Honeyhop Galaxy - Green Star 2
+= 能量星: Honeyhop Galaxy - Green Star 2
+
+Comet Medal: Honeyhop Galaxy
+= 彗星奖章: Honeyhop Galaxy
+
+Power Star: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+= 能量星: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+
+Power Star: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+= 能量星: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 1
+= 能量星: Bowser's Gravity Gauntlet - Green Star 1
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 2
+= 能量星: Bowser's Gravity Gauntlet - Green Star 2
+
+Comet Medal: Bowser's Gravity Gauntlet
+= 彗星奖章: Bowser's Gravity Gauntlet
+
+Power Star: Space Storm Galaxy - Follow Me, Bob-omb
+= 能量星: Space Storm Galaxy - Follow Me, Bob-omb
+
+Power Star: Space Storm Galaxy - To the Top of Topman's Tower
+= 能量星: Space Storm Galaxy - To the Top of Topman's Tower
+
+Power Star: Space Storm Galaxy - C'mere, Topman
+= 能量星: Space Storm Galaxy - C'mere, Topman
+
+Power Star: Space Storm Galaxy - Green Star 1
+= 能量星: Space Storm Galaxy - Green Star 1
+
+Power Star: Space Storm Galaxy - Green Star 2
+= 能量星: Space Storm Galaxy - Green Star 2
+
+Power Star: Space Storm Galaxy - Green Star 3
+= 能量星: Space Storm Galaxy - Green Star 3
+
+Comet Medal: Space Storm Galaxy
+= 彗星奖章: Space Storm Galaxy
+
+Power Star: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+= 能量星: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+
+Power Star: Slipsand Galaxy - Sailing the Sandy Seas
+= 能量星: Slipsand Galaxy - Sailing the Sandy Seas
+
+Power Star: Slipsand Galaxy - Squizzard's Daredevil Run
+= 能量星: Slipsand Galaxy - Squizzard's Daredevil Run
+
+Power Star: Slipsand Galaxy - Green Star 1
+= 能量星: Slipsand Galaxy - Green Star 1
+
+Power Star: Slipsand Galaxy - Green Star 2
+= 能量星: Slipsand Galaxy - Green Star 2
+
+Power Star: Slipsand Galaxy - Green Star 3
+= 能量星: Slipsand Galaxy - Green Star 3
+
+Comet Medal: Slipsand Galaxy
+= 彗星奖章: Slipsand Galaxy
+
+Power Star: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+= 能量星: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+
+Power Star: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+= 能量星: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+
+Power Star: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+= 能量星: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+
+Power Star: Shiverburn Galaxy - Green Star 1
+= 能量星: Shiverburn Galaxy - Green Star 1
+
+Power Star: Shiverburn Galaxy - Green Star 2
+= 能量星: Shiverburn Galaxy - Green Star 2
+
+Power Star: Shiverburn Galaxy - Green Star 3
+= 能量星: Shiverburn Galaxy - Green Star 3
+
+Comet Medal: Shiverburn Galaxy
+= 彗星奖章: Shiverburn Galaxy
+
+Power Star: Boo Moon Galaxy - Silver Stars Pop-Up
+= 能量星: Boo Moon Galaxy - Silver Stars Pop-Up
+
+Power Star: Boo Moon Galaxy - Haunting the Howling Tower
+= 能量星: Boo Moon Galaxy - Haunting the Howling Tower
+
+Power Star: Boo Moon Galaxy - The Star in the Sinking Swamp
+= 能量星: Boo Moon Galaxy - The Star in the Sinking Swamp
+
+Power Star: Boo Moon Galaxy - Green Star 1
+= 能量星: Boo Moon Galaxy - Green Star 1
+
+Power Star: Boo Moon Galaxy - Green Star 2
+= 能量星: Boo Moon Galaxy - Green Star 2
+
+Power Star: Boo Moon Galaxy - Green Star 3
+= 能量星: Boo Moon Galaxy - Green Star 3
+
+Comet Medal: Boo Moon Galaxy
+= 彗星奖章: Boo Moon Galaxy
+
+Power Star: Upside Dizzy Galaxy - A Walk on the Weird Side
+= 能量星: Upside Dizzy Galaxy - A Walk on the Weird Side
+
+Power Star: Upside Dizzy Galaxy - Burning Upside Dizzy
+= 能量星: Upside Dizzy Galaxy - Burning Upside Dizzy
+
+Power Star: Upside Dizzy Galaxy - Green Star 1
+= 能量星: Upside Dizzy Galaxy - Green Star 1
+
+Power Star: Upside Dizzy Galaxy - Green Star 2
+= 能量星: Upside Dizzy Galaxy - Green Star 2
+
+Comet Medal: Upside Dizzy Galaxy
+= 彗星奖章: Upside Dizzy Galaxy
+
+Power Star: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+= 能量星: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+
+Power Star: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+= 能量星: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+
+Power Star: Fleet Glide Galaxy - Green Star 1
+= 能量星: Fleet Glide Galaxy - Green Star 1
+
+Power Star: Fleet Glide Galaxy - Green Star 2
+= 能量星: Fleet Glide Galaxy - Green Star 2
+
+Comet Medal: Fleet Glide Galaxy
+= 彗星奖章: Fleet Glide Galaxy
+
+Power Star: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+= 能量星: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+
+Power Star: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+= 能量星: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 1
+= 能量星: Bowser Jr.'s Boom Bunker - Green Star 1
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 2
+= 能量星: Bowser Jr.'s Boom Bunker - Green Star 2
+
+Comet Medal: Bowser Jr.'s Boom Bunker
+= 彗星奖章: Bowser Jr.'s Boom Bunker
+
+Power Star: Melty Monster Galaxy - The Magnificent Magma Sea
+= 能量星: Melty Monster Galaxy - The Magnificent Magma Sea
+
+Power Star: Melty Monster Galaxy - A Stroll Down Rolling Lane
+= 能量星: Melty Monster Galaxy - A Stroll Down Rolling Lane
+
+Power Star: Melty Monster Galaxy - The Chimp's Bowling Challenge
+= 能量星: Melty Monster Galaxy - The Chimp's Bowling Challenge
+
+Power Star: Melty Monster Galaxy - Green Star 1
+= 能量星: Melty Monster Galaxy - Green Star 1
+
+Power Star: Melty Monster Galaxy - Green Star 2
+= 能量星: Melty Monster Galaxy - Green Star 2
+
+Power Star: Melty Monster Galaxy - Green Star 3
+= 能量星: Melty Monster Galaxy - Green Star 3
+
+Comet Medal: Melty Monster Galaxy
+= 彗星奖章: Melty Monster Galaxy
+
+Power Star: Clockwork Ruins Galaxy - Time for Adventure
+= 能量星: Clockwork Ruins Galaxy - Time for Adventure
+
+Power Star: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+= 能量星: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+
+Power Star: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+= 能量星: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+
+Power Star: Clockwork Ruins Galaxy - Green Star 1
+= 能量星: Clockwork Ruins Galaxy - Green Star 1
+
+Power Star: Clockwork Ruins Galaxy - Green Star 2
+= 能量星: Clockwork Ruins Galaxy - Green Star 2
+
+Power Star: Clockwork Ruins Galaxy - Green Star 3
+= 能量星: Clockwork Ruins Galaxy - Green Star 3
+
+Comet Medal: Clockwork Ruins Galaxy
+= 彗星奖章: Clockwork Ruins Galaxy
+
+Power Star: Throwback Galaxy - Return of the Whomp King
+= 能量星: Throwback Galaxy - Return of the Whomp King
+
+Power Star: Throwback Galaxy - Silver Stars in the Whomp Fortress
+= 能量星: Throwback Galaxy - Silver Stars in the Whomp Fortress
+
+Power Star: Throwback Galaxy - Whomp Silver Star Speed Run
+= 能量星: Throwback Galaxy - Whomp Silver Star Speed Run
+
+Power Star: Throwback Galaxy - Green Star 1
+= 能量星: Throwback Galaxy - Green Star 1
+
+Power Star: Throwback Galaxy - Green Star 2
+= 能量星: Throwback Galaxy - Green Star 2
+
+Power Star: Throwback Galaxy - Green Star 3
+= 能量星: Throwback Galaxy - Green Star 3
+
+Comet Medal: Throwback Galaxy
+= 彗星奖章: Throwback Galaxy
+
+Power Star: Battle Belt Galaxy - Mini-Planet Mega-Run
+= 能量星: Battle Belt Galaxy - Mini-Planet Mega-Run
+
+Power Star: Battle Belt Galaxy - Mini-Planet Daredevil Run
+= 能量星: Battle Belt Galaxy - Mini-Planet Daredevil Run
+
+Power Star: Battle Belt Galaxy - Snacktime for Gobblegut
+= 能量星: Battle Belt Galaxy - Snacktime for Gobblegut
+
+Power Star: Battle Belt Galaxy - Green Star 1
+= 能量星: Battle Belt Galaxy - Green Star 1
+
+Power Star: Battle Belt Galaxy - Green Star 2
+= 能量星: Battle Belt Galaxy - Green Star 2
+
+Power Star: Battle Belt Galaxy - Green Star 3
+= 能量星: Battle Belt Galaxy - Green Star 3
+
+Comet Medal: Battle Belt Galaxy
+= 彗星奖章: Battle Belt Galaxy
+
+Power Star: Flash Black Galaxy - Jumping Around in the Dark
+= 能量星: Flash Black Galaxy - Jumping Around in the Dark
+
+Power Star: Flash Black Galaxy - Dark Octo-Army Romp
+= 能量星: Flash Black Galaxy - Dark Octo-Army Romp
+
+Power Star: Flash Black Galaxy - Green Star 1
+= 能量星: Flash Black Galaxy - Green Star 1
+
+Power Star: Flash Black Galaxy - Green Star 2
+= 能量星: Flash Black Galaxy - Green Star 2
+
+Comet Medal: Flash Black Galaxy
+= 彗星奖章: Flash Black Galaxy
+
+Power Star: Slimy Spring Galaxy - The Deep Shell Well
+= 能量星: Slimy Spring Galaxy - The Deep Shell Well
+
+Power Star: Slimy Spring Galaxy - The Chimp's Coin Challenge
+= 能量星: Slimy Spring Galaxy - The Chimp's Coin Challenge
+
+Power Star: Slimy Spring Galaxy - Green Star 1
+= 能量星: Slimy Spring Galaxy - Green Star 1
+
+Power Star: Slimy Spring Galaxy - Green Star 2
+= 能量星: Slimy Spring Galaxy - Green Star 2
+
+Comet Medal: Slimy Spring Galaxy
+= 彗星奖章: Slimy Spring Galaxy
+
+Power Star: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+= 能量星: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+
+Power Star: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+= 能量星: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+
+Power Star: Bowser's Galaxy Generator - Green Star 1
+= 能量星: Bowser's Galaxy Generator - Green Star 1
+
+Power Star: Bowser's Galaxy Generator - Green Star 2
+= 能量星: Bowser's Galaxy Generator - Green Star 2
+
+Comet Medal: Bowser's Galaxy Generator
+= 彗星奖章: Bowser's Galaxy Generator
+
+Power Star: Mario Squared Galaxy - Make Mario a Star
+= 能量星: Mario Squared Galaxy - Make Mario a Star
+
+Power Star: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+= 能量星: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+
+Power Star: Mario Squared Galaxy - Green Star 1
+= 能量星: Mario Squared Galaxy - Green Star 1
+
+Power Star: Mario Squared Galaxy - Green Star 2
+= 能量星: Mario Squared Galaxy - Green Star 2
+
+Comet Medal: Mario Squared Galaxy
+= 彗星奖章: Mario Squared Galaxy
+
+Power Star: Rolling Coaster Galaxy - The Rainbow Road Roll
+= 能量星: Rolling Coaster Galaxy - The Rainbow Road Roll
+
+Power Star: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+= 能量星: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+
+Power Star: Rolling Coaster Galaxy - Green Star 1
+= 能量星: Rolling Coaster Galaxy - Green Star 1
+
+Power Star: Rolling Coaster Galaxy - Green Star 2
+= 能量星: Rolling Coaster Galaxy - Green Star 2
+
+Comet Medal: Rolling Coaster Galaxy
+= 彗星奖章: Rolling Coaster Galaxy
+
+Power Star: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+= 能量星: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+
+Power Star: Twisty Trials Galaxy - Turning Turning Double Time
+= 能量星: Twisty Trials Galaxy - Turning Turning Double Time
+
+Power Star: Twisty Trials Galaxy - Green Star 1
+= 能量星: Twisty Trials Galaxy - Green Star 1
+
+Power Star: Twisty Trials Galaxy - Green Star 2
+= 能量星: Twisty Trials Galaxy - Green Star 2
+
+Comet Medal: Twisty Trials Galaxy
+= 彗星奖章: Twisty Trials Galaxy
+
+Power Star: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+= 能量星: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+
+Power Star: Stone Cyclone Galaxy - Tox Box Speed Run
+= 能量星: Stone Cyclone Galaxy - Tox Box Speed Run
+
+Power Star: Stone Cyclone Galaxy - Green Star 1
+= 能量星: Stone Cyclone Galaxy - Green Star 1
+
+Power Star: Stone Cyclone Galaxy - Green Star 2
+= 能量星: Stone Cyclone Galaxy - Green Star 2
+
+Comet Medal: Stone Cyclone Galaxy
+= 彗星奖章: Stone Cyclone Galaxy
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown
+= 能量星: Boss Blitz Galaxy - Throwback Throwdown
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+= 能量星: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+
+Power Star: Boss Blitz Galaxy - Green Star 1
+= 能量星: Boss Blitz Galaxy - Green Star 1
+
+Power Star: Boss Blitz Galaxy - Green Star 2
+= 能量星: Boss Blitz Galaxy - Green Star 2
+
+Comet Medal: Boss Blitz Galaxy
+= 彗星奖章: Boss Blitz Galaxy
+
+Power Star: Flip-Out Galaxy - Wicked Wall Jumps
+= 能量星: Flip-Out Galaxy - Wicked Wall Jumps
+
+Power Star: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+= 能量星: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+
+Power Star: Flip-Out Galaxy - Green Star 1
+= 能量星: Flip-Out Galaxy - Green Star 1
+
+Power Star: Flip-Out Galaxy - Green Star 2
+= 能量星: Flip-Out Galaxy - Green Star 2
+
+Comet Medal: Flip-Out Galaxy
+= 彗星奖章: Flip-Out Galaxy
+
+Power Star: Grandmaster Galaxy - The Ultimate Test
+= 能量星: Grandmaster Galaxy - The Ultimate Test
+
+Power Star: Grandmaster Galaxy - The Perfect Run
+= 能量星: Grandmaster Galaxy - The Perfect Run
+
+Comet Medal: Grandmaster Galaxy
+= 彗星奖章: Grandmaster Galaxy
+
+Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.
+= 请先关闭模拟器。只有已解密的 GameData.bin 才能使用。每颗能量星还会在第二份副本中保存,这份副本也会写入,并重新计算文件的校验值。
+
+Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
+= 请先关闭模拟器。只有已解密的 GameData.bin 才能使用。修改能量星时也会把世界地图标记为已解锁,并重新计算文件的校验值。
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. Opens a decrypted GameData.bin of the Wii; each Power Star's second copy is written too and the file's check is made again. Checked on a public save, not yet tried in the game
+= 游戏界面：每个存档位中马力欧和路易吉各自的星星碎片、死亡次数、饥饿的星之精灵,以及按传送门划分的每颗能量星。可打开 Wii 上已解密的 GameData.bin;每颗能量星的第二份副本也会写入,并重新计算文件的校验值。已在公开存档上检查，尚未在游戏中试过
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
+= 游戏界面：每个存档位的生命、星星碎片、金币、死亡次数、饥饿的星之精灵、能量星之门,以及按世界划分的每颗能量星和彗星奖章。可打开 Wii 上已解密的 GameData.bin;获得新能量星时世界地图会标记为已解锁,并重新计算文件的校验值。已在公开存档上检查，尚未在游戏中试过
+
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= 解锁本体食谱书
+
+Unlock Shadow of the Erdtree cookbooks
+= 解锁 Shadow of the Erdtree 食谱书
+
+Unlock every whetblade
+= 解锁所有磨刀石
+
+Reveal base game map
+= 显示本体地图
+
+Reveal Land of Shadow map
+= 显示影之地地图
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= 只会修改首领标记：战斗消失，奖励和剧情步骤不会发生。等待首领的任务可能会卡住。
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= 勾选的食谱书视为已阅读，其配方已掌握。书本身不会加入你的物品。
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= 勾选的磨刀石在你携带磨刀小刀时可在赐福处选择。
+
+Ticked map pieces are shown on your map.
+= 勾选的地图碎片会显示在你的地图上。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= 新名字在你载入并保存角色后显示在游戏中；在此之前角色列表可能仍显示旧名字。最多 16 个字符。
+
+Cookbooks
+= 食谱书
+
+Whetblades
+= 磨刀石
+
+Map fragments
+= 地图碎片
+
+New Game+ cycle
+= 周目（NG+）
 
 
 # Palworld world screen

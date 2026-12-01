@@ -14,7 +14,7 @@ pub static SPECS: &[Spec] = &[OPENXCOM, XCOM_DOS, RCT2, COTL, FALLOUT_SHELTER, D
     // SNES and N64 emulator saves (retro_specs.rs)
     // New games (new_specs.rs)
     DARKSIDERS_GENESIS, MHOJ1, MHOJ2, VIKINGS_WOLVES, WAS, SEA_OF_STARS, THE_MESSENGER, KR1, KRO, KRA, KR_VENGEANCE,
-    SM64, SUPER_METROID, LTTP, FF6_SNES, CT_SNES, SOM_SNES, MQ_SNES, ORACLE_AGES, ORACLE_SEASONS,
+    SM64, SUPER_METROID, LTTP, FF6_SNES, CT_SNES, SOM_SNES, MQ_SNES, ORACLE_AGES, ORACLE_SEASONS, MINISH_CAP, TWILIGHT_PRINCESS, MELEE, GALAXY1, GALAXY2,
     FZEROX, GOEMON1, GOEMON2, GEX64,
     // PlayStation 1 and 2 (ps_specs.rs)
     SOTN, FF8, FFT, RE1, KH2, MK64, GOLDENEYE, BANJO_KAZOOIE, OOT, SMASH64, TORCHLIGHT3, WRECKFEST, EVIL_WITHIN, BORDERLANDS1,
@@ -89,7 +89,7 @@ const COTL: Spec = Spec {
     lists: &[List {
         title: "Inventory and storage",
         path: "/items",
-        shape: Shape::Array { id_key: "type", qty_keys: &["quantity", "UnreservedQuantity"] },
+        shape: Shape::Array { id_key: "type", qty_keys: &["quantity", "UnreservedQuantity"], empty: &[] },
         names: COTL_ITEMS,
         max: Some(Max {
             ids: &["1", "2", "9", "35", "81", "82", "83", "86", "89", "90", "117"],
@@ -662,7 +662,7 @@ const SOTF_ITEMS: Spec = Spec {
     lists: &[List {
         title: "Items carried",
         path: "/Data/PlayerInventory/ItemInstanceManagerData/ItemBlocks",
-        shape: Shape::Array { id_key: "ItemId", qty_keys: &["TotalCount"] },
+        shape: Shape::Array { id_key: "ItemId", qty_keys: &["TotalCount"], empty: &[] },
         names: SOTF_NAMES,
         max: Some(Max {
             ids: &["78", "392", "393", "405", "415", "416", "418", "419", "403", "479", "484", "476", "553", "664", "390"],
@@ -995,8 +995,8 @@ const FFPR: Spec = Spec {
         rows: &[("Battles", "/userData/battleCount"), ("Escapes", "/userData/escapeCount"), ("Chests opened", "/userData/openChestCount"), ("Monsters defeated", "/userData/monstersKilledCount"), ("Times saved", "/userData/saveCompleteCount")],
     }],
     lists: &[
-        List { title: "Items", path: "/userData/normalOwnedItemList/target", shape: Shape::Array { id_key: "contentId", qty_keys: &["count"] }, names: &[], max: None },
-        List { title: "Key items", path: "/userData/importantOwendItemList/target", shape: Shape::Array { id_key: "contentId", qty_keys: &["count"] }, names: &[], max: None },
+        List { title: "Items", path: "/userData/normalOwnedItemList/target", shape: Shape::Array { id_key: "contentId", qty_keys: &["count"], empty: &[] }, names: &[], max: None },
+        List { title: "Key items", path: "/userData/importantOwendItemList/target", shape: Shape::Array { id_key: "contentId", qty_keys: &["count"], empty: &[] }, names: &[], max: None },
     ],
     tables: &[Table {
         title: "Characters",
@@ -1022,7 +1022,7 @@ const MCD: Spec = Spec {
     subtitle: "A hero's save (Players\\Active\\*.dat), decrypted; items and enchantments are in the Tree",
     tiles: &[("Experience", "/xp"), ("Total gear power", "/totalGearPower")],
     sections: &[],
-    lists: &[List { title: "Currency", path: "/currency", shape: Shape::Array { id_key: "type", qty_keys: &["count"] }, names: &[("Emerald", "Emeralds"), ("Gold", "Gold"), ("EyeOfEnder", "Eyes of Ender")], max: None }],
+    lists: &[List { title: "Currency", path: "/currency", shape: Shape::Array { id_key: "type", qty_keys: &["count"], empty: &[] }, names: &[("Emerald", "Emeralds"), ("Gold", "Gold"), ("EyeOfEnder", "Eyes of Ender")], max: None }],
     tables: &[],
 };
 
@@ -1547,7 +1547,7 @@ const LIES_OF_P: Spec = Spec {
     lists: &[List {
         title: "Items",
         path: "/CharacterSaveData/CharacterItem/PlayerItems",
-        shape: Shape::Array { id_key: "FirstCodeName", qty_keys: &["Count"] },
+        shape: Shape::Array { id_key: "FirstCodeName", qty_keys: &["Count"], empty: &[] },
         names: &[
             ("Reinforce_Blade_Common_G1", "Hidden Moonstone"), ("Reinforce_Blade_Common_G2", "Crescent Moonstone"),
             ("Reinforce_Blade_Common_G3", "Half Moonstone"), ("Reinforce_Blade_Common_G4", "Full Moonstone"),
@@ -1957,7 +1957,7 @@ const MEDIEVAL_DYNASTY: Spec = Spec {
     lists: &[List {
         title: "Bag",
         path: "/PlayerData/EQ_58_E8A95A55473CB02502A1959F9FCF1D1C",
-        shape: Shape::Array { id_key: "ID_8_4F27866A4A6D5E95B59001A7FC0A0EB3", qty_keys: &["Count_5_C53A69004BB01EEBBA02CD86D4CBA6C6"] },
+        shape: Shape::Array { id_key: "ID_8_4F27866A4A6D5E95B59001A7FC0A0EB3", qty_keys: &["Count_5_C53A69004BB01EEBBA02CD86D4CBA6C6"], empty: &[] },
         names: &[],
         max: Some(Max {
             ids: &["Log", "Stick", "Clay", "Plank", "Rock", "Leather", "Straw", "Salt", "Fur", "Wool", "Daub", "Feather", "Firewood", "LinenThread", "WoolThread"],
@@ -2156,7 +2156,7 @@ const ES2: Spec = Spec {
     lists: &[List {
         title: "Crafting resources",
         path: "/CraftingResourcesSaveState/Cargo",
-        shape: Shape::Array { id_key: "ItemTemplateID", qty_keys: &["Amount"] },
+        shape: Shape::Array { id_key: "ItemTemplateID", qty_keys: &["Amount"], empty: &[] },
         names: ES2_NAMES,
         max: Some(Max {
             ids: &["crafting_resource_basic", "crafting_resource_common", "crystal_aetheum_common", "crystal_aetheum_uncommon", "scrap_metal", "ore_iron_common", "ore_copper_common", "ore_iron_uncommon", "crafting_resource_uncommon", "ore_titanium_uncommon", "crystal_culver_uncommon", "crystal_culver_rare", "crystal_mallemite_uncommon", "crystal_mallemite_rare", "crystal_diode", "ore_insidium_uncommon", "ore_insidium_rare", "ore_baromite_rare", "crafting_resource_rare", "ore_clygon_rare", "ore_titanium_rare", "crafting_resource_superior", "ore_coruscate_superior", "crystal_phazium_superior", "crystal_phazium_rare", "ore_baromite_superior", "ore_glacit_superior", "ore_copper_uncommon", "crafting_resource_ascendant", "ore_clygon_superior", "crafting_resource_legendary"],
@@ -2187,8 +2187,8 @@ const MOONLIGHTER: Spec = Spec {
         ],
     }],
     lists: &[
-        List { title: "Backpack", path: "/gameSlot/willInventory", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"] }, names: &[], max: None },
-        List { title: "Equipped", path: "/gameSlot/willEquippedItems", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"] }, names: &[], max: None },
+        List { title: "Backpack", path: "/gameSlot/willInventory", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
+        List { title: "Equipped", path: "/gameSlot/willEquippedItems", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
     ],
     tables: &[],
 };
@@ -2233,12 +2233,12 @@ const ATOM: Spec = Spec {
     tiles: &[],
     sections: &[],
     lists: &[
-        List { title: "Inventory (character 1)", path: "/0/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"] }, names: &[("Money", "Rubles")], max: None },
-        List { title: "Inventory (character 2)", path: "/1/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"] }, names: &[("Money", "Rubles")], max: None },
-        List { title: "Inventory (character 3)", path: "/2/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"] }, names: &[("Money", "Rubles")], max: None },
-        List { title: "Inventory (character 4)", path: "/3/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"] }, names: &[("Money", "Rubles")], max: None },
-        List { title: "Inventory (character 5)", path: "/4/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"] }, names: &[("Money", "Rubles")], max: None },
-        List { title: "Inventory (character 6)", path: "/5/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"] }, names: &[("Money", "Rubles")], max: None },
+        List { title: "Inventory (character 1)", path: "/0/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"], empty: &[] }, names: &[("Money", "Rubles")], max: None },
+        List { title: "Inventory (character 2)", path: "/1/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"], empty: &[] }, names: &[("Money", "Rubles")], max: None },
+        List { title: "Inventory (character 3)", path: "/2/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"], empty: &[] }, names: &[("Money", "Rubles")], max: None },
+        List { title: "Inventory (character 4)", path: "/3/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"], empty: &[] }, names: &[("Money", "Rubles")], max: None },
+        List { title: "Inventory (character 5)", path: "/4/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"], empty: &[] }, names: &[("Money", "Rubles")], max: None },
+        List { title: "Inventory (character 6)", path: "/5/inventory", shape: Shape::Array { id_key: "proto", qty_keys: &["count"], empty: &[] }, names: &[("Money", "Rubles")], max: None },
     ],
     tables: &[Table {
         title: "Party",
@@ -2892,7 +2892,7 @@ const STELLAR_BLADE: Spec = Spec {
     lists: &[List {
         title: "Inventory",
         path: "/DataMap_SBItem/Item/Inventory",
-        shape: Shape::Array { id_key: "/ItemInstance/ItemAlias", qty_keys: &["/ItemInstance/ItemCount", "/ItemInstance/ItemChargeCount"] },
+        shape: Shape::Array { id_key: "/ItemInstance/ItemAlias", qty_keys: &["/ItemInstance/ItemCount", "/ItemInstance/ItemChargeCount"], empty: &[] },
         names: STELLAR_BLADE_ITEMS,
         max: Some(Max {
             ids: &["LowDensityWafer", "HighDensityWafer", "2DQuantumWafer", "PolymerOrganicFilm", "ElastomerFiber", "ECelluloseRayon"],
@@ -2973,7 +2973,7 @@ const PRAGMATA: Spec = Spec {
     lists: &[List {
         title: "Items and currencies",
         path: "/#7c416083/_GameSaveDataList/@4249498766/_InventoryItems",
-        shape: Shape::Array { id_key: "_ID", qty_keys: &["_Quantity"] },
+        shape: Shape::Array { id_key: "_ID", qty_keys: &["_Quantity"], empty: &[] },
         names: PRAGMATA_ITEMS,
         max: None,
     }],
@@ -3562,7 +3562,7 @@ const WORLDBOX: Spec = Spec {
     lists: &[List {
         title: "First village: stored resources",
         path: "/cities/0/storage/savedResources",
-        shape: Shape::Array { id_key: "id", qty_keys: &["amount"] },
+        shape: Shape::Array { id_key: "id", qty_keys: &["amount"], empty: &[] },
         names: &[],
         max: None,
     }],
@@ -3595,8 +3595,8 @@ const COREKEEPER: Spec = Spec {
     tiles: &[("Ancient coins", "/coinAmount"), ("Max health", "/maxHealth")],
     sections: &[],
     lists: &[
-        List { title: "Skill experience", path: "/skills", shape: Shape::Array { id_key: "skillID", qty_keys: &["value"] }, names: CK_SKILLS, max: None },
-        List { title: "Inventory", path: "/inventory", shape: Shape::Array { id_key: "objectID", qty_keys: &["amount"] }, names: CK_ITEMS, max: None },
+        List { title: "Skill experience", path: "/skills", shape: Shape::Array { id_key: "skillID", qty_keys: &["value"], empty: &[] }, names: CK_SKILLS, max: None },
+        List { title: "Inventory", path: "/inventory", shape: Shape::Array { id_key: "objectID", qty_keys: &["amount"], empty: &[] }, names: CK_ITEMS, max: None },
     ],
     tables: &[],
 };
@@ -3641,7 +3641,7 @@ const POTION_CRAFT: Spec = Spec {
     lists: &[List {
         title: "Inventory",
         path: "/1/playerInventory",
-        shape: Shape::Array { id_key: "name", qty_keys: &["count"] },
+        shape: Shape::Array { id_key: "name", qty_keys: &["count"], empty: &[] },
         names: &[],
         max: Some(Max {
             ids: &["Waterbloom", "Leaf", "GreenMushroom", "Windbloom", "GoblinMushroom", "IceDragonfruit", "GreyChanterelle", "Wierdshroom", "RedMushroom", "Firebell", "Marshrooms", "FrostSapphire", "DryadMushroom", "WitchMushroom", "LavaRoot", "Thornstick", "Goldthorn", "BloodyRoot", "CliffFungus", "GraveTruffle", "Thistle", "Refruit", "SulphurShelf", "EarthCrystal", "BloodRuby", "FireCitrine", "Crystal", "LumpyBeet", "Tangleweeds"],
@@ -4165,8 +4165,8 @@ const TRAVELLERS_REST: Spec = Spec {
         ],
     }],
     lists: &[
-        List { title: tx("Inventory"), path: "/itemsInInventory", shape: Shape::Array { id_key: "/itemInstanceSave/itemID", qty_keys: &["stack"] }, names: &[], max: None },
-        List { title: tx("Action bar"), path: "/itemsInActionBar", shape: Shape::Array { id_key: "/itemInstanceSave/itemID", qty_keys: &["stack"] }, names: &[], max: None },
+        List { title: tx("Inventory"), path: "/itemsInInventory", shape: Shape::Array { id_key: "/itemInstanceSave/itemID", qty_keys: &["stack"], empty: &[] }, names: &[], max: None },
+        List { title: tx("Action bar"), path: "/itemsInActionBar", shape: Shape::Array { id_key: "/itemInstanceSave/itemID", qty_keys: &["stack"], empty: &[] }, names: &[], max: None },
     ],
     tables: &[],
 };
@@ -5101,7 +5101,7 @@ const BD2: Spec = Spec {
     lists: &[List {
         title: "Items",
         path: "/Inventory/Items",
-        shape: Shape::Array { id_key: "ID", qty_keys: &["Stock"] },
+        shape: Shape::Array { id_key: "ID", qty_keys: &["Stock"], empty: &[] },
         names: &[],
         max: None,
     }],
