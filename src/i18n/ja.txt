@@ -33398,3 +33398,40 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module> の sg00.sav〜sg08.sav。ゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキル、そしてパーティー内の英雄の同じ値(仲間の名前は Native モジュールのもの)。すべての数値はその場で変更されます。シングルプレイのセーブのみ。先にゲームを閉じてください。
+
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 先にエミュレーターを閉じてください。ゲームのチェックサムは保存時に計算し直され、この画面に表示されない部分はそのままです。
+
+Frog Coins
+= カエルコイン
+
+Flower points
+= フラワーポイント
+
+Flower points (max)
+= フラワーポイント(最大)
+
+Magic Attack
+= 魔法攻撃
+
+Magic Defense
+= 魔法防御
+
+Slot 1 party
+= スロット 1：パーティ
+
+Slot 2 party
+= スロット 2：パーティ
+
+Slot 3 party
+= スロット 3：パーティ
+
+Slot 4 party
+= スロット4：パーティ
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNESエミュレーターの .srm / .sav セーブ。使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。公開セーブで確認済み、ゲーム内ではまだ試していません

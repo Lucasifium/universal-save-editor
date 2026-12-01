@@ -33327,3 +33327,40 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav à sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Votre or, expérience, points non dépensés, attributs, maîtrises d'armes et compétences, et de même pour les héros de votre groupe (les compagnons portent les noms du module Native). Chaque nombre est modifié sur place. Sauvegardes solo uniquement. Fermez d'abord le jeu.
+
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Fermez d'abord l'émulateur. Les sommes de contrôle du jeu sont recalculées à l'enregistrement ; ce que cet écran n'affiche pas reste inchangé.
+
+Frog Coins
+= Pièces grenouille
+
+Flower points
+= Points de fleur
+
+Flower points (max)
+= Points de fleur (max)
+
+Magic Attack
+= Attaque magique
+
+Magic Defense
+= Défense magique
+
+Slot 1 party
+= Emplacement 1: Équipe
+
+Slot 2 party
+= Emplacement 2: Équipe
+
+Slot 3 party
+= Emplacement 3: Équipe
+
+Slot 4 party
+= Emplacement 4: Équipe
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Une sauvegarde .srm / .sav d'un émulateur SNES. Pour chaque emplacement utilisé : les pièces, pièces grenouille, points de fleur et morceaux d'étoile, ainsi que le niveau, l'expérience, les PV et les stats de chaque membre de l'équipe.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Écran de jeu : pour chaque emplacement utilisé, les pièces, pièces grenouille, points de fleur et morceaux d'étoile, ainsi que le niveau, l'expérience, les PV et les stats de chaque membre de l'équipe. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu

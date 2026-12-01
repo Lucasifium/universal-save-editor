@@ -33321,3 +33321,40 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità, e lo stesso per gli eroi del tuo gruppo (i compagni hanno i nomi del modulo Native). Ogni numero viene modificato sul posto. Solo salvataggi in singolo. Chiudi prima il gioco.
+
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Chiudi prima l'emulatore. Le somme di controllo del gioco vengono ricalcolate al salvataggio; ciò che questa schermata non mostra resta invariato.
+
+Frog Coins
+= Monete rana
+
+Flower points
+= Punti fiore
+
+Flower points (max)
+= Punti fiore (max)
+
+Magic Attack
+= Attacco magico
+
+Magic Defense
+= Difesa magica
+
+Slot 1 party
+= Slot 1: Squadra
+
+Slot 2 party
+= Slot 2: Squadra
+
+Slot 3 party
+= Slot 3: Squadra
+
+Slot 4 party
+= Slot 4: Squadra
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Un salvataggio .srm / .sav di un emulatore SNES. Per ogni slot in uso: monete, monete rana, punti fiore e Pezzi di Stella, più livello, esperienza, PV e statistiche di ogni membro del gruppo.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Schermata di gioco: per ogni slot in uso monete, monete rana, punti fiore e Pezzi di Stella, più livello, esperienza, PV e statistiche di ogni membro del gruppo. Verificato su un salvataggio pubblico, non ancora provato nel gioco

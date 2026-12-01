@@ -33313,3 +33313,40 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav a sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Tu oro, experiencia, puntos sin gastar, atributos, competencia con armas y habilidades, y lo mismo para los héroes de tu grupo (los compañeros llevan los nombres del módulo Native). Cada número se cambia en su sitio. Solo partidas de un jugador. Cierra el juego antes.
+
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Cierra antes el emulador. Las sumas de control del juego se recalculan al guardar; lo que esta pantalla no muestra se deja como está.
+
+Frog Coins
+= Monedas rana
+
+Flower points
+= Puntos de flor
+
+Flower points (max)
+= Puntos de flor (máx.)
+
+Magic Attack
+= Ataque mágico
+
+Magic Defense
+= Defensa mágica
+
+Slot 1 party
+= Ranura 1: Grupo
+
+Slot 2 party
+= Ranura 2: Grupo
+
+Slot 3 party
+= Ranura 3: Grupo
+
+Slot 4 party
+= Ranura 4: Grupo
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Un guardado .srm / .sav de un emulador de SNES. Por cada ranura usada: monedas, monedas rana, puntos de flor y fragmentos estelares, y el nivel, la experiencia, los PS y las estadísticas de cada miembro del grupo.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Pantalla del juego: por cada ranura usada, monedas, monedas rana, puntos de flor y fragmentos estelares, y el nivel, la experiencia, los PS y las estadísticas de cada miembro del grupo. Comprobado con un guardado público, aún no probado en el juego

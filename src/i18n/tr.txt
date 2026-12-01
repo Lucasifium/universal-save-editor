@@ -33321,3 +33321,40 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module> içindeki sg00.sav - sg08.sav. Altının, deneyimin, harcanmamış puanların, niteliklerin, silah ustalıkların ve becerilerin, ve grubundaki kahramanlar için aynısı (yoldaşlar Native modülüne göre adlandırılır). Her sayı yerinde değiştirilir. Yalnızca tek oyunculu kayıtlar. Önce oyunu kapatın.
+
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Önce emülatörü kapatın. Oyunun sağlama toplamları kaydederken yeniden hesaplanır; bu ekranın göstermediği her şey olduğu gibi kalır.
+
+Frog Coins
+= Kurbağa paraları
+
+Flower points
+= Çiçek puanları
+
+Flower points (max)
+= Çiçek puanları (azami)
+
+Magic Attack
+= Büyü saldırısı
+
+Magic Defense
+= Büyü savunması
+
+Slot 1 party
+= Slot 1: Takım
+
+Slot 2 party
+= Slot 2: Takım
+
+Slot 3 party
+= Slot 3: Takım
+
+Slot 4 party
+= Slot 4: Takım
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Bir SNES emülatörünün .srm / .sav kaydı. Kullanılan her slot için: paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi

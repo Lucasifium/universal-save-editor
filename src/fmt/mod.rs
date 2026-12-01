@@ -177,6 +177,8 @@ pub mod mhw;
 pub mod sdtd;
 pub mod tunic;
 pub mod xenonauts;
+pub mod smrpg;
+mod console_b_samples;
 pub mod warband;
 pub mod ac8;
 pub mod morrowind;
@@ -793,6 +795,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if grimrock::looks(d) {
         if let Ok(t) = grimrock::parse(d) {
+            return Some(t);
+        }
+    }
+    if smrpg::looks(d) {
+        if let Ok(t) = smrpg::parse(d) {
             return Some(t);
         }
     }

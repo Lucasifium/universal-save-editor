@@ -33372,3 +33372,40 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = 來自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金幣、經驗、未用點數、屬性、武器熟練度與技能,以及隊伍中英雄的相同數值(同伴依 Native 模組命名)。每個數字都原地修改。僅限單人存檔。請先關閉遊戲。
+
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 請先關閉模擬器。遊戲的校驗和會在儲存時重新計算；此畫面未顯示的內容保持不變。
+
+Frog Coins
+= 青蛙硬幣
+
+Flower points
+= 花朵點數
+
+Flower points (max)
+= 花朵點數(最大)
+
+Magic Attack
+= 魔法攻擊
+
+Magic Defense
+= 魔法防禦
+
+Slot 1 party
+= 存檔位 1：隊伍
+
+Slot 2 party
+= 存檔位 2：隊伍
+
+Slot 3 party
+= 存檔位 3：隊伍
+
+Slot 4 party
+= 槽位4：隊伍
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNES 模擬器的 .srm / .sav 存檔。每個已用存檔位：硬幣、青蛙硬幣、花朵點數、星之碎片，以及每位隊員的等級、經驗、HP 與屬性。
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= 遊戲畫面：每個已用存檔位的硬幣、青蛙硬幣、花朵點數、星之碎片，以及每位隊員的等級、經驗、HP 與屬性。已在公開存檔上檢查，尚未在遊戲中試過

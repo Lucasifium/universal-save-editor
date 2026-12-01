@@ -33320,3 +33320,40 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav bis sg08.sav aus Documents\Mount&Blade Warband Savegames\<module>. Dein Gold, Erfahrung, unverteilte Punkte, Attribute, Waffenfertigkeiten und Fertigkeiten, und dasselbe für die Helden in deiner Gruppe (Gefährten sind nach dem Native-Modul benannt). Jede Zahl wird direkt geändert. Nur Einzelspieler-Spielstände. Spiel vorher schließen.
+
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Schließe zuerst den Emulator. Prüfsummen des Spiels werden beim Speichern neu berechnet; alles, was dieser Bildschirm nicht zeigt, bleibt unverändert.
+
+Frog Coins
+= Froschmünzen
+
+Flower points
+= Blumenpunkte
+
+Flower points (max)
+= Blumenpunkte (max.)
+
+Magic Attack
+= Magischer Angriff
+
+Magic Defense
+= Magische Verteidigung
+
+Slot 1 party
+= Spielstand 1: Gruppe
+
+Slot 2 party
+= Spielstand 2: Gruppe
+
+Slot 3 party
+= Spielstand 3: Gruppe
+
+Slot 4 party
+= Slot 4: Gruppe
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Eine .srm- / .sav-Datei eines SNES-Emulators. Pro benutztem Spielstand: Münzen, Froschmünzen, Blumenpunkte und Sternenteile sowie Stufe, Erfahrung, HP und Werte jedes Gruppenmitglieds.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Spielbildschirm: pro benutztem Spielstand Münzen, Froschmünzen, Blumenpunkte und Sternenteile sowie Stufe, Erfahrung, HP und Werte jedes Gruppenmitglieds. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
