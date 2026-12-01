@@ -406,6 +406,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if xenonauts::looks(d) {
         if let Ok(t) = xenonauts::parse(d) {
+            return Some(t);
+        }
+    }
     if madden::looks(d) {
         if let Ok(t) = madden::parse(d) {
             return Some(t);
