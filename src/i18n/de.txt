@@ -32818,3 +32818,70 @@ Least deaths
 
 Time this run
 = Zeit in diesem Durchgang
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Munitionskiste (Jäger 1)
+
+Ammo box (hunter 2)
+= Munitionskiste (Jäger 2)
+
+Ammo box (hunter 3)
+= Munitionskiste (Jäger 3)
+
+Decoration box (hunter 1)
+= Dekorationskiste (Jäger 1)
+
+Decoration box (hunter 2)
+= Dekorationskiste (Jäger 2)
+
+Decoration box (hunter 3)
+= Dekorationskiste (Jäger 3)
+
+Item box (hunter 1)
+= Gegenstandskiste (Jäger 1)
+
+Item box (hunter 2)
+= Gegenstandskiste (Jäger 2)
+
+Item box (hunter 3)
+= Gegenstandskiste (Jäger 3)
+
+Material box (hunter 1)
+= Materialkiste (Jäger 1)
+
+Material box (hunter 2)
+= Materialkiste (Jäger 2)
+
+Material box (hunter 3)
+= Materialkiste (Jäger 3)
+
+Hunter 1
+= Jäger 1
+
+Hunter 2
+= Jäger 2
+
+Hunter 3
+= Jäger 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Spielbildschirm: Zenny und Forschungspunkte jedes Jägers und die Stapel in den Gegenstands-, Munitions-, Material- und Dekorationskisten aus SAVEDATA1000 (beide Verschlüsselungsebenen werden samt Signaturen aufgehoben und wiederhergestellt; Spielstände von vor und seit Iceborne). An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+HR points
+= JR-Punkte
+
+MR points
+= MR-Punkte
+
+Hunter rank
+= Jägerrang
+
+Master rank
+= Meisterrang
+
+Zenny
+= Zenny
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 aus Steam\userdata\<account>\582010\remote, von vor oder seit Iceborne (beim Speichern entschlüsselt, dann wieder verschlüsselt und signiert). Zenny und Forschungspunkte jedes Jägers sowie die Stapel in den Gegenstands-, Munitions-, Material- und Dekorationskisten (1 bis 9.999). Ränge, Beutel, Ausrüstung und der Rest stehen im Baum. Spiel vorher schließen und Steam Cloud fertig synchronisieren lassen, sonst kann es seine eigene Kopie zurückspielen. Andere Spieler sehen deinen Jäger online, also nur Werte verwenden, die das Spiel auch geben könnte.

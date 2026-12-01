@@ -32819,3 +32819,70 @@ Least deaths
 
 Time this run
 = Время в этом прохождении
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Ящик боеприпасов (охотник 1)
+
+Ammo box (hunter 2)
+= Ящик боеприпасов (охотник 2)
+
+Ammo box (hunter 3)
+= Ящик боеприпасов (охотник 3)
+
+Decoration box (hunter 1)
+= Ящик украшений (охотник 1)
+
+Decoration box (hunter 2)
+= Ящик украшений (охотник 2)
+
+Decoration box (hunter 3)
+= Ящик украшений (охотник 3)
+
+Item box (hunter 1)
+= Ящик предметов (охотник 1)
+
+Item box (hunter 2)
+= Ящик предметов (охотник 2)
+
+Item box (hunter 3)
+= Ящик предметов (охотник 3)
+
+Material box (hunter 1)
+= Ящик материалов (охотник 1)
+
+Material box (hunter 2)
+= Ящик материалов (охотник 2)
+
+Material box (hunter 3)
+= Ящик материалов (охотник 3)
+
+Hunter 1
+= Охотник 1
+
+Hunter 2
+= Охотник 2
+
+Hunter 3
+= Охотник 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Экран игры: зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений из SAVEDATA1000 (оба слоя шифрования снимаются и накладываются снова вместе с подписями; сохранения до и после Iceborne). Проверено на общедоступных сохранениях, в игре ещё не опробовано
+
+HR points
+= Очки РО
+
+MR points
+= Очки РМ
+
+Hunter rank
+= Ранг охотника
+
+Master rank
+= Ранг мастера
+
+Zenny
+= Зенни
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 из Steam\userdata\<account>\582010\remote, до или после Iceborne (расшифровывается, а при сохранении снова шифруется и подписывается). Зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений (от 1 до 9999). Ранги, подсумки, снаряжение и остальное — в Дереве. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud, иначе он может вернуть свою копию. Другие игроки видят вашего охотника в сети, поэтому ставьте значения, которые могла бы дать игра.

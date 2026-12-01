@@ -32819,3 +32819,70 @@ Least deaths
 
 Time this run
 = Czas w tym przejściu
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Skrzynia amunicji (łowca 1)
+
+Ammo box (hunter 2)
+= Skrzynia amunicji (łowca 2)
+
+Ammo box (hunter 3)
+= Skrzynia amunicji (łowca 3)
+
+Decoration box (hunter 1)
+= Skrzynia ozdób (łowca 1)
+
+Decoration box (hunter 2)
+= Skrzynia ozdób (łowca 2)
+
+Decoration box (hunter 3)
+= Skrzynia ozdób (łowca 3)
+
+Item box (hunter 1)
+= Skrzynia przedmiotów (łowca 1)
+
+Item box (hunter 2)
+= Skrzynia przedmiotów (łowca 2)
+
+Item box (hunter 3)
+= Skrzynia przedmiotów (łowca 3)
+
+Material box (hunter 1)
+= Skrzynia materiałów (łowca 1)
+
+Material box (hunter 2)
+= Skrzynia materiałów (łowca 2)
+
+Material box (hunter 3)
+= Skrzynia materiałów (łowca 3)
+
+Hunter 1
+= Łowca 1
+
+Hunter 2
+= Łowca 2
+
+Hunter 3
+= Łowca 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Ekran gry: zenny i punkty badań każdego łowcy oraz stosy w skrzyniach przedmiotów, amunicji, materiałów i ozdób, z SAVEDATA1000 (obie warstwy szyfrowania są zdejmowane i nakładane ponownie z podpisami; zapisy sprzed i od Iceborne). Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+HR points
+= Punkty RŁ
+
+MR points
+= Punkty RM
+
+Hunter rank
+= Ranga łowcy
+
+Master rank
+= Ranga mistrzowska
+
+Zenny
+= Zenny
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 z Steam\userdata\<account>\582010\remote, sprzed lub od Iceborne (odszyfrowany, a przy zapisie ponownie zaszyfrowany i podpisany). Zenny i punkty badań każdego łowcy oraz stosy w skrzyniach przedmiotów, amunicji, materiałów i ozdób (od 1 do 9999). Rangi, sakwy, ekwipunek i reszta są w Drzewie. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy synchronizację, inaczej może przywrócić własną kopię. Inni gracze widzą twojego łowcę online, więc używaj wartości, które gra mogłaby dać.

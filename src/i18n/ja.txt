@@ -32896,3 +32896,70 @@ Least deaths
 
 Time this run
 = 今回のタイム
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= 弾薬ボックス（ハンター1）
+
+Ammo box (hunter 2)
+= 弾薬ボックス（ハンター2）
+
+Ammo box (hunter 3)
+= 弾薬ボックス（ハンター3）
+
+Decoration box (hunter 1)
+= 装飾品ボックス（ハンター1）
+
+Decoration box (hunter 2)
+= 装飾品ボックス（ハンター2）
+
+Decoration box (hunter 3)
+= 装飾品ボックス（ハンター3）
+
+Item box (hunter 1)
+= アイテムボックス（ハンター1）
+
+Item box (hunter 2)
+= アイテムボックス（ハンター2）
+
+Item box (hunter 3)
+= アイテムボックス（ハンター3）
+
+Material box (hunter 1)
+= 素材ボックス（ハンター1）
+
+Material box (hunter 2)
+= 素材ボックス（ハンター2）
+
+Material box (hunter 3)
+= 素材ボックス（ハンター3）
+
+Hunter 1
+= ハンター1
+
+Hunter 2
+= ハンター2
+
+Hunter 3
+= ハンター3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= ゲーム画面: SAVEDATA1000 から各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（2 層の暗号化と署名を解除して保存時に戻します。アイスボーン以前と以後のセーブに対応）。公開セーブで確認済み、ゲーム内では未確認
+
+HR points
+= HRポイント
+
+MR points
+= MRポイント
+
+Hunter rank
+= ハンターランク
+
+Master rank
+= マスターランク
+
+Zenny
+= ゼニー
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前または以後。読み込み時に復号し、保存時に再び暗号化と署名を行います）。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1〜9,999）。ランク、ポーチ、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。

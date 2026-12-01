@@ -32819,3 +32819,70 @@ Least deaths
 
 Time this run
 = Bu oyundaki süre
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Cephane kutusu (avcı 1)
+
+Ammo box (hunter 2)
+= Cephane kutusu (avcı 2)
+
+Ammo box (hunter 3)
+= Cephane kutusu (avcı 3)
+
+Decoration box (hunter 1)
+= Süs kutusu (avcı 1)
+
+Decoration box (hunter 2)
+= Süs kutusu (avcı 2)
+
+Decoration box (hunter 3)
+= Süs kutusu (avcı 3)
+
+Item box (hunter 1)
+= Eşya kutusu (avcı 1)
+
+Item box (hunter 2)
+= Eşya kutusu (avcı 2)
+
+Item box (hunter 3)
+= Eşya kutusu (avcı 3)
+
+Material box (hunter 1)
+= Malzeme kutusu (avcı 1)
+
+Material box (hunter 2)
+= Malzeme kutusu (avcı 2)
+
+Material box (hunter 3)
+= Malzeme kutusu (avcı 3)
+
+Hunter 1
+= Avcı 1
+
+Hunter 2
+= Avcı 2
+
+Hunter 3
+= Avcı 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Oyun ekranı: SAVEDATA1000 dosyasından her avcının zenny ve araştırma puanları ile eşya, cephane, malzeme ve süs kutularındaki yığınlar (iki şifreleme katmanı imzalarıyla birlikte çözülüp yeniden uygulanır; Iceborne öncesi ve sonrası kayıtlar). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+HR points
+= AR puanı
+
+MR points
+= UR puanı
+
+Hunter rank
+= Avcı rütbesi
+
+Master rank
+= Usta rütbesi
+
+Zenny
+= Zenny
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote içindeki SAVEDATA1000, Iceborne öncesi veya sonrası (şifresi çözülür, kaydederken yeniden şifrelenip imzalanır). Her avcının zenny ve araştırma puanları ile eşya, cephane, malzeme ve süs kutularındaki yığınlar (1 ile 9.999 arası). Rütbeler, keseler, ekipman ve geri kalanı Ağaç'ta. Önce oyunu kapatın ve Steam Cloud'un eşitlemeyi bitirmesini bekleyin, yoksa kendi kopyasını geri koyabilir. Diğer oyuncular avcınızı çevrimiçi görür, bu yüzden oyunun verebileceği değerler kullanın.

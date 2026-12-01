@@ -32785,3 +32785,70 @@ Least deaths
 
 Time this run
 = Tempo nesta jogada
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Caixa de munição (caçador 1)
+
+Ammo box (hunter 2)
+= Caixa de munição (caçador 2)
+
+Ammo box (hunter 3)
+= Caixa de munição (caçador 3)
+
+Decoration box (hunter 1)
+= Caixa de joias (caçador 1)
+
+Decoration box (hunter 2)
+= Caixa de joias (caçador 2)
+
+Decoration box (hunter 3)
+= Caixa de joias (caçador 3)
+
+Item box (hunter 1)
+= Caixa de itens (caçador 1)
+
+Item box (hunter 2)
+= Caixa de itens (caçador 2)
+
+Item box (hunter 3)
+= Caixa de itens (caçador 3)
+
+Material box (hunter 1)
+= Caixa de materiais (caçador 1)
+
+Material box (hunter 2)
+= Caixa de materiais (caçador 2)
+
+Material box (hunter 3)
+= Caixa de materiais (caçador 3)
+
+Hunter 1
+= Caçador 1
+
+Hunter 2
+= Caçador 2
+
+Hunter 3
+= Caçador 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Tela do jogo: zenny e pontos de pesquisa de cada caçador e as pilhas nas caixas de itens, munição, materiais e joias, do SAVEDATA1000 (as duas camadas de criptografia são removidas e refeitas com as assinaturas; saves de antes e desde Iceborne). Verificado em saves públicos, ainda não testado no jogo
+
+HR points
+= Pontos de RC
+
+MR points
+= Pontos de RM
+
+Hunter rank
+= Rank de caçador
+
+Master rank
+= Rank mestre
+
+Zenny
+= Zenny
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 em Steam\userdata\<account>\582010\remote, de antes ou desde Iceborne (descriptografado e, ao salvar, criptografado e assinado de novo). Zenny e pontos de pesquisa de cada caçador e as pilhas nas caixas de itens, munição, materiais e joias (de 1 a 9.999). Ranks, bolsas, equipamentos e o resto ficam na Árvore. Feche o jogo antes e deixe o Steam Cloud terminar de sincronizar, senão ele pode pôr a própria cópia de volta. Outros jogadores veem seu caçador online, então use valores que o jogo poderia dar.

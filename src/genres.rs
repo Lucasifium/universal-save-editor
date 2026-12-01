@@ -293,6 +293,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Minecraft Dungeons", "survival"),
     ("Mon Bazou", "simulation"),
     ("Monster Hunter Rise", "rpg"),
+    ("Monster Hunter: World", "rpg"),
     ("Monster Hunter Stories 3: Twisted Reflection", "rpg"),
     ("Monster Hunter Wilds", "rpg"),
     ("Moonlighter", "roguelike"),

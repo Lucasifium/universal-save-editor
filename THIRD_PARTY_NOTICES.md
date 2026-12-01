@@ -10630,6 +10630,10 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [astlibra-save-editor (ASTLIBRA Revision save layout: level, experience, gold and force offsets, and the two CRC-32 blocks)](https://github.com/qazmlpok/astlibra-save-editor) | qazmlpok | MIT; layout facts used, no code copied |
 | [Dead-Space-2-PC-Save-Editor (Dead Space 2 save block tags, item ids and checksum routines, as facts only; the code here is written fresh)](https://github.com/VakhtinAndrey/Dead-Space-2-PC-Save-Editor) | VakhtinAndrey | GPL-2.0 (facts only) |
 | [save-editor-tools (Horizon editors: Just Cause 2 value records and header copies)](https://github.com/unknownv2/save-editor-tools) | unknownv2 | Unlicense |
+| [MHW-Save-Editor (Monster Hunter: World Blowfish key and word order, SHA-1 signature, slot offsets)](https://github.com/AsteriskAmpersand/MHW-Save-Editor) | AsteriskAmpersand and contributors (nexusphobiker, legendff, Count Lizzie, Ambytes, V00d00y and others) | GPL-3.0 |
+| [MHW Save Guard (Monster Hunter: World Iceborne slot encryption, slot checksum and their constant tables, `src/fmt/data/mhw_crypto_tables.bin`; it credits the research of EnderHDMC and LEGENDFF)](https://github.com/XiaoLan9999/MHW-Save-Guard) | XiaoLan9999 | GPL-3.0 |
+| [mhw-save-editor (Monster Hunter: World item names, `src/fmt/data/mhw_items.tsv`)](https://github.com/Emanem/mhw-save-editor) | Emanem | GPL-3.0 |
+| [MHWISaveEditor (Monster Hunter: World Iceborne slot layout: hunter, pouch and box offsets, as facts only)](https://github.com/EnderHDMC/MHWISaveEditor) | EnderHDMC | no licence (facts only) |
 
 ## Metal Gear Solid V save variable names
 
