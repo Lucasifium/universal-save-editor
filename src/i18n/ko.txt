@@ -33242,3 +33242,88 @@ Reflexes
 
 Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
 = 게임 화면: 자금과 각 병사의 여섯 능력치(시간 단위, 체력, 근력, 명중률, 반사신경, 용기)를 그 자리에서 변경. 2014년 게임만 해당하며 Xenonauts 2는 아님. 공개 세이브로 확인, 게임에서는 아직 시험하지 않음
+
+# Mount & Blade: Warband
+Crossbows
+= 석궁
+
+Engineer
+= 공학
+
+Horse Archery
+= 기마 궁술
+
+Inventory Management
+= 인벤토리 관리
+
+Ironflesh
+= 강철 피부
+
+Looting
+= 약탈
+
+One-handed weapons
+= 한손 무기
+
+Path-finding
+= 길 찾기
+
+Persuasion
+= 설득
+
+Polearms
+= 장병기
+
+Power Draw
+= 강궁
+
+Power Strike
+= 강타
+
+Power Throw
+= 강투
+
+Prisoner Management
+= 포로 관리
+
+Skills (0 to 10)
+= 기술 (0~10)
+
+Spotting
+= 정찰
+
+Surgery
+= 수술
+
+Tactics
+= 전술
+
+Tracking
+= 추적
+
+Trade
+= 거래
+
+Two-handed weapons
+= 양손 무기
+
+Weapon Master
+= 무기 숙련
+
+Weapon points
+= 무기 포인트
+
+Weapon proficiencies
+= 무기 숙련도
+
+Wound Treatment
+= 상처 치료
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (기본 게임은 Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 게임 화면: 캐릭터와 파티 내 영웅들의 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술을 그 자리에서 변경 (동료 이름은 Native 모듈 기준). 세이브 전체를 읽으며, 기록이 끝나는 곳에서 파일이 끝나야 합니다. 공개 세이브로 확인, 게임에서는 아직 시험하지 않음
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module>의 sg00.sav~sg08.sav. 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술, 그리고 파티 내 영웅들의 같은 값 (동료 이름은 Native 모듈 기준). 모든 숫자는 그 자리에서 바뀝니다. 싱글플레이 세이브만. 먼저 게임을 닫으세요.

@@ -33293,3 +33293,88 @@ Reflexes
 
 Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
 = 遊戲畫面:資金與每名士兵的六項屬性(時間單位、生命、力量、命中、反應、勇氣),原地修改;僅限 2014 年的遊戲,不含 Xenonauts 2。已在公開存檔上檢查,尚未在遊戲中試過
+
+# Mount & Blade: Warband
+Crossbows
+= 弩
+
+Engineer
+= 工程學
+
+Horse Archery
+= 騎射
+
+Inventory Management
+= 物品管理
+
+Ironflesh
+= 鐵骨
+
+Looting
+= 掠奪
+
+One-handed weapons
+= 單手武器
+
+Path-finding
+= 尋路
+
+Persuasion
+= 說服
+
+Polearms
+= 長桿武器
+
+Power Draw
+= 強弓
+
+Power Strike
+= 強擊
+
+Power Throw
+= 強投
+
+Prisoner Management
+= 俘虜管理
+
+Skills (0 to 10)
+= 技能(0 到 10)
+
+Spotting
+= 偵察
+
+Surgery
+= 手術
+
+Tactics
+= 戰術
+
+Tracking
+= 追蹤
+
+Trade
+= 交易
+
+Two-handed weapons
+= 雙手武器
+
+Weapon Master
+= 武器大師
+
+Weapon points
+= 武器點數
+
+Weapon proficiencies
+= 武器熟練度
+
+Wound Treatment
+= 傷口處理
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module>(基礎遊戲為 Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 遊戲畫面:你的角色與隊伍中英雄的金幣、經驗、未用點數、屬性、武器熟練度與技能,原地修改(同伴依 Native 模組命名)。會讀取整個存檔,檔案必須在紀錄結束處結束。已在公開存檔上檢查,尚未在遊戲中試過
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= 來自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金幣、經驗、未用點數、屬性、武器熟練度與技能,以及隊伍中英雄的相同數值(同伴依 Native 模組命名)。每個數字都原地修改。僅限單人存檔。請先關閉遊戲。
