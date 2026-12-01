@@ -32692,3 +32692,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Videocult\Rain World içindeki sav. Her slugcat kampanyasının döngüsü, yiyeceği, karması, karma sınırı ve karma çiçeği; kaydın sağlama toplamı yeniden hesaplanır. Yalnızca ana kopya değişir (aynı dosyadaki yedek kopya eski değerleri korur). Önce oyunu kapatın.
 
+# Don't Starve Together screen
+Days into the season
+= Mevsimde geçen günler
+
+Days left in the season
+= Mevsimde kalan günler
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler. Lua metni yerinde düzenlenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Oyuncuların kendi dosyaları (sağlık, envanter) düzenlenmez ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
+

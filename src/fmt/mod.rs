@@ -1643,6 +1643,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
             return Some(doc);
         }
     }
+    if lua::looks_dst_session(t) {
+        if let Ok(doc) = lua::parse_dst_session(text) {
+            return Some(doc);
+        }
+    }
     if lua::looks(t) {
         if let Ok(doc) = lua::parse(text) {
             return Some(doc);

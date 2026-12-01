@@ -32692,3 +32692,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = sav da %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Ciclo, cibo, karma, limite karma e fiore del karma della campagna di ogni slugcat; il checksum viene rifatto. Cambia solo la copia principale (la copia di riserva nello stesso file mantiene i vecchi valori). Chiudi prima il gioco.
 
+# Don't Starve Together screen
+Days into the season
+= Giorni trascorsi nella stagione
+
+Days left in the season
+= Giorni rimasti nella stagione
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Schermata del gioco (file di sessione del mondo): giorni passati e giorni trascorsi e rimasti nella stagione. Il testo Lua viene modificato sul posto. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Il file numerato più recente in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves per lo shard delle caverne). I giorni passati e i giorni trascorsi e rimasti nella stagione del mondo. I file dei giocatori (salute, inventario) non vengono modificati, e il file .meta accanto al salvataggio mantiene il vecchio giorno per l'elenco dei server finché il gioco non salva di nuovo. Ferma prima il server (o il gioco).
+

@@ -32684,3 +32684,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = sav de %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. El ciclo, la comida, el karma, el límite de karma y la flor de karma de la campaña de cada slugcat; la suma de comprobación se rehace. Solo cambia la copia principal (la copia de respaldo del mismo archivo conserva los valores antiguos). Cierra el juego antes.
 
+# Don't Starve Together screen
+Days into the season
+= Días de la estación transcurridos
+
+Days left in the season
+= Días restantes de la estación
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Pantalla del juego (archivo de sesión del mundo): días pasados y los días transcurridos y restantes de la estación. El texto Lua se edita en su sitio. Comprobado con partidas públicas, aún no probado en el juego
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= El archivo numerado más reciente de Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves para el fragmento de las cuevas). Los días pasados y los días transcurridos y restantes de la estación del mundo. Los archivos propios de los jugadores (salud, inventario) no se editan, y el archivo .meta junto a la partida conserva el día antiguo para la lista de servidores hasta que el juego vuelva a guardar. Detén antes el servidor (o el juego).
+

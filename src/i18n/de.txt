@@ -32691,3 +32691,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = sav aus %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Zyklus, Nahrung, Karma, Karma-Obergrenze und Karmablume der Kampagne jeder Slugcat; die Prüfsumme des Spielstands wird neu berechnet. Nur die Hauptkopie wird geändert (die Sicherungskopie in derselben Datei behält die alten Werte). Spiel vorher schließen.
 
+# Don't Starve Together screen
+Days into the season
+= Tage in der Jahreszeit
+
+Days left in the season
+= Verbleibende Tage der Jahreszeit
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Spielbildschirm (Sitzungsdatei der Welt): vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit. Der reine Lua-Text wird an Ort und Stelle bearbeitet. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Die neueste nummerierte Datei in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves für die Höhlen-Shard). Vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit der Welt. Die eigenen Dateien der Spieler (Gesundheit, Inventar) werden nicht bearbeitet, und die .meta-Datei neben dem Spielstand behält den alten Tag für die Serverliste, bis das Spiel erneut speichert. Server (oder Spiel) vorher beenden.
+

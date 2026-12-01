@@ -116,6 +116,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Divinity: Original Sin 2 Definitive Edition", "rpg"),
     ("Divinity: Original Sin Enhanced Edition", "rpg"),
     ("Don't Starve", "survival"),
+    ("Don't Starve Together", "survival"),
     ("DOOM Eternal", "shooter"),
     ("Door Kickers", "strategy"),
     ("Dragon Age: Origins (and Awakening)", "rpg"),

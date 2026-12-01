@@ -32769,3 +32769,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのチェックサムは作り直されます。変更されるのはメインのコピーだけです(同じファイル内のバックアップは古い値のままです)。先にゲームを閉じてください。
 
+# Don't Starve Together screen
+Days into the season
+= 季節の経過日数
+
+Days left in the season
+= 季節の残り日数
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。Lua テキストはその場で編集します。公開セーブで確認済み、ゲーム内では未確認
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は編集されません。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
+

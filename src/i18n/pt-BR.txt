@@ -32658,3 +32658,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = sav de %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. O ciclo, a comida, o karma, o limite de karma e a flor de karma da campanha de cada slugcat; a soma de verificação é refeita. Só a cópia principal muda (a cópia de reserva no mesmo arquivo mantém os valores antigos). Feche o jogo antes.
 
+# Don't Starve Together screen
+Days into the season
+= Dias decorridos na estação
+
+Days left in the season
+= Dias restantes na estação
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Tela do jogo (arquivo de sessão do mundo): dias passados e os dias decorridos e restantes na estação. O texto Lua é editado no lugar. Verificado em saves públicos, ainda não testado no jogo
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= O arquivo numerado mais recente em Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves para o fragmento das cavernas). Os dias passados e os dias decorridos e restantes na estação do mundo. Os arquivos dos próprios jogadores (vida, inventário) não são editados, e o arquivo .meta ao lado do save mantém o dia antigo na lista de servidores até o jogo salvar de novo. Pare o servidor (ou o jogo) antes.
+

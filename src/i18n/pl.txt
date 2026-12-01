@@ -32692,3 +32692,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = sav z %USERPROFILE%\AppData\LocalLow\Videocult\Rain World. Cykl, jedzenie, karma, limit karmy i kwiat karmy kampanii każdego slugcata; suma kontrolna zapisu jest liczona od nowa. Zmienia się tylko główna kopia (kopia zapasowa w tym samym pliku zachowuje stare wartości). Najpierw zamknij grę.
 
+# Don't Starve Together screen
+Days into the season
+= Dni pory roku za tobą
+
+Days left in the season
+= Dni do końca pory roku
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Ekran gry (plik sesji świata): minione dni oraz dni za tobą i do końca pory roku. Tekst Lua jest edytowany w miejscu. Sprawdzono na publicznych zapisach, jeszcze nie w grze
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Najnowszy numerowany plik w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves dla sharda jaskiń). Minione dni świata oraz dni za tobą i do końca pory roku. Własne pliki graczy (zdrowie, ekwipunek) nie są edytowane, a plik .meta obok zapisu zachowuje stary dzień na liście serwerów, dopóki gra znów nie zapisze. Najpierw zatrzymaj serwer (lub grę).
+

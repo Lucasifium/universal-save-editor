@@ -32742,3 +32742,16 @@ Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat
 sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
 = %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 中的 sav。每只蛞蝓猫战役的轮回、食物、业力、业力上限和业力之花；存档的校验和会重新计算。只修改主副本（同一文件中的备份副本保留旧值）。请先关闭游戏。
 
+# Don't Starve Together screen
+Days into the season
+= 本季已过天数
+
+Days left in the season
+= 本季剩余天数
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= 游戏界面（世界会话文件）：已过天数，以及本季已过和剩余天数。Lua 文本就地编辑。已用公开存档检查，尚未在游戏中测试
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中编号最新的文件（洞穴分片为 Caves）。世界的已过天数，以及本季已过和剩余天数。玩家自己的文件（生命值、物品栏）不会被编辑，存档旁的 .meta 文件会在游戏再次保存前为服务器列表保留旧的天数。请先停止服务器（或游戏）。
+
