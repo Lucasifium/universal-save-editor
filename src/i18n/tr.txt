@@ -35750,3 +35750,165 @@ Map fragments
 New Game+ cycle
 = Yeni Oyun+ döngüsü
 
+# Madden NFL screen
+Players
+= Oyuncular
+
+Overall
+= Genel
+
+Acceleration
+= İvmelenme
+
+Throw power
+= Atış gücü
+
+Throw accuracy short
+= Kısa pas isabeti
+
+Throw accuracy mid
+= Orta pas isabeti
+
+Throw accuracy deep
+= Uzun pas isabeti
+
+Throw on the run
+= Koşarken atış
+
+Throw under pressure
+= Baskı altında atış
+
+Play action
+= Play action
+
+Break sack
+= Sack'ten kurtulma
+
+Carrying
+= Top taşıma
+
+Break tackle
+= Tackle kırma
+
+Trucking
+= Ezip geçme
+
+Juke move
+= Çalım
+
+Spin move
+= Dönüş
+
+Stiff arm
+= Kolla itme
+
+Ball carrier vision
+= Top taşıyıcı görüşü
+
+Catching
+= Top tutma
+
+Catch in traffic
+= Kalabalıkta top tutma
+
+Spectacular catch
+= Muhteşem top tutma
+
+Short route running
+= Kısa rota koşusu
+
+Medium route running
+= Orta rota koşusu
+
+Deep route running
+= Uzun rota koşusu
+
+Release
+= Çıkış
+
+Run block
+= Koşu bloğu
+
+Run block power
+= Koşu bloğu (güç)
+
+Run block finesse
+= Koşu bloğu (teknik)
+
+Pass block
+= Pas bloğu
+
+Pass block power
+= Pas bloğu (güç)
+
+Pass block finesse
+= Pas bloğu (teknik)
+
+Impact blocking
+= Darbeli blok
+
+Tackle
+= Tackle
+
+Hit power
+= Vuruş gücü
+
+Power moves
+= Güç hareketleri
+
+Finesse moves
+= Teknik hareketler
+
+Block shedding
+= Bloktan kurtulma
+
+Pursuit
+= Takip
+
+Play recognition
+= Oyun okuma
+
+Man coverage
+= Adam adama savunma
+
+Zone coverage
+= Alan savunması
+
+Press
+= Pres
+
+Kick power
+= Vuruş gücü (tekme)
+
+Kick accuracy
+= Vuruş isabeti
+
+Quarterbacks
+= Oyun kurucular
+
+Running backs
+= Koşucular
+
+Receivers
+= Alıcılar
+
+Offensive line
+= Hücum hattı
+
+Defensive line
+= Savunma hattı
+
+Linebackers
+= Linebacker'lar
+
+Defensive backs
+= Savunma arkası
+
+Kickers, punters and snappers
+= Vuruşçular, punter'lar ve snapper'lar
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves (veya Madden NFL 25) içindeki CAREER-<name>. Oyuncuların reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu; genel reytingi oyun hesaplar ve yalnızca gösterilir. Yalnızca franchise dosyaları (Ultimate Team ve çevrimiçi franchise'lar EA'nın sunucularındadır). Önce oyunu kapatın.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Oyun ekranı: bir franchise dosyasındaki her oyuncunun reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu, pozisyon gruplarına göre (genel reyting yalnızca gösterilir, oyun hesaplar). Dosya oyunun yazdığı şekilde açılır ve yeniden paketlenir. Sözleşmeler, takımlar ve para okunmaz. Herkese açık franchise dosyalarıyla denendi, oyunda henüz denenmedi

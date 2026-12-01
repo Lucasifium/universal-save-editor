@@ -35716,3 +35716,165 @@ Map fragments
 New Game+ cycle
 = Ciclo de New Game+
 
+# Madden NFL screen
+Players
+= Jogadores
+
+Overall
+= Geral
+
+Acceleration
+= Aceleração
+
+Throw power
+= Força do passe
+
+Throw accuracy short
+= Precisão do passe curto
+
+Throw accuracy mid
+= Precisão do passe médio
+
+Throw accuracy deep
+= Precisão do passe longo
+
+Throw on the run
+= Passe em movimento
+
+Throw under pressure
+= Passe sob pressão
+
+Play action
+= Play action
+
+Break sack
+= Escapar do sack
+
+Carrying
+= Proteção da bola
+
+Break tackle
+= Quebrar tackle
+
+Trucking
+= Atropelar
+
+Juke move
+= Finta
+
+Spin move
+= Giro
+
+Stiff arm
+= Stiff arm
+
+Ball carrier vision
+= Visão do portador
+
+Catching
+= Recepção
+
+Catch in traffic
+= Recepção no tráfego
+
+Spectacular catch
+= Recepção espetacular
+
+Short route running
+= Rotas curtas
+
+Medium route running
+= Rotas médias
+
+Deep route running
+= Rotas longas
+
+Release
+= Saída
+
+Run block
+= Bloqueio de corrida
+
+Run block power
+= Bloqueio de corrida (força)
+
+Run block finesse
+= Bloqueio de corrida (técnica)
+
+Pass block
+= Bloqueio de passe
+
+Pass block power
+= Bloqueio de passe (força)
+
+Pass block finesse
+= Bloqueio de passe (técnica)
+
+Impact blocking
+= Bloqueio de impacto
+
+Tackle
+= Tackle
+
+Hit power
+= Força do impacto
+
+Power moves
+= Movimentos de força
+
+Finesse moves
+= Movimentos técnicos
+
+Block shedding
+= Livrar-se do bloqueio
+
+Pursuit
+= Perseguição
+
+Play recognition
+= Leitura de jogada
+
+Man coverage
+= Cobertura individual
+
+Zone coverage
+= Cobertura por zona
+
+Press
+= Pressão
+
+Kick power
+= Força do chute
+
+Kick accuracy
+= Precisão do chute
+
+Quarterbacks
+= Quarterbacks
+
+Running backs
+= Running backs
+
+Receivers
+= Recebedores
+
+Offensive line
+= Linha ofensiva
+
+Defensive line
+= Linha defensiva
+
+Linebackers
+= Linebackers
+
+Defensive backs
+= Defensive backs
+
+Kickers, punters and snappers
+= Kickers, punters e snappers
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> em Documents\Madden NFL 26\saves (ou Madden NFL 25). Atributos, idade, anos como profissional, número da camisa, altura e peso dos jogadores; o geral é calculado pelo jogo e só é mostrado. Somente arquivos de franquia (Ultimate Team e franquias online ficam nos servidores da EA). Feche o jogo antes.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Tela do jogo: atributos, idade, anos como profissional, número da camisa, altura e peso de cada jogador de um arquivo de franquia, por grupo de posição (o geral só é mostrado, o jogo o calcula). O arquivo é descompactado e compactado de novo do jeito que o jogo grava. Contratos, times e dinheiro não são lidos. Verificado em arquivos de franquia públicos, ainda não testado no jogo

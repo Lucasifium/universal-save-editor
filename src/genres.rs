@@ -279,6 +279,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Lost Judgment", "action"),
     ("Luck be a Landlord", "roguelike"),
     ("Mad Max", "action"),
+    ("Madden NFL 25 and 26", "simulation"),
     ("Magicraft", "roguelike"),
     ("Maneater", "action"),
     ("Marvel's Midnight Suns", "strategy"),
