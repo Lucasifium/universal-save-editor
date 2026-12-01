@@ -32619,3 +32619,20 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = 這是目前開啟的存檔。請用其他名稱匯出：解碼後的資料不是遊戲能讀取的檔案。
+
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= 遊戲畫面：死亡次數、已探索的畫面數、摧毀的紅色黏液和磚塊。Steam 存檔的固定金鑰加密會在儲存時解除並重新加密。已在公開存檔上驗證，尚未在遊戲中試過
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Documents\SavedGames\AxiomVerge\Saves\Player1 中的 Save<n>.sav（Steam 版會加密它，解密與重新加密由程式自動完成）。死亡次數、已探索的畫面數、摧毀的紅色黏液和磚塊。武器、工具和生命節點在「樹」中。請先關閉遊戲。
+
+Screens explored
+= 已探索畫面
+
+Red goo destroyed
+= 摧毀的紅色黏液
+
+Bricks destroyed
+= 摧毀的磚塊
+

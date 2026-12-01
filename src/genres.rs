@@ -29,6 +29,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Atomic Heart", "shooter"),
     ("Attack on Titan 2", "action"),
     ("Avatar: Frontiers of Pandora", "shooter"),
+    ("Axiom Verge", "soulslike"),
     ("Balatro", "roguelike"),
     ("Baldur's Gate 3", "rpg"),
     ("Baldur's Gate II: Enhanced Edition", "rpg"),

@@ -32560,3 +32560,20 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Esa es la partida que está abierta. Exporta con otro nombre: los datos decodificados no son un archivo que el juego pueda cargar.
+
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= Pantalla de juego: muertes, pantallas exploradas, baba roja y ladrillos destruidos. El cifrado de clave fija de la partida de Steam se deshace y se rehace al guardar. Comprobado con una partida pública, aún no probado en el juego
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Save<n>.sav de Documents\SavedGames\AxiomVerge\Saves\Player1 (la versión de Steam la cifra; eso se deshace y se rehace por ti). Muertes, pantallas exploradas, baba roja y ladrillos destruidos. Las armas, herramientas y nodos de salud están en el Árbol. Cierra antes el juego.
+
+Screens explored
+= Pantallas exploradas
+
+Red goo destroyed
+= Baba roja destruida
+
+Bricks destroyed
+= Ladrillos destruidos
+

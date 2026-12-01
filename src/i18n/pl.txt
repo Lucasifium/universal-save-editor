@@ -32568,3 +32568,20 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = To jest otwarty zapis. Wyeksportuj pod inną nazwą: zdekodowane dane nie są plikiem, który gra potrafi wczytać.
+
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= Ekran Gra: śmierci, odkryte ekrany, zniszczony czerwony szlam i cegły. Szyfrowanie zapisu ze Steam stałym kluczem jest zdejmowane i przywracane przy zapisie. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Save<n>.sav z Documents\SavedGames\AxiomVerge\Saves\Player1 (wersja Steam go szyfruje; szyfrowanie jest zdejmowane i nakładane za ciebie). Śmierci, odkryte ekrany, zniszczony czerwony szlam i cegły. Bronie, narzędzia i węzły zdrowia pozostają w Drzewie. Najpierw zamknij grę.
+
+Screens explored
+= Odkryte ekrany
+
+Red goo destroyed
+= Zniszczony czerwony szlam
+
+Bricks destroyed
+= Zniszczone cegły
+

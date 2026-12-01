@@ -32645,3 +32645,20 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = それは開いているセーブデータです。別の名前でエクスポートしてください。デコードしたデータはゲームが読み込めるファイルではありません。
+
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= ゲーム画面：死亡数、探索した画面数、破壊した赤い粘液とレンガの数。Steam 版セーブの固定鍵による暗号化は、保存時に解除して元に戻します。公開セーブで確認済み、ゲーム内ではまだ未確認
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Documents\SavedGames\AxiomVerge\Saves\Player1 の Save<n>.sav（Steam 版は暗号化されており、解除と再暗号化は自動で行います）。死亡数、探索した画面数、破壊した赤い粘液とレンガ。武器、ツール、ヘルスノードはツリーにあります。先にゲームを終了してください。
+
+Screens explored
+= 探索した画面数
+
+Red goo destroyed
+= 破壊した赤い粘液
+
+Bricks destroyed
+= 破壊したレンガ
+

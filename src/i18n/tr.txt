@@ -32568,3 +32568,20 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Bu, açık olan kayıt. Başka bir adla dışa aktarın: çözülmüş veriler oyunun yükleyebileceği bir dosya değildir.
+
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= Oyun ekranı: ölümler, keşfedilen ekranlar, yok edilen kırmızı sümük ve tuğlalar. Steam kaydının sabit anahtarlı şifrelemesi kaydederken çözülür ve yeniden uygulanır. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Documents\SavedGames\AxiomVerge\Saves\Player1 içinden Save<n>.sav (Steam sürümü bunu şifreler; şifre sizin için çözülür ve yeniden uygulanır). Ölümler, keşfedilen ekranlar, yok edilen kırmızı sümük ve tuğlalar. Silahlar, aletler ve sağlık düğümleri Ağaç'ta kalır. Önce oyunu kapatın.
+
+Screens explored
+= Keşfedilen ekranlar
+
+Red goo destroyed
+= Yok edilen kırmızı sümük
+
+Bricks destroyed
+= Yok edilen tuğlalar
+
