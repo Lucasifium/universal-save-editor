@@ -33361,3 +33361,16 @@ Game screen: credits, and each party member's level, experience, HP and SP. The 
 
 dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
 = dataNNNN.sav de Documents\Neptunia ReBirth1, com o dataNNNN.savslot ao lado. Os créditos e o nível, a experiência, o PV e o PM de cada membro do grupo. O MD5 do arquivo .savslot é gravado de novo por você. Feche o jogo primeiro.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Tela do jogo: os Lucre e o nível e a experiência total de cada membro do grupo. Verificado em saves públicos, ainda não testado no jogo
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav e DAT.sav são o salvamento automático e as configurações)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Os Lucre e o nível e a experiência total de cada membro do grupo. Os demais atributos não são recalculados a partir do nível. Feche o jogo primeiro.

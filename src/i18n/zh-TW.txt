@@ -33446,3 +33446,16 @@ Game screen: credits, and each party member's level, experience, HP and SP. The 
 
 dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
 = 位於 Documents\Neptunia ReBirth1 的 dataNNNN.sav 及其旁邊的 dataNNNN.savslot。點數（credits）以及每位隊員的等級、經驗、HP 和 SP。.savslot 檔案中的 MD5 會自動重新寫入。請先關閉遊戲。
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Lucre 以及每位隊員的等級和總經驗。已在公開存檔上檢查，尚未在遊戲中測試
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav（ADAT.sav 和 DAT.sav 是自動存檔和設定）
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= 位於 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位隊員的等級和總經驗。其他屬性不會依等級重新計算。請先關閉遊戲。

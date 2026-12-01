@@ -33472,3 +33472,16 @@ Game screen: credits, and each party member's level, experience, HP and SP. The 
 
 dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
 = Documents\Neptunia ReBirth1 の dataNNNN.sav と、その隣の dataNNNN.savslot。クレジットと、各パーティメンバーのレベル、経験値、HP、SP。.savslot に記録された MD5 は自動的に書き直されます。先にゲームを終了してください。
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= ゲーム画面：ルクと、各パーティメンバーのレベルおよび総経験値。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Lucre
+= ルク
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav（ADAT.sav と DAT.sav はオートセーブと設定）
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。

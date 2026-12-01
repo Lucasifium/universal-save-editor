@@ -530,7 +530,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (48)</summary>
+<summary><strong>T</strong> (49)</summary>
 
 | Game | Screen |
 |---|---|
@@ -580,6 +580,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Trails in the Sky 1st Chapter (2025) | *Bracers*: mira, the eight sepith with a *Max crafting materials* button, and each character's experience, HP and EP; unpacked (zstd) and packed again with the save's checksum. Not yet tried on a real save |
 | Trails to Azure / Ao no Kiseki KAI | *Party*: Mira, DP, medals, difficulty, play time; the seven Sepith; every character's level, HP, EP, CP, experience and stats; the bonding values. NISA `savedata.dat` (zstd) and KAI `NNN_save.bin` (AES) are both opened and written back with their checksums. Checked on synthetic saves, not yet tried in the game |
 | Travellers Rest | *Tavern*: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes (checked on a public save, not yet tried in the game) |
+| Trials of Mana | *Party*: Lucre, and each party member's level and total experience (checked on public saves, not yet tried in the game) |
 | TUNIC | *Fox*: money, the health and magic lost and the play time; the flasks, berries, bombs, keys and offerings you carry, from a `.tunic` file (plain text lines, edited in place; checked on public saves, not yet tried in the game) |
 | Tyranny | *Party*: money, camping supplies, and each character's experience, attribute and talent points, attributes and skills from the `.savegame` zip (checked on a public save, not yet tried in the game) |
 

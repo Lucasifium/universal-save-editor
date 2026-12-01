@@ -10655,6 +10655,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [disgaea-pc-tools (Disgaea PC save XOR, YKCMP_V1 compression and the character layout, ported)](https://github.com/Xkeeper0/disgaea-pc-tools) | Xkeeper0 | MIT |
 | [disgaeareporter (Disgaea PC save field names and header words, as facts only)](https://github.com/Herringway/disgaeareporter) | Herringway | BSL-1.0 (facts only) |
 | [Neptunia Re;Birth1 save notes (the credits, character record and savslot MD5 offsets, as facts only; no licence stated)](https://github.com/AnzoDK) | AnzoDK | no licence (facts only) |
+| [ToM_GVAS_Converter (Trials of Mana save: which node holds Lucre, as facts only; no licence stated)](https://github.com/uawha/ToM_GVAS_Converter) | uawha | no licence (facts only) |
 
 ## Metal Gear Solid V save variable names
 
