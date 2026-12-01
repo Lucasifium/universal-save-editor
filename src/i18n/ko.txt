@@ -33555,3 +33555,124 @@ Close the emulator first. Health is in eighths of a heart, so 24 is three hearts
 Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
 = 게임 화면: 세 슬롯 각각의 체력, 하트 조각, 루피와 지갑, 폭탄과 화살 및 주머니, 아이템, 병, 퀘스트 아이템, 호랑이 두루마리, 던전 열쇠, 옵션. 에뮬레이터와 Wii U 버추얼 콘솔의 8 KiB .sav를 열며, 파일의 두 번째 사본과 각 슬롯의 검사값도 기록됩니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
 
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= GameCube .gci 저장 파일(NTSC, PAL, 일본판). 슬롯별로 하트, 루피와 지갑, 장비, 아이템, 병과 폭탄 주머니, 화살과 씨앗, 빛의 눈물.
+
+Slot 1: Equipment
+= 슬롯 1: 장비
+
+Slot 1: Quantities
+= 슬롯 1: 수량
+
+Slot 1: Light springs
+= 슬롯 1: 빛의 샘
+
+Slot 2: Equipment
+= 슬롯 2: 장비
+
+Slot 2: Quantities
+= 슬롯 2: 수량
+
+Slot 2: Light springs
+= 슬롯 2: 빛의 샘
+
+Slot 3: Equipment
+= 슬롯 3: 장비
+
+Slot 3: Quantities
+= 슬롯 3: 수량
+
+Slot 3: Light springs
+= 슬롯 3: 빛의 샘
+
+Death count
+= 사망 횟수
+
+Max health (5 per heart, heart pieces included)
+= 최대 체력(하트당 5, 하트 조각 포함)
+
+Lantern oil
+= 랜턴 기름
+
+Max lantern oil
+= 랜턴 기름 최대치
+
+Form
+= 모습
+
+Scent
+= 냄새
+
+Gale Boomerang
+= 회오리 부메랑
+
+Lantern
+= 랜턴
+
+Spinner
+= 스피너
+
+Hawkeye
+= 호크아이
+
+Ball and Chain
+= 철퇴
+
+Slingshot
+= 새총
+
+Clawshot
+= 클로샷
+
+Fishing Rod
+= 낚싯대
+
+Ilia's memory item
+= 일리아의 추억의 물건
+
+Ancient Sky Book
+= 고대 천공 문자 책
+
+Ooccoo
+= 우카
+
+Letter item
+= 편지 물건
+
+Bomb bag 1
+= 폭탄 주머니 1
+
+Bomb bag 2
+= 폭탄 주머니 2
+
+Bomb bag 3
+= 폭탄 주머니 3
+
+Slingshot seeds
+= 새총 씨앗
+
+Bomb bag 1 count
+= 폭탄 주머니 1 수량
+
+Bomb bag 2 count
+= 폭탄 주머니 2 수량
+
+Bomb bag 3 count
+= 폭탄 주머니 3 수량
+
+Faron: Tears of Light
+= Faron: 빛의 눈물
+
+Eldin: Tears of Light
+= Eldin: 빛의 눈물
+
+Lanayru: Tears of Light
+= Lanayru: 빛의 눈물
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= 먼저 에뮬레이터를 종료하세요. 체력은 하트의 4분의 1 단위이므로 12는 하트 3개이고, 최대 체력은 하트당 5입니다. 새로 고른 검, 방패, 옷은 획득한 것으로도 기록됩니다. 편집한 슬롯의 체크섬은 다시 계산됩니다.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= 게임 화면: 세 슬롯 각각의 하트, 루피와 지갑, 장비, 아이템, 병과 폭탄 주머니, 화살과 씨앗, 빛의 눈물. NTSC, PAL, 일본판 디스크의 .gci를 열며, 편집한 슬롯의 체크섬을 다시 계산하고 고른 검, 방패, 옷에 맞춰 소유 플래그도 갱신합니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+

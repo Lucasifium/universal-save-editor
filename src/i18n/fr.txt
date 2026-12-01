@@ -33561,3 +33561,124 @@ Close the emulator first. Health is in eighths of a heart, so 24 is three hearts
 Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
 = Écran de jeu : pour chacun des trois emplacements, santé, quarts de cœur, rubis et bourse, bombes et flèches avec leurs sacs, les objets, flacons, objets de quête, parchemins du tigre et clés de donjon, et les options. Ouvre le .sav de 8 Kio des émulateurs et de la console virtuelle Wii U ; la seconde copie du fichier et le contrôle de chaque emplacement sont aussi écrits. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= Une sauvegarde .gci de GameCube (NTSC, PAL ou japonaise). Par emplacement : cœurs, rubis et bourse, l'équipement, les objets, flacons et sacs à bombes, les flèches et graines, et les larmes de lumière.
+
+Slot 1: Equipment
+= Emplacement 1: Équipement
+
+Slot 1: Quantities
+= Emplacement 1: Quantités
+
+Slot 1: Light springs
+= Emplacement 1 : Sources de lumière
+
+Slot 2: Equipment
+= Emplacement 2: Équipement
+
+Slot 2: Quantities
+= Emplacement 2: Quantités
+
+Slot 2: Light springs
+= Emplacement 2 : Sources de lumière
+
+Slot 3: Equipment
+= Emplacement 3: Équipement
+
+Slot 3: Quantities
+= Emplacement 3: Quantités
+
+Slot 3: Light springs
+= Emplacement 3 : Sources de lumière
+
+Death count
+= Nombre de morts
+
+Max health (5 per heart, heart pieces included)
+= Santé maximale (5 par cœur, quarts de cœur compris)
+
+Lantern oil
+= Huile de la lanterne
+
+Max lantern oil
+= Huile maximale de la lanterne
+
+Form
+= Forme
+
+Scent
+= Odeur
+
+Gale Boomerang
+= Boomerang tornade
+
+Lantern
+= Lanterne
+
+Spinner
+= Toupie
+
+Hawkeye
+= Œil de faucon
+
+Ball and Chain
+= Boulet
+
+Slingshot
+= Lance-pierre
+
+Clawshot
+= Grappin
+
+Fishing Rod
+= Canne à pêche
+
+Ilia's memory item
+= Objet du souvenir d'Ilia
+
+Ancient Sky Book
+= Livre céleste antique
+
+Ooccoo
+= Ooccoo
+
+Letter item
+= Objet de lettre
+
+Bomb bag 1
+= Sac à bombes 1
+
+Bomb bag 2
+= Sac à bombes 2
+
+Bomb bag 3
+= Sac à bombes 3
+
+Slingshot seeds
+= Graines du lance-pierre
+
+Bomb bag 1 count
+= Sac à bombes 1 : nombre
+
+Bomb bag 2 count
+= Sac à bombes 2 : nombre
+
+Bomb bag 3 count
+= Sac à bombes 3 : nombre
+
+Faron: Tears of Light
+= Faron : larmes de lumière
+
+Eldin: Tears of Light
+= Eldin : larmes de lumière
+
+Lanayru: Tears of Light
+= Lanayru : larmes de lumière
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= Fermez d'abord l'émulateur. La santé est en quarts de cœur : 12 font donc trois cœurs ; la santé maximale compte 5 par cœur. Une épée, un bouclier ou une tunique choisis sont aussi marqués comme obtenus. La somme de chaque emplacement modifié est recalculée.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= Écran de jeu : pour chacun des trois emplacements, cœurs, rubis et bourse, l'équipement, les objets, flacons et sacs à bombes, les flèches et graines, et les larmes de lumière. Ouvre le .gci des disques NTSC, PAL et japonais ; la somme de chaque emplacement modifié est recalculée et les indicateurs de possession suivent l'épée, le bouclier et la tunique choisis. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+

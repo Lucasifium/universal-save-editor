@@ -33605,3 +33605,124 @@ Close the emulator first. Health is in eighths of a heart, so 24 is three hearts
 Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
 = 游戏界面：三个存档位各自的体力、心之碎片、卢比和钱包、炸弹和箭矢及其袋子、道具、瓶子、任务道具、虎之卷轴、迷宫钥匙以及选项。可打开模拟器和 Wii U 虚拟主机的 8 KiB .sav;文件中的第二份副本和每个存档位的校验值也会写入。已在公开存档上检查，尚未在游戏中试过
 
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= GameCube 的 .gci 存档(NTSC、PAL 或日版)。每个存档位:心、卢比和钱包、装备、道具、瓶子和炸弹袋、箭矢和种子以及光之泪。
+
+Slot 1: Equipment
+= 存档位 1: 装备
+
+Slot 1: Quantities
+= 存档位 1: 数量
+
+Slot 1: Light springs
+= 存档位 1:光之泉
+
+Slot 2: Equipment
+= 存档位 2: 装备
+
+Slot 2: Quantities
+= 存档位 2: 数量
+
+Slot 2: Light springs
+= 存档位 2:光之泉
+
+Slot 3: Equipment
+= 存档位 3: 装备
+
+Slot 3: Quantities
+= 存档位 3: 数量
+
+Slot 3: Light springs
+= 存档位 3:光之泉
+
+Death count
+= 死亡次数
+
+Max health (5 per heart, heart pieces included)
+= 最大体力(每颗心 5,含心之碎片)
+
+Lantern oil
+= 提灯油
+
+Max lantern oil
+= 提灯油上限
+
+Form
+= 形态
+
+Scent
+= 气味
+
+Gale Boomerang
+= 旋风回旋镖
+
+Lantern
+= 提灯
+
+Spinner
+= 旋转器
+
+Hawkeye
+= 鹰眼
+
+Ball and Chain
+= 铁球
+
+Slingshot
+= 弹弓
+
+Clawshot
+= 钩爪
+
+Fishing Rod
+= 钓竿
+
+Ilia's memory item
+= 莉雅的回忆物品
+
+Ancient Sky Book
+= 古代天空文字书
+
+Ooccoo
+= 乌卡
+
+Letter item
+= 信件物品
+
+Bomb bag 1
+= 炸弹袋 1
+
+Bomb bag 2
+= 炸弹袋 2
+
+Bomb bag 3
+= 炸弹袋 3
+
+Slingshot seeds
+= 弹弓种子
+
+Bomb bag 1 count
+= 炸弹袋 1 数量
+
+Bomb bag 2 count
+= 炸弹袋 2 数量
+
+Bomb bag 3 count
+= 炸弹袋 3 数量
+
+Faron: Tears of Light
+= Faron:光之泪
+
+Eldin: Tears of Light
+= Eldin:光之泪
+
+Lanayru: Tears of Light
+= Lanayru:光之泪
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= 请先关闭模拟器。体力以四分之一颗心为单位,所以 12 等于三颗心,最大体力每颗心按 5 计算。新选择的剑、盾或服装也会标记为已获得。每个已编辑存档位的校验和会重新计算。
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= 游戏界面：三个存档位各自的心、卢比和钱包、装备、道具、瓶子和炸弹袋、箭矢和种子以及光之泪。可打开 NTSC、PAL 和日版光盘的 .gci;每个已编辑存档位的校验和会重新计算,所持标记会跟随所选的剑、盾和服装。已在公开存档上检查，尚未在游戏中试过
+

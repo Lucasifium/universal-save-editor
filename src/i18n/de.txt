@@ -33554,3 +33554,124 @@ Close the emulator first. Health is in eighths of a heart, so 24 is three hearts
 Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
 = Spielansicht: für jeden der drei Slots Gesundheit, Herzteile, Rubine und Geldbeutel, Bomben und Pfeile mit ihren Taschen, die Gegenstände, Flaschen, Questgegenstände, Tigerrollen und Dungeon-Schlüssel sowie die Optionen. Öffnet die 8-KiB-.sav-Dateien von Emulatoren und der Wii-U-Virtual-Console; die zweite Kopie in der Datei und die Prüfsumme jedes Slots werden ebenfalls geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= Ein GameCube-.gci-Spielstand (NTSC, PAL oder japanisch). Pro Slot: Herzen, Rubine und Geldbeutel, die Ausrüstung, die Gegenstände, Flaschen und Bombentaschen, die Pfeile und Samen sowie die Lichttränen.
+
+Slot 1: Equipment
+= Spielstand 1: Ausrüstung
+
+Slot 1: Quantities
+= Spielstand 1: Mengen
+
+Slot 1: Light springs
+= Slot 1: Lichtquellen
+
+Slot 2: Equipment
+= Spielstand 2: Ausrüstung
+
+Slot 2: Quantities
+= Spielstand 2: Mengen
+
+Slot 2: Light springs
+= Slot 2: Lichtquellen
+
+Slot 3: Equipment
+= Spielstand 3: Ausrüstung
+
+Slot 3: Quantities
+= Spielstand 3: Mengen
+
+Slot 3: Light springs
+= Slot 3: Lichtquellen
+
+Death count
+= Anzahl Tode
+
+Max health (5 per heart, heart pieces included)
+= Max. Gesundheit (5 pro Herz, Herzteile eingerechnet)
+
+Lantern oil
+= Laternenöl
+
+Max lantern oil
+= Max. Laternenöl
+
+Form
+= Gestalt
+
+Scent
+= Geruch
+
+Gale Boomerang
+= Windbumerang
+
+Lantern
+= Laterne
+
+Spinner
+= Kreisel
+
+Hawkeye
+= Falkenauge
+
+Ball and Chain
+= Eisenkugel
+
+Slingshot
+= Schleuder
+
+Clawshot
+= Enterhaken
+
+Fishing Rod
+= Angelrute
+
+Ilia's memory item
+= Gegenstand aus Ilias Erinnerung
+
+Ancient Sky Book
+= Altes Himmelsbuch
+
+Ooccoo
+= Ooccoo
+
+Letter item
+= Briefgegenstand
+
+Bomb bag 1
+= Bombentasche 1
+
+Bomb bag 2
+= Bombentasche 2
+
+Bomb bag 3
+= Bombentasche 3
+
+Slingshot seeds
+= Schleuder-Samen
+
+Bomb bag 1 count
+= Bombentasche 1: Anzahl
+
+Bomb bag 2 count
+= Bombentasche 2: Anzahl
+
+Bomb bag 3 count
+= Bombentasche 3: Anzahl
+
+Faron: Tears of Light
+= Faron: Lichttränen
+
+Eldin: Tears of Light
+= Eldin: Lichttränen
+
+Lanayru: Tears of Light
+= Lanayru: Lichttränen
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= Schließe zuerst den Emulator. Die Gesundheit zählt in Vierteln eines Herzens, 12 sind also drei Herzen; die maximale Gesundheit zählt 5 pro Herz. Ein neu gewähltes Schwert, Schild oder Gewand wird auch als besessen eingetragen. Die Prüfsumme jedes bearbeiteten Slots wird neu berechnet.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= Spielansicht: für jeden der drei Slots Herzen, Rubine und Geldbeutel, die Ausrüstung, die Gegenstände, Flaschen und Bombentaschen, die Pfeile und Samen sowie die Lichttränen. Öffnet die .gci der NTSC-, PAL- und japanischen Disc; die Prüfsumme jedes bearbeiteten Slots wird neu berechnet, und die Besitz-Flags folgen dem gewählten Schwert, Schild und Gewand. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+

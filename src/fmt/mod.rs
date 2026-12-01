@@ -278,6 +278,7 @@ pub mod gex64;
 pub mod gcsave;
 pub mod sunshine;
 pub mod luigi;
+pub mod twilight;
 pub mod windwaker;
 pub mod goldeneye;
 pub mod banjokazooie;
@@ -971,6 +972,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ysf::looks(d) {
         if let Ok(t) = ysf::parse(d) {
+            return Some(t);
+        }
+    }
+    if twilight::looks(d) {
+        if let Ok(t) = twilight::parse(d) {
             return Some(t);
         }
     }

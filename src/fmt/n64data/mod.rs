@@ -15,6 +15,7 @@ pub mod sms;
 pub mod smash64;
 pub mod ww;
 pub mod tmc;
+pub mod tp;
 
 /// One value: where it is, which bits of it, and its names (a drop-down) or its highest value.
 pub struct F {

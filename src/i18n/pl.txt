@@ -33555,3 +33555,124 @@ Close the emulator first. Health is in eighths of a heart, so 24 is three hearts
 Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
 = Ekran gry: dla każdego z trzech slotów zdrowie, fragmenty serc, rupie i portfel, bomby i strzały z ich torbami, przedmioty, butelki, przedmioty zadaniowe, zwoje tygrysa i klucze do lochów oraz opcje. Otwiera pliki .sav o rozmiarze 8 KiB z emulatorów i z Virtual Console na Wii U; zapisywana jest też druga kopia w pliku i suma kontrolna każdego slotu. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
 
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= Zapis .gci z GameCube (NTSC, PAL lub japoński). Dla każdego slotu: serca, rupie i portfel, wyposażenie, przedmioty, butelki i torby na bomby, strzały i nasiona oraz łzy światła.
+
+Slot 1: Equipment
+= Slot 1: Wyposażenie
+
+Slot 1: Quantities
+= Slot 1: Ilości
+
+Slot 1: Light springs
+= Slot 1: Źródła światła
+
+Slot 2: Equipment
+= Slot 2: Wyposażenie
+
+Slot 2: Quantities
+= Slot 2: Ilości
+
+Slot 2: Light springs
+= Slot 2: Źródła światła
+
+Slot 3: Equipment
+= Slot 3: Wyposażenie
+
+Slot 3: Quantities
+= Slot 3: Ilości
+
+Slot 3: Light springs
+= Slot 3: Źródła światła
+
+Death count
+= Liczba śmierci
+
+Max health (5 per heart, heart pieces included)
+= Maks. zdrowie (5 na serce, wraz z fragmentami serc)
+
+Lantern oil
+= Olej do lampy
+
+Max lantern oil
+= Maks. olej do lampy
+
+Form
+= Postać
+
+Scent
+= Zapach
+
+Gale Boomerang
+= Bumerang wichru
+
+Lantern
+= Lampa
+
+Spinner
+= Wirnik
+
+Hawkeye
+= Sokole Oko
+
+Ball and Chain
+= Kula na łańcuchu
+
+Slingshot
+= Procę
+
+Clawshot
+= Hakochwyt
+
+Fishing Rod
+= Wędka
+
+Ilia's memory item
+= Przedmiot z pamięci Ilii
+
+Ancient Sky Book
+= Starożytna Księga Nieba
+
+Ooccoo
+= Ooccoo
+
+Letter item
+= Przedmiot z listu
+
+Bomb bag 1
+= Torba na bomby 1
+
+Bomb bag 2
+= Torba na bomby 2
+
+Bomb bag 3
+= Torba na bomby 3
+
+Slingshot seeds
+= Nasiona do procy
+
+Bomb bag 1 count
+= Torba na bomby 1: liczba
+
+Bomb bag 2 count
+= Torba na bomby 2: liczba
+
+Bomb bag 3 count
+= Torba na bomby 3: liczba
+
+Faron: Tears of Light
+= Faron: łzy światła
+
+Eldin: Tears of Light
+= Eldin: łzy światła
+
+Lanayru: Tears of Light
+= Lanayru: łzy światła
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= Najpierw zamknij emulator. Zdrowie jest w ćwiartkach serca, więc 12 to trzy serca; maksymalne zdrowie liczy 5 na serce. Wybrany miecz, tarcza lub strój jest też zaznaczany jako posiadany. Suma kontrolna każdego edytowanego slotu jest liczona od nowa.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= Ekran gry: dla każdego z trzech slotów serca, rupie i portfel, wyposażenie, przedmioty, butelki i torby na bomby, strzały i nasiona oraz łzy światła. Otwiera .gci z płyt NTSC, PAL i japońskiej; suma kontrolna każdego edytowanego slotu jest liczona od nowa, a flagi posiadania podążają za wybranym mieczem, tarczą i strojem. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+

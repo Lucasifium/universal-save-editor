@@ -33555,3 +33555,124 @@ Close the emulator first. Health is in eighths of a heart, so 24 is three hearts
 Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
 = Oyun ekranı: üç yuvanın her biri için sağlık, kalp parçaları, rupi ve cüzdan, bombalar ve oklar ile çantaları, eşyalar, şişeler, görev eşyaları, kaplan parşömenleri ve zindan anahtarları ile seçenekler. Emülatörlerin ve Wii U Sanal Konsolu'nun 8 KiB'lık .sav dosyasını açar; dosyadaki ikinci kopya ve her yuvanın sağlama değeri de yazılır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
 
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= Bir GameCube .gci kaydı (NTSC, PAL veya Japon). Her yuva için: kalpler, rupi ve cüzdan, ekipman, eşyalar, şişeler ve bomba çantaları, oklar ve tohumlar ile ışık gözyaşları.
+
+Slot 1: Equipment
+= Slot 1: Teçhizat
+
+Slot 1: Quantities
+= Slot 1: Miktarlar
+
+Slot 1: Light springs
+= Yuva 1: Işık pınarları
+
+Slot 2: Equipment
+= Slot 2: Teçhizat
+
+Slot 2: Quantities
+= Slot 2: Miktarlar
+
+Slot 2: Light springs
+= Yuva 2: Işık pınarları
+
+Slot 3: Equipment
+= Slot 3: Teçhizat
+
+Slot 3: Quantities
+= Slot 3: Miktarlar
+
+Slot 3: Light springs
+= Yuva 3: Işık pınarları
+
+Death count
+= Ölüm sayısı
+
+Max health (5 per heart, heart pieces included)
+= Azami sağlık (kalp başına 5, kalp parçaları dahil)
+
+Lantern oil
+= Fener yağı
+
+Max lantern oil
+= Azami fener yağı
+
+Form
+= Biçim
+
+Scent
+= Koku
+
+Gale Boomerang
+= Kasırga Bumerangı
+
+Lantern
+= Fener
+
+Spinner
+= Döner
+
+Hawkeye
+= Şahin Gözü
+
+Ball and Chain
+= Gülle ve Zincir
+
+Slingshot
+= Sapan
+
+Clawshot
+= Pençe Atar
+
+Fishing Rod
+= Olta
+
+Ilia's memory item
+= Ilia'nın anı eşyası
+
+Ancient Sky Book
+= Kadim Gök Kitabı
+
+Ooccoo
+= Ooccoo
+
+Letter item
+= Mektup eşyası
+
+Bomb bag 1
+= Bomba çantası 1
+
+Bomb bag 2
+= Bomba çantası 2
+
+Bomb bag 3
+= Bomba çantası 3
+
+Slingshot seeds
+= Sapan tohumları
+
+Bomb bag 1 count
+= Bomba çantası 1 sayısı
+
+Bomb bag 2 count
+= Bomba çantası 2 sayısı
+
+Bomb bag 3 count
+= Bomba çantası 3 sayısı
+
+Faron: Tears of Light
+= Faron: Işık Gözyaşları
+
+Eldin: Tears of Light
+= Eldin: Işık Gözyaşları
+
+Lanayru: Tears of Light
+= Lanayru: Işık Gözyaşları
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= Önce emülatörü kapatın. Sağlık kalbin dörtte biri cinsinden tutulur, yani 12 üç kalptir; azami sağlık kalp başına 5 sayılır. Seçtiğiniz kılıç, kalkan veya giysi sahip olunmuş olarak da işaretlenir. Düzenlenen her yuvanın sağlaması yeniden hesaplanır.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= Oyun ekranı: üç yuvanın her biri için kalpler, rupi ve cüzdan, ekipman, eşyalar, şişeler ve bomba çantaları, oklar ve tohumlar ile ışık gözyaşları. NTSC, PAL ve Japon disklerinin .gci dosyasını açar; düzenlenen her yuvanın sağlaması yeniden hesaplanır ve sahiplik bayrakları seçtiğiniz kılıç, kalkan ve giysiyi izler. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+

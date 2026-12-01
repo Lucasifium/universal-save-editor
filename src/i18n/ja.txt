@@ -33632,3 +33632,124 @@ Close the emulator first. Health is in eighths of a heart, so 24 is three hearts
 Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
 = ゲーム画面：3つのスロットそれぞれの体力、ハートのかけら、ルピーと財布、ばくだんと矢とその袋、アイテム、ビン、クエストアイテム、虎の巻物、ダンジョンの鍵、オプション。エミュレーターとWii Uバーチャルコンソールの8 KiBの.savを開きます。ファイル内の2つ目のコピーと各スロットのチェック値も書き込まれます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= GameCubeの.gciセーブデータ(NTSC、PAL、日本版)。スロットごとに、ハート、ルピーと財布、装備、アイテム、ビンとばくだん袋、矢とタネ、光のしずく。
+
+Slot 1: Equipment
+= スロット 1: 装備
+
+Slot 1: Quantities
+= スロット 1: 所持数
+
+Slot 1: Light springs
+= スロット1: 光の泉
+
+Slot 2: Equipment
+= スロット 2: 装備
+
+Slot 2: Quantities
+= スロット 2: 所持数
+
+Slot 2: Light springs
+= スロット2: 光の泉
+
+Slot 3: Equipment
+= スロット 3: 装備
+
+Slot 3: Quantities
+= スロット 3: 所持数
+
+Slot 3: Light springs
+= スロット3: 光の泉
+
+Death count
+= 死亡回数
+
+Max health (5 per heart, heart pieces included)
+= 最大体力(ハート1つにつき5、ハートのかけら込み)
+
+Lantern oil
+= ランタンの油
+
+Max lantern oil
+= ランタンの油の上限
+
+Form
+= 姿
+
+Scent
+= におい
+
+Gale Boomerang
+= つむじブーメラン
+
+Lantern
+= ランタン
+
+Spinner
+= スピナー
+
+Hawkeye
+= ホークアイ
+
+Ball and Chain
+= 鉄球
+
+Slingshot
+= パチンコ
+
+Clawshot
+= フックショット
+
+Fishing Rod
+= 釣りざお
+
+Ilia's memory item
+= イリアの思い出の品
+
+Ancient Sky Book
+= 古代の天空文字の本
+
+Ooccoo
+= ウーカ
+
+Letter item
+= 手紙の品
+
+Bomb bag 1
+= ばくだん袋 1
+
+Bomb bag 2
+= ばくだん袋 2
+
+Bomb bag 3
+= ばくだん袋 3
+
+Slingshot seeds
+= パチンコの種
+
+Bomb bag 1 count
+= ばくだん袋 1 の数
+
+Bomb bag 2 count
+= ばくだん袋 2 の数
+
+Bomb bag 3 count
+= ばくだん袋 3 の数
+
+Faron: Tears of Light
+= フィローネ: 光のしずく
+
+Eldin: Tears of Light
+= エルディン: 光のしずく
+
+Lanayru: Tears of Light
+= ラネール: 光のしずく
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= 先にエミュレーターを閉じてください。体力はハートの4分の1単位なので、12はハート3個分で、最大体力はハート1つにつき5です。選んだ剣、盾、服は入手済みとしても記録されます。編集したスロットのチェックサムは再計算されます。
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= ゲーム画面：3つのスロットそれぞれのハート、ルピーと財布、装備、アイテム、ビンとばくだん袋、矢とタネ、光のしずく。NTSC、PAL、日本版ディスクの.gciを開きます。編集したスロットのチェックサムは再計算され、選んだ剣、盾、服に合わせて所持フラグも更新されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+
