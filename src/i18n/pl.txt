@@ -35720,3 +35720,13 @@ SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
 
 SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
 = SF_SAVE_GAME<n>.sav z AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav obok to własna kopia zapasowa gry). Twoje Glimy, nazwa, czas gry i wykonane zadania. Przedmioty, duchy i reszta łodzi są w haszach przedmiotów i zagnieżdżonych blokach gry, więc zostają w Drzewie tylko do odczytu. Najpierw zamknij grę.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (plik .hsg.meta obok jest osobny)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg z AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> (plik gzip wokół danych binarnych gry; plik .hsg.meta obok jest osobny). Twoje pieniądze, potrzeby, szczęście i dzień. Firmy, pracownicy, przedmioty i umiejętności zostają w Drzewie. Najpierw zamknij grę.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Ekran gry: pieniądze, energia, głód, szczęście i dzień z zapisu .hsg (gzip wokół danych Odin Serializer gry; zmienione liczby są podmieniane w miejscu, a plik jest kompresowany ponownie). Sprawdzone na publicznym zapisie wczesnego dostępu, jeszcze nie wypróbowane w grze

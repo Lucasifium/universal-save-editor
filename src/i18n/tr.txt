@@ -35720,3 +35720,13 @@ SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
 
 SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
 = SF_SAVE_GAME<n>.sav, AppData\LocalLow\Thunder Lotus Games\Spiritfarer içinde (yanındaki SF_SAVE_GAME_BACKUP<n>.sav oyunun kendi yedeğidir). Glim'leriniz, adınız, oynama süreniz ve tamamlanan görevleriniz. Eşyalar, ruhlar ve teknenin geri kalanı oyunun eşya karmalarında ve iç içe bloklarında durur; bu yüzden Ağaç'ta salt okunur kalır. Önce oyunu kapatın.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (yanındaki .hsg.meta ayrı bir dosyadır)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg, AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> içinde (oyunun ikili verisini saran bir gzip dosyası; yanındaki .hsg.meta ayrı bir dosyadır). Paranız, ihtiyaçlarınız, mutluluğunuz ve gün. İşletmeler, çalışanlar, eşyalar ve beceriler Ağaç'ta kalır. Önce oyunu kapatın.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Oyun ekranı: bir .hsg kaydından para, enerji, açlık, mutluluk ve gün (oyunun Odin Serializer verisini saran gzip; değiştirdiğiniz sayılar yerinde yazılır ve dosya yeniden sıkıştırılır). Herkese açık bir erken erişim kaydıyla denendi, oyunda henüz denenmedi

@@ -38,6 +38,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Barotrauma", "simulation"),
     ("Batman: Arkham City", "action"),
     ("BeamNG.drive", "simulation"),
+    ("Big Ambitions", "simulation"),
     ("BioShock Infinite", "shooter"),
     ("BioShock Remastered / BioShock 2 Remastered", "shooter"),
     ("Bitburner", "roguelike"),

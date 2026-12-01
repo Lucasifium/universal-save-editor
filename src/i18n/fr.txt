@@ -35726,3 +35726,13 @@ SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
 
 SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
 = SF_SAVE_GAME<n>.sav dans AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav à côté est la copie de secours du jeu). Vos Glims, nom, temps de jeu et quêtes terminées. Les objets, esprits et le reste du bateau sont dans les empreintes d'objets et blocs imbriqués du jeu : ils restent dans l'Arbre, en lecture seule. Fermez le jeu avant.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (le .hsg.meta à côté est séparé)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg dans AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> (un fichier gzip autour des données binaires du jeu ; le .hsg.meta à côté est séparé). Votre argent, vos besoins, le bonheur et le jour. Les entreprises, employés, objets et compétences restent dans l'Arbre. Fermez le jeu avant.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Écran de jeu : argent, énergie, faim, bonheur et jour d'une sauvegarde .hsg (gzip autour des données Odin Serializer du jeu ; les nombres modifiés sont changés sur place et le fichier est recompressé). Vérifié sur une sauvegarde publique en accès anticipé, pas encore essayé dans le jeu

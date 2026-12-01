@@ -35771,3 +35771,13 @@ SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
 
 SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
 = AppData\LocalLow\Thunder Lotus Games\Spiritfarer 中的 SF_SAVE_GAME<n>.sav（旁邊的 SF_SAVE_GAME_BACKUP<n>.sav 是遊戲自帶的備份）。你的格林姆、名稱、遊玩時間和已完成任務。物品、靈魂和船的其餘部分存放在遊戲的物品雜湊和巢狀資料區塊中，因此以唯讀方式保留在樹中。請先關閉遊戲。
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg（旁邊的 .hsg.meta 是獨立的檔案）
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> 中的 <name>.hsg（包著遊戲二進位資料的 gzip 檔案；旁邊的 .hsg.meta 是獨立的檔案）。你的現金、需求、幸福度和日期。事業、員工、物品和技能保留在樹中。請先關閉遊戲。
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= 遊戲畫面：.hsg 存檔中的金錢、精力、飢餓、幸福度和日期（包著遊戲 Odin Serializer 資料的 gzip；改動的數字就地修改，檔案會重新壓縮）。已在公開的搶先體驗存檔上檢查，尚未在遊戲中試過
