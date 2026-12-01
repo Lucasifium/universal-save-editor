@@ -33232,3 +33232,19 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or sin
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Écran du jeu : le niveau du joueur, les points de compétence non dépensés et les cinq attributs d'un fichier joueur .ttp (seul le bloc de progression est lu et modifié sur place, le reste du fichier reste tel quel). Vérifié sur des fichiers joueur publics des versions 1.0 à 2.x, pas encore essayé dans le jeu
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (le dossier peut être changé dans le lanceur)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Un fichier .sav de Documents\Xenonauts (le jeu de 2014 ; les sauvegardes de Xenonauts 2 et de la Community Edition ne sont pas lues). Les fonds et les six caractéristiques de chaque soldat, modifiés sur place. Modifiez une sauvegarde faite sur le Geoscape, pas pendant une mission au sol. Fermez d'abord le jeu.
+
+Game date
+= Date du jeu
+
+Reflexes
+= Réflexes
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= Écran du jeu : les fonds et les six caractéristiques de chaque soldat (unités de temps, santé, force, précision, réflexes, bravoure), modifiés sur place ; seulement le jeu de 2014, pas Xenonauts 2. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu

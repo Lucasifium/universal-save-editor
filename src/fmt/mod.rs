@@ -176,6 +176,7 @@ pub mod ninesols;
 pub mod mhw;
 pub mod sdtd;
 pub mod tunic;
+pub mod xenonauts;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
@@ -387,6 +388,11 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if xenonauts::looks(d) {
+        if let Ok(t) = xenonauts::parse(d) {
+            return Some(t);
+        }
+    }
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
             return Some(t);

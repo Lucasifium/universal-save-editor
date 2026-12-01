@@ -519,6 +519,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("XCOM 2: War of the Chosen", "strategy"),
     ("XCOM: Chimera Squad", "strategy"),
     ("XCOM: Enemy Unknown / Enemy Within", "strategy"),
+    ("Xenonauts", "strategy"),
     ("Yakuza 0", "action"),
     ("Yakuza 3 Remastered", "action"),
     ("Yakuza 4 Remastered", "action"),

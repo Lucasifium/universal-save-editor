@@ -336,6 +336,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | CrossCode | `cc.save` (JSON with AES-256-CBC slots, OpenSSL passphrase key) | public samples |
 | Rain World | `sav` (DataContract XML, MD5 with a salt) | public samples |
 | Don't Starve Together | world session files (plain Lua `savedata` statements) | public samples |
+| Xenonauts | `.sav` (`onex` binary stream; funds and soldier stats patched in place) | public samples |
 | Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
 
 **Data formats**: JSON, XML (span-patched, keeps formatting), INI/CFG, TOML (keeps comments),

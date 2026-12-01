@@ -33226,3 +33226,19 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or sin
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Oyun ekranı: bir oyuncu .ttp dosyasından oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (yalnızca ilerleme bloğu okunup yerinde değiştirilir, dosyanın geri kalanı olduğu gibi kalır). 1.0 ile 2.x sürümlerinin herkese açık oyuncu dosyalarında denetlendi, oyunda henüz denenmedi
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (klasör başlatıcıdan değiştirilebilir)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Documents\Xenonauts içindeki bir .sav dosyası (2014 oyunu; Xenonauts 2 ve Community Edition kayıtları okunmaz). Fonlar ve her askerin altı özelliği, yerinde değiştirilir. Kara görevi sırasında değil, Geoscape'te alınmış bir kaydı düzenleyin. Önce oyunu kapatın.
+
+Game date
+= Oyun tarihi
+
+Reflexes
+= Refleksler
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= Oyun ekranı: fonlar ve her askerin altı özelliği (zaman birimi, sağlık, güç, isabet, refleksler, cesaret), yerinde değiştirilir; yalnızca 2014 oyunu, Xenonauts 2 değil. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
