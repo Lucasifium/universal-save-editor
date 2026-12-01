@@ -386,6 +386,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Resident Evil Requiem", "action"),
     ("Resident Evil Village", "action"),
     ("RimWorld", "simulation"),
+    ("Rise of the Tomb Raider", "action"),
     ("Risk of Rain 2", "roguelike"),
     ("Risk of Rain Returns", "roguelike"),
     ("Road 96", "action"),
