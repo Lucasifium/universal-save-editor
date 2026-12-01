@@ -36142,3 +36142,77 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：SF_SAVE_GAME<n>.sav のグリム、名前、プレイ時間、完了した依頼、移動距離（ゲームの Odin Serializer データで、数値とテキストはその場で書き換え、アイテムはツリーに残ります）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Glims
+= グリム
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav（SF_SAVE_GAME_BACKUP<n>.sav はゲームのバックアップです）
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer の SF_SAVE_GAME<n>.sav（隣の SF_SAVE_GAME_BACKUP<n>.sav はゲーム自身のバックアップです）。グリム、名前、プレイ時間、完了した依頼。アイテム、精霊、船のその他はゲームのアイテムハッシュと入れ子のブロックにあるため、ツリーに読み取り専用で残ります。先にゲームを閉じてください。
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg（隣の .hsg.meta は別のファイルです）
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> の <name>.hsg（ゲームのバイナリデータを包んだ gzip ファイルで、隣の .hsg.meta は別のファイルです）。所持金、欲求、幸福度、日付。事業、従業員、アイテム、スキルはツリーに残ります。先にゲームを閉じてください。
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= ゲーム画面：.hsg セーブの所持金、エネルギー、空腹、幸福度、日付（ゲームの Odin Serializer データを包んだ gzip で、変更した数値はその場で書き換え、ファイルは再圧縮されます）。公開されたアーリーアクセスのセーブで確認済み、ゲーム内ではまだ試していません
+
+# BALL x PIT
+Elevator level
+= エレベーターのレベル
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= ゲーム画面：meta1.yankai の農場の所持金、米、木材、石、日付、各キャラクターのレベル、経験値、解放（ゲームの Odin Serializer データで、変更した数値だけを書き直します）。公開されたバージョン 1.301 のセーブで確認済み、ゲーム内ではまだ試していません
+
+Homestead
+= 農場
+
+Rice
+= 米
+
+War room level
+= 作戦室のレベル
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです）
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT の meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです。ゲームがそちらを読み込む場合は両方を同じように編集してください）。農場の資源、日付、各キャラクターのレベルと経験値。形式はアップデートで変わり、エディターが読めないファイルはそのままにします。先にゲームを閉じてください。
+
+# Dakar Desert Rally
+Dakar Points
+= ダカールポイント
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> の DakarDR<name>Slot.sav。ダカールポイント、レベル、経験値。キャリアスロット（車両、チーム、パーツ、ステージ結果）は大きいためツリーに残ります。セーブは 20 MB を超えるので、ツリーで開くには空きメモリが十分に必要です。先にゲームを閉じてください。
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残り、20 MB のファイルをツリーで開くには空きメモリが十分に必要です）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Player name
+= プレイヤー名
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= キャンペーン解放
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= ゲーム画面：WWE2KBATTLEGROUNDS.sav に載っている各レスラーのキャンペーン解放の有無（Unreal のセーブで、解放済みのレスラー、衣装、アリーナの一覧はツリーに残り、ゲームに通貨はありません）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Offline wrestlers
+= オフラインのレスラー
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames の WWE2KBATTLEGROUNDS.sav。セーブに載っている各レスラーのキャンペーン解放の有無。解放済みの内容はゲームが一覧（レスラー、衣装、アリーナ、パワーアップ）として持ち、通貨はないため、それらはツリーに残ります。先にゲームを閉じてください。
+
+Wrestlers
+= レスラー

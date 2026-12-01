@@ -36065,3 +36065,77 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Oyun ekranı: SF_SAVE_GAME<n>.sav dosyasından Glim, ad, oynama süresi, tamamlanan görevler ve kat edilen mesafe (oyunun Odin Serializer verisi; sayılar ve metin yerinde değiştirilir, eşyalar Ağaç'ta kalır). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Glims
+= Glim
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav oyunun yedeğidir)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav, AppData\LocalLow\Thunder Lotus Games\Spiritfarer içinde (yanındaki SF_SAVE_GAME_BACKUP<n>.sav oyunun kendi yedeğidir). Glim'leriniz, adınız, oynama süreniz ve tamamlanan görevleriniz. Eşyalar, ruhlar ve teknenin geri kalanı oyunun eşya karmalarında ve iç içe bloklarında durur; bu yüzden Ağaç'ta salt okunur kalır. Önce oyunu kapatın.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (yanındaki .hsg.meta ayrı bir dosyadır)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg, AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> içinde (oyunun ikili verisini saran bir gzip dosyası; yanındaki .hsg.meta ayrı bir dosyadır). Paranız, ihtiyaçlarınız, mutluluğunuz ve gün. İşletmeler, çalışanlar, eşyalar ve beceriler Ağaç'ta kalır. Önce oyunu kapatın.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Oyun ekranı: bir .hsg kaydından para, enerji, açlık, mutluluk ve gün (oyunun Odin Serializer verisini saran gzip; değiştirdiğiniz sayılar yerinde yazılır ve dosya yeniden sıkıştırılır). Herkese açık bir erken erişim kaydıyla denendi, oyunda henüz denenmedi
+
+# BALL x PIT
+Elevator level
+= Asansör seviyesi
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Oyun ekranı: meta1.yankai dosyasından çiftliğin parası, pirinci, odunu ve taşı, gün ile her karakterin seviyesi, deneyimi ve kilidi (oyunun Odin Serializer verisi; yalnızca değiştirdiğiniz sayılar yeniden yazılır). Herkese açık 1.301 sürümü kaydıyla denendi, oyunda henüz denenmedi
+
+Homestead
+= Çiftlik
+
+Rice
+= Pirinç
+
+War room level
+= Savaş odası seviyesi
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai oyunun ikinci kopyasıdır)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai, AppData\LocalLow\Kenny Sun\BALL x PIT içinde (meta1_backup.yankai oyunun ikinci kopyasıdır; oyun onu yüklüyorsa ikisini de aynı şekilde düzenleyin). Çiftliğinizin kaynakları, gün ve her karakterin seviyesi ile deneyimi. Biçim güncellemeler arasında değişir; düzenleyicinin okuyamadığı dosyaya dokunulmaz. Önce oyunu kapatın.
+
+# Dakar Desert Rally
+Dakar Points
+= Dakar Puanları
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav, %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> içinde. Dakar puanlarınız, seviyeniz ve deneyiminiz. Kariyer yuvaları (araçlar, takımlar, parçalar, etap sonuçları) büyüktür ve Ağaç'ta kalır. Kayıt 20 MB'tan büyüktür; ağaç olarak açmak için bol boş bellek gerekir. Önce oyunu kapatın.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Oyun ekranı: DakarDRSave1Slot.sav dosyasından Dakar puanları, oyuncu seviyesi ve deneyim (bir Unreal kaydı; kariyer yuvaları Ağaç'ta kalır ve 20 MB'lık dosyanın ağaç olarak açılması için bol boş bellek gerekir). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Player name
+= Oyuncu adı
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Kampanya açık
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Oyun ekranı: WWE2KBATTLEGROUNDS.sav dosyasından kayıtta listelenen her güreşçi için kampanyanın açık olup olmadığı (bir Unreal kaydı; açılan güreşçi, kıyafet ve arena listeleri Ağaç'ta kalır, oyunda para birimi yoktur). Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+
+Offline wrestlers
+= Çevrimdışı güreşçiler
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav, %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames içinde. Kayıtta listelenen her güreşçi için kampanyanın açık olup olmadığı. Oyun açılanları listelerde (güreşçiler, kıyafetler, arenalar, güçlendirmeler) tutar ve para birimi yoktur; bunlar Ağaç'ta kalır. Önce oyunu kapatın.
+
+Wrestlers
+= Güreşçiler

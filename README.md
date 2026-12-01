@@ -324,7 +324,10 @@ The games with a screen of their own are listed under *Game screens* above.
 | LÖVE / Lua games | `return { ... }` table saves (plain or deflated) | sample saves |
 | TyranoScript / TyranoBuilder | `.sav` (URL-escaped JSON) | JavaScript `escape()` test vectors |
 | Twine / SugarCube | exported saves (LZString) | round-trip tests |
+| BALL x PIT | `meta1.yankai` (Odin Serializer binary; numbers patched in place) | public sample, round-trip tests |
 | Barotrauma | `.save` (gzip file bundle) | sample saves |
+| Big Ambitions | `.hsg` (gzip around Odin Serializer binary; numbers patched in place) | public sample, round-trip tests |
+| Spiritfarer | `SF_SAVE_GAME<n>.sav` (Odin Serializer binary; numbers and text patched in place) | public sample, round-trip tests |
 | TUNIC | `.tunic` (plain text lines, a name and a value each) | sample saves, round-trip tests |
 | 7 Days to Die | `Player/<id>.ttp` (the progression block, found by structure and patched in place) | public player files (1.0 to 2.x), round-trip tests |
 | Monster Hunter: World | `SAVEDATA1000` from before Iceborne (Blowfish with SHA-1 signature; saves since Iceborne not supported yet) | a public save (byte-identical re-encryption), round-trip tests |

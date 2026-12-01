@@ -53,15 +53,17 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (16)</summary>
+<summary><strong>B</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
 | Balatro | Money, ante, hands and discards; this round; jokers and consumables; poker hand levels |
 | Baldur's Gate 3 | Gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls, camp supplies), read from the save's packed entity store, plus the party summary (origin, class, level, experience) and *Story flags*: every named global story flag by area and companion (Emerald Grove, camp, Nautiloid, each companion and so on), ticked on or off, with a search box and filters for set, cleared, changed and risky flags. Flags that are riskier to change (someone living or dying, party membership, romance, story progress, the tadpole story, scenes in progress, testing switches) are marked with the reason; the story script's own list of set flags is kept in step when the save is written, and a backup is offered before editing. *Add items*: copies of any kind of item in the party's bags can be put into a chosen character's bag (new entities in the entity store with their inventory and owner records, and the matching item records; stacked items, worn gear, containers, keys and story items left out). Checked on about a hundred public saves; not yet tried in the game |
+| BALL x PIT | *Homestead*: money, rice, wood, stone, the day, elevator and war room levels; *Characters*: level, experience and unlock of each character, from `meta1.yankai` (checked on a public save of version 1.301, not yet tried in the game) |
 | Barotrauma | *Campaign*: money, levels passed and reputation with each faction; *Crew*: each hired crew member's experience, talent points, salary and skills, from the campaign's `.save` (the gzip bundle is opened and packed again with the submarine kept as it was; checked on public saves, not yet tried in the game) |
 | Batman: Arkham City | *Progress*: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again (saves of a brand-new game have no experience yet; checked on public saves, not yet tried in the game) |
 | BeamNG.drive | *Career*: career money and BeamXP from `career/playerAttributes.json` of a save slot; the other career values (branch levels, vehicles) open by name in the Tree. Written from the game's own Lua source, not yet checked on a real save |
+| Big Ambitions | *Player*: money, energy, hunger, happiness and the day, from a `.hsg` save (gzip is written again; checked on a public Early Access save, not yet tried in the game) |
 | BioShock Infinite | *Booker*: Silver Eagles (up to 99,999), salts, lockpicks and the Health, Shield and Salts infusion levels (0 to 10; a kind never picked has no entry yet); unpacked and packed again with the save's MD5. Not yet tried in the game |
 | Bitburner | *Player*: money, BitNode, karma, HP, the skill levels and the experience behind them (an exported save; the JSON nested inside it is opened as one; checked on a real save, not yet tried in the game) |
 | Black Mesa | *Player*: health and armour; spare ammo by type (9mm, .357, buckshot, uranium, hornets and the rest); each carried weapon's magazine, with the weapon in hand marked. Changed in place |
@@ -106,6 +108,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| Dakar Desert Rally | *Profile*: Dakar Points, level and experience, from `DakarDRSave1Slot.sav` (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree; checked on a public save, not yet tried in the game) |
 | Dark Souls: Prepare to Die Edition | *Character*: name, soul level, souls, humanity and the eight attributes of each character slot, with HP and stamina shown; the item list of this edition is not read yet (the checksums are rewritten). checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game |
 | Darkest Dungeon | *Hamlet*: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json |
 | Darksiders Genesis | *Horsemen*: souls, coins, keys, health potions, Strife's and War's powers, play time, and each horseman's wrath and health and wrath shards, from the plain Unreal save `SaveSlot_N.sav` (checked on a public save, not yet tried in the game) |
@@ -489,7 +492,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (43)</summary>
+<summary><strong>S</strong> (44)</summary>
 
 | Game | Screen |
 |---|---|
@@ -517,6 +520,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Sons of the Forest | *Game* (GameStateSaveData.json): the day and time. *Weather* (WeatherSystemSaveData.json): the season. *Player* (PlayerStateSaveData.json): health, stamina, hydration, rest, strength and its level. *Inventory* (PlayerInventorySaveData.json): the items carried, by name, with a **Max crafting materials** button that fills logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin to the game's own carrying limit for each, leaving weapons, ammo, food, blueprints and story items alone. The JSON the game keeps inside the file's strings is opened and written back as strings (checked on public sample saves, not yet tried in the game) |
 | Space Engineers | *World*: the world's rules from `Sandbox.sbc` (inventory, assembler, refinery, welder, grinder and hacking multipliers, environment damage, player limit) and a table of the credits of every identity. Ships, blocks and inventories are in the Tree and in `SANDBOX_0_0_0_.sbs`. The XML is edited in place (checked on public worlds, not yet tried in the game) |
 | Space Haven | *Fleet*: credits, the day and time, the difficulty options, and a table of each ship's crew with health, food, rest, comfort, mood, the four attributes and every skill level. The save's XML is edited in place, so everything you don't change stays as it was. Resources in storage are not covered (checked on a real save, not yet tried in the game) |
+| Spiritfarer | *Boat*: Glims, the name, play time, quests completed and distance travelled, from `SF_SAVE_GAME<n>.sav` (items stay in the Tree; checked on a public save, not yet tried in the game) |
 | Split Fiction | *Progress*: jumps, trick points, cats found and the phone game's progress from `SaveData.Split` (text values read as numbers and flags and written back in the game's own layout; checked on public saves, not yet tried in the game) |
 | Stacklands | *Run*: the current run's moon, quests completed, new cards found, moon length, peaceful mode and the run counters, from `save_0.sav` (plain JSON; the cards on the board, found cards and achievements stay in the Tree; checked on a public save, not yet tried in the game) |
 | Star Wars Jedi: Fallen Order | *Cal Kestis*: unspent and total skill points, XP toward the next point, stims carried and capacity, health and Force upgrades and fragments, secrets and map sections, deaths and revives. The zlib-packed actor records are opened and packed again on save (checked on a public save, not yet tried in the game) |
@@ -624,7 +628,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>W</strong> (19)</summary>
+<summary><strong>W</strong> (20)</summary>
 
 | Game | Screen |
 |---|---|
@@ -647,6 +651,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | World War Z (and Aftermath) | *Survivor*: currency, coins, account level and the class perk levels, from `user_progression.dat` (unpacked with the key the game derives from the file name, and packed again; checked on a public save, not yet tried in the game) |
 | WorldBox - God Simulator | *World*: every unit's level, experience, health, hunger and ruler stats (diplomacy, intelligence, stewardship, warfare), and the first village's stored resources, from `map.wbox` (zlib-compressed JSON, unpacked and packed again; checked on a public save, not yet tried in the game) |
 | Wreckfest | *Driver*: credits, experience and tournament fame from `career.cres` (unpacked from its block compression and packed again with fresh checksums; checked on a public fresh profile, not yet tried in the game; the garage and parts files open as hex) |
+| WWE 2K Battlegrounds | *Roster*: whether the campaign is unlocked for each wrestler the save lists, from `WWE2KBATTLEGROUNDS.sav` (an Unreal save; unlock lists stay in the Tree; checked on a public save, not yet tried in the game) |
 
 </details>
 

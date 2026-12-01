@@ -239,6 +239,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [RSWreckGarage (Wreckfest profile container and career layout)](https://github.com/RootSwitch/RSWreckGarage) | RootSwitch | Unlicense |
 | [The-Evil-Within-Checksum-Scripts (inventory.zwei checksum and layout)](https://github.com/xymox12/The-Evil-Within-Checksum-Scripts) | xymox12 | MIT |
 | [Gibbed.Borderlands (Borderlands character save layout)](https://github.com/gibbed/Gibbed.Borderlands) | Rick (gibbed) | zlib |
+| [Odin Serializer (binary entry layout used by Spiritfarer, Big Ambitions and BALL x PIT saves)](https://github.com/TeamSirenix/odin-serializer) | Sirenix | Apache-2.0; format facts only, no code copied |
+| [game-save-ball-pit (BALL x PIT save layout and resource order)](https://github.com/VdustR/game-save-ball-pit) | VdustR | MIT; format facts only, no code copied |
+| [big-copilot (Big Ambitions save layout)](https://github.com/PeterHartwieg/big-copilot) | Peter Hartwieg | MIT; format facts only, no code copied |
 
 Copyright notices of the projects above whose code or tables were used:
 

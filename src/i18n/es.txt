@@ -36057,3 +36057,77 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Los Lucre y el nivel y la experiencia total de cada miembro del grupo. Las demás características no se recalculan a partir del nivel. Cierra el juego primero.
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Pantalla del juego: Glims, nombre, tiempo de juego, encargos hechos y distancia recorrida de SF_SAVE_GAME<n>.sav (los datos Odin Serializer del juego; los números y el texto se cambian en su sitio, los objetos quedan en el Árbol). Comprobado con una partida pública, aún no probado en el juego
+
+Glims
+= Glims
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav es la copia del juego)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav de AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav de al lado es la copia de seguridad del propio juego). Tus Glims, nombre, tiempo de juego y encargos hechos. Los objetos, espíritus y el resto del barco están en los hashes de objetos y bloques anidados del juego, así que quedan en el Árbol, solo lectura. Cierra el juego antes.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (el .hsg.meta de al lado es independiente)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg de AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> (un archivo gzip alrededor de los datos binarios del juego; el .hsg.meta de al lado es independiente). Tu dinero, necesidades, felicidad y el día. Negocios, empleados, objetos y habilidades quedan en el Árbol. Cierra el juego antes.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Pantalla del juego: dinero, energía, hambre, felicidad y el día de una partida .hsg (gzip alrededor de los datos Odin Serializer del juego; los números que cambies se modifican en su sitio y el archivo se comprime de nuevo). Comprobado con una partida pública de acceso anticipado, aún no probado en el juego
+
+# BALL x PIT
+Elevator level
+= Nivel del ascensor
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Pantalla del juego: dinero, arroz, madera y piedra de la granja, el día, y nivel, experiencia y desbloqueo de cada personaje de meta1.yankai (los datos Odin Serializer del juego; solo se reescriben los números que cambies). Comprobado con una partida pública de la versión 1.301, aún no probado en el juego
+
+Homestead
+= Granja
+
+Rice
+= Arroz
+
+War room level
+= Nivel de la sala de guerra
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai es la segunda copia del juego)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai de AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai es la segunda copia del juego; edita las dos igual si el juego carga esa). Los recursos de tu granja, el día, y el nivel y la experiencia de cada personaje. El formato cambia entre actualizaciones; un archivo que el editor no pueda leer se deja intacto. Cierra el juego antes.
+
+# Dakar Desert Rally
+Dakar Points
+= Puntos Dakar
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav de %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Tus Puntos Dakar, nivel y experiencia. Las ranuras de carrera (vehículos, equipos, piezas, resultados de etapas) son grandes y quedan en el Árbol. La partida pesa más de 20 MB, así que necesita mucha memoria libre para abrirse como árbol. Cierra el juego antes.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Pantalla del juego: Puntos Dakar, nivel del jugador y experiencia de DakarDRSave1Slot.sav (una partida de Unreal; las ranuras de carrera quedan en el Árbol y el archivo de 20 MB necesita mucha memoria libre para abrirse como árbol). Comprobado con una partida pública, aún no probado en el juego
+
+Player name
+= Nombre del jugador
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Campaña desbloqueada
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Pantalla del juego: si la campaña está desbloqueada para cada luchador que lista la partida, de WWE2KBATTLEGROUNDS.sav (una partida de Unreal; las listas de luchadores, atuendos y arenas desbloqueados quedan en el Árbol, y el juego no tiene moneda). Comprobado con una partida pública, aún no probado en el juego
+
+Offline wrestlers
+= Luchadores sin conexión
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav de %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames. Si la campaña está desbloqueada para cada luchador que lista la partida. Lo desbloqueado el juego lo guarda en listas (luchadores, atuendos, arenas, potenciadores) y no tiene moneda, así que quedan en el Árbol. Cierra el juego antes.
+
+Wrestlers
+= Luchadores

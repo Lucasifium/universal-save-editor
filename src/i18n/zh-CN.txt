@@ -36115,3 +36115,77 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = 位于 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位队员的等级和总经验。其他属性不会根据等级重新计算。请先关闭游戏。
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= 游戏界面：SF_SAVE_GAME<n>.sav 中的格林姆、名称、游戏时间、已完成任务和航行距离（游戏的 Odin Serializer 数据；数字和文本就地修改，物品保留在树中）。已在公开存档上检查，尚未在游戏中试过
+
+Glims
+= 格林姆
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav（SF_SAVE_GAME_BACKUP<n>.sav 是游戏的备份）
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer 中的 SF_SAVE_GAME<n>.sav（旁边的 SF_SAVE_GAME_BACKUP<n>.sav 是游戏自带的备份）。你的格林姆、名称、游戏时间和已完成任务。物品、灵魂和船的其余部分存放在游戏的物品哈希和嵌套数据块中，因此以只读方式保留在树中。请先关闭游戏。
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg（旁边的 .hsg.meta 是单独的文件）
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> 中的 <name>.hsg（包着游戏二进制数据的 gzip 文件；旁边的 .hsg.meta 是单独的文件）。你的现金、需求、幸福度和日期。企业、员工、物品和技能保留在树中。请先关闭游戏。
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= 游戏界面：.hsg 存档中的金钱、精力、饥饿、幸福度和日期（包着游戏 Odin Serializer 数据的 gzip；改动的数字就地修改，文件会重新压缩）。已在公开的抢先体验存档上检查，尚未在游戏中试过
+
+# BALL x PIT
+Elevator level
+= 电梯等级
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= 游戏界面：meta1.yankai 中农场的金钱、大米、木材和石头，日期，以及每个角色的等级、经验和解锁（游戏的 Odin Serializer 数据；只重写你改动的数字）。已在公开的 1.301 版存档上检查，尚未在游戏中试过
+
+Homestead
+= 农场
+
+Rice
+= 大米
+
+War room level
+= 作战室等级
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai（meta1_backup.yankai 是游戏的第二份副本）
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT 中的 meta1.yankai（meta1_backup.yankai 是游戏的第二份副本；如果游戏加载的是它，请把两个文件改成一样）。农场的资源、日期，以及每个角色的等级和经验。格式会随更新而变化，编辑器读不了的文件会保持原样。请先关闭游戏。
+
+# Dakar Desert Rally
+Dakar Points
+= 达喀尔点数
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> 中的 DakarDR<name>Slot.sav。你的达喀尔点数、等级和经验。生涯栏位（车辆、车队、零件、赛段成绩）很大，保留在树中。存档超过 20 MB，需要足够的可用内存才能以树的形式打开。请先关闭游戏。
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= 游戏界面：DakarDRSave1Slot.sav 中的达喀尔点数、玩家等级和经验（虚幻引擎存档；生涯栏位保留在树中，20 MB 的文件需要足够的可用内存才能以树的形式打开）。已在公开存档上检查，尚未在游戏中试过
+
+Player name
+= 玩家名称
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= 战役已解锁
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= 游戏界面：WWE2KBATTLEGROUNDS.sav 中列出的每位摔跤手的战役是否已解锁（虚幻引擎存档；已解锁的摔跤手、服装和场馆列表保留在树中，游戏没有货币）。已在公开存档上检查，尚未在游戏中试过
+
+Offline wrestlers
+= 离线摔跤手
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames 中的 WWE2KBATTLEGROUNDS.sav。存档中列出的每位摔跤手的战役是否已解锁。已解锁的内容游戏以列表保存（摔跤手、服装、场馆、强化道具），且游戏没有货币，因此保留在树中。请先关闭游戏。
+
+Wrestlers
+= 摔跤手
