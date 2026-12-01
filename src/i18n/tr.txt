@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton için oyun ekranı: krediler, yetenek puanları, biyoelektrik enerji, vücut bölümü başına sağlık, cephane, tıbbi kitler ve diğer eşya sayıları, yetenek ve geliştirme seviyeleri (oyunun dışarıda bıraktığı değerler ayarlanamaz). Düzenlemeler oyunda henüz denenmedi
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= 33 ile 37 arası profil sürümleriyle kaydedilen karakterler için oyun ekranı: sağlık, dayanıklılık, yetenekler, eşya yığınları (altın Coins'tir), kalite ve dayanıklılık, SHA-512 yeniden yazılarak, ve taşıdığınız odun, taş, cevher, maden, post ve diğer sıradan malzemeleri yığın boyutuna dolduran, patron ganimetlerine, çağırma eşyalarına ve anahtar parçalarına dokunmayan Üretim malzemelerini en üste çıkar düğmesi; daha yeni karakterler salt okunur açılır. Oyunda henüz denenmedi
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= 33 ile 47 arası (güncel oyun sürümleri dahil) profil sürümleriyle kaydedilen karakterler için oyun ekranı: sağlık, dayanıklılık, yetenekler, eşya yığınları (altın Coins'tir), kalite ve dayanıklılık, SHA-512 yeniden yazılarak, ve taşıdığınız odun, taş, cevher, maden, post ve diğer sıradan malzemeleri yığın boyutuna dolduran, patron ganimetlerine, çağırma eşyalarına ve anahtar parçalarına dokunmayan Üretim malzemelerini en üste çıkar düğmesi; yapısı tanınmayan bir karakter salt okunur açılır. Oyunda henüz denenmedi
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao bahçesi dosyası için oyun ekranı: her Chao'nun her istatistiğinin (yüzme, uçma, koşma, güç, dayanıklılık, şans, zekâ) seviyesi ve puanları; bahçenin sağlama toplamı yeniden yazılır. Ana kayıt (halkalar, amblemler) henüz düzenlenmiyor. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -36065,3 +36065,48 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
+
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Arkana
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Kart rütbeleri 0'dan 3'e kadardır (III. rütbenin üstünde oyun kaydı hileli olarak işaretler). Yalnızca kayıtta zaten bulunan kartlar listelenir.
+
+Chambers cleared
+= Tamamlanan odalar
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Her hatıra kuşanılıyken tamamlanan odalar; oyun rütbesini bu sayıdan hesaplar.
+
+Fish caught
+= Yakalanan balıklar
+
+Gift points with each character; the game works the relationship rank out from them.
+= Her karakterle olan hediye puanları; oyun ilişki rütbesini bunlardan hesaplar.
+
+Highest rank
+= En yüksek rütbe
+
+Keepsake
+= Hatıra
+
+Keepsakes
+= Hatıralar
+
+Received
+= Alındı
+
+Relationships
+= İlişkiler
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= Bir değer oyunun kendi sınırını aştığında oyun kaydı kalıcı olarak hileli işaretler; bu yüzden bu kutular oyunun denetlediği sınırlarda durur.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Yemin rütbeleri 0'dan her yeminin en yüksek rütbesine kadardır. Yalnızca kayıtta zaten bulunan yeminler listelenir.
+
+Vows
+= Yeminler
+

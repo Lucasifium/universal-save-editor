@@ -27454,8 +27454,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton 的遊戲畫面：credits、技能點、生物電能量、各身體部位的生命值、彈藥、醫療包及其他物品數量、技能和增強等級（遊戲中未記錄的數值無法設定）。編輯尚未在遊戲中測試
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= 以個人資料版本 33 至 37 儲存的角色的遊戲畫面：生命值、耐力、技能、物品堆疊（金幣即 Coins）、品質和耐久度，會重新寫入 SHA-512，並帶有「製作材料拉滿」按鈕，可將你攜帶的木材、石頭、礦石、金屬、獸皮及其他普通材料補滿至堆疊上限，Boss 掉落物、召喚物品和鑰匙碎片則不受影響；更新的角色以只讀方式開啟。尚未在遊戲中測試
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= 以個人資料版本 33 至 47（包含目前遊戲版本） 儲存的角色的遊戲畫面：生命值、耐力、技能、物品堆疊（金幣即 Coins）、品質和耐久度，會重新寫入 SHA-512，並帶有「製作材料拉滿」按鈕，可將你攜帶的木材、石頭、礦石、金屬、獸皮及其他普通材料補滿至堆疊上限，Boss 掉落物、召喚物品和鑰匙碎片則不受影響；結構無法辨識的角色以只讀方式開啟。尚未在遊戲中測試
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao 花園檔案的遊戲畫面：每隻 Chao 的等級和各項屬性（游泳、飛行、跑步、力量、體力、幸運、智力）的點數；花園的總和檢查碼會重新寫入。主存檔（rings、emblems）暫不支援編輯。已在公開存檔上檢查，尚未在遊戲中測試
@@ -36116,3 +36116,48 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = 位於 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位隊員的等級和總經驗。其他屬性不會依等級重新計算。請先關閉遊戲。
+
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= 奧術卡牌
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= 卡牌階級為 0 到 3（超過 III 階，遊戲會把存檔標記為作弊）。只列出存檔中已有的卡牌。
+
+Chambers cleared
+= 通關房間數
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= 裝備各紀念品時通關的房間數；遊戲據此計算其階級。
+
+Fish caught
+= 已釣到的魚
+
+Gift points with each character; the game works the relationship rank out from them.
+= 與每個角色的禮物點數；遊戲據此計算關係階級。
+
+Highest rank
+= 最高階級
+
+Keepsake
+= 紀念品
+
+Keepsakes
+= 紀念品
+
+Received
+= 已獲得
+
+Relationships
+= 關係
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 當數值超過遊戲自身的上限時，遊戲會永久把存檔標記為作弊，因此這些輸入框停在遊戲檢查的上限處。
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 誓約階級為 0 到各誓約的最高階級。只列出存檔中已有的誓約。
+
+Vows
+= 誓約
+
