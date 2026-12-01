@@ -36056,3 +36056,89 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = ゲーム画面: フランチャイズファイル内の全選手の能力値、年齢、プロ年数、背番号、身長、体重をポジショングループ別に表示（総合は表示のみ、ゲームが計算します）。ファイルはゲームと同じ方法で展開・再圧縮されます。契約、チーム、資金は読み込みません。公開されているフランチャイズファイルで確認済み、ゲーム内ではまだ未確認
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= 先にゲームを終了してください。圧縮されたセーブは自動的に展開され、再び圧縮されます。アイテムの品質とレシピは変更されません。
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza の GameData<n>\data.dat（2019 年のオリジナル版。Ryza 2 と 3 は別項目です）。コール。セーブスロットのプレビューも一緒に更新します。アイテムの品質とレシピは変更しません。先にゲームを終了してください。
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面（2019 年のオリジナル版）：コール。圧縮されチェックサム付きのセーブを開いて書き戻し、ロード画面のプレビューも一緒に更新します。アイテムの品質とレシピは変更しません。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza 2 の GameData<n>\data.dat と AutoSave\data.dat（2020 年のオリジナル版）。コール。セーブスロットのプレビューも一緒に更新します。アイテムの品質、レシピ、錬金ツリーは変更しません。先にゲームを終了してください。
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= ゲーム画面（2020 年のオリジナル版）：コール。圧縮されチェックサム付きのセーブを開いて書き戻し、ロード画面のプレビューも一緒に更新します。アイテムの品質、レシピ、錬金ツリーは変更しません。公開オートセーブで確認済みで、ゲーム内ではまだ試していません
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TPメダル
+
+Ki
+= 気
+
+Basic attack
+= 基本攻撃
+
+Strike supers
+= 打撃技
+
+Ki blast supers
+= 気弾技
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= 先にゲームを終了し、オフラインでのみ編集してください。オンラインモードはアカウントを確認します。暗号化とヘッダーの合計値は自動的にやり直されます。
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= Steam\userdata\<id>\454650\remote\DBXV2 の DBXV2.sav（バージョン 1.0 の暗号化セーブ。以降のバージョンも同じオフセットを使います）。ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化とヘッダーの合計値は自動的にやり直されます。編集はオフラインでのみ行ってください。オンラインモードはアカウントを確認します。先にゲームを終了してください。
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= ゲーム画面：ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化されたセーブを開き、ヘッダーの合計値と MD5 とともに再び暗号化します。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインモードはアカウントを確認するため、編集はオフラインでのみ行ってください
+
+# Disgaea PC
+HIT
+= 命中
+
+RES
+= 抵抗
+
+HP now
+= 現在のHP
+
+SP now
+= 現在のSP
+
+Close the game first. The packed save is opened and packed again for you.
+= 先にゲームを終了してください。圧縮されたセーブは自動的に展開され、再び圧縮されます。
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC の SAVE<n>.DAT。各キャラクターのレベル、経験値、現在の HP と SP、キャラクター画面に表示される 8 つの能力値（装備込み）、マナ。セーブはゲーム自身の符号で再圧縮されるため、ファイルサイズが変わることがあります。先にゲームを終了してください。
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= ゲーム画面：各キャラクターのレベル、経験値、現在の HP と SP、8 つの能力値、マナ。セーブ独自の圧縮は展開され、再び圧縮されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= 先にゲームを終了してください。セーブの隣の .savslot ファイルに記録された MD5 は自動的に書き直されます。
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= ゲーム画面：クレジットと、各パーティメンバーのレベル、経験値、HP、SP。セーブの隣の .savslot 内の MD5 も合わせて更新されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= Documents\Neptunia ReBirth1 の dataNNNN.sav と、その隣の dataNNNN.savslot。クレジットと、各パーティメンバーのレベル、経験値、HP、SP。.savslot に記録された MD5 は自動的に書き直されます。先にゲームを終了してください。
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= ゲーム画面：ルクと、各パーティメンバーのレベルおよび総経験値。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Lucre
+= ルク
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav（ADAT.sav と DAT.sav はオートセーブと設定）
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。
