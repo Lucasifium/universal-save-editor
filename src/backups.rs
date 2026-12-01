@@ -69,7 +69,16 @@ pub fn set_root(dir: Option<PathBuf>) {
 
 /// The folder all backups go under.
 pub fn root() -> Option<PathBuf> {
-    ROOT.read().ok().and_then(|r| r.clone()).or_else(|| crate::platform::config_dir().map(|d| d.join("backups")))
+    ROOT.read().ok().and_then(|r| r.clone()).or_else(|| app_dir().map(|d| d.join("backups")))
+}
+
+/// The app's own folder (where its settings are), the last place backups can go.
+pub(crate) fn app_dir() -> Option<PathBuf> {
+    #[cfg(test)]
+    if let Some(d) = tests::APP_DIR.read().ok().and_then(|d| d.clone()) {
+        return d;
+    }
+    crate::platform::config_dir()
 }
 
 /// Name of the folder, next to a save, that holds its backups and slots.
@@ -102,19 +111,39 @@ fn elsewhere(save: &Path) -> Option<PathBuf> {
     root().map(|d| under(&d, save))
 }
 
+/// File names differ only in case on Linux; elsewhere (Windows, macOS's usual disks, Android's
+/// shared storage) `Save.sav` and `save.sav` are one file.
+const CASE_SENSITIVE: bool = cfg!(target_os = "linux");
+
 /// `<base>/<file name>-<hash of the full path>`.
 fn under(base: &Path, save: &Path) -> PathBuf {
+    under_hashed(base, save, CASE_SENSITIVE)
+}
+
+/// Where older releases kept the copies on Linux: hashed from the lower-cased path, so two
+/// saves whose paths differ only in case shared one folder. New copies never go there (the
+/// case-sensitive hash names a different folder even for a path all in lower case), so it
+/// holds only older copies; they are listed but never pruned, as they may be the other save's.
+fn under_folded(base: &Path, save: &Path) -> Option<PathBuf> {
+    CASE_SENSITIVE.then(|| under_hashed(base, save, false))
+}
+
+fn under_hashed(base: &Path, save: &Path, exact: bool) -> PathBuf {
     let full = std::fs::canonicalize(save).unwrap_or_else(|_| save.to_path_buf());
     let name: String = save
         .file_name()
         .map(|n| n.to_string_lossy().chars().map(|c| if c.is_alphanumeric() || "._-".contains(c) { c } else { '_' }).collect())
         .unwrap_or_else(|| "save".into());
-    base.join(format!("{name}-{:08x}", hash(&full.to_string_lossy().to_lowercase())))
+    let full = full.to_string_lossy();
+    // The case-sensitive key ends in a character no path holds, so it never names a folder the
+    // lower-cased one did.
+    let key = if exact { format!("{full}\0") } else { full.to_lowercase() };
+    base.join(format!("{name}-{:08x}", hash(&key)))
 }
 
 /// The default app-folder location older releases used.
 fn legacy(save: &Path) -> Option<PathBuf> {
-    crate::platform::config_dir().map(|d| under(&d.join("backups"), save))
+    app_dir().map(|d| under(&d.join("backups"), save))
 }
 
 static EARLIER: std::sync::RwLock<Vec<PathBuf>> = std::sync::RwLock::new(Vec::new());
@@ -195,11 +224,24 @@ fn parse_name(file: &str) -> Option<(u64, u32, Option<String>)> {
     Some((secs.parse().ok()?, n.parse().ok()?, name))
 }
 
+/// The folders older releases on Linux shared between saves whose paths differ only in case
+/// (see `under_folded`): under the chosen folder, the app's own and earlier chosen ones.
+fn folded_dirs(save: &Path) -> Vec<PathBuf> {
+    let earlier: Vec<PathBuf> = EARLIER.read().map(|r| r.clone()).unwrap_or_default();
+    let mut out: Vec<PathBuf> = vec![];
+    for d in [root(), app_dir().map(|d| d.join("backups"))].into_iter().flatten().chain(earlier).filter_map(|b| under_folded(&b, save)) {
+        if !out.contains(&d) {
+            out.push(d);
+        }
+    }
+    out
+}
+
 /// Every folder that may hold versions of `save`: where new ones go first.
 fn dirs(save: &Path) -> Vec<PathBuf> {
     let mut dirs: Vec<PathBuf> = vec![];
     let earlier: Vec<PathBuf> = EARLIER.read().map(|r| r.iter().map(|d| under(d, save)).collect()).unwrap_or_default();
-    for d in [folder(save), elsewhere(save), beside(save), legacy(save)].into_iter().flatten().chain(earlier) {
+    for d in [folder(save), elsewhere(save), beside(save), legacy(save)].into_iter().flatten().chain(earlier).chain(folded_dirs(save)) {
         if !dirs.contains(&d) {
             dirs.push(d);
         }
@@ -433,7 +475,9 @@ fn copy(save: &Path, name: Option<&str>, keep: Option<&Path>) -> Result<Option<P
         return Err(if errors.is_empty() { tr("no folder on this device can hold backups").into() } else { errors.join("; ") });
     };
     // Only once the new copy is safely on disk do the oldest unnamed ones go.
-    for old in versions.iter().filter(|v| v.name.is_none() && Some(v.path.as_path()) != keep).skip(self::keep() - 1) {
+    let shared = folded_dirs(save);
+    let own = versions.iter().filter(|v| !v.path.parent().is_some_and(|d| shared.iter().any(|f| f == d)));
+    for old in own.filter(|v| v.name.is_none() && Some(v.path.as_path()) != keep).skip(self::keep() - 1) {
         let _ = std::fs::remove_file(&old.path);
     }
     if let Some(dir) = dest.parent() {
@@ -490,10 +534,14 @@ pub fn remove(v: &Version) -> Result<(), String> {
 /// game with no save. The copy is read back and compared before the file is removed.
 pub fn set_aside(save: &Path, name: &str) -> Result<PathBuf, String> {
     let kept = take_named(save, name)?;
+    #[cfg(test)]
+    tests::set_aside_hook(tests::Step::Copied, save);
     let (a, b) = (std::fs::read(save).map_err(|e| e.to_string())?, std::fs::read(&kept).map_err(|e| e.to_string())?);
     if a != b {
         return Err(tr("the backup didn't match the save (the game may have just written to it)").into());
     }
+    #[cfg(test)]
+    tests::set_aside_hook(tests::Step::Compared, save);
     std::fs::remove_file(save).map_err(|e| trf("the backup was made, but the save couldn't be removed: {0}", &[&e]))?;
     Ok(kept)
 }
@@ -539,6 +587,47 @@ pub(crate) mod tests {
     use super::*;
     /// Held by every test that takes backups (other modules' too): `set_root` is global.
     pub(crate) static LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
+
+    /// Stands in for the app's own folder while set (`Some(None)`: there is none), so a test
+    /// never writes to the real one. Set only while holding `LOCK`; `guard` clears it.
+    pub(crate) static APP_DIR: std::sync::RwLock<Option<Option<PathBuf>>> = std::sync::RwLock::new(None);
+
+    pub(crate) fn set_app_dir(dir: Option<Option<PathBuf>>) {
+        if let Ok(mut d) = APP_DIR.write() {
+            *d = dir;
+        }
+    }
+
+    /// Where `set_aside` is when it calls the hook.
+    #[derive(Clone, Copy, PartialEq, Debug)]
+    pub(crate) enum Step {
+        /// The copy is made; the save is read again next to compare.
+        Copied,
+        /// The copy matched; the save is removed next.
+        Compared,
+    }
+
+    static SET_ASIDE_HOOK: std::sync::Mutex<Option<fn(Step, &Path)>> = std::sync::Mutex::new(None);
+
+    pub(crate) fn set_aside_hook(step: Step, save: &Path) {
+        let hook = *SET_ASIDE_HOOK.lock().unwrap_or_else(|e| e.into_inner());
+        if let Some(h) = hook {
+            h(step, save);
+        }
+    }
+
+    /// Clears the hook when a test ends, even when it fails.
+    struct HookReset;
+    impl Drop for HookReset {
+        fn drop(&mut self) {
+            *SET_ASIDE_HOOK.lock().unwrap_or_else(|e| e.into_inner()) = None;
+        }
+    }
+
+    fn hooked(h: fn(Step, &Path)) -> HookReset {
+        *SET_ASIDE_HOOK.lock().unwrap_or_else(|e| e.into_inner()) = Some(h);
+        HookReset
+    }
 
     #[test]
     fn named_copies_are_kept() {
@@ -613,7 +702,16 @@ pub(crate) mod tests {
     fn guard() -> std::sync::MutexGuard<'static, ()> {
         let g = LOCK.lock().unwrap_or_else(|e| e.into_inner());
         set_root(None);
+        set_app_dir(None);
         g
+    }
+
+    /// Puts the app's folder back to the real one when a test ends, even when it fails.
+    struct AppDirReset;
+    impl Drop for AppDirReset {
+        fn drop(&mut self) {
+            set_app_dir(None);
+        }
     }
 
     fn contents(save: &Path) -> Vec<Vec<u8>> {
@@ -770,6 +868,8 @@ pub(crate) mod tests {
     fn falls_back_when_the_save_folder_cant_take_backups() {
         let _g = guard();
         let s = Scratch::new("readonly");
+        let _a = AppDirReset;
+        set_app_dir(Some(Some(s.0.join("app"))));
         set_root(Some(s.0.join("fallback")));
         let save = s.0.join("game.sav");
         std::fs::write(&save, b"data").unwrap();
@@ -784,7 +884,7 @@ pub(crate) mod tests {
         std::fs::write(s.0.join(BESIDE), b"blocked").unwrap();
         std::fs::write(&save, b"data two").unwrap();
         let p = take(&save).unwrap().unwrap();
-        assert!(!p.starts_with(&s.0), "{}", p.display());
+        assert!(p.starts_with(s.0.join("app")), "{}", p.display());
         let v = list(&save);
         assert_eq!(std::fs::read(&v[0].path).unwrap(), b"data two");
         for v in v {
@@ -1317,6 +1417,97 @@ pub(crate) mod tests {
         for v in list(&blob) {
             remove(&v).unwrap();
         }
+    }
+
+    #[test]
+    fn when_no_folder_can_take_backups_nothing_is_copied_and_it_says_so() {
+        let _g = guard();
+        let _a = AppDirReset;
+        let s = Scratch::new("nowhere");
+        let save = s.0.join("game.sav");
+        std::fs::write(&save, b"data").unwrap();
+        // Next to the save is blocked, and so is the app's own folder.
+        std::fs::write(s.0.join(BESIDE), b"blocked").unwrap();
+        std::fs::write(s.0.join("app"), b"a file, not a folder").unwrap();
+        set_app_dir(Some(Some(s.0.join("app"))));
+        let e = take(&save).expect_err("no copy could be made");
+        assert!(e.contains(&s.0.join("app").join("backups").display().to_string()), "{e}");
+        assert!(take_named(&save, "named").is_err());
+        assert!(set_aside(&save, "aside").is_err());
+        assert_eq!(std::fs::read(&save).unwrap(), b"data", "the save is untouched");
+        // A system with no settings folder at all.
+        set_app_dir(Some(None));
+        assert!(take(&save).is_err());
+        assert!(list(&save).is_empty());
+        assert_eq!(std::fs::read(&save).unwrap(), b"data");
+    }
+
+    #[test]
+    fn a_save_changed_after_it_was_copied_is_not_set_aside() {
+        let _g = guard();
+        let _h = hooked(|step, save| {
+            if step == Step::Copied {
+                std::fs::write(save, b"the game saved again").unwrap();
+            }
+        });
+        let s = Scratch::new("aside-changed");
+        let save = s.0.join("game.sav");
+        std::fs::write(&save, b"first").unwrap();
+        assert!(set_aside(&save, "run one").is_err());
+        assert_eq!(std::fs::read(&save).unwrap(), b"the game saved again", "the newer save stays");
+        let v = list(&save);
+        assert_eq!(v.len(), 1);
+        assert_eq!((v[0].name.as_deref(), std::fs::read(&v[0].path).unwrap()), (Some("run one"), b"first".to_vec()), "the copy taken is kept");
+    }
+
+    #[test]
+    fn a_save_that_cant_be_removed_keeps_its_copy_and_says_so() {
+        let _g = guard();
+        let _h = hooked(|step, save| {
+            if step == Step::Compared {
+                // Something takes the save's place that removing a file can't remove.
+                std::fs::remove_file(save).unwrap();
+                std::fs::create_dir(save).unwrap();
+            }
+        });
+        let s = Scratch::new("aside-stuck");
+        let save = s.0.join("game.sav");
+        std::fs::write(&save, b"first").unwrap();
+        let e = set_aside(&save, "run one").expect_err("the save couldn't be removed");
+        assert!(e.contains("couldn't be removed"), "{e}");
+        let v = list(&save);
+        assert_eq!(v.len(), 1);
+        assert_eq!(std::fs::read(&v[0].path).unwrap(), b"first", "the copy is kept");
+    }
+
+    #[cfg(target_os = "linux")]
+    #[test]
+    fn saves_whose_paths_differ_only_in_case_keep_their_own_backups() {
+        let _g = guard();
+        let _k = KeepReset;
+        let s = Scratch::new("case");
+        set_root(Some(s.0.join("b")));
+        let (upper, lower) = (s.0.join("A").join("save.sav"), s.0.join("a").join("save.sav"));
+        // Copies an older release kept for both, in the one folder named from the lower-cased path.
+        let shared = under_folded(&s.0.join("b"), &upper).unwrap();
+        assert_eq!(Some(&shared), under_folded(&s.0.join("b"), &lower).as_ref());
+        std::fs::create_dir_all(&shared).unwrap();
+        std::fs::write(shared.join("1700000000.sav"), b"older").unwrap();
+        set_keep(KEEP_MIN);
+        for (p, b) in [(&upper, "upper"), (&lower, "lower")] {
+            std::fs::create_dir_all(p.parent().unwrap()).unwrap();
+            for i in 0..KEEP_MIN + 2 {
+                std::fs::write(p, format!("{b} {i}")).unwrap();
+                take(p).unwrap().unwrap();
+            }
+        }
+        assert_ne!(folder(&upper), folder(&lower));
+        assert_ne!(folder(&lower).as_ref(), Some(&shared), "new copies never go to the shared folder");
+        // Each keeps its own newest, and the older shared copy stays listed and is never pruned.
+        let want = |b: &str| (2..KEEP_MIN + 2).rev().map(|i| format!("{b} {i}").into_bytes()).chain([b"older".to_vec()]).collect::<Vec<_>>();
+        assert_eq!(contents(&upper), want("upper"));
+        assert_eq!(contents(&lower), want("lower"));
+        set_root(None);
     }
 
     #[test]

@@ -31,6 +31,9 @@ pub(super) struct Written {
     /// Browser version: the file wasn't written; the edited file was downloaded instead, and
     /// `note` says why. The message is the note alone, not "Saved".
     pub(super) instead: bool,
+    /// The file was written, but a step after it went wrong (putting PlayerPrefs back in the
+    /// registry). Shown as an error; the save itself counts as done.
+    pub(super) warning: Option<String>,
 }
 
 /// A save being written on a worker thread. While it runs nothing on screen takes input, and
@@ -73,6 +76,7 @@ pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts:
     let (bytes, check) = build_save(layers, content, opts)?;
 
     let mut note: Option<String> = None;
+    let mut warning: Option<String> = None;
     if WEB {
         write_in_place(path, &bytes).map_err(|e| trf("Couldn't hand over {0}: {1}", &[&path.display(), &e]))?;
         for (other, data) in formats::companion_files(path, &bytes) {
@@ -112,11 +116,13 @@ pub(super) fn write_save(path: &Path, layers: &[Layer], content: &Content, opts:
                     None => m,
                 })
             }
-            Err(e) => return Err(trf("Saved the file, but {0}", &[&e])),
+            // The file is written: what is on disk is what is shown, so the save counts as
+            // done (no false "changed on disk" next time); only the step after it failed.
+            Err(e) => warning = Some(trf("Saved the file, but {0}", &[&e])),
             Ok(None) => {}
         }
     }
-    Ok(Written { stamp: safety::stamp_with(safety::stamp(path), &bytes), check, len: bytes.len(), note, instead: false })
+    Ok(Written { stamp: safety::stamp_with(safety::stamp(path), &bytes), check, len: bytes.len(), note, instead: false, warning })
 }
 
 /// Whether the Values list built from `new` is the one built from `old`, for the same names.
@@ -214,8 +220,9 @@ impl App {
             return self.spawn_save(path, then, move || write_save(&p, &layers, &content, &opts));
         }
         let r = write_save(path, &doc.layers, &doc.content, &doc.opts);
-        self.finish_save(path, r, false);
-        self.after_save(then);
+        if self.finish_save(path, r, false) {
+            self.after_save(then);
+        }
     }
 
     /// Runs `work` on a worker thread; `poll_saving` takes in what it hands back.
@@ -250,8 +257,9 @@ impl App {
             Ok(r) => {
                 let s = self.saving.take().unwrap();
                 let meanwhile = s.gen != (self.edit_gen, self.tabs.active);
-                self.finish_save(&s.path, r, meanwhile);
-                self.after_save(s.then);
+                if self.finish_save(&s.path, r, meanwhile) {
+                    self.after_save(s.then);
+                }
                 self.closing_after_save();
             }
             Err(std::sync::mpsc::TryRecvError::Empty) => {
@@ -303,14 +311,19 @@ impl App {
     }
 
     /// Takes in a save's outcome, on the UI thread. `meanwhile`: the file on screen changed
-    /// after the save started, so what was written is not what is shown.
-    pub(super) fn finish_save(&mut self, path: &Path, r: Result<Written, String>, meanwhile: bool) {
+    /// after the save started, so what was written is not what is shown. False when what was
+    /// to follow the save (closing, opening another file, quitting) should not: the save
+    /// failed, or went through with a warning the player has to see first.
+    pub(super) fn finish_save(&mut self, path: &Path, r: Result<Written, String>, meanwhile: bool) -> bool {
         let w = match r {
             Ok(w) => w,
-            Err(e) => return self.fail(e),
+            Err(e) => {
+                self.fail(e);
+                return false;
+            }
         };
-        let Written { check, len, note, stamp, instead } = w;
-        let Some(d) = self.doc.as_mut() else { return };
+        let Written { check, len, note, stamp, instead, warning } = w;
+        let Some(d) = self.doc.as_mut() else { return false };
         if d.path != path {
             // Saved under another name: later saves go there, not back to the file it came from.
             d.handle = None;
@@ -327,7 +340,8 @@ impl App {
             d.baseline = check.content;
             self.model_from_baseline = false;
             self.dirty = true;
-            return self.fail(tr("Saved, but changes made while saving aren't in the file yet. Save again to keep them."));
+            self.fail(tr("Saved, but changes made while saving aren't in the file yet. Save again to keep them."));
+            return false;
         }
         let signed = check.layers.iter().any(|l| matches!(l, Layer::RenpyZip { signed: true, .. }));
         let persistent = check.layers.iter().any(|l| matches!(l, Layer::RenpyPersistent { .. }));
@@ -353,15 +367,27 @@ impl App {
             None
         };
         let cloud = crate::cloud::service_for(path).map(|c| trf("If {0} asks which save to keep, choose the local one.", &[&c]));
-        let mut msg = if instead { vec![] } else { vec![trf("Saved and verified ({0}).", &[&human_size(len)])] };
+        // When a step after writing failed, that leads, not "Saved and verified".
+        let mut msg = match (&warning, instead) {
+            (Some(w), _) => vec![w.clone()],
+            (None, true) => vec![],
+            (None, false) => vec![trf("Saved and verified ({0}).", &[&human_size(len)])],
+        };
         msg.extend(note);
         msg.extend(extra.map(String::from));
         msg.extend(cloud.map(String::from));
+        if warning.is_some() {
+            self.fail(msg.join(" "));
+            // A close asked for during the save waits too, so the message is seen.
+            self.close_after_save = false;
+            return false;
+        }
         if instead {
             self.info(msg.join(" "));
         } else {
             self.ok(msg.join(" "));
         }
+        true
     }
 
     /// After a save: close the file, open the next one or quit, if it went through.

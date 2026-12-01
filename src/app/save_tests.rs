@@ -25,6 +25,7 @@ impl Drop for Scratch {
 fn locks() -> (std::sync::MutexGuard<'static, ()>, std::sync::MutexGuard<'static, ()>) {
     let b = crate::backups::tests::LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::backups::set_root(None);
+    crate::backups::tests::set_app_dir(None);
     let l = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some("en"));
     (b, l)
@@ -1449,4 +1450,53 @@ fn two_tabs_with_the_same_file_name_share_no_handle() {
     assert_eq!(handle_of(&app), Some(2));
     app.switch_tab(0);
     assert_eq!(handle_of(&app), Some(1));
+}
+
+#[test]
+fn a_step_failing_after_the_file_is_written_still_counts_as_saved() {
+    let _l = locks();
+    let s = Scratch::new("after-write");
+    let ctx = window();
+    let path = s.0.join("save.json");
+    std::fs::write(&path, br#"{"gold": 1}"#).unwrap();
+    let mut app = opened(&ctx, &path);
+    app.apply_edit("/gold".into(), json!(2), 0.0);
+    // What a failed registry import after writing a PlayerPrefs export comes back as.
+    let d = app.doc.as_ref().unwrap();
+    let mut w = write_save(&path, &d.layers, &d.content, &d.opts).unwrap();
+    w.warning = Some("Saved the file, but reg import failed".into());
+    app.close_after_save = true;
+    assert!(!app.finish_save(&path, Ok(w), false), "what follows the save waits");
+    assert!(!app.close_after_save, "a close asked for meanwhile waits for the message");
+    assert_eq!(gold_on_disk(&path), json!(2));
+    assert!(!app.dirty, "the file holds what is shown");
+    assert_eq!(app.status_kind, StatusKind::Err);
+    assert!(app.status.starts_with("Saved the file, but reg import failed"), "{}", app.status);
+    // The next save goes through without asking about a change on disk nobody made.
+    app.apply_edit("/gold".into(), json!(3), 10.0);
+    app.save_to(&path);
+    assert!(app.stale_save.is_none(), "no false \"changed on disk\" question");
+    assert_eq!(gold_on_disk(&path), json!(3));
+    assert!(!app.dirty, "{}", app.status);
+}
+
+#[test]
+fn a_save_is_not_written_when_no_folder_can_take_its_backup() {
+    let _l = locks();
+    let s = Scratch::new("no-backup-folder");
+    let ctx = window();
+    let path = s.0.join("save.json");
+    let original = br#"{"gold": 1}"#.to_vec();
+    std::fs::write(&path, &original).unwrap();
+    let mut app = opened(&ctx, &path);
+    // Next to the save is blocked, and the app's own folder can't be made.
+    std::fs::write(s.0.join(crate::backups::BESIDE), b"blocked").unwrap();
+    std::fs::write(s.0.join("app"), b"a file, not a folder").unwrap();
+    crate::backups::tests::set_app_dir(Some(Some(s.0.join("app"))));
+    app.apply_edit("/gold".into(), json!(2), 0.0);
+    app.save_to(&path);
+    crate::backups::tests::set_app_dir(None);
+    assert_eq!(std::fs::read(&path).unwrap(), original, "the save on disk wasn't changed");
+    assert!(app.dirty, "the changes are still here");
+    assert_eq!(app.status_kind, StatusKind::Err);
 }
