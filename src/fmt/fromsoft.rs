@@ -261,6 +261,8 @@ struct Field {
     what: &'static str,
     /// Follows other values (level); edited only through them.
     derived: bool,
+    /// A UTF-16 text of at most `max` characters, in `width` bytes (the rest zeroed).
+    text: bool,
 }
 
 /// Level = sum of these leaves − `minus`.
@@ -296,6 +298,17 @@ impl Backend for SlotBackend {
                 continue;
             }
             let f = self.fields.get(*leaf).ok_or("unknown value")?;
+            if f.text {
+                let units = text_units(v, f.max as usize)?;
+                for &o in &f.offs {
+                    let dst = out.get_mut(o..o + f.width).ok_or("the name is outside this slot")?;
+                    dst.fill(0);
+                    for (i, u) in units.iter().enumerate() {
+                        dst[i * 2..i * 2 + 2].copy_from_slice(&u.to_le_bytes());
+                    }
+                }
+                continue;
+            }
             let n = int_in(v, f.min, f.max, f.what)? as u64;
             for &o in &f.offs {
                 out[o..o + f.width].copy_from_slice(&n.to_le_bytes()[..f.width]);
@@ -313,6 +326,9 @@ impl Backend for SlotBackend {
             return inv.check(leaf, v);
         }
         let f = self.fields.get(leaf).ok_or("unknown value")?;
+        if f.text {
+            return text_units(v, f.max as usize).map(|_| ());
+        }
         if f.derived {
             return Err("your level follows your attributes \u{2014} change those instead".into());
         }
@@ -338,6 +354,32 @@ impl Backend for SlotBackend {
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
+}
+
+/// Elden Ring: the New Game+ cycle is one byte 280 bytes before the first run of this marker
+/// (found by alfizari's Elden-Ring-Save-Editor); only trusted when it reads as a real cycle.
+fn er_ng_at(d: &[u8]) -> Option<usize> {
+    const MARK: [u8; 14] = [0xFF, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
+    let hit = d.windows(MARK.len()).position(|w| w == MARK)?;
+    let o = hit.checked_sub(280)?;
+    (d[o] <= 7).then_some(o)
+}
+
+/// A character name as UTF-16 units: one to `max` characters, no control characters.
+fn text_units(v: &Value, max: usize) -> Result<Vec<u16>, String> {
+    let s = v.as_str().ok_or("type a name")?;
+    let s = s.trim();
+    if s.is_empty() {
+        return Err("a name can't be empty".into());
+    }
+    if s.chars().any(|c| c.is_control()) {
+        return Err("a name can't contain control characters".into());
+    }
+    let units: Vec<u16> = s.encode_utf16().collect();
+    if units.len() > max {
+        return Err(format!("a name can have at most {max} characters"));
+    }
+    Ok(units)
 }
 
 /// Builds the view and the backend's field list together.
@@ -376,8 +418,16 @@ impl<'a> Builder<'a> {
         let v = self.read(offs[0], width);
         self.section(sec).insert(key.into(), Value::from(v));
         self.editable.insert(format!("/{sec}/{key}"), self.fields.len());
-        self.fields.push(Field { offs: offs.to_vec(), width, min, max, what, derived: false });
+        self.fields.push(Field { offs: offs.to_vec(), width, min, max, what, derived: false, text: false });
         self.fields.len() - 1
+    }
+
+    /// An editable text of up to `max` characters stored as UTF-16 in `width` bytes at `off`.
+    fn text(&mut self, sec: &str, key: &str, off: usize, width: usize, max: usize) {
+        let v = name_at(self.d, off).unwrap_or_default();
+        self.section(sec).insert(key.into(), Value::from(v));
+        self.editable.insert(format!("/{sec}/{key}"), self.fields.len());
+        self.fields.push(Field { offs: vec![off], width, min: 0, max: max as i128, what: "Name", derived: false, text: true });
     }
 
     fn finish(mut self, game: Game, level: Option<(&str, &str, u64)>, attr_leaves: Vec<usize>, note: &str) -> TreeDoc {
@@ -418,10 +468,15 @@ fn pools(b: &mut Builder, pools: &[(&str, usize)]) {
 fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     let base = find_er(d).ok_or("no Elden Ring character in this slot")?;
     let mut b = Builder::new(d);
-    b.show("Character", "Name", name_at(d, base + 0x60).unwrap_or_default());
+    b.text("Character", "Name", base + 0x60, 0x22, 16);
     let class = d.get(base + 0x60 + 0x23).copied().unwrap_or(255) as usize;
     b.show("Character", "Starting class", ER_CLASSES.get(class).copied().unwrap_or("Unknown"));
     b.num("Character", "Level", &[base + 0x2C], 4, (1, 713), "Level");
+    // Only for a slot whose item and flag data was found: the marker alone could match elsewhere.
+    let scanned = er_inv::build(d, base, 0, &mut Map::new(), &mut HashMap::new()).is_some();
+    if let Some(o) = er_ng_at(d).filter(|_| scanned) {
+        b.num("Character", "New Game+ cycle", &[o], 1, (0, 7), "New Game+ cycle");
+    }
     b.num("Character", "Runes", &[base + 0x30], 4, CURRENCY, "Runes");
     b.show("Character", "Rune memory", b.read(base + 0x34, 4));
     let attrs: Vec<usize> = ER_ATTRS.iter().enumerate().map(|(i, a)| b.num("Attributes", a, &[base + i * 4], 4, ATTR, "Attributes")).collect();
@@ -562,6 +617,37 @@ mod tests {
         for (i, u) in name.encode_utf16().enumerate() {
             d[o + i * 2..o + i * 2 + 2].copy_from_slice(&u.to_le_bytes());
         }
+    }
+
+    #[test]
+    fn elden_ring_name_and_cycle_edits() {
+        let mut d = vec![0u8; ER_SLOT];
+        let base = 0xAFC5;
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        d[base + 0x60 + 0x23] = 9;
+        let mark = [0xFFu8, 0xFF, 0xFF, 0xFF, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1];
+        d[0x9000..0x9000 + 14].copy_from_slice(&mark);
+        d[0x9000 - 280] = 2;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Character/New Game+ cycle").unwrap(), 2);
+        doc.set("/Character/New Game+ cycle", Value::from(5)).unwrap();
+        assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
+        doc.set("/Character/Name", Value::from("Maiden \u{00C9}lise")).unwrap();
+        assert!(doc.set("/Character/Name", Value::from("")).is_err());
+        assert!(doc.set("/Character/Name", Value::from("A name that is far too long")).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x9000 - 280], 5);
+        assert_eq!(out[base + 0x60 + 0x23], 9, "the class byte after the name is untouched");
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view.pointer("/Character/Name").unwrap(), "Maiden \u{00C9}lise");
+        assert_eq!(back.view, doc.view);
+        // A marker whose byte isn't a cycle is not trusted.
+        d[0x9000 - 280] = 200;
+        assert!(parse(&d).unwrap().view.pointer("/Character/New Game+ cycle").is_none());
     }
 
     #[test]
