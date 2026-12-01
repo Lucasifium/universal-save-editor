@@ -33321,3 +33321,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module> içindeki sg00.sav - sg08.sav. Altının, deneyimin, harcanmamış puanların, niteliklerin, silah ustalıkların ve becerilerin, ve grubundaki kahramanlar için aynısı (yoldaşlar Native modülüne göre adlandırılır). Her sayı yerinde değiştirilir. Yalnızca tek oyunculu kayıtlar. Önce oyunu kapatın.
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games içindeki <kayıt>.csav. Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta zaten bulunan yoldaşların yetenek puanları, Rook'un sahip olduğu para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye (seviyeyle birlikte değiştirin). Sayılar ve anahtarlar yerinde düzenlenir; metinler ve kimlikler salt okunurdur, geri kalan her şey Ağaç'tadır. Bulut kayıtları (EA uygulaması, Steam) eski dosyayı geri getirebilir. Önce oyunu kapatın.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Yoldaş yetenek puanları
+
+Currencies and materials
+= Para birimleri ve malzemeler
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Harding
+= Harding
+
+Level shown in the save list
+= Kayıt listesinde gösterilen seviye
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash

@@ -33321,3 +33321,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità, e lo stesso per gli eroi del tuo gruppo (i compagni hanno i nomi del modulo Native). Ogni numero viene modificato sul posto. Solo salvataggi in singolo. Chiudi prima il gioco.
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <salvataggio>.csav da Documents\BioWare\Dragon Age The Veilguard\save games. Livello, esperienza e punti abilità di Rook e i punti abilità dei compagni quando il salvataggio li contiene già, le valute e i materiali di creazione di Rook, e il livello mostrato nell'elenco dei salvataggi (cambialo insieme al livello). Numeri e interruttori si modificano sul posto; testi e id restano in sola lettura, e tutto il resto è nell'Albero. I salvataggi cloud (app EA, Steam) possono riportare il vecchio file. Chiudi prima il gioco.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Punti abilità dei compagni
+
+Currencies and materials
+= Valute e materiali
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Schermata del gioco: livello, esperienza e punti abilità di Rook e quelli dei compagni quando il salvataggio li contiene, le valute e i materiali di creazione, e il livello mostrato nell'elenco dei salvataggi. Il salvataggio compresso viene aperto, modificato sul posto e i suoi checksum riscritti. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Harding
+= Harding
+
+Level shown in the save list
+= Livello mostrato nell'elenco dei salvataggi
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash

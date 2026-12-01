@@ -33321,3 +33321,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav do sg08.sav z Documents\Mount&Blade Warband Savegames\<module>. Twoje złoto, doświadczenie, niewydane punkty, atrybuty, biegłość w broni i umiejętności, oraz to samo dla bohaterów w drużynie (towarzysze mają nazwy z modułu Native). Każda liczba jest zmieniana w miejscu. Tylko zapisy gry jednoosobowej. Najpierw zamknij grę.
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <zapis>.csav z Documents\BioWare\Dragon Age The Veilguard\save games. Poziom, doświadczenie i punkty umiejętności Rooka oraz punkty umiejętności towarzyszy, jeśli zapis już je zawiera, waluty i materiały rzemieślnicze Rooka oraz poziom pokazywany na liście zapisów (zmieniaj go razem z poziomem). Liczby i przełączniki są edytowane w miejscu; teksty i identyfikatory są tylko do odczytu, a cała reszta jest w Drzewie. Zapisy w chmurze (aplikacja EA, Steam) mogą przywrócić stary plik. Najpierw zamknij grę.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Punkty umiejętności towarzyszy
+
+Currencies and materials
+= Waluty i materiały
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Ekran gry: poziom, doświadczenie i punkty umiejętności Rooka oraz punkty umiejętności towarzyszy, jeśli zapis je zawiera, waluty i materiały rzemieślnicze oraz poziom pokazywany na liście zapisów. Spakowany zapis jest otwierany, edytowany w miejscu, a jego sumy kontrolne zapisywane ponownie. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+Harding
+= Harding
+
+Level shown in the save list
+= Poziom pokazywany na liście zapisów
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash

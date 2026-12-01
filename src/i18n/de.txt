@@ -33320,3 +33320,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav bis sg08.sav aus Documents\Mount&Blade Warband Savegames\<module>. Dein Gold, Erfahrung, unverteilte Punkte, Attribute, Waffenfertigkeiten und Fertigkeiten, und dasselbe für die Helden in deiner Gruppe (Gefährten sind nach dem Native-Modul benannt). Jede Zahl wird direkt geändert. Nur Einzelspieler-Spielstände. Spiel vorher schließen.
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <Spielstand>.csav aus Documents\BioWare\Dragon Age The Veilguard\save games. Rooks Stufe, Erfahrung und Fertigkeitspunkte und die Fertigkeitspunkte der Gefährten, soweit der Spielstand sie schon enthält, die Währungen und Handwerksmaterialien, die Rook hat, und die in der Spielstandliste angezeigte Stufe (mit der Stufe ändern). Zahlen und Schalter werden direkt bearbeitet; Texte und IDs bleiben schreibgeschützt, alles andere steht im Baum. Cloud-Spielstände (EA-App, Steam) können die alte Datei zurückbringen. Spiel vorher schließen.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Fertigkeitspunkte der Gefährten
+
+Currencies and materials
+= Währungen und Materialien
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Rooks Stufe, Erfahrung und Fertigkeitspunkte und die Fertigkeitspunkte der Gefährten, soweit der Spielstand sie enthält, die Währungen und Handwerksmaterialien sowie die in der Spielstandliste angezeigte Stufe. Der gepackte Spielstand wird geöffnet, direkt bearbeitet und seine Prüfsummen neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+Harding
+= Harding
+
+Level shown in the save list
+= In der Spielstandliste angezeigte Stufe
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash

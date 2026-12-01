@@ -33371,3 +33371,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = 来自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金币、经验、未用点数、属性、武器熟练度和技能,以及队伍中英雄的同样数值(同伴按 Native 模组命名)。每个数字都原地修改。仅限单人存档。请先关闭游戏。
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games 中的 <存档>.csav。鲁克的等级、经验值和技能点，存档中已有的同伴技能点，鲁克拥有的货币和制作材料，以及存档列表中显示的等级（请与等级一起修改）。数字和开关原地编辑；文本和 ID 只读，其他内容都在“树”中。云存档（EA 应用、Steam）可能会恢复旧文件。请先关闭游戏。
+
+Bellara
+= 贝拉拉
+
+Companion skill points
+= 同伴技能点
+
+Currencies and materials
+= 货币和材料
+
+Davrin
+= 达夫林
+
+Emmrich
+= 埃默里克
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= 游戏界面：鲁克的等级、经验值和技能点，存档中有的同伴技能点，货币和制作材料，以及存档列表中显示的等级。打包的存档会被打开、原地编辑并重写校验和。已在公开存档上检查，尚未在游戏中试过
+
+Harding
+= 哈丁
+
+Level shown in the save list
+= 存档列表中显示的等级
+
+Lucanis
+= 卢卡尼斯
+
+Neve
+= 涅芙
+
+Rook
+= 鲁克
+
+Taash
+= 塔什

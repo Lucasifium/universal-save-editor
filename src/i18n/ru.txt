@@ -33321,3 +33321,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav — sg08.sav из Documents\Mount&Blade Warband Savegames\<module>. Ваше золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки, и то же для героев в отряде (спутники названы по модулю Native). Каждое число меняется на месте. Только одиночные сохранения. Сначала закройте игру.
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <сохранение>.csav из Documents\BioWare\Dragon Age The Veilguard\save games. Уровень, опыт и очки навыков Рука и очки навыков спутников, если они уже есть в сохранении, валюты и материалы для крафта Рука, а также уровень в списке сохранений (меняйте его вместе с уровнем). Числа и переключатели меняются на месте; текст и идентификаторы только для чтения, всё остальное — в Дереве. Облачные сохранения (приложение EA, Steam) могут вернуть старый файл. Сначала закройте игру.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Очки навыков спутников
+
+Currencies and materials
+= Валюты и материалы
+
+Davrin
+= Даврин
+
+Emmrich
+= Эммрих
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Harding
+= Хардинг
+
+Level shown in the save list
+= Уровень в списке сохранений
+
+Lucanis
+= Луканис
+
+Neve
+= Нив
+
+Rook
+= Рук
+
+Taash
+= Тааш

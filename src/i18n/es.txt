@@ -33313,3 +33313,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = sg00.sav a sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Tu oro, experiencia, puntos sin gastar, atributos, competencia con armas y habilidades, y lo mismo para los héroes de tu grupo (los compañeros llevan los nombres del módulo Native). Cada número se cambia en su sitio. Solo partidas de un jugador. Cierra el juego antes.
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <partida>.csav de Documents\BioWare\Dragon Age The Veilguard\save games. El nivel, la experiencia y los puntos de habilidad de Rook y los puntos de habilidad de los compañeros cuando la partida ya los guarda, las monedas y materiales de fabricación que tiene Rook, y el nivel que se muestra en la lista de partidas (cámbialo junto con el nivel). Los números y los interruptores se editan en su sitio; el texto y los ids son de solo lectura, y todo lo demás está en el Árbol. Las partidas en la nube (app de EA, Steam) pueden recuperar el archivo antiguo. Cierra el juego antes.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Puntos de habilidad de los compañeros
+
+Currencies and materials
+= Monedas y materiales
+
+Davrin
+= Davrin
+
+Emmrich
+= Emmrich
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el nivel, la experiencia y los puntos de habilidad de Rook y los de los compañeros cuando la partida los guarda, las monedas y materiales de fabricación, y el nivel que se muestra en la lista de partidas. La partida empaquetada se abre, se edita en su sitio y se reescriben sus sumas de comprobación. Probado con partidas públicas, aún no en el juego
+
+Harding
+= Harding
+
+Level shown in the save list
+= Nivel mostrado en la lista de partidas
+
+Lucanis
+= Lucanis
+
+Neve
+= Neve
+
+Rook
+= Rook
+
+Taash
+= Taash

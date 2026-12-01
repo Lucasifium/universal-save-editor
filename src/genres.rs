@@ -123,6 +123,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("DOOM Eternal", "shooter"),
     ("Door Kickers", "strategy"),
     ("Dragon Age: Origins (and Awakening)", "rpg"),
+    ("Dragon Age: The Veilguard", "rpg"),
     ("Dragon Ball Xenoverse", "rpg"),
     ("Dragon Quest Builders 2", "survival"),
     ("Dragon Quest XI S: Echoes of an Elusive Age", "rpg"),

@@ -175,6 +175,7 @@ pub mod msgpack;
 pub mod ninesols;
 pub mod mhw;
 pub mod sdtd;
+pub mod veilguard;
 pub mod tunic;
 pub mod xenonauts;
 pub mod warband;
@@ -411,6 +412,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mhw::looks(d) {
         if let Ok(t) = mhw::parse(d) {
+            return Some(t);
+        }
+    }
+    if veilguard::looks(d) {
+        if let Ok(t) = veilguard::parse(d) {
             return Some(t);
         }
     }

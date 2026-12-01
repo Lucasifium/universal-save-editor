@@ -33398,3 +33398,42 @@ Game screen: gold, experience, unspent points, attributes, weapon proficiencies 
 
 sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
 = Documents\Mount&Blade Warband Savegames\<module> の sg00.sav〜sg08.sav。ゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキル、そしてパーティー内の英雄の同じ値(仲間の名前は Native モジュールのもの)。すべての数値はその場で変更されます。シングルプレイのセーブのみ。先にゲームを閉じてください。
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games の <セーブ>.csav。ルークのレベル、経験値、スキルポイント、セーブに既にある仲間のスキルポイント、ルークが持つ通貨とクラフト素材、セーブ一覧に表示されるレベル（レベルと一緒に変更してください）。数値とスイッチはその場で編集され、テキストと ID は読み取り専用で、それ以外はツリーにあります。クラウドセーブ（EA アプリ、Steam）が古いファイルを戻すことがあります。先にゲームを終了してください。
+
+Bellara
+= Bellara
+
+Companion skill points
+= 仲間のスキルポイント
+
+Currencies and materials
+= 通貨と素材
+
+Davrin
+= ダヴリン
+
+Emmrich
+= エムリック
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。公開セーブで確認済み、ゲーム内では未確認
+
+Harding
+= ハーディング
+
+Level shown in the save list
+= セーブ一覧に表示されるレベル
+
+Lucanis
+= ルカニス
+
+Neve
+= ネーヴ
+
+Rook
+= ルーク
+
+Taash
+= ターシュ

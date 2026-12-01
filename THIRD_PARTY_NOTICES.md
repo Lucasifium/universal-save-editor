@@ -10649,6 +10649,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [MHWISaveEditor (Monster Hunter: World Iceborne slot layout: hunter, pouch and box offsets, as facts only)](https://github.com/EnderHDMC/MHWISaveEditor) | EnderHDMC | no licence (facts only) |
 | [xed (Xenonauts soldier record: the order of the six stats after the flag name)](https://github.com/pkunk/xed) | Alex B (pkunk) | MIT; layout facts used, code written fresh |
 | [warbend (Mount & Blade: Warband save record layout, from the M&B modding wiki's Savegame page)](https://github.com/int19h/warbend) | Pavel Minaev | MIT; record list ported to Rust |
+| [bw_save_game (Dragon Age: The Veilguard .csav layout: header, compressed parts, checksum seed and value types; its test saves used for checks only, not included)](https://github.com/timniederhausen/bw_save_game) | Tim Niederhausen | GPL-3.0 (layout facts, code written fresh) |
 
 ## Metal Gear Solid V save variable names
 
