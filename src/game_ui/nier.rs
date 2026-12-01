@@ -3,7 +3,7 @@
 
 use crate::i18n::{tr, trf};
 use super::screens2::value_rows;
-use super::{fact, fmt_num, hero, panel, tabs, GameCtx};
+use super::{fact, fmt_num, hero, panel, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{Color32, Ui};
 use serde_json::Value;

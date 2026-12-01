@@ -159,7 +159,6 @@ fn open_doc(d: &[u8]) -> Option<(Doc<'_>, usize)> {
 #[derive(Clone, Debug)]
 struct Item {
     guid: [u8; 16],
-    path: String,
     depth: usize,
     amount: Amount,
 }
@@ -167,7 +166,7 @@ struct Item {
 #[derive(Clone, Copy, Debug)]
 enum Amount {
     /// Zero Dawn: an f32 at this offset.
-    Float(usize, f32),
+    Float(usize),
     /// Forbidden West: a var-int.
     Int(Int),
 }
@@ -213,8 +212,8 @@ impl Walker<'_, '_> {
         for (ty, name) in members {
             self.value(r, ty, name)?;
         }
-        if let (Some((guid, path)), Some(amount)) = (self.resource.take(), self.amount.take()) {
-            self.out.items.push(Item { guid, path, depth: self.depth, amount });
+        if let (Some((guid, _)), Some(amount)) = (self.resource.take(), self.amount.take()) {
+            self.out.items.push(Item { guid, depth: self.depth, amount });
         }
         (self.resource, self.amount) = saved;
         self.depth -= 1;
@@ -271,9 +270,9 @@ impl Walker<'_, '_> {
             }
             "float" => {
                 let at = r.p;
-                let v = f32::from_le_bytes(r.bytes(4)?.try_into().ok()?);
+                r.bytes(4)?;
                 if name == "Amount" {
-                    self.amount = Some(Amount::Float(at, v));
+                    self.amount = Some(Amount::Float(at));
                 }
             }
             "uint64" | "int64" | "double" => {
@@ -460,7 +459,7 @@ impl Backend for B {
         // Bytes added by edits whose var-int grows (the data block shifts after them).
         let mut grown: i64 = 0;
         let mut amount = |p: &mut Patches, a: Amount, n: i64| match a {
-            Amount::Float(at, _) => p.add(at, at + 4, (n as f32).to_le_bytes().to_vec()),
+            Amount::Float(at) => p.add(at, at + 4, (n as f32).to_le_bytes().to_vec()),
             Amount::Int(i) => {
                 let bytes = if n <= cap(i) { put(i, n as i32) } else { enc(n as i32) };
                 grown += bytes.len() as i64 - i.width as i64;
@@ -516,7 +515,7 @@ impl Backend for B {
 
 fn amount_value(d: &[u8], a: Amount) -> i64 {
     match a {
-        Amount::Float(at, _) => f32::from_le_bytes(d[at..at + 4].try_into().unwrap()).round() as i64,
+        Amount::Float(at) => f32::from_le_bytes(d[at..at + 4].try_into().unwrap()).round() as i64,
         Amount::Int(i) => i.value as i64,
     }
 }

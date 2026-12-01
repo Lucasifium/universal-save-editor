@@ -1,6 +1,6 @@
 //! Screens for games whose saves are plain Unreal, JSON or XML trees (see `specs.rs` for the shape).
 
-use super::{List, Max, Section, Shape, Spec, Table};
+use super::{List, Section, Shape, Spec, Table};
 
 // ------------------------------------------------------------------ Darksiders Genesis
 

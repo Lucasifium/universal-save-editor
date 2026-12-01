@@ -152,7 +152,8 @@ fn i16_at(d: &[u8], at: usize) -> Option<i16> {
 }
 
 fn text(d: &[u8], at: usize, len: usize) -> String {
-    d.get(at..at + len).unwrap_or_default().iter().take_while(|&&c| c != 0).map(|&c| super::bethesda_cp1252(c)).collect()
+    let raw = d.get(at..at + len).unwrap_or_default();
+    super::bethesda_legacy_text(&raw[..raw.iter().position(|&c| c == 0).unwrap_or(raw.len())])
 }
 
 /// 1 for Fallout, 2 for Fallout 2.

@@ -113,7 +113,7 @@ fn version(d: &[u8]) -> Option<u32> {
 
 /// The size-prefix scheme of OpenTTD: one to five bytes, the top bits of the first say how many.
 fn gamma(d: &[u8], i: &mut usize) -> Option<u32> {
-    let mut next = |i: &mut usize| -> Option<u32> {
+    let next = |i: &mut usize| -> Option<u32> {
         let b = *d.get(*i)?;
         *i += 1;
         Some(u32::from(b))

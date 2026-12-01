@@ -324,7 +324,7 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
     let mut out = Vec::new();
     if needle.is_empty() {
         let pinned: Vec<usize> = pinned.iter().copied().filter(|&i| i < model.rows.len() && (advanced || model.rows[i].editable)).collect();
-        let mut group = |g: Group, rows: Vec<usize>, out: &mut Vec<Disp>| {
+        let group = |g: Group, rows: Vec<usize>, out: &mut Vec<Disp>| {
             if !rows.is_empty() {
                 out.push(Disp::Group(g, rows.len()));
                 if !collapsed.contains(&g.id()) {
@@ -578,7 +578,7 @@ fn pin_button(ui: &mut Ui, pinned: bool, row_hovered: bool) -> egui::Response {
     }
     let c = rect.center();
     let head = c + egui::vec2(0.0, -3.0);
-    let stroke = egui::Stroke::new(1.5, color);
+    let stroke = egui::Stroke::new(1.5_f32, color);
     ui.painter().line_segment([head + egui::vec2(0.0, 4.0), c + egui::vec2(0.0, 8.0)], stroke);
     if pinned {
         ui.painter().circle_filled(head, 4.5, color);
