@@ -33389,3 +33389,28 @@ Remaining days
 
 Spirit Shadow
 = Тень духа
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <герой>_Data_Player.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Уровень, прогресс уровня, заработанные и потраченные очки характеристик, а также золото и Угли ночи при себе. Характеристики, которая всё ещё равна 0, нет в сохранении, и здесь её не поднять. Свободные очки — это заработанные минус потраченные. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak (она пишет новый Saving.sav). Очки навыков находятся в файле _Data_PlayerLocal.sav героя. Сначала закройте игру.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <герой>_Data_PlayerLocal.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Ещё не потраченные очки навыков; очки, вложенные в каждое мастерство и навык, находятся в Дереве. Вида очков, которых у героя нет совсем, нет в сохранении, и здесь его не поднять. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak. Уровень и характеристики находятся в файле _Data_Player.sav героя. Сначала закройте игру.
+
+Active skill points
+= Очки активных навыков
+
+Attribute points earned
+= Заработанные очки характеристик
+
+Attribute points spent
+= Потраченные очки характеристик
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Экраны игры: уровень, прогресс уровня, очки характеристик, золото и Угли ночи при себе (_Data_Player.sav) и очки навыков к распределению (_Data_PlayerLocal.sav). Сохранения раннего доступа; после сохранения удалите Saving.sav. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Level progress
+= Прогресс уровня
+
+Points to spend
+= Очки к распределению

@@ -33439,3 +33439,28 @@ Remaining days
 
 Spirit Shadow
 = 灵影
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames 中的 <英雄>_Data_Player.sav（抢先体验版存档；之后的游戏更新可能会改变其结构）。等级、等级进度、获得和已花费的属性点，以及携带的金币和夜之余烬。仍为 0 的属性不在存档中，无法在这里提高。未花费的点数等于获得的点数减去已花费的点数。保存后请删除同一文件夹中的 Saving.sav，否则游戏可能会改为加载其 .bak 副本（游戏会写入新的 Saving.sav）。技能点在英雄的 _Data_PlayerLocal.sav 中。请先关闭游戏。
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames 中的 <英雄>_Data_PlayerLocal.sav（抢先体验版存档；之后的游戏更新可能会改变其结构）。尚未花费的技能点；投入每个专精和技能的点数在“树”中。英雄一个都没有的点数类型不在存档中，无法在这里提高。保存后请删除同一文件夹中的 Saving.sav，否则游戏可能会改为加载其 .bak 副本。等级和属性在英雄的 _Data_Player.sav 中。请先关闭游戏。
+
+Active skill points
+= 主动技能点
+
+Attribute points earned
+= 获得的属性点
+
+Attribute points spent
+= 已花费的属性点
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= 游戏界面：等级、等级进度、属性点、携带的金币和夜之余烬（_Data_Player.sav），以及可花费的技能点（_Data_PlayerLocal.sav）。抢先体验版存档；保存后请删除 Saving.sav。已在公开存档上检查，尚未在游戏中试过
+
+Level progress
+= 等级进度
+
+Points to spend
+= 可花费的点数

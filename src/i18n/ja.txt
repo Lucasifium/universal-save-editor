@@ -33466,3 +33466,28 @@ Remaining days
 
 Spirit Shadow
 = スピリットシャドウ
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames の <ヒーロー>_Data_Player.sav（早期アクセスのセーブ。今後のゲーム更新で構造が変わる可能性があります）。レベル、レベルの進行度、獲得した属性ポイントと使用した属性ポイント、所持しているゴールドと夜の残り火。まだ 0 の属性はセーブになく、ここでは上げられません。未使用ポイントは獲得ポイントから使用ポイントを引いた数です。保存後、同じフォルダーの Saving.sav を削除してください。そうしないとゲームが代わりに .bak コピーを読み込むことがあります（ゲームは新しい Saving.sav を書きます）。スキルポイントはヒーローの _Data_PlayerLocal.sav にあります。先にゲームを終了してください。
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames の <ヒーロー>_Data_PlayerLocal.sav（早期アクセスのセーブ。今後のゲーム更新で構造が変わる可能性があります）。まだ使っていないスキルポイント。各マスタリーとスキルに振ったポイントはツリーにあります。ヒーローが 1 つも持っていない種類のポイントはセーブになく、ここでは上げられません。保存後、同じフォルダーの Saving.sav を削除してください。そうしないとゲームが代わりに .bak コピーを読み込むことがあります。レベルと属性はヒーローの _Data_Player.sav にあります。先にゲームを終了してください。
+
+Active skill points
+= アクティブスキルポイント
+
+Attribute points earned
+= 獲得した属性ポイント
+
+Attribute points spent
+= 使用した属性ポイント
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= ゲーム画面: レベル、レベルの進行度、属性ポイント、所持しているゴールドと夜の残り火（_Data_Player.sav）、使えるスキルポイント（_Data_PlayerLocal.sav）。早期アクセスのセーブです。保存後に Saving.sav を削除してください。公開セーブで確認済み、ゲーム内では未確認
+
+Level progress
+= レベルの進行度
+
+Points to spend
+= 使えるポイント

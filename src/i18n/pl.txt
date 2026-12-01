@@ -33389,3 +33389,28 @@ Remaining days
 
 Spirit Shadow
 = Duchowy Cień
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <bohater>_Data_Player.sav z %LOCALAPPDATA%\TQ2\Saved\SaveGames (zapisy z wczesnego dostępu; późniejsza aktualizacja gry może zmienić ich układ). Poziom, postęp poziomu, zdobyte i wydane punkty atrybutów oraz noszone złoto i Żar Nocy. Atrybutu, który wciąż ma 0, nie ma w zapisie i nie można go tu podnieść. Niewydane punkty to zdobyte minus wydane. Po zapisaniu usuń Saving.sav z tego samego folderu, inaczej gra może wczytać zamiast tego swoją kopię .bak (zapisuje nowy Saving.sav). Punkty umiejętności są w pliku _Data_PlayerLocal.sav bohatera. Najpierw zamknij grę.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <bohater>_Data_PlayerLocal.sav z %LOCALAPPDATA%\TQ2\Saved\SaveGames (zapisy z wczesnego dostępu; późniejsza aktualizacja gry może zmienić ich układ). Punkty umiejętności do wydania; punkty włożone w każdą biegłość i umiejętność są w Drzewie. Rodzaju punktów, których bohater nie ma wcale, nie ma w zapisie i nie można go tu podnieść. Po zapisaniu usuń Saving.sav z tego samego folderu, inaczej gra może wczytać zamiast tego swoją kopię .bak. Poziom i atrybuty są w pliku _Data_Player.sav bohatera. Najpierw zamknij grę.
+
+Active skill points
+= Punkty umiejętności aktywnych
+
+Attribute points earned
+= Zdobyte punkty atrybutów
+
+Attribute points spent
+= Wydane punkty atrybutów
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Ekrany gry: poziom, postęp poziomu, punkty atrybutów oraz noszone złoto i Żar Nocy (_Data_Player.sav) i punkty umiejętności do wydania (_Data_PlayerLocal.sav). Zapisy z wczesnego dostępu; po zapisaniu usuń Saving.sav. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+Level progress
+= Postęp poziomu
+
+Points to spend
+= Punkty do wydania

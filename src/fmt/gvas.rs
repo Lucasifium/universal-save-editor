@@ -514,6 +514,21 @@ impl P<'_> {
             return r;
         }
         let end = self.pos + size;
+        if st == "GrimItemInstanceHandle" {
+            // Titan Quest II: the item's package and asset paths, then the instance data
+            // (kept as it is). The asset's last part names the item.
+            let package = self.fstring()?;
+            let asset = self.fstring()?;
+            if self.pos > end || !package.starts_with('/') {
+                return Err("not an item handle".into());
+            }
+            self.pos = end;
+            let item = asset.rsplit(['.', '/']).next().unwrap_or(&asset).to_string();
+            let mut m = Map::new();
+            m.insert("Item".into(), Value::String(item));
+            m.insert("Asset".into(), Value::String(asset));
+            return Ok(Value::Object(m));
+        }
         self.props(ptr, sizes, Some(end)).map(Value::Object)
     }
     fn array(&mut self, inner: &str, end: usize, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
@@ -537,6 +552,36 @@ impl P<'_> {
                 let mut chain = sizes.to_vec();
                 chain.push(size_off);
                 let each = if n > 0 { total / n } else { 0 };
+                if st == "SaveGameData" {
+                    // Titan Quest II: each element is a named block (name, class, byte size, one
+                    // flag byte, then a property list). The name becomes the element's `key`.
+                    for i in 0..n {
+                        let name = self.fstring()?;
+                        let class = self.fstring()?;
+                        let block_off = self.pos;
+                        let size = usize::try_from(self.i32()?).map_err(|_| "bad block size")?;
+                        let start = self.pos;
+                        let block_end = start.checked_add(size).filter(|&e| e <= end).ok_or("block runs past its array")?;
+                        // Later versions put a flag byte before the properties.
+                        let name_len = self.d.get(start..start + 4).map_or(0, |b| i32::from_le_bytes([b[0], b[1], b[2], b[3]]));
+                        let plain = (2..=256).contains(&name_len) && self.d.get(start + 3 + name_len as usize) == Some(&0);
+                        if !plain {
+                            self.u8()?;
+                        }
+                        let mut inner = chain.clone();
+                        inner.push(block_off);
+                        let mut m = Map::new();
+                        m.insert("key".into(), Value::String(name));
+                        m.insert("class".into(), Value::String(class));
+                        m.extend(self.props(&item(i), &inner, Some(block_end))?);
+                        if self.pos > block_end {
+                            return Err("block overran its size".into());
+                        }
+                        self.pos = block_end;
+                        out.push(Value::Object(m));
+                    }
+                    return Ok(Value::Array(out));
+                }
                 for i in 0..n {
                     // Elements of a property-list struct differ in size; each ends at its own "None".
                     let raw = st == "Guid" || NATIVE.iter().any(|(name, _, _)| *name == st);

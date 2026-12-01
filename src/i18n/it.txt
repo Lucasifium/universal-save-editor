@@ -33389,3 +33389,28 @@ Remaining days
 
 Spirit Shadow
 = Ombra Spirituale
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <eroe>_Data_Player.sav da %LOCALAPPDATA%\TQ2\Saved\SaveGames (salvataggi dell'Accesso anticipato; un aggiornamento successivo del gioco può cambiarne la struttura). Livello, progresso del livello, i punti attributo guadagnati e spesi, e l'oro e le Braci della Notte portati. Un attributo ancora a 0 non è nel salvataggio e non si può aumentare qui. I punti non spesi sono quelli guadagnati meno quelli spesi. Dopo il salvataggio elimina Saving.sav nella stessa cartella, altrimenti il gioco potrebbe caricare la sua copia .bak (scrive un nuovo Saving.sav). I punti abilità sono nel _Data_PlayerLocal.sav dell'eroe. Chiudi prima il gioco.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <eroe>_Data_PlayerLocal.sav da %LOCALAPPDATA%\TQ2\Saved\SaveGames (salvataggi dell'Accesso anticipato; un aggiornamento successivo del gioco può cambiarne la struttura). I punti abilità ancora da spendere; i punti messi in ogni maestria e abilità sono nell'Albero. Un tipo di punto di cui l'eroe non ne ha nessuno non è nel salvataggio e non si può aumentare qui. Dopo il salvataggio elimina Saving.sav nella stessa cartella, altrimenti il gioco potrebbe caricare la sua copia .bak. Livello e attributi sono nel _Data_Player.sav dell'eroe. Chiudi prima il gioco.
+
+Active skill points
+= Punti abilità attiva
+
+Attribute points earned
+= Punti attributo guadagnati
+
+Attribute points spent
+= Punti attributo spesi
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Schermate del gioco: livello, progresso del livello, punti attributo e l'oro e le Braci della Notte portati (_Data_Player.sav), e i punti abilità da spendere (_Data_PlayerLocal.sav). Salvataggi dell'Accesso anticipato; elimina Saving.sav dopo il salvataggio. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Level progress
+= Progresso del livello
+
+Points to spend
+= Punti da spendere

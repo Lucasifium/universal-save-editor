@@ -468,6 +468,8 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Timberborn", "simulation"),
     ("Tiny Tina's Wonderlands", "shooter"),
     ("Titan Quest Anniversary Edition", "rpg"),
+    ("Titan Quest II", "rpg"),
+    ("Titan Quest II (skills)", "rpg"),
     ("Tokyo Xtreme Racer (2025)", "simulation"),
     ("Tooth and Tail", "strategy"),
     ("Torchlight II", "rpg"),

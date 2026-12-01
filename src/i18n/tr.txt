@@ -33389,3 +33389,28 @@ Remaining days
 
 Spirit Shadow
 = Ruh Gölgesi
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_Player.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Seviye, seviye ilerlemesi, kazanılan ve harcanan nitelik puanları ile taşınan altın ve Gecenin Közleri. Hâlâ 0 olan bir nitelik kayıtta yoktur ve burada yükseltilemez. Harcanmamış puanlar, kazanılanlardan harcananlar çıkarılarak bulunur. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir (yeni bir Saving.sav yazar). Yetenek puanları kahramanın _Data_PlayerLocal.sav dosyasındadır. Önce oyunu kapatın.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames içindeki <kahraman>_Data_PlayerLocal.sav (Erken Erişim kayıtları; sonraki bir oyun güncellemesi düzeni değiştirebilir). Henüz harcanmamış yetenek puanları; her ustalığa ve yeteneğe verilen puanlar Ağaç'tadır. Kahramanın hiç sahip olmadığı bir puan türü kayıtta yoktur ve burada yükseltilemez. Kaydettikten sonra aynı klasördeki Saving.sav dosyasını silin, yoksa oyun onun yerine .bak kopyasını yükleyebilir. Seviye ve nitelikler kahramanın _Data_Player.sav dosyasındadır. Önce oyunu kapatın.
+
+Active skill points
+= Aktif yetenek puanları
+
+Attribute points earned
+= Kazanılan nitelik puanları
+
+Attribute points spent
+= Harcanan nitelik puanları
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Oyun ekranları: seviye, seviye ilerlemesi, nitelik puanları ile taşınan altın ve Gecenin Közleri (_Data_Player.sav) ve harcanacak yetenek puanları (_Data_PlayerLocal.sav). Erken Erişim kayıtları; kaydettikten sonra Saving.sav dosyasını silin. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+Level progress
+= Seviye ilerlemesi
+
+Points to spend
+= Harcanacak puanlar

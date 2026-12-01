@@ -33388,3 +33388,28 @@ Remaining days
 
 Spirit Shadow
 = Geisterschatten
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <Held>_Data_Player.sav aus %LOCALAPPDATA%\TQ2\Saved\SaveGames (Early-Access-Spielstände; ein späteres Spielupdate kann den Aufbau ändern). Stufe, Stufenfortschritt, die verdienten und ausgegebenen Attributpunkte sowie das mitgeführte Gold und die Glut der Nacht. Ein Attribut, das noch auf 0 steht, ist nicht im Spielstand und kann hier nicht erhöht werden. Freie Punkte sind die verdienten minus die ausgegebenen. Nach dem Speichern Saving.sav im selben Ordner löschen, sonst lädt das Spiel womöglich stattdessen seine .bak-Kopie (es schreibt eine neue Saving.sav). Fertigkeitspunkte stehen in der _Data_PlayerLocal.sav des Helden. Spiel vorher schließen.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <Held>_Data_PlayerLocal.sav aus %LOCALAPPDATA%\TQ2\Saved\SaveGames (Early-Access-Spielstände; ein späteres Spielupdate kann den Aufbau ändern). Die noch zu verteilenden Fertigkeitspunkte; die in jede Meisterschaft und Fertigkeit gesteckten Punkte stehen im Baum. Eine Punkteart, von der der Held keine hat, ist nicht im Spielstand und kann hier nicht erhöht werden. Nach dem Speichern Saving.sav im selben Ordner löschen, sonst lädt das Spiel womöglich stattdessen seine .bak-Kopie. Stufe und Attribute stehen in der _Data_Player.sav des Helden. Spiel vorher schließen.
+
+Active skill points
+= Aktive Fertigkeitspunkte
+
+Attribute points earned
+= Verdiente Attributpunkte
+
+Attribute points spent
+= Ausgegebene Attributpunkte
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Spielbildschirme: Stufe, Stufenfortschritt, Attributpunkte sowie das mitgeführte Gold und die Glut der Nacht (_Data_Player.sav) und die zu verteilenden Fertigkeitspunkte (_Data_PlayerLocal.sav). Early-Access-Spielstände; nach dem Speichern Saving.sav löschen. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+Level progress
+= Stufenfortschritt
+
+Points to spend
+= Zu verteilende Punkte

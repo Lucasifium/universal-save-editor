@@ -10653,6 +10653,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [Elden-Ring-Nightreign-Save-Editor (NR0000.sl2 slot key, checksum and the offsets of the name, Murks, Sigs and inventory)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari (Copyright (c) 2024 Ahmed) | MIT |
 | [phantom-blade-zero-save-format (PBZSaveGame.sav layout: slot directory, AES-GCM key tables and slot codecs)](https://github.com/fancydirty/phantom-blade-zero-save-format) | Phantom Blade Zero Saves Contributors | MIT |
 | [Phantom-Blade-0-SaveToolkit (PBZSaveGame.sav slot sealing, as facts to check the layout)](https://github.com/Dxian998/Phantom-Blade-0-SaveToolkit) | Dxian998 | Unlicense |
+| [titanquest2-editor (Titan Quest II GrimSaveGameData block layout and property names)](https://github.com/huy4vn/titanquest2-editor) | huy4vn | MIT |
 
 ## Metal Gear Solid V save variable names
 
