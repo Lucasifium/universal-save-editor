@@ -4071,6 +4071,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
             }
         }
     }
+    // Hyperdimension Neptunia Re;Birth1: dataNNNN.savslot beside dataNNNN.sav holds the MD5.
+    out.extend(fmt::neptunia::companions(path, bytes));
     // Neverwinter Nights: player.bic beside a module save holds the same player.
     out.extend(fmt::nwn::companions(path, bytes));
     // LEGO Star Wars (2005): CODE.BIN beside LSW.BIN holds the stud count.

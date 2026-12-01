@@ -33385,3 +33385,13 @@ SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, curr
 
 Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
 = Oyun ekranı: her karakterin seviyesi, deneyimi, mevcut HP ve SP'si, sekiz değeri ve manası. Kaydın kendi sıkıştırması açılır ve yeniden sıkıştırılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Önce oyunu kapatın. Kaydın yanındaki .savslot dosyasındaki MD5 sizin için yeniden yazılır.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Oyun ekranı: krediler ile her grup üyesinin seviyesi, deneyimi, HP ve SP'si. Kaydın yanındaki .savslot içindeki MD5 güncel tutulur. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= Documents\Neptunia ReBirth1 içindeki dataNNNN.sav ve yanındaki dataNNNN.savslot. Krediler ile her grup üyesinin seviyesi, deneyimi, HP ve SP'si. .savslot dosyasındaki MD5 sizin için yeniden yazılır. Önce oyunu kapatın.

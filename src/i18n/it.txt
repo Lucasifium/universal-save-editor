@@ -33385,3 +33385,13 @@ SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, curr
 
 Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
 = Schermata del gioco: livello, esperienza, PV e PM attuali, le otto statistiche e il mana di ogni personaggio. La compressione propria del salvataggio viene decompressa e ricompressa. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Chiudere prima il gioco. L'MD5 nel file .savslot accanto al salvataggio viene riscritto per te.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Schermata del gioco: i crediti e livello, esperienza, PV e PM di ogni membro del gruppo. L'MD5 nel .savslot accanto al salvataggio resta allineato. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= dataNNNN.sav in Documents\Neptunia ReBirth1, con il dataNNNN.savslot accanto. I crediti e livello, esperienza, PV e PM di ogni membro del gruppo. L'MD5 nel file .savslot viene riscritto per te. Chiudere prima il gioco.

@@ -228,7 +228,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (19)</summary>
+<summary><strong>H</strong> (20)</summary>
 
 | Game | Screen |
 |---|---|
@@ -251,6 +251,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | House Flipper | *Flipper*: money (both copies the game keeps are written together), unused perk points of each skill and the statistics, from `PlayerProgress.dat` (plain JSON; checked on a public save, not yet tried in the game) |
 | Hunting Simulator 2 | Credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game |
 | Hyper Light Drifter | Opens as JSON from `HyperLight_RecordOfTheDrifter_N.sav` (the hex header and base64 wrapper are removed and put back; every value by name; checked on a public save, not yet tried in the game) |
+| Hyperdimension Neptunia Re;Birth1 | *Party*: credits, and each party member's level, experience, HP and SP. The MD5 in the `.savslot` beside the save is written again (checked on public saves, not yet tried in the game) |
 
 </details>
 

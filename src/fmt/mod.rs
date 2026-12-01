@@ -301,6 +301,7 @@ pub mod gust;
 pub mod ryza;
 pub mod disgaea;
 pub mod xenoverse2;
+pub mod neptunia;
 pub mod wo4;
 pub mod sw4ii;
 pub mod aot;
@@ -966,6 +967,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if disgaea::looks(d) {
         if let Ok(t) = disgaea::parse(d) {
+            return Some(t);
+        }
+    }
+    if neptunia::looks(d) {
+        if let Ok(t) = neptunia::parse(d) {
             return Some(t);
         }
     }

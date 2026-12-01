@@ -33436,3 +33436,13 @@ SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, curr
 
 Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：每個角色的等級、經驗、目前 HP 和 SP、八項能力值以及魔那。存檔自帶的壓縮會被解開並重新壓縮。已在公開存檔上檢查，尚未在遊戲中測試
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= 請先關閉遊戲。存檔旁 .savslot 檔案中的 MD5 會自動重新寫入。
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= 遊戲畫面：點數（credits）以及每位隊員的等級、經驗、HP 和 SP。存檔旁 .savslot 中的 MD5 會同步更新。已在公開存檔上檢查，尚未在遊戲中測試
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= 位於 Documents\Neptunia ReBirth1 的 dataNNNN.sav 及其旁邊的 dataNNNN.savslot。點數（credits）以及每位隊員的等級、經驗、HP 和 SP。.savslot 檔案中的 MD5 會自動重新寫入。請先關閉遊戲。

@@ -219,6 +219,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Hotline Miami", "action"),
     ("House Flipper", "simulation"),
     ("Hyper Light Drifter", "action"),
+    ("Hyperdimension Neptunia Re;Birth1", "rpg"),
     ("ICARUS", "survival"),
     ("ICARUS (account)", "survival"),
     ("Icewind Dale: Enhanced Edition", "rpg"),
