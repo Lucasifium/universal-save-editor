@@ -122,7 +122,7 @@ fn ffx_sum(d: &[u8]) -> u16 {
 }
 
 pub fn looks_ffx(d: &[u8]) -> bool {
-    d.len() == ffx::LEN && {
+    (ffx::CRC_AT + 4..=ffx::LEN).contains(&d.len()) && {
         let s = u16::from_le_bytes([d[ffx::CRC_AT], d[ffx::CRC_AT + 1]]);
         s == ffx_sum(d) && d[0x1A..0x1C] == s.to_le_bytes()
     }
@@ -235,5 +235,23 @@ mod tests {
         assert!(looks(&out), "the checksum was updated");
         assert_eq!(i32::from_le_bytes(out[0x14..0x18].try_into().unwrap()), 250000);
         assert_eq!(i32::from_le_bytes(out[GIL..GIL + 4].try_into().unwrap()), 250000);
+    }
+
+    #[test]
+    fn ps2_memory_card_file_is_shorter_but_reads() {
+        // A PS2 memory card keeps the file without the PC version's padding (0x64F8 bytes).
+        let mut d = vec![0u8; ffx::CRC_AT + 4];
+        d[ffx::GIL..ffx::GIL + 4].copy_from_slice(&1234i32.to_le_bytes());
+        fix_ffx(&mut d);
+        assert!(looks_ffx(&d));
+        let mut doc = parse_ffx(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Party/Gil").unwrap(), 1234);
+        doc.set("/Party/Gil", serde_json::Value::from(99)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks_ffx(&out));
+        assert_eq!(out.len(), d.len());
+        d[ffx::GIL] ^= 1;
+        assert!(!looks_ffx(&d), "a changed byte breaks the check");
     }
 }
