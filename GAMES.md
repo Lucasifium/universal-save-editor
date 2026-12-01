@@ -239,7 +239,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Hades, Hades II | Main currencies; runs, play time and last death; all resources by kind (currencies, plants, ores, fish, reagents) |
+| Hades, Hades II | Main currencies; Hades II Arcana ranks, keepsakes and vows; runs, play time and last death; all resources by kind; God Mode and Grasp limit; Hades relationships and fish. Arcana ranks are held to the game's own rank III limit, and other Hades II values the game checks stop at its limits. Only what the save already holds is listed. Not yet tried in the game |
 | Half-Life / Opposing Force / Blue Shift | *Save*: difficulty (Easy, Medium, Hard); *Player*: health, armour and flashlight; spare ammo by type; each carried weapon's magazine, with the weapon in hand marked. Read from the current map's state and changed in place |
 | Half-Life 2 / Episode One / Episode Two | *Player*: health, armour and suit power; spare ammo by type (pulse rounds, SMG grenades, energy balls and the rest); each carried weapon's two magazines, with the weapon in hand marked. Changed in place |
 | Half-Life: Alyx | *Player*: health and resin (a **Max crafting materials** button fills resin to 999, an estimate); pistol, shotgun and rapidfire ammo in the backpack; the weapons Alyx has. Changed in place |
@@ -619,7 +619,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Valheim (characters, profile versions 33 to 37) | Health, stamina, skills, item stacks (gold is Coins), quality and durability; the SHA-512 is written again. A **Max crafting materials** button fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone. Newer characters open read-only. Not yet tried in the game |
+| Valheim (characters, profile versions 33 to 47, current game builds included) | Health, stamina, skills, item stacks (gold is Coins), quality and durability; the SHA-512 is written again. A **Max crafting materials** button fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone. A character whose layout isn't recognised opens read-only. Items saved by current builds are named from the game's item list. Not yet tried in the game |
 | Vampire Survivors | Coins, power-up ranks and what's unlocked; the checksum is worked out again on save. Not yet tried in the game |
 | Vampire: The Masquerade - Bloodlines | *Kindred*: money, experience to spend, humanity, and every attribute, ability and discipline, from `Vampire-NNN.sav` (base and current copies written together; the save's map file is packed again; checked on 35 public saves, not yet tried in the game) |
 | Vikings: Wolves of Midgard | *Clan*: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs, from the plain JSON `game_….sav` (checked on a public save, not yet tried in the game) |

@@ -171,6 +171,7 @@ pub mod antimatter;
 pub mod nested;
 pub mod lua;
 pub mod moai;
+pub mod hades_data;
 pub mod luabins;
 pub mod essentials;
 pub mod marshal;

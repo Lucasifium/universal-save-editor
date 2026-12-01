@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Ekran gry dla JC Dentona: kredyty, punkty umiejętności, energia bioelektryczna, zdrowie poszczególnych części ciała, amunicja, apteczki i ilości innych przedmiotów, poziomy umiejętności i augmentacji (wartości pominięte przez grę nie mogą być ustawione). Edycje nie były jeszcze wypróbowane w grze
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Ekran gry dla postaci zapisanych w wersjach profilu od 33 do 37: zdrowie, wytrzymałość, umiejętności, stosy przedmiotów (złoto to Coins), jakość i wytrzymałość, z ponownie zapisanym SHA-512, oraz przycisk Maksymalna liczba materiałów do wytwarzania, który uzupełnia drewno, kamień, rudy, metale, skóry i inne zwykłe materiały, które nosisz, do rozmiaru stosu, pomijając łupy z bossów, przedmioty przywołujące i fragmenty kluczy; nowsze postacie otwierają się tylko do odczytu. Jeszcze nie wypróbowano w grze
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= Ekran gry dla postaci zapisanych w wersjach profilu od 33 do 47 (także obecne wersje gry): zdrowie, wytrzymałość, umiejętności, stosy przedmiotów (złoto to Coins), jakość i wytrzymałość, z ponownie zapisanym SHA-512, oraz przycisk Maksymalna liczba materiałów do wytwarzania, który uzupełnia drewno, kamień, rudy, metale, skóry i inne zwykłe materiały, które nosisz, do rozmiaru stosu, pomijając łupy z bossów, przedmioty przywołujące i fragmenty kluczy; postać o nierozpoznanej strukturze otwiera się tylko do odczytu. Jeszcze nie wypróbowano w grze
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Ekran gry dla pliku ogrodu Chao: poziom i punkty każdej statystyki (pływanie, latanie, bieg, siła, wytrzymałość, szczęście, inteligencja) każdego Chao; suma kontrolna ogrodu jest zapisywana ponownie. Główny zapis (pierścienie, emblematy) nie jest jeszcze edytowany. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
@@ -36303,3 +36303,47 @@ A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: t
 
 Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
 = Ekran gry: dla każdego używanego slotu poziom, doświadczenie, HP, CP i punkty Mogli Sory oraz punkty ataku i mroku Riku. Sumy kontrolne każdego edytowanego slotu są liczone od nowa; karty i przedmioty pozostają bez zmian. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Arkana
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Stopnie kart wynoszą od 0 do 3 (powyżej stopnia III gra oznacza zapis jako oszukany). Wyświetlane są tylko karty, które zapis już zawiera.
+
+Chambers cleared
+= Ukończone komnaty
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Komnaty ukończone z każdą założoną pamiątką; gra wylicza z tego jej stopień.
+
+Fish caught
+= Złowione ryby
+
+Gift points with each character; the game works the relationship rank out from them.
+= Punkty prezentów u każdej postaci; gra wylicza z nich stopień relacji.
+
+Highest rank
+= Najwyższy stopień
+
+Keepsake
+= Pamiątka
+
+Keepsakes
+= Pamiątki
+
+Received
+= Otrzymano
+
+Relationships
+= Relacje
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= Gdy wartość przekroczy własny limit gry, gra oznacza zapis jako oszukany na stałe, dlatego te pola kończą się na limitach, które gra sprawdza.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Stopnie przysięg wynoszą od 0 do najwyższego stopnia każdej przysięgi. Wyświetlane są tylko przysięgi, które zapis już zawiera.
+
+Vows
+= Przysięgi
+

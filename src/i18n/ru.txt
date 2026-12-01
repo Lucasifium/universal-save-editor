@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Экран игры для JC Denton: кредиты, очки навыков, биоэлектрическая энергия, здоровье по частям тела, боеприпасы, аптечки и количества прочих предметов, уровни навыков и аугментаций (значения, которые игра пропустила, задать нельзя). Правки в игре ещё не пробовались
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 37: здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; более новые персонажи открываются только для чтения. В игре ещё не пробовалось
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 47 (включая текущие версии игры): здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; персонаж с нераспознанной структурой открывается только для чтения. В игре ещё не пробовалось
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Экран игры для файла сада Chao: уровень и очки каждой характеристики (плавание, полёт, бег, сила, выносливость, удача, интеллект) у каждого Chao; контрольная сумма сада переписывается. Основное сохранение (кольца, эмблемы) пока не редактируется. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -36303,3 +36303,47 @@ A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: t
 
 Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
 = Экран игры: для каждого занятого слота уровень, опыт, HP, CP и очки муглов Соры, очки атаки и тьмы Рику. Контрольные суммы каждого изменённого слота пересчитываются; карты и предметы остаются как есть. Проверено на публичных сохранениях, в игре пока не опробовано
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Аркана
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Ранги карт — от 0 до 3 (выше ранга III игра помечает сохранение как читерское). Показаны только карты, которые уже есть в сохранении.
+
+Chambers cleared
+= Пройдено залов
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Залы, пройденные с каждой надетой памятной вещью; игра вычисляет её ранг по этому числу.
+
+Fish caught
+= Пойманная рыба
+
+Gift points with each character; the game works the relationship rank out from them.
+= Очки подарков у каждого персонажа; игра вычисляет по ним ранг отношений.
+
+Highest rank
+= Максимальный ранг
+
+Keepsake
+= Памятная вещь
+
+Keepsakes
+= Памятные вещи
+
+Received
+= Получено
+
+Relationships
+= Отношения
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= Если значение выходит за собственный предел игры, она навсегда помечает сохранение как читерское, поэтому эти поля ограничены пределами, которые проверяет игра.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Ранги обетов — от 0 до наивысшего ранга каждого обета. Показаны только обеты, которые уже есть в сохранении.
+
+Vows
+= Обеты
+

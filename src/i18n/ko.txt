@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton용 게임 화면: 크레딧, 스킬 포인트, 생체전기 에너지, 신체 부위별 체력, 탄약, 의료 키트 및 기타 아이템 수, 스킬과 증강 레벨(게임이 생략한 값은 설정할 수 없음). 편집은 게임에서 아직 시험하지 않았습니다
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= 프로필 버전 33~37로 저장된 캐릭터용 게임 화면: 체력, 스태미나, 스킬, 아이템 스택(골드는 Coins), 품질과 내구도. SHA-512를 다시 기록하며, 제작 재료 최대로 버튼은 보유한 나무, 돌, 광석, 금속, 가죽 및 기타 일반 재료를 스택 크기까지 채우고 보스 드랍, 소환 아이템, 열쇠 조각은 건드리지 않습니다. 더 최신 캐릭터는 읽기 전용으로 열립니다. 게임에서는 아직 시험하지 않았습니다
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= 프로필 버전 33~47(현재 게임 버전 포함)로 저장된 캐릭터용 게임 화면: 체력, 스태미나, 스킬, 아이템 스택(골드는 Coins), 품질과 내구도. SHA-512를 다시 기록하며, 제작 재료 최대로 버튼은 보유한 나무, 돌, 광석, 금속, 가죽 및 기타 일반 재료를 스택 크기까지 채우고 보스 드랍, 소환 아이템, 열쇠 조각은 건드리지 않습니다. 구조를 알 수 없는 캐릭터는 읽기 전용으로 열립니다. 게임에서는 아직 시험하지 않았습니다
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao 가든 파일용 게임 화면: 각 Chao의 레벨과 모든 능력치(수영, 비행, 달리기, 파워, 스태미나, 운, 지능)의 포인트. 가든의 체크섬은 다시 기록됩니다. 메인 세이브(링, 엠블럼)는 아직 편집하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -36303,3 +36303,47 @@ A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: t
 
 Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
 = 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, HP, 소라의 CP와 모그리 포인트, 리쿠의 공격 포인트와 다크 포인트. 편집한 슬롯의 체크는 다시 계산되며 카드와 아이템은 그대로 둡니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= 아르카나
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= 카드 랭크는 0에서 3까지입니다(랭크 III를 넘으면 게임이 세이브를 변조된 것으로 표시합니다). 세이브에 이미 있는 카드만 표시됩니다.
+
+Chambers cleared
+= 클리어한 방
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= 각 기념품을 장착하고 클리어한 방의 수이며, 게임은 이 수로 랭크를 계산합니다.
+
+Fish caught
+= 낚은 물고기
+
+Gift points with each character; the game works the relationship rank out from them.
+= 각 캐릭터에게 준 선물 포인트이며, 게임은 이 값으로 관계 랭크를 계산합니다.
+
+Highest rank
+= 최고 랭크
+
+Keepsake
+= 기념품
+
+Keepsakes
+= 기념품
+
+Received
+= 받음
+
+Relationships
+= 관계
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 값이 게임의 자체 한도를 넘으면 게임이 세이브를 영구히 변조된 것으로 표시하므로, 이 칸들은 게임이 확인하는 한도에서 멈춥니다.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 서약 랭크는 0부터 각 서약의 최고 랭크까지입니다. 세이브에 이미 있는 서약만 표시됩니다.
+
+Vows
+= 서약
+
