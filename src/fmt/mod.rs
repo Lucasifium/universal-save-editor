@@ -299,6 +299,7 @@ pub mod wukong;
 pub mod ysf;
 pub mod gust;
 pub mod ryza;
+pub mod xenoverse2;
 pub mod wo4;
 pub mod sw4ii;
 pub mod aot;
@@ -959,6 +960,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ryza::looks(d) {
         if let Ok(t) = ryza::parse(d) {
+            return Some(t);
+        }
+    }
+    if xenoverse2::looks(d) {
+        if let Ok(t) = xenoverse2::parse(d) {
             return Some(t);
         }
     }

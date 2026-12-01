@@ -10651,6 +10651,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [warbend (Mount & Blade: Warband save record layout, from the M&B modding wiki's Savegame page)](https://github.com/int19h/warbend) | Pavel Minaev | MIT; record list ported to Rust |
 | [Sophie2SaveEditor (Atelier Sophie 2 and Ryza save envelope: bit shuffle, keyed streams, sums and compressions, ported)](https://github.com/Tartarshia/Sophie2SaveEditor) | Tartarshia and contributors | MIT |
 | [Universal Koei Tecmo Save Editor (Atelier Ryza and Ryza 2 node layout and the Cole word, facts; code written fresh)](https://github.com/Sanrenan/Universal-Koei-Tecmo-Save-Editor) | Sanrenan | MIT |
+| [XV2-Tools (Dragon Ball Xenoverse 2 save cipher, keys, header sums and the account and custom-character offsets, ported)](https://github.com/LazyBone152/XV2-Tools) | LazyBone152 | MIT |
 
 ## Metal Gear Solid V save variable names
 

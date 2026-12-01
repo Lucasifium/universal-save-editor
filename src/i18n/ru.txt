@@ -33338,3 +33338,28 @@ GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier 
 
 Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
 = Экран игры (оригинальный выпуск 2020 года): Коул. Сжатое сохранение с контрольными суммами открывается и записывается обратно, превью в меню загрузки обновляется вместе с ним; качество предметов, рецепты и дерево алхимии не затрагиваются. Проверено на публичном автосохранении, в игре ещё не пробовалось
+
+# Dragon Ball Xenoverse 2
+TP medals
+= Медали TP
+
+Ki
+= Ки
+
+Basic attack
+= Базовая атака
+
+Strike supers
+= Суперы ближнего боя
+
+Ki blast supers
+= Суперы с выстрелами ки
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Сначала закройте игру и редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Шифрование и суммы заголовка пересчитываются за вас.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= DBXV2.sav из Steam\userdata\<id>\454650\remote\DBXV2 (зашифрованное сохранение версии 1.0; более поздние версии используют те же смещения). Зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Шифрование и суммы заголовка пересчитываются за вас. Редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Сначала закройте игру.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Экран игры: зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Зашифрованное сохранение открывается и шифруется заново вместе с суммами заголовка и MD5. Проверено на публичном сохранении, в игре ещё не пробовалось. Онлайн-режимы проверяют ваш аккаунт, поэтому редактируйте только офлайн

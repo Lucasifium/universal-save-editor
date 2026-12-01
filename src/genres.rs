@@ -126,6 +126,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Door Kickers", "strategy"),
     ("Dragon Age: Origins (and Awakening)", "rpg"),
     ("Dragon Ball Xenoverse", "rpg"),
+    ("Dragon Ball Xenoverse 2", "rpg"),
     ("Dragon Quest Builders 2", "survival"),
     ("Dragon Quest XI S: Echoes of an Elusive Age", "rpg"),
     ("Dragon's Dogma 2", "rpg"),

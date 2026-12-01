@@ -33388,3 +33388,28 @@ GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier 
 
 Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
 = 游戏界面（2020 年原版）：Cole。带校验的压缩存档会被打开并写回，读取菜单中的预览同步更新；物品品质、配方和炼金树保持不变。已在公开自动存档上检查，尚未在游戏中测试
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TP 奖章
+
+Ki
+= 气
+
+Basic attack
+= 基础攻击
+
+Strike supers
+= 打击必杀技
+
+Ki blast supers
+= 气功波必杀技
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= 请先关闭游戏，并且只在离线状态下编辑：在线模式会检查你的账号。加密和文件头校验和会自动重新生成。
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= 位于 Steam\userdata\<id>\454650\remote\DBXV2 的 DBXV2.sav（1.0 版的加密存档；之后的版本使用相同偏移）。Zeni、TP 奖章，以及每个自创角色的等级、经验、属性点和六项属性。加密和文件头校验和会自动重新生成。只在离线状态下编辑：在线模式会检查你的账号。请先关闭游戏。
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= 游戏界面：Zeni、TP 奖章，以及每个自创角色的等级、经验、属性点和六项属性。加密存档会被打开，并连同文件头校验和与 MD5 重新加密。已在公开存档上检查，尚未在游戏中测试。在线模式会检查你的账号，请只在离线状态下编辑

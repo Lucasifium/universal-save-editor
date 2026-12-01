@@ -33304,3 +33304,28 @@ GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier 
 
 Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
 = Tela do jogo (lançamento original de 2020): Cole. O save compactado e com checksum é aberto e gravado de volta, com a pré-visualização do menu de carregamento atualizada junto; as qualidades dos itens, as receitas e a árvore de alquimia ficam intactas. Verificado em um autosave público, ainda não testado no jogo
+
+# Dragon Ball Xenoverse 2
+TP medals
+= Medalhas TP
+
+Ki
+= Ki
+
+Basic attack
+= Ataque básico
+
+Strike supers
+= Supers de golpe
+
+Ki blast supers
+= Supers de rajada de ki
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Feche o jogo primeiro e edite apenas offline: os modos online verificam sua conta. A criptografia e as somas do cabeçalho são refeitas por você.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= DBXV2.sav de Steam\userdata\<id>\454650\remote\DBXV2 (o save criptografado da versão 1.0; versões posteriores usam os mesmos deslocamentos). Zeni, medalhas TP, e o nível, a experiência, os pontos de atributo e os seis atributos de cada personagem personalizado. A criptografia e as somas do cabeçalho são refeitas por você. Edite apenas offline: os modos online verificam sua conta. Feche o jogo primeiro.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Tela do jogo: Zeni, medalhas TP, e o nível, a experiência, os pontos de atributo e os seis atributos de cada personagem personalizado. O save criptografado é aberto e criptografado de novo com as somas do cabeçalho e o MD5. Verificado em um save público, ainda não testado no jogo. Os modos online verificam sua conta, então edite apenas offline
