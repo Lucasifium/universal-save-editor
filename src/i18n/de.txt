@@ -32753,3 +32753,49 @@ Red vault keys
 
 Stamina (Feather)
 = Ausdauer (Feder)
+
+# Stacklands
+Crabs killed
+= Getötete Krabben
+
+Forest wave
+= Waldwelle
+
+Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree). Checked on a public save, not yet tried in the game
+= Spielbildschirm: Mond, abgeschlossene Aufgaben, Schwierigkeitsoptionen und Zähler des laufenden Durchgangs aus der save_0.sav (reines JSON; die Karten auf dem Spielfeld, die gefundenen Karten und die Erfolge stehen im Baum). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+Island months
+= Inselmonde
+
+Moon
+= Mond
+
+Moon length
+= Mondlänge
+
+New cards found
+= Neue Karten gefunden
+
+Peaceful mode
+= Friedlicher Modus
+
+Pirate boats bribed
+= Bestochene Piratenboote
+
+Pirate boats spawned
+= Erschienene Piratenboote
+
+Seconds into the moon
+= Sekunden im Mond
+
+Strange portal spawns
+= Seltsame Portale erschienen
+
+Visited the forest
+= Wald besucht
+
+Visited the island
+= Insel besucht
+
+save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
+= save_0.sav aus AppData\LocalLow\sokpop\Stacklands. Mond, Aufgaben und Schwierigkeitsoptionen des laufenden Durchgangs sowie die Zähler. Die Karten auf dem Spielfeld (eine Münze ist eine Goldkarte), die gefundenen Karten und die Erfolge stehen im Baum. Spiel vorher schließen.

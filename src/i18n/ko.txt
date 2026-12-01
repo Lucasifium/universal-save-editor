@@ -32754,3 +32754,49 @@ Red vault keys
 
 Stamina (Feather)
 = 스태미나(깃털)
+
+# Stacklands
+Crabs killed
+= 죽인 게
+
+Forest wave
+= 숲 웨이브
+
+Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree). Checked on a public save, not yet tried in the game
+= 게임 화면: save_0.sav의 현재 진행의 달, 완료한 퀘스트, 난이도 옵션, 카운터(일반 JSON이며 판 위의 카드, 발견한 카드, 업적은 트리에 남아 있습니다). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Island months
+= 섬에서 보낸 달
+
+Moon
+= 달
+
+Moon length
+= 달의 길이
+
+New cards found
+= 발견한 새 카드
+
+Peaceful mode
+= 평화 모드
+
+Pirate boats bribed
+= 매수한 해적선
+
+Pirate boats spawned
+= 나타난 해적선
+
+Seconds into the moon
+= 달 경과 시간(초)
+
+Strange portal spawns
+= 나타난 이상한 포털
+
+Visited the forest
+= 숲 방문함
+
+Visited the island
+= 섬 방문함
+
+save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
+= AppData\LocalLow\sokpop\Stacklands의 save_0.sav입니다. 현재 진행의 달, 퀘스트, 난이도 옵션과 카운터를 편집합니다. 판 위의 카드(동전은 금 카드 한 장), 발견한 카드, 업적은 트리에 남아 있습니다. 먼저 게임을 종료하세요.

@@ -32831,3 +32831,49 @@ Red vault keys
 
 Stamina (Feather)
 = スタミナ（羽根）
+
+# Stacklands
+Crabs killed
+= 倒したカニ
+
+Forest wave
+= 森のウェーブ
+
+Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：save_0.sav の現在のランの月、完了したクエスト、難易度オプション、カウンター（プレーンな JSON。盤面のカード、見つけたカード、実績はツリーに残ります）。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Island months
+= 島での月数
+
+Moon
+= 月
+
+Moon length
+= 月の長さ
+
+New cards found
+= 見つけた新しいカード
+
+Peaceful mode
+= ピースフルモード
+
+Pirate boats bribed
+= 買収した海賊船
+
+Pirate boats spawned
+= 出現した海賊船
+
+Seconds into the moon
+= 月の経過秒数
+
+Strange portal spawns
+= 出現した奇妙なポータル
+
+Visited the forest
+= 森を訪れた
+
+Visited the island
+= 島を訪れた
+
+save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
+= AppData\LocalLow\sokpop\Stacklands の save_0.sav。現在のランの月、クエスト、難易度オプション、カウンターを編集できます。盤面のカード（コインは金カード 1 枚）、見つけたカード、実績はツリーに残ります。先にゲームを終了してください。

@@ -32804,3 +32804,49 @@ Red vault keys
 
 Stamina (Feather)
 = 耐力（羽毛）
+
+# Stacklands
+Crabs killed
+= 击杀的螃蟹
+
+Forest wave
+= 森林波次
+
+Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree). Checked on a public save, not yet tried in the game
+= 游戏界面：save_0.sav 中当前一局的月数、已完成任务、难度选项和计数器（纯 JSON；桌面上的卡牌、已发现的卡牌和成就在“树”中）。已在公开存档上检查，尚未在游戏中试过
+
+Island months
+= 岛上月数
+
+Moon
+= 月
+
+Moon length
+= 月长度
+
+New cards found
+= 发现的新卡牌
+
+Peaceful mode
+= 和平模式
+
+Pirate boats bribed
+= 贿赂的海盗船
+
+Pirate boats spawned
+= 出现的海盗船
+
+Seconds into the moon
+= 本月已过秒数
+
+Strange portal spawns
+= 出现的奇异传送门
+
+Visited the forest
+= 已到访森林
+
+Visited the island
+= 已到访岛屿
+
+save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
+= AppData\LocalLow\sokpop\Stacklands 中的 save_0.sav。当前一局的月数、任务和难度选项，以及计数器。桌面上的卡牌（一枚硬币是一张金币卡）、已发现的卡牌和成就在“树”中。请先关闭游戏。

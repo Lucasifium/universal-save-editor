@@ -32754,3 +32754,49 @@ Red vault keys
 
 Stamina (Feather)
 = Dayanıklılık (Tüy)
+
+# Stacklands
+Crabs killed
+= Öldürülen yengeçler
+
+Forest wave
+= Orman dalgası
+
+Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree). Checked on a public save, not yet tried in the game
+= Oyun ekranı: save_0.sav içindeki mevcut oyunun ayı, tamamlanan görevler, zorluk seçenekleri ve sayaçlar (düz JSON; tahtadaki kartlar, bulunan kartlar ve başarımlar Ağaç'ta kalır). Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Island months
+= Adadaki aylar
+
+Moon
+= Ay
+
+Moon length
+= Ay uzunluğu
+
+New cards found
+= Bulunan yeni kartlar
+
+Peaceful mode
+= Barışçıl mod
+
+Pirate boats bribed
+= Rüşvet verilen korsan tekneleri
+
+Pirate boats spawned
+= Ortaya çıkan korsan tekneleri
+
+Seconds into the moon
+= Ayın geçen saniyesi
+
+Strange portal spawns
+= Ortaya çıkan garip portallar
+
+Visited the forest
+= Orman ziyaret edildi
+
+Visited the island
+= Ada ziyaret edildi
+
+save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
+= AppData\LocalLow\sokpop\Stacklands içindeki save_0.sav. Mevcut oyunun ayı, görevleri ve zorluk seçenekleri ile sayaçlar. Tahtadaki kartlar (bir madeni para bir altın karttır), bulunan kartlar ve başarımlar Ağaç'ta kalır. Önce oyunu kapatın.

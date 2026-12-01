@@ -32754,3 +32754,49 @@ Red vault keys
 
 Stamina (Feather)
 = Выносливость (Перо)
+
+# Stacklands
+Crabs killed
+= Убито крабов
+
+Forest wave
+= Волна в лесу
+
+Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree). Checked on a public save, not yet tried in the game
+= Экран игры: луна текущего забега, выполненные задания, параметры сложности и счётчики из save_0.sav (обычный JSON; карты на столе, найденные карты и достижения остаются в Дереве). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Island months
+= Луны на острове
+
+Moon
+= Луна
+
+Moon length
+= Длительность луны
+
+New cards found
+= Найдено новых карт
+
+Peaceful mode
+= Мирный режим
+
+Pirate boats bribed
+= Подкуплено пиратских лодок
+
+Pirate boats spawned
+= Появилось пиратских лодок
+
+Seconds into the moon
+= Секунд с начала луны
+
+Strange portal spawns
+= Появилось странных порталов
+
+Visited the forest
+= Лес посещён
+
+Visited the island
+= Остров посещён
+
+save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
+= save_0.sav из AppData\LocalLow\sokpop\Stacklands. Луна, задания и параметры сложности текущего забега, а также счётчики. Карты на столе (монета — это одна золотая карта), найденные карты и достижения остаются в Дереве. Сначала закройте игру.

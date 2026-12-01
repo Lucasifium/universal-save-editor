@@ -32754,3 +32754,49 @@ Red vault keys
 
 Stamina (Feather)
 = Wytrzymałość (Pióro)
+
+# Stacklands
+Crabs killed
+= Zabite kraby
+
+Forest wave
+= Fala w lesie
+
+Game screen: the current run's moon, quests completed, difficulty options and run counters from save_0.sav (plain JSON; the cards on the board, the found cards and the achievements stay in the Tree). Checked on a public save, not yet tried in the game
+= Ekran gry: księżyc bieżącej rozgrywki, ukończone zadania, opcje trudności i liczniki z pliku save_0.sav (zwykły JSON; karty na planszy, znalezione karty i osiągnięcia pozostają w Drzewie). Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Island months
+= Księżyce na wyspie
+
+Moon
+= Księżyc
+
+Moon length
+= Długość księżyca
+
+New cards found
+= Znalezione nowe karty
+
+Peaceful mode
+= Tryb pokojowy
+
+Pirate boats bribed
+= Przekupione łodzie piratów
+
+Pirate boats spawned
+= Pojawione łodzie piratów
+
+Seconds into the moon
+= Sekundy w księżycu
+
+Strange portal spawns
+= Pojawione dziwne portale
+
+Visited the forest
+= Odwiedzono las
+
+Visited the island
+= Odwiedzono wyspę
+
+save_0.sav from AppData\\LocalLow\\sokpop\\Stacklands. The current run's moon, quests and difficulty options, and the run counters. The cards on the board (a coin is one gold card), the found cards and the achievements stay in the Tree. Close the game first.
+= save_0.sav z AppData\LocalLow\sokpop\Stacklands. Księżyc, zadania i opcje trudności bieżącej rozgrywki oraz liczniki. Karty na planszy (moneta to jedna złota karta), znalezione karty i osiągnięcia pozostają w Drzewie. Najpierw zamknij grę.
