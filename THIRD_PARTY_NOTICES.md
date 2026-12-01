@@ -215,6 +215,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [SimObliterator Suite (The Sims neighbourhood layout: family and neighbour records, person-data index names)](https://github.com/DnfJeff/SimObliterator_Suite) | Dnf_Jeff | MIT |
 | SimPE and the ModTheSims wiki (The Sims 2 DBPF package, FAMI and SDSC layouts, QFS; layouts only, no code) | SimPE authors, ModTheSims contributors | GPL-2.0-or-later (SimPE) |
 | [LethalCompanySaveEditor (Lethal Company save password and value names)](https://github.com/BEMZ01/LethalCompanySaveEditor) | BEMZ01 | MIT; facts only, no code copied, credited |
+| [Save-Editor-Nine-Sols-Edition (Nine Sols save container: raw deflate over MessagePack)](https://github.com/NoelleStern/Save-Editor-Nine-Sols-Edition) | Noelle Stern | MIT; format facts only, no code copied |
 | [R.E.P.O-Save-Editor (R.E.P.O. save password and layout)](https://github.com/N0edL/R.E.P.O-Save-Editor) | N0edL | MIT; facts only, no code copied, credited |
 | [PhasmoEditor (Phasmophobia save password and value names)](https://github.com/stth12/PhasmoEditor) | stth12 | facts only (password and value names), credited |
 | [Yurei (Phasmophobia save values: prestige and its badge)](https://github.com/AbstractUmbra/Yurei) | AbstractUmbra | facts only (value names), credited |

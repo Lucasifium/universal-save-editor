@@ -32626,3 +32626,37 @@ Unlock all islands
 
 scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
 = %APPDATA%\Stormworks\saves\<세이브 이름>의 scene.xml입니다. 돈, 임무 횟수, 날짜와 시간, 난이도와 게임 모드 스위치를 편집합니다. 차량, 해금된 부품, 임무는 트리에 남아 있습니다(파일이 클 수 있습니다). 먼저 게임을 종료하세요.
+
+# Nine Sols
+Bad ending reached
+= 나쁜 엔딩 도달
+
+Credits rolled
+= 크레딧 시청
+
+Game screen: gold, level, experience, skill points left, the death count and the ending flags from flags.sav (raw deflate over MessagePack; gold, level, experience and skill points are changed in both places the game keeps them, and the rest is rewritten byte for byte). Checked on a public save, not yet tried in the game
+= 게임 화면: flags.sav의 골드, 레벨, 경험치, 남은 스킬 포인트, 사망 횟수, 엔딩 플래그(MessagePack 위의 raw deflate이며, 골드·레벨·경험치·스킬 포인트는 게임이 보관하는 두 곳 모두에서 바뀌고 나머지는 바이트 그대로 다시 기록됩니다). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Memory mode
+= 메모리 모드
+
+Second playthrough
+= 두 번째 플레이
+
+Skill points left
+= 남은 스킬 포인트
+
+Total skill level
+= 총 스킬 레벨
+
+True ending reached
+= 진 엔딩 도달
+
+Yi
+= Yi
+
+flags.sav (the .bak files are the game's backups)
+= flags.sav(.bak 파일은 게임의 백업입니다)
+
+flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
+= AppData\LocalLow\RedCandleGames\NineSols\saveslot<n>의 flags.sav입니다(옆의 .bak 파일은 게임 자체의 백업입니다). 골드, 레벨, 경험치, 스킬 포인트, 사망 횟수를 편집합니다. 골드, 레벨, 경험치, 스킬 포인트는 게임이 보관하는 두 곳 모두에서 바뀝니다. 게임의 플래그(문, 아이템, 보스)는 트리에 남아 있습니다. 먼저 게임을 종료하세요.

@@ -32677,3 +32677,37 @@ Unlock all islands
 
 scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
 = %APPDATA%\Stormworks\saves\<存檔名> 中的 scene.xml。你的金錢、任務數量、日期和時間，以及難度和遊戲模式開關。載具、已解鎖零件和任務在「樹」中（檔案可能很大）。請先關閉遊戲。
+
+# Nine Sols
+Bad ending reached
+= 已達成壞結局
+
+Credits rolled
+= 已看過製作人員名單
+
+Game screen: gold, level, experience, skill points left, the death count and the ending flags from flags.sav (raw deflate over MessagePack; gold, level, experience and skill points are changed in both places the game keeps them, and the rest is rewritten byte for byte). Checked on a public save, not yet tried in the game
+= 遊戲介面：flags.sav 中的金幣、等級、經驗、剩餘技能點、死亡次數和結局標記（MessagePack 外包原始 deflate；金幣、等級、經驗和技能點會在遊戲儲存它們的兩處同時修改，其餘內容逐位元組寫回）。已在公開存檔上檢查，尚未在遊戲中試過
+
+Memory mode
+= 回憶模式
+
+Second playthrough
+= 二周目
+
+Skill points left
+= 剩餘技能點
+
+Total skill level
+= 技能總等級
+
+True ending reached
+= 已達成真結局
+
+Yi
+= Yi
+
+flags.sav (the .bak files are the game's backups)
+= flags.sav（.bak 檔案是遊戲的備份）
+
+flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
+= AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> 中的 flags.sav（旁邊的 .bak 是遊戲自帶的備份）。你的金幣、等級、經驗、技能點和死亡次數；金幣、等級、經驗和技能點會在遊戲儲存它們的兩處同時修改。遊戲的標記（門、物品、首領）在「樹」中。請先關閉遊戲。

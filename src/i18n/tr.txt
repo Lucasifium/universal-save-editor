@@ -32626,3 +32626,37 @@ Unlock all islands
 
 scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
 = %APPDATA%\Stormworks\saves\<kayıt adı> içindeki scene.xml. Paranız, görev sayıları, tarih ve saat ile zorluk ve oyun modu anahtarları. Araçlar, açılmış bileşenler ve görevler Ağaç'ta kalır (dosya büyük olabilir). Önce oyunu kapatın.
+
+# Nine Sols
+Bad ending reached
+= Kötü son görüldü
+
+Credits rolled
+= Jenerik izlendi
+
+Game screen: gold, level, experience, skill points left, the death count and the ending flags from flags.sav (raw deflate over MessagePack; gold, level, experience and skill points are changed in both places the game keeps them, and the rest is rewritten byte for byte). Checked on a public save, not yet tried in the game
+= Oyun ekranı: flags.sav içindeki altın, seviye, deneyim, kalan yetenek puanları, ölüm sayısı ve son bayrakları (MessagePack üzerinde ham deflate; altın, seviye, deneyim ve yetenek puanları oyunun tuttuğu iki yerde de değiştirilir, geri kalanı bayt bayt yeniden yazılır). Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Memory mode
+= Anı modu
+
+Second playthrough
+= İkinci oynayış
+
+Skill points left
+= Kalan yetenek puanları
+
+Total skill level
+= Toplam yetenek seviyesi
+
+True ending reached
+= Gerçek son görüldü
+
+Yi
+= Yi
+
+flags.sav (the .bak files are the game's backups)
+= flags.sav (.bak dosyaları oyunun yedekleridir)
+
+flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
+= AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> içindeki flags.sav (yanındaki .bak dosyaları oyunun kendi yedekleridir). Altınınız, seviyeniz, deneyiminiz, yetenek puanlarınız ve ölüm sayınız; altın, seviye, deneyim ve yetenek puanları oyunun tuttuğu iki yerde de değiştirilir. Oyunun bayrakları (kapılar, eşyalar, patronlar) Ağaç'ta kalır. Önce oyunu kapatın.

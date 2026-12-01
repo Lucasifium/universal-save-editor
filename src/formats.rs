@@ -2200,7 +2200,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if std::str::from_utf8(data).is_err() {
         if let Ok(v) = inflate_raw(data) {
-            if ctx.opts.ext == "jkr" || (v.len() > 32 && is_recognisable(&v) && !looks_zlib(&v)) {
+            if ctx.opts.ext == "jkr" || fmt::ninesols::looks(&v) || (v.len() > 32 && is_recognisable(&v) && !looks_zlib(&v)) {
                 return Some((Layer::Deflate, v));
             }
         }

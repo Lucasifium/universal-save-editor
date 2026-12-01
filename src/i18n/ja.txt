@@ -32703,3 +32703,37 @@ Unlock all islands
 
 scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
 = %APPDATA%\Stormworks\saves\<セーブ名> の scene.xml。お金、ミッション数、日付と時刻、難易度とゲームモードのスイッチを編集できます。乗り物、解放済みパーツ、ミッションはツリーに残ります（ファイルが大きくなることがあります）。先にゲームを終了してください。
+
+# Nine Sols
+Bad ending reached
+= バッドエンド到達
+
+Credits rolled
+= クレジット視聴済み
+
+Game screen: gold, level, experience, skill points left, the death count and the ending flags from flags.sav (raw deflate over MessagePack; gold, level, experience and skill points are changed in both places the game keeps them, and the rest is rewritten byte for byte). Checked on a public save, not yet tried in the game
+= ゲーム画面：flags.sav のゴールド、レベル、経験値、残りスキルポイント、死亡回数、エンディングのフラグ（MessagePack を生の deflate で圧縮。ゴールド、レベル、経験値、スキルポイントはゲームが保持する両方の場所で変更し、残りはバイト単位でそのまま書き戻します）。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Memory mode
+= メモリーモード
+
+Second playthrough
+= 2周目
+
+Skill points left
+= 残りスキルポイント
+
+Total skill level
+= スキルレベル合計
+
+True ending reached
+= トゥルーエンド到達
+
+Yi
+= Yi
+
+flags.sav (the .bak files are the game's backups)
+= flags.sav（.bak ファイルはゲームのバックアップです）
+
+flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
+= AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> の flags.sav（隣の .bak ファイルはゲーム自身のバックアップです）。ゴールド、レベル、経験値、スキルポイント、死亡回数を編集できます。ゴールド、レベル、経験値、スキルポイントはゲームが保持する両方の場所で変更されます。ゲームのフラグ（扉、アイテム、ボス）はツリーに残ります。先にゲームを終了してください。

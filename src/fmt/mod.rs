@@ -166,6 +166,7 @@ pub mod luabins;
 pub mod essentials;
 pub mod marshal;
 pub mod msgpack;
+pub mod ninesols;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
@@ -1575,6 +1576,11 @@ pub fn parse_aurora(d: &[u8], path: Option<&std::path::Path>) -> Option<TreeDoc>
 pub fn parse_binary_late(d: &[u8]) -> Option<TreeDoc> {
     if d.len() > 2 && (1..=16).contains(&d[0]) && b"T-01NS".contains(&d[1]) {
         if let Ok(t) = luabins::parse(d) {
+            return Some(t);
+        }
+    }
+    if ninesols::looks(d) {
+        if let Ok(t) = ninesols::parse(d) {
             return Some(t);
         }
     }

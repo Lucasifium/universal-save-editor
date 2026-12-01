@@ -32626,3 +32626,37 @@ Unlock all islands
 
 scene.xml from %APPDATA%\\Stormworks\\saves\\<save name>. Your money, the mission counts, the date and time, and the difficulty and game mode switches. Vehicles, unlocked components and missions stay in the Tree (the file can be large). Close the game first.
 = scene.xml z %APPDATA%\Stormworks\saves\<nazwa zapisu>. Twoje pieniądze, liczba misji, data i godzina oraz przełączniki trudności i trybu gry. Pojazdy, odblokowane komponenty i misje pozostają w Drzewie (plik może być duży). Najpierw zamknij grę.
+
+# Nine Sols
+Bad ending reached
+= Złe zakończenie osiągnięte
+
+Credits rolled
+= Napisy końcowe obejrzane
+
+Game screen: gold, level, experience, skill points left, the death count and the ending flags from flags.sav (raw deflate over MessagePack; gold, level, experience and skill points are changed in both places the game keeps them, and the rest is rewritten byte for byte). Checked on a public save, not yet tried in the game
+= Ekran gry: złoto, poziom, doświadczenie, pozostałe punkty umiejętności, liczba śmierci i flagi zakończeń z pliku flags.sav (surowy deflate na MessagePack; złoto, poziom, doświadczenie i punkty umiejętności zmieniane są w obu miejscach, w których gra je trzyma, a reszta jest zapisywana bajt w bajt). Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Memory mode
+= Tryb wspomnień
+
+Second playthrough
+= Drugie przejście
+
+Skill points left
+= Pozostałe punkty umiejętności
+
+Total skill level
+= Łączny poziom umiejętności
+
+True ending reached
+= Prawdziwe zakończenie osiągnięte
+
+Yi
+= Yi
+
+flags.sav (the .bak files are the game's backups)
+= flags.sav (pliki .bak to kopie zapasowe gry)
+
+flags.sav from AppData\\LocalLow\\RedCandleGames\\NineSols\\saveslot<n> (the .bak files beside it are the game's own backups). Your gold, level, experience, skill points and death count; gold, level, experience and skill points are changed in both places the game keeps them. The game's flags (doors, items, bosses) stay in the Tree. Close the game first.
+= flags.sav z AppData\LocalLow\RedCandleGames\NineSols\saveslot<n> (pliki .bak obok to własne kopie zapasowe gry). Twoje złoto, poziom, doświadczenie, punkty umiejętności i liczba śmierci; złoto, poziom, doświadczenie i punkty umiejętności są zmieniane w obu miejscach, w których gra je trzyma. Flagi gry (drzwi, przedmioty, bossowie) pozostają w Drzewie. Najpierw zamknij grę.
