@@ -311,6 +311,7 @@ pub mod ysf;
 pub mod gust;
 pub mod wo4;
 pub mod ninokuni;
+pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
 pub mod dw7xl;
@@ -970,6 +971,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ninokuni::looks(d) {
         if let Ok(t) = ninokuni::parse(d) {
+            return Some(t);
+        }
+    }
+    if falcom_cs::looks_cs3(d) {
+        if let Ok(t) = falcom_cs::parse_cs3(d) {
             return Some(t);
         }
     }

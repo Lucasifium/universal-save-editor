@@ -35994,3 +35994,13 @@ Trick
 
 Toughness
 = Zähigkeit
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= Spiel zuerst schließen. Bearbeitet werden die Anzahlen der Gegenstände, die schon im Beutel sind, nach Gegenstandsnummer; die Namen der Gegenstände stehen nicht im Spielstand. Eine Anzahl von 0 lässt den Platz im Beutel bestehen.
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= Spielansicht: wie viele von jedem Gegenstand im Beutel sind, nach Gegenstandsnummer (die Namen der Gegenstände stehen nicht im Spielstand). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= saveNNN.dat aus Saved Games\FALCOM\ed8_psv3. Die Anzahl jedes Gegenstands, der schon im Beutel ist, nach Gegenstandsnummer: die Namen der Gegenstände stehen nicht im Spielstand. Spiel vorher schließen.

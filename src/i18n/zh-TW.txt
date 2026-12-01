@@ -36046,3 +36046,13 @@ Trick
 
 Toughness
 = 韌性
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= 請先關閉遊戲。可編輯背包中已有物品的數量，依物品編號顯示；物品名稱不在存檔中。將數量設為 0 時，該格仍保留在背包中。
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= 遊戲畫面：背包中每種物品的數量，依物品編號顯示（存檔中不含物品名稱）。已在公開存檔上檢查，尚未在遊戲中測試
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= 位於 Saved Games\FALCOM\ed8_psv3 的 saveNNN.dat。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。

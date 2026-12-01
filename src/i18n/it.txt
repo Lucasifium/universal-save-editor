@@ -35995,3 +35995,13 @@ Trick
 
 Toughness
 = Robustezza
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= Chiudi prima il gioco. Si modificano le quantità degli oggetti già nella borsa, per numero di oggetto; i nomi degli oggetti non sono nel salvataggio. Impostare una quantità a 0 lascia lo slot nella borsa.
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= Schermata del gioco: quanti oggetti di ogni tipo ci sono nella borsa, per numero di oggetto (il salvataggio non contiene i nomi degli oggetti). Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= saveNNN.dat da Saved Games\FALCOM\ed8_psv3. La quantità di ogni oggetto già nella borsa, per numero di oggetto: i nomi degli oggetti non sono nel salvataggio. Chiudi prima il gioco.

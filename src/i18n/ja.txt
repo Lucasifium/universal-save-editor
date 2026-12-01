@@ -36072,3 +36072,13 @@ Trick
 
 Toughness
 = タフネス
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= 先にゲームを閉じてください。すでにバッグに入っているアイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに含まれていません。個数を 0 にしてもスロットはバッグに残ります。
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= ゲーム画面: バッグ内の各アイテムの個数をアイテム番号ごとに表示（アイテム名はセーブデータに含まれません）。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv3 の saveNNN.dat。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。

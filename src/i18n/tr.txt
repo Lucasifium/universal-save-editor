@@ -35995,3 +35995,13 @@ Trick
 
 Toughness
 = Dayanıklılık
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= Önce oyunu kapatın. Çantada zaten bulunan eşyaların sayıları eşya numarasına göre düzenlenir; eşya adları kayıtta yoktur. Sayıyı 0 yapmak yuvayı çantada bırakır.
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= Oyun ekranı: çantada her eşyadan kaç tane olduğu, eşya numarasına göre (kayıt eşya adlarını içermez). Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv3 içindeki saveNNN.dat. Çantada zaten bulunan her eşyanın sayısı, eşya numarasına göre: eşya adları kayıtta saklanmaz. Önce oyunu kapatın.
