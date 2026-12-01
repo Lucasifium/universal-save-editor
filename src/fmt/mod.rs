@@ -389,6 +389,9 @@ use crate::tree::TreeDoc;
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
+            return Some(t);
+        }
+    }
     if sdtd::looks(d) {
         if let Ok(t) = sdtd::parse(d) {
             return Some(t);
