@@ -32963,3 +32963,10 @@ Zenny
 
 SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
 = Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前または以後。読み込み時に復号し、保存時に再び暗号化と署名を行います）。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1〜9,999）。ランク、ポーチ、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player の <id>.ttp（サーバーではその Saves フォルダー）。プレイヤーレベル、未使用のスキルポイント、5 つの能力値（1〜10）を進行ブロックから読み取ります。バージョン 1.0〜2.x のプレイヤーファイル（ファイルバージョン 55 と 57）で確認済み。パーク、本、インベントリなどはツリーにあります。先にゲームを閉じるかサーバーを停止してください。EasyAntiCheat を使うサーバーでは自分のワールドだけを変更してください。
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み、ゲーム内では未確認

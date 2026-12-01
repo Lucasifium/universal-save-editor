@@ -10633,6 +10633,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [MHW-Save-Editor (Monster Hunter: World Blowfish key and word order, SHA-1 signature, slot offsets)](https://github.com/AsteriskAmpersand/MHW-Save-Editor) | AsteriskAmpersand and contributors (nexusphobiker, legendff, Count Lizzie, Ambytes, V00d00y and others) | GPL-3.0 |
 | [MHW Save Guard (Monster Hunter: World Iceborne slot encryption, slot checksum and their constant tables, `src/fmt/data/mhw_crypto_tables.bin`; it credits the research of EnderHDMC and LEGENDFF)](https://github.com/XiaoLan9999/MHW-Save-Guard) | XiaoLan9999 | GPL-3.0 |
 | [mhw-save-editor (Monster Hunter: World item names, `src/fmt/data/mhw_items.tsv`)](https://github.com/Emanem/mhw-save-editor) | Emanem | GPL-3.0 |
+| [7daystodie-SaveDoctor (7 Days to Die player file layout: the progression block)](https://github.com/gamerpaddy/7daystodie-SaveDoctor) | gamerpaddy | Unlicense (layout facts, code written fresh) |
+| [7D2DProfileEditor (7 Days to Die progression records)](https://github.com/RussDev7/7D2DProfileEditor) | RussDev7 | GPL-3.0 (layout facts, code written fresh) |
 | [MHWISaveEditor (Monster Hunter: World Iceborne slot layout: hunter, pouch and box offsets, as facts only)](https://github.com/EnderHDMC/MHWISaveEditor) | EnderHDMC | no licence (facts only) |
 
 ## Metal Gear Solid V save variable names

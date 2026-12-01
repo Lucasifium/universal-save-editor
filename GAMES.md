@@ -9,6 +9,15 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
+<summary><strong>#</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| 7 Days to Die | *Player*: the level, unspent skill points and the five attributes (1 to 10) from a player `.ttp` file (only the progression block is read and patched in place; checked on public player files of versions 1.0 to 2.x, file versions 55 and 57, not yet tried in the game) |
+
+</details>
+
+<details>
 <summary><strong>A</strong> (33)</summary>
 
 | Game | Screen |

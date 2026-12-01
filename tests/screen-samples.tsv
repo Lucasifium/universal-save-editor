@@ -1,6 +1,7 @@
 # screen	status	note
 # status: `sample` = a public save of the game was opened on this screen and checked; `none` = no public save found yet.
 .hack	sample	public fixture from the game-tools-collection repository
+7 Days to Die	sample	public player files of game versions 1.0 to 2.x from server backup repositories (file versions 55 and 57)
 ASTLIBRA Revision	none	no public save found
 ATOM RPG	none	no public save found
 Aliens: Fireteam Elite	none	no public save found

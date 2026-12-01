@@ -32936,3 +32936,10 @@ Zenny
 
 SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
 = Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前或之后的存档（读取时解密，保存时重新加密并签名）。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999）。等级、道具袋、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player 中的 <id>.ttp（服务器上则在其 Saves 文件夹中）。玩家等级、未使用的技能点和五项属性（1 到 10），从进度块读取；已在 1.0 到 2.x 版本的玩家文件（文件版本 55 和 57）上检查。天赋、书籍、物品栏等留在树中。请先关闭游戏或停止服务器；在使用 EasyAntiCheat 的服务器上只修改你自己的世界。
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= 游戏界面：玩家 .ttp 文件中的玩家等级、未使用的技能点和五项属性（只读取并原地修改进度块，文件其余部分保持不变）。已在 1.0 到 2.x 版本的公开玩家文件上检查，尚未在游戏中试过

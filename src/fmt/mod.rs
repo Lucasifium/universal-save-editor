@@ -168,6 +168,7 @@ pub mod marshal;
 pub mod msgpack;
 pub mod ninesols;
 pub mod mhw;
+pub mod sdtd;
 pub mod tunic;
 pub mod ac8;
 pub mod morrowind;
@@ -380,6 +381,11 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if sdtd::looks(d) {
+        if let Ok(t) = sdtd::parse(d) {
+            return Some(t);
+        }
+    }
     if mhw::looks(d) {
         if let Ok(t) = mhw::parse(d) {
             return Some(t);
