@@ -32588,3 +32588,35 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 Mutants
 = Mutantes
 
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= Pantalla de juego: saltos, puntos de trucos, gatos encontrados y el progreso del juego del teléfono. Los valores de texto se leen como números e interruptores y se escriben de nuevo con el formato propio del juego. Comprobado con partidas públicas, aún no probado en el juego
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= SaveData.Split de %LOCALAPPDATA%\SplitFiction. Saltos, puntos de trucos, gatos encontrados y progreso del juego del teléfono. El capítulo más avanzado y todas las historias secundarias están en el Árbol. En cooperativo, el pase de amigo usa la partida del anfitrión. Cierra antes el juego.
+
+Total jumps
+= Saltos totales
+
+Mio trick points
+= Puntos de trucos de Mio
+
+Zoe trick points
+= Puntos de trucos de Zoe
+
+Phone game progress
+= Progreso del juego del teléfono
+
+Entrance cat
+= Gato de la entrada
+
+Graveyard cat
+= Gato del cementerio
+
+Baba Yaga cat
+= Gato de Baba Yaga
+
+Garden cat
+= Gato del jardín
+

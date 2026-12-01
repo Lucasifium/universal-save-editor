@@ -32673,3 +32673,35 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 Mutants
 = ミュータント
 
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= ゲーム画面：ジャンプ数、トリックポイント、見つけた猫、スマホゲームの進行度。テキストの値は数値とオン/オフとして読み込み、ゲーム本来の書式で書き戻します。公開セーブで確認済み、ゲーム内ではまだ未確認
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= %LOCALAPPDATA%\SplitFiction の SaveData.Split。ジャンプ数、トリックポイント、見つけた猫、スマホゲームの進行度。到達した最も進んだチャプターとサイドストーリーはツリーにあります。協力プレイのフレンドパスはホストのセーブを使います。先にゲームを終了してください。
+
+Total jumps
+= 総ジャンプ数
+
+Mio trick points
+= ミオのトリックポイント
+
+Zoe trick points
+= ゾーイのトリックポイント
+
+Phone game progress
+= スマホゲームの進行度
+
+Entrance cat
+= 入口の猫
+
+Graveyard cat
+= 墓地の猫
+
+Baba Yaga cat
+= バーバ・ヤーガの猫
+
+Garden cat
+= 庭の猫
+

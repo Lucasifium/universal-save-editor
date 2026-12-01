@@ -32647,3 +32647,35 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 Mutants
 = 變異體
 
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= 遊戲畫面：跳躍次數、特技點數、已找到的貓和手機遊戲進度。文字值會依數字和開關讀取，並依遊戲自己的格式寫回。已在公開存檔上驗證，尚未在遊戲中試過
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= %LOCALAPPDATA%\SplitFiction 中的 SaveData.Split。跳躍次數、特技點數、已找到的貓和手機遊戲進度。已解鎖的最遠章節和所有支線故事在「樹」中。合作模式下，好友通行證使用主機玩家的存檔。請先關閉遊戲。
+
+Total jumps
+= 總跳躍次數
+
+Mio trick points
+= Mio 的特技點數
+
+Zoe trick points
+= Zoe 的特技點數
+
+Phone game progress
+= 手機遊戲進度
+
+Entrance cat
+= 入口的貓
+
+Graveyard cat
+= 墓地的貓
+
+Baba Yaga cat
+= 芭芭雅嘎的貓
+
+Garden cat
+= 花園的貓
+

@@ -32596,3 +32596,35 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 Mutants
 = Mutantlar
 
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= Oyun ekranı: zıplamalar, hile puanları, bulunan kediler ve telefon oyununun ilerlemesi. Metin değerleri sayı ve açık/kapalı anahtarı olarak okunur ve oyunun kendi düzeninde geri yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= %LOCALAPPDATA%\SplitFiction içinden SaveData.Split. Zıplamalar, hile puanları, bulunan kediler ve telefon oyununun ilerlemesi. En ileri bölüm ve tüm yan hikâyeler Ağaç'ta kalır. Eşli oyunda arkadaş geçişi ev sahibinin kaydını kullanır. Önce oyunu kapatın.
+
+Total jumps
+= Toplam zıplama
+
+Mio trick points
+= Mio'nun hile puanları
+
+Zoe trick points
+= Zoe'nin hile puanları
+
+Phone game progress
+= Telefon oyunu ilerlemesi
+
+Entrance cat
+= Giriş kedisi
+
+Graveyard cat
+= Mezarlık kedisi
+
+Baba Yaga cat
+= Baba Yaga kedisi
+
+Garden cat
+= Bahçe kedisi
+
