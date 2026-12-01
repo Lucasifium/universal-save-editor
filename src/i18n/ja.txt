@@ -33005,6 +33005,2685 @@ Droughts (days)
 
 Badtides (days)
 = バッドタイド（日数）
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= ゲーム画面: スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。XOR・base64・gzip の層は保存時に外して付け直します。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持します。公開セーブで確認済み、ゲーム内では未確認
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash の CCGameManager.dat(XOR・base64・gzip の層は自動で外して付け直します)。スター、ムーン、コイン、オーブ、ダイヤモンド、鍵、シャード、プレイ回数。編集はオフラインのみ有効です。オンラインアカウントは独自の数値を保持し、ゲーム設定でアカウントのセーブやロードをするとこれらの値が上書きされることがあります。スターやコインを変えたアカウントはランキングから削除される場合があります。先にゲームを閉じてください。
+
+Moons
+= ムーン
+
+Secret coins
+= シークレットコイン
+
+User coins
+= ユーザーコイン
+
+Official levels completed
+= クリアした公式レベル
+
+Online levels completed
+= クリアしたオンラインレベル
+
+Demons completed
+= クリアしたデーモン
+
+Insane levels completed
+= クリアしたインセインレベル
+
+Daily levels completed
+= クリアしたデイリーレベル
+
+Map packs completed
+= クリアしたマップパック
+
+Gauntlets completed
+= クリアしたガントレット
+
+Total orbs collected
+= 集めたオーブの合計
+
+Demon keys
+= デーモンキー
+
+Gold keys
+= ゴールドキー
+
+Fire shards
+= 炎のシャード
+
+Ice shards
+= 氷のシャード
+
+Poison shards
+= 毒のシャード
+
+Shadow shards
+= 影のシャード
+
+Lava shards
+= 溶岩のシャード
+
+Earth shards
+= 大地のシャード
+
+Blood shards
+= 血のシャード
+
+Light shards
+= 光のシャード
+
+Soul shards
+= 魂のシャード
+
+Diamond shards
+= ダイヤモンドのシャード
+
+Attempts
+= 挑戦回数
+
+Liked levels
+= 高評価したレベル
+
+Rated levels
+= 評価したレベル
+
+Players destroyed
+= 破壊したプレイヤー
+
+# CrossCode screen
+Experience (1,000 per level)
+= 経験値(1レベルあたり1,000)
+
+Neutral
+= ニュートラル
+
+Wave
+= ウェーブ
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= ゲーム画面: オートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。各スロットのパスフレーズ暗号化は保存時に解除して掛け直し、変更のないスロットは元のバイトのままです。公開セーブで確認済み、ゲーム内では未確認
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode の cc.save(各セーブスロットの暗号化は自動で解除して掛け直します。変更しないスロットは元のバイトのままです)。ゲームが続きから始めるオートセーブのクレジット、レベル、経験値、スキルポイントと、各セーブスロットのクレジット、レベル、経験値。先にゲームを閉じてください。
+
+# Rain World screen
+Current slugcat
+= 現在のスラグキャット
+
+Karma (0 to 9)
+= カルマ(0〜9)
+
+Karma cap (0 to 9)
+= カルマ上限(0〜9)
+
+Karma flower (0 or 1)
+= カルマの花(0か1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= ゲーム画面: 各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのソルト付きチェックサムは作り直され、ファイルのサイズは変わりません。公開セーブで確認済み、ゲーム内では未確認
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World の sav。各スラグキャットのキャンペーンのサイクル、食料、カルマ、カルマ上限、カルマの花。セーブのチェックサムは作り直されます。変更されるのはメインのコピーだけです(同じファイル内のバックアップは古い値のままです)。先にゲームを閉じてください。
+
+# Don't Starve Together screen
+Days into the season
+= 季節の経過日数
+
+Days left in the season
+= 季節の残り日数
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。Lua テキストはその場で編集します。公開セーブで確認済み、ゲーム内では未確認
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は編集されません。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
+
+# Resident Evil 2 (2019)
+Counterattacks
+= 反撃
+
+Healing items used
+= 回復アイテム使用数
+
+Inventory 1
+= インベントリ 1
+
+Inventory 2
+= インベントリ 2
+
+Item box opened
+= アイテムボックスを開いた回数
+
+Rank points
+= ランクポイント
+
+Shots that hit
+= 命中数
+
+Special weapons used
+= 特殊武器使用
+
+Times hurt
+= 被ダメージ回数
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= ゲーム画面：セーブ回数、プレイ時間、ランクとランクポイント、倒した敵、発砲数と命中数、回復アイテム使用数などの記録、インベントリとアイテムボックスの個数（アイテムはゲーム内コードで表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save の data000.bin（オートセーブ）と dataNNNslot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムはゲーム内コード（アイテム、次に武器）で表示されます。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save の data000.bin（オートセーブ）と dataNNNSlot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムはゲーム内コード（アイテム、次に武器）で表示されます。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+Emergency dodges
+= 緊急回避
+
+Nemesis downed
+= ネメシスのダウン回数
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= ゲーム画面：セーブ回数、プレイ時間、ランクとランクポイント、倒した敵、ネメシスのダウン回数、緊急回避、死亡回数などの記録、インベントリとアイテムボックスの個数（アイテムはゲーム内コードで表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認
+
+# Resident Evil 7: Biohazard
+Restarts
+= リスタート回数
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= ゲーム画面：ランクポイント、リスタート回数、プレイ時間、イーサンの体力、イーサンとミアの所持品とアイテムボックスの中身（ゲーム内のアイテム名で表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\418370\remote\win64_save の data000.bin（オートセーブ）と dataNNNslot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。ランクポイント、リスタート回数、イーサンの体力、イーサンとミアの所持品とアイテムボックスの個数（ゲーム内のアイテム名で表示）。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+# Resident Evil Village
+Lei spent
+= 使ったレイ
+
+Items crafted
+= クラフトしたアイテム
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= ゲーム画面：レイ、ランクポイント、体力、死亡回数、使ったレイ、クラフトしたアイテム数、インベントリのスタック数。data00-1.bin 用の2つ目の画面で CP とクリア回数を編集できます。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save の data000.bin（オートセーブ）と dataNNNSlot.bin（CP とクリア回数は data00-1.bin にあり、専用の画面で開きます）。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。レイ、ランクポイント、記録、インベントリのスタック数（ゲーム内のアイテムコードで表示）。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save の data00-1.bin：エクストラコンテンツショップの CP とクリア回数（全スロット共通）。ゲームの鍵で開き、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+# Devil May Cry 5
+Gold orbs
+= ゴールドオーブ
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\601150\remote\win64_save の data000.bin。セーブ自身の鍵で開き、保存時にチェックサムを作り直します。作成したアカウントに結び付いたままです。レッドオーブとゴールドオーブ。このゲームにはオンライン機能（ストアで販売されるオーブ、ブラッディパレスのランキング）があります。オフラインで編集し、編集したセーブをそれらに使わないでください。公開セーブで確認済み、ゲーム内では未確認です。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= ゲーム画面: レッドオーブとゴールドオーブ。セーブはゲームの鍵で復号され、保存時にチェックサムを作り直します。オフラインで編集してください（このゲームにはオンライン機能があります）。公開セーブで確認済み、ゲーム内では未確認
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= 弾薬ボックス（ハンター1）
+
+Ammo box (hunter 2)
+= 弾薬ボックス（ハンター2）
+
+Ammo box (hunter 3)
+= 弾薬ボックス（ハンター3）
+
+Decoration box (hunter 1)
+= 装飾品ボックス（ハンター1）
+
+Decoration box (hunter 2)
+= 装飾品ボックス（ハンター2）
+
+Decoration box (hunter 3)
+= 装飾品ボックス（ハンター3）
+
+Item box (hunter 1)
+= アイテムボックス（ハンター1）
+
+Item box (hunter 2)
+= アイテムボックス（ハンター2）
+
+Item box (hunter 3)
+= アイテムボックス（ハンター3）
+
+Material box (hunter 1)
+= 素材ボックス（ハンター1）
+
+Material box (hunter 2)
+= 素材ボックス（ハンター2）
+
+Material box (hunter 3)
+= 素材ボックス（ハンター3）
+
+Hunter 1
+= ハンター1
+
+Hunter 2
+= ハンター2
+
+Hunter 3
+= ハンター3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save, not yet tried in the game
+= ゲーム画面: SAVEDATA1000 から各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（暗号化と署名を解除して保存時に戻します）。アイスボーン以前のセーブのみ対応で、アイスボーン以後のセーブにはまだ対応していません。公開セーブで確認済み、ゲーム内では未確認
+
+HR points
+= HRポイント
+
+Hunter rank
+= ハンターランク
+
+Zenny
+= ゼニー
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote の SAVEDATA1000（アイスボーン以前のセーブ。読み込み時に復号し、保存時に再び暗号化と署名を行います）。アイスボーン以後に書かれたセーブにはまだ対応していません。各ハンターのゼニーと調査ポイント、アイテム・弾薬・素材・装飾品ボックスの所持数（1〜9,999）。ランク、ポーチ、装備などはツリーにあります。先にゲームを閉じ、Steam クラウドの同期が終わるのを待ってください。そうしないと元のコピーに戻されることがあります。オンラインでは他のプレイヤーにハンターが見えるので、ゲームで得られる範囲の値にしてください。
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player の <id>.ttp（サーバーではその Saves フォルダー）。プレイヤーレベル、未使用のスキルポイント、5 つの能力値（1〜10）を進行ブロックから読み取ります。バージョン 1.0〜2.x のプレイヤーファイル（ファイルバージョン 55 と 57）で確認済み。パーク、本、インベントリなどはツリーにあります。先にゲームを閉じるかサーバーを停止してください。EasyAntiCheat を使うサーバーでは自分のワールドだけを変更してください。
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= ゲーム画面: プレイヤーの .ttp ファイルからプレイヤーレベル、未使用のスキルポイント、5 つの能力値（進行ブロックだけを読み取ってその場で書き換えるため、ファイルの他の部分はそのままです）。バージョン 1.0〜2.x の公開プレイヤーファイルで確認済み、ゲーム内では未確認
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts(フォルダーはランチャーで変更できます)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Documents\Xenonauts の .sav ファイル(2014年のゲーム。Xenonauts 2 と Community Edition のセーブは読みません)。資金と各兵士の6つの能力値をその場で変更します。地上任務中ではなく、ジオスケープで作ったセーブを編集してください。先にゲームを閉じてください。
+
+Game date
+= ゲーム内日付
+
+Reflexes
+= 反応
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= ゲーム画面: 資金と各兵士の6つの能力値(TU、体力、筋力、命中、反応、勇気)をその場で変更。2014年のゲームのみで、Xenonauts 2 は対象外。公開セーブで確認済み、ゲーム内では未確認
+
+# Mount & Blade: Warband
+Crossbows
+= クロスボウ
+
+Engineer
+= 工学
+
+Horse Archery
+= 騎射
+
+Inventory Management
+= 在庫管理
+
+Ironflesh
+= 鉄の肉体
+
+Looting
+= 略奪
+
+One-handed weapons
+= 片手武器
+
+Path-finding
+= 道案内
+
+Persuasion
+= 説得
+
+Polearms
+= 長柄武器
+
+Power Draw
+= 強弓
+
+Power Strike
+= 強打
+
+Power Throw
+= 強投
+
+Prisoner Management
+= 捕虜管理
+
+Skills (0 to 10)
+= スキル(0〜10)
+
+Spotting
+= 索敵
+
+Surgery
+= 外科
+
+Tactics
+= 戦術
+
+Tracking
+= 追跡
+
+Trade
+= 交易
+
+Two-handed weapons
+= 両手武器
+
+Weapon Master
+= 武器の達人
+
+Weapon points
+= 武器ポイント
+
+Weapon proficiencies
+= 武器熟練度
+
+Wound Treatment
+= 傷の手当て
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module>(本編は Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= ゲーム画面: 主人公とパーティー内の英雄のゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキルをその場で変更(仲間の名前は Native モジュールのもの)。セーブ全体を読み、記録の終わりでファイルが終わる必要があります。公開セーブで確認済み、ゲーム内では未確認
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module> の sg00.sav〜sg08.sav。ゴールド、経験値、未使用ポイント、能力値、武器熟練度、スキル、そしてパーティー内の英雄の同じ値(仲間の名前は Native モジュールのもの)。すべての数値はその場で変更されます。シングルプレイのセーブのみ。先にゲームを閉じてください。
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav、NGPDataSaveSlot.sav、LegalDocsCache.sav は除く）
+
+Attack essence
+= 攻撃のエッセンス
+
+Gloss
+= グロス
+
+Heroic essence
+= ヒロイックのエッセンス
+
+Skill essence
+= スキルのエッセンス
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= ゲーム画面：グロス、クレジット、攻撃・スキル・ヒロイックのエッセンス、インテル、各試薬の数。保存時にセーブの2層の圧縮と2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。公開セーブで確認済み、ゲーム内では未確認
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames にある ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav と NGPDataSaveSlot.sav は別ファイル）。グロス、クレジット、3種類のエッセンス、インテル、所持している各試薬の数。保存時に2層の圧縮とセーブの2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。先にゲームを閉じてください。
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= 復号済みのSwitchダンプ、またはエミュレーターのセーブフォルダー(slot_00～slot_05)のprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数量。武器、防具、料理、キーアイテムは編集しません。編集したセーブでオンラインプレイをすると、本体がBANされる可能性があります。
+
+Battery size
+= バッテリーの大きさ
+
+Pony points
+= ポニーポイント
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= すでに持っている素材(果物、キノコ、植物、魚、虫、モンスターの素材、鉱石、宝石)をゲームの上限(ゾナニウムは999999、それ以外は999)にします。料理、矢、武器、防具、キーアイテムはそのままです。
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= 先にゲームまたはエミュレーターを閉じてください。武器、防具、料理、キーアイテム、マップは編集しません。アイテム名は英語で表示されます。
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面：ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「クラフト素材を最大に」ボタン付き)と矢の数量を名前付きで表示。どのバージョンの復号済みSwitchセーブにも対応。武器、防具、料理、キーアイテムはそのままです。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= エミュレーターの8 KiBの.savセーブデータ(Wii Uバーチャルコンソールのダンプも可)。スロットごとに、体力、ハートのかけら、ルピーと財布、ばくだんと矢とその袋、アイテム、ビン、クエストアイテム、虎の巻物、ダンジョンの鍵、オプション。
+
+Slot 1: General
+= スロット 1: 全般
+
+Slot 1: Items
+= スロット 1: アイテム
+
+Slot 1: Quest items
+= スロット 1: クエストアイテム
+
+Slot 1: Dungeon keys
+= スロット 1: ダンジョンの鍵
+
+Slot 1: Options
+= スロット 1: オプション
+
+Slot 2: General
+= スロット 2: 全般
+
+Slot 2: Items
+= スロット 2: アイテム
+
+Slot 2: Quest items
+= スロット 2: クエストアイテム
+
+Slot 2: Dungeon keys
+= スロット 2: ダンジョンの鍵
+
+Slot 2: Options
+= スロット 2: オプション
+
+Slot 3: General
+= スロット 3: 全般
+
+Slot 3: Items
+= スロット 3: アイテム
+
+Slot 3: Quest items
+= スロット 3: クエストアイテム
+
+Slot 3: Dungeon keys
+= スロット 3: ダンジョンの鍵
+
+Slot 3: Options
+= スロット 3: オプション
+
+Slain monsters
+= 倒したモンスター
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= 爆弾の数
+
+Bomb bag
+= ばくだん袋
+
+Arrow count
+= 矢の数
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= メッセージ速度
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= 先にエミュレーターを閉じてください。体力はハートの8分の1単位なので、24はハート3個分です。セーブはファイル内に2つあり、両方のコピーと編集したスロットのチェック値が書き込まれます。イベントフラグは編集しません。
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= ゲーム画面：3つのスロットそれぞれの体力、ハートのかけら、ルピーと財布、ばくだんと矢とその袋、アイテム、ビン、クエストアイテム、虎の巻物、ダンジョンの鍵、オプション。エミュレーターとWii Uバーチャルコンソールの8 KiBの.savを開きます。ファイル内の2つ目のコピーと各スロットのチェック値も書き込まれます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= GameCubeの.gciセーブデータ(NTSC、PAL、日本版)。スロットごとに、ハート、ルピーと財布、装備、アイテム、ビンとばくだん袋、矢とタネ、光のしずく。
+
+Slot 1: Equipment
+= スロット 1: 装備
+
+Slot 1: Quantities
+= スロット 1: 所持数
+
+Slot 1: Light springs
+= スロット1: 光の泉
+
+Slot 2: Equipment
+= スロット 2: 装備
+
+Slot 2: Quantities
+= スロット 2: 所持数
+
+Slot 2: Light springs
+= スロット2: 光の泉
+
+Slot 3: Equipment
+= スロット 3: 装備
+
+Slot 3: Quantities
+= スロット 3: 所持数
+
+Slot 3: Light springs
+= スロット3: 光の泉
+
+Death count
+= 死亡回数
+
+Max health (5 per heart, heart pieces included)
+= 最大体力(ハート1つにつき5、ハートのかけら込み)
+
+Lantern oil
+= ランタンの油
+
+Max lantern oil
+= ランタンの油の上限
+
+Form
+= 姿
+
+Scent
+= におい
+
+Gale Boomerang
+= つむじブーメラン
+
+Lantern
+= ランタン
+
+Spinner
+= スピナー
+
+Hawkeye
+= ホークアイ
+
+Ball and Chain
+= 鉄球
+
+Slingshot
+= パチンコ
+
+Clawshot
+= フックショット
+
+Fishing Rod
+= 釣りざお
+
+Ilia's memory item
+= イリアの思い出の品
+
+Ancient Sky Book
+= 古代の天空文字の本
+
+Ooccoo
+= ウーカ
+
+Letter item
+= 手紙の品
+
+Bomb bag 1
+= ばくだん袋 1
+
+Bomb bag 2
+= ばくだん袋 2
+
+Bomb bag 3
+= ばくだん袋 3
+
+Slingshot seeds
+= パチンコの種
+
+Bomb bag 1 count
+= ばくだん袋 1 の数
+
+Bomb bag 2 count
+= ばくだん袋 2 の数
+
+Bomb bag 3 count
+= ばくだん袋 3 の数
+
+Faron: Tears of Light
+= フィローネ: 光のしずく
+
+Eldin: Tears of Light
+= エルディン: 光のしずく
+
+Lanayru: Tears of Light
+= ラネール: 光のしずく
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= 先にエミュレーターを閉じてください。体力はハートの4分の1単位なので、12はハート3個分で、最大体力はハート1つにつき5です。選んだ剣、盾、服は入手済みとしても記録されます。編集したスロットのチェックサムは再計算されます。
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= ゲーム画面：3つのスロットそれぞれのハート、ルピーと財布、装備、アイテム、ビンとばくだん袋、矢とタネ、光のしずく。NTSC、PAL、日本版ディスクの.gciを開きます。編集したスロットのチェックサムは再計算され、選んだ剣、盾、服に合わせて所持フラグも更新されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+
+# Super Smash Bros. Melee
+A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited.
+= GameCubeの.gciセーブデータ(NTSC、PAL、日本版)。コインと解放状況(挑戦者、ステージ、モード)。フィギュアと記録は編集しません。
+
+Unlocked challengers
+= 解放済みの挑戦者
+
+Unlocked modes
+= 解放済みのモード
+
+Coins (stored as tenths: 10 per coin)
+= コイン(10分の1単位で保存: コイン1枚が10)
+
+Mewtwo
+= Mewtwo
+
+Marth
+= Marth
+
+Mr. Game & Watch
+= Mr. Game & Watch
+
+Dr. Mario
+= Dr. Mario
+
+Falco
+= Falco
+
+Young Link
+= Young Link
+
+Pichu
+= Pichu
+
+Roy
+= Roy
+
+Flat Zone
+= Flat Zone
+
+Brinstar Depths
+= Brinstar Depths
+
+Fourside
+= Fourside
+
+Big Blue
+= Big Blue
+
+Poké Floats
+= Poké Floats
+
+Mushroom Kingdom II
+= Mushroom Kingdom II
+
+Battlefield
+= Battlefield
+
+Final Destination
+= Final Destination
+
+Dream Land N64
+= Dream Land N64
+
+Yoshi's Island N64
+= Yoshi's Island N64
+
+Kongo Jungle N64
+= Kongo Jungle N64
+
+All-Star
+= All-Star
+
+Score Display
+= スコア表示
+
+Random Stage
+= ランダムステージ
+
+Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
+= 先にエミュレーターを閉じてください。ファイルは番号1のすべてのブロックにセーブを持っており、編集はすべてに書き込まれ、各ブロックのチェック値が再計算されます。フィギュア、記録、その他の部分は編集しません。
+
+Game screen: the coins and what is unlocked: challengers, stages and modes. Opens the .gci of the NTSC, PAL and Japanese discs; the save blocks are unscrambled to edit and scrambled again, and every block's check is made again. Trophies and records are left out. Checked on a public save, not yet tried in the game
+= ゲーム画面：コインと解放状況(挑戦者、ステージ、モード)。NTSC、PAL、日本版ディスクの.gciを開きます。セーブのブロックは編集のために復号され、保存時に再び符号化され、各ブロックのチェック値も再計算されます。フィギュアと記録は対象外です。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+
+# Wii
+Dolphin keeps Wii saves in its User\Wii\title folder, in a folder named after the game (00010000 and the game ID) with the file in its data folder. The Wii and Dolphin keep GameData.bin encrypted: only a decrypted copy works, for example one exported with a Wii save manager
+= DolphinはWiiのセーブデータを User\Wii\title フォルダー内の、ゲームにちなんだ名前(00010000とゲームID)のフォルダーに置き、ファイルはその data フォルダーにあります。WiiとDolphinはGameData.binを暗号化して保存します。動作するのは復号したコピーだけです(例: Wiiセーブマネージャーで書き出したもの)
+
+# Super Mario Galaxy
+A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Super Mario Galaxy の Wii 用 GameData.bin(復号済み)。スロットごと、マリオとルイージごとに、スターピース、死亡回数、はらぺこチコ、ポータルごとのパワースター。
+
+A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Super Mario Galaxy 2 の Wii 用 GameData.bin(復号済み)。スロットごとに、残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。
+
+Slot 1: Mario: General
+= スロット 1: マリオ: 全般
+
+Slot 1: Mario: Hungry Lumas
+= スロット 1: マリオ: はらぺこチコ
+
+Slot 1: Mario: Gate
+= スロット 1: マリオ: Gate
+
+Slot 1: Mario: Terrace
+= スロット 1: マリオ: Terrace
+
+Slot 1: Mario: Fountain
+= スロット 1: マリオ: Fountain
+
+Slot 1: Mario: Kitchen
+= スロット 1: マリオ: Kitchen
+
+Slot 1: Mario: Bedroom
+= スロット 1: マリオ: Bedroom
+
+Slot 1: Mario: Engine Room
+= スロット 1: マリオ: Engine Room
+
+Slot 1: Mario: Garden
+= スロット 1: マリオ: Garden
+
+Slot 1: Mario: Planet of Trials
+= スロット 1: マリオ: Planet of Trials
+
+Slot 1: Mario: Center of the Universe
+= スロット 1: マリオ: Center of the Universe
+
+Slot 1: Luigi: General
+= スロット 1: ルイージ: 全般
+
+Slot 1: Luigi: Hungry Lumas
+= スロット 1: ルイージ: はらぺこチコ
+
+Slot 1: Luigi: Gate
+= スロット 1: ルイージ: Gate
+
+Slot 1: Luigi: Terrace
+= スロット 1: ルイージ: Terrace
+
+Slot 1: Luigi: Fountain
+= スロット 1: ルイージ: Fountain
+
+Slot 1: Luigi: Kitchen
+= スロット 1: ルイージ: Kitchen
+
+Slot 1: Luigi: Bedroom
+= スロット 1: ルイージ: Bedroom
+
+Slot 1: Luigi: Engine Room
+= スロット 1: ルイージ: Engine Room
+
+Slot 1: Luigi: Garden
+= スロット 1: ルイージ: Garden
+
+Slot 1: Luigi: Planet of Trials
+= スロット 1: ルイージ: Planet of Trials
+
+Slot 1: Luigi: Center of the Universe
+= スロット 1: ルイージ: Center of the Universe
+
+Slot 2: Mario: General
+= スロット 2: マリオ: 全般
+
+Slot 2: Mario: Hungry Lumas
+= スロット 2: マリオ: はらぺこチコ
+
+Slot 2: Mario: Gate
+= スロット 2: マリオ: Gate
+
+Slot 2: Mario: Terrace
+= スロット 2: マリオ: Terrace
+
+Slot 2: Mario: Fountain
+= スロット 2: マリオ: Fountain
+
+Slot 2: Mario: Kitchen
+= スロット 2: マリオ: Kitchen
+
+Slot 2: Mario: Bedroom
+= スロット 2: マリオ: Bedroom
+
+Slot 2: Mario: Engine Room
+= スロット 2: マリオ: Engine Room
+
+Slot 2: Mario: Garden
+= スロット 2: マリオ: Garden
+
+Slot 2: Mario: Planet of Trials
+= スロット 2: マリオ: Planet of Trials
+
+Slot 2: Mario: Center of the Universe
+= スロット 2: マリオ: Center of the Universe
+
+Slot 2: Luigi: General
+= スロット 2: ルイージ: 全般
+
+Slot 2: Luigi: Hungry Lumas
+= スロット 2: ルイージ: はらぺこチコ
+
+Slot 2: Luigi: Gate
+= スロット 2: ルイージ: Gate
+
+Slot 2: Luigi: Terrace
+= スロット 2: ルイージ: Terrace
+
+Slot 2: Luigi: Fountain
+= スロット 2: ルイージ: Fountain
+
+Slot 2: Luigi: Kitchen
+= スロット 2: ルイージ: Kitchen
+
+Slot 2: Luigi: Bedroom
+= スロット 2: ルイージ: Bedroom
+
+Slot 2: Luigi: Engine Room
+= スロット 2: ルイージ: Engine Room
+
+Slot 2: Luigi: Garden
+= スロット 2: ルイージ: Garden
+
+Slot 2: Luigi: Planet of Trials
+= スロット 2: ルイージ: Planet of Trials
+
+Slot 2: Luigi: Center of the Universe
+= スロット 2: ルイージ: Center of the Universe
+
+Slot 3: Mario: General
+= スロット 3: マリオ: 全般
+
+Slot 3: Mario: Hungry Lumas
+= スロット 3: マリオ: はらぺこチコ
+
+Slot 3: Mario: Gate
+= スロット 3: マリオ: Gate
+
+Slot 3: Mario: Terrace
+= スロット 3: マリオ: Terrace
+
+Slot 3: Mario: Fountain
+= スロット 3: マリオ: Fountain
+
+Slot 3: Mario: Kitchen
+= スロット 3: マリオ: Kitchen
+
+Slot 3: Mario: Bedroom
+= スロット 3: マリオ: Bedroom
+
+Slot 3: Mario: Engine Room
+= スロット 3: マリオ: Engine Room
+
+Slot 3: Mario: Garden
+= スロット 3: マリオ: Garden
+
+Slot 3: Mario: Planet of Trials
+= スロット 3: マリオ: Planet of Trials
+
+Slot 3: Mario: Center of the Universe
+= スロット 3: マリオ: Center of the Universe
+
+Slot 3: Luigi: General
+= スロット 3: ルイージ: 全般
+
+Slot 3: Luigi: Hungry Lumas
+= スロット 3: ルイージ: はらぺこチコ
+
+Slot 3: Luigi: Gate
+= スロット 3: ルイージ: Gate
+
+Slot 3: Luigi: Terrace
+= スロット 3: ルイージ: Terrace
+
+Slot 3: Luigi: Fountain
+= スロット 3: ルイージ: Fountain
+
+Slot 3: Luigi: Kitchen
+= スロット 3: ルイージ: Kitchen
+
+Slot 3: Luigi: Bedroom
+= スロット 3: ルイージ: Bedroom
+
+Slot 3: Luigi: Engine Room
+= スロット 3: ルイージ: Engine Room
+
+Slot 3: Luigi: Garden
+= スロット 3: ルイージ: Garden
+
+Slot 3: Luigi: Planet of Trials
+= スロット 3: ルイージ: Planet of Trials
+
+Slot 3: Luigi: Center of the Universe
+= スロット 3: ルイージ: Center of the Universe
+
+Slot 4: Mario: General
+= スロット4: マリオ: 全般
+
+Slot 4: Mario: Hungry Lumas
+= スロット4: マリオ: はらぺこチコ
+
+Slot 4: Mario: Gate
+= スロット4: マリオ: Gate
+
+Slot 4: Mario: Terrace
+= スロット4: マリオ: Terrace
+
+Slot 4: Mario: Fountain
+= スロット4: マリオ: Fountain
+
+Slot 4: Mario: Kitchen
+= スロット4: マリオ: Kitchen
+
+Slot 4: Mario: Bedroom
+= スロット4: マリオ: Bedroom
+
+Slot 4: Mario: Engine Room
+= スロット4: マリオ: Engine Room
+
+Slot 4: Mario: Garden
+= スロット4: マリオ: Garden
+
+Slot 4: Mario: Planet of Trials
+= スロット4: マリオ: Planet of Trials
+
+Slot 4: Mario: Center of the Universe
+= スロット4: マリオ: Center of the Universe
+
+Slot 4: Luigi: General
+= スロット4: ルイージ: 全般
+
+Slot 4: Luigi: Hungry Lumas
+= スロット4: ルイージ: はらぺこチコ
+
+Slot 4: Luigi: Gate
+= スロット4: ルイージ: Gate
+
+Slot 4: Luigi: Terrace
+= スロット4: ルイージ: Terrace
+
+Slot 4: Luigi: Fountain
+= スロット4: ルイージ: Fountain
+
+Slot 4: Luigi: Kitchen
+= スロット4: ルイージ: Kitchen
+
+Slot 4: Luigi: Bedroom
+= スロット4: ルイージ: Bedroom
+
+Slot 4: Luigi: Engine Room
+= スロット4: ルイージ: Engine Room
+
+Slot 4: Luigi: Garden
+= スロット4: ルイージ: Garden
+
+Slot 4: Luigi: Planet of Trials
+= スロット4: ルイージ: Planet of Trials
+
+Slot 4: Luigi: Center of the Universe
+= スロット4: ルイージ: Center of the Universe
+
+Slot 5: Mario: General
+= スロット5: マリオ: 全般
+
+Slot 5: Mario: Hungry Lumas
+= スロット5: マリオ: はらぺこチコ
+
+Slot 5: Mario: Gate
+= スロット5: マリオ: Gate
+
+Slot 5: Mario: Terrace
+= スロット5: マリオ: Terrace
+
+Slot 5: Mario: Fountain
+= スロット5: マリオ: Fountain
+
+Slot 5: Mario: Kitchen
+= スロット5: マリオ: Kitchen
+
+Slot 5: Mario: Bedroom
+= スロット5: マリオ: Bedroom
+
+Slot 5: Mario: Engine Room
+= スロット5: マリオ: Engine Room
+
+Slot 5: Mario: Garden
+= スロット5: マリオ: Garden
+
+Slot 5: Mario: Planet of Trials
+= スロット5: マリオ: Planet of Trials
+
+Slot 5: Mario: Center of the Universe
+= スロット5: マリオ: Center of the Universe
+
+Slot 5: Luigi: General
+= スロット5: ルイージ: 全般
+
+Slot 5: Luigi: Hungry Lumas
+= スロット5: ルイージ: はらぺこチコ
+
+Slot 5: Luigi: Gate
+= スロット5: ルイージ: Gate
+
+Slot 5: Luigi: Terrace
+= スロット5: ルイージ: Terrace
+
+Slot 5: Luigi: Fountain
+= スロット5: ルイージ: Fountain
+
+Slot 5: Luigi: Kitchen
+= スロット5: ルイージ: Kitchen
+
+Slot 5: Luigi: Bedroom
+= スロット5: ルイージ: Bedroom
+
+Slot 5: Luigi: Engine Room
+= スロット5: ルイージ: Engine Room
+
+Slot 5: Luigi: Garden
+= スロット5: ルイージ: Garden
+
+Slot 5: Luigi: Planet of Trials
+= スロット5: ルイージ: Planet of Trials
+
+Slot 5: Luigi: Center of the Universe
+= スロット5: ルイージ: Center of the Universe
+
+Slot 6: Mario: General
+= スロット6: マリオ: 全般
+
+Slot 6: Mario: Hungry Lumas
+= スロット6: マリオ: はらぺこチコ
+
+Slot 6: Mario: Gate
+= スロット6: マリオ: Gate
+
+Slot 6: Mario: Terrace
+= スロット6: マリオ: Terrace
+
+Slot 6: Mario: Fountain
+= スロット6: マリオ: Fountain
+
+Slot 6: Mario: Kitchen
+= スロット6: マリオ: Kitchen
+
+Slot 6: Mario: Bedroom
+= スロット6: マリオ: Bedroom
+
+Slot 6: Mario: Engine Room
+= スロット6: マリオ: Engine Room
+
+Slot 6: Mario: Garden
+= スロット6: マリオ: Garden
+
+Slot 6: Mario: Planet of Trials
+= スロット6: マリオ: Planet of Trials
+
+Slot 6: Mario: Center of the Universe
+= スロット6: マリオ: Center of the Universe
+
+Slot 6: Luigi: General
+= スロット6: ルイージ: 全般
+
+Slot 6: Luigi: Hungry Lumas
+= スロット6: ルイージ: はらぺこチコ
+
+Slot 6: Luigi: Gate
+= スロット6: ルイージ: Gate
+
+Slot 6: Luigi: Terrace
+= スロット6: ルイージ: Terrace
+
+Slot 6: Luigi: Fountain
+= スロット6: ルイージ: Fountain
+
+Slot 6: Luigi: Kitchen
+= スロット6: ルイージ: Kitchen
+
+Slot 6: Luigi: Bedroom
+= スロット6: ルイージ: Bedroom
+
+Slot 6: Luigi: Engine Room
+= スロット6: ルイージ: Engine Room
+
+Slot 6: Luigi: Garden
+= スロット6: ルイージ: Garden
+
+Slot 6: Luigi: Planet of Trials
+= スロット6: ルイージ: Planet of Trials
+
+Slot 6: Luigi: Center of the Universe
+= スロット6: ルイージ: Center of the Universe
+
+Slot 1: Hungry Lumas
+= スロット 1: はらぺこチコ
+
+Slot 1: Power Star Gates
+= スロット 1: パワースターゲート
+
+Slot 1: World 1
+= スロット 1: ワールド 1
+
+Slot 1: World 2
+= スロット 1: ワールド 2
+
+Slot 1: World 3
+= スロット 1: ワールド 3
+
+Slot 1: World 4
+= スロット 1: ワールド 4
+
+Slot 1: World 5
+= スロット 1: ワールド 5
+
+Slot 1: World 6
+= スロット 1: ワールド 6
+
+Slot 1: World S
+= スロット 1: World S
+
+Slot 2: Hungry Lumas
+= スロット 2: はらぺこチコ
+
+Slot 2: Power Star Gates
+= スロット 2: パワースターゲート
+
+Slot 2: World 1
+= スロット 2: ワールド 1
+
+Slot 2: World 2
+= スロット 2: ワールド 2
+
+Slot 2: World 3
+= スロット 2: ワールド 3
+
+Slot 2: World 4
+= スロット 2: ワールド 4
+
+Slot 2: World 5
+= スロット 2: ワールド 5
+
+Slot 2: World 6
+= スロット 2: ワールド 6
+
+Slot 2: World S
+= スロット 2: World S
+
+Slot 3: Hungry Lumas
+= スロット 3: はらぺこチコ
+
+Slot 3: Power Star Gates
+= スロット 3: パワースターゲート
+
+Slot 3: World 1
+= スロット 3: ワールド 1
+
+Slot 3: World 2
+= スロット 3: ワールド 2
+
+Slot 3: World 3
+= スロット 3: ワールド 3
+
+Slot 3: World 4
+= スロット 3: ワールド 4
+
+Slot 3: World 5
+= スロット 3: ワールド 5
+
+Slot 3: World 6
+= スロット 3: ワールド 6
+
+Slot 3: World S
+= スロット 3: World S
+
+Star Bits
+= スターピース
+
+Game cleared
+= クリア済み
+
+Sweet Sweet Galaxy
+= Sweet Sweet Galaxy
+
+Sling Pod Galaxy
+= Sling Pod Galaxy
+
+Drip Drop Galaxy
+= Drip Drop Galaxy
+
+Bigmouth Galaxy
+= Bigmouth Galaxy
+
+Sand Spiral Galaxy
+= Sand Spiral Galaxy
+
+Boo's Boneyard Galaxy
+= Boo's Boneyard Galaxy
+
+Snow Cap Galaxy
+= Snow Cap Galaxy
+
+Power Star: Gateway Galaxy - Grand Star Rescue
+= パワースター: Gateway Galaxy - Grand Star Rescue
+
+Power Star: Gateway Galaxy - Gateway's Purple Coins
+= パワースター: Gateway Galaxy - Gateway's Purple Coins
+
+Power Star: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+= パワースター: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+
+Power Star: Good Egg Galaxy - Dino Piranha
+= パワースター: Good Egg Galaxy - Dino Piranha
+
+Power Star: Good Egg Galaxy - A Snack of Cosmic Proportions
+= パワースター: Good Egg Galaxy - A Snack of Cosmic Proportions
+
+Power Star: Good Egg Galaxy - King Kaliente's Battle Fleet
+= パワースター: Good Egg Galaxy - King Kaliente's Battle Fleet
+
+Power Star: Good Egg Galaxy - Dino Piranha Speed Run
+= パワースター: Good Egg Galaxy - Dino Piranha Speed Run
+
+Power Star: Good Egg Galaxy - Purple Coin Omelet
+= パワースター: Good Egg Galaxy - Purple Coin Omelet
+
+Power Star: Good Egg Galaxy - Luigi on the Roof
+= パワースター: Good Egg Galaxy - Luigi on the Roof
+
+Power Star: Honeyhive Galaxy - Bee Mario Takes Flight
+= パワースター: Honeyhive Galaxy - Bee Mario Takes Flight
+
+Power Star: Honeyhive Galaxy - Trouble on the Tower
+= パワースター: Honeyhive Galaxy - Trouble on the Tower
+
+Power Star: Honeyhive Galaxy - Big Bad Bugaboom
+= パワースター: Honeyhive Galaxy - Big Bad Bugaboom
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+= パワースター: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+
+Power Star: Honeyhive Galaxy - The Honeyhive's Purple Coins
+= パワースター: Honeyhive Galaxy - The Honeyhive's Purple Coins
+
+Power Star: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+= パワースター: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+
+Power Star: Loopdeeloop Galaxy - Surfing 101
+= パワースター: Loopdeeloop Galaxy - Surfing 101
+
+Power Star: Flipswitch Galaxy - Painting the Planet Yellow
+= パワースター: Flipswitch Galaxy - Painting the Planet Yellow
+
+Power Star: Sweet Sweet Galaxy - Rocky Road
+= パワースター: Sweet Sweet Galaxy - Rocky Road
+
+Power Star: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+= パワースター: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+
+Power Star: Space Junk Galaxy - Pull Star Path
+= パワースター: Space Junk Galaxy - Pull Star Path
+
+Power Star: Space Junk Galaxy - Kamella's Airship Attack
+= パワースター: Space Junk Galaxy - Kamella's Airship Attack
+
+Power Star: Space Junk Galaxy - Tarantox's Tangled Web
+= パワースター: Space Junk Galaxy - Tarantox's Tangled Web
+
+Power Star: Space Junk Galaxy - Pull Star Path Speed Run
+= パワースター: Space Junk Galaxy - Pull Star Path Speed Run
+
+Power Star: Space Junk Galaxy - Purple Coin Spacewalk
+= パワースター: Space Junk Galaxy - Purple Coin Spacewalk
+
+Power Star: Space Junk Galaxy - Yoshi's Unexpected Appearance
+= パワースター: Space Junk Galaxy - Yoshi's Unexpected Appearance
+
+Power Star: Battlerock Galaxy - Battlerock Barrage
+= パワースター: Battlerock Galaxy - Battlerock Barrage
+
+Power Star: Battlerock Galaxy - Breaking into the Battlerock
+= パワースター: Battlerock Galaxy - Breaking into the Battlerock
+
+Power Star: Battlerock Galaxy - Topmaniac and the Topman Tribe
+= パワースター: Battlerock Galaxy - Topmaniac and the Topman Tribe
+
+Power Star: Battlerock Galaxy - Topmaniac's Daredevil Run
+= パワースター: Battlerock Galaxy - Topmaniac's Daredevil Run
+
+Power Star: Battlerock Galaxy - Purple Coins on the Battlerock
+= パワースター: Battlerock Galaxy - Purple Coins on the Battlerock
+
+Power Star: Battlerock Galaxy - Battlerock's Garbage Dump
+= パワースター: Battlerock Galaxy - Battlerock's Garbage Dump
+
+Power Star: Battlerock Galaxy - Luigi under the Saucer
+= パワースター: Battlerock Galaxy - Luigi under the Saucer
+
+Power Star: Rolling Green Galaxy - Rolling in the Clouds
+= パワースター: Rolling Green Galaxy - Rolling in the Clouds
+
+Power Star: Hurry-Scurry Galaxy - Shrinking Satellite
+= パワースター: Hurry-Scurry Galaxy - Shrinking Satellite
+
+Power Star: Sling Pod Galaxy - A Very Sticky Situation
+= パワースター: Sling Pod Galaxy - A Very Sticky Situation
+
+Power Star: Bowser's Star Reactor - The Fiery Stronghold
+= パワースター: Bowser's Star Reactor - The Fiery Stronghold
+
+Power Star: Beach Bowl Galaxy - Sunken Treasure
+= パワースター: Beach Bowl Galaxy - Sunken Treasure
+
+Power Star: Beach Bowl Galaxy - Passing the Swim Test
+= パワースター: Beach Bowl Galaxy - Passing the Swim Test
+
+Power Star: Beach Bowl Galaxy - The Secret Undersea Cavern
+= パワースター: Beach Bowl Galaxy - The Secret Undersea Cavern
+
+Power Star: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+= パワースター: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+
+Power Star: Beach Bowl Galaxy - Beachcombing for Purple Coins
+= パワースター: Beach Bowl Galaxy - Beachcombing for Purple Coins
+
+Power Star: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+= パワースター: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+
+Power Star: Ghostly Galaxy - Luigi and the Haunted Mansion
+= パワースター: Ghostly Galaxy - Luigi and the Haunted Mansion
+
+Power Star: Ghostly Galaxy - A Very Spooky Sprint
+= パワースター: Ghostly Galaxy - A Very Spooky Sprint
+
+Power Star: Ghostly Galaxy - Beware of Bouldergeist
+= パワースター: Ghostly Galaxy - Beware of Bouldergeist
+
+Power Star: Ghostly Galaxy - Bouldergeist's Daredevil Run
+= パワースター: Ghostly Galaxy - Bouldergeist's Daredevil Run
+
+Power Star: Ghostly Galaxy - Purple Coins in the Bone Pen
+= パワースター: Ghostly Galaxy - Purple Coins in the Bone Pen
+
+Power Star: Ghostly Galaxy - Matter Splatter Mansion
+= パワースター: Ghostly Galaxy - Matter Splatter Mansion
+
+Power Star: Bubble Breeze Galaxy - Through the Poison Swamp
+= パワースター: Bubble Breeze Galaxy - Through the Poison Swamp
+
+Power Star: Buoy Base Galaxy - The Floating Fortress
+= パワースター: Buoy Base Galaxy - The Floating Fortress
+
+Power Star: Buoy Base Galaxy - The Secret of Buoy Base
+= パワースター: Buoy Base Galaxy - The Secret of Buoy Base
+
+Power Star: Drip Drop Galaxy - Giant Eel Outbreak
+= パワースター: Drip Drop Galaxy - Giant Eel Outbreak
+
+Power Star: Bowser Jr.'s Airship Armada - Sinking the Airships
+= パワースター: Bowser Jr.'s Airship Armada - Sinking the Airships
+
+Power Star: Gusty Garden Galaxy - Bunnies in the Wind
+= パワースター: Gusty Garden Galaxy - Bunnies in the Wind
+
+Power Star: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+= パワースター: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+
+Power Star: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+= パワースター: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+
+Power Star: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+= パワースター: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+
+Power Star: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+= パワースター: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+
+Power Star: Gusty Garden Galaxy - The Golden Chomp
+= パワースター: Gusty Garden Galaxy - The Golden Chomp
+
+Power Star: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+= パワースター: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+
+Power Star: Freezeflame Galaxy - Freezeflame's Blistering Core
+= パワースター: Freezeflame Galaxy - Freezeflame's Blistering Core
+
+Power Star: Freezeflame Galaxy - Hot and Cold Collide
+= パワースター: Freezeflame Galaxy - Hot and Cold Collide
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Mario Race
+= パワースター: Freezeflame Galaxy - Frosty Cosmic Mario Race
+
+Power Star: Freezeflame Galaxy - Purple Coins on the Summit
+= パワースター: Freezeflame Galaxy - Purple Coins on the Summit
+
+Power Star: Freezeflame Galaxy - Conquering the Summit
+= パワースター: Freezeflame Galaxy - Conquering the Summit
+
+Power Star: Dusty Dune Galaxy - Soaring on the Desert Winds
+= パワースター: Dusty Dune Galaxy - Soaring on the Desert Winds
+
+Power Star: Dusty Dune Galaxy - Blasting through the Sand
+= パワースター: Dusty Dune Galaxy - Blasting through the Sand
+
+Power Star: Dusty Dune Galaxy - Sunbaked Sand Castle
+= パワースター: Dusty Dune Galaxy - Sunbaked Sand Castle
+
+Power Star: Dusty Dune Galaxy - Sandblast Speed Run
+= パワースター: Dusty Dune Galaxy - Sandblast Speed Run
+
+Power Star: Dusty Dune Galaxy - Purple Coins in the Desert
+= パワースター: Dusty Dune Galaxy - Purple Coins in the Desert
+
+Power Star: Dusty Dune Galaxy - Bullet Bill on Your Back
+= パワースター: Dusty Dune Galaxy - Bullet Bill on Your Back
+
+Power Star: Dusty Dune Galaxy - Treasure of the Pyramid
+= パワースター: Dusty Dune Galaxy - Treasure of the Pyramid
+
+Power Star: Honeyclimb Galaxy - Scaling the Sticky Wall
+= パワースター: Honeyclimb Galaxy - Scaling the Sticky Wall
+
+Power Star: Bigmouth Galaxy - Bigmouth's Gold Bait
+= パワースター: Bigmouth Galaxy - Bigmouth's Gold Bait
+
+Power Star: Bowser's Dark Matter Plant - Darkness on the Horizon
+= パワースター: Bowser's Dark Matter Plant - Darkness on the Horizon
+
+Power Star: Gold Leaf Galaxy - Star Bunnies on the Hunt
+= パワースター: Gold Leaf Galaxy - Star Bunnies on the Hunt
+
+Power Star: Gold Leaf Galaxy - Cataquack to the Skies
+= パワースター: Gold Leaf Galaxy - Cataquack to the Skies
+
+Power Star: Gold Leaf Galaxy - When It Rains, It Pours
+= パワースター: Gold Leaf Galaxy - When It Rains, It Pours
+
+Power Star: Gold Leaf Galaxy - Cosmic Mario Forest Race
+= パワースター: Gold Leaf Galaxy - Cosmic Mario Forest Race
+
+Power Star: Gold Leaf Galaxy - Purple Coins in the Woods
+= パワースター: Gold Leaf Galaxy - Purple Coins in the Woods
+
+Power Star: Gold Leaf Galaxy - The Bell on the Big Tree
+= パワースター: Gold Leaf Galaxy - The Bell on the Big Tree
+
+Power Star: Sea Slide Galaxy - Going after Guppy
+= パワースター: Sea Slide Galaxy - Going after Guppy
+
+Power Star: Sea Slide Galaxy - Faster Than a Speeding Penguin
+= パワースター: Sea Slide Galaxy - Faster Than a Speeding Penguin
+
+Power Star: Sea Slide Galaxy - The Silver Stars of Sea Slide
+= パワースター: Sea Slide Galaxy - The Silver Stars of Sea Slide
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Mario Race
+= パワースター: Sea Slide Galaxy - Underwater Cosmic Mario Race
+
+Power Star: Sea Slide Galaxy - Purple Coins by the Seaside
+= パワースター: Sea Slide Galaxy - Purple Coins by the Seaside
+
+Power Star: Sea Slide Galaxy - Hurry, He's Hungry
+= パワースター: Sea Slide Galaxy - Hurry, He's Hungry
+
+Power Star: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+= パワースター: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+
+Power Star: Toy Time Galaxy - Mario Meets Mario
+= パワースター: Toy Time Galaxy - Mario Meets Mario
+
+Power Star: Toy Time Galaxy - Bouncing Down Cake Lane
+= パワースター: Toy Time Galaxy - Bouncing Down Cake Lane
+
+Power Star: Toy Time Galaxy - Fast Foes of Toy Time
+= パワースター: Toy Time Galaxy - Fast Foes of Toy Time
+
+Power Star: Toy Time Galaxy - Luigi's Purple Coins
+= パワースター: Toy Time Galaxy - Luigi's Purple Coins
+
+Power Star: Toy Time Galaxy - The Flipswitch Chain
+= パワースター: Toy Time Galaxy - The Flipswitch Chain
+
+Power Star: Bonefin Galaxy - Kingfin's Fearsome Waters
+= パワースター: Bonefin Galaxy - Kingfin's Fearsome Waters
+
+Power Star: Sand Spiral Galaxy - Choosing a Favorite Snack
+= パワースター: Sand Spiral Galaxy - Choosing a Favorite Snack
+
+Power Star: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+= パワースター: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+
+Power Star: Deep Dark Galaxy - The Underground Ghost Ship
+= パワースター: Deep Dark Galaxy - The Underground Ghost Ship
+
+Power Star: Deep Dark Galaxy - Bubble Blastoff
+= パワースター: Deep Dark Galaxy - Bubble Blastoff
+
+Power Star: Deep Dark Galaxy - Guppy and the Underground Lake
+= パワースター: Deep Dark Galaxy - Guppy and the Underground Lake
+
+Power Star: Deep Dark Galaxy - Ghost Ship Daredevil Run
+= パワースター: Deep Dark Galaxy - Ghost Ship Daredevil Run
+
+Power Star: Deep Dark Galaxy - Plunder the Purple Coins
+= パワースター: Deep Dark Galaxy - Plunder the Purple Coins
+
+Power Star: Deep Dark Galaxy - Boo in a Box
+= パワースター: Deep Dark Galaxy - Boo in a Box
+
+Power Star: Dreadnought Galaxy - Infiltrating the Dreadnought
+= パワースター: Dreadnought Galaxy - Infiltrating the Dreadnought
+
+Power Star: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+= パワースター: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+
+Power Star: Dreadnought Galaxy - Revenge of the Topman Tribe
+= パワースター: Dreadnought Galaxy - Revenge of the Topman Tribe
+
+Power Star: Dreadnought Galaxy - Topman Tribe Speed Run
+= パワースター: Dreadnought Galaxy - Topman Tribe Speed Run
+
+Power Star: Dreadnought Galaxy - Battlestation's Purple Coins
+= パワースター: Dreadnought Galaxy - Battlestation's Purple Coins
+
+Power Star: Dreadnought Galaxy - Dreadnought's Garbage Dump
+= パワースター: Dreadnought Galaxy - Dreadnought's Garbage Dump
+
+Power Star: Matter Splatter Galaxy - Watch Your Step
+= パワースター: Matter Splatter Galaxy - Watch Your Step
+
+Power Star: Melty Molten Galaxy - The Sinking Lava Spire
+= パワースター: Melty Molten Galaxy - The Sinking Lava Spire
+
+Power Star: Melty Molten Galaxy - Through the Meteor Storm
+= パワースター: Melty Molten Galaxy - Through the Meteor Storm
+
+Power Star: Melty Molten Galaxy - Fiery Dino Piranha
+= パワースター: Melty Molten Galaxy - Fiery Dino Piranha
+
+Power Star: Melty Molten Galaxy - Lava Spire Daredevil Run
+= パワースター: Melty Molten Galaxy - Lava Spire Daredevil Run
+
+Power Star: Melty Molten Galaxy - Red-Hot Purple Coins
+= パワースター: Melty Molten Galaxy - Red-Hot Purple Coins
+
+Power Star: Melty Molten Galaxy - Burning Tide
+= パワースター: Melty Molten Galaxy - Burning Tide
+
+Power Star: Snow Cap Galaxy - Star Bunnies in the Snow
+= パワースター: Snow Cap Galaxy - Star Bunnies in the Snow
+
+Power Star: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+= パワースター: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+
+Power Star: Bubble Blast Galaxy - The Electric Labyrinth
+= パワースター: Bubble Blast Galaxy - The Electric Labyrinth
+
+Power Star: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+= パワースター: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+
+Power Star: Grand Finale - The Star Festival
+= パワースター: Grand Finale - The Star Festival
+
+Power Star: Bowser Galaxy Reactor - The Fate of the Universe
+= パワースター: Bowser Galaxy Reactor - The Fate of the Universe
+
+Power Star: Honeyhive Galaxy - Bee Luigi Takes Flight
+= パワースター: Honeyhive Galaxy - Bee Luigi Takes Flight
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+= パワースター: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+= パワースター: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+
+Power Star: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+= パワースター: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+= パワースター: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+
+Power Star: Toy Time Galaxy - Luigi Meets Mario
+= パワースター: Toy Time Galaxy - Luigi Meets Mario
+
+World map unlocked
+= ワールドマップ解放
+
+Green Comets
+= Green Comets
+
+Grandmaster Galaxy unlocked
+= 最強の銀河解放
+
+World 1
+= ワールド 1
+
+World 2
+= ワールド 2
+
+World 3
+= ワールド 3
+
+World 4
+= ワールド 4
+
+World 5
+= ワールド 5
+
+World 6
+= ワールド 6
+
+World S
+= World S
+
+3 Power Stars gate open
+= パワースター3個のゲート開放
+
+7 Power Stars gate open
+= パワースター7個のゲート開放
+
+16 Power Stars gate open
+= パワースター16個のゲート開放
+
+28 Power Stars gate open
+= パワースター28個のゲート開放
+
+40 Power Stars gate open
+= パワースター40個のゲート開放
+
+55 Power Stars gate open
+= パワースター55個のゲート開放
+
+60 Power Stars gate open
+= パワースター60個のゲート開放
+
+65 Power Stars gate open
+= パワースター65個のゲート開放
+
+70 Power Stars gate open
+= パワースター70個のゲート開放
+
+75 Power Stars gate open
+= パワースター75個のゲート開放
+
+80 Power Stars gate open
+= パワースター80個のゲート開放
+
+90 Power Stars gate open
+= パワースター90個のゲート開放
+
+100 Power Stars gate open
+= パワースター100個のゲート開放
+
+110 Power Stars gate open
+= パワースター110個のゲート開放
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+= パワースター: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+
+Power Star: Sky Station Galaxy - Storming the Sky Fleet
+= パワースター: Sky Station Galaxy - Storming the Sky Fleet
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Speed Run
+= パワースター: Sky Station Galaxy - Peewee Piranha's Speed Run
+
+Power Star: Sky Station Galaxy - Green Star 1
+= パワースター: Sky Station Galaxy - Green Star 1
+
+Power Star: Sky Station Galaxy - Green Star 2
+= パワースター: Sky Station Galaxy - Green Star 2
+
+Power Star: Sky Station Galaxy - Green Star 3
+= パワースター: Sky Station Galaxy - Green Star 3
+
+Comet Medal: Sky Station Galaxy
+= コメットメダル: Sky Station Galaxy
+
+Power Star: Yoshi Star Galaxy - Saddle Up with Yoshi
+= パワースター: Yoshi Star Galaxy - Saddle Up with Yoshi
+
+Power Star: Yoshi Star Galaxy - Spiny Control
+= パワースター: Yoshi Star Galaxy - Spiny Control
+
+Power Star: Yoshi Star Galaxy - Spiny Rainbow Romp
+= パワースター: Yoshi Star Galaxy - Spiny Rainbow Romp
+
+Power Star: Yoshi Star Galaxy - Green Star 1
+= パワースター: Yoshi Star Galaxy - Green Star 1
+
+Power Star: Yoshi Star Galaxy - Green Star 2
+= パワースター: Yoshi Star Galaxy - Green Star 2
+
+Power Star: Yoshi Star Galaxy - Green Star 3
+= パワースター: Yoshi Star Galaxy - Green Star 3
+
+Comet Medal: Yoshi Star Galaxy
+= コメットメダル: Yoshi Star Galaxy
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Planet
+= パワースター: Spin-Dig Galaxy - Digga-Leg's Planet
+
+Power Star: Spin-Dig Galaxy - Silver Stars Down Deep
+= パワースター: Spin-Dig Galaxy - Silver Stars Down Deep
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+= パワースター: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+
+Power Star: Spin-Dig Galaxy - Green Star 1
+= パワースター: Spin-Dig Galaxy - Green Star 1
+
+Power Star: Spin-Dig Galaxy - Green Star 2
+= パワースター: Spin-Dig Galaxy - Green Star 2
+
+Power Star: Spin-Dig Galaxy - Green Star 3
+= パワースター: Spin-Dig Galaxy - Green Star 3
+
+Comet Medal: Spin-Dig Galaxy
+= コメットメダル: Spin-Dig Galaxy
+
+Power Star: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+= パワースター: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+
+Power Star: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+= パワースター: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+
+Power Star: Fluffy Bluff Galaxy - Every Planet Has Its Price
+= パワースター: Fluffy Bluff Galaxy - Every Planet Has Its Price
+
+Power Star: Fluffy Bluff Galaxy - Green Star 1
+= パワースター: Fluffy Bluff Galaxy - Green Star 1
+
+Power Star: Fluffy Bluff Galaxy - Green Star 2
+= パワースター: Fluffy Bluff Galaxy - Green Star 2
+
+Power Star: Fluffy Bluff Galaxy - Green Star 3
+= パワースター: Fluffy Bluff Galaxy - Green Star 3
+
+Comet Medal: Fluffy Bluff Galaxy
+= コメットメダル: Fluffy Bluff Galaxy
+
+Power Star: Flip-Swap Galaxy - Think Before You Shake
+= パワースター: Flip-Swap Galaxy - Think Before You Shake
+
+Power Star: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+= パワースター: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+
+Power Star: Flip-Swap Galaxy - Green Star 1
+= パワースター: Flip-Swap Galaxy - Green Star 1
+
+Power Star: Flip-Swap Galaxy - Green Star 2
+= パワースター: Flip-Swap Galaxy - Green Star 2
+
+Comet Medal: Flip-Swap Galaxy
+= コメットメダル: Flip-Swap Galaxy
+
+Power Star: Rightside Down Galaxy - Breaking the Laws of Gravity
+= パワースター: Rightside Down Galaxy - Breaking the Laws of Gravity
+
+Power Star: Rightside Down Galaxy - The Great Crate Incinerator
+= パワースター: Rightside Down Galaxy - The Great Crate Incinerator
+
+Power Star: Rightside Down Galaxy - Green Star 1
+= パワースター: Rightside Down Galaxy - Green Star 1
+
+Power Star: Rightside Down Galaxy - Green Star 2
+= パワースター: Rightside Down Galaxy - Green Star 2
+
+Comet Medal: Rightside Down Galaxy
+= コメットメダル: Rightside Down Galaxy
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+= パワースター: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+= パワースター: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 1
+= パワースター: Bowser Jr.'s Fiery Flotilla - Green Star 1
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 2
+= パワースター: Bowser Jr.'s Fiery Flotilla - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fiery Flotilla
+= コメットメダル: Bowser Jr.'s Fiery Flotilla
+
+Power Star: Puzzle Plank Galaxy - The Puzzling Picture Block
+= パワースター: Puzzle Plank Galaxy - The Puzzling Picture Block
+
+Power Star: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+= パワースター: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+
+Power Star: Puzzle Plank Galaxy - Bugaboom's Back
+= パワースター: Puzzle Plank Galaxy - Bugaboom's Back
+
+Power Star: Puzzle Plank Galaxy - Green Star 1
+= パワースター: Puzzle Plank Galaxy - Green Star 1
+
+Power Star: Puzzle Plank Galaxy - Green Star 2
+= パワースター: Puzzle Plank Galaxy - Green Star 2
+
+Power Star: Puzzle Plank Galaxy - Green Star 3
+= パワースター: Puzzle Plank Galaxy - Green Star 3
+
+Comet Medal: Puzzle Plank Galaxy
+= コメットメダル: Puzzle Plank Galaxy
+
+Power Star: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+= パワースター: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+
+Power Star: Hightail Falls Galaxy - Hightail Falls Speed Run
+= パワースター: Hightail Falls Galaxy - Hightail Falls Speed Run
+
+Power Star: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+= パワースター: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+
+Power Star: Hightail Falls Galaxy - Green Star 1
+= パワースター: Hightail Falls Galaxy - Green Star 1
+
+Power Star: Hightail Falls Galaxy - Green Star 2
+= パワースター: Hightail Falls Galaxy - Green Star 2
+
+Power Star: Hightail Falls Galaxy - Green Star 3
+= パワースター: Hightail Falls Galaxy - Green Star 3
+
+Comet Medal: Hightail Falls Galaxy
+= コメットメダル: Hightail Falls Galaxy
+
+Power Star: Boulder Bowl Galaxy - Rock and Rollodillo
+= パワースター: Boulder Bowl Galaxy - Rock and Rollodillo
+
+Power Star: Boulder Bowl Galaxy - Rolling Crabber Romp
+= パワースター: Boulder Bowl Galaxy - Rolling Crabber Romp
+
+Power Star: Boulder Bowl Galaxy - C'mere, Goomba
+= パワースター: Boulder Bowl Galaxy - C'mere, Goomba
+
+Power Star: Boulder Bowl Galaxy - Green Star 1
+= パワースター: Boulder Bowl Galaxy - Green Star 1
+
+Power Star: Boulder Bowl Galaxy - Green Star 2
+= パワースター: Boulder Bowl Galaxy - Green Star 2
+
+Power Star: Boulder Bowl Galaxy - Green Star 3
+= パワースター: Boulder Bowl Galaxy - Green Star 3
+
+Comet Medal: Boulder Bowl Galaxy
+= コメットメダル: Boulder Bowl Galaxy
+
+Power Star: Cosmic Cove Galaxy - Twin Falls Hideaway
+= パワースター: Cosmic Cove Galaxy - Twin Falls Hideaway
+
+Power Star: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+= パワースター: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+
+Power Star: Cosmic Cove Galaxy - Catch That Star Bunny
+= パワースター: Cosmic Cove Galaxy - Catch That Star Bunny
+
+Power Star: Cosmic Cove Galaxy - Green Star 1
+= パワースター: Cosmic Cove Galaxy - Green Star 1
+
+Power Star: Cosmic Cove Galaxy - Green Star 2
+= パワースター: Cosmic Cove Galaxy - Green Star 2
+
+Power Star: Cosmic Cove Galaxy - Green Star 3
+= パワースター: Cosmic Cove Galaxy - Green Star 3
+
+Comet Medal: Cosmic Cove Galaxy
+= コメットメダル: Cosmic Cove Galaxy
+
+Power Star: Wild Glide Galaxy - Fluzzard's First Flight
+= パワースター: Wild Glide Galaxy - Fluzzard's First Flight
+
+Power Star: Wild Glide Galaxy - Jungle Fluzzard Race
+= パワースター: Wild Glide Galaxy - Jungle Fluzzard Race
+
+Power Star: Wild Glide Galaxy - Green Star 1
+= パワースター: Wild Glide Galaxy - Green Star 1
+
+Power Star: Wild Glide Galaxy - Green Star 2
+= パワースター: Wild Glide Galaxy - Green Star 2
+
+Comet Medal: Wild Glide Galaxy
+= コメットメダル: Wild Glide Galaxy
+
+Power Star: Honeybloom Galaxy - Bumble Beginnings
+= パワースター: Honeybloom Galaxy - Bumble Beginnings
+
+Power Star: Honeybloom Galaxy - The Secret Wall Jump
+= パワースター: Honeybloom Galaxy - The Secret Wall Jump
+
+Power Star: Honeybloom Galaxy - Green Star 1
+= パワースター: Honeybloom Galaxy - Green Star 1
+
+Power Star: Honeybloom Galaxy - Green Star 2
+= パワースター: Honeybloom Galaxy - Green Star 2
+
+Comet Medal: Honeybloom Galaxy
+= コメットメダル: Honeybloom Galaxy
+
+Power Star: Bowser's Lava Lair - Bowser's Big Lava Power Party
+= パワースター: Bowser's Lava Lair - Bowser's Big Lava Power Party
+
+Power Star: Bowser's Lava Lair - Lava Lair Speed Run
+= パワースター: Bowser's Lava Lair - Lava Lair Speed Run
+
+Power Star: Bowser's Lava Lair - Green Star 1
+= パワースター: Bowser's Lava Lair - Green Star 1
+
+Power Star: Bowser's Lava Lair - Green Star 2
+= パワースター: Bowser's Lava Lair - Green Star 2
+
+Comet Medal: Bowser's Lava Lair
+= コメットメダル: Bowser's Lava Lair
+
+Power Star: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+= パワースター: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Big Slide
+= パワースター: Tall Trunk Galaxy - Tall Trunk's Big Slide
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+= パワースター: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+
+Power Star: Tall Trunk Galaxy - Green Star 1
+= パワースター: Tall Trunk Galaxy - Green Star 1
+
+Power Star: Tall Trunk Galaxy - Green Star 2
+= パワースター: Tall Trunk Galaxy - Green Star 2
+
+Power Star: Tall Trunk Galaxy - Green Star 3
+= パワースター: Tall Trunk Galaxy - Green Star 3
+
+Comet Medal: Tall Trunk Galaxy
+= コメットメダル: Tall Trunk Galaxy
+
+Power Star: Cloudy Court Galaxy - Head in the Clouds
+= パワースター: Cloudy Court Galaxy - Head in the Clouds
+
+Power Star: Cloudy Court Galaxy - The Shadow Lining
+= パワースター: Cloudy Court Galaxy - The Shadow Lining
+
+Power Star: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+= パワースター: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+
+Power Star: Cloudy Court Galaxy - Green Star 1
+= パワースター: Cloudy Court Galaxy - Green Star 1
+
+Power Star: Cloudy Court Galaxy - Green Star 2
+= パワースター: Cloudy Court Galaxy - Green Star 2
+
+Power Star: Cloudy Court Galaxy - Green Star 3
+= パワースター: Cloudy Court Galaxy - Green Star 3
+
+Comet Medal: Cloudy Court Galaxy
+= コメットメダル: Cloudy Court Galaxy
+
+Power Star: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+= パワースター: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+
+Power Star: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+= パワースター: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+
+Power Star: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+= パワースター: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+
+Power Star: Haunty Halls Galaxy - Green Star 1
+= パワースター: Haunty Halls Galaxy - Green Star 1
+
+Power Star: Haunty Halls Galaxy - Green Star 2
+= パワースター: Haunty Halls Galaxy - Green Star 2
+
+Power Star: Haunty Halls Galaxy - Green Star 3
+= パワースター: Haunty Halls Galaxy - Green Star 3
+
+Comet Medal: Haunty Halls Galaxy
+= コメットメダル: Haunty Halls Galaxy
+
+Power Star: Freezy Flake Galaxy - Bowser on Ice
+= パワースター: Freezy Flake Galaxy - Bowser on Ice
+
+Power Star: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+= パワースター: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+
+Power Star: Freezy Flake Galaxy - The Chimp's Skating Challenge
+= パワースター: Freezy Flake Galaxy - The Chimp's Skating Challenge
+
+Power Star: Freezy Flake Galaxy - Green Star 1
+= パワースター: Freezy Flake Galaxy - Green Star 1
+
+Power Star: Freezy Flake Galaxy - Green Star 2
+= パワースター: Freezy Flake Galaxy - Green Star 2
+
+Power Star: Freezy Flake Galaxy - Green Star 3
+= パワースター: Freezy Flake Galaxy - Green Star 3
+
+Comet Medal: Freezy Flake Galaxy
+= コメットメダル: Freezy Flake Galaxy
+
+Power Star: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+= パワースター: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+
+Power Star: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+= パワースター: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 1
+= パワースター: Rolling Masterpiece Galaxy - Green Star 1
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 2
+= パワースター: Rolling Masterpiece Galaxy - Green Star 2
+
+Comet Medal: Rolling Masterpiece Galaxy
+= コメットメダル: Rolling Masterpiece Galaxy
+
+Power Star: Beat Block Galaxy - Step to the Beep
+= パワースター: Beat Block Galaxy - Step to the Beep
+
+Power Star: Beat Block Galaxy - Silver Stars in Double Time
+= パワースター: Beat Block Galaxy - Silver Stars in Double Time
+
+Power Star: Beat Block Galaxy - Green Star 1
+= パワースター: Beat Block Galaxy - Green Star 1
+
+Power Star: Beat Block Galaxy - Green Star 2
+= パワースター: Beat Block Galaxy - Green Star 2
+
+Comet Medal: Beat Block Galaxy
+= コメットメダル: Beat Block Galaxy
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+= パワースター: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+= パワースター: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 1
+= パワースター: Bowser Jr.'s Fearsome Fleet - Green Star 1
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 2
+= パワースター: Bowser Jr.'s Fearsome Fleet - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fearsome Fleet
+= コメットメダル: Bowser Jr.'s Fearsome Fleet
+
+Power Star: Supermassive Galaxy - Huge Trouble with Big Wigglers
+= パワースター: Supermassive Galaxy - Huge Trouble with Big Wigglers
+
+Power Star: Supermassive Galaxy - Big Wigglers Speed Run
+= パワースター: Supermassive Galaxy - Big Wigglers Speed Run
+
+Power Star: Supermassive Galaxy - In Full Bloom
+= パワースター: Supermassive Galaxy - In Full Bloom
+
+Power Star: Supermassive Galaxy - Green Star 1
+= パワースター: Supermassive Galaxy - Green Star 1
+
+Power Star: Supermassive Galaxy - Green Star 2
+= パワースター: Supermassive Galaxy - Green Star 2
+
+Power Star: Supermassive Galaxy - Green Star 3
+= パワースター: Supermassive Galaxy - Green Star 3
+
+Comet Medal: Supermassive Galaxy
+= コメットメダル: Supermassive Galaxy
+
+Power Star: Flipsville Galaxy - Flip-Flopping in Flipsville
+= パワースター: Flipsville Galaxy - Flip-Flopping in Flipsville
+
+Power Star: Flipsville Galaxy - Flipsville's New Digs
+= パワースター: Flipsville Galaxy - Flipsville's New Digs
+
+Power Star: Flipsville Galaxy - Purple Coin Spin Speed Run
+= パワースター: Flipsville Galaxy - Purple Coin Spin Speed Run
+
+Power Star: Flipsville Galaxy - Green Star 1
+= パワースター: Flipsville Galaxy - Green Star 1
+
+Power Star: Flipsville Galaxy - Green Star 2
+= パワースター: Flipsville Galaxy - Green Star 2
+
+Power Star: Flipsville Galaxy - Green Star 3
+= パワースター: Flipsville Galaxy - Green Star 3
+
+Comet Medal: Flipsville Galaxy
+= コメットメダル: Flipsville Galaxy
+
+Power Star: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+= パワースター: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+
+Power Star: Starshine Beach Galaxy - Climbing the Cloudy Tower
+= パワースター: Starshine Beach Galaxy - Climbing the Cloudy Tower
+
+Power Star: Starshine Beach Galaxy - Purple Coin Beach Dash
+= パワースター: Starshine Beach Galaxy - Purple Coin Beach Dash
+
+Power Star: Starshine Beach Galaxy - Green Star 1
+= パワースター: Starshine Beach Galaxy - Green Star 1
+
+Power Star: Starshine Beach Galaxy - Green Star 2
+= パワースター: Starshine Beach Galaxy - Green Star 2
+
+Power Star: Starshine Beach Galaxy - Green Star 3
+= パワースター: Starshine Beach Galaxy - Green Star 3
+
+Comet Medal: Starshine Beach Galaxy
+= コメットメダル: Starshine Beach Galaxy
+
+Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold
+= パワースター: Chompworks Galaxy - Where the Chomps are Made of Gold
+
+Power Star: Chompworks Galaxy - Spring Into the Chompworks
+= パワースター: Chompworks Galaxy - Spring Into the Chompworks
+
+Power Star: Chompworks Galaxy - Cosmic Clones in the Chompworks
+= パワースター: Chompworks Galaxy - Cosmic Clones in the Chompworks
+
+Power Star: Chompworks Galaxy - Green Star 1
+= パワースター: Chompworks Galaxy - Green Star 1
+
+Power Star: Chompworks Galaxy - Green Star 2
+= パワースター: Chompworks Galaxy - Green Star 2
+
+Power Star: Chompworks Galaxy - Green Star 3
+= パワースター: Chompworks Galaxy - Green Star 3
+
+Comet Medal: Chompworks Galaxy
+= コメットメダル: Chompworks Galaxy
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+= パワースター: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+= パワースター: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+
+Power Star: Sweet Mystery Galaxy - Green Star 1
+= パワースター: Sweet Mystery Galaxy - Green Star 1
+
+Power Star: Sweet Mystery Galaxy - Green Star 2
+= パワースター: Sweet Mystery Galaxy - Green Star 2
+
+Comet Medal: Sweet Mystery Galaxy
+= コメットメダル: Sweet Mystery Galaxy
+
+Power Star: Honeyhop Galaxy - The Sweetest Silver Stars
+= パワースター: Honeyhop Galaxy - The Sweetest Silver Stars
+
+Power Star: Honeyhop Galaxy - The Chimp's Score Challenge
+= パワースター: Honeyhop Galaxy - The Chimp's Score Challenge
+
+Power Star: Honeyhop Galaxy - Green Star 1
+= パワースター: Honeyhop Galaxy - Green Star 1
+
+Power Star: Honeyhop Galaxy - Green Star 2
+= パワースター: Honeyhop Galaxy - Green Star 2
+
+Comet Medal: Honeyhop Galaxy
+= コメットメダル: Honeyhop Galaxy
+
+Power Star: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+= パワースター: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+
+Power Star: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+= パワースター: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 1
+= パワースター: Bowser's Gravity Gauntlet - Green Star 1
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 2
+= パワースター: Bowser's Gravity Gauntlet - Green Star 2
+
+Comet Medal: Bowser's Gravity Gauntlet
+= コメットメダル: Bowser's Gravity Gauntlet
+
+Power Star: Space Storm Galaxy - Follow Me, Bob-omb
+= パワースター: Space Storm Galaxy - Follow Me, Bob-omb
+
+Power Star: Space Storm Galaxy - To the Top of Topman's Tower
+= パワースター: Space Storm Galaxy - To the Top of Topman's Tower
+
+Power Star: Space Storm Galaxy - C'mere, Topman
+= パワースター: Space Storm Galaxy - C'mere, Topman
+
+Power Star: Space Storm Galaxy - Green Star 1
+= パワースター: Space Storm Galaxy - Green Star 1
+
+Power Star: Space Storm Galaxy - Green Star 2
+= パワースター: Space Storm Galaxy - Green Star 2
+
+Power Star: Space Storm Galaxy - Green Star 3
+= パワースター: Space Storm Galaxy - Green Star 3
+
+Comet Medal: Space Storm Galaxy
+= コメットメダル: Space Storm Galaxy
+
+Power Star: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+= パワースター: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+
+Power Star: Slipsand Galaxy - Sailing the Sandy Seas
+= パワースター: Slipsand Galaxy - Sailing the Sandy Seas
+
+Power Star: Slipsand Galaxy - Squizzard's Daredevil Run
+= パワースター: Slipsand Galaxy - Squizzard's Daredevil Run
+
+Power Star: Slipsand Galaxy - Green Star 1
+= パワースター: Slipsand Galaxy - Green Star 1
+
+Power Star: Slipsand Galaxy - Green Star 2
+= パワースター: Slipsand Galaxy - Green Star 2
+
+Power Star: Slipsand Galaxy - Green Star 3
+= パワースター: Slipsand Galaxy - Green Star 3
+
+Comet Medal: Slipsand Galaxy
+= コメットメダル: Slipsand Galaxy
+
+Power Star: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+= パワースター: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+
+Power Star: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+= パワースター: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+
+Power Star: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+= パワースター: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+
+Power Star: Shiverburn Galaxy - Green Star 1
+= パワースター: Shiverburn Galaxy - Green Star 1
+
+Power Star: Shiverburn Galaxy - Green Star 2
+= パワースター: Shiverburn Galaxy - Green Star 2
+
+Power Star: Shiverburn Galaxy - Green Star 3
+= パワースター: Shiverburn Galaxy - Green Star 3
+
+Comet Medal: Shiverburn Galaxy
+= コメットメダル: Shiverburn Galaxy
+
+Power Star: Boo Moon Galaxy - Silver Stars Pop-Up
+= パワースター: Boo Moon Galaxy - Silver Stars Pop-Up
+
+Power Star: Boo Moon Galaxy - Haunting the Howling Tower
+= パワースター: Boo Moon Galaxy - Haunting the Howling Tower
+
+Power Star: Boo Moon Galaxy - The Star in the Sinking Swamp
+= パワースター: Boo Moon Galaxy - The Star in the Sinking Swamp
+
+Power Star: Boo Moon Galaxy - Green Star 1
+= パワースター: Boo Moon Galaxy - Green Star 1
+
+Power Star: Boo Moon Galaxy - Green Star 2
+= パワースター: Boo Moon Galaxy - Green Star 2
+
+Power Star: Boo Moon Galaxy - Green Star 3
+= パワースター: Boo Moon Galaxy - Green Star 3
+
+Comet Medal: Boo Moon Galaxy
+= コメットメダル: Boo Moon Galaxy
+
+Power Star: Upside Dizzy Galaxy - A Walk on the Weird Side
+= パワースター: Upside Dizzy Galaxy - A Walk on the Weird Side
+
+Power Star: Upside Dizzy Galaxy - Burning Upside Dizzy
+= パワースター: Upside Dizzy Galaxy - Burning Upside Dizzy
+
+Power Star: Upside Dizzy Galaxy - Green Star 1
+= パワースター: Upside Dizzy Galaxy - Green Star 1
+
+Power Star: Upside Dizzy Galaxy - Green Star 2
+= パワースター: Upside Dizzy Galaxy - Green Star 2
+
+Comet Medal: Upside Dizzy Galaxy
+= コメットメダル: Upside Dizzy Galaxy
+
+Power Star: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+= パワースター: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+
+Power Star: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+= パワースター: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+
+Power Star: Fleet Glide Galaxy - Green Star 1
+= パワースター: Fleet Glide Galaxy - Green Star 1
+
+Power Star: Fleet Glide Galaxy - Green Star 2
+= パワースター: Fleet Glide Galaxy - Green Star 2
+
+Comet Medal: Fleet Glide Galaxy
+= コメットメダル: Fleet Glide Galaxy
+
+Power Star: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+= パワースター: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+
+Power Star: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+= パワースター: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 1
+= パワースター: Bowser Jr.'s Boom Bunker - Green Star 1
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 2
+= パワースター: Bowser Jr.'s Boom Bunker - Green Star 2
+
+Comet Medal: Bowser Jr.'s Boom Bunker
+= コメットメダル: Bowser Jr.'s Boom Bunker
+
+Power Star: Melty Monster Galaxy - The Magnificent Magma Sea
+= パワースター: Melty Monster Galaxy - The Magnificent Magma Sea
+
+Power Star: Melty Monster Galaxy - A Stroll Down Rolling Lane
+= パワースター: Melty Monster Galaxy - A Stroll Down Rolling Lane
+
+Power Star: Melty Monster Galaxy - The Chimp's Bowling Challenge
+= パワースター: Melty Monster Galaxy - The Chimp's Bowling Challenge
+
+Power Star: Melty Monster Galaxy - Green Star 1
+= パワースター: Melty Monster Galaxy - Green Star 1
+
+Power Star: Melty Monster Galaxy - Green Star 2
+= パワースター: Melty Monster Galaxy - Green Star 2
+
+Power Star: Melty Monster Galaxy - Green Star 3
+= パワースター: Melty Monster Galaxy - Green Star 3
+
+Comet Medal: Melty Monster Galaxy
+= コメットメダル: Melty Monster Galaxy
+
+Power Star: Clockwork Ruins Galaxy - Time for Adventure
+= パワースター: Clockwork Ruins Galaxy - Time for Adventure
+
+Power Star: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+= パワースター: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+
+Power Star: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+= パワースター: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+
+Power Star: Clockwork Ruins Galaxy - Green Star 1
+= パワースター: Clockwork Ruins Galaxy - Green Star 1
+
+Power Star: Clockwork Ruins Galaxy - Green Star 2
+= パワースター: Clockwork Ruins Galaxy - Green Star 2
+
+Power Star: Clockwork Ruins Galaxy - Green Star 3
+= パワースター: Clockwork Ruins Galaxy - Green Star 3
+
+Comet Medal: Clockwork Ruins Galaxy
+= コメットメダル: Clockwork Ruins Galaxy
+
+Power Star: Throwback Galaxy - Return of the Whomp King
+= パワースター: Throwback Galaxy - Return of the Whomp King
+
+Power Star: Throwback Galaxy - Silver Stars in the Whomp Fortress
+= パワースター: Throwback Galaxy - Silver Stars in the Whomp Fortress
+
+Power Star: Throwback Galaxy - Whomp Silver Star Speed Run
+= パワースター: Throwback Galaxy - Whomp Silver Star Speed Run
+
+Power Star: Throwback Galaxy - Green Star 1
+= パワースター: Throwback Galaxy - Green Star 1
+
+Power Star: Throwback Galaxy - Green Star 2
+= パワースター: Throwback Galaxy - Green Star 2
+
+Power Star: Throwback Galaxy - Green Star 3
+= パワースター: Throwback Galaxy - Green Star 3
+
+Comet Medal: Throwback Galaxy
+= コメットメダル: Throwback Galaxy
+
+Power Star: Battle Belt Galaxy - Mini-Planet Mega-Run
+= パワースター: Battle Belt Galaxy - Mini-Planet Mega-Run
+
+Power Star: Battle Belt Galaxy - Mini-Planet Daredevil Run
+= パワースター: Battle Belt Galaxy - Mini-Planet Daredevil Run
+
+Power Star: Battle Belt Galaxy - Snacktime for Gobblegut
+= パワースター: Battle Belt Galaxy - Snacktime for Gobblegut
+
+Power Star: Battle Belt Galaxy - Green Star 1
+= パワースター: Battle Belt Galaxy - Green Star 1
+
+Power Star: Battle Belt Galaxy - Green Star 2
+= パワースター: Battle Belt Galaxy - Green Star 2
+
+Power Star: Battle Belt Galaxy - Green Star 3
+= パワースター: Battle Belt Galaxy - Green Star 3
+
+Comet Medal: Battle Belt Galaxy
+= コメットメダル: Battle Belt Galaxy
+
+Power Star: Flash Black Galaxy - Jumping Around in the Dark
+= パワースター: Flash Black Galaxy - Jumping Around in the Dark
+
+Power Star: Flash Black Galaxy - Dark Octo-Army Romp
+= パワースター: Flash Black Galaxy - Dark Octo-Army Romp
+
+Power Star: Flash Black Galaxy - Green Star 1
+= パワースター: Flash Black Galaxy - Green Star 1
+
+Power Star: Flash Black Galaxy - Green Star 2
+= パワースター: Flash Black Galaxy - Green Star 2
+
+Comet Medal: Flash Black Galaxy
+= コメットメダル: Flash Black Galaxy
+
+Power Star: Slimy Spring Galaxy - The Deep Shell Well
+= パワースター: Slimy Spring Galaxy - The Deep Shell Well
+
+Power Star: Slimy Spring Galaxy - The Chimp's Coin Challenge
+= パワースター: Slimy Spring Galaxy - The Chimp's Coin Challenge
+
+Power Star: Slimy Spring Galaxy - Green Star 1
+= パワースター: Slimy Spring Galaxy - Green Star 1
+
+Power Star: Slimy Spring Galaxy - Green Star 2
+= パワースター: Slimy Spring Galaxy - Green Star 2
+
+Comet Medal: Slimy Spring Galaxy
+= コメットメダル: Slimy Spring Galaxy
+
+Power Star: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+= パワースター: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+
+Power Star: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+= パワースター: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+
+Power Star: Bowser's Galaxy Generator - Green Star 1
+= パワースター: Bowser's Galaxy Generator - Green Star 1
+
+Power Star: Bowser's Galaxy Generator - Green Star 2
+= パワースター: Bowser's Galaxy Generator - Green Star 2
+
+Comet Medal: Bowser's Galaxy Generator
+= コメットメダル: Bowser's Galaxy Generator
+
+Power Star: Mario Squared Galaxy - Make Mario a Star
+= パワースター: Mario Squared Galaxy - Make Mario a Star
+
+Power Star: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+= パワースター: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+
+Power Star: Mario Squared Galaxy - Green Star 1
+= パワースター: Mario Squared Galaxy - Green Star 1
+
+Power Star: Mario Squared Galaxy - Green Star 2
+= パワースター: Mario Squared Galaxy - Green Star 2
+
+Comet Medal: Mario Squared Galaxy
+= コメットメダル: Mario Squared Galaxy
+
+Power Star: Rolling Coaster Galaxy - The Rainbow Road Roll
+= パワースター: Rolling Coaster Galaxy - The Rainbow Road Roll
+
+Power Star: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+= パワースター: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+
+Power Star: Rolling Coaster Galaxy - Green Star 1
+= パワースター: Rolling Coaster Galaxy - Green Star 1
+
+Power Star: Rolling Coaster Galaxy - Green Star 2
+= パワースター: Rolling Coaster Galaxy - Green Star 2
+
+Comet Medal: Rolling Coaster Galaxy
+= コメットメダル: Rolling Coaster Galaxy
+
+Power Star: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+= パワースター: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+
+Power Star: Twisty Trials Galaxy - Turning Turning Double Time
+= パワースター: Twisty Trials Galaxy - Turning Turning Double Time
+
+Power Star: Twisty Trials Galaxy - Green Star 1
+= パワースター: Twisty Trials Galaxy - Green Star 1
+
+Power Star: Twisty Trials Galaxy - Green Star 2
+= パワースター: Twisty Trials Galaxy - Green Star 2
+
+Comet Medal: Twisty Trials Galaxy
+= コメットメダル: Twisty Trials Galaxy
+
+Power Star: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+= パワースター: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+
+Power Star: Stone Cyclone Galaxy - Tox Box Speed Run
+= パワースター: Stone Cyclone Galaxy - Tox Box Speed Run
+
+Power Star: Stone Cyclone Galaxy - Green Star 1
+= パワースター: Stone Cyclone Galaxy - Green Star 1
+
+Power Star: Stone Cyclone Galaxy - Green Star 2
+= パワースター: Stone Cyclone Galaxy - Green Star 2
+
+Comet Medal: Stone Cyclone Galaxy
+= コメットメダル: Stone Cyclone Galaxy
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown
+= パワースター: Boss Blitz Galaxy - Throwback Throwdown
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+= パワースター: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+
+Power Star: Boss Blitz Galaxy - Green Star 1
+= パワースター: Boss Blitz Galaxy - Green Star 1
+
+Power Star: Boss Blitz Galaxy - Green Star 2
+= パワースター: Boss Blitz Galaxy - Green Star 2
+
+Comet Medal: Boss Blitz Galaxy
+= コメットメダル: Boss Blitz Galaxy
+
+Power Star: Flip-Out Galaxy - Wicked Wall Jumps
+= パワースター: Flip-Out Galaxy - Wicked Wall Jumps
+
+Power Star: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+= パワースター: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+
+Power Star: Flip-Out Galaxy - Green Star 1
+= パワースター: Flip-Out Galaxy - Green Star 1
+
+Power Star: Flip-Out Galaxy - Green Star 2
+= パワースター: Flip-Out Galaxy - Green Star 2
+
+Comet Medal: Flip-Out Galaxy
+= コメットメダル: Flip-Out Galaxy
+
+Power Star: Grandmaster Galaxy - The Ultimate Test
+= パワースター: Grandmaster Galaxy - The Ultimate Test
+
+Power Star: Grandmaster Galaxy - The Perfect Run
+= パワースター: Grandmaster Galaxy - The Perfect Run
+
+Comet Medal: Grandmaster Galaxy
+= コメットメダル: Grandmaster Galaxy
+
+Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.
+= 先にエミュレーターを閉じてください。復号済みのGameData.binのみ使えます。各パワースターは2つ目のコピーにも保存されており、それも書き込まれ、ファイルのチェック値は再計算されます。
+
+Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
+= 先にエミュレーターを閉じてください。復号済みのGameData.binのみ使えます。パワースターを変更するとワールドマップも解放済みになり、ファイルのチェック値は再計算されます。
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. Opens a decrypted GameData.bin of the Wii; each Power Star's second copy is written too and the file's check is made again. Checked on a public save, not yet tried in the game
+= ゲーム画面：スロットごと、マリオとルイージごとのスターピース、死亡回数、はらぺこチコ、ポータルごとのパワースター。Wiiの復号済みGameData.binを開きます。各パワースターの2つ目のコピーも書き込まれ、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
+= ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)

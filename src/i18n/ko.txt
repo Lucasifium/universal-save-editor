@@ -32928,6 +32928,2685 @@ Droughts (days)
 
 Badtides (days)
 = 배드타이드(일)
+# Geometry Dash screen
+Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
+= 게임 화면: 스타, 문, 코인, 오브, 다이아몬드, 열쇠, 샤드, 플레이 횟수. XOR, base64, gzip 계층은 저장할 때 풀었다가 다시 씌웁니다. 편집은 오프라인에서만 유효하며 온라인 계정은 자체 수치를 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+CCGameManager.dat from %LOCALAPPDATA%\\GeometryDash (the XOR, base64 and gzip layers are undone and redone for you). Stars, moons, coins, orbs, diamonds, keys, shards and play counts. Edits are offline only: your online account keeps its own numbers, saving or loading your account in the game's settings can overwrite these values, and leaderboards may remove accounts with changed stars or coins. Close the game first.
+= %LOCALAPPDATA%\GeometryDash 의 CCGameManager.dat (XOR, base64, gzip 계층은 자동으로 풀고 다시 씌웁니다). 스타, 문, 코인, 오브, 다이아몬드, 열쇠, 샤드, 플레이 횟수. 편집은 오프라인에서만 유효합니다. 온라인 계정은 자체 수치를 유지하며, 게임 설정에서 계정을 저장하거나 불러오면 이 값이 덮어써질 수 있고, 스타나 코인을 바꾼 계정은 순위표에서 제거될 수 있습니다. 먼저 게임을 닫으세요.
+
+Moons
+= 문
+
+Secret coins
+= 비밀 코인
+
+User coins
+= 유저 코인
+
+Official levels completed
+= 완료한 공식 레벨
+
+Online levels completed
+= 완료한 온라인 레벨
+
+Demons completed
+= 완료한 데몬
+
+Insane levels completed
+= 완료한 인세인 레벨
+
+Daily levels completed
+= 완료한 일일 레벨
+
+Map packs completed
+= 완료한 맵 팩
+
+Gauntlets completed
+= 완료한 건틀릿
+
+Total orbs collected
+= 모은 오브 합계
+
+Demon keys
+= 데몬 열쇠
+
+Gold keys
+= 황금 열쇠
+
+Fire shards
+= 불 샤드
+
+Ice shards
+= 얼음 샤드
+
+Poison shards
+= 독 샤드
+
+Shadow shards
+= 그림자 샤드
+
+Lava shards
+= 용암 샤드
+
+Earth shards
+= 대지 샤드
+
+Blood shards
+= 피 샤드
+
+Light shards
+= 빛 샤드
+
+Soul shards
+= 영혼 샤드
+
+Diamond shards
+= 다이아몬드 샤드
+
+Attempts
+= 시도 횟수
+
+Liked levels
+= 좋아요한 레벨
+
+Rated levels
+= 평가한 레벨
+
+Players destroyed
+= 파괴한 플레이어
+
+# CrossCode screen
+Experience (1,000 per level)
+= 경험치 (레벨당 1,000)
+
+Neutral
+= 중립
+
+Wave
+= 파동
+
+Game screen: credits, level, experience and skill points of the auto save, and credits, level and experience of every save slot. Each slot's passphrase encryption is undone and redone on save; unchanged slots keep their bytes. Checked on public saves, not yet tried in the game
+= 게임 화면: 자동 저장의 크레딧, 레벨, 경험치, 스킬 포인트와 각 저장 슬롯의 크레딧, 레벨, 경험치. 각 슬롯의 암호문 암호화는 저장할 때 풀었다가 다시 적용하며, 바꾸지 않은 슬롯은 원래 바이트를 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+cc.save from %LOCALAPPDATA%\\CrossCode (each save slot's encryption is undone and redone for you; slots you don't change keep their bytes). Credits, level, experience and skill points of the auto save the game continues from, and credits, level and experience of every save slot. Close the game first.
+= %LOCALAPPDATA%\CrossCode 의 cc.save (각 저장 슬롯의 암호화는 자동으로 풀었다가 다시 적용하며, 바꾸지 않은 슬롯은 원래 바이트를 유지합니다). 게임이 이어서 시작하는 자동 저장의 크레딧, 레벨, 경험치, 스킬 포인트와 각 저장 슬롯의 크레딧, 레벨, 경험치. 먼저 게임을 닫으세요.
+
+# Rain World screen
+Current slugcat
+= 현재 슬러그캣
+
+Karma (0 to 9)
+= 카르마 (0~9)
+
+Karma cap (0 to 9)
+= 카르마 상한 (0~9)
+
+Karma flower (0 or 1)
+= 카르마 꽃 (0 또는 1)
+
+Game screen: the cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's salted checksum is made again and the file keeps its size. Checked on public saves, not yet tried in the game
+= 게임 화면: 각 슬러그캣 캠페인의 사이클, 음식, 카르마, 카르마 상한, 카르마 꽃. 세이브의 솔트 체크섬은 다시 만들어지고 파일 크기는 그대로 유지됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+sav from %USERPROFILE%\\AppData\\LocalLow\\Videocult\\Rain World. The cycle, food, karma, karma cap and karma flower of every slugcat's campaign; the save's checksum is made again. Only the main copy is changed (the backup copy in the same file keeps the old values). Close the game first.
+= %USERPROFILE%\AppData\LocalLow\Videocult\Rain World 의 sav. 각 슬러그캣 캠페인의 사이클, 음식, 카르마, 카르마 상한, 카르마 꽃. 세이브의 체크섬은 다시 만들어집니다. 주 사본만 바뀝니다(같은 파일의 백업 사본은 이전 값을 유지합니다). 먼저 게임을 닫으세요.
+
+# Don't Starve Together screen
+Days into the season
+= 계절 경과 일수
+
+Days left in the season
+= 계절 남은 일수
+
+Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= 게임 화면(월드 세션 파일): 지난 일수와 계절의 경과 일수 및 남은 일수. Lua 텍스트를 그 자리에서 편집합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 가장 최신 번호 파일(동굴 샤드는 Caves). 월드의 지난 일수와 계절의 경과 일수 및 남은 일수. 플레이어 자신의 파일(체력, 인벤토리)은 편집하지 않으며, 세이브 옆의 .meta 파일은 게임이 다시 저장할 때까지 서버 목록용으로 이전 날짜를 유지합니다. 먼저 서버(또는 게임)를 멈추세요.
+
+# Resident Evil 2 (2019)
+Counterattacks
+= 반격
+
+Healing items used
+= 회복 아이템 사용
+
+Inventory 1
+= 인벤토리 1
+
+Inventory 2
+= 인벤토리 2
+
+Item box opened
+= 아이템 상자 열람
+
+Rank points
+= 랭크 포인트
+
+Shots that hit
+= 명중한 사격
+
+Special weapons used
+= 특수 무기 사용
+
+Times hurt
+= 피격 횟수
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 게임 화면: 저장 횟수, 플레이 시간, 랭크와 랭크 포인트, 처치한 적, 사격과 명중, 회복 아이템 사용 등의 기록, 인벤토리와 아이템 상자의 수량(아이템은 게임 코드로 표시). 세이브는 게임 키로 복호화되고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save의 data000.bin(자동 저장)과 dataNNNslot.bin. 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 기록, 랭크와 플레이 시간, 인벤토리와 아이템 상자의 수량. 아이템은 게임 코드(아이템, 그다음 무기)로 표시됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+# Resident Evil 3 (2020)
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\952060\remote\win64_save의 data000.bin(자동 저장)과 dataNNNSlot.bin. 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 기록, 랭크와 플레이 시간, 인벤토리와 아이템 상자의 수량. 아이템은 게임 코드(아이템, 그다음 무기)로 표시됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Emergency dodges
+= 긴급 회피
+
+Nemesis downed
+= 네메시스 다운
+
+Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 게임 화면: 저장 횟수, 플레이 시간, 랭크와 랭크 포인트, 처치한 적, 네메시스 다운, 긴급 회피, 사망 등의 기록, 인벤토리와 아이템 상자의 수량(아이템은 게임 코드로 표시). 세이브는 게임 키로 복호화되고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+# Resident Evil 7: Biohazard
+Restarts
+= 재시작
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 게임 화면: 랭크 포인트, 재시작, 플레이 시간, 이선의 체력, 그리고 이선과 미아가 가진 아이템과 아이템 상자의 아이템(게임의 아이템 이름으로 표시). 세이브는 게임 키로 복호화되고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\418370\remote\win64_save의 data000.bin(자동 저장)과 dataNNNslot.bin. 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 랭크 포인트, 재시작, 이선의 체력, 그리고 이선과 미아가 가진 아이템과 아이템 상자의 수량(게임의 아이템 이름으로 표시). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+# Resident Evil Village
+Lei spent
+= 사용한 레이
+
+Items crafted
+= 제작한 아이템
+
+Game screen: lei, rank points, health, deaths, lei spent, items crafted and the stack sizes in the inventory; a second screen for data00-1.bin edits CP and the number of clears. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 게임 화면: 레이, 랭크 포인트, 체력, 사망, 사용한 레이, 제작한 아이템, 인벤토리의 스택 수. data00-1.bin용 두 번째 화면에서 CP와 클리어 횟수를 편집합니다. 세이브는 게임 키로 복호화되고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save (CP and clears are in data00-1.bin, which opens on its own screen). The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Lei, rank points, records and the stack sizes in the inventory, by the game's item codes. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save의 data000.bin(자동 저장)과 dataNNNSlot.bin(CP와 클리어 횟수는 data00-1.bin에 있으며 별도 화면에서 열립니다). 게임 키로 열리고 저장할 때 체크섬이 다시 계산되며, 만든 계정에 묶인 채로 남습니다. 레이, 랭크 포인트, 기록, 인벤토리의 스택 수(게임의 아이템 코드로 표시). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+data00-1.bin in Steam\\userdata\\<account>\\1196590\\remote\\win64_save: the CP for the Extra Content shop and the number of clears, shared by every slot. The save's own key opens it and its checksum is made again on save. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\1196590\remote\win64_save의 data00-1.bin: 엑스트라 콘텐츠 상점의 CP와 클리어 횟수(모든 슬롯 공용). 게임 키로 열리고 저장할 때 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+# Devil May Cry 5
+Gold orbs
+= 골드 오브
+
+data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Red and gold orbs. The game has online features (orbs sold in its store, Bloody Palace rankings): edit offline and keep edited saves away from them. Checked on a public save, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\601150\remote\win64_save 의 data000.bin. 세이브 자체의 키로 열고 저장할 때 체크섬을 다시 만듭니다. 만든 계정에 묶인 채로 남습니다. 레드 오브와 골드 오브. 이 게임에는 온라인 기능(상점에서 파는 오브, 블러디 팰리스 순위)이 있습니다. 오프라인에서 편집하고 편집한 세이브는 그 기능에 쓰지 마세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
+= 게임 화면: 레드 오브와 골드 오브. 세이브는 게임의 키로 복호화되고 저장할 때 체크섬을 다시 만듭니다. 오프라인에서 편집하세요(게임에 온라인 기능이 있습니다). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= 탄약 상자 (헌터 1)
+
+Ammo box (hunter 2)
+= 탄약 상자 (헌터 2)
+
+Ammo box (hunter 3)
+= 탄약 상자 (헌터 3)
+
+Decoration box (hunter 1)
+= 장식주 상자 (헌터 1)
+
+Decoration box (hunter 2)
+= 장식주 상자 (헌터 2)
+
+Decoration box (hunter 3)
+= 장식주 상자 (헌터 3)
+
+Item box (hunter 1)
+= 아이템 상자 (헌터 1)
+
+Item box (hunter 2)
+= 아이템 상자 (헌터 2)
+
+Item box (hunter 3)
+= 아이템 상자 (헌터 3)
+
+Material box (hunter 1)
+= 소재 상자 (헌터 1)
+
+Material box (hunter 2)
+= 소재 상자 (헌터 2)
+
+Material box (hunter 3)
+= 소재 상자 (헌터 3)
+
+Hunter 1
+= 헌터 1
+
+Hunter 2
+= 헌터 2
+
+Hunter 3
+= 헌터 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (the encryption is undone and redone with the signature). Saves from before Iceborne only: saves written since Iceborne are not supported yet. Checked on a public save, not yet tried in the game
+= 게임 화면: SAVEDATA1000의 각 헌터 제니와 조사 포인트, 아이템·탄약·소재·장식주 상자의 개수 (암호화와 서명을 풀었다가 저장할 때 다시 적용). 아이스본 이전 세이브만 지원하며 아이스본 이후 세이브는 아직 지원하지 않음. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+HR points
+= HR 포인트
+
+Hunter rank
+= 헌터 랭크
+
+Zenny
+= 제니
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Iceborne (decrypted, then encrypted and signed again on save); saves written since Iceborne are not supported yet. The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote의 SAVEDATA1000 (아이스본 이전 세이브; 복호화한 뒤 저장할 때 다시 암호화하고 서명). 아이스본 이후에 저장된 세이브는 아직 지원하지 않습니다. 각 헌터의 제니와 조사 포인트, 아이템·탄약·소재·장식주 상자의 개수 (1~9,999). 랭크, 파우치, 장비 등은 트리에 있습니다. 먼저 게임을 닫고 Steam 클라우드 동기화가 끝나길 기다리세요. 그렇지 않으면 자체 사본으로 되돌릴 수 있습니다. 온라인에서 다른 플레이어가 헌터를 보므로 게임에서 얻을 수 있는 값을 쓰세요.
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player의 <id>.ttp (서버에서는 그 Saves 폴더). 플레이어 레벨, 쓰지 않은 스킬 포인트, 다섯 가지 능력치(1~10)를 진행 블록에서 읽습니다. 버전 1.0~2.x의 플레이어 파일(파일 버전 55와 57)로 확인했습니다. 퍽, 책, 인벤토리 등은 트리에 있습니다. 먼저 게임을 닫거나 서버를 멈추세요. EasyAntiCheat를 쓰는 서버에서는 자신의 월드만 바꾸세요.
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= 게임 화면: 플레이어 .ttp 파일의 플레이어 레벨, 쓰지 않은 스킬 포인트, 다섯 가지 능력치 (진행 블록만 읽고 그 자리에서 고치므로 파일의 나머지는 그대로입니다). 버전 1.0~2.x의 공개 플레이어 파일로 확인했으며 게임에서는 아직 시험하지 않음
+
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (폴더는 런처에서 바꿀 수 있습니다)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Documents\Xenonauts의 .sav 파일 (2014년 게임. Xenonauts 2와 Community Edition 세이브는 읽지 않습니다). 자금과 각 병사의 여섯 능력치를 그 자리에서 바꿉니다. 지상 임무 중이 아니라 지오스케이프에서 만든 세이브를 편집하세요. 먼저 게임을 닫으세요.
+
+Game date
+= 게임 날짜
+
+Reflexes
+= 반사신경
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= 게임 화면: 자금과 각 병사의 여섯 능력치(시간 단위, 체력, 근력, 명중률, 반사신경, 용기)를 그 자리에서 변경. 2014년 게임만 해당하며 Xenonauts 2는 아님. 공개 세이브로 확인, 게임에서는 아직 시험하지 않음
+
+# Mount & Blade: Warband
+Crossbows
+= 석궁
+
+Engineer
+= 공학
+
+Horse Archery
+= 기마 궁술
+
+Inventory Management
+= 인벤토리 관리
+
+Ironflesh
+= 강철 피부
+
+Looting
+= 약탈
+
+One-handed weapons
+= 한손 무기
+
+Path-finding
+= 길 찾기
+
+Persuasion
+= 설득
+
+Polearms
+= 장병기
+
+Power Draw
+= 강궁
+
+Power Strike
+= 강타
+
+Power Throw
+= 강투
+
+Prisoner Management
+= 포로 관리
+
+Skills (0 to 10)
+= 기술 (0~10)
+
+Spotting
+= 정찰
+
+Surgery
+= 수술
+
+Tactics
+= 전술
+
+Tracking
+= 추적
+
+Trade
+= 거래
+
+Two-handed weapons
+= 양손 무기
+
+Weapon Master
+= 무기 숙련
+
+Weapon points
+= 무기 포인트
+
+Weapon proficiencies
+= 무기 숙련도
+
+Wound Treatment
+= 상처 치료
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (기본 게임은 Native)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 게임 화면: 캐릭터와 파티 내 영웅들의 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술을 그 자리에서 변경 (동료 이름은 Native 모듈 기준). 세이브 전체를 읽으며, 기록이 끝나는 곳에서 파일이 끝나야 합니다. 공개 세이브로 확인, 게임에서는 아직 시험하지 않음
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module>의 sg00.sav~sg08.sav. 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술, 그리고 파티 내 영웅들의 같은 값 (동료 이름은 Native 모듈 기준). 모든 숫자는 그 자리에서 바뀝니다. 싱글플레이 세이브만. 먼저 게임을 닫으세요.
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav, NGPDataSaveSlot.sav, LegalDocsCache.sav 제외)
+
+Attack essence
+= 공격 에센스
+
+Gloss
+= 글로스
+
+Heroic essence
+= 영웅 에센스
+
+Skill essence
+= 스킬 에센스
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= 게임 화면: 글로스, 크레딧, 공격·스킬·영웅 에센스, 정보, 모든 시약의 개수. 저장할 때 세이브의 두 압축 층과 두 체크섬을 다시 만들며, 영웅 레벨, 우정, 카드는 편집하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames의 ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav와 NGPDataSaveSlot.sav는 별도). 글로스, 크레딧, 세 가지 에센스, 정보, 가진 모든 시약의 개수. 저장할 때 두 압축 층과 세이브의 두 체크섬을 다시 만듭니다. 영웅 레벨, 우정, 카드는 편집하지 않습니다. 먼저 게임을 종료하세요.
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= 복호화된 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살의 수량. 무기, 방어구, 음식, 핵심 아이템은 편집하지 않습니다. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
+
+Battery size
+= 배터리 크기
+
+Pony points
+= 포니 포인트
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= 이미 가지고 있는 모든 재료(과일, 버섯, 식물, 물고기, 곤충, 몬스터 부위, 광석, 보석)를 게임의 한도(조나이트는 999999, 그 외는 999)까지 올립니다. 음식, 화살, 무기, 방어구, 핵심 아이템은 그대로 둡니다.
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= 먼저 게임 또는 에뮬레이터를 종료하세요. 무기, 방어구, 음식, 핵심 아이템, 지도는 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (슬롯 폴더당 하나, caption.sav와 스크린샷 포함)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 이름별 재료(게임 한도까지 올리는 "제작 재료 최대로" 버튼 포함)와 화살의 수량. 모든 게임 버전의 복호화된 Switch 저장 파일. 무기, 방어구, 음식, 핵심 아이템은 그대로 둡니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= 에뮬레이터의 8 KiB .sav 저장 파일(Wii U 버추얼 콘솔 덤프도 가능). 슬롯별로 체력, 하트 조각, 루피와 지갑, 폭탄과 화살 및 주머니, 아이템, 병, 퀘스트 아이템, 호랑이 두루마리, 던전 열쇠, 옵션.
+
+Slot 1: General
+= 슬롯 1: 일반
+
+Slot 1: Items
+= 슬롯 1: 아이템
+
+Slot 1: Quest items
+= 슬롯 1: 퀘스트 아이템
+
+Slot 1: Dungeon keys
+= 슬롯 1: 던전 열쇠
+
+Slot 1: Options
+= 슬롯 1: 옵션
+
+Slot 2: General
+= 슬롯 2: 일반
+
+Slot 2: Items
+= 슬롯 2: 아이템
+
+Slot 2: Quest items
+= 슬롯 2: 퀘스트 아이템
+
+Slot 2: Dungeon keys
+= 슬롯 2: 던전 열쇠
+
+Slot 2: Options
+= 슬롯 2: 옵션
+
+Slot 3: General
+= 슬롯 3: 일반
+
+Slot 3: Items
+= 슬롯 3: 아이템
+
+Slot 3: Quest items
+= 슬롯 3: 퀘스트 아이템
+
+Slot 3: Dungeon keys
+= 슬롯 3: 던전 열쇠
+
+Slot 3: Options
+= 슬롯 3: 옵션
+
+Slain monsters
+= 처치한 몬스터
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= 폭탄 수
+
+Bomb bag
+= 폭탄 주머니
+
+Arrow count
+= 화살 수
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= 메시지 속도
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= 먼저 에뮬레이터를 종료하세요. 체력은 하트의 8분의 1 단위이므로 24는 하트 3개입니다. 저장 데이터는 파일 안에 두 번 들어 있으며, 두 사본과 편집한 슬롯의 검사값이 모두 기록됩니다. 이벤트 플래그는 편집하지 않습니다.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= 게임 화면: 세 슬롯 각각의 체력, 하트 조각, 루피와 지갑, 폭탄과 화살 및 주머니, 아이템, 병, 퀘스트 아이템, 호랑이 두루마리, 던전 열쇠, 옵션. 에뮬레이터와 Wii U 버추얼 콘솔의 8 KiB .sav를 열며, 파일의 두 번째 사본과 각 슬롯의 검사값도 기록됩니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= GameCube .gci 저장 파일(NTSC, PAL, 일본판). 슬롯별로 하트, 루피와 지갑, 장비, 아이템, 병과 폭탄 주머니, 화살과 씨앗, 빛의 눈물.
+
+Slot 1: Equipment
+= 슬롯 1: 장비
+
+Slot 1: Quantities
+= 슬롯 1: 수량
+
+Slot 1: Light springs
+= 슬롯 1: 빛의 샘
+
+Slot 2: Equipment
+= 슬롯 2: 장비
+
+Slot 2: Quantities
+= 슬롯 2: 수량
+
+Slot 2: Light springs
+= 슬롯 2: 빛의 샘
+
+Slot 3: Equipment
+= 슬롯 3: 장비
+
+Slot 3: Quantities
+= 슬롯 3: 수량
+
+Slot 3: Light springs
+= 슬롯 3: 빛의 샘
+
+Death count
+= 사망 횟수
+
+Max health (5 per heart, heart pieces included)
+= 최대 체력(하트당 5, 하트 조각 포함)
+
+Lantern oil
+= 랜턴 기름
+
+Max lantern oil
+= 랜턴 기름 최대치
+
+Form
+= 모습
+
+Scent
+= 냄새
+
+Gale Boomerang
+= 회오리 부메랑
+
+Lantern
+= 랜턴
+
+Spinner
+= 스피너
+
+Hawkeye
+= 호크아이
+
+Ball and Chain
+= 철퇴
+
+Slingshot
+= 새총
+
+Clawshot
+= 클로샷
+
+Fishing Rod
+= 낚싯대
+
+Ilia's memory item
+= 일리아의 추억의 물건
+
+Ancient Sky Book
+= 고대 천공 문자 책
+
+Ooccoo
+= 우카
+
+Letter item
+= 편지 물건
+
+Bomb bag 1
+= 폭탄 주머니 1
+
+Bomb bag 2
+= 폭탄 주머니 2
+
+Bomb bag 3
+= 폭탄 주머니 3
+
+Slingshot seeds
+= 새총 씨앗
+
+Bomb bag 1 count
+= 폭탄 주머니 1 수량
+
+Bomb bag 2 count
+= 폭탄 주머니 2 수량
+
+Bomb bag 3 count
+= 폭탄 주머니 3 수량
+
+Faron: Tears of Light
+= Faron: 빛의 눈물
+
+Eldin: Tears of Light
+= Eldin: 빛의 눈물
+
+Lanayru: Tears of Light
+= Lanayru: 빛의 눈물
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= 먼저 에뮬레이터를 종료하세요. 체력은 하트의 4분의 1 단위이므로 12는 하트 3개이고, 최대 체력은 하트당 5입니다. 새로 고른 검, 방패, 옷은 획득한 것으로도 기록됩니다. 편집한 슬롯의 체크섬은 다시 계산됩니다.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= 게임 화면: 세 슬롯 각각의 하트, 루피와 지갑, 장비, 아이템, 병과 폭탄 주머니, 화살과 씨앗, 빛의 눈물. NTSC, PAL, 일본판 디스크의 .gci를 열며, 편집한 슬롯의 체크섬을 다시 계산하고 고른 검, 방패, 옷에 맞춰 소유 플래그도 갱신합니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+
+# Super Smash Bros. Melee
+A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited.
+= GameCube .gci 저장 파일(NTSC, PAL, 일본판). 코인과 해금 상태(도전자, 스테이지, 모드). 트로피와 기록은 편집하지 않습니다.
+
+Unlocked challengers
+= 해금된 도전자
+
+Unlocked modes
+= 해금된 모드
+
+Coins (stored as tenths: 10 per coin)
+= 코인(10분의 1 단위로 저장: 코인 1개가 10)
+
+Mewtwo
+= Mewtwo
+
+Marth
+= Marth
+
+Mr. Game & Watch
+= Mr. Game & Watch
+
+Dr. Mario
+= Dr. Mario
+
+Falco
+= Falco
+
+Young Link
+= Young Link
+
+Pichu
+= Pichu
+
+Roy
+= Roy
+
+Flat Zone
+= Flat Zone
+
+Brinstar Depths
+= Brinstar Depths
+
+Fourside
+= Fourside
+
+Big Blue
+= Big Blue
+
+Poké Floats
+= Poké Floats
+
+Mushroom Kingdom II
+= Mushroom Kingdom II
+
+Battlefield
+= Battlefield
+
+Final Destination
+= Final Destination
+
+Dream Land N64
+= Dream Land N64
+
+Yoshi's Island N64
+= Yoshi's Island N64
+
+Kongo Jungle N64
+= Kongo Jungle N64
+
+All-Star
+= All-Star
+
+Score Display
+= 점수 표시
+
+Random Stage
+= 랜덤 스테이지
+
+Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
+= 먼저 에뮬레이터를 종료하세요. 파일은 번호가 1인 모든 블록에 저장 데이터를 보관하며, 편집 내용은 모두에 기록되고 각 블록의 검사값이 다시 계산됩니다. 트로피, 기록 및 파일의 나머지 부분은 편집하지 않습니다.
+
+Game screen: the coins and what is unlocked: challengers, stages and modes. Opens the .gci of the NTSC, PAL and Japanese discs; the save blocks are unscrambled to edit and scrambled again, and every block's check is made again. Trophies and records are left out. Checked on a public save, not yet tried in the game
+= 게임 화면: 코인과 해금 상태(도전자, 스테이지, 모드). NTSC, PAL, 일본판 디스크의 .gci를 열며, 저장 블록은 편집을 위해 복호화했다가 다시 암호화하고 각 블록의 검사값을 다시 계산합니다. 트로피와 기록은 제외됩니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+
+# Wii
+Dolphin keeps Wii saves in its User\Wii\title folder, in a folder named after the game (00010000 and the game ID) with the file in its data folder. The Wii and Dolphin keep GameData.bin encrypted: only a decrypted copy works, for example one exported with a Wii save manager
+= Dolphin은 Wii 저장 데이터를 User\Wii\title 폴더 안에 게임 이름(00010000과 게임 ID)의 폴더로 두며, 파일은 그 안의 data 폴더에 있습니다. Wii와 Dolphin은 GameData.bin을 암호화해서 보관하므로 복호화한 사본만 작동합니다(예: Wii 저장 관리자로 내보낸 파일)
+
+# Super Mario Galaxy
+A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= 슈퍼 마리오 갤럭시의 Wii용 GameData.bin(복호화된 것). 슬롯별, 마리오와 루이지별로 스타 조각, 사망 횟수, 배고픈 치코, 포털별 파워 스타.
+
+A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= 슈퍼 마리오 갤럭시 2의 Wii용 GameData.bin(복호화된 것). 슬롯별로 목숨, 스타 조각, 코인, 사망 횟수, 배고픈 치코, 파워 스타 문, 월드별 파워 스타와 코멧 메달.
+
+Slot 1: Mario: General
+= 슬롯 1: Mario: 일반
+
+Slot 1: Mario: Hungry Lumas
+= 슬롯 1: Mario: 배고픈 치코
+
+Slot 1: Mario: Gate
+= 슬롯 1: Mario: Gate
+
+Slot 1: Mario: Terrace
+= 슬롯 1: Mario: Terrace
+
+Slot 1: Mario: Fountain
+= 슬롯 1: Mario: Fountain
+
+Slot 1: Mario: Kitchen
+= 슬롯 1: Mario: Kitchen
+
+Slot 1: Mario: Bedroom
+= 슬롯 1: Mario: Bedroom
+
+Slot 1: Mario: Engine Room
+= 슬롯 1: Mario: Engine Room
+
+Slot 1: Mario: Garden
+= 슬롯 1: Mario: Garden
+
+Slot 1: Mario: Planet of Trials
+= 슬롯 1: Mario: Planet of Trials
+
+Slot 1: Mario: Center of the Universe
+= 슬롯 1: Mario: Center of the Universe
+
+Slot 1: Luigi: General
+= 슬롯 1: Luigi: 일반
+
+Slot 1: Luigi: Hungry Lumas
+= 슬롯 1: Luigi: 배고픈 치코
+
+Slot 1: Luigi: Gate
+= 슬롯 1: Luigi: Gate
+
+Slot 1: Luigi: Terrace
+= 슬롯 1: Luigi: Terrace
+
+Slot 1: Luigi: Fountain
+= 슬롯 1: Luigi: Fountain
+
+Slot 1: Luigi: Kitchen
+= 슬롯 1: Luigi: Kitchen
+
+Slot 1: Luigi: Bedroom
+= 슬롯 1: Luigi: Bedroom
+
+Slot 1: Luigi: Engine Room
+= 슬롯 1: Luigi: Engine Room
+
+Slot 1: Luigi: Garden
+= 슬롯 1: Luigi: Garden
+
+Slot 1: Luigi: Planet of Trials
+= 슬롯 1: Luigi: Planet of Trials
+
+Slot 1: Luigi: Center of the Universe
+= 슬롯 1: Luigi: Center of the Universe
+
+Slot 2: Mario: General
+= 슬롯 2: Mario: 일반
+
+Slot 2: Mario: Hungry Lumas
+= 슬롯 2: Mario: 배고픈 치코
+
+Slot 2: Mario: Gate
+= 슬롯 2: Mario: Gate
+
+Slot 2: Mario: Terrace
+= 슬롯 2: Mario: Terrace
+
+Slot 2: Mario: Fountain
+= 슬롯 2: Mario: Fountain
+
+Slot 2: Mario: Kitchen
+= 슬롯 2: Mario: Kitchen
+
+Slot 2: Mario: Bedroom
+= 슬롯 2: Mario: Bedroom
+
+Slot 2: Mario: Engine Room
+= 슬롯 2: Mario: Engine Room
+
+Slot 2: Mario: Garden
+= 슬롯 2: Mario: Garden
+
+Slot 2: Mario: Planet of Trials
+= 슬롯 2: Mario: Planet of Trials
+
+Slot 2: Mario: Center of the Universe
+= 슬롯 2: Mario: Center of the Universe
+
+Slot 2: Luigi: General
+= 슬롯 2: Luigi: 일반
+
+Slot 2: Luigi: Hungry Lumas
+= 슬롯 2: Luigi: 배고픈 치코
+
+Slot 2: Luigi: Gate
+= 슬롯 2: Luigi: Gate
+
+Slot 2: Luigi: Terrace
+= 슬롯 2: Luigi: Terrace
+
+Slot 2: Luigi: Fountain
+= 슬롯 2: Luigi: Fountain
+
+Slot 2: Luigi: Kitchen
+= 슬롯 2: Luigi: Kitchen
+
+Slot 2: Luigi: Bedroom
+= 슬롯 2: Luigi: Bedroom
+
+Slot 2: Luigi: Engine Room
+= 슬롯 2: Luigi: Engine Room
+
+Slot 2: Luigi: Garden
+= 슬롯 2: Luigi: Garden
+
+Slot 2: Luigi: Planet of Trials
+= 슬롯 2: Luigi: Planet of Trials
+
+Slot 2: Luigi: Center of the Universe
+= 슬롯 2: Luigi: Center of the Universe
+
+Slot 3: Mario: General
+= 슬롯 3: Mario: 일반
+
+Slot 3: Mario: Hungry Lumas
+= 슬롯 3: Mario: 배고픈 치코
+
+Slot 3: Mario: Gate
+= 슬롯 3: Mario: Gate
+
+Slot 3: Mario: Terrace
+= 슬롯 3: Mario: Terrace
+
+Slot 3: Mario: Fountain
+= 슬롯 3: Mario: Fountain
+
+Slot 3: Mario: Kitchen
+= 슬롯 3: Mario: Kitchen
+
+Slot 3: Mario: Bedroom
+= 슬롯 3: Mario: Bedroom
+
+Slot 3: Mario: Engine Room
+= 슬롯 3: Mario: Engine Room
+
+Slot 3: Mario: Garden
+= 슬롯 3: Mario: Garden
+
+Slot 3: Mario: Planet of Trials
+= 슬롯 3: Mario: Planet of Trials
+
+Slot 3: Mario: Center of the Universe
+= 슬롯 3: Mario: Center of the Universe
+
+Slot 3: Luigi: General
+= 슬롯 3: Luigi: 일반
+
+Slot 3: Luigi: Hungry Lumas
+= 슬롯 3: Luigi: 배고픈 치코
+
+Slot 3: Luigi: Gate
+= 슬롯 3: Luigi: Gate
+
+Slot 3: Luigi: Terrace
+= 슬롯 3: Luigi: Terrace
+
+Slot 3: Luigi: Fountain
+= 슬롯 3: Luigi: Fountain
+
+Slot 3: Luigi: Kitchen
+= 슬롯 3: Luigi: Kitchen
+
+Slot 3: Luigi: Bedroom
+= 슬롯 3: Luigi: Bedroom
+
+Slot 3: Luigi: Engine Room
+= 슬롯 3: Luigi: Engine Room
+
+Slot 3: Luigi: Garden
+= 슬롯 3: Luigi: Garden
+
+Slot 3: Luigi: Planet of Trials
+= 슬롯 3: Luigi: Planet of Trials
+
+Slot 3: Luigi: Center of the Universe
+= 슬롯 3: Luigi: Center of the Universe
+
+Slot 4: Mario: General
+= 슬롯 4: Mario: 일반
+
+Slot 4: Mario: Hungry Lumas
+= 슬롯 4: Mario: 배고픈 치코
+
+Slot 4: Mario: Gate
+= 슬롯 4: Mario: Gate
+
+Slot 4: Mario: Terrace
+= 슬롯 4: Mario: Terrace
+
+Slot 4: Mario: Fountain
+= 슬롯 4: Mario: Fountain
+
+Slot 4: Mario: Kitchen
+= 슬롯 4: Mario: Kitchen
+
+Slot 4: Mario: Bedroom
+= 슬롯 4: Mario: Bedroom
+
+Slot 4: Mario: Engine Room
+= 슬롯 4: Mario: Engine Room
+
+Slot 4: Mario: Garden
+= 슬롯 4: Mario: Garden
+
+Slot 4: Mario: Planet of Trials
+= 슬롯 4: Mario: Planet of Trials
+
+Slot 4: Mario: Center of the Universe
+= 슬롯 4: Mario: Center of the Universe
+
+Slot 4: Luigi: General
+= 슬롯 4: Luigi: 일반
+
+Slot 4: Luigi: Hungry Lumas
+= 슬롯 4: Luigi: 배고픈 치코
+
+Slot 4: Luigi: Gate
+= 슬롯 4: Luigi: Gate
+
+Slot 4: Luigi: Terrace
+= 슬롯 4: Luigi: Terrace
+
+Slot 4: Luigi: Fountain
+= 슬롯 4: Luigi: Fountain
+
+Slot 4: Luigi: Kitchen
+= 슬롯 4: Luigi: Kitchen
+
+Slot 4: Luigi: Bedroom
+= 슬롯 4: Luigi: Bedroom
+
+Slot 4: Luigi: Engine Room
+= 슬롯 4: Luigi: Engine Room
+
+Slot 4: Luigi: Garden
+= 슬롯 4: Luigi: Garden
+
+Slot 4: Luigi: Planet of Trials
+= 슬롯 4: Luigi: Planet of Trials
+
+Slot 4: Luigi: Center of the Universe
+= 슬롯 4: Luigi: Center of the Universe
+
+Slot 5: Mario: General
+= 슬롯 5: Mario: 일반
+
+Slot 5: Mario: Hungry Lumas
+= 슬롯 5: Mario: 배고픈 치코
+
+Slot 5: Mario: Gate
+= 슬롯 5: Mario: Gate
+
+Slot 5: Mario: Terrace
+= 슬롯 5: Mario: Terrace
+
+Slot 5: Mario: Fountain
+= 슬롯 5: Mario: Fountain
+
+Slot 5: Mario: Kitchen
+= 슬롯 5: Mario: Kitchen
+
+Slot 5: Mario: Bedroom
+= 슬롯 5: Mario: Bedroom
+
+Slot 5: Mario: Engine Room
+= 슬롯 5: Mario: Engine Room
+
+Slot 5: Mario: Garden
+= 슬롯 5: Mario: Garden
+
+Slot 5: Mario: Planet of Trials
+= 슬롯 5: Mario: Planet of Trials
+
+Slot 5: Mario: Center of the Universe
+= 슬롯 5: Mario: Center of the Universe
+
+Slot 5: Luigi: General
+= 슬롯 5: Luigi: 일반
+
+Slot 5: Luigi: Hungry Lumas
+= 슬롯 5: Luigi: 배고픈 치코
+
+Slot 5: Luigi: Gate
+= 슬롯 5: Luigi: Gate
+
+Slot 5: Luigi: Terrace
+= 슬롯 5: Luigi: Terrace
+
+Slot 5: Luigi: Fountain
+= 슬롯 5: Luigi: Fountain
+
+Slot 5: Luigi: Kitchen
+= 슬롯 5: Luigi: Kitchen
+
+Slot 5: Luigi: Bedroom
+= 슬롯 5: Luigi: Bedroom
+
+Slot 5: Luigi: Engine Room
+= 슬롯 5: Luigi: Engine Room
+
+Slot 5: Luigi: Garden
+= 슬롯 5: Luigi: Garden
+
+Slot 5: Luigi: Planet of Trials
+= 슬롯 5: Luigi: Planet of Trials
+
+Slot 5: Luigi: Center of the Universe
+= 슬롯 5: Luigi: Center of the Universe
+
+Slot 6: Mario: General
+= 슬롯 6: Mario: 일반
+
+Slot 6: Mario: Hungry Lumas
+= 슬롯 6: Mario: 배고픈 치코
+
+Slot 6: Mario: Gate
+= 슬롯 6: Mario: Gate
+
+Slot 6: Mario: Terrace
+= 슬롯 6: Mario: Terrace
+
+Slot 6: Mario: Fountain
+= 슬롯 6: Mario: Fountain
+
+Slot 6: Mario: Kitchen
+= 슬롯 6: Mario: Kitchen
+
+Slot 6: Mario: Bedroom
+= 슬롯 6: Mario: Bedroom
+
+Slot 6: Mario: Engine Room
+= 슬롯 6: Mario: Engine Room
+
+Slot 6: Mario: Garden
+= 슬롯 6: Mario: Garden
+
+Slot 6: Mario: Planet of Trials
+= 슬롯 6: Mario: Planet of Trials
+
+Slot 6: Mario: Center of the Universe
+= 슬롯 6: Mario: Center of the Universe
+
+Slot 6: Luigi: General
+= 슬롯 6: Luigi: 일반
+
+Slot 6: Luigi: Hungry Lumas
+= 슬롯 6: Luigi: 배고픈 치코
+
+Slot 6: Luigi: Gate
+= 슬롯 6: Luigi: Gate
+
+Slot 6: Luigi: Terrace
+= 슬롯 6: Luigi: Terrace
+
+Slot 6: Luigi: Fountain
+= 슬롯 6: Luigi: Fountain
+
+Slot 6: Luigi: Kitchen
+= 슬롯 6: Luigi: Kitchen
+
+Slot 6: Luigi: Bedroom
+= 슬롯 6: Luigi: Bedroom
+
+Slot 6: Luigi: Engine Room
+= 슬롯 6: Luigi: Engine Room
+
+Slot 6: Luigi: Garden
+= 슬롯 6: Luigi: Garden
+
+Slot 6: Luigi: Planet of Trials
+= 슬롯 6: Luigi: Planet of Trials
+
+Slot 6: Luigi: Center of the Universe
+= 슬롯 6: Luigi: Center of the Universe
+
+Slot 1: Hungry Lumas
+= 슬롯 1: 배고픈 치코
+
+Slot 1: Power Star Gates
+= 슬롯 1: 파워 스타 문
+
+Slot 1: World 1
+= 슬롯 1: 월드 1
+
+Slot 1: World 2
+= 슬롯 1: 월드 2
+
+Slot 1: World 3
+= 슬롯 1: 월드 3
+
+Slot 1: World 4
+= 슬롯 1: 월드 4
+
+Slot 1: World 5
+= 슬롯 1: 월드 5
+
+Slot 1: World 6
+= 슬롯 1: 월드 6
+
+Slot 1: World S
+= 슬롯 1: World S
+
+Slot 2: Hungry Lumas
+= 슬롯 2: 배고픈 치코
+
+Slot 2: Power Star Gates
+= 슬롯 2: 파워 스타 문
+
+Slot 2: World 1
+= 슬롯 2: 월드 1
+
+Slot 2: World 2
+= 슬롯 2: 월드 2
+
+Slot 2: World 3
+= 슬롯 2: 월드 3
+
+Slot 2: World 4
+= 슬롯 2: 월드 4
+
+Slot 2: World 5
+= 슬롯 2: 월드 5
+
+Slot 2: World 6
+= 슬롯 2: 월드 6
+
+Slot 2: World S
+= 슬롯 2: World S
+
+Slot 3: Hungry Lumas
+= 슬롯 3: 배고픈 치코
+
+Slot 3: Power Star Gates
+= 슬롯 3: 파워 스타 문
+
+Slot 3: World 1
+= 슬롯 3: 월드 1
+
+Slot 3: World 2
+= 슬롯 3: 월드 2
+
+Slot 3: World 3
+= 슬롯 3: 월드 3
+
+Slot 3: World 4
+= 슬롯 3: 월드 4
+
+Slot 3: World 5
+= 슬롯 3: 월드 5
+
+Slot 3: World 6
+= 슬롯 3: 월드 6
+
+Slot 3: World S
+= 슬롯 3: World S
+
+Star Bits
+= 스타 조각
+
+Game cleared
+= 게임 클리어
+
+Sweet Sweet Galaxy
+= Sweet Sweet Galaxy
+
+Sling Pod Galaxy
+= Sling Pod Galaxy
+
+Drip Drop Galaxy
+= Drip Drop Galaxy
+
+Bigmouth Galaxy
+= Bigmouth Galaxy
+
+Sand Spiral Galaxy
+= Sand Spiral Galaxy
+
+Boo's Boneyard Galaxy
+= Boo's Boneyard Galaxy
+
+Snow Cap Galaxy
+= Snow Cap Galaxy
+
+Power Star: Gateway Galaxy - Grand Star Rescue
+= 파워 스타: Gateway Galaxy - Grand Star Rescue
+
+Power Star: Gateway Galaxy - Gateway's Purple Coins
+= 파워 스타: Gateway Galaxy - Gateway's Purple Coins
+
+Power Star: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+= 파워 스타: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+
+Power Star: Good Egg Galaxy - Dino Piranha
+= 파워 스타: Good Egg Galaxy - Dino Piranha
+
+Power Star: Good Egg Galaxy - A Snack of Cosmic Proportions
+= 파워 스타: Good Egg Galaxy - A Snack of Cosmic Proportions
+
+Power Star: Good Egg Galaxy - King Kaliente's Battle Fleet
+= 파워 스타: Good Egg Galaxy - King Kaliente's Battle Fleet
+
+Power Star: Good Egg Galaxy - Dino Piranha Speed Run
+= 파워 스타: Good Egg Galaxy - Dino Piranha Speed Run
+
+Power Star: Good Egg Galaxy - Purple Coin Omelet
+= 파워 스타: Good Egg Galaxy - Purple Coin Omelet
+
+Power Star: Good Egg Galaxy - Luigi on the Roof
+= 파워 스타: Good Egg Galaxy - Luigi on the Roof
+
+Power Star: Honeyhive Galaxy - Bee Mario Takes Flight
+= 파워 스타: Honeyhive Galaxy - Bee Mario Takes Flight
+
+Power Star: Honeyhive Galaxy - Trouble on the Tower
+= 파워 스타: Honeyhive Galaxy - Trouble on the Tower
+
+Power Star: Honeyhive Galaxy - Big Bad Bugaboom
+= 파워 스타: Honeyhive Galaxy - Big Bad Bugaboom
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+= 파워 스타: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+
+Power Star: Honeyhive Galaxy - The Honeyhive's Purple Coins
+= 파워 스타: Honeyhive Galaxy - The Honeyhive's Purple Coins
+
+Power Star: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+= 파워 스타: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+
+Power Star: Loopdeeloop Galaxy - Surfing 101
+= 파워 스타: Loopdeeloop Galaxy - Surfing 101
+
+Power Star: Flipswitch Galaxy - Painting the Planet Yellow
+= 파워 스타: Flipswitch Galaxy - Painting the Planet Yellow
+
+Power Star: Sweet Sweet Galaxy - Rocky Road
+= 파워 스타: Sweet Sweet Galaxy - Rocky Road
+
+Power Star: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+= 파워 스타: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+
+Power Star: Space Junk Galaxy - Pull Star Path
+= 파워 스타: Space Junk Galaxy - Pull Star Path
+
+Power Star: Space Junk Galaxy - Kamella's Airship Attack
+= 파워 스타: Space Junk Galaxy - Kamella's Airship Attack
+
+Power Star: Space Junk Galaxy - Tarantox's Tangled Web
+= 파워 스타: Space Junk Galaxy - Tarantox's Tangled Web
+
+Power Star: Space Junk Galaxy - Pull Star Path Speed Run
+= 파워 스타: Space Junk Galaxy - Pull Star Path Speed Run
+
+Power Star: Space Junk Galaxy - Purple Coin Spacewalk
+= 파워 스타: Space Junk Galaxy - Purple Coin Spacewalk
+
+Power Star: Space Junk Galaxy - Yoshi's Unexpected Appearance
+= 파워 스타: Space Junk Galaxy - Yoshi's Unexpected Appearance
+
+Power Star: Battlerock Galaxy - Battlerock Barrage
+= 파워 스타: Battlerock Galaxy - Battlerock Barrage
+
+Power Star: Battlerock Galaxy - Breaking into the Battlerock
+= 파워 스타: Battlerock Galaxy - Breaking into the Battlerock
+
+Power Star: Battlerock Galaxy - Topmaniac and the Topman Tribe
+= 파워 스타: Battlerock Galaxy - Topmaniac and the Topman Tribe
+
+Power Star: Battlerock Galaxy - Topmaniac's Daredevil Run
+= 파워 스타: Battlerock Galaxy - Topmaniac's Daredevil Run
+
+Power Star: Battlerock Galaxy - Purple Coins on the Battlerock
+= 파워 스타: Battlerock Galaxy - Purple Coins on the Battlerock
+
+Power Star: Battlerock Galaxy - Battlerock's Garbage Dump
+= 파워 스타: Battlerock Galaxy - Battlerock's Garbage Dump
+
+Power Star: Battlerock Galaxy - Luigi under the Saucer
+= 파워 스타: Battlerock Galaxy - Luigi under the Saucer
+
+Power Star: Rolling Green Galaxy - Rolling in the Clouds
+= 파워 스타: Rolling Green Galaxy - Rolling in the Clouds
+
+Power Star: Hurry-Scurry Galaxy - Shrinking Satellite
+= 파워 스타: Hurry-Scurry Galaxy - Shrinking Satellite
+
+Power Star: Sling Pod Galaxy - A Very Sticky Situation
+= 파워 스타: Sling Pod Galaxy - A Very Sticky Situation
+
+Power Star: Bowser's Star Reactor - The Fiery Stronghold
+= 파워 스타: Bowser's Star Reactor - The Fiery Stronghold
+
+Power Star: Beach Bowl Galaxy - Sunken Treasure
+= 파워 스타: Beach Bowl Galaxy - Sunken Treasure
+
+Power Star: Beach Bowl Galaxy - Passing the Swim Test
+= 파워 스타: Beach Bowl Galaxy - Passing the Swim Test
+
+Power Star: Beach Bowl Galaxy - The Secret Undersea Cavern
+= 파워 스타: Beach Bowl Galaxy - The Secret Undersea Cavern
+
+Power Star: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+= 파워 스타: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+
+Power Star: Beach Bowl Galaxy - Beachcombing for Purple Coins
+= 파워 스타: Beach Bowl Galaxy - Beachcombing for Purple Coins
+
+Power Star: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+= 파워 스타: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+
+Power Star: Ghostly Galaxy - Luigi and the Haunted Mansion
+= 파워 스타: Ghostly Galaxy - Luigi and the Haunted Mansion
+
+Power Star: Ghostly Galaxy - A Very Spooky Sprint
+= 파워 스타: Ghostly Galaxy - A Very Spooky Sprint
+
+Power Star: Ghostly Galaxy - Beware of Bouldergeist
+= 파워 스타: Ghostly Galaxy - Beware of Bouldergeist
+
+Power Star: Ghostly Galaxy - Bouldergeist's Daredevil Run
+= 파워 스타: Ghostly Galaxy - Bouldergeist's Daredevil Run
+
+Power Star: Ghostly Galaxy - Purple Coins in the Bone Pen
+= 파워 스타: Ghostly Galaxy - Purple Coins in the Bone Pen
+
+Power Star: Ghostly Galaxy - Matter Splatter Mansion
+= 파워 스타: Ghostly Galaxy - Matter Splatter Mansion
+
+Power Star: Bubble Breeze Galaxy - Through the Poison Swamp
+= 파워 스타: Bubble Breeze Galaxy - Through the Poison Swamp
+
+Power Star: Buoy Base Galaxy - The Floating Fortress
+= 파워 스타: Buoy Base Galaxy - The Floating Fortress
+
+Power Star: Buoy Base Galaxy - The Secret of Buoy Base
+= 파워 스타: Buoy Base Galaxy - The Secret of Buoy Base
+
+Power Star: Drip Drop Galaxy - Giant Eel Outbreak
+= 파워 스타: Drip Drop Galaxy - Giant Eel Outbreak
+
+Power Star: Bowser Jr.'s Airship Armada - Sinking the Airships
+= 파워 스타: Bowser Jr.'s Airship Armada - Sinking the Airships
+
+Power Star: Gusty Garden Galaxy - Bunnies in the Wind
+= 파워 스타: Gusty Garden Galaxy - Bunnies in the Wind
+
+Power Star: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+= 파워 스타: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+
+Power Star: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+= 파워 스타: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+
+Power Star: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+= 파워 스타: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+
+Power Star: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+= 파워 스타: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+
+Power Star: Gusty Garden Galaxy - The Golden Chomp
+= 파워 스타: Gusty Garden Galaxy - The Golden Chomp
+
+Power Star: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+= 파워 스타: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+
+Power Star: Freezeflame Galaxy - Freezeflame's Blistering Core
+= 파워 스타: Freezeflame Galaxy - Freezeflame's Blistering Core
+
+Power Star: Freezeflame Galaxy - Hot and Cold Collide
+= 파워 스타: Freezeflame Galaxy - Hot and Cold Collide
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Mario Race
+= 파워 스타: Freezeflame Galaxy - Frosty Cosmic Mario Race
+
+Power Star: Freezeflame Galaxy - Purple Coins on the Summit
+= 파워 스타: Freezeflame Galaxy - Purple Coins on the Summit
+
+Power Star: Freezeflame Galaxy - Conquering the Summit
+= 파워 스타: Freezeflame Galaxy - Conquering the Summit
+
+Power Star: Dusty Dune Galaxy - Soaring on the Desert Winds
+= 파워 스타: Dusty Dune Galaxy - Soaring on the Desert Winds
+
+Power Star: Dusty Dune Galaxy - Blasting through the Sand
+= 파워 스타: Dusty Dune Galaxy - Blasting through the Sand
+
+Power Star: Dusty Dune Galaxy - Sunbaked Sand Castle
+= 파워 스타: Dusty Dune Galaxy - Sunbaked Sand Castle
+
+Power Star: Dusty Dune Galaxy - Sandblast Speed Run
+= 파워 스타: Dusty Dune Galaxy - Sandblast Speed Run
+
+Power Star: Dusty Dune Galaxy - Purple Coins in the Desert
+= 파워 스타: Dusty Dune Galaxy - Purple Coins in the Desert
+
+Power Star: Dusty Dune Galaxy - Bullet Bill on Your Back
+= 파워 스타: Dusty Dune Galaxy - Bullet Bill on Your Back
+
+Power Star: Dusty Dune Galaxy - Treasure of the Pyramid
+= 파워 스타: Dusty Dune Galaxy - Treasure of the Pyramid
+
+Power Star: Honeyclimb Galaxy - Scaling the Sticky Wall
+= 파워 스타: Honeyclimb Galaxy - Scaling the Sticky Wall
+
+Power Star: Bigmouth Galaxy - Bigmouth's Gold Bait
+= 파워 스타: Bigmouth Galaxy - Bigmouth's Gold Bait
+
+Power Star: Bowser's Dark Matter Plant - Darkness on the Horizon
+= 파워 스타: Bowser's Dark Matter Plant - Darkness on the Horizon
+
+Power Star: Gold Leaf Galaxy - Star Bunnies on the Hunt
+= 파워 스타: Gold Leaf Galaxy - Star Bunnies on the Hunt
+
+Power Star: Gold Leaf Galaxy - Cataquack to the Skies
+= 파워 스타: Gold Leaf Galaxy - Cataquack to the Skies
+
+Power Star: Gold Leaf Galaxy - When It Rains, It Pours
+= 파워 스타: Gold Leaf Galaxy - When It Rains, It Pours
+
+Power Star: Gold Leaf Galaxy - Cosmic Mario Forest Race
+= 파워 스타: Gold Leaf Galaxy - Cosmic Mario Forest Race
+
+Power Star: Gold Leaf Galaxy - Purple Coins in the Woods
+= 파워 스타: Gold Leaf Galaxy - Purple Coins in the Woods
+
+Power Star: Gold Leaf Galaxy - The Bell on the Big Tree
+= 파워 스타: Gold Leaf Galaxy - The Bell on the Big Tree
+
+Power Star: Sea Slide Galaxy - Going after Guppy
+= 파워 스타: Sea Slide Galaxy - Going after Guppy
+
+Power Star: Sea Slide Galaxy - Faster Than a Speeding Penguin
+= 파워 스타: Sea Slide Galaxy - Faster Than a Speeding Penguin
+
+Power Star: Sea Slide Galaxy - The Silver Stars of Sea Slide
+= 파워 스타: Sea Slide Galaxy - The Silver Stars of Sea Slide
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Mario Race
+= 파워 스타: Sea Slide Galaxy - Underwater Cosmic Mario Race
+
+Power Star: Sea Slide Galaxy - Purple Coins by the Seaside
+= 파워 스타: Sea Slide Galaxy - Purple Coins by the Seaside
+
+Power Star: Sea Slide Galaxy - Hurry, He's Hungry
+= 파워 스타: Sea Slide Galaxy - Hurry, He's Hungry
+
+Power Star: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+= 파워 스타: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+
+Power Star: Toy Time Galaxy - Mario Meets Mario
+= 파워 스타: Toy Time Galaxy - Mario Meets Mario
+
+Power Star: Toy Time Galaxy - Bouncing Down Cake Lane
+= 파워 스타: Toy Time Galaxy - Bouncing Down Cake Lane
+
+Power Star: Toy Time Galaxy - Fast Foes of Toy Time
+= 파워 스타: Toy Time Galaxy - Fast Foes of Toy Time
+
+Power Star: Toy Time Galaxy - Luigi's Purple Coins
+= 파워 스타: Toy Time Galaxy - Luigi's Purple Coins
+
+Power Star: Toy Time Galaxy - The Flipswitch Chain
+= 파워 스타: Toy Time Galaxy - The Flipswitch Chain
+
+Power Star: Bonefin Galaxy - Kingfin's Fearsome Waters
+= 파워 스타: Bonefin Galaxy - Kingfin's Fearsome Waters
+
+Power Star: Sand Spiral Galaxy - Choosing a Favorite Snack
+= 파워 스타: Sand Spiral Galaxy - Choosing a Favorite Snack
+
+Power Star: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+= 파워 스타: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+
+Power Star: Deep Dark Galaxy - The Underground Ghost Ship
+= 파워 스타: Deep Dark Galaxy - The Underground Ghost Ship
+
+Power Star: Deep Dark Galaxy - Bubble Blastoff
+= 파워 스타: Deep Dark Galaxy - Bubble Blastoff
+
+Power Star: Deep Dark Galaxy - Guppy and the Underground Lake
+= 파워 스타: Deep Dark Galaxy - Guppy and the Underground Lake
+
+Power Star: Deep Dark Galaxy - Ghost Ship Daredevil Run
+= 파워 스타: Deep Dark Galaxy - Ghost Ship Daredevil Run
+
+Power Star: Deep Dark Galaxy - Plunder the Purple Coins
+= 파워 스타: Deep Dark Galaxy - Plunder the Purple Coins
+
+Power Star: Deep Dark Galaxy - Boo in a Box
+= 파워 스타: Deep Dark Galaxy - Boo in a Box
+
+Power Star: Dreadnought Galaxy - Infiltrating the Dreadnought
+= 파워 스타: Dreadnought Galaxy - Infiltrating the Dreadnought
+
+Power Star: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+= 파워 스타: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+
+Power Star: Dreadnought Galaxy - Revenge of the Topman Tribe
+= 파워 스타: Dreadnought Galaxy - Revenge of the Topman Tribe
+
+Power Star: Dreadnought Galaxy - Topman Tribe Speed Run
+= 파워 스타: Dreadnought Galaxy - Topman Tribe Speed Run
+
+Power Star: Dreadnought Galaxy - Battlestation's Purple Coins
+= 파워 스타: Dreadnought Galaxy - Battlestation's Purple Coins
+
+Power Star: Dreadnought Galaxy - Dreadnought's Garbage Dump
+= 파워 스타: Dreadnought Galaxy - Dreadnought's Garbage Dump
+
+Power Star: Matter Splatter Galaxy - Watch Your Step
+= 파워 스타: Matter Splatter Galaxy - Watch Your Step
+
+Power Star: Melty Molten Galaxy - The Sinking Lava Spire
+= 파워 스타: Melty Molten Galaxy - The Sinking Lava Spire
+
+Power Star: Melty Molten Galaxy - Through the Meteor Storm
+= 파워 스타: Melty Molten Galaxy - Through the Meteor Storm
+
+Power Star: Melty Molten Galaxy - Fiery Dino Piranha
+= 파워 스타: Melty Molten Galaxy - Fiery Dino Piranha
+
+Power Star: Melty Molten Galaxy - Lava Spire Daredevil Run
+= 파워 스타: Melty Molten Galaxy - Lava Spire Daredevil Run
+
+Power Star: Melty Molten Galaxy - Red-Hot Purple Coins
+= 파워 스타: Melty Molten Galaxy - Red-Hot Purple Coins
+
+Power Star: Melty Molten Galaxy - Burning Tide
+= 파워 스타: Melty Molten Galaxy - Burning Tide
+
+Power Star: Snow Cap Galaxy - Star Bunnies in the Snow
+= 파워 스타: Snow Cap Galaxy - Star Bunnies in the Snow
+
+Power Star: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+= 파워 스타: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+
+Power Star: Bubble Blast Galaxy - The Electric Labyrinth
+= 파워 스타: Bubble Blast Galaxy - The Electric Labyrinth
+
+Power Star: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+= 파워 스타: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+
+Power Star: Grand Finale - The Star Festival
+= 파워 스타: Grand Finale - The Star Festival
+
+Power Star: Bowser Galaxy Reactor - The Fate of the Universe
+= 파워 스타: Bowser Galaxy Reactor - The Fate of the Universe
+
+Power Star: Honeyhive Galaxy - Bee Luigi Takes Flight
+= 파워 스타: Honeyhive Galaxy - Bee Luigi Takes Flight
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+= 파워 스타: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+= 파워 스타: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+
+Power Star: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+= 파워 스타: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+= 파워 스타: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+
+Power Star: Toy Time Galaxy - Luigi Meets Mario
+= 파워 스타: Toy Time Galaxy - Luigi Meets Mario
+
+World map unlocked
+= 월드맵 해금
+
+Green Comets
+= Green Comets
+
+Grandmaster Galaxy unlocked
+= 그랜드마스터 은하 해금
+
+World 1
+= 월드 1
+
+World 2
+= 월드 2
+
+World 3
+= 월드 3
+
+World 4
+= 월드 4
+
+World 5
+= 월드 5
+
+World 6
+= 월드 6
+
+World S
+= World S
+
+3 Power Stars gate open
+= 파워 스타 3개 문 열림
+
+7 Power Stars gate open
+= 파워 스타 7개 문 열림
+
+16 Power Stars gate open
+= 파워 스타 16개 문 열림
+
+28 Power Stars gate open
+= 파워 스타 28개 문 열림
+
+40 Power Stars gate open
+= 파워 스타 40개 문 열림
+
+55 Power Stars gate open
+= 파워 스타 55개 문 열림
+
+60 Power Stars gate open
+= 파워 스타 60개 문 열림
+
+65 Power Stars gate open
+= 파워 스타 65개 문 열림
+
+70 Power Stars gate open
+= 파워 스타 70개 문 열림
+
+75 Power Stars gate open
+= 파워 스타 75개 문 열림
+
+80 Power Stars gate open
+= 파워 스타 80개 문 열림
+
+90 Power Stars gate open
+= 파워 스타 90개 문 열림
+
+100 Power Stars gate open
+= 파워 스타 100개 문 열림
+
+110 Power Stars gate open
+= 파워 스타 110개 문 열림
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+= 파워 스타: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+
+Power Star: Sky Station Galaxy - Storming the Sky Fleet
+= 파워 스타: Sky Station Galaxy - Storming the Sky Fleet
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Speed Run
+= 파워 스타: Sky Station Galaxy - Peewee Piranha's Speed Run
+
+Power Star: Sky Station Galaxy - Green Star 1
+= 파워 스타: Sky Station Galaxy - Green Star 1
+
+Power Star: Sky Station Galaxy - Green Star 2
+= 파워 스타: Sky Station Galaxy - Green Star 2
+
+Power Star: Sky Station Galaxy - Green Star 3
+= 파워 스타: Sky Station Galaxy - Green Star 3
+
+Comet Medal: Sky Station Galaxy
+= 코멧 메달: Sky Station Galaxy
+
+Power Star: Yoshi Star Galaxy - Saddle Up with Yoshi
+= 파워 스타: Yoshi Star Galaxy - Saddle Up with Yoshi
+
+Power Star: Yoshi Star Galaxy - Spiny Control
+= 파워 스타: Yoshi Star Galaxy - Spiny Control
+
+Power Star: Yoshi Star Galaxy - Spiny Rainbow Romp
+= 파워 스타: Yoshi Star Galaxy - Spiny Rainbow Romp
+
+Power Star: Yoshi Star Galaxy - Green Star 1
+= 파워 스타: Yoshi Star Galaxy - Green Star 1
+
+Power Star: Yoshi Star Galaxy - Green Star 2
+= 파워 스타: Yoshi Star Galaxy - Green Star 2
+
+Power Star: Yoshi Star Galaxy - Green Star 3
+= 파워 스타: Yoshi Star Galaxy - Green Star 3
+
+Comet Medal: Yoshi Star Galaxy
+= 코멧 메달: Yoshi Star Galaxy
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Planet
+= 파워 스타: Spin-Dig Galaxy - Digga-Leg's Planet
+
+Power Star: Spin-Dig Galaxy - Silver Stars Down Deep
+= 파워 스타: Spin-Dig Galaxy - Silver Stars Down Deep
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+= 파워 스타: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+
+Power Star: Spin-Dig Galaxy - Green Star 1
+= 파워 스타: Spin-Dig Galaxy - Green Star 1
+
+Power Star: Spin-Dig Galaxy - Green Star 2
+= 파워 스타: Spin-Dig Galaxy - Green Star 2
+
+Power Star: Spin-Dig Galaxy - Green Star 3
+= 파워 스타: Spin-Dig Galaxy - Green Star 3
+
+Comet Medal: Spin-Dig Galaxy
+= 코멧 메달: Spin-Dig Galaxy
+
+Power Star: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+= 파워 스타: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+
+Power Star: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+= 파워 스타: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+
+Power Star: Fluffy Bluff Galaxy - Every Planet Has Its Price
+= 파워 스타: Fluffy Bluff Galaxy - Every Planet Has Its Price
+
+Power Star: Fluffy Bluff Galaxy - Green Star 1
+= 파워 스타: Fluffy Bluff Galaxy - Green Star 1
+
+Power Star: Fluffy Bluff Galaxy - Green Star 2
+= 파워 스타: Fluffy Bluff Galaxy - Green Star 2
+
+Power Star: Fluffy Bluff Galaxy - Green Star 3
+= 파워 스타: Fluffy Bluff Galaxy - Green Star 3
+
+Comet Medal: Fluffy Bluff Galaxy
+= 코멧 메달: Fluffy Bluff Galaxy
+
+Power Star: Flip-Swap Galaxy - Think Before You Shake
+= 파워 스타: Flip-Swap Galaxy - Think Before You Shake
+
+Power Star: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+= 파워 스타: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+
+Power Star: Flip-Swap Galaxy - Green Star 1
+= 파워 스타: Flip-Swap Galaxy - Green Star 1
+
+Power Star: Flip-Swap Galaxy - Green Star 2
+= 파워 스타: Flip-Swap Galaxy - Green Star 2
+
+Comet Medal: Flip-Swap Galaxy
+= 코멧 메달: Flip-Swap Galaxy
+
+Power Star: Rightside Down Galaxy - Breaking the Laws of Gravity
+= 파워 스타: Rightside Down Galaxy - Breaking the Laws of Gravity
+
+Power Star: Rightside Down Galaxy - The Great Crate Incinerator
+= 파워 스타: Rightside Down Galaxy - The Great Crate Incinerator
+
+Power Star: Rightside Down Galaxy - Green Star 1
+= 파워 스타: Rightside Down Galaxy - Green Star 1
+
+Power Star: Rightside Down Galaxy - Green Star 2
+= 파워 스타: Rightside Down Galaxy - Green Star 2
+
+Comet Medal: Rightside Down Galaxy
+= 코멧 메달: Rightside Down Galaxy
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+= 파워 스타: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+= 파워 스타: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 1
+= 파워 스타: Bowser Jr.'s Fiery Flotilla - Green Star 1
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 2
+= 파워 스타: Bowser Jr.'s Fiery Flotilla - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fiery Flotilla
+= 코멧 메달: Bowser Jr.'s Fiery Flotilla
+
+Power Star: Puzzle Plank Galaxy - The Puzzling Picture Block
+= 파워 스타: Puzzle Plank Galaxy - The Puzzling Picture Block
+
+Power Star: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+= 파워 스타: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+
+Power Star: Puzzle Plank Galaxy - Bugaboom's Back
+= 파워 스타: Puzzle Plank Galaxy - Bugaboom's Back
+
+Power Star: Puzzle Plank Galaxy - Green Star 1
+= 파워 스타: Puzzle Plank Galaxy - Green Star 1
+
+Power Star: Puzzle Plank Galaxy - Green Star 2
+= 파워 스타: Puzzle Plank Galaxy - Green Star 2
+
+Power Star: Puzzle Plank Galaxy - Green Star 3
+= 파워 스타: Puzzle Plank Galaxy - Green Star 3
+
+Comet Medal: Puzzle Plank Galaxy
+= 코멧 메달: Puzzle Plank Galaxy
+
+Power Star: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+= 파워 스타: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+
+Power Star: Hightail Falls Galaxy - Hightail Falls Speed Run
+= 파워 스타: Hightail Falls Galaxy - Hightail Falls Speed Run
+
+Power Star: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+= 파워 스타: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+
+Power Star: Hightail Falls Galaxy - Green Star 1
+= 파워 스타: Hightail Falls Galaxy - Green Star 1
+
+Power Star: Hightail Falls Galaxy - Green Star 2
+= 파워 스타: Hightail Falls Galaxy - Green Star 2
+
+Power Star: Hightail Falls Galaxy - Green Star 3
+= 파워 스타: Hightail Falls Galaxy - Green Star 3
+
+Comet Medal: Hightail Falls Galaxy
+= 코멧 메달: Hightail Falls Galaxy
+
+Power Star: Boulder Bowl Galaxy - Rock and Rollodillo
+= 파워 스타: Boulder Bowl Galaxy - Rock and Rollodillo
+
+Power Star: Boulder Bowl Galaxy - Rolling Crabber Romp
+= 파워 스타: Boulder Bowl Galaxy - Rolling Crabber Romp
+
+Power Star: Boulder Bowl Galaxy - C'mere, Goomba
+= 파워 스타: Boulder Bowl Galaxy - C'mere, Goomba
+
+Power Star: Boulder Bowl Galaxy - Green Star 1
+= 파워 스타: Boulder Bowl Galaxy - Green Star 1
+
+Power Star: Boulder Bowl Galaxy - Green Star 2
+= 파워 스타: Boulder Bowl Galaxy - Green Star 2
+
+Power Star: Boulder Bowl Galaxy - Green Star 3
+= 파워 스타: Boulder Bowl Galaxy - Green Star 3
+
+Comet Medal: Boulder Bowl Galaxy
+= 코멧 메달: Boulder Bowl Galaxy
+
+Power Star: Cosmic Cove Galaxy - Twin Falls Hideaway
+= 파워 스타: Cosmic Cove Galaxy - Twin Falls Hideaway
+
+Power Star: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+= 파워 스타: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+
+Power Star: Cosmic Cove Galaxy - Catch That Star Bunny
+= 파워 스타: Cosmic Cove Galaxy - Catch That Star Bunny
+
+Power Star: Cosmic Cove Galaxy - Green Star 1
+= 파워 스타: Cosmic Cove Galaxy - Green Star 1
+
+Power Star: Cosmic Cove Galaxy - Green Star 2
+= 파워 스타: Cosmic Cove Galaxy - Green Star 2
+
+Power Star: Cosmic Cove Galaxy - Green Star 3
+= 파워 스타: Cosmic Cove Galaxy - Green Star 3
+
+Comet Medal: Cosmic Cove Galaxy
+= 코멧 메달: Cosmic Cove Galaxy
+
+Power Star: Wild Glide Galaxy - Fluzzard's First Flight
+= 파워 스타: Wild Glide Galaxy - Fluzzard's First Flight
+
+Power Star: Wild Glide Galaxy - Jungle Fluzzard Race
+= 파워 스타: Wild Glide Galaxy - Jungle Fluzzard Race
+
+Power Star: Wild Glide Galaxy - Green Star 1
+= 파워 스타: Wild Glide Galaxy - Green Star 1
+
+Power Star: Wild Glide Galaxy - Green Star 2
+= 파워 스타: Wild Glide Galaxy - Green Star 2
+
+Comet Medal: Wild Glide Galaxy
+= 코멧 메달: Wild Glide Galaxy
+
+Power Star: Honeybloom Galaxy - Bumble Beginnings
+= 파워 스타: Honeybloom Galaxy - Bumble Beginnings
+
+Power Star: Honeybloom Galaxy - The Secret Wall Jump
+= 파워 스타: Honeybloom Galaxy - The Secret Wall Jump
+
+Power Star: Honeybloom Galaxy - Green Star 1
+= 파워 스타: Honeybloom Galaxy - Green Star 1
+
+Power Star: Honeybloom Galaxy - Green Star 2
+= 파워 스타: Honeybloom Galaxy - Green Star 2
+
+Comet Medal: Honeybloom Galaxy
+= 코멧 메달: Honeybloom Galaxy
+
+Power Star: Bowser's Lava Lair - Bowser's Big Lava Power Party
+= 파워 스타: Bowser's Lava Lair - Bowser's Big Lava Power Party
+
+Power Star: Bowser's Lava Lair - Lava Lair Speed Run
+= 파워 스타: Bowser's Lava Lair - Lava Lair Speed Run
+
+Power Star: Bowser's Lava Lair - Green Star 1
+= 파워 스타: Bowser's Lava Lair - Green Star 1
+
+Power Star: Bowser's Lava Lair - Green Star 2
+= 파워 스타: Bowser's Lava Lair - Green Star 2
+
+Comet Medal: Bowser's Lava Lair
+= 코멧 메달: Bowser's Lava Lair
+
+Power Star: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+= 파워 스타: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Big Slide
+= 파워 스타: Tall Trunk Galaxy - Tall Trunk's Big Slide
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+= 파워 스타: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+
+Power Star: Tall Trunk Galaxy - Green Star 1
+= 파워 스타: Tall Trunk Galaxy - Green Star 1
+
+Power Star: Tall Trunk Galaxy - Green Star 2
+= 파워 스타: Tall Trunk Galaxy - Green Star 2
+
+Power Star: Tall Trunk Galaxy - Green Star 3
+= 파워 스타: Tall Trunk Galaxy - Green Star 3
+
+Comet Medal: Tall Trunk Galaxy
+= 코멧 메달: Tall Trunk Galaxy
+
+Power Star: Cloudy Court Galaxy - Head in the Clouds
+= 파워 스타: Cloudy Court Galaxy - Head in the Clouds
+
+Power Star: Cloudy Court Galaxy - The Shadow Lining
+= 파워 스타: Cloudy Court Galaxy - The Shadow Lining
+
+Power Star: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+= 파워 스타: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+
+Power Star: Cloudy Court Galaxy - Green Star 1
+= 파워 스타: Cloudy Court Galaxy - Green Star 1
+
+Power Star: Cloudy Court Galaxy - Green Star 2
+= 파워 스타: Cloudy Court Galaxy - Green Star 2
+
+Power Star: Cloudy Court Galaxy - Green Star 3
+= 파워 스타: Cloudy Court Galaxy - Green Star 3
+
+Comet Medal: Cloudy Court Galaxy
+= 코멧 메달: Cloudy Court Galaxy
+
+Power Star: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+= 파워 스타: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+
+Power Star: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+= 파워 스타: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+
+Power Star: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+= 파워 스타: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+
+Power Star: Haunty Halls Galaxy - Green Star 1
+= 파워 스타: Haunty Halls Galaxy - Green Star 1
+
+Power Star: Haunty Halls Galaxy - Green Star 2
+= 파워 스타: Haunty Halls Galaxy - Green Star 2
+
+Power Star: Haunty Halls Galaxy - Green Star 3
+= 파워 스타: Haunty Halls Galaxy - Green Star 3
+
+Comet Medal: Haunty Halls Galaxy
+= 코멧 메달: Haunty Halls Galaxy
+
+Power Star: Freezy Flake Galaxy - Bowser on Ice
+= 파워 스타: Freezy Flake Galaxy - Bowser on Ice
+
+Power Star: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+= 파워 스타: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+
+Power Star: Freezy Flake Galaxy - The Chimp's Skating Challenge
+= 파워 스타: Freezy Flake Galaxy - The Chimp's Skating Challenge
+
+Power Star: Freezy Flake Galaxy - Green Star 1
+= 파워 스타: Freezy Flake Galaxy - Green Star 1
+
+Power Star: Freezy Flake Galaxy - Green Star 2
+= 파워 스타: Freezy Flake Galaxy - Green Star 2
+
+Power Star: Freezy Flake Galaxy - Green Star 3
+= 파워 스타: Freezy Flake Galaxy - Green Star 3
+
+Comet Medal: Freezy Flake Galaxy
+= 코멧 메달: Freezy Flake Galaxy
+
+Power Star: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+= 파워 스타: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+
+Power Star: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+= 파워 스타: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 1
+= 파워 스타: Rolling Masterpiece Galaxy - Green Star 1
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 2
+= 파워 스타: Rolling Masterpiece Galaxy - Green Star 2
+
+Comet Medal: Rolling Masterpiece Galaxy
+= 코멧 메달: Rolling Masterpiece Galaxy
+
+Power Star: Beat Block Galaxy - Step to the Beep
+= 파워 스타: Beat Block Galaxy - Step to the Beep
+
+Power Star: Beat Block Galaxy - Silver Stars in Double Time
+= 파워 스타: Beat Block Galaxy - Silver Stars in Double Time
+
+Power Star: Beat Block Galaxy - Green Star 1
+= 파워 스타: Beat Block Galaxy - Green Star 1
+
+Power Star: Beat Block Galaxy - Green Star 2
+= 파워 스타: Beat Block Galaxy - Green Star 2
+
+Comet Medal: Beat Block Galaxy
+= 코멧 메달: Beat Block Galaxy
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+= 파워 스타: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+= 파워 스타: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 1
+= 파워 스타: Bowser Jr.'s Fearsome Fleet - Green Star 1
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 2
+= 파워 스타: Bowser Jr.'s Fearsome Fleet - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fearsome Fleet
+= 코멧 메달: Bowser Jr.'s Fearsome Fleet
+
+Power Star: Supermassive Galaxy - Huge Trouble with Big Wigglers
+= 파워 스타: Supermassive Galaxy - Huge Trouble with Big Wigglers
+
+Power Star: Supermassive Galaxy - Big Wigglers Speed Run
+= 파워 스타: Supermassive Galaxy - Big Wigglers Speed Run
+
+Power Star: Supermassive Galaxy - In Full Bloom
+= 파워 스타: Supermassive Galaxy - In Full Bloom
+
+Power Star: Supermassive Galaxy - Green Star 1
+= 파워 스타: Supermassive Galaxy - Green Star 1
+
+Power Star: Supermassive Galaxy - Green Star 2
+= 파워 스타: Supermassive Galaxy - Green Star 2
+
+Power Star: Supermassive Galaxy - Green Star 3
+= 파워 스타: Supermassive Galaxy - Green Star 3
+
+Comet Medal: Supermassive Galaxy
+= 코멧 메달: Supermassive Galaxy
+
+Power Star: Flipsville Galaxy - Flip-Flopping in Flipsville
+= 파워 스타: Flipsville Galaxy - Flip-Flopping in Flipsville
+
+Power Star: Flipsville Galaxy - Flipsville's New Digs
+= 파워 스타: Flipsville Galaxy - Flipsville's New Digs
+
+Power Star: Flipsville Galaxy - Purple Coin Spin Speed Run
+= 파워 스타: Flipsville Galaxy - Purple Coin Spin Speed Run
+
+Power Star: Flipsville Galaxy - Green Star 1
+= 파워 스타: Flipsville Galaxy - Green Star 1
+
+Power Star: Flipsville Galaxy - Green Star 2
+= 파워 스타: Flipsville Galaxy - Green Star 2
+
+Power Star: Flipsville Galaxy - Green Star 3
+= 파워 스타: Flipsville Galaxy - Green Star 3
+
+Comet Medal: Flipsville Galaxy
+= 코멧 메달: Flipsville Galaxy
+
+Power Star: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+= 파워 스타: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+
+Power Star: Starshine Beach Galaxy - Climbing the Cloudy Tower
+= 파워 스타: Starshine Beach Galaxy - Climbing the Cloudy Tower
+
+Power Star: Starshine Beach Galaxy - Purple Coin Beach Dash
+= 파워 스타: Starshine Beach Galaxy - Purple Coin Beach Dash
+
+Power Star: Starshine Beach Galaxy - Green Star 1
+= 파워 스타: Starshine Beach Galaxy - Green Star 1
+
+Power Star: Starshine Beach Galaxy - Green Star 2
+= 파워 스타: Starshine Beach Galaxy - Green Star 2
+
+Power Star: Starshine Beach Galaxy - Green Star 3
+= 파워 스타: Starshine Beach Galaxy - Green Star 3
+
+Comet Medal: Starshine Beach Galaxy
+= 코멧 메달: Starshine Beach Galaxy
+
+Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold
+= 파워 스타: Chompworks Galaxy - Where the Chomps are Made of Gold
+
+Power Star: Chompworks Galaxy - Spring Into the Chompworks
+= 파워 스타: Chompworks Galaxy - Spring Into the Chompworks
+
+Power Star: Chompworks Galaxy - Cosmic Clones in the Chompworks
+= 파워 스타: Chompworks Galaxy - Cosmic Clones in the Chompworks
+
+Power Star: Chompworks Galaxy - Green Star 1
+= 파워 스타: Chompworks Galaxy - Green Star 1
+
+Power Star: Chompworks Galaxy - Green Star 2
+= 파워 스타: Chompworks Galaxy - Green Star 2
+
+Power Star: Chompworks Galaxy - Green Star 3
+= 파워 스타: Chompworks Galaxy - Green Star 3
+
+Comet Medal: Chompworks Galaxy
+= 코멧 메달: Chompworks Galaxy
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+= 파워 스타: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+= 파워 스타: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+
+Power Star: Sweet Mystery Galaxy - Green Star 1
+= 파워 스타: Sweet Mystery Galaxy - Green Star 1
+
+Power Star: Sweet Mystery Galaxy - Green Star 2
+= 파워 스타: Sweet Mystery Galaxy - Green Star 2
+
+Comet Medal: Sweet Mystery Galaxy
+= 코멧 메달: Sweet Mystery Galaxy
+
+Power Star: Honeyhop Galaxy - The Sweetest Silver Stars
+= 파워 스타: Honeyhop Galaxy - The Sweetest Silver Stars
+
+Power Star: Honeyhop Galaxy - The Chimp's Score Challenge
+= 파워 스타: Honeyhop Galaxy - The Chimp's Score Challenge
+
+Power Star: Honeyhop Galaxy - Green Star 1
+= 파워 스타: Honeyhop Galaxy - Green Star 1
+
+Power Star: Honeyhop Galaxy - Green Star 2
+= 파워 스타: Honeyhop Galaxy - Green Star 2
+
+Comet Medal: Honeyhop Galaxy
+= 코멧 메달: Honeyhop Galaxy
+
+Power Star: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+= 파워 스타: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+
+Power Star: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+= 파워 스타: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 1
+= 파워 스타: Bowser's Gravity Gauntlet - Green Star 1
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 2
+= 파워 스타: Bowser's Gravity Gauntlet - Green Star 2
+
+Comet Medal: Bowser's Gravity Gauntlet
+= 코멧 메달: Bowser's Gravity Gauntlet
+
+Power Star: Space Storm Galaxy - Follow Me, Bob-omb
+= 파워 스타: Space Storm Galaxy - Follow Me, Bob-omb
+
+Power Star: Space Storm Galaxy - To the Top of Topman's Tower
+= 파워 스타: Space Storm Galaxy - To the Top of Topman's Tower
+
+Power Star: Space Storm Galaxy - C'mere, Topman
+= 파워 스타: Space Storm Galaxy - C'mere, Topman
+
+Power Star: Space Storm Galaxy - Green Star 1
+= 파워 스타: Space Storm Galaxy - Green Star 1
+
+Power Star: Space Storm Galaxy - Green Star 2
+= 파워 스타: Space Storm Galaxy - Green Star 2
+
+Power Star: Space Storm Galaxy - Green Star 3
+= 파워 스타: Space Storm Galaxy - Green Star 3
+
+Comet Medal: Space Storm Galaxy
+= 코멧 메달: Space Storm Galaxy
+
+Power Star: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+= 파워 스타: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+
+Power Star: Slipsand Galaxy - Sailing the Sandy Seas
+= 파워 스타: Slipsand Galaxy - Sailing the Sandy Seas
+
+Power Star: Slipsand Galaxy - Squizzard's Daredevil Run
+= 파워 스타: Slipsand Galaxy - Squizzard's Daredevil Run
+
+Power Star: Slipsand Galaxy - Green Star 1
+= 파워 스타: Slipsand Galaxy - Green Star 1
+
+Power Star: Slipsand Galaxy - Green Star 2
+= 파워 스타: Slipsand Galaxy - Green Star 2
+
+Power Star: Slipsand Galaxy - Green Star 3
+= 파워 스타: Slipsand Galaxy - Green Star 3
+
+Comet Medal: Slipsand Galaxy
+= 코멧 메달: Slipsand Galaxy
+
+Power Star: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+= 파워 스타: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+
+Power Star: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+= 파워 스타: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+
+Power Star: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+= 파워 스타: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+
+Power Star: Shiverburn Galaxy - Green Star 1
+= 파워 스타: Shiverburn Galaxy - Green Star 1
+
+Power Star: Shiverburn Galaxy - Green Star 2
+= 파워 스타: Shiverburn Galaxy - Green Star 2
+
+Power Star: Shiverburn Galaxy - Green Star 3
+= 파워 스타: Shiverburn Galaxy - Green Star 3
+
+Comet Medal: Shiverburn Galaxy
+= 코멧 메달: Shiverburn Galaxy
+
+Power Star: Boo Moon Galaxy - Silver Stars Pop-Up
+= 파워 스타: Boo Moon Galaxy - Silver Stars Pop-Up
+
+Power Star: Boo Moon Galaxy - Haunting the Howling Tower
+= 파워 스타: Boo Moon Galaxy - Haunting the Howling Tower
+
+Power Star: Boo Moon Galaxy - The Star in the Sinking Swamp
+= 파워 스타: Boo Moon Galaxy - The Star in the Sinking Swamp
+
+Power Star: Boo Moon Galaxy - Green Star 1
+= 파워 스타: Boo Moon Galaxy - Green Star 1
+
+Power Star: Boo Moon Galaxy - Green Star 2
+= 파워 스타: Boo Moon Galaxy - Green Star 2
+
+Power Star: Boo Moon Galaxy - Green Star 3
+= 파워 스타: Boo Moon Galaxy - Green Star 3
+
+Comet Medal: Boo Moon Galaxy
+= 코멧 메달: Boo Moon Galaxy
+
+Power Star: Upside Dizzy Galaxy - A Walk on the Weird Side
+= 파워 스타: Upside Dizzy Galaxy - A Walk on the Weird Side
+
+Power Star: Upside Dizzy Galaxy - Burning Upside Dizzy
+= 파워 스타: Upside Dizzy Galaxy - Burning Upside Dizzy
+
+Power Star: Upside Dizzy Galaxy - Green Star 1
+= 파워 스타: Upside Dizzy Galaxy - Green Star 1
+
+Power Star: Upside Dizzy Galaxy - Green Star 2
+= 파워 스타: Upside Dizzy Galaxy - Green Star 2
+
+Comet Medal: Upside Dizzy Galaxy
+= 코멧 메달: Upside Dizzy Galaxy
+
+Power Star: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+= 파워 스타: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+
+Power Star: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+= 파워 스타: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+
+Power Star: Fleet Glide Galaxy - Green Star 1
+= 파워 스타: Fleet Glide Galaxy - Green Star 1
+
+Power Star: Fleet Glide Galaxy - Green Star 2
+= 파워 스타: Fleet Glide Galaxy - Green Star 2
+
+Comet Medal: Fleet Glide Galaxy
+= 코멧 메달: Fleet Glide Galaxy
+
+Power Star: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+= 파워 스타: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+
+Power Star: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+= 파워 스타: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 1
+= 파워 스타: Bowser Jr.'s Boom Bunker - Green Star 1
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 2
+= 파워 스타: Bowser Jr.'s Boom Bunker - Green Star 2
+
+Comet Medal: Bowser Jr.'s Boom Bunker
+= 코멧 메달: Bowser Jr.'s Boom Bunker
+
+Power Star: Melty Monster Galaxy - The Magnificent Magma Sea
+= 파워 스타: Melty Monster Galaxy - The Magnificent Magma Sea
+
+Power Star: Melty Monster Galaxy - A Stroll Down Rolling Lane
+= 파워 스타: Melty Monster Galaxy - A Stroll Down Rolling Lane
+
+Power Star: Melty Monster Galaxy - The Chimp's Bowling Challenge
+= 파워 스타: Melty Monster Galaxy - The Chimp's Bowling Challenge
+
+Power Star: Melty Monster Galaxy - Green Star 1
+= 파워 스타: Melty Monster Galaxy - Green Star 1
+
+Power Star: Melty Monster Galaxy - Green Star 2
+= 파워 스타: Melty Monster Galaxy - Green Star 2
+
+Power Star: Melty Monster Galaxy - Green Star 3
+= 파워 스타: Melty Monster Galaxy - Green Star 3
+
+Comet Medal: Melty Monster Galaxy
+= 코멧 메달: Melty Monster Galaxy
+
+Power Star: Clockwork Ruins Galaxy - Time for Adventure
+= 파워 스타: Clockwork Ruins Galaxy - Time for Adventure
+
+Power Star: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+= 파워 스타: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+
+Power Star: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+= 파워 스타: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+
+Power Star: Clockwork Ruins Galaxy - Green Star 1
+= 파워 스타: Clockwork Ruins Galaxy - Green Star 1
+
+Power Star: Clockwork Ruins Galaxy - Green Star 2
+= 파워 스타: Clockwork Ruins Galaxy - Green Star 2
+
+Power Star: Clockwork Ruins Galaxy - Green Star 3
+= 파워 스타: Clockwork Ruins Galaxy - Green Star 3
+
+Comet Medal: Clockwork Ruins Galaxy
+= 코멧 메달: Clockwork Ruins Galaxy
+
+Power Star: Throwback Galaxy - Return of the Whomp King
+= 파워 스타: Throwback Galaxy - Return of the Whomp King
+
+Power Star: Throwback Galaxy - Silver Stars in the Whomp Fortress
+= 파워 스타: Throwback Galaxy - Silver Stars in the Whomp Fortress
+
+Power Star: Throwback Galaxy - Whomp Silver Star Speed Run
+= 파워 스타: Throwback Galaxy - Whomp Silver Star Speed Run
+
+Power Star: Throwback Galaxy - Green Star 1
+= 파워 스타: Throwback Galaxy - Green Star 1
+
+Power Star: Throwback Galaxy - Green Star 2
+= 파워 스타: Throwback Galaxy - Green Star 2
+
+Power Star: Throwback Galaxy - Green Star 3
+= 파워 스타: Throwback Galaxy - Green Star 3
+
+Comet Medal: Throwback Galaxy
+= 코멧 메달: Throwback Galaxy
+
+Power Star: Battle Belt Galaxy - Mini-Planet Mega-Run
+= 파워 스타: Battle Belt Galaxy - Mini-Planet Mega-Run
+
+Power Star: Battle Belt Galaxy - Mini-Planet Daredevil Run
+= 파워 스타: Battle Belt Galaxy - Mini-Planet Daredevil Run
+
+Power Star: Battle Belt Galaxy - Snacktime for Gobblegut
+= 파워 스타: Battle Belt Galaxy - Snacktime for Gobblegut
+
+Power Star: Battle Belt Galaxy - Green Star 1
+= 파워 스타: Battle Belt Galaxy - Green Star 1
+
+Power Star: Battle Belt Galaxy - Green Star 2
+= 파워 스타: Battle Belt Galaxy - Green Star 2
+
+Power Star: Battle Belt Galaxy - Green Star 3
+= 파워 스타: Battle Belt Galaxy - Green Star 3
+
+Comet Medal: Battle Belt Galaxy
+= 코멧 메달: Battle Belt Galaxy
+
+Power Star: Flash Black Galaxy - Jumping Around in the Dark
+= 파워 스타: Flash Black Galaxy - Jumping Around in the Dark
+
+Power Star: Flash Black Galaxy - Dark Octo-Army Romp
+= 파워 스타: Flash Black Galaxy - Dark Octo-Army Romp
+
+Power Star: Flash Black Galaxy - Green Star 1
+= 파워 스타: Flash Black Galaxy - Green Star 1
+
+Power Star: Flash Black Galaxy - Green Star 2
+= 파워 스타: Flash Black Galaxy - Green Star 2
+
+Comet Medal: Flash Black Galaxy
+= 코멧 메달: Flash Black Galaxy
+
+Power Star: Slimy Spring Galaxy - The Deep Shell Well
+= 파워 스타: Slimy Spring Galaxy - The Deep Shell Well
+
+Power Star: Slimy Spring Galaxy - The Chimp's Coin Challenge
+= 파워 스타: Slimy Spring Galaxy - The Chimp's Coin Challenge
+
+Power Star: Slimy Spring Galaxy - Green Star 1
+= 파워 스타: Slimy Spring Galaxy - Green Star 1
+
+Power Star: Slimy Spring Galaxy - Green Star 2
+= 파워 스타: Slimy Spring Galaxy - Green Star 2
+
+Comet Medal: Slimy Spring Galaxy
+= 코멧 메달: Slimy Spring Galaxy
+
+Power Star: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+= 파워 스타: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+
+Power Star: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+= 파워 스타: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+
+Power Star: Bowser's Galaxy Generator - Green Star 1
+= 파워 스타: Bowser's Galaxy Generator - Green Star 1
+
+Power Star: Bowser's Galaxy Generator - Green Star 2
+= 파워 스타: Bowser's Galaxy Generator - Green Star 2
+
+Comet Medal: Bowser's Galaxy Generator
+= 코멧 메달: Bowser's Galaxy Generator
+
+Power Star: Mario Squared Galaxy - Make Mario a Star
+= 파워 스타: Mario Squared Galaxy - Make Mario a Star
+
+Power Star: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+= 파워 스타: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+
+Power Star: Mario Squared Galaxy - Green Star 1
+= 파워 스타: Mario Squared Galaxy - Green Star 1
+
+Power Star: Mario Squared Galaxy - Green Star 2
+= 파워 스타: Mario Squared Galaxy - Green Star 2
+
+Comet Medal: Mario Squared Galaxy
+= 코멧 메달: Mario Squared Galaxy
+
+Power Star: Rolling Coaster Galaxy - The Rainbow Road Roll
+= 파워 스타: Rolling Coaster Galaxy - The Rainbow Road Roll
+
+Power Star: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+= 파워 스타: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+
+Power Star: Rolling Coaster Galaxy - Green Star 1
+= 파워 스타: Rolling Coaster Galaxy - Green Star 1
+
+Power Star: Rolling Coaster Galaxy - Green Star 2
+= 파워 스타: Rolling Coaster Galaxy - Green Star 2
+
+Comet Medal: Rolling Coaster Galaxy
+= 코멧 메달: Rolling Coaster Galaxy
+
+Power Star: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+= 파워 스타: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+
+Power Star: Twisty Trials Galaxy - Turning Turning Double Time
+= 파워 스타: Twisty Trials Galaxy - Turning Turning Double Time
+
+Power Star: Twisty Trials Galaxy - Green Star 1
+= 파워 스타: Twisty Trials Galaxy - Green Star 1
+
+Power Star: Twisty Trials Galaxy - Green Star 2
+= 파워 스타: Twisty Trials Galaxy - Green Star 2
+
+Comet Medal: Twisty Trials Galaxy
+= 코멧 메달: Twisty Trials Galaxy
+
+Power Star: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+= 파워 스타: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+
+Power Star: Stone Cyclone Galaxy - Tox Box Speed Run
+= 파워 스타: Stone Cyclone Galaxy - Tox Box Speed Run
+
+Power Star: Stone Cyclone Galaxy - Green Star 1
+= 파워 스타: Stone Cyclone Galaxy - Green Star 1
+
+Power Star: Stone Cyclone Galaxy - Green Star 2
+= 파워 스타: Stone Cyclone Galaxy - Green Star 2
+
+Comet Medal: Stone Cyclone Galaxy
+= 코멧 메달: Stone Cyclone Galaxy
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown
+= 파워 스타: Boss Blitz Galaxy - Throwback Throwdown
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+= 파워 스타: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+
+Power Star: Boss Blitz Galaxy - Green Star 1
+= 파워 스타: Boss Blitz Galaxy - Green Star 1
+
+Power Star: Boss Blitz Galaxy - Green Star 2
+= 파워 스타: Boss Blitz Galaxy - Green Star 2
+
+Comet Medal: Boss Blitz Galaxy
+= 코멧 메달: Boss Blitz Galaxy
+
+Power Star: Flip-Out Galaxy - Wicked Wall Jumps
+= 파워 스타: Flip-Out Galaxy - Wicked Wall Jumps
+
+Power Star: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+= 파워 스타: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+
+Power Star: Flip-Out Galaxy - Green Star 1
+= 파워 스타: Flip-Out Galaxy - Green Star 1
+
+Power Star: Flip-Out Galaxy - Green Star 2
+= 파워 스타: Flip-Out Galaxy - Green Star 2
+
+Comet Medal: Flip-Out Galaxy
+= 코멧 메달: Flip-Out Galaxy
+
+Power Star: Grandmaster Galaxy - The Ultimate Test
+= 파워 스타: Grandmaster Galaxy - The Ultimate Test
+
+Power Star: Grandmaster Galaxy - The Perfect Run
+= 파워 스타: Grandmaster Galaxy - The Perfect Run
+
+Comet Medal: Grandmaster Galaxy
+= 코멧 메달: Grandmaster Galaxy
+
+Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.
+= 먼저 에뮬레이터를 종료하세요. 복호화된 GameData.bin만 사용할 수 있습니다. 각 파워 스타는 두 번째 사본에도 저장되며 이것도 함께 기록되고, 파일의 검사값이 다시 계산됩니다.
+
+Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
+= 먼저 에뮬레이터를 종료하세요. 복호화된 GameData.bin만 사용할 수 있습니다. 파워 스타를 바꾸면 월드맵도 해금된 것으로 표시되며, 파일의 검사값이 다시 계산됩니다.
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. Opens a decrypted GameData.bin of the Wii; each Power Star's second copy is written too and the file's check is made again. Checked on a public save, not yet tried in the game
+= 게임 화면: 슬롯별, 마리오와 루이지별 스타 조각, 사망 횟수, 배고픈 치코, 포털별 파워 스타. Wii의 복호화된 GameData.bin을 열며, 각 파워 스타의 두 번째 사본도 기록하고 파일의 검사값을 다시 계산합니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
+= 게임 화면: 슬롯별 목숨, 스타 조각, 코인, 사망 횟수, 배고픈 치코, 파워 스타 문, 월드별 파워 스타와 코멧 메달. Wii의 복호화된 GameData.bin을 열며, 새 파워 스타를 넣으면 월드맵이 해금된 것으로 표시되고 파일의 검사값을 다시 계산합니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
 
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)

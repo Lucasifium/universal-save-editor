@@ -66,6 +66,9 @@ pub mod potion;
 pub mod wreckfest;
 pub mod deadisland;
 pub mod dontstarve;
+pub mod geometrydash;
+pub mod crosscode;
+pub mod rainworld;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
@@ -101,6 +104,7 @@ pub mod lspk;
 pub mod lzari;
 pub mod crypto;
 pub mod gears_tactics;
+pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
 pub mod fromsoft;
@@ -128,6 +132,7 @@ mod ds3_items;
 mod er_equip;
 mod er_flags;
 pub mod slot_copy;
+pub mod autostrong;
 pub mod citrus;
 pub mod lime;
 pub mod mandarin;
@@ -169,7 +174,11 @@ pub mod essentials;
 pub mod marshal;
 pub mod msgpack;
 pub mod ninesols;
+pub mod mhw;
+pub mod sdtd;
 pub mod tunic;
+pub mod xenonauts;
+pub mod warband;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
@@ -257,6 +266,8 @@ pub mod crash;
 pub mod kh2;
 pub mod sm64;
 pub mod botw;
+pub mod totk;
+pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
 pub mod xc3;
@@ -268,6 +279,9 @@ pub mod gex64;
 pub mod gcsave;
 pub mod sunshine;
 pub mod luigi;
+pub mod galaxy;
+pub mod melee;
+pub mod twilight;
 pub mod windwaker;
 pub mod goldeneye;
 pub mod banjokazooie;
@@ -382,6 +396,31 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if warband::looks(d) {
+        if let Ok(t) = warband::parse(d) {
+            return Some(t);
+        }
+    }
+    if xenonauts::looks(d) {
+        if let Ok(t) = xenonauts::parse(d) {
+            return Some(t);
+        }
+    }
+    if rainworld::looks(d) {
+        if let Ok(t) = rainworld::parse(d) {
+            return Some(t);
+        }
+    }
+    if sdtd::looks(d) {
+        if let Ok(t) = sdtd::parse(d) {
+            return Some(t);
+        }
+    }
+    if mhw::looks(d) {
+        if let Ok(t) = mhw::parse(d) {
+            return Some(t);
+        }
+    }
     if witcher2::looks(d) {
         if let Ok(t) = witcher2::parse(d) {
             return Some(t);
@@ -829,6 +868,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if minishcap::looks(d) {
+        if let Ok(t) = minishcap::parse(d) {
+            return Some(t);
+        }
+    }
+    if totk::looks(d) {
+        if let Ok(t) = totk::parse(d) {
+            return Some(t);
+        }
+    }
     if botw::looks(d) {
         if let Ok(t) = botw::parse(d) {
             return Some(t);
@@ -926,6 +975,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ysf::looks(d) {
         if let Ok(t) = ysf::parse(d) {
+            return Some(t);
+        }
+    }
+    if galaxy::looks(d) {
+        if let Ok(t) = galaxy::parse(d) {
+            return Some(t);
+        }
+    }
+    if melee::looks(d) {
+        if let Ok(t) = melee::parse(d) {
+            return Some(t);
+        }
+    }
+    if twilight::looks(d) {
+        if let Ok(t) = twilight::parse(d) {
             return Some(t);
         }
     }
@@ -1520,6 +1584,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if midnight_suns::looks(d) {
+        if let Ok(t) = midnight_suns::parse(d) {
+            return Some(t);
+        }
+    }
     if gears_tactics::looks(d) {
         if let Ok(t) = gears_tactics::parse(d) {
             return Some(t);
@@ -1533,6 +1602,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             t.kind_name = ffr::KIND.into();
         }
         return Some(t);
+    }
+    if autostrong::is_plain(d) {
+        if let Ok(t) = ree::parse_at(d, 0x20) {
+            return Some(t);
+        }
     }
     if ree::looks(d) {
         if let Ok(t) = ree::parse(d) {
@@ -1655,6 +1729,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
             return Some(doc);
         }
     }
+    if lua::looks_dst_session(t) {
+        if let Ok(doc) = lua::parse_dst_session(text) {
+            return Some(doc);
+        }
+    }
     if lua::looks(t) {
         if let Ok(doc) = lua::parse(text) {
             return Some(doc);
@@ -1672,6 +1751,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
         return xml::parse_named(text, "Amnesia save").ok();
     }
     if t.starts_with('<') {
+        if geometrydash::looks(t) {
+            if let Ok(doc) = geometrydash::parse(text) {
+                return Some(doc);
+            }
+        }
         if t.contains("<plist") {
             if let Ok(doc) = plistf::parse(text.as_bytes()) {
                 return Some(doc);

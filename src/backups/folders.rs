@@ -50,15 +50,24 @@ pub fn home(dir: &Path) -> Option<PathBuf> {
 /// Every folder that may hold copies of `dir`, where new ones go first.
 pub fn dirs(dir: &Path) -> Vec<PathBuf> {
     let mut out: Vec<PathBuf> = vec![];
-    let legacy = crate::platform::config_dir().map(|d| d.join("backups"));
-    let earlier: Vec<PathBuf> = super::EARLIER.read().map(|r| r.clone()).unwrap_or_default();
-    for base in [super::root(), legacy].into_iter().flatten().chain(earlier) {
-        let d = under(&base.join(FOLDERS), dir);
+    for d in bases().iter().map(|b| under(b, dir)).chain(folded_dirs(dir)) {
         if !out.contains(&d) {
             out.push(d);
         }
     }
     out
+}
+
+/// The `folders` sub-folder of the chosen backups folder, the app's own and earlier chosen ones.
+fn bases() -> Vec<PathBuf> {
+    let legacy = super::app_dir().map(|d| d.join("backups"));
+    let earlier: Vec<PathBuf> = super::EARLIER.read().map(|r| r.clone()).unwrap_or_default();
+    [super::root(), legacy].into_iter().flatten().chain(earlier).map(|b| b.join(FOLDERS)).collect()
+}
+
+/// Where older releases on Linux kept copies of `dir` (see `super::under_folded`).
+fn folded_dirs(dir: &Path) -> Vec<PathBuf> {
+    bases().iter().filter_map(|b| super::under_folded(b, dir)).collect()
 }
 
 /// Every kept copy of `dir`, newest first.
@@ -88,7 +97,7 @@ fn refused(dir: &Path) -> Option<String> {
         return Some(tr("this is your home folder, not a save folder").into());
     }
     let inside = |p: Option<PathBuf>| p.is_some_and(|p| p.starts_with(dir) || std::fs::canonicalize(&p).is_ok_and(|p| p.starts_with(&full)));
-    if inside(super::root()) || inside(crate::platform::config_dir()) {
+    if inside(super::root()) || inside(super::app_dir()) {
         return Some(tr("this folder holds the editor's own backups").into());
     }
     None
@@ -253,7 +262,10 @@ fn copy(dir: &Path, name: Option<&str>, keep: Option<&Path>) -> Result<PathBuf, 
         return Err(e);
     }
     if name.is_none() {
-        for old in list(dir).iter().filter(|v| v.name.is_none() && v.path != dest && Some(v.path.as_path()) != keep).skip(super::keep() - 1) {
+        // Never the older copies in a folder shared with another path (see `super::under_folded`).
+        let shared = folded_dirs(dir);
+        let own = |v: &&Version| !v.path.parent().is_some_and(|p| shared.iter().any(|f| f == p));
+        for old in list(dir).iter().filter(own).filter(|v| v.name.is_none() && v.path != dest && Some(v.path.as_path()) != keep).skip(super::keep() - 1) {
             let _ = std::fs::remove_file(&old.path);
         }
     }
@@ -433,7 +445,9 @@ mod tests {
     }
 
     fn guard() -> std::sync::MutexGuard<'static, ()> {
-        LOCK.lock().unwrap_or_else(|e| e.into_inner())
+        let g = LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        super::super::tests::set_app_dir(None);
+        g
     }
 
     /// A save folder of a few files, one in a sub-folder.
