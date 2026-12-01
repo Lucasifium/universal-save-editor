@@ -32991,8 +32991,8 @@ Roster size
 
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。公開されたマップファイルで確認済み、ゲーム内ではまだ未確認
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。作成したテスト用ファイルでのみ確認（公開された集落のセーブは見つからず）、ゲーム内ではまだ未確認
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement> の <settlement>.timber（zip ファイル。world.json を編集し、残りはそのまま保ちます）。科学ポイントと季節の長さ（日数）。備蓄、ビーバー、マップはツリーにあります。元のファイルは残しておいてください。ゲームの更新後にセーブが読み込めなくなることがあります。先にゲームを終了してください。
