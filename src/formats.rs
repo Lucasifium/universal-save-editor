@@ -243,6 +243,10 @@ pub enum Layer {
     /// Hollow Knight `user*.dat`: .NET string of base64 AES-encrypted JSON.
     HollowKnight,
     FalloutShelter,
+    /// Axiom Verge (Steam) saves: AES-128-CBC XML with the game's fixed key.
+    AxiomVerge,
+    /// Split Fiction `SaveData.Split`: text flags and counters shown as booleans and numbers.
+    SplitFiction(Arc<fmt::splitfiction::Layout>),
     /// Potion Craft `.pcsave`: base64 lines of XORed JSON, one JSON array.
     PotionCraft,
     Wreckfest,
@@ -502,6 +506,8 @@ impl Layer {
             Layer::Region { index, .. } => format!("Minecraft region (chunk {},{})", index % 32, index / 32),
             Layer::HollowKnight => "Hollow Knight encryption".into(),
             Layer::FalloutShelter => "Fallout Shelter save encryption".into(),
+            Layer::AxiomVerge => "Axiom Verge save encryption".into(),
+            Layer::SplitFiction(_) => "Split Fiction save (flags and counters as text)".into(),
             Layer::PotionCraft => "Potion Craft save encryption".into(),
             Layer::Wreckfest => "Wreckfest block compression".into(),
             Layer::NonFinite => "JSON with Infinity / NaN numbers".into(),
@@ -1226,6 +1232,8 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Region { archive, index, kind } => fmt::containers::region_replace(archive, *index, &data, *kind)?,
         Layer::HollowKnight => fmt::crypto::hollow_knight_encrypt(&data),
         Layer::FalloutShelter => fmt::crypto::fallout_shelter_encrypt(&data),
+        Layer::AxiomVerge => fmt::crypto::axiom_verge_encrypt(&data),
+        Layer::SplitFiction(layout) => fmt::splitfiction::pack(&data, layout)?,
         Layer::PotionCraft => fmt::potion::pack(&data)?,
         Layer::Wreckfest => fmt::wreckfest::pack(&data)?,
         Layer::NonFinite => fmt::nonfinite::pack(&data)?,
@@ -2265,6 +2273,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some((plain, tail)) = fmt::bloodstained::open(data) {
         return Some((Layer::Bloodstained { tail: Arc::new(tail) }, plain));
     }
+    if let Some((json, layout)) = fmt::splitfiction::open(data) {
+        return Some((Layer::SplitFiction(Arc::new(layout)), json));
+    }
     if let Some(plain) = fmt::nonfinite::open(data) {
         return Some((Layer::NonFinite, plain));
     }
@@ -2276,6 +2287,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(plain) = fmt::crypto::fallout_shelter_decrypt(data) {
         return Some((Layer::FalloutShelter, plain));
+    }
+    if let Some(plain) = fmt::crypto::axiom_verge_decrypt(data) {
+        return Some((Layer::AxiomVerge, plain));
     }
     if let Some((password, iv, plain)) = fmt::crypto::es3_decrypt_any(data, ctx.opts.password.as_deref(), is_recognisable) {
         return Some((Layer::Es3 { password, iv }, plain));

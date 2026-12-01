@@ -100,6 +100,8 @@ pub mod bg3_flags;
 pub mod lspk;
 pub mod lzari;
 pub mod crypto;
+pub mod gears_tactics;
+pub mod splitfiction;
 pub mod es3;
 pub mod fromsoft;
 pub mod sekiro_inv;
@@ -1512,6 +1514,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if p3r::looks(d) {
         if let Ok(t) = p3r::parse(d) {
+            return Some(t);
+        }
+    }
+    if gears_tactics::looks(d) {
+        if let Ok(t) = gears_tactics::parse(d) {
             return Some(t);
         }
     }
