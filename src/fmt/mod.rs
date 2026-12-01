@@ -184,6 +184,13 @@ pub mod pbz;
 pub mod veilguard;
 pub mod tunic;
 pub mod xenonauts;
+pub mod khcom;
+pub mod fe7;
+pub mod advancewars;
+pub mod aria;
+pub mod ttyd;
+pub mod smrpg;
+mod console_b_samples;
 pub mod warband;
 pub mod ac8;
 pub mod morrowind;
@@ -829,6 +836,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if grimrock::looks(d) {
         if let Ok(t) = grimrock::parse(d) {
+            return Some(t);
+        }
+    }
+    if smrpg::looks(d) {
+        if let Ok(t) = smrpg::parse(d) {
+            return Some(t);
+        }
+    }
+    if ttyd::looks(d) {
+        if let Ok(t) = ttyd::parse(d) {
+            return Some(t);
+        }
+    }
+    if aria::looks(d) {
+        if let Ok(t) = aria::parse(d) {
+            return Some(t);
+        }
+    }
+    if advancewars::looks(d) {
+        if let Ok(t) = advancewars::parse(d) {
+            return Some(t);
+        }
+    }
+    if fe7::looks(d) {
+        if let Ok(t) = fe7::parse(d) {
+            return Some(t);
+        }
+    }
+    if khcom::looks(d) {
+        if let Ok(t) = khcom::parse(d) {
             return Some(t);
         }
     }

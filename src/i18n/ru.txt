@@ -36139,3 +36139,167 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = Рестлеры
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Сначала закройте эмулятор. Контрольные суммы игры пересчитываются при сохранении; всё, чего этот экран не показывает, остаётся как есть.
+
+Frog Coins
+= Лягушачьи монеты
+
+Flower points
+= Очки цветов
+
+Flower points (max)
+= Очки цветов (макс.)
+
+Magic Attack
+= Магическая атака
+
+Magic Defense
+= Магическая защита
+
+Slot 1 party
+= Слот 1: Отряд
+
+Slot 2 party
+= Слот 2: Отряд
+
+Slot 3 party
+= Слот 3: Отряд
+
+Slot 4 party
+= Слот 4: Отряд
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Сохранение .srm / .sav эмулятора SNES. Для каждого занятого слота: монеты, лягушачьи монеты, очки цветов и Star Pieces, а также уровень, опыт, HP и характеристики каждого участника отряда.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого занятого слота монеты, лягушачьи монеты, очки цветов и Star Pieces, а также уровень, опыт, HP и характеристики каждого участника отряда. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Блестящие звёздочки
+
+Star Power
+= Звёздная сила
+
+Star Power (max)
+= Звёздная сила (макс.)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Сохранение .gci GameCube (139 328 байт). Для каждого занятого слота: монеты, блестящие звёздочки, Star Pieces, уровень Марио, очки звёзд, HP, FP, BP и звёздная сила.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Экран игры: для каждого занятого слота монеты, блестящие звёздочки, Star Pieces, уровень Марио, очки звёзд, HP, FP, BP и звёздная сила; обе контрольные суммы слота пересчитываются. Проверено на публичных сохранениях, в игре пока не опробовано
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= Сохранение .sav эмулятора GBA. Для каждого занятого слота: уровень, опыт, золото, HP, MP и четыре характеристики; уровень и золото также записываются в предпросмотр сохранения.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= Экран игры: для каждого занятого слота уровень, опыт, золото, HP, MP и четыре характеристики (уровень и золото также в предпросмотре сохранения). Проверено на публичных сохранениях, в игре пока не опробовано
+
+# Advance Wars
+COs
+= КО
+
+Battle maps
+= Карты сражений
+
+Special maps
+= Особые карты
+
+Vs. maps
+= Карты Vs.
+
+Pre-deployed maps
+= Карты с готовой расстановкой
+
+3-player maps
+= Карты на 3 игроков
+
+4-player maps
+= Карты на 4 игроков
+
+War Room maps
+= Карты штаба
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Сохранение .sav эмулятора GBA. Монеты и очки самого нового сохранения, открытые КО и открытые группы карт сражений.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Экран игры: монеты и очки самого нового сохранения, открытые КО и группы карт сражений; контрольная сумма сектора пересчитывается. Проверено на публичных сохранениях, в игре пока не опробовано
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Сила / Магия
+
+Slot 1 units
+= Слот 1: Единицы
+
+Slot 2 units
+= Слот 2: Единицы
+
+Slot 3 units
+= Слот 3: Единицы
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Сохранение .sav эмулятора GBA. Для каждого занятого слота: средства, а также уровень, опыт, максимум HP и характеристики каждого юнита. Прерванная глава хранит собственную копию юнитов: начните главу заново, чтобы увидеть изменения.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого занятого слота средства, а также уровень, опыт, максимум HP, сила / магия, мастерство, скорость, удача, защита и сопротивление каждого юнита; контрольная сумма слота пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Очки муглов
+
+Attack Points
+= Очки атаки
+
+Dark Points
+= Очки тьмы
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Сохранение .sav эмулятора GBA (Kingdom Hearts: Chain of Memories). Для каждого занятого слота: уровень, опыт, HP, а также CP и очки муглов у Соры или очки атаки и тьмы у Рику; уровень также записывается в превью сохранения.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Экран игры: для каждого занятого слота уровень, опыт, HP, CP и очки муглов Соры, очки атаки и тьмы Рику. Контрольные суммы каждого изменённого слота пересчитываются; карты и предметы остаются как есть. Проверено на публичных сохранениях, в игре пока не опробовано

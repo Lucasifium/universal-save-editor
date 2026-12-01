@@ -36189,3 +36189,167 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = 摔跤手
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 请先关闭模拟器。游戏的校验和会在保存时重新计算；此界面未显示的内容保持不变。
+
+Frog Coins
+= 青蛙硬币
+
+Flower points
+= 花朵点数
+
+Flower points (max)
+= 花朵点数(最大)
+
+Magic Attack
+= 魔法攻击
+
+Magic Defense
+= 魔法防御
+
+Slot 1 party
+= 存档位 1：队伍
+
+Slot 2 party
+= 存档位 2：队伍
+
+Slot 3 party
+= 存档位 3：队伍
+
+Slot 4 party
+= 槽位4：队伍
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNES 模拟器的 .srm / .sav 存档。每个已用存档位：硬币、青蛙硬币、花朵点数、星之碎片，以及每位队员的等级、经验、HP 和属性。
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= 游戏界面：每个已用存档位的硬币、青蛙硬币、花朵点数、星之碎片，以及每位队员的等级、经验、HP 和属性。已在公开存档上检查，尚未在游戏中试过
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= 闪耀精灵
+
+Star Power
+= 星之力
+
+Star Power (max)
+= 星之力(最大)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= GameCube 的 .gci 存档(139,328 字节)。每个已用存档位：硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力。
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的硬币、闪耀精灵、星之碎片、马里奥的等级、星星点数、HP、FP、BP 和星之力；存档位的两个校验和会重新计算。已在公开存档上检查，尚未在游戏中试过
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBA 模拟器的 .sav 存档。每个已用存档位：等级、经验、金币、HP、MP 和四项属性；等级和金币也会写入存档预览。
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的等级、经验、金币、HP、MP 和四项属性(等级和金币同时写入预览)。已在公开存档上检查，尚未在游戏中试过
+
+# Advance Wars
+COs
+= 指挥官
+
+Battle maps
+= 战斗地图
+
+Special maps
+= 特殊地图
+
+Vs. maps
+= 对战地图
+
+Pre-deployed maps
+= 预部署地图
+
+3-player maps
+= 3人地图
+
+4-player maps
+= 4人地图
+
+War Room maps
+= 作战室地图
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBA 模拟器的 .sav 存档。最新存档的硬币和点数、已解锁的指挥官以及已解锁的战斗地图组。
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= 游戏界面：最新存档的硬币和点数、已解锁的指挥官和战斗地图组；扇区的校验和会重新计算。已在公开存档上检查，尚未在游戏中试过
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= 力量／魔力
+
+Slot 1 units
+= 存档位 1：单位
+
+Slot 2 units
+= 存档位 2：单位
+
+Slot 3 units
+= 存档位 3：单位
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= GBA 模拟器的 .sav 存档。每个已用存档位：资金，以及每个单位的等级、经验、最大 HP 和属性。中断存档带有单位的独立副本，要看到修改请重新开始该章节。
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= 游戏界面：每个已用存档位的资金，以及每个单位的等级、经验、最大 HP、力量／魔力、技巧、速度、幸运、防御和魔防；存档位的校验和会重新计算。已在公开存档上检查，尚未在游戏中试过
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= 莫古利点数
+
+Attack Points
+= 攻击点数
+
+Dark Points
+= 黑暗点数
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBA 模拟器的 .sav 存档(Kingdom Hearts: Chain of Memories)。每个已用存档位：等级、经验、HP，以及索拉的 CP 和莫古利点数，或里库的攻击点数和黑暗点数；等级也会写入存档预览。
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= 游戏界面：每个已用存档位的等级、经验、HP，索拉的 CP 和莫古利点数，里库的攻击点数和黑暗点数。每个已编辑存档位的校验会重新生成；卡片和物品保持不变。已在公开存档上检查，尚未在游戏中试过

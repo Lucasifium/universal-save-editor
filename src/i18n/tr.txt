@@ -36139,3 +36139,167 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = Güreşçiler
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Önce emülatörü kapatın. Oyunun sağlama toplamları kaydederken yeniden hesaplanır; bu ekranın göstermediği her şey olduğu gibi kalır.
+
+Frog Coins
+= Kurbağa paraları
+
+Flower points
+= Çiçek puanları
+
+Flower points (max)
+= Çiçek puanları (azami)
+
+Magic Attack
+= Büyü saldırısı
+
+Magic Defense
+= Büyü savunması
+
+Slot 1 party
+= Slot 1: Takım
+
+Slot 2 party
+= Slot 2: Takım
+
+Slot 3 party
+= Slot 3: Takım
+
+Slot 4 party
+= Slot 4: Takım
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Bir SNES emülatörünün .srm / .sav kaydı. Kullanılan her slot için: paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için paralar, kurbağa paraları, çiçek puanları ve Yıldız Parçaları ile her takım üyesinin seviyesi, deneyimi, HP'si ve nitelikleri. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Parlak Yıldızlar
+
+Star Power
+= Yıldız gücü
+
+Star Power (max)
+= Yıldız gücü (azami)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Bir GameCube .gci kaydı (139.328 bayt). Kullanılan her slot için: paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için paralar, Parlak Yıldızlar, Yıldız Parçaları, Mario'nun seviyesi, Yıldız Puanları, HP, FP, BP ve yıldız gücü; slotun iki sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: seviye, deneyim, altın, HP, MP ve dört nitelik; seviye ve altın kaydın önizlemesine de yazılır.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için seviye, deneyim, altın, HP, MP ve dört nitelik (seviye ve altın önizlemede de). Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Advance Wars
+COs
+= KO'lar
+
+Battle maps
+= Savaş haritaları
+
+Special maps
+= Özel haritalar
+
+Vs. maps
+= Vs. haritaları
+
+Pre-deployed maps
+= Önceden yerleştirilmiş haritalar
+
+3-player maps
+= 3 oyunculu haritalar
+
+4-player maps
+= 4 oyunculu haritalar
+
+War Room maps
+= Savaş Odası haritaları
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Bir GBA emülatörünün .sav kaydı. En yeni kaydın paraları ve puanları, açılmış KO'lar ve açılmış savaş haritası grupları.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: en yeni kaydın paraları ve puanları, açılmış KO'lar ve savaş haritası grupları; sektörün sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Güç / Büyü
+
+Slot 1 units
+= Slot 1: Birimler
+
+Slot 2 units
+= Slot 2: Birimler
+
+Slot 3 units
+= Slot 3: Birimler
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Bir GBA emülatörünün .sav kaydı. Kullanılan her slot için: fonlar ile her birimin seviyesi, deneyimi, azami HP'si ve nitelikleri. Askıya alınmış bölüm birimlerin kendi kopyasını tutar: değişiklikleri görmek için bölümü yeniden başlatın.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için fonlar ile her birimin seviyesi, deneyimi, azami HP'si, gücü / büyüsü, becerisi, hızı, şansı, savunması ve direnci; slotun sağlama toplamı yeniden hesaplanır. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Moogle puanları
+
+Attack Points
+= Saldırı puanları
+
+Dark Points
+= Karanlık puanları
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Bir GBA emülatörünün .sav kaydı (Kingdom Hearts: Chain of Memories). Kullanılan her slot için: seviye, deneyim, HP ile Sora'nın CP'si ve Moogle puanları ya da Riku'nun saldırı ve karanlık puanları; seviye kayıt önizlemesine de yazılır.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kullanılan her slot için seviye, deneyim, HP, Sora'nın CP'si ve Moogle puanları, Riku'nun saldırı ve karanlık puanları. Düzenlenen her slotun kontrolleri yeniden yapılır; kartlar ve eşyalar olduğu gibi kalır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi

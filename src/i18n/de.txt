@@ -36138,3 +36138,167 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = Wrestler
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Schließe zuerst den Emulator. Prüfsummen des Spiels werden beim Speichern neu berechnet; alles, was dieser Bildschirm nicht zeigt, bleibt unverändert.
+
+Frog Coins
+= Froschmünzen
+
+Flower points
+= Blumenpunkte
+
+Flower points (max)
+= Blumenpunkte (max.)
+
+Magic Attack
+= Magischer Angriff
+
+Magic Defense
+= Magische Verteidigung
+
+Slot 1 party
+= Spielstand 1: Gruppe
+
+Slot 2 party
+= Spielstand 2: Gruppe
+
+Slot 3 party
+= Spielstand 3: Gruppe
+
+Slot 4 party
+= Slot 4: Gruppe
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Eine .srm- / .sav-Datei eines SNES-Emulators. Pro benutztem Spielstand: Münzen, Froschmünzen, Blumenpunkte und Sternenteile sowie Stufe, Erfahrung, HP und Werte jedes Gruppenmitglieds.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Spielbildschirm: pro benutztem Spielstand Münzen, Froschmünzen, Blumenpunkte und Sternenteile sowie Stufe, Erfahrung, HP und Werte jedes Gruppenmitglieds. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Glanzsterne
+
+Star Power
+= Sternenkraft
+
+Star Power (max)
+= Sternenkraft (max.)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Eine GameCube-Datei .gci (139.328 Bytes). Pro benutztem Spielstand: Münzen, Glanzsterne, Sternenteile, Marios Stufe, Sternpunkte, HP, FP, BP und Sternenkraft.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Spielbildschirm: pro benutztem Spielstand Münzen, Glanzsterne, Sternenteile, Marios Stufe, Sternpunkte, HP, FP, BP und Sternenkraft; beide Prüfsummen des Spielstands werden neu berechnet. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= Eine .sav-Datei eines GBA-Emulators. Pro benutztem Spielstand: Stufe, Erfahrung, Gold, HP, MP und die vier Werte; Stufe und Gold werden auch in die Spielstandvorschau geschrieben.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= Spielbildschirm: pro benutztem Spielstand Stufe, Erfahrung, Gold, HP, MP und die vier Werte (Stufe und Gold auch in der Spielstandvorschau). An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+# Advance Wars
+COs
+= Kommandeure
+
+Battle maps
+= Gefechtskarten
+
+Special maps
+= Spezialkarten
+
+Vs. maps
+= Vs.-Karten
+
+Pre-deployed maps
+= Karten mit Vorabaufstellung
+
+3-player maps
+= Karten für 3 Spieler
+
+4-player maps
+= Karten für 4 Spieler
+
+War Room maps
+= War-Room-Karten
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Eine .sav-Datei eines GBA-Emulators. Münzen und Punkte des neuesten Spielstands, die freigeschalteten Kommandeure und die freigeschalteten Gruppen von Gefechtskarten.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Münzen und Punkte des neuesten Spielstands, freigeschaltete Kommandeure und Gefechtskarten-Gruppen; die Prüfsumme des Sektors wird neu berechnet. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Stärke / Magie
+
+Slot 1 units
+= Spielstand 1: Einheiten
+
+Slot 2 units
+= Spielstand 2: Einheiten
+
+Slot 3 units
+= Spielstand 3: Einheiten
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Eine .sav-Datei eines GBA-Emulators. Pro benutztem Spielstand: Mittel sowie Stufe, Erfahrung, maximale HP und Werte jeder Einheit. Ein unterbrochenes Kapitel behält eine eigene Kopie der Einheiten: Starte das Kapitel neu, um die Änderungen zu sehen.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Spielbildschirm: pro benutztem Spielstand die Mittel und Stufe, Erfahrung, maximale HP, Stärke / Magie, Geschick, Tempo, Glück, Verteidigung und Resistenz jeder Einheit; die Prüfsumme des Spielstands wird neu berechnet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Mogry-Punkte
+
+Attack Points
+= Angriffspunkte
+
+Dark Points
+= Dunkelpunkte
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Eine .sav-Datei eines GBA-Emulators (Kingdom Hearts: Chain of Memories). Pro benutztem Spielstand: Stufe, Erfahrung, HP sowie bei Sora CP und Mogry-Punkte oder bei Riku Angriffs- und Dunkelpunkte; die Stufe wird auch in die Speichervorschau geschrieben.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Spielbildschirm: pro benutztem Spielstand Stufe, Erfahrung, HP, bei Sora CP und Mogry-Punkte, bei Riku Angriffs- und Dunkelpunkte. Die Prüfsummen jedes bearbeiteten Spielstands werden neu berechnet; Karten und Gegenstände bleiben unverändert. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
