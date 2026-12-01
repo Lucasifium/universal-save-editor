@@ -236,6 +236,7 @@ mod tests {
     /// A value in a synthetic save.
     pub(crate) enum Node {
         U32(u32),
+        Object(Vec<(&'static str, Node)>),
         Objects(Vec<Vec<(&'static str, Node)>>),
     }
 
@@ -250,6 +251,10 @@ mod tests {
                     p(d, 8);
                     p(d, 4);
                     p(d, *n);
+                }
+                Node::Object(o) => {
+                    p(d, 0x11);
+                    class(d, o);
                 }
                 Node::Objects(list) => {
                     p(d, u32::MAX);
@@ -326,6 +331,20 @@ mod tests {
         check_screen(&file, "Resident Evil 3 (2020)", "/#7c416083/GameSaveDataList/@3066583330/NemesisDownCount", 5, 9);
     }
 
+    #[test]
+    fn re7_screen() {
+        use Node::*;
+        let file = synthetic(
+            2,
+            0x0511_4cb5,
+            &[
+                ("RestartCount", U32(45)),
+                ("InventorySaveDataDicList", Object(vec![("Table", Objects(vec![vec![("Key", U32(0))]]))])),
+            ],
+        );
+        check_screen(&file, "Resident Evil 7: Biohazard", "/#05114cb5/RestartCount", 45, 0);
+    }
+
     /// Research aid: AUTOSTRONG_SAVE (a real save) decrypts, parses and encrypts back byte for byte.
     #[test]
     #[ignore]
@@ -348,19 +367,24 @@ mod tests {
         use crate::formats::{decode_with, encode, same_data, Content, Options};
         let path = std::path::PathBuf::from(std::env::var("AUTOSTRONG_SAVE").unwrap());
         let raw = std::fs::read(&path).unwrap();
+        let t = std::time::Instant::now();
         let dec = decode_with(&raw, &Options::for_path(&path));
-        println!("{}", crate::formats::describe(&dec.layers, &dec.content));
+        println!("{} in {:?}", crate::formats::describe(&dec.layers, &dec.content), t.elapsed());
         let Content::Tree(mut doc) = dec.content.clone() else { panic!("not a tree: {:?}", dec.hint) };
+        let t = std::time::Instant::now();
         let game = crate::game_ui::detect(&doc.kind_name, &doc.view);
+        println!("detect {:?}", t.elapsed());
         println!("screen: {:?}", game.and_then(|g| g.name()));
         for p in std::env::var("AUTOSTRONG_PTRS").unwrap_or_default().split(',').filter(|p| !p.is_empty()) {
             let r = crate::game_ui::simple::resolve(&doc.view, p);
             let v = doc.view.pointer(&r).map(|v| { let t = v.to_string(); t[..t.len().min(200)].to_string() });
             println!("{p} -> {v:?} editable={}", doc.editable.contains_key(&r));
         }
+        let t = std::time::Instant::now();
         assert_eq!(encode(&dec.layers, &dec.content).unwrap(), raw, "unchanged round trip");
+        println!("encode {:?}", t.elapsed());
         if let Ok(e) = std::env::var("AUTOSTRONG_EDIT") {
-            let (p, v) = e.split_once('=').unwrap();
+            let (p, v) = e.rsplit_once('=').unwrap();
             let r = crate::game_ui::simple::resolve(&doc.view, p);
             doc.set(&r, serde_json::from_str(v).unwrap()).unwrap();
             let content = Content::Tree(doc);

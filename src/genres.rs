@@ -357,6 +357,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Resident Evil 3 (2020)", "action"),
     ("Resident Evil 4 (2023)", "action"),
     ("Resident Evil 5", "action"),
+    ("Resident Evil 7: Biohazard", "action"),
     ("Resident Evil Requiem", "action"),
     ("RimWorld", "simulation"),
     ("Risk of Rain 2", "roguelike"),

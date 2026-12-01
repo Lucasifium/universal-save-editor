@@ -32665,3 +32665,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、击倒追踪者次数、紧急回避、死亡次数等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+# Resident Evil 7: Biohazard
+Restarts
+= 重新开始次数
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：等级点数、重新开始次数、游戏时间和伊森的体力，以及伊森与米娅携带的物品和道具箱中的物品（以游戏内的物品名显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\418370\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。等级点数、重新开始次数和伊森的体力，以及伊森与米娅携带的物品和道具箱中物品的数量（以游戏内的物品名显示）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。

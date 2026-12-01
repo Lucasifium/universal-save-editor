@@ -32615,3 +32615,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = Ekran gry: liczba zapisów, czas gry, ranga i punkty rangi, zabici wrogowie, powalenia Nemesis, uniki awaryjne, śmierci i inne statystyki oraz ilości w ekwipunku i skrzyni (przedmioty według kodów gry). Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+# Resident Evil 7: Biohazard
+Restarts
+= Restarty
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Ekran gry: punkty rangi, restarty, czas gry i zdrowie Ethana oraz przedmioty, które niosą Ethan i Mia, i te w skrzyni, według nazw przedmiotów z gry. Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNslot.bin w Steam\userdata\<account>\418370\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Punkty rangi, restarty i zdrowie Ethana oraz ilości przedmiotów, które niosą Ethan i Mia, i w skrzyni, według nazw przedmiotów z gry. Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.

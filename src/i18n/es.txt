@@ -32607,3 +32607,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = Pantalla de juego: veces guardado, tiempo de juego, rango y puntos de rango, enemigos eliminados, veces que Némesis fue derribado, esquivas de emergencia, muertes y otros récords, y las cantidades del inventario y del baúl (objetos por los códigos del juego). La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego
+
+# Resident Evil 7: Biohazard
+Restarts
+= Reinicios
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Pantalla de juego: puntos de rango, reinicios, tiempo de juego y salud de Ethan, y los objetos que llevan Ethan y Mia y los del baúl, por los nombres de objeto del juego. La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar. Comprobado con partidas públicas, aún no probado en el juego
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (el autoguardado) y dataNNNslot.bin en Steam\userdata\<account>\418370\remote\win64_save. La clave del juego la abre y su suma de comprobación se rehace al guardar; sigue ligada a la cuenta que la creó. Puntos de rango, reinicios y salud de Ethan, y las cantidades de los objetos que llevan Ethan y Mia y del baúl, por los nombres de objeto del juego. Comprobado con partidas públicas, aún no probado en el juego. Cierra antes el juego y desactiva Steam Cloud para él.

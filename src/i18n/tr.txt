@@ -32615,3 +32615,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = Oyun ekranı: kayıt sayısı, oynama süresi, rütbe ve rütbe puanı, öldürülen düşmanlar, Nemesis'in yere serilmesi, acil kaçınmalar, ölümler ve diğer kayıtlar, envanter ile eşya sandığındaki miktarlar (eşyalar oyunun kodlarıyla). Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+# Resident Evil 7: Biohazard
+Restarts
+= Yeniden başlatmalar
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: rütbe puanı, yeniden başlatmalar, oynama süresi ve Ethan'ın sağlığı, ayrıca Ethan ile Mia'nın taşıdığı ve eşya sandığındaki eşyalar, oyunun eşya adlarıyla. Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\418370\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNslot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Rütbe puanı, yeniden başlatmalar ve Ethan'ın sağlığı, Ethan ile Mia'nın taşıdığı ve eşya sandığındaki eşyaların miktarları, oyunun eşya adlarıyla. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.

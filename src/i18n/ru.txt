@@ -32615,3 +32615,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = Экран игры: число сохранений, время игры, ранг и очки ранга, убитые враги, сколько раз повержен Немезис, экстренные уклонения, смерти и другие рекорды, а также количество в инвентаре и сундуке (предметы по кодам игры). Сохранение расшифровывается ключом игры, его контрольная сумма пересчитывается при сохранении. Проверено на публичных сохранениях, в игре ещё не проверялось
+
+# Resident Evil 7: Biohazard
+Restarts
+= Перезапуски
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Экран игры: очки ранга, перезапуски, время игры и здоровье Итана, а также предметы, которые несут Итан и Мия, и предметы в сундуке, по названиям предметов в игре. Сохранение расшифровывается ключом игры, его контрольная сумма пересчитывается при сохранении. Проверено на публичных сохранениях, в игре ещё не проверялось
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (автосохранение) и dataNNNslot.bin в Steam\userdata\<account>\418370\remote\win64_save. Открывается ключом игры, контрольная сумма пересчитывается при сохранении; сохранение остаётся привязанным к создавшей его учётной записи. Очки ранга, перезапуски и здоровье Итана, количество предметов, которые несут Итан и Мия, и предметов в сундуке, по названиям предметов в игре. Проверено на публичных сохранениях, в игре ещё не проверялось. Сначала закройте игру и отключите для неё Steam Cloud.

@@ -32614,3 +32614,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = Spielbildschirm: Speichervorgänge, Spielzeit, Rang und Rangpunkte, getötete Gegner, niedergestreckte Nemesis, Notausweichmanöver, Tode und weitere Statistiken sowie die Anzahlen im Inventar und in der Itemkiste (Gegenstände mit den Codes des Spiels). Der Spielstand wird mit dem Schlüssel des Spiels entschlüsselt, seine Prüfsumme beim Speichern neu berechnet. Mit öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+# Resident Evil 7: Biohazard
+Restarts
+= Neustarts
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Rangpunkte, Neustarts, Spielzeit und Ethans Gesundheit sowie die Gegenstände, die Ethan und Mia tragen, und die in der Itemkiste, mit den Gegenstandsnamen des Spiels. Der Spielstand wird mit dem Schlüssel des Spiels entschlüsselt, seine Prüfsumme beim Speichern neu berechnet. Mit öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (die automatische Speicherung) und dataNNNslot.bin in Steam\userdata\<account>\418370\remote\win64_save. Der Schlüssel des Spiels öffnet sie, die Prüfsumme wird beim Speichern neu berechnet; der Spielstand bleibt an das Konto gebunden, das ihn erstellt hat. Rangpunkte, Neustarts und Ethans Gesundheit sowie die Anzahlen der Gegenstände, die Ethan und Mia tragen, und der Itemkiste, mit den Gegenstandsnamen des Spiels. Mit öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.

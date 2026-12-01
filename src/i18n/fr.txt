@@ -32621,3 +32621,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = Écran de jeu : nombre de sauvegardes, temps de jeu, rang et points de rang, ennemis tués, Nemesis mis à terre, esquives d'urgence, morts et autres records, et les quantités de l'inventaire et de la malle (objets par les codes du jeu). La sauvegarde est déchiffrée avec la clé du jeu et sa somme de contrôle refaite à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+# Resident Evil 7: Biohazard
+Restarts
+= Redémarrages
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Écran de jeu : points de rang, redémarrages, temps de jeu et santé d'Ethan, et les objets que portent Ethan et Mia et ceux de la malle, par les noms d'objet du jeu. La sauvegarde est déchiffrée avec la clé du jeu et sa somme de contrôle refaite à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (la sauvegarde auto) et dataNNNslot.bin dans Steam\userdata\<account>\418370\remote\win64_save. La clé du jeu l'ouvre et sa somme de contrôle est refaite à l'enregistrement ; elle reste liée au compte qui l'a créée. Points de rang, redémarrages et santé d'Ethan, et les quantités des objets que portent Ethan et Mia et de la malle, par les noms d'objet du jeu. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu. Fermez d'abord le jeu et désactivez Steam Cloud pour lui.

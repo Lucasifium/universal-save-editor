@@ -32581,3 +32581,13 @@ Nemesis downed
 
 Game screen: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
 = Tela de jogo: vezes salvo, tempo de jogo, classificação e pontos, inimigos mortos, Nemesis derrubado, esquivas de emergência, mortes e outros recordes, e as quantidades do inventário e do baú (itens pelos códigos do jogo). O save é descriptografado com a chave do jogo e seu checksum refeito ao salvar. Verificado em saves públicos, ainda não testado no jogo
+
+# Resident Evil 7: Biohazard
+Restarts
+= Reinícios
+
+Game screen: rank points, restarts, play time and Ethan's health, and the items Ethan and Mia carry and those in the item box, by the game's item names. The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Tela de jogo: pontos de classificação, reinícios, tempo de jogo e saúde de Ethan, e os itens que Ethan e Mia carregam e os do baú, pelos nomes de item do jogo. O save é descriptografado com a chave do jogo e seu checksum refeito ao salvar. Verificado em saves públicos, ainda não testado no jogo
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\418370\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Rank points, restarts and Ethan's health, and the counts of the items Ethan and Mia carry and of the item box, by the game's item names. Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (o salvamento automático) e dataNNNslot.bin em Steam\userdata\<account>\418370\remote\win64_save. A chave do jogo o abre e o checksum é refeito ao salvar; ele continua ligado à conta que o criou. Pontos de classificação, reinícios e saúde de Ethan, e as quantidades dos itens que Ethan e Mia carregam e do baú, pelos nomes de item do jogo. Verificado em saves públicos, ainda não testado no jogo. Feche o jogo antes e desative o Steam Cloud para ele.
