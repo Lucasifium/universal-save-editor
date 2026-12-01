@@ -152,8 +152,9 @@ mod rimworld;
 mod oni;
 pub mod oni_map;
 pub mod owlcat;
-mod ree;
+pub(crate) mod ree;
 mod ree_names;
+mod ree_names_more;
 pub(crate) mod er_items;
 mod sekiro_items;
 pub mod gvas;
@@ -1623,6 +1624,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if autostrong::is_plain(d) {
         if let Ok(t) = ree::parse_at(d, 0x20) {
+            return Some(t);
+        }
+    }
+    if ree::is_plain_dsss(d) {
+        if let Ok(t) = ree::parse_at(d, ree::PLAIN_DSSS_HEADER) {
             return Some(t);
         }
     }

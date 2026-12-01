@@ -297,6 +297,9 @@ pub enum Layer {
     /// Capcom RE Engine "Autostrong" encryption (Resident Evil 2, 3, 7, Village, Devil May
     /// Cry 5): one key per game (index into `autostrong::GAMES`), checksum written again.
     Autostrong { game: usize },
+    /// Capcom RE Engine save that isn't encrypted (`DSSS`, flags 0: Monster Hunter Rise before
+    /// its 2023 update): the MurmurHash3 at the end, written again.
+    DsssPlain,
     /// Borderlands 4: AES-256-ECB under the Steam account's key around zlib, Adler-32 and length.
     Bl4 { user: Vec<u8> },
     /// Samurai Warriors 5: AES-128-CBC keyed by the Steam account number, the IV seed kept.
@@ -541,6 +544,7 @@ impl Layer {
             Layer::Mandarin { game, .. } => format!("{} save encryption", fmt::mandarin::GAMES[*game].title),
             Layer::Lime { .. } => "Resident Evil 4 save encryption".into(),
             Layer::Autostrong { game } => format!("{} save encryption", fmt::autostrong::GAMES[*game].title),
+            Layer::DsssPlain => "Capcom save checksum".into(),
             Layer::Bl4 { .. } => "Borderlands 4 save encryption".into(),
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
@@ -1271,6 +1275,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Mandarin { original, game, user } => fmt::mandarin::encrypt(&data, original, &fmt::mandarin::GAMES[*game], *user)?,
         Layer::Lime { original, user } => fmt::lime::encrypt(&data, original, *user)?,
         Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
+        Layer::DsssPlain => fmt::ree::seal_plain(&data)?,
         Layer::Bl4 { user } => fmt::bl4::encrypt(&data, user)?,
         Layer::Sw5 { account, seed } => fmt::sw5::encrypt(&data, *account, *seed)?,
         Layer::Sow { user } => fmt::sow::encrypt(&data, *user),
@@ -1879,6 +1884,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if fmt::lime::looks(data) {
         return peel_lime(data, ctx);
+    }
+    if fmt::ree::plain_dsss_sealed(data) {
+        return Some((Layer::DsssPlain, data[..data.len() - 4].to_vec()));
     }
     if fmt::autostrong::looks(data) {
         let Some(game) = fmt::autostrong::find_game(data) else {

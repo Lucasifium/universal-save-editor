@@ -141,6 +141,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dragon Age: The Veilguard | *Rook*: level, experience and skill points, the companions' skill points (Bellara, Davrin, Emmrich, Harding, Lucanis, Neve, Taash) where the save holds them, the currencies and crafting materials, and the level shown in the save list, from `<save>.csav` (the packed save is opened, edited in place and its checksums written again; text and ids stay read-only; checked on public saves, not yet tried in the game) |
 | Dragon Quest Builders 2 | *Builder*: level, experience, hit points, attack and defence; *Mini medals*; *Equipment*; *Pockets* and *Bag*: item ids and quantities, from `CMNDAT.BIN` (the zlib data is opened and re-sealed; island files not opened; checked on a public save, not yet tried in the game) |
 | Dragon Quest XI S: Echoes of an Elusive Age | *Party*: each member's level, HP, MP, attack, defence, agility, deftness, charm, magical might and mending, max HP and MP and experience; *Item bags*: the count of every item in every bag, up to the item's own maximum. The AES-encrypted save is opened and its CRC is kept right (checked on a public save, not yet tried in the game) |
+| Dragon's Dogma 2 | *Arisen*: gold and Rift Crystals, from `data000.bin` or the inn save `data001Slot.bin` (decrypted with your Steam account, plain and compressed saves, encrypted again on save; built from the game's field names, no public save to check it on yet, not yet tried in the game) |
 | Dragon's Dogma: Dark Arisen | *Arisen*: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies (checked on public saves, not yet tried in the game) |
 | Drakensang: River of Time | *Heroes*: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, the eight attributes and every talent, with the party slot to tell your party from the cutscene copies (the SQLite `savegame.dsa` is edited in place; checked on a public save, not yet tried in the game) |
 | Drakensang: The Dark Eye | *Heroes*: each hero's level, adventure points (earned and to spend), life, endurance, astral energy, the eight attributes and every talent, with the party slot to tell your party from the cutscene copies (the SQLite `savegame.dsa` is edited in place; checked on a public save, not yet tried in the game) |
@@ -340,7 +341,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (26)</summary>
+<summary><strong>M</strong> (28)</summary>
 
 | Game | Screen |
 |---|---|
@@ -361,6 +362,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Minecraft (`level.dat`) | Health, food and XP; game mode; difficulty (Peaceful to Hard); world settings; inventory and ender chest grids; a **Max crafting materials** button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone |
 | Minecraft Dungeons | *Hero*: the character `.dat` is decrypted (AES, the key as published by MCDSaveEdit) and encrypted again on save; experience, total gear power and the emerald, gold and Eye of Ender counts, with items and enchantments in the Tree. The decryption was checked on a public sample save; not yet tried in the game |
 | Mon Bazou | *Driver*: cash, the player's meters and the hard mode and permadeath flags, from `marguerite.txt` (.NET BinaryFormatter, read and written in place; the vehicle, parts and garden files open for Tree editing; checked on a public save, not yet tried in the game) |
+| Monster Hunter Rise | *Hunter*: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names, from `data001Slot.bin` to `data003Slot.bin` (decrypted with your Steam account, encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too; checked on a public save, not yet tried in the game) |
+| Monster Hunter Wilds | *Hunter*: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names, from `data001Slot.bin` (decrypted with your Steam account, encrypted again on save; checked on a public template save, not yet tried in the game) |
 | Monster Hunter: World | *Hunters*: each hunter's zenny and research points (rank and play time shown) and the stacks in the item, ammo, material and decoration boxes, from `SAVEDATA1000` saves from before Iceborne (the Blowfish layer is undone and redone with the SHA-1 signature; checked on a public save, not yet tried in the game; let Steam Cloud finish syncing). Saves written since Iceborne are not supported yet |
 | Monster Train 2 | The Covenant level you play at, the highest Covenant unlocked and the story progress. Plain JSON; checked on a public save, not yet tried in the game |
 | Moonlighter | *Will*: gold, days passed and the banker's invested money; the backpack and equipped items by name with count (enchantment levels in the Tree). The `gameslot` file opens as JSON (checked on a public save, not yet tried in the game) |
@@ -448,7 +451,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>R</strong> (24)</summary>
+<summary><strong>R</strong> (25)</summary>
 
 | Game | Screen |
 |---|---|
@@ -461,6 +464,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Ren'Py visual novels | *Story*: the game's numbers, flags and text variables with a filter, money and the like up front |
 | Resident Evil 2 (2019) | *Records*: times saved, play time, rank and rank points, enemies killed, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps; the counts in both inventory lists and the item box, by the game's item and weapon codes (`data000.bin` and `dataNNNslot.bin`; decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
 | Resident Evil 3 (2020) | *Records*: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps; the counts in both inventory lists and the item box, by the game's item and weapon codes (`data000.bin` and `dataNNNSlot.bin`; decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
+| Resident Evil 4 (2023) | *Inventory*: pesetas, spinels and the item counts in the attaché case, from `data000.bin` or a `data0NNSlot.bin` (decrypted with your Steam account, encrypted again on save; checked on a public save, not yet tried in the game) |
 | Resident Evil 5 | *BSAA*: money and exchange points (Steam `savedata.bin`); the save is decrypted and its checksum made again for you (checked on a public save, not yet tried in the game) |
 | Resident Evil 7: Biohazard | *Ethan*: rank points, restarts, play time and Ethan's health; the counts of the items Ethan and Mia carry and of the item box, by the game's item names (`data000.bin` and `dataNNNslot.bin`; decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
 | Resident Evil Requiem (and RE Engine games with the same layout) | *Slot*: health of the player and other characters, inventory counts (with the ammo or contents they hold), save count |

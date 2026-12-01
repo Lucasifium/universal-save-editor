@@ -27370,12 +27370,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = 會為你解密（AES，並重新計算存檔的 MD5），開啟後顯示其存檔位、章節和遊戲時間；可透過數值搜尋編輯數值。尚未在真實存檔上測試
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= 使用你的 Steam 帳戶解密，儲存時重新加密（已在公開測試檔案上逐位元組檢查；編輯尚未在遊戲中測試）；所有數值都在樹狀檢視中
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= 使用你的 Steam 帳戶解密，儲存時重新加密（該加密層已在測試檔案上檢查；尚未在真實存檔上測試）；數值顯示在樹狀檢視中
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = 使用你的 Steam 帳戶解密，儲存時重新加密（該加密層與 Monster Hunter Rise 所用的相同；尚未在真實存檔上測試）；數值顯示在樹狀檢視中
 
@@ -33271,6 +33265,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = 遊戲畫面：玩家 .ttp 檔案中的玩家等級、未使用的技能點和五項屬性（只讀取並原地修改進度區塊，檔案其餘部分保持不變）。已在 1.0 到 2.x 版本的公開玩家檔案上檢查，尚未在遊戲中試過
+
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin，位於 Steam\userdata\<account>\2246340\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。每位獵人的金錢（Zenny）、公會點數與獵人等級點數，以及每位獵人道具箱中的道具。獵人等級會在遊戲讀取時由點數決定。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+
+Item box: hunter 1
+= 道具箱：獵人 1
+
+Item box: hunter 2
+= 道具箱：獵人 2
+
+Item box: hunter 3
+= 道具箱：獵人 3
+
+Hunters
+= 獵人
+
+Guild Points
+= 公會點數
+
+Hunter Rank points
+= 獵人等級點數
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（每個檔案一位獵人），位於 Steam\userdata\<account>\1446780\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及道具箱。高於任務進度已解鎖上限的等級，會在遊戲讀取時被遊戲降回。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+
+Kamura Points
+= 炎火點數
+
+Ranks
+= 等級
+
+Hunter Rank
+= 獵人等級
+
+Master Rank
+= 大師等級
+
+Master Rank points
+= 大師等級點數
+
+Anomaly Research level
+= 傀異研究等級
+
+Anomaly Research points
+= 傀異研究點數
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin（自動存檔）或 data0NNSlot.bin，位於 Steam\userdata\<account>\2050650\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。比塞塔、尖晶石與手提箱中各道具的數量。不列出武器。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+
+Pesetas
+= 比塞塔
+
+Spinels
+= 尖晶石
+
+Attaché case
+= 手提箱
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin（最近的存檔）或 data001Slot.bin（旅館存檔），位於 Steam\userdata\<account>\2054970\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。金幣與裂隙水晶。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= 遊戲畫面：金幣與裂隙水晶。以你的 Steam 帳號解密（一般與壓縮存檔），儲存時重新加密。依遊戲的欄位名稱製作；尚無公開存檔可供核對，尚未在遊戲中測試
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及附道具名稱的道具箱。以你的 Steam 帳號解密，儲存時重新加密；2023 年更新之前未加密的存檔也能開啟。已在公開存檔上核對，尚未在遊戲中測試
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，以及每位獵人附道具名稱的道具箱。以你的 Steam 帳號解密，儲存時重新加密。已在一個公開的範本存檔上核對，尚未在遊戲中測試
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= 遊戲畫面：比塞塔、尖晶石與手提箱中各道具的數量。以你的 Steam 帳號解密，儲存時重新加密（已在一個公開測試檔上逐位元組核對）。已在公開存檔上核對，尚未在遊戲中測試
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

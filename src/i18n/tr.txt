@@ -27313,12 +27313,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = Sizin için şifresi çözülür (AES, kaydın MD5 değeri yeniden hesaplanarak) ve slot, bölüm ve oynama süresi gösterilerek açılır; değerleri Değer arama ile düzenleyin. Gerçek bir kayıtta henüz denenmedi
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi; düzenlemeler oyunda henüz denenmedi); her değer Ağaç'ta
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (katman test dosyalarında denetlendi; henüz hiçbir gerçek kayıt denenmedi); değerler Ağaç'ta
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Steam hesabınızla şifresi çözülür ve kaydederken yeniden şifrelenir (katman, Monster Hunter Rise'ın kullandığıyla aynıdır; gerçek bir kayıtta henüz denenmedi); değerler Ağaç'ta
 
@@ -33220,6 +33214,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = Oyun ekranı: bir oyuncu .ttp dosyasından oyuncu seviyesi, harcanmamış yetenek puanları ve beş özellik (yalnızca ilerleme bloğu okunup yerinde değiştirilir, dosyanın geri kalanı olduğu gibi kalır). 1.0 ile 2.x sürümlerinin herkese açık oyuncu dosyalarında denetlendi, oyunda henüz denenmedi
+
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin, konum: Steam\userdata\<account>\2246340\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile her avcının eşya sandığındaki eşyalar. Avcı rütbesi oyun yüklenirken puanlardan belirlenir. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Item box: hunter 1
+= Eşya sandığı: avcı 1
+
+Item box: hunter 2
+= Eşya sandığı: avcı 2
+
+Item box: hunter 3
+= Eşya sandığı: avcı 3
+
+Hunters
+= Avcılar
+
+Guild Points
+= Lonca puanı
+
+Hunter Rank points
+= Avcı rütbesi puanı
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (her biri bir avcı), konum: Steam\userdata\<account>\1446780\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları ve eşya sandığı. Görev ilerlemenin açtığından yüksek bir rütbeyi oyun yüklerken yeniden düşürür. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Kamura Points
+= Kamura puanı
+
+Ranks
+= Rütbeler
+
+Hunter Rank
+= Avcı rütbesi
+
+Master Rank
+= Usta rütbesi
+
+Master Rank points
+= Usta rütbesi puanı
+
+Anomaly Research level
+= Anomali araştırma seviyesi
+
+Anomaly Research points
+= Anomali araştırma puanı
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (otomatik kayıt) veya data0NNSlot.bin, konum: Steam\userdata\<account>\2050650\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Peseta, spinel ve evrak çantasındaki eşyaların sayısı. Silahlar listelenmez. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Pesetas
+= Peseta
+
+Spinels
+= Spinel
+
+Attaché case
+= Evrak çantası
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (son kayıt) veya data001Slot.bin (han kaydı), konum: Steam\userdata\<account>\2054970\remote\win64_save (Steam hesabınla açılır ve kaydederken yeniden şifrelenir). Altın ve yarık kristalleri. Önce oyunu kapat ve oyun için Steam Cloud'u kapat.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= Oyun ekranı: altın ve yarık kristalleri. Steam hesabınla çözülür (normal ve sıkıştırılmış kayıtlar) ve kaydederken yeniden şifrelenir. Oyunun alan adlarından yapıldı; denetlemek için henüz herkese açık kayıt yok, oyunda henüz denenmedi
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Oyun ekranı: zenny, Kamura puanı, avcı rütbesi, usta rütbesi ve anomali araştırma seviyesi ile puanları ve adlarıyla eşya sandığı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir; 2023 güncellemesinden önceki şifresiz kayıtlar da açılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= Oyun ekranı: her avcının zennysi, lonca puanı ve avcı rütbesi puanı ile adlarıyla her avcının eşya sandığı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir şablon kayıtta denetlendi, oyunda henüz denenmedi
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Oyun ekranı: peseta, spinel ve evrak çantasındaki eşyaların sayısı. Steam hesabınla çözülür ve kaydederken yeniden şifrelenir (herkese açık bir test dosyasında bayt bayt denetlendi). Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

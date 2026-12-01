@@ -27313,12 +27313,6 @@ Decrypted and encrypted again on save, keeping the file's own keys: Nioh, Nioh 2
 Decrypted for you (AES, with the save's MD5 worked out again) and opened with its slot, chapter and play time shown; edit values with Value search. Not yet tried on a real save
 = 자동으로 복호화하며(AES, 세이브의 MD5를 다시 계산) 슬롯, 챕터, 플레이 시간이 표시된 채 열립니다. 값은 값 검색으로 편집하세요. 실제 세이브로는 아직 시험하지 않았습니다
 
-Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file; edits not yet tried in the game); every value in the Tree
-= Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다(공개 테스트 파일에서 바이트 단위로 확인, 편집은 게임에서 아직 시험하지 않음). 모든 값은 트리에 있습니다
-
-Decrypted with your Steam account and encrypted again on save (the layer is checked on test files; no real save has been tried yet); values in the Tree
-= Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다(해당 계층은 테스트 파일로 확인, 실제 세이브는 아직 시험하지 않음). 값은 트리에 있습니다
-
 Decrypted with your Steam account and encrypted again on save (the layer is the one Monster Hunter Rise uses; not yet tried on a real save); values in the Tree
 = Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다(Monster Hunter Rise와 같은 계층, 실제 세이브로는 아직 시험하지 않음). 값은 트리에 있습니다
 
@@ -33220,6 +33214,79 @@ SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before Icebor
 
 Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
 = 게임 화면: 플레이어 .ttp 파일의 플레이어 레벨, 쓰지 않은 스킬 포인트, 다섯 가지 능력치 (진행 블록만 읽고 그 자리에서 고치므로 파일의 나머지는 그대로입니다). 버전 1.0~2.x의 공개 플레이어 파일로 확인했으며 게임에서는 아직 시험하지 않음
+
+# Monster Hunter Wilds, Monster Hunter Rise, Resident Evil 4 and Dragon's Dogma 2 screens
+data001Slot.bin from Steam\\userdata\\<account>\\2246340\\remote\\win64_save (opened with your Steam account and encrypted again on save). Each hunter's zenny, Guild Points and Hunter Rank points, and the items in each hunter's item box. Hunter Rank follows from the points when the game loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin (위치: Steam\userdata\<account>\2246340\remote\win64_save). Steam 계정으로 열고 저장할 때 다시 암호화합니다. 각 헌터의 제니, 길드 포인트, 헌터 랭크 포인트와 각 헌터의 아이템 상자 속 아이템. 헌터 랭크는 게임을 불러올 때 포인트로 정해집니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Item box: hunter 1
+= 아이템 상자: 헌터 1
+
+Item box: hunter 2
+= 아이템 상자: 헌터 2
+
+Item box: hunter 3
+= 아이템 상자: 헌터 3
+
+Hunters
+= 헌터
+
+Guild Points
+= 길드 포인트
+
+Hunter Rank points
+= 헌터 랭크 포인트
+
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (파일마다 헌터 1명, 위치: Steam\userdata\<account>\1446780\remote\win64_save). Steam 계정으로 열고 저장할 때 다시 암호화합니다. 제니, 카무라 포인트, 헌터 랭크, 마스터 랭크, 괴이 연구 레벨과 각각의 포인트, 아이템 상자. 퀘스트 진행으로 해금된 것보다 높은 랭크는 게임이 불러올 때 다시 낮춥니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Kamura Points
+= 카무라 포인트
+
+Ranks
+= 랭크
+
+Hunter Rank
+= 헌터 랭크
+
+Master Rank
+= 마스터 랭크
+
+Master Rank points
+= 마스터 랭크 포인트
+
+Anomaly Research level
+= 괴이 연구 레벨
+
+Anomaly Research points
+= 괴이 연구 포인트
+
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin(자동 저장) 또는 data0NNSlot.bin (위치: Steam\userdata\<account>\2050650\remote\win64_save). Steam 계정으로 열고 저장할 때 다시 암호화합니다. 페세타, 스피넬, 아타셰 케이스 속 아이템 개수. 무기는 표시되지 않습니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Pesetas
+= 페세타
+
+Spinels
+= 스피넬
+
+Attaché case
+= 아타셰 케이스
+
+data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userdata\\<account>\\2054970\\remote\\win64_save (opened with your Steam account and encrypted again on save). Gold and Rift Crystals. Close the game and turn Steam Cloud off for the game first.
+= data000.bin(마지막 저장) 또는 data001Slot.bin(여관 저장) (위치: Steam\userdata\<account>\2054970\remote\win64_save). Steam 계정으로 열고 저장할 때 다시 암호화합니다. 골드와 림 크리스탈. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+
+Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
+= 게임 화면: 골드와 림 크리스탈. Steam 계정으로 복호화하고(일반 및 압축 저장) 저장할 때 다시 암호화합니다. 게임의 필드 이름으로 만들었으며, 확인할 공개 저장 파일은 아직 없고 게임에서는 아직 테스트하지 않았습니다
+
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= 게임 화면: 제니, 카무라 포인트, 헌터 랭크, 마스터 랭크, 괴이 연구 레벨과 각각의 포인트, 아이템 이름이 있는 아이템 상자. Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다. 암호화되지 않은 2023년 업데이트 이전 저장 파일도 열립니다. 공개 저장 파일로 확인했으며, 게임에서는 아직 테스트하지 않았습니다
+
+Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
+= 게임 화면: 각 헌터의 제니, 길드 포인트, 헌터 랭크 포인트와 아이템 이름이 있는 각 헌터의 아이템 상자. Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다. 공개된 템플릿 저장 파일로 확인했으며, 게임에서는 아직 테스트하지 않았습니다
+
+Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= 게임 화면: 페세타, 스피넬, 아타셰 케이스 속 아이템 개수. Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다(공개 테스트 파일로 바이트 단위 확인). 공개 저장 파일로 확인했으며, 게임에서는 아직 테스트하지 않았습니다
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

@@ -118,7 +118,7 @@ pub(crate) fn value_for(ptr: &str, salt: usize) -> Value {
 }
 
 fn supported(p: &str) -> bool {
-    !p.contains("/=") && !p.contains("/#")
+    !p.contains("/=") && !p.contains("/#") && !p.contains("/**/")
 }
 
 /// A JSON save that the spec recognises, filled from the spec's own pointers.
@@ -145,7 +145,7 @@ pub fn build(s: &Spec) -> Option<Value> {
         let names: Vec<&str> = l.names.iter().take(12).map(|n| n.0).collect();
         let ids: Vec<&str> = if names.is_empty() { vec!["item_1", "item_2", "item_3"] } else { names };
         let body = match &l.shape {
-            Shape::Array { id_key, qty_keys } => Value::Array(
+            Shape::Array { id_key, qty_keys, .. } => Value::Array(
                 ids.iter()
                     .enumerate()
                     .map(|(i, id)| {
