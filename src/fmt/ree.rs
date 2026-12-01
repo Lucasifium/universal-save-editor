@@ -90,6 +90,10 @@ struct Reader<'a> {
     editable: HashMap<String, usize>,
     /// Name hashes seen and how many times (for the "unknown names" research aid).
     seen: HashMap<u32, usize>,
+    /// Where `d` starts in the whole file (value alignment counts from the file's start).
+    base: usize,
+    /// Whether 16-byte values may be Capcom's hidden numbers (the newer games only).
+    hidden: bool,
 }
 
 impl Reader<'_> {
@@ -103,8 +107,8 @@ impl Reader<'_> {
     /// `(offset + size - 1) & !(size - 1)` — for sizes like 24 that isn't a plain alignment.
     fn align_value(&mut self, size: usize) {
         if size > 1 {
-            let at = self.pos + FILE_HEADER;
-            self.pos = ((at + size - 1) & !(size - 1)) - FILE_HEADER;
+            let at = self.pos + self.base;
+            self.pos = ((at + size - 1) & !(size - 1)) - self.base;
         }
     }
     fn take(&mut self, n: usize) -> Result<&[u8], String> {
@@ -162,9 +166,10 @@ impl Reader<'_> {
         match ty {
             STRUCT => {
                 self.align_value(size.max(1));
+                let hidden = self.hidden;
                 let at = self.pos;
                 let b = self.take(size)?;
-                if let Some((v, key)) = hidden_number(b) {
+                if let Some((v, key)) = hidden_number(b).filter(|_| hidden) {
                     self.editable.insert(ptr.to_string(), self.leaves.len());
                     self.leaves.push(Leaf { at, ty: HIDDEN, size, key });
                     return Ok(Value::from(v));
@@ -244,8 +249,15 @@ pub fn looks(d: &[u8]) -> bool {
     d.len() >= 24 && matches!(u(4), Some(1..=4096)) && matches!(u(16).map(|t| t as i32), Some(-1..=0x11))
 }
 
-fn read(d: &[u8]) -> Result<(Value, Vec<Leaf>, HashMap<String, usize>, HashMap<u32, usize>), String> {
-    let mut r = Reader { d, pos: 0, leaves: vec![], editable: HashMap::new(), seen: HashMap::new() };
+type Parsed = (Value, Vec<Leaf>, HashMap<String, usize>, HashMap<u32, usize>);
+
+fn read(d: &[u8]) -> Result<Parsed, String> {
+    read_from(d, 0, FILE_HEADER, true)
+}
+
+/// Reads the objects from `start` to the end of `d`; `base` is where `d` starts in the file.
+fn read_from(d: &[u8], start: usize, base: usize, hidden: bool) -> Result<Parsed, String> {
+    let mut r = Reader { d, pos: start, leaves: vec![], editable: HashMap::new(), seen: HashMap::new(), base, hidden };
     let mut root = Map::new();
     while r.pos + 8 <= d.len() {
         let h = r.u32()?;
@@ -351,7 +363,19 @@ fn hidden_number(b: &[u8]) -> Option<(u64, u32)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (view, leaves, editable, _) = read(d)?;
+    doc(d, read(d)?)
+}
+
+/// A whole decrypted file whose objects start at `start` (the older "Autostrong" saves:
+/// the bytes before it are the file's header, kept as they are).
+pub fn parse_at(d: &[u8], start: usize) -> Result<TreeDoc, String> {
+    if d.len() < start + 8 {
+        return Err("not an RE Engine save".into());
+    }
+    doc(d, read_from(d, start, 0, false)?)
+}
+
+fn doc(d: &[u8], (view, leaves, editable, _): Parsed) -> Result<TreeDoc, String> {
     let backend = ReeBackend { data: std::sync::Arc::new(d.to_vec()), leaves };
     Ok(TreeDoc::new(view, editable, "RE Engine save", Box::new(backend)).with_note(
         crate::i18n::tx("Fields whose names aren't known yet show as #hash. Numbers, ticks and choices can be edited; \

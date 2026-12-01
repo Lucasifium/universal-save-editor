@@ -131,8 +131,11 @@ pub fn tab_label(i: u16) -> &'static str {
 }
 
 /// Resolves `@<hash>` steps in a spec pointer: inside an array of managers that each carry a
-/// `_Hash` (RE Engine saves, whose lists change order between saves), `@123` means the entry
-/// whose `_Hash` is 123.
+/// `_Hash` or `Hash` (RE Engine saves, whose lists change order between saves), `@123` means
+/// the entry whose hash is 123.
+/// The keys an RE Engine manager keeps its hash under (newer games `_Hash`, older ones `Hash`).
+static HASH_KEYS: [&str; 2] = ["_Hash", "Hash"];
+
 pub fn resolve(root: &Value, p: &str) -> String {
     if !p.contains("/@") && !p.contains("/=") {
         return p.to_string();
@@ -141,12 +144,19 @@ pub fn resolve(root: &Value, p: &str) -> String {
     let mut cur = Some(root);
     for seg in p.split('/').skip(1) {
         let seg = match (seg.strip_prefix('@').and_then(|h| h.parse::<u64>().ok()), cur) {
-            (Some(h), Some(Value::Array(a))) => match a.iter().position(|e| e.get("_Hash").and_then(Value::as_u64) == Some(h)) {
+            (Some(h), Some(Value::Array(a))) => match a.iter().position(|e| HASH_KEYS.iter().any(|k| e.get(*k).and_then(Value::as_u64) == Some(h))) {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
             },
-            // `=name`: the entry whose `key` (or XML `key` / `identifier` attribute) is that name (database tables of key/data rows).
-            (None, Some(Value::Array(a))) if seg.starts_with('=') => match a.iter().position(|e| ["key", "Key", "@key", "@identifier", "@xsi:type"].iter().any(|k| e.get(*k).and_then(Value::as_str) == Some(&seg[1..]))) {
+            // `=name`: the entry whose `key` (or XML `key` / `identifier` attribute, or RE Engine
+            // `SaveGuid`) is that name or number (database tables of key/data rows).
+            (None, Some(Value::Array(a))) if seg.starts_with('=') => match a.iter().position(|e| {
+                ["key", "Key", "@key", "@identifier", "@xsi:type", "SaveGuid"].iter().any(|k| match e.get(*k) {
+                    Some(Value::String(t)) => t == &seg[1..],
+                    Some(n @ Value::Number(_)) => n.to_string() == seg[1..],
+                    _ => false,
+                })
+            }) {
                 Some(i) => i.to_string(),
                 None => return "/\u{0}no such entry".to_string(),
             },

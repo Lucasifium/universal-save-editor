@@ -32568,3 +32568,37 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Это открытое сохранение. Экспортируйте под другим именем: декодированные данные — не тот файл, который игра сможет загрузить.
+
+# Resident Evil 2 (2019)
+Counterattacks
+= Контратаки
+
+Healing items used
+= Использовано лечебных предметов
+
+Inventory 1
+= Инвентарь 1
+
+Inventory 2
+= Инвентарь 2
+
+Item box opened
+= Открытий сундука
+
+Rank points
+= Очки ранга
+
+Shots that hit
+= Попаданий
+
+Special weapons used
+= Использовано особого оружия
+
+Times hurt
+= Получено ранений
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Экран игры: число сохранений, время игры, ранг и очки ранга, убитые враги, выстрелы и попадания, использованные лечебные предметы и другие рекорды, а также количество в инвентаре и сундуке (предметы по кодам игры). Сохранение расшифровывается ключом игры, его контрольная сумма пересчитывается при сохранении. Проверено на публичных сохранениях, в игре ещё не проверялось
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (автосохранение) и dataNNNslot.bin в Steam\userdata\<account>\883710\remote\win64_save. Открывается ключом игры, контрольная сумма пересчитывается при сохранении; сохранение остаётся привязанным к создавшей его учётной записи. Рекорды, ранг и время игры, количество в инвентаре и сундуке. Предметы показаны кодами игры (предмет, затем оружие). Проверено на публичных сохранениях, в игре ещё не проверялось. Сначала закройте игру и отключите для неё Steam Cloud.

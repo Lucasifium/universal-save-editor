@@ -32645,3 +32645,37 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = それは開いているセーブデータです。別の名前でエクスポートしてください。デコードしたデータはゲームが読み込めるファイルではありません。
+
+# Resident Evil 2 (2019)
+Counterattacks
+= 反撃
+
+Healing items used
+= 回復アイテム使用数
+
+Inventory 1
+= インベントリ 1
+
+Inventory 2
+= インベントリ 2
+
+Item box opened
+= アイテムボックスを開いた回数
+
+Rank points
+= ランクポイント
+
+Shots that hit
+= 命中数
+
+Special weapons used
+= 特殊武器使用
+
+Times hurt
+= 被ダメージ回数
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= ゲーム画面：セーブ回数、プレイ時間、ランクとランクポイント、倒した敵、発砲数と命中数、回復アイテム使用数などの記録、インベントリとアイテムボックスの個数（アイテムはゲーム内コードで表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save の data000.bin（オートセーブ）と dataNNNslot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムはゲーム内コード（アイテム、次に武器）で表示されます。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。

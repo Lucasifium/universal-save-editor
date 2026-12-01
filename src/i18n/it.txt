@@ -32568,3 +32568,37 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Questo è il salvataggio aperto. Esporta con un altro nome: i dati decodificati non sono un file che il gioco può caricare.
+
+# Resident Evil 2 (2019)
+Counterattacks
+= Contrattacchi
+
+Healing items used
+= Oggetti curativi usati
+
+Inventory 1
+= Inventario 1
+
+Inventory 2
+= Inventario 2
+
+Item box opened
+= Baule aperto
+
+Rank points
+= Punti grado
+
+Shots that hit
+= Colpi andati a segno
+
+Special weapons used
+= Armi speciali usate
+
+Times hurt
+= Volte ferito
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Schermata di gioco: salvataggi effettuati, tempo di gioco, grado e punti grado, nemici uccisi, colpi sparati e a segno, oggetti curativi usati e altri record, e le quantità nell'inventario e nel baule (oggetti con i codici del gioco). Il salvataggio è decifrato con la chiave del gioco e il suo checksum rifatto al salvataggio. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (il salvataggio automatico) e dataNNNslot.bin in Steam\userdata\<account>\883710\remote\win64_save. La chiave del gioco lo apre e il checksum è rifatto al salvataggio; resta legato all'account che l'ha creato. Record, grado e tempo di gioco, e le quantità nell'inventario e nel baule. Gli oggetti sono elencati con i codici del gioco (oggetto, poi arma). Verificato su salvataggi pubblici, non ancora provato nel gioco. Chiudi prima il gioco e disattiva Steam Cloud per esso.

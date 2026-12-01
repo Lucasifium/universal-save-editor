@@ -284,6 +284,9 @@ pub enum Layer {
     /// Capcom RE Engine "Lime" encryption (Resident Evil 4, 2023): the file it came from (for
     /// its key banks) and the user id.
     Lime { original: Arc<Vec<u8>>, user: u64 },
+    /// Capcom RE Engine "Autostrong" encryption (Resident Evil 2, 3, 7, Village, Devil May
+    /// Cry 5): one key per game (index into `autostrong::GAMES`), checksum written again.
+    Autostrong { game: usize },
     /// Borderlands 4: AES-256-ECB under the Steam account's key around zlib, Adler-32 and length.
     Bl4 { user: Vec<u8> },
     /// Samurai Warriors 5: AES-128-CBC keyed by the Steam account number, the IV seed kept.
@@ -522,6 +525,7 @@ impl Layer {
             Layer::NestedJson { paths, .. } => format!("JSON inside JSON strings ({})", paths.len()),
             Layer::Mandarin { game, .. } => format!("{} save encryption", fmt::mandarin::GAMES[*game].title),
             Layer::Lime { .. } => "Resident Evil 4 save encryption".into(),
+            Layer::Autostrong { game } => format!("{} save encryption", fmt::autostrong::GAMES[*game].title),
             Layer::Bl4 { .. } => "Borderlands 4 save encryption".into(),
             Layer::Sw5 { .. } => "Samurai Warriors 5 save encryption".into(),
             Layer::Sow { .. } => "Shadow of War save encryption (checksum written again)".into(),
@@ -1246,6 +1250,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::NestedJson { paths, pretty } => fmt::nested::close(&data, paths, *pretty)?,
         Layer::Mandarin { original, game, user } => fmt::mandarin::encrypt(&data, original, &fmt::mandarin::GAMES[*game], *user)?,
         Layer::Lime { original, user } => fmt::lime::encrypt(&data, original, *user)?,
+        Layer::Autostrong { game } => fmt::autostrong::encrypt(&data, *game)?,
         Layer::Bl4 { user } => fmt::bl4::encrypt(&data, user)?,
         Layer::Sw5 { account, seed } => fmt::sw5::encrypt(&data, *account, *seed)?,
         Layer::Sow { user } => fmt::sow::encrypt(&data, *user),
@@ -1853,6 +1858,14 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if fmt::lime::looks(data) {
         return peel_lime(data, ctx);
+    }
+    if fmt::autostrong::looks(data) {
+        let Some(game) = fmt::autostrong::find_game(data) else {
+            ctx.hint = Some("This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.".into());
+            return None;
+        };
+        let plain = fmt::autostrong::decrypt(data, game)?;
+        return Some((Layer::Autostrong { game }, plain));
     }
     if let Some(name) = ctx.opts.path.as_ref().and_then(|p| p.file_name()).map(|n| n.to_string_lossy().to_string()).filter(|n| fmt::doometernal::maybe(data, n)) {
         if let Some((steam, nonce, plain)) = fmt::doometernal::find(data, &name, &ree_accounts(ctx)) {

@@ -353,6 +353,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Red Dead Redemption", "action"),
     ("Red Dead Redemption 2", "action"),
     ("Remnant 2", "soulslike"),
+    ("Resident Evil 2 (2019)", "action"),
     ("Resident Evil 4 (2023)", "action"),
     ("Resident Evil 5", "action"),
     ("Resident Evil Requiem", "action"),

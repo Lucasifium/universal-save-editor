@@ -32618,3 +32618,37 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = 这是当前打开的存档。请用其他名称导出：解码后的数据不是游戏能读取的文件。
+
+# Resident Evil 2 (2019)
+Counterattacks
+= 反击
+
+Healing items used
+= 使用的回复道具
+
+Inventory 1
+= 物品栏 1
+
+Inventory 2
+= 物品栏 2
+
+Item box opened
+= 打开道具箱次数
+
+Rank points
+= 等级点数
+
+Shots that hit
+= 命中次数
+
+Special weapons used
+= 使用特殊武器
+
+Times hurt
+= 受伤次数
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 游戏界面：存档次数、游戏时间、等级与等级点数、击杀敌人数、开枪与命中次数、使用回复道具等记录，以及物品栏和道具箱中的数量（物品以游戏代码显示）。存档用游戏自带的密钥解密，保存时重新计算校验和。已用公开存档检查，尚未在游戏中试过
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自动存档）和 dataNNNslot.bin。用游戏自带的密钥打开，保存时重新计算校验和；存档仍与创建它的账户绑定。记录、等级和游戏时间，以及物品栏和道具箱中的数量。物品以游戏代码列出（物品，然后是武器）。已用公开存档检查，尚未在游戏中试过。请先关闭游戏，并为它关闭 Steam 云。

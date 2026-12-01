@@ -32567,3 +32567,37 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Das ist der geöffnete Spielstand. Exportiere unter einem anderen Namen: Die decodierten Daten sind keine Datei, die das Spiel laden kann.
+
+# Resident Evil 2 (2019)
+Counterattacks
+= Konter
+
+Healing items used
+= Heilgegenstände benutzt
+
+Inventory 1
+= Inventar 1
+
+Inventory 2
+= Inventar 2
+
+Item box opened
+= Itemkiste geöffnet
+
+Rank points
+= Rangpunkte
+
+Shots that hit
+= Treffer
+
+Special weapons used
+= Spezialwaffen benutzt
+
+Times hurt
+= Verletzt
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Speichervorgänge, Spielzeit, Rang und Rangpunkte, getötete Gegner, abgegebene Schüsse und Treffer, benutzte Heilgegenstände und weitere Statistiken sowie die Anzahlen im Inventar und in der Itemkiste (Gegenstände mit den Codes des Spiels). Der Spielstand wird mit dem Schlüssel des Spiels entschlüsselt, seine Prüfsumme beim Speichern neu berechnet. Mit öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (die automatische Speicherung) und dataNNNslot.bin in Steam\userdata\<account>\883710\remote\win64_save. Der Schlüssel des Spiels öffnet sie, die Prüfsumme wird beim Speichern neu berechnet; der Spielstand bleibt an das Konto gebunden, das ihn erstellt hat. Statistiken, Rang und Spielzeit sowie die Anzahlen im Inventar und in der Itemkiste. Gegenstände stehen mit den Codes des Spiels da (Gegenstand, dann Waffe). Mit öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.

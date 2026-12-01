@@ -32568,3 +32568,37 @@ group of {0}
 # export
 That is the save that is open. Export under another name: the decoded data is not a file the game can load.
 = Bu, açık olan kayıt. Başka bir adla dışa aktarın: çözülmüş veriler oyunun yükleyebileceği bir dosya değildir.
+
+# Resident Evil 2 (2019)
+Counterattacks
+= Karşı saldırılar
+
+Healing items used
+= Kullanılan iyileştirme eşyaları
+
+Inventory 1
+= Envanter 1
+
+Inventory 2
+= Envanter 2
+
+Item box opened
+= Eşya sandığı açıldı
+
+Rank points
+= Rütbe puanı
+
+Shots that hit
+= İsabet eden atışlar
+
+Special weapons used
+= Kullanılan özel silahlar
+
+Times hurt
+= Yaralanma sayısı
+
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: kayıt sayısı, oynama süresi, rütbe ve rütbe puanı, öldürülen düşmanlar, atılan ve isabet eden atışlar, kullanılan iyileştirme eşyaları ve diğer kayıtlar, envanter ile eşya sandığındaki miktarlar (eşyalar oyunun kodlarıyla). Kayıt oyunun anahtarıyla çözülür ve kaydederken sağlama toplamı yeniden hesaplanır. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save içindeki data000.bin (otomatik kayıt) ve dataNNNslot.bin. Oyunun anahtarıyla açılır ve kaydederken sağlama toplamı yeniden hesaplanır; kayıt onu oluşturan hesaba bağlı kalır. Kayıtlar, rütbe ve oynama süresi, envanter ile eşya sandığındaki miktarlar. Eşyalar oyunun kodlarıyla (eşya, sonra silah) listelenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
