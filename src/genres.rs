@@ -81,6 +81,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Cult of the Lamb", "roguelike"),
     ("Cuphead", "action"),
     ("Cyberpunk 2077", "rpg"),
+    ("Dakar Desert Rally", "simulation"),
     ("Dark Souls II: Scholar of the First Sin", "soulslike"),
     ("Dark Souls III", "soulslike"),
     ("Dark Souls Remastered", "soulslike"),

@@ -35758,3 +35758,16 @@ meta1.yankai (meta1_backup.yankai is the game's second copy)
 
 meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
 = meta1.yankai dans AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai est la deuxième copie du jeu ; modifiez les deux pareil si le jeu charge celle-là). Les ressources de votre domaine, le jour, et le niveau et l'expérience de chaque personnage. Le format change entre les mises à jour ; un fichier que l'éditeur ne sait pas lire est laissé tel quel. Fermez le jeu avant.
+
+# Dakar Desert Rally
+Dakar Points
+= Points Dakar
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav dans %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Vos points Dakar, niveau et expérience. Les emplacements de carrière (véhicules, équipes, pièces, résultats d'étapes) sont gros et restent dans l'Arbre. La sauvegarde dépasse 20 Mo : il faut beaucoup de mémoire libre pour l'ouvrir en arbre. Fermez le jeu avant.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Écran de jeu : points Dakar, niveau du joueur et expérience de DakarDRSave1Slot.sav (une sauvegarde Unreal ; les emplacements de carrière restent dans l'Arbre et le fichier de 20 Mo demande beaucoup de mémoire libre pour s'ouvrir en arbre). Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+Player name
+= Nom du joueur

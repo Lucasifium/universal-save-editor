@@ -35752,3 +35752,16 @@ meta1.yankai (meta1_backup.yankai is the game's second copy)
 
 meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
 = meta1.yankai из AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai — вторая копия игры; правьте обе одинаково, если игра загружает её). Ресурсы вашей усадьбы, день, а также уровень и опыт каждого персонажа. Формат меняется между обновлениями; файл, который редактор не может прочитать, остаётся нетронутым. Сначала закройте игру.
+
+# Dakar Desert Rally
+Dakar Points
+= Очки Дакара
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav из %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Ваши очки Дакара, уровень и опыт. Слоты карьеры (машины, команды, детали, итоги этапов) большие и остаются в Дереве. Сохранение больше 20 МБ, поэтому для открытия деревом нужно много свободной памяти. Сначала закройте игру.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Экран игры: очки Дакара, уровень игрока и опыт из DakarDRSave1Slot.sav (сохранение Unreal; слоты карьеры остаются в Дереве, а файлу в 20 МБ нужно много свободной памяти, чтобы открыться деревом). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Player name
+= Имя игрока
