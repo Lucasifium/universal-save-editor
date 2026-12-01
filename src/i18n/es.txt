@@ -33144,3 +33144,77 @@ data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save'
 
 Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
 = Pantalla del juego: orbes rojos y dorados. La partida se descifra con la clave del juego y su suma de comprobación se rehace al guardar; edita sin conexión (el juego tiene funciones en línea). Comprobado con una partida pública, aún no probado en el juego
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Caja de munición (cazador 1)
+
+Ammo box (hunter 2)
+= Caja de munición (cazador 2)
+
+Ammo box (hunter 3)
+= Caja de munición (cazador 3)
+
+Decoration box (hunter 1)
+= Caja de adornos (cazador 1)
+
+Decoration box (hunter 2)
+= Caja de adornos (cazador 2)
+
+Decoration box (hunter 3)
+= Caja de adornos (cazador 3)
+
+Item box (hunter 1)
+= Caja de objetos (cazador 1)
+
+Item box (hunter 2)
+= Caja de objetos (cazador 2)
+
+Item box (hunter 3)
+= Caja de objetos (cazador 3)
+
+Material box (hunter 1)
+= Caja de materiales (cazador 1)
+
+Material box (hunter 2)
+= Caja de materiales (cazador 2)
+
+Material box (hunter 3)
+= Caja de materiales (cazador 3)
+
+Hunter 1
+= Cazador 1
+
+Hunter 2
+= Cazador 2
+
+Hunter 3
+= Cazador 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Pantalla del juego: los zenis y puntos de investigación de cada cazador y las pilas de las cajas de objetos, munición, materiales y adornos, de SAVEDATA1000 (las dos capas de cifrado se quitan y se vuelven a poner con sus firmas; partidas de antes y desde Iceborne). Comprobado con partidas públicas, aún no probado en el juego
+
+HR points
+= Puntos de RC
+
+MR points
+= Puntos de RM
+
+Hunter rank
+= Rango de cazador
+
+Master rank
+= Rango maestro
+
+Zenny
+= Zenis
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 de Steam\userdata\<account>\582010\remote, de antes o desde Iceborne (se descifra y al guardar se vuelve a cifrar y firmar). Los zenis y puntos de investigación de cada cazador y las pilas de las cajas de objetos, munición, materiales y adornos (de 1 a 9999). Rangos, bolsas, equipo y lo demás quedan en el Árbol. Cierra antes el juego y deja que Steam Cloud termine de sincronizar, o podría restaurar su propia copia. Otros jugadores ven a tu cazador en línea, así que usa valores que el juego podría dar.
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= <id>.ttp de %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (en un servidor, en su carpeta Saves). El nivel del jugador, los puntos de habilidad sin gastar y los cinco atributos (de 1 a 10), leídos del bloque de progreso; comprobado con archivos de jugador de las versiones 1.0 a 2.x (versiones de archivo 55 y 57). Ventajas, libros, inventario y lo demás quedan en el Árbol. Cierra antes el juego o detén el servidor; en servidores con EasyAntiCheat, cambia solo tus propios mundos.
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= Pantalla del juego: el nivel del jugador, los puntos de habilidad sin gastar y los cinco atributos de un archivo de jugador .ttp (solo se lee el bloque de progreso y se modifica en su sitio, así que el resto del archivo queda igual). Comprobado con archivos de jugador públicos de las versiones 1.0 a 2.x, aún no probado en el juego

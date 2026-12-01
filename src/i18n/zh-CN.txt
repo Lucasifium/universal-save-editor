@@ -33202,3 +33202,77 @@ data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save'
 
 Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
 = 游戏界面：红色和金色魔石。存档用游戏的密钥解密，保存时重新生成校验和；请离线编辑（游戏有在线功能）。已用公开存档检查，尚未在游戏中试过
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= 弹药箱（猎人 1）
+
+Ammo box (hunter 2)
+= 弹药箱（猎人 2）
+
+Ammo box (hunter 3)
+= 弹药箱（猎人 3）
+
+Decoration box (hunter 1)
+= 装饰品箱（猎人 1）
+
+Decoration box (hunter 2)
+= 装饰品箱（猎人 2）
+
+Decoration box (hunter 3)
+= 装饰品箱（猎人 3）
+
+Item box (hunter 1)
+= 道具箱（猎人 1）
+
+Item box (hunter 2)
+= 道具箱（猎人 2）
+
+Item box (hunter 3)
+= 道具箱（猎人 3）
+
+Material box (hunter 1)
+= 素材箱（猎人 1）
+
+Material box (hunter 2)
+= 素材箱（猎人 2）
+
+Material box (hunter 3)
+= 素材箱（猎人 3）
+
+Hunter 1
+= 猎人 1
+
+Hunter 2
+= 猎人 2
+
+Hunter 3
+= 猎人 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= 游戏界面：SAVEDATA1000 中每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（两层加密和签名会被解开并在保存时重新加上；支持冰原之前和之后的存档）。已在公开存档上检查，尚未在游戏中试过
+
+HR points
+= HR 点数
+
+MR points
+= MR 点数
+
+Hunter rank
+= 猎人等级
+
+Master rank
+= 大师等级
+
+Zenny
+= 金币
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= Steam\userdata\<account>\582010\remote 中的 SAVEDATA1000，冰原之前或之后的存档（读取时解密，保存时重新加密并签名）。每位猎人的金币和调查点数，以及道具、弹药、素材和装饰品箱中的数量（1 到 9,999）。等级、道具袋、装备等留在树中。请先关闭游戏，并等 Steam 云同步完成，否则它可能放回自己的副本。在线时其他玩家能看到你的猎人，请使用游戏中可能获得的数值。
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player 中的 <id>.ttp（服务器上则在其 Saves 文件夹中）。玩家等级、未使用的技能点和五项属性（1 到 10），从进度块读取；已在 1.0 到 2.x 版本的玩家文件（文件版本 55 和 57）上检查。天赋、书籍、物品栏等留在树中。请先关闭游戏或停止服务器；在使用 EasyAntiCheat 的服务器上只修改你自己的世界。
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= 游戏界面：玩家 .ttp 文件中的玩家等级、未使用的技能点和五项属性（只读取并原地修改进度块，文件其余部分保持不变）。已在 1.0 到 2.x 版本的公开玩家文件上检查，尚未在游戏中试过

@@ -33152,3 +33152,77 @@ data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save'
 
 Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
 = Экран игры: красные и золотые сферы. Сохранение расшифровывается ключом игры, а контрольная сумма пересчитывается при записи; редактируйте офлайн (в игре есть онлайн-функции). Проверено на публичном сохранении, в игре ещё не проверялось
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Ящик боеприпасов (охотник 1)
+
+Ammo box (hunter 2)
+= Ящик боеприпасов (охотник 2)
+
+Ammo box (hunter 3)
+= Ящик боеприпасов (охотник 3)
+
+Decoration box (hunter 1)
+= Ящик украшений (охотник 1)
+
+Decoration box (hunter 2)
+= Ящик украшений (охотник 2)
+
+Decoration box (hunter 3)
+= Ящик украшений (охотник 3)
+
+Item box (hunter 1)
+= Ящик предметов (охотник 1)
+
+Item box (hunter 2)
+= Ящик предметов (охотник 2)
+
+Item box (hunter 3)
+= Ящик предметов (охотник 3)
+
+Material box (hunter 1)
+= Ящик материалов (охотник 1)
+
+Material box (hunter 2)
+= Ящик материалов (охотник 2)
+
+Material box (hunter 3)
+= Ящик материалов (охотник 3)
+
+Hunter 1
+= Охотник 1
+
+Hunter 2
+= Охотник 2
+
+Hunter 3
+= Охотник 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Экран игры: зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений из SAVEDATA1000 (оба слоя шифрования снимаются и накладываются снова вместе с подписями; сохранения до и после Iceborne). Проверено на общедоступных сохранениях, в игре ещё не опробовано
+
+HR points
+= Очки РО
+
+MR points
+= Очки РМ
+
+Hunter rank
+= Ранг охотника
+
+Master rank
+= Ранг мастера
+
+Zenny
+= Зенни
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 из Steam\userdata\<account>\582010\remote, до или после Iceborne (расшифровывается, а при сохранении снова шифруется и подписывается). Зенни и очки исследований каждого охотника и стопки в ящиках предметов, боеприпасов, материалов и украшений (от 1 до 9999). Ранги, подсумки, снаряжение и остальное — в Дереве. Сначала закройте игру и дождитесь окончания синхронизации Steam Cloud, иначе он может вернуть свою копию. Другие игроки видят вашего охотника в сети, поэтому ставьте значения, которые могла бы дать игра.
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= <id>.ttp из %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (на сервере — в его папке Saves). Уровень игрока, неизрасходованные очки навыков и пять атрибутов (от 1 до 10) из блока прогресса; проверено на файлах игрока версий 1.0–2.x (версии файла 55 и 57). Перки, книги, инвентарь и остальное — в Дереве. Сначала закройте игру или остановите сервер; на серверах с EasyAntiCheat меняйте только свои миры.
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= Экран игры: уровень игрока, неизрасходованные очки навыков и пять атрибутов из файла игрока .ttp (читается и правится на месте только блок прогресса, остальная часть файла не меняется). Проверено на общедоступных файлах игрока версий 1.0–2.x, в игре ещё не опробовано

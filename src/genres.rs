@@ -3,6 +3,7 @@
 /// (game name as in `games::GAMES`, genre key from `site::GENRES`).
 pub const GAME_GENRES: &[(&str, &str)] = &[
     ("A Total War Saga: Thrones of Britannia", "strategy"),
+    ("7 Days to Die", "survival"),
     ("Abiotic Factor", "survival"),
     ("Ace Combat 8: Wings of Theve", "simulation"),
     ("Against the Storm", "simulation"),
@@ -301,6 +302,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Minecraft Dungeons", "survival"),
     ("Mon Bazou", "simulation"),
     ("Monster Hunter Rise", "rpg"),
+    ("Monster Hunter: World", "rpg"),
     ("Monster Hunter Stories 3: Twisted Reflection", "rpg"),
     ("Monster Hunter Wilds", "rpg"),
     ("Moonlighter", "roguelike"),

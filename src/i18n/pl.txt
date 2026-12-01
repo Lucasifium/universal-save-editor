@@ -33152,3 +33152,77 @@ data000.bin in Steam\\userdata\\<account>\\601150\\remote\\win64_save. The save'
 
 Game screen: red and gold orbs. The save is decrypted with the game's key and its checksum made again on save; edit offline (the game has online features). Checked on a public save, not yet tried in the game
 = Ekran gry: czerwone i złote kule. Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna tworzona od nowa przy zapisie; edytuj offline (gra ma funkcje sieciowe). Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+# Monster Hunter: World
+Ammo box (hunter 1)
+= Skrzynia amunicji (łowca 1)
+
+Ammo box (hunter 2)
+= Skrzynia amunicji (łowca 2)
+
+Ammo box (hunter 3)
+= Skrzynia amunicji (łowca 3)
+
+Decoration box (hunter 1)
+= Skrzynia ozdób (łowca 1)
+
+Decoration box (hunter 2)
+= Skrzynia ozdób (łowca 2)
+
+Decoration box (hunter 3)
+= Skrzynia ozdób (łowca 3)
+
+Item box (hunter 1)
+= Skrzynia przedmiotów (łowca 1)
+
+Item box (hunter 2)
+= Skrzynia przedmiotów (łowca 2)
+
+Item box (hunter 3)
+= Skrzynia przedmiotów (łowca 3)
+
+Material box (hunter 1)
+= Skrzynia materiałów (łowca 1)
+
+Material box (hunter 2)
+= Skrzynia materiałów (łowca 2)
+
+Material box (hunter 3)
+= Skrzynia materiałów (łowca 3)
+
+Hunter 1
+= Łowca 1
+
+Hunter 2
+= Łowca 2
+
+Hunter 3
+= Łowca 3
+
+Game screen: each hunter's zenny and research points and the stacks in the item, ammo, material and decoration boxes, from SAVEDATA1000 (both encryption layers are undone and redone with the signatures; saves from before and since Iceborne). Checked on public saves, not yet tried in the game
+= Ekran gry: zenny i punkty badań każdego łowcy oraz stosy w skrzyniach przedmiotów, amunicji, materiałów i ozdób, z SAVEDATA1000 (obie warstwy szyfrowania są zdejmowane i nakładane ponownie z podpisami; zapisy sprzed i od Iceborne). Sprawdzone na publicznych zapisach, jeszcze nie w grze
+
+HR points
+= Punkty RŁ
+
+MR points
+= Punkty RM
+
+Hunter rank
+= Ranga łowcy
+
+Master rank
+= Ranga mistrzowska
+
+Zenny
+= Zenny
+
+SAVEDATA1000 from Steam\\userdata\\<account>\\582010\\remote, from before or since Iceborne (decrypted, then encrypted and signed again on save). The zenny and research points of each hunter, and the stacks in the item, ammo, material and decoration boxes (1 to 9,999). Ranks, pouches, equipment and the rest stay in the Tree. Close the game first and let Steam Cloud finish syncing, or it may put its own copy back. Other players see your hunter online, so keep values the game could give.
+= SAVEDATA1000 z Steam\userdata\<account>\582010\remote, sprzed lub od Iceborne (odszyfrowany, a przy zapisie ponownie zaszyfrowany i podpisany). Zenny i punkty badań każdego łowcy oraz stosy w skrzyniach przedmiotów, amunicji, materiałów i ozdób (od 1 do 9999). Rangi, sakwy, ekwipunek i reszta są w Drzewie. Najpierw zamknij grę i poczekaj, aż Steam Cloud skończy synchronizację, inaczej może przywrócić własną kopię. Inni gracze widzą twojego łowcę online, więc używaj wartości, które gra mogłaby dać.
+
+# 7 Days to Die
+<id>.ttp from %APPDATA%\\7DaysToDie\\Saves\\<world>\\<save>\\Player (on a server, in its Saves folder). The player level, unspent skill points and the five attributes (1 to 10), read from the progression block; checked on player files of versions 1.0 to 2.x (file versions 55 and 57). Perks, books, inventory and the rest stay in the Tree. Close the game or stop the server first; on servers that use EasyAntiCheat, change only your own worlds.
+= <id>.ttp z %APPDATA%\7DaysToDie\Saves\<world>\<save>\Player (na serwerze w jego folderze Saves). Poziom gracza, niewydane punkty umiejętności i pięć atrybutów (od 1 do 10), odczytane z bloku postępów; sprawdzone na plikach gracza z wersji od 1.0 do 2.x (wersje pliku 55 i 57). Atuty, książki, ekwipunek i reszta są w Drzewie. Najpierw zamknij grę lub zatrzymaj serwer; na serwerach z EasyAntiCheat zmieniaj tylko własne światy.
+
+Game screen: the player level, unspent skill points and the five attributes from a player .ttp file (only the progression block is read and patched in place, so the rest of the file stays as it was). Checked on public player files of game versions 1.0 to 2.x, not yet tried in the game
+= Ekran gry: poziom gracza, niewydane punkty umiejętności i pięć atrybutów z pliku gracza .ttp (odczytywany i zmieniany na miejscu jest tylko blok postępów, więc reszta pliku zostaje bez zmian). Sprawdzone na publicznych plikach gracza z wersji od 1.0 do 2.x, jeszcze nie w grze
