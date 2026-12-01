@@ -10646,7 +10646,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [mhw-save-editor (Monster Hunter: World item names, `src/fmt/data/mhw_items.tsv`)](https://github.com/Emanem/mhw-save-editor) | Emanem | GPL-3.0 |
 | [7daystodie-SaveDoctor (7 Days to Die player file layout: the progression block)](https://github.com/gamerpaddy/7daystodie-SaveDoctor) | gamerpaddy | Unlicense (layout facts, code written fresh) |
 | [7D2DProfileEditor (7 Days to Die progression records)](https://github.com/RussDev7/7D2DProfileEditor) | RussDev7 | GPL-3.0 (layout facts, code written fresh) |
-| [madden-franchise (README description of Madden franchise files: tables, records, strings and the free-record chain)](https://github.com/bep713/madden-franchise) | bep713 | No licence file: facts from its README only; no code, schema or table data used, the player field layout was worked out from public sample files and EA's published player ratings |
+| [madden-franchise (README description of Madden franchise files: tables, records, strings and the free-record chain; its two public test files used for checks only, not included)](https://github.com/bep713/madden-franchise) | bep713 | No licence file: facts from its README only. No code, schema files, field-name lists or table data from it were used; the table layout and which field is which were worked out from the test files' own values and public player facts (ages, heights, weights, jersey numbers, years in the league, EA's published ratings) |
 
 ## Metal Gear Solid V save variable names
 

@@ -24,7 +24,7 @@
 use crate::tree::{child, int_in, Backend, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::{HashMap, HashSet};
-use std::io::{Read, Write};
+use std::io::Write;
 use std::sync::Arc;
 
 pub const KIND: &str = "Madden NFL franchise file";
@@ -345,10 +345,38 @@ struct MaddenBackend {
 }
 
 fn unpack(d: &[u8]) -> Result<Vec<u8>, String> {
+    unpack_limited(d, LIMIT as usize)
+}
+
+/// Unpacks the zlib stream; it must end (with its checksum) exactly at the length the header
+/// gives, and unpack to at most `limit` bytes.
+fn unpack_limited(d: &[u8], limit: usize) -> Result<Vec<u8>, String> {
+    use flate2::{Decompress, FlushDecompress, Status};
     let n = le32(d, 0x4A).ok_or("not a franchise file")?;
     let packed = d.get(DATA..DATA + n).ok_or("the packed data is cut short")?;
-    let mut out = Vec::new();
-    flate2::read::ZlibDecoder::new(packed).take(LIMIT).read_to_end(&mut out).map_err(|e| format!("the packed data doesn't unpack: {e}"))?;
+    let mut z = Decompress::new(true);
+    let mut out: Vec<u8> = Vec::with_capacity(packed.len().saturating_mul(8).min(limit) + 1);
+    loop {
+        if out.len() == out.capacity() {
+            if out.len() > limit {
+                return Err("the packed data unpacks to more than this reader handles".into());
+            }
+            out.reserve((out.len() / 2).max(1 << 20));
+        }
+        let read = z.total_in() as usize;
+        let status = z.decompress_vec(&packed[read..], &mut out, FlushDecompress::Finish).map_err(|e| format!("the packed data doesn't unpack: {e}"))?;
+        if out.len() > limit {
+            return Err("the packed data unpacks to more than this reader handles".into());
+        }
+        match status {
+            Status::StreamEnd => break,
+            _ if z.total_in() as usize == packed.len() && out.len() < out.capacity() => return Err("the packed data is cut short".into()),
+            _ => {}
+        }
+    }
+    if z.total_in() as usize != packed.len() {
+        return Err("the packed data ends before the length its header gives".into());
+    }
     Ok(out)
 }
 
@@ -407,6 +435,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a Madden NFL franchise file".into());
     }
     let plain = unpack(d)?;
+    // The bytes after the stream must be what the game leaves there (the end of the unpacked
+    // data, then zeros); anything else is refused, so a rewrite never drops unknown data.
+    let n = le32(d, 0x4A).unwrap_or(0);
+    // (The unpacked data is usually larger than the reserved size: the game packs it in place
+    // and the file ends at the reserved size, so only its part up to there follows the stream.)
+    let room = d.len() - DATA;
+    let tail = &d[DATA + n..];
+    let expect = plain.get(n..plain.len().min(room)).unwrap_or(&[]);
+    if !tail.starts_with(expect) || tail[expect.len()..].iter().any(|&b| b != 0) {
+        return Err("the bytes after the packed data are not the layout this reader knows".into());
+    }
     let all = tables(&plain)?;
     let t = all.iter().find(|t| t.name == "Player").ok_or("this franchise file has no player table")?;
     let layout = LAYOUTS
@@ -633,9 +672,39 @@ mod tests {
         let mut e = d[..DATA].to_vec();
         e[0x4A..0x4E].copy_from_slice(&(packed.len() as u32).to_le_bytes());
         e.extend_from_slice(&packed);
+        e.extend_from_slice(&p[packed.len()..]);
         e.resize(d.len(), 0);
         assert!(parse(&e).unwrap_err().contains("not known"));
         assert!(!looks(&d[..d.len() - 1]));
+    }
+
+    #[test]
+    fn damaged_or_oversized_streams_are_refused() {
+        let d = sample();
+        let plain = unpack(&d).unwrap();
+        assert!(unpack_limited(&d, plain.len()).is_ok());
+        assert!(unpack_limited(&d, plain.len() - 1).unwrap_err().contains("more than"));
+        // A stream length one short: the stream doesn't reach its end.
+        let mut e = d.clone();
+        let n = le32(&d, 0x4A).unwrap();
+        e[0x4A..0x4E].copy_from_slice(&((n - 1) as u32).to_le_bytes());
+        assert!(parse(&e).is_err());
+        // A stream length one long: the stream ends before it.
+        let mut e = d.clone();
+        e[0x4A..0x4E].copy_from_slice(&((n + 1) as u32).to_le_bytes());
+        assert!(parse(&e).is_err());
+    }
+
+    #[test]
+    fn an_unexpected_tail_is_refused() {
+        let d = sample();
+        let mut e = d.clone();
+        *e.last_mut().unwrap() = 1;
+        assert!(parse(&e).unwrap_err().contains("after the packed data"));
+        let n = le32(&d, 0x4A).unwrap();
+        let mut e = d.clone();
+        e[DATA + n] ^= 0xFF;
+        assert!(parse(&e).unwrap_err().contains("after the packed data"));
     }
 
     /// `MADDEN_SAVE=<CAREER-file> cargo test --release --lib madden -- --ignored --nocapture`
