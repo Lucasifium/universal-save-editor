@@ -35757,3 +35757,46 @@ Level progress
 
 Points to spend
 = 可花费的点数
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= 解锁本体食谱书
+
+Unlock Shadow of the Erdtree cookbooks
+= 解锁 Shadow of the Erdtree 食谱书
+
+Unlock every whetblade
+= 解锁所有磨刀石
+
+Reveal base game map
+= 显示本体地图
+
+Reveal Land of Shadow map
+= 显示影之地地图
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= 只会修改首领标记：战斗消失，奖励和剧情步骤不会发生。等待首领的任务可能会卡住。
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= 勾选的食谱书视为已阅读，其配方已掌握。书本身不会加入你的物品。
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= 勾选的磨刀石在你携带磨刀小刀时可在赐福处选择。
+
+Ticked map pieces are shown on your map.
+= 勾选的地图碎片会显示在你的地图上。
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= 新名字在你载入并保存角色后显示在游戏中；在此之前角色列表可能仍显示旧名字。最多 16 个字符。
+
+Cookbooks
+= 食谱书
+
+Whetblades
+= 磨刀石
+
+Map fragments
+= 地图碎片
+
+New Game+ cycle
+= 周目（NG+）
+

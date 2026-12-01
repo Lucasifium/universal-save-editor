@@ -35707,3 +35707,46 @@ Level progress
 
 Points to spend
 = Punkty do wydania
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Odblokuj książki kucharskie z podstawowej gry
+
+Unlock Shadow of the Erdtree cookbooks
+= Odblokuj książki kucharskie z Shadow of the Erdtree
+
+Unlock every whetblade
+= Odblokuj wszystkie osełki
+
+Reveal base game map
+= Odkryj mapę podstawowej gry
+
+Reveal Land of Shadow map
+= Odkryj mapę Krainy Cieni
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Zmieniana jest tylko flaga bossa: walka znika, a nagrody i kroki fabuły nie następują. Zadania czekające na bossa mogą utknąć.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= Zaznaczona książka kucharska liczy się jako przeczytana, więc jej przepisy są znane. Sama książka nie jest dodawana do twoich przedmiotów.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= Zaznaczoną osełkę można wybrać przy Miejscu Łaski, gdy masz przy sobie Nóż do ostrzenia.
+
+Ticked map pieces are shown on your map.
+= Zaznaczone fragmenty mapy są pokazane na twojej mapie.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Nowe imię pojawi się w grze po wczytaniu i zapisaniu postaci; do tego czasu lista postaci może pokazywać stare. Do 16 znaków.
+
+Cookbooks
+= Książki kucharskie
+
+Whetblades
+= Osełki
+
+Map fragments
+= Fragmenty mapy
+
+New Game+ cycle
+= Cykl Nowej gry+
+

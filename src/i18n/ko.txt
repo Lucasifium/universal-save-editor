@@ -35707,3 +35707,46 @@ Level progress
 
 Points to spend
 = 사용할 포인트
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= 본편 요리책 해금
+
+Unlock Shadow of the Erdtree cookbooks
+= Shadow of the Erdtree 요리책 해금
+
+Unlock every whetblade
+= 모든 숫돌 해금
+
+Reveal base game map
+= 본편 지도 공개
+
+Reveal Land of Shadow map
+= 그림자 땅 지도 공개
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= 보스 플래그만 바뀌므로 전투가 사라지고 보상과 스토리 진행은 일어나지 않습니다. 보스를 기다리는 퀘스트가 막힐 수 있습니다.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= 체크한 요리책은 읽은 것으로 처리되어 레시피를 알게 됩니다. 책 자체는 아이템에 추가되지 않습니다.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= 체크한 숫돌은 숫돌 칼을 가지고 있으면 은총 지점에서 고를 수 있습니다.
+
+Ticked map pieces are shown on your map.
+= 체크한 지도 조각은 지도에 표시됩니다.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= 새 이름은 캐릭터를 불러와 저장하면 게임에 표시됩니다. 그전에는 캐릭터 목록에 이전 이름이 남아 있을 수 있습니다. 최대 16자.
+
+Cookbooks
+= 요리책
+
+Whetblades
+= 숫돌
+
+Map fragments
+= 지도 조각
+
+New Game+ cycle
+= 회차(NG+)
+

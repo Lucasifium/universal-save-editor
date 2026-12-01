@@ -35706,3 +35706,46 @@ Level progress
 
 Points to spend
 = Zu verteilende Punkte
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Kochbücher des Basisspiels freischalten
+
+Unlock Shadow of the Erdtree cookbooks
+= Kochbücher von Shadow of the Erdtree freischalten
+
+Unlock every whetblade
+= Alle Schleifsteine freischalten
+
+Reveal base game map
+= Karte des Basisspiels aufdecken
+
+Reveal Land of Shadow map
+= Karte des Landes der Schatten aufdecken
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Nur das Boss-Flag wird geändert: Der Kampf ist weg, und Belohnungen und Story-Schritte bleiben aus. Quests, die auf einen Boss warten, können hängen bleiben.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= Ein abgehaktes Kochbuch gilt als gelesen, seine Rezepte sind bekannt. Das Buch selbst wird nicht zu deinen Gegenständen hinzugefügt.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= Ein abgehakter Wetzstein-Effekt kann an einer Stätte der Gnade gewählt werden, sobald du das Wetzmesser trägst.
+
+Ticked map pieces are shown on your map.
+= Abgehakte Kartenteile werden auf deiner Karte angezeigt.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Ein neuer Name erscheint im Spiel, sobald du den Charakter lädst und speicherst; die Charakterliste kann bis dahin den alten zeigen. Bis zu 16 Zeichen.
+
+Cookbooks
+= Kochbücher
+
+Whetblades
+= Wetzsteine
+
+Map fragments
+= Kartenteile
+
+New Game+ cycle
+= New-Game+-Durchgang
+

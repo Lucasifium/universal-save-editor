@@ -35713,3 +35713,46 @@ Level progress
 
 Points to spend
 = Points à dépenser
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Débloquer les livres de cuisine du jeu de base
+
+Unlock Shadow of the Erdtree cookbooks
+= Débloquer les livres de cuisine de Shadow of the Erdtree
+
+Unlock every whetblade
+= Débloquer toutes les pierres à aiguiser
+
+Reveal base game map
+= Révéler la carte du jeu de base
+
+Reveal Land of Shadow map
+= Révéler la carte de la Terre des Ombres
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Seul le drapeau du boss est modifié : le combat disparaît, et ses récompenses et étapes d'histoire n'ont pas lieu. Les quêtes qui attendent un boss peuvent rester bloquées.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= Un livre de cuisine coché compte comme lu, ses recettes sont donc connues. Le livre lui-même n'est pas ajouté à vos objets.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= Une pierre à aiguiser cochée peut être choisie à un Site de grâce une fois le Couteau à aiguiser en votre possession.
+
+Ticked map pieces are shown on your map.
+= Les morceaux de carte cochés s'affichent sur votre carte.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Un nouveau nom apparaît en jeu une fois le personnage chargé puis sauvegardé ; la liste des personnages peut garder l'ancien d'ici là. Jusqu'à 16 caractères.
+
+Cookbooks
+= Livres de cuisine
+
+Whetblades
+= Pierres à aiguiser
+
+Map fragments
+= Fragments de carte
+
+New Game+ cycle
+= Cycle de Nouvelle partie+
+

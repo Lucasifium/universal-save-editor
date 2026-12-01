@@ -35707,3 +35707,46 @@ Level progress
 
 Points to spend
 = Harcanacak puanlar
+# src/game_ui/fromsoft.rs (Elden Ring event flags)
+Unlock base game cookbooks
+= Ana oyunun yemek kitaplarının kilidini aç
+
+Unlock Shadow of the Erdtree cookbooks
+= Shadow of the Erdtree yemek kitaplarının kilidini aç
+
+Unlock every whetblade
+= Tüm bileme taşlarının kilidini aç
+
+Reveal base game map
+= Ana oyun haritasını göster
+
+Reveal Land of Shadow map
+= Gölge Diyarı haritasını göster
+
+Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck.
+= Yalnızca patron işareti değişir: savaş ortadan kalkar, ödüller ve hikâye adımları gerçekleşmez. Bir patronu bekleyen görevler takılabilir.
+
+A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items.
+= İşaretli bir yemek kitabı okunmuş sayılır, yani tarifleri bilinir. Kitabın kendisi eşyalarına eklenmez.
+
+A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife.
+= İşaretli bir bileme taşı, Bileme Bıçağı sende olduğunda bir Zarafet Noktası'nda seçilebilir.
+
+Ticked map pieces are shown on your map.
+= İşaretli harita parçaları haritanda gösterilir.
+
+A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters.
+= Yeni isim, karakteri yükleyip kaydettiğinde oyunda görünür; o zamana kadar karakter listesi eskisini gösterebilir. En fazla 16 karakter.
+
+Cookbooks
+= Yemek kitapları
+
+Whetblades
+= Bileme taşları
+
+Map fragments
+= Harita parçaları
+
+New Game+ cycle
+= Yeni Oyun+ döngüsü
+
