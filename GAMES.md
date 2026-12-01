@@ -345,6 +345,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mad Max | *Road warrior*: scrap, from `GameSave01.sav` to `GameSave10.sav` (the scrambling is undone and redone and the check value kept valid; checked on a public save, not yet tried in the game; switch Steam Cloud off for the game) |
 | Magicraft | *Wizard*: magic crystals, ancient blood, chaos cores, the permanent upgrade levels, deaths and play time, from `WorldData0.Json` (its XOR key is removed and put back; checked on a public save, not yet tried in the game) |
 | Maneater | *Shark*: shark level, play time and story progress, from `_<Steam id>_maneater_save_0.sav` to `_2.sav` (checked on a public save, not yet tried in the game) |
+| Marvel's Midnight Suns | *Abbey*: gloss, credits, attack, skill and heroic essence, intel and the count of every reagent you have, from `ManualSave_<n>__<name>.sav` and the auto saves (the two compressed layers and the save's two checksums are made again; hero levels, friendship and cards are not edited; checked on a public save, not yet tried in the game) |
 | Mass Effect (2008) and Legendary Edition ME1 | *Shepard*: level, experience, talent points and power ranks; credits, medi-gel, omni-gel and grenades; each squad member's level, talent points and talents. Legendary Edition saves also show origin, reputation, difficulty and the inventory, and a *Story* panel of about 100 named story flags and numbers to change (who is in the party, Wrex, the Council, romances, mission outcomes) |
 | Mass Effect 2, Mass Effect 3 (original and Legendary Edition) | *Shepard*: level, experience, talent points, difficulty; credits, medi-gel, element zero, iridium, palladium, platinum, probes, fuel, grenades; power ranks; spare ammo; each squad member's level, talent points and powers; Paragon and Renegade points (Mass Effect 3: reputation too) and a *Story* panel of named story flags to switch on or off (who is loyal, alive or romanced, the choices imported from the earlier games, research upgrades; over 500 in Mass Effect 2 and about 400 in Mass Effect 3), checked on public sample saves. The save's checksum is updated |
 | Mass Effect: Andromeda | Credits, Ryder's level and skill points, each squad member's level and skill points; research data (Milky Way, Heleus, Remnant), minerals, salvage, biological and faction materials, augmentations and consumables in the inventory, with a **Max crafting materials** button that fills the minerals, biological and faction materials to 999, the game's resource limit; location, completion and play time. Both checksums are written again on save. Not yet tried in the game |
@@ -364,6 +365,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Moonlighter | *Will*: gold, days passed and the banker's invested money; the backpack and equipped items by name with count (enchantment levels in the Tree). The `gameslot` file opens as JSON (checked on a public save, not yet tried in the game) |
 | Mortal Shell | *Fallgrim*: Tar, the shell points of each shell, max health, deaths, New Game+ level, and the Storm Mode run's Tar and Glimpses in `GPData_<slot>.sav` (inventory item names are stored as game text and aren't shown; checked on public saves, not yet tried in the game) |
 | Mortal Shell II | *Harbinger*: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal in `WorldState_<n>.sav`, with a **Max crafting materials** button that raises the Tarforge smithing materials (Ventrium, Laterite, Dorsalite, Thoracium) you have to 99 (an estimate), leaving keys, artifacts and upgrade items alone (checked on public saves, not yet tried in the game) |
+| Mount & Blade: Warband | *Character*: gold, experience, unspent attribute, skill and weapon points, the four attributes, the seven weapon proficiencies and the 24 skills of your character, and the same for the heroes in your party (companions named for the Native module); every number is changed in place in `sg0<n>.sav` (checked on public saves, not yet tried in the game) |
 | Mutant Year Zero: Road to Eden | *Squad*: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points, with a **Max crafting materials** button that raises scrap and weapon parts to 999 (an estimate), leaving artifacts and gear alone (checked on a public save, not yet tried in the game) |
 | My Hero One's Justice | *Heroes*: cash, from the plain Unreal save `systemdata.sav` (checked on a public save, not yet tried in the game) |
 | My Hero One's Justice 2 | *Heroes*: hero coins, from the plain Unreal save `systemdata*.sav` (checked on a public save, not yet tried in the game) |
@@ -528,7 +530,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (48)</summary>
+<summary><strong>T</strong> (49)</summary>
 
 | Game | Screen |
 |---|---|
@@ -549,6 +551,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Legend of Heroes: Trails in the Sky the 3rd | *Party*: Mira, the seven kinds of sepith, each character's level and how many of every item, quartz, weapon and meal the party carries, by name (checked on public saves, not yet tried in the game) |
 | The Legend of Heroes: Trails of Cold Steel | *Party*: Mira, the eight kinds of sepith, each party member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag, by name (checked on a public save, not yet tried in the game) |
 | The Legend of Zelda: Breath of the Wild | *Player*: rupees, monster parts, max hearts and stamina, Korok seeds, Hinox, Talus and Molduga counts, play time, and the amounts of materials (with a Max crafting materials button at 999), food and arrows by name (Wii U or Switch `game_data.sav`, any game version; checked on a public save, not yet tried in the game) |
+| The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits: 999, or 999999 for Zonaite) and arrows by name (decrypted Switch `progress.sav`, any game version; checked on a public save, not yet tried in the game) |
 | The Long Drive | *Driver*: health, food, water and sleep, the distance driven and the world time, from `TLDsaveData.tlds` and `TLDsaveProp.tldsp` (.NET BinaryFormatter, read and written in place; checked on a public save, not yet tried in the game) |
 | The Messenger | *Ninja*: each save slot's play time, deaths and New Game Plus count, from `SaveGame.txt` (every character is XORed; unscrambled and scrambled again; checked on a public save, not yet tried in the game) |
 | The Planet Crafter | *Terraformer*: Terra tokens, the six terraformation levels of each planet, your oxygen, thirst and health, the game settings (free crafting, everything unlocked, unlocked trading, extractors, teleporters, drones and autocrafter), and the raw materials in your backpack by name (iron, cobalt, silicon, titanium, magnesium, aluminium, iridium, super alloy, zeolite, sulfur, osmium and the rest), with a **Max crafting materials** button that fills the free backpack slots, since every item takes one slot and the game has no stack size. Raising a count adds items to the backpack; the rest of the save stays byte for byte (checked on a real late-game save, not yet tried in the game) |
@@ -636,7 +639,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>X</strong> (6)</summary>
+<summary><strong>X</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
@@ -646,6 +649,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | X4: Foundations | The player's credits, written to all three places the save keeps them (info line, player faction account, statistics); the rest of the XML tree is open for editing. Opens `.xml.gz` saves directly and packs them again. |
 | XCOM 2 | *HQ*: supplies, intel, alloys, elerium and the other HQ resources; every soldier's rank, kills, missions, ability points and stats (HP, aim, mobility, will, hacking, defense, dodge, psi, armour, shield, sight); storage counts by the game's item name. Unpacked and packed again on save. Not yet tried in the game |
 | XCOM: Enemy Unknown / Within | *HQ*: money; every soldier's rank, XP, kills, HP, aim, mobility and will (the fallen listed last); storage counts. Every saved object's numbers are in *Values* |
+| Xenonauts | *Organisation*: the funds (both places the save keeps them) and each soldier's time units, health, strength, accuracy, reflexes and bravery, changed in place in the `.sav` (the 2014 game; checked on public saves, not yet tried in the game) |
 
 </details>
 
@@ -749,15 +753,27 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GameCube</strong> (5)</summary>
+<summary><strong>GameCube</strong> (7)</summary>
 
 | Game | Screen |
 |---|---|
 | Luigi's Mansion | *Luigi* (GameCube `.gci` saves): per slot the treasures, medals, Mario's items, gallery, boos, portrait ghosts and every mansion room's flags, plus the options (the newer copy of the save is edited and its sum made again; checked on public saves, not yet tried in the game) |
 | Super Mario Sunshine | *Mario* (GameCube `.gci` saves): per file lives, nozzles, Yoshi and, for each area, shine sprites, blue coins, events and scores, with the shine sprite total kept right (the newer copy of the save is edited and its sum made again; checked on public saves, not yet tried in the game) |
+| Super Smash Bros. Melee | *Player* (GameCube `.gci` saves): the coins and the unlocked challengers, stages and modes (the save blocks are unscrambled to edit and scrambled again and every block's check is made again; trophies and records are left out; checked on a public save, not yet tried in the game) |
 | The Legend of Zelda: Majora's Mask | *Majora* (N64 `.fla` / `.srm` and GameCube `.gci` saves): per slot rupees and wallet, health, heart pieces, magic, double defense, the sword, shield, quiver and bomb bag with all ammunition, every item, mask, song and boss remains, each temple's stray fairies, keys, map, compass and boss key, and the owl statues, with the Bombers' Notebook and other events in the Tree (an owl-statue save is edited when there is one; the sum and backup copy are kept right; checked on public saves, not yet tried in the game) |
 | The Legend of Zelda: Ocarina of Time | *Link* (N64 `.sra` / `.srm` and GameCube `.gci` saves): per file health, magic, rupees, equipment, every item with ammunition and upgrades, songs, medallions, stones and each dungeon's map, compass and boss key, with all other flags in the Tree (the file's sum and its backup copy are kept right; checked on public saves, not yet tried in the game) |
 | The Legend of Zelda: The Wind Waker | *Link* (GameCube `.gci` saves): per slot health, magic, rupees, equipment, items, bags, quantities, figurines, dungeon items, songs and events (the slot's sum is made again and the sword, shield and bracelet flags follow your choice; checked on public saves, not yet tried in the game) |
+| The Legend of Zelda: Twilight Princess | *Slots* (GameCube `.gci` saves): per slot hearts, rupees and wallet, equipment, items, bottles, bomb bags, arrows, seeds and the Tears of Light (the slot's sum is made again and the owned flags follow your sword, shield and tunic; checked on a public save, not yet tried in the game) |
+
+</details>
+
+<details>
+<summary><strong>Wii</strong> (2)</summary>
+
+| Game | Screen |
+|---|---|
+| Super Mario Galaxy | *Slots* (decrypted `GameData.bin`): per slot and for Mario and Luigi the Star Bits, deaths, Hungry Lumas and every Power Star by portal (each star's second copy and the file's check are kept right; checked on a public save, not yet tried in the game) |
+| Super Mario Galaxy 2 | *Slots* (decrypted `GameData.bin`): per slot lives, Star Bits, coins, deaths, Hungry Lumas, Power Star gates, and every Power Star and Comet Medal by world (a new Power Star marks the world map unlocked; the file's check is kept right; checked on a public save, not yet tried in the game) |
 
 </details>
 
@@ -781,12 +797,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>GBA</strong> (2)</summary>
+<summary><strong>GBA</strong> (3)</summary>
 
 | Game | Screen |
 |---|---|
 | Golden Sun | *Party*: every file in the flash with its coins; each party member's level, experience, HP / PP, base stats and items; the Djinn grid, where each Djinni can be given to a character (set or on standby) or taken away, with the game's own counts kept in step (checked on public sample saves); a *Story* panel with the choices the password carries into The Lost Age (saved Hammet, beat Colosso, Hsu died, beat Deadbeard, returned to Vale or to the Vault). Checksums kept right. Not yet tried in the game |
 | Golden Sun: The Lost Age | *Party*: every file in the flash with its coins; each party member's level, experience, HP / PP, base stats and items; all 72 Djinn, each to give to a character (set or on standby) or take away (checked on public sample saves). Checksums kept right. Not yet tried in the game |
+| The Legend of Zelda: The Minish Cap | *Slots* (GBA emulator `.sav` and Wii U virtual console saves): per slot health, heart pieces, rupees and wallet, bombs and arrows with their bags, items, bottles, quest items, tiger scrolls and dungeon keys, and the options (both copies in the file and each slot's check are written; checked on a public save, not yet tried in the game) |
 
 </details>
 

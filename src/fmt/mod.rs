@@ -104,6 +104,7 @@ pub mod lspk;
 pub mod lzari;
 pub mod crypto;
 pub mod gears_tactics;
+pub mod midnight_suns;
 pub mod splitfiction;
 pub mod es3;
 pub mod fromsoft;
@@ -177,6 +178,8 @@ pub mod ninesols;
 pub mod mhw;
 pub mod sdtd;
 pub mod tunic;
+pub mod xenonauts;
+pub mod warband;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
@@ -263,6 +266,8 @@ pub mod crash;
 pub mod kh2;
 pub mod sm64;
 pub mod botw;
+pub mod totk;
+pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
 pub mod xc3;
@@ -274,6 +279,9 @@ pub mod gex64;
 pub mod gcsave;
 pub mod sunshine;
 pub mod luigi;
+pub mod galaxy;
+pub mod melee;
+pub mod twilight;
 pub mod windwaker;
 pub mod goldeneye;
 pub mod banjokazooie;
@@ -388,6 +396,16 @@ use crate::tree::TreeDoc;
 
 /// Binary formats with a recognisable signature (checked before text detection).
 pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
+    if warband::looks(d) {
+        if let Ok(t) = warband::parse(d) {
+            return Some(t);
+        }
+    }
+    if xenonauts::looks(d) {
+        if let Ok(t) = xenonauts::parse(d) {
+            return Some(t);
+        }
+    }
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
             return Some(t);
@@ -850,6 +868,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if minishcap::looks(d) {
+        if let Ok(t) = minishcap::parse(d) {
+            return Some(t);
+        }
+    }
+    if totk::looks(d) {
+        if let Ok(t) = totk::parse(d) {
+            return Some(t);
+        }
+    }
     if botw::looks(d) {
         if let Ok(t) = botw::parse(d) {
             return Some(t);
@@ -947,6 +975,21 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if ysf::looks(d) {
         if let Ok(t) = ysf::parse(d) {
+            return Some(t);
+        }
+    }
+    if galaxy::looks(d) {
+        if let Ok(t) = galaxy::parse(d) {
+            return Some(t);
+        }
+    }
+    if melee::looks(d) {
+        if let Ok(t) = melee::parse(d) {
+            return Some(t);
+        }
+    }
+    if twilight::looks(d) {
+        if let Ok(t) = twilight::parse(d) {
             return Some(t);
         }
     }
@@ -1538,6 +1581,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if p3r::looks(d) {
         if let Ok(t) = p3r::parse(d) {
+            return Some(t);
+        }
+    }
+    if midnight_suns::looks(d) {
+        if let Ok(t) = midnight_suns::parse(d) {
             return Some(t);
         }
     }

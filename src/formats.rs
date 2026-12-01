@@ -1671,7 +1671,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         ctx.hint = Some("Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.".into());
         return Some((Layer::Astroneer, body));
     }
-    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) {
+    // Midnight Suns saves use the same chunks but have a screen of their own.
+    if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) && !fmt::midnight_suns::looks(data) {
         if let Some((info, body)) = fmt::uepack::sat_open(data) {
             ctx.hint = Some(if info.r2 {
                 "Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.".into()

@@ -274,7 +274,7 @@ mod tests {
         d[0..4].copy_from_slice(&1u32.to_le_bytes());
         d[4..8].copy_from_slice(&0x2017_0519u32.to_le_bytes());
         d[8..12].copy_from_slice(&0x20u32.to_le_bytes());
-        d[STEAM_ID..STEAM_ID + 8].copy_from_slice(&76561190000000001u64.to_le_bytes());
+        d[STEAM_ID..STEAM_ID + 8].copy_from_slice(&76561197960265729u64.to_le_bytes());
         let s = BASE_SLOT;
         let (name, hr, zenny, rp, items) = (s, s + 64, s + 68, s + 72, s + 0xa2ed9);
         d[name..name + 6].copy_from_slice(b"Player");

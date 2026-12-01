@@ -73,8 +73,10 @@ impl App {
             // Files the game checks against this save can only be handed over beside it, as
             // downloads, so the save goes the same way.
             let r = write_save(path, &doc.layers, &doc.content, &doc.opts);
-            self.finish_save(path, r, false);
-            return self.after_save(then);
+            if self.finish_save(path, r, false) {
+                self.after_save(then);
+            }
+            return;
         }
         let (tx, rx) = std::sync::mpsc::channel();
         let p = path.to_path_buf();
@@ -268,5 +270,5 @@ fn in_place_result(path: &Path, name: &str, bytes: Vec<u8>, len: usize, check: f
     }?;
     // The tab's copy of the file is what was written or downloaded.
     let _ = crate::vfs::write(path, &bytes);
-    Ok(Written { check, len, note: Some(note), stamp: None, instead })
+    Ok(Written { check, len, note: Some(note), stamp: None, instead, warning: None })
 }

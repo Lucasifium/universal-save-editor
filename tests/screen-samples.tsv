@@ -386,7 +386,13 @@ The Legend of Zelda: A Link to the Past	sample	public fixture from the game-tool
 The Legend of Zelda: Breath of the Wild	none	no public save found
 The Legend of Zelda: Majora's Mask	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Ocarina of Time	sample	public fixture from the game-tools-collection repository
+The Legend of Zelda: Tears of the Kingdom	sample	public sample save from the savegame-editors repository (game version 1.1.x)
+The Legend of Zelda: The Minish Cap	sample	public fixture from the game-tools-collection repository (its slots are fresh test slots)
 The Legend of Zelda: The Wind Waker	sample	public fixture from the game-tools-collection repository
+The Legend of Zelda: Twilight Princess	sample	public fixture from the game-tools-collection repository (slots 2 and 3 are test slots)
+Super Smash Bros. Melee	sample	public fixture from the game-tools-collection repository (a blank save)
+Super Mario Galaxy	sample	public fixture from the game-tools-collection repository (slot 4 is a fresh test slot)
+Super Mario Galaxy 2	sample	public fixture from the game-tools-collection repository (one slot in use, fresh)
 The Long Drive	none	no public save found
 The Messenger	none	no public save found
 Thief Simulator	none	no public save found
@@ -476,3 +482,6 @@ Dragon's Dogma 2	none	no public save found (built from the game's field names)
 Monster Hunter Rise	sample	public save from savegame.pro (pc-monster-hunter-rise-savegame, an unencrypted save from before the 2023 update)
 Monster Hunter Wilds	sample	the public empty-hunter template save in the ree-save-editor repository (assets/mhwilds)
 Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl.xUnit/Resources)
+Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
+Mount & Blade: Warband	sample	public saves from a save-sharing site (two Native campaigns)
+Marvel's Midnight Suns	sample	public save from a save-sharing repository

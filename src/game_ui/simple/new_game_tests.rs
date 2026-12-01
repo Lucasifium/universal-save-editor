@@ -218,6 +218,22 @@ fn dump_tree() {
     println!("kind {kind} layers {:?}\n{}", d.layers, out.join("\n"));
 }
 
+mod midnight_suns {
+    use super::*;
+
+    #[test]
+    fn the_resources_open_on_their_screen_and_an_edit_reads_back() {
+        let raw = crate::fmt::midnight_suns::tests::sample();
+        let opts = Options::for_path(Path::new("ManualSave_0__AutoSaveSlot#2.sav"));
+        let d = decode_with(&raw, &opts);
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "an unedited save is written back unchanged");
+        let (kind, root) = edit_and_reopen("ManualSave_0__AutoSaveSlot#2.sav", &raw, "/Resources/Gloss", json!(8000));
+        assert_eq!(screen_name(&kind, &root), Some("Marvel's Midnight Suns"));
+        assert_eq!(root.pointer("/Resources/Gloss"), Some(&json!(8000)));
+        assert_eq!(root.pointer("/Resources/Credits"), Some(&json!(75)));
+    }
+}
+
 mod gears_tactics {
     use super::*;
 

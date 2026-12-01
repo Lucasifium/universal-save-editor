@@ -33288,3 +33288,2396 @@ Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each 
 Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
 = Ekran gry: pesety, spinele i liczba przedmiotów w walizce. Odszyfrowywany kontem Steam i ponownie szyfrowany przy zapisie (sprawdzone bajt po bajcie na publicznym pliku testowym). Sprawdzony na publicznym zapisie, jeszcze nie testowany w grze
 
+# Xenonauts
+%USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
+= %USERPROFILE%\Documents\Xenonauts (folder można zmienić w launcherze)
+
+A .sav file from Documents\\Xenonauts (the 2014 game; Xenonauts 2 and Community Edition saves are not read). The funds and each soldier's six stats, changed in place. Edit a save made on the Geoscape, not during a ground mission. Close the game first.
+= Plik .sav z Documents\Xenonauts (gra z 2014 roku; zapisy Xenonauts 2 i Community Edition nie są odczytywane). Fundusze i sześć statystyk każdego żołnierza, zmieniane w miejscu. Edytuj zapis zrobiony na Geoscape, nie w trakcie misji naziemnej. Najpierw zamknij grę.
+
+Game date
+= Data w grze
+
+Reflexes
+= Refleks
+
+Game screen: the funds and each soldier's six stats (time units, health, strength, accuracy, reflexes, bravery), changed in place; the 2014 game only, not Xenonauts 2. Checked on public saves, not yet tried in the game
+= Ekran gry: fundusze i sześć statystyk każdego żołnierza (jednostki czasu, zdrowie, siła, celność, refleks, odwaga), zmieniane w miejscu; tylko gra z 2014 roku, nie Xenonauts 2. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+# Mount & Blade: Warband
+Crossbows
+= Kusze
+
+Engineer
+= Inżynieria
+
+Horse Archery
+= Łucznictwo konne
+
+Inventory Management
+= Zarządzanie ekwipunkiem
+
+Ironflesh
+= Żelazne ciało
+
+Looting
+= Grabież
+
+One-handed weapons
+= Broń jednoręczna
+
+Path-finding
+= Odnajdywanie drogi
+
+Persuasion
+= Perswazja
+
+Polearms
+= Broń drzewcowa
+
+Power Draw
+= Silny naciąg
+
+Power Strike
+= Silne uderzenie
+
+Power Throw
+= Silny rzut
+
+Prisoner Management
+= Zarządzanie jeńcami
+
+Skills (0 to 10)
+= Umiejętności (od 0 do 10)
+
+Spotting
+= Wypatrywanie
+
+Surgery
+= Chirurgia
+
+Tactics
+= Taktyka
+
+Tracking
+= Tropienie
+
+Trade
+= Handel
+
+Two-handed weapons
+= Broń dwuręczna
+
+Weapon Master
+= Mistrz broni
+
+Weapon points
+= Punkty broni
+
+Weapon proficiencies
+= Biegłość w broni
+
+Wound Treatment
+= Leczenie ran
+
+Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
+= Documents\Mount&Blade Warband Savegames\<module> (Native dla podstawowej gry)
+
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Ekran gry: złoto, doświadczenie, niewydane punkty, atrybuty, biegłość w broni i umiejętności twojej postaci i bohaterów w drużynie, zmieniane w miejscu (towarzysze nazwani według modułu Native). Czytany jest cały zapis, który musi kończyć się tam, gdzie jego rekordy. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
+= sg00.sav do sg08.sav z Documents\Mount&Blade Warband Savegames\<module>. Twoje złoto, doświadczenie, niewydane punkty, atrybuty, biegłość w broni i umiejętności, oraz to samo dla bohaterów w drużynie (towarzysze mają nazwy z modułu Native). Każda liczba jest zmieniana w miejscu. Tylko zapisy gry jednoosobowej. Najpierw zamknij grę.
+
+# Marvel's Midnight Suns
+ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
+= ManualSave_<n>__<nazwa>.sav i zapisy automatyczne (nie UserProfile.sav, NGPDataSaveSlot.sav ani LegalDocsCache.sav)
+
+Attack essence
+= Esencja ataku
+
+Gloss
+= Połysk
+
+Heroic essence
+= Esencja heroiczna
+
+Skill essence
+= Esencja umiejętności
+
+Game screen: gloss, credits, attack, skill and heroic essence, intel and every reagent's count. Both compressed layers of the save and its two checksums are made again on save; hero levels, friendship and cards are not edited. Checked on a public save, not yet tried in the game
+= Ekran gry: połysk, kredyty, esencja ataku, umiejętności i heroiczna, informacje wywiadowcze i liczba każdego odczynnika. Obie warstwy kompresji zapisu i jego dwie sumy kontrolne są tworzone na nowo przy zapisie; poziomy bohaterów, przyjaźń i karty nie są edytowane. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
+= ManualSave_<n>__<nazwa>.sav i zapisy automatyczne z Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav i NGPDataSaveSlot.sav są osobno). Połysk, kredyty, trzy esencje, informacje wywiadowcze i liczba każdego posiadanego odczynnika. Obie warstwy kompresji i dwie sumy kontrolne zapisu są tworzone na nowo przy zapisie. Poziomy bohaterów, przyjaźń i karty nie są edytowane. Najpierw zamknij grę.
+# Tears of the Kingdom
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
+= progress.sav z odszyfrowanego zrzutu Switcha lub folderu zapisów emulatora (od slot_00 do slot_05). Rupie, serca, wytrzymałość, bateria, punkty kucyka oraz ilości materiałów i strzał. Bronie, pancerze, jedzenie i przedmioty kluczowe nie są edytowane. Gra online z edytowanym zapisem może skutkować zablokowaniem konsoli.
+
+Battery size
+= Rozmiar baterii
+
+Pony points
+= Punkty kucyka
+
+Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
+= Podnosi każdy posiadany materiał (owoce, grzyby, rośliny, ryby, owady, części potworów, rudy i klejnoty) do limitu gry: 999, a dla zonanitu 999999. Jedzenie, strzały, bronie, pancerze i przedmioty kluczowe pozostają bez zmian.
+
+Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
+= Najpierw zamknij grę lub emulator. Bronie, pancerze, jedzenie, przedmioty kluczowe i mapa nie są edytowane. Nazwy przedmiotów są wyświetlane po angielsku.
+
+progress.sav (one per slot folder, with caption.sav and the screenshot)
+= progress.sav (po jednym w folderze slotu, z caption.sav i zrzutem ekranu)
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Ekran gry: rupie, maksymalne serca, wytrzymałość i bateria, punkty kucyka oraz ilości materiałów (z przyciskiem „Maksymalna liczba materiałów do wytwarzania” do limitów gry) i strzał, według nazw. Odszyfrowane zapisy Switcha z dowolnej wersji gry. Bronie, pancerze, jedzenie i przedmioty kluczowe pozostają bez zmian. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+# The Minish Cap
+An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
+= Zapis .sav o rozmiarze 8 KiB z emulatora (zrzut z Virtual Console na Wii U też działa). Dla każdego slotu: zdrowie, fragmenty serc, rupie i portfel, bomby i strzały z ich torbami, przedmioty, butelki, przedmioty zadaniowe, zwoje tygrysa i klucze do lochów oraz opcje.
+
+Slot 1: General
+= Slot 1: Ogólne
+
+Slot 1: Items
+= Slot 1: Przedmioty
+
+Slot 1: Quest items
+= Slot 1: Przedmioty zadaniowe
+
+Slot 1: Dungeon keys
+= Slot 1: Klucze do lochów
+
+Slot 1: Options
+= Slot 1: Opcje
+
+Slot 2: General
+= Slot 2: Ogólne
+
+Slot 2: Items
+= Slot 2: Przedmioty
+
+Slot 2: Quest items
+= Slot 2: Przedmioty zadaniowe
+
+Slot 2: Dungeon keys
+= Slot 2: Klucze do lochów
+
+Slot 2: Options
+= Slot 2: Opcje
+
+Slot 3: General
+= Slot 3: Ogólne
+
+Slot 3: Items
+= Slot 3: Przedmioty
+
+Slot 3: Quest items
+= Slot 3: Przedmioty zadaniowe
+
+Slot 3: Dungeon keys
+= Slot 3: Klucze do lochów
+
+Slot 3: Options
+= Slot 3: Opcje
+
+Slain monsters
+= Pokonane potwory
+
+Mysterious shells
+= Mysterious shells
+
+Bomb count
+= Liczba bomb
+
+Bomb bag
+= Torba na bomby
+
+Arrow count
+= Liczba strzał
+
+Smith's Sword
+= Smith's Sword
+
+White Sword
+= White Sword
+
+White Sword (Two Elements)
+= White Sword (Two Elements)
+
+White Sword (Three Elements)
+= White Sword (Three Elements)
+
+Four Sword
+= Four Sword
+
+Gust Jar
+= Gust Jar
+
+Cane of Pacci
+= Cane of Pacci
+
+Magical Boomerang
+= Magical Boomerang
+
+Small Shield
+= Small Shield
+
+Mole Mitts
+= Mole Mitts
+
+Flame Lantern
+= Flame Lantern
+
+Remote Bombs
+= Remote Bombs
+
+Pegasus Boots
+= Pegasus Boots
+
+Roc's Cape
+= Roc's Cape
+
+Ocarina of Wind
+= Ocarina of Wind
+
+Kinstone Bag
+= Kinstone Bag
+
+Tingle Trophy
+= Tingle Trophy
+
+Mysterious Shells
+= Mysterious Shells
+
+Carlov Medal
+= Carlov Medal
+
+Earth Element
+= Earth Element
+
+Fire Element
+= Fire Element
+
+Water Element
+= Water Element
+
+Wind Element
+= Wind Element
+
+Grip Ring
+= Grip Ring
+
+Flippers
+= Flippers
+
+Sword Beam
+= Sword Beam
+
+Dash Attack
+= Dash Attack
+
+Peril Beam
+= Peril Beam
+
+Rock Breaker
+= Rock Breaker
+
+Roll Attack
+= Roll Attack
+
+Down Thrust
+= Down Thrust
+
+Great Spin Attack
+= Great Spin Attack
+
+Deepwood Shrine
+= Deepwood Shrine
+
+Cave of Flames
+= Cave of Flames
+
+Fortress of Winds
+= Fortress of Winds
+
+Temple of Droplets
+= Temple of Droplets
+
+Palace of Winds
+= Palace of Winds
+
+Dark Hyrule Castle
+= Dark Hyrule Castle
+
+Royal Crypt
+= Royal Crypt
+
+Message speed
+= Szybkość tekstu
+
+Close the emulator first. Health is in eighths of a heart, so 24 is three hearts. The save is kept twice in the file; both copies and each edited slot's check are written. Event flags are not edited.
+= Najpierw zamknij emulator. Zdrowie jest w ósemkach serca, więc 24 to trzy serca. Zapis jest w pliku dwa razy; zapisywane są obie kopie i suma kontrolna każdego edytowanego slotu. Flagi zdarzeń nie są edytowane.
+
+Game screen: for each of the three slots health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options. Opens the 8 KiB .sav of emulators and the Wii U virtual console; the file's second copy and each slot's check are written too. Checked on a public save, not yet tried in the game
+= Ekran gry: dla każdego z trzech slotów zdrowie, fragmenty serc, rupie i portfel, bomby i strzały z ich torbami, przedmioty, butelki, przedmioty zadaniowe, zwoje tygrysa i klucze do lochów oraz opcje. Otwiera pliki .sav o rozmiarze 8 KiB z emulatorów i z Virtual Console na Wii U; zapisywana jest też druga kopia w pliku i suma kontrolna każdego slotu. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+# Twilight Princess
+A GameCube .gci save (NTSC, PAL or Japanese). Per slot: hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light.
+= Zapis .gci z GameCube (NTSC, PAL lub japoński). Dla każdego slotu: serca, rupie i portfel, wyposażenie, przedmioty, butelki i torby na bomby, strzały i nasiona oraz łzy światła.
+
+Slot 1: Equipment
+= Slot 1: Wyposażenie
+
+Slot 1: Quantities
+= Slot 1: Ilości
+
+Slot 1: Light springs
+= Slot 1: Źródła światła
+
+Slot 2: Equipment
+= Slot 2: Wyposażenie
+
+Slot 2: Quantities
+= Slot 2: Ilości
+
+Slot 2: Light springs
+= Slot 2: Źródła światła
+
+Slot 3: Equipment
+= Slot 3: Wyposażenie
+
+Slot 3: Quantities
+= Slot 3: Ilości
+
+Slot 3: Light springs
+= Slot 3: Źródła światła
+
+Death count
+= Liczba śmierci
+
+Max health (5 per heart, heart pieces included)
+= Maks. zdrowie (5 na serce, wraz z fragmentami serc)
+
+Lantern oil
+= Olej do lampy
+
+Max lantern oil
+= Maks. olej do lampy
+
+Form
+= Postać
+
+Scent
+= Zapach
+
+Gale Boomerang
+= Bumerang wichru
+
+Lantern
+= Lampa
+
+Spinner
+= Wirnik
+
+Hawkeye
+= Sokole Oko
+
+Ball and Chain
+= Kula na łańcuchu
+
+Slingshot
+= Procę
+
+Clawshot
+= Hakochwyt
+
+Fishing Rod
+= Wędka
+
+Ilia's memory item
+= Przedmiot z pamięci Ilii
+
+Ancient Sky Book
+= Starożytna Księga Nieba
+
+Ooccoo
+= Ooccoo
+
+Letter item
+= Przedmiot z listu
+
+Bomb bag 1
+= Torba na bomby 1
+
+Bomb bag 2
+= Torba na bomby 2
+
+Bomb bag 3
+= Torba na bomby 3
+
+Slingshot seeds
+= Nasiona do procy
+
+Bomb bag 1 count
+= Torba na bomby 1: liczba
+
+Bomb bag 2 count
+= Torba na bomby 2: liczba
+
+Bomb bag 3 count
+= Torba na bomby 3: liczba
+
+Faron: Tears of Light
+= Faron: łzy światła
+
+Eldin: Tears of Light
+= Eldin: łzy światła
+
+Lanayru: Tears of Light
+= Lanayru: łzy światła
+
+Close the emulator first. Health is in quarter hearts, so 12 is three hearts; max health counts 5 per heart. A newly picked sword, shield or tunic is also marked as owned. Each edited slot's sum is made again.
+= Najpierw zamknij emulator. Zdrowie jest w ćwiartkach serca, więc 12 to trzy serca; maksymalne zdrowie liczy 5 na serce. Wybrany miecz, tarcza lub strój jest też zaznaczany jako posiadany. Suma kontrolna każdego edytowanego slotu jest liczona od nowa.
+
+Game screen: for each of the three slots hearts, rupees and wallet, the equipment, the items, bottles and bomb bags, the arrows and seeds, and the Tears of Light. Opens the .gci of the NTSC, PAL and Japanese discs; each edited slot's sum is made again and the owned flags follow the sword, shield and tunic you pick. Checked on a public save, not yet tried in the game
+= Ekran gry: dla każdego z trzech slotów serca, rupie i portfel, wyposażenie, przedmioty, butelki i torby na bomby, strzały i nasiona oraz łzy światła. Otwiera .gci z płyt NTSC, PAL i japońskiej; suma kontrolna każdego edytowanego slotu jest liczona od nowa, a flagi posiadania podążają za wybranym mieczem, tarczą i strojem. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+# Super Smash Bros. Melee
+A GameCube .gci save (NTSC, PAL or Japanese). The coins and what is unlocked: challengers, stages and modes. Trophies and records are not edited.
+= Zapis .gci z GameCube (NTSC, PAL lub japoński). Monety i to, co odblokowano: rywale, areny i tryby. Trofea i rekordy nie są edytowane.
+
+Unlocked challengers
+= Odblokowani rywale
+
+Unlocked modes
+= Odblokowane tryby
+
+Coins (stored as tenths: 10 per coin)
+= Monety (zapisane w dziesiątych: 10 na monetę)
+
+Mewtwo
+= Mewtwo
+
+Marth
+= Marth
+
+Mr. Game & Watch
+= Mr. Game & Watch
+
+Dr. Mario
+= Dr. Mario
+
+Falco
+= Falco
+
+Young Link
+= Young Link
+
+Pichu
+= Pichu
+
+Roy
+= Roy
+
+Flat Zone
+= Flat Zone
+
+Brinstar Depths
+= Brinstar Depths
+
+Fourside
+= Fourside
+
+Big Blue
+= Big Blue
+
+Poké Floats
+= Poké Floats
+
+Mushroom Kingdom II
+= Mushroom Kingdom II
+
+Battlefield
+= Battlefield
+
+Final Destination
+= Final Destination
+
+Dream Land N64
+= Dream Land N64
+
+Yoshi's Island N64
+= Yoshi's Island N64
+
+Kongo Jungle N64
+= Kongo Jungle N64
+
+All-Star
+= All-Star
+
+Score Display
+= Wyświetlanie wyników
+
+Random Stage
+= Losowa arena
+
+Close the emulator first. The file keeps the save in every block numbered 1; an edit is written to all of them and each block's check is made again. Trophies, records and the rest of the file are not edited.
+= Najpierw zamknij emulator. Plik trzyma zapis w każdym bloku o numerze 1; zmiana jest zapisywana we wszystkich, a suma kontrolna każdego bloku jest liczona od nowa. Trofea, rekordy i reszta pliku nie są edytowane.
+
+Game screen: the coins and what is unlocked: challengers, stages and modes. Opens the .gci of the NTSC, PAL and Japanese discs; the save blocks are unscrambled to edit and scrambled again, and every block's check is made again. Trophies and records are left out. Checked on a public save, not yet tried in the game
+= Ekran gry: monety i to, co odblokowano: rywale, areny i tryby. Otwiera .gci z płyt NTSC, PAL i japońskiej; bloki zapisu są odszyfrowywane na czas edycji i szyfrowane ponownie, a suma kontrolna każdego bloku jest liczona od nowa. Trofea i rekordy są pominięte. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+# Wii
+Dolphin keeps Wii saves in its User\Wii\title folder, in a folder named after the game (00010000 and the game ID) with the file in its data folder. The Wii and Dolphin keep GameData.bin encrypted: only a decrypted copy works, for example one exported with a Wii save manager
+= Dolphin trzyma zapisy Wii w folderze User\Wii\title, w folderze nazwanym od gry (00010000 i identyfikator gry), a plik leży w jego podfolderze data. Wii i Dolphin trzymają GameData.bin zaszyfrowany: działa tylko odszyfrowana kopia, na przykład wyeksportowana menedżerem zapisów Wii
+
+# Super Mario Galaxy
+A Wii GameData.bin of Super Mario Galaxy (decrypted). Per slot and for Mario and Luigi: Star Bits, deaths, the Hungry Lumas and every Power Star by portal.
+= Odszyfrowany plik GameData.bin z Wii dla Super Mario Galaxy. Dla każdego slotu oraz dla Mario i Luigiego: gwiezdne okruchy, liczba śmierci, Głodne Lumy i każda Gwiazda Mocy według portalu.
+
+A Wii GameData.bin of Super Mario Galaxy 2 (decrypted). Per slot: lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world.
+= Odszyfrowany plik GameData.bin z Wii dla Super Mario Galaxy 2. Dla każdego slotu: życia, gwiezdne okruchy, monety, liczba śmierci, Głodne Lumy, bramy Gwiazd Mocy oraz każda Gwiazda Mocy i medal komety według świata.
+
+Slot 1: Mario: General
+= Slot 1: Mario: Ogólne
+
+Slot 1: Mario: Hungry Lumas
+= Slot 1: Mario: Głodne Lumy
+
+Slot 1: Mario: Gate
+= Slot 1: Mario: Gate
+
+Slot 1: Mario: Terrace
+= Slot 1: Mario: Terrace
+
+Slot 1: Mario: Fountain
+= Slot 1: Mario: Fountain
+
+Slot 1: Mario: Kitchen
+= Slot 1: Mario: Kitchen
+
+Slot 1: Mario: Bedroom
+= Slot 1: Mario: Bedroom
+
+Slot 1: Mario: Engine Room
+= Slot 1: Mario: Engine Room
+
+Slot 1: Mario: Garden
+= Slot 1: Mario: Garden
+
+Slot 1: Mario: Planet of Trials
+= Slot 1: Mario: Planet of Trials
+
+Slot 1: Mario: Center of the Universe
+= Slot 1: Mario: Center of the Universe
+
+Slot 1: Luigi: General
+= Slot 1: Luigi: Ogólne
+
+Slot 1: Luigi: Hungry Lumas
+= Slot 1: Luigi: Głodne Lumy
+
+Slot 1: Luigi: Gate
+= Slot 1: Luigi: Gate
+
+Slot 1: Luigi: Terrace
+= Slot 1: Luigi: Terrace
+
+Slot 1: Luigi: Fountain
+= Slot 1: Luigi: Fountain
+
+Slot 1: Luigi: Kitchen
+= Slot 1: Luigi: Kitchen
+
+Slot 1: Luigi: Bedroom
+= Slot 1: Luigi: Bedroom
+
+Slot 1: Luigi: Engine Room
+= Slot 1: Luigi: Engine Room
+
+Slot 1: Luigi: Garden
+= Slot 1: Luigi: Garden
+
+Slot 1: Luigi: Planet of Trials
+= Slot 1: Luigi: Planet of Trials
+
+Slot 1: Luigi: Center of the Universe
+= Slot 1: Luigi: Center of the Universe
+
+Slot 2: Mario: General
+= Slot 2: Mario: Ogólne
+
+Slot 2: Mario: Hungry Lumas
+= Slot 2: Mario: Głodne Lumy
+
+Slot 2: Mario: Gate
+= Slot 2: Mario: Gate
+
+Slot 2: Mario: Terrace
+= Slot 2: Mario: Terrace
+
+Slot 2: Mario: Fountain
+= Slot 2: Mario: Fountain
+
+Slot 2: Mario: Kitchen
+= Slot 2: Mario: Kitchen
+
+Slot 2: Mario: Bedroom
+= Slot 2: Mario: Bedroom
+
+Slot 2: Mario: Engine Room
+= Slot 2: Mario: Engine Room
+
+Slot 2: Mario: Garden
+= Slot 2: Mario: Garden
+
+Slot 2: Mario: Planet of Trials
+= Slot 2: Mario: Planet of Trials
+
+Slot 2: Mario: Center of the Universe
+= Slot 2: Mario: Center of the Universe
+
+Slot 2: Luigi: General
+= Slot 2: Luigi: Ogólne
+
+Slot 2: Luigi: Hungry Lumas
+= Slot 2: Luigi: Głodne Lumy
+
+Slot 2: Luigi: Gate
+= Slot 2: Luigi: Gate
+
+Slot 2: Luigi: Terrace
+= Slot 2: Luigi: Terrace
+
+Slot 2: Luigi: Fountain
+= Slot 2: Luigi: Fountain
+
+Slot 2: Luigi: Kitchen
+= Slot 2: Luigi: Kitchen
+
+Slot 2: Luigi: Bedroom
+= Slot 2: Luigi: Bedroom
+
+Slot 2: Luigi: Engine Room
+= Slot 2: Luigi: Engine Room
+
+Slot 2: Luigi: Garden
+= Slot 2: Luigi: Garden
+
+Slot 2: Luigi: Planet of Trials
+= Slot 2: Luigi: Planet of Trials
+
+Slot 2: Luigi: Center of the Universe
+= Slot 2: Luigi: Center of the Universe
+
+Slot 3: Mario: General
+= Slot 3: Mario: Ogólne
+
+Slot 3: Mario: Hungry Lumas
+= Slot 3: Mario: Głodne Lumy
+
+Slot 3: Mario: Gate
+= Slot 3: Mario: Gate
+
+Slot 3: Mario: Terrace
+= Slot 3: Mario: Terrace
+
+Slot 3: Mario: Fountain
+= Slot 3: Mario: Fountain
+
+Slot 3: Mario: Kitchen
+= Slot 3: Mario: Kitchen
+
+Slot 3: Mario: Bedroom
+= Slot 3: Mario: Bedroom
+
+Slot 3: Mario: Engine Room
+= Slot 3: Mario: Engine Room
+
+Slot 3: Mario: Garden
+= Slot 3: Mario: Garden
+
+Slot 3: Mario: Planet of Trials
+= Slot 3: Mario: Planet of Trials
+
+Slot 3: Mario: Center of the Universe
+= Slot 3: Mario: Center of the Universe
+
+Slot 3: Luigi: General
+= Slot 3: Luigi: Ogólne
+
+Slot 3: Luigi: Hungry Lumas
+= Slot 3: Luigi: Głodne Lumy
+
+Slot 3: Luigi: Gate
+= Slot 3: Luigi: Gate
+
+Slot 3: Luigi: Terrace
+= Slot 3: Luigi: Terrace
+
+Slot 3: Luigi: Fountain
+= Slot 3: Luigi: Fountain
+
+Slot 3: Luigi: Kitchen
+= Slot 3: Luigi: Kitchen
+
+Slot 3: Luigi: Bedroom
+= Slot 3: Luigi: Bedroom
+
+Slot 3: Luigi: Engine Room
+= Slot 3: Luigi: Engine Room
+
+Slot 3: Luigi: Garden
+= Slot 3: Luigi: Garden
+
+Slot 3: Luigi: Planet of Trials
+= Slot 3: Luigi: Planet of Trials
+
+Slot 3: Luigi: Center of the Universe
+= Slot 3: Luigi: Center of the Universe
+
+Slot 4: Mario: General
+= Slot 4: Mario: Ogólne
+
+Slot 4: Mario: Hungry Lumas
+= Slot 4: Mario: Głodne Lumy
+
+Slot 4: Mario: Gate
+= Slot 4: Mario: Gate
+
+Slot 4: Mario: Terrace
+= Slot 4: Mario: Terrace
+
+Slot 4: Mario: Fountain
+= Slot 4: Mario: Fountain
+
+Slot 4: Mario: Kitchen
+= Slot 4: Mario: Kitchen
+
+Slot 4: Mario: Bedroom
+= Slot 4: Mario: Bedroom
+
+Slot 4: Mario: Engine Room
+= Slot 4: Mario: Engine Room
+
+Slot 4: Mario: Garden
+= Slot 4: Mario: Garden
+
+Slot 4: Mario: Planet of Trials
+= Slot 4: Mario: Planet of Trials
+
+Slot 4: Mario: Center of the Universe
+= Slot 4: Mario: Center of the Universe
+
+Slot 4: Luigi: General
+= Slot 4: Luigi: Ogólne
+
+Slot 4: Luigi: Hungry Lumas
+= Slot 4: Luigi: Głodne Lumy
+
+Slot 4: Luigi: Gate
+= Slot 4: Luigi: Gate
+
+Slot 4: Luigi: Terrace
+= Slot 4: Luigi: Terrace
+
+Slot 4: Luigi: Fountain
+= Slot 4: Luigi: Fountain
+
+Slot 4: Luigi: Kitchen
+= Slot 4: Luigi: Kitchen
+
+Slot 4: Luigi: Bedroom
+= Slot 4: Luigi: Bedroom
+
+Slot 4: Luigi: Engine Room
+= Slot 4: Luigi: Engine Room
+
+Slot 4: Luigi: Garden
+= Slot 4: Luigi: Garden
+
+Slot 4: Luigi: Planet of Trials
+= Slot 4: Luigi: Planet of Trials
+
+Slot 4: Luigi: Center of the Universe
+= Slot 4: Luigi: Center of the Universe
+
+Slot 5: Mario: General
+= Slot 5: Mario: Ogólne
+
+Slot 5: Mario: Hungry Lumas
+= Slot 5: Mario: Głodne Lumy
+
+Slot 5: Mario: Gate
+= Slot 5: Mario: Gate
+
+Slot 5: Mario: Terrace
+= Slot 5: Mario: Terrace
+
+Slot 5: Mario: Fountain
+= Slot 5: Mario: Fountain
+
+Slot 5: Mario: Kitchen
+= Slot 5: Mario: Kitchen
+
+Slot 5: Mario: Bedroom
+= Slot 5: Mario: Bedroom
+
+Slot 5: Mario: Engine Room
+= Slot 5: Mario: Engine Room
+
+Slot 5: Mario: Garden
+= Slot 5: Mario: Garden
+
+Slot 5: Mario: Planet of Trials
+= Slot 5: Mario: Planet of Trials
+
+Slot 5: Mario: Center of the Universe
+= Slot 5: Mario: Center of the Universe
+
+Slot 5: Luigi: General
+= Slot 5: Luigi: Ogólne
+
+Slot 5: Luigi: Hungry Lumas
+= Slot 5: Luigi: Głodne Lumy
+
+Slot 5: Luigi: Gate
+= Slot 5: Luigi: Gate
+
+Slot 5: Luigi: Terrace
+= Slot 5: Luigi: Terrace
+
+Slot 5: Luigi: Fountain
+= Slot 5: Luigi: Fountain
+
+Slot 5: Luigi: Kitchen
+= Slot 5: Luigi: Kitchen
+
+Slot 5: Luigi: Bedroom
+= Slot 5: Luigi: Bedroom
+
+Slot 5: Luigi: Engine Room
+= Slot 5: Luigi: Engine Room
+
+Slot 5: Luigi: Garden
+= Slot 5: Luigi: Garden
+
+Slot 5: Luigi: Planet of Trials
+= Slot 5: Luigi: Planet of Trials
+
+Slot 5: Luigi: Center of the Universe
+= Slot 5: Luigi: Center of the Universe
+
+Slot 6: Mario: General
+= Slot 6: Mario: Ogólne
+
+Slot 6: Mario: Hungry Lumas
+= Slot 6: Mario: Głodne Lumy
+
+Slot 6: Mario: Gate
+= Slot 6: Mario: Gate
+
+Slot 6: Mario: Terrace
+= Slot 6: Mario: Terrace
+
+Slot 6: Mario: Fountain
+= Slot 6: Mario: Fountain
+
+Slot 6: Mario: Kitchen
+= Slot 6: Mario: Kitchen
+
+Slot 6: Mario: Bedroom
+= Slot 6: Mario: Bedroom
+
+Slot 6: Mario: Engine Room
+= Slot 6: Mario: Engine Room
+
+Slot 6: Mario: Garden
+= Slot 6: Mario: Garden
+
+Slot 6: Mario: Planet of Trials
+= Slot 6: Mario: Planet of Trials
+
+Slot 6: Mario: Center of the Universe
+= Slot 6: Mario: Center of the Universe
+
+Slot 6: Luigi: General
+= Slot 6: Luigi: Ogólne
+
+Slot 6: Luigi: Hungry Lumas
+= Slot 6: Luigi: Głodne Lumy
+
+Slot 6: Luigi: Gate
+= Slot 6: Luigi: Gate
+
+Slot 6: Luigi: Terrace
+= Slot 6: Luigi: Terrace
+
+Slot 6: Luigi: Fountain
+= Slot 6: Luigi: Fountain
+
+Slot 6: Luigi: Kitchen
+= Slot 6: Luigi: Kitchen
+
+Slot 6: Luigi: Bedroom
+= Slot 6: Luigi: Bedroom
+
+Slot 6: Luigi: Engine Room
+= Slot 6: Luigi: Engine Room
+
+Slot 6: Luigi: Garden
+= Slot 6: Luigi: Garden
+
+Slot 6: Luigi: Planet of Trials
+= Slot 6: Luigi: Planet of Trials
+
+Slot 6: Luigi: Center of the Universe
+= Slot 6: Luigi: Center of the Universe
+
+Slot 1: Hungry Lumas
+= Slot 1: Głodne Lumy
+
+Slot 1: Power Star Gates
+= Slot 1: Bramy Gwiazd Mocy
+
+Slot 1: World 1
+= Slot 1: Świat 1
+
+Slot 1: World 2
+= Slot 1: Świat 2
+
+Slot 1: World 3
+= Slot 1: Świat 3
+
+Slot 1: World 4
+= Slot 1: Świat 4
+
+Slot 1: World 5
+= Slot 1: Świat 5
+
+Slot 1: World 6
+= Slot 1: Świat 6
+
+Slot 1: World S
+= Slot 1: World S
+
+Slot 2: Hungry Lumas
+= Slot 2: Głodne Lumy
+
+Slot 2: Power Star Gates
+= Slot 2: Bramy Gwiazd Mocy
+
+Slot 2: World 1
+= Slot 2: Świat 1
+
+Slot 2: World 2
+= Slot 2: Świat 2
+
+Slot 2: World 3
+= Slot 2: Świat 3
+
+Slot 2: World 4
+= Slot 2: Świat 4
+
+Slot 2: World 5
+= Slot 2: Świat 5
+
+Slot 2: World 6
+= Slot 2: Świat 6
+
+Slot 2: World S
+= Slot 2: World S
+
+Slot 3: Hungry Lumas
+= Slot 3: Głodne Lumy
+
+Slot 3: Power Star Gates
+= Slot 3: Bramy Gwiazd Mocy
+
+Slot 3: World 1
+= Slot 3: Świat 1
+
+Slot 3: World 2
+= Slot 3: Świat 2
+
+Slot 3: World 3
+= Slot 3: Świat 3
+
+Slot 3: World 4
+= Slot 3: Świat 4
+
+Slot 3: World 5
+= Slot 3: Świat 5
+
+Slot 3: World 6
+= Slot 3: Świat 6
+
+Slot 3: World S
+= Slot 3: World S
+
+Star Bits
+= Gwiezdne okruchy
+
+Game cleared
+= Gra ukończona
+
+Sweet Sweet Galaxy
+= Sweet Sweet Galaxy
+
+Sling Pod Galaxy
+= Sling Pod Galaxy
+
+Drip Drop Galaxy
+= Drip Drop Galaxy
+
+Bigmouth Galaxy
+= Bigmouth Galaxy
+
+Sand Spiral Galaxy
+= Sand Spiral Galaxy
+
+Boo's Boneyard Galaxy
+= Boo's Boneyard Galaxy
+
+Snow Cap Galaxy
+= Snow Cap Galaxy
+
+Power Star: Gateway Galaxy - Grand Star Rescue
+= Gwiazda Mocy: Gateway Galaxy - Grand Star Rescue
+
+Power Star: Gateway Galaxy - Gateway's Purple Coins
+= Gwiazda Mocy: Gateway Galaxy - Gateway's Purple Coins
+
+Power Star: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+= Gwiazda Mocy: Boo's Boneyard Galaxy - Racing the Spooky Speedster
+
+Power Star: Good Egg Galaxy - Dino Piranha
+= Gwiazda Mocy: Good Egg Galaxy - Dino Piranha
+
+Power Star: Good Egg Galaxy - A Snack of Cosmic Proportions
+= Gwiazda Mocy: Good Egg Galaxy - A Snack of Cosmic Proportions
+
+Power Star: Good Egg Galaxy - King Kaliente's Battle Fleet
+= Gwiazda Mocy: Good Egg Galaxy - King Kaliente's Battle Fleet
+
+Power Star: Good Egg Galaxy - Dino Piranha Speed Run
+= Gwiazda Mocy: Good Egg Galaxy - Dino Piranha Speed Run
+
+Power Star: Good Egg Galaxy - Purple Coin Omelet
+= Gwiazda Mocy: Good Egg Galaxy - Purple Coin Omelet
+
+Power Star: Good Egg Galaxy - Luigi on the Roof
+= Gwiazda Mocy: Good Egg Galaxy - Luigi on the Roof
+
+Power Star: Honeyhive Galaxy - Bee Mario Takes Flight
+= Gwiazda Mocy: Honeyhive Galaxy - Bee Mario Takes Flight
+
+Power Star: Honeyhive Galaxy - Trouble on the Tower
+= Gwiazda Mocy: Honeyhive Galaxy - Trouble on the Tower
+
+Power Star: Honeyhive Galaxy - Big Bad Bugaboom
+= Gwiazda Mocy: Honeyhive Galaxy - Big Bad Bugaboom
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+= Gwiazda Mocy: Honeyhive Galaxy - Honeyhive Cosmic Mario Race
+
+Power Star: Honeyhive Galaxy - The Honeyhive's Purple Coins
+= Gwiazda Mocy: Honeyhive Galaxy - The Honeyhive's Purple Coins
+
+Power Star: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+= Gwiazda Mocy: Honeyhive Galaxy - Luigi in the Honeyhive Kingdom
+
+Power Star: Loopdeeloop Galaxy - Surfing 101
+= Gwiazda Mocy: Loopdeeloop Galaxy - Surfing 101
+
+Power Star: Flipswitch Galaxy - Painting the Planet Yellow
+= Gwiazda Mocy: Flipswitch Galaxy - Painting the Planet Yellow
+
+Power Star: Sweet Sweet Galaxy - Rocky Road
+= Gwiazda Mocy: Sweet Sweet Galaxy - Rocky Road
+
+Power Star: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+= Gwiazda Mocy: Bowser Jr.'s Robot Reactor - Megaleg's Moon
+
+Power Star: Space Junk Galaxy - Pull Star Path
+= Gwiazda Mocy: Space Junk Galaxy - Pull Star Path
+
+Power Star: Space Junk Galaxy - Kamella's Airship Attack
+= Gwiazda Mocy: Space Junk Galaxy - Kamella's Airship Attack
+
+Power Star: Space Junk Galaxy - Tarantox's Tangled Web
+= Gwiazda Mocy: Space Junk Galaxy - Tarantox's Tangled Web
+
+Power Star: Space Junk Galaxy - Pull Star Path Speed Run
+= Gwiazda Mocy: Space Junk Galaxy - Pull Star Path Speed Run
+
+Power Star: Space Junk Galaxy - Purple Coin Spacewalk
+= Gwiazda Mocy: Space Junk Galaxy - Purple Coin Spacewalk
+
+Power Star: Space Junk Galaxy - Yoshi's Unexpected Appearance
+= Gwiazda Mocy: Space Junk Galaxy - Yoshi's Unexpected Appearance
+
+Power Star: Battlerock Galaxy - Battlerock Barrage
+= Gwiazda Mocy: Battlerock Galaxy - Battlerock Barrage
+
+Power Star: Battlerock Galaxy - Breaking into the Battlerock
+= Gwiazda Mocy: Battlerock Galaxy - Breaking into the Battlerock
+
+Power Star: Battlerock Galaxy - Topmaniac and the Topman Tribe
+= Gwiazda Mocy: Battlerock Galaxy - Topmaniac and the Topman Tribe
+
+Power Star: Battlerock Galaxy - Topmaniac's Daredevil Run
+= Gwiazda Mocy: Battlerock Galaxy - Topmaniac's Daredevil Run
+
+Power Star: Battlerock Galaxy - Purple Coins on the Battlerock
+= Gwiazda Mocy: Battlerock Galaxy - Purple Coins on the Battlerock
+
+Power Star: Battlerock Galaxy - Battlerock's Garbage Dump
+= Gwiazda Mocy: Battlerock Galaxy - Battlerock's Garbage Dump
+
+Power Star: Battlerock Galaxy - Luigi under the Saucer
+= Gwiazda Mocy: Battlerock Galaxy - Luigi under the Saucer
+
+Power Star: Rolling Green Galaxy - Rolling in the Clouds
+= Gwiazda Mocy: Rolling Green Galaxy - Rolling in the Clouds
+
+Power Star: Hurry-Scurry Galaxy - Shrinking Satellite
+= Gwiazda Mocy: Hurry-Scurry Galaxy - Shrinking Satellite
+
+Power Star: Sling Pod Galaxy - A Very Sticky Situation
+= Gwiazda Mocy: Sling Pod Galaxy - A Very Sticky Situation
+
+Power Star: Bowser's Star Reactor - The Fiery Stronghold
+= Gwiazda Mocy: Bowser's Star Reactor - The Fiery Stronghold
+
+Power Star: Beach Bowl Galaxy - Sunken Treasure
+= Gwiazda Mocy: Beach Bowl Galaxy - Sunken Treasure
+
+Power Star: Beach Bowl Galaxy - Passing the Swim Test
+= Gwiazda Mocy: Beach Bowl Galaxy - Passing the Swim Test
+
+Power Star: Beach Bowl Galaxy - The Secret Undersea Cavern
+= Gwiazda Mocy: Beach Bowl Galaxy - The Secret Undersea Cavern
+
+Power Star: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+= Gwiazda Mocy: Beach Bowl Galaxy - Fast Foes on the Cyclone Stone
+
+Power Star: Beach Bowl Galaxy - Beachcombing for Purple Coins
+= Gwiazda Mocy: Beach Bowl Galaxy - Beachcombing for Purple Coins
+
+Power Star: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+= Gwiazda Mocy: Beach Bowl Galaxy - Wall Kicking up Waterfalls
+
+Power Star: Ghostly Galaxy - Luigi and the Haunted Mansion
+= Gwiazda Mocy: Ghostly Galaxy - Luigi and the Haunted Mansion
+
+Power Star: Ghostly Galaxy - A Very Spooky Sprint
+= Gwiazda Mocy: Ghostly Galaxy - A Very Spooky Sprint
+
+Power Star: Ghostly Galaxy - Beware of Bouldergeist
+= Gwiazda Mocy: Ghostly Galaxy - Beware of Bouldergeist
+
+Power Star: Ghostly Galaxy - Bouldergeist's Daredevil Run
+= Gwiazda Mocy: Ghostly Galaxy - Bouldergeist's Daredevil Run
+
+Power Star: Ghostly Galaxy - Purple Coins in the Bone Pen
+= Gwiazda Mocy: Ghostly Galaxy - Purple Coins in the Bone Pen
+
+Power Star: Ghostly Galaxy - Matter Splatter Mansion
+= Gwiazda Mocy: Ghostly Galaxy - Matter Splatter Mansion
+
+Power Star: Bubble Breeze Galaxy - Through the Poison Swamp
+= Gwiazda Mocy: Bubble Breeze Galaxy - Through the Poison Swamp
+
+Power Star: Buoy Base Galaxy - The Floating Fortress
+= Gwiazda Mocy: Buoy Base Galaxy - The Floating Fortress
+
+Power Star: Buoy Base Galaxy - The Secret of Buoy Base
+= Gwiazda Mocy: Buoy Base Galaxy - The Secret of Buoy Base
+
+Power Star: Drip Drop Galaxy - Giant Eel Outbreak
+= Gwiazda Mocy: Drip Drop Galaxy - Giant Eel Outbreak
+
+Power Star: Bowser Jr.'s Airship Armada - Sinking the Airships
+= Gwiazda Mocy: Bowser Jr.'s Airship Armada - Sinking the Airships
+
+Power Star: Gusty Garden Galaxy - Bunnies in the Wind
+= Gwiazda Mocy: Gusty Garden Galaxy - Bunnies in the Wind
+
+Power Star: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+= Gwiazda Mocy: Gusty Garden Galaxy - The Dirty Tricks of Major Burrows
+
+Power Star: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+= Gwiazda Mocy: Gusty Garden Galaxy - Gusty Garden's Gravity Scramble
+
+Power Star: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+= Gwiazda Mocy: Gusty Garden Galaxy - Major Burrows's Daredevil Run
+
+Power Star: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+= Gwiazda Mocy: Gusty Garden Galaxy - Purple Coins on the Puzzle Cube
+
+Power Star: Gusty Garden Galaxy - The Golden Chomp
+= Gwiazda Mocy: Gusty Garden Galaxy - The Golden Chomp
+
+Power Star: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+= Gwiazda Mocy: Freezeflame Galaxy - The Frozen Peak of Baron Brrr
+
+Power Star: Freezeflame Galaxy - Freezeflame's Blistering Core
+= Gwiazda Mocy: Freezeflame Galaxy - Freezeflame's Blistering Core
+
+Power Star: Freezeflame Galaxy - Hot and Cold Collide
+= Gwiazda Mocy: Freezeflame Galaxy - Hot and Cold Collide
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Mario Race
+= Gwiazda Mocy: Freezeflame Galaxy - Frosty Cosmic Mario Race
+
+Power Star: Freezeflame Galaxy - Purple Coins on the Summit
+= Gwiazda Mocy: Freezeflame Galaxy - Purple Coins on the Summit
+
+Power Star: Freezeflame Galaxy - Conquering the Summit
+= Gwiazda Mocy: Freezeflame Galaxy - Conquering the Summit
+
+Power Star: Dusty Dune Galaxy - Soaring on the Desert Winds
+= Gwiazda Mocy: Dusty Dune Galaxy - Soaring on the Desert Winds
+
+Power Star: Dusty Dune Galaxy - Blasting through the Sand
+= Gwiazda Mocy: Dusty Dune Galaxy - Blasting through the Sand
+
+Power Star: Dusty Dune Galaxy - Sunbaked Sand Castle
+= Gwiazda Mocy: Dusty Dune Galaxy - Sunbaked Sand Castle
+
+Power Star: Dusty Dune Galaxy - Sandblast Speed Run
+= Gwiazda Mocy: Dusty Dune Galaxy - Sandblast Speed Run
+
+Power Star: Dusty Dune Galaxy - Purple Coins in the Desert
+= Gwiazda Mocy: Dusty Dune Galaxy - Purple Coins in the Desert
+
+Power Star: Dusty Dune Galaxy - Bullet Bill on Your Back
+= Gwiazda Mocy: Dusty Dune Galaxy - Bullet Bill on Your Back
+
+Power Star: Dusty Dune Galaxy - Treasure of the Pyramid
+= Gwiazda Mocy: Dusty Dune Galaxy - Treasure of the Pyramid
+
+Power Star: Honeyclimb Galaxy - Scaling the Sticky Wall
+= Gwiazda Mocy: Honeyclimb Galaxy - Scaling the Sticky Wall
+
+Power Star: Bigmouth Galaxy - Bigmouth's Gold Bait
+= Gwiazda Mocy: Bigmouth Galaxy - Bigmouth's Gold Bait
+
+Power Star: Bowser's Dark Matter Plant - Darkness on the Horizon
+= Gwiazda Mocy: Bowser's Dark Matter Plant - Darkness on the Horizon
+
+Power Star: Gold Leaf Galaxy - Star Bunnies on the Hunt
+= Gwiazda Mocy: Gold Leaf Galaxy - Star Bunnies on the Hunt
+
+Power Star: Gold Leaf Galaxy - Cataquack to the Skies
+= Gwiazda Mocy: Gold Leaf Galaxy - Cataquack to the Skies
+
+Power Star: Gold Leaf Galaxy - When It Rains, It Pours
+= Gwiazda Mocy: Gold Leaf Galaxy - When It Rains, It Pours
+
+Power Star: Gold Leaf Galaxy - Cosmic Mario Forest Race
+= Gwiazda Mocy: Gold Leaf Galaxy - Cosmic Mario Forest Race
+
+Power Star: Gold Leaf Galaxy - Purple Coins in the Woods
+= Gwiazda Mocy: Gold Leaf Galaxy - Purple Coins in the Woods
+
+Power Star: Gold Leaf Galaxy - The Bell on the Big Tree
+= Gwiazda Mocy: Gold Leaf Galaxy - The Bell on the Big Tree
+
+Power Star: Sea Slide Galaxy - Going after Guppy
+= Gwiazda Mocy: Sea Slide Galaxy - Going after Guppy
+
+Power Star: Sea Slide Galaxy - Faster Than a Speeding Penguin
+= Gwiazda Mocy: Sea Slide Galaxy - Faster Than a Speeding Penguin
+
+Power Star: Sea Slide Galaxy - The Silver Stars of Sea Slide
+= Gwiazda Mocy: Sea Slide Galaxy - The Silver Stars of Sea Slide
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Mario Race
+= Gwiazda Mocy: Sea Slide Galaxy - Underwater Cosmic Mario Race
+
+Power Star: Sea Slide Galaxy - Purple Coins by the Seaside
+= Gwiazda Mocy: Sea Slide Galaxy - Purple Coins by the Seaside
+
+Power Star: Sea Slide Galaxy - Hurry, He's Hungry
+= Gwiazda Mocy: Sea Slide Galaxy - Hurry, He's Hungry
+
+Power Star: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+= Gwiazda Mocy: Toy Time Galaxy - Heavy Metal Mecha-Bowser
+
+Power Star: Toy Time Galaxy - Mario Meets Mario
+= Gwiazda Mocy: Toy Time Galaxy - Mario Meets Mario
+
+Power Star: Toy Time Galaxy - Bouncing Down Cake Lane
+= Gwiazda Mocy: Toy Time Galaxy - Bouncing Down Cake Lane
+
+Power Star: Toy Time Galaxy - Fast Foes of Toy Time
+= Gwiazda Mocy: Toy Time Galaxy - Fast Foes of Toy Time
+
+Power Star: Toy Time Galaxy - Luigi's Purple Coins
+= Gwiazda Mocy: Toy Time Galaxy - Luigi's Purple Coins
+
+Power Star: Toy Time Galaxy - The Flipswitch Chain
+= Gwiazda Mocy: Toy Time Galaxy - The Flipswitch Chain
+
+Power Star: Bonefin Galaxy - Kingfin's Fearsome Waters
+= Gwiazda Mocy: Bonefin Galaxy - Kingfin's Fearsome Waters
+
+Power Star: Sand Spiral Galaxy - Choosing a Favorite Snack
+= Gwiazda Mocy: Sand Spiral Galaxy - Choosing a Favorite Snack
+
+Power Star: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+= Gwiazda Mocy: Bowser Jr.'s Lava Reactor - King Kaliente's Spicy Return
+
+Power Star: Deep Dark Galaxy - The Underground Ghost Ship
+= Gwiazda Mocy: Deep Dark Galaxy - The Underground Ghost Ship
+
+Power Star: Deep Dark Galaxy - Bubble Blastoff
+= Gwiazda Mocy: Deep Dark Galaxy - Bubble Blastoff
+
+Power Star: Deep Dark Galaxy - Guppy and the Underground Lake
+= Gwiazda Mocy: Deep Dark Galaxy - Guppy and the Underground Lake
+
+Power Star: Deep Dark Galaxy - Ghost Ship Daredevil Run
+= Gwiazda Mocy: Deep Dark Galaxy - Ghost Ship Daredevil Run
+
+Power Star: Deep Dark Galaxy - Plunder the Purple Coins
+= Gwiazda Mocy: Deep Dark Galaxy - Plunder the Purple Coins
+
+Power Star: Deep Dark Galaxy - Boo in a Box
+= Gwiazda Mocy: Deep Dark Galaxy - Boo in a Box
+
+Power Star: Dreadnought Galaxy - Infiltrating the Dreadnought
+= Gwiazda Mocy: Dreadnought Galaxy - Infiltrating the Dreadnought
+
+Power Star: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+= Gwiazda Mocy: Dreadnought Galaxy - Dreadnought's Colossal Cannons
+
+Power Star: Dreadnought Galaxy - Revenge of the Topman Tribe
+= Gwiazda Mocy: Dreadnought Galaxy - Revenge of the Topman Tribe
+
+Power Star: Dreadnought Galaxy - Topman Tribe Speed Run
+= Gwiazda Mocy: Dreadnought Galaxy - Topman Tribe Speed Run
+
+Power Star: Dreadnought Galaxy - Battlestation's Purple Coins
+= Gwiazda Mocy: Dreadnought Galaxy - Battlestation's Purple Coins
+
+Power Star: Dreadnought Galaxy - Dreadnought's Garbage Dump
+= Gwiazda Mocy: Dreadnought Galaxy - Dreadnought's Garbage Dump
+
+Power Star: Matter Splatter Galaxy - Watch Your Step
+= Gwiazda Mocy: Matter Splatter Galaxy - Watch Your Step
+
+Power Star: Melty Molten Galaxy - The Sinking Lava Spire
+= Gwiazda Mocy: Melty Molten Galaxy - The Sinking Lava Spire
+
+Power Star: Melty Molten Galaxy - Through the Meteor Storm
+= Gwiazda Mocy: Melty Molten Galaxy - Through the Meteor Storm
+
+Power Star: Melty Molten Galaxy - Fiery Dino Piranha
+= Gwiazda Mocy: Melty Molten Galaxy - Fiery Dino Piranha
+
+Power Star: Melty Molten Galaxy - Lava Spire Daredevil Run
+= Gwiazda Mocy: Melty Molten Galaxy - Lava Spire Daredevil Run
+
+Power Star: Melty Molten Galaxy - Red-Hot Purple Coins
+= Gwiazda Mocy: Melty Molten Galaxy - Red-Hot Purple Coins
+
+Power Star: Melty Molten Galaxy - Burning Tide
+= Gwiazda Mocy: Melty Molten Galaxy - Burning Tide
+
+Power Star: Snow Cap Galaxy - Star Bunnies in the Snow
+= Gwiazda Mocy: Snow Cap Galaxy - Star Bunnies in the Snow
+
+Power Star: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+= Gwiazda Mocy: Rolling Gizmo Galaxy - Gizmos, Gears, and Gadgets
+
+Power Star: Bubble Blast Galaxy - The Electric Labyrinth
+= Gwiazda Mocy: Bubble Blast Galaxy - The Electric Labyrinth
+
+Power Star: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+= Gwiazda Mocy: Loopdeeswoop Galaxy - The Galaxy's Greatest Wave
+
+Power Star: Grand Finale - The Star Festival
+= Gwiazda Mocy: Grand Finale - The Star Festival
+
+Power Star: Bowser Galaxy Reactor - The Fate of the Universe
+= Gwiazda Mocy: Bowser Galaxy Reactor - The Fate of the Universe
+
+Power Star: Honeyhive Galaxy - Bee Luigi Takes Flight
+= Gwiazda Mocy: Honeyhive Galaxy - Bee Luigi Takes Flight
+
+Power Star: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+= Gwiazda Mocy: Honeyhive Galaxy - Honeyhive Cosmic Luigi Race
+
+Power Star: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+= Gwiazda Mocy: Freezeflame Galaxy - Frosty Cosmic Luigi Race
+
+Power Star: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+= Gwiazda Mocy: Gold Leaf Galaxy - Cosmic Luigi Forest Race
+
+Power Star: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+= Gwiazda Mocy: Sea Slide Galaxy - Underwater Cosmic Luigi Race
+
+Power Star: Toy Time Galaxy - Luigi Meets Mario
+= Gwiazda Mocy: Toy Time Galaxy - Luigi Meets Mario
+
+World map unlocked
+= Mapa świata odblokowana
+
+Green Comets
+= Green Comets
+
+Grandmaster Galaxy unlocked
+= Galaktyka Wielkiego Mistrza odblokowana
+
+World 1
+= Świat 1
+
+World 2
+= Świat 2
+
+World 3
+= Świat 3
+
+World 4
+= Świat 4
+
+World 5
+= Świat 5
+
+World 6
+= Świat 6
+
+World S
+= World S
+
+3 Power Stars gate open
+= Brama 3 Gwiazd Mocy otwarta
+
+7 Power Stars gate open
+= Brama 7 Gwiazd Mocy otwarta
+
+16 Power Stars gate open
+= Brama 16 Gwiazd Mocy otwarta
+
+28 Power Stars gate open
+= Brama 28 Gwiazd Mocy otwarta
+
+40 Power Stars gate open
+= Brama 40 Gwiazd Mocy otwarta
+
+55 Power Stars gate open
+= Brama 55 Gwiazd Mocy otwarta
+
+60 Power Stars gate open
+= Brama 60 Gwiazd Mocy otwarta
+
+65 Power Stars gate open
+= Brama 65 Gwiazd Mocy otwarta
+
+70 Power Stars gate open
+= Brama 70 Gwiazd Mocy otwarta
+
+75 Power Stars gate open
+= Brama 75 Gwiazd Mocy otwarta
+
+80 Power Stars gate open
+= Brama 80 Gwiazd Mocy otwarta
+
+90 Power Stars gate open
+= Brama 90 Gwiazd Mocy otwarta
+
+100 Power Stars gate open
+= Brama 100 Gwiazd Mocy otwarta
+
+110 Power Stars gate open
+= Brama 110 Gwiazd Mocy otwarta
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+= Gwiazda Mocy: Sky Station Galaxy - Peewee Piranha's Temper Tantrum
+
+Power Star: Sky Station Galaxy - Storming the Sky Fleet
+= Gwiazda Mocy: Sky Station Galaxy - Storming the Sky Fleet
+
+Power Star: Sky Station Galaxy - Peewee Piranha's Speed Run
+= Gwiazda Mocy: Sky Station Galaxy - Peewee Piranha's Speed Run
+
+Power Star: Sky Station Galaxy - Green Star 1
+= Gwiazda Mocy: Sky Station Galaxy - Green Star 1
+
+Power Star: Sky Station Galaxy - Green Star 2
+= Gwiazda Mocy: Sky Station Galaxy - Green Star 2
+
+Power Star: Sky Station Galaxy - Green Star 3
+= Gwiazda Mocy: Sky Station Galaxy - Green Star 3
+
+Comet Medal: Sky Station Galaxy
+= Medal komety: Sky Station Galaxy
+
+Power Star: Yoshi Star Galaxy - Saddle Up with Yoshi
+= Gwiazda Mocy: Yoshi Star Galaxy - Saddle Up with Yoshi
+
+Power Star: Yoshi Star Galaxy - Spiny Control
+= Gwiazda Mocy: Yoshi Star Galaxy - Spiny Control
+
+Power Star: Yoshi Star Galaxy - Spiny Rainbow Romp
+= Gwiazda Mocy: Yoshi Star Galaxy - Spiny Rainbow Romp
+
+Power Star: Yoshi Star Galaxy - Green Star 1
+= Gwiazda Mocy: Yoshi Star Galaxy - Green Star 1
+
+Power Star: Yoshi Star Galaxy - Green Star 2
+= Gwiazda Mocy: Yoshi Star Galaxy - Green Star 2
+
+Power Star: Yoshi Star Galaxy - Green Star 3
+= Gwiazda Mocy: Yoshi Star Galaxy - Green Star 3
+
+Comet Medal: Yoshi Star Galaxy
+= Medal komety: Yoshi Star Galaxy
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Planet
+= Gwiazda Mocy: Spin-Dig Galaxy - Digga-Leg's Planet
+
+Power Star: Spin-Dig Galaxy - Silver Stars Down Deep
+= Gwiazda Mocy: Spin-Dig Galaxy - Silver Stars Down Deep
+
+Power Star: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+= Gwiazda Mocy: Spin-Dig Galaxy - Digga-Leg's Daredevil Run
+
+Power Star: Spin-Dig Galaxy - Green Star 1
+= Gwiazda Mocy: Spin-Dig Galaxy - Green Star 1
+
+Power Star: Spin-Dig Galaxy - Green Star 2
+= Gwiazda Mocy: Spin-Dig Galaxy - Green Star 2
+
+Power Star: Spin-Dig Galaxy - Green Star 3
+= Gwiazda Mocy: Spin-Dig Galaxy - Green Star 3
+
+Comet Medal: Spin-Dig Galaxy
+= Medal komety: Spin-Dig Galaxy
+
+Power Star: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+= Gwiazda Mocy: Fluffy Bluff Galaxy - Search for the Toad Brigade Captain
+
+Power Star: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+= Gwiazda Mocy: Fluffy Bluff Galaxy - The Chimp's Stomp Challenge
+
+Power Star: Fluffy Bluff Galaxy - Every Planet Has Its Price
+= Gwiazda Mocy: Fluffy Bluff Galaxy - Every Planet Has Its Price
+
+Power Star: Fluffy Bluff Galaxy - Green Star 1
+= Gwiazda Mocy: Fluffy Bluff Galaxy - Green Star 1
+
+Power Star: Fluffy Bluff Galaxy - Green Star 2
+= Gwiazda Mocy: Fluffy Bluff Galaxy - Green Star 2
+
+Power Star: Fluffy Bluff Galaxy - Green Star 3
+= Gwiazda Mocy: Fluffy Bluff Galaxy - Green Star 3
+
+Comet Medal: Fluffy Bluff Galaxy
+= Medal komety: Fluffy Bluff Galaxy
+
+Power Star: Flip-Swap Galaxy - Think Before You Shake
+= Gwiazda Mocy: Flip-Swap Galaxy - Think Before You Shake
+
+Power Star: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+= Gwiazda Mocy: Flip-Swap Galaxy - Purple Coin Flip 'n' Sprint
+
+Power Star: Flip-Swap Galaxy - Green Star 1
+= Gwiazda Mocy: Flip-Swap Galaxy - Green Star 1
+
+Power Star: Flip-Swap Galaxy - Green Star 2
+= Gwiazda Mocy: Flip-Swap Galaxy - Green Star 2
+
+Comet Medal: Flip-Swap Galaxy
+= Medal komety: Flip-Swap Galaxy
+
+Power Star: Rightside Down Galaxy - Breaking the Laws of Gravity
+= Gwiazda Mocy: Rightside Down Galaxy - Breaking the Laws of Gravity
+
+Power Star: Rightside Down Galaxy - The Great Crate Incinerator
+= Gwiazda Mocy: Rightside Down Galaxy - The Great Crate Incinerator
+
+Power Star: Rightside Down Galaxy - Green Star 1
+= Gwiazda Mocy: Rightside Down Galaxy - Green Star 1
+
+Power Star: Rightside Down Galaxy - Green Star 2
+= Gwiazda Mocy: Rightside Down Galaxy - Green Star 2
+
+Comet Medal: Rightside Down Galaxy
+= Medal komety: Rightside Down Galaxy
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+= Gwiazda Mocy: Bowser Jr.'s Fiery Flotilla - Gobblegut's Aching Belly
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+= Gwiazda Mocy: Bowser Jr.'s Fiery Flotilla - Fiery Flotilla Speed Run
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 1
+= Gwiazda Mocy: Bowser Jr.'s Fiery Flotilla - Green Star 1
+
+Power Star: Bowser Jr.'s Fiery Flotilla - Green Star 2
+= Gwiazda Mocy: Bowser Jr.'s Fiery Flotilla - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fiery Flotilla
+= Medal komety: Bowser Jr.'s Fiery Flotilla
+
+Power Star: Puzzle Plank Galaxy - The Puzzling Picture Block
+= Gwiazda Mocy: Puzzle Plank Galaxy - The Puzzling Picture Block
+
+Power Star: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+= Gwiazda Mocy: Puzzle Plank Galaxy - Purple Coin Shadow Vault
+
+Power Star: Puzzle Plank Galaxy - Bugaboom's Back
+= Gwiazda Mocy: Puzzle Plank Galaxy - Bugaboom's Back
+
+Power Star: Puzzle Plank Galaxy - Green Star 1
+= Gwiazda Mocy: Puzzle Plank Galaxy - Green Star 1
+
+Power Star: Puzzle Plank Galaxy - Green Star 2
+= Gwiazda Mocy: Puzzle Plank Galaxy - Green Star 2
+
+Power Star: Puzzle Plank Galaxy - Green Star 3
+= Gwiazda Mocy: Puzzle Plank Galaxy - Green Star 3
+
+Comet Medal: Puzzle Plank Galaxy
+= Medal komety: Puzzle Plank Galaxy
+
+Power Star: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+= Gwiazda Mocy: Hightail Falls Galaxy - Hot-Stepping Dash Pepper
+
+Power Star: Hightail Falls Galaxy - Hightail Falls Speed Run
+= Gwiazda Mocy: Hightail Falls Galaxy - Hightail Falls Speed Run
+
+Power Star: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+= Gwiazda Mocy: Hightail Falls Galaxy - Silver Stars in Hightail Falls
+
+Power Star: Hightail Falls Galaxy - Green Star 1
+= Gwiazda Mocy: Hightail Falls Galaxy - Green Star 1
+
+Power Star: Hightail Falls Galaxy - Green Star 2
+= Gwiazda Mocy: Hightail Falls Galaxy - Green Star 2
+
+Power Star: Hightail Falls Galaxy - Green Star 3
+= Gwiazda Mocy: Hightail Falls Galaxy - Green Star 3
+
+Comet Medal: Hightail Falls Galaxy
+= Medal komety: Hightail Falls Galaxy
+
+Power Star: Boulder Bowl Galaxy - Rock and Rollodillo
+= Gwiazda Mocy: Boulder Bowl Galaxy - Rock and Rollodillo
+
+Power Star: Boulder Bowl Galaxy - Rolling Crabber Romp
+= Gwiazda Mocy: Boulder Bowl Galaxy - Rolling Crabber Romp
+
+Power Star: Boulder Bowl Galaxy - C'mere, Goomba
+= Gwiazda Mocy: Boulder Bowl Galaxy - C'mere, Goomba
+
+Power Star: Boulder Bowl Galaxy - Green Star 1
+= Gwiazda Mocy: Boulder Bowl Galaxy - Green Star 1
+
+Power Star: Boulder Bowl Galaxy - Green Star 2
+= Gwiazda Mocy: Boulder Bowl Galaxy - Green Star 2
+
+Power Star: Boulder Bowl Galaxy - Green Star 3
+= Gwiazda Mocy: Boulder Bowl Galaxy - Green Star 3
+
+Comet Medal: Boulder Bowl Galaxy
+= Medal komety: Boulder Bowl Galaxy
+
+Power Star: Cosmic Cove Galaxy - Twin Falls Hideaway
+= Gwiazda Mocy: Cosmic Cove Galaxy - Twin Falls Hideaway
+
+Power Star: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+= Gwiazda Mocy: Cosmic Cove Galaxy - Exploring the Cosmic Cavern
+
+Power Star: Cosmic Cove Galaxy - Catch That Star Bunny
+= Gwiazda Mocy: Cosmic Cove Galaxy - Catch That Star Bunny
+
+Power Star: Cosmic Cove Galaxy - Green Star 1
+= Gwiazda Mocy: Cosmic Cove Galaxy - Green Star 1
+
+Power Star: Cosmic Cove Galaxy - Green Star 2
+= Gwiazda Mocy: Cosmic Cove Galaxy - Green Star 2
+
+Power Star: Cosmic Cove Galaxy - Green Star 3
+= Gwiazda Mocy: Cosmic Cove Galaxy - Green Star 3
+
+Comet Medal: Cosmic Cove Galaxy
+= Medal komety: Cosmic Cove Galaxy
+
+Power Star: Wild Glide Galaxy - Fluzzard's First Flight
+= Gwiazda Mocy: Wild Glide Galaxy - Fluzzard's First Flight
+
+Power Star: Wild Glide Galaxy - Jungle Fluzzard Race
+= Gwiazda Mocy: Wild Glide Galaxy - Jungle Fluzzard Race
+
+Power Star: Wild Glide Galaxy - Green Star 1
+= Gwiazda Mocy: Wild Glide Galaxy - Green Star 1
+
+Power Star: Wild Glide Galaxy - Green Star 2
+= Gwiazda Mocy: Wild Glide Galaxy - Green Star 2
+
+Comet Medal: Wild Glide Galaxy
+= Medal komety: Wild Glide Galaxy
+
+Power Star: Honeybloom Galaxy - Bumble Beginnings
+= Gwiazda Mocy: Honeybloom Galaxy - Bumble Beginnings
+
+Power Star: Honeybloom Galaxy - The Secret Wall Jump
+= Gwiazda Mocy: Honeybloom Galaxy - The Secret Wall Jump
+
+Power Star: Honeybloom Galaxy - Green Star 1
+= Gwiazda Mocy: Honeybloom Galaxy - Green Star 1
+
+Power Star: Honeybloom Galaxy - Green Star 2
+= Gwiazda Mocy: Honeybloom Galaxy - Green Star 2
+
+Comet Medal: Honeybloom Galaxy
+= Medal komety: Honeybloom Galaxy
+
+Power Star: Bowser's Lava Lair - Bowser's Big Lava Power Party
+= Gwiazda Mocy: Bowser's Lava Lair - Bowser's Big Lava Power Party
+
+Power Star: Bowser's Lava Lair - Lava Lair Speed Run
+= Gwiazda Mocy: Bowser's Lava Lair - Lava Lair Speed Run
+
+Power Star: Bowser's Lava Lair - Green Star 1
+= Gwiazda Mocy: Bowser's Lava Lair - Green Star 1
+
+Power Star: Bowser's Lava Lair - Green Star 2
+= Gwiazda Mocy: Bowser's Lava Lair - Green Star 2
+
+Comet Medal: Bowser's Lava Lair
+= Medal komety: Bowser's Lava Lair
+
+Power Star: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+= Gwiazda Mocy: Tall Trunk Galaxy - The Flotacious Blimp Fruit
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Big Slide
+= Gwiazda Mocy: Tall Trunk Galaxy - Tall Trunk's Big Slide
+
+Power Star: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+= Gwiazda Mocy: Tall Trunk Galaxy - Tall Trunk's Purple Coin Slide
+
+Power Star: Tall Trunk Galaxy - Green Star 1
+= Gwiazda Mocy: Tall Trunk Galaxy - Green Star 1
+
+Power Star: Tall Trunk Galaxy - Green Star 2
+= Gwiazda Mocy: Tall Trunk Galaxy - Green Star 2
+
+Power Star: Tall Trunk Galaxy - Green Star 3
+= Gwiazda Mocy: Tall Trunk Galaxy - Green Star 3
+
+Comet Medal: Tall Trunk Galaxy
+= Medal komety: Tall Trunk Galaxy
+
+Power Star: Cloudy Court Galaxy - Head in the Clouds
+= Gwiazda Mocy: Cloudy Court Galaxy - Head in the Clouds
+
+Power Star: Cloudy Court Galaxy - The Shadow Lining
+= Gwiazda Mocy: Cloudy Court Galaxy - The Shadow Lining
+
+Power Star: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+= Gwiazda Mocy: Cloudy Court Galaxy - Silver Stars in the Purple Pond
+
+Power Star: Cloudy Court Galaxy - Green Star 1
+= Gwiazda Mocy: Cloudy Court Galaxy - Green Star 1
+
+Power Star: Cloudy Court Galaxy - Green Star 2
+= Gwiazda Mocy: Cloudy Court Galaxy - Green Star 2
+
+Power Star: Cloudy Court Galaxy - Green Star 3
+= Gwiazda Mocy: Cloudy Court Galaxy - Green Star 3
+
+Comet Medal: Cloudy Court Galaxy
+= Medal komety: Cloudy Court Galaxy
+
+Power Star: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+= Gwiazda Mocy: Haunty Halls Galaxy - A Glimmer of Bulb Berry
+
+Power Star: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+= Gwiazda Mocy: Haunty Halls Galaxy - Sneaking Down the Creepy Corridor
+
+Power Star: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+= Gwiazda Mocy: Haunty Halls Galaxy - Spooky Cosmic Clone Chase
+
+Power Star: Haunty Halls Galaxy - Green Star 1
+= Gwiazda Mocy: Haunty Halls Galaxy - Green Star 1
+
+Power Star: Haunty Halls Galaxy - Green Star 2
+= Gwiazda Mocy: Haunty Halls Galaxy - Green Star 2
+
+Power Star: Haunty Halls Galaxy - Green Star 3
+= Gwiazda Mocy: Haunty Halls Galaxy - Green Star 3
+
+Comet Medal: Haunty Halls Galaxy
+= Medal komety: Haunty Halls Galaxy
+
+Power Star: Freezy Flake Galaxy - Bowser on Ice
+= Gwiazda Mocy: Freezy Flake Galaxy - Bowser on Ice
+
+Power Star: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+= Gwiazda Mocy: Freezy Flake Galaxy - Sorbetti's Chilly Reception
+
+Power Star: Freezy Flake Galaxy - The Chimp's Skating Challenge
+= Gwiazda Mocy: Freezy Flake Galaxy - The Chimp's Skating Challenge
+
+Power Star: Freezy Flake Galaxy - Green Star 1
+= Gwiazda Mocy: Freezy Flake Galaxy - Green Star 1
+
+Power Star: Freezy Flake Galaxy - Green Star 2
+= Gwiazda Mocy: Freezy Flake Galaxy - Green Star 2
+
+Power Star: Freezy Flake Galaxy - Green Star 3
+= Gwiazda Mocy: Freezy Flake Galaxy - Green Star 3
+
+Comet Medal: Freezy Flake Galaxy
+= Medal komety: Freezy Flake Galaxy
+
+Power Star: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+= Gwiazda Mocy: Rolling Masterpiece Galaxy - Silver Chomp Grudge Match
+
+Power Star: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+= Gwiazda Mocy: Rolling Masterpiece Galaxy - Masterpiece Speed Run
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 1
+= Gwiazda Mocy: Rolling Masterpiece Galaxy - Green Star 1
+
+Power Star: Rolling Masterpiece Galaxy - Green Star 2
+= Gwiazda Mocy: Rolling Masterpiece Galaxy - Green Star 2
+
+Comet Medal: Rolling Masterpiece Galaxy
+= Medal komety: Rolling Masterpiece Galaxy
+
+Power Star: Beat Block Galaxy - Step to the Beep
+= Gwiazda Mocy: Beat Block Galaxy - Step to the Beep
+
+Power Star: Beat Block Galaxy - Silver Stars in Double Time
+= Gwiazda Mocy: Beat Block Galaxy - Silver Stars in Double Time
+
+Power Star: Beat Block Galaxy - Green Star 1
+= Gwiazda Mocy: Beat Block Galaxy - Green Star 1
+
+Power Star: Beat Block Galaxy - Green Star 2
+= Gwiazda Mocy: Beat Block Galaxy - Green Star 2
+
+Comet Medal: Beat Block Galaxy
+= Medal komety: Beat Block Galaxy
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+= Gwiazda Mocy: Bowser Jr.'s Fearsome Fleet - Bowser Jr.'s Mighty Megahammer
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+= Gwiazda Mocy: Bowser Jr.'s Fearsome Fleet - Megahammer's Daredevil Bash
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 1
+= Gwiazda Mocy: Bowser Jr.'s Fearsome Fleet - Green Star 1
+
+Power Star: Bowser Jr.'s Fearsome Fleet - Green Star 2
+= Gwiazda Mocy: Bowser Jr.'s Fearsome Fleet - Green Star 2
+
+Comet Medal: Bowser Jr.'s Fearsome Fleet
+= Medal komety: Bowser Jr.'s Fearsome Fleet
+
+Power Star: Supermassive Galaxy - Huge Trouble with Big Wigglers
+= Gwiazda Mocy: Supermassive Galaxy - Huge Trouble with Big Wigglers
+
+Power Star: Supermassive Galaxy - Big Wigglers Speed Run
+= Gwiazda Mocy: Supermassive Galaxy - Big Wigglers Speed Run
+
+Power Star: Supermassive Galaxy - In Full Bloom
+= Gwiazda Mocy: Supermassive Galaxy - In Full Bloom
+
+Power Star: Supermassive Galaxy - Green Star 1
+= Gwiazda Mocy: Supermassive Galaxy - Green Star 1
+
+Power Star: Supermassive Galaxy - Green Star 2
+= Gwiazda Mocy: Supermassive Galaxy - Green Star 2
+
+Power Star: Supermassive Galaxy - Green Star 3
+= Gwiazda Mocy: Supermassive Galaxy - Green Star 3
+
+Comet Medal: Supermassive Galaxy
+= Medal komety: Supermassive Galaxy
+
+Power Star: Flipsville Galaxy - Flip-Flopping in Flipsville
+= Gwiazda Mocy: Flipsville Galaxy - Flip-Flopping in Flipsville
+
+Power Star: Flipsville Galaxy - Flipsville's New Digs
+= Gwiazda Mocy: Flipsville Galaxy - Flipsville's New Digs
+
+Power Star: Flipsville Galaxy - Purple Coin Spin Speed Run
+= Gwiazda Mocy: Flipsville Galaxy - Purple Coin Spin Speed Run
+
+Power Star: Flipsville Galaxy - Green Star 1
+= Gwiazda Mocy: Flipsville Galaxy - Green Star 1
+
+Power Star: Flipsville Galaxy - Green Star 2
+= Gwiazda Mocy: Flipsville Galaxy - Green Star 2
+
+Power Star: Flipsville Galaxy - Green Star 3
+= Gwiazda Mocy: Flipsville Galaxy - Green Star 3
+
+Comet Medal: Flipsville Galaxy
+= Medal komety: Flipsville Galaxy
+
+Power Star: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+= Gwiazda Mocy: Starshine Beach Galaxy - Surf, Sand and Silver Stars
+
+Power Star: Starshine Beach Galaxy - Climbing the Cloudy Tower
+= Gwiazda Mocy: Starshine Beach Galaxy - Climbing the Cloudy Tower
+
+Power Star: Starshine Beach Galaxy - Purple Coin Beach Dash
+= Gwiazda Mocy: Starshine Beach Galaxy - Purple Coin Beach Dash
+
+Power Star: Starshine Beach Galaxy - Green Star 1
+= Gwiazda Mocy: Starshine Beach Galaxy - Green Star 1
+
+Power Star: Starshine Beach Galaxy - Green Star 2
+= Gwiazda Mocy: Starshine Beach Galaxy - Green Star 2
+
+Power Star: Starshine Beach Galaxy - Green Star 3
+= Gwiazda Mocy: Starshine Beach Galaxy - Green Star 3
+
+Comet Medal: Starshine Beach Galaxy
+= Medal komety: Starshine Beach Galaxy
+
+Power Star: Chompworks Galaxy - Where the Chomps are Made of Gold
+= Gwiazda Mocy: Chompworks Galaxy - Where the Chomps are Made of Gold
+
+Power Star: Chompworks Galaxy - Spring Into the Chompworks
+= Gwiazda Mocy: Chompworks Galaxy - Spring Into the Chompworks
+
+Power Star: Chompworks Galaxy - Cosmic Clones in the Chompworks
+= Gwiazda Mocy: Chompworks Galaxy - Cosmic Clones in the Chompworks
+
+Power Star: Chompworks Galaxy - Green Star 1
+= Gwiazda Mocy: Chompworks Galaxy - Green Star 1
+
+Power Star: Chompworks Galaxy - Green Star 2
+= Gwiazda Mocy: Chompworks Galaxy - Green Star 2
+
+Power Star: Chompworks Galaxy - Green Star 3
+= Gwiazda Mocy: Chompworks Galaxy - Green Star 3
+
+Comet Medal: Chompworks Galaxy
+= Medal komety: Chompworks Galaxy
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+= Gwiazda Mocy: Sweet Mystery Galaxy - Bulb Berry's Mysterious Glow
+
+Power Star: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+= Gwiazda Mocy: Sweet Mystery Galaxy - Bulb Berry's Purple Coin Glow
+
+Power Star: Sweet Mystery Galaxy - Green Star 1
+= Gwiazda Mocy: Sweet Mystery Galaxy - Green Star 1
+
+Power Star: Sweet Mystery Galaxy - Green Star 2
+= Gwiazda Mocy: Sweet Mystery Galaxy - Green Star 2
+
+Comet Medal: Sweet Mystery Galaxy
+= Medal komety: Sweet Mystery Galaxy
+
+Power Star: Honeyhop Galaxy - The Sweetest Silver Stars
+= Gwiazda Mocy: Honeyhop Galaxy - The Sweetest Silver Stars
+
+Power Star: Honeyhop Galaxy - The Chimp's Score Challenge
+= Gwiazda Mocy: Honeyhop Galaxy - The Chimp's Score Challenge
+
+Power Star: Honeyhop Galaxy - Green Star 1
+= Gwiazda Mocy: Honeyhop Galaxy - Green Star 1
+
+Power Star: Honeyhop Galaxy - Green Star 2
+= Gwiazda Mocy: Honeyhop Galaxy - Green Star 2
+
+Comet Medal: Honeyhop Galaxy
+= Medal komety: Honeyhop Galaxy
+
+Power Star: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+= Gwiazda Mocy: Bowser's Gravity Gauntlet - Breaking Into Bowser's Castle
+
+Power Star: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+= Gwiazda Mocy: Bowser's Gravity Gauntlet - Gravity Star Speed Run
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 1
+= Gwiazda Mocy: Bowser's Gravity Gauntlet - Green Star 1
+
+Power Star: Bowser's Gravity Gauntlet - Green Star 2
+= Gwiazda Mocy: Bowser's Gravity Gauntlet - Green Star 2
+
+Comet Medal: Bowser's Gravity Gauntlet
+= Medal komety: Bowser's Gravity Gauntlet
+
+Power Star: Space Storm Galaxy - Follow Me, Bob-omb
+= Gwiazda Mocy: Space Storm Galaxy - Follow Me, Bob-omb
+
+Power Star: Space Storm Galaxy - To the Top of Topman's Tower
+= Gwiazda Mocy: Space Storm Galaxy - To the Top of Topman's Tower
+
+Power Star: Space Storm Galaxy - C'mere, Topman
+= Gwiazda Mocy: Space Storm Galaxy - C'mere, Topman
+
+Power Star: Space Storm Galaxy - Green Star 1
+= Gwiazda Mocy: Space Storm Galaxy - Green Star 1
+
+Power Star: Space Storm Galaxy - Green Star 2
+= Gwiazda Mocy: Space Storm Galaxy - Green Star 2
+
+Power Star: Space Storm Galaxy - Green Star 3
+= Gwiazda Mocy: Space Storm Galaxy - Green Star 3
+
+Comet Medal: Space Storm Galaxy
+= Medal komety: Space Storm Galaxy
+
+Power Star: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+= Gwiazda Mocy: Slipsand Galaxy - Squizzard's Sandy Sinkhole
+
+Power Star: Slipsand Galaxy - Sailing the Sandy Seas
+= Gwiazda Mocy: Slipsand Galaxy - Sailing the Sandy Seas
+
+Power Star: Slipsand Galaxy - Squizzard's Daredevil Run
+= Gwiazda Mocy: Slipsand Galaxy - Squizzard's Daredevil Run
+
+Power Star: Slipsand Galaxy - Green Star 1
+= Gwiazda Mocy: Slipsand Galaxy - Green Star 1
+
+Power Star: Slipsand Galaxy - Green Star 2
+= Gwiazda Mocy: Slipsand Galaxy - Green Star 2
+
+Power Star: Slipsand Galaxy - Green Star 3
+= Gwiazda Mocy: Slipsand Galaxy - Green Star 3
+
+Comet Medal: Slipsand Galaxy
+= Medal komety: Slipsand Galaxy
+
+Power Star: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+= Gwiazda Mocy: Shiverburn Galaxy - Prince Pikante's Peppery Mood
+
+Power Star: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+= Gwiazda Mocy: Shiverburn Galaxy - Octo-Army Icy Rainbow Romp
+
+Power Star: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+= Gwiazda Mocy: Shiverburn Galaxy - The Chimp's Ultimate Skating Challenge
+
+Power Star: Shiverburn Galaxy - Green Star 1
+= Gwiazda Mocy: Shiverburn Galaxy - Green Star 1
+
+Power Star: Shiverburn Galaxy - Green Star 2
+= Gwiazda Mocy: Shiverburn Galaxy - Green Star 2
+
+Power Star: Shiverburn Galaxy - Green Star 3
+= Gwiazda Mocy: Shiverburn Galaxy - Green Star 3
+
+Comet Medal: Shiverburn Galaxy
+= Medal komety: Shiverburn Galaxy
+
+Power Star: Boo Moon Galaxy - Silver Stars Pop-Up
+= Gwiazda Mocy: Boo Moon Galaxy - Silver Stars Pop-Up
+
+Power Star: Boo Moon Galaxy - Haunting the Howling Tower
+= Gwiazda Mocy: Boo Moon Galaxy - Haunting the Howling Tower
+
+Power Star: Boo Moon Galaxy - The Star in the Sinking Swamp
+= Gwiazda Mocy: Boo Moon Galaxy - The Star in the Sinking Swamp
+
+Power Star: Boo Moon Galaxy - Green Star 1
+= Gwiazda Mocy: Boo Moon Galaxy - Green Star 1
+
+Power Star: Boo Moon Galaxy - Green Star 2
+= Gwiazda Mocy: Boo Moon Galaxy - Green Star 2
+
+Power Star: Boo Moon Galaxy - Green Star 3
+= Gwiazda Mocy: Boo Moon Galaxy - Green Star 3
+
+Comet Medal: Boo Moon Galaxy
+= Medal komety: Boo Moon Galaxy
+
+Power Star: Upside Dizzy Galaxy - A Walk on the Weird Side
+= Gwiazda Mocy: Upside Dizzy Galaxy - A Walk on the Weird Side
+
+Power Star: Upside Dizzy Galaxy - Burning Upside Dizzy
+= Gwiazda Mocy: Upside Dizzy Galaxy - Burning Upside Dizzy
+
+Power Star: Upside Dizzy Galaxy - Green Star 1
+= Gwiazda Mocy: Upside Dizzy Galaxy - Green Star 1
+
+Power Star: Upside Dizzy Galaxy - Green Star 2
+= Gwiazda Mocy: Upside Dizzy Galaxy - Green Star 2
+
+Comet Medal: Upside Dizzy Galaxy
+= Medal komety: Upside Dizzy Galaxy
+
+Power Star: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+= Gwiazda Mocy: Fleet Glide Galaxy - Fluzzard's Wild Battlefield Glide
+
+Power Star: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+= Gwiazda Mocy: Fleet Glide Galaxy - Fastest Feathers in the Galaxy
+
+Power Star: Fleet Glide Galaxy - Green Star 1
+= Gwiazda Mocy: Fleet Glide Galaxy - Green Star 1
+
+Power Star: Fleet Glide Galaxy - Green Star 2
+= Gwiazda Mocy: Fleet Glide Galaxy - Green Star 2
+
+Comet Medal: Fleet Glide Galaxy
+= Medal komety: Fleet Glide Galaxy
+
+Power Star: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+= Gwiazda Mocy: Bowser Jr.'s Boom Bunker - Bowser Jr.'s Boomsday Machine
+
+Power Star: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+= Gwiazda Mocy: Bowser Jr.'s Boom Bunker - Boomsday Machine Daredevil Run
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 1
+= Gwiazda Mocy: Bowser Jr.'s Boom Bunker - Green Star 1
+
+Power Star: Bowser Jr.'s Boom Bunker - Green Star 2
+= Gwiazda Mocy: Bowser Jr.'s Boom Bunker - Green Star 2
+
+Comet Medal: Bowser Jr.'s Boom Bunker
+= Medal komety: Bowser Jr.'s Boom Bunker
+
+Power Star: Melty Monster Galaxy - The Magnificent Magma Sea
+= Gwiazda Mocy: Melty Monster Galaxy - The Magnificent Magma Sea
+
+Power Star: Melty Monster Galaxy - A Stroll Down Rolling Lane
+= Gwiazda Mocy: Melty Monster Galaxy - A Stroll Down Rolling Lane
+
+Power Star: Melty Monster Galaxy - The Chimp's Bowling Challenge
+= Gwiazda Mocy: Melty Monster Galaxy - The Chimp's Bowling Challenge
+
+Power Star: Melty Monster Galaxy - Green Star 1
+= Gwiazda Mocy: Melty Monster Galaxy - Green Star 1
+
+Power Star: Melty Monster Galaxy - Green Star 2
+= Gwiazda Mocy: Melty Monster Galaxy - Green Star 2
+
+Power Star: Melty Monster Galaxy - Green Star 3
+= Gwiazda Mocy: Melty Monster Galaxy - Green Star 3
+
+Comet Medal: Melty Monster Galaxy
+= Medal komety: Melty Monster Galaxy
+
+Power Star: Clockwork Ruins Galaxy - Time for Adventure
+= Gwiazda Mocy: Clockwork Ruins Galaxy - Time for Adventure
+
+Power Star: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+= Gwiazda Mocy: Clockwork Ruins Galaxy - The Adventure of the Purple Coins
+
+Power Star: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+= Gwiazda Mocy: Clockwork Ruins Galaxy - The Ledge Hammer Trap
+
+Power Star: Clockwork Ruins Galaxy - Green Star 1
+= Gwiazda Mocy: Clockwork Ruins Galaxy - Green Star 1
+
+Power Star: Clockwork Ruins Galaxy - Green Star 2
+= Gwiazda Mocy: Clockwork Ruins Galaxy - Green Star 2
+
+Power Star: Clockwork Ruins Galaxy - Green Star 3
+= Gwiazda Mocy: Clockwork Ruins Galaxy - Green Star 3
+
+Comet Medal: Clockwork Ruins Galaxy
+= Medal komety: Clockwork Ruins Galaxy
+
+Power Star: Throwback Galaxy - Return of the Whomp King
+= Gwiazda Mocy: Throwback Galaxy - Return of the Whomp King
+
+Power Star: Throwback Galaxy - Silver Stars in the Whomp Fortress
+= Gwiazda Mocy: Throwback Galaxy - Silver Stars in the Whomp Fortress
+
+Power Star: Throwback Galaxy - Whomp Silver Star Speed Run
+= Gwiazda Mocy: Throwback Galaxy - Whomp Silver Star Speed Run
+
+Power Star: Throwback Galaxy - Green Star 1
+= Gwiazda Mocy: Throwback Galaxy - Green Star 1
+
+Power Star: Throwback Galaxy - Green Star 2
+= Gwiazda Mocy: Throwback Galaxy - Green Star 2
+
+Power Star: Throwback Galaxy - Green Star 3
+= Gwiazda Mocy: Throwback Galaxy - Green Star 3
+
+Comet Medal: Throwback Galaxy
+= Medal komety: Throwback Galaxy
+
+Power Star: Battle Belt Galaxy - Mini-Planet Mega-Run
+= Gwiazda Mocy: Battle Belt Galaxy - Mini-Planet Mega-Run
+
+Power Star: Battle Belt Galaxy - Mini-Planet Daredevil Run
+= Gwiazda Mocy: Battle Belt Galaxy - Mini-Planet Daredevil Run
+
+Power Star: Battle Belt Galaxy - Snacktime for Gobblegut
+= Gwiazda Mocy: Battle Belt Galaxy - Snacktime for Gobblegut
+
+Power Star: Battle Belt Galaxy - Green Star 1
+= Gwiazda Mocy: Battle Belt Galaxy - Green Star 1
+
+Power Star: Battle Belt Galaxy - Green Star 2
+= Gwiazda Mocy: Battle Belt Galaxy - Green Star 2
+
+Power Star: Battle Belt Galaxy - Green Star 3
+= Gwiazda Mocy: Battle Belt Galaxy - Green Star 3
+
+Comet Medal: Battle Belt Galaxy
+= Medal komety: Battle Belt Galaxy
+
+Power Star: Flash Black Galaxy - Jumping Around in the Dark
+= Gwiazda Mocy: Flash Black Galaxy - Jumping Around in the Dark
+
+Power Star: Flash Black Galaxy - Dark Octo-Army Romp
+= Gwiazda Mocy: Flash Black Galaxy - Dark Octo-Army Romp
+
+Power Star: Flash Black Galaxy - Green Star 1
+= Gwiazda Mocy: Flash Black Galaxy - Green Star 1
+
+Power Star: Flash Black Galaxy - Green Star 2
+= Gwiazda Mocy: Flash Black Galaxy - Green Star 2
+
+Comet Medal: Flash Black Galaxy
+= Medal komety: Flash Black Galaxy
+
+Power Star: Slimy Spring Galaxy - The Deep Shell Well
+= Gwiazda Mocy: Slimy Spring Galaxy - The Deep Shell Well
+
+Power Star: Slimy Spring Galaxy - The Chimp's Coin Challenge
+= Gwiazda Mocy: Slimy Spring Galaxy - The Chimp's Coin Challenge
+
+Power Star: Slimy Spring Galaxy - Green Star 1
+= Gwiazda Mocy: Slimy Spring Galaxy - Green Star 1
+
+Power Star: Slimy Spring Galaxy - Green Star 2
+= Gwiazda Mocy: Slimy Spring Galaxy - Green Star 2
+
+Comet Medal: Slimy Spring Galaxy
+= Medal komety: Slimy Spring Galaxy
+
+Power Star: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+= Gwiazda Mocy: Bowser's Galaxy Generator - Bowser's Fortified Fortress
+
+Power Star: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+= Gwiazda Mocy: Bowser's Galaxy Generator - Bowser's Big Bad Speed Run
+
+Power Star: Bowser's Galaxy Generator - Green Star 1
+= Gwiazda Mocy: Bowser's Galaxy Generator - Green Star 1
+
+Power Star: Bowser's Galaxy Generator - Green Star 2
+= Gwiazda Mocy: Bowser's Galaxy Generator - Green Star 2
+
+Comet Medal: Bowser's Galaxy Generator
+= Medal komety: Bowser's Galaxy Generator
+
+Power Star: Mario Squared Galaxy - Make Mario a Star
+= Gwiazda Mocy: Mario Squared Galaxy - Make Mario a Star
+
+Power Star: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+= Gwiazda Mocy: Mario Squared Galaxy - Luigi's Purple Coin Chaos
+
+Power Star: Mario Squared Galaxy - Green Star 1
+= Gwiazda Mocy: Mario Squared Galaxy - Green Star 1
+
+Power Star: Mario Squared Galaxy - Green Star 2
+= Gwiazda Mocy: Mario Squared Galaxy - Green Star 2
+
+Comet Medal: Mario Squared Galaxy
+= Medal komety: Mario Squared Galaxy
+
+Power Star: Rolling Coaster Galaxy - The Rainbow Road Roll
+= Gwiazda Mocy: Rolling Coaster Galaxy - The Rainbow Road Roll
+
+Power Star: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+= Gwiazda Mocy: Rolling Coaster Galaxy - Purple Coins on the Rainbow Road
+
+Power Star: Rolling Coaster Galaxy - Green Star 1
+= Gwiazda Mocy: Rolling Coaster Galaxy - Green Star 1
+
+Power Star: Rolling Coaster Galaxy - Green Star 2
+= Gwiazda Mocy: Rolling Coaster Galaxy - Green Star 2
+
+Comet Medal: Rolling Coaster Galaxy
+= Medal komety: Rolling Coaster Galaxy
+
+Power Star: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+= Gwiazda Mocy: Twisty Trials Galaxy - Spinning and Spinning and Spinning
+
+Power Star: Twisty Trials Galaxy - Turning Turning Double Time
+= Gwiazda Mocy: Twisty Trials Galaxy - Turning Turning Double Time
+
+Power Star: Twisty Trials Galaxy - Green Star 1
+= Gwiazda Mocy: Twisty Trials Galaxy - Green Star 1
+
+Power Star: Twisty Trials Galaxy - Green Star 2
+= Gwiazda Mocy: Twisty Trials Galaxy - Green Star 2
+
+Comet Medal: Twisty Trials Galaxy
+= Medal komety: Twisty Trials Galaxy
+
+Power Star: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+= Gwiazda Mocy: Stone Cyclone Galaxy - Silver Stars on the Cyclone
+
+Power Star: Stone Cyclone Galaxy - Tox Box Speed Run
+= Gwiazda Mocy: Stone Cyclone Galaxy - Tox Box Speed Run
+
+Power Star: Stone Cyclone Galaxy - Green Star 1
+= Gwiazda Mocy: Stone Cyclone Galaxy - Green Star 1
+
+Power Star: Stone Cyclone Galaxy - Green Star 2
+= Gwiazda Mocy: Stone Cyclone Galaxy - Green Star 2
+
+Comet Medal: Stone Cyclone Galaxy
+= Medal komety: Stone Cyclone Galaxy
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown
+= Gwiazda Mocy: Boss Blitz Galaxy - Throwback Throwdown
+
+Power Star: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+= Gwiazda Mocy: Boss Blitz Galaxy - Throwback Throwdown Speed Run
+
+Power Star: Boss Blitz Galaxy - Green Star 1
+= Gwiazda Mocy: Boss Blitz Galaxy - Green Star 1
+
+Power Star: Boss Blitz Galaxy - Green Star 2
+= Gwiazda Mocy: Boss Blitz Galaxy - Green Star 2
+
+Comet Medal: Boss Blitz Galaxy
+= Medal komety: Boss Blitz Galaxy
+
+Power Star: Flip-Out Galaxy - Wicked Wall Jumps
+= Gwiazda Mocy: Flip-Out Galaxy - Wicked Wall Jumps
+
+Power Star: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+= Gwiazda Mocy: Flip-Out Galaxy - Cosmic Clone Wall Jumpers
+
+Power Star: Flip-Out Galaxy - Green Star 1
+= Gwiazda Mocy: Flip-Out Galaxy - Green Star 1
+
+Power Star: Flip-Out Galaxy - Green Star 2
+= Gwiazda Mocy: Flip-Out Galaxy - Green Star 2
+
+Comet Medal: Flip-Out Galaxy
+= Medal komety: Flip-Out Galaxy
+
+Power Star: Grandmaster Galaxy - The Ultimate Test
+= Gwiazda Mocy: Grandmaster Galaxy - The Ultimate Test
+
+Power Star: Grandmaster Galaxy - The Perfect Run
+= Gwiazda Mocy: Grandmaster Galaxy - The Perfect Run
+
+Comet Medal: Grandmaster Galaxy
+= Medal komety: Grandmaster Galaxy
+
+Close the emulator first. Only a decrypted GameData.bin works. Each Power Star is also kept in a second copy that is written too, and the file's check is made again.
+= Najpierw zamknij emulator. Działa tylko odszyfrowany GameData.bin. Każda Gwiazda Mocy jest też trzymana w drugiej kopii, która również jest zapisywana, a suma kontrolna pliku jest liczona od nowa.
+
+Close the emulator first. Only a decrypted GameData.bin works. Changing a Power Star also marks the world map as unlocked, and the file's check is made again.
+= Najpierw zamknij emulator. Działa tylko odszyfrowany GameData.bin. Zmiana Gwiazdy Mocy oznacza też mapę świata jako odblokowaną, a suma kontrolna pliku jest liczona od nowa.
+
+Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hungry Lumas and every Power Star by portal. Opens a decrypted GameData.bin of the Wii; each Power Star's second copy is written too and the file's check is made again. Checked on a public save, not yet tried in the game
+= Ekran gry: dla każdego slotu oraz dla Mario i Luigiego gwiezdne okruchy, liczba śmierci, Głodne Lumy i każda Gwiazda Mocy według portalu. Otwiera odszyfrowany GameData.bin z Wii; druga kopia każdej Gwiazdy Mocy jest też zapisywana, a suma kontrolna pliku jest liczona od nowa. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
+= Ekran gry: dla każdego slotu życia, gwiezdne okruchy, monety, liczba śmierci, Głodne Lumy, bramy Gwiazd Mocy oraz każda Gwiazda Mocy i medal komety według świata. Otwiera odszyfrowany GameData.bin z Wii; z nową Gwiazdą Mocy mapa świata jest oznaczana jako odblokowana, a suma kontrolna pliku jest liczona od nowa. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
