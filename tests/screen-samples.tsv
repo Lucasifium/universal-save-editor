@@ -23,6 +23,7 @@ Atelier Sophie: The Alchemist of the Mysterious Book	none	no public save found
 Atomic Heart	none	no public save found
 Attack on Titan (A.O.T.: Wings of Freedom)	none	no public save found
 Attack on Titan 2	none	no public save found
+Axiom Verge	sample	public save from savegame.pro, decrypted with the game's fixed key
 Balatro	none	no public save found
 Banjo-Kazooie	sample	public fixture from the game-tools-collection repository
 Banjo-Tooie	sample	public fixture from the game-tools-collection repository
@@ -137,6 +138,7 @@ Food Truck Simulator	none	no public save found
 For The King	sample	public fixture from the Game-Saves repository
 Game Dev Tycoon	none	no public save found
 Gas Station Simulator	none	no public save found
+Gears Tactics	sample	public saves from a save-editor repository
 Generation Zero	none	no public save found
 Gestalt: Steam & Cinder	none	no public save found
 Gex 64: Enter the Gecko	sample	public fixture from the game-tools-collection repository
@@ -172,6 +174,8 @@ Horizon Zero Dawn	sample	public practice/speedrun save pack
 Hotline Miami	sample	public fixture from the Savegames repository
 House Flipper	none	no public save found
 Hunting Simulator 2	none	no public save found
+ICARUS	none	no public save found; tested on made-up files
+ICARUS (account)	none	no public save found; tested on made-up files
 InfiniteFusion	none	no public save found
 Infinity	none	no public save found
 Inscryption	sample	public fixture from the Game-Saves repository
@@ -234,6 +238,7 @@ NieR Replicant ver.1.22474487139...	none	no public save found
 Nier	none	no public save found
 No Man's Sky	none	no public save found
 Noita	none	no public save found
+Nuclear Throne	sample	public save from savegame.pro
 Nwn	none	no public save found
 OMORI	sample	public fixture from the GAMES repository
 ONINAKI	none	no public save found
@@ -327,6 +332,7 @@ Sons of the Forest: player	sample	public fixture from the ZTest repository
 Sons of the Forest: weather	none	no public save found
 Space Engineers	sample	public worlds from an LGPL-3.0 test-fixture repository (Sandbox.sbc of modern worlds)
 Space Haven	none	no public save found
+Split Fiction	sample	public saves from savegame.pro
 Star Wars Jedi: Fallen Order / Survivor	sample	public practice/speedrun save pack
 Starbound	sample	public fixture from the starboundSaves repository
 Stardew	sample	public fixture from the stardew-save-editor repository
@@ -374,6 +380,7 @@ The Long Drive	none	no public save found
 The Messenger	none	no public save found
 Thief Simulator	none	no public save found
 Thymesia	none	no public save found
+Timberborn	none	no public settlement save found; a public map file in the same zip layout was used
 TitanQuest	sample	public fixture from the tqrespec repository
 Tokyo Xtreme Racer (2025)	sample	public practice/speedrun save pack
 Tony Hawk's Skateboarding	sample	public fixture from the game-tools-collection repository

@@ -9,7 +9,7 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
-<summary><strong>A</strong> (33)</summary>
+<summary><strong>A</strong> (34)</summary>
 
 | Game | Screen |
 |---|---|
@@ -46,6 +46,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Atomic Heart | *P-3*: metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics with a Max crafting materials button, plus neural modules and neuropolymer (stacks the save already holds). The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and its SHA-1 is made again (checked on public and real saves, not yet tried in the game) |
 | Attack on Titan (A.O.T.: Wings of Freedom) | *Resources*: funds and the quantity of every item you own, shown by number rather than name; the stream cipher and word checksum are handled for you (checked on a public save, not yet tried in the game) |
 | Attack on Titan 2 | *Resources*: regiment funds, base supplies (up to 999,999) and Wings of Freedom (up to 999), your player level (up to 120) and experience, the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, the camaraderie XP (up to 150) of every pair of soldiers, written for both soldiers, every crafting material by name, including ones you don't own yet, with a *Max crafting materials* button (999 each), every gift by name (up to 999 each, including ones you don't own yet), your Blades, Scabbards and ODM gear by name (change a piece's upgrade up to +99 with a star, add pieces into free slots, or raise them all with a Max gear upgrades button), and which skills are equipped (with an Equip all skills button), in the Final Battle save; the stream cipher and word checksum are handled for you (checked on public saves and in the game) |
+| Axiom Verge | *Trace*: deaths, screens explored, red goo and bricks destroyed from `Save<n>.sav` (the Steam save's fixed-key encryption is undone and redone; checked on a public save, not yet tried in the game) |
 
 </details>
 
@@ -201,6 +202,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 |---|---|
 | Game Dev Tycoon | *Saved companies*: every saved company's cash, fans, research points, staff limit and level, from the game's Local Storage database (the load menu's copy of cash and fans is kept equal; checked on a public save, not yet tried in the game) |
 | Gas Station Simulator | *Station*: the player's and the station's money, fuel income and purchases, popularity level, gas station level and quest progress, from `GameSave_N.sav` / `AutoSaveN.sav` (plain Unreal GVAS; checked on public saves, not yet tried in the game) |
+| Gears Tactics | *Squad*: each soldier's health, accuracy, strength, movement and ability points, and the roster size from `geargamesavegame_slot_<n>` (the plain Unreal save is edited in place; checked on a public save, not yet tried in the game) |
 | Generation Zero | *Characters*: skill points, experience, level, inventory amounts, the crafting resource store and safehouse storage with Max crafting materials, from `savegame` (checked on a public save, not yet tried in the game; the cap is an estimate) |
 | Ghost of Tsushima Director's Cut | *Jin Sakai*: supplies, flowers, Ghost Flowers, bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides, with a **Max crafting materials** button, and technique points to spend; the legend earned on Tsushima and Iki Island is shown. The save's checksum is made again (checked on public saves, not yet tried in the game; charms, gear levels and the difficulty are kept in a part of the save that isn't decoded yet) |
 | Ghostrunner | *Levels*: the best deaths and times of every level and part, and which abilities are unlocked, from `Ghostrunner.sav` (an Unreal save; the game has no currency, so upgrades, swords and collectibles stay in the Tree; checked on a public save, not yet tried in the game) |
@@ -245,10 +247,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>I</strong> (4)</summary>
+<summary><strong>I</strong> (5)</summary>
 
 | Game | Screen |
 |---|---|
+| ICARUS | *Characters*: each character's experience, experience debt and dead or abandoned flags from `Characters.json`; *Account* (listed apart as ICARUS (account)): credits, exotics, refund tokens and licences from `Profile.json`. The game is online first: edit only offline or solo saves. Built from a public editor's documented layout and tested on made-up files only |
 | Icewind Dale: Enhanced Edition | Party gold and reputation; each party member's experience, hit points, levels, abilities, alignment and item stacks or charges (`BALDUR.gam`, the Baldur's Gate: EE layout); every global variable by name (quest stages, who has joined). No Icewind Dale save has been tried yet |
 | Inscryption | *Cabin*: act 1 currency and lives, act 2 gold and packs opened, play time, in `SaveFile.gwsave` (checked on a public save, not yet tried in the game) |
 | Into the Breach | Which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place; checked on a public profile, not yet tried in the game |
@@ -373,6 +376,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Nine Sols | *Yi*: gold, level, experience, skill points left, total skill level and the death count; *Story*: the credits, second playthrough and ending flags, from `flags.sav` (raw deflate over MessagePack; gold, level, experience and skill points are changed in both places the game keeps them; checked on a public save, not yet tried in the game) |
 | No Man's Sky | *Currencies*: units, nanites and quicksilver. *Exosuit inventory*, *Exosuit cargo*, *Freighter inventory* and *Storage container 1* and *2*: the amount in every stack, with a **Max crafting materials** button per container that raises the raw materials you hold (elements, refined metals, plants; story items, salvage and junk are left alone) to the limit stored with each stack. The save's LZ4 chunks are unpacked with the scrambled key names shown, and packed again; the `mf_` file beside it is made to agree (checked on a public save, not yet tried in the game) |
 | Noita | *Player*: gold, gold spent, health and maximum health (the game shows 25 times the stored value) from `player.xml`; wands, spells and perks are in the Tree. checked on a public save, not yet tried in the game |
+| Nuclear Throne | *Mutants*: each mutant's runs, wins, deaths and kills from `nuclearthrone.sav` (plain JSON, written back without the game's spacing; checked on a public save, not yet tried in the game) |
 
 </details>
 
@@ -459,7 +463,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (42)</summary>
+<summary><strong>S</strong> (43)</summary>
 
 | Game | Screen |
 |---|---|
@@ -488,6 +492,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Space Engineers | *World*: the world's rules from `Sandbox.sbc` (inventory, assembler, refinery, welder, grinder and hacking multipliers, environment damage, player limit) and a table of the credits of every identity. Ships, blocks and inventories are in the Tree and in `SANDBOX_0_0_0_.sbs`. The XML is edited in place (checked on public worlds, not yet tried in the game) |
 | Space Haven | *Fleet*: credits, the day and time, the difficulty options, and a table of each ship's crew with health, food, rest, comfort, mood, the four attributes and every skill level. The save's XML is edited in place, so everything you don't change stays as it was. Resources in storage are not covered (checked on a real save, not yet tried in the game) |
 | Stacklands | *Run*: the current run's moon, quests completed, new cards found, moon length, peaceful mode and the run counters, from `save_0.sav` (plain JSON; the cards on the board, found cards and achievements stay in the Tree; checked on a public save, not yet tried in the game) |
+| Split Fiction | *Progress*: jumps, trick points, cats found and the phone game's progress from `SaveData.Split` (text values read as numbers and flags and written back in the game's own layout; checked on public saves, not yet tried in the game) |
 | Star Wars Jedi: Fallen Order | *Cal Kestis*: unspent and total skill points, XP toward the next point, stims carried and capacity, health and Force upgrades and fragments, secrets and map sections, deaths and revives. The zlib-packed actor records are opened and packed again on save (checked on a public save, not yet tried in the game) |
 | Star Wars Jedi: Survivor | *Cal Kestis* (the same screen as Fallen Order): unspent and total skill points, XP toward the next point, stims, health and Force upgrades, secrets and map sections, deaths and revives. The zlib-packed actor records are opened and packed again on save (checked on public saves, not yet tried in the game) |
 | Star Wars: Knights of the Old Republic | *Party*: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries, from SAVEGAME.sav; credits and party XP from PARTYTABLE.res; every story variable (the global flags and numbers: choices, quest steps) by the game's own name from GLOBALVARS.res. Not yet tried in the game |
@@ -542,6 +547,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | theHunter: Call of the Wild | *Hunter*: cash, level, XP and the skill and perk points of the profile (`thp_player_profile_adf`, an Avalanche ADF file read from its own type definitions and edited in place); no crafting materials (checked on public saves, not yet tried in the game) |
 | Thief Simulator | *Thief*: cash, level, experience, skill points, hard mode and New Game Plus, from the plain JSON `playerdata_…` file (checked on public saves, not yet tried in the game) |
 | Thymesia | *Corvus*: experience, healing potions, play time and a table of the carried items with their quantities (checked on a public save, not yet tried in the game) |
+| Timberborn | *Colony*: science points and the lengths of temperate seasons, droughts and badtides from the `.timber` zip (world.json is edited and the rest kept; checked on a public map file in the same container, not yet tried in the game) |
 | Tiny Tina's Wonderlands | *Hero*: level (to 40) and experience, skill points; gold, moon orbs and ammo; gear is listed (slot, favourite, junk), not edited. Encrypted again on save. |
 | Titan Quest Anniversary Edition | *Character*: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game |
 | Tokyo Xtreme Racer (2025) | *Driver*: CP (money) and its limit, PP, garage size, the day, and the battle records (checked on a public save, not yet tried in the game) |

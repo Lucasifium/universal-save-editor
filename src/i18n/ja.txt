@@ -32896,3 +32896,119 @@ Least deaths
 
 Time this run
 = 今回のタイム
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= ゲーム画面：死亡数、探索した画面数、破壊した赤い粘液とレンガの数。Steam 版セーブの固定鍵による暗号化は、保存時に解除して元に戻します。公開セーブで確認済み、ゲーム内ではまだ未確認
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Documents\SavedGames\AxiomVerge\Saves\Player1 の Save<n>.sav（Steam 版は暗号化されており、解除と再暗号化は自動で行います）。死亡数、探索した画面数、破壊した赤い粘液とレンガ。武器、ツール、ヘルスノードはツリーにあります。先にゲームを終了してください。
+
+Screens explored
+= 探索した画面数
+
+Red goo destroyed
+= 破壊した赤い粘液
+
+Bricks destroyed
+= 破壊したレンガ
+
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= ゲーム画面：各ミュータントのラン数、勝利数、死亡数、撃破数。プレーンな JSON で、ゲーム本来の空白なしで書き戻します。編集前に Steam クラウドをオフにしてください。公開セーブで確認済み、ゲーム内ではまだ未確認
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone の nuclearthrone.sav（隣にあるバックアップではありません。このゲームの Steam クラウドをオフにしないと、古いセーブに戻されることがあります）。各ミュータントのラン数、勝利数、死亡数、撃破数。アンロックと王冠はツリーにあります。先にゲームを終了してください。
+
+Mutants
+= ミュータント
+
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= ゲーム画面：ジャンプ数、トリックポイント、見つけた猫、スマホゲームの進行度。テキストの値は数値とオン/オフとして読み込み、ゲーム本来の書式で書き戻します。公開セーブで確認済み、ゲーム内ではまだ未確認
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= %LOCALAPPDATA%\SplitFiction の SaveData.Split。ジャンプ数、トリックポイント、見つけた猫、スマホゲームの進行度。到達した最も進んだチャプターとサイドストーリーはツリーにあります。協力プレイのフレンドパスはホストのセーブを使います。先にゲームを終了してください。
+
+Total jumps
+= 総ジャンプ数
+
+Mio trick points
+= ミオのトリックポイント
+
+Zoe trick points
+= ゾーイのトリックポイント
+
+Phone game progress
+= スマホゲームの進行度
+
+Entrance cat
+= 入口の猫
+
+Graveyard cat
+= 墓地の猫
+
+Baba Yaga cat
+= バーバ・ヤーガの猫
+
+Garden cat
+= 庭の猫
+
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= ゲーム画面：各キャラクターの経験値、経験値負債、死亡・放棄フラグ（Characters.json）と、アカウントのクレジット、エキゾチック、返金トークン、ライセンス（Profile.json）。このゲームはオンライン前提です。オフラインまたはソロのセーブだけを編集してください。ゲームのオープンソースエディターが公開しているレイアウトに基づいており、これらのファイルの公開セーブは見つからなかったため、作成したファイルでのみテストしています
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> の Characters.json（各キャラクターはファイル内のテキストで、開いたときと同じ形で書き戻します）。経験値、経験値負債、死亡、放棄。タレントとテックツリーはツリーにあります。このゲームはオンライン前提です。オフラインまたはソロのキャラクターだけを編集してください。先にゲームを終了してください。
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> の Profile.json。クレジット、エキゾチック、返金トークン、ライセンス。ワークショップのアンロックはツリーにあります。このゲームはオンライン前提です。オフラインまたはソロのプロフィールだけを編集してください。先にゲームを終了してください。
+
+Experience debt
+= 経験値負債
+
+Abandoned
+= 放棄
+
+Account resources
+= アカウントのリソース
+
+
+# Gears Tactics screen
+Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
+= ゲーム画面：各兵士の体力、命中精度、筋力、移動力、アビリティポイントと、部隊の人数。通常の Unreal セーブをそのまま編集します。公開セーブで確認済み、ゲーム内ではまだ未確認
+
+geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\GearGame\Saved\SaveGames の geargamesavegame_slot_<n>。各兵士の体力、命中精度（倍率：0.6 は 60%）、筋力、移動力、アビリティポイントと、部隊の人数。名前、スキル、装備はツリーにあります。先にゲームを終了してください。
+
+Movement
+= 移動力
+
+Roster size
+= 部隊の人数
+
+
+# Timberborn screen
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
+= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。公開されたマップファイルで確認済み、ゲーム内ではまだ未確認
+
+<settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
+= Documents\Timberborn\Saves\<settlement> の <settlement>.timber（zip ファイル。world.json を編集し、残りはそのまま保ちます）。科学ポイントと季節の長さ（日数）。備蓄、ビーバー、マップはツリーにあります。元のファイルは残しておいてください。ゲームの更新後にセーブが読み込めなくなることがあります。先にゲームを終了してください。
+
+Science points
+= 科学ポイント
+
+Minimum
+= 最小
+
+Temperate seasons (days)
+= 温暖な季節（日数）
+
+Droughts (days)
+= 干ばつ（日数）
+
+Badtides (days)
+= バッドタイド（日数）
+

@@ -307,3 +307,27 @@ pub fn fallout_shelter_encrypt(plain: &[u8]) -> Vec<u8> {
     let body = cbc::Encryptor::<aes::Aes256>::new(&FS_KEY.into(), FS_IV.into()).encrypt_padded_vec_mut::<Pkcs7>(plain);
     base64::engine::general_purpose::STANDARD.encode(body).into_bytes()
 }
+
+/// Axiom Verge (Steam) `Save<n>.sav` and settings: AES-128-CBC (PKCS7) XML with one fixed key and
+/// IV, as published by the game's open-source save viewer.
+const AV_KEY: [u8; 16] = [186, 173, 240, 13, 0, 0, 0, 0, 32, 48, 68, 194, 19, 228, 31, 255];
+const AV_IV: [u8; 16] = [229, 255, 255, 255, 229, 186, 7, 0, 186, 173, 240, 13, 255, 0, 255, 0];
+
+pub fn axiom_verge_decrypt(data: &[u8]) -> Option<Vec<u8>> {
+    if data.len() < 32 || data.len() % 16 != 0 {
+        return None;
+    }
+    // The first block alone tells whether this is XML, so other files cost one block.
+    let mut head = [0u8; 16];
+    head.copy_from_slice(&data[..16]);
+    let first = cbc::Decryptor::<aes::Aes128>::new(&AV_KEY.into(), &AV_IV.into()).decrypt_padded_vec_mut::<aes::cipher::block_padding::NoPadding>(&head).ok()?;
+    if !first.starts_with(b"<?xml") && !first.starts_with(b"\xEF\xBB\xBF<?xml") {
+        return None;
+    }
+    let plain = cbc::Decryptor::<aes::Aes128>::new(&AV_KEY.into(), &AV_IV.into()).decrypt_padded_vec_mut::<Pkcs7>(data).ok()?;
+    plain.windows(11).any(|w| w == b"THSaveData>" || w == b"<THSaveData").then_some(plain)
+}
+
+pub fn axiom_verge_encrypt(plain: &[u8]) -> Vec<u8> {
+    cbc::Encryptor::<aes::Aes128>::new(&AV_KEY.into(), &AV_IV.into()).encrypt_padded_vec_mut::<Pkcs7>(plain)
+}

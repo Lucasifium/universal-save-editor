@@ -32818,3 +32818,119 @@ Least deaths
 
 Time this run
 = Zeit in diesem Durchgang
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Tode, erkundete Bildschirme, zerstörter roter Schleim und zerstörte Ziegel. Die Verschlüsselung des Steam-Spielstands mit festem Schlüssel wird beim Speichern aufgehoben und wiederhergestellt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Save<n>.sav aus Documents\SavedGames\AxiomVerge\Saves\Player1 (die Steam-Version verschlüsselt sie; das wird für dich aufgehoben und wiederhergestellt). Tode, erkundete Bildschirme, zerstörter roter Schleim und Ziegel. Waffen, Werkzeuge und Gesundheitsknoten stehen im Baum. Spiel vorher schließen.
+
+Screens explored
+= Erkundete Bildschirme
+
+Red goo destroyed
+= Zerstörter roter Schleim
+
+Bricks destroyed
+= Zerstörte Ziegel
+
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Läufe, Siege, Tode und Kills jedes Mutanten. Reines JSON, ohne die Leerzeichen des Spiels zurückgeschrieben; Steam Cloud vor dem Bearbeiten ausschalten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= nuclearthrone.sav aus %LOCALAPPDATA%\nuclearthrone (nicht die Sicherung daneben; Steam Cloud für das Spiel ausschalten, sonst kann es den alten Spielstand zurückspielen). Läufe, Siege, Tode und Kills jedes Mutanten. Freischaltungen und Kronen stehen im Baum. Spiel vorher schließen.
+
+Mutants
+= Mutanten
+
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Sprünge, Trickpunkte, gefundene Katzen und der Fortschritt des Handyspiels. Die Textwerte werden als Zahlen und Ein/Aus-Schalter gelesen und im eigenen Format des Spiels zurückgeschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= SaveData.Split aus %LOCALAPPDATA%\SplitFiction. Sprünge, Trickpunkte, gefundene Katzen und Fortschritt des Handyspiels. Das am weitesten freigeschaltete Kapitel und alle Nebengeschichten stehen im Baum. Im Koop nutzt der Freundespass den Spielstand des Gastgebers. Spiel vorher schließen.
+
+Total jumps
+= Sprünge insgesamt
+
+Mio trick points
+= Mios Trickpunkte
+
+Zoe trick points
+= Zoes Trickpunkte
+
+Phone game progress
+= Fortschritt im Handyspiel
+
+Entrance cat
+= Katze am Eingang
+
+Graveyard cat
+= Friedhofskatze
+
+Baba Yaga cat
+= Baba-Jaga-Katze
+
+Garden cat
+= Gartenkatze
+
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= Spielbildschirme: Erfahrung, Erfahrungsschuld und die Markierungen „tot“ oder „aufgegeben“ jedes Charakters (Characters.json) sowie Credits, Exotics, Rückerstattungsmarken und Lizenzen des Kontos (Profile.json). Das Spiel ist Online-first: nur Offline- oder Solo-Spielstände bearbeiten. Nach dem Aufbau gebaut, den der quelloffene Editor des Spiels dokumentiert; für diese Dateien wurde kein öffentlicher Spielstand gefunden, daher nur an erfundenen Dateien getestet
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= Characters.json aus %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (jeder Charakter steht als Text in der Datei; das wird geöffnet und genauso zurückgeschrieben). Erfahrung, Erfahrungsschuld, tot und aufgegeben. Talente und der Tech-Baum stehen im Baum. Das Spiel ist Online-first: nur Offline- oder Solo-Charaktere bearbeiten. Spiel vorher schließen.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= Profile.json aus %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Credits, Exotics, Rückerstattungsmarken und Lizenzen. Workshop-Freischaltungen stehen im Baum. Das Spiel ist Online-first: nur Offline- oder Solo-Profile bearbeiten. Spiel vorher schließen.
+
+Experience debt
+= Erfahrungsschuld
+
+Abandoned
+= Aufgegeben
+
+Account resources
+= Kontoressourcen
+
+
+# Gears Tactics screen
+Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Gesundheit, Präzision, Stärke, Bewegung und Fähigkeitspunkte jedes Soldaten sowie die Größe der Truppe. Der einfache Unreal-Spielstand wird an Ort und Stelle bearbeitet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
+= geargamesavegame_slot_<n> aus %LOCALAPPDATA%\GearGame\Saved\SaveGames. Gesundheit, Präzision (ein Multiplikator: 0.6 sind 60 %), Stärke, Bewegung und Fähigkeitspunkte jedes Soldaten sowie die Truppgröße. Namen, Fähigkeiten und Ausrüstung stehen im Baum. Spiel vorher schließen.
+
+Movement
+= Bewegung
+
+Roster size
+= Truppgröße
+
+
+# Timberborn screen
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
+= Spielbildschirm: Wissenschaftspunkte und die Länge der gemäßigten Jahreszeiten, Dürren und Schlechtfluten. Die .timber-ZIP-Datei wird geöffnet und mit dem Rest unverändert wieder gepackt. An einer öffentlichen Kartendatei geprüft, noch nicht im Spiel getestet
+
+<settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
+= <settlement>.timber aus Documents\Timberborn\Saves\<settlement> (ein ZIP; world.json wird bearbeitet, der Rest bleibt erhalten). Wissenschaftspunkte und Länge der Jahreszeiten in Tagen. Lager, Biber und die Karte stehen im Baum. Das Original aufheben: Ein Spielstand lässt sich nach einem Spiel-Update eventuell nicht mehr laden. Spiel vorher schließen.
+
+Science points
+= Wissenschaftspunkte
+
+Minimum
+= Minimum
+
+Temperate seasons (days)
+= Gemäßigte Jahreszeiten (Tage)
+
+Droughts (days)
+= Dürren (Tage)
+
+Badtides (days)
+= Schlechtfluten (Tage)
+

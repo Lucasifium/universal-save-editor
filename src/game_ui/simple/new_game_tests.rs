@@ -1,0 +1,287 @@
+//! Tests for games added from public save formats: synthetic saves built here, plus ignored
+//! checks against real saves named in environment variables.
+
+use crate::formats::{decode_with, encode, Content, Options};
+use serde_json::{json, Value};
+use std::path::Path;
+
+/// Opens `bytes` as `name` would be opened, edits one value and writes it again.
+fn edit_and_reopen(name: &str, bytes: &[u8], pointer: &str, value: Value) -> (String, Value) {
+    let opts = Options::for_path(Path::new(name));
+    let mut d = decode_with(bytes, &opts);
+    let kind = match &mut d.content {
+        Content::Tree(t) => {
+            t.set(pointer, value).unwrap();
+            t.kind_name.clone()
+        }
+        Content::Json { value: root, .. } => {
+            *root.pointer_mut(pointer).expect("value present") = value;
+            "JSON".to_string()
+        }
+        other => panic!("{name}: opened as {}", other.kind()),
+    };
+    let out = encode(&d.layers, &d.content).expect("writes");
+    let again = decode_with(&out, &opts);
+    assert_eq!(again.layers, d.layers, "{name}: same wrapping after a save");
+    let root = match &again.content {
+        Content::Tree(t) => t.view.clone(),
+        Content::Json { value, .. } => value.clone(),
+        other => panic!("{name}: reopened as {}", other.kind()),
+    };
+    (kind, root)
+}
+
+fn screen_name(kind: &str, root: &Value) -> Option<&'static str> {
+    super::detect(kind, root).map(super::game_name)
+}
+
+/// Research: real saves (`QUICK_B_SAMPLES`, files separated by `|`) open on their screen and
+/// are written back byte for byte (or the difference is reported).
+#[test]
+#[ignore]
+fn real_samples_round_trip() {
+    let Ok(list) = std::env::var("QUICK_B_SAMPLES") else { return };
+    for f in list.split('|').filter(|s| !s.is_empty()) {
+        let raw = std::fs::read(f).unwrap();
+        let d = decode_with(&raw, &Options::for_path(Path::new(f)));
+        let (kind, root) = match &d.content {
+            Content::Tree(t) => (t.kind_name.clone(), t.view.clone()),
+            Content::Json { value, .. } => ("JSON".to_string(), value.clone()),
+            other => {
+                println!("{f}: opened as {}", other.kind());
+                continue;
+            }
+        };
+        let out = encode(&d.layers, &d.content).unwrap();
+        let same = out == raw;
+        println!("{f}: {:?} screen={:?} unchanged_write_identical={same} ({} vs {} bytes)", d.layers, screen_name(&kind, &root), out.len(), raw.len());
+        if !same {
+            let at = out.iter().zip(&raw).position(|(a, b)| a != b);
+            println!("   first difference at {at:?}");
+        }
+    }
+}
+
+mod axiom_verge {
+    use super::*;
+    use crate::formats::Layer;
+
+    fn xml() -> String {
+        concat!(
+            "<?xml version=\"1.0\"?>\r\n<THSaveData xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\">\r\n",
+            "  <mScreenSize>4</mScreenSize>\r\n  <mPlayerName>Player</mPlayerName>\r\n  <mDifficulty>HARD</mDifficulty>\r\n",
+            "  <mScreenCount>96</mScreenCount>\r\n  <mNumDeaths>1</mNumDeaths>\r\n  <mRedGooDestroyed>23</mRedGooDestroyed>\r\n  <mBricksDestroyed>28</mBricksDestroyed>\r\n",
+            "  <THItemRecord mName=\"DataDisruptor\" mType=\"WEAPON\" mConsumable=\"false\" />\r\n",
+            "</THSaveData>"
+        )
+        .to_string()
+    }
+
+    #[test]
+    fn the_encrypted_save_opens_on_its_screen_and_saves_back_encrypted() {
+        let bytes = crate::fmt::crypto::axiom_verge_encrypt(xml().as_bytes());
+        assert_eq!(bytes.len() % 16, 0);
+        let d = decode_with(&bytes, &Options::for_path(Path::new("Save0.sav")));
+        assert_eq!(d.layers, vec![Layer::AxiomVerge]);
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), bytes, "an unedited save is written back unchanged");
+        let (kind, root) = edit_and_reopen("Save0.sav", &bytes, "/THSaveData/mNumDeaths", json!("0"));
+        assert_eq!(screen_name(&kind, &root), Some("Axiom Verge"));
+        assert_eq!(root.pointer("/THSaveData/mNumDeaths").and_then(|v| v.as_str().map(str::to_string).or_else(|| v.as_i64().map(|n| n.to_string()))).as_deref(), Some("0"));
+        assert!(root.pointer("/THSaveData/THItemRecord").is_some(), "the rest of the save is kept");
+    }
+
+    #[test]
+    fn other_encrypted_or_xml_files_are_not_taken_for_it() {
+        assert!(crate::fmt::crypto::axiom_verge_decrypt(&[7u8; 64]).is_none());
+        assert!(crate::fmt::crypto::axiom_verge_decrypt(xml().as_bytes()).is_none());
+        assert!(crate::fmt::crypto::axiom_verge_decrypt(&[]).is_none());
+        let other = crate::fmt::crypto::axiom_verge_encrypt(b"<?xml version=\"1.0\"?><Other><a>1</a></Other>");
+        assert!(crate::fmt::crypto::axiom_verge_decrypt(&other).is_none(), "XML that isn't this game's save");
+    }
+}
+
+mod nuclear_throne {
+    use super::*;
+
+    fn save() -> String {
+        let mut chars = String::new();
+        for i in 1..=3 {
+            chars.push_str(&format!(
+                "\"charData_{i}\": {{ \"ctot_runs\": 4.000000, \"ctot_wins\": 0.000000, \"ctot_dead\": 4.000000, \"ctot_kill\": 120.000000, \"cgot\": 1.000000, \"crowns\": [ 1.000000, 0.000000 ] }}, "
+            ));
+        }
+        format!("{{ \"VLAMBEER DRM 2013-NOW\": \"text\", \"options\": {{ \"kbkeyfire\": 90.000000, \"musvol\": 0.400000 }}, \"stats\": {{ {chars}\"tot_time\": 79.000000 }}, \"version\": \"1200\" }}")
+    }
+
+    #[test]
+    fn mutant_totals_open_edit_and_keep_the_game_s_number_style() {
+        let (kind, root) = edit_and_reopen("nuclearthrone.sav", save().as_bytes(), "/stats/charData_2/ctot_kill", json!(999));
+        assert_eq!(screen_name(&kind, &root), Some("Nuclear Throne"));
+        assert_eq!(root.pointer("/stats/charData_2/ctot_kill").and_then(Value::as_i64), Some(999));
+        assert_eq!(root.pointer("/stats/charData_1/ctot_kill").and_then(Value::as_f64), Some(120.0));
+        assert_eq!(root.pointer("/options/musvol").map(|v| v.to_string()).as_deref(), Some("0.400000"), "untouched numbers keep their text");
+    }
+
+    #[test]
+    fn other_json_with_stats_is_not_taken() {
+        let root = json!({"stats": {"hp": 3}, "options": {"volume": 1}});
+        assert_eq!(screen_name("JSON", &root), None);
+    }
+}
+
+mod split_fiction {
+    use super::*;
+
+    fn save() -> String {
+        let body = [
+            "\t\"EULA_Accepted\": \"true\"",
+            "\t\"FurthestUnlockedChapter\": \"/Game/Maps/Intro##Start\"",
+            "\t\"ProfileCounter.TotalJumps\": \"4597\"",
+            "\t\"ProfileFlag.GardenCat\": \"True\"",
+            "\t\"Bench.0\": \"true\"",
+            "\t\"SideContent.Unlock./Game/Maps/Desert/Desert_BP##Intro\": \"true\"",
+        ];
+        format!("{{\r\n{}\r\n}}\n", body.join(",\r\n"))
+    }
+
+    #[test]
+    fn counters_and_flags_open_edit_and_write_back_in_the_game_s_layout() {
+        let bytes = save().into_bytes();
+        let d = decode_with(&bytes, &Options::for_path(Path::new("SaveData.Split")));
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), bytes);
+        let (kind, root) = edit_and_reopen("SaveData.Split", &bytes, "/ProfileCounter.TotalJumps", json!(5000));
+        assert_eq!(screen_name(&kind, &root), Some("Split Fiction"));
+        assert_eq!(root.pointer("/ProfileCounter.TotalJumps").and_then(Value::as_i64), Some(5000));
+        assert_eq!(root.pointer("/ProfileFlag.GardenCat"), Some(&json!(true)));
+        let (_, root) = edit_and_reopen("SaveData.Split", &bytes, "/Bench.0", json!(false));
+        assert_eq!(root.pointer("/Bench.0"), Some(&json!(false)));
+    }
+}
+
+mod icarus {
+    use super::*;
+
+    /// Characters.json: an object holding a list of characters, each one as JSON text.
+    fn characters() -> String {
+        let one = |slot: u32, name: &str, xp: u64| json!({"ChrSlot": slot, "CharacterName": name, "XP": xp, "XP_Debt": 0, "IsDead": false, "IsAbandoned": false, "Talents": [{"RowName": "Solo_Armor", "Rank": 1}]}).to_string();
+        serde_json::to_string_pretty(&json!({"Characters.json": [one(0, "Player", 1200), one(1, "Player Two", 80)]})).unwrap()
+    }
+
+    #[test]
+    fn characters_in_text_open_on_their_screen_and_save_back_as_text() {
+        let text = characters();
+        let (kind, root) = edit_and_reopen("Characters.json", text.as_bytes(), "/Characters.json/1/XP", json!(500000));
+        assert_eq!(screen_name(&kind, &root), Some("ICARUS"));
+        assert_eq!(root.pointer("/Characters.json/1/XP").and_then(Value::as_i64), Some(500000));
+        assert_eq!(root.pointer("/Characters.json/0/XP").and_then(Value::as_i64), Some(1200));
+        assert_eq!(root.pointer("/Characters.json/0/Talents/0/RowName").and_then(Value::as_str), Some("Solo_Armor"));
+        // The file still holds each character as text.
+        let opts = Options::for_path(Path::new("Characters.json"));
+        let d = decode_with(text.as_bytes(), &opts);
+        let out = String::from_utf8(encode(&d.layers, &d.content).unwrap()).unwrap();
+        let outer: Value = serde_json::from_str(&out).unwrap();
+        assert!(outer["Characters.json"][0].is_string());
+    }
+
+    #[test]
+    fn the_account_profile_lists_its_resources() {
+        let profile = json!({"UserID": "76561190000000000", "MetaResources": [{"MetaRow": "Credits", "Count": 5000}, {"MetaRow": "Exotic1", "Count": 12}, {"MetaRow": "Refund", "Count": 1}, {"MetaRow": "Licence", "Count": 3}], "Talents": [{"RowName": "Workshop_Envirosuit", "Rank": 1}], "UnlockedFlags": [], "NextChrSlot": 2, "DataVersion": 4});
+        let (kind, root) = edit_and_reopen("Profile.json", serde_json::to_string_pretty(&profile).unwrap().as_bytes(), "/MetaResources/0/Count", json!(99999));
+        assert_eq!(screen_name(&kind, &root), Some("ICARUS (account)"));
+        assert_eq!(root.pointer("/MetaResources/0/Count").and_then(Value::as_i64), Some(99999));
+        assert_eq!(root.pointer("/MetaResources/1/Count").and_then(Value::as_i64), Some(12));
+    }
+}
+
+/// Research: prints the tree of a save (`QUICK_B_DUMP`) down to a few levels.
+#[test]
+#[ignore]
+fn dump_tree() {
+    let Ok(f) = std::env::var("QUICK_B_DUMP") else { return };
+    let raw = std::fs::read(&f).unwrap();
+    let d = decode_with(&raw, &Options::for_path(Path::new(&f)));
+    let (kind, root) = match &d.content {
+        Content::Tree(t) => (t.kind_name.clone(), t.view.clone()),
+        Content::Json { value, .. } => ("JSON".into(), value.clone()),
+        other => panic!("{}", other.kind()),
+    };
+    let depth: usize = std::env::var("QUICK_B_DEPTH").ok().and_then(|s| s.parse().ok()).unwrap_or(3);
+    fn show(v: &Value, p: &str, left: usize, out: &mut Vec<String>) {
+        match v {
+            Value::Object(m) if left > 0 => m.iter().for_each(|(k, x)| show(x, &format!("{p}/{k}"), left - 1, out)),
+            Value::Array(a) if left > 0 => a.iter().take(6).enumerate().for_each(|(i, x)| show(x, &format!("{p}/{i}"), left - 1, out)),
+            _ => out.push(format!("{p} = {}", v.to_string().chars().take(100).collect::<String>())),
+        }
+    }
+    let mut out = vec![];
+    show(&root, "", depth, &mut out);
+    println!("kind {kind} layers {:?}\n{}", d.layers, out.join("\n"));
+}
+
+mod gears_tactics {
+    use super::*;
+
+    #[test]
+    fn the_squad_opens_on_its_screen_and_an_edit_changes_only_that_value() {
+        let raw = crate::fmt::gears_tactics::tests::sample(3);
+        let opts = Options::for_path(Path::new("geargamesavegame_slot_1"));
+        let d = decode_with(&raw, &opts);
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "an unedited save is written back unchanged");
+        let (kind, root) = edit_and_reopen("geargamesavegame_slot_1", &raw, "/Soldiers/0/Health", json!(900));
+        assert_eq!(screen_name(&kind, &root), Some("Gears Tactics"));
+        assert_eq!(root.pointer("/Soldiers/0/Health"), Some(&json!(900)));
+        assert_eq!(root.pointer("/Soldiers/1/Health"), Some(&json!(500)));
+    }
+}
+
+mod timberborn {
+    use super::*;
+    use std::io::{Cursor, Read, Write};
+
+    fn timber() -> Vec<u8> {
+        let world = json!({
+            "GameVersion": "1.0.13.1",
+            "Singletons": {"ScienceService": {"SciencePoints": 120}, "DroughtWeather": {"MinDroughtDuration": 3, "MaxDroughtDuration": 9}},
+            "Entities": [{"Id": "x", "Template": "SmallPile.Folktails", "Components": {}}]
+        });
+        let mut w = zip::ZipWriter::new(Cursor::new(Vec::new()));
+        let o = zip::write::SimpleFileOptions::default();
+        w.start_file("version.txt", o).unwrap();
+        w.write_all(b"1.0.13.1").unwrap();
+        w.start_file("world.json", o).unwrap();
+        w.write_all(serde_json::to_string(&world).unwrap().as_bytes()).unwrap();
+        w.start_file("map_thumbnail.jpg", o).unwrap();
+        w.write_all(&[0xff, 0xd8, 1, 2, 3, 0xff, 0xd9]).unwrap();
+        w.finish().unwrap().into_inner()
+    }
+
+    #[test]
+    fn science_and_weather_open_edit_and_keep_the_other_files() {
+        let raw = timber();
+        let opts = Options::for_path(Path::new("Beaver Town.timber"));
+        let mut d = decode_with(&raw, &opts);
+        let Content::Json { value, .. } = &mut d.content else { panic!("opened as {}", d.content.kind()) };
+        assert_eq!(screen_name("JSON", value), Some("Timberborn"));
+        *value.pointer_mut("/Singletons/ScienceService/SciencePoints").unwrap() = json!(5000);
+        *value.pointer_mut("/Singletons/DroughtWeather/MaxDroughtDuration").unwrap() = json!(2);
+        let out = encode(&d.layers, &d.content).unwrap();
+        let mut z = zip::ZipArchive::new(Cursor::new(out)).unwrap();
+        let mut read = |n: &str| {
+            let mut b = Vec::new();
+            z.by_name(n).unwrap().read_to_end(&mut b).unwrap();
+            b
+        };
+        assert_eq!(read("version.txt"), b"1.0.13.1");
+        assert_eq!(read("map_thumbnail.jpg"), vec![0xff, 0xd8, 1, 2, 3, 0xff, 0xd9]);
+        let world: Value = serde_json::from_slice(&read("world.json")).unwrap();
+        assert_eq!(world.pointer("/Singletons/ScienceService/SciencePoints"), Some(&json!(5000)));
+        assert_eq!(world.pointer("/Singletons/DroughtWeather/MaxDroughtDuration"), Some(&json!(2)));
+        assert_eq!(world.pointer("/Entities/0/Template"), Some(&json!("SmallPile.Folktails")));
+    }
+
+    #[test]
+    fn a_map_without_science_is_not_a_settlement() {
+        let root = json!({"GameVersion": "1.0", "Singletons": {"MapSize": {"Size": {"X": 128, "Y": 128}}}, "Entities": []});
+        assert_eq!(screen_name("JSON", &root), None);
+    }
+}

@@ -32819,3 +32819,119 @@ Least deaths
 
 Time this run
 = 이번 플레이 시간
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= 게임 화면: 사망 횟수, 탐색한 화면 수, 파괴한 붉은 점액과 벽돌. Steam 세이브의 고정 키 암호화는 저장할 때 풀었다가 다시 적용합니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Documents\SavedGames\AxiomVerge\Saves\Player1의 Save<n>.sav입니다 (Steam 판은 암호화되어 있으며, 풀고 다시 암호화하는 일은 자동으로 합니다). 사망 횟수, 탐색한 화면 수, 파괴한 붉은 점액과 벽돌을 편집합니다. 무기, 도구, 체력 노드는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+
+Screens explored
+= 탐색한 화면
+
+Red goo destroyed
+= 파괴한 붉은 점액
+
+Bricks destroyed
+= 파괴한 벽돌
+
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= 게임 화면: 각 돌연변이의 플레이 횟수, 승리, 사망, 처치 수. 일반 JSON이며 게임의 공백 없이 다시 저장합니다. 편집하기 전에 Steam 클라우드를 끄세요. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\nuclearthrone의 nuclearthrone.sav입니다 (옆의 백업 파일이 아닙니다. 이 게임의 Steam 클라우드를 끄지 않으면 이전 세이브로 되돌려질 수 있습니다). 각 돌연변이의 플레이 횟수, 승리, 사망, 처치 수를 편집합니다. 잠금 해제와 왕관은 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+
+Mutants
+= 돌연변이
+
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= 게임 화면: 점프 횟수, 트릭 포인트, 찾은 고양이, 휴대폰 게임 진행도. 텍스트 값은 숫자와 켜기/끄기로 읽고 게임 고유의 형식으로 다시 저장합니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= %LOCALAPPDATA%\SplitFiction의 SaveData.Split입니다. 점프 횟수, 트릭 포인트, 찾은 고양이, 휴대폰 게임 진행도를 편집합니다. 가장 멀리 진행한 챕터와 모든 사이드 스토리는 트리에 남아 있습니다. 협동 플레이에서 프렌드 패스는 호스트의 세이브를 사용합니다. 먼저 게임을 종료하세요.
+
+Total jumps
+= 총 점프 횟수
+
+Mio trick points
+= 미오의 트릭 포인트
+
+Zoe trick points
+= 조이의 트릭 포인트
+
+Phone game progress
+= 휴대폰 게임 진행도
+
+Entrance cat
+= 입구의 고양이
+
+Graveyard cat
+= 묘지의 고양이
+
+Baba Yaga cat
+= 바바 야가의 고양이
+
+Garden cat
+= 정원의 고양이
+
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= 게임 화면: 각 캐릭터의 경험치, 경험치 부채, 사망·포기 표시(Characters.json)와 계정의 크레딧, 이그조틱, 환불 토큰, 라이선스(Profile.json)를 편집합니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 세이브만 편집하세요. 게임의 오픈 소스 에디터가 문서화한 구조를 바탕으로 만들었으며, 이 파일들의 공개 세이브는 찾지 못해 직접 만든 파일로만 시험했습니다
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>의 Characters.json입니다 (각 캐릭터는 파일 안의 텍스트이며, 열었을 때와 같은 형태로 다시 저장합니다). 경험치, 경험치 부채, 사망, 포기를 편집합니다. 재능과 기술 트리는 트리에 남아 있습니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 캐릭터만 편집하세요. 먼저 게임을 종료하세요.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>의 Profile.json입니다. 크레딧, 이그조틱, 환불 토큰, 라이선스를 편집합니다. 워크숍 잠금 해제는 트리에 남아 있습니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 프로필만 편집하세요. 먼저 게임을 종료하세요.
+
+Experience debt
+= 경험치 부채
+
+Abandoned
+= 포기
+
+Account resources
+= 계정 자원
+
+
+# Gears Tactics screen
+Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
+= 게임 화면: 각 병사의 체력, 명중률, 힘, 이동력, 능력 포인트와 부대 규모. 일반 언리얼 세이브를 그 자리에서 편집합니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\GearGame\Saved\SaveGames의 geargamesavegame_slot_<n>입니다. 각 병사의 체력, 명중률(배율: 0.6은 60%), 힘, 이동력, 능력 포인트와 부대 규모를 편집합니다. 이름, 기술, 장비는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+
+Movement
+= 이동력
+
+Roster size
+= 부대 규모
+
+
+# Timberborn screen
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
+= 게임 화면: 과학 포인트와 온화한 계절, 가뭄, 배드타이드의 기간. .timber zip을 열고 나머지는 그대로 둔 채 다시 압축합니다. 공개된 맵 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+<settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
+= Documents\Timberborn\Saves\<settlement>의 <settlement>.timber입니다 (zip 파일이며 world.json을 편집하고 나머지는 그대로 둡니다). 과학 포인트와 계절 길이(일 단위)를 편집합니다. 비축물, 비버, 맵은 트리에 남아 있습니다. 원본을 보관하세요. 게임 업데이트 후 세이브가 불러와지지 않을 수 있습니다. 먼저 게임을 종료하세요.
+
+Science points
+= 과학 포인트
+
+Minimum
+= 최소
+
+Temperate seasons (days)
+= 온화한 계절(일)
+
+Droughts (days)
+= 가뭄(일)
+
+Badtides (days)
+= 배드타이드(일)
+

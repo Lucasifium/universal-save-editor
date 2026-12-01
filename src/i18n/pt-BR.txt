@@ -32785,3 +32785,119 @@ Least deaths
 
 Time this run
 = Tempo nesta jogada
+# Axiom Verge screen
+Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
+= Tela do jogo: mortes, telas exploradas, gosma vermelha e tijolos destruídos. A criptografia de chave fixa do save da Steam é desfeita e refeita ao salvar. Verificado em um save público, ainda não testado no jogo
+
+Save<n>.sav from Documents\\SavedGames\\AxiomVerge\\Saves\\Player1 (the Steam version encrypts it; that is undone and redone for you). Deaths, screens explored, red goo and bricks destroyed. Weapons, tools and health nodes stay in the Tree. Close the game first.
+= Save<n>.sav de Documents\SavedGames\AxiomVerge\Saves\Player1 (a versão da Steam o criptografa; isso é desfeito e refeito por você). Mortes, telas exploradas, gosma vermelha e tijolos destruídos. Armas, ferramentas e nós de saúde ficam na Árvore. Feche o jogo antes.
+
+Screens explored
+= Telas exploradas
+
+Red goo destroyed
+= Gosma vermelha destruída
+
+Bricks destroyed
+= Tijolos destruídos
+
+
+# Nuclear Throne screen
+Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
+= Tela do jogo: partidas, vitórias, mortes e abates de cada mutante. JSON simples, regravado sem o espaçamento do jogo; desligue o Steam Cloud antes de editar. Verificado em um save público, ainda não testado no jogo
+
+nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; turn Steam Cloud off for the game or it can restore the old save). Each mutant's runs, wins, deaths and kills. Unlocks and crowns stay in the Tree. Close the game first.
+= nuclearthrone.sav de %LOCALAPPDATA%\nuclearthrone (não o backup ao lado; desligue o Steam Cloud do jogo, ou ele pode restaurar o save antigo). Partidas, vitórias, mortes e abates de cada mutante. Desbloqueios e coroas ficam na Árvore. Feche o jogo antes.
+
+Mutants
+= Mutantes
+
+
+# Split Fiction screen
+Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
+= Tela do jogo: saltos, pontos de manobras, gatos encontrados e o progresso do jogo do celular. Os valores de texto são lidos como números e chaves liga/desliga e gravados de volta no formato do próprio jogo. Verificado em saves públicos, ainda não testado no jogo
+
+SaveData.Split from %LOCALAPPDATA%\\SplitFiction. Jumps, trick points, cats found and phone game progress. The furthest chapter and every side story stay in the Tree. In co-op the friend pass uses the host's save. Close the game first.
+= SaveData.Split de %LOCALAPPDATA%\SplitFiction. Saltos, pontos de manobras, gatos encontrados e progresso do jogo do celular. O capítulo mais avançado e todas as histórias secundárias ficam na Árvore. No cooperativo, o passe de amigo usa o save do anfitrião. Feche o jogo antes.
+
+Total jumps
+= Total de saltos
+
+Mio trick points
+= Pontos de manobras da Mio
+
+Zoe trick points
+= Pontos de manobras da Zoe
+
+Phone game progress
+= Progresso do jogo do celular
+
+Entrance cat
+= Gato da entrada
+
+Graveyard cat
+= Gato do cemitério
+
+Baba Yaga cat
+= Gato da Baba Yaga
+
+Garden cat
+= Gato do jardim
+
+
+# ICARUS screen
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
+= Telas do jogo: experiência, dívida de experiência e marcas de morto ou abandonado de cada personagem (Characters.json), e créditos, exóticos, fichas de reembolso e licenças da conta (Profile.json). O jogo prioriza o online: edite apenas saves offline ou solo. Criado a partir da estrutura documentada pelo editor de código aberto do jogo; nenhum save público desses arquivos foi encontrado, então foram testados apenas em arquivos inventados
+
+Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
+= Characters.json de %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (cada personagem é texto dentro do arquivo; ele é aberto e regravado do mesmo jeito). Experiência, dívida de experiência, morto e abandonado. Talentos e a árvore tecnológica ficam na Árvore. O jogo prioriza o online: edite apenas personagens offline ou solo. Feche o jogo antes.
+
+Profile.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id>. Credits, exotics, refund tokens and licences. Workshop unlocks stay in the Tree. The game is online first: edit only offline or solo profiles. Close the game first.
+= Profile.json de %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>. Créditos, exóticos, fichas de reembolso e licenças. Os desbloqueios da oficina ficam na Árvore. O jogo prioriza o online: edite apenas perfis offline ou solo. Feche o jogo antes.
+
+Experience debt
+= Dívida de experiência
+
+Abandoned
+= Abandonado
+
+Account resources
+= Recursos da conta
+
+
+# Gears Tactics screen
+Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
+= Tela do jogo: saúde, precisão, força, movimento e pontos de habilidade de cada soldado, e o tamanho do esquadrão. O save simples da Unreal é editado no próprio lugar. Verificado em um save público, ainda não testado no jogo
+
+geargamesavegame_slot_<n> from %LOCALAPPDATA%\\GearGame\\Saved\\SaveGames. Each soldier's health, accuracy (a multiplier: 0.6 is 60%), strength, movement and ability points, and the roster size. Names, skills and gear stay in the Tree. Close the game first.
+= geargamesavegame_slot_<n> de %LOCALAPPDATA%\GearGame\Saved\SaveGames. Saúde, precisão (um multiplicador: 0.6 é 60%), força, movimento e pontos de habilidade de cada soldado, e o tamanho do esquadrão. Nomes, habilidades e equipamento ficam na Árvore. Feche o jogo antes.
+
+Movement
+= Movimento
+
+Roster size
+= Tamanho do esquadrão
+
+
+# Timberborn screen
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
+= Tela do jogo: pontos de ciência e a duração das estações temperadas, secas e marés ruins. O zip .timber é aberto e empacotado de novo com o restante preservado. Verificado em um arquivo de mapa público, ainda não testado no jogo
+
+<settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
+= <settlement>.timber de Documents\Timberborn\Saves\<settlement> (um zip; o world.json é editado e o restante é mantido). Pontos de ciência e duração das estações em dias. Estoques, castores e o mapa ficam na Árvore. Guarde o original: um save pode não carregar após uma atualização do jogo. Feche o jogo antes.
+
+Science points
+= Pontos de ciência
+
+Minimum
+= Mínimo
+
+Temperate seasons (days)
+= Estações temperadas (dias)
+
+Droughts (days)
+= Secas (dias)
+
+Badtides (days)
+= Marés ruins (dias)
+

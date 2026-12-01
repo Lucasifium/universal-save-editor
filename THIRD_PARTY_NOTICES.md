@@ -10630,6 +10630,11 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [astlibra-save-editor (ASTLIBRA Revision save layout: level, experience, gold and force offsets, and the two CRC-32 blocks)](https://github.com/qazmlpok/astlibra-save-editor) | qazmlpok | MIT; layout facts used, no code copied |
 | [Dead-Space-2-PC-Save-Editor (Dead Space 2 save block tags, item ids and checksum routines, as facts only; the code here is written fresh)](https://github.com/VakhtinAndrey/Dead-Space-2-PC-Save-Editor) | VakhtinAndrey | GPL-2.0 (facts only) |
 | [save-editor-tools (Horizon editors: Just Cause 2 value records and header copies)](https://github.com/unknownv2/save-editor-tools) | unknownv2 | Unlicense |
+| [Timberborn-Save-Tool (world.json layout of Timberborn saves)](https://github.com/Inter-Raptor/Timberborn-Save-Tool) | Inter-Raptor | MIT (layout facts) |
+| [timberborn-tools (world.json singleton names and the .timber container)](https://github.com/0xguy07/timberborn-tools) | 0xguy07 | MIT (layout facts) |
+| [gears_tactics_save_editor (Gears Tactics save layout: soldier stat fields and roster size)](https://github.com/gregoryprosper/gears_tactics_save_editor) | gregoryprosper | MIT (layout facts, code reimplemented) |
+| [icarus-save-editor (ICARUS Characters.json and Profile.json layout)](https://github.com/N30Z/icarus-save-editor) | N30Z | MIT (layout facts, code reimplemented) |
+| [avsg (Axiom Verge save encryption: the fixed AES key and IV; code reimplemented)](https://github.com/phyber/avsg) | phyber | MIT |
 
 ## Metal Gear Solid V save variable names
 

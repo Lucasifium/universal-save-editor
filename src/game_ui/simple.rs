@@ -13,6 +13,8 @@ use serde_json::Value;
 mod choices;
 pub mod families;
 mod defs;
+#[cfg(test)]
+mod new_game_tests;
 mod new_specs;
 mod hardpc_specs;
 mod ps_specs;
@@ -444,6 +446,10 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     Some(Value::Array(a)) => (0..a.len()).map(|i| (i.to_string(), String::new())).collect(),
                     Some(Value::Object(o)) if !o.is_empty() && o.iter().all(|(k, v)| v.is_object() && !k.starts_with('@')) => {
                         o.keys().map(|k| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
+                    }
+                    // Records among plain values (Nuclear Throne's per-character stats beside its play time).
+                    Some(Value::Object(o)) if !o.keys().any(|k| k.starts_with('@')) && o.values().any(Value::is_object) => {
+                        o.iter().filter(|(_, v)| v.is_object()).map(|(k, _)| (k.replace('~', "~0").replace('/', "~1"), k.clone())).collect()
                     }
                     // A lone XML element (one hired crew member) is a single row.
                     Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
