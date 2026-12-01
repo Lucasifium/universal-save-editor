@@ -205,6 +205,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Valheim Wiki (material prefab names and stack sizes)](https://valheim.fandom.com/) | Valheim Wiki contributors | facts only (ids and stack sizes), credited |
 | [valheim-save-tools (Valheim character layout by version)](https://github.com/Kakoen/valheim-save-tools) | Kakoen | facts only (file layouts, ids and names), credited |
 | [valheim-character-editor (newer Valheim layouts, skill ids)](https://github.com/bkaznowski/valheim-character-editor) | bkaznowski | facts only (file layouts, ids and names), credited |
+| [Norn (Valheim character layout from profile 38 to 47: version gates, the packed item record, the list of item names that the item hashes are looked up in)](https://github.com/jensbrak/Norn) | jensbrak | GPL-3.0 (layout and item names ported with credit; its test characters used for checks only, not included) |
+| [hades-save-editor (Hades and Hades II names of Arcana cards, keepsakes, vows, fish and characters; the limits Hades II checks on every save)](https://github.com/Dospacite/hades-save-editor) | Dospacite | MIT; its example saves used for checks only, not included |
 | [obababot (Golden Sun save layout; item, class and Djinn name tables)](https://github.com/Dyrati/obababot) | Dyrati | MIT |
 | [Golden Sun Password Transfer (story event flag numbers)](https://github.com/Dyrati/Golden-Sun-Password-Transfer) | Dyrati | MIT |
 | [golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum)](https://github.com/Hambaka/golden_sun_save_converter) | Hambaka | MIT |
@@ -274,6 +276,7 @@ Copyright notices of the projects above whose code or tables were used:
 - game-tools-collection (PlayStation save layouts, ids and names: Castlevania: Symphony of the Night, Final Fantasy VIII, Final Fantasy Tactics, Chrono Cross, Resident Evil, Crash Bandicoot, Crash Team Racing, Gran Turismo, Kingdom Hearts, Kingdom Hearts II, .hack / Infection, Mutation, Outbreak and Quarantine, Devil May Cry, Dragon Quest VIII, Grandia II, The Bouncer, Dead or Alive 2, Dragon Ball Z: Budokai Tenkaichi 2, Shin Megami Tensei: Lucifer's Call, Grandia, Kagero: Deception II, Rayman, Silent Hill, Tekken, Tekken 2, Tekken 3, Tony Hawk's Skateboarding): Copyright (c) 2024 RyudoSynbios. Licensed under MIT.
 - LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported): Copyright (c) Norbyte. Licensed under MIT.
 - valheim-fch-editor (Valheim character layout, skill ids): Copyright (c) 2021 cQuaid. Licensed under MIT.
+- hades-save-editor (Hades and Hades II names and the limits Hades II checks): Copyright (c) 2024-2026 Dospacite. Licensed under MIT.
 - obababot (Golden Sun save layout; item, class and Djinn name tables): Copyright (c) 2020 Dyrati. Licensed under MIT.
 - Golden Sun Password Transfer (story event flag numbers): Copyright (c) 2023 Dyrati. Licensed under MIT.
 - golden_sun_save_converter and golden_sun_password_exporter (Golden Sun save blocks and checksum): Copyright (c) 2022 Hambaka. Licensed under MIT.

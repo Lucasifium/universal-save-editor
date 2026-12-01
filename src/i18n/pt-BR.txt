@@ -27376,8 +27376,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Tela do jogo para JC Denton: créditos, pontos de habilidade, energia bioelétrica, saúde por parte do corpo, munição, medkits e contagens de outros itens, níveis de habilidades e aumentos (valores que o jogo omitiu não podem ser definidos). As edições ainda não foram testadas no jogo
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Tela do jogo para personagens salvos com versões de perfil 33 a 37: saúde, stamina, habilidades, pilhas de itens (o ouro é Coins), qualidade e durabilidade, com o SHA-512 gravado de novo, e um botão Materiais de criação no máximo que enche até o tamanho da pilha a madeira, a pedra, os minérios, os metais, os couros e outros materiais comuns que você carrega, sem mexer em drops de chefes, itens de invocação e fragmentos de chave; personagens mais novos abrem somente para leitura. Ainda não testado no jogo
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= Tela do jogo para personagens salvos com versões de perfil 33 a 47 (inclusive as versões atuais do jogo): saúde, stamina, habilidades, pilhas de itens (o ouro é Coins), qualidade e durabilidade, com o SHA-512 gravado de novo, e um botão Materiais de criação no máximo que enche até o tamanho da pilha a madeira, a pedra, os minérios, os metais, os couros e outros materiais comuns que você carrega, sem mexer em drops de chefes, itens de invocação e fragmentos de chave; um personagem com estrutura não reconhecida abre somente para leitura. Ainda não testado no jogo
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Tela do jogo para o arquivo do jardim de Chao: o nível e os pontos de cada atributo (swim, fly, run, power, stamina, luck, intelligence) de cada Chao; o checksum do jardim é regravado. O save principal (rings, emblems) ainda não é editado. Verificado em um save público, ainda não testado no jogo
@@ -36031,3 +36031,48 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Os Lucre e o nível e a experiência total de cada membro do grupo. Os demais atributos não são recalculados a partir do nível. Feche o jogo primeiro.
+
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Arcanos
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Os ranks das cartas vão de 0 a 3 (acima do rank III o jogo marca o save como adulterado). Só aparecem as cartas que o save já tem.
+
+Chambers cleared
+= Câmaras concluídas
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Câmaras concluídas com cada lembrança equipada; o jogo calcula o rank a partir desta contagem.
+
+Fish caught
+= Peixes pescados
+
+Gift points with each character; the game works the relationship rank out from them.
+= Pontos de presentes com cada personagem; o jogo calcula daí o rank do relacionamento.
+
+Highest rank
+= Rank máximo
+
+Keepsake
+= Lembrança
+
+Keepsakes
+= Lembranças
+
+Received
+= Recebido
+
+Relationships
+= Relacionamentos
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= O jogo marca um save como adulterado para sempre quando um valor passa do próprio limite, então estas caixas param nos limites que o jogo verifica.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Os ranks dos votos vão de 0 até o rank máximo de cada voto. Só aparecem os votos que o save já tem.
+
+Vows
+= Votos
+
