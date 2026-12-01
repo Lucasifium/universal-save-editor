@@ -35730,3 +35730,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = 게임 화면: .hsg 저장 파일의 돈, 에너지, 배고픔, 행복도, 날짜 (게임의 Odin Serializer 데이터를 감싼 gzip이며, 바꾼 숫자는 제자리에서 바뀌고 파일은 다시 압축됩니다). 공개된 앞서 해보기 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+# BALL x PIT
+Elevator level
+= 엘리베이터 레벨
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= 게임 화면: meta1.yankai의 농장 돈, 쌀, 나무, 돌, 날짜, 각 캐릭터의 레벨, 경험치, 해금 (게임의 Odin Serializer 데이터이며, 바꾼 숫자만 다시 기록됩니다). 공개된 1.301 버전 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Homestead
+= 농장
+
+Rice
+= 쌀
+
+War room level
+= 작전실 레벨
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai는 게임의 두 번째 사본입니다)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT의 meta1.yankai (meta1_backup.yankai는 게임의 두 번째 사본이며, 게임이 그것을 불러오면 둘 다 똑같이 수정하세요). 농장 자원, 날짜, 각 캐릭터의 레벨과 경험치. 형식은 업데이트마다 바뀌며, 편집기가 읽을 수 없는 파일은 그대로 둡니다. 먼저 게임을 닫으세요.

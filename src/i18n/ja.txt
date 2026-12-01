@@ -35807,3 +35807,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = ゲーム画面：.hsg セーブの所持金、エネルギー、空腹、幸福度、日付（ゲームの Odin Serializer データを包んだ gzip で、変更した数値はその場で書き換え、ファイルは再圧縮されます）。公開されたアーリーアクセスのセーブで確認済み、ゲーム内ではまだ試していません
+
+# BALL x PIT
+Elevator level
+= エレベーターのレベル
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= ゲーム画面：meta1.yankai の農場の所持金、米、木材、石、日付、各キャラクターのレベル、経験値、解放（ゲームの Odin Serializer データで、変更した数値だけを書き直します）。公開されたバージョン 1.301 のセーブで確認済み、ゲーム内ではまだ試していません
+
+Homestead
+= 農場
+
+Rice
+= 米
+
+War room level
+= 作戦室のレベル
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです）
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT の meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです。ゲームがそちらを読み込む場合は両方を同じように編集してください）。農場の資源、日付、各キャラクターのレベルと経験値。形式はアップデートで変わり、エディターが読めないファイルはそのままにします。先にゲームを閉じてください。

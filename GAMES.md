@@ -51,10 +51,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (17)</summary>
+<summary><strong>B</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
+| BALL x PIT | *Homestead*: money, rice, wood, stone, the day, elevator and war room levels; *Characters*: level, experience and unlock of each character, from `meta1.yankai` (checked on a public save of version 1.301, not yet tried in the game) |
 | Balatro | Money, ante, hands and discards; this round; jokers and consumables; poker hand levels |
 | Baldur's Gate 3 | Gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls, camp supplies), read from the save's packed entity store, plus the party summary (origin, class, level, experience) and *Story flags*: every named global story flag by area and companion (Emerald Grove, camp, Nautiloid, each companion and so on), ticked on or off, with a search box and filters for set, cleared, changed and risky flags. Flags that are riskier to change (someone living or dying, party membership, romance, story progress, the tadpole story, scenes in progress, testing switches) are marked with the reason; the story script's own list of set flags is kept in step when the save is written, and a backup is offered before editing. *Add items*: copies of any kind of item in the party's bags can be put into a chosen character's bag (new entities in the entity store with their inventory and owner records, and the matching item records; stacked items, worn gear, containers, keys and story items left out). Checked on about a hundred public saves; not yet tried in the game |
 | Barotrauma | *Campaign*: money, levels passed and reputation with each faction; *Crew*: each hired crew member's experience, talent points, salary and skills, from the campaign's `.save` (the gzip bundle is opened and packed again with the submarine kept as it was; checked on public saves, not yet tried in the game) |

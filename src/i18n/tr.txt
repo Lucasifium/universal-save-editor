@@ -35730,3 +35730,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = Oyun ekranı: bir .hsg kaydından para, enerji, açlık, mutluluk ve gün (oyunun Odin Serializer verisini saran gzip; değiştirdiğiniz sayılar yerinde yazılır ve dosya yeniden sıkıştırılır). Herkese açık bir erken erişim kaydıyla denendi, oyunda henüz denenmedi
+
+# BALL x PIT
+Elevator level
+= Asansör seviyesi
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Oyun ekranı: meta1.yankai dosyasından çiftliğin parası, pirinci, odunu ve taşı, gün ile her karakterin seviyesi, deneyimi ve kilidi (oyunun Odin Serializer verisi; yalnızca değiştirdiğiniz sayılar yeniden yazılır). Herkese açık 1.301 sürümü kaydıyla denendi, oyunda henüz denenmedi
+
+Homestead
+= Çiftlik
+
+Rice
+= Pirinç
+
+War room level
+= Savaş odası seviyesi
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai oyunun ikinci kopyasıdır)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai, AppData\LocalLow\Kenny Sun\BALL x PIT içinde (meta1_backup.yankai oyunun ikinci kopyasıdır; oyun onu yüklüyorsa ikisini de aynı şekilde düzenleyin). Çiftliğinizin kaynakları, gün ve her karakterin seviyesi ile deneyimi. Biçim güncellemeler arasında değişir; düzenleyicinin okuyamadığı dosyaya dokunulmaz. Önce oyunu kapatın.

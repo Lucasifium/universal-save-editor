@@ -35730,3 +35730,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = Ekran gry: pieniądze, energia, głód, szczęście i dzień z zapisu .hsg (gzip wokół danych Odin Serializer gry; zmienione liczby są podmieniane w miejscu, a plik jest kompresowany ponownie). Sprawdzone na publicznym zapisie wczesnego dostępu, jeszcze nie wypróbowane w grze
+
+# BALL x PIT
+Elevator level
+= Poziom windy
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Ekran gry: pieniądze, ryż, drewno i kamień gospodarstwa, dzień oraz poziom, doświadczenie i odblokowanie każdej postaci z meta1.yankai (dane Odin Serializer gry; zapisywane są tylko zmienione liczby). Sprawdzone na publicznym zapisie w wersji 1.301, jeszcze nie wypróbowane w grze
+
+Homestead
+= Gospodarstwo
+
+Rice
+= Ryż
+
+War room level
+= Poziom sali wojennej
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai to druga kopia gry)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai z AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai to druga kopia gry; edytuj obie tak samo, jeśli gra wczytuje tę). Zasoby twojego gospodarstwa, dzień oraz poziom i doświadczenie każdej postaci. Format zmienia się między aktualizacjami; plik, którego edytor nie umie odczytać, zostaje nietknięty. Najpierw zamknij grę.

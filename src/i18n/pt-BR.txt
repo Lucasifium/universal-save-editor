@@ -35696,3 +35696,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = Tela do jogo: dinheiro, energia, fome, felicidade e o dia de um save .hsg (gzip em volta dos dados Odin Serializer do jogo; os números que você muda são alterados no lugar e o arquivo é comprimido de novo). Verificado em um save público de acesso antecipado, ainda não testado no jogo
+
+# BALL x PIT
+Elevator level
+= Nível do elevador
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Tela do jogo: dinheiro, arroz, madeira e pedra da fazenda, o dia, e nível, experiência e desbloqueio de cada personagem de meta1.yankai (os dados Odin Serializer do jogo; só os números que você muda são reescritos). Verificado em um save público da versão 1.301, ainda não testado no jogo
+
+Homestead
+= Fazenda
+
+Rice
+= Arroz
+
+War room level
+= Nível da sala de guerra
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai é a segunda cópia do jogo)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai de AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai é a segunda cópia do jogo; edite as duas igual se o jogo carregar essa). Os recursos da sua fazenda, o dia, e o nível e a experiência de cada personagem. O formato muda entre atualizações; um arquivo que o editor não consegue ler é deixado como está. Feche o jogo antes.

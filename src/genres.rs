@@ -35,6 +35,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Baldur's Gate 3", "rpg"),
     ("Baldur's Gate II: Enhanced Edition", "rpg"),
     ("Baldur's Gate: Enhanced Edition / Siege of Dragonspear", "rpg"),
+    ("BALL x PIT", "roguelike"),
     ("Barotrauma", "simulation"),
     ("Batman: Arkham City", "action"),
     ("BeamNG.drive", "simulation"),

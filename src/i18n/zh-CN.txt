@@ -35780,3 +35780,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = 游戏界面：.hsg 存档中的金钱、精力、饥饿、幸福度和日期（包着游戏 Odin Serializer 数据的 gzip；改动的数字就地修改，文件会重新压缩）。已在公开的抢先体验存档上检查，尚未在游戏中试过
+
+# BALL x PIT
+Elevator level
+= 电梯等级
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= 游戏界面：meta1.yankai 中农场的金钱、大米、木材和石头，日期，以及每个角色的等级、经验和解锁（游戏的 Odin Serializer 数据；只重写你改动的数字）。已在公开的 1.301 版存档上检查，尚未在游戏中试过
+
+Homestead
+= 农场
+
+Rice
+= 大米
+
+War room level
+= 作战室等级
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai（meta1_backup.yankai 是游戏的第二份副本）
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT 中的 meta1.yankai（meta1_backup.yankai 是游戏的第二份副本；如果游戏加载的是它，请把两个文件改成一样）。农场的资源、日期，以及每个角色的等级和经验。格式会随更新而变化，编辑器读不了的文件会保持原样。请先关闭游戏。

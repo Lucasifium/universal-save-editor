@@ -35736,3 +35736,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = Écran de jeu : argent, énergie, faim, bonheur et jour d'une sauvegarde .hsg (gzip autour des données Odin Serializer du jeu ; les nombres modifiés sont changés sur place et le fichier est recompressé). Vérifié sur une sauvegarde publique en accès anticipé, pas encore essayé dans le jeu
+
+# BALL x PIT
+Elevator level
+= Niveau de l'ascenseur
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Écran de jeu : argent, riz, bois et pierre du domaine, le jour, et niveau, expérience et déblocage de chaque personnage de meta1.yankai (les données Odin Serializer du jeu ; seuls les nombres modifiés sont réécrits). Vérifié sur une sauvegarde publique de la version 1.301, pas encore essayé dans le jeu
+
+Homestead
+= Domaine
+
+Rice
+= Riz
+
+War room level
+= Niveau de la salle de guerre
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai est la deuxième copie du jeu)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai dans AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai est la deuxième copie du jeu ; modifiez les deux pareil si le jeu charge celle-là). Les ressources de votre domaine, le jour, et le niveau et l'expérience de chaque personnage. Le format change entre les mises à jour ; un fichier que l'éditeur ne sait pas lire est laissé tel quel. Fermez le jeu avant.

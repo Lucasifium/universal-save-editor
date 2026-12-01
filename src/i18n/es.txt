@@ -35722,3 +35722,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = Pantalla del juego: dinero, energía, hambre, felicidad y el día de una partida .hsg (gzip alrededor de los datos Odin Serializer del juego; los números que cambies se modifican en su sitio y el archivo se comprime de nuevo). Comprobado con una partida pública de acceso anticipado, aún no probado en el juego
+
+# BALL x PIT
+Elevator level
+= Nivel del ascensor
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Pantalla del juego: dinero, arroz, madera y piedra de la granja, el día, y nivel, experiencia y desbloqueo de cada personaje de meta1.yankai (los datos Odin Serializer del juego; solo se reescriben los números que cambies). Comprobado con una partida pública de la versión 1.301, aún no probado en el juego
+
+Homestead
+= Granja
+
+Rice
+= Arroz
+
+War room level
+= Nivel de la sala de guerra
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai es la segunda copia del juego)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai de AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai es la segunda copia del juego; edita las dos igual si el juego carga esa). Los recursos de tu granja, el día, y el nivel y la experiencia de cada personaje. El formato cambia entre actualizaciones; un archivo que el editor no pueda leer se deja intacto. Cierra el juego antes.

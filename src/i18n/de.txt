@@ -35729,3 +35729,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = Spielbildschirm: Geld, Energie, Hunger, Zufriedenheit und der Tag aus einem .hsg-Spielstand (gzip um die Odin-Serializer-Daten des Spiels; geänderte Zahlen werden an Ort und Stelle gesetzt und die Datei wird neu komprimiert). An einem öffentlichen Early-Access-Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+# BALL x PIT
+Elevator level
+= Aufzugsstufe
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Spielbildschirm: Geld, Reis, Holz und Stein des Gehöfts, der Tag sowie Stufe, Erfahrung und Freischaltung jeder Figur aus meta1.yankai (die Odin-Serializer-Daten des Spiels; nur die geänderten Zahlen werden neu geschrieben). An einem öffentlichen Spielstand der Version 1.301 geprüft, noch nicht im Spiel ausprobiert
+
+Homestead
+= Gehöft
+
+Rice
+= Reis
+
+War room level
+= Kriegsraumstufe
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai ist die zweite Kopie des Spiels)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai aus AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai ist die zweite Kopie des Spiels; ändere beide gleich, falls das Spiel stattdessen sie lädt). Die Ressourcen deines Gehöfts, der Tag sowie Stufe und Erfahrung jeder Figur. Das Format ändert sich zwischen Updates; eine Datei, die der Editor nicht lesen kann, bleibt unberührt. Schließe das Spiel zuerst.

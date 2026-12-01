@@ -35730,3 +35730,25 @@ SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF
 
 Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
 = Экран игры: деньги, энергия, голод, счастье и день из сохранения .hsg (gzip вокруг данных Odin Serializer игры; изменённые числа правятся на месте, файл сжимается заново). Проверено на публичном сохранении раннего доступа, в игре ещё не пробовалось
+
+# BALL x PIT
+Elevator level
+= Уровень лифта
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Экран игры: деньги, рис, дерево и камень усадьбы, день, а также уровень, опыт и открытие каждого персонажа из meta1.yankai (данные Odin Serializer игры; перезаписываются только изменённые числа). Проверено на публичном сохранении версии 1.301, в игре ещё не пробовалось
+
+Homestead
+= Усадьба
+
+Rice
+= Рис
+
+War room level
+= Уровень комнаты войны
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai — вторая копия игры)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai из AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai — вторая копия игры; правьте обе одинаково, если игра загружает её). Ресурсы вашей усадьбы, день, а также уровень и опыт каждого персонажа. Формат меняется между обновлениями; файл, который редактор не может прочитать, остаётся нетронутым. Сначала закройте игру.
