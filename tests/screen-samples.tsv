@@ -173,7 +173,7 @@ HalfLife2	sample	public fixture from the Game-Saves repository
 Heroes of Might and Magic III	none	no public save found
 High on Life	none	no public save found
 Hogwarts	sample	public fixture from the pygvas repository
-HogwartsDb	none	no public save found
+HogwartsDb	sample	public early saves from savegame.pro (pc-hogwarts-legacy-savegame), whose database is stored uncompressed; current saves pack it with Oodle
 HollowKnight	sample	public fixture from the GAMES repository
 HoloCure - Save the Fans!	sample	public fixture from the GAMES repository
 Horizon Chase Turbo	none	no public save found
