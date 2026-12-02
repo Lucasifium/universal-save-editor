@@ -28,7 +28,12 @@ fn from_hex(h: &[u8]) -> Option<Vec<u8>> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() >= LEN_MIN && u32::from_le_bytes([d[0], d[1], d[2], d[3]]) == 302 && f64::from_le_bytes(d[24..32].try_into().unwrap()).fract() == 0.0
+    if d.len() < LEN_MIN || u32::from_le_bytes([d[0], d[1], d[2], d[3]]) != 302 {
+        return false;
+    }
+    // A character's level is 1 to 300; Civilization IV: Beyond the Sword saves also start with 302.
+    let level = f64::from_le_bytes([d[24], d[25], d[26], d[27], d[28], d[29], d[30], d[31]]);
+    level.fract() == 0.0 && (1.0..=300.0).contains(&level) && !super::civ4::is_bts_file(d)
 }
 
 /// Finds section `c`: (start, end) of its hex text.

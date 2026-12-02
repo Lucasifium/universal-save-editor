@@ -22,6 +22,8 @@ use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Oblivion save";
+/// The same `.ess` as Oblivion Remastered keeps it inside its `.sav` (format 0.127).
+pub const KIND_REMASTERED: &str = "Oblivion Remastered save";
 
 const ATTRIBUTES: [&str; 8] = ["Strength", "Intelligence", "Willpower", "Agility", "Speed", "Endurance", "Personality", "Luck"];
 const SKILLS: [&str; 21] = [
@@ -78,6 +80,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not an Oblivion save".into());
     }
+    // 0.125 is the 2006 game; Oblivion Remastered writes 0.127.
+    let remastered = d.get(13).is_some_and(|&v| v >= 126);
     let mut c = Cur { d, i: 30 };
     let _header_version = c.u32()?;
     let header_size = c.u32()? as usize;
@@ -191,15 +195,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(s) = skills {
         p = s + 21;
     }
+    // Combat style.
+    if f & 1 << 10 != 0 {
+        p += 4;
+    }
     if p != npc.at + npc.len {
         return Err("the player record has an unexpected layout".into());
     }
 
     let mut b = Builder::new(d);
-    if !name.is_empty() {
+    // Oblivion Remastered keeps text keys here; the real text is in the Unreal part of the save.
+    if !name.is_empty() && !name.starts_with("UI_UserInputText_") {
         b.info(&["Character", "Name"], name);
     }
-    if !place.is_empty() {
+    if !place.is_empty() && !place.starts_with("LOC_") {
         b.info(&["Character", "Location"], place);
     }
     if let Some(a) = acbs {
@@ -237,13 +246,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.is_empty() {
         return Err("nothing to edit in this save".into());
     }
+    if remastered {
+        let note = crate::i18n::tx("Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.");
+        return Ok(b.finish(KIND_REMASTERED, Checksum::None).with_note(note));
+    }
     Ok(b.finish(KIND, Checksum::None).with_note(
         crate::i18n::tx("Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first."),
     ))
 }
 
 #[cfg(test)]
-mod tests {
+pub(crate) mod tests {
     use super::*;
 
     fn bz(s: &str) -> Vec<u8> {

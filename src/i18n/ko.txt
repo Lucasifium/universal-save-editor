@@ -6291,9 +6291,6 @@ Funds
 Funds (§)
 = 자금 (§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= 자금은 99,999,999까지 올라갑니다. 저장할 때 게임 데이터가 압축 없이 저장되므로 파일이 커집니다. 심 스킬과 특성은 아직 매핑되지 않았습니다. 게임에서 아직 시험하지 않았습니다.
-
 GMP
 = GMP
 
@@ -6889,9 +6886,6 @@ Hot
 
 House value
 = 집 가치
-
-Household members
-= 가구 구성원
 
 Hover Boots
 = Hover Boots
@@ -17573,9 +17567,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = 모든 종류의 티타나이트, Dragon Scales, Demon Titanite를 각각 소지 가능한 99개까지.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= 장비는 각 아이템의 시리얼(레벨과 그 검증값)에서 읽습니다. 이름에는 게임의 파츠 테이블이 필요해 표시되지 않으며 장비는 편집되지 않습니다. 은행에 아이템 {0}개.
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = 이 캐릭터가 직접 소지한 각 아이템의 개수입니다(가방 안의 아이템은 나열되지 않음). 게임의 아이템 항목 이름으로 표시됩니다. 스택 크기를 변경하거나 아래에서 아이템을 추가하세요. 게임이 아이템이 허용하는 만큼으로 스택을 줄일 수 있습니다.
 
@@ -27892,8 +27883,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = 게임 화면: 골드, Bei, 셰프 불꽃, 연구 및 신뢰 포인트, 모든 스시 재료의 재고와 제작 재료 최대로 버튼(999, 게임이 표시하는 스택). 세이브의 XOR 암호화는 제거했다가 저장할 때 다시 적용합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= 게임 화면: 골드, Qi Gems, Golden Walnuts, 체력, 에너지, 스킬, 농장 정보. 제작 재료 최대로 버튼은 배낭의 나무, 돌, 섬유, 점토, 광석, 주괴, 몬스터 전리품을 999까지 채우며 퀘스트 아이템, 광물, 유물은 건드리지 않습니다(공개 1.5 세이브로 확인, 게임에서는 아직 시험하지 않음)
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= 게임 화면: 골드, Qi Gems, Golden Walnuts, 체력, 에너지, 스킬, 농장 정보. 제작 재료 최대로 버튼은 배낭의 나무, 돌, 섬유, 점토, 광석, 주괴, 몬스터 전리품을 999까지 채우며 퀘스트 아이템, 광물, 유물은 건드리지 않습니다(공개 1.5 세이브로 확인, 게임에서는 아직 시험하지 않음; 직업, 습득한 레시피, 커뮤니티 센터 번들, 우편 플래그도 바꿀 수 있습니다)
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = 게임 화면: 플레이어(모듈 .sav, player.bic도 함께 맞춤) 또는 보관소 캐릭터(.bic)의 골드, 경험치, 능력치, 체력, 성향, 스킬, 아이템 스택 크기. 게임에서는 아직 시험하지 않았습니다
@@ -27958,8 +27949,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = 게임 화면: 체력, 방어구, 슈트 전력, 종류별 탄약, 각 무기의 탄창을 그 자리에서 변경합니다. 0이라서 게임이 생략한 값(방어구 없음, 빈 탄창)은 설정할 수 없습니다. 게임에서는 아직 시험하지 않았으며 20주년 빌드는 확인하지 않았습니다
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= 게임 화면: 체력, 허기, XP, 게임 모드, 월드 설정, 인벤토리, 엔더 상자. 제작 재료 최대로 버튼은 이미 소지한 주괴, 원석, 보석, 실, 가죽 및 기타 재료를 64개까지 채우며 엔더 진주, 엔더의 눈 및 기타 진행 아이템은 건드리지 않습니다. 이 버튼은 게임에서 아직 시험하지 않았습니다
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= 게임 화면: 체력, 허기, XP, 게임 모드, 월드 설정, 인벤토리, 엔더 상자(각 아이템의 마법 부여와 손상 포함, level.dat 또는 월드의 플레이어 파일에서). 제작 재료 최대로 버튼은 이미 소지한 주괴, 원석, 보석, 실, 가죽 및 기타 재료를 64개까지 채우며 엔더 진주, 엔더의 눈 및 기타 진행 아이템은 건드리지 않습니다. 이 버튼은 게임에서 아직 시험하지 않았습니다
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = 게임 화면: 체력, 음식, 물, 수면, 다섯 가지 스킬, 일수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -27994,9 +27985,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = 게임 화면: 레벨과 경험치(40까지), 스킬 포인트, 골드, 달 오브, 탄약. 장비는 나열만 하며(슬롯, 즐겨찾기/잡동사니) 편집하지 않습니다. 저장할 때 다시 암호화합니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= 게임 화면: 레벨과 경험치, 스킬 포인트, 돈, Eridium, 탄약, SDU 레벨. 장비는 나열만 하며(슬롯, 즐겨찾기/잡동사니) 편집하지 않습니다. 저장할 때 다시 암호화합니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = 게임 화면: 레벨, XP, 하트와 열정, 교단 신앙, 레벨, 교리 레벨, 그리고 아이템 이름별 인벤토리. 제작 재료 최대로 버튼은 목재, 돌, 뼈, 풀, 판자, 석재 블록, 금, 크리스털 조각, 거미줄, 조개껍데기를 999까지 채웁니다(추정치). 공개 샘플 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
@@ -28014,9 +28002,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = 게임 화면: 레벨, 경험치, 돈, 미사용 포인트, 다섯 가지 속성, 스킬 레벨(보관함 파일은 읽지 않음). 게임에서는 아직 시험하지 않았습니다
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Eridium(The Pre-Sequel에서는 Moonstone, Borderlands 2에서는 Seraph 크리스털과 Torgue 토큰), 탄약, 탄약 SDU. Borderlands 2와 The Pre-Sequel에서는 배낭 및 은행 SDU(늘어나는 공간 포함), 무기 슬롯, 완료한 플레이스루(True 및 Ultimate Vault Hunter Mode가 열림)도 포함합니다. 장비는 나열만 하며(레벨, 슬롯) 편집하지 않습니다. 압축과 체크섬은 저장할 때 다시 처리됩니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = 게임 화면: 각 캐릭터 세이브의 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 아이템과 무기는 그대로 둡니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -28189,8 +28174,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 게임 화면: 너깃, 승리, 사망, 플레이한 게임 수, 그리고 모든 요원, 아이템, 특성, 층의 해금 여부와 비용. 공개된 해금 파일로 확인했으며, 게임에서는 아직 시험하지 않았습니다
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= 게임 화면: 가구마다 탭 하나씩, 자금과 심(이름, 나이, 성별)을 표시합니다. 자금은 압축하지 않고 저장된 게임 데이터에 다시 기록되므로 파일 크기가 커집니다. 스킬과 특성은 아직 매핑되지 않았습니다. 실제 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= 게임 화면: 가구마다 탭 하나에 자금과 각 심의 욕구와 기술 레벨(모든 기술 최대, 모든 욕구 채우기), 특성, 직업을 표시합니다. 수정 내용은 게임 데이터에 다시 기록되며, 데이터가 압축되지 않은 상태로 저장되므로 파일이 커집니다. 게임 버전 1.112~1.124의 공개 세이브로 확인했으며, 아직 게임에서 확인하지 않았습니다
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = 게임 화면: 전체 점수, 마스크, 해금한 레벨과 무기, 숨겨진 퍼즐의 글자, 각 레벨의 랭크와 최고 점수. 바꾼 값을 제외하고 세이브의 파일 번들은 그대로 유지됩니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
@@ -29764,9 +29749,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = HQ 자원과 병사(계급, 처치 수, 임무, 능력치)를 변경할 수 있습니다. 능력치는 현재값, 최대값, 기본값을 \n         함께 설정합니다. 게임이 기본값으로 둔 값은 세이브에 기록되지 않으므로 여기서 변경할 수 없습니다.
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= 가계 자금은 패키지에 압축되지 않은 채 저장된 게임 데이터에 다시 기록됩니다 (파일이 커집니다). 먼저 게임을 종료하세요. 심의 스킬과 특성은 아직 매핑되지 않았습니다.
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Kiryu와 Majima의 돈과 CP, 부동산 및 캬바레 사업에서 기다리고 있는 수익, 난이도입니다.
@@ -36667,6 +36649,64 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect 세이브 폴더(420, 856 또는 969)의 번호가 붙은 .save 파일. 에이제이의 돈을 그 자리에서 변경합니다. 진행률은 세이브 목록과 같이 표시됩니다.
 
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= 게임의 savedgames 폴더에 있는 <name>.sav(Shadow of Chernobyl, Clear Sky) 또는 <name>.scop(Call of Pripyat). 소지금이며, 가지고 다니는 아이템은 게임 내 이름으로 표시됩니다. 세이브를 풀었다가 다시 압축해 줍니다. 먼저 게임을 종료하세요.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 먼저 게임을 종료하세요. 세이브를 다시 압축해 주며, 소지금만 바뀝니다.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= 게임 화면: 주인공의 소지금과 이름, 체력, 계급, 평판, 가지고 다니는 아이템(읽기 전용). 세이브를 풀었다가 다시 압축합니다(LZO). 세 게임 모두의 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Health (%)
+= 체력 (%)
+
+Stalker
+= 스토커
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves(single, auto, pbem ...)의 <name>.CivBeyondSwordSave. 첫 번째 플레이어의 금(싱글 플레이 게임에서는 당신의 금). 게임 데이터를 다시 압축하고 세이브의 체크섬도 다시 써 줍니다. 모드나 자체 게임 데이터가 있는 시나리오로 만든 세이브는 열지 않습니다. 먼저 게임을 종료하세요.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 먼저 게임을 종료하세요. 게임 데이터를 다시 압축하고 세이브의 체크섬도 다시 써 줍니다. 첫 번째 플레이어의 금만 읽습니다.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (auto, pbem, hotseat도)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= 게임 화면: 첫 번째 플레이어의 금(싱글 플레이 게임에서는 당신의 금)과 지도자, 턴당 금, 인구. 게임 데이터를 풀었다가 다시 압축하고 세이브의 MD5 체크섬을 다시 씁니다. 모드나 자체 게임 데이터가 있는 시나리오로 만든 세이브는 열지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Gold per turn
+= 턴당 금
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves의 <name>.zip(Factorio 2.x). 읽기 전용: 세이브를 만든 게임 버전, 시나리오, 모드. 세이브는 전혀 바뀌지 않습니다.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 읽기 전용: 세이브의 헤더(게임 버전, 시나리오, 모드). 세이브는 전혀 바뀌지 않습니다.
+
+Base mod
+= 기본 모드
+
+Loaded from
+= 불러온 버전
+
+Mods
+= 모드
+
+Scenario
+= 시나리오
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= 게임 화면(읽기 전용): 세이브의 level-init.dat에 있는 게임 버전, 시나리오, 모드(Factorio 2.x). 아무것도 편집하지 않습니다. 공개 세이브로 확인했습니다
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36710,6 +36750,9 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 이름이나 위치의 글자가 깨져 보이면 저장할 때의 Windows 언어를 선택하세요. 표시만 바뀌며 세이브 파일은 변경되지 않습니다.
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 복호화된 PS4 세이브(먼저 복호화하세요) 또는 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 의 shadPS4 세이브. 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함에 있는 소모품과 재료의 수량을 편집합니다. 체력과 스태미나는 표시만 됩니다. 파일에 체크섬이 없습니다. 먼저 게임을 닫고, 온라인으로 플레이하는 PlayStation Network 프로필에 편집한 세이브를 넣지 마세요.
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -36730,3 +36773,888 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = 뉴 게임+ 회차는 다음에 게임을 불러올 때 적이 얼마나 강한지를 정합니다. 0은 첫 번째 플레이입니다. 스토리 진행 상황은 바뀌지 않습니다.
 
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 복호화된 PS4 세이브 또는 shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 혈의 유산
+
+Bloodtinge
+= 혈질
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 먼저 게임을 닫으세요. 복호화된 세이브입니다. PS4 파일은 먼저 복호화해야 하며, 아니면 shadPS4 세이브여야 합니다. 실제 PlayStation Network 프로필을 변경하고 온라인에 접속하면 계정이 정지될 수 있습니다.
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 게임 화면: 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함의 소모품 및 재료 수량(체력과 스태미나는 표시만). 복호화된 PS4 세이브 또는 shadPS4 세이브를 엽니다. 파일에 체크섬이 없습니다. 공개 세이브로 확인했으며 아직 게임에서는 시험하지 않았습니다. 온라인으로 플레이하는 PlayStation Network 프로필의 세이브를 편집하면 계정이 정지될 수 있습니다
+
+Insight
+= 통찰
+
+New Game cycle
+= 회차
+
+the save data file (about 1.25 MB)
+= 세이브 데이터 파일(약 1.25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= 에어레이더
+
+Fencer
+= 펜서
+
+Wing Diver
+= 윙다이버
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 먼저 게임을 닫으세요. 세이브는 복호화한 뒤 다시 암호화되고 체크섬도 다시 기록됩니다. 알려진 것은 네 가지 방어력 합계뿐이며, 파일의 나머지는 그대로 유지됩니다.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= 게임 화면: MAIN.GST의 네 가지 방어력 합계(레인저, 윙다이버, 에어레이더, 펜서). 세이브는 복호화한 뒤 다시 암호화되고 체크섬도 기록됩니다. 파일의 나머지는 그대로 유지됩니다. 공개 세이브로 확인했으며 아직 게임에서는 시험하지 않았습니다
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(saveslot00 폴더) 위치: Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. 네 가지 방어력 합계. 세이브는 복호화한 뒤 다시 암호화되고 체크섬도 기록됩니다. 파일의 나머지는 그대로 유지됩니다. 먼저 게임을 닫으세요.
+# Vintage Story
+Saturation
+= 포만감
+
+Max saturation
+= 최대 포만감
+
+Base max health
+= 기본 최대 체력
+
+Fruit
+= 과일
+
+Vegetables
+= 채소
+
+Grain
+= 곡물
+
+Protein
+= 단백질
+
+Dairy
+= 유제품
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves의 <월드>.vcdbs. 첫 번째 플레이어의 체력과 음식, 핫바와 배낭(가방 포함)의 각 스택 크기. 한도를 넘은 스택은 게임이 줄일 수 있습니다. 먼저 게임을 종료하세요.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= 게임 화면: 첫 번째 플레이어의 체력과 음식, 핫바와 배낭(가방 포함)의 각 스택 크기(이름은 월드 자체의 아이템 목록에서)를 월드 데이터베이스에서 직접 변경합니다. 공개 월드로 확인, 게임에서는 아직 시험하지 않았습니다
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= 월드 저장 폴더 안의 players/<Steam ID>.dat. 캐릭터의 체력과 마나, 메인 인벤토리의 각 스택 수량(스택 한도는 아이템마다 다르므로 게임이 허용하는 범위를 지키세요). 먼저 게임을 종료하세요.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= 게임 화면: 월드의 플레이어 파일(일반 텍스트, 제자리에서 변경)에서 캐릭터의 체력과 마나, 메인 인벤토리의 각 스택 수량. 공개 플레이어 파일로 확인, 게임에서는 아직 시험하지 않았습니다
+
+# F1 Manager 2022
+Manager
+= 매니저
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames의 *.sav. 매니저, 팀, 시즌, 그리고 내 팀의 자금. 저장 파일의 압축된 데이터베이스를 열어 변경한 뒤 다시 압축하며, 두 개의 백업 사본은 그대로 둡니다. 먼저 게임을 종료하세요.
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= 게임 화면: 매니저, 팀, 시즌, 그리고 내 팀의 자금. 저장 파일의 압축된 데이터베이스를 풀어 변경한 뒤 다시 압축합니다. 공개된 F1 Manager 22 저장 파일로 확인, 게임에서는 아직 시험하지 않았습니다(2023과 2024는 같은 컨테이너를 쓰지만 검증하지 않았습니다)
+
+# Hitman: Blood Money
+Slot 1 money
+= 슬롯 1 자금
+
+Slot 2 money
+= 슬롯 2 자금
+
+Slot 3 money
+= 슬롯 3 자금
+
+Slot 4 money
+= 슬롯 4 자금
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= 게임 설치 폴더 안 프로필 폴더의 Profile.pro(Profiles\<이름>). 네 개의 저장 슬롯 각각에 보관된 자금. 먼저 게임을 종료하세요.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= 게임 화면: 프로필의 네 개 저장 슬롯 각각에 보관된 자금(단순 바이너리 파일, 제자리에서 변경). 공개 프로필로 확인, 게임에서는 아직 시험하지 않았습니다
+
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= 목록에서 뺀 레시피는 잊어버립니다. 추가한 레시피는 게임에서 배웠지만 한 번도 만들지 않은 것으로 표시됩니다. 우정이나 이벤트로 나중에 배우는 레시피도 여기서 추가할 수 있습니다.
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= 플레이어가 아직 모르는 요리 및 제작 레시피를 모두 추가합니다. 이미 아는 레시피는 만든 횟수를 유지합니다.
+
+Community Center
+= 커뮤니티 센터
+
+Complete room
+= 방 완료
+
+Complete the Community Center
+= 커뮤니티 센터 완료
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= 방을 완료하면 해당 번들의 모든 재료를 채우고, 방을 복구됨으로 표시하며, 우편 플래그를 설정합니다. 게임의 연출과 보상 편지는 재생되지 않으므로, 받을 보상이 있다면 번들 화면에서 직접 받으세요.
+
+Cooking recipes: {0} of {1} known
+= 요리 레시피: {1}개 중 {0}개 습득
+
+Crafting recipes: {0} of {1} known
+= 제작 레시피: {1}개 중 {0}개 습득
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= 모든 방을 완료합니다: 모든 번들, 방의 복구 표시와 우편 플래그. 연출과 루이스의 편지는 재생되지 않습니다.
+
+Learn all recipes
+= 모든 레시피 배우기
+
+Mail flags
+= 우편 플래그
+
+Professions
+= 직업
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= 직업은 보통 레벨 5와 10의 레벨업 선택으로 얻습니다. 여기서 체크하면 선택을 건너뜁니다. 게임이 일관되도록 기술을 레벨 5 이상(두 번째 선택은 10 이상)으로 유지하세요.
+
+Recipes
+= 레시피
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= 받은 편지, 본 이벤트, 해금된 항목에 대한 게임 고유의 표시입니다. 하나를 지우면 게임은 아직 일어나지 않은 것으로 취급합니다. 플래그가 하는 일을 알 때만 바꾸세요.
+
+e.g. cc, Introduction
+= 예: cc, Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0}이(가) 이 직업들을 고르는 레벨(첫 번째 5, 두 번째 10)보다 낮습니다.
+
+{0} of {1} bundles
+= 번들 {1}개 중 {0}개
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= 코드로 장비 추가
+
+Add gear to the bank
+= 은행에 장비 추가
+
+All gear to level {0}
+= 모든 장비를 레벨 {0}(으)로
+
+Artifact
+= 아티팩트
+
+Bank ({0})
+= 은행 ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= 은행 SDU는 28까지, 분실물 SDU는 10까지입니다.
+
+Bank and lost loot
+= 은행과 분실물
+
+Class mod
+= 클래스 모드
+
+Code
+= 코드
+
+Common
+= 일반
+
+Diamond keys
+= 다이아몬드 열쇠
+
+Don't add
+= 추가 안 함
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= 각 코드의 검사값과 버전은 추가하기 전에 확인합니다. 그래도 코드에 게임이 만들지 않는 장비(다른 편집기의 부품)가 들어 있을 수 있으니 믿을 수 있는 코드만 추가하세요.
+
+Forget the codes added so far.
+= 지금까지 추가한 코드를 취소합니다.
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= 게임 화면: 레벨과 경험치, 스킬 포인트, 돈, Eridium, 탄약, SDU 레벨. 장비는 이름, 희귀도, 제조사와 함께 표시: 각 아이템의 레벨 변경, 장착하지 않은 장비 제거, BL3(…) 장비 코드 복사, 코드로 장비 추가. 프로필(profile.sav): 골든, 다이아몬드, Vault Card 열쇠, Guardian Rank 토큰, 은행과 분실물 SDU, 은행 장비도 같은 방식으로. 저장할 때 다시 암호화합니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Eridium, Seraph 크리스탈과 Torgue 토큰, 탄약과 탄약 SDU, 배낭과 은행 SDU(늘어나는 칸 수 포함), 무기 슬롯, 완료한 회차(True 및 Ultimate Vault Hunter Mode가 열림). 배낭과 은행의 장비: 각 아이템의 레벨 변경, 장착하지 않은 장비 제거, BL2(…) 장비 코드 복사, 코드로 장비 추가. 저장할 때 패킹과 체크섬을 다시 만듭니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약과 탄약 SDU, 배낭과 은행 SDU(늘어나는 칸 수 포함), 무기 슬롯, 완료한 회차. 장비는 나열만 하며(레벨, 슬롯) 편집하지 않습니다. 저장할 때 패킹과 체크섬을 다시 만듭니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= 장비는 각 아이템의 시리얼(레벨과 그 검사값)에서 읽습니다. 이름은 게임의 부품 표가 필요해서 표시하지 않으며, Pre-Sequel 장비는 편집하지 않습니다.
+
+Golden keys
+= 골든 열쇠
+
+Grenade mod
+= 수류탄 모드
+
+Guardian Rank
+= Guardian Rank
+
+Heavy weapon
+= 중화기
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= 열쇠는 이 프로필의 모든 캐릭터가 함께 씁니다. 골든 열쇠는 Sanctuary의 황금 상자를 열고, Vault Card 열쇠는 해당 시즌의 상자를 엽니다.
+
+Legendary
+= 전설
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= 레벨(경험치로 설정), 스킬 포인트, 돈, Eridium, 탄약, SDU 레벨, 각 장비의 레벨을 바꿀 수 있고, 장비를 코드로 추가하거나 제거할 수 있습니다. 저장할 때 세이브를 다시 암호화합니다. 먼저 게임의 클라우드 저장을 끄세요. 그렇지 않으면 예전 세이브가 돌아올 수 있습니다.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= 레벨은 1부터 {0}까지입니다. 부품, 인챈트, Mayhem 레벨은 그대로 유지됩니다. 분실물 기계에 아이템 {1}개가 기다리고 있습니다(게임에서 보이며 여기에는 표시되지 않음).
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 레벨, 경험치, 스킬 포인트, 돈, Eridium, 탄약, 탄약 SDU 레벨, 각 장비의 레벨을 바꿀 수 있고, 장비를 코드로 추가하거나 제거할 수 있습니다. 저장할 때 캐릭터 데이터를 다시 인코딩하고 체크섬(CRC-32와 SHA-1)을 기록합니다. 먼저 게임의 Steam Cloud를 끄세요. 그렇지 않으면 예전 세이브를 되돌릴 수 있습니다.
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약, 탄약 SDU 레벨을 바꿀 수 있습니다. 저장할 때 캐릭터 데이터를 다시 인코딩하고 체크섬(CRC-32와 SHA-1)을 기록합니다. 무기와 아이템은 표시만 하고 편집하지 않습니다. 먼저 게임의 Steam Cloud를 끄세요. 그렇지 않으면 예전 세이브를 되돌릴 수 있습니다.
+
+Manufacturer
+= 제조사
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= BL2(BwAAAAD…) 같은 코드를 하나 이상 붙여넣으세요
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= BL3(AwAAAAB…) 같은 코드를 하나 이상 붙여넣으세요
+
+Rare
+= 희귀
+
+Rarity
+= 희귀도
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= 여기 있는 모든 장비의 레벨을 캐릭터 레벨로 맞춥니다. 지금 드롭되는 것과 같습니다.
+
+Spent on rewards
+= 보상에 사용함
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= 토큰은 게임에서 Guardian Rank 보상에 씁니다. 랭크는 쓴 토큰과 남은 토큰의 합이라서 토큰을 추가하면 랭크가 오릅니다. 여기서 낮아지지는 않습니다. 캐릭터도 자기 사본을 가지고 있어서, 랭크가 더 높은 캐릭터를 불러오면 게임이 그 값을 되돌릴 수 있습니다.
+
+Uncommon
+= 고급
+
+Very rare
+= 매우 희귀
+
+{0} code(s) ready to add.
+= 추가할 코드 {0}개가 준비되었습니다.
+
+{0} item(s) will be put in the backpack when you save.
+= 저장할 때 아이템 {0}개가 배낭에 들어갑니다.
+
+{0} item(s) will be put in the bank when you save.
+= 저장할 때 아이템 {0}개가 은행에 들어갑니다.
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= 게임 화면: 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력. 레벨은 불러오기 화면에서도 같게 유지됩니다. Unreal 파일 안의 클래식 세이브를 풀었다가 다시 압축합니다(이 PC에 있는 게임의 압축 라이브러리가 필요합니다). 실제 세이브나 게임에서는 아직 확인하지 않았습니다
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered 세이브의 레벨, 골드, 속성, 스킬, 기본 체력. 게임이 다시 저장할 때까지 세이브 목록에는 이전 레벨이 표시됩니다. 실제 세이브나 게임에서는 아직 확인하지 않았습니다. 먼저 세이브를 백업하세요.
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered .sav 세이브: 안에 든 클래식 세이브의 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력. 실제 세이브나 게임에서는 아직 확인하지 않았습니다.
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= 마일스톤
+
+MAM research
+= MAM 연구
+
+Alternate recipes
+= 대체 레시피
+
+AWESOME Shop
+= AWESOME 상점
+
+Other unlocks
+= 기타 잠금 해제
+
+Blue power slugs
+= 파란색 파워 슬러그
+
+Yellow power slugs
+= 노란색 파워 슬러그
+
+Purple power slugs
+= 보라색 파워 슬러그
+
+Inventories
+= 인벤토리
+
+Dimensional Depot
+= 차원 저장소
+
+{0} h
+= {0}시간
+
+Space Elevator phase
+= 우주 엘리베이터 단계
+
+No inventories in this save.
+= 이 저장 파일에는 인벤토리가 없습니다.
+
+item or building
+= 아이템 또는 건물
+
+No stacks match the filter.
+= 필터와 일치하는 묶음이 없습니다.
+
+{0} stacks
+= {0}개 묶음
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= 이 월드에서 주운 파워 슬러그로, 저장 파일의 수집한 오브젝트 목록에서 셉니다. 표시만 됩니다.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= 개수는 아이템의 묶음 크기까지 올릴 수 있습니다. 액체와 편집기가 모르는 아이템은 표시만 됩니다.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= 저장소의 한도는 업그레이드에 따라 달라지므로 개수는 표시만 됩니다.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= 저장 파일에서 잠금 해제된 항목(표시만 됨): 추가 잠금 해제는 게임에서 합니다.
+
+
+Material
+= 재료
+
+Stack size
+= 스택 크기
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= 게임 화면: 인벤토리와 모든 보관함의 아이템(수량은 스택 크기까지, 제작 재료 최대 포함), 차원 저장소, 해금된 마일스톤, MAM 연구, 대체 레시피와 AWESOME 상점 구매, 주운 파워 슬러그. Update 6부터 1.2까지의 세이브; 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+# Kingdom Come: Deliverance II
+Groschen
+= 그로셴
+
+Henry
+= 헨리
+
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome2\saves\playline<n>의 <name>.whs. 헨리의 그로셴. 세이브를 풀고 바꾼 뒤 다시 압축하며 MD5 검사값을 다시 만듭니다. 먼저 게임을 종료하세요.
+
+Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= 게임 화면: 헨리의 그로셴. 세이브를 풀어 그 자리에서 바꾸고 다시 압축하며 MD5 검사값을 다시 만듭니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= 마인크래프트 플레이어
+
+Enchantments
+= 마법 부여
+
+Stored enchantments
+= 저장된 마법 부여
+
+Enchantment {0}
+= 마법 부여 {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= 이 월드는 플레이어를 별도의 파일에 저장합니다. 플레이어를 편집하려면 월드의 playerdata 폴더(최신 버전에서는 players/data)에서 파일을 하나 여세요.
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= 마법 부여 레벨은 1부터 255까지 받아들이며, 일반적인 한계를 넘는 레벨도 게임에서 작동합니다. 여기서는 마법 부여를 추가하거나 제거할 수 없습니다(트리 탭을 사용하세요).
+
+Ender chest
+= 엔더 상자
+
+# src/fmt/sims4.rs
+
+Actor
+= 배우
+
+Adult
+= 성인
+
+Adventurous
+= 모험가
+
+Ambitious
+= 야심가
+
+Animal Enthusiast
+= 동물 애호가
+
+Archaeology
+= 고고학
+
+Art Lover
+= 예술 애호가
+
+Astronaut
+= 우주비행사
+
+Athlete
+= 운동선수
+
+Baby
+= 아기
+
+Baking
+= 제빵
+
+Bookworm
+= 책벌레
+
+Bowling
+= 볼링
+
+Bro
+= 브로
+
+Business
+= 비즈니스
+
+Cat Lover
+= 고양이 애호가
+
+Cheerful
+= 쾌활함
+
+Child
+= 어린이
+
+Child of the Islands
+= 섬의 아이
+
+Childish
+= 유치함
+
+Civil Designer
+= 도시 설계자
+
+Clumsy
+= 덜렁이
+
+Comedy
+= 코미디
+
+Conservationist
+= 환경 보호가
+
+Criminal
+= 범죄자
+
+Critic
+= 평론가
+
+Cross-Stitch
+= 십자수
+
+Culinary
+= 요리
+
+DJ Mixing
+= DJ 믹싱
+
+Dance Machine
+= 댄스 머신
+
+Doctor
+= 의사
+
+Dog Lover
+= 개 애호가
+
+Education
+= 교육
+
+Elder
+= 노인
+
+Entertainer
+= 엔터테이너
+
+Entrepreneur
+= 기업가 정신
+
+Erratic
+= 변덕쟁이
+
+Evil
+= 사악함
+
+Fabrication
+= 제작
+
+Family-Oriented
+= 가정적
+
+Fitness
+= 건강
+
+Flower Arranging
+= 꽃꽂이
+
+Foodie
+= 미식가
+
+Freegan
+= 프리건
+
+Gardener
+= 정원사
+
+Geek
+= 괴짜
+
+Genius
+= 천재
+
+Gloomy
+= 우울함
+
+Glutton
+= 대식가
+
+Goofball
+= 익살꾼
+
+Gourmet Cooking
+= 고급 요리
+
+Green Fiend
+= 환경 광
+
+Hates Children
+= 아이 싫어함
+
+Herbalism
+= 약초학
+
+High-Maintenance
+= 까다로움
+
+Horse Lover
+= 말 애호가
+
+Horse Riding
+= 승마
+
+Hot-Headed
+= 다혈질
+
+Infant
+= 영아
+
+Interior Decorator
+= 인테리어 디자이너
+
+Jealous
+= 질투쟁이
+
+Juice Fizzing
+= 주스 탄산화
+
+Kleptomaniac
+= 도벽
+
+Knitting
+= 뜨개질
+
+Lactose Intolerant
+= 유당불내증
+
+Lazy
+= 게으름
+
+Loner
+= 외톨이
+
+Loves the Outdoors
+= 야외 활동 애호가
+
+Loyal
+= 충성스러움
+
+Maker
+= 메이커
+
+Male
+= 남성
+
+Materialistic
+= 물질주의자
+
+Mean
+= 심술쟁이
+
+Media Production
+= 미디어 제작
+
+Mischief
+= 장난
+
+Music Lover
+= 음악 애호가
+
+Neat
+= 깔끔함
+
+Noncommittal
+= 우유부단
+
+Other skills: {0}
+= 다른 기술: {0}
+
+Outgoing
+= 사교적
+
+Overachiever
+= 성취욕 강함
+
+Painter
+= 화가
+
+Paranoid
+= 편집증
+
+Parenting
+= 육아
+
+Party Animal
+= 파티광
+
+Perfectionist
+= 완벽주의자
+
+Pet Training
+= 반려동물 훈련
+
+Pipe Organ
+= 파이프 오르간
+
+Politician
+= 정치인
+
+Programming
+= 프로그래밍
+
+Proper
+= 예의 바름
+
+Recycle Disciple
+= 재활용 신봉자
+
+Research & Debate
+= 연구 및 토론
+
+Robotics
+= 로봇 공학
+
+Rock Climbing
+= 암벽 등반
+
+Rocket Science
+= 로켓 과학
+
+Romantic
+= 로맨틱함
+
+Salaryperson
+= 회사원
+
+Scientist
+= 과학자
+
+Self-Assured
+= 자신감
+
+Selvadoradian Culture
+= 셀바도라다 문화
+
+Skiing
+= 스키
+
+Slob
+= 지저분함
+
+Snob
+= 속물
+
+Snowboarding
+= 스노보드
+
+Social Media
+= 소셜 미디어
+
+Socially Awkward
+= 사회성 부족
+
+Squeamish
+= 비위 약함
+
+Style Influencer
+= 스타일 인플루언서
+
+Tech Guru
+= 테크 전문가
+
+Teen
+= 십대
+
+Toddler
+= 유아
+
+Traits: {0}
+= 특성: {0}
+
+Unflirty
+= 연애 무관심
+
+Unknown age
+= 나이 알 수 없음
+
+Vegetarian
+= 채식주의자
+
+Veterinarian
+= 수의학
+
+Violin
+= 바이올린
+
+Wellness
+= 웰빙
+
+Writer
+= 작가
+
+Young adult
+= 청년
+
+{0} (level {1})
+= {0} (레벨 {1})
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= 가구 자금, 욕구, 기술 레벨은 게임 데이터에 다시 저장되며, 데이터는 패키지에 압축되지 않은 상태로 저장됩니다(파일이 커집니다). 먼저 게임을 종료하세요. 특성과 직업은 표시만 되고 변경되지 않습니다.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= 욕구는 -100에서 100까지입니다. 기술은 레벨로 설정합니다. 심은 해당 레벨이 시작되는 포인트를 받지만, 그 과정에서 게임이 주는 보상은 받지 않습니다. 최고 레벨을 알 수 없는 팩 기술은 목록에만 표시되고 변경되지 않으며, 특성과 직업은 표시만 됩니다. 자금은 99,999,999까지입니다. 저장할 때 게임 데이터가 압축되지 않은 상태로 저장되므로 파일이 커집니다. 먼저 게임을 종료하세요. 아직 게임에서 확인하지 않았습니다.

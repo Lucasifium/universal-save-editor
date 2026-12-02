@@ -6257,9 +6257,6 @@ Funds
 Funds (§)
 = 资金(§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= 资金最高 99,999,999。保存时游戏数据以未压缩形式存储,因此文件会变大。Sim 的技能和特质尚未映射。尚未在游戏中测试。
-
 GMP
 = GMP
 
@@ -6873,9 +6870,6 @@ Hot
 
 House value
 = 房屋价值
-
-Household members
-= 家庭成员
 
 Hover Boots
 = 悬浮靴
@@ -17633,9 +17627,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = 所有种类的 Titanite、Dragon Scale 和 Demon Titanite，各补到可携带的 99 个。
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= 装备从每件物品的序列号中读取（等级及其校验）；名称需要游戏的零件表，因此不显示，装备也无法编辑。银行中有 {0} 件物品。
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = 该角色直接携带的每种物品数量（包内物品不列出），以游戏的物品条目命名。可更改堆叠数量，或在下方添加物品；游戏可能会把堆叠削减到该物品允许的数量。
 
@@ -27955,8 +27946,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = 游戏界面：金币、Bei、厨师火焰、研究点数和信任点数，以及每种寿司食材的库存，并带有“制作材料拉满”按钮（999，即游戏显示的堆叠上限）。存档的 XOR 加密会被去除，并在保存时重新加上。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= 游戏界面：金币、Qi Gems、Golden Walnuts、生命值、体力、技能和农场详情，并带有“制作材料拉满”按钮，可将背包中的木材、石头、纤维、黏土、矿石、金属锭和怪物战利品补满至 999，任务物品、矿物和古物不受影响（已在公开的 1.5 版存档上检查；尚未在游戏中测试）
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= 游戏界面：金币、Qi Gems、Golden Walnuts、生命值、体力、技能和农场详情，并带有“制作材料拉满”按钮，可将背包中的木材、石头、纤维、黏土、矿石、金属锭和怪物战利品补满至 999，任务物品、矿物和古物不受影响；还可以修改职业、已学会的食谱、社区中心捆绑包和邮件标记（已在公开的 1.5 版存档上检查；尚未在游戏中测试）
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = 游戏界面：玩家（模块 .sav，player.bic 会同步更新）或 vault 角色（.bic）的金币、经验、属性值、生命值、阵营、技能和物品堆叠数量。尚未在游戏中测试
@@ -28021,8 +28012,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = 游戏界面：生命值、护甲、防护服电量、各类弹药以及每件武器的弹匣，就地修改。游戏因数值为零而未记录的项目（无护甲、空弹匣）无法设置。尚未在游戏中测试；20 周年版本尚未检查
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= 游戏界面：生命值、饥饿值、XP、游戏模式、世界设置、物品栏和末影箱，并带有“制作材料拉满”按钮，可将已携带的金属锭、原矿、宝石、线、皮革及其他材料补满至 64，末影珍珠、末影之眼及其他进度物品不受影响。该按钮尚未在游戏中测试
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= 游戏界面：生命值、饥饿值、XP、游戏模式、世界设置、物品栏和末影箱(含每件物品的附魔和损耗,来自 level.dat 或世界的玩家文件)，并带有“制作材料拉满”按钮，可将已携带的金属锭、原矿、宝石、线、皮革及其他材料补满至 64，末影珍珠、末影之眼及其他进度物品不受影响。该按钮尚未在游戏中测试
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = 游戏界面：生命值、食物、水、睡眠、五项技能和天数。已在公开存档上检查，尚未在游戏中测试
@@ -28057,9 +28048,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = 游戏界面：等级和经验（最高 40 级）、技能点、金币、moon orbs 和弹药；装备只列出（栏位、收藏/垃圾标记），不可编辑。保存时会重新加密。编辑后的存档尚未在游戏中测试
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= 游戏界面：等级和经验、技能点、金钱、Eridium、弹药和 SDU 等级；装备只列出（栏位、收藏/垃圾标记），不可编辑。保存时会重新加密。编辑后的存档尚未在游戏中测试
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = 游戏界面：等级、XP、心和 fervour、教团信仰、等级和教义等级，以及按物品名称列出的物品栏，并带有“制作材料拉满”按钮，可将木材、石头、骨头、草、木板、石砖、金子、水晶碎片、蜘蛛丝和贝壳补满至 999（为估计值）。已在公开的样本存档上检查，尚未在游戏中测试
 
@@ -28077,9 +28065,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = 游戏界面：等级、经验、金钱、未分配点数、五项属性和技能等级（不读取仓库文件）。尚未在游戏中测试
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= 游戏界面：等级、经验、技能点、金钱、Eridium（The Pre-Sequel 中为 Moonstone；Borderlands 2 中为 Seraph crystals 和 Torgue tokens）、弹药和弹药 SDU；在 Borderlands 2 和 The Pre-Sequel 中还有背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目数（可开启 True 和 Ultimate Vault Hunter Mode）；装备只列出（等级、栏位），不可编辑。保存时会重新打包并重新生成校验和。编辑后的存档尚未在游戏中测试
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = 游戏界面：每个角色存档的等级、经验、技能点、金钱、技能等级和弹药。物品和武器保持原样。已在公开存档上检查，尚未在游戏中测试
@@ -28252,8 +28237,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 游戏界面：nuggets、胜场、死亡次数和游戏局数，以及每个 agent、物品、特质和楼层的解锁状态及其花费。已在公开的解锁文件上检查，尚未在游戏中测试
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= 游戏界面：每个家庭一个标签页，显示其资金和 Sim（姓名、年龄、性别）。资金会写回游戏数据，该数据以未压缩形式存储，因此文件会变大；技能和特质未映射。已在真实存档上检查，尚未在游戏中测试
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= 游戏界面：每个家庭一个标签页，显示资金，以及每个模拟市民的需求和技能等级（所有技能最大化、填满所有需求）、特征和工作。修改会写回游戏数据，数据以未压缩形式保存，因此文件会变大。已用游戏版本 1.112 至 1.124 的公开存档检查，尚未在游戏中试过
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = 游戏界面：总分、已解锁的面具、关卡和武器、隐藏谜题的字母，以及每个关卡的评级和最高分；除你修改的数值外，存档的文件包保持原样。已在公开存档上检查，尚未在游戏中测试
@@ -29821,9 +29806,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = 可以更改总部资源和士兵（等级、击杀、任务、属性）。一项属性会同时设置其当前值、最大值和基础\n         值。游戏保持默认的数值不会写入存档，因此无法在此更改。
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= 家庭资金会保存回游戏数据，这些数据在包中以未压缩形式存放（文件会变大）。请先关闭游戏。Sim 的技能和特质尚未映射。
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Kiryu 和 Majima 的金钱与 CP、不动产和夜总会生意中等待领取的收入，以及难度。
@@ -36717,6 +36699,64 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect 存档文件夹（420、856 或 969）中带编号的 .save 文件。阿杰的金钱，就地修改；完成度按存档列表中的样子显示。
 
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= 游戏 savedgames 文件夹中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。你的金钱；随身物品按游戏内名称列出。存档会为你解包并重新打包。请先关闭游戏。
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 请先关闭游戏。存档会为你重新打包；只改变金钱。
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= 游戏界面：主角的金钱，以及名字、生命值、等级、声望和随身物品（只读）。存档会解包并重新打包（LZO）。已用三部游戏的公开存档检查，尚未在游戏中试过
+
+Health (%)
+= 生命值 (%)
+
+Stalker
+= 潜行者
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem 等）中的 <name>.CivBeyondSwordSave。第一位玩家的金币（单人游戏中就是你的）。游戏数据会重新压缩，存档校验和也会为你重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。请先关闭游戏。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 请先关闭游戏。游戏数据会重新压缩，存档校验和也会为你重新写入。只读取第一位玩家的金币。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（还有 auto、pbem、hotseat）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= 游戏界面：第一位玩家的金币（单人游戏中就是你的），以及领袖、每回合金币和人口。游戏数据会解包并重新压缩，存档的 MD5 校验和会重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。已用公开存档检查，尚未在游戏中试过
+
+Gold per turn
+= 每回合金币
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves 中的 <name>.zip（Factorio 2.x）。只读：制作存档时的游戏版本、剧本和模组。存档不会有任何改动。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 只读：存档的头部（游戏版本、剧本和模组）。存档不会有任何改动。
+
+Base mod
+= 基础模组
+
+Loaded from
+= 载入自
+
+Mods
+= 模组
+
+Scenario
+= 剧本
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= 游戏界面（只读）：存档 level-init.dat 中的游戏版本、剧本和模组（Factorio 2.x）。不做任何编辑。已用公开存档检查
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36760,6 +36800,9 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 如果名称或地点显示为乱码，请选择存档时 Windows 所用的语言。这只改变文字的显示方式，不会修改存档。
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 已解密的PS4存档(请先解密)或来自 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 的shadPS4存档。可编辑血之回响、感悟、等级、六项属性,以及背包和仓库中消耗品与素材的数量;生命值和耐力仅显示。文件没有校验和。请先关闭游戏,并且不要把编辑过的存档放到你用来在线游玩的PlayStation Network档案上。
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -36780,3 +36823,888 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = New Game+ 周目决定下次载入游戏时敌人的强度；0 表示第一周目。你的剧情进度不会改变。
 
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 已解密的PS4存档,或 shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 血之回响
+
+Bloodtinge
+= 血质
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 请先关闭游戏。这是已解密的存档:PS4文件必须先解密,否则应使用shadPS4存档。修改真实的PlayStation Network档案并联网游玩可能导致账号被封禁。
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 游戏界面:血之回响、感悟、等级、六项属性,以及背包和仓库中消耗品与素材的数量(生命值和耐力仅显示)。可打开已解密的PS4存档或shadPS4存档;文件没有校验和。已在公开存档上检查,尚未在游戏中试用。在你用来在线游玩的PlayStation Network档案上编辑存档可能导致账号被封禁
+
+Insight
+= 感悟
+
+New Game cycle
+= 新周目
+
+the save data file (about 1.25 MB)
+= 存档数据文件(约1.25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 请先关闭游戏。存档会被解密后重新加密,校验和也会为你写好。目前只知道四项护甲总值;文件的其余部分保持原样。
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= 游戏界面:MAIN.GST中的四项护甲总值(Ranger、Wing Diver、Air Raider、Fencer)。存档会被解密后重新加密并写入校验和;文件的其余部分保持原样。已在公开存档上检查,尚未在游戏中试用
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(位于saveslot00文件夹),路径:Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。四项护甲总值。存档会被解密后重新加密,校验和也会为你写好;文件的其余部分保持原样。请先关闭游戏。
+# Vintage Story
+Saturation
+= 饱食度
+
+Max saturation
+= 最大饱食度
+
+Base max health
+= 基础最大生命值
+
+Fruit
+= 水果
+
+Vegetables
+= 蔬菜
+
+Grain
+= 谷物
+
+Protein
+= 蛋白质
+
+Dairy
+= 乳制品
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves 中的 <世界>.vcdbs。第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（超过上限的堆叠可能被游戏削减）。请先关闭游戏。
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= 游戏界面：第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（名称来自世界自带的物品列表），直接在世界数据库中修改。已在公开世界上检查，尚未在游戏中试过
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= 世界存档文件夹中的 players/<Steam ID>.dat。角色的生命值和魔力，以及主物品栏中每个堆叠的数量（堆叠上限因物品而异，请保持在游戏允许的范围内）。请先关闭游戏。
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= 游戏界面：从世界的玩家文件（纯文本，原位修改）读取角色的生命值和魔力，以及主物品栏中每个堆叠的数量。已在公开玩家文件上检查，尚未在游戏中试过
+
+# F1 Manager 2022
+Manager
+= 经理
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames 中的 *.sav。经理、车队和赛季，以及你车队的资金。存档中打包的数据库会被打开、修改并重新打包；其两份备份保持原样。请先关闭游戏。
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= 游戏界面：经理、车队和赛季，以及你车队的资金；存档中打包的数据库会被解包、修改并重新打包。已在公开的《F1车队经理22》存档上检查，尚未在游戏中试过（2023和2024版使用相同容器，但未测试）
+
+# Hitman: Blood Money
+Slot 1 money
+= 存档位1的金钱
+
+Slot 2 money
+= 存档位2的金钱
+
+Slot 3 money
+= 存档位3的金钱
+
+Slot 4 money
+= 存档位4的金钱
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= 游戏安装文件夹内档案文件夹中的 Profile.pro（Profiles\<名称>）。四个存档位各自保存的金钱。请先关闭游戏。
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= 游戏界面：配置文件四个存档位各自保存的金钱（普通二进制文件，原位修改）。已在公开配置文件上检查，尚未在游戏中试过
+
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= 从列表中移除的食谱会被遗忘；添加的食谱在游戏中显示为已学会但从未制作。游戏之后通过友谊或事件教授的食谱也可以在这里添加。
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= 添加玩家尚未学会的所有烹饪和制作食谱。已学会的食谱保留其制作次数。
+
+Community Center
+= 社区中心
+
+Complete room
+= 完成房间
+
+Complete the Community Center
+= 完成社区中心
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= 完成房间会填满其所有捆绑包的材料，将房间标记为已修复，并设置其邮件标记。游戏的过场动画和奖励信件不会播放；如有应得奖励，请从捆绑包自身领取。
+
+Cooking recipes: {0} of {1} known
+= 烹饪食谱：已学会 {0} / {1}
+
+Crafting recipes: {0} of {1} known
+= 制作食谱：已学会 {0} / {1}
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= 完成所有房间：全部捆绑包、房间的修复标记及其邮件标记。过场动画和刘易斯的信件不会播放。
+
+Learn all recipes
+= 学会所有食谱
+
+Mail flags
+= 邮件标记
+
+Professions
+= 职业
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= 职业通常来自 5 级和 10 级升级时的选择；在此勾选会跳过选择。请让技能保持在 5 级以上（第二个选择需 10 级），以使游戏保持一致。
+
+Recipes
+= 食谱
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= 游戏自己用来记录已收信件、已看事件和已解锁内容的标记。移除一个会让游戏视为尚未发生；只有在了解标记作用时才修改。
+
+e.g. cc, Introduction
+= 例如 cc、Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0}低于选择这些职业所需的等级（第一个 5 级，第二个 10 级）。
+
+{0} of {1} bundles
+= 捆绑包 {0} / {1}
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= 从代码添加装备
+
+Add gear to the bank
+= 向银行添加装备
+
+All gear to level {0}
+= 所有装备设为等级 {0}
+
+Artifact
+= 神器
+
+Bank ({0})
+= 银行（{0}）
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= 银行 SDU 最高 28 级，失物 SDU 最高 10 级。
+
+Bank and lost loot
+= 银行和失物
+
+Class mod
+= 职业模组
+
+Code
+= 代码
+
+Common
+= 普通
+
+Diamond keys
+= 钻石钥匙
+
+Don't add
+= 不添加
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= 添加前会检查每个代码的校验值和版本。代码仍可能包含游戏不会生成的装备（来自其他编辑器的部件），所以只添加你信任的代码。
+
+Forget the codes added so far.
+= 放弃目前已添加的代码。
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= 游戏界面：等级和经验、技能点、金钱、Eridium、弹药和 SDU 等级；装备显示名称、稀有度和制造商：可更改每件物品的等级、移除未装备的装备、复制 BL3(…) 装备代码以及从代码添加装备。档案（profile.sav）：金色、钻石和 Vault Card 钥匙、Guardian Rank 代币、银行和失物 SDU，以及以同样方式处理的银行装备。保存时会重新加密。编辑后的存档尚未在游戏中测试
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 游戏界面：等级、经验、技能点、金钱、Eridium、Seraph 水晶和 Torgue 代币、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目（解锁 True 和 Ultimate Vault Hunter Mode）；背包和银行中的装备：可更改每件物品的等级、移除未装备的装备、复制 BL2(…) 装备代码以及从代码添加装备。保存时会重做打包和校验和。编辑后的存档尚未在游戏中测试
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 游戏界面：等级、经验、技能点、金钱、Moonstone、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目；装备只列出（等级、栏位），不可编辑。保存时会重做打包和校验和。编辑后的存档尚未在游戏中测试
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= 装备从每件物品的序列号读取（等级及其校验）；名称需要游戏的部件表，因此不显示，Pre-Sequel 的装备不可编辑。
+
+Golden keys
+= 金色钥匙
+
+Grenade mod
+= 手雷模组
+
+Guardian Rank
+= Guardian Rank
+
+Heavy weapon
+= 重武器
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= 钥匙由此档案的所有角色共享。金色钥匙可打开 Sanctuary 的金色宝箱；Vault Card 钥匙可打开该赛季的宝箱。
+
+Legendary
+= 传奇
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= 等级（通过经验设置）、技能点、金钱、Eridium、弹药、SDU 等级和每件装备的等级都可以更改，装备可以从代码添加或移除；保存时会重新加密存档。请先关闭游戏的云存档，否则旧存档可能会回来。
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= 等级范围为 1 到 {0}；部件、附魔和 Mayhem 等级保持不变。失物机里有 {1} 件物品在等待（在游戏中显示，不在这里显示）。
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 等级、经验、技能点、金钱、Eridium、弹药、弹药 SDU 等级和每件装备的等级都可以更改，装备可以从代码添加或移除；保存时会重新编码角色数据并写入其校验和（CRC-32 和 SHA-1）。请先关闭游戏的 Steam 云，否则它可能会把旧存档放回来。
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 等级、经验、技能点、金钱、Moonstone、弹药和弹药 SDU 等级可以更改；保存时会重新编码角色数据并写入其校验和（CRC-32 和 SHA-1）。武器和物品只显示，不可编辑。请先关闭游戏的 Steam 云，否则它可能会把旧存档放回来。
+
+Manufacturer
+= 制造商
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= 粘贴一个或多个代码，例如 BL2(BwAAAAD…)
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= 粘贴一个或多个代码，例如 BL3(AwAAAAB…)
+
+Rare
+= 稀有
+
+Rarity
+= 稀有度
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= 将此处列出的所有装备的等级设为角色等级，就像现在掉落的一样。
+
+Spent on rewards
+= 已用于奖励
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= 代币在游戏中用于 Guardian Rank 奖励。等级等于已用代币加剩余代币，所以添加代币会提升等级；这里永远不会降低它。角色也各自保存一份副本，载入等级更高的角色时游戏可能会把它恢复。
+
+Uncommon
+= 罕见
+
+Very rare
+= 非常稀有
+
+{0} code(s) ready to add.
+= {0} 个代码可以添加。
+
+{0} item(s) will be put in the backpack when you save.
+= 保存时将有 {0} 件物品放入背包。
+
+{0} item(s) will be put in the bank when you save.
+= 保存时将有 {0} 件物品放入银行。
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= 游戏界面：等级、金币、八项属性、全部 21 项技能和基础生命值；读取画面中的等级会保持一致。Unreal 文件中的经典存档会被解压再重新压缩（需要本机任意游戏附带的压缩库）。尚未在真实存档或游戏中检查
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered 存档的等级、金币、属性、技能和基础生命值。在游戏再次存档之前，存档列表仍显示旧等级。尚未在真实存档或游戏中检查。请先备份存档。
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered 的 .sav 存档：其中经典存档的等级、金币、八项属性、全部 21 项技能和基础生命值。尚未在真实存档或游戏中检查。
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= 里程碑
+
+MAM research
+= MAM 研究
+
+Alternate recipes
+= 替代配方
+
+AWESOME Shop
+= AWESOME 商店
+
+Other unlocks
+= 其他解锁
+
+Blue power slugs
+= 蓝色能量蛞蝓
+
+Yellow power slugs
+= 黄色能量蛞蝓
+
+Purple power slugs
+= 紫色能量蛞蝓
+
+Inventories
+= 物品栏
+
+Dimensional Depot
+= 维度仓库
+
+{0} h
+= {0} 小时
+
+Space Elevator phase
+= 太空电梯阶段
+
+No inventories in this save.
+= 此存档中没有物品栏。
+
+item or building
+= 物品或建筑
+
+No stacks match the filter.
+= 没有符合筛选的堆叠。
+
+{0} stacks
+= {0} 个堆叠
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= 在此世界中拾取的能量蛞蝓，根据存档的已收集物体列表计数。仅显示。
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= 数量最多可设为物品的堆叠上限。液体和编辑器不认识的物品仅显示。
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= 仓库的上限取决于你的升级，因此其数量仅显示。
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= 存档已解锁的内容，仅显示：更多解锁需在游戏中完成。
+
+
+Material
+= 材料
+
+Stack size
+= 堆叠上限
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= 游戏界面：物品栏和每个储物箱中的物品（数量可设到堆叠上限，支持“制作材料拉满”）、维度仓库、已解锁的里程碑、MAM 研究、替代配方和 AWESOME 商店购买，以及拾取的能量蛞蝓。支持 Update 6 到 1.2 的存档；已用公开存档检查，尚未在游戏中试过
+
+# Kingdom Come: Deliverance II
+Groschen
+= 格罗申
+
+Henry
+= 亨利
+
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome2\saves\playline<n> 中的 <name>.whs。亨利的格罗申；存档会被解包、修改并重新打包，并重新计算其 MD5 校验。请先关闭游戏。
+
+Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= 游戏界面：亨利的格罗申。存档会被解包、原地修改并重新打包，并重新计算 MD5 校验。已用公开存档检查，尚未在游戏中试过
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= Minecraft 玩家
+
+Enchantments
+= 附魔
+
+Stored enchantments
+= 存储的附魔
+
+Enchantment {0}
+= 附魔 {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= 此世界把玩家保存在单独的文件里。要编辑玩家,请打开世界 playerdata 文件夹(最新版本为 players/data)中的一个文件。
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= 接受 1 到 255 的附魔等级,超过游戏常规上限的等级在游戏中也有效。这里不能添加或移除附魔(请使用“树”标签)。
+
+Ender chest
+= 末影箱
+
+# src/fmt/sims4.rs
+
+Actor
+= 演员
+
+Adult
+= 成年人
+
+Adventurous
+= 爱冒险
+
+Ambitious
+= 雄心勃勃
+
+Animal Enthusiast
+= 动物爱好者
+
+Archaeology
+= 考古学
+
+Art Lover
+= 艺术爱好者
+
+Astronaut
+= 宇航员
+
+Athlete
+= 运动员
+
+Baby
+= 婴儿
+
+Baking
+= 烘焙
+
+Bookworm
+= 书虫
+
+Bowling
+= 保龄球
+
+Bro
+= 好兄弟
+
+Business
+= 商业
+
+Cat Lover
+= 爱猫人士
+
+Cheerful
+= 开朗
+
+Child
+= 儿童
+
+Child of the Islands
+= 海岛之子
+
+Childish
+= 幼稚
+
+Civil Designer
+= 城市设计师
+
+Clumsy
+= 笨手笨脚
+
+Comedy
+= 喜剧
+
+Conservationist
+= 环保主义者
+
+Criminal
+= 罪犯
+
+Critic
+= 评论家
+
+Cross-Stitch
+= 十字绣
+
+Culinary
+= 烹饪
+
+DJ Mixing
+= DJ混音
+
+Dance Machine
+= 舞蹈机器
+
+Doctor
+= 医生
+
+Dog Lover
+= 爱狗人士
+
+Education
+= 教育
+
+Elder
+= 老年人
+
+Entertainer
+= 艺人
+
+Entrepreneur
+= 创业
+
+Erratic
+= 反复无常
+
+Evil
+= 邪恶
+
+Fabrication
+= 制造
+
+Family-Oriented
+= 顾家
+
+Fitness
+= 健身
+
+Flower Arranging
+= 插花
+
+Foodie
+= 美食家
+
+Freegan
+= 免费主义者
+
+Gardener
+= 园丁
+
+Geek
+= 极客
+
+Genius
+= 天才
+
+Gloomy
+= 忧郁
+
+Glutton
+= 贪吃鬼
+
+Goofball
+= 开心果
+
+Gourmet Cooking
+= 美食烹饪
+
+Green Fiend
+= 环保狂人
+
+Hates Children
+= 讨厌小孩
+
+Herbalism
+= 草药学
+
+High-Maintenance
+= 难伺候
+
+Horse Lover
+= 爱马人士
+
+Horse Riding
+= 骑马
+
+Hot-Headed
+= 暴躁
+
+Infant
+= 婴幼儿
+
+Interior Decorator
+= 室内装潢师
+
+Jealous
+= 善妒
+
+Juice Fizzing
+= 果汁气泡
+
+Kleptomaniac
+= 盗窃癖
+
+Knitting
+= 编织
+
+Lactose Intolerant
+= 乳糖不耐受
+
+Lazy
+= 懒惰
+
+Loner
+= 独行侠
+
+Loves the Outdoors
+= 热爱户外
+
+Loyal
+= 忠诚
+
+Maker
+= 创客
+
+Male
+= 男
+
+Materialistic
+= 物质主义
+
+Mean
+= 刻薄
+
+Media Production
+= 媒体制作
+
+Mischief
+= 恶作剧
+
+Music Lover
+= 音乐爱好者
+
+Neat
+= 整洁
+
+Noncommittal
+= 恐婚
+
+Other skills: {0}
+= 其他技能：{0}
+
+Outgoing
+= 外向
+
+Overachiever
+= 超常发挥者
+
+Painter
+= 画家
+
+Paranoid
+= 多疑
+
+Parenting
+= 育儿
+
+Party Animal
+= 派对动物
+
+Perfectionist
+= 完美主义
+
+Pet Training
+= 宠物训练
+
+Pipe Organ
+= 管风琴
+
+Politician
+= 政治家
+
+Programming
+= 编程
+
+Proper
+= 得体
+
+Recycle Disciple
+= 回收信徒
+
+Research & Debate
+= 研究与辩论
+
+Robotics
+= 机器人技术
+
+Rock Climbing
+= 攀岩
+
+Rocket Science
+= 火箭科学
+
+Romantic
+= 浪漫
+
+Salaryperson
+= 上班族
+
+Scientist
+= 科学家
+
+Self-Assured
+= 自信
+
+Selvadoradian Culture
+= 赛尔瓦多拉达文化
+
+Skiing
+= 滑雪
+
+Slob
+= 邋遢
+
+Snob
+= 势利
+
+Snowboarding
+= 单板滑雪
+
+Social Media
+= 社交媒体
+
+Socially Awkward
+= 社交笨拙
+
+Squeamish
+= 胆小
+
+Style Influencer
+= 时尚达人
+
+Tech Guru
+= 科技达人
+
+Teen
+= 青少年
+
+Toddler
+= 幼儿
+
+Traits: {0}
+= 特征：{0}
+
+Unflirty
+= 不善调情
+
+Unknown age
+= 年龄未知
+
+Vegetarian
+= 素食者
+
+Veterinarian
+= 兽医
+
+Violin
+= 小提琴
+
+Wellness
+= 健康
+
+Writer
+= 作家
+
+Young adult
+= 青年
+
+{0} (level {1})
+= {0}（等级 {1}）
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= 家庭资金、需求和技能等级会写回游戏数据，数据以未压缩形式存放在包中（文件会变大）。请先关闭游戏。特征和工作只显示，不会更改。
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。最高等级未知的资料片技能只列出、不更改，特征和工作仅显示。资金最多 99,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。尚未在游戏中试过。

@@ -129,7 +129,6 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
 
-    let wide = ui.available_width() > 760.0;
     let attributes = |ui: &mut Ui, cx: &mut GameCtx| {
         if lk.attrs.is_empty() {
             return;
@@ -192,11 +191,9 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     };
-    if wide && !lk.attrs.is_empty() {
-        ui.columns(2, |c| {
-            attributes(&mut c[0], cx);
-            status(&mut c[1], cx);
-        });
+    // The shared columns draw the two panels one under the other when they are tabs, each full width.
+    if !lk.attrs.is_empty() {
+        super::columns(ui, 360.0, 2, |ui, k| if k == 0 { attributes(ui, cx) } else { status(ui, cx) });
     } else {
         attributes(ui, cx);
         status(ui, cx);
@@ -561,7 +558,9 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn egui_grid(ui: &mut Ui, cx: &mut GameCtx, rows: &[(&str, &str)]) {
-    eframe::egui::Grid::new(("fs_grid", rows.len())).num_columns(2).spacing([16.0, 8.0]).show(ui, |ui| {
+    // A long (translated) label wraps instead of pushing the box and its −/+ past a phone's edge.
+    let label_w = (ui.available_width() - 120.0 - 84.0 - 16.0).max(90.0);
+    eframe::egui::Grid::new(("fs_grid", rows.len())).num_columns(2).spacing([16.0, 8.0]).max_col_width(label_w).show(ui, |ui| {
         for (label, p) in rows {
             cx.grid_row(ui, label, p, 120.0);
         }

@@ -476,6 +476,61 @@ mod tests {
         assert_eq!(v("/Data/Player/EnderItems/0/count"), 64);
     }
 
+    /// A player file of the newest layout (item components, `equipment`): detected as Minecraft,
+    /// an enchantment level and a durability value edited, and every tag it doesn't know written
+    /// back exactly as read.
+    #[test]
+    fn minecraft_player_file_with_item_components() {
+        use Tag::*;
+        let c = |fields: Vec<(&str, Tag)>| Compound(fields.into_iter().map(|(k, v)| (k.to_string(), v)).collect());
+        let sword = c(vec![
+            ("Slot", Byte(0)),
+            ("id", String("minecraft:diamond_sword".into())),
+            ("count", Int(1)),
+            ("components", c(vec![
+                ("minecraft:damage", Int(12)),
+                ("minecraft:enchantments", c(vec![("minecraft:sharpness", Int(5)), ("minecraft:mending", Int(1))])),
+                ("minecraft:custom_data", c(vec![("mod_tag", LongArray(vec![1, 2, 3]))])),
+            ])),
+        ]);
+        let book = c(vec![
+            ("Slot", Byte(1)),
+            ("id", String("minecraft:enchanted_book".into())),
+            ("count", Int(1)),
+            ("components", c(vec![("minecraft:stored_enchantments", c(vec![("minecraft:protection", Int(4))]))])),
+        ]);
+        let root = c(vec![
+            ("DataVersion", Int(4325)),
+            ("foodLevel", Int(20)),
+            ("XpLevel", Int(30)),
+            ("Inventory", List(10, vec![sword, book])),
+            ("equipment", c(vec![("head", c(vec![("id", String("minecraft:iron_helmet".into())), ("count", Int(1))]))])),
+            ("UnknownFutureTag", ByteArray(vec![1, -2, 3])),
+        ]);
+        let raw = write(&Nbt { le: false, header: None, root_name: std::string::String::new(), root });
+        let mut doc = parse(&raw).unwrap();
+        assert_eq!(crate::game_ui::detect(&doc.kind_name, &doc.view), Some(crate::game_ui::Game::Minecraft));
+        let view = doc.view.clone();
+        let cx = crate::game_ui::GameCtx { root: &view, baseline: &view, tree: Some(&doc), edits: vec![], archive: None, open_entry: None };
+        let found = crate::game_ui::minecraft::enchantments(&cx, "/Inventory/0");
+        assert_eq!(found.iter().map(|e| e.name.as_str()).collect::<Vec<_>>(), ["Sharpness", "Mending"]);
+        assert!(crate::game_ui::minecraft::enchantments(&cx, "/Inventory/1")[0].stored);
+        // The enchantment level and the damage are editable leaves; the level keeps its int type.
+        let level = found[0].level.clone();
+        assert!(cx.can_edit(&level));
+        doc.set(&level, Value::from(10)).unwrap().expect("editable");
+        doc.set("/Inventory/0/components/minecraft:damage", Value::from(0)).unwrap().expect("editable");
+        assert!(doc.set(&level, Value::from(i64::MAX)).is_err());
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view.pointer(&level).unwrap(), 10);
+        assert_eq!(again.view.pointer("/Inventory/0/components/minecraft:damage").unwrap(), 0);
+        // Only those two values differ in the file.
+        let mut expected = doc.clone();
+        expected.set(&level, Value::from(5)).unwrap();
+        expected.set("/Inventory/0/components/minecraft:damage", Value::from(12)).unwrap();
+        assert_eq!(expected.to_bytes().unwrap(), raw);
+    }
+
     #[test]
     fn java_and_bedrock() {
         for (le, header) in [(false, false), (true, true)] {

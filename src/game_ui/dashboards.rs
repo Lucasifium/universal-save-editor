@@ -4,7 +4,7 @@
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::widgets::ListBox;
-use super::{cell_grid, columns, fact, fmt_num, hero, meter, panel, select, selection, tabs, words, Cell, GameCtx};
+use super::{columns, fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use crate::widgets;
@@ -238,7 +238,9 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
         panel(ui, "Arcana", |ui| {
             ui.weak(tr("Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed."));
             ui.set_min_width(ui.available_width());
-            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+            // A long (translated) name or heading wraps on a phone instead of pushing the boxes past the edge.
+            let names_w = (ui.available_width() - 220.0).max(110.0);
+            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
                 ui.strong(tr("Card"));
                 ui.strong(tr("Rank"));
                 ui.strong(tr("Unlocked"));
@@ -295,7 +297,9 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
         panel(ui, "Vows", |ui| {
             ui.weak(tr("Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed."));
             ui.set_min_width(ui.available_width());
-            egui::Grid::new("hades_vows").num_columns(3).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+            // A long (translated) name or heading wraps on a phone instead of pushing the boxes past the edge.
+            let names_w = (ui.available_width() - 220.0).max(110.0);
+            egui::Grid::new("hades_vows").num_columns(3).striped(true).spacing([18.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
                 ui.strong(tr("Vow"));
                 ui.strong(tr("Rank"));
                 ui.strong(tr("Highest rank"));
@@ -352,8 +356,11 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
         }
         cx.tile(ui, "Golden Walnuts", &join(g, "goldenWalnuts"), accent);
     });
-    let wide = ui.available_width() > 760.0;
     let left = |ui: &mut Ui, cx: &mut GameCtx| {
+        // A save without these values (a made-up one) gets no empty panel.
+        if ["health", "stamina", "maxHealth", "maxStamina", "maxItems", "houseUpgradeLevel", "deepestMineLevel"].iter().all(|k| cx.get(&join(p, k)).is_none()) {
+            return;
+        }
         panel(ui, "Health & energy", |ui| {
             if let (Some(h), Some(m)) = (cx.num(&join(p, "health")), cx.num(&join(p, "maxHealth"))) {
                 meter(ui, "Health", h, m, Color32::from_rgb(200, 60, 60));
@@ -394,18 +401,16 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Levels 0\u{2013}10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices."));
         });
     };
-    if wide {
-        ui.columns(2, |c| {
-            left(&mut c[0], cx);
-            right(&mut c[1], cx);
+    // Through the shared columns, which draw the panels one under the other when they are tabs
+    // (a plain two-column split left each tab half the width, Skills on an empty left half).
+    super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { right(ui, cx) });
+    super::stardew::professions(ui, cx);
+    let farm = [join(p, "totalMoneyEarned"), join(p, "favoriteThing"), join(g, "isRaining"), join(g, "dailyLuck")];
+    if farm.iter().any(|k| cx.get(k).is_some()) {
+        panel(ui, "Farm", |ui| {
+            grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), ("Favorite thing", join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), ("Daily luck", join(g, "dailyLuck"))]);
         });
-    } else {
-        left(ui, cx);
-        right(ui, cx);
     }
-    panel(ui, "Farm", |ui| {
-        grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), ("Favorite thing", join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), ("Daily luck", join(g, "dailyLuck"))]);
-    });
     let friends: usize = match cx.get(&join(p, "friendshipData/item")) {
         Some(Value::Array(a)) => a.len(),
         Some(Value::Object(_)) => 1,
@@ -489,106 +494,9 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
             super::crafting::button(super::Game::Stardew, ui, cx);
         });
     }
-}
-
-// ------------------------------------------------------------------ Minecraft
-
-pub fn minecraft(ui: &mut Ui, cx: &mut GameCtx) {
-    let d = "/Data";
-    let p = "/Data/Player";
-    let accent = Color32::from_rgb(100, 160, 70);
-    let world = cx.text(&join(d, "LevelName")).unwrap_or_else(|| "Minecraft world".into());
-    let mode = |n: Option<i64>| match n {
-        Some(0) => "Survival",
-        Some(1) => "Creative",
-        Some(2) => "Adventure",
-        Some(3) => "Spectator",
-        _ => "",
-    };
-    let mut sub = vec![mode(cx.int(&join(p, "playerGameType")).or(cx.int(&join(d, "GameType")))).to_string()];
-    if let Some(v) = cx.text("/Data/Version/Name") {
-        sub.push(trf("Java {0}", &[&v]));
-    }
-    if cx.flag(&join(d, "hardcore")) {
-        sub.push(tr("Hardcore").into());
-    }
-    sub.retain(|s| !s.is_empty());
-    hero(ui, accent, &world, &sub.join("  \u{00B7}  "), |ui| {
-        cx.tile(ui, "XP level", &join(p, "XpLevel"), accent);
-        cx.tile(ui, "Health", &join(p, "Health"), accent);
-        cx.tile(ui, "Food", &join(p, "foodLevel"), accent);
-    });
-    let wide = ui.available_width() > 760.0;
-    let left = |ui: &mut Ui, cx: &mut GameCtx| {
-        panel(ui, "Player", |ui| {
-            if let Some(h) = cx.num(&join(p, "Health")) {
-                meter(ui, "Health", h, 20.0, Color32::from_rgb(200, 60, 60));
-            }
-            if let Some(f) = cx.num(&join(p, "foodLevel")) {
-                meter(ui, "Food", f, 20.0, Color32::from_rgb(190, 130, 60));
-            }
-            grid(ui, cx, "mc_player", &[("Game mode", join(p, "playerGameType")), ("XP progress", join(p, "XpP")), ("Total XP", join(p, "XpTotal")), ("Score", join(p, "Score")), ("Saturation", join(p, "foodSaturationLevel"))]);
-            ui.weak(tr("Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20."));
-        });
-    };
-    let right = |ui: &mut Ui, cx: &mut GameCtx| {
-        panel(ui, "World", |ui| {
-            cx.difficulty(ui, "Difficulty", &join(d, "Difficulty"), &[("Peaceful", 0.into()), ("Easy", 1.into()), ("Normal", 2.into()), ("Hard", 3.into())]);
-            grid(ui, cx, "mc_world", &[("Cheats", join(d, "allowCommands")), ("Day time", join(d, "DayTime")), ("Raining", join(d, "raining")), ("Thundering", join(d, "thundering"))]);
-            ui.weak(tr("Day time 0 is sunrise, 6000 noon, 13000 night."));
-        });
-    };
-    if wide {
-        ui.columns(2, |c| {
-            left(&mut c[0], cx);
-            right(&mut c[1], cx);
-        });
-    } else {
-        left(ui, cx);
-        right(ui, cx);
-    }
-    for (title, list, id) in [("Inventory", join(p, "Inventory"), "mc_inv"), ("Ender chest", join(p, "EnderItems"), "mc_ender")] {
-        let Some(Value::Array(items)) = cx.get(&list).cloned() else { continue };
-        panel(ui, title, |ui| {
-            // Slots by number: hotbar 0–8, backpack 9–35, armor 100–103, off hand −106.
-            let order: Vec<i64> = if id == "mc_inv" { (0..36).chain([103, 102, 101, 100, -106]).collect() } else { (0..27).collect() };
-            let at = |slot: i64| items.iter().position(|it| it.get("Slot").and_then(Value::as_i64) == Some(slot));
-            let cells: Vec<Cell> = order
-                .iter()
-                .map(|&s| match at(s) {
-                    Some(i) => {
-                        let ip = format!("{list}/{i}");
-                        let id_s = cx.text(&format!("{ip}/id")).unwrap_or_default();
-                        Cell {
-                            title: words(id_s.trim_start_matches("minecraft:")),
-                            count: cx.int(&format!("{ip}/Count")).or(cx.int(&format!("{ip}/count"))),
-                            empty: false,
-                            modified: cx.modified(&ip),
-                            tint: None,
-                        }
-                    }
-                    None => Cell { title: String::new(), count: None, empty: true, modified: false, tint: None },
-                })
-                .collect();
-            let sel = selection(ui, id);
-            if let Some(i) = cell_grid(ui, &cells, 9, sel, accent) {
-                select(ui, id, if sel == Some(i) || cells[i].empty { None } else { Some(i) });
-            }
-            match selection(ui, id).and_then(|i| order.get(i)).and_then(|&s| at(s)) {
-                Some(i) => {
-                    let ip = format!("{list}/{i}");
-                    grid(ui, cx, &format!("{id}_sel"), &[("Item", format!("{ip}/id")), ("Count", format!("{ip}/Count")), ("Count", format!("{ip}/count"))]);
-                }
-                None => {
-                    ui.weak(tr("Click an item to change it. Empty slots can't be filled from here (use the Tree tab)."));
-                }
-            }
-            if id == "mc_inv" {
-                ui.add_space(4.0);
-                super::crafting::button(super::Game::Minecraft, ui, cx);
-            }
-        });
-    }
+    super::stardew::recipes(ui, cx);
+    super::stardew::community_center(ui, cx);
+    super::stardew::mail(ui, cx);
 }
 
 // ------------------------------------------------------------------ Balatro

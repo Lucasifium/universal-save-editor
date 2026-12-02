@@ -6259,9 +6259,6 @@ Funds
 Funds (§)
 = Fundos (§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= Os fundos vão até 99.999.999. Os dados do jogo são gravados sem compactação ao salvar, então o arquivo aumenta. Habilidades e traços dos Sims ainda não foram mapeados. Ainda não testado no jogo.
-
 GMP
 = GMP
 
@@ -6848,9 +6845,6 @@ Hot
 
 House value
 = Valor da casa
-
-Household members
-= Membros da família
 
 Hover Boots
 = Botas Flutuantes
@@ -17549,9 +17543,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = Todos os tipos de titanita, Dragon Scales e Demon Titanite, cada um até os 99 que você pode carregar.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= O equipamento é lido do número de série de cada item (nível e sua verificação); os nomes exigem as tabelas de peças do jogo, então não são mostrados, e o equipamento não é editado. {0} item(ns) no banco.
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = Quantos de cada item este personagem carrega diretamente (itens dentro de bolsas não aparecem), nomeados pela entrada do jogo. Altere o tamanho de uma pilha ou adicione itens abaixo; o jogo pode reduzir uma pilha ao que o item permite.
 
@@ -27871,8 +27862,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Tela do jogo: ouro, Bei, chef flames, pontos de pesquisa e de confiança, e o estoque de cada ingrediente de sushi com um botão Materiais de criação no máximo (999, a pilha que o jogo mostra). A criptografia XOR do save é removida e recolocada ao salvar. Verificado em saves públicos, ainda não testado no jogo
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos (verificado em saves públicos da 1.5; ainda não testado no jogo)
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos; também é possível alterar profissões, receitas conhecidas, pacotes do Centro Comunitário e marcas de correio (verificado em saves públicos da 1.5; ainda não testado no jogo)
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Tela do jogo: ouro, experiência, pontuações de atributos, pontos de vida, alinhamento, habilidades e tamanhos de pilha de itens do jogador (o .sav do módulo, com player.bic mantido em sincronia) ou de um personagem do cofre (.bic). Ainda não testado no jogo
@@ -27937,8 +27928,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Tela do jogo: saúde, armadura, energia do traje, munição por tipo e os carregadores de cada arma, alterados no próprio arquivo. Valores que o jogo omitiu por serem zero (sem armadura, carregador vazio) não podem ser definidos. Ainda não testado no jogo; a versão de 20º aniversário não foi verificada
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Tela do jogo: saúde, fome, XP, modo de jogo, configurações do mundo, inventário e baú do Fim, com um botão Materiais de criação no máximo que enche até 64 os lingotes, minérios brutos, gemas, fios, couro e outros materiais já carregados, sem mexer em pérolas do Fim, olhos do Fim e outros itens de progressão. O botão ainda não foi testado no jogo
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= Tela do jogo: saúde, fome, XP, modo de jogo, configurações do mundo, inventário e baú do Fim com os encantamentos e o dano de cada item, a partir de level.dat ou dos arquivos de jogador de um mundo, com um botão Materiais de criação no máximo que enche até 64 os lingotes, minérios brutos, gemas, fios, couro e outros materiais já carregados, sem mexer em pérolas do Fim, olhos do Fim e outros itens de progressão. O botão ainda não foi testado no jogo
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Tela do jogo: saúde, fome, água, sono, as cinco habilidades e a contagem de dias. Verificado em um save público, ainda não testado no jogo
@@ -27973,9 +27964,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = Tela do jogo: nível e experiência (até 40), pontos de habilidade, ouro, moon orbs e munição; o equipamento é listado (slot, favorito/lixo), não editado. Criptografado de novo ao salvar. Saves editados ainda não testados no jogo
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= Tela do jogo: nível e experiência, pontos de habilidade, dinheiro, Eridium, munição e níveis de SDU; o equipamento é listado (slot, favorito/lixo), não editado. Criptografado de novo ao salvar. Saves editados ainda não testados no jogo
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = Tela do jogo: nível, XP, corações e fervor, fé do culto, nível e níveis de doutrina, e o inventário por nome de item, com um botão Materiais de criação no máximo que enche até 999 a madeira, pedra, ossos, grama, tábuas, blocos de pedra, ouro, fragmentos de cristal, seda de aranha e conchas (uma estimativa). Verificado em um save de exemplo público, ainda não testado no jogo
 
@@ -27993,9 +27981,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = Tela do jogo: nível, experiência, dinheiro, pontos não gastos, os cinco atributos e níveis de habilidade (os arquivos do baú não são lidos). Ainda não testado no jogo
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= Tela do jogo: nível, experiência, pontos de habilidade, dinheiro, Eridium (Moonstone em The Pre-Sequel; cristais Seraph e tokens Torgue em Borderlands 2), munição e SDUs de munição; em Borderlands 2 e The Pre-Sequel também os SDUs da mochila e do banco (com o espaço que dão), slots de arma e partidas concluídas (o que abre o True e o Ultimate Vault Hunter Mode); o equipamento é listado (nível, slot), não editado. A compactação e os checksums são refeitos ao salvar. Saves editados ainda não testados no jogo
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = Tela do jogo: nível, experiência, pontos de habilidade, dinheiro, níveis de habilidade e munição de cada save de personagem. Itens e armas ficam como estão. Verificado em saves públicos, ainda não testado no jogo
@@ -28168,8 +28153,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Tela do jogo: nuggets, vitórias, mortes e partidas jogadas, e cada agente, item, traço e andar com a indicação de se está desbloqueado e seu custo. Verificado em um arquivo público de desbloqueios, ainda não testado no jogo
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= Tela do jogo: uma aba por domicílio com seus fundos e seus Sims (nomes, idade, gênero). Os fundos são gravados de volta nos dados do jogo, que são guardados sem compressão, então o arquivo cresce; habilidades e traços não são mapeados. Verificado em um save real, ainda não testado no jogo
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Tela do jogo: uma aba por família com seus fundos e, para cada Sim, necessidades e níveis de habilidade (Maximizar todas as habilidades, Encher todas as necessidades), traços e empregos. As edições são gravadas de volta nos dados do jogo, que ficam sem compressão, então o arquivo cresce. Verificado em saves públicos das versões 1.112 a 1.124 do jogo, ainda não testado no jogo
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Tela do jogo: pontuação geral, máscaras, fases e armas desbloqueadas, as letras do puzzle escondido, e o rank e a pontuação máxima de cada fase; o pacote de arquivos do save é mantido como estava, exceto pelos valores que você altera. Verificado em um save público, ainda não testado no jogo
@@ -29737,9 +29722,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = Os recursos e soldados da QG (rank, abates, missões, atributos) podem ser alterados. Um atributo define seu valor atual, máximo e base \n         juntos. Valores que o jogo deixou no padrão não são gravados no save, então não podem ser alterados aqui.
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= Os fundos da família são salvos de volta nos dados do jogo, guardados sem compactação no pacote (ele fica maior). Feche o jogo primeiro. Habilidades e traços dos Sims ainda não foram mapeados.
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Dinheiro e CP de Kiryu e Majima, a féria esperando nos negócios imobiliários e de cabaré, e a dificuldade.
@@ -36633,6 +36615,64 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Arquivos .save numerados na pasta de saves do Ubisoft Connect (420, 856 ou 969). O dinheiro de Ajay, alterado no lugar; o progresso aparece como na lista de saves.
 
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) ou <name>.scop (Call of Pripyat) da pasta savedgames do jogo. Seu dinheiro; os itens carregados aparecem com os nomes do jogo. O save é descompactado e compactado de novo para você. Feche o jogo primeiro.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Feche o jogo primeiro. O save é compactado de novo para você; só o dinheiro muda.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Tela do jogo: o dinheiro do personagem, com nome, saúde, patente, reputação e os itens carregados (só leitura). O save é descompactado e compactado de novo (LZO). Verificado em saves públicos dos três jogos, ainda não testado no jogo
+
+Health (%)
+= Saúde (%)
+
+Stalker
+= Stalker
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave em Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). O ouro do primeiro jogador (num jogo de um jogador, o seu). Os dados da partida são compactados de novo e a soma de verificação do save é reescrita para você. Saves feitos com um mod ou um cenário com dados de jogo próprios não são abertos. Feche o jogo primeiro.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Feche o jogo primeiro. Os dados da partida são compactados de novo e a soma de verificação do save é reescrita para você. Só o ouro do primeiro jogador é lido.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (também auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Tela do jogo: o ouro do primeiro jogador (o seu num jogo de um jogador), com o líder, o ouro por turno e a população. Os dados da partida são descompactados e compactados de novo, e a soma MD5 do save é reescrita. Saves feitos com um mod ou um cenário com dados de jogo próprios não são abertos. Verificado em saves públicos, ainda não testado no jogo
+
+Gold per turn
+= Ouro por turno
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= <name>.zip em %APPDATA%\Factorio\saves (Factorio 2.x). Só leitura: a versão do jogo, o cenário e os mods com que o save foi feito. Nada no save é alterado.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Só leitura: o cabeçalho do save (versão do jogo, cenário e mods). Nada no save é alterado.
+
+Base mod
+= Mod base
+
+Loaded from
+= Carregado de
+
+Mods
+= Mods
+
+Scenario
+= Cenário
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Tela do jogo (só leitura): a versão do jogo, o cenário e os mods do level-init.dat do save (Factorio 2.x). Nada é editado. Verificado em um save público
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36676,6 +36716,9 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Se o nome ou o local mostrar letras erradas, escolha o idioma do Windows quando o save foi feito. Isso só muda como o texto é mostrado; o save não é alterado.
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= Um save de PS4 descriptografado (descriptografe primeiro) ou um save do shadPS4 de shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Ecos de Sangue, discernimento, nível, os seis atributos e a quantidade de consumíveis e materiais que você carrega e tem no depósito; vida e vigor são apenas exibidos. O arquivo não tem checksum. Feche o jogo antes e não coloque um save editado em um perfil da PlayStation Network com o qual você joga online.
 
 # src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
 Bonfires
@@ -36696,3 +36739,888 @@ A ticked boss is marked defeated: the fight is gone and its rewards and story st
 The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
 = O ciclo de New Game+ define a força dos inimigos na próxima vez que você carregar o jogo; 0 é a primeira jogada. Seu progresso na história não muda.
 
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= Um save de PS4 descriptografado, ou shadPS4\user\savedata\1\<id CUSA>\SPRJ0005
+
+Blood echoes
+= Ecos de Sangue
+
+Bloodtinge
+= Bloodtinge
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= Feche o jogo antes. Este é um save descriptografado: o arquivo do PS4 precisa ser descriptografado primeiro, ou é um save do shadPS4. Alterar um perfil real da PlayStation Network e jogar online pode resultar em banimento da conta.
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Tela do jogo: ecos de sangue, discernimento, nível, os seis atributos e a quantidade de consumíveis e materiais no inventário e no depósito (vida e vigor são apenas exibidos). Abre um save de PS4 descriptografado ou do shadPS4; o arquivo não tem checksum. Verificado em saves públicos, ainda não testado no jogo. Editar um save em um perfil da PlayStation Network com o qual você joga online pode resultar em banimento da conta
+
+Insight
+= Discernimento
+
+New Game cycle
+= Ciclo de Novo jogo
+
+the save data file (about 1.25 MB)
+= o arquivo de dados do save (cerca de 1,25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= Feche o jogo antes. O save é descriptografado e criptografado de novo e o checksum é gravado por você. Só os quatro totais de armadura são conhecidos; o resto do arquivo é mantido como está.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= Tela do jogo: os quatro totais de armadura (Ranger, Wing Diver, Air Raider, Fencer) do MAIN.GST. O save é descriptografado e criptografado de novo e o checksum é gravado; o resto do arquivo é mantido. Verificado em saves públicos, ainda não testado no jogo
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST (na pasta saveslot00) de Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Os quatro totais de armadura. O save é descriptografado e criptografado de novo e o checksum é gravado por você; o resto do arquivo é mantido. Feche o jogo antes.
+# Vintage Story
+Saturation
+= Saciedade
+
+Max saturation
+= Saciedade máx.
+
+Base max health
+= Saúde máx. base
+
+Fruit
+= Frutas
+
+Vegetables
+= Vegetais
+
+Grain
+= Grãos
+
+Protein
+= Proteínas
+
+Dairy
+= Laticínios
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= <mundo>.vcdbs em %APPDATA%\VintagestoryData\Saves. A saúde e a comida do primeiro jogador e o tamanho de cada pilha na barra de atalhos e na mochila com suas bolsas (o jogo pode reduzir uma pilha acima do limite). Feche o jogo primeiro.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Tela do jogo: a saúde e a comida do primeiro jogador e o tamanho de cada pilha na barra de atalhos e na mochila com suas bolsas (com os nomes da lista de itens do próprio mundo), alterados no banco de dados do mundo. Verificado em um mundo público, ainda não testado no jogo
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= players/<id da Steam>.dat na pasta de salvamento de um mundo. A saúde e a mana do personagem e a quantidade de cada pilha do inventário principal (o limite das pilhas varia por item, então fique dentro do que o jogo permite). Feche o jogo primeiro.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= Tela do jogo: a saúde e a mana de um personagem e a quantidade de cada pilha do inventário principal, do arquivo de jogador de um mundo (texto simples, alterado no lugar). Verificado em arquivos de jogador públicos, ainda não testado no jogo
+
+# F1 Manager 2022
+Manager
+= Gerente
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= *.sav em %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. O gerente, a equipe e a temporada, e o dinheiro da sua equipe. O banco de dados compactado do save é aberto, alterado e compactado de novo; suas duas cópias de segurança ficam como estão. Feche o jogo primeiro.
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= Tela do jogo: o gerente, a equipe e a temporada, e o dinheiro da sua equipe; o banco de dados compactado do save é descompactado, alterado e compactado de novo. Verificado em um save público do F1 Manager 22, ainda não testado no jogo (os jogos de 2023 e 2024 usam o mesmo contêiner, mas não foram testados)
+
+# Hitman: Blood Money
+Slot 1 money
+= Dinheiro do slot 1
+
+Slot 2 money
+= Dinheiro do slot 2
+
+Slot 3 money
+= Dinheiro do slot 3
+
+Slot 4 money
+= Dinheiro do slot 4
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= Profile.pro na pasta do perfil dentro da pasta de instalação do jogo (Profiles\<nome>). O dinheiro guardado em cada um dos quatro slots. Feche o jogo primeiro.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= Tela do jogo: o dinheiro guardado em cada um dos quatro slots de um perfil (um arquivo binário simples, alterado no lugar). Verificado em um perfil público, ainda não testado no jogo
+
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= Uma receita retirada da lista é esquecida; uma adicionada aparece no jogo como conhecida, mas nunca feita. Receitas que o jogo ensina depois, por amizade ou eventos, também podem ser adicionadas aqui.
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= Adiciona todas as receitas de culinária e de criação que o personagem ainda não conhece. As receitas já conhecidas mantêm a contagem.
+
+Community Center
+= Centro Comunitário
+
+Complete room
+= Concluir sala
+
+Complete the Community Center
+= Concluir o Centro Comunitário
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= Concluir uma sala preenche todos os ingredientes dos seus pacotes, marca a sala como restaurada e define sua marca de correio. A cena e as cartas de recompensa do jogo não são exibidas; pegue as recompensas nos próprios pacotes, se devidas.
+
+Cooking recipes: {0} of {1} known
+= Receitas de culinária: {0} de {1} conhecidas
+
+Crafting recipes: {0} of {1} known
+= Receitas de criação: {0} de {1} conhecidas
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= Conclui todas as salas: todos os pacotes, as marcas de restauração e suas marcas de correio. As cenas e as cartas de Lewis não são exibidas.
+
+Learn all recipes
+= Aprender todas as receitas
+
+Mail flags
+= Marcas de correio
+
+Professions
+= Profissões
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= As profissões normalmente vêm das escolhas ao subir de nível aos 5 e 10; marcar uma aqui pula a escolha. Mantenha a habilidade no nível 5 ou mais (10 para a segunda escolha) para o jogo continuar coerente.
+
+Recipes
+= Receitas
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= Os marcadores próprios do jogo para cartas recebidas, eventos vistos e coisas desbloqueadas. Remover um faz o jogo tratá-lo como ainda não ocorrido; altere-os só se souber o que cada marca faz.
+
+e.g. cc, Introduction
+= ex.: cc, Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0} está abaixo do nível em que essas profissões são escolhidas (5 para a primeira, 10 para a segunda).
+
+{0} of {1} bundles
+= {0} de {1} pacotes
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= Adicionar equipamento a partir de códigos
+
+Add gear to the bank
+= Adicionar equipamento ao banco
+
+All gear to level {0}
+= Todo o equipamento no nível {0}
+
+Artifact
+= Artefato
+
+Bank ({0})
+= Banco ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= Os SDUs do banco vão até 28 e os de itens perdidos até 10.
+
+Bank and lost loot
+= Banco e itens perdidos
+
+Class mod
+= Mod de classe
+
+Code
+= Código
+
+Common
+= Comum
+
+Diamond keys
+= Chaves de diamante
+
+Don't add
+= Não adicionar
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= A verificação e a versão de cada código são testadas antes de ele ser adicionado. Mesmo assim, um código pode conter equipamento que o jogo não criaria (peças de outro editor), então adicione só códigos em que você confia.
+
+Forget the codes added so far.
+= Esquecer os códigos adicionados até agora.
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= Tela do jogo: nível e experiência, pontos de habilidade, dinheiro, erídio, munição e níveis de SDU; equipamento com nome, raridade e fabricante: mudar o nível de cada item, remover equipamento que não esteja equipado, copiar códigos de equipamento BL3(…) e adicionar equipamento a partir de códigos. O perfil (profile.sav): chaves douradas, de diamante e de Vault Card, fichas de patente de guardião, SDUs do banco e de itens perdidos, e o equipamento do banco da mesma forma. Criptografado de novo ao salvar. Saves editados ainda não testados no jogo
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Tela do jogo: nível, experiência, pontos de habilidade, dinheiro, erídio, cristais serafim e fichas Torgue, munição e SDUs de munição, SDUs da mochila e do banco (com o espaço que dão), espaços de arma e jogadas concluídas (que abrem os modos Caçador da Arca Verdadeiro e Supremo); equipamento na mochila e no banco: mudar o nível de cada item, remover equipamento que não esteja equipado, copiar códigos de equipamento BL2(…) e adicionar equipamento a partir de códigos. Empacotamento e somas de verificação são refeitos ao salvar. Saves editados ainda não testados no jogo
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Tela do jogo: nível, experiência, pontos de habilidade, dinheiro, pedra-lunar, munição e SDUs de munição, SDUs da mochila e do banco (com o espaço que dão), espaços de arma e jogadas concluídas; o equipamento é listado (nível, espaço), não editado. Empacotamento e somas de verificação são refeitos ao salvar. Saves editados ainda não testados no jogo
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= O equipamento é lido do número de série de cada item (nível e sua verificação); os nomes precisam das tabelas de peças do jogo, então não são mostrados, e o equipamento de The Pre-Sequel não é editado.
+
+Golden keys
+= Chaves douradas
+
+Grenade mod
+= Mod de granada
+
+Guardian Rank
+= Patente de guardião
+
+Heavy weapon
+= Arma pesada
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= As chaves são compartilhadas por todos os personagens deste perfil. Chaves douradas abrem o baú dourado no Santuário; chaves de Vault Card abrem os baús da temporada delas.
+
+Legendary
+= Lendário
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= Nível (pela experiência), pontos de habilidade, dinheiro, erídio, munição, níveis de SDU e o nível de cada peça de equipamento podem ser alterados, e equipamento pode ser adicionado a partir de códigos ou removido; o save é criptografado de novo ao salvar. Desative antes o salvamento na nuvem do jogo, ou o save antigo pode voltar.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= O nível vai de 1 a {0}; peças, unções e nível de caos ficam como estão. {1} item(ns) esperam na máquina de itens perdidos (visíveis no jogo, não aqui).
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Nível, experiência, pontos de habilidade, dinheiro, erídio, munição, níveis de SDU de munição e o nível de cada peça de equipamento podem ser alterados, e equipamento pode ser adicionado a partir de códigos ou removido; os dados do personagem são codificados de novo e suas somas de verificação (CRC-32 e SHA-1) gravadas ao salvar. Desative antes o Steam Cloud para o jogo, ou ele pode restaurar o save antigo.
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Nível, experiência, pontos de habilidade, dinheiro, pedra-lunar, munição e níveis de SDU de munição podem ser alterados; os dados do personagem são codificados de novo e suas somas de verificação (CRC-32 e SHA-1) gravadas ao salvar. Armas e itens são mostrados, não editados. Desative antes o Steam Cloud para o jogo, ou ele pode restaurar o save antigo.
+
+Manufacturer
+= Fabricante
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= Cole um ou mais códigos, como BL2(BwAAAAD…)
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= Cole um ou mais códigos, como BL3(AwAAAAB…)
+
+Rare
+= Raro
+
+Rarity
+= Raridade
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= Coloca o nível de todo o equipamento listado aqui no nível do personagem, como o jogo o faria cair agora.
+
+Spent on rewards
+= Gastas em recompensas
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= As fichas são gastas no jogo em recompensas de patente de guardião. A patente é a soma das fichas gastas e restantes, então adicionar fichas a aumenta; aqui ela nunca é reduzida. Os personagens guardam uma cópia própria, que o jogo pode trazer de volta ao carregar um com patente maior.
+
+Uncommon
+= Incomum
+
+Very rare
+= Muito raro
+
+{0} code(s) ready to add.
+= {0} código(s) pronto(s) para adicionar.
+
+{0} item(s) will be put in the backpack when you save.
+= {0} item(ns) serão colocados na mochila ao salvar.
+
+{0} item(s) will be put in the bank when you save.
+= {0} item(ns) serão colocados no banco ao salvar.
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= Tela do jogo: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base; o nível é mantido igual na tela de carregamento. O save clássico dentro do arquivo Unreal é descompactado e compactado de novo (precisa da biblioteca de compressão de algum jogo neste PC). Ainda não verificado em um save real nem no jogo
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Nível, ouro, atributos, habilidades e saúde base de um save de Oblivion Remastered. A lista de saves continua mostrando o nível antigo até o jogo salvar de novo. Ainda não verificado em um save real nem no jogo. Faça backup do save primeiro.
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Um save .sav de Oblivion Remastered: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base do save clássico dentro dele. Ainda não verificado em um save real nem no jogo.
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Marcos
+
+MAM research
+= Pesquisa do MAM
+
+Alternate recipes
+= Receitas alternativas
+
+AWESOME Shop
+= Loja AWESOME
+
+Other unlocks
+= Outros desbloqueios
+
+Blue power slugs
+= Lesmas de energia azuis
+
+Yellow power slugs
+= Lesmas de energia amarelas
+
+Purple power slugs
+= Lesmas de energia roxas
+
+Inventories
+= Inventários
+
+Dimensional Depot
+= Depósito dimensional
+
+{0} h
+= {0} h
+
+Space Elevator phase
+= Fase do elevador espacial
+
+No inventories in this save.
+= Não há inventários neste save.
+
+item or building
+= item ou construção
+
+No stacks match the filter.
+= Nenhuma pilha corresponde ao filtro.
+
+{0} stacks
+= {0} pilhas
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= Lesmas de energia coletadas neste mundo, contadas pela lista de objetos coletados do save. Só exibição.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= As quantidades vão até o tamanho da pilha do item. Fluidos e itens que o editor não conhece são só exibidos.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= O limite do depósito depende das suas melhorias, então as quantidades dele são só exibidas.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= O que o save já desbloqueou, só exibição: o resto se desbloqueia no jogo.
+
+
+Material
+= Material
+
+Stack size
+= Tamanho da pilha
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Tela do jogo: os itens do seu inventário e de cada contêiner de armazenamento (quantidades até o tamanho da pilha, com Materiais de criação no máximo), o depósito dimensional, os marcos desbloqueados, a pesquisa do MAM, as receitas alternativas e as compras na loja AWESOME, e as lesmas de energia coletadas. Saves do Update 6 ao 1.2; verificado em saves públicos, ainda não testado no jogo
+
+# Kingdom Come: Deliverance II
+Groschen
+= Groschen
+
+Henry
+= Henry
+
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <name>.whs em Saved Games\kingdomcome2\saves\playline<n>. Os groschen de Henry; o save é descompactado, alterado e compactado de novo, e sua verificação MD5 é refeita. Feche o jogo primeiro.
+
+Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= Tela do jogo: os groschen de Henry. O save é descompactado, alterado no lugar e compactado de novo, com a verificação MD5 refeita. Verificado em saves públicos, ainda não testado no jogo
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= Jogador de Minecraft
+
+Enchantments
+= Encantamentos
+
+Stored enchantments
+= Encantamentos armazenados
+
+Enchantment {0}
+= Encantamento {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= Este mundo guarda seus jogadores em arquivos separados. Abra um da pasta playerdata do mundo (players/data nas versões mais recentes) para editar um jogador.
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= Níveis de encantamento de 1 a 255 são aceitos, e níveis acima do limite habitual funcionam no jogo. Adicionar ou remover encantamentos não é possível aqui (use a aba Árvore).
+
+Ender chest
+= Baú do Fim
+
+# src/fmt/sims4.rs
+
+Actor
+= Ator
+
+Adult
+= Adulto
+
+Adventurous
+= Aventureiro
+
+Ambitious
+= Ambicioso
+
+Animal Enthusiast
+= Entusiasta de Animais
+
+Archaeology
+= Arqueologia
+
+Art Lover
+= Amante da Arte
+
+Astronaut
+= Astronauta
+
+Athlete
+= Atleta
+
+Baby
+= Bebê
+
+Baking
+= Confeitaria
+
+Bookworm
+= Rato de Biblioteca
+
+Bowling
+= Boliche
+
+Bro
+= Parceiro
+
+Business
+= Negócios
+
+Cat Lover
+= Amante de Gatos
+
+Cheerful
+= Alegre
+
+Child
+= Criança
+
+Child of the Islands
+= Filho das Ilhas
+
+Childish
+= Infantil
+
+Civil Designer
+= Projetista Civil
+
+Clumsy
+= Desastrado
+
+Comedy
+= Comédia
+
+Conservationist
+= Conservacionista
+
+Criminal
+= Criminoso
+
+Critic
+= Crítico
+
+Cross-Stitch
+= Ponto-Cruz
+
+Culinary
+= Culinária
+
+DJ Mixing
+= Mixagem de DJ
+
+Dance Machine
+= Máquina de Dança
+
+Doctor
+= Médico
+
+Dog Lover
+= Amante de Cães
+
+Education
+= Educação
+
+Elder
+= Idoso
+
+Entertainer
+= Artista
+
+Entrepreneur
+= Empreendedorismo
+
+Erratic
+= Instável
+
+Evil
+= Malvado
+
+Fabrication
+= Fabricação
+
+Family-Oriented
+= Família
+
+Fitness
+= Condicionamento Físico
+
+Flower Arranging
+= Arranjo Floral
+
+Foodie
+= Gourmet
+
+Freegan
+= Freegan
+
+Gardener
+= Jardineiro
+
+Geek
+= Nerd
+
+Genius
+= Gênio
+
+Gloomy
+= Sombrio
+
+Glutton
+= Glutão
+
+Goofball
+= Palhaço
+
+Gourmet Cooking
+= Culinária Gourmet
+
+Green Fiend
+= Fanático Ecológico
+
+Hates Children
+= Odeia Crianças
+
+Herbalism
+= Herbalismo
+
+High-Maintenance
+= Exigente
+
+Horse Lover
+= Amante de Cavalos
+
+Horse Riding
+= Equitação
+
+Hot-Headed
+= Esquentado
+
+Infant
+= Infante
+
+Interior Decorator
+= Decorador de Interiores
+
+Jealous
+= Ciumento
+
+Juice Fizzing
+= Gaseificação de Sucos
+
+Kleptomaniac
+= Cleptomaníaco
+
+Knitting
+= Tricô
+
+Lactose Intolerant
+= Intolerante à Lactose
+
+Lazy
+= Preguiçoso
+
+Loner
+= Solitário
+
+Loves the Outdoors
+= Ama a Natureza
+
+Loyal
+= Leal
+
+Maker
+= Criador
+
+Male
+= Masculino
+
+Materialistic
+= Materialista
+
+Mean
+= Malvado
+
+Media Production
+= Produção de Mídia
+
+Mischief
+= Travessura
+
+Music Lover
+= Amante da Música
+
+Neat
+= Organizado
+
+Noncommittal
+= Descompromissado
+
+Other skills: {0}
+= Outras habilidades: {0}
+
+Outgoing
+= Extrovertido
+
+Overachiever
+= Superdotado
+
+Painter
+= Pintor
+
+Paranoid
+= Paranoico
+
+Parenting
+= Paternidade
+
+Party Animal
+= Festeiro
+
+Perfectionist
+= Perfeccionista
+
+Pet Training
+= Treinamento de Animais
+
+Pipe Organ
+= Órgão
+
+Politician
+= Político
+
+Programming
+= Programação
+
+Proper
+= Educado
+
+Recycle Disciple
+= Discípulo da Reciclagem
+
+Research & Debate
+= Pesquisa e Debate
+
+Robotics
+= Robótica
+
+Rock Climbing
+= Escalada
+
+Rocket Science
+= Ciência Espacial
+
+Romantic
+= Romântico
+
+Salaryperson
+= Assalariado
+
+Scientist
+= Cientista
+
+Self-Assured
+= Autoconfiante
+
+Selvadoradian Culture
+= Cultura Selvadoradiana
+
+Skiing
+= Esqui
+
+Slob
+= Bagunceiro
+
+Snob
+= Esnobe
+
+Snowboarding
+= Snowboard
+
+Social Media
+= Mídias Sociais
+
+Socially Awkward
+= Socialmente Desajeitado
+
+Squeamish
+= Melindroso
+
+Style Influencer
+= Influenciador de Estilo
+
+Tech Guru
+= Guru da Tecnologia
+
+Teen
+= Adolescente
+
+Toddler
+= Criança Pequena
+
+Traits: {0}
+= Traços: {0}
+
+Unflirty
+= Não Paquerador
+
+Unknown age
+= Idade desconhecida
+
+Vegetarian
+= Vegetariano
+
+Veterinarian
+= Veterinária
+
+Violin
+= Violino
+
+Wellness
+= Bem-estar
+
+Writer
+= Escritor
+
+Young adult
+= Jovem adulto
+
+{0} (level {1})
+= {0} (nível {1})
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= Os fundos da família, as necessidades e os níveis de habilidade são gravados de volta nos dados do jogo, que ficam sem compressão no pacote (ele fica maior). Feche o jogo antes. Traços e empregos são mostrados, mas não alterados.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= As necessidades vão de -100 a 100. As habilidades são definidas por nível: o Sim recebe os pontos em que esse nível começa, sem as recompensas que o jogo dá no caminho. Habilidades de pacotes cujo nível máximo não é conhecido são listadas, mas não alteradas, e traços e empregos são apenas mostrados. Os fundos vão até 99.999.999. Os dados do jogo são gravados sem compressão ao salvar, então o arquivo cresce. Feche o jogo antes. Ainda não testado no jogo.
