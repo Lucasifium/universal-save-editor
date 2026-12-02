@@ -36587,3 +36587,16 @@ Game screen: the money in your wallet and in your stash. The save's CRC is writt
 save0.sav to save2.sav from %LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\<Steam id>\\gamesaves\\default\\aslot. The money in your wallet and in your stash. The save's CRC is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
 = %LOCALAPPDATA%\2K Games\Mafia III\Data\<Steam ID>\gamesaves\default\aslot 中的 save0.sav 至 save2.sav。钱包和藏匿处中的钱。存档的 CRC 会自动重新写入。编辑前请为该游戏关闭 Steam 云，并先关闭游戏。
 
+# Watch Dogs
+Aiden
+= Aiden
+
+Close the game and turn off Ubisoft Connect cloud saves first. Each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= 请先关闭游戏并关闭 Ubisoft Connect 云存档。每个数字只用它所需的字节数保存，因此在游戏自己保存更大的值之前，较小的值最多只能提高到 255 或 65,535。
+
+Game screen: money, unspent skill points and experience, changed in place in the save's object tree. Checked on a public save, not yet tried in the game
+= 游戏界面：金钱、未使用的技能点和经验，在存档的对象树中就地修改。已用公开存档检查，尚未在游戏中试过
+
+Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
+= Ubisoft Connect 存档文件夹（274，或 541 及其他地区编号）中带编号的 .save 文件。金钱、未使用的技能点和经验。
+

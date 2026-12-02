@@ -36537,3 +36537,16 @@ Game screen: the money in your wallet and in your stash. The save's CRC is writt
 save0.sav to save2.sav from %LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\<Steam id>\\gamesaves\\default\\aslot. The money in your wallet and in your stash. The save's CRC is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
 = %LOCALAPPDATA%\2K Games\Mafia III\Data\<Steam kimliği>\gamesaves\default\aslot içindeki save0.sav - save2.sav. Cüzdanınızdaki ve zulanızdaki para. Kaydın CRC değeri sizin için yeniden yazılır. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve önce oyunu kapatın.
 
+# Watch Dogs
+Aiden
+= Aiden
+
+Close the game and turn off Ubisoft Connect cloud saves first. Each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= Önce oyunu kapatın ve Ubisoft Connect bulut kayıtlarını kapatın. Her sayı yalnızca ihtiyaç duyduğu kadar baytta saklanır; bu yüzden küçük bir değer, oyun kendisi daha büyüğünü kaydedene kadar yalnızca 255 veya 65.535'e kadar yükseltilebilir.
+
+Game screen: money, unspent skill points and experience, changed in place in the save's object tree. Checked on a public save, not yet tried in the game
+= Oyun ekranı: para, harcanmamış yetenek puanları ve deneyim, kaydın nesne ağacında yerinde değiştirilir. Herkese açık bir kayıtla denendi, henüz oyunda denenmedi
+
+Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
+= Ubisoft Connect kayıt klasöründeki numaralı .save dosyaları (274 ya da 541 ve diğer bölgesel numaralar). Para, harcanmamış yetenek puanları ve deneyim.
+

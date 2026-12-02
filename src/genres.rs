@@ -531,6 +531,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Warriors Orochi 4", "action"),
     ("Wasteland 2", "rpg"),
     ("Wasteland 3", "rpg"),
+    ("Watch Dogs", "action"),
     ("Watch Dogs 2", "action"),
     ("West of Loathing", "rpg"),
     ("Wizard of Legend", "roguelike"),
