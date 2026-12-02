@@ -10662,6 +10662,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [disgaeareporter (Disgaea PC save field names and header words, as facts only)](https://github.com/Herringway/disgaeareporter) | Herringway | BSL-1.0 (facts only) |
 | [Neptunia Re;Birth1 save notes (the credits, character record and savslot MD5 offsets, as facts only; no licence stated)](https://github.com/AnzoDK) | AnzoDK | no licence (facts only) |
 | [ToM_GVAS_Converter (Trials of Mana save: which node holds Lucre, as facts only; no licence stated)](https://github.com/uawha/ToM_GVAS_Converter) | uawha | no licence (facts only) |
+| [GTAMods wiki: Saves (GTA 4), List of statistics (GTA4), List of Weapons (GTA4) (GTA IV save sections, player info, statistics and weapon ids, as facts only)](https://gtamods.com/wiki/Saves_(GTA_4)) | GTAMods wiki contributors | no licence stated (facts only) |
 
 ## Metal Gear Solid V save variable names
 

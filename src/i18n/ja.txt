@@ -36142,3 +36142,13 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= ゲーム画面: 所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。主な統計 (進行度、ミッション、日数、殺害数) も表示します。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> の SGTA4nn (旧バージョン: savegames フォルダー)。所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。統計は表示のみで編集はしません。セーブのチェックサムは書き直されます。Rockstar Games Launcher がクラウドセーブを保持している場合、自身のコピーで上書きすることがあります。
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= 先にゲームを閉じてください。セーブのチェックサムは書き直されます。所持金は 2 か所 (金額と画面上の数値) に保持されており、両方が設定されます。

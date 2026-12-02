@@ -42,6 +42,32 @@ pub const GTASA: Spec = Spec {
     ],
 };
 
+// ------------------------------------------------------------------ Grand Theft Auto IV
+
+pub const GTA4: Spec = Spec {
+    name: "Grand Theft Auto IV",
+    tab: "Player",
+    accent: (200, 160, 70),
+    kind: Some(crate::fmt::gta4::KIND),
+    markers: &["/Player/Money", "/Player/Health"],
+    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
+    tiles: &[(tx("Money"), "/Player/Money"), (tx("Progress"), "/Statistics/Progress"), (tx("Days passed"), "/Statistics/Days passed")],
+    sections: &[
+    Section { title: tx("Player"), rows: &[
+        (tx("Money"), "/Player/Money"), (tx("Health"), "/Player/Health"), (tx("Armor"), "/Player/Armor"), (tx("Maximum health"), "/Player/Maximum health"),
+    ] },
+    Section { title: tx("Statistics"), rows: &[
+        (tx("Progress"), "/Statistics/Progress"), (tx("Missions passed"), "/Statistics/Missions passed"), (tx("Days passed"), "/Statistics/Days passed"),
+        (tx("People killed"), "/Statistics/People killed"), (tx("Times busted"), "/Statistics/Times busted"),
+        (tx("Unique stunt jumps found"), "/Statistics/Unique stunt jumps found"), (tx("Hours played"), "/Statistics/Hours played"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[
+    Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Ammo"), "/Ammo")], only: &[], names: &[] },
+    ],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

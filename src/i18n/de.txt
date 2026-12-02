@@ -36064,3 +36064,13 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre sowie Level und Gesamterfahrung jedes Gruppenmitglieds. Die übrigen Werte werden nicht aus dem Level neu berechnet. Spiel vorher schließen.
+
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Spielansicht: Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe, dazu die wichtigsten Statistiken (Fortschritt, Missionen, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (ältere Versionen: der Ordner savegames). Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe; die Statistiken werden angezeigt, nicht bearbeitet. Die Prüfsumme des Spielstands wird neu geschrieben. Wenn der Rockstar Games Launcher Cloud-Spielstände führt, kann er seine eigene Kopie zurückspielen.
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= Zuerst das Spiel schließen. Die Prüfsumme des Spielstands wird neu geschrieben. Das Geld steht zweimal im Spielstand (der Betrag und die Zahl auf dem Bildschirm); beide werden gesetzt.

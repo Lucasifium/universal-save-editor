@@ -36116,3 +36116,13 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = 位於 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位隊員的等級和總經驗。其他屬性不會依等級重新計算。請先關閉遊戲。
+
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥，並顯示主要統計（進度、任務、天數、擊殺）；存檔的校驗和會重寫。已在公開存檔上核對，尚未在遊戲中試過
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> 中的 SGTA4nn（舊版本：savegames 資料夾）。金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥；統計僅顯示，不可編輯。存檔的校驗和會重寫。如果 Rockstar Games Launcher 保留雲端存檔，它可能會放回自己的副本。
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= 請先關閉遊戲。存檔的校驗和會重寫。金錢保存了兩份（金額和螢幕上顯示的數字），兩者都會設定。

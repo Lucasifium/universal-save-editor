@@ -197,6 +197,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Gothic", "rpg"),
     ("Gothic II", "rpg"),
     ("Grand Theft Auto III", "action"),
+    ("Grand Theft Auto IV", "action"),
     ("Grand Theft Auto: San Andreas", "action"),
     ("Grand Theft Auto: Vice City", "action"),
     ("Grandia HD Remaster", "rpg"),

@@ -36031,3 +36031,13 @@ SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Os Lucre e o nível e a experiência total de cada membro do grupo. Os demais atributos não são recalculados a partir do nível. Feche o jogo primeiro.
+
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Tela do jogo: dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega, com as principais estatísticas exibidas (progresso, missões, dias, mortes); o checksum do save é reescrito. Verificado em um save público, ainda não testado no jogo
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn em Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versões antigas: a pasta savegames). Dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega; as estatísticas são exibidas, não editadas. O checksum do save é reescrito. Se o Rockstar Games Launcher mantiver saves na nuvem, ele pode colocar a própria cópia de volta.
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= Feche o jogo primeiro. O checksum do save é reescrito. O dinheiro fica guardado duas vezes (o valor e o número na tela); os dois são alterados.
