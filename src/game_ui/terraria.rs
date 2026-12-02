@@ -24,7 +24,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
 
-    let wide = ui.available_width() > 760.0;
     let left = |ui: &mut Ui, cx: &mut GameCtx| {
         panel(ui, "Health", |ui| {
             if let (Some(l), Some(m)) = (cx.num("/Character/Life"), cx.num("/Character/Max life")) {
@@ -65,15 +64,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             slots(ui, cx, &format!("terraria_equip_{t}"), "/Equipment", &groups[t].1, 10);
         });
     };
-    if wide {
-        ui.columns(2, |c| {
-            left(&mut c[0], cx);
-            right(&mut c[1], cx);
-        });
-    } else {
-        left(ui, cx);
-        right(ui, cx);
-    }
+    // The shared columns draw the two panels one under the other when they are tabs, each full width.
+    super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { right(ui, cx) });
 
     panel(ui, "Inventory", |ui| {
         let inv: Vec<String> = (1..=50).map(|i| format!("Slot {i}")).collect();

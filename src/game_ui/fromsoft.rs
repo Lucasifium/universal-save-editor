@@ -129,7 +129,6 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
 
-    let wide = ui.available_width() > 760.0;
     let attributes = |ui: &mut Ui, cx: &mut GameCtx| {
         if lk.attrs.is_empty() {
             return;
@@ -185,11 +184,9 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     };
-    if wide && !lk.attrs.is_empty() {
-        ui.columns(2, |c| {
-            attributes(&mut c[0], cx);
-            status(&mut c[1], cx);
-        });
+    // The shared columns draw the two panels one under the other when they are tabs, each full width.
+    if !lk.attrs.is_empty() {
+        super::columns(ui, 360.0, 2, |ui, k| if k == 0 { attributes(ui, cx) } else { status(ui, cx) });
     } else {
         attributes(ui, cx);
         status(ui, cx);

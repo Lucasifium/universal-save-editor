@@ -318,7 +318,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     );
     if cx.get("/SDU upgrades/Backpack").is_some() || cx.get("/Character/Weapon slots").is_some() {
         panel(ui, "Storage and playthroughs", |ui| {
-            egui::Grid::new("bl2_storage").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+            // A long (translated) label wraps on a phone instead of pushing the slot count past the edge.
+            let label_w = (ui.available_width() - 56.0 - 84.0 - 90.0 - 2.0 * 14.0).max(100.0);
+            egui::Grid::new("bl2_storage").num_columns(3).spacing([14.0, 4.0]).max_col_width(label_w.max(56.0 + 84.0)).show(ui, |ui| {
                 for (label, p, room, _per) in [("Backpack SDU", "/SDU upgrades/Backpack", "/Character/Backpack room", "slots"), ("Bank SDU", "/SDU upgrades/Bank", "/Character/Bank room", "slots")] {
                     if cx.get(p).is_some() {
                         cx.label(ui, label, p);

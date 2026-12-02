@@ -238,7 +238,9 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
         panel(ui, "Arcana", |ui| {
             ui.weak(tr("Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed."));
             ui.set_min_width(ui.available_width());
-            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+            // A long (translated) name or heading wraps on a phone instead of pushing the boxes past the edge.
+            let names_w = (ui.available_width() - 220.0).max(110.0);
+            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
                 ui.strong(tr("Card"));
                 ui.strong(tr("Rank"));
                 ui.strong(tr("Unlocked"));
@@ -295,7 +297,9 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
         panel(ui, "Vows", |ui| {
             ui.weak(tr("Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed."));
             ui.set_min_width(ui.available_width());
-            egui::Grid::new("hades_vows").num_columns(3).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+            // A long (translated) name or heading wraps on a phone instead of pushing the boxes past the edge.
+            let names_w = (ui.available_width() - 220.0).max(110.0);
+            egui::Grid::new("hades_vows").num_columns(3).striped(true).spacing([18.0, 4.0]).max_col_width(names_w).show(ui, |ui| {
                 ui.strong(tr("Vow"));
                 ui.strong(tr("Rank"));
                 ui.strong(tr("Highest rank"));
@@ -352,8 +356,11 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
         }
         cx.tile(ui, "Golden Walnuts", &join(g, "goldenWalnuts"), accent);
     });
-    let wide = ui.available_width() > 760.0;
     let left = |ui: &mut Ui, cx: &mut GameCtx| {
+        // A save without these values (a made-up one) gets no empty panel.
+        if ["health", "stamina", "maxHealth", "maxStamina", "maxItems", "houseUpgradeLevel", "deepestMineLevel"].iter().all(|k| cx.get(&join(p, k)).is_none()) {
+            return;
+        }
         panel(ui, "Health & energy", |ui| {
             if let (Some(h), Some(m)) = (cx.num(&join(p, "health")), cx.num(&join(p, "maxHealth"))) {
                 meter(ui, "Health", h, m, Color32::from_rgb(200, 60, 60));
@@ -394,19 +401,16 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Levels 0\u{2013}10. Raising XP is the natural way: the game levels the skill up overnight and lets you pick professions at 5 and 10. Setting the level directly skips those choices."));
         });
     };
-    if wide {
-        ui.columns(2, |c| {
-            left(&mut c[0], cx);
-            right(&mut c[1], cx);
-        });
-    } else {
-        left(ui, cx);
-        right(ui, cx);
-    }
+    // Through the shared columns, which draw the panels one under the other when they are tabs
+    // (a plain two-column split left each tab half the width, Skills on an empty left half).
+    super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { right(ui, cx) });
     super::stardew::professions(ui, cx);
-    panel(ui, "Farm", |ui| {
-        grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), ("Favorite thing", join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), ("Daily luck", join(g, "dailyLuck"))]);
-    });
+    let farm = [join(p, "totalMoneyEarned"), join(p, "favoriteThing"), join(g, "isRaining"), join(g, "dailyLuck")];
+    if farm.iter().any(|k| cx.get(k).is_some()) {
+        panel(ui, "Farm", |ui| {
+            grid(ui, cx, "sdv_farm", &[("Total earned", farm[0].clone()), ("Favorite thing", farm[1].clone()), ("Raining", farm[2].clone()), ("Daily luck", farm[3].clone())]);
+        });
+    }
     let friends: usize = match cx.get(&join(p, "friendshipData/item")) {
         Some(Value::Array(a)) => a.len(),
         Some(Value::Object(_)) => 1,
@@ -522,7 +526,6 @@ pub fn minecraft(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "Health", &join(p, "Health"), accent);
         cx.tile(ui, "Food", &join(p, "foodLevel"), accent);
     });
-    let wide = ui.available_width() > 760.0;
     let left = |ui: &mut Ui, cx: &mut GameCtx| {
         panel(ui, "Player", |ui| {
             if let Some(h) = cx.num(&join(p, "Health")) {
@@ -542,15 +545,8 @@ pub fn minecraft(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Day time 0 is sunrise, 6000 noon, 13000 night."));
         });
     };
-    if wide {
-        ui.columns(2, |c| {
-            left(&mut c[0], cx);
-            right(&mut c[1], cx);
-        });
-    } else {
-        left(ui, cx);
-        right(ui, cx);
-    }
+    // The shared columns draw the two panels one under the other when they are tabs, each full width.
+    super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { right(ui, cx) });
     for (title, list, id) in [("Inventory", join(p, "Inventory"), "mc_inv"), ("Ender chest", join(p, "EnderItems"), "mc_ender")] {
         let Some(Value::Array(items)) = cx.get(&list).cloned() else { continue };
         panel(ui, title, |ui| {
