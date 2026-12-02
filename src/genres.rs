@@ -169,6 +169,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Fallout: New Vegas", "rpg"),
     ("FANTASIAN Neo Dimension", "rpg"),
     ("Far Cry (Ubisoft Connect games)", "shooter"),
+    ("Far Cry 4", "shooter"),
     ("Farming Simulator 15", "simulation"),
     ("Farming Simulator 17", "simulation"),
     ("Farming Simulator 19", "simulation"),

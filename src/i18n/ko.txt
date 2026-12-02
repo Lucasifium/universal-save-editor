@@ -36550,3 +36550,15 @@ Game screen: money, unspent skill points and experience, changed in place in the
 Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
 = Ubisoft Connect 세이브 폴더(274, 또는 541 및 기타 지역 번호)의 번호가 붙은 .save 파일. 돈, 사용하지 않은 스킬 포인트, 경험치.
 
+# Far Cry 4
+Ajay
+= Ajay
+
+Close the game and turn off Ubisoft Connect cloud saves first. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= 먼저 게임을 종료하고 Ubisoft Connect 클라우드 저장을 끄세요. 돈은 필요한 바이트 수만큼만 저장되므로, 게임이 직접 더 큰 값을 저장하기 전까지 적은 금액은 255 또는 65,535까지만 올릴 수 있습니다.
+
+Game screen: Ajay's money (with the completion shown), changed in place in the save's object tree. Checked on public saves, not yet tried in the game
+= 게임 화면: 에이제이의 돈(진행률 표시 포함)을 세이브의 객체 트리에서 그 자리에서 변경합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+
+Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
+= Ubisoft Connect 세이브 폴더(420, 856 또는 969)의 번호가 붙은 .save 파일. 에이제이의 돈을 그 자리에서 변경합니다. 진행률은 세이브 목록과 같이 표시됩니다.

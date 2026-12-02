@@ -10691,6 +10691,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [Nioh-2-Save-Editor (Nioh 2 decrypted-save offsets: amrita, gold, level, attributes and proficiency experience)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
 | [Bayo1-editor (Bayonetta save offsets: halos and the item-count table; the check word at 0x14 found on public PC saves)](https://github.com/type0dev/Bayo1-editor) | type0dev | GPL-3.0 |
 | [vantage-editor-mafia-iii (Mafia III save: the CRC-32 over the whole file before its last four bytes, and the wallet and stash member names)](https://github.com/XB36Hazard/vantage-editor-mafia-iii) | XB36Hazard | GPL-3.0 |
+| [far-cry-primal-map (Dunia engine save tree: node, value and count layout)](https://github.com/programgames/far-cry-primal-map) | programgames | MIT |
 
 ## Metal Gear Solid V save variable names
 

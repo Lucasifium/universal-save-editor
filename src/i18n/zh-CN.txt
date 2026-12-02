@@ -36600,3 +36600,15 @@ Game screen: money, unspent skill points and experience, changed in place in the
 Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
 = Ubisoft Connect 存档文件夹（274，或 541 及其他地区编号）中带编号的 .save 文件。金钱、未使用的技能点和经验。
 
+# Far Cry 4
+Ajay
+= Ajay
+
+Close the game and turn off Ubisoft Connect cloud saves first. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= 请先关闭游戏并关闭 Ubisoft Connect 云存档。金钱只用它所需的字节数保存，因此在游戏自己保存更大的值之前，较少的金额最多只能提高到 255 或 65,535。
+
+Game screen: Ajay's money (with the completion shown), changed in place in the save's object tree. Checked on public saves, not yet tried in the game
+= 游戏界面：阿杰的金钱（并显示完成度），在存档的对象树中就地修改。已用公开存档检查，尚未在游戏中试过
+
+Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
+= Ubisoft Connect 存档文件夹（420、856 或 969）中带编号的 .save 文件。阿杰的金钱，就地修改；完成度按存档列表中的样子显示。

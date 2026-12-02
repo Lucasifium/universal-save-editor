@@ -36549,3 +36549,15 @@ Game screen: money, unspent skill points and experience, changed in place in the
 Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
 = Nummerierte .save-Dateien im Ubisoft-Connect-Speicherordner (274 oder 541 und die anderen regionalen Nummern). Geld, nicht ausgegebene Fertigkeitspunkte und Erfahrung.
 
+# Far Cry 4
+Ajay
+= Ajay
+
+Close the game and turn off Ubisoft Connect cloud saves first. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= Schließe zuerst das Spiel und schalte die Cloud-Spielstände von Ubisoft Connect aus. Geld wird nur in so vielen Bytes gespeichert, wie es braucht; ein kleiner Betrag lässt sich daher nur bis 255 oder 65.535 erhöhen, bis das Spiel selbst einen größeren speichert.
+
+Game screen: Ajay's money (with the completion shown), changed in place in the save's object tree. Checked on public saves, not yet tried in the game
+= Spielansicht: Ajays Geld (mit angezeigtem Spielfortschritt), direkt im Objektbaum des Spielstands geändert. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
+= Nummerierte .save-Dateien im Ubisoft-Connect-Speicherordner (420, 856 oder 969). Ajays Geld, direkt geändert; der Spielfortschritt wird so angezeigt wie in der Spielstandliste.
