@@ -32829,7 +32829,6 @@ Red goo destroyed
 Bricks destroyed
 = Zniszczone cegły
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = Ekran Gra: podejścia, zwycięstwa, śmierci i zabójstwa każdego mutanta. Zwykły JSON, zapisywany bez odstępów używanych przez grę; przed edycją wyłącz Steam Cloud. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
@@ -32839,7 +32838,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = Mutanty
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32872,7 +32870,6 @@ Baba Yaga cat
 Garden cat
 = Kot z ogrodu
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = Ekrany Gra: doświadczenie, dług doświadczenia i znaczniki martwy lub porzucony każdej postaci (Characters.json) oraz kredyty, egzotyki, żetony zwrotu i licencje konta (Profile.json). Gra jest nastawiona na tryb online: edytuj tylko zapisy offline lub solo. Zbudowane na układzie opisanym przez otwartoźródłowy edytor gry; nie znaleziono publicznego zapisu tych plików, więc przetestowano je tylko na wymyślonych plikach
@@ -32892,7 +32889,6 @@ Abandoned
 Account resources
 = Zasoby konta
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = Ekran Gra: zdrowie, celność, siła, ruch i punkty umiejętności każdego żołnierza oraz wielkość oddziału. Zwykły zapis Unreala jest edytowany w miejscu. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
@@ -32905,7 +32901,6 @@ Movement
 
 Roster size
 = Wielkość oddziału
-
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
@@ -35816,6 +35811,95 @@ Map fragments
 
 New Game+ cycle
 = Cykl Nowej gry+
+
+# Palworld world screen
+
+Players
+= Gracze
+
+Pals
+= Pale
+
+No players in this world yet.
+= W tym świecie nie ma jeszcze graczy.
+
+No Pals in this world yet.
+= W tym świecie nie ma jeszcze Pali.
+
+Player {0}
+= Gracz {0}
+
+Unused stat points
+= Nieprzydzielone punkty statystyk
+
+Stat points spent
+= Wydane punkty statystyk
+
+Extra stat points
+= Dodatkowe punkty statystyk
+
+Capture rate
+= Szansa schwytania
+
+Work speed
+= Szybkość pracy
+
+Hunger reduction
+= Mniejszy głód
+
+Swim speed
+= Szybkość pływania
+
+Food decay reduction
+= Wolniejsze psucie jedzenia
+
+Jump power
+= Siła skoku
+
+Glide speed
+= Szybkość szybowania
+
+Climb speed
+= Szybkość wspinaczki
+
+Status resistance
+= Odporność na stany
+
+EXP bonus
+= Premia PD
+
+Rainbow passive chance
+= Szansa na tęczową pasywkę
+
+Movement speed
+= Szybkość ruchu
+
+Sphere homing
+= Naprowadzanie sfery
+
+Stamina use reduction
+= Mniejsze zużycie wytrzymałości
+
+name or passive
+= nazwa lub pasywka
+
+Showing {0} of {1}; type in the filter to find the rest.
+= Pokazano {0} z {1}; wpisz coś w filtrze, aby znaleźć resztę.
+
+Pick a Pal to edit it.
+= Wybierz Pala do edycji.
+
+Talents (IVs)
+= Talenty (IV)
+
+Passive skills
+= Umiejętności pasywne
+
+This Pal has no passive skills, and the save has no list to add them to.
+= Ten Pal nie ma umiejętności pasywnych, a zapis nie ma listy, do której można je dodać.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Podniesienie poziomu nie daje punktów statystyk, które gra przyznaje przy awansie: dodaj je w Nieprzydzielone punkty statystyk.
 
 # Madden NFL screen
 Players
