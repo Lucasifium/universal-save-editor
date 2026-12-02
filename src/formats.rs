@@ -226,7 +226,7 @@ pub enum Layer {
     /// Metro auto save: "DEZP", three sections of LZ4 blocks, CRC-32.
     MetroDezp { layout: Arc<fmt::metro::Dezp> },
     /// Hogwarts Legacy: the game's SQLite database, kept Oodle-compressed in the save's
-    /// `RawDatabaseImage` byte array. `head` is the save up to the array's data (its size
+    /// `RawDatabaseImage` byte array (uncompressed in early saves: `block` 0). `head` is the save up to the array's data (its size
     /// fields at `size_at` and `count_at`), `tail` everything after it.
     HogwartsDb { head: Arc<Vec<u8>>, size_at: usize, count_at: usize, tail: Arc<Vec<u8>>, block: u64 },
     /// Easy Save 3 (Unity) AES-128-CBC encryption.
@@ -510,6 +510,7 @@ impl Layer {
             Layer::Bioshock { chunks } => format!("BioShock Infinite save (MD5, {} zlib chunks)", chunks.len()),
             Layer::Copeck { name, .. } => format!("Cairn save pack ({name})"),
             Layer::MetroDezp { .. } => "Metro auto save (LZ4)".into(),
+            Layer::HogwartsDb { block: 0, .. } => "Hogwarts Legacy save (database)".into(),
             Layer::HogwartsDb { .. } => "Hogwarts Legacy save (database, compressed)".into(),
             Layer::Es3 { .. } => "Easy Save 3 encryption".into(),
             Layer::GodotEnc(_) => "Godot encryption".into(),
@@ -1169,6 +1170,15 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
             out.extend(b"PlZ");
             out.push(if *double { 0x32 } else { 0x31 });
             out.extend(payload);
+            out
+        }
+        Layer::HogwartsDb { head, size_at, count_at, tail, block: 0 } => {
+            // An uncompressed database is the whole array.
+            let mut out = head.as_ref().clone();
+            out[*count_at..count_at + 4].copy_from_slice(&u32::try_from(data.len()).map_err(|_| "database too large")?.to_le_bytes());
+            out[*size_at..size_at + 8].copy_from_slice(&((data.len() + 4) as u64).to_le_bytes());
+            out.extend_from_slice(&data);
+            out.extend_from_slice(tail);
             out
         }
         Layer::HogwartsDb { head, size_at, count_at, tail, block } => {
@@ -2493,6 +2503,11 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let count = u32::from_le_bytes(data.get(count_at..count_at + 4)?.try_into().ok()?) as usize;
     let start = count_at + 4;
     let end = start.checked_add(count).filter(|&e| e <= data.len())?;
+    // Saves from the game's first months keep the database as it is, without compression.
+    if data[start..end].starts_with(b"SQLite format 3\0") {
+        ctx.hint = Some("Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.".into());
+        return Some((Layer::HogwartsDb { head: Arc::new(data[..start].to_vec()), size_at, count_at, tail: Arc::new(data[end..].to_vec()), block: 0 }, data[start..end].to_vec()));
+    }
     let u64_at = |o: usize| data.get(o..o + 8).map(|b| u64::from_le_bytes(b.try_into().unwrap()));
     let mut q = start;
     let mut parts = vec![];
@@ -3409,6 +3424,48 @@ mod tests {
         let d = decode(&raw);
         assert!(matches!(d.layers.first(), Some(Layer::Mgsv { key: "TPP_GAME_DATA" })), "{:?}", d.layers);
         assert!(!d.layers.iter().any(|l| matches!(l, Layer::Bioshock { .. })), "{:?}", d.layers);
+    }
+
+    /// Early Hogwarts Legacy saves keep the database uncompressed in `RawDatabaseImage`: it
+    /// opens on the database screen, writes back unchanged and keeps an edit.
+    #[test]
+    fn hogwarts_uncompressed_database_opens_and_saves() {
+        let dir = std::env::temp_dir().join(format!("hl_plain_test_{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let path = dir.join("db.sqlite");
+        {
+            let c = rusqlite::Connection::open(&path).unwrap();
+            c.execute_batch(
+                "CREATE TABLE MiscDataDynamic (DataOwner TEXT, DataName TEXT, DataValue TEXT, PRIMARY KEY (DataOwner, DataName));
+                 CREATE TABLE InventoryDynamic (CharacterID TEXT, HolderID TEXT, ItemID TEXT, Count INTEGER, PRIMARY KEY (CharacterID, HolderID, ItemID));
+                 CREATE TABLE PerkDynamic (PerkID TEXT PRIMARY KEY, Level INTEGER);
+                 INSERT INTO MiscDataDynamic VALUES ('Player', 'PlayerFirstName', 'Ada'), ('Player', 'HouseID', 'Hufflepuff');
+                 INSERT INTO InventoryDynamic VALUES ('Player0', 'ResourceInventory', 'Knuts', 100);",
+            )
+            .unwrap();
+        }
+        let db = std::fs::read(&path).unwrap();
+        let _ = std::fs::remove_dir_all(&dir);
+        let mut raw = b"GVAS\x02\x00\x00\x00".to_vec();
+        raw.extend(b"\x11\x00\x00\x00RawDatabaseImage\x00\x0e\x00\x00\x00ArrayProperty\x00");
+        raw.extend(((db.len() + 4) as u64).to_le_bytes());
+        raw.extend(b"\x0d\x00\x00\x00ByteProperty\x00\x00");
+        raw.extend((db.len() as u32).to_le_bytes());
+        raw.extend(&db);
+        raw.extend(b"\x05\x00\x00\x00None\x00\x00\x00\x00\x00");
+        let d = decode(&raw);
+        assert!(matches!(d.layers.last(), Some(Layer::HogwartsDb { block: 0, .. })), "{:?}", d.layers);
+        let Content::Tree(t) = &d.content else { panic!("expected the database, got {}", d.content.kind()) };
+        assert_eq!(crate::game_ui::detect(&t.kind_name, &t.view), Some(crate::game_ui::Game::HogwartsDb));
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "unchanged write-back");
+        let mut t = t.clone();
+        let p = (0..2).map(|i| format!("/InventoryDynamic/{i}/Count")).find(|p| t.view.pointer(p).is_some()).unwrap();
+        t.set(&p, serde_json::json!(250)).unwrap();
+        let out = encode(&d.layers, &Content::Tree(t)).unwrap();
+        assert_eq!(&out[..12], &raw[..12]);
+        let again = decode(&out);
+        let Content::Tree(t2) = &again.content else { panic!("edited save no longer opens") };
+        assert_eq!(t2.view.pointer(&p), Some(&serde_json::json!(250)));
     }
 
     fn roundtrip(layers: &[Layer]) {
