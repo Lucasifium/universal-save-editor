@@ -35635,7 +35635,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Schermata del gioco: per ogni slot le vite, i frammenti di stella, le monete, le morti, i Lumas affamati, i cancelli delle Power Star, e ogni Power Star e medaglia cometa per mondo. Apre un GameData.bin decifrato della Wii; con una nuova Power Star la mappa del mondo viene segnata come sbloccata e il controllo del file viene ricalcolato. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = Componenti di creazione
@@ -35664,11 +35663,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = Solo mostrati: la storia li controlla, quindi le loro quantità non vengono cambiate.
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= La quantità di ogni oggetto. Sono elencati solo gli oggetti che V ha già; quelli senza un nome noto sono mostrati con il loro id di gioco.
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= La quantità di ogni oggetto. Sono elencati solo gli oggetti che V possiede già; i progetti di creazione e gli oggetti senza un nome noto sono esclusi.
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Gli eurodollari di V e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa la ricerca valori con un numero che conosci.
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Il livello, la credibilità di strada, gli attributi e i punti non spesi di V, gli eurodollari e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa Cerca valore con un numero che conosci.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -35805,7 +35804,6 @@ Map fragments
 
 New Game+ cycle
 = Ciclo di Nuova partita+
-
 
 # src/game_ui/nms.rs
 
@@ -36599,6 +36597,27 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = Ripara ogni tecnologia danneggiata o incompleta in tutti gli inventari del salvataggio e riempie la carica di quelle che ne hanno una.
 
+Technical Ability
+= Abilità tecnica
+
+Unspent perk points
+= Punti talento non spesi
+
+Unspent relic points
+= Punti reliquia non spesi
+
+Street Cred
+= Credibilità di strada
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= Gli attributi vanno da 3 a 20, il livello fino a 60 e la credibilità di strada fino a 50. Salire di livello dà un punto attributo e un punto talento; cambiare il livello qui no, quindi aumenta anche i punti non spesi.
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= Una riserva senza punti rimasti non viene salvata nel salvataggio, quindi qui non si può aumentare: guadagna prima un punto nel gioco.
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= I salvataggi della patch 2.0 e precedenti conservano livello, credibilità di strada e attributi in un modo non ancora verificato, quindi vengono solo mostrati.
+
 # src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
 
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
@@ -36666,7 +36685,6 @@ Health (%)
 Stalker
 = Stalker
 
-
 # Civilization IV
 
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
@@ -36683,7 +36701,6 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 
 Gold per turn
 = Oro per turno
-
 
 # Factorio
 
@@ -36777,7 +36794,6 @@ New Game cycle
 
 the save data file (about 1.25 MB)
 = il file dei dati di salvataggio (circa 1,25 MB)
-
 
 # Earth Defense Force 5
 Air Raider
@@ -37220,7 +37236,6 @@ The depot's limit depends on your upgrades, so its counts are shown only.
 
 What the save has unlocked, shown only: unlocking more is done in the game.
 = Ciò che il salvataggio ha sbloccato, solo visualizzazione: il resto si sblocca nel gioco.
-
 
 Material
 = Materiale

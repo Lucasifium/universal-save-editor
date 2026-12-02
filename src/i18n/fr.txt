@@ -35641,7 +35641,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Écran de jeu : pour chaque emplacement les vies, morceaux d'étoile, pièces, morts, les Lumas affamés, les portes d'Étoiles de puissance, et chaque Étoile de puissance et médaille comète par monde. Ouvre un GameData.bin déchiffré de la Wii ; avec une nouvelle Étoile de puissance la carte du monde est marquée comme débloquée et le contrôle du fichier est recalculé. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = Composants de fabrication
@@ -35670,11 +35669,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = Affichés seulement : l'histoire les vérifie, leurs quantités ne sont donc pas modifiées.
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= La quantité de chaque objet. Seuls les objets que V possède déjà sont listés ; ceux sans nom connu sont affichés avec leur identifiant de jeu.
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= La quantité de chaque objet. Seuls les objets que V possède déjà sont listés ; les plans de fabrication et les objets sans nom connu sont omis.
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Les eurodollars de V et chaque objet empilable (composants de fabrication, munitions, consommables et le reste) de l'inventaire de V et de la planque. Autres valeurs : utilisez la recherche de valeur avec un nombre que vous connaissez.
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Le niveau, la réputation, les attributs et les points non dépensés de V, les eurodollars et chaque objet qui s'empile (composants de fabrication, munitions, consommables et le reste) dans l'inventaire de V et la réserve. Autres valeurs : utilisez la recherche de valeur avec un nombre que vous connaissez.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -35811,7 +35810,6 @@ Map fragments
 
 New Game+ cycle
 = Cycle de Nouvelle partie+
-
 
 # src/game_ui/nms.rs
 
@@ -36605,6 +36603,27 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = Répare toute technologie endommagée ou inachevée dans tous les inventaires de la sauvegarde et remplit la charge de celles qui en ont une.
 
+Technical Ability
+= Capacités techniques
+
+Unspent perk points
+= Points d'aptitude non dépensés
+
+Unspent relic points
+= Points de relique non dépensés
+
+Street Cred
+= Réputation
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= Les attributs vont de 3 à 20, le niveau jusqu'à 60 et la réputation jusqu'à 50. Une montée de niveau donne un point d'attribut et un point d'aptitude ; changer le niveau ici ne le fait pas, alors augmentez aussi les points non dépensés.
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= Une réserve sans point restant n'est pas enregistrée dans la sauvegarde, elle ne peut donc pas être augmentée ici : gagnez d'abord un point dans le jeu.
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= Les sauvegardes du patch 2.0 et antérieures stockent le niveau, la réputation et les attributs d'une façon qui n'a pas été vérifiée, ils sont donc seulement affichés.
+
 # src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
 
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
@@ -36672,7 +36691,6 @@ Health (%)
 Stalker
 = Stalker
 
-
 # Civilization IV
 
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
@@ -36689,7 +36707,6 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 
 Gold per turn
 = Or par tour
-
 
 # Factorio
 
@@ -36783,7 +36800,6 @@ New Game cycle
 
 the save data file (about 1.25 MB)
 = le fichier de données de la sauvegarde (environ 1,25 Mo)
-
 
 # Earth Defense Force 5
 Air Raider
@@ -37226,7 +37242,6 @@ The depot's limit depends on your upgrades, so its counts are shown only.
 
 What the save has unlocked, shown only: unlocking more is done in the game.
 = Ce que la sauvegarde a débloqué, en affichage seul : le reste se débloque dans le jeu.
-
 
 Material
 = Matériau

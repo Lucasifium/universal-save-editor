@@ -35712,7 +35712,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = クラフト用部品
@@ -35741,11 +35740,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = 表示のみ：ストーリーがこれらを確認するため、個数は変更しません。
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= 各アイテムの個数。Vがすでに持っているアイテムだけが表示されます。名前が不明なアイテムはゲーム内IDで表示されます。
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= 各アイテムの個数です。Vがすでに持っているアイテムのみ表示されます。クラフト設計図と名前が不明なアイテムは除外されます。
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Vのエディーと、Vの所持品とスタッシュにあるスタックできるすべてのアイテム（クラフト用部品、弾薬、消耗品など）。その他の値：知っている数値で値の検索を使ってください。
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vのレベル、ストリートクレド、能力値、未使用ポイント、ユーロドル、そしてVのインベントリと保管庫にあるスタックできるすべてのアイテム(クラフト素材、弾薬、消耗品など)。その他の値: 分かっている数値で値の検索を使ってください。
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -35882,7 +35881,6 @@ Map fragments
 
 New Game+ cycle
 = 周回(NG+)
-
 
 # src/game_ui/nms.rs
 
@@ -36609,7 +36607,6 @@ Dragonborn
 Sole Survivor
 = Sole Survivor
 
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 先にゲームを閉じてください。このゲームの Steam クラウド同期をオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
@@ -36722,6 +36719,27 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = セーブ内のすべてのインベントリで、損傷した、または未完成のテクノロジーを修理し、充電を持つものは満タンにします。
+
+Technical Ability
+= テクニカル能力
+
+Unspent perk points
+= 未使用のパークポイント
+
+Unspent relic points
+= 未使用のレリックポイント
+
+Street Cred
+= ストリートクレド
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= 能力値は3〜20、レベルは60まで、ストリートクレドは50までです。レベルアップでは能力値ポイントとパークポイントが1つずつ得られますが、ここでレベルを変えても得られないので、未使用ポイントも増やしてください。
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= ポイントが残っていないプールはセーブに保存されないため、ここでは増やせません。先にゲーム内でポイントを1つ獲得してください。
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= パッチ2.0以前のセーブは、レベル、ストリートクレド、能力値を未確認の方法で保存しているため、表示のみです。
 
 # src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
 
@@ -36948,7 +36966,6 @@ Health (%)
 Stalker
 = ストーカー
 
-
 # Civilization IV
 
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
@@ -36965,7 +36982,6 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 
 Gold per turn
 = ターンごとのゴールド
-
 
 # Factorio
 
@@ -37016,7 +37032,6 @@ New Game cycle
 
 the save data file (about 1.25 MB)
 = セーブデータのファイル(約1.25 MB)
-
 
 # Earth Defense Force 5
 Air Raider
@@ -37102,7 +37117,6 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
 = ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
-
 
 # src/fmt + game_ui borderlands gear
 Add gear from codes
@@ -37302,7 +37316,6 @@ The depot's limit depends on your upgrades, so its counts are shown only.
 
 What the save has unlocked, shown only: unlocking more is done in the game.
 = セーブデータでアンロック済みの内容（表示のみ）。追加のアンロックはゲーム内で行います。
-
 
 Material
 = 素材

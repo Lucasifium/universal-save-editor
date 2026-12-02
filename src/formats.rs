@@ -2637,6 +2637,17 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     Some((Layer::Xcom { header: Arc::new(data[..start].to_vec()), crc_at, xcom2, sizes, block }, plain))
 }
 
+/// A CD Projekt RED save's unpacked data, with the length of the part before it and the footer.
+#[cfg(test)]
+pub fn cdpr_plain(data: &[u8]) -> Option<(usize, Vec<u8>, Vec<u8>)> {
+    let opts = Options::default();
+    let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
+    match peel_cdpr(data, &mut ctx)? {
+        (Layer::Cdpr { prefix, footer, .. }, plain) => Some((prefix.len(), plain, footer.to_vec())),
+        _ => None,
+    }
+}
+
 /// Cyberpunk 2077 / The Witcher 3: `FZLC`, chunk count, where the first chunk starts, then
 /// (compressed size, unpacked size, end) per chunk (the last one's end is left 0).
 fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {

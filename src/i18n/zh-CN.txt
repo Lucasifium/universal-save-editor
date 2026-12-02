@@ -35685,7 +35685,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = 游戏界面：每个存档位的生命、星星碎片、金币、死亡次数、饥饿的星之精灵、能量星之门,以及按世界划分的每颗能量星和彗星奖章。可打开 Wii 上已解密的 GameData.bin;获得新能量星时世界地图会标记为已解锁,并重新计算文件的校验值。已在公开存档上检查，尚未在游戏中试过
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = 制作组件
@@ -35714,11 +35713,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = 仅显示：剧情会检查这些物品，因此不会更改其数量。
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= 每件物品的数量。只列出 V 已有的物品；名称未知的物品以游戏内 ID 显示。
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= 每件物品的数量。只列出 V 已拥有的物品；制作配方和名称未知的物品不列出。
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= V 的欧元，以及 V 的物品栏和储物箱中所有可堆叠的物品（制作组件、弹药、消耗品等）。其他数值：请用你知道的数字进行数值搜索。
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V 的等级、街头声望、属性和未使用点数、欧元，以及 V 的物品栏和储物箱中所有可堆叠的物品（制作组件、弹药、消耗品等）。其他数值：用你知道的数字进行数值搜索。
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -35855,7 +35854,6 @@ Map fragments
 
 New Game+ cycle
 = 周目（NG+）
-
 
 # src/game_ui/nms.rs
 
@@ -36649,6 +36647,27 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = 修复存档中所有库存里损坏或未完成的科技，并为有充能的科技充满。
 
+Technical Ability
+= 技术能力
+
+Unspent perk points
+= 未使用的专长点
+
+Unspent relic points
+= 未使用的遗物点
+
+Street Cred
+= 街头声望
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= 属性范围为 3 到 20，等级最高 60，街头声望最高 50。升级会获得一个属性点和一个专长点；在这里修改等级不会获得，所以请同时提高未使用的点数。
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= 没有剩余点数的点数池不会保存在存档中，因此无法在此提高：请先在游戏中获得一点。
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= 2.0 及更早版本的存档以未经核实的方式保存等级、街头声望和属性，因此只显示不可编辑。
+
 # src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
 
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
@@ -36716,7 +36735,6 @@ Health (%)
 Stalker
 = 潜行者
 
-
 # Civilization IV
 
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
@@ -36733,7 +36751,6 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 
 Gold per turn
 = 每回合金币
-
 
 # Factorio
 
@@ -36827,7 +36844,6 @@ New Game cycle
 
 the save data file (about 1.25 MB)
 = 存档数据文件(约1.25 MB)
-
 
 # Earth Defense Force 5
 Air Raider
@@ -37270,7 +37286,6 @@ The depot's limit depends on your upgrades, so its counts are shown only.
 
 What the save has unlocked, shown only: unlocking more is done in the game.
 = 存档已解锁的内容，仅显示：更多解锁需在游戏中完成。
-
 
 Material
 = 材料

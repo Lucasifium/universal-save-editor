@@ -1379,14 +1379,38 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 // ------------------------------------------------------------------ Cyberpunk 2077
 
 pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
-    use crate::fmt::cyberpunk::{AMMO, COMPONENTS, CONSUMABLES, OTHER, QUEST};
+    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, OTHER, QUEST};
     let accent = Color32::from_rgb(230, 210, 40);
-    hero(ui, accent, "Cyberpunk 2077", "V", |ui| {
+    let ch = join("", CHARACTER);
+    let level = cx.int(&join(&ch, "Level")).map(|l| trf("Level {0}", &[&l])).unwrap_or_else(|| "V".to_string());
+    hero(ui, accent, "Cyberpunk 2077", &level, |ui| {
         cx.tile(ui, "Eurodollars", "/V/Eurodollars", accent);
         if cx.get("/Stash/Eurodollars").is_some() {
             cx.tile(ui, "Eurodollars in the stash", "/Stash/Eurodollars", accent);
         }
+        for (caption, key) in [("Level", "Level"), ("Street Cred", "Street Cred")] {
+            if cx.get(&join(&ch, key)).is_some() {
+                cx.tile(ui, caption, &join(&ch, key), accent);
+            }
+        }
     });
+    if let Some(Value::Object(m)) = cx.get(&ch) {
+        let keys: Vec<String> = m.keys().cloned().collect();
+        let order = ["Body", "Reflexes", "Technical Ability", "Intelligence", "Cool", "Unspent attribute points", "Unspent perk points", "Unspent relic points"];
+        let rows: Vec<(String, String)> = order.iter().filter(|k| keys.iter().any(|x| x == *k)).map(|k| (k.to_string(), join(&ch, k))).collect();
+        let read_only_points = order[5..].iter().any(|k| cx.get(&join(&ch, k)).is_some() && !cx.can_edit(&join(&ch, k)));
+        let read_only_stats = ["Level", "Street Cred"].iter().chain(&order[..5]).any(|k| cx.get(&join(&ch, k)).is_some() && !cx.can_edit(&join(&ch, k)));
+        panel(ui, "Character", |ui| {
+            value_rows(ui, cx, "cp_char", &rows);
+            ui.weak(tr("Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well."));
+            if read_only_stats {
+                ui.weak(tr("Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only."));
+            }
+            if read_only_points {
+                ui.weak(tr("A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first."));
+            }
+        });
+    }
     let groups = [COMPONENTS, AMMO, CONSUMABLES, OTHER, QUEST];
     let owners: Vec<String> = ["V", "Stash"]
         .into_iter()
@@ -1420,7 +1444,6 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
         rows.sort_by_key(|(k, _)| k.to_lowercase());
         egui::ScrollArea::vertical().show_list(ui, ("cp_items_s", o, t), 380.0, |ui| value_rows(ui, cx, &format!("cp_it{o}_{t}"), &rows));
         match present[t].as_str() {
-            COMPONENTS => super::crafting::offer(super::Game::Cyberpunk, ui, cx),
             AMMO => {
                 ui.weak(tr("V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo."));
             }
@@ -1429,7 +1452,7 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
             }
             _ => {}
         }
-        ui.weak(tr("Each item's count. Only items V already has are listed; items without a known name are shown by their game id."));
+        ui.weak(tr("Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out."));
     });
 }
 

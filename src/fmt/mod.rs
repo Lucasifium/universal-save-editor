@@ -236,6 +236,7 @@ pub mod sgd;
 pub mod dl1;
 pub mod witcher3;
 pub mod cyberpunk;
+pub mod redpkg;
 mod cyberpunk_names;
 pub mod kenshi;
 pub mod p3r;
