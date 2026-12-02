@@ -29963,17 +29963,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Her üretim malzemesini oyunun gösterdiği sınır olan 999'a çıkarır (tamamlanmış bir kayıtta çoğu 999'dadır), henüz sahip olmadıklarınız da dahil.
 
-Exosuit cargo
-= Exosuit kargosu
-
-Exosuit inventory
-= Exosuit envanteri
-
-Freighter inventory
-= Yük gemisi envanteri
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= Oyun ekranı: birimler, nanitler ve quicksilver ile Exosuit, kargo, yük gemisi ve ilk iki depolama konteynerindeki her yığının miktarı, Üretim malzemelerini en üste çıkar düğmesiyle (her yığın kendisiyle saklanan sınıra kadar). Kaydın LZ4 blokları adlarıyla gösterilen karıştırılmış anahtarlarla açılır ve yeniden paketlenir, yanındaki mf_ dosyası da uyumlu hâle getirilir. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= Oyun ekranı: birimler, nanitler ve quicksilver ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: yığın miktarları, boş yuvalara ham madde ekleme, Üretim malzemelerini en üste çıkar düğmesi (her yığın kendisiyle saklanan sınıra kadar), teknoloji onarma ve şarj etme. Kaydın LZ4 blokları adlarıyla gösterilen karıştırılmış anahtarlarla açılır ve yeniden paketlenir, yanındaki mf_ dosyası da uyumlu hâle getirilir. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
 
 Nanites
 = Nanitler
@@ -29984,17 +29975,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Bu envanterde zaten elinizde bulunan her ham maddeyi (elementler, rafine metaller, bitkiler) o yığınla saklanan yığın sınırına çıkarır. Hikâye eşyaları, kurtarılanlar ve hurda olduğu gibi bırakılır.
 
-Storage container 1
-= Depolama konteyneri 1
-
-Storage container 2
-= Depolama konteyneri 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg … (yanlarında mf_save*.hg ile)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= %APPDATA%\HelloGames\NMS\st_<id> (Steam) içinden saveN.hg ve yanındaki, onunla uyumlu hâle getirilen mf_saveN.hg. Birimler, nanitler, quicksilver ve Exosuit, kargo, yük gemisi ve ilk iki depolama konteynerindeki miktar, her konteyner için Üretim malzemelerini en üste çıkar düğmesiyle. Önce oyunu kapatın.
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = AppData\Local\DH\Saved\SaveGames içinden bir kayıt (DevAutoSave ve numaralı kayıtlar; SaveOptions yalnızca ayarları tutar). Crypto'nun DNA'sı, silah, uçan daire ve yetenek yükseltmelerine harcanan para birimi. Önce oyunu kapatın.
@@ -35724,3 +35707,65 @@ Map fragments
 New Game+ cycle
 = Yeni Oyun+ döngüsü
 
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= Teknolojiyi onar ve şarj et
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= Bu envanterdeki hasarlı veya tamamlanmamış her teknolojiyi onarır ve şarjı olanların şarjını doldurur.
+
+Cargo
+= Kargo
+
+Technology
+= Teknoloji
+
+Starship {0}
+= Yıldız gemisi {0}
+
+Multi-tool {0}
+= Çoklu alet {0}
+
+Multi-tool
+= Çoklu alet
+
+Storage container {0}
+= Depolama konteyneri {0}
+
+Ingredient storage
+= Malzeme deposu
+
+Exosuit
+= Exosuit
+
+Starships
+= Yıldız gemileri
+
+Multi-tools
+= Çoklu aletler
+
+Freighter
+= Yük gemisi
+
+{0} of {1} slots used
+= {1} yuvadan {0} tanesi dolu
+
+The number beside a technology is its charge; the ones without a number hold none.
+= Bir teknolojinin yanındaki sayı şarjıdır; sayısı olmayanların şarjı yoktur.
+
+This inventory is empty.
+= Bu envanter boş.
+
+Puts a new stack in the first empty slot of this inventory.
+= Bu envanterin ilk boş yuvasına yeni bir yığın koyar.
+
+Every unlocked slot of this inventory is in use.
+= Bu envanterin açılmış tüm yuvaları dolu.
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= Oyunun kullandığı ad ve bina. Oyunun kayıt listesi bunların ayrı bir kopyasını gösterir.
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) içindeki saveN.hg ve yanındaki, ona uyacak şekilde güncellenen mf_saveN.hg. Units, nanit ve cıva ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: miktarlar, boş yuvalara ham madde ekleme, en fazla üretim malzemesi, teknoloji onarma ve şarj etme. Önce oyunu kapatın.

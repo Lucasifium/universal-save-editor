@@ -29,6 +29,7 @@ mod octopath;
 mod oni_map;
 mod pathfinder;
 mod planet_crafter;
+pub mod nms;
 pub mod raft;
 mod raft_items;
 mod infinite_fusion;

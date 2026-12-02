@@ -29976,17 +29976,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Porte à 999 chaque matériau d'artisanat, la limite affichée par le jeu (beaucoup sont à 999 dans une sauvegarde terminée), y compris ceux que vous ne possédez pas encore.
 
-Exosuit cargo
-= Soute de l'exocombinaison
-
-Exosuit inventory
-= Inventaire de l'exocombinaison
-
-Freighter inventory
-= Inventaire du cargo
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= Écran de jeu : unités, nanites et vif-argent, et la quantité de chaque pile de l'exocombinaison, de la soute, du cargo et des deux premiers conteneurs de stockage, avec un bouton Max. matériaux d'artisanat (chaque pile jusqu'à la limite enregistrée avec elle). Les blocs LZ4 de la sauvegarde sont décompressés avec les clés brouillées affichées par nom puis recompressés, et le fichier mf_ voisin est mis en accord. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= Écran de jeu : unités, nanites et vif-argent, et chaque inventaire de l'exocombinaison, des vaisseaux, des multi-outils, du cargo et des conteneurs de stockage : quantités des piles, matières premières ajoutées dans les emplacements libres, un bouton Max. matériaux d'artisanat (chaque pile jusqu'à la limite enregistrée avec elle) et technologie réparée et rechargée. Les blocs LZ4 de la sauvegarde sont décompressés avec les clés brouillées affichées par nom puis recompressés, et le fichier mf_ voisin est mis en accord. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Nanites
 = Nanites
@@ -29997,17 +29988,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Porte chaque matière première de cet inventaire que tu possèdes déjà (éléments, métaux raffinés, plantes) à la limite enregistrée avec cette pile. Les objets d'histoire, la récupération et les déchets ne sont pas touchés.
 
-Storage container 1
-= Conteneur de stockage 1
-
-Storage container 2
-= Conteneur de stockage 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg … (avec mf_save*.hg à côté)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= saveN.hg de %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) avec le mf_saveN.hg voisin, mis en accord avec lui. Unités, nanites, vif-argent et la quantité dans l'exocombinaison, la soute, le cargo et les deux premiers conteneurs de stockage, avec un bouton Max. matériaux d'artisanat pour chaque conteneur. Ferme d'abord le jeu.
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = Une sauvegarde de AppData\Local\DH\Saved\SaveGames (DevAutoSave et les sauvegardes numérotées ; SaveOptions ne contient que les réglages). L’ADN de Crypto, la monnaie des améliorations d’armes, de soucoupe et de capacités. Fermez d’abord le jeu.
@@ -35730,3 +35713,65 @@ Map fragments
 New Game+ cycle
 = Cycle de Nouvelle partie+
 
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= Réparer et recharger la technologie
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= Répare toute technologie endommagée ou inachevée de cet inventaire et remplit la charge de celles qui en ont une.
+
+Cargo
+= Soute
+
+Technology
+= Technologie
+
+Starship {0}
+= Vaisseau {0}
+
+Multi-tool {0}
+= Multi-outil {0}
+
+Multi-tool
+= Multi-outil
+
+Storage container {0}
+= Conteneur de stockage {0}
+
+Ingredient storage
+= Stockage d'ingrédients
+
+Exosuit
+= Exocombinaison
+
+Starships
+= Vaisseaux
+
+Multi-tools
+= Multi-outils
+
+Freighter
+= Cargo
+
+{0} of {1} slots used
+= {0} emplacements utilisés sur {1}
+
+The number beside a technology is its charge; the ones without a number hold none.
+= Le nombre à côté d'une technologie est sa charge ; celles sans nombre n'en ont pas.
+
+This inventory is empty.
+= Cet inventaire est vide.
+
+Puts a new stack in the first empty slot of this inventory.
+= Place une nouvelle pile dans le premier emplacement libre de cet inventaire.
+
+Every unlocked slot of this inventory is in use.
+= Tous les emplacements débloqués de cet inventaire sont utilisés.
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= Le nom et la maison qu'utilise le jeu. La liste des sauvegardes du jeu en affiche une copie distincte.
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= saveN.hg depuis %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) avec le mf_saveN.hg à côté, ajusté pour correspondre. Unités, nanites et vif-argent, et chaque inventaire de l'exocombinaison, des vaisseaux, des multi-outils, du cargo et des conteneurs : quantités, matières premières ajoutées dans les emplacements libres, matériaux d'artisanat au maximum, et technologie réparée et rechargée. Fermez d'abord le jeu.
