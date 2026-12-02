@@ -2,6 +2,23 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## 0.9.6
+
+> 80 more games (now 670+) and deeper editing for Elden Ring, Cyberpunk 2077, Palworld, Borderlands, Stardew Valley, Minecraft and The Sims 4
+
+- New game screens include Kingdom Come: Deliverance II, Oblivion Remastered, Satisfactory, Monster Hunter Wilds, Rise and World, Dragon's Dogma 2, Resident Evil 4, Dragon Age: The Veilguard, Marvel's Midnight Suns, Hogwarts Legacy, Tears of the Kingdom, Bloodborne, Dragon Ball Xenoverse 2, Mafia III, Far Cry 4, Watch Dogs, Grand Theft Auto IV, Madden NFL 25 and 26, and many older and console games (Game Boy Advance, GameCube, Wii, SNES and PS2 memory-card saves)
+- Elden Ring: cookbooks, whetblades and map fragments as ticks, an editable character name and New Game+ cycle
+- Cyberpunk 2077: every stackable item in V's inventory and stash, plus level, street cred, attributes and points (from patch 2.1 on; older saves are shown only)
+- Palworld: a world screen with player levels, stat points and Pal level, rank, talents, souls and passives (checked on public sample files, not yet on current Oodle-packed saves)
+- Borderlands 2 and 3: edit gear levels, remove gear, copy and add gear codes; rarity and parts are read-only. Borderlands 3 profile: keys, Guardian Rank tokens, SDUs and bank gear
+- Stardew Valley: professions, known recipes, Community Center bundles and mail flags
+- Minecraft: player files, item components and enchantment editing
+- The Sims 4: each Sim's needs and skill levels (traits and jobs are shown only)
+- No Man's Sky, Valheim, Hades and Resident Evil game screens extended; Resident Evil 2 shows item names
+- Fix Cyrillic names in Bethesda and Fallout saves; Skyrim and Fallout 4 let you choose the text encoding of the save header
+- Game screens fit phone widths in every language, and the layout check now runs for all 13 languages
+- Monster Hunter: World opens only saves written before the Iceborne update. Oblivion Remastered, Dragon's Dogma 2, ICARUS and Timberborn were checked on made-up saves only. Most of the new screens have not yet been tried in the game, so keep a backup
+
 ## 0.9.5
 
 > Attack on Titan 2 camaraderie XP, base supplies and bigger gift limits
