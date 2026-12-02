@@ -201,6 +201,7 @@ pub mod warband;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
+pub mod oblivion_remastered;
 pub mod heroes3;
 pub mod moo2;
 pub mod openxcom;

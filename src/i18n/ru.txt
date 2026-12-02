@@ -37170,6 +37170,17 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = Предметов будет положено в банк при сохранении: {0}.
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= Экран игры: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье; уровень на экране загрузки остаётся равным. Классическое сохранение внутри файла Unreal распаковывается и упаковывается заново (нужна библиотека сжатия любой игры на этом ПК). Ещё не проверено на настоящем сохранении и в игре
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Уровень, золото, атрибуты, навыки и базовое здоровье сохранения Oblivion Remastered. Список сохранений показывает старый уровень, пока игра не сохранится снова. Ещё не проверено на настоящем сохранении и в игре. Сначала сделайте копию сохранения.
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Сохранение .sav Oblivion Remastered: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье классического сохранения внутри. Ещё не проверено на настоящем сохранении и в игре.
+
 # src/game_ui/satisfactory.rs
 
 Satisfactory

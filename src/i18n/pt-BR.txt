@@ -37136,6 +37136,17 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = {0} item(ns) serão colocados no banco ao salvar.
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= Tela do jogo: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base; o nível é mantido igual na tela de carregamento. O save clássico dentro do arquivo Unreal é descompactado e compactado de novo (precisa da biblioteca de compressão de algum jogo neste PC). Ainda não verificado em um save real nem no jogo
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Nível, ouro, atributos, habilidades e saúde base de um save de Oblivion Remastered. A lista de saves continua mostrando o nível antigo até o jogo salvar de novo. Ainda não verificado em um save real nem no jogo. Faça backup do save primeiro.
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Um save .sav de Oblivion Remastered: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base do save clássico dentro dele. Ainda não verificado em um save real nem no jogo.
+
 # src/game_ui/satisfactory.rs
 
 Satisfactory

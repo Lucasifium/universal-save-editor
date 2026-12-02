@@ -37250,6 +37250,17 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = 保存時に {0} 個のアイテムが銀行に入ります。
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= ゲーム画面: レベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。ロード画面のレベルは同じ値に保たれます。Unreal ファイル内のクラシックなセーブを展開して再び圧縮します (この PC のいずれかのゲームの圧縮ライブラリが必要です)。実際のセーブやゲームではまだ確認していません
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered のセーブのレベル、ゴールド、能力値、スキル、基本体力。ゲームが再びセーブするまで、セーブ一覧には古いレベルが表示されます。実際のセーブやゲームではまだ確認していません。先にセーブをバックアップしてください。
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。実際のセーブやゲームではまだ確認していません。
+
 # src/game_ui/satisfactory.rs
 
 Satisfactory

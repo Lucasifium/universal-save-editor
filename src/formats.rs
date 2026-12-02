@@ -172,6 +172,8 @@ pub enum Layer {
     AtomicHeart(Arc<fmt::atomic_heart::Layout>),
     /// Deathloop `save.dloop`: a checksummed header and the JSON state as one Oodle stream.
     Deathloop(Arc<fmt::deathloop::Layout>),
+    /// Oblivion Remastered `.sav`: Unreal saves and Oodle blocks around a classic `.ess`.
+    OblivionRemastered(Arc<fmt::oblivion_remastered::Layout>),
     /// Phantom Blade Zero `PBZSaveGame.sav`: AES-GCM sealed slots of JSON (zlib or Oodle).
     Pbz(Arc<fmt::pbz::Layout>),
     /// Red Dead Redemption (PC, PS4, Switch): AES records with a CRC-32.
@@ -484,6 +486,7 @@ impl Layer {
             Layer::Sn2(_) => "Subnautica 2 save (compressed blocks)".into(),
             Layer::AtomicHeart(_) => "Atomic Heart save (compressed blocks, SHA-1)".into(),
             Layer::Deathloop(_) => "Deathloop save (compressed, checksum)".into(),
+            Layer::OblivionRemastered(_) => "Oblivion Remastered save (compressed blocks)".into(),
             Layer::Pbz(_) => "Phantom Blade Zero save (encrypted slots)".into(),
             Layer::Rdr1 => "Red Dead Redemption save encryption (CRC-32)".into(),
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
@@ -1242,6 +1245,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Sn2(l) => fmt::sn2::pack(l, &data)?,
         Layer::AtomicHeart(l) => fmt::atomic_heart::pack(l, &data)?,
         Layer::Deathloop(l) => fmt::deathloop::pack(l, &data)?,
+        Layer::OblivionRemastered(l) => fmt::oblivion_remastered::pack(l, &data)?,
         Layer::Pbz(l) => fmt::pbz::pack(l, &data)?,
         Layer::Rdr1 => fmt::rdr::pack_1(&data)?,
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
@@ -1559,6 +1563,17 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::grimrock::maybe(data) {
         if let Some((p, inner)) = fmt::grimrock::open(data) {
             return Some((Layer::Grimrock(p), inner));
+        }
+    }
+    if fmt::oblivion_remastered::looks(data) {
+        match fmt::oblivion_remastered::unpack(data) {
+            Ok((l, p)) => {
+                return Some((Layer::OblivionRemastered(Arc::new(l)), p));
+            }
+            Err(e) => {
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                return None;
+            }
         }
     }
     if data.starts_with(b"GVAS") {

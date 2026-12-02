@@ -37170,6 +37170,17 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = Kaydederken {0} eşya bankaya konacak.
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= Oyun ekranı: seviye, altın, sekiz nitelik, tüm 21 yetenek ve temel sağlık; seviye yükleme ekranında eşit tutulur. Unreal dosyasının içindeki klasik kayıt açılır ve yeniden paketlenir (bu bilgisayardaki herhangi bir oyunun sıkıştırma kitaplığı gerekir). Henüz gerçek bir kayıtta veya oyunda denetlenmedi
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Bir Oblivion Remastered kaydının seviyesi, altını, nitelikleri, yetenekleri ve temel sağlığı. Oyun yeniden kaydedene kadar kayıt listesi eski seviyeyi gösterir. Henüz gerçek bir kayıtta veya oyunda denetlenmedi. Önce kaydı yedekleyin.
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Bir Oblivion Remastered .sav kaydı: içindeki klasik kaydın seviyesi, altını, sekiz niteliği, tüm 21 yeteneği ve temel sağlığı. Henüz gerçek bir kayıtta veya oyunda denetlenmedi.
+
 # src/game_ui/satisfactory.rs
 
 Satisfactory

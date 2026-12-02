@@ -37220,6 +37220,17 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = 保存时将有 {0} 件物品放入银行。
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= 游戏界面：等级、金币、八项属性、全部 21 项技能和基础生命值；读取画面中的等级会保持一致。Unreal 文件中的经典存档会被解压再重新压缩（需要本机任意游戏附带的压缩库）。尚未在真实存档或游戏中检查
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered 存档的等级、金币、属性、技能和基础生命值。在游戏再次存档之前，存档列表仍显示旧等级。尚未在真实存档或游戏中检查。请先备份存档。
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered 的 .sav 存档：其中经典存档的等级、金币、八项属性、全部 21 项技能和基础生命值。尚未在真实存档或游戏中检查。
+
 # src/game_ui/satisfactory.rs
 
 Satisfactory
