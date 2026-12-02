@@ -36607,3 +36607,17 @@ Halos
 
 Bayonetta
 = Bayonetta
+
+# src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
+
+Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
+= ゲーム画面: キャリアプロファイルファイル(PC版)の所持金とドライバー名。ファイルの3つのチェックサムは保存時に再計算され、キャリアの段階が表示されます。公開されているプロファイルで確認済みですが、ゲームではまだ試していません
+
+A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC版のキャリアプロファイル(54,966バイト、拡張子なし)。ファイルの3つのチェックサムは保存時に再計算されます。キャリアの段階は表示のみです(0はイントロ、1〜5はキャリア、6はその後)。
+
+Driver name
+= ドライバー名
+
+Career stage
+= キャリアの段階

@@ -36518,3 +36518,17 @@ Halos
 
 Bayonetta
 = Bayonetta
+
+# src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
+
+Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
+= Pantalla del juego: dinero y nombre del piloto de un archivo de perfil de carrera (juego de PC); las tres sumas de comprobación del archivo se recalculan al guardar y se muestra la etapa de la carrera. Comprobado con un perfil público, aún no probado en el juego
+
+A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Un perfil de carrera del juego de PC (54 966 bytes, sin extensión); las tres sumas de comprobación del archivo se recalculan al guardar. La etapa de la carrera solo se muestra (0 es la intro, de 1 a 5 la carrera, 6 después).
+
+Driver name
+= Nombre del piloto
+
+Career stage
+= Etapa de la carrera
