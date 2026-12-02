@@ -287,4 +287,24 @@ mod tests {
         // Only the three insertions differ.
         assert!(out.len() > text.len() && out.len() < text.len() + 600);
     }
+
+    /// The save is checked by reading the file back; list changes must pass that check.
+    #[test]
+    fn list_changes_read_back_as_edited() {
+        let cases: [(&str, &[(&str, bool)]); 4] = [
+            ("<SaveGame><player><professions /><farmName>F</farmName></player></SaveGame>", &[("professions/0", true)]),
+            ("<SaveGame><player><professions><int>0</int></professions><farmName>F</farmName></player></SaveGame>", &[("professions/3", true)]),
+            ("<SaveGame><player><mailReceived><string>a</string><string>b</string><string>c</string></mailReceived><farmName>F</farmName></player></SaveGame>", &[("mail/a", false)]),
+            ("<SaveGame><player><mailReceived><string>a</string><string>b</string></mailReceived><farmName>F</farmName></player></SaveGame>", &[("mail/a", false), ("mail/b", false)]),
+        ];
+        for (xml, edits) in cases {
+            let mut doc = parse(xml).unwrap();
+            for (p, v) in edits {
+                set(&mut doc, &format!("/Unlocks/{p}"), *v);
+            }
+            let out = doc.to_bytes().unwrap();
+            let again = parse(std::str::from_utf8(&out).unwrap()).unwrap();
+            assert!(doc.reshaped() && doc.agrees_with(&again), "{xml}");
+        }
+    }
 }

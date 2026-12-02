@@ -65,34 +65,35 @@ pub fn professions(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Professions", |ui| {
         let on = |cx: &GameCtx, id: u8| cx.flag(&format!("/Unlocks/professions/{id}"));
         egui::Grid::new("sdv_prof").num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
-            for (skill, level_key, rows) in PROFESSIONS {
-                let level = cx.int(&join("/SaveGame/player", level_key)).unwrap_or(0);
+            for (skill, _level_key, rows) in PROFESSIONS {
                 for (n, (id, name, next)) in rows.iter().enumerate() {
                     if n == 0 {
                         ui.label(tr(skill));
                     } else {
                         ui.label("");
                     }
-                    let before: Vec<bool> = std::iter::once(*id).chain(next.iter().map(|x| x.0)).map(|i| on(cx, i)).collect();
+                    // A click is an edit queued by the chip; keep the tree whole as it happens.
+                    let queued = cx.edits.len();
                     cx.chip(ui, name, &format!("/Unlocks/professions/{id}"), ACCENT);
-                    ui.horizontal(|ui| {
-                        for (nid, nname) in next {
-                            cx.chip(ui, nname, &format!("/Unlocks/professions/{nid}"), ACCENT);
-                        }
-                    });
-                    ui.end_row();
-                    // Keep the tree whole: a second-level choice needs its first-level one.
-                    let (parent_now, kids_now) = (on(cx, *id), [on(cx, next[0].0), on(cx, next[1].0)]);
-                    if !parent_now && before[0] {
-                        for (k, (nid, _)) in next.iter().enumerate() {
-                            if kids_now[k] {
+                    if cx.edits.len() > queued && on(cx, *id) {
+                        // The first-level choice was turned off: its second-level picks go too.
+                        for (nid, _) in next {
+                            if on(cx, *nid) {
                                 cx.set(&format!("/Unlocks/professions/{nid}"), Value::Bool(false));
                             }
                         }
-                    } else if !parent_now && kids_now.iter().any(|k| *k) {
-                        cx.set(&format!("/Unlocks/professions/{id}"), Value::Bool(true));
                     }
-                    let _ = level;
+                    ui.horizontal(|ui| {
+                        for (nid, nname) in next {
+                            let queued = cx.edits.len();
+                            cx.chip(ui, nname, &format!("/Unlocks/professions/{nid}"), ACCENT);
+                            if cx.edits.len() > queued && !on(cx, *nid) && !on(cx, *id) {
+                                // A second-level pick was turned on: it needs its first-level choice.
+                                cx.set(&format!("/Unlocks/professions/{id}"), Value::Bool(true));
+                            }
+                        }
+                    });
+                    ui.end_row();
                 }
             }
         });
@@ -155,6 +156,9 @@ pub fn community_center(ui: &mut Ui, cx: &mut GameCtx) {
     if super::quick_button(ui, tr("Complete the Community Center"), tr("Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.")) {
         for r in 0..rooms.len() {
             finish_room(cx, &cc, &rooms, r);
+        }
+        if rooms.len() == ROOMS.len() {
+            set_flag(cx, "/Unlocks/mail/ccIsComplete");
         }
     }
     panel(ui, "Community Center", |ui| {
@@ -256,12 +260,15 @@ fn finish_room(cx: &mut GameCtx, cc: &str, rooms: &[Room], r: usize) {
     if cx.get(&mail).is_some() && !cx.flag(&mail) {
         cx.set(&mail, Value::Bool(true));
     }
-    // Every room done: the Community Center as a whole.
-    if rooms.len() == ROOMS.len() && rooms.iter().all(|r| r.progress(cx).0 == r.bundles.len()) {
-        let all = "/Unlocks/mail/ccIsComplete";
-        if cx.get(all).is_some() && !cx.flag(all) {
-            cx.set(all, Value::Bool(true));
-        }
+    // The last room to be finished completes the Community Center as a whole.
+    if rooms.len() == ROOMS.len() && rooms.iter().enumerate().all(|(i, x)| i == r || x.progress(cx).0 == x.bundles.len()) {
+        set_flag(cx, "/Unlocks/mail/ccIsComplete");
+    }
+}
+
+fn set_flag(cx: &mut GameCtx, p: &str) {
+    if cx.get(p).is_some() && !cx.flag(p) {
+        cx.set(p, Value::Bool(true));
     }
 }
 
@@ -292,4 +299,64 @@ pub fn mail(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does."));
     });
+}
+
+#[cfg(test)]
+pub mod tests {
+    use super::*;
+    use crate::game_ui::Game;
+
+    fn bools(n: usize, v: bool) -> String {
+        (0..n).map(|_| format!("<boolean>{v}</boolean>")).collect()
+    }
+
+    /// A small save with the lists this module edits (two bundles, one in the Pantry and one in the Vault).
+    pub fn sample() -> Vec<u8> {
+        let xml = format!(
+            "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<SaveGame xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n  <player>\n    <name>Test</name>\n    <farmName>Sample</farmName>\n    <money>500</money>\n    <farmingLevel>10</farmingLevel>\n    <fishingLevel>2</fishingLevel>\n    <professions>\n      <int>0</int>\n      <int>2</int>\n    </professions>\n    <cookingRecipes />\n    <craftingRecipes>\n      <item><key><string>Wood Fence</string></key><value><int>3</int></value></item>\n    </craftingRecipes>\n    <mailReceived>\n      <string>Pierre_Introduction</string>\n    </mailReceived>\n  </player>\n  <currentSeason>spring</currentSeason>\n  <dayOfMonth>4</dayOfMonth>\n  <year>1</year>\n  <locations>\n    <GameLocation xsi:type=\"Farm\"><name>Farm</name></GameLocation>\n    <GameLocation xsi:type=\"CommunityCenter\">\n      <areasComplete>{}</areasComplete>\n      <bundles>\n        <item><key><int>0</int></key><value><ArrayOfBoolean>{}</ArrayOfBoolean></value></item>\n        <item><key><int>23</int></key><value><ArrayOfBoolean>{}</ArrayOfBoolean></value></item>\n      </bundles>\n    </GameLocation>\n  </locations>\n  <bundleData>\n    <item><key><string>Pantry/0</string></key><value><string>Spring Crops/O 465 20/24 1 0 188 1 0 190 1 0 192 1 0/0///Spring Crops</string></value></item>\n    <item><key><string>Vault/23</string></key><value><string>2,500g/O 220 3/-1 2500 0 -1 5000 0 -1 7500 0/4/2//2,500g</string></value></item>\n  </bundleData>\n</SaveGame>\n",
+            bools(6, false),
+            bools(4, false),
+            bools(3, false)
+        );
+        xml.into_bytes()
+    }
+
+    fn ctx_for(doc: &crate::tree::TreeDoc) -> GameCtx<'_> {
+        GameCtx { root: &doc.view, baseline: &doc.view, tree: Some(doc), edits: vec![], archive: None, open_entry: None }
+    }
+
+    #[test]
+    fn rooms_complete_with_their_flags() {
+        let text = String::from_utf8(sample()).unwrap();
+        let mut doc = crate::fmt::xml::parse(&text).unwrap();
+        assert_eq!(crate::game_ui::detect(&doc.kind_name, &doc.view), Some(Game::Stardew));
+        let rooms = {
+            let cx = ctx_for(&doc);
+            bundle_rooms(&cx)
+        };
+        assert_eq!(rooms.len(), 2);
+        assert_eq!(rooms[0].name, "Pantry");
+        assert_eq!(rooms[1].bundles[0].2, 2, "the Vault bundle needs two of its slots");
+        let cc = {
+            let cx = ctx_for(&doc);
+            community_center_path(&cx).unwrap()
+        };
+        let edits = {
+            let mut cx = ctx_for(&doc);
+            finish_room(&mut cx, &cc, &rooms, 1);
+            cx.edits.clone()
+        };
+        assert!(!edits.is_empty());
+        for (p, v) in edits {
+            doc.set(&p, v).unwrap();
+        }
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("<boolean>true</boolean>"));
+        let again = crate::fmt::xml::parse(&out).unwrap();
+        assert_eq!(again.view.pointer("/Unlocks/mail/ccVault"), Some(&Value::Bool(true)));
+        let cx = ctx_for(&again);
+        let rooms = bundle_rooms(&cx);
+        assert_eq!(rooms[1].progress(&cx), (1, 1));
+        assert_eq!(rooms[0].progress(&cx), (0, 1));
+    }
 }

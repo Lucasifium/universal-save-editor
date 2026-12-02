@@ -421,8 +421,10 @@ impl Backend for XmlBackend {
         p.apply(&self.raw)
     }
 
+    /// The lists' entries, and the ordinary values inside a list element, change what the file
+    /// reads back as when entries are added or removed.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf], Leaf::Member { .. })
+        matches!(self.leaves[leaf], Leaf::Member { .. }) || self.leaves[leaf].start().is_some_and(|s| self.containers.iter().any(|c| s >= c.tag.0 && s < c.tag.1))
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {

@@ -342,6 +342,7 @@ fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (me1::tests::sample(), "save.MassEffectSave"),
         (pdxbin::tests::eu4(), "save.eu4"),
         (ds2::tests::data(), "checkpoint.dat"),
+        (crate::game_ui::stardew::tests::sample(), "Test_123456"),
     ]
 }
 
