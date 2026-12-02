@@ -27949,8 +27949,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Экран игры: здоровье, броня, энергия костюма, боеприпасы по типам и магазины каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя. В игре ещё не пробовалось; сборка к 20-летию не проверялась
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Экран игры: здоровье, еда, XP, игровой режим, настройки мира, инвентарь и сундук Предела, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанные руды, самоцветы, нити, кожу и прочие уже имеющиеся материалы, не затрагивая жемчуг Предела, очи Предела и другие предметы прогресса. Кнопка в игре ещё не пробовалась
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= Экран игры: здоровье, еда, XP, игровой режим, настройки мира, инвентарь и сундук Предела с зачарованиями и повреждениями каждого предмета, из level.dat или файлов игроков мира, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанные руды, самоцветы, нити, кожу и прочие уже имеющиеся материалы, не затрагивая жемчуг Предела, очи Предела и другие предметы прогресса. Кнопка в игре ещё не пробовалась
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Экран игры: здоровье, еда, вода, сон, пять навыков и счётчик дней. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -37258,6 +37258,28 @@ Henry
 
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Экран игры: гроши Индржиха. Сохранение распаковывается, изменяется на месте и упаковывается снова, контрольная сумма MD5 пересчитывается. Проверено на публичных сохранениях, в игре ещё не опробовано
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= Игрок Minecraft
+
+Enchantments
+= Зачарования
+
+Stored enchantments
+= Сохранённые зачарования
+
+Enchantment {0}
+= Зачарование {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= Этот мир хранит игроков в отдельных файлах. Откройте один из папки playerdata мира (в новейших версиях players/data), чтобы изменить игрока.
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= Допускаются уровни зачарований от 1 до 255, и уровни выше обычного предела работают в игре. Добавлять и удалять зачарования здесь нельзя (используйте вкладку «Дерево»).
+
+Ender chest
+= Сундук Предела
 
 # src/fmt/sims4.rs
 

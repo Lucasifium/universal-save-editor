@@ -28012,8 +28012,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = 游戏界面：生命值、护甲、防护服电量、各类弹药以及每件武器的弹匣，就地修改。游戏因数值为零而未记录的项目（无护甲、空弹匣）无法设置。尚未在游戏中测试；20 周年版本尚未检查
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= 游戏界面：生命值、饥饿值、XP、游戏模式、世界设置、物品栏和末影箱，并带有“制作材料拉满”按钮，可将已携带的金属锭、原矿、宝石、线、皮革及其他材料补满至 64，末影珍珠、末影之眼及其他进度物品不受影响。该按钮尚未在游戏中测试
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= 游戏界面：生命值、饥饿值、XP、游戏模式、世界设置、物品栏和末影箱(含每件物品的附魔和损耗,来自 level.dat 或世界的玩家文件)，并带有“制作材料拉满”按钮，可将已携带的金属锭、原矿、宝石、线、皮革及其他材料补满至 64，末影珍珠、末影之眼及其他进度物品不受影响。该按钮尚未在游戏中测试
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = 游戏界面：生命值、食物、水、睡眠、五项技能和天数。已在公开存档上检查，尚未在游戏中测试
@@ -37308,6 +37308,28 @@ Henry
 
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = 游戏界面：亨利的格罗申。存档会被解包、原地修改并重新打包，并重新计算 MD5 校验。已用公开存档检查，尚未在游戏中试过
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= Minecraft 玩家
+
+Enchantments
+= 附魔
+
+Stored enchantments
+= 存储的附魔
+
+Enchantment {0}
+= 附魔 {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= 此世界把玩家保存在单独的文件里。要编辑玩家,请打开世界 playerdata 文件夹(最新版本为 players/data)中的一个文件。
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= 接受 1 到 255 的附魔等级,超过游戏常规上限的等级在游戏中也有效。这里不能添加或移除附魔(请使用“树”标签)。
+
+Ender chest
+= 末影箱
 
 # src/fmt/sims4.rs
 

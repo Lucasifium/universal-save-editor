@@ -4,7 +4,7 @@
 
 use crate::i18n::{tr, tr_any, trf};
 use crate::widgets::ListBox;
-use super::{cell_grid, columns, fact, fmt_num, hero, meter, panel, select, selection, tabs, words, Cell, GameCtx};
+use super::{columns, fact, fmt_num, hero, meter, panel, tabs, words, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
 use crate::widgets;
@@ -497,98 +497,6 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
     super::stardew::recipes(ui, cx);
     super::stardew::community_center(ui, cx);
     super::stardew::mail(ui, cx);
-}
-
-// ------------------------------------------------------------------ Minecraft
-
-pub fn minecraft(ui: &mut Ui, cx: &mut GameCtx) {
-    let d = "/Data";
-    let p = "/Data/Player";
-    let accent = Color32::from_rgb(100, 160, 70);
-    let world = cx.text(&join(d, "LevelName")).unwrap_or_else(|| "Minecraft world".into());
-    let mode = |n: Option<i64>| match n {
-        Some(0) => "Survival",
-        Some(1) => "Creative",
-        Some(2) => "Adventure",
-        Some(3) => "Spectator",
-        _ => "",
-    };
-    let mut sub = vec![mode(cx.int(&join(p, "playerGameType")).or(cx.int(&join(d, "GameType")))).to_string()];
-    if let Some(v) = cx.text("/Data/Version/Name") {
-        sub.push(trf("Java {0}", &[&v]));
-    }
-    if cx.flag(&join(d, "hardcore")) {
-        sub.push(tr("Hardcore").into());
-    }
-    sub.retain(|s| !s.is_empty());
-    hero(ui, accent, &world, &sub.join("  \u{00B7}  "), |ui| {
-        cx.tile(ui, "XP level", &join(p, "XpLevel"), accent);
-        cx.tile(ui, "Health", &join(p, "Health"), accent);
-        cx.tile(ui, "Food", &join(p, "foodLevel"), accent);
-    });
-    let left = |ui: &mut Ui, cx: &mut GameCtx| {
-        panel(ui, "Player", |ui| {
-            if let Some(h) = cx.num(&join(p, "Health")) {
-                meter(ui, "Health", h, 20.0, Color32::from_rgb(200, 60, 60));
-            }
-            if let Some(f) = cx.num(&join(p, "foodLevel")) {
-                meter(ui, "Food", f, 20.0, Color32::from_rgb(190, 130, 60));
-            }
-            grid(ui, cx, "mc_player", &[("Game mode", join(p, "playerGameType")), ("XP progress", join(p, "XpP")), ("Total XP", join(p, "XpTotal")), ("Score", join(p, "Score")), ("Saturation", join(p, "foodSaturationLevel"))]);
-            ui.weak(tr("Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20."));
-        });
-    };
-    let right = |ui: &mut Ui, cx: &mut GameCtx| {
-        panel(ui, "World", |ui| {
-            cx.difficulty(ui, "Difficulty", &join(d, "Difficulty"), &[("Peaceful", 0.into()), ("Easy", 1.into()), ("Normal", 2.into()), ("Hard", 3.into())]);
-            grid(ui, cx, "mc_world", &[("Cheats", join(d, "allowCommands")), ("Day time", join(d, "DayTime")), ("Raining", join(d, "raining")), ("Thundering", join(d, "thundering"))]);
-            ui.weak(tr("Day time 0 is sunrise, 6000 noon, 13000 night."));
-        });
-    };
-    // The shared columns draw the two panels one under the other when they are tabs, each full width.
-    super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { right(ui, cx) });
-    for (title, list, id) in [("Inventory", join(p, "Inventory"), "mc_inv"), ("Ender chest", join(p, "EnderItems"), "mc_ender")] {
-        let Some(Value::Array(items)) = cx.get(&list).cloned() else { continue };
-        panel(ui, title, |ui| {
-            // Slots by number: hotbar 0–8, backpack 9–35, armor 100–103, off hand −106.
-            let order: Vec<i64> = if id == "mc_inv" { (0..36).chain([103, 102, 101, 100, -106]).collect() } else { (0..27).collect() };
-            let at = |slot: i64| items.iter().position(|it| it.get("Slot").and_then(Value::as_i64) == Some(slot));
-            let cells: Vec<Cell> = order
-                .iter()
-                .map(|&s| match at(s) {
-                    Some(i) => {
-                        let ip = format!("{list}/{i}");
-                        let id_s = cx.text(&format!("{ip}/id")).unwrap_or_default();
-                        Cell {
-                            title: words(id_s.trim_start_matches("minecraft:")),
-                            count: cx.int(&format!("{ip}/Count")).or(cx.int(&format!("{ip}/count"))),
-                            empty: false,
-                            modified: cx.modified(&ip),
-                            tint: None,
-                        }
-                    }
-                    None => Cell { title: String::new(), count: None, empty: true, modified: false, tint: None },
-                })
-                .collect();
-            let sel = selection(ui, id);
-            if let Some(i) = cell_grid(ui, &cells, 9, sel, accent) {
-                select(ui, id, if sel == Some(i) || cells[i].empty { None } else { Some(i) });
-            }
-            match selection(ui, id).and_then(|i| order.get(i)).and_then(|&s| at(s)) {
-                Some(i) => {
-                    let ip = format!("{list}/{i}");
-                    grid(ui, cx, &format!("{id}_sel"), &[("Item", format!("{ip}/id")), ("Count", format!("{ip}/Count")), ("Count", format!("{ip}/count"))]);
-                }
-                None => {
-                    ui.weak(tr("Click an item to change it. Empty slots can't be filled from here (use the Tree tab)."));
-                }
-            }
-            if id == "mc_inv" {
-                ui.add_space(4.0);
-                super::crafting::button(super::Game::Minecraft, ui, cx);
-            }
-        });
-    }
 }
 
 // ------------------------------------------------------------------ Balatro
