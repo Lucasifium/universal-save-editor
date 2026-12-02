@@ -160,6 +160,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Europa Universalis V", "strategy"),
     ("EVERSPACE", "simulation"),
     ("Everspace 2", "simulation"),
+    ("F1 Manager 2022", "simulation"),
     ("Fable: The Lost Chapters", "rpg"),
     ("Fallout (1997)", "rpg"),
     ("Fallout 2", "rpg"),

@@ -10697,6 +10697,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [vantage-editor-mafia-iii (Mafia III save: the CRC-32 over the whole file before its last four bytes, and the wallet and stash member names)](https://github.com/XB36Hazard/vantage-editor-mafia-iii) | XB36Hazard | GPL-3.0 |
 | [far-cry-primal-map (Dunia engine save tree: node, value and count layout)](https://github.com/programgames/far-cry-primal-map) | programgames | MIT |
 | [go-vintagestory (Vintage Story save database: player data and ID lists, facts)](https://github.com/Rethunk-Tech/go-vintagestory) | Rethunk.Tech | MIT |
+| [F1-Manager-2022-SaveFile-Repacker (F1 Manager save container: marker, sizes and zlib stream)](https://github.com/xAranaktu/F1-Manager-2022-SaveFile-Repacker) | xAranaktu | MIT |
 
 ## Metal Gear Solid V save variable names
 

@@ -36785,3 +36785,13 @@ players/<steam id>.dat inside a world's save folder. The character's health and 
 Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
 = ゲーム画面：ワールドのプレイヤーファイル（プレーンテキスト、その場で変更）から、キャラクターの体力とマナ、メインインベントリの各スタックの数量。公開プレイヤーファイルで確認済み、ゲーム内ではまだ試していません
 
+# F1 Manager 2022
+Manager
+= マネージャー
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames の *.sav。マネージャー、チーム、シーズン、そして自チームの資金。セーブの圧縮データベースを開いて変更し、再び圧縮します。2つのバックアップはそのままです。先にゲームを終了してください。
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= ゲーム画面：マネージャー、チーム、シーズン、そして自チームの資金。セーブの圧縮データベースを展開して変更し、再び圧縮します。公開されたF1 Manager 22のセーブで確認済み、ゲーム内ではまだ試していません（2023と2024は同じコンテナですが未検証です）
+

@@ -36671,3 +36671,13 @@ players/<steam id>.dat inside a world's save folder. The character's health and 
 Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
 = Tela do jogo: a saúde e a mana de um personagem e a quantidade de cada pilha do inventário principal, do arquivo de jogador de um mundo (texto simples, alterado no lugar). Verificado em arquivos de jogador públicos, ainda não testado no jogo
 
+# F1 Manager 2022
+Manager
+= Gerente
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= *.sav em %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. O gerente, a equipe e a temporada, e o dinheiro da sua equipe. O banco de dados compactado do save é aberto, alterado e compactado de novo; suas duas cópias de segurança ficam como estão. Feche o jogo primeiro.
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= Tela do jogo: o gerente, a equipe e a temporada, e o dinheiro da sua equipe; o banco de dados compactado do save é descompactado, alterado e compactado de novo. Verificado em um save público do F1 Manager 22, ainda não testado no jogo (os jogos de 2023 e 2024 usam o mesmo contêiner, mas não foram testados)
+

@@ -184,10 +184,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (20)</summary>
+<summary><strong>F</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
+| F1 Manager 2022 | *Team*: your team's money, with the manager, team and season shown; the save's packed database is opened and packed again (checked on a public F1 Manager 22 save, not yet tried in the game; the 2023 and 2024 games use the same container but are untested) |
 | Fable: The Lost Chapters | *Albion*: the hero's gold, morality, renown level and age; the save's packing and checksum are handled for you (checked on public saves, not yet tried in the game) |
 | Fallout 3 | Bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill (checked on real saves, not yet tried in the game) |
 | Fallout Shelter | *Vault*: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum; every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. The save's encryption is removed and put back on save (checked on a public sample save, not yet tried in the game) |

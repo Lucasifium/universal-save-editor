@@ -36756,3 +36756,13 @@ players/<steam id>.dat inside a world's save folder. The character's health and 
 Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
 = 遊戲介面：從世界的玩家檔案（純文字，原位修改）讀取角色的生命值和魔力，以及主物品欄中每個堆疊的數量。已在公開玩家檔案上檢查，尚未在遊戲中試過
 
+# F1 Manager 2022
+Manager
+= 經理
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames 中的 *.sav。經理、車隊和賽季，以及你車隊的資金。存檔中打包的資料庫會被開啟、修改並重新打包；其兩份備份保持原樣。請先關閉遊戲。
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= 遊戲介面：經理、車隊和賽季，以及你車隊的資金；存檔中打包的資料庫會被解包、修改並重新打包。已在公開的《F1 車隊經理 22》存檔上檢查，尚未在遊戲中試過（2023 和 2024 版使用相同容器，但未測試）
+
