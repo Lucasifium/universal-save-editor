@@ -3479,6 +3479,31 @@ mod tests {
     fn gzip() { roundtrip(&[Layer::Gzip]); }
     #[test]
     fn zlib() { roundtrip(&[Layer::Zlib]); }
+
+    /// Crystal Dynamics saves (Tomb Raider 2013, Rise and Shadow of the Tomb Raider): the whole
+    /// file is one zlib stream around a fixed-size binary blob that starts with a FILETIME.
+    #[test]
+    fn crystal_dynamics_blob_unpacks_and_packs_again() {
+        let mut blob = vec![0u8; 1_310_760];
+        blob[..8].copy_from_slice(&0x01D9_2537_B429_1300u64.to_le_bytes());
+        blob[8..10].copy_from_slice(&2023u16.to_le_bytes());
+        for (i, b) in blob.iter_mut().enumerate().skip(0x40).step_by(97) {
+            *b = (i % 251) as u8;
+        }
+        let file = compress(ZlibEncoder::new(Vec::new(), Compression::new(6)), &blob).unwrap().finish().unwrap();
+        let mut d = decode(&file);
+        assert_eq!(d.layers, vec![Layer::Zlib]);
+        assert!(same_data(&d.content, &Content::Binary(blob.clone())));
+        let Content::Binary(b) = &mut d.content else { panic!("expected bytes") };
+        b[0x1234] = 0x2A;
+        let out = encode(&d.layers, &d.content).unwrap();
+        let again = decode(&out);
+        assert_eq!(again.layers, vec![Layer::Zlib]);
+        let Content::Binary(b) = again.content else { panic!("expected bytes") };
+        assert_eq!(b.len(), blob.len(), "the blob keeps its size");
+        assert_eq!(b[0x1234], 0x2A);
+        assert_eq!(b[..0x1234], blob[..0x1234]);
+    }
     #[test]
     fn everspace_2_wrapper() { roundtrip(&[Layer::Es2Wrap { version: 2 }]); }
     #[test]
