@@ -36062,3 +36062,19 @@ Proficiency experience
 
 Samurai
 = Samuray
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Önce oyunu kapatın. Kaydın denetim sözcüğü sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: halolar ve her eşyanın sayısı (99'a kadar). Kaydın denetim sözcüğü yeniden yazılır. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<hesap>\460790\remote içindeki data00 (ve diğer data dosyaları). Halolarınız ve taşıdığınız her eşyadan kaç tane olduğu (99'a kadar). Kaydın denetim sözcüğü sizin için yeniden yazılır. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve oyunu kapatın.
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta

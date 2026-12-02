@@ -37,6 +37,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Baldur's Gate: Enhanced Edition / Siege of Dragonspear", "rpg"),
     ("Barotrauma", "simulation"),
     ("Batman: Arkham City", "action"),
+    ("Bayonetta", "action"),
     ("BeamNG.drive", "simulation"),
     ("BioShock Infinite", "shooter"),
     ("BioShock Remastered / BioShock 2 Remastered", "shooter"),

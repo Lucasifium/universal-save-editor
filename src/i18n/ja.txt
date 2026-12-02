@@ -36139,3 +36139,19 @@ Proficiency experience
 
 Samurai
 = 侍
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 先にゲームを閉じてください。セーブデータのチェック値は自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= ゲーム画面: ハロとアイテムごとの所持数（最大 99）。セーブデータのチェック値は書き直されます。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<アカウント>\460790\remote の data00（およびその他の data ファイル）。ハロと所持アイテムの個数（最大 99）。セーブデータのチェック値は自動で書き直されます。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta

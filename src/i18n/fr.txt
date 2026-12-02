@@ -36068,3 +36068,19 @@ Proficiency experience
 
 Samurai
 = Samouraï
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Fermez d'abord le jeu. Le mot de contrôle de la sauvegarde est réécrit pour vous. Désactivez Steam Cloud pour le jeu, sinon la copie du cloud peut remplacer une sauvegarde modifiée.
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= Écran de jeu : halos et quantité de chaque objet (jusqu'à 99). Le mot de contrôle de la sauvegarde est réécrit. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= data00 (et les autres fichiers data) de Steam\userdata\<compte>\460790\remote. Vos halos et le nombre de chaque objet que vous portez (jusqu'à 99). Le mot de contrôle de la sauvegarde est réécrit pour vous. Désactivez Steam Cloud pour le jeu avant de modifier, et fermez le jeu.
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta

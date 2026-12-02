@@ -36113,3 +36113,19 @@ Proficiency experience
 
 Samurai
 = 武士
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 請先關閉遊戲。存檔的檢查字會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= 遊戲畫面：光環（Halo）和每種物品的數量（最多 99）。存檔的檢查字會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= 位於 Steam\userdata\<帳號>\460790\remote 的 data00（及其他 data 檔案）。你的光環（Halo）和隨身攜帶的每種物品數量（最多 99）。存檔的檢查字會自動重新寫入。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta
