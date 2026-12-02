@@ -6291,9 +6291,6 @@ Funds
 Funds (§)
 = Fundusze (§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= Fundusze sięgają 99 999 999. Dane gry są przy zapisie przechowywane bez kompresji, więc plik rośnie. Umiejętności i cechy Simów nie są jeszcze zmapowane. Jeszcze niesprawdzone w grze.
-
 GMP
 = GMP
 
@@ -6889,9 +6886,6 @@ Hot
 
 House value
 = Wartość domu
-
-Household members
-= Domownicy
 
 Hover Boots
 = Buty szybujące
@@ -28180,8 +28174,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Ekran gry: bryłki, wygrane, śmierci i rozegrane gry oraz każdy agent, przedmiot, cecha i piętro z informacją, czy jest odblokowane, i jego kosztem. Sprawdzono na publicznym pliku odblokowań, jeszcze nie wypróbowano w grze
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= Ekran gry: jedna karta na gospodarstwo domowe z jego funduszami i jego Simami (imiona, wiek, płeć). Fundusze są zapisywane z powrotem w danych gry, które są przechowywane bez kompresji, więc plik rośnie; umiejętności i cechy nie są mapowane. Sprawdzono na prawdziwym zapisie, jeszcze nie wypróbowano w grze
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Ekran gry: jedna karta na gospodarstwo z jego funduszami oraz, dla każdego Sima, potrzebami i poziomami umiejętności (Maksymalizuj każdą umiejętność, Wypełnij każdą potrzebę), cechami i pracami. Zmiany są zapisywane z powrotem w danych gry, przechowywanych bez kompresji, więc plik rośnie. Sprawdzone na publicznych zapisach z wersji gry 1.112–1.124, jeszcze nie sprawdzone w grze
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Ekran gry: łączny wynik, maski, odblokowane poziomy i bronie, litery ukrytej łamigłówki oraz ranga i najlepszy wynik każdego poziomu; pakiet plików zapisu jest zachowany bez zmian, poza wartościami, które zmienisz. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
@@ -29755,9 +29749,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = Zasoby kwatery głównej i żołnierzy (ranga, zabójstwa, misje, statystyki) można zmieniać. Statystyka ustawia razem wartość bieżącą, maksymalną i bazową. \n         Wartości, które gra pozostawiła domyślne, nie są zapisane w zapisie, więc nie można ich tu zmienić.
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= Fundusze gospodarstwa domowego są zapisywane z powrotem w danych gry, które są przechowywane w paczce bez kompresji (robi się większa). Najpierw zamknij grę. Umiejętności i cechy Simów nie zostały jeszcze zmapowane.
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Pieniądze i CP Kiryu i Majimy, utarg czekający w interesach nieruchomościowych i kabaretowych oraz poziom trudności.
@@ -37268,3 +37259,376 @@ Henry
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Ekran gry: grosze Henryka. Zapis jest rozpakowywany, zmieniany w miejscu i pakowany ponownie, z nowo policzoną sumą MD5. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
 
+# src/fmt/sims4.rs
+
+Actor
+= Aktor
+
+Adult
+= Dorosły
+
+Adventurous
+= Żądny przygód
+
+Ambitious
+= Ambitny
+
+Animal Enthusiast
+= Entuzjasta zwierząt
+
+Archaeology
+= Archeologia
+
+Art Lover
+= Miłośnik sztuki
+
+Astronaut
+= Astronauta
+
+Athlete
+= Sportowiec
+
+Baby
+= Niemowlę
+
+Baking
+= Pieczenie
+
+Bookworm
+= Mól książkowy
+
+Bowling
+= Kręgle
+
+Bro
+= Kumpel
+
+Business
+= Biznes
+
+Cat Lover
+= Kociarz
+
+Cheerful
+= Pogodny
+
+Child
+= Dziecko
+
+Child of the Islands
+= Dziecię wysp
+
+Childish
+= Dziecinny
+
+Civil Designer
+= Projektant miejski
+
+Clumsy
+= Niezdarny
+
+Comedy
+= Komedia
+
+Conservationist
+= Ekolog
+
+Criminal
+= Przestępca
+
+Critic
+= Krytyk
+
+Cross-Stitch
+= Haft krzyżykowy
+
+Culinary
+= Kulinaria
+
+DJ Mixing
+= Miksowanie DJ
+
+Dance Machine
+= Maszyna do tańca
+
+Doctor
+= Lekarz
+
+Dog Lover
+= Psiarz
+
+Education
+= Edukacja
+
+Elder
+= Senior
+
+Entertainer
+= Artysta estradowy
+
+Entrepreneur
+= Przedsiębiorczość
+
+Erratic
+= Nieobliczalny
+
+Evil
+= Zły
+
+Fabrication
+= Wytwarzanie
+
+Family-Oriented
+= Rodzinny
+
+Fitness
+= Sprawność fizyczna
+
+Flower Arranging
+= Układanie kwiatów
+
+Foodie
+= Smakosz
+
+Freegan
+= Freeganin
+
+Gardener
+= Ogrodnik
+
+Geek
+= Geek
+
+Genius
+= Geniusz
+
+Gloomy
+= Ponury
+
+Glutton
+= Żarłok
+
+Goofball
+= Wesołek
+
+Gourmet Cooking
+= Kuchnia dla smakoszy
+
+Green Fiend
+= Eko-fanatyk
+
+Hates Children
+= Nie znosi dzieci
+
+Herbalism
+= Zielarstwo
+
+High-Maintenance
+= Wymagający
+
+Horse Lover
+= Koniarz
+
+Horse Riding
+= Jazda konna
+
+Hot-Headed
+= Porywczy
+
+Infant
+= Niemowlak
+
+Interior Decorator
+= Dekorator wnętrz
+
+Jealous
+= Zazdrosny
+
+Juice Fizzing
+= Gazowanie soków
+
+Kleptomaniac
+= Kleptoman
+
+Knitting
+= Dzierganie
+
+Lactose Intolerant
+= Nietolerancja laktozy
+
+Lazy
+= Leniwy
+
+Loner
+= Samotnik
+
+Loves the Outdoors
+= Miłośnik przyrody
+
+Loyal
+= Lojalny
+
+Maker
+= Majsterkowicz
+
+Male
+= Mężczyzna
+
+Materialistic
+= Materialista
+
+Mean
+= Podły
+
+Media Production
+= Produkcja medialna
+
+Mischief
+= Psoty
+
+Music Lover
+= Meloman
+
+Neat
+= Pedant
+
+Noncommittal
+= Bez zobowiązań
+
+Other skills: {0}
+= Inne umiejętności: {0}
+
+Outgoing
+= Towarzyski
+
+Overachiever
+= Ambitny ponad miarę
+
+Painter
+= Malarz
+
+Paranoid
+= Paranoik
+
+Parenting
+= Rodzicielstwo
+
+Party Animal
+= Imprezowicz
+
+Perfectionist
+= Perfekcjonista
+
+Pet Training
+= Szkolenie zwierząt
+
+Pipe Organ
+= Organy
+
+Politician
+= Polityk
+
+Programming
+= Programowanie
+
+Proper
+= Dystyngowany
+
+Recycle Disciple
+= Wyznawca recyklingu
+
+Research & Debate
+= Badania i debaty
+
+Robotics
+= Robotyka
+
+Rock Climbing
+= Wspinaczka
+
+Rocket Science
+= Konstruowanie rakiet
+
+Romantic
+= Romantyk
+
+Salaryperson
+= Pracownik korporacji
+
+Scientist
+= Naukowiec
+
+Self-Assured
+= Pewny siebie
+
+Selvadoradian Culture
+= Kultura Selvadoradu
+
+Skiing
+= Narciarstwo
+
+Slob
+= Bałaganiarz
+
+Snob
+= Snob
+
+Snowboarding
+= Snowboarding
+
+Social Media
+= Media społecznościowe
+
+Socially Awkward
+= Nieporadny towarzysko
+
+Squeamish
+= Wrażliwy
+
+Style Influencer
+= Influencer stylu
+
+Tech Guru
+= Guru technologii
+
+Teen
+= Nastolatek
+
+Toddler
+= Maluch
+
+Traits: {0}
+= Cechy: {0}
+
+Unflirty
+= Nieflirtujący
+
+Unknown age
+= Nieznany wiek
+
+Vegetarian
+= Wegetarianin
+
+Veterinarian
+= Weterynaria
+
+Violin
+= Skrzypce
+
+Wellness
+= Wellness
+
+Writer
+= Pisarz
+
+Young adult
+= Młody dorosły
+
+{0} (level {1})
+= {0} (poziom {1})
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= Fundusze gospodarstwa, potrzeby i poziomy umiejętności są zapisywane z powrotem w danych gry, które są przechowywane w paczce bez kompresji (rośnie). Najpierw zamknij grę. Cechy i prace są pokazywane, ale nie zmieniane.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= Potrzeby mają zakres od -100 do 100. Umiejętności ustawia się poziomem: Sim dostaje punkty, od których ten poziom się zaczyna, bez nagród, które gra przyznaje po drodze. Umiejętności z dodatków, których najwyższy poziom nie jest znany, są wymienione, ale nie zmieniane, a cechy i prace są tylko pokazywane. Fundusze sięgają 99 999 999. Przy zapisie dane gry są przechowywane bez kompresji, więc plik rośnie. Najpierw zamknij grę. Jeszcze nie sprawdzone w grze.

@@ -6291,9 +6291,6 @@ Funds
 Funds (§)
 = Средства (§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= Средства достигают 99 999 999. При сохранении данные игры хранятся без сжатия, поэтому файл увеличивается. Навыки и черты симов пока не сопоставлены. В игре пока не проверялось.
-
 GMP
 = GMP
 
@@ -6889,9 +6886,6 @@ Hot
 
 House value
 = Стоимость дома
-
-Household members
-= Члены семьи
 
 Hover Boots
 = Hover Boots
@@ -28180,8 +28174,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Экран игры: самородки, победы, смерти и сыгранные игры, а также каждый агент, предмет, особенность и этаж с отметкой о разблокировке и стоимостью. Проверено на публичном файле разблокировок, в игре пока не проверялось
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= Экран игры: по одной вкладке на каждое домохозяйство с его средствами и симами (имена, возраст, пол). Средства записываются обратно в игровые данные, которые хранятся без сжатия, поэтому файл увеличивается; навыки и черты не сопоставлены. Проверено на реальном сохранении, в игре пока не проверялось
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Экран игры: по вкладке на семью с её средствами и, для каждого сима, потребностями и уровнями навыков (Все навыки на максимум, Заполнить все потребности), чертами и работой. Изменения записываются обратно в данные игры, которые хранятся без сжатия, поэтому файл растёт. Проверено на публичных сохранениях версий игры 1.112–1.124, в игре ещё не проверено
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Экран игры: общий счёт, маски, открытые уровни и оружие, буквы скрытой головоломки, а также ранг и рекорд каждого уровня; набор файлов сохранения остаётся прежним, кроме изменённых вами значений. Проверено на публичном сохранении, в игре пока не проверялось
@@ -29755,9 +29749,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = Ресурсы штаба и солдат (ранг, убийства, задания, характеристики) можно изменить. Характеристика задаёт текущее, максимальное и базовое \n         значения вместе. Значения, которые игра оставила по умолчанию, в сохранение не записываются, поэтому здесь их изменить нельзя.
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= Средства семьи записываются обратно в данные игры, которые хранятся в пакете без сжатия (файл становится больше). Сначала закройте игру. Навыки и черты симов пока не сопоставлены.
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Деньги и CP Кирю и Мадзимы, выручка, ожидающая в недвижимости и кабаре-бизнесе, и сложность.
@@ -37268,3 +37259,376 @@ Henry
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Экран игры: гроши Индржиха. Сохранение распаковывается, изменяется на месте и упаковывается снова, контрольная сумма MD5 пересчитывается. Проверено на публичных сохранениях, в игре ещё не опробовано
 
+# src/fmt/sims4.rs
+
+Actor
+= Актёр
+
+Adult
+= Взрослый
+
+Adventurous
+= Искатель приключений
+
+Ambitious
+= Амбициозный
+
+Animal Enthusiast
+= Любитель животных
+
+Archaeology
+= Археология
+
+Art Lover
+= Любитель искусства
+
+Astronaut
+= Космонавт
+
+Athlete
+= Спортсмен
+
+Baby
+= Младенец
+
+Baking
+= Выпечка
+
+Bookworm
+= Книголюб
+
+Bowling
+= Боулинг
+
+Bro
+= Свой парень
+
+Business
+= Бизнес
+
+Cat Lover
+= Кошатник
+
+Cheerful
+= Весельчак
+
+Child
+= Ребёнок
+
+Child of the Islands
+= Дитя островов
+
+Childish
+= Ребячливый
+
+Civil Designer
+= Градостроитель
+
+Clumsy
+= Неуклюжий
+
+Comedy
+= Комедия
+
+Conservationist
+= Защитник природы
+
+Criminal
+= Преступник
+
+Critic
+= Критик
+
+Cross-Stitch
+= Вышивание крестиком
+
+Culinary
+= Кулинария
+
+DJ Mixing
+= Диджеинг
+
+Dance Machine
+= Танцор
+
+Doctor
+= Врач
+
+Dog Lover
+= Собачник
+
+Education
+= Образование
+
+Elder
+= Пожилой
+
+Entertainer
+= Артист
+
+Entrepreneur
+= Предпринимательство
+
+Erratic
+= Непредсказуемый
+
+Evil
+= Злодей
+
+Fabrication
+= Производство
+
+Family-Oriented
+= Семьянин
+
+Fitness
+= Фитнес
+
+Flower Arranging
+= Флористика
+
+Foodie
+= Гурман
+
+Freegan
+= Фриган
+
+Gardener
+= Садовник
+
+Geek
+= Гик
+
+Genius
+= Гений
+
+Gloomy
+= Мрачный
+
+Glutton
+= Обжора
+
+Goofball
+= Шутник
+
+Gourmet Cooking
+= Изысканная кухня
+
+Green Fiend
+= Эко-фанат
+
+Hates Children
+= Ненавидит детей
+
+Herbalism
+= Травничество
+
+High-Maintenance
+= Требовательный
+
+Horse Lover
+= Любитель лошадей
+
+Horse Riding
+= Верховая езда
+
+Hot-Headed
+= Вспыльчивый
+
+Infant
+= Грудничок
+
+Interior Decorator
+= Дизайнер интерьеров
+
+Jealous
+= Ревнивец
+
+Juice Fizzing
+= Газировка соков
+
+Kleptomaniac
+= Клептоман
+
+Knitting
+= Вязание
+
+Lactose Intolerant
+= Непереносимость лактозы
+
+Lazy
+= Лентяй
+
+Loner
+= Одиночка
+
+Loves the Outdoors
+= Любитель природы
+
+Loyal
+= Верный
+
+Maker
+= Мастер
+
+Male
+= Мужской
+
+Materialistic
+= Материалист
+
+Mean
+= Подлый
+
+Media Production
+= Медиапроизводство
+
+Mischief
+= Хулиганство
+
+Music Lover
+= Меломан
+
+Neat
+= Аккуратный
+
+Noncommittal
+= Боится обязательств
+
+Other skills: {0}
+= Другие навыки: {0}
+
+Outgoing
+= Общительный
+
+Overachiever
+= Отличник
+
+Painter
+= Художник
+
+Paranoid
+= Параноик
+
+Parenting
+= Воспитание
+
+Party Animal
+= Тусовщик
+
+Perfectionist
+= Перфекционист
+
+Pet Training
+= Дрессировка
+
+Pipe Organ
+= Орган
+
+Politician
+= Политик
+
+Programming
+= Программирование
+
+Proper
+= Благопристойный
+
+Recycle Disciple
+= Апостол переработки
+
+Research & Debate
+= Исследования и дебаты
+
+Robotics
+= Робототехника
+
+Rock Climbing
+= Скалолазание
+
+Rocket Science
+= Ракетостроение
+
+Romantic
+= Романтик
+
+Salaryperson
+= Офисный служащий
+
+Scientist
+= Учёный
+
+Self-Assured
+= Самоуверенный
+
+Selvadoradian Culture
+= Культура Сельвадорады
+
+Skiing
+= Лыжи
+
+Slob
+= Неряха
+
+Snob
+= Сноб
+
+Snowboarding
+= Сноуборд
+
+Social Media
+= Социальные сети
+
+Socially Awkward
+= Социально неловкий
+
+Squeamish
+= Брезгливый
+
+Style Influencer
+= Стиль-инфлюенсер
+
+Tech Guru
+= Техногуру
+
+Teen
+= Подросток
+
+Toddler
+= Малыш
+
+Traits: {0}
+= Черты: {0}
+
+Unflirty
+= Не флиртует
+
+Unknown age
+= Возраст неизвестен
+
+Vegetarian
+= Вегетарианец
+
+Veterinarian
+= Ветеринария
+
+Violin
+= Скрипка
+
+Wellness
+= Оздоровление
+
+Writer
+= Писатель
+
+Young adult
+= Молодой взрослый
+
+{0} (level {1})
+= {0} (уровень {1})
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= Средства семьи, потребности и уровни навыков записываются обратно в данные игры, которые хранятся в пакете без сжатия (он увеличивается). Сначала закройте игру. Черты и работа показываются, но не меняются.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= Потребности — от -100 до 100. Навыки задаются уровнем: симу даются очки, с которых начинается этот уровень, без наград, которые игра выдаёт по пути. Навыки из дополнений, чей максимальный уровень неизвестен, показываются, но не меняются; черты и работа только отображаются. Средства — до 99 999 999. При сохранении данные игры записываются без сжатия, поэтому файл растёт. Сначала закройте игру. В игре ещё не проверено.

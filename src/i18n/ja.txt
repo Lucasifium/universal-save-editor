@@ -6300,9 +6300,6 @@ Funds
 Funds (§)
 = 資金(§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= 資金は最大99,999,999です。ゲームデータは保存時に非圧縮で書き込まれるため、ファイルが大きくなります。シムのスキルと特性はまだ対応していません。ゲームでは未検証です。
-
 GMP
 = GMP
 
@@ -6886,9 +6883,6 @@ Hot
 
 House value
 = 家の価値
-
-Household members
-= 世帯メンバー
 
 Hover Boots
 = ホバーブーツ
@@ -28270,8 +28264,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = ゲーム画面: ナゲット、勝利数、死亡回数、プレイしたゲーム数、およびすべてのエージェント、アイテム、特性、フロアのアンロック状況とコスト。公開されているアンロックファイルで確認済みですが、ゲームではまだ試していません
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= ゲーム画面: 世帯ごとに 1 つのタブで、その資金と Sim (名前、年齢、性別) を表示します。資金は非圧縮で保存されるゲームデータに書き戻されるため、ファイルが大きくなります。スキルと特性は対応していません。実際のセーブで確認済みですが、ゲームではまだ試していません
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= ゲーム画面: 世帯ごとのタブに資金と、各シムの欲求とスキルレベル(全スキルを最大に、全欲求を満たす)、特質、仕事を表示。変更はゲームデータに書き戻され、データは非圧縮で保存されるためファイルが大きくなります。ゲームバージョン1.112～1.124の公開セーブで確認済み、ゲーム内では未確認
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = ゲーム画面: 総合スコア、マスク、アンロック済みのレベルと武器、隠しパズルの文字、各レベルのランクとハイスコア。セーブのファイルバンドルは、変更した値以外は元のまま保たれます。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -29839,9 +29833,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = HQ のリソースと兵士（ランク、キル数、ミッション、ステータス）を変更できます。ステータスは現在値、最大値、基本値を\nまとめて設定します。ゲームが既定値のままにしている値はセーブに書かれないため、ここでは変更できません。
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= 世帯の資金はゲームデータに保存し直されます。ゲームデータはパッケージ内に非圧縮で保存されています（サイズが大きくなります）。先にゲームを閉じてください。シムのスキルと特性はまだ対応していません。
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = 龍が如くの桐生と真島のお金と CP、不動産とキャバクラ事業で待機している売上、難易度。
@@ -37348,3 +37339,376 @@ Henry
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = ゲーム画面：ヘンリーのグロッシェン。セーブを展開してその場で変更し、再び圧縮してMD5チェックを作り直します。公開セーブで確認済み、ゲーム内ではまだ試していません
 
+# src/fmt/sims4.rs
+
+Actor
+= 俳優
+
+Adult
+= 大人
+
+Adventurous
+= 冒険好き
+
+Ambitious
+= 野心家
+
+Animal Enthusiast
+= 動物好き
+
+Archaeology
+= 考古学
+
+Art Lover
+= 芸術好き
+
+Astronaut
+= 宇宙飛行士
+
+Athlete
+= アスリート
+
+Baby
+= 赤ちゃん
+
+Baking
+= ベーキング
+
+Bookworm
+= 本の虫
+
+Bowling
+= ボウリング
+
+Bro
+= 兄貴分
+
+Business
+= ビジネス
+
+Cat Lover
+= 猫好き
+
+Cheerful
+= 陽気
+
+Child
+= 子供
+
+Child of the Islands
+= 島の子
+
+Childish
+= 子供っぽい
+
+Civil Designer
+= 都市デザイナー
+
+Clumsy
+= ドジ
+
+Comedy
+= コメディ
+
+Conservationist
+= 環境保護活動家
+
+Criminal
+= 犯罪者
+
+Critic
+= 評論家
+
+Cross-Stitch
+= クロスステッチ
+
+Culinary
+= 料理
+
+DJ Mixing
+= DJミキシング
+
+Dance Machine
+= ダンスマシーン
+
+Doctor
+= 医者
+
+Dog Lover
+= 犬好き
+
+Education
+= 教育
+
+Elder
+= シニア
+
+Entertainer
+= エンターテイナー
+
+Entrepreneur
+= 起業家
+
+Erratic
+= 気まぐれ
+
+Evil
+= 邪悪
+
+Fabrication
+= ファブリケーション
+
+Family-Oriented
+= 家族思い
+
+Fitness
+= フィットネス
+
+Flower Arranging
+= フラワーアレンジメント
+
+Foodie
+= グルメ
+
+Freegan
+= フリーガン
+
+Gardener
+= ガーデナー
+
+Geek
+= オタク
+
+Genius
+= 天才
+
+Gloomy
+= 陰気
+
+Glutton
+= 大食い
+
+Goofball
+= おどけ者
+
+Gourmet Cooking
+= グルメ料理
+
+Green Fiend
+= エコ狂
+
+Hates Children
+= 子供嫌い
+
+Herbalism
+= 薬草学
+
+High-Maintenance
+= 手のかかる人
+
+Horse Lover
+= 馬好き
+
+Horse Riding
+= 乗馬
+
+Hot-Headed
+= 短気
+
+Infant
+= 乳児
+
+Interior Decorator
+= インテリアデコレーター
+
+Jealous
+= 嫉妬深い
+
+Juice Fizzing
+= ジュース炭酸作り
+
+Kleptomaniac
+= 盗癖
+
+Knitting
+= 編み物
+
+Lactose Intolerant
+= 乳糖不耐症
+
+Lazy
+= 怠け者
+
+Loner
+= 一匹狼
+
+Loves the Outdoors
+= アウトドア好き
+
+Loyal
+= 忠実
+
+Maker
+= メイカー
+
+Male
+= 男性
+
+Materialistic
+= 物欲的
+
+Mean
+= 意地悪
+
+Media Production
+= メディア制作
+
+Mischief
+= いたずら
+
+Music Lover
+= 音楽好き
+
+Neat
+= きれい好き
+
+Noncommittal
+= 優柔不断
+
+Other skills: {0}
+= その他のスキル: {0}
+
+Outgoing
+= 社交的
+
+Overachiever
+= 頑張り屋
+
+Painter
+= 画家
+
+Paranoid
+= 被害妄想
+
+Parenting
+= 子育て
+
+Party Animal
+= パーティー好き
+
+Perfectionist
+= 完璧主義
+
+Pet Training
+= ペットのしつけ
+
+Pipe Organ
+= パイプオルガン
+
+Politician
+= 政治家
+
+Programming
+= プログラミング
+
+Proper
+= 礼儀正しい
+
+Recycle Disciple
+= リサイクル信者
+
+Research & Debate
+= 調査とディベート
+
+Robotics
+= ロボット工学
+
+Rock Climbing
+= ロッククライミング
+
+Rocket Science
+= ロケット科学
+
+Romantic
+= ロマンチスト
+
+Salaryperson
+= 会社員
+
+Scientist
+= 科学者
+
+Self-Assured
+= 自信家
+
+Selvadoradian Culture
+= セルバドラダ文化
+
+Skiing
+= スキー
+
+Slob
+= だらしない
+
+Snob
+= お高くとまる
+
+Snowboarding
+= スノーボード
+
+Social Media
+= ソーシャルメディア
+
+Socially Awkward
+= 人付き合いが苦手
+
+Squeamish
+= 怖がり
+
+Style Influencer
+= スタイルインフルエンサー
+
+Tech Guru
+= テックの達人
+
+Teen
+= ティーン
+
+Toddler
+= 幼児
+
+Traits: {0}
+= 特質: {0}
+
+Unflirty
+= 恋愛下手
+
+Unknown age
+= 年齢不明
+
+Vegetarian
+= ベジタリアン
+
+Veterinarian
+= 獣医学
+
+Violin
+= バイオリン
+
+Wellness
+= ウェルネス
+
+Writer
+= 作家
+
+Young adult
+= ヤングアダルト
+
+{0} (level {1})
+= {0}（レベル{1}）
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= 世帯の資金、欲求、スキルレベルはゲームデータに書き戻され、データはパッケージ内に非圧縮で保存されます(サイズが大きくなります)。先にゲームを終了してください。特質と仕事は表示のみで変更されません。
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、特質と仕事は表示のみです。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。

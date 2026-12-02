@@ -6291,9 +6291,6 @@ Funds
 Funds (§)
 = Fonlar (§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= Fonlar 99.999.999'a kadar çıkar. Kaydettiğinizde oyun verisi sıkıştırılmadan depolanır, bu yüzden dosya büyür. Sim yetenekleri ve özellikleri henüz eşlenmedi. Oyunda henüz denenmedi.
-
 GMP
 = GMP
 
@@ -6889,9 +6886,6 @@ Hot
 
 House value
 = Ev değeri
-
-Household members
-= Hane üyeleri
 
 Hover Boots
 = Süzülme Botları
@@ -28180,8 +28174,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Oyun ekranı: külçeler, galibiyetler, ölümler ve oynanan oyunlar ile her ajan, eşya, özellik ve kat için kilidinin açık olup olmadığı ve maliyeti. Herkese açık bir kilit açma dosyasında denetlendi, henüz oyunda denenmedi
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= Oyun ekranı: her hane için bir sekme; parası ve Sims'leri (adlar, yaş, cinsiyet) ile. Para, sıkıştırılmadan saklanan oyun verisine geri yazılır, bu yüzden dosya büyür; yetenekler ve özellikler eşlenmedi. Gerçek bir kayıtta denetlendi, henüz oyunda denenmedi
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Oyun ekranı: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), özellikler ve meslekler. Düzenlemeler oyun verisine geri yazılır; veri sıkıştırılmadan saklandığı için dosya büyür. Oyunun 1.112-1.124 sürümlerinden herkese açık kayıtlarla denetlendi, henüz oyunda denenmedi
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Oyun ekranı: genel skor, maskeler, açılan seviyeler ve silahlar, gizli bulmacanın harfleri ile her seviyenin derecesi ve en yüksek skoru; kaydın dosya paketi, değiştirdiğiniz değerler dışında olduğu gibi korunur. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
@@ -29755,9 +29749,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = Karargâh kaynakları ve askerler (rütbe, öldürmeler, görevler, istatistikler) değiştirilebilir. Bir istatistik mevcut, azami ve taban \n         değerini birlikte ayarlar. Oyunun varsayılan bıraktığı değerler kayda yazılmaz, bu yüzden burada değiştirilemez.
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= Hane fonları, pakette sıkıştırılmadan saklanan oyun verisine geri kaydedilir (büyür). Önce oyunu kapatın. Sim yetenekleri ve özellikleri henüz eşlenmedi.
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Kiryu ve Majima'nın parası ve CP'si, emlak ve kabare işlerinde bekleyen hasılat ve zorluk.
@@ -37268,3 +37259,376 @@ Henry
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Oyun ekranı: Henry'nin groschen'i. Kayıt açılır, yerinde değiştirilir ve yeniden paketlenir, MD5 denetimi yeniden yapılır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
 
+# src/fmt/sims4.rs
+
+Actor
+= Oyuncu
+
+Adult
+= Yetişkin
+
+Adventurous
+= Maceracı
+
+Ambitious
+= Hırslı
+
+Animal Enthusiast
+= Hayvan Meraklısı
+
+Archaeology
+= Arkeoloji
+
+Art Lover
+= Sanatsever
+
+Astronaut
+= Astronot
+
+Athlete
+= Atlet
+
+Baby
+= Bebek
+
+Baking
+= Fırıncılık
+
+Bookworm
+= Kitap Kurdu
+
+Bowling
+= Bovling
+
+Bro
+= Kanka
+
+Business
+= İş Dünyası
+
+Cat Lover
+= Kedisever
+
+Cheerful
+= Neşeli
+
+Child
+= Çocuk
+
+Child of the Islands
+= Adaların Çocuğu
+
+Childish
+= Çocuksu
+
+Civil Designer
+= Şehir Tasarımcısı
+
+Clumsy
+= Sakar
+
+Comedy
+= Komedi
+
+Conservationist
+= Doğa Koruma Uzmanı
+
+Criminal
+= Suçlu
+
+Critic
+= Eleştirmen
+
+Cross-Stitch
+= Kanaviçe
+
+Culinary
+= Mutfak
+
+DJ Mixing
+= DJ Miksajı
+
+Dance Machine
+= Dans Makinesi
+
+Doctor
+= Doktor
+
+Dog Lover
+= Köpeksever
+
+Education
+= Eğitim
+
+Elder
+= Yaşlı
+
+Entertainer
+= Şovmen
+
+Entrepreneur
+= Girişimcilik
+
+Erratic
+= Dengesiz
+
+Evil
+= Kötü
+
+Fabrication
+= İmalat
+
+Family-Oriented
+= Aile Odaklı
+
+Fitness
+= Fitness
+
+Flower Arranging
+= Çiçek Aranjmanı
+
+Foodie
+= Gurme
+
+Freegan
+= Freegan
+
+Gardener
+= Bahçıvan
+
+Geek
+= Geek
+
+Genius
+= Dâhi
+
+Gloomy
+= Kasvetli
+
+Glutton
+= Obur
+
+Goofball
+= Şakacı
+
+Gourmet Cooking
+= Gurme Yemek
+
+Green Fiend
+= Yeşil Tutkunu
+
+Hates Children
+= Çocuk Sevmez
+
+Herbalism
+= Bitki Bilimi
+
+High-Maintenance
+= Bakım İsteyen
+
+Horse Lover
+= At Sever
+
+Horse Riding
+= Binicilik
+
+Hot-Headed
+= Asabi
+
+Infant
+= Süt Bebeği
+
+Interior Decorator
+= İç Mimar
+
+Jealous
+= Kıskanç
+
+Juice Fizzing
+= Meyve Suyu Gazlama
+
+Kleptomaniac
+= Kleptoman
+
+Knitting
+= Örgü
+
+Lactose Intolerant
+= Laktoz İntoleransı
+
+Lazy
+= Tembel
+
+Loner
+= Yalnız
+
+Loves the Outdoors
+= Doğa Sever
+
+Loyal
+= Sadık
+
+Maker
+= Üretici
+
+Male
+= Erkek
+
+Materialistic
+= Materyalist
+
+Mean
+= Huysuz
+
+Media Production
+= Medya Prodüksiyonu
+
+Mischief
+= Haylazlık
+
+Music Lover
+= Müziksever
+
+Neat
+= Düzenli
+
+Noncommittal
+= Bağlanmaktan Korkan
+
+Other skills: {0}
+= Diğer beceriler: {0}
+
+Outgoing
+= Dışa Dönük
+
+Overachiever
+= Başarı Delisi
+
+Painter
+= Ressam
+
+Paranoid
+= Paranoyak
+
+Parenting
+= Ebeveynlik
+
+Party Animal
+= Parti Hayvanı
+
+Perfectionist
+= Mükemmeliyetçi
+
+Pet Training
+= Evcil Hayvan Eğitimi
+
+Pipe Organ
+= Org
+
+Politician
+= Politikacı
+
+Programming
+= Programlama
+
+Proper
+= Terbiyeli
+
+Recycle Disciple
+= Geri Dönüşüm Müridi
+
+Research & Debate
+= Araştırma ve Münazara
+
+Robotics
+= Robotik
+
+Rock Climbing
+= Kaya Tırmanışı
+
+Rocket Science
+= Roket Bilimi
+
+Romantic
+= Romantik
+
+Salaryperson
+= Maaşlı Çalışan
+
+Scientist
+= Bilim İnsanı
+
+Self-Assured
+= Kendinden Emin
+
+Selvadoradian Culture
+= Selvadorada Kültürü
+
+Skiing
+= Kayak
+
+Slob
+= Pasaklı
+
+Snob
+= Züppe
+
+Snowboarding
+= Snowboard
+
+Social Media
+= Sosyal Medya
+
+Socially Awkward
+= Sosyal Açıdan Beceriksiz
+
+Squeamish
+= Midesi Hassas
+
+Style Influencer
+= Stil Fenomeni
+
+Tech Guru
+= Teknoloji Gurusu
+
+Teen
+= Genç
+
+Toddler
+= Yürümeye Başlayan Çocuk
+
+Traits: {0}
+= Özellikler: {0}
+
+Unflirty
+= Flörtten Hoşlanmaz
+
+Unknown age
+= Bilinmeyen yaş
+
+Vegetarian
+= Vejetaryen
+
+Veterinarian
+= Veterinerlik
+
+Violin
+= Keman
+
+Wellness
+= Sağlıklı Yaşam
+
+Writer
+= Yazar
+
+Young adult
+= Genç yetişkin
+
+{0} (level {1})
+= {0} (seviye {1})
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Özellikler ve meslekler gösterilir ama değiştirilmez.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= İhtiyaçlar -100 ile 100 arasındadır. Beceriler seviyeyle ayarlanır: Sim o seviyenin başladığı puanları alır, oyunun yol boyunca verdiği ödüller verilmez. En yüksek seviyesi bilinmeyen paket becerileri listelenir ama değiştirilmez; özellikler ve meslekler yalnızca gösterilir. Bütçe 99.999.999'a kadar çıkar. Kaydederken oyun verisi sıkıştırılmadan saklanır, bu yüzden dosya büyür. Önce oyunu kapatın. Henüz oyunda denenmedi.
