@@ -37657,3 +37657,128 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = I bisogni vanno da -100 a 100. Le abilità si impostano per livello: il Sim riceve i punti da cui parte quel livello, senza le ricompense che il gioco dà lungo la strada. Le abilità dei pacchetti di cui non si conosce il livello massimo sono elencate ma non modificate, e tratti e lavori sono solo mostrati. I fondi arrivano a 99.999.999. Al salvataggio i dati di gioco vengono memorizzati non compressi, quindi il file cresce. Chiudi prima il gioco. Non ancora provato nel gioco.
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Posizione
+
+Item level
+= Livello oggetto
+
+Sockets
+= Incavi
+
+Belt
+= Cintura
+
+Horadric Cube
+= Cubo Horadrico
+
+Mercenary
+= Mercenario
+
+Corpse
+= Cadavere
+
+Iron Golem
+= Golem di ferro
+
+Low quality
+= Bassa qualità
+
+Superior
+= Superiore
+
+Unique
+= Unico
+
+Crafted
+= Creato
+
+Tempered
+= Temprato
+
+Runeword
+= Parola runica
+
+Amulet
+= Amuleto
+
+Body armor
+= Armatura
+
+Right ring
+= Anello destro
+
+Left ring
+= Anello sinistro
+
+Right hand (switch)
+= Mano destra (cambio)
+
+Left hand (switch)
+= Mano sinistra (cambio)
+
+Ethereal
+= Etereo
+
+Chronicle
+= Cronaca
+
+Shared stash
+= Scrigno condiviso
+
+Difficulty unlocked
+= Difficoltà sbloccata
+
+Nightmare
+= Incubo
+
+Hell
+= Inferno
+
+Tab {0}
+= Scheda {0}
+
+{0} tabs
+= {0} schede
+
+This tab is empty.
+= Questa scheda è vuota.
+
+Defense {0}
+= Difesa {0}
+
+Durability {0}
+= Durabilità {0}
+
+Socketed: {0}
+= Incastonato: {0}
+
+Stack of {0}
+= Pila di {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Apre Incubo o Inferno nella schermata di selezione del personaggio, come se gli atti precedenti fossero completati. Qui si può solo alzare.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Una missione segnata come completata qui non dà la sua ricompensa (punti abilità, punti attributo, resistenze); togliendo il segno la si può rifare.
+
+Click an item to see its properties.
+= Fai clic su un oggetto per vederne le proprietà.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Si possono cambiare livello oggetto, dimensione della pila e incavi vuoti; nomi e proprietà sono come nel gioco, in inglese. Gli incavi non scendono sotto quelli occupati né oltre quanto consente l'oggetto base.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= L'oro condiviso è nella prima scheda; il gioco ne consente al massimo 2.500.000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Gli oggetti sono mostrati ma non si possono modificare in questo file: non viene riscritto esattamente come è stato letto.
+
+The items in this file couldn't be read, so they aren't shown.
+= Gli oggetti di questo file non si sono potuti leggere, quindi non sono mostrati.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Lo scrigno condiviso: oro (al massimo 2.500.000) e livelli oggetto, dimensioni delle pile e incavi vuoti. Chiudi il gioco prima di salvare.
+

@@ -37623,3 +37623,128 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = As necessidades vão de -100 a 100. As habilidades são definidas por nível: o Sim recebe os pontos em que esse nível começa, sem as recompensas que o jogo dá no caminho. Habilidades de pacotes cujo nível máximo não é conhecido são listadas, mas não alteradas, e traços e empregos são apenas mostrados. Os fundos vão até 99.999.999. Os dados do jogo são gravados sem compressão ao salvar, então o arquivo cresce. Feche o jogo antes. Ainda não testado no jogo.
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Local
+
+Item level
+= Nível do item
+
+Sockets
+= Soquetes
+
+Belt
+= Cinto
+
+Horadric Cube
+= Cubo Horádrico
+
+Mercenary
+= Mercenário
+
+Corpse
+= Cadáver
+
+Iron Golem
+= Golem de Ferro
+
+Low quality
+= Baixa qualidade
+
+Superior
+= Superior
+
+Unique
+= Único
+
+Crafted
+= Fabricado
+
+Tempered
+= Temperado
+
+Runeword
+= Palavra rúnica
+
+Amulet
+= Amuleto
+
+Body armor
+= Armadura
+
+Right ring
+= Anel direito
+
+Left ring
+= Anel esquerdo
+
+Right hand (switch)
+= Mão direita (troca)
+
+Left hand (switch)
+= Mão esquerda (troca)
+
+Ethereal
+= Etéreo
+
+Chronicle
+= Crônica
+
+Shared stash
+= Baú compartilhado
+
+Difficulty unlocked
+= Dificuldade desbloqueada
+
+Nightmare
+= Pesadelo
+
+Hell
+= Inferno
+
+Tab {0}
+= Aba {0}
+
+{0} tabs
+= {0} abas
+
+This tab is empty.
+= Esta aba está vazia.
+
+Defense {0}
+= Defesa {0}
+
+Durability {0}
+= Durabilidade {0}
+
+Socketed: {0}
+= Encaixado: {0}
+
+Stack of {0}
+= Pilha de {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Libera Pesadelo ou Inferno na tela de seleção de personagem, como se os atos anteriores estivessem concluídos. Aqui só dá para aumentar.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Uma missão marcada como concluída aqui não dá a recompensa (pontos de habilidade, de atributo, resistências); desmarcá-la permite fazê-la de novo.
+
+Click an item to see its properties.
+= Clique em um item para ver as propriedades.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Dá para mudar o nível do item, o tamanho da pilha e os soquetes vazios; nomes e propriedades aparecem como no jogo, em inglês. Os soquetes não ficam abaixo dos ocupados nem acima do que o item base permite.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= O ouro compartilhado fica na primeira aba; o jogo permite no máximo 2.500.000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Os itens aparecem, mas não podem ser alterados neste arquivo: ele não é regravado exatamente como foi lido.
+
+The items in this file couldn't be read, so they aren't shown.
+= Não foi possível ler os itens deste arquivo, por isso eles não aparecem.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= O baú compartilhado: ouro (no máximo 2.500.000) e nível dos itens, tamanho das pilhas e soquetes vazios. Feche o jogo antes de salvar.
+

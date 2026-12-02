@@ -37708,3 +37708,128 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 需求範圍為 -100 到 100。技能依等級設定：模擬市民會得到該等級起始的點數，但不會獲得遊戲途中發放的獎勵。最高等級未知的資料片技能只會列出、不會變更，特徵和工作僅顯示。資金最多 99,999,999。儲存時遊戲資料以未壓縮形式存放，因此檔案會變大。請先關閉遊戲。尚未在遊戲中試過。
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= 位置
+
+Item level
+= 物品等級
+
+Sockets
+= 凹槽
+
+Belt
+= 腰帶
+
+Horadric Cube
+= 赫拉迪克方塊
+
+Mercenary
+= 傭兵
+
+Corpse
+= 屍體
+
+Iron Golem
+= 鋼鐵石魔
+
+Low quality
+= 低品質
+
+Superior
+= 超強
+
+Unique
+= 暗金
+
+Crafted
+= 手工
+
+Tempered
+= 淬鍊
+
+Runeword
+= 符文之語
+
+Amulet
+= 護身符
+
+Body armor
+= 護甲
+
+Right ring
+= 右戒指
+
+Left ring
+= 左戒指
+
+Right hand (switch)
+= 右手（切換）
+
+Left hand (switch)
+= 左手（切換）
+
+Ethereal
+= 無形
+
+Chronicle
+= 編年史
+
+Shared stash
+= 共享儲物箱
+
+Difficulty unlocked
+= 已解鎖難度
+
+Nightmare
+= 惡夢
+
+Hell
+= 地獄
+
+Tab {0}
+= 分頁 {0}
+
+{0} tabs
+= {0} 個分頁
+
+This tab is empty.
+= 此分頁是空的。
+
+Defense {0}
+= 防禦 {0}
+
+Durability {0}
+= 耐久度 {0}
+
+Socketed: {0}
+= 已鑲嵌：{0}
+
+Stack of {0}
+= {0} 個一組
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= 在角色選擇畫面開放惡夢或地獄難度，相當於已完成之前的各幕。這裡只能調高。
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= 在這裡標記為完成的任務不會給予獎勵（技能點、屬性點、抗性）；取消標記後可以重新完成。
+
+Click an item to see its properties.
+= 點擊物品查看其屬性。
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= 可以修改物品等級、堆疊數量和空凹槽；名稱和屬性依遊戲中的樣子以英文顯示。凹槽數不能少於已鑲嵌的數量，也不能超過基礎物品的上限。
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= 共享金幣保存在第一個分頁；遊戲上限為 2,500,000。
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= 物品會顯示，但在此檔案中無法修改：它無法依讀取時的樣子原樣寫回。
+
+The items in this file couldn't be read, so they aren't shown.
+= 無法讀取此檔案中的物品，因此不顯示。
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= 共享儲物箱：金幣（上限 2,500,000）以及物品等級、堆疊數量和空凹槽。儲存前請關閉遊戲。
+

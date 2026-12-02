@@ -37738,3 +37738,128 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、特質と仕事は表示のみです。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= 場所
+
+Item level
+= アイテムレベル
+
+Sockets
+= ソケット
+
+Belt
+= ベルト
+
+Horadric Cube
+= ホラドリック・キューブ
+
+Mercenary
+= 傭兵
+
+Corpse
+= 死体
+
+Iron Golem
+= アイアン・ゴーレム
+
+Low quality
+= 低品質
+
+Superior
+= 上質
+
+Unique
+= ユニーク
+
+Crafted
+= クラフト
+
+Tempered
+= 強化
+
+Runeword
+= ルーンワード
+
+Amulet
+= アミュレット
+
+Body armor
+= 鎧
+
+Right ring
+= 右の指輪
+
+Left ring
+= 左の指輪
+
+Right hand (switch)
+= 右手（持ち替え）
+
+Left hand (switch)
+= 左手（持ち替え）
+
+Ethereal
+= エセリアル
+
+Chronicle
+= クロニクル
+
+Shared stash
+= 共有収納箱
+
+Difficulty unlocked
+= 解放済みの難易度
+
+Nightmare
+= ナイトメア
+
+Hell
+= ヘル
+
+Tab {0}
+= タブ {0}
+
+{0} tabs
+= {0} タブ
+
+This tab is empty.
+= このタブは空です。
+
+Defense {0}
+= 防御力 {0}
+
+Durability {0}
+= 耐久度 {0}
+
+Socketed: {0}
+= ソケット内: {0}
+
+Stack of {0}
+= {0} 個のスタック
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= 前の章をクリアしたものとして、キャラクター選択画面でナイトメアまたはヘルを選べるようにします。ここでは上げることしかできません。
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= ここで完了にしたクエストの報酬（スキルポイント、ステータスポイント、耐性）はもらえません。完了を外すともう一度挑戦できます。
+
+Click an item to see its properties.
+= アイテムをクリックすると特性が表示されます。
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= アイテムレベル、スタック数、空きソケットを変更できます。名前と特性はゲームの表示どおり英語です。ソケットははめ込み済みの数より減らせず、ベースアイテムの上限も超えられません。
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= 共有ゴールドは最初のタブにあります。ゲームの上限は 2,500,000 です。
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= アイテムは表示されますが、このファイルでは変更できません。読み込んだとおりに書き戻せないためです。
+
+The items in this file couldn't be read, so they aren't shown.
+= このファイルのアイテムは読み込めなかったため表示されません。
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= 共有収納箱：ゴールド（最大 2,500,000）と、アイテムレベル、スタック数、空きソケット。保存する前にゲームを終了してください。
+

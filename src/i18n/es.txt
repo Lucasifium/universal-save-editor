@@ -37649,3 +37649,128 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = Las necesidades van de -100 a 100. Las habilidades se fijan por nivel: el Sim recibe los puntos con los que empieza ese nivel, sin las recompensas que el juego da por el camino. Las habilidades de packs cuyo nivel máximo no se conoce se muestran pero no se cambian, y los rasgos y trabajos solo se muestran. Los fondos llegan hasta 99.999.999. Al guardar, los datos del juego se almacenan sin comprimir, así que el archivo crece. Cierra el juego antes. Aún no probado en el juego.
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Ubicación
+
+Item level
+= Nivel de objeto
+
+Sockets
+= Ranuras
+
+Belt
+= Cinturón
+
+Horadric Cube
+= Cubo Horádrico
+
+Mercenary
+= Mercenario
+
+Corpse
+= Cadáver
+
+Iron Golem
+= Gólem de hierro
+
+Low quality
+= Baja calidad
+
+Superior
+= Superior
+
+Unique
+= Único
+
+Crafted
+= Fabricado
+
+Tempered
+= Templado
+
+Runeword
+= Palabra rúnica
+
+Amulet
+= Amuleto
+
+Body armor
+= Armadura
+
+Right ring
+= Anillo derecho
+
+Left ring
+= Anillo izquierdo
+
+Right hand (switch)
+= Mano derecha (cambio)
+
+Left hand (switch)
+= Mano izquierda (cambio)
+
+Ethereal
+= Etéreo
+
+Chronicle
+= Crónica
+
+Shared stash
+= Alijo compartido
+
+Difficulty unlocked
+= Dificultad desbloqueada
+
+Nightmare
+= Pesadilla
+
+Hell
+= Infierno
+
+Tab {0}
+= Pestaña {0}
+
+{0} tabs
+= {0} pestañas
+
+This tab is empty.
+= Esta pestaña está vacía.
+
+Defense {0}
+= Defensa {0}
+
+Durability {0}
+= Durabilidad {0}
+
+Socketed: {0}
+= Engarzado: {0}
+
+Stack of {0}
+= Pila de {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Abre Pesadilla o Infierno en la pantalla de selección de personaje, como si los actos anteriores estuvieran completados. Aquí solo se puede subir.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Una misión marcada como hecha aquí no da su recompensa (puntos de habilidad, de atributo, resistencias); al desmarcarla se puede volver a hacer.
+
+Click an item to see its properties.
+= Haz clic en un objeto para ver sus propiedades.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Se pueden cambiar el nivel de objeto, el tamaño de la pila y las ranuras vacías; los nombres y propiedades aparecen como en el juego, en inglés. Las ranuras no pueden bajar de las ocupadas ni superar lo que admite el objeto base.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= El oro compartido se guarda en la primera pestaña; el juego permite como máximo 2.500.000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Los objetos se muestran pero no se pueden cambiar en este archivo: no se vuelve a escribir exactamente como se leyó.
+
+The items in this file couldn't be read, so they aren't shown.
+= No se pudieron leer los objetos de este archivo, así que no se muestran.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= El alijo compartido: oro (como máximo 2.500.000) y nivel de objeto, tamaño de pilas y ranuras vacías. Cierra el juego antes de guardar.
+

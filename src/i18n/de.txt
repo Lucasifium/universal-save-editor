@@ -37656,3 +37656,128 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = Bedürfnisse reichen von -100 bis 100. Fertigkeiten werden über die Stufe gesetzt: Der Sim erhält die Punkte, mit denen diese Stufe beginnt, ohne die Belohnungen, die das Spiel unterwegs vergibt. Fertigkeiten aus Packs, deren Höchststufe nicht bekannt ist, werden aufgelistet, aber nicht geändert; Eigenschaften und Jobs werden nur angezeigt. Das Vermögen geht bis 99.999.999. Die Spieldaten werden beim Speichern unkomprimiert abgelegt, daher wird die Datei größer. Zuerst das Spiel schließen. Noch nicht im Spiel ausprobiert.
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Ort
+
+Item level
+= Gegenstandsstufe
+
+Sockets
+= Sockel
+
+Belt
+= Gürtel
+
+Horadric Cube
+= Horadrischer Würfel
+
+Mercenary
+= Söldner
+
+Corpse
+= Leiche
+
+Iron Golem
+= Eisengolem
+
+Low quality
+= Minderwertig
+
+Superior
+= Überlegen
+
+Unique
+= Einzigartig
+
+Crafted
+= Hergestellt
+
+Tempered
+= Gehärtet
+
+Runeword
+= Runenwort
+
+Amulet
+= Amulett
+
+Body armor
+= Rüstung
+
+Right ring
+= Rechter Ring
+
+Left ring
+= Linker Ring
+
+Right hand (switch)
+= Rechte Hand (Wechsel)
+
+Left hand (switch)
+= Linke Hand (Wechsel)
+
+Ethereal
+= Ätherisch
+
+Chronicle
+= Chronik
+
+Shared stash
+= Gemeinsames Lager
+
+Difficulty unlocked
+= Freigeschaltete Schwierigkeit
+
+Nightmare
+= Albtraum
+
+Hell
+= Hölle
+
+Tab {0}
+= Reiter {0}
+
+{0} tabs
+= {0} Reiter
+
+This tab is empty.
+= Dieser Reiter ist leer.
+
+Defense {0}
+= Verteidigung {0}
+
+Durability {0}
+= Haltbarkeit {0}
+
+Socketed: {0}
+= Gesockelt: {0}
+
+Stack of {0}
+= Stapel aus {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Schaltet Albtraum oder Hölle im Charakterauswahlbildschirm frei, als wären die Akte davor geschafft. Hier lässt sie sich nur erhöhen.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Eine hier als erledigt markierte Quest gibt keine Belohnung (Fertigkeitspunkte, Attributpunkte, Widerstände); eine zurückgesetzte Quest kann man erneut spielen.
+
+Click an item to see its properties.
+= Klicke auf einen Gegenstand, um seine Eigenschaften zu sehen.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Gegenstandsstufe, Stapelgröße und leere Sockel lassen sich ändern; Namen und Eigenschaften stehen wie im Spiel da, auf Englisch. Sockel gehen nicht unter die belegten und nicht über das, was der Grundgegenstand erlaubt.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= Das gemeinsame Gold liegt im ersten Reiter; das Spiel erlaubt höchstens 2.500.000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Gegenstände werden angezeigt, lassen sich in dieser Datei aber nicht ändern: Sie wird nicht genau so zurückgeschrieben, wie sie gelesen wurde.
+
+The items in this file couldn't be read, so they aren't shown.
+= Die Gegenstände in dieser Datei ließen sich nicht lesen und werden daher nicht angezeigt.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Das gemeinsame Lager: Gold (höchstens 2.500.000) sowie Gegenstandsstufen, Stapelgrößen und leere Sockel. Schließe das Spiel vor dem Speichern.
+

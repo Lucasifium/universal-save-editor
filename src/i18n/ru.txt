@@ -37657,3 +37657,128 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = Потребности — от -100 до 100. Навыки задаются уровнем: симу даются очки, с которых начинается этот уровень, без наград, которые игра выдаёт по пути. Навыки из дополнений, чей максимальный уровень неизвестен, показываются, но не меняются; черты и работа только отображаются. Средства — до 99 999 999. При сохранении данные игры записываются без сжатия, поэтому файл растёт. Сначала закройте игру. В игре ещё не проверено.
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Где
+
+Item level
+= Уровень предмета
+
+Sockets
+= Гнёзда
+
+Belt
+= Пояс
+
+Horadric Cube
+= Хорадрический куб
+
+Mercenary
+= Наёмник
+
+Corpse
+= Труп
+
+Iron Golem
+= Железный голем
+
+Low quality
+= Низкое качество
+
+Superior
+= Превосходный
+
+Unique
+= Уникальный
+
+Crafted
+= Созданный
+
+Tempered
+= Закалённый
+
+Runeword
+= Рунное слово
+
+Amulet
+= Амулет
+
+Body armor
+= Доспех
+
+Right ring
+= Правое кольцо
+
+Left ring
+= Левое кольцо
+
+Right hand (switch)
+= Правая рука (смена)
+
+Left hand (switch)
+= Левая рука (смена)
+
+Ethereal
+= Эфирный
+
+Chronicle
+= Хроника
+
+Shared stash
+= Общий тайник
+
+Difficulty unlocked
+= Открытая сложность
+
+Nightmare
+= Кошмар
+
+Hell
+= Ад
+
+Tab {0}
+= Вкладка {0}
+
+{0} tabs
+= Вкладок: {0}
+
+This tab is empty.
+= Эта вкладка пуста.
+
+Defense {0}
+= Защита {0}
+
+Durability {0}
+= Прочность {0}
+
+Socketed: {0}
+= В гнёздах: {0}
+
+Stack of {0}
+= Стопка: {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Открывает Кошмар или Ад на экране выбора персонажа, как будто предыдущие акты пройдены. Здесь её можно только повысить.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Задание, отмеченное здесь выполненным, не даёт награды (очков умений, характеристик, сопротивлений); если снять отметку, его можно пройти снова.
+
+Click an item to see its properties.
+= Нажмите на предмет, чтобы увидеть его свойства.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Можно менять уровень предмета, размер стопки и пустые гнёзда; названия и свойства — как в игре, на английском. Гнёзд не может быть меньше занятых или больше, чем допускает базовый предмет.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= Общее золото хранится на первой вкладке; игра допускает не больше 2 500 000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Предметы показаны, но в этом файле их нельзя изменить: он не записывается обратно точно таким, каким был прочитан.
+
+The items in this file couldn't be read, so they aren't shown.
+= Предметы в этом файле не удалось прочитать, поэтому они не показаны.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Общий тайник: золото (не больше 2 500 000), уровни предметов, размеры стопок и пустые гнёзда. Закройте игру перед сохранением.
+

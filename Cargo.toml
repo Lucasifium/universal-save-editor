@@ -67,6 +67,8 @@ ciborium = "0.2"
 snap = "1"
 # Text in the Windows code page of the player's system (Bethesda save headers, shown in the chosen encoding).
 encoding_rs = "0.8"
+# Diablo II characters and shared stashes: the bit-packed item lists, read and written exactly.
+d2s = { version = "0.1", default-features = false, features = ["embedded-data"] }
 
 # Not in the browser version: SQLite is C built against the platform's C library, and there
 # are no installed games to load Oodle from.
