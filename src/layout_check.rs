@@ -78,7 +78,7 @@ const HAND: &[Game] = &[
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
     Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
-    Game::KenshiSquad, Game::Palworld, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
+    Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
     Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
     Game::Borderlands, Game::Borderlands3, Game::Wonderlands, Game::TruckSim, Game::X4, Game::Mgsv, Game::TotalWar, Game::GrimDawn,
     Game::TitanQuest, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
@@ -97,7 +97,7 @@ fn listed(g: Game) -> bool {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Bethesda | Hades | Stardew
         | Minecraft | Balatro | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
         | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
-        | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | P3r | P4g | Ffx2 | P5r | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
+        | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
         | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | DarkestDungeon | DarkestDungeon2 | Octopath | Dos2 | Bg3
@@ -354,6 +354,14 @@ fn seed(g: Game) -> Value {
         Game::DyingLight => json!({"Skill trees": {"Agility": 5, "Power": 3, "Survivor": 2}}),
         Game::Metro => json!({"Inventory": {"Military-grade rounds (money)": 100, "Revolver rounds": 30, "Shotgun shells": 12, "Filters (crafting)": 4}}),
         Game::GreenHell => json!([{"PCM_HP": 80.0, "Day": 3}]),
+        Game::PalworldWorld => json!({"worldSaveData": {"CharacterSaveParameterMap": {
+            "a|b": {"RawData": {"SaveParameter": {"IsPlayer": true, "NickName": "Player", "Level": 12, "Exp": 9000, "UnusedStatusPoint": 2,
+                "GotStatusPointList": [{"StatusName": "最大HP", "StatusPoint": 3}, {"StatusName": "攻撃力", "StatusPoint": 4}, {"StatusName": "作業速度", "StatusPoint": 1}]}}},
+            "c|d": {"RawData": {"SaveParameter": {"CharacterID": "SheepBall", "Level": 7, "Exp": 800, "Rank": 2, "Rank_HP": 1, "Rank_Attack": 0, "Rank_Defence": 0, "Rank_CraftSpeed": 3,
+                "Talent_HP": 45, "Talent_Shot": 70, "Talent_Defense": 12, "PassiveSkillList": ["Legend", "CraftSpeed_up2", "", ""]}}},
+            "e|f": {"RawData": {"SaveParameter": {"CharacterID": "BOSS_Anubis", "NickName": "Sandy", "Level": 50, "Exp": 100, "Rank": 5,
+                "Talent_HP": 100, "Talent_Shot": 100, "Talent_Defense": 100, "Rank_HP": 0, "Rank_Attack": 0, "Rank_Defence": 0, "Rank_CraftSpeed": 0, "PassiveSkillList": ["", "", "", ""]}}}
+        }}}),
         Game::ReSlot => json!({"Info": {"_SaveCount": 3}, "Player": {"_CurrentMaxHP": 100, "_CurrentHP": 80}}),
         Game::Xcom => json!({"Headquarters": {"m_iCash": 500}}),
         Game::Gow2018 => json!({"Slot 1": {"Saved": "Today", "Resources": {"Dew": 3, "Ore": 5, "Leather": 3, "Ember": 2}, "Equipment owned": {"Armor": ["Chest", "Wrist"]}}}),

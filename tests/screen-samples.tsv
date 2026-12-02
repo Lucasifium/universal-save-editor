@@ -264,6 +264,7 @@ P5r	sample	public fixture from the persona-5-royal-save repository
 PAYDAY 2	none	no public save found
 PC Building Simulator	none	no public save found
 Palworld	sample	public fixture from the pygvas repository
+PalworldWorld	sample	public fixtures from the palworld-save-tools repository
 Paper Mario	sample	public fixture from the game-tools-collection repository
 Paradox	none	no public save found
 Pathfinder	none	no public save found
@@ -398,7 +399,7 @@ The Long Drive	none	no public save found
 The Messenger	none	no public save found
 Thief Simulator	none	no public save found
 Thymesia	none	no public save found
-Timberborn	none	no public settlement save found; a public map file in the same zip layout was used
+Timberborn	none	no public settlement save found; tested on made-up files (a public map file only checked the zip layout; it holds none of the edited values)
 TitanQuest	sample	public fixture from the tqrespec repository
 Tokyo Xtreme Racer (2025)	sample	public practice/speedrun save pack
 Tony Hawk's Skateboarding	sample	public fixture from the game-tools-collection repository

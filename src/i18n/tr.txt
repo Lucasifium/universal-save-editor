@@ -32829,7 +32829,6 @@ Red goo destroyed
 Bricks destroyed
 = Yok edilen tuğlalar
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her mutantın koşuları, galibiyetleri, ölümleri ve öldürmeleri. Düz JSON; oyunun boşlukları olmadan geri yazılır; düzenlemeden önce Steam Cloud'u kapatın. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
@@ -32839,7 +32838,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = Mutantlar
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32872,7 +32870,6 @@ Baba Yaga cat
 Garden cat
 = Bahçe kedisi
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = Oyun ekranları: her karakterin deneyimi, deneyim borcu ve ölü veya terk edilmiş işaretleri (Characters.json) ile hesabın kredileri, egzotikleri, iade jetonları ve lisansları (Profile.json). Oyun önce çevrimiçi tasarlanmıştır: yalnızca çevrimdışı veya tek kişilik kayıtları düzenleyin. Oyunun açık kaynaklı düzenleyicisinin belgelediği düzene göre yapıldı; bu dosyaların herkese açık bir kaydı bulunamadığı için yalnızca uydurma dosyalarda denendi
@@ -32892,7 +32889,6 @@ Abandoned
 Account resources
 = Hesap kaynakları
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her askerin sağlığı, isabeti, gücü, hareketi ve yetenek puanları ile birliğin boyutu. Düz Unreal kaydı yerinde düzenlenir. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
@@ -32906,10 +32902,9 @@ Movement
 Roster size
 = Birlik boyutu
 
-
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= Oyun ekranı: bilim puanları ile ılıman mevsimlerin, kuraklıkların ve kötü gelgitlerin uzunluğu. .timber zip dosyası açılır ve geri kalanı korunarak yeniden paketlenir. Herkese açık bir harita dosyasında denendi, henüz oyunda denenmedi
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= Oyun ekranı: bilim puanları ile ılıman mevsimlerin, kuraklıkların ve kötü gelgitlerin uzunluğu. .timber zip dosyası açılır ve geri kalanı korunarak yeniden paketlenir. Yalnızca hazırlanmış dosyalarda denendi (herkese açık bir yerleşim kaydı bulunamadı), henüz oyunda denenmedi
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement> içinden <settlement>.timber (bir zip; world.json düzenlenir, geri kalanı korunur). Bilim puanları ve mevsim uzunlukları gün olarak. Depolar, kunduzlar ve harita Ağaç'ta kalır. Aslını saklayın: oyun güncellemesinden sonra kayıt yüklenmeyebilir. Önce oyunu kapatın.
@@ -35816,6 +35811,95 @@ Map fragments
 
 New Game+ cycle
 = Yeni Oyun+ döngüsü
+
+# Palworld world screen
+
+Players
+= Oyuncular
+
+Pals
+= Pal'ler
+
+No players in this world yet.
+= Bu dünyada henüz oyuncu yok.
+
+No Pals in this world yet.
+= Bu dünyada henüz Pal yok.
+
+Player {0}
+= Oyuncu {0}
+
+Unused stat points
+= Kullanılmamış stat puanları
+
+Stat points spent
+= Harcanan stat puanları
+
+Extra stat points
+= Ek stat puanları
+
+Capture rate
+= Yakalama oranı
+
+Work speed
+= Çalışma hızı
+
+Hunger reduction
+= Daha az açlık
+
+Swim speed
+= Yüzme hızı
+
+Food decay reduction
+= Daha yavaş yemek bozulması
+
+Jump power
+= Zıplama gücü
+
+Glide speed
+= Süzülme hızı
+
+Climb speed
+= Tırmanma hızı
+
+Status resistance
+= Durum direnci
+
+EXP bonus
+= EXP bonusu
+
+Rainbow passive chance
+= Gökkuşağı pasif şansı
+
+Movement speed
+= Hareket hızı
+
+Sphere homing
+= Küre güdümü
+
+Stamina use reduction
+= Daha az dayanıklılık harcama
+
+name or passive
+= ad veya pasif
+
+Showing {0} of {1}; type in the filter to find the rest.
+= {1} içinden {0} gösteriliyor; kalanları bulmak için filtreye yazın.
+
+Pick a Pal to edit it.
+= Düzenlemek için bir Pal seçin.
+
+Talents (IVs)
+= Yetenekler (IV)
+
+Passive skills
+= Pasif beceriler
+
+This Pal has no passive skills, and the save has no list to add them to.
+= Bu Pal'in pasif becerisi yok ve kayıtta ekleneceği bir liste de yok.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Seviyeyi yükseltmek, oyunun seviye atlarken verdiği stat puanlarını vermez: bunları Kullanılmamış stat puanlarına ekleyin.
 
 # Madden NFL screen
 Players

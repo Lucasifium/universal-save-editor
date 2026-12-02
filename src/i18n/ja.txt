@@ -32906,7 +32906,6 @@ Red goo destroyed
 Bricks destroyed
 = 破壊したレンガ
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = ゲーム画面：各ミュータントのラン数、勝利数、死亡数、撃破数。プレーンな JSON で、ゲーム本来の空白なしで書き戻します。編集前に Steam クラウドをオフにしてください。公開セーブで確認済み、ゲーム内ではまだ未確認
@@ -32916,7 +32915,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = ミュータント
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32949,7 +32947,6 @@ Baba Yaga cat
 Garden cat
 = 庭の猫
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = ゲーム画面：各キャラクターの経験値、経験値負債、死亡・放棄フラグ（Characters.json）と、アカウントのクレジット、エキゾチック、返金トークン、ライセンス（Profile.json）。このゲームはオンライン前提です。オフラインまたはソロのセーブだけを編集してください。ゲームのオープンソースエディターが公開しているレイアウトに基づいており、これらのファイルの公開セーブは見つからなかったため、作成したファイルでのみテストしています
@@ -32969,7 +32966,6 @@ Abandoned
 Account resources
 = アカウントのリソース
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = ゲーム画面：各兵士の体力、命中精度、筋力、移動力、アビリティポイントと、部隊の人数。通常の Unreal セーブをそのまま編集します。公開セーブで確認済み、ゲーム内ではまだ未確認
@@ -32983,10 +32979,9 @@ Movement
 Roster size
 = 部隊の人数
 
-
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。公開されたマップファイルで確認済み、ゲーム内ではまだ未確認
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。作成したテスト用ファイルでのみ確認（公開された集落のセーブは見つからず）、ゲーム内ではまだ未確認
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement> の <settlement>.timber（zip ファイル。world.json を編集し、残りはそのまま保ちます）。科学ポイントと季節の長さ（日数）。備蓄、ビーバー、マップはツリーにあります。元のファイルは残しておいてください。ゲームの更新後にセーブが読み込めなくなることがあります。先にゲームを終了してください。
@@ -35893,6 +35888,95 @@ Map fragments
 
 New Game+ cycle
 = 周回(NG+)
+
+# Palworld world screen
+
+Players
+= プレイヤー
+
+Pals
+= パル
+
+No players in this world yet.
+= このワールドにはまだプレイヤーがいません。
+
+No Pals in this world yet.
+= このワールドにはまだパルがいません。
+
+Player {0}
+= プレイヤー {0}
+
+Unused stat points
+= 未使用ステータスポイント
+
+Stat points spent
+= 割り振り済みステータスポイント
+
+Extra stat points
+= 追加ステータスポイント
+
+Capture rate
+= 捕獲率
+
+Work speed
+= 作業速度
+
+Hunger reduction
+= 空腹率低減
+
+Swim speed
+= 泳ぎ速度
+
+Food decay reduction
+= 食料腐敗低減
+
+Jump power
+= ジャンプ力
+
+Glide speed
+= 滑空速度
+
+Climb speed
+= 崖登り速度
+
+Status resistance
+= 状態異常耐性
+
+EXP bonus
+= 経験値ボーナス
+
+Rainbow passive chance
+= 虹パッシブ率
+
+Movement speed
+= 移動速度
+
+Sphere homing
+= パルスフィアホーミング
+
+Stamina use reduction
+= スタミナ消費軽減
+
+name or passive
+= 名前またはパッシブ
+
+Showing {0} of {1}; type in the filter to find the rest.
+= {1} 件中 {0} 件を表示中。残りはフィルターに入力して探してください。
+
+Pick a Pal to edit it.
+= 編集するパルを選んでください。
+
+Talents (IVs)
+= 個体値 (IV)
+
+Passive skills
+= パッシブスキル
+
+This Pal has no passive skills, and the save has no list to add them to.
+= このパルにはパッシブスキルがなく、セーブにも追加できるリストがありません。
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= レベルを上げても、レベルアップ時にゲームが与えるステータスポイントは増えません。未使用ステータスポイントに加えてください。
 
 # Madden NFL screen
 Players

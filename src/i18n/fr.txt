@@ -32835,7 +32835,6 @@ Red goo destroyed
 Bricks destroyed
 = Briques détruites
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = Écran de jeu : parties, victoires, morts et éliminations de chaque mutant. JSON simple, réécrit sans la mise en forme du jeu ; désactivez Steam Cloud avant de modifier. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -32845,7 +32844,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = Mutants
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32878,7 +32876,6 @@ Baba Yaga cat
 Garden cat
 = Chat du jardin
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = Écrans de jeu : expérience, dette d’expérience et indicateurs mort ou abandonné de chaque personnage (Characters.json), et crédits, exotiques, jetons de remboursement et licences du compte (Profile.json). Le jeu est conçu pour le en ligne : ne modifiez que des sauvegardes hors ligne ou en solo. Construit d’après la structure que documente l’éditeur open source du jeu ; aucune sauvegarde publique de ces fichiers n’a été trouvée, ils n’ont donc été testés que sur des fichiers fabriqués
@@ -32898,7 +32895,6 @@ Abandoned
 Account resources
 = Ressources du compte
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = Écran de jeu : santé, précision, force, mouvement et points de compétence de chaque soldat, et la taille de l’escouade. La sauvegarde Unreal simple est modifiée sur place. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -32912,10 +32908,9 @@ Movement
 Roster size
 = Taille de l’escouade
 
-
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= Écran de jeu : points de science et durée des saisons tempérées, des sécheresses et des marées néfastes. Le zip .timber est ouvert puis reconditionné en conservant le reste. Vérifié sur un fichier de carte public, pas encore essayé dans le jeu
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= Écran de jeu : points de science et durée des saisons tempérées, des sécheresses et des marées néfastes. Le zip .timber est ouvert puis reconditionné en conservant le reste. Testé uniquement sur des fichiers fabriqués (aucune sauvegarde de colonie publique trouvée), pas encore essayé dans le jeu
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber de Documents\Timberborn\Saves\<settlement> (un zip ; world.json est modifié, le reste est conservé). Points de science et durée des saisons en jours. Stocks, castors et carte sont dans l’Arbre. Gardez l’original : une sauvegarde peut ne plus se charger après une mise à jour du jeu. Fermez d’abord le jeu.
@@ -35822,6 +35817,95 @@ Map fragments
 
 New Game+ cycle
 = Cycle de Nouvelle partie+
+
+# Palworld world screen
+
+Players
+= Joueurs
+
+Pals
+= Pals
+
+No players in this world yet.
+= Aucun joueur dans ce monde pour l'instant.
+
+No Pals in this world yet.
+= Aucun Pal dans ce monde pour l'instant.
+
+Player {0}
+= Joueur {0}
+
+Unused stat points
+= Points de statistique libres
+
+Stat points spent
+= Points de statistique dépensés
+
+Extra stat points
+= Points de statistique en plus
+
+Capture rate
+= Taux de capture
+
+Work speed
+= Vitesse de travail
+
+Hunger reduction
+= Faim réduite
+
+Swim speed
+= Vitesse de nage
+
+Food decay reduction
+= Pourrissement réduit
+
+Jump power
+= Puissance de saut
+
+Glide speed
+= Vitesse de vol plané
+
+Climb speed
+= Vitesse d'escalade
+
+Status resistance
+= Résistance aux altérations
+
+EXP bonus
+= Bonus d'EXP
+
+Rainbow passive chance
+= Chance de passif arc-en-ciel
+
+Movement speed
+= Vitesse de déplacement
+
+Sphere homing
+= Guidage des sphères
+
+Stamina use reduction
+= Endurance consommée réduite
+
+name or passive
+= nom ou passif
+
+Showing {0} of {1}; type in the filter to find the rest.
+= {0} affichés sur {1} ; tapez dans le filtre pour trouver les autres.
+
+Pick a Pal to edit it.
+= Choisissez un Pal à modifier.
+
+Talents (IVs)
+= Talents (IV)
+
+Passive skills
+= Compétences passives
+
+This Pal has no passive skills, and the save has no list to add them to.
+= Ce Pal n'a aucune compétence passive, et la sauvegarde n'a pas de liste où en ajouter.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Monter le niveau ne donne pas les points de statistique que le jeu accorde à chaque niveau : ajoutez-les dans Points de statistique libres.
 
 # Madden NFL screen
 Players
