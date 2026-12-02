@@ -36666,3 +36666,48 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect 세이브 폴더(420, 856 또는 969)의 번호가 붙은 .save 파일. 에이제이의 돈을 그 자리에서 변경합니다. 진행률은 세이브 목록과 같이 표시됩니다.
+
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= 텍스트 인코딩
+
+Auto
+= 자동
+
+Western
+= 서유럽어
+
+Cyrillic
+= 키릴 문자
+
+Central European
+= 중앙 유럽어
+
+Greek
+= 그리스어
+
+Turkish
+= 터키어
+
+Japanese
+= 일본어
+
+Simplified Chinese
+= 중국어 간체
+
+Traditional Chinese
+= 중국어 번체
+
+Korean
+= 한국어
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= 이름이나 위치의 글자가 깨져 보이면 저장할 때의 Windows 언어를 선택하세요. 표시만 바뀌며 세이브 파일은 변경되지 않습니다.
+

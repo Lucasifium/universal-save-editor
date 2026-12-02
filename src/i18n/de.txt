@@ -36665,3 +36665,48 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Nummerierte .save-Dateien im Ubisoft-Connect-Speicherordner (420, 856 oder 969). Ajays Geld, direkt geändert; der Spielfortschritt wird so angezeigt wie in der Spielstandliste.
+
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= Textkodierung
+
+Auto
+= Automatisch
+
+Western
+= Westeuropäisch
+
+Cyrillic
+= Kyrillisch
+
+Central European
+= Mitteleuropäisch
+
+Greek
+= Griechisch
+
+Turkish
+= Türkisch
+
+Japanese
+= Japanisch
+
+Simplified Chinese
+= Chinesisch (vereinfacht)
+
+Traditional Chinese
+= Chinesisch (traditionell)
+
+Korean
+= Koreanisch
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= Wenn Name oder Ort falsche Zeichen zeigen, wähle die Sprache, auf die Windows beim Speichern eingestellt war. Das ändert nur die Anzeige; der Spielstand wird nicht verändert.
+

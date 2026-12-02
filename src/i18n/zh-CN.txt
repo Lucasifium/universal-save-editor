@@ -36716,3 +36716,48 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect 存档文件夹（420、856 或 969）中带编号的 .save 文件。阿杰的金钱，就地修改；完成度按存档列表中的样子显示。
+
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= 文本编码
+
+Auto
+= 自动
+
+Western
+= 西欧
+
+Cyrillic
+= 西里尔文
+
+Central European
+= 中欧
+
+Greek
+= 希腊语
+
+Turkish
+= 土耳其语
+
+Japanese
+= 日语
+
+Simplified Chinese
+= 简体中文
+
+Traditional Chinese
+= 繁体中文
+
+Korean
+= 韩语
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= 如果名称或地点显示为乱码，请选择存档时 Windows 所用的语言。这只改变文字的显示方式，不会修改存档。
+

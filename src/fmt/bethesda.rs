@@ -52,8 +52,12 @@ impl R<'_> {
     }
     /// u16 length + text, see `legacy_text`.
     fn wstring(&mut self) -> Result<String, String> {
+        Ok(legacy_text(self.wbytes()?))
+    }
+    /// u16 length + the text's bytes as stored.
+    fn wbytes(&mut self) -> Result<&[u8], String> {
         let n = self.u16()? as usize;
-        Ok(legacy_text(self.bytes(n)?))
+        self.bytes(n)
     }
     /// Variable-size value: low two bits give the width (1, 2 or 4 bytes).
     fn vsval(&mut self) -> Result<u32, String> {
@@ -111,6 +115,75 @@ fn cp1251(b: u8) -> char {
     char::from_u32(c).unwrap_or('?')
 }
 
+/// The code pages a player can pick to read a save's header text, for a save made on a
+/// Windows set to a language `legacy_text` can't recognise. The first is automatic.
+pub const TEXT_ENCODINGS: [&str; 10] = {
+    use crate::i18n::tx;
+    [
+        tx("Auto"),
+        tx("Western"),
+        tx("Cyrillic"),
+        tx("Central European"),
+        tx("Greek"),
+        tx("Turkish"),
+        tx("Japanese"),
+        tx("Simplified Chinese"),
+        tx("Traditional Chinese"),
+        tx("Korean"),
+    ]
+};
+
+fn text_encoding(i: usize) -> Option<&'static encoding_rs::Encoding> {
+    Some(match i {
+        1 => encoding_rs::WINDOWS_1252,
+        2 => encoding_rs::WINDOWS_1251,
+        3 => encoding_rs::WINDOWS_1250,
+        4 => encoding_rs::WINDOWS_1253,
+        5 => encoding_rs::WINDOWS_1254,
+        6 => encoding_rs::SHIFT_JIS,
+        7 => encoding_rs::GBK,
+        8 => encoding_rs::BIG5,
+        9 => encoding_rs::EUC_KR,
+        _ => return None,
+    })
+}
+
+/// Text in the encoding at `TEXT_ENCODINGS[enc]`. Valid UTF-8 that isn't plain ASCII stays
+/// UTF-8 whatever is picked (the newer games write UTF-8, which no code page reads correctly).
+pub fn decode_text(b: &[u8], enc: usize) -> String {
+    match text_encoding(enc) {
+        Some(e) if b.is_ascii() || std::str::from_utf8(b).is_err() => e.decode_without_bom_handling(b).0.into_owned(),
+        _ => legacy_text(b),
+    }
+}
+
+/// The header's text fields as stored, so a screen can show them in another encoding
+/// (the view holds them as `legacy_text` read them). Shown only: these are never written.
+#[derive(Debug)]
+pub struct HeaderText {
+    /// (key under "Save", bytes)
+    pub fields: Vec<(&'static str, Vec<u8>)>,
+}
+
+impl HeaderText {
+    /// Does any field have bytes an encoding could read differently?
+    pub fn needs_choice(&self) -> bool {
+        self.fields.iter().any(|(_, b)| !b.is_ascii() && std::str::from_utf8(b).is_err())
+    }
+
+    pub fn get(&self, key: &str, enc: usize) -> Option<String> {
+        self.fields.iter().find(|(k, _)| *k == key).map(|(_, b)| decode_text(b, enc))
+    }
+
+    /// Identifies the save for remembering the choice.
+    pub fn id(&self) -> u64 {
+        use std::hash::{Hash, Hasher};
+        let mut h = std::collections::hash_map::DefaultHasher::new();
+        self.fields.hash(&mut h);
+        h.finish()
+    }
+}
+
 pub(super) fn cp1252(b: u8) -> char {
     const HIGH: &str = "€\u{81}‚ƒ„…†‡ˆ‰Š‹Œ\u{8D}Ž\u{8F}\u{90}‘’“”•–—˜™š›œ\u{9D}žŸ";
     match b {
@@ -128,6 +201,7 @@ struct Container {
     header: Map<String, Value>,
     /// Where the header keeps the level (a copy of the player's real level).
     level_at: usize,
+    texts: HeaderText,
 }
 
 fn container(d: &[u8]) -> Result<Container, String> {
@@ -144,12 +218,19 @@ fn container(d: &[u8]) -> Result<Container, String> {
     let version = r.u32()?;
     let save_number = r.u32()?;
     let mut h = Map::new();
-    h.insert("Player name".into(), Value::from(r.wstring()?));
+    let mut texts = HeaderText { fields: vec![] };
+    let mut text = |r: &mut R, h: &mut Map<String, Value>, key: &'static str| -> Result<(), String> {
+        let b = r.wbytes()?.to_vec();
+        h.insert(key.into(), Value::from(legacy_text(&b)));
+        texts.fields.push((key, b));
+        Ok(())
+    };
+    text(&mut r, &mut h, "Player name")?;
     let level_at = r.i;
     h.insert("Level".into(), Value::from(r.u32()?));
-    h.insert("Location".into(), Value::from(r.wstring()?));
-    h.insert(if game == Game::Skyrim { "In-game date" } else { "Play time" }.into(), Value::from(r.wstring()?));
-    h.insert("Race".into(), Value::from(r.wstring()?));
+    text(&mut r, &mut h, "Location")?;
+    text(&mut r, &mut h, if game == Game::Skyrim { "In-game date" } else { "Play time" })?;
+    text(&mut r, &mut h, "Race")?;
     h.insert("Sex".into(), Value::from(if r.u16()? == 1 { "Female" } else { "Male" }));
     h.insert("Experience".into(), crate::tree::f32_value(r.f32()?));
     h.insert("Experience for next level".into(), crate::tree::f32_value(r.f32()?));
@@ -176,7 +257,7 @@ fn container(d: &[u8]) -> Result<Container, String> {
     if prefix > d.len() {
         return Err("truncated save".into());
     }
-    Ok(Container { game, prefix, compression, header: h, level_at })
+    Ok(Container { game, prefix, compression, header: h, level_at, texts })
 }
 
 fn decompress(d: &[u8], c: &Container) -> Result<Vec<u8>, String> {
@@ -241,6 +322,7 @@ struct BethBackend {
     raw: Vec<u8>,
     body: Vec<u8>,
     fields: Vec<Field>,
+    texts: std::sync::Arc<HeaderText>,
 }
 
 impl Backend for BethBackend {
@@ -285,6 +367,10 @@ impl Backend for BethBackend {
 
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
+    }
+
+    fn attachment(&self) -> Option<std::sync::Arc<dyn std::any::Any + Send + Sync>> {
+        Some(self.texts.clone())
     }
 }
 
@@ -375,9 +461,10 @@ pub fn looks(d: &[u8]) -> bool {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let c = container(d)?;
+    let mut c = container(d)?;
     let body = decompress(d, &c)?;
     let table = location_table(&body, c.game)?;
+    let texts = std::sync::Arc::new(std::mem::replace(&mut c.texts, HeaderText { fields: vec![] }));
     let mut t = R { d: &body, i: table + 24 };
     let count1 = t.u32()? as usize;
     let mut r = R { d: &body, i: table + 25 * 4 };
@@ -452,7 +539,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Game::Skyrim => "Skyrim save",
         Game::Fallout4 => "Fallout 4 save",
     };
-    let backend = BethBackend { raw: d.to_vec(), body, fields };
+    let backend = BethBackend { raw: d.to_vec(), body, fields, texts };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
     let level = if level_note { " The level is changed in the character itself (the game recalculates the experience needed)." } else { "" };
     Ok(doc.with_note(format!(
@@ -486,6 +573,116 @@ mod tests {
         assert_eq!(r.wstring().unwrap(), "caé");
     }
     use super::*;
+
+    /// A small Skyrim (LE) save: header with the given name, no screenshot, a plugin list,
+    /// the file location table, one misc stat and one global variable (Days passed).
+    fn synthetic_save(name: &[u8]) -> Vec<u8> {
+        let ws = |out: &mut Vec<u8>, b: &[u8]| {
+            out.extend_from_slice(&(b.len() as u16).to_le_bytes());
+            out.extend_from_slice(b);
+        };
+        let mut h = Vec::new();
+        h.extend_from_slice(&9u32.to_le_bytes()); // version
+        h.extend_from_slice(&7u32.to_le_bytes()); // save number
+        ws(&mut h, name);
+        h.extend_from_slice(&12u32.to_le_bytes());
+        ws(&mut h, b"Whiterun");
+        ws(&mut h, b"Morndas, 8:00");
+        ws(&mut h, b"NordRace");
+        h.extend_from_slice(&0u16.to_le_bytes());
+        h.extend_from_slice(&10f32.to_le_bytes());
+        h.extend_from_slice(&200f32.to_le_bytes());
+        h.extend_from_slice(&[0; 8]); // file time
+        h.extend_from_slice(&[0; 8]); // 0 x 0 screenshot
+        let mut d = b"TESV_SAVEGAME".to_vec();
+        d.extend_from_slice(&(h.len() as u32).to_le_bytes());
+        d.extend_from_slice(&h);
+        let mut body = vec![74u8]; // form version
+        body.extend_from_slice(&1u32.to_le_bytes());
+        body.push(0); // no plugins
+        let table = body.len();
+        let mut stats = 1u32.to_le_bytes().to_vec();
+        ws(&mut stats, b"Locations Discovered");
+        stats.push(0);
+        stats.extend_from_slice(&5u32.to_le_bytes());
+        let mut globals = vec![1 << 2]; // vsval 1
+        globals.extend_from_slice(&[0x40, 0x00, 0x39]);
+        globals.extend_from_slice(&3.5f32.to_le_bytes());
+        let mut data = Vec::new();
+        for (kind, b) in [(0u32, &stats), (3, &globals)] {
+            data.extend_from_slice(&kind.to_le_bytes());
+            data.extend_from_slice(&(b.len() as u32).to_le_bytes());
+            data.extend_from_slice(b);
+        }
+        let first = (table + 100) as u32;
+        let end = first + data.len() as u32;
+        for o in [end, end, first, end, end, end, 2, 0, 0, 0] {
+            body.extend_from_slice(&o.to_le_bytes());
+        }
+        body.extend_from_slice(&[0; 60]);
+        body.extend_from_slice(&data);
+        body.extend_from_slice(&[0; 8]);
+        d.extend_from_slice(&body);
+        d
+    }
+
+    fn header_text(doc: &TreeDoc) -> std::sync::Arc<HeaderText> {
+        doc.attachment().unwrap().downcast::<HeaderText>().unwrap()
+    }
+
+    #[test]
+    fn text_encoding_choice_only_changes_what_is_shown() {
+        // "Zażółć" in Windows-1250 reads as Latin-1 letters automatically.
+        let polish = [b'Z', b'a', 0xBF, 0xF3, 0xB3, 0xE6];
+        let d = synthetic_save(&polish);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view["Save"]["Player name"], "Za\u{bf}\u{f3}\u{b3}\u{e6}");
+        let texts = header_text(&doc);
+        assert!(texts.needs_choice());
+        let central = TEXT_ENCODINGS.iter().position(|e| *e == "Central European").unwrap();
+        assert_eq!(texts.get("Player name", central).unwrap(), "Zażółć");
+        assert_eq!(texts.get("Player name", 0).unwrap(), doc.view["Save"]["Player name"].as_str().unwrap());
+        assert_eq!(texts.get("Location", central).unwrap(), "Whiterun");
+        // Reading it differently writes nothing; an edit leaves the header's bytes as they were.
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Misc stats/Locations Discovered", Value::from(40)).unwrap();
+        doc.set("/Game time/Days passed", Value::from(9.5)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        let changed: Vec<usize> = (0..d.len()).filter(|&i| d[i] != out[i]).collect();
+        let body_at = container(&d).unwrap().prefix;
+        assert!(changed.iter().all(|&i| i >= body_at), "{changed:?}");
+        let again = parse(&out).unwrap();
+        assert_eq!(again.view["Misc stats"]["Locations Discovered"], 40);
+        assert_eq!(again.view["Save"], doc.view["Save"]);
+    }
+
+    #[test]
+    fn every_text_encoding_reads_its_own_language() {
+        let cases = [
+            ("Western", "Zoë"),
+            ("Cyrillic", "Довакин"),
+            ("Central European", "Łukasz"),
+            ("Greek", "Δρακόνι"),
+            ("Turkish", "Şükrü"),
+            ("Japanese", "ドヴァーキン"),
+            ("Simplified Chinese", "龙裔"),
+            ("Traditional Chinese", "龍裔"),
+            ("Korean", "드래곤본"),
+        ];
+        for (name, text) in cases {
+            let i = TEXT_ENCODINGS.iter().position(|e| *e == name).unwrap();
+            let enc = text_encoding(i).unwrap();
+            let (bytes, _, bad) = enc.encode(text);
+            assert!(!bad, "{name}");
+            assert_eq!(decode_text(&bytes, i), text, "{name}");
+            // Plain ASCII and UTF-8 read the same whatever is picked.
+            assert_eq!(decode_text(b"Lydia", i), "Lydia");
+            assert_eq!(decode_text(text.as_bytes(), i), text, "{name} as UTF-8");
+        }
+        assert_eq!(text_encoding(0), None);
+        assert_eq!(TEXT_ENCODINGS.len(), 10);
+    }
 
     #[test]
     #[ignore]

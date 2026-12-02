@@ -36583,6 +36583,50 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 誓い
 
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= 文字コード
+
+Auto
+= 自動
+
+Western
+= 西欧
+
+Cyrillic
+= キリル文字
+
+Central European
+= 中欧
+
+Greek
+= ギリシャ語
+
+Turkish
+= トルコ語
+
+Japanese
+= 日本語
+
+Simplified Chinese
+= 簡体字中国語
+
+Traditional Chinese
+= 繁体字中国語
+
+Korean
+= 韓国語
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= 名前や場所の文字が化けている場合は、セーブした時の Windows の言語を選んでください。表示が変わるだけで、セーブデータは変更されません。
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
 
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
