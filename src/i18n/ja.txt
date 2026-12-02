@@ -37246,3 +37246,78 @@ Level, gold, attributes, skills and base health of an Oblivion Remastered save. 
 
 An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
 = Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。実際のセーブやゲームではまだ確認していません。
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= マイルストーン
+
+MAM research
+= MAMリサーチ
+
+Alternate recipes
+= 代替レシピ
+
+AWESOME Shop
+= AWESOMEショップ
+
+Other unlocks
+= その他のアンロック
+
+Blue power slugs
+= 青のパワースラッグ
+
+Yellow power slugs
+= 黄のパワースラッグ
+
+Purple power slugs
+= 紫のパワースラッグ
+
+Inventories
+= インベントリ
+
+Dimensional Depot
+= 次元保管庫
+
+{0} h
+= {0}時間
+
+Space Elevator phase
+= 宇宙エレベーターのフェーズ
+
+No inventories in this save.
+= このセーブデータにはインベントリがありません。
+
+item or building
+= アイテムまたは建物
+
+No stacks match the filter.
+= フィルターに一致するスタックはありません。
+
+{0} stacks
+= {0}スタック
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= このワールドで拾ったパワースラッグ。セーブデータの回収済みオブジェクト一覧から数えています。表示のみです。
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= 数はアイテムのスタック上限まで設定できます。液体とエディターが知らないアイテムは表示のみです。
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= 保管庫の上限はアップグレードによって変わるため、その数は表示のみです。
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= セーブデータでアンロック済みの内容（表示のみ）。追加のアンロックはゲーム内で行います。
+
+
+Material
+= 素材
+
+Stack size
+= スタック上限
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= ゲーム画面: インベントリとすべての保管コンテナ内のアイテム（数はスタック上限まで、クラフト素材を最大に対応）、次元保管庫、アンロック済みのマイルストーン、MAMリサーチ、代替レシピ、AWESOMEショップでの購入、拾ったパワースラッグ。Update 6から1.2までのセーブに対応。公開セーブで確認済み、ゲーム内では未確認

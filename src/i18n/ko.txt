@@ -37164,3 +37164,78 @@ Level, gold, attributes, skills and base health of an Oblivion Remastered save. 
 
 An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
 = Oblivion Remastered .sav 세이브: 안에 든 클래식 세이브의 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력. 실제 세이브나 게임에서는 아직 확인하지 않았습니다.
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= 마일스톤
+
+MAM research
+= MAM 연구
+
+Alternate recipes
+= 대체 레시피
+
+AWESOME Shop
+= AWESOME 상점
+
+Other unlocks
+= 기타 잠금 해제
+
+Blue power slugs
+= 파란색 파워 슬러그
+
+Yellow power slugs
+= 노란색 파워 슬러그
+
+Purple power slugs
+= 보라색 파워 슬러그
+
+Inventories
+= 인벤토리
+
+Dimensional Depot
+= 차원 저장소
+
+{0} h
+= {0}시간
+
+Space Elevator phase
+= 우주 엘리베이터 단계
+
+No inventories in this save.
+= 이 저장 파일에는 인벤토리가 없습니다.
+
+item or building
+= 아이템 또는 건물
+
+No stacks match the filter.
+= 필터와 일치하는 묶음이 없습니다.
+
+{0} stacks
+= {0}개 묶음
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= 이 월드에서 주운 파워 슬러그로, 저장 파일의 수집한 오브젝트 목록에서 셉니다. 표시만 됩니다.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= 개수는 아이템의 묶음 크기까지 올릴 수 있습니다. 액체와 편집기가 모르는 아이템은 표시만 됩니다.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= 저장소의 한도는 업그레이드에 따라 달라지므로 개수는 표시만 됩니다.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= 저장 파일에서 잠금 해제된 항목(표시만 됨): 추가 잠금 해제는 게임에서 합니다.
+
+
+Material
+= 재료
+
+Stack size
+= 스택 크기
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= 게임 화면: 인벤토리와 모든 보관함의 아이템(수량은 스택 크기까지, 제작 재료 최대 포함), 차원 저장소, 해금된 마일스톤, MAM 연구, 대체 레시피와 AWESOME 상점 구매, 주운 파워 슬러그. Update 6부터 1.2까지의 세이브; 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음

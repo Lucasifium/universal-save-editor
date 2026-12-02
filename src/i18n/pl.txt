@@ -37164,3 +37164,78 @@ Level, gold, attributes, skills and base health of an Oblivion Remastered save. 
 
 An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
 = Zapis .sav Oblivion Remastered: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności i podstawowe zdrowie klasycznego zapisu w środku. Jeszcze nie sprawdzono na prawdziwym zapisie ani w grze.
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Kamienie milowe
+
+MAM research
+= Badania MAM
+
+Alternate recipes
+= Alternatywne receptury
+
+AWESOME Shop
+= Sklep AWESOME
+
+Other unlocks
+= Inne odblokowania
+
+Blue power slugs
+= Niebieskie ślimaki energii
+
+Yellow power slugs
+= Żółte ślimaki energii
+
+Purple power slugs
+= Fioletowe ślimaki energii
+
+Inventories
+= Ekwipunki
+
+Dimensional Depot
+= Magazyn wymiarowy
+
+{0} h
+= {0} godz.
+
+Space Elevator phase
+= Faza windy kosmicznej
+
+No inventories in this save.
+= Brak ekwipunków w tym zapisie.
+
+item or building
+= przedmiot lub budynek
+
+No stacks match the filter.
+= Żaden stos nie pasuje do filtra.
+
+{0} stacks
+= Stosy: {0}
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= Ślimaki energii zebrane w tym świecie, policzone z listy zebranych obiektów w zapisie. Tylko do podglądu.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= Liczby sięgają rozmiaru stosu przedmiotu. Płyny i przedmioty, których edytor nie zna, są tylko wyświetlane.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= Limit magazynu zależy od ulepszeń, więc jego liczby są tylko wyświetlane.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= To, co zapis już odblokował, tylko do podglądu: resztę odblokowuje się w grze.
+
+
+Material
+= Materiał
+
+Stack size
+= Rozmiar stosu
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Ekran gry: przedmioty w ekwipunku i w każdym kontenerze magazynowym (ilości do rozmiaru stosu, z przyciskiem Maksymalna liczba materiałów do wytwarzania), magazyn wymiarowy, odblokowane kamienie milowe, badania MAM, alternatywne receptury i zakupy w sklepie AWESOME oraz zebrane ślimaki energii. Zapisy od Update 6 do 1.2; sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze

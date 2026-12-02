@@ -203,7 +203,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
-| [satisfactory-file-parser (Satisfactory save chunk layout; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
+| [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
+| [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
 | [civ7-save-editor (Civilization VII container, markers and 24-bit values; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |
 | [CraftopiaSavefileEditor (.ocs is gzip over JSON; facts only)](https://github.com/rinjugatla/CraftopiaSavefileEditor) | rinjugatla | MIT |
 | [The Long Dark Save Editor (save layering: LZF, base64 and JSON in strings; facts, no code)](https://github.com/FINDarkside/TLD-Save-Editor) | FINDarkside | MIT |

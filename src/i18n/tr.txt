@@ -37164,3 +37164,78 @@ Level, gold, attributes, skills and base health of an Oblivion Remastered save. 
 
 An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
 = Bir Oblivion Remastered .sav kaydı: içindeki klasik kaydın seviyesi, altını, sekiz niteliği, tüm 21 yeteneği ve temel sağlığı. Henüz gerçek bir kayıtta veya oyunda denetlenmedi.
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Kilometre taşları
+
+MAM research
+= MAM araştırması
+
+Alternate recipes
+= Alternatif tarifler
+
+AWESOME Shop
+= AWESOME Mağaza
+
+Other unlocks
+= Diğer kilit açmalar
+
+Blue power slugs
+= Mavi güç sümüklüleri
+
+Yellow power slugs
+= Sarı güç sümüklüleri
+
+Purple power slugs
+= Mor güç sümüklüleri
+
+Inventories
+= Envanterler
+
+Dimensional Depot
+= Boyutsal Depo
+
+{0} h
+= {0} sa
+
+Space Elevator phase
+= Uzay Asansörü aşaması
+
+No inventories in this save.
+= Bu kayıtta envanter yok.
+
+item or building
+= eşya veya bina
+
+No stacks match the filter.
+= Filtreye uyan yığın yok.
+
+{0} stacks
+= {0} yığın
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= Bu dünyada toplanan güç sümüklüleri, kaydın toplanan nesneler listesinden sayılır. Yalnızca gösterilir.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= Sayılar eşyanın yığın boyutuna kadar çıkar. Sıvılar ve düzenleyicinin bilmediği eşyalar yalnızca gösterilir.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= Deponun sınırı yükseltmelerine bağlıdır, bu yüzden sayıları yalnızca gösterilir.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= Kaydın açtığı şeyler, yalnızca gösterilir: daha fazlası oyunda açılır.
+
+
+Material
+= Malzeme
+
+Stack size
+= Yığın boyutu
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Oyun ekranı: envanterindeki ve her depolama konteynerindeki eşyalar (yığın boyutuna kadar miktarlar, Üretim malzemelerini en üste çıkar ile), boyutsal depo, açılan kilometre taşları, MAM araştırmaları, alternatif tarifler ve AWESOME Mağazası alımları ve toplanan enerji sümüklüleri. Update 6'dan 1.2'ye kadar kayıtlar; herkese açık kayıtlarda denendi, oyunda henüz denenmedi

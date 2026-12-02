@@ -37156,3 +37156,78 @@ Level, gold, attributes, skills and base health of an Oblivion Remastered save. 
 
 An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
 = Una partida .sav de Oblivion Remastered: nivel, oro, los ocho atributos, las 21 habilidades y la salud base de la partida clásica que contiene. Aún no comprobado con una partida real ni en el juego.
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Hitos
+
+MAM research
+= Investigación del MAM
+
+Alternate recipes
+= Recetas alternativas
+
+AWESOME Shop
+= Tienda AWESOME
+
+Other unlocks
+= Otros desbloqueos
+
+Blue power slugs
+= Babosas de energía azules
+
+Yellow power slugs
+= Babosas de energía amarillas
+
+Purple power slugs
+= Babosas de energía moradas
+
+Inventories
+= Inventarios
+
+Dimensional Depot
+= Depósito dimensional
+
+{0} h
+= {0} h
+
+Space Elevator phase
+= Fase del ascensor espacial
+
+No inventories in this save.
+= No hay inventarios en esta partida.
+
+item or building
+= objeto o edificio
+
+No stacks match the filter.
+= Ninguna pila coincide con el filtro.
+
+{0} stacks
+= {0} pilas
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= Babosas de energía recogidas en este mundo, contadas a partir de la lista de objetos recogidos de la partida. Solo se muestran.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= Las cantidades llegan hasta el tamaño de pila del objeto. Los fluidos y los objetos que el editor no conoce solo se muestran.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= El límite del depósito depende de tus mejoras, así que sus cantidades solo se muestran.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= Lo que la partida ha desbloqueado, solo se muestra: lo demás se desbloquea en el juego.
+
+
+Material
+= Material
+
+Stack size
+= Tamaño de pila
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Pantalla del juego: los objetos de tu inventario y de cada contenedor de almacenamiento (cantidades hasta el tamaño de pila, con Materiales de fabricación al máximo), el depósito dimensional, los hitos desbloqueados, la investigación del MAM, las recetas alternativas y las compras en la tienda AWESOME, y las babosas de energía recogidas. Partidas de Update 6 a 1.2; comprobado con partidas públicas, aún no probado en el juego

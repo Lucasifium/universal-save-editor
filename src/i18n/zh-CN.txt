@@ -37214,3 +37214,78 @@ Level, gold, attributes, skills and base health of an Oblivion Remastered save. 
 
 An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
 = Oblivion Remastered 的 .sav 存档：其中经典存档的等级、金币、八项属性、全部 21 项技能和基础生命值。尚未在真实存档或游戏中检查。
+
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= 里程碑
+
+MAM research
+= MAM 研究
+
+Alternate recipes
+= 替代配方
+
+AWESOME Shop
+= AWESOME 商店
+
+Other unlocks
+= 其他解锁
+
+Blue power slugs
+= 蓝色能量蛞蝓
+
+Yellow power slugs
+= 黄色能量蛞蝓
+
+Purple power slugs
+= 紫色能量蛞蝓
+
+Inventories
+= 物品栏
+
+Dimensional Depot
+= 维度仓库
+
+{0} h
+= {0} 小时
+
+Space Elevator phase
+= 太空电梯阶段
+
+No inventories in this save.
+= 此存档中没有物品栏。
+
+item or building
+= 物品或建筑
+
+No stacks match the filter.
+= 没有符合筛选的堆叠。
+
+{0} stacks
+= {0} 个堆叠
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= 在此世界中拾取的能量蛞蝓，根据存档的已收集物体列表计数。仅显示。
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= 数量最多可设为物品的堆叠上限。液体和编辑器不认识的物品仅显示。
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= 仓库的上限取决于你的升级，因此其数量仅显示。
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= 存档已解锁的内容，仅显示：更多解锁需在游戏中完成。
+
+
+Material
+= 材料
+
+Stack size
+= 堆叠上限
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= 游戏界面：物品栏和每个储物箱中的物品（数量可设到堆叠上限，支持“制作材料拉满”）、维度仓库、已解锁的里程碑、MAM 研究、替代配方和 AWESOME 商店购买，以及拾取的能量蛞蝓。支持 Update 6 到 1.2 的存档；已用公开存档检查，尚未在游戏中试过
