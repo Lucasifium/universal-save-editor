@@ -96,7 +96,7 @@ fn sheet(ui: &mut Ui, cx: &mut GameCtx) {
                 ui.label(RichText::new(tr("Base values, 1\u{2013}10. The bonus in brackets comes from traits, perks, drugs and armour and is kept separately.")).size(crate::theme::size::CAPTION).color(DIM));
             });
             panel(ui, "Status", |ui| {
-                egui::Grid::new("fo_status").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+                super::row_grid(ui, "fo_status", [14.0, 4.0], 70.0).show(ui, |ui| {
                     cx.grid_row(ui, "Max hit points (base)", "/Character/Max hit points (base)", 70.0);
                     for (label, p) in [("Max hit points", "/Character/Max hit points"), ("Radiation", "/Character/Radiation"), ("Poison", "/Character/Poison")] {
                         if let Some(v) = cx.text(p) {

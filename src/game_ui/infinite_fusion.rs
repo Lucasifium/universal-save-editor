@@ -282,11 +282,11 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, m: &str, id: &str) {
             ui.weak(tr("This save doesn't carry the species' data (older game versions): a level is refused when the growth rates this Pokémon could have disagree on its Exp., and the stats shown here change when the game next works them out (on a level-up)."));
         }
         ui.add_space(4.0);
-        egui::Grid::new((id, "stats")).num_columns(4).spacing([10.0, 3.0]).show(ui, |ui| {
+        super::fit_grid(ui, (id, "stats"), 4, [10.0, 3.0]).show(ui, |ui| {
             ui.weak("");
-            ui.weak(crate::i18n::tr("IV (0–31)"));
-            ui.weak(crate::i18n::tr("EV (0–252)"));
-            ui.weak(tr("Stat"));
+            super::grid_head(ui, &crate::i18n::tr("IV (0–31)"));
+            super::grid_head(ui, &crate::i18n::tr("EV (0–252)"));
+            super::grid_head(ui, &tr("Stat"));
             ui.end_row();
             for (k, label, stat) in STATS {
                 ui.label(crate::i18n::tr_any(label));

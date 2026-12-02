@@ -373,10 +373,10 @@ pub fn deltarune(ui: &mut Ui, cx: &mut GameCtx) {
             let kinds = [crate::i18n::tx("Items"), crate::i18n::tx("Key items"), crate::i18n::tx("Weapons"), crate::i18n::tx("Armor")];
             // The slots in two halves side by side where there is room.
             super::row_columns(ui, 300.0, 13, |ui, range, col| {
-                egui::Grid::new(("dr_inv", col)).num_columns(5).striped(true).spacing([10.0, 3.0]).show(ui, |ui| {
+                super::fit_grid(ui, ("dr_inv", col), 5, [10.0, 3.0]).striped(true).show(ui, |ui| {
                     ui.label("");
                     for kind in kinds {
-                        ui.strong(crate::i18n::tr_any(kind));
+                        super::grid_head(ui, &crate::i18n::tr_any(kind));
                     }
                     ui.end_row();
                     for n in range.start + 1..=range.end {
