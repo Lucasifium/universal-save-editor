@@ -26,6 +26,7 @@ mod larian;
 mod nwn;
 mod lego;
 mod octopath;
+mod palworld;
 mod oni_map;
 mod pathfinder;
 mod planet_crafter;
@@ -163,6 +164,7 @@ pub enum Game {
     Kenshi,
     KenshiSquad,
     Palworld,
+    PalworldWorld,
     P3r,
     P4g,
     Ffx2,
@@ -288,6 +290,7 @@ impl Game {
             Game::Kenshi => crate::i18n::tx("Faction"),
             Game::KenshiSquad => crate::i18n::tx("Squad"),
             Game::Palworld => crate::i18n::tx("Player"),
+            Game::PalworldWorld => crate::i18n::tx("World"),
             Game::P3r => crate::i18n::tx("Protagonist"),
             Game::P4g => crate::i18n::tx("Protagonist"),
             Game::Ffx2 => crate::i18n::tx("Gullwings"),
@@ -460,6 +463,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/base/m_subtitle") && has("/player/point/m_point") && has("/mg_spearfishing") => Game::YakuzaDe,
         k if k.starts_with("Unreal Engine save (BP_SaveGameObject") && has("/CharactersCollection") && has("/Gold") => Game::Expedition33,
         "Unreal Engine save (PalWorldPlayerSaveGame)" if has("/SaveData/TechnologyPoint") => Game::Palworld,
+        "Unreal Engine save (PalWorldSaveGame)" if palworld::is_world(root) => Game::PalworldWorld,
         "Final Fantasy VII Remake save" | "Final Fantasy VII Rebirth save" => Game::Ff7Remake,
         "RimWorld save" => Game::RimWorld,
         "Oxygen Not Included save" => Game::OxygenNotIncluded,
@@ -795,6 +799,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Kenshi => screens2::kenshi(ui, cx),
         Game::KenshiSquad => screens2::kenshi_squad(ui, cx),
         Game::Palworld => screens2::palworld(ui, cx),
+        Game::PalworldWorld => palworld::show(ui, cx),
         Game::P3r => screens2::p3r(ui, cx),
         Game::P4g => screens2::p4g(ui, cx),
         Game::Ffx2 => screens2::ffx2(ui, cx),

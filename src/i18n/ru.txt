@@ -32812,7 +32812,6 @@ Red goo destroyed
 Bricks destroyed
 = Уничтожено кирпичей
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = Экран игры: забеги, победы, смерти и убийства каждого мутанта. Обычный JSON, записывается обратно без пробелов, которые ставит игра; перед правкой отключите Steam Cloud. Проверено на публичном сохранении, в игре ещё не опробовано
@@ -32822,7 +32821,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = Мутанты
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32855,7 +32853,6 @@ Baba Yaga cat
 Garden cat
 = Кошка из сада
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = Экраны игры: опыт, долг по опыту и отметки «мёртв» или «брошен» у каждого персонажа (Characters.json), а также кредиты, экзотика, жетоны возврата и лицензии аккаунта (Profile.json). Игра рассчитана на онлайн: правьте только офлайн- или одиночные сохранения. Сделано по структуре, описанной в открытом редакторе игры; публичных сохранений этих файлов найти не удалось, поэтому проверено только на выдуманных файлах
@@ -32875,7 +32872,6 @@ Abandoned
 Account resources
 = Ресурсы аккаунта
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = Экран игры: здоровье, точность, сила, движение и очки умений каждого солдата, а также размер отряда. Обычное сохранение Unreal правится на месте. Проверено на публичном сохранении, в игре ещё не опробовано
@@ -32888,7 +32884,6 @@ Movement
 
 Roster size
 = Размер отряда
-
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
@@ -35862,6 +35857,95 @@ The name and house the game uses. The game's save list shows a separate copy of 
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
 = saveN.hg из %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) вместе с mf_saveN.hg рядом, который приводится в соответствие. Юниты, наниты и ртуть, а также каждый инвентарь экзокостюма, кораблей, мультитулов, грузовоза и контейнеров: количества, сырьё в свободные ячейки, максимум материалов для крафта, ремонт и зарядка технологий. Сначала закройте игру.
+
+# Palworld world screen
+
+Players
+= Игроки
+
+Pals
+= Палы
+
+No players in this world yet.
+= В этом мире пока нет игроков.
+
+No Pals in this world yet.
+= В этом мире пока нет палов.
+
+Player {0}
+= Игрок {0}
+
+Unused stat points
+= Свободные очки характеристик
+
+Stat points spent
+= Потраченные очки характеристик
+
+Extra stat points
+= Дополнительные очки характеристик
+
+Capture rate
+= Шанс поимки
+
+Work speed
+= Скорость работы
+
+Hunger reduction
+= Меньше голода
+
+Swim speed
+= Скорость плавания
+
+Food decay reduction
+= Медленнее портится еда
+
+Jump power
+= Сила прыжка
+
+Glide speed
+= Скорость планирования
+
+Climb speed
+= Скорость лазания
+
+Status resistance
+= Сопротивление эффектам
+
+EXP bonus
+= Бонус опыта
+
+Rainbow passive chance
+= Шанс радужного пассива
+
+Movement speed
+= Скорость передвижения
+
+Sphere homing
+= Наведение сферы
+
+Stamina use reduction
+= Меньше расход выносливости
+
+name or passive
+= имя или пассив
+
+Showing {0} of {1}; type in the filter to find the rest.
+= Показано {0} из {1}; введите текст в фильтр, чтобы найти остальных.
+
+Pick a Pal to edit it.
+= Выберите пала для правки.
+
+Talents (IVs)
+= Таланты (IV)
+
+Passive skills
+= Пассивные навыки
+
+This Pal has no passive skills, and the save has no list to add them to.
+= У этого пала нет пассивных навыков, и в сохранении нет списка, куда их добавить.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Повышение уровня не даёт очков характеристик, которые игра выдаёт за уровень: добавьте их в «Свободные очки характеристик».
 
 # Madden NFL screen
 Players

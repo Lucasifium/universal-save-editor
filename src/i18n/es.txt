@@ -32804,7 +32804,6 @@ Red goo destroyed
 Bricks destroyed
 = Ladrillos destruidos
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = Pantalla de juego: partidas, victorias, muertes y bajas de cada mutante. JSON simple, escrito de nuevo sin el espaciado del juego; desactiva Steam Cloud antes de editar. Comprobado con una partida pública, aún no probado en el juego
@@ -32814,7 +32813,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = Mutantes
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32847,7 +32845,6 @@ Baba Yaga cat
 Garden cat
 = Gato del jardín
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = Pantallas de juego: experiencia, deuda de experiencia y marcas de muerto o abandonado de cada personaje (Characters.json), y créditos, exóticos, fichas de reembolso y licencias de la cuenta (Profile.json). El juego prioriza el modo en línea: edita solo partidas sin conexión o en solitario. Creado a partir de la estructura que documenta el editor de código abierto del juego; no se encontró ninguna partida pública de estos archivos, así que solo se probó con archivos inventados
@@ -32867,7 +32864,6 @@ Abandoned
 Account resources
 = Recursos de la cuenta
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = Pantalla de juego: salud, precisión, fuerza, movimiento y puntos de habilidad de cada soldado, y el tamaño de la plantilla. La partida simple de Unreal se edita en su sitio. Comprobado con una partida pública, aún no probado en el juego
@@ -32880,7 +32876,6 @@ Movement
 
 Roster size
 = Tamaño de la plantilla
-
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
@@ -35854,6 +35849,95 @@ The name and house the game uses. The game's save list shows a separate copy of 
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
 = saveN.hg de %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) con el mf_saveN.hg al lado, que se ajusta para que coincida. Unidades, nanitos y azogue, y cada inventario del exotraje, naves, multiherramientas, carguero y contenedores: cantidades, materias primas añadidas a espacios libres, materiales de fabricación al máximo, y tecnología reparada y recargada. Cierra el juego primero.
+
+# Palworld world screen
+
+Players
+= Jugadores
+
+Pals
+= Pals
+
+No players in this world yet.
+= Aún no hay jugadores en este mundo.
+
+No Pals in this world yet.
+= Aún no hay Pals en este mundo.
+
+Player {0}
+= Jugador {0}
+
+Unused stat points
+= Puntos de estadística sin usar
+
+Stat points spent
+= Puntos de estadística gastados
+
+Extra stat points
+= Puntos de estadística extra
+
+Capture rate
+= Probabilidad de captura
+
+Work speed
+= Velocidad de trabajo
+
+Hunger reduction
+= Menos hambre
+
+Swim speed
+= Velocidad de nado
+
+Food decay reduction
+= Menor deterioro de comida
+
+Jump power
+= Fuerza de salto
+
+Glide speed
+= Velocidad de planeo
+
+Climb speed
+= Velocidad de escalada
+
+Status resistance
+= Resistencia a estados
+
+EXP bonus
+= Bonificación de EXP
+
+Rainbow passive chance
+= Probabilidad de pasiva arcoíris
+
+Movement speed
+= Velocidad de movimiento
+
+Sphere homing
+= Rastreo de esfera
+
+Stamina use reduction
+= Menor consumo de aguante
+
+name or passive
+= nombre o pasiva
+
+Showing {0} of {1}; type in the filter to find the rest.
+= Se muestran {0} de {1}; escribe en el filtro para encontrar el resto.
+
+Pick a Pal to edit it.
+= Elige un Pal para editarlo.
+
+Talents (IVs)
+= Talentos (IV)
+
+Passive skills
+= Habilidades pasivas
+
+This Pal has no passive skills, and the save has no list to add them to.
+= Este Pal no tiene habilidades pasivas y la partida no tiene una lista donde añadirlas.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= Subir el nivel no da los puntos de estadística que el juego entrega al subir de nivel: añádelos en Puntos de estadística sin usar.
 
 # Madden NFL screen
 Players

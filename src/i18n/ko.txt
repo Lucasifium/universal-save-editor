@@ -32812,7 +32812,6 @@ Red goo destroyed
 Bricks destroyed
 = 파괴한 벽돌
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = 게임 화면: 각 돌연변이의 플레이 횟수, 승리, 사망, 처치 수. 일반 JSON이며 게임의 공백 없이 다시 저장합니다. 편집하기 전에 Steam 클라우드를 끄세요. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -32822,7 +32821,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = 돌연변이
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32855,7 +32853,6 @@ Baba Yaga cat
 Garden cat
 = 정원의 고양이
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = 게임 화면: 각 캐릭터의 경험치, 경험치 부채, 사망·포기 표시(Characters.json)와 계정의 크레딧, 이그조틱, 환불 토큰, 라이선스(Profile.json)를 편집합니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 세이브만 편집하세요. 게임의 오픈 소스 에디터가 문서화한 구조를 바탕으로 만들었으며, 이 파일들의 공개 세이브는 찾지 못해 직접 만든 파일로만 시험했습니다
@@ -32875,7 +32872,6 @@ Abandoned
 Account resources
 = 계정 자원
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = 게임 화면: 각 병사의 체력, 명중률, 힘, 이동력, 능력 포인트와 부대 규모. 일반 언리얼 세이브를 그 자리에서 편집합니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -32888,7 +32884,6 @@ Movement
 
 Roster size
 = 부대 규모
-
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
@@ -35862,6 +35857,95 @@ The name and house the game uses. The game's save list shows a separate copy of 
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
 = %APPDATA%\\HelloGames\\NMS\\st_<id>(Steam)의 saveN.hg와, 그에 맞게 갱신되는 옆의 mf_saveN.hg. 유닛, 나나이트, 퀵실버, 그리고 엑소슈트, 우주선, 멀티툴, 화물선, 보관 컨테이너의 모든 인벤토리: 수량, 빈칸에 원자재 추가, 제작 재료 최대, 기술 수리 및 충전. 먼저 게임을 종료하세요.
+
+# Palworld world screen
+
+Players
+= 플레이어
+
+Pals
+= 팰
+
+No players in this world yet.
+= 이 월드에는 아직 플레이어가 없습니다.
+
+No Pals in this world yet.
+= 이 월드에는 아직 팰이 없습니다.
+
+Player {0}
+= 플레이어 {0}
+
+Unused stat points
+= 남은 스탯 포인트
+
+Stat points spent
+= 사용한 스탯 포인트
+
+Extra stat points
+= 추가 스탯 포인트
+
+Capture rate
+= 포획률
+
+Work speed
+= 작업 속도
+
+Hunger reduction
+= 배고픔 감소
+
+Swim speed
+= 수영 속도
+
+Food decay reduction
+= 음식 부패 감소
+
+Jump power
+= 점프력
+
+Glide speed
+= 활공 속도
+
+Climb speed
+= 등반 속도
+
+Status resistance
+= 상태 이상 저항
+
+EXP bonus
+= 경험치 보너스
+
+Rainbow passive chance
+= 무지개 패시브 확률
+
+Movement speed
+= 이동 속도
+
+Sphere homing
+= 스피어 유도
+
+Stamina use reduction
+= 스태미나 소모 감소
+
+name or passive
+= 이름 또는 패시브
+
+Showing {0} of {1}; type in the filter to find the rest.
+= {1}개 중 {0}개 표시 중입니다. 나머지는 필터에 입력해 찾으세요.
+
+Pick a Pal to edit it.
+= 편집할 팰을 고르세요.
+
+Talents (IVs)
+= 개체값 (IV)
+
+Passive skills
+= 패시브 스킬
+
+This Pal has no passive skills, and the save has no list to add them to.
+= 이 팰은 패시브 스킬이 없고, 세이브에도 추가할 목록이 없습니다.
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= 레벨을 올려도 레벨업 때 게임이 주는 스탯 포인트는 생기지 않습니다. 남은 스탯 포인트에 직접 더하세요.
 
 # Madden NFL screen
 Players
