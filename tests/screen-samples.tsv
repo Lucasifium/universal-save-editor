@@ -55,6 +55,7 @@ Celeste	none	no public save found
 Chef: A Restaurant Tycoon Game	none	no public save found
 Chrono Cross	sample	public fixture from the game-tools-collection repository
 Chrono Trigger (SNES)	sample	public fixture from the Game-Saves repository
+Civilization IV: Beyond the Sword	sample	public fixtures from the c4lib and civ4save repositories (12 unmodded saves)
 Civ6	sample	public fixture from the civ6-save-parser repository
 Clicker Heroes	sample	public fixture from the clicker-heroes-save-decoder repository
 Cookie Clicker	none	no public save found
@@ -118,6 +119,7 @@ Everspace 2	none	no public save found
 Expedition33	sample	public fixture from the Game-Saves repository
 F-Zero X	sample	public fixture from the game-tools-collection repository
 Fable: The Lost Chapters	sample	public practice/speedrun save pack
+Factorio	sample	public fixture from the factorio-save-parser repository (Factorio 2.0.72)
 Fallout Shelter	sample	public fixture from the shelter-editor-gh-pages-wegame repository
 Fallout12	sample	public fixture from the fallout-se repository
 Fallout3Nv	none	no public save found
@@ -309,6 +311,7 @@ RollerCoaster Tycoon	none	no public save found
 RollerCoaster Tycoon 2	none	no public save found
 RpgMaker	sample	public fixture from the rpgmaker-save-editor repository
 Rune Factory 4 Special	none	no public save found
+S.T.A.L.K.E.R.	sample	public saves from savegameworld (Shadow of Chernobyl, Clear Sky, Call of Pripyat)
 Saints Row IV	sample	public practice/speedrun save pack
 Saints Row: The Third (and Remastered)	sample	public practice/speedrun save pack
 Salt and Sanctuary	none	no public save found
@@ -520,3 +523,5 @@ Bayonetta	sample	public saves from savegame.pro (pc-bayonetta-savegame)
 Mafia III: Definitive Edition	sample	public saves from savegameworld.com (pc-mafia-3-savegame-100, pc-mafia-3-definitive-edition-savegame)
 Watch Dogs	sample	public save from savegameworld.com (pc-watch-dogs-savegame-100)
 Far Cry 4	sample	public saves from savegameworld.com (pc-far-cry-4-savegame-45)
+Bloodborne (PS4, decrypted saves)	sample	public test saves from the Bloodborne-save-editor repository (src-tauri/saves)
+Earth Defense Force 5	sample	public saves from savegame.pro (pc-earth-defense-force-5-savegame)

@@ -36948,3 +36948,110 @@ Trapper
 
 Vault
 = Vault
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金。持ち物はゲーム内の名前で一覧表示されます。セーブは展開され、再圧縮されます。先にゲームを終了してください。
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 先にゲームを終了してください。セーブは再圧縮されます。変更されるのは所持金だけです。
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= ゲーム画面：主人公の所持金と、名前、体力、ランク、評判、持ち物（読み取りのみ）。セーブは展開して再圧縮されます（LZO）。3 作すべての公開セーブで確認済み、ゲーム内では未確認
+
+Health (%)
+= 体力 (%)
+
+Stalker
+= ストーカー
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem など）の <name>.CivBeyondSwordSave。最初のプレイヤーのゴールド（シングルプレイではあなたのもの）。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。先にゲームを終了してください。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 先にゲームを終了してください。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。読み取るのは最初のプレイヤーのゴールドだけです。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（auto、pbem、hotseat も）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= ゲーム画面：最初のプレイヤーのゴールド（シングルプレイではあなたのもの）と、指導者、ターンごとのゴールド、人口。ゲームデータは展開して再圧縮され、セーブの MD5 チェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。公開セーブで確認済み、ゲーム内では未確認
+
+Gold per turn
+= ターンごとのゴールド
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves の <name>.zip（Factorio 2.x）。読み取りのみ：セーブを作ったゲームのバージョン、シナリオ、Mod。セーブは何も変更されません。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 読み取りのみ：セーブのヘッダー（ゲームのバージョン、シナリオ、Mod）。セーブは何も変更されません。
+
+Base mod
+= ベース Mod
+
+Loaded from
+= 読み込み元
+
+Mods
+= Mod
+
+Scenario
+= シナリオ
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません。公開セーブで確認済み
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 復号済みのPS4セーブ(先に復号してください)、または shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 のshadPS4セーブ。血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫にある消耗品と素材の個数を編集できます。体力とスタミナは表示のみです。ファイルにチェックサムはありません。先にゲームを閉じ、オンラインで遊ぶPlayStation Networkのプロフィールに編集済みセーブを置かないでください。
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 復号済みのPS4セーブ、または shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 血の遺志
+
+Bloodtinge
+= 血質
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
+
+Insight
+= 啓蒙
+
+New Game cycle
+= 周回数
+
+the save data file (about 1.25 MB)
+= セーブデータのファイル(約1.25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= エアレイダー
+
+Fencer
+= フェンサー
+
+Wing Diver
+= ウイングダイバー
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 先にゲームを閉じてください。セーブは復号して再び暗号化され、チェックサムも書き直されます。判明しているのは4つのアーマー合計だけで、ファイルのそれ以外の部分はそのまま残ります。
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= ゲーム画面:MAIN.GSTの4つのアーマー合計(レンジャー、ウイングダイバー、エアレイダー、フェンサー)。セーブは復号して再び暗号化され、チェックサムも書き直されます。ファイルのそれ以外の部分はそのまま残ります。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(saveslot00フォルダー内)、場所は Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。4つのアーマー合計。セーブは復号して再び暗号化され、チェックサムも書き直されます。ファイルのそれ以外の部分はそのまま残ります。先にゲームを閉じてください。
+

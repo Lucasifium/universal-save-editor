@@ -36659,6 +36659,64 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Archivos .save numerados en la carpeta de partidas de Ubisoft Connect (420, 856 o 969). El dinero de Ajay, cambiado en el sitio; el progreso se muestra como en la lista de partidas.
 
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) de la carpeta savedgames del juego. Tu dinero; los objetos que llevas se listan con sus nombres del juego. La partida se descomprime y se vuelve a comprimir por ti. Cierra el juego primero.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Cierra el juego primero. La partida se vuelve a comprimir por ti; solo cambia el dinero.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Pantalla del juego: el dinero del personaje, con nombre, salud, rango, reputación y los objetos que lleva (solo lectura). La partida se descomprime y se vuelve a comprimir (LZO). Comprobado con partidas públicas de los tres juegos, aún no probado en el juego
+
+Health (%)
+= Salud (%)
+
+Stalker
+= Stalker
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave de Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). El oro del primer jugador (en una partida de un jugador, el tuyo). Los datos de la partida se vuelven a comprimir y la suma de comprobación de la partida se vuelve a escribir por ti. Las partidas hechas con un mod o un escenario con sus propios datos de juego no se abren. Cierra el juego primero.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Cierra el juego primero. Los datos de la partida se vuelven a comprimir y la suma de comprobación se vuelve a escribir por ti. Solo se lee el oro del primer jugador.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (también auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el oro del primer jugador (el tuyo en una partida de un jugador), con el líder, el oro por turno y la población. Los datos de la partida se descomprimen y se vuelven a comprimir, y se vuelve a escribir la suma MD5 de la partida. Las partidas hechas con un mod o un escenario con sus propios datos de juego no se abren. Comprobado con partidas públicas, aún no probado en el juego
+
+Gold per turn
+= Oro por turno
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= <name>.zip de %APPDATA%\Factorio\saves (Factorio 2.x). Solo lectura: la versión del juego, el escenario y los mods con que se hizo la partida. No se cambia nada en la partida.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Solo lectura: la cabecera de la partida (versión del juego, escenario y mods). No se cambia nada en la partida.
+
+Base mod
+= Mod base
+
+Loaded from
+= Cargada desde
+
+Mods
+= Mods
+
+Scenario
+= Escenario
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Pantalla del juego (solo lectura): la versión del juego, el escenario y los mods del level-init.dat de la partida (Factorio 2.x). No se edita nada. Comprobado con una partida pública
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36702,6 +36760,53 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Si el nombre o la ubicación muestran letras erróneas, elige el idioma que tenía Windows cuando se creó la partida. Solo cambia cómo se muestra el texto; la partida no se modifica.
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= Una partida descifrada de PS4 (descífrala primero) o una partida de shadPS4 de shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Ecos de sangre, perspicacia, nivel, los seis atributos y la cantidad de consumibles y materiales que llevas y tienes en el almacén; la salud y la resistencia solo se muestran. El archivo no tiene suma de comprobación. Cierra el juego antes y no pongas una partida editada en un perfil de PlayStation Network con el que juegues en línea.
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= Una partida descifrada de PS4 o shadPS4\user\savedata\1\<id CUSA>\SPRJ0005
+
+Blood echoes
+= Ecos de sangre
+
+Bloodtinge
+= Bloodtinge
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= Cierra el juego antes. Es una partida descifrada: el archivo de PS4 debe descifrarse primero, o es una partida de shadPS4. Cambiar un perfil real de PlayStation Network y jugar en línea puede acarrear el bloqueo de la cuenta.
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Pantalla del juego: ecos de sangre, perspicacia, nivel, los seis atributos y la cantidad de consumibles y materiales del inventario y del almacén (la salud y la resistencia solo se muestran). Abre una partida descifrada de PS4 o de shadPS4; el archivo no tiene suma de comprobación. Comprobado con partidas públicas, aún no probado en el juego. Editar una partida en un perfil de PlayStation Network con el que juegas en línea puede acarrear el bloqueo de la cuenta
+
+Insight
+= Perspicacia
+
+New Game cycle
+= Ciclo de Nueva partida
+
+the save data file (about 1.25 MB)
+= el archivo de datos de la partida (unos 1,25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= Cierra el juego antes. La partida se descifra y se vuelve a cifrar y su suma de comprobación se escribe por ti. Solo se conocen los cuatro totales de armadura; el resto del archivo se conserva tal cual.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= Pantalla del juego: los cuatro totales de armadura (Ranger, Wing Diver, Air Raider, Fencer) de MAIN.GST. La partida se descifra y se vuelve a cifrar y se escribe su suma de comprobación; el resto del archivo se conserva. Comprobado con partidas públicas, aún no probado en el juego
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST (en la carpeta saveslot00) de Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Los cuatro totales de armadura. La partida se descifra y se vuelve a cifrar y su suma de comprobación se escribe por ti; el resto del archivo se conserva. Cierra el juego antes.
 
 # src/game_ui/stardew.rs
 

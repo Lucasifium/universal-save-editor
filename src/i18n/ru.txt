@@ -36667,6 +36667,64 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Пронумерованные файлы .save в папке сохранений Ubisoft Connect (420, 856 или 969). Деньги Аджая, изменяемые на месте; прогресс показан так же, как в списке сохранений.
 
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Ваши деньги; предметы в рюкзаке перечислены по их игровым именам. Сохранение распаковывается и снова упаковывается за вас. Сначала закройте игру.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Сначала закройте игру. Сохранение снова упаковывается за вас; меняются только деньги.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Экран игры: деньги персонажа, с именем, здоровьем, рангом, репутацией и предметами в рюкзаке (только чтение). Сохранение распаковывается и снова упаковывается (LZO). Проверено на публичных сохранениях всех трёх игр, в игре ещё не опробовано
+
+Health (%)
+= Здоровье (%)
+
+Stalker
+= Сталкер
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave из Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). Золото первого игрока (в одиночной игре — ваше). Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Сохранения, сделанные с модом или в сценарии со своими игровыми данными, не открываются. Сначала закройте игру.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Сначала закройте игру. Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Читается только золото первого игрока.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (а также auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Экран игры: золото первого игрока (в одиночной игре — ваше), с лидером, золотом за ход и населением. Данные игры распаковываются и сжимаются заново, контрольная сумма MD5 сохранения переписывается. Сохранения, сделанные с модом или в сценарии со своими игровыми данными, не открываются. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+Gold per turn
+= Золото за ход
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= <name>.zip из %APPDATA%\Factorio\saves (Factorio 2.x). Только чтение: версия игры, сценарий и моды, с которыми сделано сохранение. В сохранении ничего не меняется.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Только чтение: заголовок сохранения (версия игры, сценарий и моды). В сохранении ничего не меняется.
+
+Base mod
+= Базовый мод
+
+Loaded from
+= Загружено из
+
+Mods
+= Моды
+
+Scenario
+= Сценарий
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Экран игры (только чтение): версия игры, сценарий и моды из level-init.dat сохранения (Factorio 2.x). Ничего не редактируется. Проверено на публичном сохранении
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36710,6 +36768,53 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Если в имени или локации неправильные буквы, выберите язык Windows, на котором было сделано сохранение. Это меняет только отображение текста; сохранение не изменяется.
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= Расшифрованное сохранение PS4 (сначала расшифруйте его) или сохранение shadPS4 из shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Отголоски крови, озарение, уровень, шесть характеристик и количество расходников и материалов в инвентаре и хранилище; здоровье и выносливость только показываются. У файла нет контрольной суммы. Сначала закройте игру и не кладите изменённое сохранение в профиль PlayStation Network, с которым играете онлайн.
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= Расшифрованное сохранение PS4 или shadPS4\user\savedata\1\<ID CUSA>\SPRJ0005
+
+Blood echoes
+= Отголоски крови
+
+Bloodtinge
+= Bloodtinge
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= Сначала закройте игру. Это расшифрованное сохранение: файл PS4 нужно сначала расшифровать, либо это сохранение shadPS4. Изменение настоящего профиля PlayStation Network и игра онлайн могут привести к блокировке аккаунта.
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Экран игры: отголоски крови, озарение, уровень, шесть характеристик и количество расходников и материалов в инвентаре и хранилище (здоровье и выносливость только показываются). Открывает расшифрованное сохранение PS4 или сохранение shadPS4; у файла нет контрольной суммы. Проверено на публичных сохранениях, в игре пока не пробовалось. Правка сохранения в профиле PlayStation Network, с которым вы играете онлайн, может привести к блокировке аккаунта
+
+Insight
+= Озарение
+
+New Game cycle
+= Цикл новой игры
+
+the save data file (about 1.25 MB)
+= файл данных сохранения (около 1,25 МБ)
+
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= Сначала закройте игру. Сохранение расшифровывается и шифруется снова, а его контрольная сумма записывается за вас. Известны только четыре суммы брони; остальная часть файла остаётся как есть.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= Экран игры: четыре суммы брони (Ranger, Wing Diver, Air Raider, Fencer) из MAIN.GST. Сохранение расшифровывается и шифруется снова, контрольная сумма записывается; остальная часть файла остаётся как есть. Проверено на публичных сохранениях, в игре пока не пробовалось
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST (в папке saveslot00) из Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Четыре суммы брони. Сохранение расшифровывается и шифруется снова, а его контрольная сумма записывается за вас; остальная часть файла остаётся как есть. Сначала закройте игру.
 
 # src/game_ui/stardew.rs
 

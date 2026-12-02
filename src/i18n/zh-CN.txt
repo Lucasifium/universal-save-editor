@@ -36717,6 +36717,64 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect 存档文件夹（420、856 或 969）中带编号的 .save 文件。阿杰的金钱，就地修改；完成度按存档列表中的样子显示。
 
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= 游戏 savedgames 文件夹中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。你的金钱；随身物品按游戏内名称列出。存档会为你解包并重新打包。请先关闭游戏。
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 请先关闭游戏。存档会为你重新打包；只改变金钱。
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= 游戏界面：主角的金钱，以及名字、生命值、等级、声望和随身物品（只读）。存档会解包并重新打包（LZO）。已用三部游戏的公开存档检查，尚未在游戏中试过
+
+Health (%)
+= 生命值 (%)
+
+Stalker
+= 潜行者
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem 等）中的 <name>.CivBeyondSwordSave。第一位玩家的金币（单人游戏中就是你的）。游戏数据会重新压缩，存档校验和也会为你重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。请先关闭游戏。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 请先关闭游戏。游戏数据会重新压缩，存档校验和也会为你重新写入。只读取第一位玩家的金币。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（还有 auto、pbem、hotseat）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= 游戏界面：第一位玩家的金币（单人游戏中就是你的），以及领袖、每回合金币和人口。游戏数据会解包并重新压缩，存档的 MD5 校验和会重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。已用公开存档检查，尚未在游戏中试过
+
+Gold per turn
+= 每回合金币
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves 中的 <name>.zip（Factorio 2.x）。只读：制作存档时的游戏版本、剧本和模组。存档不会有任何改动。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 只读：存档的头部（游戏版本、剧本和模组）。存档不会有任何改动。
+
+Base mod
+= 基础模组
+
+Loaded from
+= 载入自
+
+Mods
+= 模组
+
+Scenario
+= 剧本
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= 游戏界面（只读）：存档 level-init.dat 中的游戏版本、剧本和模组（Factorio 2.x）。不做任何编辑。已用公开存档检查
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36760,6 +36818,53 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 如果名称或地点显示为乱码，请选择存档时 Windows 所用的语言。这只改变文字的显示方式，不会修改存档。
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 已解密的PS4存档(请先解密)或来自 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 的shadPS4存档。可编辑血之回响、感悟、等级、六项属性,以及背包和仓库中消耗品与素材的数量;生命值和耐力仅显示。文件没有校验和。请先关闭游戏,并且不要把编辑过的存档放到你用来在线游玩的PlayStation Network档案上。
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 已解密的PS4存档,或 shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 血之回响
+
+Bloodtinge
+= 血质
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 请先关闭游戏。这是已解密的存档:PS4文件必须先解密,否则应使用shadPS4存档。修改真实的PlayStation Network档案并联网游玩可能导致账号被封禁。
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 游戏界面:血之回响、感悟、等级、六项属性,以及背包和仓库中消耗品与素材的数量(生命值和耐力仅显示)。可打开已解密的PS4存档或shadPS4存档;文件没有校验和。已在公开存档上检查,尚未在游戏中试用。在你用来在线游玩的PlayStation Network档案上编辑存档可能导致账号被封禁
+
+Insight
+= 感悟
+
+New Game cycle
+= 新周目
+
+the save data file (about 1.25 MB)
+= 存档数据文件(约1.25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 请先关闭游戏。存档会被解密后重新加密,校验和也会为你写好。目前只知道四项护甲总值;文件的其余部分保持原样。
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= 游戏界面:MAIN.GST中的四项护甲总值(Ranger、Wing Diver、Air Raider、Fencer)。存档会被解密后重新加密并写入校验和;文件的其余部分保持原样。已在公开存档上检查,尚未在游戏中试用
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(位于saveslot00文件夹),路径:Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。四项护甲总值。存档会被解密后重新加密,校验和也会为你写好;文件的其余部分保持原样。请先关闭游戏。
 
 # src/game_ui/stardew.rs
 
