@@ -110,7 +110,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Dakar Desert Rally | *Profile*: Dakar Points, level and experience, from `DakarDRSave1Slot.sav` (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree; checked on a public save, not yet tried in the game) |
+| Dakar Desert Rally | *Profile*: Dakar Points, level and experience, from `DakarDRSave1Slot.sav` (an Unreal save; the career slots stay in the Tree; a save that has grown large opens only as hex: the public 23 MB save did even with 14 GB of memory free, so the screen was checked on a trimmed copy of it; not yet tried in the game) |
 | Dark Souls: Prepare to Die Edition | *Character*: name, soul level, souls, humanity and the eight attributes of each character slot, with HP and stamina shown; the item list of this edition is not read yet (the checksums are rewritten). checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game |
 | Darkest Dungeon | *Hamlet*: the estate (gold, busts, portraits, deeds, crests, blueprints, shards), how many of each trinket and estate item it holds, and the roster (each hero's resolve XP, stress, HP, weapon and armour rank, skill upgrade levels), changed in place. Open persist.estate.json or persist.roster.json |
 | Darksiders Genesis | *Horsemen*: souls, coins, keys, health potions, Strife's and War's powers, play time, and each horseman's wrath and health and wrath shards, from the plain Unreal save `SaveSlot_N.sav` (checked on a public save, not yet tried in the game) |

@@ -36317,8 +36317,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = DakarDR<name>Slot.sav z %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Twoje Punkty Dakar, poziom i doświadczenie. Sloty kariery (pojazdy, zespoły, części, wyniki etapów) są duże i zostają w Drzewie. Zapis ma ponad 20 MB, więc do otwarcia jako drzewo potrzeba dużo wolnej pamięci. Najpierw zamknij grę.
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= Ekran gry: Punkty Dakar, poziom gracza i doświadczenie z DakarDRSave1Slot.sav (zapis Unreal; sloty kariery zostają w Drzewie, a plik 20 MB potrzebuje dużo wolnej pamięci, by otworzyć się jako drzewo). Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= Ekran gry: Dakar Points, poziom i doświadczenie gracza z DakarDRSave1Slot.sav (zapis Unreal; sloty kariery zostają w Drzewie). Zapis, który bardzo urósł, otwiera się tylko jako hex: publiczny zapis 23 MB tak się otworzył nawet przy 14 GB wolnej pamięci, więc ekran sprawdzono na jego przyciętej kopii. Jeszcze nie sprawdzone w grze
 
 Player name
 = Nazwa gracza

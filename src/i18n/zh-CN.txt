@@ -36367,8 +36367,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> 中的 DakarDR<name>Slot.sav。你的达喀尔点数、等级和经验。生涯栏位（车辆、车队、零件、赛段成绩）很大，保留在树中。存档超过 20 MB，需要足够的可用内存才能以树的形式打开。请先关闭游戏。
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= 游戏界面：DakarDRSave1Slot.sav 中的达喀尔点数、玩家等级和经验（虚幻引擎存档；生涯栏位保留在树中，20 MB 的文件需要足够的可用内存才能以树的形式打开）。已在公开存档上检查，尚未在游戏中试过
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= 游戏界面：DakarDRSave1Slot.sav 中的达喀尔点数、玩家等级和经验（Unreal 存档；生涯槽位保留在树中）。变大的存档只能以十六进制打开：公开的 23 MB 存档即使有 14 GB 空闲内存也是如此，所以界面是在它的裁剪副本上检查的。尚未在游戏中试过
 
 Player name
 = 玩家名称

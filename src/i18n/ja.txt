@@ -36354,8 +36354,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> の DakarDR<name>Slot.sav。ダカールポイント、レベル、経験値。キャリアスロット（車両、チーム、パーツ、ステージ結果）は大きいためツリーに残ります。セーブは 20 MB を超えるので、ツリーで開くには空きメモリが十分に必要です。先にゲームを閉じてください。
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残り、20 MB のファイルをツリーで開くには空きメモリが十分に必要です）。公開セーブで確認済み、ゲーム内ではまだ試していません
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残ります）。大きくなったセーブは16進表示でしか開けません。公開の 23 MB のセーブは空きメモリ 14 GB でもそうなったため、画面はその縮小コピーで確認しました。ゲーム内ではまだ試していません
 
 Player name
 = プレイヤー名
