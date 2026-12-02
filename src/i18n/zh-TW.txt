@@ -36766,3 +36766,22 @@ Manager
 Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
 = 遊戲介面：經理、車隊和賽季，以及你車隊的資金；存檔中打包的資料庫會被解包、修改並重新打包。已在公開的《F1 車隊經理 22》存檔上檢查，尚未在遊戲中試過（2023 和 2024 版使用相同容器，但未測試）
 
+# Hitman: Blood Money
+Slot 1 money
+= 存檔欄位1的金錢
+
+Slot 2 money
+= 存檔欄位2的金錢
+
+Slot 3 money
+= 存檔欄位3的金錢
+
+Slot 4 money
+= 存檔欄位4的金錢
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= 遊戲安裝資料夾內檔案資料夾中的 Profile.pro（Profiles\<名稱>）。四個存檔欄位各自保存的金錢。請先關閉遊戲。
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= 遊戲介面：設定檔四個存檔欄位各自保存的金錢（一般二進位檔，原位修改）。已在公開設定檔上檢查，尚未在遊戲中試過
+

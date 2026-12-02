@@ -36715,3 +36715,22 @@ Manager
 Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
 = 게임 화면: 매니저, 팀, 시즌, 그리고 내 팀의 자금. 저장 파일의 압축된 데이터베이스를 풀어 변경한 뒤 다시 압축합니다. 공개된 F1 Manager 22 저장 파일로 확인, 게임에서는 아직 시험하지 않았습니다(2023과 2024는 같은 컨테이너를 쓰지만 검증하지 않았습니다)
 
+# Hitman: Blood Money
+Slot 1 money
+= 슬롯 1 자금
+
+Slot 2 money
+= 슬롯 2 자금
+
+Slot 3 money
+= 슬롯 3 자금
+
+Slot 4 money
+= 슬롯 4 자금
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= 게임 설치 폴더 안 프로필 폴더의 Profile.pro(Profiles\<이름>). 네 개의 저장 슬롯 각각에 보관된 자금. 먼저 게임을 종료하세요.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= 게임 화면: 프로필의 네 개 저장 슬롯 각각에 보관된 자금(단순 바이너리 파일, 제자리에서 변경). 공개 프로필로 확인, 게임에서는 아직 시험하지 않았습니다
+

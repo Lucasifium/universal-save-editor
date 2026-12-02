@@ -420,6 +420,7 @@ pub mod zomboid;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod vintagestory;
 pub mod necesse;
+pub mod bloodmoney;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod f1manager;
 pub mod yaml;
@@ -701,6 +702,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     // Checksummed JSON: before the plain JSON reader gets it.
     if vampire::looks(d) {
         if let Ok(t) = vampire::parse(d) {
+            return Some(t);
+        }
+    }
+    if bloodmoney::looks(d) {
+        if let Ok(t) = bloodmoney::parse(d) {
             return Some(t);
         }
     }

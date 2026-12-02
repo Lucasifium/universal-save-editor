@@ -10698,6 +10698,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [far-cry-primal-map (Dunia engine save tree: node, value and count layout)](https://github.com/programgames/far-cry-primal-map) | programgames | MIT |
 | [go-vintagestory (Vintage Story save database: player data and ID lists, facts)](https://github.com/Rethunk-Tech/go-vintagestory) | Rethunk.Tech | MIT |
 | [F1-Manager-2022-SaveFile-Repacker (F1 Manager save container: marker, sizes and zlib stream)](https://github.com/xAranaktu/F1-Manager-2022-SaveFile-Repacker) | xAranaktu | MIT |
+| [BloodMoneySaveEditorWeb (Hitman: Blood Money Profile.pro slot header and money offsets, facts only; code written fresh)](https://github.com/ReGlacier/BloodMoneySaveEditorWeb) | ReGlacier | no licence given |
 
 ## Metal Gear Solid V save variable names
 

@@ -36795,3 +36795,22 @@ Manager
 Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
 = ゲーム画面：マネージャー、チーム、シーズン、そして自チームの資金。セーブの圧縮データベースを展開して変更し、再び圧縮します。公開されたF1 Manager 22のセーブで確認済み、ゲーム内ではまだ試していません（2023と2024は同じコンテナですが未検証です）
 
+# Hitman: Blood Money
+Slot 1 money
+= スロット1の所持金
+
+Slot 2 money
+= スロット2の所持金
+
+Slot 3 money
+= スロット3の所持金
+
+Slot 4 money
+= スロット4の所持金
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= ゲームのインストールフォルダ内のプロフィールフォルダにある Profile.pro（Profiles\<名前>）。4つのセーブスロットそれぞれの所持金。先にゲームを終了してください。
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
+

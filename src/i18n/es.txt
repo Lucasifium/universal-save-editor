@@ -36707,3 +36707,22 @@ Manager
 Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
 = Pantalla del juego: el mánager, el equipo y la temporada, y el dinero de tu equipo; la base de datos empaquetada de la partida se desempaqueta, se cambia y se vuelve a empaquetar. Comprobado con una partida pública de F1 Manager 22, aún no probado en el juego (los juegos de 2023 y 2024 usan el mismo contenedor, pero no se han probado)
 
+# Hitman: Blood Money
+Slot 1 money
+= Dinero ranura 1
+
+Slot 2 money
+= Dinero ranura 2
+
+Slot 3 money
+= Dinero ranura 3
+
+Slot 4 money
+= Dinero ranura 4
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= Profile.pro en la carpeta del perfil dentro de la carpeta de instalación del juego (Profiles\<nombre>). El dinero guardado en cada una de las cuatro ranuras. Cierra primero el juego.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= Pantalla del juego: el dinero guardado en cada una de las cuatro ranuras de un perfil (un archivo binario simple, cambiado en el sitio). Comprobado con un perfil público, aún no probado en el juego
+

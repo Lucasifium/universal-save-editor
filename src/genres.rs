@@ -218,6 +218,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Half-Life: Source", "shooter"),
     ("Hearts of Iron IV", "strategy"),
     ("Heroes of Might and Magic III", "strategy"),
+    ("Hitman: Blood Money", "action"),
     ("Hogwarts Legacy", "rpg"),
     ("Hollow Knight", "soulslike"),
     ("Hollow Knight: Silksong", "soulslike"),
