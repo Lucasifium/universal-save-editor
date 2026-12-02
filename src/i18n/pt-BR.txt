@@ -27871,8 +27871,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Tela do jogo: ouro, Bei, chef flames, pontos de pesquisa e de confiança, e o estoque de cada ingrediente de sushi com um botão Materiais de criação no máximo (999, a pilha que o jogo mostra). A criptografia XOR do save é removida e recolocada ao salvar. Verificado em saves públicos, ainda não testado no jogo
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos (verificado em saves públicos da 1.5; ainda não testado no jogo)
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos; também é possível alterar profissões, receitas conhecidas, pacotes do Centro Comunitário e marcas de correio (verificado em saves públicos da 1.5; ainda não testado no jogo)
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Tela do jogo: ouro, experiência, pontuações de atributos, pontos de vida, alinhamento, habilidades e tamanhos de pilha de itens do jogador (o .sav do módulo, com player.bic mantido em sincronia) ou de um personagem do cofre (.bic). Ainda não testado no jogo
@@ -36677,3 +36677,160 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Se o nome ou o local mostrar letras erradas, escolha o idioma do Windows quando o save foi feito. Isso só muda como o texto é mostrado; o save não é alterado.
 
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= Uma receita retirada da lista é esquecida; uma adicionada aparece no jogo como conhecida, mas nunca feita. Receitas que o jogo ensina depois, por amizade ou eventos, também podem ser adicionadas aqui.
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= Adiciona todas as receitas de culinária e de criação que o personagem ainda não conhece. As receitas já conhecidas mantêm a contagem.
+
+Community Center
+= Centro Comunitário
+
+Complete room
+= Concluir sala
+
+Complete the Community Center
+= Concluir o Centro Comunitário
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= Concluir uma sala preenche todos os ingredientes dos seus pacotes, marca a sala como restaurada e define sua marca de correio. A cena e as cartas de recompensa do jogo não são exibidas; pegue as recompensas nos próprios pacotes, se devidas.
+
+Cooking recipes: {0} of {1} known
+= Receitas de culinária: {0} de {1} conhecidas
+
+Crafting recipes: {0} of {1} known
+= Receitas de criação: {0} de {1} conhecidas
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= Conclui todas as salas: todos os pacotes, as marcas de restauração e suas marcas de correio. As cenas e as cartas de Lewis não são exibidas.
+
+Learn all recipes
+= Aprender todas as receitas
+
+Mail flags
+= Marcas de correio
+
+Professions
+= Profissões
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= As profissões normalmente vêm das escolhas ao subir de nível aos 5 e 10; marcar uma aqui pula a escolha. Mantenha a habilidade no nível 5 ou mais (10 para a segunda escolha) para o jogo continuar coerente.
+
+Recipes
+= Receitas
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= Os marcadores próprios do jogo para cartas recebidas, eventos vistos e coisas desbloqueadas. Remover um faz o jogo tratá-lo como ainda não ocorrido; altere-os só se souber o que cada marca faz.
+
+e.g. cc, Introduction
+= ex.: cc, Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0} está abaixo do nível em que essas profissões são escolhidas (5 para a primeira, 10 para a segunda).
+
+{0} of {1} bundles
+= {0} de {1} pacotes
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault

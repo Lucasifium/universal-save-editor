@@ -27949,8 +27949,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，以及每種壽司食材的庫存，並帶有「製作材料拉滿」按鈕（999，即遊戲顯示的堆疊上限）。存檔的 XOR 加密會被去除，並在儲存時重新加上。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= 遊戲畫面：金幣、Qi Gems、Golden Walnuts、生命值、體力、技能和農場詳情，並帶有「製作材料拉滿」按鈕，可將背包中的木材、石頭、纖維、黏土、礦石、金屬錠和怪物戰利品補滿至 999，任務物品、礦物和古物不受影響（已在公開的 1.5 版存檔上檢查；尚未在遊戲中測試）
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= 遊戲畫面：金幣、Qi Gems、Golden Walnuts、生命值、體力、技能和農場詳情，並帶有「製作材料拉滿」按鈕，可將背包中的木材、石頭、纖維、黏土、礦石、金屬錠和怪物戰利品補滿至 999，任務物品、礦物和古物不受影響；還可以修改職業、已學會的食譜、社區中心包裹和郵件標記（已在公開的 1.5 版存檔上檢查；尚未在遊戲中測試）
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = 遊戲畫面：玩家（模組 .sav，player.bic 會同步更新）或 vault 角色（.bic）的金幣、經驗、屬性值、生命值、陣營、技能和物品堆疊數量。尚未在遊戲中測試
@@ -36762,3 +36762,160 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 如果名稱或地點顯示為亂碼，請選擇存檔時 Windows 使用的語言。這只會改變文字的顯示方式，不會修改存檔。
 
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= 從清單移除的食譜會被遺忘；新增的食譜在遊戲中顯示為已學會但從未製作。遊戲之後透過友誼或事件教授的食譜也可以在這裡新增。
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= 新增玩家尚未學會的所有烹飪和製作食譜。已學會的食譜保留其製作次數。
+
+Community Center
+= 社區中心
+
+Complete room
+= 完成房間
+
+Complete the Community Center
+= 完成社區中心
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= 完成房間會填滿其所有包裹的材料，將房間標記為已修復，並設定其郵件標記。遊戲的過場動畫和獎勵信件不會播放；如有應得獎勵，請從包裹本身領取。
+
+Cooking recipes: {0} of {1} known
+= 烹飪食譜：已學會 {0} / {1}
+
+Crafting recipes: {0} of {1} known
+= 製作食譜：已學會 {0} / {1}
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= 完成所有房間：全部包裹、房間的修復標記及其郵件標記。過場動畫和路易斯的信件不會播放。
+
+Learn all recipes
+= 學會所有食譜
+
+Mail flags
+= 郵件標記
+
+Professions
+= 職業
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= 職業通常來自 5 級和 10 級升級時的選擇；在此勾選會跳過選擇。請讓技能保持在 5 級以上（第二個選擇需 10 級），以使遊戲保持一致。
+
+Recipes
+= 食譜
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= 遊戲自己用來記錄已收信件、已看事件和已解鎖內容的標記。移除一個會讓遊戲視為尚未發生；只有在了解標記作用時才修改。
+
+e.g. cc, Introduction
+= 例如 cc、Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0}低於選擇這些職業所需的等級（第一個 5 級，第二個 10 級）。
+
+{0} of {1} bundles
+= 包裹 {0} / {1}
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault

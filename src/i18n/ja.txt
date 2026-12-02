@@ -27982,8 +27982,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック (ゲームが表示するスタック数の 999 まで増やす「クラフト素材を最大に」ボタン付き)。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません)
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません)
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = ゲーム画面: プレイヤー (モジュールの .sav。player.bic も連動して更新) または保管庫キャラクター (.bic) のゴールド、経験値、能力値、ヒットポイント、属性、スキル、アイテムのスタック数。ゲームではまだ試していません
@@ -36790,3 +36790,161 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect のセーブフォルダー（420、856 または 969）にある番号付きの .save ファイル。エイジェイのお金をその場で変更します。進行度はセーブ一覧と同じように表示されます。
+
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= リストから外したレシピは忘れられます。追加したレシピは、ゲーム内では覚えているが一度も作っていない状態になります。友情やイベントで後から覚えるレシピもここで追加できます。
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= プレイヤーがまだ知らない料理と製作のレシピをすべて追加します。すでに覚えているレシピは作成回数を保ちます。
+
+Community Center
+= コミュニティセンター
+
+Complete room
+= 部屋を完了
+
+Complete the Community Center
+= コミュニティセンターを完了
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= 部屋を完了すると、その部屋のバンドルの材料をすべて埋め、部屋を修復済みにし、メールフラグを設定します。ゲームの演出と報酬の手紙は再生されません。報酬が残っている場合はバンドル自体から受け取ってください。
+
+Cooking recipes: {0} of {1} known
+= 料理レシピ：{1}件中{0}件習得
+
+Crafting recipes: {0} of {1} known
+= 製作レシピ：{1}件中{0}件習得
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= すべての部屋を完了します。全バンドル、部屋の修復マーク、メールフラグが対象です。演出とルイスの手紙は再生されません。
+
+Learn all recipes
+= すべてのレシピを覚える
+
+Mail flags
+= メールフラグ
+
+Professions
+= 職業
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= 職業は通常、レベル5と10のレベルアップ時の選択で得ます。ここでチェックすると選択を飛ばします。ゲームの整合性のため、スキルはレベル5以上（2つ目の選択ではレベル10以上）にしてください。
+
+Recipes
+= レシピ
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= 受け取った手紙、見たイベント、解放した要素に対するゲーム独自の印です。外すとゲームはまだ起きていないものとして扱います。フラグの意味が分かる場合のみ変更してください。
+
+e.g. cc, Introduction
+= 例：cc、Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0}は、これらの職業を選ぶレベル（1つ目は5、2つ目は10）に達していません。
+
+{0} of {1} bundles
+= バンドル{1}件中{0}件
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault

@@ -403,6 +403,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
         left(ui, cx);
         right(ui, cx);
     }
+    super::stardew::professions(ui, cx);
     panel(ui, "Farm", |ui| {
         grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), ("Favorite thing", join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), ("Daily luck", join(g, "dailyLuck"))]);
     });
@@ -489,6 +490,9 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
             super::crafting::button(super::Game::Stardew, ui, cx);
         });
     }
+    super::stardew::recipes(ui, cx);
+    super::stardew::community_center(ui, cx);
+    super::stardew::mail(ui, cx);
 }
 
 // ------------------------------------------------------------------ Minecraft

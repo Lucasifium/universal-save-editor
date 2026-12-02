@@ -13,6 +13,7 @@ pub mod crafting;
 mod darkest;
 mod dead_rising;
 mod dashboards;
+pub mod stardew;
 mod deus_ex;
 mod dragon_age;
 mod fallout12;
