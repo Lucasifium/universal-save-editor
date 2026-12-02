@@ -419,6 +419,7 @@ pub mod xml;
 pub mod zomboid;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod vintagestory;
+pub mod necesse;
 pub mod yaml;
 pub mod bl4;
 
@@ -1837,6 +1838,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     }
     if roadhog::looks(text.as_bytes()) {
         if let Ok(doc) = roadhog::parse(text.as_bytes()) {
+            return Some(doc);
+        }
+    }
+    if necesse::looks(text.as_bytes()) {
+        if let Ok(doc) = necesse::parse(text.as_bytes()) {
             return Some(doc);
         }
     }

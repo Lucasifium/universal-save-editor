@@ -36749,3 +36749,10 @@ Dairy
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
 = 遊戲介面：第一位玩家的生命值和食物，以及快捷列和背包（含包袋）中每個堆疊的數量（名稱來自世界自帶的物品清單），直接在世界資料庫中修改。已在公開世界上檢查，尚未在遊戲中試過
 
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= 世界存檔資料夾中的 players/<Steam ID>.dat。角色的生命值和魔力，以及主物品欄中每個堆疊的數量（堆疊上限因物品而異，請保持在遊戲允許的範圍內）。請先關閉遊戲。
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= 遊戲介面：從世界的玩家檔案（純文字，原位修改）讀取角色的生命值和魔力，以及主物品欄中每個堆疊的數量。已在公開玩家檔案上檢查，尚未在遊戲中試過
+

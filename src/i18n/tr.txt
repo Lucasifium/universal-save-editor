@@ -36698,3 +36698,10 @@ Dairy
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
 = Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden), dünyanın veritabanında yerinde değiştirilir. Herkese açık bir dünyada denendi, oyunda henüz denenmedi
 
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= Bir dünyanın kayıt klasöründeki players/<Steam kimliği>.dat. Karakterin sağlığı ve manası ile ana envanterdeki her yığının miktarı (yığın sınırları eşyaya göre değişir, oyunun izin verdiği aralıkta kalın). Önce oyunu kapatın.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= Oyun ekranı: bir dünyanın oyuncu dosyasından karakterin sağlığı ve manası ile ana envanterdeki her yığının miktarı (düz metin, yerinde değiştirilir). Herkese açık oyuncu dosyalarında denendi, oyunda henüz denenmedi
+

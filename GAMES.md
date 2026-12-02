@@ -391,10 +391,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (12)</summary>
+<summary><strong>N</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
+| Necesse | *Player*: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (checked on public player files, not yet tried in the game) |
 | Necromunda: Hired Gun | *Hired Gun*: credits, level, experience and each faction's reputation experience (checked on a public save, not yet tried in the game) |
 | Need for Speed: Most Wanted (2005) | *Driver*: money and pursuit bounty of a profile file (63,596 bytes on PC, 62,689 on PlayStation 2), with the file's MD5 made again on save. Opens by its layout, wherever the file is kept; built from the published offsets, not yet tried on a real profile |
 | Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC), with the file's three checksums made again on save; the career stage is shown. Opens by its layout, wherever the file is kept; checked on a public profile, not yet tried in the game |

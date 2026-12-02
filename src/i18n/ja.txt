@@ -36778,3 +36778,10 @@ Dairy
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
 = ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）を、ワールドのデータベース内で直接変更します。公開ワールドで確認済み、ゲーム内ではまだ試していません
 
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= ワールドのセーブフォルダ内の players/<SteamID>.dat。キャラクターの体力とマナ、メインインベントリの各スタックの数量（スタック上限はアイテムごとに異なるので、ゲームが許す範囲にしてください）。先にゲームを終了してください。
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= ゲーム画面：ワールドのプレイヤーファイル（プレーンテキスト、その場で変更）から、キャラクターの体力とマナ、メインインベントリの各スタックの数量。公開プレイヤーファイルで確認済み、ゲーム内ではまだ試していません
+

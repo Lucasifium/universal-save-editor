@@ -36698,3 +36698,10 @@ Dairy
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
 = 게임 화면: 첫 번째 플레이어의 체력과 음식, 핫바와 배낭(가방 포함)의 각 스택 크기(이름은 월드 자체의 아이템 목록에서)를 월드 데이터베이스에서 직접 변경합니다. 공개 월드로 확인, 게임에서는 아직 시험하지 않았습니다
 
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= 월드 저장 폴더 안의 players/<Steam ID>.dat. 캐릭터의 체력과 마나, 메인 인벤토리의 각 스택 수량(스택 한도는 아이템마다 다르므로 게임이 허용하는 범위를 지키세요). 먼저 게임을 종료하세요.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= 게임 화면: 월드의 플레이어 파일(일반 텍스트, 제자리에서 변경)에서 캐릭터의 체력과 마나, 메인 인벤토리의 각 스택 수량. 공개 플레이어 파일로 확인, 게임에서는 아직 시험하지 않았습니다
+

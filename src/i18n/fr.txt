@@ -36704,3 +36704,10 @@ Dairy
 Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
 = Écran du jeu : la santé et la nourriture du premier joueur et la taille de chaque pile de la barre rapide et du sac à dos avec ses sacs (nommées d'après la liste d'objets du monde), modifiées dans la base de données du monde. Vérifié sur un monde public, pas encore essayé dans le jeu
 
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= players/<id Steam>.dat dans le dossier de sauvegarde d'un monde. La santé et le mana du personnage et la quantité de chaque pile de l'inventaire principal (la limite des piles varie selon l'objet, reste dans ce que le jeu permet). Ferme d'abord le jeu.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= Écran du jeu : la santé et le mana d'un personnage et la quantité de chaque pile de l'inventaire principal, depuis le fichier joueur d'un monde (texte brut, modifié sur place). Vérifié sur des fichiers joueur publics, pas encore essayé dans le jeu
+
