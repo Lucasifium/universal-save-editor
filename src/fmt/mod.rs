@@ -330,6 +330,8 @@ pub mod ninokuni;
 pub mod bayonetta;
 pub mod nioh2;
 pub mod legendofmana;
+pub mod mafia3;
+pub mod farcry4;
 pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
@@ -1029,6 +1031,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if legendofmana::looks(d) {
         if let Ok(t) = legendofmana::parse(d) {
+            return Some(t);
+        }
+    }
+    if mafia3::looks(d) {
+        if let Ok(t) = mafia3::parse(d) {
+            return Some(t);
+        }
+    }
+    if farcry4::looks(d) {
+        if let Ok(t) = farcry4::parse(d) {
             return Some(t);
         }
     }

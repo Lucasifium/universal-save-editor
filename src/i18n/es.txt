@@ -36622,3 +36622,39 @@ Driver name
 
 Career stage
 = Etapa de la carrera
+
+# Mafia III: Definitive Edition
+Close the game first. The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Cierra el juego primero. El CRC de la partida se vuelve a escribir por ti. Desactiva Steam Cloud para el juego o la copia en la nube puede reemplazar una partida editada.
+
+Game screen: the money in your wallet and in your stash. The save's CRC is written again. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el dinero de tu cartera y de tu alijo. El CRC de la partida se vuelve a escribir. Comprobado con partidas públicas, aún no probado en el juego
+
+save0.sav to save2.sav from %LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\<Steam id>\\gamesaves\\default\\aslot. The money in your wallet and in your stash. The save's CRC is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= save0.sav a save2.sav de %LOCALAPPDATA%\2K Games\Mafia III\Data\<ID de Steam>\gamesaves\default\aslot. El dinero de tu cartera y de tu alijo. El CRC de la partida se vuelve a escribir por ti. Desactiva Steam Cloud para el juego antes de editar y cierra el juego primero.
+
+# Watch Dogs
+Aiden
+= Aiden
+
+Close the game and turn off Ubisoft Connect cloud saves first. Each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= Cierra el juego y desactiva antes las partidas en la nube de Ubisoft Connect. Cada número se guarda solo en los bytes que necesita, así que un valor pequeño solo puede subir hasta 255 o 65.535 hasta que el propio juego guarde uno mayor.
+
+Game screen: money, unspent skill points and experience, changed in place in the save's object tree. Checked on a public save, not yet tried in the game
+= Pantalla del juego: dinero, puntos de habilidad sin gastar y experiencia, cambiados en el sitio en el árbol de objetos de la partida. Comprobado con una partida pública, aún no probado en el juego
+
+Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
+= Archivos .save numerados en la carpeta de partidas de Ubisoft Connect (274, o 541 y los demás números regionales). Dinero, puntos de habilidad sin gastar y experiencia.
+
+# Far Cry 4
+Ajay
+= Ajay
+
+Close the game and turn off Ubisoft Connect cloud saves first. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= Cierra el juego y desactiva antes las partidas en la nube de Ubisoft Connect. El dinero se guarda solo en los bytes que necesita, así que una cantidad pequeña solo puede subir hasta 255 o 65.535 hasta que el propio juego guarde una mayor.
+
+Game screen: Ajay's money (with the completion shown), changed in place in the save's object tree. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el dinero de Ajay (con el progreso mostrado), cambiado en el sitio en el árbol de objetos de la partida. Comprobado con partidas públicas, aún no probado en el juego
+
+Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
+= Archivos .save numerados en la carpeta de partidas de Ubisoft Connect (420, 856 o 969). El dinero de Ajay, cambiado en el sitio; el progreso se muestra como en la lista de partidas.

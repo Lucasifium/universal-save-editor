@@ -5,20 +5,38 @@
 //! u32, and 0xFE marks a u32 reference to data written earlier. Names are CRC-32s of the
 //! property names, so `Money` and `Followers` are found by hashing those words. Values are
 //! changed in place; the file has no checksum over the tree.
+//!
+//! Watch Dogs (2014) writes the same header and tree. Its `PlayerProgression` node holds `XP`
+//! and no follower count, which tells the two games apart.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Watch Dogs 2 save";
+pub const KIND_WD1: &str = "Watch Dogs save";
+
+const FOLLOWERS: u32 = 0x06F9_7F04;
+const XP: u32 = 0x58D0_9457;
 
 const PLAYER_PROGRESSION: u32 = 0x4163_991B;
 const FIELDS: &[(u32, &str, &str)] = &[
     (0x761E_3CE0, "Player", "Money"),
-    (0x06F9_7F04, "Player", "Followers"),
+    (FOLLOWERS, "Player", "Followers"),
     (0x235D_3359, "Player", "Research points"),
     (0x1A7E_DCD6, "Totals", "Money earned in total"),
     (0x5BA2_4E0D, "Totals", "Followers gained in total"),
 ];
+/// Watch Dogs (2014): money, unspent skill points (the hash WD2 uses for research points) and experience.
+const FIELDS_WD1: &[(u32, &str, &str)] = &[
+    (0x761E_3CE0, "Aiden", "Money"),
+    (0x235D_3359, "Aiden", "Skill points"),
+    (XP, "Aiden", "Experience"),
+];
+
+/// True for a Watch Dogs (2014) progress tree.
+fn is_wd1(values: &[(u32, usize, usize)]) -> bool {
+    values.iter().any(|v| v.0 == XP) && !values.iter().any(|v| v.0 == FOLLOWERS)
+}
 
 struct R<'a> {
     d: &'a [u8],
@@ -96,8 +114,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if values.is_empty() {
         return Err("this Watch Dogs 2 file has no player progress (it may be the options file)".into());
     }
+    let wd1 = is_wd1(&values);
     let mut b = Builder::new(d);
-    for &(hash, group, label) in FIELDS {
+    for &(hash, group, label) in if wd1 { FIELDS_WD1 } else { FIELDS } {
         // The game stores each number in as few bytes as it needs (1, 2 or 4), so a value can
         // only grow up to what its current width holds.
         match values.iter().find(|v| v.0 == hash).map(|v| (v.1, v.2)) {
@@ -112,6 +131,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             _ => {}
         }
+    }
+    if wd1 {
+        return Ok(b.finish(KIND_WD1, Checksum::None).with_note(crate::i18n::tx("Close the game and turn off Ubisoft Connect cloud saves first. Each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one.")));
     }
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game and turn off Ubisoft Connect cloud saves first. Followers raise your level; each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one; research points are only saved while you have some unspent.")))
 }
@@ -157,6 +179,56 @@ mod tests {
         assert_eq!(doc.view_and_editable().0.pointer("/Player/Followers"), Some(&Value::from(1_030_072)));
     }
 
+    /// A Watch Dogs (2014) tree: money, skill points and experience, no followers.
+    fn sample_wd1() -> Vec<u8> {
+        let mut d = vec![0u8; 0x268];
+        d[..4].copy_from_slice(&0x224u32.to_le_bytes());
+        d.extend(b"nbCF");
+        d.extend([3, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0]);
+        d.push(1);
+        d.extend(0x1234_5678u32.to_le_bytes());
+        d.push(0);
+        d.push(0);
+        d.extend(PLAYER_PROGRESSION.to_le_bytes());
+        d.push(4);
+        d.extend(0x761E_3CE0u32.to_le_bytes());
+        d.push(4);
+        d.extend(649_371i32.to_le_bytes());
+        d.extend(0x235D_3359u32.to_le_bytes());
+        d.push(2);
+        d.extend(169u16.to_le_bytes());
+        d.extend(0xBF03_5A79u32.to_le_bytes());
+        d.push(0);
+        d.extend(XP.to_le_bytes());
+        d.push(4);
+        d.extend(97_260i32.to_le_bytes());
+        d
+    }
+
+    #[test]
+    fn watch_dogs_1_gets_its_own_kind_and_fields() {
+        let d = sample_wd1();
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, KIND_WD1);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Aiden/Money"), Some(&Value::from(649_371)));
+        assert_eq!(doc.view.pointer("/Aiden/Skill points"), Some(&Value::from(169)));
+        assert_eq!(doc.view.pointer("/Aiden/Experience"), Some(&Value::from(97_260)));
+        assert!(doc.view.pointer("/Player/Followers").is_none());
+        doc.set("/Aiden/Skill points", Value::from(65_535)).unwrap();
+        assert!(doc.set("/Aiden/Skill points", Value::from(65_536)).is_err());
+        doc.set("/Aiden/Money", Value::from(9_999_999)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        let again = parse(&out).unwrap();
+        assert_eq!(again.view.pointer("/Aiden/Money"), Some(&Value::from(9_999_999)));
+        assert_eq!(again.view.pointer("/Aiden/Skill points"), Some(&Value::from(65_535)));
+        assert_eq!(again.view.pointer("/Aiden/Experience"), Some(&Value::from(97_260)));
+        // The WD2 tree still opens as WD2.
+        assert_eq!(parse(&sample()).unwrap().kind_name, KIND);
+    }
+
     #[test]
     #[ignore]
     fn real_saves() {
@@ -167,8 +239,14 @@ mod tests {
                 continue;
             }
             let mut doc = parse(&d).unwrap();
-            println!("{:?} {}", e.path(), doc.view_and_editable().0);
+            let kind = doc.kind_name.clone();
+            println!("{:?} {} {}", e.path(), kind, doc.view_and_editable().0);
             assert_eq!(doc.to_bytes().unwrap(), d);
+            let (group, wanted) = if kind == KIND_WD1 { ("/Aiden/Money", 1_234_567) } else { ("/Player/Money", 1_234_567) };
+            doc.set(group, Value::from(wanted)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(out.len(), d.len());
+            assert_eq!(parse(&out).unwrap().view.pointer(group), Some(&Value::from(wanted)));
         }
     }
 }
