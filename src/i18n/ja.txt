@@ -37121,3 +37121,6 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
 = ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
 
+
+This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
+= この牧場はJojaルートを選んでいます(JojaMartの会員です)。そのため公民館のバンドルは使われません。ここで完成させると2つのルートが混ざるため、無効になっています。
