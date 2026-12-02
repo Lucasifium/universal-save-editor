@@ -37798,3 +37798,11 @@ The items in this file couldn't be read, so they aren't shown.
 The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
 = Общий тайник: золото (не больше 2 500 000), уровни предметов, размеры стопок и пустые гнёзда. Закройте игру перед сохранением.
 
+Diablo II shared stash
+= Общий тайник Diablo II
+
+Properties
+= Свойства
+
+Socketed
+= В гнёздах

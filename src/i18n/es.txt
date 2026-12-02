@@ -37790,3 +37790,11 @@ The items in this file couldn't be read, so they aren't shown.
 The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
 = El alijo compartido: oro (como máximo 2.500.000) y nivel de objeto, tamaño de pilas y ranuras vacías. Cierra el juego antes de guardar.
 
+Diablo II shared stash
+= Alijo compartido de Diablo II
+
+Properties
+= Propiedades
+
+Socketed
+= Engarzado

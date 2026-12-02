@@ -37764,3 +37764,11 @@ The items in this file couldn't be read, so they aren't shown.
 The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
 = O baú compartilhado: ouro (no máximo 2.500.000) e nível dos itens, tamanho das pilhas e soquetes vazios. Feche o jogo antes de salvar.
 
+Diablo II shared stash
+= Baú compartilhado de Diablo II
+
+Properties
+= Propriedades
+
+Socketed
+= Encaixado

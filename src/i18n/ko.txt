@@ -37798,3 +37798,11 @@ The items in this file couldn't be read, so they aren't shown.
 The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
 = 공유 보관함: 골드(최대 2,500,000)와 아이템 레벨, 묶음 크기, 빈 소켓. 저장하기 전에 게임을 종료하세요.
 
+Diablo II shared stash
+= Diablo II 공유 보관함
+
+Properties
+= 속성
+
+Socketed
+= 장착됨
