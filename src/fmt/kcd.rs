@@ -28,6 +28,9 @@ const RAW: usize = 0xFFFF_FFFF;
 pub struct Packed {
     /// The second game's description block (empty for the first game).
     head: Arc<Vec<u8>>,
+    /// Whether pieces may be written without zlib: only for the second game, or a file that
+    /// already held such a piece (the first game is only known to read zlib pieces).
+    raw_ok: bool,
     trailer: Arc<Vec<u8>>,
     original: Arc<Vec<u8>>,
     file: Arc<Vec<u8>>,
@@ -61,12 +64,14 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
     let end = d.len() - TRAILER;
     let mut out = Vec::new();
     let mut p = start;
+    let mut raw_seen = false;
     while p < end {
         let (c, u) = (u32_at(d, p)?, u32_at(d, p + 4)?);
         if u == 0 || u > PIECE {
             return None;
         }
         if c == RAW {
+            raw_seen = true;
             out.extend_from_slice(d.get(p + 8..p + 8 + u)?);
             p += 8 + u;
             continue;
@@ -80,7 +85,7 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         p += 8 + c;
     }
     (p == end).then(|| {
-        let packed = Packed { head: Arc::new(d[..start].to_vec()), trailer: Arc::new(d[end..].to_vec()), original: Arc::new(out.clone()), file: Arc::new(d.to_vec()) };
+        let packed = Packed { head: Arc::new(d[..start].to_vec()), raw_ok: start > 0 || raw_seen, trailer: Arc::new(d[end..].to_vec()), original: Arc::new(out.clone()), file: Arc::new(d.to_vec()) };
         (packed, out)
     })
 }
@@ -95,7 +100,7 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
         let mut z = ZlibEncoder::new(Vec::new(), Compression::default());
         z.write_all(c).map_err(|e| e.to_string())?;
         let z = z.finish().map_err(|e| e.to_string())?;
-        if z.len() >= c.len() {
+        if p.raw_ok && z.len() >= c.len() {
             out.extend((RAW as u32).to_le_bytes());
             out.extend((c.len() as u32).to_le_bytes());
             out.extend_from_slice(c);
@@ -117,7 +122,7 @@ mod tests {
         let mut trailer = b"0XBP".to_vec();
         trailer.extend([0xAB; 16]);
         trailer.resize(TRAILER, 0);
-        let p = Packed { head: Arc::new(head.to_vec()), trailer: Arc::new(trailer), original: Arc::new(vec![]), file: Arc::new(vec![]) };
+        let p = Packed { head: Arc::new(head.to_vec()), raw_ok: !head.is_empty(), trailer: Arc::new(trailer), original: Arc::new(vec![]), file: Arc::new(vec![]) };
         close(&p, data).unwrap()
     }
 
@@ -168,9 +173,8 @@ mod tests {
         assert!(open(&bad).is_none());
     }
 
-    #[test]
-    fn pieces_zlib_cannot_shrink_are_stored_as_they_are() {
-        // Bytes that don't compress (a simple generator), then bytes that do.
+    /// A piece of bytes zlib can't make smaller (a simple generator), then bytes that pack well.
+    fn incompressible() -> Vec<u8> {
         let mut x = 0x1234_5678u32;
         let mut data: Vec<u8> = (0..PIECE)
             .map(|_| {
@@ -181,6 +185,27 @@ mod tests {
             })
             .collect();
         data.extend(std::iter::repeat(7u8).take(1000));
+        data
+    }
+
+    #[test]
+    fn the_first_games_pieces_stay_zlib() {
+        let data = incompressible();
+        let d = save(&data);
+        assert_ne!(u32_at(&d, 0), Some(RAW));
+        assert_eq!(d.get(8), Some(&0x78), "zlib even where it doesn't shrink");
+        let (p, inner) = open(&d).unwrap();
+        assert_eq!(inner, data);
+        let mut edited = inner.clone();
+        edited[5] ^= 1;
+        let out = close(&p, &edited).unwrap();
+        assert_eq!(out.get(8), Some(&0x78), "an edit keeps zlib for the first game");
+        assert_eq!(open(&out).unwrap().1, edited);
+    }
+
+    #[test]
+    fn pieces_zlib_cannot_shrink_are_stored_as_they_are() {
+        let data = incompressible();
         let d = save_with(&description(), &data);
         let at = description().len();
         assert_eq!(u32_at(&d, at), Some(RAW), "the first piece is stored as it is");
