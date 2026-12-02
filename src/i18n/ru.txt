@@ -37825,3 +37825,6 @@ Properties
 
 Socketed
 = В гнёздах
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= Этот мир слишком велик, чтобы прочитать его игроков и Палов при свободной памяти этого компьютера. Закройте другие программы и откройте его снова, чтобы изменить их. Файл не изменяется.

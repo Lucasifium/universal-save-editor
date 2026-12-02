@@ -37906,3 +37906,6 @@ Properties
 
 Socketed
 = ソケット内
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= このワールドは大きすぎて、このコンピューターの空きメモリーではプレイヤーとパルを読み込めません。ほかのプログラムを閉じてから開き直すと編集できます。ファイルは変更されません。

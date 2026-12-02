@@ -37791,3 +37791,6 @@ Properties
 
 Socketed
 = Encaixado
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= Este mundo é grande demais para ler seus jogadores e Pals com a memória livre deste computador. Feche outros programas e abra-o de novo para editá-los. Nada no arquivo é alterado.

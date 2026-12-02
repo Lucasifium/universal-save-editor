@@ -37875,3 +37875,6 @@ Properties
 
 Socketed
 = 已镶嵌
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= 这个世界太大，以这台电脑的可用内存无法读取其中的玩家和帕鲁。关闭其他程序后重新打开即可编辑。文件不会被更改。

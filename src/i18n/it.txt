@@ -37825,3 +37825,6 @@ Properties
 
 Socketed
 = Incastonato
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= Questo mondo è troppo grande per leggerne i giocatori e i Pal con la memoria libera di questo computer. Chiudi altri programmi e riaprilo per modificarli. Il file non viene modificato.

@@ -750,6 +750,14 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
             }
         }
     }
+    // Palworld: the unpacked save is handed to the Unreal reader rather than copied (a world
+    // unpacks to hundreds of megabytes).
+    if satisfactory.is_none() && matches!(layers.last(), Some(Layer::Palworld { .. } | Layer::PalworldOodle)) && data.starts_with(b"GVAS") && fmt::template::find(&data, &opts.ext).is_none() {
+        match fmt::gvas::parse_owned(std::mem::take(&mut data)) {
+            Ok(doc) => satisfactory = Some(doc),
+            Err(back) => data = back,
+        }
+    }
     // Cyberpunk 2077 keeps its table of sections in the file's tail, outside the packed data.
     let cyberpunk = if satisfactory.is_some() { satisfactory } else { match layers.last() {
         Some(Layer::Cdpr { prefix, footer, .. }) => fmt::cyberpunk::parse(&data, prefix.len(), footer, fmt::cyberpunk::save_version(prefix)),
@@ -2107,8 +2115,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if data.len() > 12 && &data[8..11] == b"PlZ" && matches!(data[11], 0x31 | 0x32) {
         let double = data[11] == 0x32;
-        let once = inflate(&data[12..]).ok();
-        let plain = if double { once.and_then(|i| inflate(&i).ok()) } else { once };
+        // The header gives both sizes: the output is made that big at once, not grown by
+        // doubling (a world unpacks to hundreds of megabytes).
+        let (unpacked, packed) = (u32::from_le_bytes(data[0..4].try_into().unwrap()) as usize, u32::from_le_bytes(data[4..8].try_into().unwrap()) as usize);
+        let once = inflate_sized(&data[12..], if double { packed } else { unpacked }).ok();
+        let plain = if double { once.and_then(|i| inflate_sized(&i, unpacked).ok()) } else { once };
         if let Some(p) = plain.filter(|p| p.len() == u32::from_le_bytes(data[0..4].try_into().unwrap()) as usize) {
             return Some((Layer::Palworld { double }, p));
         }
@@ -3436,6 +3447,20 @@ fn inflate_raw(d: &[u8]) -> std::io::Result<Vec<u8>> {
         return Err(trailing_data());
     }
     Ok(out)
+}
+
+/// Decompress a zlib stream that covers the whole input, into room for `hint` bytes (the size
+/// a header says, taken only as far as the input could unpack to).
+fn inflate_sized(d: &[u8], hint: usize) -> std::io::Result<Vec<u8>> {
+    let mut out = Vec::new();
+    // Room that can't be had now is left to grow as it goes.
+    let _ = out.try_reserve_exact(hint.min(d.len().saturating_mul(1032)).min(1 << 31));
+    let mut dec = ZlibDecoder::new(d);
+    dec.read_to_end(&mut out)?;
+    match dec.into_inner() {
+        [] => Ok(out),
+        _ => Err(trailing_data()),
+    }
 }
 
 /// Decompress a zlib stream, also returning any bytes that follow it.

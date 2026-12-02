@@ -58,6 +58,28 @@ pub fn character_raw(ptr: &str) -> bool {
     ptr.ends_with("/RawData") && ptr.contains("/CharacterSaveParameterMap/")
 }
 
+/// Lists and structs of a character in a world that the world screen shows; the others (moves,
+/// work speeds, equipment, health) are kept as bytes, unread, so that a world of tens of
+/// thousands of Pals opens in seconds. Single values are all read.
+const READ_LISTS: &[&str] = &["PassiveSkillList", "GotStatusPointList", "GotExStatusPointList"];
+
+/// Is property `ptr` of type `ty` a part of a world's character that is left unread?
+pub fn left_unread(ptr: &str, ty: &str) -> bool {
+    let Some((parent, name)) = ptr.rsplit_once('/') else { return false };
+    let single = !matches!(ty, "StructProperty" | "ArrayProperty" | "MapProperty" | "SetProperty");
+    !single && character_params(parent) && !READ_LISTS.contains(&name)
+}
+
+/// Is `ptr` the parameters of one character in a world's character map?
+pub fn character_params(ptr: &str) -> bool {
+    ptr.ends_with("/RawData/SaveParameter") && ptr.contains("/CharacterSaveParameterMap/")
+}
+
+/// Is `name` one of the lists only a player's record means something by (stat points)?
+pub fn player_list(name: &str) -> bool {
+    matches!(name, "GotStatusPointList" | "GotExStatusPointList")
+}
+
 /// Is `ptr` a character's list of passive skills?
 pub fn passive_list(ptr: &str) -> bool {
     ptr.ends_with("/SaveParameter/PassiveSkillList") && ptr.contains("/CharacterSaveParameterMap/")

@@ -13,6 +13,7 @@ use super::gvas_pal as pal;
 use crate::tree::{child, int_in, num, unique_key, Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use std::sync::Arc;
 
 #[derive(Clone, Copy, Debug)]
 enum Kind {
@@ -58,7 +59,8 @@ struct Leaf {
     end: usize,
     kind: Kind,
     /// Offsets of the i32 size fields of every enclosing property (for text edits).
-    sizes: Vec<usize>,
+    /// Shared by the values of one struct (one list per value cost a world a gigabyte).
+    sizes: Arc<[usize]>,
     /// The element count of the list this value is an element of, for one that can be added
     /// or taken out (Palworld passives).
     count: Option<usize>,
@@ -68,7 +70,9 @@ struct P<'a> {
     d: &'a [u8],
     pos: usize,
     leaves: Vec<Leaf>,
-    editable: HashMap<String, usize>,
+    /// Editable values as (pointer, leaf), in leaf order: a try that didn't fit takes its own
+    /// off the end, with no walk over the whole list (a big world has over a million).
+    editable: Vec<(String, usize)>,
     /// UE 5.4+ tags with complete type names.
     full_types: bool,
     /// UE5 large world coordinates (vectors of doubles).
@@ -86,6 +90,14 @@ struct P<'a> {
     pal_world: bool,
     /// The next property's value is kept as bytes, unread.
     skip_next: bool,
+    /// The next property is left out of the tree (a Palworld character's part never shown).
+    drop_next: bool,
+    /// The last list of size fields handed to a value, given again to the next value inside
+    /// the same properties.
+    last_chain: Arc<[usize]>,
+    /// The end of the value being read: nothing past it is taken, so a value that isn't what
+    /// it looks like fails at once instead of reading (or decoding as text) the rest of the file.
+    limit: usize,
 }
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
@@ -112,7 +124,7 @@ impl P<'_> {
         if self.stopped.get().is_some() {
             return Err("stopped".into());
         }
-        let end = self.pos.checked_add(n).filter(|&e| e <= self.d.len()).ok_or("unexpected end of data")?;
+        let end = self.pos.checked_add(n).filter(|&e| e <= self.limit).ok_or("unexpected end of data")?;
         let s = &self.d[self.pos..end];
         self.pos = end;
         Ok(s)
@@ -148,6 +160,12 @@ impl P<'_> {
             self.stopped.set(Some(Stop::TooBig));
         }
     }
+    fn chain(&mut self, sizes: &[usize]) -> Arc<[usize]> {
+        if *self.last_chain != *sizes {
+            self.last_chain = sizes.into();
+        }
+        self.last_chain.clone()
+    }
     fn guid(&mut self) -> Result<(), String> {
         if self.u8()? != 0 {
             self.take(16)?;
@@ -158,9 +176,10 @@ impl P<'_> {
         // A map key's value (its pointer starts with NUL) is read but never edited, so it isn't
         // listed: the leaf is dropped right after, with no walk over the whole list.
         if !ptr.starts_with('\u{0}') {
-            self.editable.insert(ptr.to_string(), self.leaves.len());
+            self.editable.push((ptr.to_string(), self.leaves.len()));
         }
-        self.leaves.push(Leaf { start, end: self.pos, kind, sizes: sizes.to_vec(), count: None });
+        let sizes = self.chain(sizes);
+        self.leaves.push(Leaf { start, end: self.pos, kind, sizes, count: None });
         if self.leaves.len() % CHECK_EVERY == 0 {
             self.check_budget();
         }
@@ -300,10 +319,20 @@ impl P<'_> {
             // A Palworld world is mostly buildings, items and foliage, hundreds of megabytes of
             // values with no meaning on their own: only its characters are read; the rest is
             // kept as it is.
+            self.drop_next = false;
             self.skip_next = self.pal_world && ptr == "/worldSaveData" && name != "CharacterSaveParameterMap";
+            // Stat point lists mean something only for a player (the record says it is one
+            // before them); a big world's Pals carry hundreds of thousands of such values.
+            if self.pal_world && pal::player_list(&name) && pal::character_params(ptr) && m.get("IsPlayer") != Some(&Value::Bool(true)) {
+                self.skip_next = true;
+                self.drop_next = true;
+            }
             let v = if self.full_types { self.prop5(&child(ptr, &key), sizes)? } else { self.prop(&child(ptr, &key), sizes)? };
             self.skip_next = false;
-            m.insert(key, v);
+            // A part of a world's character left unread isn't listed at all (it stays in the file).
+            if !std::mem::take(&mut self.drop_next) {
+                m.insert(key, v);
+            }
         }
     }
     /// One property after its name: type, size, tag data, value.
@@ -311,6 +340,10 @@ impl P<'_> {
         let ty = self.fstring()?;
         if self.pal && self.pal_early.is_none() && ptr.contains("/SaveParameter/") {
             self.pal_early = pal::early_layout(ptr.rsplit('/').next().unwrap_or_default(), &ty);
+        }
+        if self.pal_world && pal::left_unread(ptr, &ty) {
+            self.skip_next = true;
+            self.drop_next = true;
         }
         let size_off = self.pos;
         let size = self.i32()?;
@@ -396,6 +429,10 @@ impl P<'_> {
     /// One UE 5.4+ property after its name: complete type, size, flags, value.
     fn prop5(&mut self, ptr: &str, sizes: &[usize]) -> Result<Value, String> {
         let ty = self.type_name(0)?;
+        if self.pal_world && pal::left_unread(ptr, &ty.name) {
+            self.skip_next = true;
+            self.drop_next = true;
+        }
         let size_off = self.pos;
         let size = self.i32()?;
         if size < 0 || size as usize > self.d.len() {
@@ -501,7 +538,7 @@ impl P<'_> {
     /// An element count that can't be more than the bytes left.
     fn count(&mut self) -> Result<usize, String> {
         let n = self.i32()?;
-        if n < 0 || n as usize > self.d.len() - self.pos {
+        if n < 0 || n as usize > self.limit.saturating_sub(self.pos) {
             return Err("bad element count".into());
         }
         Ok(n as usize)
@@ -532,14 +569,20 @@ impl P<'_> {
             self.pos = start + size;
             return Value::String(format!("<{size} bytes>"));
         }
-        match f(self) {
+        let outer = self.limit;
+        self.limit = start.saturating_add(size).min(outer);
+        let r = f(self);
+        self.limit = outer;
+        // A value that failed part-way may have left a mark meant for one of its own properties.
+        self.skip_next = false;
+        self.drop_next = false;
+        match r {
             Ok(v) if self.pos == start + size => v,
             r => {
                 if std::env::var_os("GVAS_DEBUG").is_some() {
                     eprintln!("SKIP {size} bytes: {:?}", r.as_ref().err());
                 }
-                self.leaves.truncate(leaves);
-                self.editable.retain(|_, id| *id < leaves);
+                self.forget_from(leaves);
                 self.pos = start + size;
                 Value::String(format!("<{size} bytes>"))
             }
@@ -578,11 +621,17 @@ impl P<'_> {
             m.insert("Asset".into(), Value::String(asset));
             return Ok(Value::Object(m));
         }
+        let first = self.leaves.len();
         let mut m = self.props(ptr, sizes, Some(end))?;
         if self.pal && st == pal::CHARACTER_STRUCT {
             // Shown but not editable: turning a player into a Pal (or back) changes which fields
             // the record has, and the game does not expect it.
-            self.editable.remove(&child(ptr, "IsPlayer"));
+            let p = child(ptr, "IsPlayer");
+            // Only this struct's own values are looked at (they are the last ones listed).
+            let own = self.editable.iter().rev().take_while(|e| e.1 >= first).position(|e| e.0 == p);
+            if let Some(i) = own.map(|back| self.editable.len() - 1 - back) {
+                self.editable.remove(i);
+            }
             self.left_out_fields(&mut m, ptr, sizes);
         }
         Ok(Value::Object(m))
@@ -590,17 +639,24 @@ impl P<'_> {
     /// Forgets the values registered from leaf `from` on (a try that didn't fit).
     fn drop_leaves_from(&mut self, from: usize) {
         if self.leaves.len() > from {
-            self.leaves.truncate(from);
-            self.editable.retain(|_, id| *id < from);
+            self.forget_from(from);
             self.passive_lists.retain(|id, _| *id < from);
+        }
+    }
+    /// Takes the leaves from `from` on, and their pointers, off the end.
+    fn forget_from(&mut self, from: usize) {
+        self.leaves.truncate(from);
+        while self.editable.last().is_some_and(|e| e.1 >= from) {
+            self.editable.pop();
         }
     }
     /// One passive skill slot: a name read at `start` (`present`), or an empty slot there.
     #[allow(clippy::too_many_arguments)]
     fn passive(&mut self, ptr: &str, start: usize, present: bool, sizes: &[usize], count_at: usize, list: &str, v: Value) -> Value {
         let id = self.leaves.len();
-        self.editable.insert(ptr.to_string(), id);
-        self.leaves.push(Leaf { start, end: self.pos, kind: Kind::Passive(present), sizes: sizes.to_vec(), count: Some(count_at) });
+        self.editable.push((ptr.to_string(), id));
+        let sizes = self.chain(sizes);
+        self.leaves.push(Leaf { start, end: self.pos, kind: Kind::Passive(present), sizes, count: Some(count_at) });
         self.passive_lists.insert(id, list.to_string());
         v
     }
@@ -637,8 +693,9 @@ impl P<'_> {
                 continue;
             }
             let p = child(ptr, name);
-            self.editable.insert(p, self.leaves.len());
-            self.leaves.push(Leaf { start: none_at, end: none_at, kind: Kind::NewField(i as u8, false), sizes: sizes.to_vec(), count: None });
+            self.editable.push((p, self.leaves.len()));
+            let sizes = self.chain(sizes);
+            self.leaves.push(Leaf { start: none_at, end: none_at, kind: Kind::NewField(i as u8, false), sizes, count: None });
             m.insert(name.to_string(), Value::from(default));
         }
     }
@@ -764,7 +821,8 @@ impl P<'_> {
 
 #[derive(Clone, Debug)]
 struct GvasBackend {
-    raw: Vec<u8>,
+    /// The save's bytes, shared (not copied) with the reader that unpacked them.
+    raw: Arc<Vec<u8>>,
     leaves: Vec<Leaf>,
     /// Palworld passive slots and the list each belongs to.
     passive_lists: HashMap<usize, String>,
@@ -861,7 +919,7 @@ impl Backend for GvasBackend {
             let bytes = encode(l.kind, v)?;
             let delta = bytes.len() as i64 - (l.end - l.start) as i64;
             if delta != 0 {
-                for &s in &l.sizes {
+                for &s in l.sizes.iter() {
                     *size_delta.entry(s).or_default() += delta;
                 }
             }
@@ -946,12 +1004,28 @@ thread_local! {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    parse_shared(d, None)
+}
+
+/// Reads a save that is handed over rather than borrowed, so that the editor keeps it without
+/// a copy (a Palworld world unpacks to hundreds of megabytes). The bytes come back when they
+/// aren't an Unreal save this reader can open.
+pub fn parse_owned(d: Vec<u8>) -> Result<TreeDoc, Vec<u8>> {
+    let own = Arc::new(d);
+    let r = parse_shared(&own, Some(&own));
+    match r {
+        Ok(t) => Ok(t),
+        Err(_) => Err(Arc::try_unwrap(own).unwrap_or_else(|a| a.as_ref().clone())),
+    }
+}
+
+fn parse_shared(d: &[u8], own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
     // A Palworld world with more characters than the memory holds as values still opens,
     // with the characters left as bytes (as before they were read).
-    let first = match parse_checked(d) {
+    let first = match parse_checked(d, own) {
         Err(e) if e == TOO_BIG && d.windows(25).any(|w| w == b"CharacterSaveParameterMap") => {
             PAL_CHARACTERS.with(|c| c.set(false));
-            let r = parse_checked(d);
+            let r = parse_checked(d, own);
             PAL_CHARACTERS.with(|c| c.set(true));
             r
         }
@@ -978,33 +1052,33 @@ fn retry(first: Result<TreeDoc, String>, second: impl FnOnce() -> Result<TreeDoc
     }
 }
 
-fn parse_checked(d: &[u8]) -> Result<TreeDoc, String> {
-    match parse_as(d, false, 0) {
+fn parse_checked(d: &[u8], own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
+    match parse_as(d, false, 0, own) {
         Err(e) if e == TOO_BIG || e == "cancelled" => Err(e),
-        Err(e) if e.starts_with("unexpected data after properties") => retry(parse_as(d, true, 0), || parse_as_magic(d, false, 0, b"GVAS", true), e),
+        Err(e) if e.starts_with("unexpected data after properties") => retry(parse_as(d, true, 0, own), || parse_as_magic(d, false, 0, b"GVAS", true, own), e),
         // Mortal Shell (UE 4.25) puts an 8-byte timestamp between the class name and the
         // properties; Wandering Sword (UE 4.26) a 4-byte zero.
-        Err(e) => retry(parse_as(d, false, 8), || parse_as(d, false, 4), e),
+        Err(e) => retry(parse_as(d, false, 8, own), || parse_as(d, false, 4, own), e),
         r => r,
     }
 }
 
 /// `sections`: the properties are several lists one after another (Ace Combat 8 packs its
 /// save that way), each shown as "Section n".
-fn parse_as(d: &[u8], sections: bool, stamp: usize) -> Result<TreeDoc, String> {
-    parse_as_magic(d, sections, stamp, b"GVAS", false)
+fn parse_as(d: &[u8], sections: bool, stamp: usize, own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
+    parse_as_magic(d, sections, stamp, b"GVAS", false, own)
 }
 
 /// SaveExtension slot files (Atomic Heart) start with the number 1 where `GVAS` would be.
 #[cfg(test)]
 pub fn parse_slot(d: &[u8]) -> Result<TreeDoc, String> {
-    parse_as_magic(d, false, 0, &[1, 0, 0, 0], false)
+    parse_as_magic(d, false, 0, &[1, 0, 0, 0], false, None)
 }
 
 /// `tail_ok`: bytes after the properties (Maneater's world actors) are kept as they are.
-fn parse_as_magic(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool) -> Result<TreeDoc, String> {
+fn parse_as_magic(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool, own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
     let stopped = std::cell::Cell::new(None);
-    let r = parse_body(d, sections, stamp, magic, tail_ok, &stopped);
+    let r = parse_body(d, sections, stamp, magic, tail_ok, &stopped, own);
     match stopped.get() {
         Some(Stop::TooBig) => Err(TOO_BIG.into()),
         Some(Stop::Cancelled) => Err("cancelled".into()),
@@ -1012,8 +1086,8 @@ fn parse_as_magic(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok:
     }
 }
 
-fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool, stopped: &std::cell::Cell<Option<Stop>>) -> Result<TreeDoc, String> {
-    let mut p = P { d, pos: 0, leaves: vec![], editable: HashMap::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false };
+fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: bool, stopped: &std::cell::Cell<Option<Stop>>, own: Option<&Arc<Vec<u8>>>) -> Result<TreeDoc, String> {
+    let mut p = P { d, pos: 0, leaves: vec![], editable: Vec::new(), full_types: false, lwc: false, stopped, pal: false, pal_early: None, passive_lists: HashMap::new(), pal_world: false, skip_next: false, drop_next: false, limit: d.len(), last_chain: Arc::new([]) };
     if p.take(4)? != magic {
         return Err("not GVAS".into());
     }
@@ -1066,8 +1140,7 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
             }
             Err(_) => {
                 p.pos = pos;
-                p.leaves.truncate(leaves);
-                p.editable.retain(|_, id| *id < leaves);
+                p.forget_from(leaves);
             }
         }
     }
@@ -1085,9 +1158,11 @@ fn parse_body(d: &[u8], sections: bool, stamp: usize, magic: &[u8], tail_ok: boo
             l.kind = Kind::NewField(f, early);
         }
     }
-    let backend = GvasBackend { raw: d.to_vec(), leaves: p.leaves, passive_lists: p.passive_lists };
+    let raw = own.cloned().unwrap_or_else(|| Arc::new(d.to_vec()));
+    let backend = GvasBackend { raw, leaves: p.leaves, passive_lists: p.passive_lists };
     let name = if short.is_empty() { "Unreal Engine save".to_string() } else { format!("Unreal Engine save ({short})") };
-    Ok(TreeDoc::new(Value::Object(props), p.editable, name, Box::new(backend)))
+    let editable: HashMap<String, usize> = p.editable.into_iter().collect();
+    Ok(TreeDoc::new(Value::Object(props), editable, name, Box::new(backend)))
 }
 
 #[cfg(test)]
@@ -1169,6 +1244,184 @@ pub(crate) mod tests {
         v.extend(fs("None"));
         v.extend(0i32.to_le_bytes());
         v
+    }
+
+    /// A struct array property (UE 4 layout) of `n` property-list elements of type `st`.
+    fn struct_array(name: &str, st: &str, elems: &[Vec<u8>]) -> Vec<u8> {
+        let body: Vec<u8> = elems.concat();
+        let mut v = (elems.len() as i32).to_le_bytes().to_vec();
+        v.extend(fs(name));
+        v.extend(fs("StructProperty"));
+        v.extend((body.len() as i32).to_le_bytes());
+        v.extend(0i32.to_le_bytes());
+        v.extend(fs(st));
+        v.extend([0u8; 16]);
+        v.push(0);
+        v.extend(body);
+        prop(name, "ArrayProperty", &fs("StructProperty"), &v, false)
+    }
+
+    /// One world character's map entry: `player` or a Pal, with the parts a real one carries that
+    /// the world screen never shows (moves, health, a block of other data `blob` bytes long).
+    fn world_character(i: usize, player: bool, blob: usize) -> Vec<u8> {
+        let guid = |name: &str, b: [u8; 16]| {
+            let mut tag = fs("Guid");
+            tag.extend([0u8; 16]);
+            prop(name, "StructProperty", &tag, &b, false)
+        };
+        let mut id = [0u8; 16];
+        id[..8].copy_from_slice(&(i as u64).to_le_bytes());
+        let mut sp = Vec::new();
+        if player {
+            sp.extend(prop("IsPlayer", "BoolProperty", &[], &[1], true));
+            sp.extend(prop("NickName", "StrProperty", &[], &fs("Player"), false));
+        } else {
+            sp.extend(prop("CharacterID", "NameProperty", &[], &fs("SheepBall"), false));
+        }
+        sp.extend(prop("Level", "ByteProperty", &fs("None"), &[(i % 50 + 1) as u8], false));
+        sp.extend(prop("Exp", "Int64Property", &[], &(i as i64 * 10).to_le_bytes(), false));
+        sp.extend(prop("Gender", "EnumProperty", &fs("EPalGenderType"), &fs("EPalGenderType::Female"), false));
+        let mut hp = fs("FixedPoint64");
+        hp.extend([0u8; 16]);
+        sp.extend(prop("Hp", "StructProperty", &hp, &(-3i64).to_le_bytes(), false));
+        let mut moves = 5i32.to_le_bytes().to_vec();
+        (0..5).for_each(|m| moves.extend(fs(&format!("EPalWazaID::Move{m}"))));
+        sp.extend(prop("MasteredWaza", "ArrayProperty", &fs("EnumProperty"), &moves, false));
+        let mut other = (blob as i32).to_le_bytes().to_vec();
+        other.extend(vec![3u8; blob]);
+        sp.extend(prop("OtherData", "ArrayProperty", &fs("ByteProperty"), &other, false));
+        let stat = |n: &str| {
+            let mut e = prop("StatusName", "NameProperty", &[], &fs(n), false);
+            e.extend(prop("StatusPoint", "IntProperty", &[], &2i32.to_le_bytes(), false));
+            e.extend(fs("None"));
+            e
+        };
+        sp.extend(struct_array("GotStatusPointList", "PalGotStatusPoint", &[stat("最大HP"), stat("最大SP"), stat("攻撃力")]));
+        let mut list = 1i32.to_le_bytes().to_vec();
+        list.extend(fs("Legend"));
+        sp.extend(prop("PassiveSkillList", "ArrayProperty", &fs("NameProperty"), &list, false));
+        sp.extend(fs("None"));
+        let mut tag = fs("PalIndividualCharacterSaveParameter");
+        tag.extend([0u8; 16]);
+        let mut raw = prop("SaveParameter", "StructProperty", &tag, &sp, false);
+        raw.extend(fs("None"));
+        raw.extend([0u8; 4]);
+        raw.extend([7u8; 16]);
+        let mut bytes = (raw.len() as i32).to_le_bytes().to_vec();
+        bytes.extend(&raw);
+        let mut entry = guid("PlayerUId", [0; 16]);
+        entry.extend(guid("InstanceId", id));
+        entry.extend(fs("None"));
+        entry.extend(prop("RawData", "ArrayProperty", &fs("ByteProperty"), &bytes, false));
+        entry.extend(fs("None"));
+        entry
+    }
+
+    /// A world of `players` players and `pals` Pals, whose other world data (buildings, items)
+    /// is `rest` bytes.
+    pub(crate) fn big_world(players: usize, pals: usize, blob: usize, rest: usize) -> Vec<u8> {
+        let mut v = b"GVAS".to_vec();
+        v.extend(3i32.to_le_bytes());
+        v.extend(522i32.to_le_bytes());
+        v.extend(1009i32.to_le_bytes());
+        v.extend([5, 0, 1, 0, 1, 0, 1, 2, 3, 4]);
+        v.extend(fs("++UE5+Release-5.1"));
+        v.extend(3i32.to_le_bytes());
+        v.extend(0i32.to_le_bytes());
+        v.extend(fs("/Script/Pal.PalWorldSaveGame"));
+        let mut map = 0i32.to_le_bytes().to_vec();
+        map.extend(((players + pals) as i32).to_le_bytes());
+        (0..players + pals).for_each(|i| map.extend(world_character(i, i < players, blob)));
+        let mut mtag = fs("StructProperty");
+        mtag.extend(fs("StructProperty"));
+        let mut world = prop("CharacterSaveParameterMap", "MapProperty", &mtag, &map, false);
+        let mut items = (rest as i32).to_le_bytes().to_vec();
+        items.extend((0..rest).map(|i| (i * 7 % 251) as u8));
+        world.extend(prop("MapObjectSaveData", "ArrayProperty", &fs("ByteProperty"), &items, false));
+        world.extend(fs("None"));
+        let mut wtag = fs("PalWorldSaveData");
+        wtag.extend([0u8; 16]);
+        v.extend(prop("worldSaveData", "StructProperty", &wtag, &world, false));
+        v.extend(fs("None"));
+        v.extend(0i32.to_le_bytes());
+        v
+    }
+
+    /// A world of thousands of Pals opens holding no more than twice its size besides the save
+    /// itself (which the reader keeps without a copy): under three times in all. Its make-up is a
+    /// public 270 MB world's, scaled down: about 2.9 KB per character and nearly three times as
+    /// much other world data as characters.
+    #[test]
+    fn a_big_palworld_world_opens_within_its_memory_bound() {
+        let raw = big_world(3, 5_000, 2_000, 40 << 20);
+        let len = raw.len();
+        let copy = raw.clone();
+        let (t, peak) = crate::alloc_count::peak(|| parse_owned(copy).ok().expect("opens"));
+        assert!(peak < 2 * len, "held {} MB for a {} MB world", peak >> 20, len >> 20);
+        let map = t.view.pointer("/worldSaveData/CharacterSaveParameterMap").and_then(Value::as_object).unwrap();
+        assert_eq!(map.len(), 5_003);
+        let players: Vec<&Value> = map.values().filter(|c| c.pointer("/RawData/SaveParameter/IsPlayer") == Some(&Value::Bool(true))).collect();
+        assert_eq!(players.len(), 3);
+        assert!(players[0].pointer("/RawData/SaveParameter/GotStatusPointList/2/StatusPoint").is_some(), "a player's stat points are read");
+        let pal = map.values().next_back().unwrap().pointer("/RawData/SaveParameter").unwrap();
+        for (k, read) in [("Level", true), ("Gender", true), ("PassiveSkillList", true), ("Rank", true), ("GotStatusPointList", false), ("MasteredWaza", false), ("OtherData", false), ("Hp", false)] {
+            assert_eq!(pal.get(k).is_some(), read, "{k}");
+        }
+        // An edit changes only its own bytes and the sizes around it.
+        let key = map.keys().next_back().unwrap().clone();
+        let p = format!("/worldSaveData/CharacterSaveParameterMap/{}/RawData/SaveParameter", crate::tree::esc(&key));
+        let mut t = t;
+        assert_eq!(t.to_bytes().unwrap(), raw, "unchanged writes back the same");
+        t.set(&format!("{p}/Level"), Value::from(44)).unwrap();
+        t.set(&format!("{p}/Rank"), Value::from(3)).unwrap();
+        let out = t.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view.pointer(&format!("{p}/Level")), Some(&Value::from(44)));
+        assert_eq!(back.view.pointer(&format!("{p}/Rank")), Some(&Value::from(3)));
+        assert_eq!(out[out.len() - (40 << 20)..], raw[raw.len() - (40 << 20)..], "the rest of the world is untouched");
+    }
+
+    /// A world too big for the memory budget keeps its characters as bytes, the world screen
+    /// still opens (to say so), and the file writes back unchanged.
+    #[test]
+    fn a_world_too_big_for_memory_keeps_its_characters_as_bytes() {
+        let raw = big_world(1, 3_000, 16, 1 << 20);
+        TEST_LIMIT.with(|c| c.set(Some(2_000)));
+        let t = parse(&raw);
+        TEST_LIMIT.with(|c| c.set(None));
+        let t = t.expect("opens with the characters as bytes");
+        assert!(t.view.pointer("/worldSaveData/CharacterSaveParameterMap").is_some_and(Value::is_string));
+        assert!(matches!(crate::game_ui::detect(&t.kind_name, &t.view), Some(crate::game_ui::Game::PalworldWorld)), "the world screen says why");
+        assert_eq!(t.to_bytes().unwrap(), raw);
+    }
+
+    /// A value that isn't what its type says (an 8-byte struct read as properties) fails at
+    /// its own end: its first bytes taken as a text length must not read the rest of the file.
+    #[test]
+    fn a_misread_value_stops_at_its_own_end() {
+        let tail: Vec<u8> = (0..4_000_000u32).map(|i| (i % 251) as u8).collect();
+        let mut body = Vec::new();
+        let mut tag = fs("FixedPoint64");
+        tag.extend([0u8; 16]);
+        // Read as a name, these bytes are a UTF-16 length reaching far into the text after.
+        body.extend(prop("Hp", "StructProperty", &tag, &[0x00, 0x00, 0xF0, 0xFF, 0, 0, 0, 0], false));
+        // A type this reader doesn't know: kept as bytes, so the tree itself costs next to nothing.
+        body.extend(prop("Blob", "MysteryProperty", &[], &tail, false));
+        let mut v = b"GVAS".to_vec();
+        v.extend(2i32.to_le_bytes());
+        v.extend(522i32.to_le_bytes());
+        v.extend([4, 0, 27, 0, 2, 0, 1, 2, 3, 4]);
+        v.extend(fs("++UE4+Release-4.27"));
+        v.extend(3i32.to_le_bytes());
+        v.extend(0i32.to_le_bytes());
+        v.extend(fs("/Script/MyGame.MySaveGame"));
+        v.extend(body);
+        v.extend(fs("None"));
+        v.extend(0i32.to_le_bytes());
+        let (t, peak) = crate::alloc_count::peak(|| parse(&v).expect("opens"));
+        assert_eq!(t.view.pointer("/Hp"), Some(&Value::String("<8 bytes>".into())));
+        // The save's own copy, and little more (decoding the rest as text took twice as much).
+        assert!(peak < v.len() * 3 / 2, "held {peak} bytes for a {} byte save", v.len());
     }
 
     fn pal_ptr(t: &TreeDoc) -> String {

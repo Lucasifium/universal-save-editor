@@ -37817,3 +37817,6 @@ Properties
 
 Socketed
 = Engarzado
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= Este mundo es demasiado grande para leer sus jugadores y Pals con la memoria libre de este equipo. Cierra otros programas y vuelve a abrirlo para editarlos. No se cambia nada del archivo.

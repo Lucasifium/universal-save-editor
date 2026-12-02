@@ -52,8 +52,12 @@ fn join(base: &str, key: &str) -> String {
 }
 
 pub fn is_world(root: &Value) -> bool {
-    root.pointer(MAP).is_some_and(|m| m.as_object().is_some_and(|m| m.values().any(|c| c.pointer("/RawData/SaveParameter").is_some())))
+    root.pointer(MAP).is_some_and(|m| m.is_string() || m.as_object().is_some_and(|m| m.values().any(|c| c.pointer("/RawData/SaveParameter").is_some())))
 }
+
+/// The world's characters were kept as bytes: reading them would take more memory than the
+/// computer has free.
+const TOO_BIG: &str = tx("This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.");
 
 /// Every character's parameters, as (pointer, is a player).
 fn characters(cx: &GameCtx) -> Vec<(String, bool)> {
@@ -76,6 +80,13 @@ fn pal_name(cx: &GameCtx, p: &str) -> String {
 }
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
+    if cx.get(MAP).is_some_and(Value::is_string) {
+        hero(ui, ACCENT, "Palworld", "World", |_| {});
+        panel(ui, "Players", |ui| {
+            ui.label(tr_any(TOO_BIG));
+        });
+        return;
+    }
     let all = characters(cx);
     let players: Vec<&String> = all.iter().filter(|c| c.1).map(|c| &c.0).collect();
     let pals: Vec<&String> = all.iter().filter(|c| !c.1).map(|c| &c.0).collect();

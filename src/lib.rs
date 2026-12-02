@@ -3,6 +3,8 @@
 //! `fmt/` decide what each save is.
 
 #[cfg(test)]
+mod alloc_count;
+#[cfg(test)]
 mod bughunt;
 #[cfg(test)]
 mod decode_fuzz;

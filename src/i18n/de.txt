@@ -37824,3 +37824,6 @@ Properties
 
 Socketed
 = Gesockelt
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= Diese Welt ist zu groß, um ihre Spieler und Pals mit dem freien Arbeitsspeicher dieses Computers zu lesen. Schließe andere Programme und öffne sie erneut, um sie zu bearbeiten. An der Datei wird nichts geändert.

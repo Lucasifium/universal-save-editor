@@ -37825,3 +37825,6 @@ Properties
 
 Socketed
 = W gniazdach
+
+This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
+= Ten świat jest zbyt duży, by odczytać jego graczy i Pale przy wolnej pamięci tego komputera. Zamknij inne programy i otwórz go ponownie, aby je edytować. Plik nie zostaje zmieniony.
