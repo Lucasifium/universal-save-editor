@@ -36607,3 +36607,22 @@ Halos
 
 Bayonetta
 = Bayonetta
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金。持ち物はゲーム内の名前で一覧表示されます。セーブは展開され、再圧縮されます。先にゲームを終了してください。
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 先にゲームを終了してください。セーブは再圧縮されます。変更されるのは所持金だけです。
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= ゲーム画面：主人公の所持金と、名前、体力、ランク、評判、持ち物（読み取りのみ）。セーブは展開して再圧縮されます（LZO）。3 作すべての公開セーブで確認済み、ゲーム内では未確認
+
+Health (%)
+= 体力 (%)
+
+Stalker
+= ストーカー
+
+

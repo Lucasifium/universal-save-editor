@@ -36532,3 +36532,22 @@ Halos
 
 Bayonetta
 = Bayonetta
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) ou <name>.scop (Call of Pripyat) dans le dossier savedgames du jeu. Votre argent ; les objets portés sont listés sous leur nom dans le jeu. La sauvegarde est décompressée puis recompressée pour vous. Fermez d'abord le jeu.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Fermez d'abord le jeu. La sauvegarde est recompressée pour vous ; seul l'argent est modifié.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Écran de jeu : l'argent du personnage, avec son nom, sa santé, son rang, sa réputation et les objets portés (lecture seule). La sauvegarde est décompressée puis recompressée (LZO). Vérifié sur des sauvegardes publiques des trois jeux, pas encore essayé dans le jeu
+
+Health (%)
+= Santé (%)
+
+Stalker
+= Stalker
+
+
