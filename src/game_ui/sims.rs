@@ -69,7 +69,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
     ui.weak(tr("Skills and personality go from 0 to 1000; every 100 is one point on the game's bars. Sims carry their file name (user00012 is Characters\\User00012.iff). Townies and visitors are under Other Sims on the Values tab with Rarely needed on. Not yet tried in the game."));
 }
 
-/// The Sims 4: one tab per household with its funds and the Sims in it.
+/// The Sims 4: one tab per household with its funds and, for each Sim, needs, skill levels,
+/// traits and jobs.
 pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(60, 190, 200);
     let houses = keys(cx, "/Households");
@@ -79,19 +80,69 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
     }
     let t = tabs(ui, "sims4_house", &houses).min(houses.len() - 1);
     let base = format!("/Households/{}", pointer_escape(&houses[t]));
-    let sims = cx.text(&format!("{base}/Sims")).unwrap_or_default();
-    let n = if sims.is_empty() { 0 } else { sims.matches("), ").count() + 1 };
-    hero(ui, accent, &houses[t], &format!("The Sims 4  \u{00B7}  {}", if n == 1 { tr("1 Sim").to_string() } else { trf("{0} Sims", &[&n]) }), |ui| {
+    let sims = keys(cx, &format!("{base}/Sims"));
+    let group = |cx: &GameCtx, g: &str| -> Vec<(String, String)> {
+        sims.iter()
+            .flat_map(|s| {
+                let sp = format!("{base}/Sims/{}/{g}", pointer_escape(s));
+                keys(cx, &sp).into_iter().map(move |k| (k.clone(), format!("{sp}/{}", pointer_escape(&k))))
+            })
+            .collect()
+    };
+    let skills = group(cx, "Skills");
+    let can = skills.iter().any(|(k, p)| cx.int(p).is_some_and(|v| v < crate::fmt::sims4::skill_max(k) as i64));
+    if super::quick_action(ui, "Max every skill", "Sets every listed skill of this household's Sims to its highest level.", can, "Every listed skill is already at its highest level.") {
+        for (k, p) in &skills {
+            cx.set(p, Value::from(crate::fmt::sims4::skill_max(k)));
+        }
+    }
+    let needs = group(cx, "Needs");
+    let low = needs.iter().any(|(_, p)| cx.get(p).and_then(Value::as_f64).is_some_and(|v| v < 100.0));
+    if super::quick_action(ui, "Fill every need", "Sets every listed need of this household's Sims to full.", low, "Every listed need is already full.") {
+        for (_, p) in &needs {
+            cx.set(p, Value::from(100));
+        }
+    }
+    let sub = format!("The Sims 4  \u{00B7}  {}", if sims.len() == 1 { tr("1 Sim").to_string() } else { trf("{0} Sims", &[&sims.len()]) });
+    hero(ui, accent, &houses[t], &sub, |ui| {
         cx.tile(ui, "Funds (\u{00A7})", &format!("{base}/Funds"), accent);
     });
-    if !sims.is_empty() {
-        panel(ui, "Household members", |ui| {
-            for s in sims.split("), ") {
-                ui.label(if s.ends_with(')') { s.to_string() } else { format!("{s})") });
+    // "Name|level" lists from the save, shown translated.
+    let levels = |v: String| -> String {
+        v.split(", ")
+            .map(|x| match x.rsplit_once('|') {
+                Some((n, l)) => trf("{0} (level {1})", &[&crate::i18n::tr_any(n), &l]),
+                None => crate::i18n::tr_any(x).to_string(),
+            })
+            .collect::<Vec<_>>()
+            .join(", ")
+    };
+    for (n, sim) in sims.iter().enumerate() {
+        let s = format!("{base}/Sims/{}", pointer_escape(sim));
+        panel(ui, sim, |ui| {
+            let mut about: Vec<String> = ["Age", "Gender"].iter().filter_map(|k| cx.text(&format!("{s}/{k}"))).map(|v| crate::i18n::tr_any(&v).to_string()).collect();
+            if let Some(c) = cx.text(&format!("{s}/Careers")) {
+                about.push(levels(c));
+            }
+            ui.weak(about.join("  \u{00B7}  ")); // i18n-ok: a name or value from the save, or already translated
+            if let Some(tr_list) = cx.text(&format!("{s}/Traits")) {
+                ui.label(trf("Traits: {0}", &[&levels(tr_list)]));
+            }
+            for (g, title) in [("Needs", tr("Needs")), ("Skills", tr("Skills"))] {
+                let rows: Vec<(String, String)> = keys(cx, &format!("{s}/{g}")).into_iter().map(|k| (k.clone(), format!("{s}/{g}/{}", pointer_escape(&k)))).collect();
+                if !rows.is_empty() {
+                    ui.add_space(4.0);
+                    ui.strong(title); // i18n-ok: a name or value from the save, or already translated
+                    value_rows(ui, cx, &format!("sims4_{t}_{n}_{g}"), &rows);
+                }
+            }
+            if let Some(o) = cx.text(&format!("{s}/Other skills")) {
+                ui.add_space(4.0);
+                ui.weak(trf("Other skills: {0}", &[&levels(o)]));
             }
         });
     }
-    ui.weak(tr("Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game."));
+    ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game."));
 }
 
 /// The Sims 3: one tab per household (the most-played first) with its funds and, for each

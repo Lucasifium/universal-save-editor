@@ -57,6 +57,7 @@ pub fn about(game: Game) -> &'static str {
              gems, gadgets, seeds, meats and the rest) to 99, the most one slot holds. Viscous Oil (a quest item) and \
              the Children's Cores (a story item) aren't in the list and are left alone, as are recovery items and key items."
         }
+        Game::Satisfactory => super::satisfactory::ABOUT,
         Game::Ff16 => {
             "Raises every material in the Materials list to its stack size as the game's Items menu shows it: 99 for \
              most, 999 for Desert Rose, Valley Madder, Briar Clam Shell, Clutchmine and Iron Filings, and 9999 for \
@@ -130,11 +131,6 @@ pub fn about(game: Game) -> &'static str {
              only once that Genma is beaten). Power Stones and Oni Stones (skill currencies), \
              Oni Cloth (each makes one Hozuki Pouch), tributes, medicine and key items are left alone."
         }
-        Game::Cyberpunk => {
-            "Raises the item, upgrade and quickhack components (every tier) in V's inventory and the stash \
-             to 9,999 each, an estimate: the game states no limit, but very large inventories have been \
-             reported to make saves too big. Ammo, consumables and quest items are left alone."
-        }
         Game::Ff7Remake => {
             "Raises the crafting materials in the Materials list (herbs, ores, wood, gems, beast parts and the \
              rest the Item Transmuter uses) to 99, the most one slot holds. Key items, folios and Treasure Trove \
@@ -156,6 +152,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Minecraft => Ok(minecraft(cx)),
         Game::Nier => Ok(nier(cx)),
         Game::Ff16 => Ok(ff16(cx)),
+        Game::Satisfactory => Ok(super::satisfactory::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
         Game::HogwartsDb => Ok(hogwarts(cx)),
         Game::Gow2018 => Ok(gow2018(cx)),
@@ -170,7 +167,6 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Starbound => Ok(starbound(cx)),
         Game::Expedition33 => Ok(expedition33(cx)),
         Game::Onimusha => Ok(onimusha(cx)),
-        Game::Cyberpunk => Ok(cyberpunk(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
         _ => Err(crate::i18n::tr("This game has no crafting materials list.")),
@@ -600,19 +596,6 @@ fn ffxv(cx: &GameCtx) -> Vec<Stack> {
     counts_under(cx, "/Items/Treasures", 99, |_| true)
 }
 
-// ------------------------------------------------------------------ Cyberpunk 2077
-
-/// Estimate: no public source states a limit for crafting components (players report
-/// thousands; CD Projekt warned against hoarding because saves have a size limit).
-const CYBERPUNK_CAP: i64 = 9999;
-
-fn cyberpunk(cx: &GameCtx) -> Vec<Stack> {
-    ["/V", "/Stash"]
-        .iter()
-        .flat_map(|o| counts_under(cx, &format!("{o}/{}", crate::fmt::cyberpunk::COMPONENTS), CYBERPUNK_CAP, |_| true))
-        .collect()
-}
-
 // ------------------------------------------------------------------ KOTOR II, Half-Life: Alyx
 
 /// Estimate: KOTOR II states no limit for components or chemicals.
@@ -938,7 +921,10 @@ const MINECRAFT: [&str; 50] = [
 
 fn minecraft(cx: &GameCtx) -> Vec<Stack> {
     let mut out = vec![];
-    for list in ["/Data/Player/Inventory", "/Data/Player/EnderItems"] {
+    // The character inside level.dat, or the top of a player file.
+    let base = if cx.get("/Data/Player").is_some() { "/Data/Player" } else { "" };
+    for list in [format!("{base}/Inventory"), format!("{base}/EnderItems")] {
+        let list = list.as_str();
         let Some(Value::Array(items)) = cx.get(list) else { continue };
         for i in 0..items.len() {
             let p = format!("{list}/{i}");
@@ -963,21 +949,6 @@ mod tests {
 
     fn ctx(root: &Value) -> GameCtx<'_> {
         GameCtx { root, baseline: root, tree: None, edits: vec![], archive: None, open_entry: None }
-    }
-
-    #[test]
-    fn cyberpunk_raises_only_components() {
-        let root = serde_json::json!({
-            "V": {"Eurodollars": 5, "Crafting components": {"Tier 1 Item Components": 40, "Tier 5 Item Components": 9999},
-                  "Ammo": {"Handgun Ammo": 3}, "Quest items": {"Key to Jackie's Room": 1}},
-            "Stash": {"Crafting components": {"Tier 3 Quickhack Components": 2}}
-        });
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::Cyberpunk, &mut cx), 2);
-        let e = edits(&cx);
-        assert_eq!(e["/V/Crafting components/Tier 1 Item Components"], 9999);
-        assert_eq!(e["/Stash/Crafting components/Tier 3 Quickhack Components"], 9999);
-        assert_eq!(e.len(), 2);
     }
 
     fn edits(cx: &GameCtx) -> HashMap<String, Value> {

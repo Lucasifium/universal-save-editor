@@ -64,13 +64,17 @@ pub fn professions(ui: &mut Ui, cx: &mut GameCtx) {
     }
     panel(ui, "Professions", |ui| {
         let on = |cx: &GameCtx, id: u8| cx.flag(&format!("/Unlocks/professions/{id}"));
-        egui::Grid::new("sdv_prof").num_columns(3).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+        // On a phone the skill takes a row of its own, so a choice and its two picks fit beside each other.
+        let narrow = ui.available_width() < 520.0;
+        egui::Grid::new("sdv_prof").num_columns(if narrow { 2 } else { 3 }).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
             for (skill, _level_key, rows) in PROFESSIONS {
+                if narrow {
+                    ui.strong(tr(skill));
+                    ui.end_row();
+                }
                 for (n, (id, name, next)) in rows.iter().enumerate() {
-                    if n == 0 {
-                        ui.label(tr(skill));
-                    } else {
-                        ui.label("");
+                    if !narrow {
+                        ui.label(if n == 0 { tr(skill) } else { "" });
                     }
                     // A click is an edit queued by the chip; keep the tree whole as it happens.
                     let queued = cx.edits.len();
@@ -83,7 +87,7 @@ pub fn professions(ui: &mut Ui, cx: &mut GameCtx) {
                             }
                         }
                     }
-                    ui.horizontal(|ui| {
+                    ui.horizontal_wrapped(|ui| {
                         for (nid, nname) in next {
                             let queued = cx.edits.len();
                             cx.chip(ui, nname, &format!("/Unlocks/professions/{nid}"), ACCENT);
@@ -101,7 +105,7 @@ pub fn professions(ui: &mut Ui, cx: &mut GameCtx) {
             let level = cx.int(&join("/SaveGame/player", level_key)).unwrap_or(0);
             let (first, second) = rows.iter().fold((false, false), |(a, b), (id, _, next)| (a || on(cx, *id), b || next.iter().any(|x| on(cx, x.0))));
             if (first && level < 5) || (second && level < 10) {
-                ui.colored_label(Color32::from_rgb(220, 160, 60), trf("{0} is below the level these professions are chosen at (5 for the first, 10 for the second).", &[&tr(skill)]));
+                ui.colored_label(crate::theme::fg(ui, crate::theme::WARN), trf("{0} is below the level these professions are chosen at (5 for the first, 10 for the second).", &[&tr(skill)]));
             }
         }
         ui.weak(tr("Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent."));

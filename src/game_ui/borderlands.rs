@@ -1,5 +1,6 @@
 //! Borderlands 2, The Pre-Sequel and Borderlands 3: the vault hunter, currencies, ammo
-//! with its SDU upgrades, and the loot carried (shown, not edited).
+//! with its SDU upgrades, and the gear carried (level, removal and gear codes for
+//! Borderlands 2 and 3); the Borderlands 3 profile (keys, Guardian Rank, bank).
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
@@ -171,8 +172,9 @@ fn ammo_panel(ui: &mut Ui, cx: &mut GameCtx, capacity: bool, note: &str) {
     });
 }
 
-/// A read-only table of loot: one row per entry, the given columns.
-fn loot_table(ui: &mut Ui, cx: &GameCtx, id: &str, base: &str, cols: &[&str]) {
+/// A table of gear: one row per entry, the given columns. Values the save lets change
+/// (level, remove) get an editor; "Code" gets a button that copies the item's gear code.
+fn loot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, cols: &[&str]) {
     let n = cx.get(base).and_then(Value::as_array).map_or(0, Vec::len);
     if n == 0 {
         ui.weak(tr("Nothing here."));
@@ -189,21 +191,43 @@ fn loot_table(ui: &mut Ui, cx: &GameCtx, id: &str, base: &str, cols: &[&str]) {
             for i in 0..n {
                 ui.label(format!("{}", i + 1));
                 for c in cols {
-                    let v = cx.get(&format!("{base}/{i}/{}", pointer_escape(c)));
-                    let text = match (c, v) {
+                    let p = format!("{base}/{i}/{}", pointer_escape(c));
+                    if cx.can_edit(&p) {
+                        ui.horizontal(|ui| cx.cell(ui, &p, if *c == "Level" { 56.0 } else { 24.0 }));
+                        continue;
+                    }
+                    let v = cx.get(&p).cloned();
+                    if *c == "Code" {
+                        match v.as_ref().and_then(Value::as_str) {
+                            Some(code) => {
+                                if ui.small_button(tr("Copy")).on_hover_text(code).clicked() { // i18n-ok: a gear code
+                                    ui.ctx().copy_text(code.to_string());
+                                }
+                            }
+                            None => {
+                                ui.label("");
+                            }
+                        }
+                        continue;
+                    }
+                    let text = match (c, &v) {
                         (&"Level", Some(v)) if v.as_i64() == Some(0) => "\u{2014}".to_string(),
                         (&"Quick slot", Some(v)) if v.as_i64() == Some(0) => tr("backpack").to_string(),
+                        (&"Rarity" | &"Slot", Some(Value::String(s))) => crate::i18n::tr_any(s).to_string(),
+                        (&"Remove", _) => String::new(),
                         (_, Some(Value::Bool(b))) => if *b { tr("yes") } else { "" }.to_string(),
                         (_, Some(Value::String(s))) => s.clone(),
                         (_, Some(v)) => v.to_string(),
                         (_, None) => String::new(),
                     };
-                    let color = match (c, text.as_str()) {
+                    let color = match (c, v.as_ref().and_then(Value::as_str).unwrap_or(&text)) {
                         (&"Serial check", "OK") => theme::fg(ui, theme::OK),
                         (&"Serial check", _) => theme::fg(ui, theme::ERR),
                         (&"Slot", s) if s != "Backpack" => theme::fg(ui, YELLOW),
-                        (&"Quick slot", s) if s != "backpack" => theme::fg(ui, YELLOW),
+                        (&"Quick slot", s) if s != tr("backpack") => theme::fg(ui, YELLOW),
                         (&"Equipped", "yes") => theme::fg(ui, YELLOW),
+                        (&"Rarity", "Legendary") => theme::fg(ui, TORGUE),
+                        (&"Rarity", "Very rare") => theme::fg(ui, ERIDIUM),
                         _ => ui.visuals().text_color(),
                     };
                     ui.label(RichText::new(text).color(color));
@@ -211,6 +235,74 @@ fn loot_table(ui: &mut Ui, cx: &GameCtx, id: &str, base: &str, cols: &[&str]) {
                 ui.end_row();
             }
         });
+    });
+}
+
+/// Every gear level this save lets change, under the given lists.
+fn gear_levels(cx: &GameCtx, lists: &[&str]) -> Vec<String> {
+    let mut out = vec![];
+    for base in lists {
+        let n = cx.get(base).and_then(Value::as_array).map_or(0, Vec::len);
+        out.extend((0..n).map(|i| format!("{base}/{i}/Level")).filter(|p| cx.can_edit(p)));
+    }
+    out
+}
+
+/// "All gear to level N": every gear level in `lists` set to the character's level.
+fn level_button(ui: &mut Ui, cx: &mut GameCtx, lists: &[&str], max: i64) {
+    let ps = gear_levels(cx, lists);
+    if ps.is_empty() {
+        return;
+    }
+    let lv = cx.int("/Character/Level").unwrap_or(1).clamp(1, max);
+    if super::quick_button(ui, trf("All gear to level {0}", &[&lv]), tr("Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.")) {
+        for p in ps {
+            if cx.int(&p) != Some(lv) {
+                cx.set(&p, lv.into());
+            }
+        }
+    }
+}
+
+/// Paste gear codes; they are checked, then added to the save's list when it is saved.
+/// `check` reads and checks the codes in a text (from the game's file format).
+fn add_gear_panel(ui: &mut Ui, cx: &mut GameCtx, title: &str, hint: &str, check: fn(&str) -> Result<Vec<Vec<u8>>, String>, will_add: &'static str) {
+    let p = "/Add gear/Codes";
+    if !cx.can_edit(p) {
+        return;
+    }
+    panel(ui, title, |ui| {
+        let pending = cx.text(p).unwrap_or_default();
+        let queued = check(&pending).map_or(0, |v| v.len());
+        let sid = egui::Id::new(("bl_add_codes", title));
+        let mut text = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
+        ui.add(egui::TextEdit::multiline(&mut text).hint_text(hint).desired_rows(3).desired_width(f32::INFINITY));
+        let parsed = check(&text);
+        let together = if pending.trim().is_empty() { text.clone() } else { format!("{pending}\n{text}") };
+        ui.horizontal_wrapped(|ui| {
+            let ready = matches!(&parsed, Ok(v) if !v.is_empty()) && check(&together).is_ok();
+            if ui.add_enabled(ready, egui::Button::new(tr("Add"))).clicked() {
+                cx.set(p, together.clone().into());
+                text.clear();
+            }
+            if queued > 0 && ui.button(tr("Don't add")).on_hover_text(tr("Forget the codes added so far.")).clicked() {
+                cx.set(p, "".into());
+            }
+        });
+        match &parsed {
+            Err(e) if !text.trim().is_empty() => {
+                ui.colored_label(theme::fg(ui, theme::ERR), crate::i18n::tr_any(e));
+            }
+            Ok(v) if !v.is_empty() => {
+                ui.weak(trf("{0} code(s) ready to add.", &[&v.len()]));
+            }
+            _ => {}
+        }
+        if queued > 0 {
+            ui.label(RichText::new(trf(will_add, &[&queued])).color(theme::fg(ui, theme::MODIFIED)));
+        }
+        ui.data_mut(|d| d.insert_temp(sid, text));
+        ui.weak(tr("Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust."));
     });
 }
 
@@ -226,7 +318,9 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     );
     if cx.get("/SDU upgrades/Backpack").is_some() || cx.get("/Character/Weapon slots").is_some() {
         panel(ui, "Storage and playthroughs", |ui| {
-            egui::Grid::new("bl2_storage").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+            // A long (translated) label wraps on a phone instead of pushing the slot count past the edge.
+            let label_w = (ui.available_width() - 56.0 - 84.0 - 90.0 - 2.0 * 14.0).max(100.0);
+            egui::Grid::new("bl2_storage").num_columns(3).spacing([14.0, 4.0]).max_col_width(label_w).show(ui, |ui| {
                 for (label, p, room, _per) in [("Backpack SDU", "/SDU upgrades/Backpack", "/Character/Backpack room", "slots"), ("Bank SDU", "/SDU upgrades/Bank", "/Character/Bank room", "slots")] {
                     if cx.get(p).is_some() {
                         cx.label(ui, label, p);
@@ -246,31 +340,94 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ));
         });
     }
+    let tps = game.contains("Pre-Sequel");
     let nw = cx.get("/Weapons").and_then(Value::as_array).map_or(0, Vec::len);
     let ni = cx.get("/Items").and_then(Value::as_array).map_or(0, Vec::len);
+    let nb = cx.get("/Bank items").and_then(Value::as_array).map_or(0, Vec::len);
     panel(ui, "Loot", |ui| {
-        let t = tabs(ui, "bl2_loot", &[trf("Weapons ({0})", &[&nw]), trf("Items ({0})", &[&ni])]);
-        if t == 0 {
-            loot_table(ui, cx, "bl2_w", "/Weapons", &["Level", "Quick slot", "Serial check"]);
-        } else {
-            loot_table(ui, cx, "bl2_i", "/Items", &["Level", "Equipped", "Quantity", "Serial check"]);
+        let t = tabs(ui, "bl2_loot", &[trf("Weapons ({0})", &[&nw]), trf("Items ({0})", &[&ni]), trf("Bank ({0})", &[&nb])]);
+        let code = if tps { None } else { Some("Code") };
+        let cols = |base: &[&'static str]| -> Vec<&'static str> { base.iter().copied().chain(code).chain((!tps).then_some("Remove")).collect() };
+        match t {
+            0 => loot_table(ui, cx, "bl2_w", "/Weapons", &cols(&["Level", "Quick slot", "Serial check"])),
+            1 => loot_table(ui, cx, "bl2_i", "/Items", &cols(&["Level", "Equipped", "Quantity", "Serial check"])),
+            _ => loot_table(ui, cx, "bl2_b", "/Bank items", &cols(&["Level", "Weapon", "Serial check"])),
         }
-        let bank = cx.int("/Bank").unwrap_or(0);
-        ui.weak(trf("Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.",
-            &[&bank],
-        ));
+        if tps {
+            ui.weak(tr("Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited."));
+        } else {
+            ui.horizontal_wrapped(|ui| level_button(ui, cx, &["/Weapons", "/Items", "/Bank items"], crate::fmt::borderlands::MAX_GEAR_LEVEL));
+            ui.weak(trf(
+                "Gear is read from each item's serial; names and parts need the game's own tables, so they aren't shown or changed. Level goes from 1 to {0} and changes the item's stats with it. Equipped gear can't be removed; Copy puts the item's BL2(…) code on the clipboard.",
+                &[&crate::fmt::borderlands::MAX_GEAR_LEVEL],
+            ));
+        }
     });
+    add_gear_panel(ui, cx, crate::i18n::tx("Add gear from codes"), tr("Paste one or more codes, such as BL2(BwAAAAD…)"), crate::fmt::borderlands::import_codes, crate::i18n::tx("{0} item(s) will be put in the backpack when you save."));
 }
 
-/// Borderlands 3.
+/// Borderlands 3: a character, or the profile shared by all characters.
 pub fn show3(ui: &mut Ui, cx: &mut GameCtx) {
+    if cx.get("/Keys").is_some() {
+        show_profile(ui, cx);
+        return;
+    }
     header(ui, cx, "Borderlands 3");
     ammo_panel(ui, cx, false, tr("SDU levels go up to 10 (13 for the backpack, sniper rifles and heavy weapons). Ammo above what the SDUs hold is cut back by the game."));
     let n = cx.get("/Inventory").and_then(Value::as_array).map_or(0, Vec::len);
     panel(ui, &trf("Loot ({0})", &[&n]), |ui| {
-        loot_table(ui, cx, "bl3_inv", "/Inventory", &["Slot", "Favorite", "Junk", "Serial version", "Serial check"]);
-        ui.weak(tr("Gear is shown with its slot, marks and serial check; its parts need the game's item database, so it isn't edited here. Level follows experience: changing one sets the other."));
+        loot_table(ui, cx, "bl3_inv", "/Inventory", &["Name", "Rarity", "Manufacturer", "Level", "Slot", "Favorite", "Junk", "Code", "Remove"]);
+        ui.horizontal_wrapped(|ui| level_button(ui, cx, &["/Inventory"], crate::fmt::bl3_gear::MAX_LEVEL));
+        ui.weak(trf(
+            "Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. Rarity shows when the item's own data names it. Equipped gear can't be removed; Copy puts the item's BL3(…) code on the clipboard. The character's level follows experience: changing one sets the other.",
+            &[&crate::fmt::bl3_gear::MAX_LEVEL],
+        ));
     });
+    add_gear_panel(ui, cx, crate::i18n::tx("Add gear from codes"), tr("Paste one or more codes, such as BL3(AwAAAAB…)"), crate::fmt::bl3_gear::import_codes, crate::i18n::tx("{0} item(s) will be put in the backpack when you save."));
+}
+
+/// The Borderlands 3 profile: keys, Guardian Rank, bank room and bank gear.
+fn show_profile(ui: &mut Ui, cx: &mut GameCtx) {
+    banner(ui, tr("Profile"), "Borderlands 3", |ui| {
+        cx.tile(ui, "Golden keys", "/Keys/Golden keys", YELLOW);
+        cx.tile(ui, "Diamond keys", "/Keys/Diamond keys", MOONSTONE);
+        if cx.get("/Guardian Rank/Rank").is_some() {
+            cx.tile(ui, "Guardian Rank", "/Guardian Rank/Rank", ERIDIUM);
+        }
+    });
+    panel(ui, "Keys", |ui| {
+        egui::Grid::new("bl3p_keys").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+            for k in keys(cx, "/Keys") {
+                cx.grid_row(ui, &k, &join("/Keys", &k), 90.0);
+            }
+        });
+        ui.weak(tr("Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests."));
+    });
+    if cx.get("/Guardian Rank").is_some() {
+        panel(ui, "Guardian Rank", |ui| {
+            egui::Grid::new("bl3p_gr").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+                for k in ["Rank", "Tokens", "Spent on rewards"] {
+                    cx.grid_row(ui, k, &join("/Guardian Rank", k), 90.0);
+                }
+            });
+            ui.weak(tr("Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded."));
+        });
+    }
+    panel(ui, "Bank and lost loot", |ui| {
+        egui::Grid::new("bl3p_sdu").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+            for k in keys(cx, "/SDU upgrades") {
+                cx.grid_row(ui, &k, &join("/SDU upgrades", &k), 56.0);
+            }
+        });
+        ui.weak(tr("Bank SDUs go up to 28 and lost loot SDUs up to 10."));
+    });
+    let n = cx.get("/Bank").and_then(Value::as_array).map_or(0, Vec::len);
+    panel(ui, &trf("Bank ({0})", &[&n]), |ui| {
+        loot_table(ui, cx, "bl3p_bank", "/Bank", &["Name", "Rarity", "Manufacturer", "Level", "Serial check", "Code", "Remove"]);
+        let lost = cx.int("/Lost loot").unwrap_or(0);
+        ui.weak(trf("Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).", &[&crate::fmt::bl3_gear::MAX_LEVEL, &lost]));
+    });
+    add_gear_panel(ui, cx, crate::i18n::tx("Add gear to the bank"), tr("Paste one or more codes, such as BL3(AwAAAAB…)"), crate::fmt::bl3_gear::import_codes, crate::i18n::tx("{0} item(s) will be put in the bank when you save."));
 }
 
 /// Tiny Tina's Wonderlands.

@@ -2,6 +2,8 @@
 
 pub mod bethesda;
 pub mod borderlands;
+pub mod bl_serial;
+pub mod bl3_gear;
 pub mod borderlands3;
 pub mod sii;
 pub mod totalwar;
@@ -160,6 +162,7 @@ pub(crate) mod er_items;
 mod sekiro_items;
 pub mod gvas;
 pub mod gvas_pal;
+pub mod satisfactory;
 pub mod gff;
 pub mod kotor;
 pub mod nwn;
@@ -198,6 +201,7 @@ pub mod warband;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;
+pub mod oblivion_remastered;
 pub mod heroes3;
 pub mod moo2;
 pub mod openxcom;
@@ -232,6 +236,7 @@ pub mod sgd;
 pub mod dl1;
 pub mod witcher3;
 pub mod cyberpunk;
+pub mod redpkg;
 mod cyberpunk_names;
 pub mod kenshi;
 pub mod p3r;
@@ -427,6 +432,7 @@ pub mod zomboid;
 pub mod vintagestory;
 pub mod necesse;
 pub mod bloodmoney;
+pub mod kcd2;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod f1manager;
 pub mod yaml;
@@ -708,6 +714,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     // Checksummed JSON: before the plain JSON reader gets it.
     if vampire::looks(d) {
         if let Ok(t) = vampire::parse(d) {
+            return Some(t);
+        }
+    }
+    if kcd2::looks(d) {
+        if let Ok(t) = kcd2::parse(d) {
             return Some(t);
         }
     }

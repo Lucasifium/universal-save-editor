@@ -172,6 +172,8 @@ pub enum Layer {
     AtomicHeart(Arc<fmt::atomic_heart::Layout>),
     /// Deathloop `save.dloop`: a checksummed header and the JSON state as one Oodle stream.
     Deathloop(Arc<fmt::deathloop::Layout>),
+    /// Oblivion Remastered `.sav`: Unreal saves and Oodle blocks around a classic `.ess`.
+    OblivionRemastered(Arc<fmt::oblivion_remastered::Layout>),
     /// Phantom Blade Zero `PBZSaveGame.sav`: AES-GCM sealed slots of JSON (zlib or Oodle).
     Pbz(Arc<fmt::pbz::Layout>),
     /// Red Dead Redemption (PC, PS4, Switch): AES records with a CRC-32.
@@ -484,6 +486,7 @@ impl Layer {
             Layer::Sn2(_) => "Subnautica 2 save (compressed blocks)".into(),
             Layer::AtomicHeart(_) => "Atomic Heart save (compressed blocks, SHA-1)".into(),
             Layer::Deathloop(_) => "Deathloop save (compressed, checksum)".into(),
+            Layer::OblivionRemastered(_) => "Oblivion Remastered save (compressed blocks)".into(),
             Layer::Pbz(_) => "Phantom Blade Zero save (encrypted slots)".into(),
             Layer::Rdr1 => "Red Dead Redemption save encryption (CRC-32)".into(),
             Layer::Rdr2 => "Red Dead Redemption 2 save encryption (checksums)".into(),
@@ -736,8 +739,19 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
     if opts.read_as == ReadAs::Unpacked {
         return Decoded { layers, content: Content::Binary(data), zip_entries: ctx.zip_entries, hint: None };
     }
+    // Satisfactory: the world is read in place, taking the unpacked data rather than copying
+    // it (a world can be over 100 MB); when it can't be read, it is shown as bytes.
+    let mut satisfactory = None;
+    if let Some(Layer::Satisfactory { info }) = layers.last() {
+        if !info.r2 {
+            match fmt::satisfactory::parse(std::mem::take(&mut data), &info.header) {
+                Ok(doc) => satisfactory = Some(doc),
+                Err(back) => data = back,
+            }
+        }
+    }
     // Cyberpunk 2077 keeps its table of sections in the file's tail, outside the packed data.
-    let cyberpunk = match layers.last() {
+    let cyberpunk = if satisfactory.is_some() { satisfactory } else { match layers.last() {
         Some(Layer::Cdpr { prefix, footer, .. }) => fmt::cyberpunk::parse(&data, prefix.len(), footer, fmt::cyberpunk::save_version(prefix)),
         // Larian saves: the screen also reads the package's other files (summary, metadata).
         Some(Layer::Larian { archive, file }) => fmt::larian::parse(&data, archive, file),
@@ -758,7 +772,7 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
             fmt::pdxbin::parse_with_meta(&data, &meta).ok()
         }
         _ => None,
-    };
+    } };
     // A template the player wrote for this game comes before the editor's own guesses.
     let cyberpunk = cyberpunk.or_else(|| {
         let (t, file) = fmt::template::find(&data, &opts.ext)?;
@@ -1241,6 +1255,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Sn2(l) => fmt::sn2::pack(l, &data)?,
         Layer::AtomicHeart(l) => fmt::atomic_heart::pack(l, &data)?,
         Layer::Deathloop(l) => fmt::deathloop::pack(l, &data)?,
+        Layer::OblivionRemastered(l) => fmt::oblivion_remastered::pack(l, &data)?,
         Layer::Pbz(l) => fmt::pbz::pack(l, &data)?,
         Layer::Rdr1 => fmt::rdr::pack_1(&data)?,
         Layer::Rdr2 => fmt::rdr::pack_2(&data)?,
@@ -1560,6 +1575,17 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Grimrock(p), inner));
         }
     }
+    if fmt::oblivion_remastered::looks(data) {
+        match fmt::oblivion_remastered::unpack(data) {
+            Ok((l, p)) => {
+                return Some((Layer::OblivionRemastered(Arc::new(l)), p));
+            }
+            Err(e) => {
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                return None;
+            }
+        }
+    }
     if data.starts_with(b"GVAS") {
         if let Some((p, inner)) = fmt::ac8::open(data) {
             return Some((Layer::Ac8(p), inner));
@@ -1630,7 +1656,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(b"DBPF") {
         if fmt::sims4::looks_package(data) {
             if let Some(flat) = fmt::sims4::flatten(data) {
-                ctx.hint = Some("The Sims 4 save: households and their funds are shown; funds are written back into the game data, which is stored uncompressed (the file grows). Close the game first.".into());
+                ctx.hint = Some("The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.".into());
                 return Some((Layer::Dbpf4 { original: Arc::new(data.to_vec()) }, flat));
             }
         }
@@ -2625,6 +2651,17 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         if xcom2 { "XCOM 2" } else { "XCOM: Enemy Unknown / Within" }
     ));
     Some((Layer::Xcom { header: Arc::new(data[..start].to_vec()), crc_at, xcom2, sizes, block }, plain))
+}
+
+/// A CD Projekt RED save's unpacked data, with the length of the part before it and the footer.
+#[cfg(test)]
+pub fn cdpr_plain(data: &[u8]) -> Option<(usize, Vec<u8>, Vec<u8>)> {
+    let opts = Options::default();
+    let mut ctx = Ctx { opts: &opts, zip_entries: vec![], hint: None };
+    match peel_cdpr(data, &mut ctx)? {
+        (Layer::Cdpr { prefix, footer, .. }, plain) => Some((prefix.len(), plain, footer.to_vec())),
+        _ => None,
+    }
 }
 
 /// Cyberpunk 2077 / The Witcher 3: `FZLC`, chunk count, where the first chunk starts, then
