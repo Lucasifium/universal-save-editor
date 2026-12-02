@@ -11051,8 +11051,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Die Namen sind die eigenen Variablen des Spiels; fahren Sie über das Flag eines Abschnitts, um seine Funktion zu erraten, oder lassen Sie den Rest unberührt.
 
-The number after each slot is the Persona's id in the game's compendium.
-= Die Zahl nach jedem Slot ist die ID der Persona im Kompendium des Spiels.
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Die Zahl ist die ID des Eintrags in der Datenbank des Spiels (die Reihenfolge der Liste im Editor, ab 1). Die meisten Spiele begrenzen einen Stapel auf 99.
@@ -37656,3 +37654,21 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = Bedürfnisse reichen von -100 bis 100. Fertigkeiten werden über die Stufe gesetzt: Der Sim erhält die Punkte, mit denen diese Stufe beginnt, ohne die Belohnungen, die das Spiel unterwegs vergibt. Fertigkeiten aus Packs, deren Höchststufe nicht bekannt ist, werden aufgelistet, aber nicht geändert; Eigenschaften und Jobs werden nur angezeigt. Das Vermögen geht bis 99.999.999. Die Spieldaten werden beim Speichern unkomprimiert abgelegt, daher wird die Datei größer. Zuerst das Spiel schließen. Noch nicht im Spiel ausprobiert.
+
+Persona
+= Persona
+
+Trait
+= Eigenschaft
+
+Skill {0}
+= Fertigkeit {0}
+
+Personas, traits and skills
+= Personas, Eigenschaften und Fertigkeiten
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= Wenn du eine Persona austauschst, bleiben Stufe, Werte, Fertigkeiten und Eigenschaft unverändert: Stelle sie ebenfalls ein. Namen, Fertigkeiten und Eigenschaften stammen aus den Tabellen des Spiels. Noch nicht im Spiel ausprobiert.
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Geld sowie für Joker und jedes Gruppenmitglied HP, SP, Stufen, Erfahrung und Werte ihrer Personas, wobei jede Persona, ihre Eigenschaft und ihre acht Fertigkeiten per Namen aus Listen gewählt werden (auch Jokers eigene Personas). Der verschlüsselte, komprimierte Spielstand wird geöffnet und mit korrekten Prüfsummen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert

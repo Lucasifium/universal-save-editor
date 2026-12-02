@@ -11117,8 +11117,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名稱是遊戲自身的變數；將滑鼠懸停在某一部分的標誌上可推測其作用，其餘請勿改動。
 
-The number after each slot is the Persona's id in the game's compendium.
-= 每個欄位後的數字是該 Persona 在遊戲圖鑑中的 ID。
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 該數字是條目在遊戲資料庫中的 ID（即編輯器中清單的順序，從 1 開始）。大多數遊戲將堆疊上限設為 99。
@@ -37708,3 +37706,21 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 需求範圍為 -100 到 100。技能依等級設定：模擬市民會得到該等級起始的點數，但不會獲得遊戲途中發放的獎勵。最高等級未知的資料片技能只會列出、不會變更，特徵和工作僅顯示。資金最多 99,999,999。儲存時遊戲資料以未壓縮形式存放，因此檔案會變大。請先關閉遊戲。尚未在遊戲中試過。
+
+Persona
+= 人格面具
+
+Trait
+= 特性
+
+Skill {0}
+= 技能 {0}
+
+Personas, traits and skills
+= 人格面具、特性與技能
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= 更換人格面具不會改變其等級、屬性、技能與特性，請一併設定。名稱、技能與特性來自遊戲內建的資料表。尚未在遊戲中試過。
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= 遊戲介面：金錢，以及怪盜和每位隊友的人格面具的 HP、SP、等級、經驗與屬性；人格面具本身、特性與八個技能可依名稱從清單中選擇（包括主角自己的人格面具）。加密壓縮的存檔會被開啟並重新封裝，檢查碼保持正確。已在公開存檔上檢查，尚未在遊戲中試過
