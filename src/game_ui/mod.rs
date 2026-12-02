@@ -155,6 +155,7 @@ pub enum Game {
     Xcom2,
     Civ6,
     Diablo2,
+    Diablo2Stash,
     Pathfinder,
     Ff7,
     Ff7Remake,
@@ -279,6 +280,7 @@ impl Game {
             Game::Paradox => crate::i18n::tx("Empire"),
             Game::Civ6 => crate::i18n::tx("Civilizations"),
             Game::Diablo2 => crate::i18n::tx("Character"),
+            Game::Diablo2Stash => crate::i18n::tx("Stash"),
             Game::Pathfinder => crate::i18n::tx("Party"),
             Game::RimWorld | Game::OxygenNotIncluded => crate::i18n::tx("Colony"),
             Game::Subnautica | Game::ReSlot => crate::i18n::tx("Slot"),
@@ -396,6 +398,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "XCOM 2 game data" => Game::Xcom2,
         "Civilization VI save" => Game::Civ6,
         "Diablo II character" => Game::Diablo2,
+        "Diablo II shared stash" => Game::Diablo2Stash,
         "Undertale save" => Game::Undertale,
         k if k.starts_with("Deltarune save") => Game::Deltarune,
         "Vampire Survivors save" => Game::VampireSurvivors,
@@ -886,6 +889,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Xcom2 => screens2::xcom2(ui, cx),
         Game::Civ6 => screens2::civ6(ui, cx),
         Game::Diablo2 => screens2::diablo2(ui, cx),
+        Game::Diablo2Stash => screens2::diablo2_stash(ui, cx),
         Game::Pathfinder => pathfinder::show(ui, cx),
         Game::Silksong => indie::silksong(ui, cx),
         Game::Undertale => indie::undertale(ui, cx),
@@ -1127,7 +1131,7 @@ impl GameCtx<'_> {
     pub fn value_grid<L: AsRef<str>, P: AsRef<str>>(&mut self, ui: &mut Ui, id: impl std::hash::Hash + Copy, rows: &[(L, P, f32)]) {
         let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p, w)| (l.as_ref(), p.as_ref(), *w)).filter(|(_, p, _)| self.get(p).is_some()).collect();
         let widest = rows.iter().map(|r| r.2).fold(0.0, f32::max);
-        row_columns(ui, 360.0, rows.len(), |ui, range, col| {
+        row_columns(ui, (widest + 12.0 + 84.0 + 110.0).max(360.0), rows.len(), |ui, range, col| {
             // A long label is held to the room left of its box (and −/+) and wraps: on a phone it went
             // past the edge, on a desktop it left the panel one half-empty column.
             let grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]).max_col_width((ui.available_width() - widest - 12.0 - 84.0).max(90.0));
@@ -1318,18 +1322,17 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         if side {
             // Drawn over the right of the title's lines, which are taller than the facts.
             let top = egui::pos2(ui.max_rect().right(), top_right.y);
-            let rect = egui::Rect::from_min_max(egui::pos2(top.x - facts_w, top.y), egui::pos2(top.x, top.y + 60.0));
-            let mut right = ui.new_child(egui::UiBuilder::new().max_rect(rect).layout(egui::Layout::right_to_left(egui::Align::Min)));
-            right.spacing_mut().item_spacing.x = 24.0;
+            // Each fact gets its own column, at the width it was measured at, from the right.
+            let mut x = top.x;
             for (c, v, tip) in facts.iter().rev() {
-                let r = right
-                    .vertical(|ui| {
-                        ui.label(crate::theme::caption(c.as_str()).color(caption_color(ui)));
-                        ui.label(RichText::new(v.as_str()).size(crate::theme::size::BODY).color(ui.visuals().strong_text_color()));
-                    })
-                    .response;
+                let w = measure(ui, c, crate::theme::size::CAPTION).max(measure(ui, v, crate::theme::size::BODY));
+                let rect = egui::Rect::from_min_max(egui::pos2(x - w - 2.0, top.y), egui::pos2(x, top.y + 60.0));
+                x -= w + 24.0;
+                let mut col = ui.new_child(egui::UiBuilder::new().max_rect(rect).layout(egui::Layout::top_down(egui::Align::Min)));
+                col.label(crate::theme::caption(c.as_str()).color(caption_color(&col)));
+                col.label(RichText::new(v.as_str()).size(crate::theme::size::BODY).color(col.visuals().strong_text_color()));
                 if !tip.is_empty() {
-                    r.on_hover_text(tip.as_str());
+                    col.interact(col.min_rect(), col.id().with("fact_tip"), egui::Sense::hover()).on_hover_text(tip.as_str());
                 }
             }
         }
@@ -1544,6 +1547,27 @@ pub fn columns(ui: &mut Ui, min_w: f32, n: usize, mut add: impl FnMut(&mut Ui, u
         ui.ctx().data_mut(|d| d.insert_temp(key, (widest, avail)));
         ui.ctx().request_repaint();
     }
+}
+
+/// A grid of `cols` columns that cannot grow past the room it is in: each column is held to its
+/// share of the width, so a long translated heading wraps instead of pushing the last column past a
+/// phone's edge.
+pub fn fit_grid(ui: &Ui, id: impl std::hash::Hash, cols: usize, spacing: [f32; 2]) -> egui::Grid {
+    let share = ((ui.available_width() - spacing[0] * cols.saturating_sub(1) as f32) / cols.max(1) as f32).max(40.0);
+    egui::Grid::new(id).num_columns(cols).spacing(spacing).max_col_width(share)
+}
+
+/// A label/editor grid for `grid_row`s whose widest editor is `widest` wide: the label column is held
+/// to the room left of the editor and its −/+, so a long translated label wraps instead of pushing
+/// them past a phone's edge.
+pub fn row_grid(ui: &Ui, id: impl std::hash::Hash, spacing: [f32; 2], widest: f32) -> egui::Grid {
+    egui::Grid::new(id).num_columns(2).spacing(spacing).max_col_width((ui.available_width() - widest - spacing[0] - 84.0).max(90.0))
+}
+
+/// A heading for a `fit_grid` column: one line, shortened with "…" when the column is narrower than
+/// the (translated) word, the whole word on hover.
+pub fn grid_head(ui: &mut Ui, text: &str) {
+    ui.add(egui::Label::new(RichText::new(text).strong()).truncate()).on_hover_text(text);
 }
 
 /// The rows of one panel (label and editor) in as many columns of at least `min_w` as fit, so a

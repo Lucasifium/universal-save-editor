@@ -580,6 +580,9 @@ impl P<'_> {
         }
         let mut m = self.props(ptr, sizes, Some(end))?;
         if self.pal && st == pal::CHARACTER_STRUCT {
+            // Shown but not editable: turning a player into a Pal (or back) changes which fields
+            // the record has, and the game does not expect it.
+            self.editable.remove(&child(ptr, "IsPlayer"));
             self.left_out_fields(&mut m, ptr, sizes);
         }
         Ok(Value::Object(m))
@@ -1130,6 +1133,7 @@ pub(crate) mod tests {
             prop(name, "StructProperty", &tag, &[b; 16], false)
         };
         let mut sp = prop("CharacterID", "NameProperty", &[], &fs("SheepBall"), false);
+        sp.extend(prop("IsPlayer", "BoolProperty", &[], &[0], true));
         if early {
             sp.extend(prop("Level", "IntProperty", &[], &5i32.to_le_bytes(), false));
         } else {
@@ -1184,6 +1188,8 @@ pub(crate) mod tests {
             assert_eq!(t.view.pointer(&format!("{p}/Rank")), Some(&Value::from(1)), "left out: shown at its default");
             assert_eq!(t.view.pointer(&format!("{p}/Talent_HP")), Some(&Value::from(0)));
             assert!(t.view.pointer(&format!("{p}/UnusedStatusPoint")).is_none(), "players only");
+            assert_eq!(t.view.pointer(&format!("{p}/IsPlayer")), Some(&Value::Bool(false)));
+            assert!(!t.editable.contains_key(&format!("{p}/IsPlayer")), "who the record is stays read-only");
             t.set(&format!("{p}/Rank"), Value::from(4)).unwrap();
             t.set(&format!("{p}/Talent_Shot"), Value::from(87)).unwrap();
             t.set(&format!("{p}/Exp"), Value::from(1234)).unwrap();

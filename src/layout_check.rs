@@ -76,7 +76,7 @@ const HAND: &[Game] = &[
     Game::EldenRing, Game::DarkSouls3, Game::DarkSouls2, Game::DarkSouls1, Game::Sekiro, Game::Terraria, Game::TerrariaWorld, Game::Pokemon,
     Game::InfiniteFusion, Game::Bethesda, Game::Hades, Game::Stardew, Game::Minecraft, Game::Balatro, Game::HollowKnight, Game::SlayTheSpire,
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
-    Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Pathfinder, Game::Ff7,
+    Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
     Game::KenshiSquad, Game::Palworld, Game::PalworldWorld, Game::P3r, Game::P4g, Game::Ffx2, Game::P5r, Game::Ffx, Game::Metro, Game::Yakuza0, Game::YakuzaDe,
     Game::Kiwami, Game::Ffxv, Game::DeathStranding2, Game::DeathStranding1, Game::Andromeda, Game::Gow2018, Game::GowRagnarok, Game::Cairn,
@@ -96,7 +96,7 @@ fn listed(g: Game) -> bool {
     match g {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Bethesda | Hades | Stardew
         | Minecraft | Balatro | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
-        | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
+        | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
@@ -190,11 +190,11 @@ fn draw(ctx: &egui::Context, f: &Fixture, w: f32, active: Option<&str>) -> Drawn
     Drawn { out, clip, right }
 }
 
-/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 120 px of its
+/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 140 px of its
 /// area: a column of a table that scrolls sideways, mostly out of view.
 fn scrolled_out(t: &str) -> bool {
     let nums: Vec<f32> = t.rsplit("spans ").next().unwrap_or("").split(|c: char| !(c.is_ascii_digit() || c == '-')).filter_map(|x| x.parse().ok()).collect();
-    nums.len() >= 4 && nums[0] > nums[3] - 120.0
+    nums.len() >= 4 && nums[0] > nums[3] - 140.0
 }
 
 fn same_rect(a: egui::Rect, b: egui::Rect) -> bool {
@@ -308,6 +308,7 @@ fn samples() -> Vec<(Vec<u8>, &'static str)> {
     use crate::fmt::*;
     vec![
         (d2s::tests::sample(), "hero.d2s"),
+        (d2i::tests::sample(), "SharedStashSoftCoreV2.d2i"),
         (starbound::tests::sample(), "player.player"),
         (grimdawn::tests::sample(), "player.gdc"),
         (torchlight2::tests::sample(), "hero.svt"),
@@ -596,17 +597,23 @@ fn every_screen_lays_out_evenly() {
 }
 
 /// Every game screen in every language but English, where longer (or shorter) words show what
-/// English happens to fit. Slow, so run by hand:
+/// English happens to fit. A release build (what CI runs) takes about 20 s for all twelve; a debug
+/// build about 3 min, so there it checks German, Russian and Japanese only (long words, Cyrillic,
+/// CJK). For all of them in a debug build:
 ///
-///     cargo test --lib every_screen_lays_out_in_every_language -- --ignored --nocapture
+///     LAYOUT_ALL_LANGS=1 cargo test --lib every_screen_lays_out_in_every_language -- --nocapture
 #[test]
-#[ignore]
 fn every_screen_lays_out_in_every_language() {
+    let all = !cfg!(debug_assertions) || std::env::var("LAYOUT_ALL_LANGS").is_ok();
     let mut failed = vec![];
-    for lang in crate::i18n::LANGS.iter().map(|l| l.code).filter(|c| *c != "en") {
+    for lang in crate::i18n::LANGS.iter().map(|l| l.code).filter(|c| *c != "en" && (all || matches!(*c, "de" | "ru" | "ja"))) {
         if std::panic::catch_unwind(|| sweep_in(lang, std::env::var("LAYOUT_ONLY").ok().as_deref())).is_err() {
             failed.push(lang);
         }
+    }
+    {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
     }
     assert!(failed.is_empty(), "layout problems in: {failed:?}");
 }

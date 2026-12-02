@@ -366,6 +366,15 @@ impl Builder {
                                 }
                                 inst.insert("Properties".into(), Value::Object(pm));
                             }
+                            // The id names the entry (its key above): shown, not edited, so an edit
+                            // can't move the entry to another key.
+                            None if fk == "DefinitionId" => {
+                                let v = match fv {
+                                    Db::Leaf(v, _) | Db::Other(v) => v.clone(),
+                                    other => self.plain(other, &child(&p, fk)),
+                                };
+                                inst.insert(fk.to_string(), v);
+                            }
                             None => {
                                 let ik = unique_key(&inst, fk);
                                 let val = self.view(fv, &child(&p, &ik), &ik);
@@ -526,6 +535,9 @@ pub(crate) mod tests {
         assert_eq!(doc.view.pointer("/server/contributors/RPGPlayerExtent/currencies/0/value").unwrap(), 1500);
         assert_eq!(doc.view.pointer("/client/contributors/DifficultyOptions/scale").unwrap(), 1.5);
         assert!(!doc.editable.contains_key("/Summary/projdata/charname"), "text stays read-only");
+        let id = "/server/contributors/RegisteredPersistence/RegisteredData/Persistence/Definition 1576630552/DefinitionId";
+        assert_eq!(doc.view.pointer(id).unwrap(), 1576630552u64);
+        assert!(!doc.editable.contains_key(id), "the id that names an entry stays read-only");
         doc.set(lv, Value::from(20)).unwrap();
         doc.set("/Summary/projdata/level", Value::from(20)).unwrap();
         doc.set("/server/contributors/RPGPlayerExtent/currencies/0/value", Value::from(99_999u64)).unwrap();

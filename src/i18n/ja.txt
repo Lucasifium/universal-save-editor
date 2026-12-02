@@ -11141,8 +11141,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名前はゲーム独自の変数です。各セクションのフラグにカーソルを合わせて役割を推測するか、それ以外は触らないでください。
 
-The number after each slot is the Persona's id in the game's compendium.
-= 各スロットの後ろの数字は、ゲームの悪魔全書におけるペルソナのIDです。
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = この数字はゲームのデータベースにおけるエントリのIDです(エディタ内のリスト順で、1から始まります)。ほとんどのゲームでスタックの上限は99です。
@@ -35765,8 +35763,8 @@ Davrin
 Emmrich
 = エムリック
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。公開セーブで確認済み、ゲーム内では未確認
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。ゲーム序盤の公開セーブで確認済みですが、セーブ一覧のレベルしか含まれていないため、ほかの値は実際のセーブではまだ確認されていません。ゲーム内では未確認
 
 Harding
 = ハーディング
@@ -36334,8 +36332,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> の DakarDR<name>Slot.sav。ダカールポイント、レベル、経験値。キャリアスロット（車両、チーム、パーツ、ステージ結果）は大きいためツリーに残ります。セーブは 20 MB を超えるので、ツリーで開くには空きメモリが十分に必要です。先にゲームを閉じてください。
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残り、20 MB のファイルをツリーで開くには空きメモリが十分に必要です）。公開セーブで確認済み、ゲーム内ではまだ試していません
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残ります）。大きくなったセーブは16進表示でしか開けません。公開の 23 MB のセーブは空きメモリ 14 GB でもそうなったため、画面はその縮小コピーで確認しました。ゲーム内ではまだ試していません
 
 Player name
 = プレイヤー名
@@ -36791,6 +36789,25 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect のセーブフォルダー（420、856 または 969）にある番号付きの .save ファイル。エイジェイのお金をその場で変更します。進行度はセーブ一覧と同じように表示されます。
 
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= 篝火
+
+Unlock base game bonfires
+= 基本ゲームの篝火を解放
+
+Unlock DLC bonfires
+= DLCの篝火を解放
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= チェックしたエリアはすべての篝火が灯った状態になり、そこへ移動できます。(DLC) と付いたエリアにはDLCが必要です。一部の篝火だけが灯っているエリアはチェックなしと表示されます。
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= チェックしたボスは撃破済みになります。戦闘は発生せず、報酬もストーリーの進行も起こらないため、そのボスを待つクエストが進行不能になることがあります。チェックを外すとボスが復活し、再び戦えます。
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= ニューゲーム+の周回数は、次にゲームを読み込んだときの敵の強さを決めます。0は1周目です。ストーリーの進行状況は変わりません。
+
 # src/game_ui/stardew.rs
 
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
@@ -37117,6 +37134,10 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
 = ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
+
+
+This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
+= この牧場はJojaルートを選んでいます(JojaMartの会員です)。そのため公民館のバンドルは使われません。ここで完成させると2つのルートが混ざるため、無効になっています。
 
 # src/fmt + game_ui borderlands gear
 Add gear from codes
@@ -37734,3 +37755,154 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、特質と仕事は表示のみです。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。
+
+Persona
+= ペルソナ
+
+Trait
+= 特性
+
+Skill {0}
+= スキル {0}
+
+Personas, traits and skills
+= ペルソナ・特性・スキル
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= ペルソナを変更しても、レベル・能力値・スキル・特性はそのままです。必要に応じて個別に設定してください。名前・スキル・特性はゲーム自身のデータ表に基づきます。ゲーム内ではまだ未確認です。
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= ゲーム画面：お金と、ジョーカーおよび各仲間のペルソナのHP・SP・レベル・経験値・能力値。ペルソナ本体・特性・8つのスキルを一覧から名前で選べます（ジョーカー自身のペルソナを含む）。暗号化・圧縮されたセーブを開き、チェックサムを正しく保ったまま再度パックします。公開セーブで確認済み。ゲーム内ではまだ未確認です
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= 場所
+
+Item level
+= アイテムレベル
+
+Sockets
+= ソケット
+
+Belt
+= ベルト
+
+Horadric Cube
+= ホラドリック・キューブ
+
+Mercenary
+= 傭兵
+
+Corpse
+= 死体
+
+Iron Golem
+= アイアン・ゴーレム
+
+Low quality
+= 低品質
+
+Superior
+= 上質
+
+Unique
+= ユニーク
+
+Crafted
+= クラフト
+
+Tempered
+= 強化
+
+Runeword
+= ルーンワード
+
+Amulet
+= アミュレット
+
+Body armor
+= 鎧
+
+Right ring
+= 右の指輪
+
+Left ring
+= 左の指輪
+
+Right hand (switch)
+= 右手（持ち替え）
+
+Left hand (switch)
+= 左手（持ち替え）
+
+Ethereal
+= エセリアル
+
+Chronicle
+= クロニクル
+
+Shared stash
+= 共有収納箱
+
+Difficulty unlocked
+= 解放済みの難易度
+
+Nightmare
+= ナイトメア
+
+Hell
+= ヘル
+
+Tab {0}
+= タブ {0}
+
+{0} tabs
+= {0} タブ
+
+This tab is empty.
+= このタブは空です。
+
+Defense {0}
+= 防御力 {0}
+
+Durability {0}
+= 耐久度 {0}
+
+Socketed: {0}
+= ソケット内: {0}
+
+Stack of {0}
+= {0} 個のスタック
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= 前の章をクリアしたものとして、キャラクター選択画面でナイトメアまたはヘルを選べるようにします。ここでは上げることしかできません。
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= ここで完了にしたクエストの報酬（スキルポイント、ステータスポイント、耐性）はもらえません。完了を外すともう一度挑戦できます。
+
+Click an item to see its properties.
+= アイテムをクリックすると特性が表示されます。
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= アイテムレベル、スタック数、空きソケットを変更できます。名前と特性はゲームの表示どおり英語です。ソケットははめ込み済みの数より減らせず、ベースアイテムの上限も超えられません。
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= 共有ゴールドは最初のタブにあります。ゲームの上限は 2,500,000 です。
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= アイテムは表示されますが、このファイルでは変更できません。読み込んだとおりに書き戻せないためです。
+
+The items in this file couldn't be read, so they aren't shown.
+= このファイルのアイテムは読み込めなかったため表示されません。
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= 共有収納箱：ゴールド（最大 2,500,000）と、アイテムレベル、スタック数、空きソケット。保存する前にゲームを終了してください。
+
+Diablo II shared stash
+= Diablo II の共有収納箱
+
+Properties
+= 特性
+
+Socketed
+= ソケット内

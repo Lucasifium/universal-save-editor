@@ -802,7 +802,7 @@ pub fn slay_the_spire(ui: &mut Ui, cx: &mut GameCtx) {
     let flags: Vec<&str> = ["has_emerald_key", "has_ruby_key", "has_sapphire_key", "is_ascension_mode", "is_final_act_on"].into_iter().filter(|k| cx.get(&format!("/{k}")).is_some()).collect();
     if !flags.is_empty() || cx.get("/ascension_level").is_some() {
         panel(ui, "Run settings", |ui| {
-            egui::Grid::new("sts_run").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+            super::row_grid(ui, "sts_run", [14.0, 4.0], 80.0).show(ui, |ui| {
                 for (label, k) in [("Ascension level", "ascension_level"), ("Floor", "floor_num"), ("Act", "act_num"), ("Shop card removal cost", "purgeCost")] {
                     if cx.get(&format!("/{k}")).is_some() {
                         cx.grid_row(ui, label, &format!("/{k}"), 80.0);

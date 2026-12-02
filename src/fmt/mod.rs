@@ -12,6 +12,8 @@ pub mod bsonf;
 pub mod civ6;
 pub mod containers;
 pub mod d2s;
+pub mod d2_items;
+pub mod d2i;
 pub mod grimdawn;
 pub mod pssave;
 pub mod dreamcast;
@@ -132,6 +134,7 @@ pub mod ds2_inv;
 pub mod ds1_inv;
 mod ds2_items;
 mod ds1_items;
+mod ds3_flags;
 mod ds3_items;
 mod er_equip;
 mod er_flags;
@@ -249,6 +252,7 @@ pub mod dead_rising;
 pub mod ff13;
 pub mod ffr;
 pub mod p5r;
+mod p5r_tables;
 pub mod astlibra;
 pub mod jwe;
 pub mod sv4;
@@ -1661,6 +1665,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if d2s::looks(d) {
         if let Ok(t) = d2s::parse(d) {
+            return Some(t);
+        }
+    }
+    if d2i::looks(d) {
+        if let Ok(t) = d2i::parse(d) {
             return Some(t);
         }
     }

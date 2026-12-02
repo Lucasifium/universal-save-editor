@@ -11048,8 +11048,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Названия — это собственные переменные игры; наведите курсор на флаг раздела, чтобы угадать, что он делает, или не трогайте остальное.
 
-The number after each slot is the Persona's id in the game's compendium.
-= Число после каждого слота — id Persona в компендиуме игры.
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Число — это id записи в базе данных игры (порядок списка в редакторе, начиная с 1). В большинстве игр стопка ограничена 99.
@@ -35688,8 +35686,8 @@ Davrin
 Emmrich
 = Эммрих
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях из начала игры, где есть только уровень из списка сохранений, поэтому остальные значения в настоящем сохранении ещё не встречались; в игре ещё не пробовалось
 
 Harding
 = Хардинг
@@ -36297,8 +36295,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = DakarDR<name>Slot.sav из %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Ваши очки Дакара, уровень и опыт. Слоты карьеры (машины, команды, детали, итоги этапов) большие и остаются в Дереве. Сохранение больше 20 МБ, поэтому для открытия деревом нужно много свободной памяти. Сначала закройте игру.
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= Экран игры: очки Дакара, уровень игрока и опыт из DakarDRSave1Slot.sav (сохранение Unreal; слоты карьеры остаются в Дереве, а файлу в 20 МБ нужно много свободной памяти, чтобы открыться деревом). Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= Экран игры: Dakar Points, уровень и опыт игрока из DakarDRSave1Slot.sav (сохранение Unreal; слоты карьеры остаются в Дереве). Сильно разросшееся сохранение открывается только как hex: публичное сохранение на 23 МБ открылось так даже при 14 ГБ свободной памяти, поэтому экран проверен на его урезанной копии. В игре ещё не проверено
 
 Player name
 = Имя игрока
@@ -36771,6 +36769,25 @@ If the name or location shows wrong letters, pick the language Windows was set t
 A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
 = Расшифрованное сохранение PS4 (сначала расшифруйте его) или сохранение shadPS4 из shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Отголоски крови, озарение, уровень, шесть характеристик и количество расходников и материалов в инвентаре и хранилище; здоровье и выносливость только показываются. У файла нет контрольной суммы. Сначала закройте игру и не кладите изменённое сохранение в профиль PlayStation Network, с которым играете онлайн.
 
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= Костры
+
+Unlock base game bonfires
+= Открыть костры основной игры
+
+Unlock DLC bonfires
+= Открыть костры DLC
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= В отмеченной области зажжены все костры, так что к ним можно переместиться. Области с пометкой (DLC) требуют DLC. Область, где зажжены лишь некоторые костры, показана без отметки.
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= Отмеченный босс считается побеждённым: битва исчезает, награды и шаги сюжета не происходят, поэтому задания, ожидающие босса, могут застрять. Если снять отметку, босс вернётся и с ним можно сразиться снова.
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= Цикл New Game+ задаёт силу врагов при следующей загрузке игры; 0 — первое прохождение. Прогресс по сюжету не меняется.
+
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = Расшифрованное сохранение PS4 или shadPS4\user\savedata\1\<ID CUSA>\SPRJ0005
 
@@ -37037,6 +37054,9 @@ Trapper
 
 Vault
 = Vault
+
+This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
+= Эта ферма выбрала путь Джоджа (есть членство в ДжоджаМарт), поэтому наборы Общественного центра не используются. Их завершение здесь смешало бы два пути, поэтому оно отключено.
 
 # src/fmt + game_ui borderlands gear
 Add gear from codes
@@ -37654,3 +37674,154 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = Потребности — от -100 до 100. Навыки задаются уровнем: симу даются очки, с которых начинается этот уровень, без наград, которые игра выдаёт по пути. Навыки из дополнений, чей максимальный уровень неизвестен, показываются, но не меняются; черты и работа только отображаются. Средства — до 99 999 999. При сохранении данные игры записываются без сжатия, поэтому файл растёт. Сначала закройте игру. В игре ещё не проверено.
+
+Persona
+= Персона
+
+Trait
+= Черта
+
+Skill {0}
+= Навык {0}
+
+Personas, traits and skills
+= Персоны, черты и навыки
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= Смена Персоны не меняет её уровень, характеристики, навыки и черту: задайте их отдельно. Названия, навыки и черты взяты из таблиц самой игры. В игре пока не проверено.
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= Экран игры: деньги и, для Джокера и каждого члена команды, HP, SP, уровни, опыт и характеристики их Персон; саму Персону, её черту и восемь навыков можно выбрать по названию из списков (включая собственные Персоны Джокера). Зашифрованное сжатое сохранение открывается и упаковывается заново с верными контрольными суммами. Проверено на публичных сохранениях, в игре пока не проверено
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Где
+
+Item level
+= Уровень предмета
+
+Sockets
+= Гнёзда
+
+Belt
+= Пояс
+
+Horadric Cube
+= Хорадрический куб
+
+Mercenary
+= Наёмник
+
+Corpse
+= Труп
+
+Iron Golem
+= Железный голем
+
+Low quality
+= Низкое качество
+
+Superior
+= Превосходный
+
+Unique
+= Уникальный
+
+Crafted
+= Созданный
+
+Tempered
+= Закалённый
+
+Runeword
+= Рунное слово
+
+Amulet
+= Амулет
+
+Body armor
+= Доспех
+
+Right ring
+= Правое кольцо
+
+Left ring
+= Левое кольцо
+
+Right hand (switch)
+= Правая рука (смена)
+
+Left hand (switch)
+= Левая рука (смена)
+
+Ethereal
+= Эфирный
+
+Chronicle
+= Хроника
+
+Shared stash
+= Общий тайник
+
+Difficulty unlocked
+= Открытая сложность
+
+Nightmare
+= Кошмар
+
+Hell
+= Ад
+
+Tab {0}
+= Вкладка {0}
+
+{0} tabs
+= Вкладок: {0}
+
+This tab is empty.
+= Эта вкладка пуста.
+
+Defense {0}
+= Защита {0}
+
+Durability {0}
+= Прочность {0}
+
+Socketed: {0}
+= В гнёздах: {0}
+
+Stack of {0}
+= Стопка: {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Открывает Кошмар или Ад на экране выбора персонажа, как будто предыдущие акты пройдены. Здесь её можно только повысить.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Задание, отмеченное здесь выполненным, не даёт награды (очков умений, характеристик, сопротивлений); если снять отметку, его можно пройти снова.
+
+Click an item to see its properties.
+= Нажмите на предмет, чтобы увидеть его свойства.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Можно менять уровень предмета, размер стопки и пустые гнёзда; названия и свойства — как в игре, на английском. Гнёзд не может быть меньше занятых или больше, чем допускает базовый предмет.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= Общее золото хранится на первой вкладке; игра допускает не больше 2 500 000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Предметы показаны, но в этом файле их нельзя изменить: он не записывается обратно точно таким, каким был прочитан.
+
+The items in this file couldn't be read, so they aren't shown.
+= Предметы в этом файле не удалось прочитать, поэтому они не показаны.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Общий тайник: золото (не больше 2 500 000), уровни предметов, размеры стопок и пустые гнёзда. Закройте игру перед сохранением.
+
+Diablo II shared stash
+= Общий тайник Diablo II
+
+Properties
+= Свойства
+
+Socketed
+= В гнёздах

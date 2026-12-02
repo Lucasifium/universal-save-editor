@@ -12,6 +12,7 @@
 //! writes at its end (the last 13 bytes are kept). Checked against a sample save and
 //! alfizari's Dark-Souls-3-Save-Editor.
 
+use super::ds3_flags::{BONFIRES, BOSSES};
 use super::ds3_items::{ARMOR, GOODS, RINGS, WEAPONS};
 use super::er_inv::Names;
 use super::sekiro_inv::EMPTY;
@@ -213,7 +214,41 @@ pub struct Inventory {
     rows: Vec<Row>,
     first_leaf: usize,
     table: Option<Table>,
+    /// Leaves after the rows' (four per row): bonfires and bosses.
+    flags: Vec<Flag>,
 }
+
+/// One bonfire area or boss: its pointer in the view, the byte in the slot and the bits.
+#[derive(Clone, Debug)]
+struct Flag {
+    ptr: String,
+    at: usize,
+    mask: u16,
+}
+
+/// Where the New Game+ count (a 16-bit value) and the event flags are, found by walking the
+/// tables after the storage list (as alfizari's editor does).
+pub struct Layout {
+    pub new_game_plus: usize,
+    /// Boss and bonfire offsets count from here.
+    pub flags: usize,
+}
+
+/// `None` unless every table the walk crosses fits the slot.
+pub fn layout(d: &[u8], vigor: usize) -> Option<Layout> {
+    let c2 = vigor + INV_FROM_VIGOR + COUNTER2;
+    let t_at = c2 + TABLE_FROM_COUNTER2;
+    let n = u32_at(d.get(..t_at + 4)?, t_at) as usize;
+    let st = t_at + 4 + n.checked_mul(8).filter(|&m| m < 0x8000)? + STORAGE_AFTER_TABLE;
+    let gesture_end = st + 0x8800 + 0xC + 0xA4;
+    let m = u32_at(d.get(..gesture_end + 4)?, gesture_end) as usize;
+    let ng = gesture_end + 4 + m.checked_mul(4).filter(|&m| m < 0x8000)? + 0x92;
+    let flags = ng + 0xBCC - 0x12;
+    (flags + FLAGS_LEN <= d.len() && u16_at(d, ng) <= 255).then_some(Layout { new_game_plus: ng, flags })
+}
+
+/// The event flags' length (the boss and bonfire offsets are well inside).
+const FLAGS_LEN: usize = 0x33E5E;
 
 /// Unused entries reserved at the end of each list (carried, storage) per kind: goods,
 /// weapons, armor, rings (see Elden Ring's `OFFERED`).
@@ -291,7 +326,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         None => (HashMap::new(), None),
     };
     let equipped: BTreeSet<u32> = (vigor + WORN_FROM_VIGOR..inv - 4).step_by(4).map(|o| u32_at(d, o)).filter(|v| matches!(v >> 28, 0x8..=0xB)).collect();
-    let mut out = Inventory { lists, rows: vec![], first_leaf, table };
+    let mut out = Inventory { lists, rows: vec![], first_leaf, table, flags: vec![] };
     let mut sections: Vec<(&str, Map<String, Value>)> = ["Items", "Storage", "Weapons", "Armor", "Rings"].iter().map(|s| (*s, Map::new())).collect();
     for (li, l) in out.lists.iter().enumerate() {
         for i in 0..CAP {
@@ -352,17 +387,46 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
             root.insert(s.into(), Value::Object(m));
         }
     }
+    if let Some(l) = layout(d, vigor) {
+        let leaf0 = first_leaf + out.rows.len() * 4;
+        for (section, list) in [("Bonfires", BONFIRES), ("Bosses defeated", BOSSES)] {
+            let mut m = Map::new();
+            for &(name, off, mask) in list {
+                let at = l.flags + off as usize;
+                let wide = mask > 0xFF;
+                if at + 1 + usize::from(wide) > d.len() {
+                    continue;
+                }
+                let have = if wide { u16_at(d, at) } else { u16::from(d[at]) };
+                let ptr = format!("/{section}/{}", name.replace('~', "~0").replace('/', "~1"));
+                m.insert(name.to_string(), Value::Bool(have & mask == mask));
+                editable.insert(ptr.clone(), leaf0 + out.flags.len());
+                out.flags.push(Flag { ptr, at, mask });
+            }
+            root.insert(section.into(), Value::Object(m));
+        }
+    }
     Some(out)
 }
 
+/// The Dark Souls III DLC's bonfire areas and bosses, by name.
+pub fn dlc_flags() -> impl Iterator<Item = &'static str> {
+    BONFIRES.iter().chain(BOSSES).map(|f| f.0).filter(|n| n.ends_with("(DLC)"))
+}
+
 impl Inventory {
+    fn flag(&self, leaf: usize) -> Option<&Flag> {
+        let i = leaf.checked_sub(self.first_leaf + self.rows.len() * 4)?;
+        self.flags.get(i)
+    }
+
     fn row(&self, leaf: usize) -> Option<(&Row, usize)> {
         let i = leaf.checked_sub(self.first_leaf)?;
         self.rows.get(i / 4).map(|r| (r, i % 4))
     }
 
     pub fn owns(&self, leaf: usize) -> bool {
-        self.row(leaf).is_some()
+        self.row(leaf).is_some() || self.flag(leaf).is_some()
     }
 
     fn get<'a>(row: &Row, view: &'a Value, f: usize) -> Option<&'a Value> {
@@ -379,6 +443,9 @@ impl Inventory {
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if self.flag(leaf).is_some() {
+            return v.as_bool().map(|_| ()).ok_or_else(|| "tick or untick it".to_string());
+        }
         let (row, f) = self.row(leaf).ok_or("unknown value")?;
         let max_qty = if row.list == 0 { MAX_CARRIED } else { MAX_STORED };
         match f {
@@ -469,6 +536,19 @@ impl Inventory {
     }
 
     pub fn write(&self, out: &mut Vec<u8>, view: &Value, changes: &[(usize, Value)]) -> Result<(), String> {
+        // Flags first: resizing the item table below moves them along with everything else.
+        for (leaf, _) in changes {
+            if let Some(f) = self.flag(*leaf) {
+                let on = view.pointer(&f.ptr).and_then(Value::as_bool).unwrap_or(false);
+                for (i, b) in f.mask.to_le_bytes().into_iter().enumerate().filter(|&(i, _)| i == 0 || f.mask > 0xFF) {
+                    if on {
+                        out[f.at + i] |= b;
+                    } else {
+                        out[f.at + i] &= !b;
+                    }
+                }
+            }
+        }
         let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / 4)).filter(|&r| r < self.rows.len()).collect();
         if touched.is_empty() {
             return Ok(());

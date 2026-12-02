@@ -1217,7 +1217,7 @@ fn every_screen_survives_odd_data() {
     use crate::game_ui::Game;
     use eframe::egui;
     use serde_json::json;
-    const ALL: &[Game] = &[Game::EldenRing,Game::DarkSouls3,Game::DarkSouls2,Game::DarkSouls1,Game::Sekiro,Game::Terraria,Game::TerrariaWorld,Game::Pokemon,Game::Bethesda,Game::Hades,Game::Stardew,Game::Minecraft,Game::Balatro,Game::HollowKnight,Game::SlayTheSpire,Game::RpgMaker,Game::Onimusha,Game::Paradox,Game::RimWorld,Game::Subnautica,Game::OxygenNotIncluded,Game::GreenHell,Game::ReSlot,Game::Hogwarts,Game::RenPy,Game::MassEffect,Game::Xcom,Game::Xcom2,Game::Civ6,Game::Diablo2,Game::Pathfinder,Game::Ff7,Game::Ff7Remake,Game::HogwartsDb,Game::Ff9,Game::DyingLight2,Game::DyingLight,Game::Witcher3,Game::Cyberpunk,Game::Kenshi,Game::KenshiSquad,Game::Palworld,Game::PalworldWorld,Game::P4g,Game::Ffx2,Game::P5r,Game::Ffx,Game::Metro,Game::Yakuza0,Game::YakuzaDe,Game::Kiwami,Game::Ffxv,Game::DeathStranding2,Game::DeathStranding1,Game::Gow2018,Game::GowRagnarok,Game::Cairn,Game::Borderlands,Game::Borderlands3,Game::Mgsv,Game::TotalWar,Game::X4,Game::TruckSim,Game::Wonderlands,Game::GrimDawn,Game::TitanQuest,Game::Torchlight2,Game::Fallout12,Game::DeusEx,Game::Kotor,Game::Nwn,Game::Infinity,Game::DragonAge,Game::HalfLife,Game::HalfLife2,Game::Silksong,Game::Undertale,Game::Deltarune,Game::VampireSurvivors,Game::DarkestDungeon,Game::DarkestDungeon2,Game::Octopath,Game::Dos2,Game::Bg3,Game::Wasteland3,Game::Valheim,Game::GoldenSun,Game::Torment,Game::Starbound,Game::Expedition33,Game::Fallout3Nv,Game::Andromeda,Game::Nier,Game::WorldOfHorror,Game::Sims1,Game::Sims2,Game::Sims4,Game::Sims3,Game::Phasmophobia,Game::LethalCompany,Game::Repo,Game::DeadRising,Game::DeadRising2,Game::LegoBatman,Game::PlanetCrafter,Game::FfResonance,Game::Ff16,Game::Satisfactory];
+    const ALL: &[Game] = &[Game::EldenRing,Game::DarkSouls3,Game::DarkSouls2,Game::DarkSouls1,Game::Sekiro,Game::Terraria,Game::TerrariaWorld,Game::Pokemon,Game::Bethesda,Game::Hades,Game::Stardew,Game::Minecraft,Game::Balatro,Game::HollowKnight,Game::SlayTheSpire,Game::RpgMaker,Game::Onimusha,Game::Paradox,Game::RimWorld,Game::Subnautica,Game::OxygenNotIncluded,Game::GreenHell,Game::ReSlot,Game::Hogwarts,Game::RenPy,Game::MassEffect,Game::Xcom,Game::Xcom2,Game::Civ6,Game::Diablo2,Game::Diablo2Stash,Game::Pathfinder,Game::Ff7,Game::Ff7Remake,Game::HogwartsDb,Game::Ff9,Game::DyingLight2,Game::DyingLight,Game::Witcher3,Game::Cyberpunk,Game::Kenshi,Game::KenshiSquad,Game::Palworld,Game::PalworldWorld,Game::P4g,Game::Ffx2,Game::P5r,Game::Ffx,Game::Metro,Game::Yakuza0,Game::YakuzaDe,Game::Kiwami,Game::Ffxv,Game::DeathStranding2,Game::DeathStranding1,Game::Gow2018,Game::GowRagnarok,Game::Cairn,Game::Borderlands,Game::Borderlands3,Game::Mgsv,Game::TotalWar,Game::X4,Game::TruckSim,Game::Wonderlands,Game::GrimDawn,Game::TitanQuest,Game::Torchlight2,Game::Fallout12,Game::DeusEx,Game::Kotor,Game::Nwn,Game::Infinity,Game::DragonAge,Game::HalfLife,Game::HalfLife2,Game::Silksong,Game::Undertale,Game::Deltarune,Game::VampireSurvivors,Game::DarkestDungeon,Game::DarkestDungeon2,Game::Octopath,Game::Dos2,Game::Bg3,Game::Wasteland3,Game::Valheim,Game::GoldenSun,Game::Torment,Game::Starbound,Game::Expedition33,Game::Fallout3Nv,Game::Andromeda,Game::Nier,Game::WorldOfHorror,Game::Sims1,Game::Sims2,Game::Sims4,Game::Sims3,Game::Phasmophobia,Game::LethalCompany,Game::Repo,Game::DeadRising,Game::DeadRising2,Game::LegoBatman,Game::PlanetCrafter,Game::FfResonance,Game::Ff16,Game::Satisfactory];
     let odd = json!({
         "Save": {"Level": "x", "Gold": -1}, "Shepard": [], "player": {"Money": null}, "party": {}, "Character": 5,
         "Progress": {"Level": 1e30}, "Attributes": [1, 2], "Squad": {"": {}}, "Resources": "none", "#1": {"_Data": {}},
@@ -1442,5 +1442,50 @@ fn er_flag_pack_save() {
         let back = crate::fmt::fromsoft::parse(&again).unwrap();
         assert_eq!(back.view, doc.view, "{}: reads back", e.name);
         println!("  -> {changed} bytes changed; after: name {} ng {:?} cookbooks {:?} maps {:?}", back.view["Character"]["Name"], back.view["Character"].get("New Game+ cycle"), count(&back, "Cookbooks"), count(&back, "Map fragments"));
+    }
+}
+
+/// Research aid: Dark Souls III bonfire and boss flags, name and New Game+ edits, or Sekiro's
+/// New Game+ edit, saved through the archive and read back (checksum checked by `bnd4_open`).
+#[test]
+#[ignore]
+fn souls_flag_save() {
+    let path = std::env::var("SAVE_EDITOR_SOULS").expect("SAVE_EDITOR_SOULS");
+    let raw = std::fs::read(&path).unwrap();
+    let mut file = raw.clone();
+    for e in crate::fmt::containers::bnd4_entries(&raw).unwrap() {
+        let Some((plain, key, iv)) = crate::fmt::containers::bnd4_open(&raw, &e) else { continue };
+        let Ok(mut doc) = crate::fmt::fromsoft::parse(&plain) else { continue };
+        assert_eq!(doc.to_bytes().unwrap(), plain, "{} must round-trip", e.name);
+        let count = |doc: &crate::tree::TreeDoc, s: &str| doc.view.get(s).and_then(Value::as_object).map_or((0, 0), |m| (m.values().filter(|v| v == &&Value::Bool(true)).count(), m.len()));
+        println!("{}: {} name {} ng {:?} bonfires {:?} bosses {:?}", e.name, doc.kind_name, doc.view["Character"].get("Name").unwrap_or(&Value::Null), doc.view["Character"].get("New Game+ cycle"), count(&doc, "Bonfires"), count(&doc, "Bosses defeated"));
+        for s in ["Bonfires", "Bosses defeated"] {
+            if let Some(m) = doc.view.get(s).and_then(Value::as_object) {
+                println!("   {s}: {}", m.iter().map(|(k, v)| format!("{}={}", k, v)).collect::<Vec<_>>().join(", "));
+            }
+        }
+        for s in ["Bonfires", "Bosses defeated"] {
+            let keys: Vec<String> = doc.view.get(s).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default();
+            for k in keys {
+                doc.set(&format!("/{s}/{}", k.replace('~', "~0").replace('/', "~1")), Value::Bool(true)).unwrap();
+            }
+        }
+        if doc.view["Character"].get("Name").is_some() {
+            doc.set("/Character/Name", Value::from("Test Name")).unwrap();
+            assert!(doc.set("/Character/Name", Value::from("12345678901234567")).is_err());
+        }
+        if doc.view["Character"].get("New Game+ cycle").is_some() {
+            doc.set("/Character/New Game+ cycle", Value::from(3)).unwrap();
+            assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
+        }
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), plain.len());
+        let changed = (0..out.len()).filter(|&i| out[i] != plain[i]).count();
+        file = crate::fmt::containers::bnd4_replace(&file, &e.name, &out, key, &iv).unwrap();
+        let ent = crate::fmt::containers::bnd4_entries(&file).unwrap().into_iter().find(|x| x.name == e.name).unwrap();
+        let (again, _, _) = crate::fmt::containers::bnd4_open(&file, &ent).expect("checksum ok after the edit");
+        let back = crate::fmt::fromsoft::parse(&again).unwrap();
+        assert_eq!(back.view, doc.view, "{}: reads back", e.name);
+        println!("  -> {changed} bytes changed; after: name {} ng {:?} bonfires {:?} bosses {:?}", back.view["Character"].get("Name").unwrap_or(&Value::Null), back.view["Character"].get("New Game+ cycle"), count(&back, "Bonfires"), count(&back, "Bosses defeated"));
     }
 }

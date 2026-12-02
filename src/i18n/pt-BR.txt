@@ -11108,8 +11108,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Os nomes são as variáveis do próprio jogo; passe o mouse sobre o flag de uma seção para adivinhar o que faz, ou deixe o resto em paz.
 
-The number after each slot is the Persona's id in the game's compendium.
-= O número após cada slot é o id da Persona no compêndio do jogo.
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = O número é o id da entrada no banco de dados do jogo (a ordem da lista no editor, começando em 1). A maioria dos jogos limita uma pilha a 99.
@@ -35654,8 +35652,8 @@ Davrin
 Emmrich
 = Emmrich
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= Tela do jogo: nível, experiência e pontos de habilidade de Rook e os dos companheiros quando o save os contém, as moedas e materiais de criação, e o nível mostrado na lista de saves. O save compactado é aberto, editado no lugar e suas somas de verificação reescritas. Verificado em saves públicos, ainda não testado no jogo
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= Tela do jogo: nível, experiência e pontos de habilidade de Rook e os dos companheiros quando o save os contém, as moedas e materiais de criação, e o nível mostrado na lista de saves. O save compactado é aberto, editado no lugar e suas somas de verificação reescritas. Verificado em saves públicos do início do jogo, que só têm o nível da lista de saves, então os outros valores ainda não foram vistos em um save real; ainda não testado no jogo
 
 Harding
 = Harding
@@ -36263,8 +36261,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = DakarDR<name>Slot.sav de %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Seus Pontos Dakar, nível e experiência. Os slots de carreira (veículos, equipes, peças, resultados de etapas) são grandes e ficam na Árvore. O save tem mais de 20 MB e precisa de bastante memória livre para abrir como árvore. Feche o jogo antes.
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= Tela do jogo: Pontos Dakar, nível do jogador e experiência de DakarDRSave1Slot.sav (um save Unreal; os slots de carreira ficam na Árvore e o arquivo de 20 MB precisa de bastante memória livre para abrir como árvore). Verificado em um save público, ainda não testado no jogo
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= Tela do jogo: Dakar Points, nível e experiência do jogador de DakarDRSave1Slot.sav (um save Unreal; os slots de carreira ficam na Árvore). Um save que cresceu muito só abre como hex: o save público de 23 MB abriu assim mesmo com 14 GB de memória livre, então a tela foi verificada numa cópia reduzida dele. Ainda não testado no jogo
 
 Player name
 = Nome do jogador
@@ -36737,6 +36735,25 @@ If the name or location shows wrong letters, pick the language Windows was set t
 A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
 = Um save de PS4 descriptografado (descriptografe primeiro) ou um save do shadPS4 de shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Ecos de Sangue, discernimento, nível, os seis atributos e a quantidade de consumíveis e materiais que você carrega e tem no depósito; vida e vigor são apenas exibidos. O arquivo não tem checksum. Feche o jogo antes e não coloque um save editado em um perfil da PlayStation Network com o qual você joga online.
 
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= Fogueiras
+
+Unlock base game bonfires
+= Desbloquear fogueiras do jogo base
+
+Unlock DLC bonfires
+= Desbloquear fogueiras da DLC
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= Uma área marcada tem todas as fogueiras acesas, então você pode viajar até elas. As áreas marcadas com (DLC) exigem a DLC. Uma área com apenas algumas fogueiras acesas aparece desmarcada.
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= Um chefe marcado conta como derrotado: a luta some, as recompensas e os passos da história não acontecem, então missões que esperam por um chefe podem travar. Desmarcar traz o chefe de volta para lutar de novo.
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= O ciclo de New Game+ define a força dos inimigos na próxima vez que você carregar o jogo; 0 é a primeira jogada. Seu progresso na história não muda.
+
 A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
 = Um save de PS4 descriptografado, ou shadPS4\user\savedata\1\<id CUSA>\SPRJ0005
 
@@ -37003,6 +37020,9 @@ Trapper
 
 Vault
 = Vault
+
+This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
+= Esta fazenda seguiu a rota Joja (tem a assinatura do JojaMart), então os pacotes do Centro Comunitário não estão em jogo. Completá-los aqui misturaria as duas rotas, por isso está desativado.
 
 # src/fmt + game_ui borderlands gear
 Add gear from codes
@@ -37620,3 +37640,154 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = As necessidades vão de -100 a 100. As habilidades são definidas por nível: o Sim recebe os pontos em que esse nível começa, sem as recompensas que o jogo dá no caminho. Habilidades de pacotes cujo nível máximo não é conhecido são listadas, mas não alteradas, e traços e empregos são apenas mostrados. Os fundos vão até 99.999.999. Os dados do jogo são gravados sem compressão ao salvar, então o arquivo cresce. Feche o jogo antes. Ainda não testado no jogo.
+
+Persona
+= Persona
+
+Trait
+= Característica
+
+Skill {0}
+= Habilidade {0}
+
+Personas, traits and skills
+= Personas, características e habilidades
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= Trocar uma Persona não muda o nível, os atributos, as habilidades nem a característica: ajuste-os também. Os nomes, habilidades e características vêm das tabelas do próprio jogo. Ainda não testado no jogo.
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= Tela do jogo: dinheiro e, para Joker e cada membro do grupo, PV, PS, níveis, experiência e atributos das suas Personas, com cada Persona, sua característica e suas oito habilidades escolhidas pelo nome em listas (inclusive as Personas do próprio Joker). O save criptografado e comprimido é aberto e empacotado de novo com as somas de verificação corretas. Verificado em saves públicos, ainda não testado no jogo
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Local
+
+Item level
+= Nível do item
+
+Sockets
+= Soquetes
+
+Belt
+= Cinto
+
+Horadric Cube
+= Cubo Horádrico
+
+Mercenary
+= Mercenário
+
+Corpse
+= Cadáver
+
+Iron Golem
+= Golem de Ferro
+
+Low quality
+= Baixa qualidade
+
+Superior
+= Superior
+
+Unique
+= Único
+
+Crafted
+= Fabricado
+
+Tempered
+= Temperado
+
+Runeword
+= Palavra rúnica
+
+Amulet
+= Amuleto
+
+Body armor
+= Armadura
+
+Right ring
+= Anel direito
+
+Left ring
+= Anel esquerdo
+
+Right hand (switch)
+= Mão direita (troca)
+
+Left hand (switch)
+= Mão esquerda (troca)
+
+Ethereal
+= Etéreo
+
+Chronicle
+= Crônica
+
+Shared stash
+= Baú compartilhado
+
+Difficulty unlocked
+= Dificuldade desbloqueada
+
+Nightmare
+= Pesadelo
+
+Hell
+= Inferno
+
+Tab {0}
+= Aba {0}
+
+{0} tabs
+= {0} abas
+
+This tab is empty.
+= Esta aba está vazia.
+
+Defense {0}
+= Defesa {0}
+
+Durability {0}
+= Durabilidade {0}
+
+Socketed: {0}
+= Encaixado: {0}
+
+Stack of {0}
+= Pilha de {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Libera Pesadelo ou Inferno na tela de seleção de personagem, como se os atos anteriores estivessem concluídos. Aqui só dá para aumentar.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Uma missão marcada como concluída aqui não dá a recompensa (pontos de habilidade, de atributo, resistências); desmarcá-la permite fazê-la de novo.
+
+Click an item to see its properties.
+= Clique em um item para ver as propriedades.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Dá para mudar o nível do item, o tamanho da pilha e os soquetes vazios; nomes e propriedades aparecem como no jogo, em inglês. Os soquetes não ficam abaixo dos ocupados nem acima do que o item base permite.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= O ouro compartilhado fica na primeira aba; o jogo permite no máximo 2.500.000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Os itens aparecem, mas não podem ser alterados neste arquivo: ele não é regravado exatamente como foi lido.
+
+The items in this file couldn't be read, so they aren't shown.
+= Não foi possível ler os itens deste arquivo, por isso eles não aparecem.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= O baú compartilhado: ouro (no máximo 2.500.000) e nível dos itens, tamanho das pilhas e soquetes vazios. Feche o jogo antes de salvar.
+
+Diablo II shared stash
+= Baú compartilhado de Diablo II
+
+Properties
+= Propriedades
+
+Socketed
+= Encaixado

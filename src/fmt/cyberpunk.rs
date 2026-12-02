@@ -108,7 +108,14 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
     if count == 0 || count > 10_000 {
         return None;
     }
-    let mut items = secs[inv + 1..].iter().filter(|s| s.name == "itemData");
+    // The items are the `itemData` sections inside the inventory's bytes, in file order; each
+    // item is the first of them that starts at or after the reading position (the table can
+    // list other `itemData` sections between them, so they are matched by place, not by count).
+    let start = secs[inv].offset;
+    let end = start.checked_add(secs[inv].size)?;
+    let mut places: Vec<&Section> = secs[inv + 1..].iter().filter(|s| s.name == "itemData" && s.offset >= start && s.offset < end).collect();
+    places.sort_by_key(|s| s.offset);
+    let mut next = 0;
     let mut out = vec![];
     for _ in 0..count {
         let id = u64::from(u32_at(data, p)?) | (u64::from(u32_at(data, p + 4)?) << 32);
@@ -119,7 +126,11 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
         }
         let mut list = vec![];
         for _ in 0..n {
-            let s = items.next()?;
+            while places.get(next)?.offset.checked_sub(head)? < p {
+                next += 1;
+            }
+            let s = places[next];
+            next += 1;
             let o = s.offset.checked_sub(head)?;
             p = o.checked_add(s.size)?;
             if s.size < 29 || p > data.len() {
@@ -135,6 +146,16 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
         out.push((id, list));
     }
     Some(out)
+}
+
+/// The oldest save version whose items have the layout read here (patch 1.6 writes 224, 2.x
+/// 254). Saves of patch 1.0x (version 193) lay an item out without the item-flags byte, so the
+/// quantity sits one byte earlier: their inventory is not read rather than misread.
+const MIN_VERSION: u32 = 224;
+
+/// The save version in the file's header (`VASC`, then the version), if it has one.
+pub fn save_version(prefix: &[u8]) -> Option<u32> {
+    (prefix.get(..4)? == b"VASC").then(|| u32_at(prefix, 4)).flatten()
 }
 
 /// Group name of V's level, street cred, attributes and unspent points.
@@ -246,8 +267,12 @@ fn character(b: &mut Builder, data: &[u8], head: usize, secs: &[Section]) {
     }
 }
 
-/// `head` is the file before the compressed data (section offsets count from its start).
-pub fn parse(data: &[u8], head: usize, tail: &[u8]) -> Option<TreeDoc> {
+/// `head` is the file before the compressed data (section offsets count from its start);
+/// `version` the save version from its header.
+pub fn parse(data: &[u8], head: usize, tail: &[u8], version: Option<u32>) -> Option<TreeDoc> {
+    if version.is_some_and(|v| v < MIN_VERSION) {
+        return None;
+    }
     let secs = sections(tail)?;
     let inv = secs.iter().position(|s| s.name == "inventory")?;
     let subs = stacks(data, head, &secs, inv)?;
@@ -308,6 +333,11 @@ pub mod tests {
     /// A small made-up `sav.dat`: V carries eddies, components, ammo, a consumable and a quest
     /// item; the stash holds more components.
     pub fn synthetic() -> Vec<u8> {
+        synthetic_with(b"CSAV")
+    }
+
+    /// The made-up save with `magic` (the file's header up to its chunk table) in front.
+    fn synthetic_with(magic: &[u8]) -> Vec<u8> {
         let item = |id: u64, qty: u32, quest: bool| {
             let mut n = 7u32.to_le_bytes().to_vec();
             n.extend(id.to_le_bytes());
@@ -327,7 +357,7 @@ pub mod tests {
             ]),
             (1_000_000, vec![(id_named("Tier 3 Item Components"), 20, false)]),
         ];
-        let head = 28usize;
+        let head = magic.len() + 24;
         let mut plain = vec![0u8; 16];
         let inv_at = plain.len();
         plain.extend(0u32.to_le_bytes());
@@ -343,7 +373,7 @@ pub mod tests {
             }
         }
         nodes[0].2 = plain.len() - inv_at;
-        let mut out = b"CSAV".to_vec();
+        let mut out = magic.to_vec();
         out.extend(b"FZLC");
         out.extend(1u32.to_le_bytes());
         out.extend((head as u32).to_le_bytes());
@@ -413,6 +443,20 @@ pub mod tests {
         let Content::Tree(t2) = &again.content else { panic!("not read back") };
         assert_eq!(t2.view["V"][super::COMPONENTS]["Tier 1 Item Components"], 9999);
         assert_eq!(t2.view["Stash"][super::COMPONENTS]["Tier 3 Item Components"], 20);
+    }
+
+    /// Patch 1.0x saves (version 193) lay items out differently: their inventory is not read.
+    /// Patch 1.6 (224) and later are.
+    #[test]
+    fn old_save_versions_are_not_read() {
+        use crate::formats::{decode_with, Content, Options};
+        let header = |v: u32| [b"VASC".as_slice(), &v.to_le_bytes(), &7u32.to_le_bytes()].concat();
+        assert_eq!(super::save_version(&header(193)), Some(193));
+        let old = decode_with(&synthetic_with(&header(193)), &Options::default());
+        assert!(!matches!(old.content, Content::Tree(_)), "a version 193 save must not show its items");
+        let new = decode_with(&synthetic_with(&header(224)), &Options::default());
+        let Content::Tree(t) = &new.content else { panic!("a version 224 save must open") };
+        assert_eq!(t.view["V"]["Eurodollars"], 12345);
     }
 
     #[test]
