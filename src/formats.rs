@@ -738,7 +738,7 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
     }
     // Cyberpunk 2077 keeps its table of sections in the file's tail, outside the packed data.
     let cyberpunk = match layers.last() {
-        Some(Layer::Cdpr { prefix, footer, .. }) => fmt::cyberpunk::parse(&data, prefix.len(), footer),
+        Some(Layer::Cdpr { prefix, footer, .. }) => fmt::cyberpunk::parse(&data, prefix.len(), footer, fmt::cyberpunk::save_version(prefix)),
         // Larian saves: the screen also reads the package's other files (summary, metadata).
         Some(Layer::Larian { archive, file }) => fmt::larian::parse(&data, archive, file),
         Some(Layer::PdxSav { original, .. }) => pdx_sav_doc(&data, original, opts),
