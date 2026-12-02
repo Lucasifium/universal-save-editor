@@ -32902,8 +32902,8 @@ Roster size
 = Truppgröße
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= Spielbildschirm: Wissenschaftspunkte und die Länge der gemäßigten Jahreszeiten, Dürren und Schlechtfluten. Die .timber-ZIP-Datei wird geöffnet und mit dem Rest unverändert wieder gepackt. An einer öffentlichen Kartendatei geprüft, noch nicht im Spiel getestet
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= Spielbildschirm: Wissenschaftspunkte und die Länge der gemäßigten Jahreszeiten, Dürren und Schlechtfluten. Die .timber-ZIP-Datei wird geöffnet und mit dem Rest unverändert wieder gepackt. Nur mit selbst erstellten Dateien getestet (kein öffentlicher Siedlungsspielstand gefunden), noch nicht im Spiel getestet
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber aus Documents\Timberborn\Saves\<settlement> (ein ZIP; world.json wird bearbeitet, der Rest bleibt erhalten). Wissenschaftspunkte und Länge der Jahreszeiten in Tagen. Lager, Biber und die Karte stehen im Baum. Das Original aufheben: Ein Spielstand lässt sich nach einem Spiel-Update eventuell nicht mehr laden. Spiel vorher schließen.

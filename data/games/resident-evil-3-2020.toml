@@ -40,6 +40,7 @@ rows = [
 title = "Inventory 1"
 path = "/#7c416083/GameSaveDataList/@4249498766/DataLists/0/Stocks"
 name = ["/DefaultItem/ItemId", "/DefaultItem/WeaponId"]
+only = ["!0 -1"]
 cols = [
     ["Count", "/DefaultItem/Count"],
 ]
@@ -48,6 +49,7 @@ cols = [
 title = "Inventory 2"
 path = "/#7c416083/GameSaveDataList/@4249498766/DataLists/1/Stocks"
 name = ["/DefaultItem/ItemId", "/DefaultItem/WeaponId"]
+only = ["!0 -1"]
 cols = [
     ["Count", "/DefaultItem/Count"],
 ]
@@ -56,6 +58,7 @@ cols = [
 title = "Item box"
 path = "/#7c416083/GameSaveDataList/@2989408382/SaveData/_Items"
 name = ["/DefaultItem/ItemId", "/DefaultItem/WeaponId"]
+only = ["!0 -1"]
 cols = [
     ["Count", "/DefaultItem/Count"],
 ]
