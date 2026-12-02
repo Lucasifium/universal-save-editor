@@ -240,7 +240,7 @@ fn character(b: &mut Builder, data: &[u8], head: usize, secs: &[Section]) {
     for (ty, label) in POINTS {
         let Some(pool) = pools.iter().find(|p| p.get("type").and_then(|t| t.enum_name()).unwrap_or("") == ty) else { continue };
         match pool.get("unspent").and_then(|u| u.i32_at()) {
-            Some(at) => put(b, label, Some(at), 0, 999, None, None),
+            Some(at) => put(b, label, Some(at), 0, i32::MAX as i64, None, None),
             None => b.info(&[ch, label], 0),
         }
     }
