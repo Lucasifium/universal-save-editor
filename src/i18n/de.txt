@@ -37153,3 +37153,13 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = {0} Gegenstand/Gegenstände werden beim Speichern in die Bank gelegt.
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= Spielansicht: Level, Gold, die acht Attribute, alle 21 Fertigkeiten und Grundgesundheit; das Level wird im Ladebildschirm gleich gehalten. Der klassische Spielstand in der Unreal-Datei wird entpackt und wieder gepackt (braucht die Komprimierungsbibliothek eines Spiels auf diesem PC). Noch nicht an einem echten Spielstand oder im Spiel geprüft
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Stufe, Gold, Attribute, Fertigkeiten und Basisgesundheit eines Oblivion-Remastered-Spielstands. Die Spielstandliste zeigt die alte Stufe, bis das Spiel erneut speichert. Noch nicht an einem echten Spielstand oder im Spiel geprüft. Zuerst den Spielstand sichern.
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Ein Oblivion-Remastered-.sav-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten und Basisgesundheit des klassischen Spielstands darin. Noch nicht an einem echten Spielstand oder im Spiel geprüft.

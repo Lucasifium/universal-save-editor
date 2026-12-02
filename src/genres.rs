@@ -479,6 +479,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("The Elder Scrolls II: Daggerfall (Daggerfall Unity)", "rpg"),
     ("The Elder Scrolls III: Morrowind", "rpg"),
     ("The Elder Scrolls IV: Oblivion", "rpg"),
+    ("The Elder Scrolls IV: Oblivion Remastered", "rpg"),
     ("The Evil Within", "action"),
     ("The Forest", "survival"),
     ("The Legend of Heroes: Trails in the Sky the 3rd", "rpg"),

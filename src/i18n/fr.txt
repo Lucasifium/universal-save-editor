@@ -37160,3 +37160,13 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = {0} objet(s) seront mis dans la banque à l'enregistrement.
+
+# The Elder Scrolls IV: Oblivion Remastered
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
+= Écran de jeu : niveau, or, les huit attributs, les 21 compétences et la santé de base ; le niveau est maintenu égal dans l'écran de chargement. La sauvegarde classique dans le fichier Unreal est décompressée puis recompressée (il faut la bibliothèque de compression d'un jeu installé sur ce PC). Pas encore vérifié sur une vraie sauvegarde ni dans le jeu
+
+Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Niveau, or, attributs, compétences et santé de base d'une sauvegarde d'Oblivion Remastered. La liste des sauvegardes affiche l'ancien niveau jusqu'à la prochaine sauvegarde du jeu. Pas encore vérifié sur une vraie sauvegarde ni dans le jeu. Sauvegardez d'abord le fichier.
+
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
+= Une sauvegarde .sav d'Oblivion Remastered : niveau, or, les huit attributs, les 21 compétences et la santé de base de la sauvegarde classique qu'elle contient. Pas encore vérifié sur une vraie sauvegarde ni dans le jeu.
