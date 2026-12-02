@@ -251,6 +251,7 @@ pub mod dead_rising;
 pub mod ff13;
 pub mod ffr;
 pub mod p5r;
+mod p5r_tables;
 pub mod astlibra;
 pub mod jwe;
 pub mod sv4;

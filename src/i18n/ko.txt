@@ -11048,8 +11048,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 이름은 게임 자체의 변수입니다. 섹션의 플래그에 마우스를 올려 기능을 추측하거나, 나머지는 건드리지 마세요.
 
-The number after each slot is the Persona's id in the game's compendium.
-= 각 슬롯 뒤의 숫자는 게임 도감에 있는 Persona의 id입니다.
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 이 숫자는 게임 데이터베이스에 있는 항목의 id입니다 (편집기의 목록 순서이며 1부터 시작). 대부분의 게임은 스택을 99로 제한합니다.
@@ -37657,6 +37655,24 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 욕구는 -100에서 100까지입니다. 기술은 레벨로 설정합니다. 심은 해당 레벨이 시작되는 포인트를 받지만, 그 과정에서 게임이 주는 보상은 받지 않습니다. 최고 레벨을 알 수 없는 팩 기술은 목록에만 표시되고 변경되지 않으며, 특성과 직업은 표시만 됩니다. 자금은 99,999,999까지입니다. 저장할 때 게임 데이터가 압축되지 않은 상태로 저장되므로 파일이 커집니다. 먼저 게임을 종료하세요. 아직 게임에서 확인하지 않았습니다.
+
+Persona
+= 페르소나
+
+Trait
+= 특성
+
+Skill {0}
+= 스킬 {0}
+
+Personas, traits and skills
+= 페르소나, 특성, 스킬
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= 페르소나를 바꿔도 레벨, 능력치, 스킬, 특성은 그대로입니다. 필요하면 따로 설정하세요. 이름, 스킬, 특성은 게임 자체의 표에서 가져왔습니다. 아직 게임에서 시험하지 않았습니다.
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= 게임 화면: 돈, 그리고 조커와 각 파티원의 페르소나 HP, SP, 레벨, 경험치, 능력치. 페르소나, 특성, 스킬 8개를 목록에서 이름으로 고를 수 있습니다(조커 본인의 페르소나 포함). 암호화·압축된 세이브를 열고 체크섬을 올바르게 유지한 채 다시 묶습니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
 
 # src/game_ui/screens2.rs (Diablo II items)
 Where

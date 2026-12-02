@@ -1954,7 +1954,35 @@ pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
     if !personas.is_empty() {
         panel(ui, "Joker's Personas", |ui| {
             grid(ui, cx, "p5r_personas", &personas, false);
-            ui.weak(tr("The number after each slot is the Persona's id in the game's compendium."));
+        });
+    }
+    // Who each Persona is, its trait and its skills (names from the game's tables).
+    let mut named: Vec<(String, String)> = party.clone();
+    named.extend(personas);
+    named.retain(|(_, base)| cx.get(&join(base, "Persona")).is_some());
+    if !named.is_empty() {
+        panel(ui, "Personas, traits and skills", |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5r_names_s").show_locked(ui, |ui| {
+                egui::Grid::new("p5r_names").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+                    ui.label("");
+                    ui.strong(tr("Persona"));
+                    ui.strong(tr("Trait"));
+                    for i in 1..=8 {
+                        ui.strong(trf("Skill {0}", &[&i]));
+                    }
+                    ui.end_row();
+                    for (label, base) in &named {
+                        ui.label(label); // i18n-ok: a name or value from the save, or already translated
+                        cx.compact(ui, &join(base, "Persona"), 150.0);
+                        cx.compact(ui, &join(base, "Trait"), 150.0);
+                        for i in 1..=8 {
+                            cx.compact(ui, &join(base, &format!("Skill {i}")), 130.0);
+                        }
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game."));
         });
     }
 }

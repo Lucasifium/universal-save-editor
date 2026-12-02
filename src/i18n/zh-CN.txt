@@ -11120,8 +11120,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名称是游戏自身的变量；将鼠标悬停在某一部分的标志上可推测其作用，其余请勿改动。
 
-The number after each slot is the Persona's id in the game's compendium.
-= 每个栏位后的数字是该 Persona 在游戏图鉴中的 ID。
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 该数字是条目在游戏数据库中的 ID（即编辑器中列表的顺序，从 1 开始）。大多数游戏将堆叠上限设为 99。
@@ -37707,6 +37705,24 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。最高等级未知的资料片技能只列出、不更改，特征和工作仅显示。资金最多 99,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。尚未在游戏中试过。
+
+Persona
+= 人格面具
+
+Trait
+= 特性
+
+Skill {0}
+= 技能 {0}
+
+Personas, traits and skills
+= 人格面具、特性和技能
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= 更换人格面具不会改变其等级、属性、技能和特性，请一并设置。名称、技能和特性来自游戏自带的数据表。尚未在游戏中试过。
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= 游戏界面：金钱，以及怪盗和每位队友的人格面具的 HP、SP、等级、经验和属性；人格面具本身、特性和八个技能可按名称从列表中选择（包括主角自己的人格面具）。加密压缩的存档会被打开并重新打包，校验和保持正确。已在公开存档上检查，尚未在游戏中试过
 
 # src/game_ui/screens2.rs (Diablo II items)
 Where

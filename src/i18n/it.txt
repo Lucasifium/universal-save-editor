@@ -11048,8 +11048,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = I nomi sono le variabili del gioco; passa il mouse sul flag di una sezione per intuire cosa fa, oppure lascia stare il resto.
 
-The number after each slot is the Persona's id in the game's compendium.
-= Il numero dopo ogni slot è l'id della Persona nel compendio del gioco.
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Il numero è l'id della voce nel database del gioco (l'ordine dell'elenco nell'editor, a partire da 1). La maggior parte dei giochi limita una pila a 99.
@@ -37657,6 +37655,24 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = I bisogni vanno da -100 a 100. Le abilità si impostano per livello: il Sim riceve i punti da cui parte quel livello, senza le ricompense che il gioco dà lungo la strada. Le abilità dei pacchetti di cui non si conosce il livello massimo sono elencate ma non modificate, e tratti e lavori sono solo mostrati. I fondi arrivano a 99.999.999. Al salvataggio i dati di gioco vengono memorizzati non compressi, quindi il file cresce. Chiudi prima il gioco. Non ancora provato nel gioco.
+
+Persona
+= Persona
+
+Trait
+= Tratto
+
+Skill {0}
+= Abilità {0}
+
+Personas, traits and skills
+= Persona, tratti e abilità
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= Cambiare una Persona non modifica livello, statistiche, abilità e tratto: impostali a parte. I nomi, le abilità e i tratti vengono dalle tabelle del gioco. Non ancora provato nel gioco.
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= Schermata di gioco: denaro e, per Joker e ogni membro del gruppo, PV, PS, livelli, esperienza e statistiche delle loro Persona, con ogni Persona, il suo tratto e le sue otto abilità scelti per nome da elenchi (comprese le Persona di Joker). Il salvataggio cifrato e compresso viene aperto e ricompattato con i checksum corretti. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
 # src/game_ui/screens2.rs (Diablo II items)
 Where

@@ -11141,8 +11141,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名前はゲーム独自の変数です。各セクションのフラグにカーソルを合わせて役割を推測するか、それ以外は触らないでください。
 
-The number after each slot is the Persona's id in the game's compendium.
-= 各スロットの後ろの数字は、ゲームの悪魔全書におけるペルソナのIDです。
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = この数字はゲームのデータベースにおけるエントリのIDです(エディタ内のリスト順で、1から始まります)。ほとんどのゲームでスタックの上限は99です。
@@ -37738,6 +37736,24 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、特質と仕事は表示のみです。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。
+
+Persona
+= ペルソナ
+
+Trait
+= 特性
+
+Skill {0}
+= スキル {0}
+
+Personas, traits and skills
+= ペルソナ・特性・スキル
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= ペルソナを変更しても、レベル・能力値・スキル・特性はそのままです。必要に応じて個別に設定してください。名前・スキル・特性はゲーム自身のデータ表に基づきます。ゲーム内ではまだ未確認です。
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= ゲーム画面：お金と、ジョーカーおよび各仲間のペルソナのHP・SP・レベル・経験値・能力値。ペルソナ本体・特性・8つのスキルを一覧から名前で選べます（ジョーカー自身のペルソナを含む）。暗号化・圧縮されたセーブを開き、チェックサムを正しく保ったまま再度パックします。公開セーブで確認済み。ゲーム内ではまだ未確認です
 
 # src/game_ui/screens2.rs (Diablo II items)
 Where
