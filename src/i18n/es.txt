@@ -36385,3 +36385,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Votos
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= Sube cada materia prima que tienes en cualquier inventario de la partida (elementos, metales refinados, plantas) al límite guardado con su pila. Los objetos de historia, el material recuperado y la chatarra no se tocan.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= Repara toda la tecnología dañada o sin terminar de todos los inventarios de la partida y llena la carga de la que la tiene.

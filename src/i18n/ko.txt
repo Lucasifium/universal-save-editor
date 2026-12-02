@@ -36393,3 +36393,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 서약
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= 세이브의 모든 인벤토리에 있는 원자재(원소, 정제 금속, 식물)를 각 더미에 저장된 한도까지 올립니다. 스토리 아이템, 회수품, 잡동사니는 그대로 둡니다.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= 세이브의 모든 인벤토리에서 손상되었거나 완성되지 않은 기술을 모두 수리하고, 충전량이 있는 기술은 가득 채웁니다.

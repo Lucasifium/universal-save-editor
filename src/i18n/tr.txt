@@ -36393,3 +36393,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Yeminler
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= Kayıttaki her envanterde bulunan her ham maddeyi (elementler, rafine metaller, bitkiler) yığınıyla saklanan sınıra çıkarır. Hikâye eşyaları, kurtarma malzemeleri ve hurdalar olduğu gibi kalır.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= Kayıttaki tüm envanterlerde hasarlı veya tamamlanmamış her teknolojiyi onarır ve şarjı olanların şarjını doldurur.

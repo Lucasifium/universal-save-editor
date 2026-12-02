@@ -36393,3 +36393,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Przysięgi
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= Podnosi każdy surowiec, który masz w dowolnym ekwipunku zapisu (pierwiastki, rafinowane metale, rośliny), do limitu zapisanego przy jego stosie. Przedmioty fabularne, złom i odzysk zostają bez zmian.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= Naprawia każdą uszkodzoną lub niedokończoną technologię we wszystkich ekwipunkach zapisu i napełnia ładunek tych, które go mają.

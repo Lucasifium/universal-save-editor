@@ -217,8 +217,36 @@ fn storage(root: &Value, p: &str) -> Group {
     out
 }
 
+/// Every inventory of the save: the Exosuit's, every ship's, every multi-tool's, the
+/// freighter's and every storage container's.
+pub fn all_inventories(root: &Value) -> Vec<String> {
+    let p = player(root);
+    let mut out: Vec<String> = exosuit(root, &p).into_iter().map(|(_, ptr, _)| ptr).collect();
+    for (_, i) in ships(root, &p) {
+        out.extend(ship_group(root, &p, i).into_iter().map(|(_, ptr, _)| ptr));
+    }
+    out.extend(multitools(root, &p).into_iter().map(|(_, ptr)| ptr));
+    out.extend(freighter(root, &p).into_iter().map(|(_, ptr, _)| ptr));
+    out.extend(storage(root, &p).into_iter().map(|(_, ptr, _)| ptr));
+    out
+}
+
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let p = player(cx.root);
+    // The quick actions act on the whole save; each inventory also has its own buttons.
+    let invs = all_inventories(cx.root);
+    let max: Vec<(String, Value)> = invs.iter().flat_map(|i| max_edits(cx.root, i)).collect();
+    let repair: Vec<(String, Value)> = invs.iter().flat_map(|i| repair_edits(cx.root, i)).collect();
+    if !max.is_empty() && super::quick_button(ui, tr("Max crafting materials"), tr("Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.")) {
+        for (ptr, v) in max {
+            cx.set(&ptr, v);
+        }
+    }
+    if !repair.is_empty() && super::quick_button(ui, tr("Repair and recharge technology"), tr("Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.")) {
+        for (ptr, v) in repair {
+            cx.set(&ptr, v);
+        }
+    }
     let exo = exosuit(cx.root, &p);
     if !exo.is_empty() {
         panel(ui, "Exosuit", |ui| group(ui, cx, "nms_exo", &exo));
@@ -292,12 +320,12 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, items: bool) {
     let max = max_edits(cx.root, p);
     let repair = repair_edits(cx.root, p);
     ui.horizontal_wrapped(|ui| {
-        if !max.is_empty() && super::quick_button(ui, tr("Max crafting materials"), tr("Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.")) {
+        if !max.is_empty() && ui.button(tr("Max crafting materials")).on_hover_text(tr("Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.")).clicked() {
             for (ptr, v) in max_edits(cx.root, p) {
                 cx.set(&ptr, v);
             }
         }
-        if !repair.is_empty() && super::quick_button(ui, tr("Repair and recharge technology"), tr("Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.")) {
+        if !repair.is_empty() && ui.button(tr("Repair and recharge technology")).on_hover_text(tr("Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.")).clicked() {
             for (ptr, v) in repair_edits(cx.root, p) {
                 cx.set(&ptr, v);
             }

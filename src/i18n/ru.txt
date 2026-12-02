@@ -36393,3 +36393,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Обеты
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= Поднимает каждое сырьё во всех инвентарях сохранения (элементы, очищенные металлы, растения) до предела, сохранённого вместе со стопкой. Сюжетные предметы, трофеи и хлам не меняются.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= Чинит все повреждённые или недостроенные технологии во всех инвентарях сохранения и заполняет заряд тех, у которых он есть.
