@@ -129,8 +129,10 @@ impl App {
         let list = crate::game_ui::sections(ui.ctx());
         let on_game = self.tab == Tab::Game;
         // A tab whose count changed ("Loot (2)" to "Loot (1)") stays the open one.
-        if let Some(s) = list.iter().find(|s| s.title != self.game_section && crate::game_ui::same_tab(&s.title, &self.game_section)) {
-            self.game_section = s.title.clone();
+        if !list.iter().any(|s| s.title == self.game_section) {
+            if let Some(s) = list.iter().find(|s| crate::game_ui::same_tab(&s.title, &self.game_section)) {
+                self.game_section = s.title.clone();
+            }
         }
         let open = if list.iter().any(|s| s.title == self.game_section) { self.game_section.clone() } else { list.first().map(|s| s.title.clone()).unwrap_or_default() };
         // Some(Some(title)): that section; Some(None): Advanced.

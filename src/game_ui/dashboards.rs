@@ -408,7 +408,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
     let farm = [join(p, "totalMoneyEarned"), join(p, "favoriteThing"), join(g, "isRaining"), join(g, "dailyLuck")];
     if farm.iter().any(|k| cx.get(k).is_some()) {
         panel(ui, "Farm", |ui| {
-            grid(ui, cx, "sdv_farm", &[("Total earned", farm[0].clone()), ("Favorite thing", farm[1].clone()), ("Raining", farm[2].clone()), ("Daily luck", farm[3].clone())]);
+            grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), ("Favorite thing", join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), ("Daily luck", join(g, "dailyLuck"))]);
         });
     }
     let friends: usize = match cx.get(&join(p, "friendshipData/item")) {
