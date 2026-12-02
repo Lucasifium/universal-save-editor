@@ -1,0 +1,17 @@
+name = "Kingdom Come: Deliverance II"
+tab = "Henry"
+accent = [170, 120, 60]
+kind = "Kingdom Come: Deliverance II save"
+markers = ["/Henry/Items carried"]
+subtitle = '''<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.'''
+tiles = [
+    ["Groschen", "/Henry/Groschen"],
+]
+
+[[sections]]
+title = "Henry"
+rows = [
+    ["Groschen", "/Henry/Groschen"],
+    ["Items carried", "/Henry/Items carried"],
+    ["Place", "/Save/Place"],
+]

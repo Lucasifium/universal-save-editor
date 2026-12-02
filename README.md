@@ -229,12 +229,12 @@ save. Built from the published layout and not yet tried on a real save.
 
 **Compressed containers opened for Value search**: Remnant 2 (`profile.sav`, `save_N.sav`; the unpacked data is
 searched and its CRC-32 is made again on save), Astroneer (`.savegame`, written back as zlib with the
-4 KiB window header the game wants), Kingdom Come: Deliverance and Deliverance II (`.whs`,
-32 KiB zlib pieces; the save description in front of the second game's pieces and the trailer are kept) and
+4 KiB window header the game wants), Kingdom Come: Deliverance (`.whs`,
+32 KiB zlib pieces; the MD5 in the trailer is made again on save) and
 Civilization VII (`.Civ7Save`, chunked zlib between a header and a footer; each player's gold and influence
 are on the Tree where the save keeps them in the known place). Craftopia's `.ocs` is gzip over JSON and opens
 by name. Avatar: Frontiers of Pandora, Final Fantasy VIII Remastered and Okami HD are listed with their save
-folders and open in the Hex view for Value search. The Civilization VII and Kingdom Come: Deliverance II containers were checked on public sample saves (unpack, repack and
+folders and open in the Hex view for Value search. The Civilization VII container was checked on public sample saves (unpack, repack and
 read back); none has been tried in its game yet.
 
 **S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat)**: the `.sav`/`.scop` LZO container is unpacked
@@ -354,6 +354,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, level and total experience patched) | public samples |
 | Kingdom Hearts: Chain of Memories | `.sav` (GBA, four slots with a word-sum check; the checks are made again for each edited slot) | public sample |
 | Fire Emblem: The Blazing Blade | `.sav` (GBA, three slots with a 32-bit sum-and-xor check; the check is made again for each edited slot) | public sample |
+| Kingdom Come: Deliverance II | `.whs` (description XML, 32 KiB zlib pieces, an MD5 trailer; a tree of `[u16 id][u32 length]` records holding each soul and its inventory; the player's groschen patched in place) | public samples |
 | Advance Wars | `.sav` (GBA flash, 0x1000-byte sectors; the sector with the highest save count is edited and its check made again) | public sample |
 | Castlevania: Aria of Sorrow | `.sav` (GBA, three slots; plain values, no checksum known; the Castlevania Collection's packed saves are not read) | public sample |
 | Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) | public sample |
