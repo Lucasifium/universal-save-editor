@@ -36141,6 +36141,46 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
 = 게임 화면: Lucre와 각 파티원의 레벨 및 총 경험치. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= 먼저 게임을 종료하세요. 이 게임의 Steam 클라우드 동기화를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= 게임 화면: 각 캐릭터와 사역마의 레벨, HP, MP, 능력치 6종. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<계정>\798460\remote의 savedata00 및 다른 슬롯. 각 캐릭터와 사역마의 레벨, HP, MP, 능력치 6종. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
+
+Trick
+= 트릭
+
+Toughness
+= 강인함
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= 먼저 게임을 종료하세요. 이미 가방에 있는 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 들어 있지 않습니다. 개수를 0으로 해도 칸은 가방에 남습니다.
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= 게임 화면: 가방에 든 각 아이템의 개수를 아이템 번호별로 표시합니다(저장 파일에는 아이템 이름이 없습니다). 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv3의 saveNNN.dat. 이미 가방에 있는 각 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 저장되어 있지 않습니다. 먼저 게임을 종료하세요.
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv4의 saveNNN.dat(autosave00.dat는 자동 저장). 이미 가방에 있는 각 아이템의 개수를 아이템 번호별로 편집합니다. 아이템 이름은 저장 파일에 저장되어 있지 않습니다. 먼저 게임을 종료하세요.
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 먼저 게임을 종료하세요. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 이 게임의 Steam 클라우드를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= 게임 화면: 보유 루크. 저장 파일의 체크섬이 다시 기록됩니다. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Documents\Legend of Mana\Steam\<Steam ID>의 data_000_NNNN.bin(2021년 리마스터). 보유 루크. 저장 파일의 체크섬은 자동으로 다시 기록됩니다. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
+
 Lucre
 = Lucre
 
@@ -36431,3 +36471,58 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 서약
 
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= 먼저 게임을 종료하세요. 오프라인에서만 편집하세요. Nioh 2에는 온라인 플레이가 있어 편집한 값이 탐지될 수 있습니다. 저장 파일은 자동으로 복호화 및 다시 암호화됩니다.
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 게임 화면: 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 저장 파일은 복호화되고 다시 암호화됩니다. 오프라인에서만 편집하세요. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00의 SAVEDATA.BIN. 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 오프라인에서만 편집하고 먼저 게임을 종료하세요.
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= 쌍검
+
+Hatchet
+= 손도끼
+
+Onmyo magic
+= 음양술
+
+Proficiency experience
+= 숙련도 경험치
+
+Samurai
+= 사무라이
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 먼저 게임을 종료하세요. 저장 파일의 검사 값은 자동으로 다시 기록됩니다. 이 게임의 Steam 클라우드를 끄지 않으면 클라우드 사본이 편집한 저장 파일을 덮어쓸 수 있습니다.
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= 게임 화면: 헤일로와 아이템별 개수(최대 99). 저장 파일의 검사 값이 다시 기록됩니다. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<계정>\460790\remote의 data00(및 다른 data 파일). 헤일로와 소지한 아이템별 개수(최대 99). 저장 파일의 검사 값은 자동으로 다시 기록됩니다. 편집하기 전에 이 게임의 Steam 클라우드를 끄고 게임을 종료하세요.
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta

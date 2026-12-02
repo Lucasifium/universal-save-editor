@@ -36192,6 +36192,46 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
 = 遊戲畫面：Lucre 以及每位隊員的等級和總經驗。已在公開存檔上檢查，尚未在遊戲中測試
 
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= 請先關閉遊戲。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= 遊戲畫面：每個角色和使魔的等級、HP、MP 和六項屬性。已在公開存檔上檢查，尚未在遊戲中測試
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= 位於 Steam\userdata\<帳號>\798460\remote 的 savedata00 及其他存檔欄位。每個角色和使魔的等級、HP、MP 和六項屬性。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
+
+Trick
+= 技巧
+
+Toughness
+= 韌性
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= 請先關閉遊戲。可編輯背包中已有物品的數量，依物品編號顯示；物品名稱不在存檔中。將數量設為 0 時，該格仍保留在背包中。
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= 遊戲畫面：背包中每種物品的數量，依物品編號顯示（存檔中不含物品名稱）。已在公開存檔上檢查，尚未在遊戲中測試
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= 位於 Saved Games\FALCOM\ed8_psv3 的 saveNNN.dat。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= 位於 Saved Games\FALCOM\ed8_psv4 的 saveNNN.dat（autosave00.dat 為自動存檔）。可編輯背包中已有每種物品的數量，依物品編號顯示；物品名稱不儲存在存檔中。請先關閉遊戲。
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 請先關閉遊戲。存檔的檢查碼會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= 遊戲畫面：你的 Lucre。存檔的檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= 位於 Documents\Legend of Mana\Steam\<Steam ID> 的 data_000_NNNN.bin（2021 年重製版）。你的 Lucre。存檔的檢查碼會自動重新寫入。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
+
 Lucre
 = Lucre
 
@@ -36482,3 +36522,58 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 誓約
 
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= 請先關閉遊戲。請僅在離線時編輯：Nioh 2 有連線模式，被編輯的數值可能會被標記。存檔會自動解密並重新加密。
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。存檔會解密並重新加密。請僅在離線時編輯。已在公開存檔上檢查，尚未在遊戲中測試
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。請僅在離線時編輯，並先關閉遊戲。
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= 雙刀
+
+Hatchet
+= 手斧
+
+Onmyo magic
+= 陰陽術
+
+Proficiency experience
+= 熟練度經驗
+
+Samurai
+= 武士
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 請先關閉遊戲。存檔的檢查字會自動重新寫入。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= 遊戲畫面：光環（Halo）和每種物品的數量（最多 99）。存檔的檢查字會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= 位於 Steam\userdata\<帳號>\460790\remote 的 data00（及其他 data 檔案）。你的光環（Halo）和隨身攜帶的每種物品數量（最多 99）。存檔的檢查字會自動重新寫入。編輯前請關閉該遊戲的 Steam 雲端同步，並關閉遊戲。
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta

@@ -324,6 +324,11 @@ pub mod disgaea;
 pub mod xenoverse2;
 pub mod neptunia;
 pub mod wo4;
+pub mod ninokuni;
+pub mod bayonetta;
+pub mod nioh2;
+pub mod legendofmana;
+pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
 pub mod dw7xl;
@@ -1013,6 +1018,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wo4::looks(d) {
         if let Ok(t) = wo4::parse(d) {
+            return Some(t);
+        }
+    }
+    if legendofmana::looks(d) {
+        if let Ok(t) = legendofmana::parse(d) {
+            return Some(t);
+        }
+    }
+    if nioh2::looks(d) {
+        if let Ok(t) = nioh2::parse(d) {
+            return Some(t);
+        }
+    }
+    if bayonetta::looks(d) {
+        if let Ok(t) = bayonetta::parse(d) {
+            return Some(t);
+        }
+    }
+    if ninokuni::looks(d) {
+        if let Ok(t) = ninokuni::parse(d) {
+            return Some(t);
+        }
+    }
+    if falcom_cs::looks_cs4(d) {
+        if let Ok(t) = falcom_cs::parse_cs4(d) {
+            return Some(t);
+        }
+    }
+    if falcom_cs::looks_cs3(d) {
+        if let Ok(t) = falcom_cs::parse_cs3(d) {
             return Some(t);
         }
     }

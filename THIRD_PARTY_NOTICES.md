@@ -10684,6 +10684,12 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [disgaeareporter (Disgaea PC save field names and header words, as facts only)](https://github.com/Herringway/disgaeareporter) | Herringway | BSL-1.0 (facts only) |
 | [Neptunia Re;Birth1 save notes (the credits, character record and savslot MD5 offsets, as facts only; no licence stated)](https://github.com/AnzoDK) | AnzoDK | no licence (facts only) |
 | [ToM_GVAS_Converter (Trials of Mana save: which node holds Lucre, as facts only; no licence stated)](https://github.com/uawha/ToM_GVAS_Converter) | uawha | no licence (facts only) |
+| [NiNoKuni (Ni no Kuni character record: the stat offsets and their ranges, from the Switch editor; the PC record start and stride found on a public PC save)](https://github.com/turtle-insect/NiNoKuni) | turtle-insect | GPL-3.0 |
+| [Cold-Steel-3-Inventory-Editor (Trails of Cold Steel III inventory table: its position and 32-byte record layout)](https://github.com/Sqzzzzzzz/Cold-Steel-3-Inventory-Editor-RU-ENG-) | Sqzzzzzzz | MIT |
+| [Cold-Steel-IV-Save-Editor (Trails of Cold Steel IV inventory table, the 99 and 999 stack limits, and the checksum recipe)](https://github.com/Sqzzzzzzz/Cold-Steel-IV-Save-Editor) | Sqzzzzzzz | MIT |
+| [LegendofMana (Legend of Mana 2021 save: the Lucre offset, the 0x58D0 sum recipe and the hero record position)](https://github.com/turtle-insect/LegendofMana) | turtle-insect | GPL-3.0 |
+| [Nioh-2-Save-Editor (Nioh 2 decrypted-save offsets: amrita, gold, level, attributes and proficiency experience)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
+| [Bayo1-editor (Bayonetta save offsets: halos and the item-count table; the check word at 0x14 found on public PC saves)](https://github.com/type0dev/Bayo1-editor) | type0dev | GPL-3.0 |
 
 ## Metal Gear Solid V save variable names
 

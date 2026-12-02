@@ -36147,6 +36147,46 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
 = Écran de jeu : les Lucre, ainsi que le niveau et l'expérience totale de chaque membre du groupe. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= Fermez d'abord le jeu. Désactivez la synchronisation Steam Cloud pour le jeu, sinon la copie du cloud peut remplacer une sauvegarde modifiée.
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= Écran de jeu : niveau, PV, PM et six stats de chaque personnage et familier. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= savedata00 et ses emplacements de Steam\userdata\<compte>\798460\remote. Niveau, PV, PM et six stats de chaque personnage et familier. Désactivez Steam Cloud pour le jeu avant de modifier, et fermez le jeu.
+
+Trick
+= Astuce
+
+Toughness
+= Robustesse
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= Fermez d'abord le jeu. Les quantités des objets déjà dans le sac sont modifiées par numéro d'objet ; les noms des objets ne sont pas dans la sauvegarde. Mettre une quantité à 0 laisse l'emplacement dans le sac.
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= Écran de jeu : combien de chaque objet se trouve dans le sac, par numéro d'objet (la sauvegarde ne contient pas les noms des objets). Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= saveNNN.dat de Saved Games\FALCOM\ed8_psv3. La quantité de chaque objet déjà dans le sac, par numéro d'objet : les noms des objets ne sont pas stockés dans la sauvegarde. Fermez d'abord le jeu.
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= saveNNN.dat de Saved Games\FALCOM\ed8_psv4 (autosave00.dat est la sauvegarde automatique). La quantité de chaque objet déjà dans le sac, par numéro d'objet : les noms des objets ne sont pas stockés dans la sauvegarde. Fermez d'abord le jeu.
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Fermez d'abord le jeu. La somme de contrôle de la sauvegarde est réécrite pour vous. Désactivez Steam Cloud pour le jeu, sinon la copie du cloud peut remplacer une sauvegarde modifiée.
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= Écran de jeu : vos Lucre. La somme de contrôle de la sauvegarde est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= data_000_NNNN.bin de Documents\Legend of Mana\Steam\<id Steam> (la remasterisation de 2021). Vos Lucre. La somme de contrôle de la sauvegarde est réécrite pour vous. Désactivez Steam Cloud pour le jeu avant de modifier, et fermez le jeu.
+
 Lucre
 = Lucre
 
@@ -36437,3 +36477,58 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Vœux
 
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= Fermez d'abord le jeu. Modifiez seulement hors ligne : Nioh 2 a un mode en ligne et les valeurs modifiées peuvent être signalées. La sauvegarde est déchiffrée puis rechiffrée pour vous.
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Écran de jeu : amrita, or, niveau, les huit attributs et l'expérience de chaque maîtrise d'arme, de ninjutsu et d'onmyo. La sauvegarde est déchiffrée puis rechiffrée. Modifiez seulement hors ligne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00. Amrita, or, niveau, les huit attributs et l'expérience de chaque maîtrise d'arme, de ninjutsu et d'onmyo. Modifiez seulement hors ligne et fermez d'abord le jeu.
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= Épées doubles
+
+Hatchet
+= Hachette
+
+Onmyo magic
+= Magie onmyo
+
+Proficiency experience
+= Expérience de maîtrise
+
+Samurai
+= Samouraï
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Fermez d'abord le jeu. Le mot de contrôle de la sauvegarde est réécrit pour vous. Désactivez Steam Cloud pour le jeu, sinon la copie du cloud peut remplacer une sauvegarde modifiée.
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= Écran de jeu : halos et quantité de chaque objet (jusqu'à 99). Le mot de contrôle de la sauvegarde est réécrit. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= data00 (et les autres fichiers data) de Steam\userdata\<compte>\460790\remote. Vos halos et le nombre de chaque objet que vous portez (jusqu'à 99). Le mot de contrôle de la sauvegarde est réécrit pour vous. Désactivez Steam Cloud pour le jeu avant de modifier, et fermez le jeu.
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta

@@ -36141,6 +36141,46 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
 = Oyun ekranı: Lucre ile her grup üyesinin seviyesi ve toplam deneyimi. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= Önce oyunu kapatın. Oyun için Steam Cloud eşitlemesini kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her karakterin ve yoldaşın seviyesi, HP'si, MP'si ve altı istatistiği. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<hesap>\798460\remote içindeki savedata00 ve diğer yuvalar. Her karakterin ve yoldaşın seviyesi, HP'si, MP'si ve altı istatistiği. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve oyunu kapatın.
+
+Trick
+= Hile
+
+Toughness
+= Dayanıklılık
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= Önce oyunu kapatın. Çantada zaten bulunan eşyaların sayıları eşya numarasına göre düzenlenir; eşya adları kayıtta yoktur. Sayıyı 0 yapmak yuvayı çantada bırakır.
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= Oyun ekranı: çantada her eşyadan kaç tane olduğu, eşya numarasına göre (kayıt eşya adlarını içermez). Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv3 içindeki saveNNN.dat. Çantada zaten bulunan her eşyanın sayısı, eşya numarasına göre: eşya adları kayıtta saklanmaz. Önce oyunu kapatın.
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv4 içindeki saveNNN.dat (autosave00.dat otomatik kayıttır). Çantada zaten bulunan her eşyanın sayısı, eşya numarasına göre: eşya adları kayıtta saklanmaz. Önce oyunu kapatın.
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Önce oyunu kapatın. Kaydın sağlama toplamı sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: Lucre miktarınız. Kaydın sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Documents\Legend of Mana\Steam\<Steam kimliği> içindeki data_000_NNNN.bin (2021 yeniden yapımı). Lucre miktarınız. Kaydın sağlama toplamı sizin için yeniden yazılır. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve oyunu kapatın.
+
 Lucre
 = Lucre
 
@@ -36431,3 +36471,58 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Yeminler
 
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= Önce oyunu kapatın. Yalnızca çevrimdışı düzenleyin: Nioh 2'de çevrimiçi oyun vardır ve düzenlenen değerler işaretlenebilir. Kayıt sizin için çözülür ve yeniden şifrelenir.
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Oyun ekranı: amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Kayıt çözülür ve yeniden şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<kimlik>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= Çift kılıç
+
+Hatchet
+= Balta
+
+Onmyo magic
+= Onmyo büyüsü
+
+Proficiency experience
+= Ustalık deneyimi
+
+Samurai
+= Samuray
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Önce oyunu kapatın. Kaydın denetim sözcüğü sizin için yeniden yazılır. Oyun için Steam Cloud'u kapatın, yoksa bulut kopyası düzenlenmiş kaydın yerini alabilir.
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= Oyun ekranı: halolar ve her eşyanın sayısı (99'a kadar). Kaydın denetim sözcüğü yeniden yazılır. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<hesap>\460790\remote içindeki data00 (ve diğer data dosyaları). Halolarınız ve taşıdığınız her eşyadan kaç tane olduğu (99'a kadar). Kaydın denetim sözcüğü sizin için yeniden yazılır. Düzenlemeden önce oyun için Steam Cloud'u kapatın ve oyunu kapatın.
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta
