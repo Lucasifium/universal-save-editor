@@ -741,7 +741,8 @@ fn whats_new_body(log: &str) -> String {
     for block in log.split("\n## ").skip(1) {
         let mut lines = block.lines();
         let version = lines.next().unwrap_or("").trim();
-        if version.is_empty() {
+        // Changes not in a numbered version yet stay off the page.
+        if version.is_empty() || version.eq_ignore_ascii_case("unreleased") {
             continue;
         }
         let rest: Vec<&str> = lines.collect();
@@ -1842,6 +1843,8 @@ fn whats_new_has_each_version() {
     assert!(html.contains("<ul>\n<li>One</li>\n<li>Two <code>x</code></li>\n<li>Three</li>\n</ul>\n<h3>Fixed</h3>\n<ul>\n<li>Four</li>\n</ul>"), "{html}");
     assert!(html.contains("<h2 id=\"v1-0-0\">Version 1.0.0</h2>\n<p>Earlier release.</p>"), "{html}");
     assert!(!html.contains("Intro."));
+    let pending = whats_new_body("# Changelog\n\n## Unreleased\n\n- Pending\n\n## 1.0.0\n\n- Out\n");
+    assert!(!pending.contains("Pending") && !pending.contains("Unreleased") && pending.contains("Version 1.0.0"), "{pending}");
     let real = whats_new_body(include_str!("../CHANGELOG.md"));
     for l in real.lines() {
         assert!(tags_balanced(l) || !(l.starts_with("<li>") || l.starts_with("<p>") || l.starts_with("<h")), "{l}");

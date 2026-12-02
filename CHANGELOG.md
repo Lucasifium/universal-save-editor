@@ -2,6 +2,15 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## Unreleased
+
+- Dark Souls III: editable character name and New Game+ cycle, and ticks for bonfire areas and bosses (base game and DLC); Sekiro: the New Game+ cycle. Dark Souls III saves from early 2017 patches open for Value search only
+- Elden Ring: saves from late patches whose storage box count doesn't add up now show their graces, bosses, cookbooks and map fragments again (the storage grid stays hidden and gear can't be added on such a slot)
+- No Man's Sky: saves from 2026 with stray bytes in an item id open on the game screen and are written back unchanged; units, nanites and quicksilver above 2,147,483,647 are shown as the large numbers they are instead of negative ones
+- Minecraft: the Java 26.x `level.dat` layout (spawn and difficulty) is recognised
+- Palworld: large worlds are read with bounded memory and a character's moves, equipment and health are left unread; a world too big for the free memory says so and changes nothing
+- Table headings in narrow number columns (Diablo II item tables among them) show their full text
+
 ## 0.9.6
 
 > 80 more games (now 670+) and deeper editing for Elden Ring, Cyberpunk 2077, Palworld, Borderlands, Stardew Valley, Minecraft and The Sims 4
@@ -13,6 +22,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - Borderlands 2 and 3: edit gear levels, remove gear, copy and add gear codes; rarity and parts are read-only. Borderlands 3 profile: keys, Guardian Rank tokens, SDUs and bank gear
 - Stardew Valley: professions, known recipes, Community Center bundles and mail flags
 - Minecraft: player files, item components and enchantment editing
+- Diablo II: items with names and properties, item level, stack size and socket edits, quests, difficulty unlock and the Resurrected shared stash
+- Persona 5 Royal: choose Personas, traits and skills by name
 - The Sims 4: each Sim's needs and skill levels (traits and jobs are shown only)
 - No Man's Sky, Valheim, Hades and Resident Evil game screens extended; Resident Evil 2 shows item names
 - Fix Cyrillic names in Bethesda and Fallout saves; Skyrim and Fallout 4 let you choose the text encoding of the save header

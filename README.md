@@ -343,7 +343,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Axiom Verge | `Save<n>.sav` (AES-128-CBC XML, fixed key) | public sample |
 | Geometry Dash | `CCGameManager.dat` (XOR 11, base64, gzip, short-tag plist) | public sample |
 | CrossCode | `cc.save` (JSON with AES-256-CBC slots, OpenSSL passphrase key) | public samples |
-| Rain World | `sav` (DataContract XML, MD5 with a salt) | public samples |
+| Rain World | `sav` (DataContract XML, MD5 with a salt; the 2018 plain-text `sav.txt` is not read) | public samples |
 | Madden NFL 25 and 26 | `CAREER-<name>` franchise files (`FBCHUNKS` header, zlib, `FrTk` tables with bit-packed records) | public sample files, round-trip tests |
 | Don't Starve Together | world session files (plain Lua `savedata` statements) | public samples |
 | Xenonauts | `.sav` (`onex` binary stream; funds and soldier stats patched in place) | public samples |
