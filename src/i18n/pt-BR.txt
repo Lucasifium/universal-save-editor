@@ -27928,8 +27928,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Tela do jogo: saúde, armadura, energia do traje, munição por tipo e os carregadores de cada arma, alterados no próprio arquivo. Valores que o jogo omitiu por serem zero (sem armadura, carregador vazio) não podem ser definidos. Ainda não testado no jogo; a versão de 20º aniversário não foi verificada
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Tela do jogo: saúde, fome, XP, modo de jogo, configurações do mundo, inventário e baú do Fim, com um botão Materiais de criação no máximo que enche até 64 os lingotes, minérios brutos, gemas, fios, couro e outros materiais já carregados, sem mexer em pérolas do Fim, olhos do Fim e outros itens de progressão. O botão ainda não foi testado no jogo
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= Tela do jogo: saúde, fome, XP, modo de jogo, configurações do mundo, inventário e baú do Fim com os encantamentos e o dano de cada item, a partir de level.dat ou dos arquivos de jogador de um mundo, com um botão Materiais de criação no máximo que enche até 64 os lingotes, minérios brutos, gemas, fios, couro e outros materiais já carregados, sem mexer em pérolas do Fim, olhos do Fim e outros itens de progressão. O botão ainda não foi testado no jogo
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Tela do jogo: saúde, fome, água, sono, as cinco habilidades e a contagem de dias. Verificado em um save público, ainda não testado no jogo
@@ -37209,6 +37209,28 @@ Henry
 
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Tela do jogo: os groschen de Henry. O save é descompactado, alterado no lugar e compactado de novo, com a verificação MD5 refeita. Verificado em saves públicos, ainda não testado no jogo
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= Jogador de Minecraft
+
+Enchantments
+= Encantamentos
+
+Stored enchantments
+= Encantamentos armazenados
+
+Enchantment {0}
+= Encantamento {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= Este mundo guarda seus jogadores em arquivos separados. Abra um da pasta playerdata do mundo (players/data nas versões mais recentes) para editar um jogador.
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= Níveis de encantamento de 1 a 255 são aceitos, e níveis acima do limite habitual funcionam no jogo. Adicionar ou remover encantamentos não é possível aqui (use a aba Árvore).
+
+Ender chest
+= Baú do Fim
 
 # src/fmt/sims4.rs
 

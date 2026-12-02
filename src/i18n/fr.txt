@@ -27962,8 +27962,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Écran de jeu : santé, armure, énergie de la combinaison, munitions par type et chargeurs de chaque arme, modifiés sur place. Les valeurs que le jeu a omises parce qu'elles valent zéro (pas d'armure, chargeur vide) ne peuvent pas être définies. Pas encore essayé dans le jeu ; la version du 20e anniversaire n'a pas été vérifiée
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Écran de jeu : santé, faim, XP, mode de jeu, réglages du monde, inventaire et ender chest, avec un bouton Matériaux d'artisanat au maximum qui remplit à 64 les lingots, minerais bruts, gemmes, ficelle, cuir et autres matériaux déjà portés, en laissant intacts les ender pearls, eyes of ender et autres objets de progression. Le bouton n'a pas encore été essayé dans le jeu
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= Écran de jeu : santé, faim, XP, mode de jeu, réglages du monde, inventaire et ender chest avec les enchantements et les dégâts de chaque objet, depuis level.dat ou les fichiers de joueur d'un monde, avec un bouton Matériaux d'artisanat au maximum qui remplit à 64 les lingots, minerais bruts, gemmes, ficelle, cuir et autres matériaux déjà portés, en laissant intacts les ender pearls, eyes of ender et autres objets de progression. Le bouton n'a pas encore été essayé dans le jeu
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Écran de jeu : santé, nourriture, eau, sommeil, les cinq compétences et le nombre de jours. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -37249,6 +37249,28 @@ Henry
 
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Écran du jeu : les groschen d'Henry. La sauvegarde est décompressée, modifiée sur place puis recompressée, avec son contrôle MD5 refait. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= Joueur Minecraft
+
+Enchantments
+= Enchantements
+
+Stored enchantments
+= Enchantements stockés
+
+Enchantment {0}
+= Enchantement {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= Ce monde garde ses joueurs dans des fichiers séparés. Ouvre-en un depuis le dossier playerdata du monde (players/data dans les versions les plus récentes) pour modifier un joueur.
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= Les niveaux d'enchantement de 1 à 255 sont acceptés, et les niveaux au-dessus de la limite habituelle fonctionnent en jeu. Ajouter ou retirer un enchantement n'est pas possible ici (utilise l'onglet Arbre).
+
+Ender chest
+= Ender chest
 
 # src/fmt/sims4.rs
 

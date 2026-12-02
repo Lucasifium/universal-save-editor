@@ -27949,8 +27949,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = 게임 화면: 체력, 방어구, 슈트 전력, 종류별 탄약, 각 무기의 탄창을 그 자리에서 변경합니다. 0이라서 게임이 생략한 값(방어구 없음, 빈 탄창)은 설정할 수 없습니다. 게임에서는 아직 시험하지 않았으며 20주년 빌드는 확인하지 않았습니다
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= 게임 화면: 체력, 허기, XP, 게임 모드, 월드 설정, 인벤토리, 엔더 상자. 제작 재료 최대로 버튼은 이미 소지한 주괴, 원석, 보석, 실, 가죽 및 기타 재료를 64개까지 채우며 엔더 진주, 엔더의 눈 및 기타 진행 아이템은 건드리지 않습니다. 이 버튼은 게임에서 아직 시험하지 않았습니다
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
+= 게임 화면: 체력, 허기, XP, 게임 모드, 월드 설정, 인벤토리, 엔더 상자(각 아이템의 마법 부여와 손상 포함, level.dat 또는 월드의 플레이어 파일에서). 제작 재료 최대로 버튼은 이미 소지한 주괴, 원석, 보석, 실, 가죽 및 기타 재료를 64개까지 채우며 엔더 진주, 엔더의 눈 및 기타 진행 아이템은 건드리지 않습니다. 이 버튼은 게임에서 아직 시험하지 않았습니다
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = 게임 화면: 체력, 음식, 물, 수면, 다섯 가지 스킬, 일수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -37243,6 +37243,28 @@ Henry
 
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = 게임 화면: 헨리의 그로셴. 세이브를 풀어 그 자리에서 바꾸고 다시 압축하며 MD5 검사값을 다시 만듭니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+# src/game_ui/minecraft.rs
+
+Minecraft player
+= 마인크래프트 플레이어
+
+Enchantments
+= 마법 부여
+
+Stored enchantments
+= 저장된 마법 부여
+
+Enchantment {0}
+= 마법 부여 {0}
+
+This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
+= 이 월드는 플레이어를 별도의 파일에 저장합니다. 플레이어를 편집하려면 월드의 playerdata 폴더(최신 버전에서는 players/data)에서 파일을 하나 여세요.
+
+Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
+= 마법 부여 레벨은 1부터 255까지 받아들이며, 일반적인 한계를 넘는 레벨도 게임에서 작동합니다. 여기서는 마법 부여를 추가하거나 제거할 수 없습니다(트리 탭을 사용하세요).
+
+Ender chest
+= 엔더 상자
 
 # src/fmt/sims4.rs
 

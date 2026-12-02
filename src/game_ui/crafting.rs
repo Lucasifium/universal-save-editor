@@ -940,7 +940,10 @@ const MINECRAFT: [&str; 50] = [
 
 fn minecraft(cx: &GameCtx) -> Vec<Stack> {
     let mut out = vec![];
-    for list in ["/Data/Player/Inventory", "/Data/Player/EnderItems"] {
+    // The character inside level.dat, or the top of a player file.
+    let base = if cx.get("/Data/Player").is_some() { "/Data/Player" } else { "" };
+    for list in [format!("{base}/Inventory"), format!("{base}/EnderItems")] {
+        let list = list.as_str();
         let Some(Value::Array(items)) = cx.get(list) else { continue };
         for i in 0..items.len() {
             let p = format!("{list}/{i}");

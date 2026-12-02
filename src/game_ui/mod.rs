@@ -18,6 +18,7 @@ mod deus_ex;
 mod dragon_age;
 mod fallout12;
 mod fromsoft;
+pub mod minecraft;
 mod golden_sun;
 mod half_life;
 mod indie;
@@ -375,7 +376,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if pathfinder::is_pathfinder(root) => Game::Pathfinder,
         _ if has("/GameState/Resources") => Game::Hades,
         _ if has("/SaveGame/player/farmName") => Game::Stardew,
-        _ if has("/Data/Player/Inventory") => Game::Minecraft,
+        _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) => Game::Minecraft,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
         _ if indie::is_silksong(root) => Game::Silksong,
         _ if has("/playerData/geo") => Game::HollowKnight,
@@ -795,7 +796,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Bethesda => dashboards::bethesda(ui, cx),
         Game::Hades => dashboards::hades(ui, cx),
         Game::Stardew => dashboards::stardew(ui, cx),
-        Game::Minecraft => dashboards::minecraft(ui, cx),
+        Game::Minecraft => minecraft::show(ui, cx),
         Game::Balatro => dashboards::balatro(ui, cx),
         Game::HollowKnight => dashboards::hollow_knight(ui, cx),
         Game::SlayTheSpire => dashboards::slay_the_spire(ui, cx),
