@@ -18,6 +18,7 @@ use std::io::{Read, Write};
 
 pub const KIND: &str = "F1 Manager save";
 const MARKER: &[u8] = b"\x00\x05\x00\x00\x00None\x00\x05\x00\x00\x00None\x00";
+const MAX_UNPACKED: usize = 512 << 20;
 const MAX_BALANCE: i128 = 2_000_000_000;
 
 struct Parts {
@@ -43,10 +44,13 @@ fn split(d: &[u8]) -> Option<Parts> {
     if stream.len() != zlen || stream.first() != Some(&0x78) {
         return None;
     }
-    let mut db = Vec::new();
-    ZlibDecoder::new(stream).read_to_end(&mut db).ok()?;
     let total = sizes.iter().try_fold(0usize, |a, s| a.checked_add(*s))?;
-    (total == db.len() && sizes[0] > 100 && db.starts_with(b"SQLite format 3\0")).then_some(Parts { head, sizes, db })
+    if total > MAX_UNPACKED {
+        return None;
+    }
+    let mut db = Vec::new();
+    ZlibDecoder::new(stream).take(total as u64 + 1).read_to_end(&mut db).ok()?;
+    (db.len() == total && sizes[0] > 100 && db.starts_with(b"SQLite format 3\0")).then_some(Parts { head, sizes, db })
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -180,6 +184,25 @@ mod tests {
         assert_eq!(back.view.pointer("/Career/Money").unwrap(), 99_000_000);
         let (a, b) = (split(&d).unwrap(), split(&out).unwrap());
         assert_eq!(a.db[a.sizes[0]..], b.db[b.sizes[0]..], "the backup database is untouched");
+    }
+
+    #[test]
+    fn a_zlib_bomb_is_refused() {
+        let mut z = ZlibEncoder::new(Vec::new(), Compression::best());
+        z.write_all(&vec![0u8; 8 << 20]).unwrap();
+        let packed = z.finish().unwrap();
+        let mut d = b"GVAS\x02\0\0\0/Script/RaceGame.CareerSaveGame\0".to_vec();
+        d.extend(MARKER);
+        d.extend([0u8; 4]);
+        d.extend((packed.len() as u32).to_le_bytes());
+        for n in [1000u32, 0, 0] {
+            d.extend(n.to_le_bytes());
+        }
+        d.extend(&packed);
+        assert!(split(&d).is_none());
+        let n = d.len() - packed.len() - 12;
+        d[n..n + 4].copy_from_slice(&u32::MAX.to_le_bytes());
+        assert!(split(&d).is_none());
     }
 
     #[test]
