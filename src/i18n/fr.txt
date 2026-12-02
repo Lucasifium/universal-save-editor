@@ -37234,3 +37234,17 @@ Stack size
 
 Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
 = Écran du jeu : les objets de votre inventaire et de chaque conteneur de stockage (quantités jusqu'à la taille de pile, avec Matériaux d'artisanat au maximum), le dépôt dimensionnel, les jalons débloqués, les recherches du MAM, les recettes alternatives et les achats de la boutique AWESOME, et les limaces d'énergie ramassées. Sauvegardes de l'Update 6 à la 1.2 ; vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+# Kingdom Come: Deliverance II
+Groschen
+= Groschen
+
+Henry
+= Henry
+
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <name>.whs dans Saved Games\kingdomcome2\saves\playline<n>. Les groschen d'Henry ; la sauvegarde est décompressée, modifiée puis recompressée, et son contrôle MD5 est refait. Ferme d'abord le jeu.
+
+Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= Écran du jeu : les groschen d'Henry. La sauvegarde est décompressée, modifiée sur place puis recompressée, avec son contrôle MD5 refait. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+

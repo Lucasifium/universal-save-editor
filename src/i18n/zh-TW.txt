@@ -37279,3 +37279,17 @@ Stack size
 
 Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
 = 遊戲畫面：物品欄和每個儲物箱中的物品（數量可設到堆疊上限，支援「製作材料拉滿」）、維度倉庫、已解鎖的里程碑、MAM 研究、替代配方和 AWESOME 商店購買，以及拾取的能量蛞蝓。支援 Update 6 到 1.2 的存檔；已用公開存檔檢查，尚未在遊戲中試過
+
+# Kingdom Come: Deliverance II
+Groschen
+= 格羅申
+
+Henry
+= 亨利
+
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome2\saves\playline<n> 中的 <name>.whs。亨利的格羅申；存檔會被解包、修改並重新打包，並重新計算其 MD5 校驗。請先關閉遊戲。
+
+Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= 遊戲畫面：亨利的格羅申。存檔會被解包、原地修改並重新打包，並重新計算 MD5 校驗。已用公開存檔檢查，尚未在遊戲中試過
+

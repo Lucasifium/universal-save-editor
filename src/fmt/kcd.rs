@@ -1,17 +1,20 @@
 //! Kingdom Come: Deliverance saves (`*.whs`): the save data cut into pieces of at most 32 KB,
 //! each stored as `[u32 packed size][u32 unpacked size][zlib stream]`, then a 64-byte trailer
-//! (`0XBP`, 16 bytes of unknown meaning, zeros). The trailer is kept as it is. A piece that zlib
-//! can't make smaller is stored as it is, with `FF FF FF FF` as its packed size.
+//! (`0XBP`, a 16-byte MD5, zeros). The MD5 is of the whole file with those 16 bytes set to zero
+//! (checked on public saves of both games); it is worked out again when the data changes. A piece
+//! that zlib can't make smaller is stored as it is, with `FF FF FF FF` as its packed size.
 //!
 //! Kingdom Come: Deliverance II puts a description in front: `FF FF FF FF`, a u32 length and that
 //! many bytes of plain XML (`<C_SaveGameDescription …>`: save type, place, game build, DLC and mods).
 //! It is kept as it is too; the pieces after it are the same as in the first game.
 //!
-//! The unpacked data opens for the Hex view and Value search; no values are named yet.
+//! The first game's unpacked data opens for the Hex view and Value search; the second game's is
+//! read by `kcd2`.
 
 use flate2::read::ZlibDecoder;
 use flate2::write::ZlibEncoder;
 use flate2::Compression;
+use md5::{Digest, Md5};
 use std::io::{Read, Write};
 use std::sync::Arc;
 
@@ -31,9 +34,24 @@ pub struct Packed {
     /// Whether pieces may be written without zlib: only for the second game, or a file that
     /// already held such a piece (the first game is only known to read zlib pieces).
     raw_ok: bool,
+    /// Whether the trailer holds the file's MD5 (kept as it is otherwise).
+    md5: bool,
     trailer: Arc<Vec<u8>>,
     original: Arc<Vec<u8>>,
     file: Arc<Vec<u8>>,
+}
+
+/// Where the MD5 sits in the trailer.
+const HASH: std::ops::Range<usize> = 4..20;
+
+/// The MD5 of `file` with its trailer's hash set to zero.
+fn file_md5(file: &[u8]) -> [u8; 16] {
+    let at = file.len() - TRAILER;
+    let mut h = Md5::new();
+    h.update(&file[..at + HASH.start]);
+    h.update([0u8; 16]);
+    h.update(&file[at + HASH.end..]);
+    h.finalize().into()
 }
 
 fn u32_at(d: &[u8], at: usize) -> Option<usize> {
@@ -85,7 +103,8 @@ pub fn open(d: &[u8]) -> Option<(Packed, Vec<u8>)> {
         p += 8 + c;
     }
     (p == end).then(|| {
-        let packed = Packed { head: Arc::new(d[..start].to_vec()), raw_ok: start > 0 || raw_seen, trailer: Arc::new(d[end..].to_vec()), original: Arc::new(out.clone()), file: Arc::new(d.to_vec()) };
+        let md5 = d[end + HASH.start..end + HASH.end] == file_md5(d);
+        let packed = Packed { head: Arc::new(d[..start].to_vec()), raw_ok: start > 0 || raw_seen, md5, trailer: Arc::new(d[end..].to_vec()), original: Arc::new(out.clone()), file: Arc::new(d.to_vec()) };
         (packed, out)
     })
 }
@@ -111,6 +130,11 @@ pub fn close(p: &Packed, data: &[u8]) -> Result<Vec<u8>, String> {
         out.extend(z);
     }
     out.extend(p.trailer.iter());
+    if p.md5 {
+        let hash = file_md5(&out);
+        let at = out.len() - TRAILER;
+        out[at + HASH.start..at + HASH.end].copy_from_slice(&hash);
+    }
     Ok(out)
 }
 
@@ -122,8 +146,17 @@ mod tests {
         let mut trailer = b"0XBP".to_vec();
         trailer.extend([0xAB; 16]);
         trailer.resize(TRAILER, 0);
-        let p = Packed { head: Arc::new(head.to_vec()), raw_ok: !head.is_empty(), trailer: Arc::new(trailer), original: Arc::new(vec![]), file: Arc::new(vec![]) };
+        let p = Packed { head: Arc::new(head.to_vec()), raw_ok: !head.is_empty(), md5: false, trailer: Arc::new(trailer), original: Arc::new(vec![]), file: Arc::new(vec![]) };
         close(&p, data).unwrap()
+    }
+
+    /// A save whose trailer holds its MD5, as the games write it.
+    fn signed(head: &[u8], data: &[u8]) -> Vec<u8> {
+        let mut d = save_with(head, data);
+        let hash = file_md5(&d);
+        let at = d.len() - TRAILER;
+        d[at + HASH.start..at + HASH.end].copy_from_slice(&hash);
+        d
     }
 
     fn save(data: &[u8]) -> Vec<u8> {
@@ -171,6 +204,24 @@ mod tests {
         let mut bad = d.clone();
         bad[4..8].copy_from_slice(&u32::MAX.to_le_bytes());
         assert!(open(&bad).is_none());
+    }
+
+    #[test]
+    fn the_md5_in_the_trailer_is_worked_out_again() {
+        let data: Vec<u8> = (0..50_000u32).map(|i| (i % 13) as u8).collect();
+        for head in [vec![], description()] {
+            let d = signed(&head, &data);
+            let (p, inner) = open(&d).unwrap();
+            assert!(p.md5);
+            assert_eq!(close(&p, &inner).unwrap(), d);
+            let mut edited = inner.clone();
+            edited[100] ^= 0x20;
+            let out = close(&p, &edited).unwrap();
+            assert_ne!(out[out.len() - TRAILER..], d[d.len() - TRAILER..], "a new hash");
+            let at = out.len() - TRAILER;
+            assert_eq!(out[at + HASH.start..at + HASH.end], file_md5(&out));
+            assert!(open(&out).unwrap().0.md5);
+        }
     }
 
     /// A piece of bytes zlib can't make smaller (a simple generator), then bytes that pack well.
@@ -238,6 +289,8 @@ mod tests {
             let out = close(&p, &edited).unwrap();
             assert_eq!(open(&out).unwrap().1, edited);
             assert_eq!(&out[..head_len(&d)], &d[..head_len(&d)]);
+            assert!(p.md5, "{}: the trailer holds the file's MD5", path.display());
+            assert!(open(&out).unwrap().0.md5);
             println!("{}: {} bytes, {} unpacked, description {} bytes", path.display(), d.len(), inner.len(), head_len(&d));
             n += 1;
         }
