@@ -1049,8 +1049,10 @@ fn d2_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, items: &[Value]
     let mut chosen = super::selection(ui, id).filter(|i| shown.contains(i));
     egui::ScrollArea::vertical().show_list(ui, &format!("{id}_list"), 320.0, |ui| {
         egui::Grid::new(format!("{id}_grid")).num_columns(6).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            // Plain grid (columns follow their content), so headings take their full width
+            // rather than truncating to the narrow number fields below them.
             for h in [tr("Item"), tr("Quality"), tr("Where"), tr("Item level"), tr("Quantity"), tr("Sockets")] {
-                super::grid_head(ui, h);
+                ui.add(egui::Label::new(RichText::new(h).strong()).extend());
             }
             ui.end_row();
             for &i in &shown {

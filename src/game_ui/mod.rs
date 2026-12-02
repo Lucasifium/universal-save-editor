@@ -1567,16 +1567,7 @@ pub fn row_grid(ui: &Ui, id: impl std::hash::Hash, spacing: [f32; 2], widest: f3
 /// A heading for a `fit_grid` column: one line, shortened with "…" when the column is narrower than
 /// the (translated) word, the whole word on hover.
 pub fn grid_head(ui: &mut Ui, text: &str) {
-    // Room for the whole heading (up to a cap), so a narrow column of small numbers doesn't cut
-    // its heading down to "Qu…"; a longer heading still truncates and shows in full on hover.
-    let font = egui::TextStyle::Body.resolve(ui.style());
-    let color = ui.visuals().text_color();
-    let w = ui.fonts(|f| f.layout_no_wrap(text.to_string(), font, color)).size().x.ceil().min(160.0);
-    let h = ui.spacing().interact_size.y;
-    ui.allocate_ui_with_layout(egui::vec2(w, h), egui::Layout::left_to_right(egui::Align::Center), |ui| {
-        ui.set_min_width(w);
-        ui.add(egui::Label::new(RichText::new(text).strong()).truncate()).on_hover_text(text);
-    });
+    ui.add(egui::Label::new(RichText::new(text).strong()).truncate()).on_hover_text(text);
 }
 
 /// The rows of one panel (label and editor) in as many columns of at least `min_w` as fit, so a
