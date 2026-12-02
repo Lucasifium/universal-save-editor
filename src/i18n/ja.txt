@@ -11069,9 +11069,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = 期限はゲーム内の分で数えます。1日は1,080なので、3,240で丸3日です。
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= Vのインベントリ内のエディです。このセーブの他の内容はHexビューにあります。分かっている数値で値検索を使ってください。
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = 成長メニューで使う5種類の経験値です。セーブに保存されている順に並んでいます。
 
@@ -29954,9 +29951,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = このキャラクターは Starbound の早期アクセス版（1.0より前）のものです。ゲームは読み込み時に変換し、画面にはその古いレイアウトにある内容だけが表示されます。
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V のユーロダラー（プレイヤー自身のインベントリから）。その他の値は、分かっている数値で「値の検索」を使ってください。
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = 変数は Lua 名のハッシュで名付けられており、プレイヤー画面で使われる少数のものには名前が付いています。\nセーブの MD5 と暗号化は保存時にやり直されます。先に Steam Cloud をオフにし、バックアップコピーだけでなく、ゲームが読むファイル（PC 版では 311340\\remote 内）を編集してください。
 
@@ -30047,17 +30041,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = まだ所持していないものも含め、すべての素材をゲームが表示する上限の999にします（クリア済みセーブでは多くが999です）。
 
-Exosuit cargo
-= エクソスーツの貨物
-
-Exosuit inventory
-= エクソスーツのインベントリ
-
-Freighter inventory
-= 貨物船のインベントリ
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= ゲーム画面: ユニット、ナナイト、クイックシルバー、そしてエクソスーツ、貨物、貨物船、最初の2つの保管コンテナの各スタックの数量。最大クラフト素材ボタン付き(各スタックに保存されている上限まで)。セーブのLZ4ブロックを展開し、難読化されたキーを名前で表示して再び圧縮し、隣のmf_ファイルも合わせて更新します。公開セーブで確認済み、ゲーム内ではまだ未確認
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= ゲーム画面: ユニット、ナナイト、クイックシルバー、そしてエクソスーツ、宇宙船、マルチツール、貨物船、保管コンテナの各インベントリ: スタックの数量、空き枠への原材料の追加、最大クラフト素材ボタン(各スタックに保存されている上限まで)、テクノロジーの修理と充電。セーブのLZ4ブロックを展開し、難読化されたキーを名前で表示して再び圧縮し、隣のmf_ファイルも合わせて更新します。公開セーブで確認済み、ゲーム内ではまだ未確認
 
 Nanites
 = ナナイト
@@ -30068,17 +30053,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = このインベントリで既に所持している原料(元素、精製金属、植物)を、そのスタックに保存されている上限まで増やします。ストーリーアイテム、回収品、ガラクタはそのままです。
 
-Storage container 1
-= 保管コンテナ 1
-
-Storage container 2
-= 保管コンテナ 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg …(隣にmf_save*.hg)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= %APPDATA%\\HelloGames\\NMS\\st_<id>(Steam)のsaveN.hgと、その隣のmf_saveN.hg(これも合わせて更新されます)。ユニット、ナナイト、クイックシルバー、そしてエクソスーツ、貨物、貨物船、最初の2つの保管コンテナの数量。コンテナごとの最大クラフト素材ボタン付き。先にゲームを閉じてください。
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = AppData\Local\DH\Saved\SaveGames のセーブ（DevAutoSave と番号付きセーブ。SaveOptions は設定のみ）。武器・UFO・能力の強化に使う通貨、クリプトのDNA。先にゲームを終了してください。
@@ -35753,6 +35730,41 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= クラフト用部品
+
+Other items
+= その他のアイテム
+
+Quest items
+= クエストアイテム
+
+V's inventory
+= Vの所持品
+
+Eurodollars in the stash
+= スタッシュ内のエディー
+
+No stackable items here.
+= ここにはスタックできるアイテムがありません。
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= このセーブのVの所持品には、スタックできるアイテムがありません。その他の値：知っている数値で値の検索を使ってください。
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= Vが持てるのは、ハンドガン弾とヘビー弾が最大1,000、ショットガン弾が200、スナイパー弾が100です。
+
+Shown only: the story checks for these, so their counts aren't changed.
+= 表示のみ：ストーリーがこれらを確認するため、個数は変更しません。
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= 各アイテムの個数。Vがすでに持っているアイテムだけが表示されます。名前が不明なアイテムはゲーム内IDで表示されます。
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vのエディーと、Vの所持品とスタッシュにあるスタックできるすべてのアイテム（クラフト用部品、弾薬、消耗品など）。その他の値：知っている数値で値の検索を使ってください。
+
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
 = Documents\BioWare\Dragon Age The Veilguard\save games の <セーブ>.csav。ルークのレベル、経験値、スキルポイント、セーブに既にある仲間のスキルポイント、ルークが持つ通貨とクラフト素材、セーブ一覧に表示されるレベル（レベルと一緒に変更してください）。数値とスイッチはその場で編集され、テキストと ID は読み取り専用で、それ以外はツリーにあります。クラウドセーブ（EA アプリ、Steam）が古いファイルを戻すことがあります。先にゲームを終了してください。
@@ -35888,6 +35900,69 @@ Map fragments
 
 New Game+ cycle
 = 周回(NG+)
+
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= テクノロジーを修理して充電
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= このインベントリ内の損傷した、または未完成のテクノロジーをすべて修理し、充電を持つものは満タンにします。
+
+Cargo
+= 貨物
+
+Technology
+= テクノロジー
+
+Starship {0}
+= 宇宙船 {0}
+
+Multi-tool {0}
+= マルチツール {0}
+
+Multi-tool
+= マルチツール
+
+Storage container {0}
+= 保管コンテナ {0}
+
+Ingredient storage
+= 食材の保管庫
+
+Exosuit
+= エクソスーツ
+
+Starships
+= 宇宙船
+
+Multi-tools
+= マルチツール
+
+Freighter
+= 貨物船
+
+{0} of {1} slots used
+= {1} 枠中 {0} 枠使用
+
+The number beside a technology is its charge; the ones without a number hold none.
+= テクノロジーの横の数値は充電量です。数値のないものは充電を持ちません。
+
+This inventory is empty.
+= このインベントリは空です。
+
+Puts a new stack in the first empty slot of this inventory.
+= このインベントリの最初の空き枠に新しいスタックを置きます。
+
+Every unlocked slot of this inventory is in use.
+= このインベントリの解放済みの枠はすべて使用中です。
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= ゲームが使う名前と寮です。ゲームのセーブ一覧には別のコピーが表示されます。
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= %APPDATA%\\HelloGames\\NMS\\st_<id>（Steam）の saveN.hg と、隣にあり内容が合わせて更新される mf_saveN.hg。ユニット、ナナイト、クイックシルバー、そしてエクソスーツ、宇宙船、マルチツール、貨物船、保管コンテナの各インベントリ：数量、空き枠への原材料の追加、クラフト素材を最大に、テクノロジーの修理と充電。先にゲームを閉じてください。
 
 # Palworld world screen
 
@@ -36508,3 +36583,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 誓い
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= セーブ内のすべてのインベントリにある原材料(元素、精製金属、植物)を、各スタックに保存された上限まで増やします。ストーリーアイテム、サルベージ品、ガラクタはそのままです。
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= セーブ内のすべてのインベントリで、損傷した、または未完成のテクノロジーを修理し、充電を持つものは満タンにします。

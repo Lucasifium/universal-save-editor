@@ -11048,9 +11048,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = 期限以游戏内分钟计算：一天为 1,080，因此 3,240 即整整三天。
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= V 自己背包中的 eddies。此存档的其他内容都在 Hex 视图中：请用已知数字进行数值搜索。
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = 在成长菜单中消耗的五种经验，按存档保存的顺序排列。
 
@@ -29927,9 +29924,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = 此角色来自 Starbound 的抢先体验版本（1.0 之前）；游戏加载时会转换它，画面只显示旧版结构所包含的内容。
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V 的欧元，来自玩家自己的物品栏。其他数值：请用“数值搜索”输入你已知的数字。
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = 变量以其 Lua 名称的哈希命名；玩家画面用到的少数变量有名称。\n         保存时会重做存档的 MD5 和加密。请先关闭 Steam Cloud，并编辑游戏读取的文件（PC 版在 311340\\remote 中），而不只是备份副本。
 
@@ -30020,17 +30014,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = 将每种制作材料提升到游戏显示的上限 999（在已通关的存档中许多都是 999），包括你还没有的。
 
-Exosuit cargo
-= 外骨骼服货舱
-
-Exosuit inventory
-= 外骨骼服库存
-
-Freighter inventory
-= 货运飞船库存
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= 游戏界面:单位、纳米机器人和水银,以及外骨骼服、货舱、货运飞船和前两个储存容器中每个堆叠的数量,带有“最大制作材料”按钮(每个堆叠提升到其保存的上限)。存档的 LZ4 数据块会被解压,加扰的键以名称显示并重新压缩,旁边的 mf_ 文件也会同步调整。已在公开存档上检查,尚未在游戏中试过
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= 游戏界面:单位、纳米机器人和水银,以及外骨骼服、星舰、多功能工具、货运飞船和储存容器的每个库存:堆叠数量、向空格添加原材料、“最大制作材料”按钮(每个堆叠提升到其保存的上限)以及修复并充能科技。存档的 LZ4 数据块会被解压,加扰的键以名称显示并重新压缩,旁边的 mf_ 文件也会同步调整。已在公开存档上检查,尚未在游戏中试过
 
 Nanites
 = 纳米机器人
@@ -30041,17 +30026,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = 把此库存中你已持有的每种原材料(元素、精炼金属、植物)提升到该堆叠所保存的上限。剧情物品、打捞物和垃圾不会改动。
 
-Storage container 1
-= 储存容器 1
-
-Storage container 2
-= 储存容器 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg …(旁边有 mf_save*.hg)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= 来自 %APPDATA%\\HelloGames\\NMS\\st_<id>(Steam)的 saveN.hg,以及旁边的 mf_saveN.hg(会同步调整)。单位、纳米机器人、水银,以及外骨骼服、货舱、货运飞船和前两个储存容器中的数量,每个容器都有“最大制作材料”按钮。请先关闭游戏。
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = AppData\Local\DH\Saved\SaveGames 中的存档（DevAutoSave 和编号存档；SaveOptions 仅含设置）。克里普托的 DNA，用于升级武器、飞碟和能力的货币。请先关闭游戏。
@@ -35726,6 +35703,41 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = 游戏界面：每个存档位的生命、星星碎片、金币、死亡次数、饥饿的星之精灵、能量星之门,以及按世界划分的每颗能量星和彗星奖章。可打开 Wii 上已解密的 GameData.bin;获得新能量星时世界地图会标记为已解锁,并重新计算文件的校验值。已在公开存档上检查，尚未在游戏中试过
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= 制作组件
+
+Other items
+= 其他物品
+
+Quest items
+= 任务物品
+
+V's inventory
+= V 的物品栏
+
+Eurodollars in the stash
+= 储物箱中的欧元
+
+No stackable items here.
+= 这里没有可堆叠的物品。
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= 此存档中 V 的物品栏没有可堆叠的物品。其他数值：请用你知道的数字进行数值搜索。
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= V 最多携带 1,000 发手枪弹和重型弹药、200 发霰弹和 100 发狙击弹。
+
+Shown only: the story checks for these, so their counts aren't changed.
+= 仅显示：剧情会检查这些物品，因此不会更改其数量。
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= 每件物品的数量。只列出 V 已有的物品；名称未知的物品以游戏内 ID 显示。
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V 的欧元，以及 V 的物品栏和储物箱中所有可堆叠的物品（制作组件、弹药、消耗品等）。其他数值：请用你知道的数字进行数值搜索。
+
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
 = Documents\BioWare\Dragon Age The Veilguard\save games 中的 <存档>.csav。鲁克的等级、经验值和技能点，存档中已有的同伴技能点，鲁克拥有的货币和制作材料，以及存档列表中显示的等级（请与等级一起修改）。数字和开关原地编辑；文本和 ID 只读，其他内容都在“树”中。云存档（EA 应用、Steam）可能会恢复旧文件。请先关闭游戏。
@@ -35861,6 +35873,69 @@ Map fragments
 
 New Game+ cycle
 = 周目（NG+）
+
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= 修复并充能科技
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= 修复此库存中所有损坏或未完成的科技，并为有充能的科技充满。
+
+Cargo
+= 货舱
+
+Technology
+= 科技
+
+Starship {0}
+= 星舰 {0}
+
+Multi-tool {0}
+= 多功能工具 {0}
+
+Multi-tool
+= 多功能工具
+
+Storage container {0}
+= 储存容器 {0}
+
+Ingredient storage
+= 食材储存
+
+Exosuit
+= 外骨骼服
+
+Starships
+= 星舰
+
+Multi-tools
+= 多功能工具
+
+Freighter
+= 货运飞船
+
+{0} of {1} slots used
+= 已用 {0}/{1} 格
+
+The number beside a technology is its charge; the ones without a number hold none.
+= 科技旁边的数字是其充能；没有数字的科技没有充能。
+
+This inventory is empty.
+= 此库存为空。
+
+Puts a new stack in the first empty slot of this inventory.
+= 在此库存的第一个空格中放入新的一堆。
+
+Every unlocked slot of this inventory is in use.
+= 此库存所有已解锁的格子都已占用。
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= 游戏使用的名字和学院。游戏的存档列表显示的是它们的另一份副本。
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= %APPDATA%\\HelloGames\\NMS\\st_<id>（Steam）中的 saveN.hg，以及旁边会随之更新的 mf_saveN.hg。单位、纳米机器、水银，以及外骨骼服、星舰、多功能工具、货运飞船和储存容器的每个库存：数量、向空格添加原材料、制作材料加满、修复并充能科技。请先关闭游戏。
 
 # Palworld world screen
 
@@ -36481,3 +36556,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 誓约
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= 将存档中每个库存里的原材料(元素、精炼金属、植物)提升到其堆叠保存的上限。剧情物品、打捞物和杂物保持不变。
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= 修复存档中所有库存里损坏或未完成的科技，并为有充能的科技充满。

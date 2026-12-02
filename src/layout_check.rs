@@ -332,6 +332,7 @@ fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (pokemon12::tests::red_save(), "red.sav"),
         (larian::tests::dos2_save(), "save.lsv"),
         (kenshi::tests::sample(), "quick.save"),
+        (cyberpunk::tests::synthetic(), "sav.dat"),
         (civ6::tests::sample(), "AutoSave.Civ6Save"),
         (titanquest::tests::sample(), "Player.chr"),
         (borderlands3::tests::sample(), "1.sav"),

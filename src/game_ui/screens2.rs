@@ -1167,6 +1167,9 @@ pub fn is_hogwarts_db(root: &Value) -> bool {
     root.get("MiscDataDynamic").is_some() && root.get("InventoryDynamic").is_some() && root.get("PerkDynamic").is_some()
 }
 
+/// The four houses, as the database stores them.
+const HL_HOUSES: [&str; 4] = ["Gryffindor", "Hufflepuff", "Ravenclaw", "Slytherin"];
+
 /// Index of the first row of `table` whose columns equal the given values.
 fn row_where(root: &Value, table: &str, cols: &[(&str, &str)]) -> Option<usize> {
     root.get(table)?.as_array()?.iter().position(|r| cols.iter().all(|(k, v)| r.get(*k).and_then(Value::as_str) == Some(*v)))
@@ -1198,6 +1201,20 @@ pub fn hogwarts_db(ui: &mut Ui, cx: &mut GameCtx) {
             cx.tile(ui, "Talent points", &t, accent);
         }
     });
+    let first = misc(cx, "Player", "PlayerFirstName");
+    let last = misc(cx, "Player", "PlayerLastName");
+    let house_p = misc(cx, "Player", "HouseID");
+    if first.is_some() || last.is_some() || house_p.is_some() {
+        panel(ui, "Character", |ui| {
+            let rows: Vec<(String, String)> = [(tr("First name"), first), (tr("Last name"), last)].into_iter().filter_map(|(l, p)| Some((l.to_string(), p?))).collect();
+            value_rows(ui, cx, "hl_db_name", &rows);
+            if let Some(h) = &house_p {
+                let levels: Vec<(&str, Value)> = HL_HOUSES.iter().map(|n| (*n, Value::from(*n))).collect();
+                cx.difficulty(ui, "House", h, &levels);
+            }
+            ui.weak(tr("The name and house the game uses. The game's save list shows a separate copy of them."));
+        });
+    }
     // Everything the player holds in their resource bag (ingredients, Moonstone…), and gear storage.
     let rows: Vec<(String, String)> = cx
         .get("/InventoryDynamic")
@@ -1362,11 +1379,58 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 // ------------------------------------------------------------------ Cyberpunk 2077
 
 pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
+    use crate::fmt::cyberpunk::{AMMO, COMPONENTS, CONSUMABLES, OTHER, QUEST};
     let accent = Color32::from_rgb(230, 210, 40);
     hero(ui, accent, "Cyberpunk 2077", "V", |ui| {
         cx.tile(ui, "Eurodollars", "/V/Eurodollars", accent);
+        if cx.get("/Stash/Eurodollars").is_some() {
+            cx.tile(ui, "Eurodollars in the stash", "/Stash/Eurodollars", accent);
+        }
     });
-    ui.weak(tr("The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know."));
+    let groups = [COMPONENTS, AMMO, CONSUMABLES, OTHER, QUEST];
+    let owners: Vec<String> = ["V", "Stash"]
+        .into_iter()
+        .filter(|o| groups.iter().any(|g| matches!(cx.get(&join(&join("", o), g)), Some(Value::Object(m)) if !m.is_empty())))
+        .map(String::from)
+        .collect();
+    if owners.is_empty() {
+        ui.weak(tr("V's inventory has no stackable items in this save. Other values: use Value search with a number you know."));
+        return;
+    }
+    panel(ui, "Inventory", |ui| {
+        let labels: Vec<String> = owners.iter().map(|o| if o == "V" { tr("V's inventory").to_string() } else { tr("Stash").to_string() }).collect();
+        let o = if owners.len() > 1 { tabs(ui, "cp_owner", &labels) } else { 0 };
+        let base = join("", &owners[o]);
+        let present: Vec<String> = groups
+            .iter()
+            .filter(|g| matches!(cx.get(&join(&base, g)), Some(Value::Object(m)) if !m.is_empty()))
+            .map(|g| g.to_string())
+            .collect();
+        if present.is_empty() {
+            ui.weak(tr("No stackable items here."));
+            return;
+        }
+        let t = tabs(ui, &format!("cp_group{o}"), &present);
+        let list = join(&base, &present[t]);
+        let q = filter_box(ui, "cp_items_q", tr("item name"));
+        let mut rows: Vec<(String, String)> = match cx.get(&list) {
+            Some(Value::Object(m)) => m.keys().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&list, k))).collect(),
+            _ => vec![],
+        };
+        rows.sort_by_key(|(k, _)| k.to_lowercase());
+        egui::ScrollArea::vertical().show_list(ui, ("cp_items_s", o, t), 380.0, |ui| value_rows(ui, cx, &format!("cp_it{o}_{t}"), &rows));
+        match present[t].as_str() {
+            COMPONENTS => super::crafting::offer(super::Game::Cyberpunk, ui, cx),
+            AMMO => {
+                ui.weak(tr("V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo."));
+            }
+            QUEST => {
+                ui.weak(tr("Shown only: the story checks for these, so their counts aren't changed."));
+            }
+            _ => {}
+        }
+        ui.weak(tr("Each item's count. Only items V already has are listed; items without a known name are shown by their game id."));
+    });
 }
 
 // ------------------------------------------------------------------ Kenshi
@@ -2373,4 +2437,44 @@ pub fn gow_ragnarok(ui: &mut Ui, cx: &mut GameCtx) {
         "gowr_add",
         tr("Pieces you don't have yet, at the level you pick, for each type you already own a piece of (that piece's record is the model; it stays as it is). Added when you save, up to 32 at a time. Keep a copy of the save until you've loaded it in the game."),
     );
+}
+
+#[cfg(test)]
+mod tests {
+    use serde_json::json;
+
+    /// A made-up Hogwarts Legacy database with the tables and rows the screen reads (no public
+    /// save's database can be unpacked without the game's own Oodle library). The name and house
+    /// the Character panel edits are written to the database and read back.
+    #[test]
+    fn hogwarts_database_name_and_house_are_saved() {
+        let dir = std::env::temp_dir().join(format!("hl_db_test_{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let path = dir.join("db.sqlite");
+        {
+            let c = rusqlite::Connection::open(&path).unwrap();
+            c.execute_batch(
+                "CREATE TABLE MiscDataDynamic (DataOwner TEXT, DataName TEXT, DataValue TEXT, PRIMARY KEY (DataOwner, DataName));
+                 CREATE TABLE InventoryDynamic (CharacterID TEXT, HolderID TEXT, ItemID TEXT, Count INTEGER, PRIMARY KEY (CharacterID, HolderID, ItemID));
+                 CREATE TABLE PerkDynamic (PerkID TEXT PRIMARY KEY, Level INTEGER);
+                 INSERT INTO MiscDataDynamic VALUES ('Player', 'PlayerFirstName', 'Ada'), ('Player', 'PlayerLastName', 'Moss'), ('Player', 'HouseID', 'Hufflepuff'), ('Player', 'Year', '5');
+                 INSERT INTO InventoryDynamic VALUES ('Player0', 'ResourceInventory', 'Knuts', 100);
+                 INSERT INTO PerkDynamic VALUES ('Talent_Example', 1);",
+            )
+            .unwrap();
+        }
+        let raw = std::fs::read(&path).unwrap();
+        let _ = std::fs::remove_dir_all(&dir);
+        let mut doc = crate::fmt::sqlite::parse(&raw).unwrap();
+        assert!(super::is_hogwarts_db(&doc.view));
+        let row = |doc: &crate::tree::TreeDoc, name: &str| super::row_where(&doc.view, "MiscDataDynamic", &[("DataOwner", "Player"), ("DataName", name)]).map(|i| format!("/MiscDataDynamic/{i}/DataValue")).unwrap();
+        for (name, v) in [("PlayerFirstName", "Player"), ("PlayerLastName", "One"), ("HouseID", "Ravenclaw")] {
+            let p = row(&doc, name);
+            doc.set(&p, json!(v)).unwrap().expect("editable");
+        }
+        let back = crate::fmt::sqlite::parse(&doc.to_bytes().unwrap()).unwrap();
+        for (name, v) in [("PlayerFirstName", "Player"), ("PlayerLastName", "One"), ("HouseID", "Ravenclaw"), ("Year", "5")] {
+            assert_eq!(back.view.pointer(&row(&back, name)), Some(&json!(v)), "{name}");
+        }
+    }
 }

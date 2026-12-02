@@ -10979,9 +10979,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = Die Frist zählt Spielminuten: Ein Tag hat 1.080, also sind 3.240 die vollen drei Tage.
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= Die Eddies in V's eigenem Inventar. Alles andere in diesem Spielstand finden Sie in der Hex-Ansicht: Nutzen Sie die Wertesuche mit einer Zahl, die Sie kennen.
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = Die fünf Erfahrungsarten, die Sie im Wachstumsmenü ausgeben, in der Reihenfolge, in der der Spielstand sie speichert.
 
@@ -29876,9 +29873,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Dieser Charakter stammt aus einer Early-Access-Version von Starbound (vor 1.0); das Spiel konvertiert ihn beim Laden, und der Bildschirm zeigt nur, was dieses ältere Layout enthält.
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V's Eurodollar, aus dem eigenen Inventar des Spielers. Andere Werte: die Wertsuche mit einer bekannten Zahl nutzen.
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = Variablen werden nach dem Hash ihres Lua-Namens benannt; die wenigen, die der Spielerbildschirm nutzt, haben Namen. \n         MD5 und Verschlüsselung des Spielstands werden beim Speichern neu erstellt. Zuerst Steam Cloud ausschalten und die Datei bearbeiten, die das Spiel liest (in 311340\\remote bei der PC-Version), nicht nur die Sicherungskopie.
 
@@ -29969,17 +29963,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Setzt jedes Herstellungsmaterial auf 999, die Grenze, die das Spiel anzeigt (viele stehen in einem abgeschlossenen Spielstand auf 999), auch solche, die du noch nicht besitzt.
 
-Exosuit cargo
-= Exoanzug-Frachtraum
-
-Exosuit inventory
-= Exoanzug-Inventar
-
-Freighter inventory
-= Frachter-Inventar
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= Spielbildschirm: Einheiten, Nanite und Quicksilber sowie die Menge in jedem Stapel von Exoanzug, Frachtraum, Frachter und den ersten beiden Lagerbehältern, mit einer Schaltfläche Max. Herstellungsmaterialien (jeder Stapel bis zu dem mit ihm gespeicherten Limit). Die LZ4-Blöcke des Spielstands werden entpackt, die verschlüsselten Schlüssel mit Namen angezeigt und wieder gepackt; die mf_-Datei daneben wird angepasst. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Einheiten, Nanite und Quicksilber sowie jedes Inventar von Exoanzug, Raumschiffen, Multiwerkzeugen, Frachter und Lagerbehältern: Stapelmengen, Rohstoffe in freie Plätze legen, eine Schaltfläche Max. Herstellungsmaterialien (jeder Stapel bis zu dem mit ihm gespeicherten Limit) sowie Technologie reparieren und aufladen. Die LZ4-Blöcke des Spielstands werden entpackt, die verschlüsselten Schlüssel mit Namen angezeigt und wieder gepackt; die mf_-Datei daneben wird angepasst. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Nanites
 = Nanite
@@ -29990,17 +29975,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Setzt jeden Rohstoff in diesem Inventar, den du schon besitzt (Elemente, veredelte Metalle, Pflanzen), auf das mit dem Stapel gespeicherte Limit. Story-Gegenstände, Bergungsgut und Müll bleiben unberührt.
 
-Storage container 1
-= Lagerbehälter 1
-
-Storage container 2
-= Lagerbehälter 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg … (mit mf_save*.hg daneben)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= saveN.hg aus %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) mit der danebenliegenden mf_saveN.hg, die daran angepasst wird. Einheiten, Nanite, Quicksilver und die Menge in Exoanzug, Frachtraum, Frachter und den ersten beiden Lagerbehältern, mit einer Schaltfläche Max. Herstellungsmaterialien für jeden Behälter. Schließe zuerst das Spiel.
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = Ein Spielstand aus AppData\Local\DH\Saved\SaveGames (DevAutoSave und nummerierte Spielstände; SaveOptions enthält nur Einstellungen). Cryptos DNA, die Währung für Waffen-, Untertassen- und Fähigkeiten-Upgrades. Spiel vorher schließen.
@@ -35675,6 +35652,41 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Spielansicht: für jeden Slot die Leben, Sternenstücke, Münzen, Tode, die Hungrigen Lumas, die Power-Stern-Tore sowie jeden Power-Stern und jede Kometenmedaille nach Welt. Öffnet eine entschlüsselte GameData.bin der Wii; mit einem neuen Power-Stern gilt die Weltkarte als freigeschaltet, und die Prüfsumme der Datei wird neu berechnet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= Herstellungskomponenten
+
+Other items
+= Andere Gegenstände
+
+Quest items
+= Questgegenstände
+
+V's inventory
+= Vs Inventar
+
+Eurodollars in the stash
+= Eurodollar im Lager
+
+No stackable items here.
+= Hier gibt es keine stapelbaren Gegenstände.
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= Vs Inventar enthält in diesem Spielstand keine stapelbaren Gegenstände. Andere Werte: Nutzen Sie die Wertesuche mit einer Zahl, die Sie kennen.
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= V trägt höchstens 1.000 Pistolen- und schwere Munition, 200 Schrot- und 100 Scharfschützenmunition.
+
+Shown only: the story checks for these, so their counts aren't changed.
+= Nur angezeigt: Die Story prüft auf diese Gegenstände, daher werden ihre Anzahlen nicht geändert.
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= Die Anzahl jedes Gegenstands. Aufgeführt sind nur Gegenstände, die V bereits hat; Gegenstände ohne bekannten Namen erscheinen mit ihrer Spiel-ID.
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vs Eurodollar und jeder stapelbare Gegenstand (Herstellungskomponenten, Munition, Verbrauchsgüter und der Rest) in Vs Inventar und im Lager. Andere Werte: Nutzen Sie die Wertesuche mit einer Zahl, die Sie kennen.
+
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
 = <Spielstand>.csav aus Documents\BioWare\Dragon Age The Veilguard\save games. Rooks Stufe, Erfahrung und Fertigkeitspunkte und die Fertigkeitspunkte der Gefährten, soweit der Spielstand sie schon enthält, die Währungen und Handwerksmaterialien, die Rook hat, und die in der Spielstandliste angezeigte Stufe (mit der Stufe ändern). Zahlen und Schalter werden direkt bearbeitet; Texte und IDs bleiben schreibgeschützt, alles andere steht im Baum. Cloud-Spielstände (EA-App, Steam) können die alte Datei zurückbringen. Spiel vorher schließen.
@@ -35810,6 +35822,69 @@ Map fragments
 
 New Game+ cycle
 = New-Game+-Durchgang
+
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= Technologie reparieren und aufladen
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= Repariert jede beschädigte oder unfertige Technologie in diesem Inventar und lädt die auf, die eine Ladung haben.
+
+Cargo
+= Frachtraum
+
+Technology
+= Technologie
+
+Starship {0}
+= Raumschiff {0}
+
+Multi-tool {0}
+= Multiwerkzeug {0}
+
+Multi-tool
+= Multiwerkzeug
+
+Storage container {0}
+= Lagerbehälter {0}
+
+Ingredient storage
+= Zutatenlager
+
+Exosuit
+= Exoanzug
+
+Starships
+= Raumschiffe
+
+Multi-tools
+= Multiwerkzeuge
+
+Freighter
+= Frachter
+
+{0} of {1} slots used
+= {0} von {1} Plätzen belegt
+
+The number beside a technology is its charge; the ones without a number hold none.
+= Die Zahl neben einer Technologie ist ihre Ladung; die ohne Zahl haben keine.
+
+This inventory is empty.
+= Dieses Inventar ist leer.
+
+Puts a new stack in the first empty slot of this inventory.
+= Legt einen neuen Stapel in den ersten freien Platz dieses Inventars.
+
+Every unlocked slot of this inventory is in use.
+= Jeder freigeschaltete Platz dieses Inventars ist belegt.
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= Der Name und das Haus, die das Spiel verwendet. Die Spielstandliste des Spiels zeigt eine eigene Kopie davon.
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= saveN.hg aus %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) mit der mf_saveN.hg daneben, die passend dazu angepasst wird. Einheiten, Nanite und Quicksilver sowie jedes Inventar von Exoanzug, Raumschiffen, Multiwerkzeugen, Frachter und Lagerbehältern: Mengen, Rohstoffe in freie Plätze legen, Max. Herstellungsmaterialien sowie Technologie reparieren und aufladen. Schließe zuerst das Spiel.
 
 # Palworld world screen
 
@@ -36430,3 +36505,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Schwüre
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= Hebt jeden Rohstoff, den du in irgendeinem Inventar des Spielstands hast (Elemente, veredelte Metalle, Pflanzen), auf das mit dem Stapel gespeicherte Limit an. Story-Gegenstände, Bergungsgut und Schrott bleiben unverändert.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= Repariert jede beschädigte oder unfertige Technologie in allen Inventaren des Spielstands und lädt die auf, die eine Ladung haben.

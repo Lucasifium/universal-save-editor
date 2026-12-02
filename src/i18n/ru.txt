@@ -10976,9 +10976,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = Срок отсчитывается во внутриигровых минутах: в сутках их 1 080, так что 3 240 — это полные трое суток.
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= Eddies в собственном инвентаре V. Всё остальное в этом сохранении находится в просмотре Hex: используйте Поиск значения с известным вам числом.
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = Пять видов опыта, которые вы тратите в меню Growth, в том порядке, в каком их хранит сохранение.
 
@@ -29870,9 +29867,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Этот персонаж взят из версии Starbound с ранним доступом (до 1.0); игра преобразует его при загрузке, а на экране показано только то, что есть в старой структуре.
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= Евродоллары V из собственного инвентаря игрока. Другие значения: используйте поиск значений с известным вам числом.
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = Переменные названы по хешу их имени в Lua; несколько переменных, которые использует экран игрока, названы по-человечески. \n         MD5 и шифрование сохранения переделываются при сохранении. Сначала отключите Steam Cloud и редактируйте файл, который читает игра (в 311340\remote для версии для ПК), а не только резервную копию.
 
@@ -29963,17 +29957,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Доводит каждый материал для крафта до 999 — предела, который показывает игра (во многом завершённом сохранении у многих материалов именно столько), включая те, которых у вас ещё нет.
 
-Exosuit cargo
-= Грузовой отсек экзокостюма
-
-Exosuit inventory
-= Инвентарь экзокостюма
-
-Freighter inventory
-= Инвентарь грузовоза
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= Экран игры: юниты, наниты и ртуть, а также количество в каждой стопке экзокостюма, грузового отсека, грузовоза и первых двух контейнеров хранения, с кнопкой «Максимум материалов для крафта» (каждая стопка до предела, сохранённого вместе с ней). Блоки LZ4 сохранения распаковываются с перемешанными ключами, показанными по названиям, и упаковываются заново, а файл mf_ рядом с ним приводится в соответствие. Проверено на публичном сохранении, в игре ещё не опробовано
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= Экран игры: юниты, наниты и ртуть, а также каждый инвентарь экзокостюма, кораблей, мультитулов, грузовоза и контейнеров хранения: количество в стопках, сырьё в свободные ячейки, кнопка «Максимум материалов для крафта» (каждая стопка до предела, сохранённого вместе с ней), ремонт и зарядка технологий. Блоки LZ4 сохранения распаковываются с перемешанными ключами, показанными по названиям, и упаковываются заново, а файл mf_ рядом с ним приводится в соответствие. Проверено на публичном сохранении, в игре ещё не опробовано
 
 Nanites
 = Наниты
@@ -29984,17 +29969,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Доводит каждый сырьевой материал в этом инвентаре, который у вас уже есть (элементы, очищенные металлы, растения), до предела стопки, сохранённого вместе с этой стопкой. Сюжетные предметы, утиль и хлам не затрагиваются.
 
-Storage container 1
-= Контейнер хранения 1
-
-Storage container 2
-= Контейнер хранения 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg … (рядом с ними mf_save*.hg)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= saveN.hg из %APPDATA%\HelloGames\NMS\st_<id> (Steam) вместе с mf_saveN.hg рядом с ним, который приводится в соответствие с ним. Юниты, наниты, ртуть и количество в экзокостюме, грузовом отсеке, грузовозе и первых двух контейнерах хранения, с кнопкой «Максимум материалов для крафта» для каждого контейнера. Сначала закройте игру.
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = Сохранение из AppData\Local\DH\Saved\SaveGames (DevAutoSave и пронумерованные сохранения; SaveOptions содержит только настройки). ДНК Крипто — валюта, которая тратится на улучшения оружия, тарелки и способностей. Сначала закройте игру.
@@ -35676,6 +35653,41 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Экран игры: для каждого слота жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам. Открывает расшифрованный GameData.bin от Wii; с новой Силовой звездой карта мира отмечается как открытая, а контрольная сумма файла пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= Компоненты для создания
+
+Other items
+= Другие предметы
+
+Quest items
+= Сюжетные предметы
+
+V's inventory
+= Инвентарь Ви
+
+Eurodollars in the stash
+= Евродоллары в тайнике
+
+No stackable items here.
+= Здесь нет складываемых предметов.
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= В этом сохранении в инвентаре Ви нет складываемых предметов. Другие значения: воспользуйтесь поиском значения по известному вам числу.
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= Ви носит не больше 1000 патронов для пистолетов и тяжёлых, 200 для дробовиков и 100 снайперских.
+
+Shown only: the story checks for these, so their counts aren't changed.
+= Только для просмотра: сюжет проверяет эти предметы, поэтому их количество не меняется.
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= Количество каждого предмета. Показаны только предметы, которые у Ви уже есть; предметы без известного названия показаны по игровому идентификатору.
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Евродоллары Ви и все складываемые предметы (компоненты для создания, патроны, расходники и остальное) в инвентаре Ви и в тайнике. Другие значения: воспользуйтесь поиском значения по известному вам числу.
+
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
 = <сохранение>.csav из Documents\BioWare\Dragon Age The Veilguard\save games. Уровень, опыт и очки навыков Рука и очки навыков спутников, если они уже есть в сохранении, валюты и материалы для крафта Рука, а также уровень в списке сохранений (меняйте его вместе с уровнем). Числа и переключатели меняются на месте; текст и идентификаторы только для чтения, всё остальное — в Дереве. Облачные сохранения (приложение EA, Steam) могут вернуть старый файл. Сначала закройте игру.
@@ -35811,6 +35823,69 @@ Map fragments
 
 New Game+ cycle
 = Цикл Новой игры+
+
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= Починить и зарядить технологии
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= Чинит все повреждённые или недостроенные технологии в этом инвентаре и заполняет заряд тех, у которых он есть.
+
+Cargo
+= Грузовой отсек
+
+Technology
+= Технологии
+
+Starship {0}
+= Корабль {0}
+
+Multi-tool {0}
+= Мультитул {0}
+
+Multi-tool
+= Мультитул
+
+Storage container {0}
+= Контейнер хранения {0}
+
+Ingredient storage
+= Хранилище ингредиентов
+
+Exosuit
+= Экзокостюм
+
+Starships
+= Корабли
+
+Multi-tools
+= Мультитулы
+
+Freighter
+= Грузовоз
+
+{0} of {1} slots used
+= Занято ячеек: {0} из {1}
+
+The number beside a technology is its charge; the ones without a number hold none.
+= Число рядом с технологией — её заряд; у технологий без числа заряда нет.
+
+This inventory is empty.
+= Этот инвентарь пуст.
+
+Puts a new stack in the first empty slot of this inventory.
+= Кладёт новую стопку в первую свободную ячейку этого инвентаря.
+
+Every unlocked slot of this inventory is in use.
+= Все открытые ячейки этого инвентаря заняты.
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= Имя и факультет, которые использует игра. Список сохранений в игре показывает их отдельную копию.
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= saveN.hg из %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) вместе с mf_saveN.hg рядом, который приводится в соответствие. Юниты, наниты и ртуть, а также каждый инвентарь экзокостюма, кораблей, мультитулов, грузовоза и контейнеров: количества, сырьё в свободные ячейки, максимум материалов для крафта, ремонт и зарядка технологий. Сначала закройте игру.
 
 # Palworld world screen
 
@@ -36431,3 +36506,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Обеты
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= Поднимает каждое сырьё во всех инвентарях сохранения (элементы, очищенные металлы, растения) до предела, сохранённого вместе со стопкой. Сюжетные предметы, трофеи и хлам не меняются.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= Чинит все повреждённые или недостроенные технологии во всех инвентарях сохранения и заполняет заряд тех, у которых он есть.
