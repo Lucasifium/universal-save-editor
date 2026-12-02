@@ -36526,3 +36526,12 @@ Halos
 
 Bayonetta
 = Bayonetta
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Schermata di gioco: denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta, con le statistiche principali mostrate (progressi, missioni, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versioni precedenti: la cartella savegames). Denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta; le statistiche sono mostrate, non modificate. Il checksum del salvataggio viene riscritto. Se il Rockstar Games Launcher conserva salvataggi nel cloud, può rimettere la propria copia.
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= Chiudi prima il gioco. Il checksum del salvataggio viene riscritto. Il denaro è salvato due volte (l'importo e la cifra sullo schermo); vengono impostati entrambi.

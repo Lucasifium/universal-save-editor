@@ -36526,3 +36526,12 @@ Halos
 
 Bayonetta
 = Bayonetta
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id>의 SGTA4nn(이전 버전: savegames 폴더). 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약. 통계는 표시만 하고 편집하지 않습니다. 세이브의 체크섬을 다시 씁니다. Rockstar Games Launcher가 클라우드 세이브를 보관하면 자체 복사본으로 되돌릴 수 있습니다.
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= 먼저 게임을 닫으세요. 세이브의 체크섬을 다시 씁니다. 돈은 두 번 저장되며(금액과 화면의 숫자) 둘 다 설정됩니다.

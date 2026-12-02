@@ -228,11 +228,12 @@ save. Built from the published layout and not yet tried on a real save.
 
 **Compressed containers opened for Value search**: Remnant 2 (`profile.sav`, `save_N.sav`; the unpacked data is
 searched and its CRC-32 is made again on save), Astroneer (`.savegame`, written back as zlib with the
-4 KiB window header the game wants), Satisfactory (`.sav`, 128 KiB zlib chunks, header kept) and
+4 KiB window header the game wants), Satisfactory (`.sav`, 128 KiB zlib chunks, header kept), Kingdom Come: Deliverance and Deliverance II (`.whs`,
+32 KiB zlib pieces; the save description in front of the second game's pieces and the trailer are kept) and
 Civilization VII (`.Civ7Save`, chunked zlib between a header and a footer; each player's gold and influence
 are on the Tree where the save keeps them in the known place). Craftopia's `.ocs` is gzip over JSON and opens
 by name. Avatar: Frontiers of Pandora, Final Fantasy VIII Remastered and Okami HD are listed with their save
-folders and open in the Hex view for Value search. The Satisfactory and Civilization VII containers were checked on public sample saves (unpack, repack and
+folders and open in the Hex view for Value search. The Satisfactory, Civilization VII and Kingdom Come: Deliverance II containers were checked on public sample saves (unpack, repack and
 read back); none has been tried in its game yet.
 
 **FANTASIAN Neo Dimension**: `root.json` holds every save slot, each encrypted on its own. One slot
@@ -352,6 +353,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Castlevania: Aria of Sorrow | `.sav` (GBA, three slots; plain values, no checksum known; the Castlevania Collection's packed saves are not read) | public sample |
 | Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) | public sample |
 | Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) | public sample |
+| Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor and ammo patched in place, the sum moved by the change) | a public save |
 | Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) | public samples |
 | Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
 

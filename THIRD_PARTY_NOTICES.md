@@ -10690,6 +10690,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [LegendofMana (Legend of Mana 2021 save: the Lucre offset, the 0x58D0 sum recipe and the hero record position)](https://github.com/turtle-insect/LegendofMana) | turtle-insect | GPL-3.0 |
 | [Nioh-2-Save-Editor (Nioh 2 decrypted-save offsets: amrita, gold, level, attributes and proficiency experience)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
 | [Bayo1-editor (Bayonetta save offsets: halos and the item-count table; the check word at 0x14 found on public PC saves)](https://github.com/type0dev/Bayo1-editor) | type0dev | GPL-3.0 |
+| [GTAMods wiki: Saves (GTA 4), List of statistics (GTA4), List of Weapons (GTA4) (GTA IV save sections, player info, statistics and weapon ids, as facts only)](https://gtamods.com/wiki/Saves_(GTA_4)) | GTAMods wiki contributors | no licence stated (facts only) |
 
 ## Metal Gear Solid V save variable names
 

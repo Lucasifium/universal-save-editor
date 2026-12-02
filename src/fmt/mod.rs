@@ -368,6 +368,7 @@ pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
 pub mod gtasa;
+pub mod gta4;
 pub mod arkhamcity;
 pub mod deadspace2;
 pub mod bloodlines;
@@ -1514,6 +1515,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gtasa::looks(d) {
         if let Ok(t) = gtasa::parse(d) {
+            return Some(t);
+        }
+    }
+    if gta4::looks(d) {
+        if let Ok(t) = gta4::parse(d) {
             return Some(t);
         }
     }
