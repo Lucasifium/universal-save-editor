@@ -22,6 +22,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums)](https://github.com/plyrthn/rgg_save_tool_py) | James and contributors | MIT |
 | [W3SavegameEditor (The Witcher 3 save layout)](https://github.com/Atvaark/W3SavegameEditor) | Atvaark | MIT |
 | [RE_RSZ (RE Engine field names)](https://github.com/alphazolam/RE_RSZ) | alphazolam | MIT |
+| [Resident Evil 2 (2019) item and weapon ids (a community id list posted on the FearLess Cheat Engine forum, used for the names of `data/games/resident-evil-2-2019.toml`; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=8539&start=45) | CJBok | facts only (ids and names), credited |
 | [P3R Save Lab (Persona 3 Reload save layout and field positions; sample saves used for checks only, not included)](https://github.com/Luckyseer/p3r-save-editor) | P3R Save Lab contributors | MIT |
 | [HyoutaTools (Tales of Vesperia save section table and field positions)](https://github.com/AdmiralCurtiss/HyoutaTools) | AdmiralCurtiss | MIT |
 | [sa2-gardening-tools and SA2SaveUtility (Sonic Adventure 2 Chao garden checksum and field positions, ported)](https://github.com/mattadatta/sa2-gardening-tools) | mattadatta, dfrood | GPL-3.0 |
