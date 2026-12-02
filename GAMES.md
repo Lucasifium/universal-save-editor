@@ -80,7 +80,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (17)</summary>
+<summary><strong>C</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -91,6 +91,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cave Story+ | *Quote*: every save slot's difficulty (Normal, Easy or Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are listed. The freeware Cave Story's `Profile.dat` opens too (checked on public saves, not yet tried in the game) |
 | Celeste | *Save*: strawberries, deaths, jumps and the other totals, chapters unlocked, the assist options, and for every chapter the cassette and the A, B and C sides' completion, full clear and heart. Open `0.celeste` (checked on a public save, not yet tried in the game) |
 | Chef: A Restaurant Tycoon Game | *Restaurant*: the budget, ingredient points, restaurant level, rating, seats and city map points (checked on a public save, not yet tried in the game) |
+| Civilization IV: Beyond the Sword | *Empire*: the first player's gold (yours in a single-player game), with the leader's name, gold per turn and population. The game data is unpacked and packed again and the save's MD5 checksum is written again; saves made with a mod or a scenario with its own game data are not opened (checked on public saves, not yet tried in the game) |
 | Clair Obscur: Expedition 33 | Gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts, with a **Max crafting materials** button that fills every Chroma Catalyst you have to 999 (an estimate: the game states no limit) (checked on a real save, not yet tried in the game) |
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and every hero's and outsider's level from the Steam version's save (the base64 and deflate packing is handled). checked on a public save, not yet tried in the game |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building, in the text from Options > Export save (checked on a public save, not yet tried in the game) |
@@ -189,6 +190,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Game | Screen |
 |---|---|
 | Fable: The Lost Chapters | *Albion*: the hero's gold, morality, renown level and age; the save's packing and checksum are handled for you (checked on public saves, not yet tried in the game) |
+| Factorio | *Save* (read only): the game version, scenario and mods from a Factorio 2.x save's `level-init.dat`; nothing is edited (checked on a public save) |
 | Fallout 3 | Bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill (checked on real saves, not yet tried in the game) |
 | Fallout Shelter | *Vault*: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum; every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. The save's encryption is removed and put back on save (checked on a public sample save, not yet tried in the game) |
 | Fallout, Fallout 2 | *Pip-Boy*: level, experience, skill points, hit points, radiation, poison, S.P.E.C.I.A.L., skills, the two traits, the tagged skills, every perk's rank, kill counts, bottle caps and the count of each item carried (with loaded rounds). The save's own layout is worked out each time, so mods that add items still open |
@@ -500,10 +502,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (44)</summary>
+<summary><strong>S</strong> (45)</summary>
 
 | Game | Screen |
 |---|---|
+| S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat) | *Stalker*: your money, with your character's name, health, rank and reputation and the carried items (read only); the save is unpacked and packed again (checked on public saves of all three games, not yet tried in the game) |
 | Saints Row IV | *President*: cash (the game keeps it in cents), data clusters, respect level and respect (`sr4save_N.sr4s_pc`); the save's CRC-32 is rewritten (checked on public saves, not yet tried in the game) |
 | Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty (`sr3save_NN.sr3s_pc`); the save's CRC-32 is rewritten (checked on public saves, not yet tried in the game) |
 | Salt and Sanctuary | *Character*: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number from `datN.slv` (items and the skill tree are not edited yet; checked on public saves, not yet tried in the game) |

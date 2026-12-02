@@ -36666,3 +36666,63 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Пронумерованные файлы .save в папке сохранений Ubisoft Connect (420, 856 или 969). Деньги Аджая, изменяемые на месте; прогресс показан так же, как в списке сохранений.
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) или <name>.scop (Call of Pripyat) из папки savedgames игры. Ваши деньги; предметы в рюкзаке перечислены по их игровым именам. Сохранение распаковывается и снова упаковывается за вас. Сначала закройте игру.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Сначала закройте игру. Сохранение снова упаковывается за вас; меняются только деньги.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Экран игры: деньги персонажа, с именем, здоровьем, рангом, репутацией и предметами в рюкзаке (только чтение). Сохранение распаковывается и снова упаковывается (LZO). Проверено на публичных сохранениях всех трёх игр, в игре ещё не опробовано
+
+Health (%)
+= Здоровье (%)
+
+Stalker
+= Сталкер
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave из Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). Золото первого игрока (в одиночной игре — ваше). Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Сохранения, сделанные с модом или в сценарии со своими игровыми данными, не открываются. Сначала закройте игру.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Сначала закройте игру. Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Читается только золото первого игрока.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (а также auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Экран игры: золото первого игрока (в одиночной игре — ваше), с лидером, золотом за ход и населением. Данные игры распаковываются и сжимаются заново, контрольная сумма MD5 сохранения переписывается. Сохранения, сделанные с модом или в сценарии со своими игровыми данными, не открываются. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+Gold per turn
+= Золото за ход
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= <name>.zip из %APPDATA%\Factorio\saves (Factorio 2.x). Только чтение: версия игры, сценарий и моды, с которыми сделано сохранение. В сохранении ничего не меняется.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Только чтение: заголовок сохранения (версия игры, сценарий и моды). В сохранении ничего не меняется.
+
+Base mod
+= Базовый мод
+
+Loaded from
+= Загружено из
+
+Mods
+= Моды
+
+Scenario
+= Сценарий
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Экран игры (только чтение): версия игры, сценарий и моды из level-init.dat сохранения (Factorio 2.x). Ничего не редактируется. Проверено на публичном сохранении
+

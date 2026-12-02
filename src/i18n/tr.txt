@@ -36666,3 +36666,63 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect kayıt klasöründeki numaralı .save dosyaları (420, 856 veya 969). Ajay'in parası yerinde değiştirilir; tamamlanma oranı kayıt listesindeki gibi gösterilir.
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Clear Sky) ya da <name>.scop (Call of Pripyat). Paran; taşınan eşyalar oyundaki adlarıyla listelenir. Kayıt senin için açılıp yeniden sıkıştırılır. Önce oyunu kapat.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Önce oyunu kapat. Kayıt senin için yeniden sıkıştırılır; yalnızca para değişir.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Oyun ekranı: karakterin parası; adı, sağlığı, rütbesi, itibarı ve taşıdığı eşyalarla (salt okunur). Kayıt açılıp yeniden sıkıştırılır (LZO). Üç oyunun da herkese açık kayıtlarında denetlendi, henüz oyunda denenmedi
+
+Health (%)
+= Sağlık (%)
+
+Stalker
+= Stalker
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves içindeki <name>.CivBeyondSwordSave (single, auto, pbem ...). İlk oyuncunun altını (tek oyunculu oyunda seninki). Oyun verisi yeniden sıkıştırılır ve kaydın sağlama toplamı senin için yeniden yazılır. Bir modla ya da kendi oyun verisi olan bir senaryoyla yapılmış kayıtlar açılmaz. Önce oyunu kapat.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Önce oyunu kapat. Oyun verisi yeniden sıkıştırılır ve kaydın sağlama toplamı senin için yeniden yazılır. Yalnızca ilk oyuncunun altını okunur.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (ayrıca auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Oyun ekranı: ilk oyuncunun altını (tek oyunculu oyunda seninki), lider, tur başına altın ve nüfusla. Oyun verisi açılıp yeniden sıkıştırılır ve kaydın MD5 sağlama toplamı yeniden yazılır. Bir modla ya da kendi oyun verisi olan bir senaryoyla yapılmış kayıtlar açılmaz. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi
+
+Gold per turn
+= Tur başına altın
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves içindeki <name>.zip (Factorio 2.x). Salt okunur: kaydın yapıldığı oyun sürümü, senaryo ve modlar. Kayıtta hiçbir şey değişmez.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Salt okunur: kaydın başlığı (oyun sürümü, senaryo ve modlar). Kayıtta hiçbir şey değişmez.
+
+Base mod
+= Temel mod
+
+Loaded from
+= Yüklendiği sürüm
+
+Mods
+= Modlar
+
+Scenario
+= Senaryo
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Oyun ekranı (salt okunur): kaydın level-init.dat dosyasındaki oyun sürümü, senaryo ve modlar (Factorio 2.x). Hiçbir şey düzenlenmez. Herkese açık bir kayıtta denetlendi
+

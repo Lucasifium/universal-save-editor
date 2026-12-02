@@ -36716,3 +36716,63 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect 存档文件夹（420、856 或 969）中带编号的 .save 文件。阿杰的金钱，就地修改；完成度按存档列表中的样子显示。
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= 游戏 savedgames 文件夹中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。你的金钱；随身物品按游戏内名称列出。存档会为你解包并重新打包。请先关闭游戏。
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 请先关闭游戏。存档会为你重新打包；只改变金钱。
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= 游戏界面：主角的金钱，以及名字、生命值、等级、声望和随身物品（只读）。存档会解包并重新打包（LZO）。已用三部游戏的公开存档检查，尚未在游戏中试过
+
+Health (%)
+= 生命值 (%)
+
+Stalker
+= 潜行者
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem 等）中的 <name>.CivBeyondSwordSave。第一位玩家的金币（单人游戏中就是你的）。游戏数据会重新压缩，存档校验和也会为你重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。请先关闭游戏。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 请先关闭游戏。游戏数据会重新压缩，存档校验和也会为你重新写入。只读取第一位玩家的金币。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（还有 auto、pbem、hotseat）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= 游戏界面：第一位玩家的金币（单人游戏中就是你的），以及领袖、每回合金币和人口。游戏数据会解包并重新压缩，存档的 MD5 校验和会重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。已用公开存档检查，尚未在游戏中试过
+
+Gold per turn
+= 每回合金币
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves 中的 <name>.zip（Factorio 2.x）。只读：制作存档时的游戏版本、剧本和模组。存档不会有任何改动。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 只读：存档的头部（游戏版本、剧本和模组）。存档不会有任何改动。
+
+Base mod
+= 基础模组
+
+Loaded from
+= 载入自
+
+Mods
+= 模组
+
+Scenario
+= 剧本
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= 游戏界面（只读）：存档 level-init.dat 中的游戏版本、剧本和模组（Factorio 2.x）。不做任何编辑。已用公开存档检查
+

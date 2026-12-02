@@ -36658,3 +36658,63 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Archivos .save numerados en la carpeta de partidas de Ubisoft Connect (420, 856 o 969). El dinero de Ajay, cambiado en el sitio; el progreso se muestra como en la lista de partidas.
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) de la carpeta savedgames del juego. Tu dinero; los objetos que llevas se listan con sus nombres del juego. La partida se descomprime y se vuelve a comprimir por ti. Cierra el juego primero.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Cierra el juego primero. La partida se vuelve a comprimir por ti; solo cambia el dinero.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Pantalla del juego: el dinero del personaje, con nombre, salud, rango, reputación y los objetos que lleva (solo lectura). La partida se descomprime y se vuelve a comprimir (LZO). Comprobado con partidas públicas de los tres juegos, aún no probado en el juego
+
+Health (%)
+= Salud (%)
+
+Stalker
+= Stalker
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave de Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). El oro del primer jugador (en una partida de un jugador, el tuyo). Los datos de la partida se vuelven a comprimir y la suma de comprobación de la partida se vuelve a escribir por ti. Las partidas hechas con un mod o un escenario con sus propios datos de juego no se abren. Cierra el juego primero.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Cierra el juego primero. Los datos de la partida se vuelven a comprimir y la suma de comprobación se vuelve a escribir por ti. Solo se lee el oro del primer jugador.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (también auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el oro del primer jugador (el tuyo en una partida de un jugador), con el líder, el oro por turno y la población. Los datos de la partida se descomprimen y se vuelven a comprimir, y se vuelve a escribir la suma MD5 de la partida. Las partidas hechas con un mod o un escenario con sus propios datos de juego no se abren. Comprobado con partidas públicas, aún no probado en el juego
+
+Gold per turn
+= Oro por turno
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= <name>.zip de %APPDATA%\Factorio\saves (Factorio 2.x). Solo lectura: la versión del juego, el escenario y los mods con que se hizo la partida. No se cambia nada en la partida.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Solo lectura: la cabecera de la partida (versión del juego, escenario y mods). No se cambia nada en la partida.
+
+Base mod
+= Mod base
+
+Loaded from
+= Cargada desde
+
+Mods
+= Mods
+
+Scenario
+= Escenario
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Pantalla del juego (solo lectura): la versión del juego, el escenario y los mods del level-init.dat de la partida (Factorio 2.x). No se edita nada. Comprobado con una partida pública
+

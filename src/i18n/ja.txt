@@ -36746,3 +36746,63 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect のセーブフォルダー（420、856 または 969）にある番号付きの .save ファイル。エイジェイのお金をその場で変更します。進行度はセーブ一覧と同じように表示されます。
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金。持ち物はゲーム内の名前で一覧表示されます。セーブは展開され、再圧縮されます。先にゲームを終了してください。
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 先にゲームを終了してください。セーブは再圧縮されます。変更されるのは所持金だけです。
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= ゲーム画面：主人公の所持金と、名前、体力、ランク、評判、持ち物（読み取りのみ）。セーブは展開して再圧縮されます（LZO）。3 作すべての公開セーブで確認済み、ゲーム内では未確認
+
+Health (%)
+= 体力 (%)
+
+Stalker
+= ストーカー
+
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem など）の <name>.CivBeyondSwordSave。最初のプレイヤーのゴールド（シングルプレイではあなたのもの）。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。先にゲームを終了してください。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 先にゲームを終了してください。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。読み取るのは最初のプレイヤーのゴールドだけです。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（auto、pbem、hotseat も）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= ゲーム画面：最初のプレイヤーのゴールド（シングルプレイではあなたのもの）と、指導者、ターンごとのゴールド、人口。ゲームデータは展開して再圧縮され、セーブの MD5 チェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。公開セーブで確認済み、ゲーム内では未確認
+
+Gold per turn
+= ターンごとのゴールド
+
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves の <name>.zip（Factorio 2.x）。読み取りのみ：セーブを作ったゲームのバージョン、シナリオ、Mod。セーブは何も変更されません。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 読み取りのみ：セーブのヘッダー（ゲームのバージョン、シナリオ、Mod）。セーブは何も変更されません。
+
+Base mod
+= ベース Mod
+
+Loaded from
+= 読み込み元
+
+Mods
+= Mod
+
+Scenario
+= シナリオ
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません。公開セーブで確認済み
+
