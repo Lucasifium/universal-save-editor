@@ -36819,4 +36819,51 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 如果名稱或地點顯示為亂碼，請選擇存檔時 Windows 使用的語言。這只會改變文字的顯示方式，不會修改存檔。
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 已解密的PS4存檔(請先解密)或來自 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 的shadPS4存檔。可編輯血之回響、感悟、等級、六項屬性,以及背包和倉庫中消耗品與素材的數量;生命值和耐力僅顯示。檔案沒有檢查碼。請先關閉遊戲,並且不要把編輯過的存檔放到你用來連線遊玩的PlayStation Network帳號上。
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 已解密的PS4存檔,或 shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 血之回響
+
+Bloodtinge
+= 血質
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 請先關閉遊戲。這是已解密的存檔:PS4檔案必須先解密,否則應使用shadPS4存檔。修改真實的PlayStation Network帳號並連線遊玩可能導致帳號被封鎖。
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= 遊戲畫面:血之回響、感悟、等級、六項屬性,以及背包和倉庫中消耗品與素材的數量(生命值和耐力僅顯示)。可開啟已解密的PS4存檔或shadPS4存檔;檔案沒有檢查碼。已在公開存檔上檢查,尚未在遊戲中試用。在你用來連線遊玩的PlayStation Network帳號上編輯存檔可能導致帳號被封鎖
+
+Insight
+= 感悟
+
+New Game cycle
+= 新週目
+
+the save data file (about 1.25 MB)
+= 存檔資料檔(約1.25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 請先關閉遊戲。存檔會被解密後重新加密,檢查碼也會為你寫好。目前只知道四項護甲總值;檔案的其餘部分保持原樣。
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= 遊戲畫面:MAIN.GST中的四項護甲總值(Ranger、Wing Diver、Air Raider、Fencer)。存檔會被解密後重新加密並寫入檢查碼;檔案的其餘部分保持原樣。已在公開存檔上檢查,尚未在遊戲中試用
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(位於saveslot00資料夾),路徑:Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。四項護甲總值。存檔會被解密後重新加密,檢查碼也會為你寫好;檔案的其餘部分保持原樣。請先關閉遊戲。
 

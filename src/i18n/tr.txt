@@ -36768,4 +36768,51 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Ad veya konum yanlış harflerle görünüyorsa, kayıt yapıldığında Windows'un ayarlı olduğu dili seçin. Bu yalnızca metnin nasıl gösterildiğini değiştirir; kayıt değiştirilmez.
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= Şifresi çözülmüş bir PS4 kaydı (önce şifresini çözün) veya shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 konumundan bir shadPS4 kaydı. Kan yankıları, içgörü, seviye, altı nitelik ve envanterde ile depoda tuttuğunuz sarf malzemeleri ve malzemelerin sayısı; sağlık ve dayanıklılık yalnızca gösterilir. Dosyada sağlama toplamı yoktur. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız bir PlayStation Network profiline koymayın.
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= Şifresi çözülmüş bir PS4 kaydı veya shadPS4\user\savedata\1\<CUSA kimliği>\SPRJ0005
+
+Blood echoes
+= Kan Yankıları
+
+Bloodtinge
+= Bloodtinge
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= Önce oyunu kapatın. Bu şifresi çözülmüş bir kayıttır: PS4 dosyasının önce şifresi çözülmelidir ya da bu bir shadPS4 kaydıdır. Gerçek bir PlayStation Network profilini değiştirip çevrimiçi oynamak hesabın yasaklanmasına yol açabilir.
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Oyun ekranı: kan yankıları, içgörü, seviye, altı nitelik ve envanter ile depodaki sarf malzemeleri ve malzemelerin sayısı (sağlık ve dayanıklılık yalnızca gösterilir). Şifresi çözülmüş bir PS4 kaydını veya shadPS4 kaydını açar; dosyada sağlama toplamı yoktur. Herkese açık kayıtlarla denendi, oyunda henüz denenmedi. Çevrimiçi oynadığınız bir PlayStation Network profilindeki kaydı düzenlemek hesabın yasaklanmasına yol açabilir
+
+Insight
+= İçgörü
+
+New Game cycle
+= Yeni Oyun döngüsü
+
+the save data file (about 1.25 MB)
+= kayıt veri dosyası (yaklaşık 1,25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= Önce oyunu kapatın. Kayıt çözülüp yeniden şifrelenir ve sağlama toplamı sizin için yazılır. Yalnızca dört zırh toplamı bilinir; dosyanın geri kalanı olduğu gibi korunur.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= Oyun ekranı: MAIN.GST içindeki dört zırh toplamı (Ranger, Wing Diver, Air Raider, Fencer). Kayıt çözülüp yeniden şifrelenir ve sağlama toplamı yazılır; dosyanın geri kalanı olduğu gibi korunur. Herkese açık kayıtlarla denendi, oyunda henüz denenmedi
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST (saveslot00 klasöründe), konum: Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Dört zırh toplamı. Kayıt çözülüp yeniden şifrelenir ve sağlama toplamı sizin için yazılır; dosyanın geri kalanı olduğu gibi korunur. Önce oyunu kapatın.
 

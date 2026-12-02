@@ -36849,4 +36849,51 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません。公開セーブで確認済み
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 復号済みのPS4セーブ(先に復号してください)、または shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 のshadPS4セーブ。血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫にある消耗品と素材の個数を編集できます。体力とスタミナは表示のみです。ファイルにチェックサムはありません。先にゲームを閉じ、オンラインで遊ぶPlayStation Networkのプロフィールに編集済みセーブを置かないでください。
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 復号済みのPS4セーブ、または shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 血の遺志
+
+Bloodtinge
+= 血質
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
+
+Insight
+= 啓蒙
+
+New Game cycle
+= 周回数
+
+the save data file (about 1.25 MB)
+= セーブデータのファイル(約1.25 MB)
+
+
+# Earth Defense Force 5
+Air Raider
+= エアレイダー
+
+Fencer
+= フェンサー
+
+Wing Diver
+= ウイングダイバー
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 先にゲームを閉じてください。セーブは復号して再び暗号化され、チェックサムも書き直されます。判明しているのは4つのアーマー合計だけで、ファイルのそれ以外の部分はそのまま残ります。
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= ゲーム画面:MAIN.GSTの4つのアーマー合計(レンジャー、ウイングダイバー、エアレイダー、フェンサー)。セーブは復号して再び暗号化され、チェックサムも書き直されます。ファイルのそれ以外の部分はそのまま残ります。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(saveslot00フォルダー内)、場所は Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。4つのアーマー合計。セーブは復号して再び暗号化され、チェックサムも書き直されます。ファイルのそれ以外の部分はそのまま残ります。先にゲームを閉じてください。
 
