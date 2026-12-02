@@ -36776,4 +36776,47 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = 遊戲畫面（唯讀）：存檔 level-init.dat 中的遊戲版本、劇本和模組（Factorio 2.x）。不做任何編輯。已用公開存檔檢查
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= 文字編碼
+
+Auto
+= 自動
+
+Western
+= 西歐
+
+Cyrillic
+= 斯拉夫文
+
+Central European
+= 中歐
+
+Greek
+= 希臘文
+
+Turkish
+= 土耳其文
+
+Japanese
+= 日文
+
+Simplified Chinese
+= 簡體中文
+
+Traditional Chinese
+= 繁體中文
+
+Korean
+= 韓文
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= 如果名稱或地點顯示為亂碼，請選擇存檔時 Windows 使用的語言。這只會改變文字的顯示方式，不會修改存檔。
 

@@ -36725,4 +36725,47 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = Schermata di gioco (sola lettura): la versione del gioco, lo scenario e le mod dal level-init.dat del salvataggio (Factorio 2.x). Non si modifica nulla. Verificato su un salvataggio pubblico
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= Codifica del testo
+
+Auto
+= Automatica
+
+Western
+= Occidentale
+
+Cyrillic
+= Cirillico
+
+Central European
+= Europa centrale
+
+Greek
+= Greco
+
+Turkish
+= Turco
+
+Japanese
+= Giapponese
+
+Simplified Chinese
+= Cinese semplificato
+
+Traditional Chinese
+= Cinese tradizionale
+
+Korean
+= Coreano
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= Se il nome o il luogo mostrano lettere sbagliate, scegli la lingua di Windows al momento del salvataggio. Cambia solo come viene mostrato il testo; il salvataggio non viene modificato.
 

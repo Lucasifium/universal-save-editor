@@ -36725,4 +36725,47 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = Oyun ekranı (salt okunur): kaydın level-init.dat dosyasındaki oyun sürümü, senaryo ve modlar (Factorio 2.x). Hiçbir şey düzenlenmez. Herkese açık bir kayıtta denetlendi
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= Metin kodlaması
+
+Auto
+= Otomatik
+
+Western
+= Batı Avrupa
+
+Cyrillic
+= Kiril
+
+Central European
+= Orta Avrupa
+
+Greek
+= Yunanca
+
+Turkish
+= Türkçe
+
+Japanese
+= Japonca
+
+Simplified Chinese
+= Basitleştirilmiş Çince
+
+Traditional Chinese
+= Geleneksel Çince
+
+Korean
+= Korece
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= Ad veya konum yanlış harflerle görünüyorsa, kayıt yapıldığında Windows'un ayarlı olduğu dili seçin. Bu yalnızca metnin nasıl gösterildiğini değiştirir; kayıt değiştirilmez.
 
