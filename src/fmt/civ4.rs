@@ -422,6 +422,12 @@ fn first_player(raw: &[u8]) -> Option<Player> {
     (gold >= 0 && population >= 0).then_some(Player { gold_at, per_turn, population })
 }
 
+/// True for a Beyond the Sword file whose header, chunk list and footer line up, even when its game
+/// data is refused: other detectors must leave such a file alone.
+pub fn is_bts_file(d: &[u8]) -> bool {
+    d.len() > 64 && layout(d).is_some()
+}
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 64 && (300..400).contains(&u32::from_le_bytes([d[0], d[1], d[2], d[3]])) && layout(d).is_some()
 }
@@ -607,6 +613,9 @@ mod tests {
         d[n - 1] = if d[n - 1] == b'0' { b'1' } else { b'0' };
         assert!(parse(&d).is_err());
         assert!(!looks(&[0u8; 100]));
+        // A Beyond the Sword file is never taken for another game's save (both start with 302).
+        assert!(is_bts_file(&made(5)));
+        assert!(!crate::fmt::chronicon::looks(&made(5)));
         assert!(parse(&b"\x2e\x01\0\0not a save at all"[..]).is_err());
     }
 

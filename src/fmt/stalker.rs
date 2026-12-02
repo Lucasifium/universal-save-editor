@@ -75,8 +75,7 @@ pub fn looks(d: &[u8]) -> bool {
 fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     let (_, size) = header(d)?;
     let body = &d[12..];
-    let out = std::panic::catch_unwind(|| lzokay_native::decompress_all(body, Some(size))).ok()?.ok()?;
-    (out.len() == size).then_some(out)
+    super::lzo1x::decompress(body, size)
 }
 
 fn chunks(raw: &[u8]) -> Option<Vec<(u32, usize, usize)>> {
@@ -211,9 +210,8 @@ fn put(outer: &[u8], inner: &[u8]) -> Vec<u8> {
     let Ok(packed) = lzokay_native::compress(inner) else { return vec![] };
     // Read the packed stream back before handing it over: a stream that does not unpack to the
     // edited bytes is never written.
-    match std::panic::catch_unwind(|| lzokay_native::decompress_all(&packed, Some(inner.len()))) {
-        Ok(Ok(back)) if back == inner => {}
-        _ => return vec![],
+    if super::lzo1x::decompress(&packed, inner.len()).as_deref() != Some(inner) {
+        return vec![];
     }
     let mut out = Vec::with_capacity(12 + packed.len());
     out.extend_from_slice(&outer[..8]);
@@ -379,4 +377,5 @@ mod tests {
         assert!(parse(&[0xFF; 40]).is_err());
     }
 }
+
 

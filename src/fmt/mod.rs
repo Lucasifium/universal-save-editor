@@ -328,6 +328,7 @@ pub mod ninokuni;
 pub mod bayonetta;
 pub mod nioh2;
 pub mod legendofmana;
+pub mod lzo1x;
 pub mod stalker;
 pub mod civ4;
 pub mod factorio;
