@@ -92,7 +92,8 @@ Deus Ex: Mankind Divided	none	no public save found
 DeusEx	none	no public save found
 Devil May Cry (PlayStation 2)	sample	public fixture from the game-tools-collection repository
 Devil May Cry HD Collection (Devil May Cry 1)	sample	public fixture from the game-tools-collection repository
-Diablo2	sample	public fixture from the PD2Smithy repository
+Diablo2	sample	public fixtures from the PD2Smithy, d2s-rs, halbu and D2CE repositories (versions 96 to 105)
+Diablo2Stash	sample	public shared stash fixtures from the d2s-rs and d2savior repositories (versions 99 and 105)
 Disco Elysium	none	no public save found
 Dishonored	none	no public save found
 Dishonored 2	none	no public save found

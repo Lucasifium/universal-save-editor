@@ -37673,3 +37673,136 @@ Changing a Persona's name leaves its level, stats, skills and trait as they are:
 
 Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
 = 게임 화면: 돈, 그리고 조커와 각 파티원의 페르소나 HP, SP, 레벨, 경험치, 능력치. 페르소나, 특성, 스킬 8개를 목록에서 이름으로 고를 수 있습니다(조커 본인의 페르소나 포함). 암호화·압축된 세이브를 열고 체크섬을 올바르게 유지한 채 다시 묶습니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= 위치
+
+Item level
+= 아이템 레벨
+
+Sockets
+= 소켓
+
+Belt
+= 허리띠
+
+Horadric Cube
+= 호라드림 함
+
+Mercenary
+= 용병
+
+Corpse
+= 시체
+
+Iron Golem
+= 강철 골렘
+
+Low quality
+= 저품질
+
+Superior
+= 상급
+
+Unique
+= 고유
+
+Crafted
+= 제작
+
+Tempered
+= 담금질
+
+Runeword
+= 룬어
+
+Amulet
+= 목걸이
+
+Body armor
+= 갑옷
+
+Right ring
+= 오른쪽 반지
+
+Left ring
+= 왼쪽 반지
+
+Right hand (switch)
+= 오른손 (교체)
+
+Left hand (switch)
+= 왼손 (교체)
+
+Ethereal
+= 에테리얼
+
+Chronicle
+= 연대기
+
+Shared stash
+= 공유 보관함
+
+Difficulty unlocked
+= 해금된 난이도
+
+Nightmare
+= 악몽
+
+Hell
+= 지옥
+
+Tab {0}
+= 탭 {0}
+
+{0} tabs
+= 탭 {0}개
+
+This tab is empty.
+= 이 탭은 비어 있습니다.
+
+Defense {0}
+= 방어력 {0}
+
+Durability {0}
+= 내구도 {0}
+
+Socketed: {0}
+= 장착: {0}
+
+Stack of {0}
+= {0}개 묶음
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= 이전 막을 모두 마친 것처럼 캐릭터 선택 화면에서 악몽 또는 지옥을 엽니다. 여기서는 올리기만 할 수 있습니다.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= 여기서 완료로 표시한 퀘스트는 보상(기술 포인트, 능력치 포인트, 저항)을 주지 않습니다. 해제하면 다시 할 수 있습니다.
+
+Click an item to see its properties.
+= 아이템을 클릭하면 속성이 표시됩니다.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= 아이템 레벨, 묶음 크기, 빈 소켓을 바꿀 수 있습니다. 이름과 속성은 게임에 나오는 대로 영어로 표시됩니다. 소켓은 장착된 수보다 줄이거나 기본 아이템이 허용하는 수보다 늘릴 수 없습니다.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= 공유 골드는 첫 번째 탭에 있습니다. 게임에서는 최대 2,500,000까지 허용됩니다.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= 아이템은 표시되지만 이 파일에서는 바꿀 수 없습니다. 읽은 그대로 다시 저장되지 않기 때문입니다.
+
+The items in this file couldn't be read, so they aren't shown.
+= 이 파일의 아이템을 읽을 수 없어 표시하지 않습니다.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= 공유 보관함: 골드(최대 2,500,000)와 아이템 레벨, 묶음 크기, 빈 소켓. 저장하기 전에 게임을 종료하세요.
+
+Diablo II shared stash
+= Diablo II 공유 보관함
+
+Properties
+= 속성
+
+Socketed
+= 장착됨

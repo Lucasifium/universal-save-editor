@@ -68,6 +68,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [civ6-save-parser (Civilization VI save layout, ported)](https://github.com/pydt/civ6-save-parser) | Mike Rosack and playyourdamnturn.com | MIT |
 | [halbu (Diablo II character layout, skill names)](https://github.com/feored/halbu) | feor | MIT |
 | [d2s (Diablo II save layout)](https://github.com/dschu012/d2s) | dschu012 | facts only (file layouts, ids and names), credited |
+| [d2s-rs (Diablo II and Resurrected characters and shared stashes, items read and written; used as a library)](https://github.com/ResurrectedTrader/d2s-rs) | ResurrectedTrader | MIT |
+| [d2savior (Diablo II: Resurrected item, affix, stat and skill names, taken as facts from the game tables it publishes)](https://github.com/connormclaud/d2savior) | simshi | MIT |
+| [D2CE (Diablo II quest "done" values and the stash gold limit, ported)](https://github.com/WalterCouto/D2CE) | Walter Couto | GPL-3.0 |
 | [Universal Save Editor by DanCarrillo11 (Red Dead Redemption 2 PC save layout, checksum, structure and script-global locations, item names, compendium flags and adding satchel stacks, ported)](https://github.com/DanCarrillo11/UniversalSaveEditor) | DanCarrillo11 | GPL-3.0 |
 | [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture and challenge names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
 | [RDR Save Crypto (Red Dead Redemption and Red Dead Redemption 2 save keys)](https://github.com/Dxian998/RDR-Save-Crypto) | Dxian998 | MIT |
@@ -277,6 +280,8 @@ Copyright notices of the projects above whose code or tables were used:
 - rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums): Copyright (c) 2023 James. Licensed under MIT.
 - civ6-save-parser (Civilization VI save layout, ported): Copyright (c) 2017 Mike Rosack and playyourdamnturn.com. Licensed under MIT.
 - halbu (Diablo II character layout, skill names): Copyright (c) 2023 feor. Licensed under MIT.
+- d2s-rs (Diablo II save files): Copyright (c) 2026 ResurrectedTrader. Licensed under MIT.
+- d2savior (Diablo II: Resurrected names): Copyright (c) 2026 simshi. Licensed under MIT.
 - W3SavegameEditor (The Witcher 3 save layout): Copyright (c) 2015 Atvaark. Licensed under MIT.
 - RE_RSZ (RE Engine field names): Copyright (c) 2021 alphazolam. Licensed under MIT.
 - grim-dawn-save-editor (Grim Dawn character block layouts, ported): Copyright (c) 2026 Zez (kraken444444). Licensed under MIT.
@@ -374,6 +379,7 @@ Item, tile and element names and ids are facts about each game, used only so the
 | crypto-bigint | 0.5.5 | Apache-2.0 OR MIT |
 | crypto-common | 0.1.7 | MIT OR Apache-2.0 |
 | cursor-icon | 1.2.0 | MIT OR Apache-2.0 OR Zlib |
+| d2s | 0.1.1 | MIT |
 | der | 0.7.10 | Apache-2.0 OR MIT |
 | des | 0.8.1 | MIT OR Apache-2.0 |
 | deranged | 0.5.9 | MIT OR Apache-2.0 |
@@ -1514,6 +1520,32 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+```
+
+### Used by: d2s 0.1.1
+
+```text
+MIT License
+
+Copyright (c) 2026 ResurrectedTrader
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ### Used by: arboard 3.6.1

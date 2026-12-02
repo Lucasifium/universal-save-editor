@@ -42,8 +42,11 @@
 <li>The four attributes, stat and skill points</li>
 <li>Life, mana and stamina (base values)</li>
 <li>Points in every skill</li>
+<li><em>Items</em>: everything worn, carried, in the stash, the Horadric Cube and the belt, the mercenary's and the corpse's, with names and properties, and item level, stack size and empty sockets to change</li>
+<li><em>Quests</em>: every quest in Normal, Nightmare and Hell marked done or not, and Nightmare and Hell unlocked</li>
 <li><em>Waypoints</em>: every waypoint in Normal, Nightmare and Hell, with an open-all button</li>
-</ul></div>
+<li><em>Shared stash</em> (Resurrected, <code>SharedStash*.d2i</code>): the shared gold and every tab's items</li>
+</ul><p>Items are read and written by the d2s library, and only changed when it writes the file back exactly as it was; checked on public saves up to version 105 (Reign of the Warlock), not yet tried in the game.</p></div>
 <figure class="gshot"><a href="../shots/diablo-ii-2000.webp"><img src="../shots/diablo-ii-1200.webp" srcset="../shots/diablo-ii-640.webp 640w, ../shots/diablo-ii-1200.webp 1200w, ../shots/diablo-ii-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="1342" alt="Diablo II (Lord of Destruction 1.10+) save editor screen with a save open: level, experience, gold and stash gold, the four attributes" loading="lazy" decoding="async"></a><figcaption>The Diablo II (Lord of Destruction 1.10+) screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Diablo II (Lord of Destruction 1.10+) keeps its saves</h2>
 <div class="card"><p>Folder: <code>%USERPROFILE%\Saved Games\Diablo II (1.13 and older: &lt;install folder&gt;\Save)</code></p><p>Files: <code>&lt;name&gt;.d2s</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Diablo II (Lord of Destruction 1.10+), and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -58,7 +61,7 @@
 <h3>Where is the Diablo II (Lord of Destruction 1.10+) save file?</h3>
 <p>Usually in <code>%USERPROFILE%\Saved Games\Diablo II (1.13 and older: &lt;install folder&gt;\Save)</code>, in files named <code>&lt;name&gt;.d2s</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Diablo II (Lord of Destruction 1.10+).</p>
 <h3>Will Diablo II (Lord of Destruction 1.10+) still load an edited save?</h3>
-<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
+<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Diablo II (Lord of Destruction 1.10+) saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Diablo II (Lord of Destruction 1.10+) save in the browser?</h3>
@@ -82,7 +85,7 @@
 </ul>
 <p>Edited saves are for single-player play. Don't use them in online or multiplayer modes.</p>
 <h2>More save editors</h2>
-<ul class="grid more"><li><a href="../diablo-ii-resurrected-save-editor/">Diablo II: Resurrected</a></li><li><a href="../alpha-protocol-save-editor/">Alpha Protocol</a></li><li><a href="../deltatraveler-save-editor/">Deltatraveler</a></li><li><a href="../epic-battle-fantasy-5-save-editor/">Epic Battle Fantasy 5</a></li><li><a href="../final-fantasy-vii-remake-intergrade-save-editor/">Final Fantasy VII Remake Intergrade</a></li><li><a href="../kingdom-hearts-ii-final-mix-save-editor/">Kingdom Hearts II Final Mix (1.5+2.5 ReMIX, PC)</a></li></ul>
+<ul class="grid more"><li><a href="../diablo-ii-resurrected-save-editor/">Diablo II: Resurrected</a></li><li><a href="../final-fantasy-x-x-2-hd-remaster-save-editor/">Final Fantasy X / X-2 HD Remaster</a></li><li><a href="../mass-effect-save-editor/">Mass Effect (2008)</a></li><li><a href="../epic-battle-fantasy-5-save-editor/">Epic Battle Fantasy 5</a></li><li><a href="../chronicon-save-editor/">Chronicon</a></li><li><a href="../tales-of-symphonia-save-editor/">Tales of Symphonia</a></li></ul>
 <p><a href="../rpg-save-editors/">All RPG save editors</a> · <a href="../#games">See all 675 supported games</a></p>
 
 </main>

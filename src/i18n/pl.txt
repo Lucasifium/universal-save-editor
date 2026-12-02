@@ -37673,3 +37673,136 @@ Changing a Persona's name leaves its level, stats, skills and trait as they are:
 
 Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
 = Ekran gry: pieniądze oraz dla Jokera i każdego członka drużyny HP, SP, poziomy, doświadczenie i statystyki ich Person, przy czym każdą Personę, jej cechę i osiem umiejętności wybiera się z list po nazwie (także własne Persony Jokera). Zaszyfrowany, skompresowany zapis jest otwierany i pakowany z powrotem z poprawnymi sumami kontrolnymi. Sprawdzone na publicznych zapisach, jeszcze niesprawdzone w grze
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Miejsce
+
+Item level
+= Poziom przedmiotu
+
+Sockets
+= Gniazda
+
+Belt
+= Pas
+
+Horadric Cube
+= Kostka Horadrimów
+
+Mercenary
+= Najemnik
+
+Corpse
+= Zwłoki
+
+Iron Golem
+= Żelazny golem
+
+Low quality
+= Niska jakość
+
+Superior
+= Wyższej jakości
+
+Unique
+= Unikatowy
+
+Crafted
+= Wytworzony
+
+Tempered
+= Hartowany
+
+Runeword
+= Słowo runiczne
+
+Amulet
+= Amulet
+
+Body armor
+= Zbroja
+
+Right ring
+= Prawy pierścień
+
+Left ring
+= Lewy pierścień
+
+Right hand (switch)
+= Prawa ręka (zmiana)
+
+Left hand (switch)
+= Lewa ręka (zmiana)
+
+Ethereal
+= Eteryczny
+
+Chronicle
+= Kronika
+
+Shared stash
+= Wspólna skrytka
+
+Difficulty unlocked
+= Odblokowany poziom trudności
+
+Nightmare
+= Koszmar
+
+Hell
+= Piekło
+
+Tab {0}
+= Zakładka {0}
+
+{0} tabs
+= Zakładek: {0}
+
+This tab is empty.
+= Ta zakładka jest pusta.
+
+Defense {0}
+= Obrona {0}
+
+Durability {0}
+= Wytrzymałość {0}
+
+Socketed: {0}
+= W gniazdach: {0}
+
+Stack of {0}
+= Stos: {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Odblokowuje Koszmar lub Piekło na ekranie wyboru postaci, tak jakby poprzednie akty były ukończone. Tutaj można go tylko podnieść.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Zadanie oznaczone tutaj jako wykonane nie daje nagrody (punktów umiejętności, atrybutów, odporności); po odznaczeniu można je wykonać ponownie.
+
+Click an item to see its properties.
+= Kliknij przedmiot, aby zobaczyć jego właściwości.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Można zmienić poziom przedmiotu, wielkość stosu i puste gniazda; nazwy i właściwości są takie jak w grze, po angielsku. Gniazd nie może być mniej niż zajętych ani więcej, niż pozwala przedmiot bazowy.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= Wspólne złoto jest w pierwszej zakładce; gra pozwala na najwyżej 2 500 000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Przedmioty są wyświetlane, ale w tym pliku nie można ich zmienić: nie zapisuje się on dokładnie tak, jak został odczytany.
+
+The items in this file couldn't be read, so they aren't shown.
+= Nie udało się odczytać przedmiotów z tego pliku, więc nie są wyświetlane.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Wspólna skrytka: złoto (najwyżej 2 500 000) oraz poziomy przedmiotów, wielkości stosów i puste gniazda. Zamknij grę przed zapisem.
+
+Diablo II shared stash
+= Wspólna skrytka Diablo II
+
+Properties
+= Właściwości
+
+Socketed
+= W gniazdach

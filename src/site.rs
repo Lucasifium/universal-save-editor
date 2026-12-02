@@ -1191,8 +1191,6 @@ fn faq_html(g: &GameInfo, what: Option<&str>) -> String {
     out
 }
 
-/// Up to six links to other game pages: the same series first (same first word), then games
-/// spread through the list.
 /// Genre pages: (key, page slug, heading, short description).
 const GENRES: &[(&str, &str, &str, &str)] = &[
     ("rpg", "rpg-save-editors", "RPG", "role-playing games, from classic party RPGs to open worlds and action RPGs"),
@@ -1210,6 +1208,8 @@ fn genre_of(name: &str) -> Option<&'static (&'static str, &'static str, &'static
     GENRES.iter().find(|g| g.0 == key)
 }
 
+/// Up to six links to other game pages: the same series first (same first word), then games of
+/// the same genre, then others, ranked by a hash of the two names so they depend only on the catalog.
 fn related_html(g: &GameInfo, pages: &[(&str, String)]) -> String {
     let key = |n: &str| search_name(n).split_whitespace().next().unwrap_or("").to_lowercase();
     let mine = key(g.name);
@@ -1218,24 +1218,32 @@ fn related_html(g: &GameInfo, pages: &[(&str, String)]) -> String {
     if mine.len() > 3 && !["the", "final", "super", "star", "dead"].contains(&mine.as_str()) {
         picked.extend((0..pages.len()).filter(|&i| i != at && key(pages[i].0) == mine).take(4));
     }
-    // Then games of the same genre, spread through the list.
+    // Then games of the same genre.
+    // Candidates are ranked by a hash of the two game names, so the picks depend only on the catalog:
+    // adding an unrelated game never reshuffles the list (unlike picking by position).
+    let rank = |i: usize| -> u64 {
+        let mut h: u64 = 0xcbf29ce484222325;
+        for b in g.name.bytes().chain(std::iter::once(0)).chain(pages[i].0.bytes()) {
+            h = (h ^ b as u64).wrapping_mul(0x100000001b3);
+        }
+        h
+    };
     let genre = genre_of(g.name).map(|x| x.0);
-    let same: Vec<usize> = (0..pages.len()).filter(|&i| i != at && !picked.contains(&i) && genre.is_some() && genre_of(pages[i].0).map(|x| x.0) == genre).collect();
-    let mut k = 0;
-    while picked.len() < 6 && k < same.len() {
-        let i = same[(at * 7 + k * 13) % same.len()];
-        if !picked.contains(&i) {
-            picked.push(i);
+    let mut same: Vec<usize> = (0..pages.len()).filter(|&i| i != at && !picked.contains(&i) && genre.is_some() && genre_of(pages[i].0).map(|x| x.0) == genre).collect();
+    same.sort_by_key(|&i| (rank(i), pages[i].0));
+    for i in same {
+        if picked.len() >= 6 {
+            break;
         }
-        k += 1;
+        picked.push(i);
     }
-    let mut step = 1;
-    while picked.len() < 6 && step < pages.len() {
-        let i = (at + step * 37 + 11) % pages.len();
-        if i != at && !picked.contains(&i) {
-            picked.push(i);
+    let mut rest: Vec<usize> = (0..pages.len()).filter(|&i| i != at && !picked.contains(&i)).collect();
+    rest.sort_by_key(|&i| (rank(i), pages[i].0));
+    for i in rest {
+        if picked.len() >= 6 {
+            break;
         }
-        step += 1;
+        picked.push(i);
     }
     let links: String = picked.iter().map(|&i| format!(r#"<li><a href="../{}/">{}</a></li>"#, pages[i].1, esc(pages[i].0))).collect();
     let hub = genre_of(g.name).map(|x| format!(r#"<a href="../{}/">All {} save editors</a> · "#, x.1, x.2)).unwrap_or_default();
@@ -2124,4 +2132,21 @@ fn every_published_game_count_matches_the_catalog() {
             assert_eq!(n, GAMES.len(), "{}: stale game count {n} at byte {at}: run `cargo test --release --lib build_site -- --ignored`", f.display());
         }
     }
+}
+
+/// The "More save editors" lists must depend only on the catalog: building twice gives the same
+/// lists, and adding a game elsewhere in the list does not move a game's neighbours around.
+#[test]
+fn related_lists_are_stable() {
+    let pages: Vec<(&str, String)> = GAMES.iter().take(60).map(|g| (g.name, format!("{}-save-editor", slug(&search_name(g.name))))).collect();
+    let g = GAMES.iter().take(60).nth(30).unwrap();
+    let first = related_html(g, &pages);
+    assert_eq!(first, related_html(g, &pages), "same catalog, different list");
+    // Shifting every position (a new game sorted first) must not change the picks, except by the new game itself.
+    let mut shifted = pages.clone();
+    shifted.insert(0, ("Zzz Unrelated Test Game", "zzz-save-editor".to_string()));
+    let after = related_html(g, &shifted);
+    let names = |s: &str| s.split("<li><a href").skip(1).map(|x| x.to_string()).collect::<std::collections::HashSet<_>>();
+    let overlap = names(&first).intersection(&names(&after)).count();
+    assert!(overlap >= 5, "adding one game reshuffled the list ({overlap}/6 kept)");
 }

@@ -37673,3 +37673,136 @@ Changing a Persona's name leaves its level, stats, skills and trait as they are:
 
 Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
 = Oyun ekranı: para ve Joker ile her ekip üyesi için Persona'larının HP, SP, seviye, deneyim ve istatistikleri; her Persona, özelliği ve sekiz yeteneği listelerden adıyla seçilir (Joker'in kendi Persona'ları dahil). Şifreli, sıkıştırılmış kayıt açılır ve doğru sağlama toplamlarıyla yeniden paketlenir. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Yer
+
+Item level
+= Eşya seviyesi
+
+Sockets
+= Yuvalar
+
+Belt
+= Kemer
+
+Horadric Cube
+= Horadrik Küpü
+
+Mercenary
+= Paralı asker
+
+Corpse
+= Ceset
+
+Iron Golem
+= Demir Golem
+
+Low quality
+= Düşük kalite
+
+Superior
+= Üstün
+
+Unique
+= Eşsiz
+
+Crafted
+= Üretilmiş
+
+Tempered
+= Tavlanmış
+
+Runeword
+= Rün sözü
+
+Amulet
+= Muska
+
+Body armor
+= Zırh
+
+Right ring
+= Sağ yüzük
+
+Left ring
+= Sol yüzük
+
+Right hand (switch)
+= Sağ el (değişim)
+
+Left hand (switch)
+= Sol el (değişim)
+
+Ethereal
+= Eterik
+
+Chronicle
+= Kronik
+
+Shared stash
+= Paylaşılan sandık
+
+Difficulty unlocked
+= Açılan zorluk
+
+Nightmare
+= Kâbus
+
+Hell
+= Cehennem
+
+Tab {0}
+= Sekme {0}
+
+{0} tabs
+= {0} sekme
+
+This tab is empty.
+= Bu sekme boş.
+
+Defense {0}
+= Savunma {0}
+
+Durability {0}
+= Dayanıklılık {0}
+
+Socketed: {0}
+= Yuvada: {0}
+
+Stack of {0}
+= {0} adetlik yığın
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Karakter seçme ekranında Kâbus veya Cehennem'i, önceki perdeler bitmiş gibi açar. Burada yalnızca yükseltilebilir.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Burada tamamlandı olarak işaretlenen görev ödülünü (yetenek puanı, nitelik puanı, dirençler) vermez; işareti kaldırırsanız yeniden yapabilirsiniz.
+
+Click an item to see its properties.
+= Özelliklerini görmek için bir eşyaya tıklayın.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Eşya seviyesi, yığın boyutu ve boş yuvalar değiştirilebilir; adlar ve özellikler oyundaki gibi İngilizcedir. Yuvalar dolu olanların altına inemez, temel eşyanın izin verdiğini de aşamaz.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= Paylaşılan altın ilk sekmede tutulur; oyun en fazla 2.500.000'e izin verir.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Eşyalar gösterilir ama bu dosyada değiştirilemez: dosya okunduğu gibi birebir geri yazılamıyor.
+
+The items in this file couldn't be read, so they aren't shown.
+= Bu dosyadaki eşyalar okunamadı, bu yüzden gösterilmiyor.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Paylaşılan sandık: altın (en fazla 2.500.000) ile eşya seviyeleri, yığın boyutları ve boş yuvalar. Kaydetmeden önce oyunu kapatın.
+
+Diablo II shared stash
+= Diablo II paylaşılan sandığı
+
+Properties
+= Özellikler
+
+Socketed
+= Yuvada

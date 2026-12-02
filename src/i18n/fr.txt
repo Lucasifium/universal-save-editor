@@ -37679,3 +37679,136 @@ Changing a Persona's name leaves its level, stats, skills and trait as they are:
 
 Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
 = Écran de jeu : argent et, pour Joker et chaque membre du groupe, PV, PM, niveaux, expérience et stats de leurs Personas, avec chaque Persona, son trait et ses huit compétences choisis par nom dans des listes (y compris les Personas de Joker). La sauvegarde chiffrée et compressée est ouverte puis recompactée avec des sommes de contrôle correctes. Vérifié sur des sauvegardes publiques, pas encore testé dans le jeu
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Emplacement
+
+Item level
+= Niveau d'objet
+
+Sockets
+= Châsses
+
+Belt
+= Ceinture
+
+Horadric Cube
+= Cube horadrique
+
+Mercenary
+= Mercenaire
+
+Corpse
+= Cadavre
+
+Iron Golem
+= Golem de fer
+
+Low quality
+= Qualité inférieure
+
+Superior
+= Supérieur
+
+Unique
+= Unique
+
+Crafted
+= Artisanal
+
+Tempered
+= Trempé
+
+Runeword
+= Mot runique
+
+Amulet
+= Amulette
+
+Body armor
+= Armure
+
+Right ring
+= Anneau droit
+
+Left ring
+= Anneau gauche
+
+Right hand (switch)
+= Main droite (alternative)
+
+Left hand (switch)
+= Main gauche (alternative)
+
+Ethereal
+= Éthéré
+
+Chronicle
+= Chronique
+
+Shared stash
+= Coffre partagé
+
+Difficulty unlocked
+= Difficulté débloquée
+
+Nightmare
+= Cauchemar
+
+Hell
+= Enfer
+
+Tab {0}
+= Onglet {0}
+
+{0} tabs
+= {0} onglets
+
+This tab is empty.
+= Cet onglet est vide.
+
+Defense {0}
+= Défense {0}
+
+Durability {0}
+= Durabilité {0}
+
+Socketed: {0}
+= Serti : {0}
+
+Stack of {0}
+= Pile de {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Ouvre Cauchemar ou Enfer sur l'écran de sélection du personnage, comme si les actes précédents étaient terminés. On ne peut que l'augmenter ici.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Une quête marquée comme faite ici ne donne pas sa récompense (points de compétence, de caractéristique, résistances) ; en la décochant, on peut la refaire.
+
+Click an item to see its properties.
+= Cliquez sur un objet pour voir ses propriétés.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Le niveau d'objet, la taille de la pile et les châsses vides se modifient ; les noms et propriétés sont ceux du jeu, en anglais. Les châsses ne descendent pas sous celles occupées ni au-delà de ce que permet l'objet de base.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= L'or partagé est conservé dans le premier onglet ; le jeu autorise au plus 2 500 000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Les objets sont affichés mais ne peuvent pas être modifiés dans ce fichier : il n'est pas réécrit exactement tel qu'il a été lu.
+
+The items in this file couldn't be read, so they aren't shown.
+= Les objets de ce fichier n'ont pas pu être lus, ils ne sont donc pas affichés.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Le coffre partagé : or (au plus 2 500 000) et niveaux d'objet, tailles de pile et châsses vides. Fermez le jeu avant d'enregistrer.
+
+Diablo II shared stash
+= Coffre partagé de Diablo II
+
+Properties
+= Propriétés
+
+Socketed
+= Serti

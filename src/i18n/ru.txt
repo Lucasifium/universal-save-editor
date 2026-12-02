@@ -37673,3 +37673,136 @@ Changing a Persona's name leaves its level, stats, skills and trait as they are:
 
 Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
 = Экран игры: деньги и, для Джокера и каждого члена команды, HP, SP, уровни, опыт и характеристики их Персон; саму Персону, её черту и восемь навыков можно выбрать по названию из списков (включая собственные Персоны Джокера). Зашифрованное сжатое сохранение открывается и упаковывается заново с верными контрольными суммами. Проверено на публичных сохранениях, в игре пока не проверено
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Где
+
+Item level
+= Уровень предмета
+
+Sockets
+= Гнёзда
+
+Belt
+= Пояс
+
+Horadric Cube
+= Хорадрический куб
+
+Mercenary
+= Наёмник
+
+Corpse
+= Труп
+
+Iron Golem
+= Железный голем
+
+Low quality
+= Низкое качество
+
+Superior
+= Превосходный
+
+Unique
+= Уникальный
+
+Crafted
+= Созданный
+
+Tempered
+= Закалённый
+
+Runeword
+= Рунное слово
+
+Amulet
+= Амулет
+
+Body armor
+= Доспех
+
+Right ring
+= Правое кольцо
+
+Left ring
+= Левое кольцо
+
+Right hand (switch)
+= Правая рука (смена)
+
+Left hand (switch)
+= Левая рука (смена)
+
+Ethereal
+= Эфирный
+
+Chronicle
+= Хроника
+
+Shared stash
+= Общий тайник
+
+Difficulty unlocked
+= Открытая сложность
+
+Nightmare
+= Кошмар
+
+Hell
+= Ад
+
+Tab {0}
+= Вкладка {0}
+
+{0} tabs
+= Вкладок: {0}
+
+This tab is empty.
+= Эта вкладка пуста.
+
+Defense {0}
+= Защита {0}
+
+Durability {0}
+= Прочность {0}
+
+Socketed: {0}
+= В гнёздах: {0}
+
+Stack of {0}
+= Стопка: {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Открывает Кошмар или Ад на экране выбора персонажа, как будто предыдущие акты пройдены. Здесь её можно только повысить.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Задание, отмеченное здесь выполненным, не даёт награды (очков умений, характеристик, сопротивлений); если снять отметку, его можно пройти снова.
+
+Click an item to see its properties.
+= Нажмите на предмет, чтобы увидеть его свойства.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Можно менять уровень предмета, размер стопки и пустые гнёзда; названия и свойства — как в игре, на английском. Гнёзд не может быть меньше занятых или больше, чем допускает базовый предмет.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= Общее золото хранится на первой вкладке; игра допускает не больше 2 500 000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Предметы показаны, но в этом файле их нельзя изменить: он не записывается обратно точно таким, каким был прочитан.
+
+The items in this file couldn't be read, so they aren't shown.
+= Предметы в этом файле не удалось прочитать, поэтому они не показаны.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Общий тайник: золото (не больше 2 500 000), уровни предметов, размеры стопок и пустые гнёзда. Закройте игру перед сохранением.
+
+Diablo II shared stash
+= Общий тайник Diablo II
+
+Properties
+= Свойства
+
+Socketed
+= В гнёздах
