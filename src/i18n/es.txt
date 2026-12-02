@@ -35699,8 +35699,8 @@ Davrin
 Emmrich
 = Emmrich
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= Pantalla del juego: el nivel, la experiencia y los puntos de habilidad de Rook y los de los compañeros cuando la partida los guarda, las monedas y materiales de fabricación, y el nivel que se muestra en la lista de partidas. La partida empaquetada se abre, se edita en su sitio y se reescriben sus sumas de comprobación. Probado con partidas públicas, aún no en el juego
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= Pantalla del juego: el nivel, la experiencia y los puntos de habilidad de Rook y los de los compañeros cuando la partida los guarda, las monedas y materiales de fabricación, y el nivel que se muestra en la lista de partidas. La partida empaquetada se abre, se edita en su sitio y se reescriben sus sumas de comprobación. Probado con partidas públicas del inicio del juego, que solo tienen el nivel de la lista de partidas, así que los demás valores aún no se han visto en una partida real; aún no probado en el juego
 
 Harding
 = Harding

@@ -35757,8 +35757,8 @@ Davrin
 Emmrich
 = 埃默里克
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= 游戏界面：鲁克的等级、经验值和技能点，存档中有的同伴技能点，货币和制作材料，以及存档列表中显示的等级。打包的存档会被打开、原地编辑并重写校验和。已在公开存档上检查，尚未在游戏中试过
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= 游戏界面：鲁克的等级、经验值和技能点，存档中有的同伴技能点，货币和制作材料，以及存档列表中显示的等级。打包的存档会被打开、原地编辑并重写校验和。已在游戏开头的公开存档上检查，但这些存档只有存档列表中的等级，所以其他数值尚未在真实存档中见过；尚未在游戏中试过
 
 Harding
 = 哈丁

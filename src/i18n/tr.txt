@@ -35707,8 +35707,8 @@ Davrin
 Emmrich
 = Emmrich
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Herkese açık kayıtlarda denendi, oyunda henüz denenmedi
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Oyunun başından herkese açık kayıtlarda denendi; bunlarda yalnızca kayıt listesindeki seviye var, bu yüzden diğer değerler henüz gerçek bir kayıtta görülmedi; oyunda henüz denenmedi
 
 Harding
 = Harding
