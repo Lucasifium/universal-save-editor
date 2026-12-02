@@ -89,7 +89,7 @@ pub struct Table {
     pub name: &'static [&'static str],
     /// Editable columns: `(heading, pointer inside the entry)`.
     pub cols: &'static [(&'static str, &'static str)],
-    /// Only rows whose name is one of these (empty: every row).
+    /// Only rows whose name is one of these (empty: every row); a name starting with `!` leaves that row out.
     pub only: &'static [&'static str],
     /// `(text, name)`: names for rows whose name text is an id.
     pub names: &'static [(&'static str, &'static str)],
@@ -425,6 +425,14 @@ fn set_count(cx: &mut GameCtx, l: &List, count_path: &str, v: Value) {
     cx.set(count_path, v);
 }
 
+/// Whether a table row is shown under `only`, given its names (its id and the name it is shown
+/// with): names starting with `!` are left out (empty slots, say), and any other names, when
+/// there are some, are the only rows shown.
+fn only_keeps(only: &[&str], names: &[&str]) -> bool {
+    let mut keep = only.iter().filter(|o| !o.starts_with('!')).peekable();
+    !only.iter().any(|o| o.strip_prefix('!').is_some_and(|x| names.contains(&x))) && (keep.peek().is_none() || keep.any(|o| names.contains(o)))
+}
+
 /// Attack on Titan 2's "Equip all skills" button: ticks every skill's Equipped flag in the save
 /// being edited (one save file is one slot). It stays greyed out once every skill is equipped.
 fn equip_all_skills(ui: &Ui, cx: &mut GameCtx, t_path: &str, rows: &[(String, String)]) {
@@ -603,13 +611,28 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     Some(Value::Object(o)) if o.keys().any(|k| k.starts_with('@')) => vec![(String::new(), String::new())],
                     _ => Vec::new(),
                 };
+                // The raw name text of a row (its id before any name table), which `only` is matched against.
+                let row_name = |cx: &GameCtx, key: &str, key_name: &String| -> String {
+                    if t.name.is_empty() {
+                        key_name.clone()
+                    } else {
+                        t.name.iter().filter_map(|k| cx.text(&resolve(cx.root, &cell_path(t_path, key, k)))).collect::<Vec<_>>().join(" ")
+                    }
+                };
+                let rows: Vec<(usize, String, String)> = rows.into_iter().enumerate().filter(|(_, (key, key_name))| {
+                        // `only` may give the row's id or the name it is shown with.
+                        let raw = row_name(cx, key, key_name);
+                        let shown = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
+                        let shown = t.names.iter().find(|(id, _)| *id == shown).map_or(shown, |(_, n)| n.to_string());
+                        only_keeps(t.only, &[&raw, &shown])
+                    }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 let n = rows.len();
                 if n == 0 {
                     continue;
                 }
                 panel(ui, &format!("{} ({n})", tr_text(t.title)), |ui| {
                     if lists_first && t.path == "/Skills" {
-                        equip_all_skills(ui, cx, t_path, &rows);
+                        equip_all_skills(ui, cx, t_path, &rows.iter().map(|(_, k, n)| (k.clone(), n.clone())).collect::<Vec<_>>());
                     }
                     if lists_first && t.path == "/Blades" {
                         max_gear_upgrades(ui, cx);
@@ -628,20 +651,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 .cols
                                 .iter()
                                 .map(|(_, k)| {
-                                    let nums: Vec<bool> = rows.iter().filter_map(|(key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k)))).filter(|v| v.is_number()).map(|v| crate::widgets::steps(&v)).collect();
+                                    let nums: Vec<bool> = rows.iter().filter_map(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, k)))).filter(|v| v.is_number()).map(|v| crate::widgets::steps(&v)).collect();
                                     nums.iter().any(|&b| b) && nums.iter().any(|&b| !b)
                                 })
                                 .collect();
-                            for (r, (key, key_name)) in rows.iter().enumerate() {
-                                let name = if t.name.is_empty() {
-                                    key_name.clone()
-                                } else {
-                                    t.name.iter().filter_map(|k| cx.text(&resolve(cx.root, &cell_path(t_path, key, k)))).collect::<Vec<_>>().join(" ")
-                                };
+                            for (r, key, key_name) in rows.iter() {
+                                let (r, name) = (*r, row_name(cx, key, key_name));
                                 if !q.is_empty() && !name.to_lowercase().contains(&q) {
-                                    continue;
-                                }
-                                if !t.only.is_empty() && !t.only.contains(&name.as_str()) {
                                     continue;
                                 }
                                 let name = choices::lookup_name(cx.root, s.name, t.path, &name).unwrap_or(name);
@@ -832,6 +848,9 @@ pub(crate) mod tests {
     /// Thymesia's items hold long Unreal class paths; the table must stay inside a phone screen.
     #[test]
     fn thymesia_items_fit_at_phone_width() {
+        // The language is shared by every test: another test's language would change the text widths.
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         let i = all().iter().position(|s| s.name == "Thymesia").unwrap();
         let s = &all()[i];
         let mut root = synthetic(s);
@@ -858,6 +877,64 @@ pub(crate) mod tests {
             }
         }
         assert!(bad.is_empty(), "cut off: {bad:?}");
+    }
+
+    #[test]
+    fn only_shows_named_rows_and_leaves_out_bang_rows() {
+        assert!(only_keeps(&[], &["anything"]));
+        assert!(only_keeps(&["a", "b"], &["a"]) && !only_keeps(&["a", "b"], &["c"]));
+        assert!(!only_keeps(&["!0 -1"], &["0 -1"]) && only_keeps(&["!0 -1"], &["0 8"]));
+        assert!(only_keeps(&["a", "!b"], &["a"]) && !only_keeps(&["a", "!b"], &["b"]) && !only_keeps(&["a", "!b"], &["c"]));
+        // A row listed by the name it is shown with (an id with a name table).
+        assert!(only_keeps(&["Roubles"], &["5449016a4bdc2d6f028b456f", "Roubles"]));
+    }
+
+    /// Resident Evil 2 and 3 keep every inventory and item box slot, empty ones as item 0 and
+    /// weapon -1; those are left out of the tables and their counts.
+    #[test]
+    fn resident_evil_tables_leave_out_empty_slots() {
+        for game in ["Resident Evil 2 (2019)", "Resident Evil 3 (2020)"] {
+            let i = all().iter().position(|s| s.name == game).unwrap();
+            let s = &all()[i];
+            let slot = |item: i64, weapon: i64, count: i64| json!({"DefaultItem": {"ItemId": item, "WeaponId": weapon, "Count": count}});
+            let mut root = synthetic(s);
+            let t = s.tables.iter().find(|t| t.title == "Inventory 1").unwrap();
+            // The table's path resolved against a list holding one entry per hash step.
+            let mut cur = &mut root;
+            for seg in t.path.split('/').skip(1) {
+                if let Some(h) = seg.strip_prefix('@') {
+                    *cur = json!([{"_Hash": h.parse::<u64>().unwrap()}]);
+                    cur = &mut cur.as_array_mut().unwrap()[0];
+                } else if let Ok(n) = seg.parse::<usize>() {
+                    if !cur.is_array() {
+                        *cur = json!([]);
+                    }
+                    let a = cur.as_array_mut().unwrap();
+                    while a.len() <= n {
+                        a.push(json!({}));
+                    }
+                    cur = &mut a[n];
+                } else {
+                    if !cur.is_object() {
+                        *cur = json!({});
+                    }
+                    cur = cur.as_object_mut().unwrap().entry(seg.to_string()).or_insert(json!({}));
+                }
+            }
+            *cur = json!([slot(0, 8, 9), slot(0, -1, 1), slot(15, -1, 3), slot(0, -1, 1)]);
+            let ctx = egui::Context::default();
+            crate::theme::install_fonts(&ctx);
+            for _ in 0..2 {
+                let _ = ctx.run(egui::RawInput::default(), |ctx| {
+                    egui::CentralPanel::default().show(ctx, |ui| {
+                        let mut cx = GameCtx { root: &root, baseline: &root, tree: None, edits: vec![], archive: None, open_entry: None };
+                        crate::game_ui::show(crate::game_ui::Game::Simple(i as u16), ui, &mut cx);
+                    });
+                });
+            }
+            let titles: Vec<String> = crate::game_ui::sections(&ctx).into_iter().map(|s| s.title).collect();
+            assert!(titles.iter().any(|t| t == "Inventory 1 (2)"), "{game}: {titles:?}");
+        }
     }
 
     #[test]

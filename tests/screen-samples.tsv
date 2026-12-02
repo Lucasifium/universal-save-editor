@@ -25,6 +25,7 @@ Atomic Heart	none	no public save found
 Attack on Titan (A.O.T.: Wings of Freedom)	none	no public save found
 Attack on Titan 2	none	no public save found
 Axiom Verge	sample	public save from savegame.pro, decrypted with the game's fixed key
+BALL x PIT	sample	public release asset of the VdustR/game-save-ball-pit editor repository (a maxed v1.301 save)
 Balatro	none	no public save found
 Banjo-Kazooie	sample	public fixture from the game-tools-collection repository
 Banjo-Tooie	sample	public fixture from the game-tools-collection repository
@@ -397,7 +398,7 @@ The Long Drive	none	no public save found
 The Messenger	none	no public save found
 Thief Simulator	none	no public save found
 Thymesia	none	no public save found
-Timberborn	none	no public settlement save found; a public map file in the same zip layout was used
+Timberborn	none	no public settlement save found; tested on made-up files (a public map file only checked the zip layout; it holds none of the edited values)
 TitanQuest	sample	public fixture from the tqrespec repository
 Tokyo Xtreme Racer (2025)	sample	public practice/speedrun save pack
 Tony Hawk's Skateboarding	sample	public fixture from the game-tools-collection repository
@@ -455,6 +456,7 @@ theHunter: Call of the Wild	none	no public save found
 Dragon's Dogma: Dark Arisen	sample	public save pack from a save-sharing site (two PC saves)
 FTL: Faster Than Light	sample	public fixture from the ftl-editor repository
 Darkwood	sample	public save pack from a save-sharing site (one PC profile)
+Big Ambitions	sample	public Early Access 0.7 save from a save-sharing repository
 Barotrauma	sample	public saves from a save-editor repository (two campaigns)
 Project Zomboid	sample	public players.db from the project-zomboid-save-editor repository (three characters)
 Epic Battle Fantasy 5	sample	public save pack from a save-sharing site
@@ -485,3 +487,24 @@ Resident Evil 4 (2023)	sample	LimebrellaSharp's public test save (QualityControl
 Xenonauts	sample	public saves from a save-sharing repository (Geoscape and ground-mission saves)
 Mount & Blade: Warband	sample	public saves from a save-sharing site (two Native campaigns)
 Marvel's Midnight Suns	sample	public save from a save-sharing repository
+Dragon Age: The Veilguard	sample	public saves from an open-source editor's test data
+Elden Ring Nightreign	sample	public save from an open-source tool's test data
+Phantom Blade Zero	sample	public save from a save-sharing site
+Titan Quest II	sample	public saves from a save-sharing site
+Titan Quest II (skills)	sample	public saves from a save-sharing site
+Madden NFL 25 and 26	sample	public franchise files CAREER-25COMPRESS and CAREER-26COMPRESS from the tests/data folder of the bep713/madden-franchise repository (used for checks only, not included)
+Atelier Ryza: Ever Darkness & the Secret Hideout	sample	public save from savegame.pro (pc-atelier-ryza-ever-darkness-the-secret-hideout-savegame)
+Atelier Ryza 2: Lost Legends & the Secret Fairy	sample	public autosave from savegame.pro (pc-atelier-ryza-2-lost-legends-the-secret-fairy-savegame)
+Dragon Ball Xenoverse 2	sample	public save from savegame.pro (pc-dragon-ball-xenoverse-2-savegame)
+Disgaea PC	sample	public saves from a save-tools repository (four early-game saves with screenshots)
+Hyperdimension Neptunia Re;Birth1	sample	public saves from savegame.pro (pc-hyperdimension-neptunia-rebirth1-savegame)
+Trials of Mana	sample	public saves from savegame.pro (pc-trials-of-mana-savegame)
+Spiritfarer	sample	public save from savegame.pro
+Dakar Desert Rally	sample	public save from savegame.pro
+WWE 2K Battlegrounds	sample	public save from savegame.pro
+Super Mario RPG: Legend of the Seven Stars	sample	public fixture from the game-tools-collection repository
+Paper Mario: The Thousand-Year Door	sample	public fixture from the game-tools-collection repository (USA and Europe saves)
+Castlevania: Aria of Sorrow	sample	public fixtures from the game-tools-collection repository (new-game saves in three regions)
+Advance Wars	sample	public fixtures from the game-tools-collection repository (USA, Europe and Japan saves)
+Fire Emblem: The Blazing Blade	sample	public fixture from the game-tools-collection repository (new-game save, Japanese version)
+Kingdom Hearts: Chain of Memories	sample	public fixtures from the game-tools-collection repository (saves in three regions)

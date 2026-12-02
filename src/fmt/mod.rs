@@ -69,6 +69,7 @@ pub mod dontstarve;
 pub mod geometrydash;
 pub mod crosscode;
 pub mod rainworld;
+pub mod madden;
 pub mod madmax;
 pub mod bugfables;
 pub mod cookieclicker;
@@ -170,15 +171,27 @@ pub mod antimatter;
 pub mod nested;
 pub mod lua;
 pub mod moai;
+pub mod hades_data;
 pub mod luabins;
 pub mod essentials;
 pub mod marshal;
 pub mod msgpack;
+pub mod nightreign;
 pub mod ninesols;
+pub mod odin;
 pub mod mhw;
 pub mod sdtd;
+pub mod pbz;
+pub mod veilguard;
 pub mod tunic;
 pub mod xenonauts;
+pub mod khcom;
+pub mod fe7;
+pub mod advancewars;
+pub mod aria;
+pub mod ttyd;
+pub mod smrpg;
+mod console_b_samples;
 pub mod warband;
 pub mod ac8;
 pub mod morrowind;
@@ -305,6 +318,10 @@ pub mod isaac;
 pub mod wukong;
 pub mod ysf;
 pub mod gust;
+pub mod ryza;
+pub mod disgaea;
+pub mod xenoverse2;
+pub mod neptunia;
 pub mod wo4;
 pub mod sw4ii;
 pub mod aot;
@@ -406,8 +423,18 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if madden::looks(d) {
+        if let Ok(t) = madden::parse(d) {
+            return Some(t);
+        }
+    }
     if rainworld::looks(d) {
         if let Ok(t) = rainworld::parse(d) {
+            return Some(t);
+        }
+    }
+    if odin::looks(d) {
+        if let Ok(t) = odin::parse(d) {
             return Some(t);
         }
     }
@@ -418,6 +445,16 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if mhw::looks(d) {
         if let Ok(t) = mhw::parse(d) {
+            return Some(t);
+        }
+    }
+    if veilguard::looks(d) {
+        if let Ok(t) = veilguard::parse(d) {
+            return Some(t);
+        }
+    }
+    if nightreign::looks(d) {
+        if let Ok(t) = nightreign::parse(d) {
             return Some(t);
         }
     }
@@ -803,6 +840,36 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if smrpg::looks(d) {
+        if let Ok(t) = smrpg::parse(d) {
+            return Some(t);
+        }
+    }
+    if ttyd::looks(d) {
+        if let Ok(t) = ttyd::parse(d) {
+            return Some(t);
+        }
+    }
+    if aria::looks(d) {
+        if let Ok(t) = aria::parse(d) {
+            return Some(t);
+        }
+    }
+    if advancewars::looks(d) {
+        if let Ok(t) = advancewars::parse(d) {
+            return Some(t);
+        }
+    }
+    if fe7::looks(d) {
+        if let Ok(t) = fe7::parse(d) {
+            return Some(t);
+        }
+    }
+    if khcom::looks(d) {
+        if let Ok(t) = khcom::parse(d) {
+            return Some(t);
+        }
+    }
     if supermetroid::looks(d) {
         if let Ok(t) = supermetroid::parse(d) {
             return Some(t);
@@ -970,6 +1037,26 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if gust::looks(d) {
         if let Ok(t) = gust::parse(d) {
+            return Some(t);
+        }
+    }
+    if ryza::looks(d) {
+        if let Ok(t) = ryza::parse(d) {
+            return Some(t);
+        }
+    }
+    if disgaea::looks(d) {
+        if let Ok(t) = disgaea::parse(d) {
+            return Some(t);
+        }
+    }
+    if neptunia::looks(d) {
+        if let Ok(t) = neptunia::parse(d) {
+            return Some(t);
+        }
+    }
+    if xenoverse2::looks(d) {
+        if let Ok(t) = xenoverse2::parse(d) {
             return Some(t);
         }
     }
@@ -1784,6 +1871,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
 /// Windows-1252 byte to character (older Paradox and Bethesda text).
 pub(crate) fn bethesda_cp1252(b: u8) -> char {
     bethesda::cp1252(b)
+}
+
+/// Text in the player's Windows code page: UTF-8, Windows-1251 for Cyrillic, else Windows-1252.
+pub(crate) fn bethesda_legacy_text(b: &[u8]) -> String {
+    bethesda::legacy_text(b)
 }
 
 /// Character to Windows-1252 byte, if it has one.

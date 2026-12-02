@@ -29,6 +29,11 @@ struct Head {
     len: usize,
 }
 
+/// The LSF version of an unpacked file: 2 in Divinity: Original Sin, 3 and later in the newer Larian games.
+pub fn version(d: &[u8]) -> Option<u32> {
+    head(d).map(|h| h.version)
+}
+
 fn head(d: &[u8]) -> Option<Head> {
     if !d.starts_with(b"LSOF") {
         return None;
@@ -485,6 +490,11 @@ pub(crate) mod tests {
     /// Builds an LSF file (version 3, attributes in the 12-byte form, as DOS2 saves are)
     /// from nodes (name, parent, attributes (name, type, raw value)), packed with LZ4.
     pub fn build(nodes: &[(&str, i32, Vec<(&str, u32, Vec<u8>)>)], packed: bool) -> Vec<u8> {
+        build_version(3, nodes, packed)
+    }
+
+    /// `build` with another LSF version in the header (2 is what Divinity: Original Sin writes).
+    pub fn build_version(version: u32, nodes: &[(&str, i32, Vec<(&str, u32, Vec<u8>)>)], packed: bool) -> Vec<u8> {
         let mut names: Vec<String> = vec![];
         let mut r = |s: &str| -> u32 {
             match names.iter().position(|n| n == s) {
@@ -525,7 +535,7 @@ pub(crate) mod tests {
             b[..4].copy_from_slice(&(r << 16).to_le_bytes());
         }
         let mut out = b"LSOF".to_vec();
-        out.extend(3u32.to_le_bytes());
+        out.extend(version.to_le_bytes());
         out.extend(0x3609_0000u32.to_le_bytes());
         let flags = if packed { 0x22 } else { 0 };
         let mut body = vec![];

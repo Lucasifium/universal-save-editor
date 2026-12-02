@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Экран игры для JC Denton: кредиты, очки навыков, биоэлектрическая энергия, здоровье по частям тела, боеприпасы, аптечки и количества прочих предметов, уровни навыков и аугментаций (значения, которые игра пропустила, задать нельзя). Правки в игре ещё не пробовались
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 37: здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; более новые персонажи открываются только для чтения. В игре ещё не пробовалось
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 47 (включая текущие версии игры): здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; персонаж с нераспознанной структурой открывается только для чтения. В игре ещё не пробовалось
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Экран игры для файла сада Chao: уровень и очки каждой характеристики (плавание, полёт, бег, сила, выносливость, удача, интеллект) у каждого Chao; контрольная сумма сада переписывается. Основное сохранение (кольца, эмблемы) пока не редактируется. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -32891,8 +32891,8 @@ Roster size
 
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= Экран игры: очки науки и длительность умеренных сезонов, засух и плохих приливов. Архив .timber открывается и упаковывается снова, остальное сохраняется. Проверено на публичном файле карты, в игре ещё не опробовано
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= Экран игры: очки науки и длительность умеренных сезонов, засух и плохих приливов. Архив .timber открывается и упаковывается снова, остальное сохраняется. Проверено только на искусственных файлах (публичного сохранения поселения не нашлось), в игре ещё не опробовано
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber из Documents\Timberborn\Saves\<settlement> (zip-архив; правится world.json, остальное сохраняется). Очки науки и длительность сезонов в днях. Склады, бобры и карта остаются в дереве. Сохраните оригинал: после обновления игры сохранение может не загрузиться. Сначала закройте игру.
@@ -35664,6 +35664,99 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Экран игры: для каждого слота жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам. Открывает расшифрованный GameData.bin от Wii; с новой Силовой звездой карта мира отмечается как открытая, а контрольная сумма файла пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= <сохранение>.csav из Documents\BioWare\Dragon Age The Veilguard\save games. Уровень, опыт и очки навыков Рука и очки навыков спутников, если они уже есть в сохранении, валюты и материалы для крафта Рука, а также уровень в списке сохранений (меняйте его вместе с уровнем). Числа и переключатели меняются на месте; текст и идентификаторы только для чтения, всё остальное — в Дереве. Облачные сохранения (приложение EA, Steam) могут вернуть старый файл. Сначала закройте игру.
+
+Bellara
+= Bellara
+
+Companion skill points
+= Очки навыков спутников
+
+Currencies and materials
+= Валюты и материалы
+
+Davrin
+= Даврин
+
+Emmrich
+= Эммрих
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Harding
+= Хардинг
+
+Level shown in the save list
+= Уровень в списке сохранений
+
+Lucanis
+= Луканис
+
+Neve
+= Нив
+
+Rook
+= Рук
+
+Taash
+= Тааш
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Экран игры: мурки и сиги каждого персонажа и число реликвий. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Murks
+= Мурки
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа в сохранении; показывается число реликвий. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Реликвии, сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
+
+Sigs
+= Сиги
+
+# Phantom Blade Zero
+Dust
+= Пыль
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= Экран игры: пыль, оставшиеся дни и Тень духа каждого сохранения в файле. Зашифрованные слоты открываются и запечатываются снова; для слотов, сжатых Oodle, нужна копия, которую устанавливает игра. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= PBZSaveGame.sav из <библиотека Steam>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID>. Пыль, оставшиеся дни и Тень духа каждого сохранения в файле (автосохранения и ручные). Игра сжимает большинство сохранений с помощью Oodle: редактор использует копию, которую игра устанавливает на этот компьютер, и находит её сам. Оружие, предметы и остальное остаются в Дереве. Steam Cloud может вернуть старый файл. Сначала закройте игру.
+
+Remaining days
+= Осталось дней
+
+Spirit Shadow
+= Тень духа
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= <герой>_Data_Player.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Уровень, прогресс уровня, заработанные и потраченные очки характеристик, а также золото и Угли ночи при себе. Характеристики, которая всё ещё равна 0, нет в сохранении, и здесь её не поднять. Свободные очки — это заработанные минус потраченные. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak (она пишет новый Saving.sav). Очки навыков находятся в файле _Data_PlayerLocal.sav героя. Сначала закройте игру.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= <герой>_Data_PlayerLocal.sav из %LOCALAPPDATA%\TQ2\Saved\SaveGames (сохранения раннего доступа; будущее обновление игры может изменить их структуру). Ещё не потраченные очки навыков; очки, вложенные в каждое мастерство и навык, находятся в Дереве. Вида очков, которых у героя нет совсем, нет в сохранении, и здесь его не поднять. После сохранения удалите Saving.sav в той же папке, иначе игра может загрузить вместо него свою копию .bak. Уровень и характеристики находятся в файле _Data_Player.sav героя. Сначала закройте игру.
+
+Active skill points
+= Очки активных навыков
+
+Attribute points earned
+= Заработанные очки характеристик
+
+Attribute points spent
+= Потраченные очки характеристик
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= Экраны игры: уровень, прогресс уровня, очки характеристик, золото и Угли ночи при себе (_Data_Player.sav) и очки навыков к распределению (_Data_PlayerLocal.sav). Сохранения раннего доступа; после сохранения удалите Saving.sav. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Level progress
+= Прогресс уровня
+
+Points to spend
+= Очки к распределению
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = Открыть кулинарные книги основной игры
@@ -35769,3 +35862,534 @@ The name and house the game uses. The game's save list shows a separate copy of 
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
 = saveN.hg из %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) вместе с mf_saveN.hg рядом, который приводится в соответствие. Юниты, наниты и ртуть, а также каждый инвентарь экзокостюма, кораблей, мультитулов, грузовоза и контейнеров: количества, сырьё в свободные ячейки, максимум материалов для крафта, ремонт и зарядка технологий. Сначала закройте игру.
+
+# Madden NFL screen
+Players
+= Игроки
+
+Overall
+= Общий
+
+Acceleration
+= Ускорение
+
+Throw power
+= Сила броска
+
+Throw accuracy short
+= Точность короткого броска
+
+Throw accuracy mid
+= Точность среднего броска
+
+Throw accuracy deep
+= Точность дальнего броска
+
+Throw on the run
+= Бросок на бегу
+
+Throw under pressure
+= Бросок под давлением
+
+Play action
+= Плей-экшн
+
+Break sack
+= Уход от сэка
+
+Carrying
+= Удержание мяча
+
+Break tackle
+= Прорыв захвата
+
+Trucking
+= Таран
+
+Juke move
+= Финт
+
+Spin move
+= Разворот
+
+Stiff arm
+= Отталкивание рукой
+
+Ball carrier vision
+= Видение с мячом
+
+Catching
+= Ловля
+
+Catch in traffic
+= Ловля в борьбе
+
+Spectacular catch
+= Эффектная ловля
+
+Short route running
+= Короткие маршруты
+
+Medium route running
+= Средние маршруты
+
+Deep route running
+= Дальние маршруты
+
+Release
+= Освобождение
+
+Run block
+= Блок на выносе
+
+Run block power
+= Блок на выносе (сила)
+
+Run block finesse
+= Блок на выносе (техника)
+
+Pass block
+= Пасовый блок
+
+Pass block power
+= Пасовый блок (сила)
+
+Pass block finesse
+= Пасовый блок (техника)
+
+Impact blocking
+= Силовой блок
+
+Tackle
+= Захват
+
+Hit power
+= Сила удара
+
+Power moves
+= Силовые приёмы
+
+Finesse moves
+= Технические приёмы
+
+Block shedding
+= Сброс блока
+
+Pursuit
+= Преследование
+
+Play recognition
+= Чтение игры
+
+Man coverage
+= Персональная опека
+
+Zone coverage
+= Зонная опека
+
+Press
+= Прессинг
+
+Kick power
+= Сила удара ногой
+
+Kick accuracy
+= Точность удара ногой
+
+Quarterbacks
+= Квотербеки
+
+Running backs
+= Раннинбеки
+
+Receivers
+= Ресиверы
+
+Offensive line
+= Линия нападения
+
+Defensive line
+= Линия защиты
+
+Linebackers
+= Лайнбекеры
+
+Defensive backs
+= Защитники
+
+Kickers, punters and snappers
+= Кикеры, пантеры и снэпперы
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= CAREER-<name> из Documents\Madden NFL 26\saves (или Madden NFL 25). Рейтинги, возраст, годы в лиге, игровой номер, рост и вес игроков; общий рейтинг считает сама игра, он только показывается. Только файлы франшизы (Ultimate Team и онлайн-франшизы хранятся на серверах EA). Сначала закройте игру.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= Экран игры: рейтинги, возраст, годы в лиге, игровой номер, рост и вес каждого игрока из файла франшизы, по группам позиций (общий рейтинг только показывается, его считает игра). Файл распаковывается и запаковывается так же, как его пишет игра. Контракты, команды и деньги не читаются. Проверено на публичных файлах франшизы, в игре ещё не проверялось
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= Сначала закройте игру. Сжатое сохранение распаковывается и упаковывается обратно за вас; качество предметов и рецепты не затрагиваются.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= GameData<n>\data.dat из Documents\KoeiTecmo\Atelier Ryza (оригинальная игра 2019 года; у Ryza 2 и 3 свои записи). Коул; превью слота сохранения обновляется вместе с ним. Качество предметов и рецепты не затрагиваются. Сначала закройте игру.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= Экран игры (оригинальный выпуск 2019 года): Коул. Сжатое сохранение с контрольными суммами открывается и записывается обратно, превью в меню загрузки обновляется вместе с ним; качество предметов и рецепты не затрагиваются. Проверено на публичном сохранении, в игре ещё не пробовалось
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= GameData<n>\data.dat и AutoSave\data.dat из Documents\KoeiTecmo\Atelier Ryza 2 (оригинальная игра 2020 года). Коул; превью слота сохранения обновляется вместе с ним. Качество предметов, рецепты и дерево алхимии не затрагиваются. Сначала закройте игру.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= Экран игры (оригинальный выпуск 2020 года): Коул. Сжатое сохранение с контрольными суммами открывается и записывается обратно, превью в меню загрузки обновляется вместе с ним; качество предметов, рецепты и дерево алхимии не затрагиваются. Проверено на публичном автосохранении, в игре ещё не пробовалось
+
+# Dragon Ball Xenoverse 2
+TP medals
+= Медали TP
+
+Ki
+= Ки
+
+Basic attack
+= Базовая атака
+
+Strike supers
+= Суперы ближнего боя
+
+Ki blast supers
+= Суперы с выстрелами ки
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= Сначала закройте игру и редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Шифрование и суммы заголовка пересчитываются за вас.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= DBXV2.sav из Steam\userdata\<id>\454650\remote\DBXV2 (зашифрованное сохранение версии 1.0; более поздние версии используют те же смещения). Зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Шифрование и суммы заголовка пересчитываются за вас. Редактируйте только офлайн: онлайн-режимы проверяют ваш аккаунт. Сначала закройте игру.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= Экран игры: зени, медали TP, а также уровень, опыт, очки атрибутов и шесть атрибутов каждого собственного персонажа. Зашифрованное сохранение открывается и шифруется заново вместе с суммами заголовка и MD5. Проверено на публичном сохранении, в игре ещё не пробовалось. Онлайн-режимы проверяют ваш аккаунт, поэтому редактируйте только офлайн
+
+# Disgaea PC
+HIT
+= Меткость
+
+RES
+= Стойкость
+
+HP now
+= Текущее HP
+
+SP now
+= Текущее SP
+
+Close the game first. The packed save is opened and packed again for you.
+= Сначала закройте игру. Сжатое сохранение распаковывается и упаковывается обратно за вас.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= SAVE<n>.DAT из Documents\Disgaea PC. Уровень, опыт, текущие HP и SP каждого персонажа, восемь характеристик так, как их показывает экран персонажа (с учётом экипировки), и мана. Сохранение упаковывается заново собственными кодами игры, поэтому размер файла может измениться. Сначала закройте игру.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= Экран игры: уровень, опыт, текущие HP и SP, восемь характеристик и мана каждого персонажа. Собственное сжатие сохранения распаковывается и применяется заново. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= Сначала закройте игру. MD5 в файле .savslot рядом с сохранением записывается заново за вас.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= Экран игры: кредиты, а также уровень, опыт, HP и SP каждого участника отряда. MD5 в .savslot рядом с сохранением обновляется. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= dataNNNN.sav из Documents\Neptunia ReBirth1 и dataNNNN.savslot рядом с ним. Кредиты, а также уровень, опыт, HP и SP каждого участника отряда. MD5 в файле .savslot записывается заново за вас. Сначала закройте игру.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Экран игры: Lucre, а также уровень и общий опыт каждого участника отряда. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav и DAT.sav — автосохранение и настройки)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, а также уровень и общий опыт каждого участника отряда. Остальные характеристики по уровню не пересчитываются. Сначала закройте игру.
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= Экран игры: глимы, имя, время игры, выполненные задания и пройденное расстояние из SF_SAVE_GAME<n>.sav (данные Odin Serializer игры; числа и текст меняются на месте, предметы остаются в Дереве). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Glims
+= Глимы
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav — резервная копия игры)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= SF_SAVE_GAME<n>.sav из AppData\LocalLow\Thunder Lotus Games\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav рядом — собственная резервная копия игры). Ваши глимы, имя, время игры и выполненные задания. Предметы, духи и остальное на лодке лежат в хешах предметов и вложенных блоках игры, поэтому остаются в Дереве только для чтения. Сначала закройте игру.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (.hsg.meta рядом — отдельный файл)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= <name>.hsg из AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> (файл gzip вокруг двоичных данных игры; .hsg.meta рядом — отдельный файл). Ваши деньги, потребности, счастье и день. Бизнесы, сотрудники, предметы и навыки остаются в Дереве. Сначала закройте игру.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= Экран игры: деньги, энергия, голод, счастье и день из сохранения .hsg (gzip вокруг данных Odin Serializer игры; изменённые числа правятся на месте, файл сжимается заново). Проверено на публичном сохранении раннего доступа, в игре ещё не пробовалось
+
+# BALL x PIT
+Elevator level
+= Уровень лифта
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= Экран игры: деньги, рис, дерево и камень усадьбы, день, а также уровень, опыт и открытие каждого персонажа из meta1.yankai (данные Odin Serializer игры; перезаписываются только изменённые числа). Проверено на публичном сохранении версии 1.301, в игре ещё не пробовалось
+
+Homestead
+= Усадьба
+
+Rice
+= Рис
+
+War room level
+= Уровень комнаты войны
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai — вторая копия игры)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= meta1.yankai из AppData\LocalLow\Kenny Sun\BALL x PIT (meta1_backup.yankai — вторая копия игры; правьте обе одинаково, если игра загружает её). Ресурсы вашей усадьбы, день, а также уровень и опыт каждого персонажа. Формат меняется между обновлениями; файл, который редактор не может прочитать, остаётся нетронутым. Сначала закройте игру.
+
+# Dakar Desert Rally
+Dakar Points
+= Очки Дакара
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= DakarDR<name>Slot.sav из %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. Ваши очки Дакара, уровень и опыт. Слоты карьеры (машины, команды, детали, итоги этапов) большие и остаются в Дереве. Сохранение больше 20 МБ, поэтому для открытия деревом нужно много свободной памяти. Сначала закройте игру.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= Экран игры: очки Дакара, уровень игрока и опыт из DakarDRSave1Slot.sav (сохранение Unreal; слоты карьеры остаются в Дереве, а файлу в 20 МБ нужно много свободной памяти, чтобы открыться деревом). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Player name
+= Имя игрока
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= Кампания открыта
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= Экран игры: открыта ли кампания для каждого рестлера из сохранения, из WWE2KBATTLEGROUNDS.sav (сохранение Unreal; списки открытых рестлеров, нарядов и арен остаются в Дереве, у игры нет валюты). Проверено на публичном сохранении, в игре ещё не пробовалось
+
+Offline wrestlers
+= Рестлеры офлайн
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= WWE2KBATTLEGROUNDS.sav из %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames. Открыта ли кампания для каждого рестлера из сохранения. Открытое игра хранит списками (рестлеры, наряды, арены, усиления), валюты в ней нет, поэтому они остаются в Дереве. Сначала закройте игру.
+
+Wrestlers
+= Рестлеры
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= Сначала закройте эмулятор. Контрольные суммы игры пересчитываются при сохранении; всё, чего этот экран не показывает, остаётся как есть.
+
+Frog Coins
+= Лягушачьи монеты
+
+Flower points
+= Очки цветов
+
+Flower points (max)
+= Очки цветов (макс.)
+
+Magic Attack
+= Магическая атака
+
+Magic Defense
+= Магическая защита
+
+Slot 1 party
+= Слот 1: Отряд
+
+Slot 2 party
+= Слот 2: Отряд
+
+Slot 3 party
+= Слот 3: Отряд
+
+Slot 4 party
+= Слот 4: Отряд
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= Сохранение .srm / .sav эмулятора SNES. Для каждого занятого слота: монеты, лягушачьи монеты, очки цветов и Star Pieces, а также уровень, опыт, HP и характеристики каждого участника отряда.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого занятого слота монеты, лягушачьи монеты, очки цветов и Star Pieces, а также уровень, опыт, HP и характеристики каждого участника отряда. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= Блестящие звёздочки
+
+Star Power
+= Звёздная сила
+
+Star Power (max)
+= Звёздная сила (макс.)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= Сохранение .gci GameCube (139 328 байт). Для каждого занятого слота: монеты, блестящие звёздочки, Star Pieces, уровень Марио, очки звёзд, HP, FP, BP и звёздная сила.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= Экран игры: для каждого занятого слота монеты, блестящие звёздочки, Star Pieces, уровень Марио, очки звёзд, HP, FP, BP и звёздная сила; обе контрольные суммы слота пересчитываются. Проверено на публичных сохранениях, в игре пока не опробовано
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= Сохранение .sav эмулятора GBA. Для каждого занятого слота: уровень, опыт, золото, HP, MP и четыре характеристики; уровень и золото также записываются в предпросмотр сохранения.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= Экран игры: для каждого занятого слота уровень, опыт, золото, HP, MP и четыре характеристики (уровень и золото также в предпросмотре сохранения). Проверено на публичных сохранениях, в игре пока не опробовано
+
+# Advance Wars
+COs
+= КО
+
+Battle maps
+= Карты сражений
+
+Special maps
+= Особые карты
+
+Vs. maps
+= Карты Vs.
+
+Pre-deployed maps
+= Карты с готовой расстановкой
+
+3-player maps
+= Карты на 3 игроков
+
+4-player maps
+= Карты на 4 игроков
+
+War Room maps
+= Карты штаба
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= Сохранение .sav эмулятора GBA. Монеты и очки самого нового сохранения, открытые КО и открытые группы карт сражений.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= Экран игры: монеты и очки самого нового сохранения, открытые КО и группы карт сражений; контрольная сумма сектора пересчитывается. Проверено на публичных сохранениях, в игре пока не опробовано
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= Сила / Магия
+
+Slot 1 units
+= Слот 1: Единицы
+
+Slot 2 units
+= Слот 2: Единицы
+
+Slot 3 units
+= Слот 3: Единицы
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= Сохранение .sav эмулятора GBA. Для каждого занятого слота: средства, а также уровень, опыт, максимум HP и характеристики каждого юнита. Прерванная глава хранит собственную копию юнитов: начните главу заново, чтобы увидеть изменения.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= Экран игры: для каждого занятого слота средства, а также уровень, опыт, максимум HP, сила / магия, мастерство, скорость, удача, защита и сопротивление каждого юнита; контрольная сумма слота пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= Очки муглов
+
+Attack Points
+= Очки атаки
+
+Dark Points
+= Очки тьмы
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= Сохранение .sav эмулятора GBA (Kingdom Hearts: Chain of Memories). Для каждого занятого слота: уровень, опыт, HP, а также CP и очки муглов у Соры или очки атаки и тьмы у Рику; уровень также записывается в превью сохранения.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= Экран игры: для каждого занятого слота уровень, опыт, HP, CP и очки муглов Соры, очки атаки и тьмы Рику. Контрольные суммы каждого изменённого слота пересчитываются; карты и предметы остаются как есть. Проверено на публичных сохранениях, в игре пока не опробовано
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= Аркана
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= Ранги карт — от 0 до 3 (выше ранга III игра помечает сохранение как читерское). Показаны только карты, которые уже есть в сохранении.
+
+Chambers cleared
+= Пройдено залов
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= Залы, пройденные с каждой надетой памятной вещью; игра вычисляет её ранг по этому числу.
+
+Fish caught
+= Пойманная рыба
+
+Gift points with each character; the game works the relationship rank out from them.
+= Очки подарков у каждого персонажа; игра вычисляет по ним ранг отношений.
+
+Highest rank
+= Максимальный ранг
+
+Keepsake
+= Памятная вещь
+
+Keepsakes
+= Памятные вещи
+
+Received
+= Получено
+
+Relationships
+= Отношения
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= Если значение выходит за собственный предел игры, она навсегда помечает сохранение как читерское, поэтому эти поля ограничены пределами, которые проверяет игра.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= Ранги обетов — от 0 до наивысшего ранга каждого обета. Показаны только обеты, которые уже есть в сохранении.
+
+Vows
+= Обеты
+

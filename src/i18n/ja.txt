@@ -27487,8 +27487,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Écran de jeu pour JC Denton : crédits, points de compétence, énergie bioélectrique, santé par partie du corps, munitions, nombre de trousses de soin et d'autres objets, niveaux de compétences et d'augmentations (les valeurs que le jeu a omises ne peuvent pas être définies). Les modifications n'ont pas encore été essayées dans le jeu
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= Écran de jeu pour les personnages sauvegardés avec les versions de profil 33 à 37 : santé, endurance, compétences, piles d'objets (l'or est Coins), qualité et durabilité, avec le SHA-512 réécrit, et un bouton Matériaux d'artisanat au maximum qui remplit au maximum de leur pile le bois, la pierre, les minerais, les métaux, les peaux et les autres matériaux ordinaires que vous portez, en laissant intacts les butins de boss, les objets d'invocation et les fragments de clé ; les personnages plus récents s'ouvrent en lecture seule. Pas encore essayé dans le jeu
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= プロフィールバージョン 33～47（現行のゲームバージョンを含む）で保存されたキャラクター用のゲーム画面。体力、スタミナ、スキル、アイテムのスタック（ゴールドは Coins）、品質と耐久度を編集でき、SHA-512 は書き直されます。「クラフト素材を最大に」ボタンは、所持している木材、石、鉱石、金属、毛皮などの通常素材をスタック上限まで増やし、ボスのドロップ、召喚アイテム、鍵の欠片はそのままにします。構造を認識できないキャラクターは読み取り専用で開きます。ゲーム内ではまだ試していません
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Écran de jeu pour le fichier du jardin des Chao : le niveau et les points de chaque stat (nage, vol, course, force, endurance, chance, intelligence) de chaque Chao ; la somme de contrôle du jardin est réécrite. La sauvegarde principale (anneaux, emblèmes) n'est pas encore modifiable. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -32968,8 +32968,8 @@ Roster size
 
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。公開されたマップファイルで確認済み、ゲーム内ではまだ未確認
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。作成したテスト用ファイルでのみ確認（公開された集落のセーブは見つからず）、ゲーム内ではまだ未確認
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement> の <settlement>.timber（zip ファイル。world.json を編集し、残りはそのまま保ちます）。科学ポイントと季節の長さ（日数）。備蓄、ビーバー、マップはツリーにあります。元のファイルは残しておいてください。ゲームの更新後にセーブが読み込めなくなることがあります。先にゲームを終了してください。
@@ -35741,6 +35741,99 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games の <セーブ>.csav。ルークのレベル、経験値、スキルポイント、セーブに既にある仲間のスキルポイント、ルークが持つ通貨とクラフト素材、セーブ一覧に表示されるレベル（レベルと一緒に変更してください）。数値とスイッチはその場で編集され、テキストと ID は読み取り専用で、それ以外はツリーにあります。クラウドセーブ（EA アプリ、Steam）が古いファイルを戻すことがあります。先にゲームを終了してください。
+
+Bellara
+= Bellara
+
+Companion skill points
+= 仲間のスキルポイント
+
+Currencies and materials
+= 通貨と素材
+
+Davrin
+= ダヴリン
+
+Emmrich
+= エムリック
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。公開セーブで確認済み、ゲーム内では未確認
+
+Harding
+= ハーディング
+
+Level shown in the save list
+= セーブ一覧に表示されるレベル
+
+Lucanis
+= ルカニス
+
+Neve
+= ネーヴ
+
+Rook
+= ルーク
+
+Taash
+= ターシュ
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターのマークスとシグス、遺物の数。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
+
+Murks
+= マークス
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> の NR0000.sl2。セーブ内の各キャラクターのマークスとシグス。遺物の数が表示されます。編集した数値やアイテムでオンラインプレイするとアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶセーブだけを編集し、その後もオフラインで遊んでください。遺物、器などセーブの残りはそのままです。先にゲームを終了してください。
+
+Sigs
+= シグス
+
+# Phantom Blade Zero
+Dust
+= ダスト
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= ゲーム画面: ファイル内の各セーブのダスト、残り日数、スピリットシャドウ。暗号化されたスロットを開いて再び封印します。Oodle で圧縮されたスロットにはゲームがインストールするコピーが必要です。公開セーブで確認済み、ゲーム内では未確認
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam ライブラリ>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID> の PBZSaveGame.sav。ファイル内の各セーブ（オートセーブと手動セーブ）のダスト、残り日数、スピリットシャドウ。ゲームはほとんどのセーブを Oodle で圧縮します。エディターはゲームがこのコンピューターにインストールしたコピーを自動で見つけて使います。武器、アイテムなどはツリーに残ります。Steam クラウドが古いファイルを戻すことがあります。先にゲームを終了してください。
+
+Remaining days
+= 残り日数
+
+Spirit Shadow
+= スピリットシャドウ
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames の <ヒーロー>_Data_Player.sav（早期アクセスのセーブ。今後のゲーム更新で構造が変わる可能性があります）。レベル、レベルの進行度、獲得した属性ポイントと使用した属性ポイント、所持しているゴールドと夜の残り火。まだ 0 の属性はセーブになく、ここでは上げられません。未使用ポイントは獲得ポイントから使用ポイントを引いた数です。保存後、同じフォルダーの Saving.sav を削除してください。そうしないとゲームが代わりに .bak コピーを読み込むことがあります（ゲームは新しい Saving.sav を書きます）。スキルポイントはヒーローの _Data_PlayerLocal.sav にあります。先にゲームを終了してください。
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames の <ヒーロー>_Data_PlayerLocal.sav（早期アクセスのセーブ。今後のゲーム更新で構造が変わる可能性があります）。まだ使っていないスキルポイント。各マスタリーとスキルに振ったポイントはツリーにあります。ヒーローが 1 つも持っていない種類のポイントはセーブになく、ここでは上げられません。保存後、同じフォルダーの Saving.sav を削除してください。そうしないとゲームが代わりに .bak コピーを読み込むことがあります。レベルと属性はヒーローの _Data_Player.sav にあります。先にゲームを終了してください。
+
+Active skill points
+= アクティブスキルポイント
+
+Attribute points earned
+= 獲得した属性ポイント
+
+Attribute points spent
+= 使用した属性ポイント
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= ゲーム画面: レベル、レベルの進行度、属性ポイント、所持しているゴールドと夜の残り火（_Data_Player.sav）、使えるスキルポイント（_Data_PlayerLocal.sav）。早期アクセスのセーブです。保存後に Saving.sav を削除してください。公開セーブで確認済み、ゲーム内では未確認
+
+Level progress
+= レベルの進行度
+
+Points to spend
+= 使えるポイント
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = 本編の料理書を解放
@@ -35846,3 +35939,534 @@ The name and house the game uses. The game's save list shows a separate copy of 
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
 = %APPDATA%\\HelloGames\\NMS\\st_<id>（Steam）の saveN.hg と、隣にあり内容が合わせて更新される mf_saveN.hg。ユニット、ナナイト、クイックシルバー、そしてエクソスーツ、宇宙船、マルチツール、貨物船、保管コンテナの各インベントリ：数量、空き枠への原材料の追加、クラフト素材を最大に、テクノロジーの修理と充電。先にゲームを閉じてください。
+
+# Madden NFL screen
+Players
+= 選手
+
+Overall
+= 総合
+
+Acceleration
+= 加速力
+
+Throw power
+= スロー力
+
+Throw accuracy short
+= 短距離パス精度
+
+Throw accuracy mid
+= 中距離パス精度
+
+Throw accuracy deep
+= 長距離パス精度
+
+Throw on the run
+= ランニングスロー
+
+Throw under pressure
+= プレッシャー下のスロー
+
+Play action
+= プレーアクション
+
+Break sack
+= サック回避
+
+Carrying
+= ボール保持
+
+Break tackle
+= タックル突破
+
+Trucking
+= トラッキング
+
+Juke move
+= ジューク
+
+Spin move
+= スピン
+
+Stiff arm
+= スティフアーム
+
+Ball carrier vision
+= ボールキャリアの視野
+
+Catching
+= キャッチ
+
+Catch in traffic
+= 競り合いのキャッチ
+
+Spectacular catch
+= スーパーキャッチ
+
+Short route running
+= ショートルート
+
+Medium route running
+= ミディアムルート
+
+Deep route running
+= ディープルート
+
+Release
+= リリース
+
+Run block
+= ランブロック
+
+Run block power
+= ランブロック（パワー）
+
+Run block finesse
+= ランブロック（技術）
+
+Pass block
+= パスブロック
+
+Pass block power
+= パスブロック（パワー）
+
+Pass block finesse
+= パスブロック（技術）
+
+Impact blocking
+= インパクトブロック
+
+Tackle
+= タックル
+
+Hit power
+= ヒットパワー
+
+Power moves
+= パワームーブ
+
+Finesse moves
+= フィネスムーブ
+
+Block shedding
+= ブロック回避
+
+Pursuit
+= 追跡
+
+Play recognition
+= プレー認識
+
+Man coverage
+= マンカバー
+
+Zone coverage
+= ゾーンカバー
+
+Press
+= プレス
+
+Kick power
+= キック力
+
+Kick accuracy
+= キック精度
+
+Quarterbacks
+= クォーターバック
+
+Running backs
+= ランニングバック
+
+Receivers
+= レシーバー
+
+Offensive line
+= オフェンスライン
+
+Defensive line
+= ディフェンスライン
+
+Linebackers
+= ラインバッカー
+
+Defensive backs
+= ディフェンシブバック
+
+Kickers, punters and snappers
+= キッカー、パンター、ロングスナッパー
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves（または Madden NFL 25）の CAREER-<name>。選手の能力値、年齢、プロ年数、背番号、身長、体重。総合はゲームが計算するため表示のみ。フランチャイズファイルのみ（Ultimate Team とオンラインフランチャイズは EA のサーバー上にあります）。先にゲームを終了してください。
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= ゲーム画面: フランチャイズファイル内の全選手の能力値、年齢、プロ年数、背番号、身長、体重をポジショングループ別に表示（総合は表示のみ、ゲームが計算します）。ファイルはゲームと同じ方法で展開・再圧縮されます。契約、チーム、資金は読み込みません。公開されているフランチャイズファイルで確認済み、ゲーム内ではまだ未確認
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= 先にゲームを終了してください。圧縮されたセーブは自動的に展開され、再び圧縮されます。アイテムの品質とレシピは変更されません。
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza の GameData<n>\data.dat（2019 年のオリジナル版。Ryza 2 と 3 は別項目です）。コール。セーブスロットのプレビューも一緒に更新します。アイテムの品質とレシピは変更しません。先にゲームを終了してください。
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面（2019 年のオリジナル版）：コール。圧縮されチェックサム付きのセーブを開いて書き戻し、ロード画面のプレビューも一緒に更新します。アイテムの品質とレシピは変更しません。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza 2 の GameData<n>\data.dat と AutoSave\data.dat（2020 年のオリジナル版）。コール。セーブスロットのプレビューも一緒に更新します。アイテムの品質、レシピ、錬金ツリーは変更しません。先にゲームを終了してください。
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= ゲーム画面（2020 年のオリジナル版）：コール。圧縮されチェックサム付きのセーブを開いて書き戻し、ロード画面のプレビューも一緒に更新します。アイテムの品質、レシピ、錬金ツリーは変更しません。公開オートセーブで確認済みで、ゲーム内ではまだ試していません
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TPメダル
+
+Ki
+= 気
+
+Basic attack
+= 基本攻撃
+
+Strike supers
+= 打撃技
+
+Ki blast supers
+= 気弾技
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= 先にゲームを終了し、オフラインでのみ編集してください。オンラインモードはアカウントを確認します。暗号化とヘッダーの合計値は自動的にやり直されます。
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= Steam\userdata\<id>\454650\remote\DBXV2 の DBXV2.sav（バージョン 1.0 の暗号化セーブ。以降のバージョンも同じオフセットを使います）。ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化とヘッダーの合計値は自動的にやり直されます。編集はオフラインでのみ行ってください。オンラインモードはアカウントを確認します。先にゲームを終了してください。
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= ゲーム画面：ゼニ、TPメダル、各カスタムキャラクターのレベル、経験値、アトリビュートポイントと 6 つのアトリビュート。暗号化されたセーブを開き、ヘッダーの合計値と MD5 とともに再び暗号化します。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインモードはアカウントを確認するため、編集はオフラインでのみ行ってください
+
+# Disgaea PC
+HIT
+= 命中
+
+RES
+= 抵抗
+
+HP now
+= 現在のHP
+
+SP now
+= 現在のSP
+
+Close the game first. The packed save is opened and packed again for you.
+= 先にゲームを終了してください。圧縮されたセーブは自動的に展開され、再び圧縮されます。
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC の SAVE<n>.DAT。各キャラクターのレベル、経験値、現在の HP と SP、キャラクター画面に表示される 8 つの能力値（装備込み）、マナ。セーブはゲーム自身の符号で再圧縮されるため、ファイルサイズが変わることがあります。先にゲームを終了してください。
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= ゲーム画面：各キャラクターのレベル、経験値、現在の HP と SP、8 つの能力値、マナ。セーブ独自の圧縮は展開され、再び圧縮されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= 先にゲームを終了してください。セーブの隣の .savslot ファイルに記録された MD5 は自動的に書き直されます。
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= ゲーム画面：クレジットと、各パーティメンバーのレベル、経験値、HP、SP。セーブの隣の .savslot 内の MD5 も合わせて更新されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= Documents\Neptunia ReBirth1 の dataNNNN.sav と、その隣の dataNNNN.savslot。クレジットと、各パーティメンバーのレベル、経験値、HP、SP。.savslot に記録された MD5 は自動的に書き直されます。先にゲームを終了してください。
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= ゲーム画面：ルクと、各パーティメンバーのレベルおよび総経験値。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+Lucre
+= ルク
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav（ADAT.sav と DAT.sav はオートセーブと設定）
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：SF_SAVE_GAME<n>.sav のグリム、名前、プレイ時間、完了した依頼、移動距離（ゲームの Odin Serializer データで、数値とテキストはその場で書き換え、アイテムはツリーに残ります）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Glims
+= グリム
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav（SF_SAVE_GAME_BACKUP<n>.sav はゲームのバックアップです）
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer の SF_SAVE_GAME<n>.sav（隣の SF_SAVE_GAME_BACKUP<n>.sav はゲーム自身のバックアップです）。グリム、名前、プレイ時間、完了した依頼。アイテム、精霊、船のその他はゲームのアイテムハッシュと入れ子のブロックにあるため、ツリーに読み取り専用で残ります。先にゲームを閉じてください。
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg（隣の .hsg.meta は別のファイルです）
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id> の <name>.hsg（ゲームのバイナリデータを包んだ gzip ファイルで、隣の .hsg.meta は別のファイルです）。所持金、欲求、幸福度、日付。事業、従業員、アイテム、スキルはツリーに残ります。先にゲームを閉じてください。
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= ゲーム画面：.hsg セーブの所持金、エネルギー、空腹、幸福度、日付（ゲームの Odin Serializer データを包んだ gzip で、変更した数値はその場で書き換え、ファイルは再圧縮されます）。公開されたアーリーアクセスのセーブで確認済み、ゲーム内ではまだ試していません
+
+# BALL x PIT
+Elevator level
+= エレベーターのレベル
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= ゲーム画面：meta1.yankai の農場の所持金、米、木材、石、日付、各キャラクターのレベル、経験値、解放（ゲームの Odin Serializer データで、変更した数値だけを書き直します）。公開されたバージョン 1.301 のセーブで確認済み、ゲーム内ではまだ試していません
+
+Homestead
+= 農場
+
+Rice
+= 米
+
+War room level
+= 作戦室のレベル
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです）
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT の meta1.yankai（meta1_backup.yankai はゲームの 2 つ目のコピーです。ゲームがそちらを読み込む場合は両方を同じように編集してください）。農場の資源、日付、各キャラクターのレベルと経験値。形式はアップデートで変わり、エディターが読めないファイルはそのままにします。先にゲームを閉じてください。
+
+# Dakar Desert Rally
+Dakar Points
+= ダカールポイント
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> の DakarDR<name>Slot.sav。ダカールポイント、レベル、経験値。キャリアスロット（車両、チーム、パーツ、ステージ結果）は大きいためツリーに残ります。セーブは 20 MB を超えるので、ツリーで開くには空きメモリが十分に必要です。先にゲームを閉じてください。
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残り、20 MB のファイルをツリーで開くには空きメモリが十分に必要です）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Player name
+= プレイヤー名
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= キャンペーン解放
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= ゲーム画面：WWE2KBATTLEGROUNDS.sav に載っている各レスラーのキャンペーン解放の有無（Unreal のセーブで、解放済みのレスラー、衣装、アリーナの一覧はツリーに残り、ゲームに通貨はありません）。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Offline wrestlers
+= オフラインのレスラー
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames の WWE2KBATTLEGROUNDS.sav。セーブに載っている各レスラーのキャンペーン解放の有無。解放済みの内容はゲームが一覧（レスラー、衣装、アリーナ、パワーアップ）として持ち、通貨はないため、それらはツリーに残ります。先にゲームを閉じてください。
+
+Wrestlers
+= レスラー
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 先にエミュレーターを閉じてください。ゲームのチェックサムは保存時に計算し直され、この画面に表示されない部分はそのままです。
+
+Frog Coins
+= カエルコイン
+
+Flower points
+= フラワーポイント
+
+Flower points (max)
+= フラワーポイント(最大)
+
+Magic Attack
+= 魔法攻撃
+
+Magic Defense
+= 魔法防御
+
+Slot 1 party
+= スロット 1：パーティ
+
+Slot 2 party
+= スロット 2：パーティ
+
+Slot 3 party
+= スロット 3：パーティ
+
+Slot 4 party
+= スロット4：パーティ
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNESエミュレーターの .srm / .sav セーブ。使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、コイン、カエルコイン、フラワーポイント、スターのかけら、各パーティメンバーのレベル・経験値・HP・能力値。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= シャインシンボル
+
+Star Power
+= スターパワー
+
+Star Power (max)
+= スターパワー(最大)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= ゲームキューブの .gci セーブ(139,328バイト)。使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、コイン、シャインシンボル、スターのかけら、マリオのレベル、スターポイント、HP、FP、BP、スターパワー。スロットの2つのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値。レベルとゴールドはセーブのプレビューにも書き込まれます。
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、レベル、経験値、ゴールド、HP、MP、4つの能力値(レベルとゴールドはプレビューにも反映)。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Advance Wars
+COs
+= CO
+
+Battle maps
+= バトルマップ
+
+Special maps
+= スペシャルマップ
+
+Vs. maps
+= 対戦マップ
+
+Pre-deployed maps
+= 配置済みマップ
+
+3-player maps
+= 3人用マップ
+
+4-player maps
+= 4人用マップ
+
+War Room maps
+= 作戦室マップ
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBAエミュレーターの .sav セーブ。最新のセーブのコインとポイント、解放済みのCO、解放済みのバトルマップのグループ。
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= ゲーム画面：最新のセーブのコインとポイント、解放済みのCOとバトルマップのグループ。セクターのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= 力／魔力
+
+Slot 1 units
+= スロット 1：ユニット
+
+Slot 2 units
+= スロット 2：ユニット
+
+Slot 3 units
+= スロット 3：ユニット
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= GBAエミュレーターの .sav セーブ。使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、能力値。中断セーブにはユニットの別コピーがあるため、変更を反映するにはチャプターをやり直してください。
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、資金と各ユニットのレベル、経験値、最大HP、力／魔力、技、速さ、幸運、守備、魔防。スロットのチェックサムは計算し直されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= モーグリポイント
+
+Attack Points
+= アタックポイント
+
+Dark Points
+= ダークポイント
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBAエミュレーターの .sav セーブ(キングダム ハーツ チェイン オブ メモリーズ)。使用中のスロットごとに、レベル、経験値、HP、ソラのCPとモーグリポイント、またはリクのアタックポイントとダークポイント。レベルはセーブのプレビューにも書き込まれます。
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= ゲーム画面：使用中のスロットごとに、レベル、経験値、HP、ソラのCPとモーグリポイント、リクのアタックポイントとダークポイント。編集したスロットのチェックは作り直され、カードとアイテムはそのままです。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= アルカナ
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= カードのランクは0〜3です（ランクIIIを超えると、ゲームはセーブデータを不正改造済みとして記録します）。セーブデータにすでにあるカードだけが表示されます。
+
+Chambers cleared
+= クリアした部屋
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= それぞれの形見を装備してクリアした部屋の数。ゲームはこの数からランクを求めます。
+
+Fish caught
+= 釣った魚
+
+Gift points with each character; the game works the relationship rank out from them.
+= 各キャラクターへのギフトポイント。ゲームはこの値から関係ランクを求めます。
+
+Highest rank
+= 最高ランク
+
+Keepsake
+= 形見
+
+Keepsakes
+= 形見
+
+Received
+= 入手済み
+
+Relationships
+= 関係
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 値がゲーム自身の上限を超えると、ゲームはセーブデータを恒久的に不正改造済みとして記録します。そのため、これらの欄はゲームが確認する上限で止まります。
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 誓いのランクは0から各誓いの最高ランクまでです。セーブデータにすでにある誓いだけが表示されます。
+
+Vows
+= 誓い
+

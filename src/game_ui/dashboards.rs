@@ -145,20 +145,25 @@ pub fn hades(ui: &mut Ui, cx: &mut GameCtx) {
     };
     let names = ["Currencies", "Plants & seeds", "Ores", "Fish", "Reagents"];
     let present: Vec<usize> = (0..names.len()).filter(|g| all.iter().any(|k| group(k) == *g)).collect();
-    if present.is_empty() {
-        return;
+    if !present.is_empty() {
+        hades_resources(ui, cx, two, &all, &present, &names, &group);
     }
+    hades_more(ui, cx, two);
+}
+
+fn hades_resources(ui: &mut Ui, cx: &mut GameCtx, two: bool, all: &[String], present: &[usize], names: &[&str; 5], group: &dyn Fn(&str) -> usize) {
+    let res = "/GameState/Resources";
     panel(ui, "Resources", |ui| {
         let labels: Vec<String> = present.iter().map(|&g| names[g].to_string()).collect();
         let t = present[tabs(ui, "hades_res_tab", &labels)];
         let mut ks: Vec<&String> = all.iter().filter(|k| group(k) == t).collect();
         ks.sort_by_key(|k| (hades_name(k, two).is_none(), hades_name(k, two).map(str::to_string).unwrap_or_else(|| words(k))));
-        let cols = ((ui.available_width() / 330.0).floor() as usize).clamp(1, 3);
+        let cols = ((ui.available_width() / 400.0).floor() as usize).clamp(1, 3);
         let per = ks.len().div_ceil(cols).max(1);
         ui.columns(cols, |cs| {
             for (c, chunk) in ks.chunks(per).enumerate() {
                 let ui = &mut cs[c];
-                let label_w = (ui.available_width() - 170.0).max(80.0);
+                let label_w = (ui.available_width() - 250.0).max(80.0);
                 for k in chunk {
                     let label = hades_name(k, two).map(str::to_string).unwrap_or_else(|| words(k));
                     cx.row_fixed(ui, &label, &join(res, k), label_w, 80.0);
@@ -166,6 +171,136 @@ pub fn hades(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     });
+}
+
+/// Keepsake name from the key: the rack's name in Hades II, the key spelled out otherwise.
+fn hades_keepsake(key: &str, two: bool) -> String {
+    if two {
+        if let Some(n) = crate::fmt::hades_data::KEEPSAKES2.iter().find(|k| k.0 == key) {
+            return n.1.to_string();
+        }
+    }
+    // The keys end in a word that only says what kind of thing it is.
+    let w = words(key);
+    w.rsplit_once(' ').map_or(w.clone(), |(a, _)| a.to_string())
+}
+
+/// The panels past the resources: ranks, keepsakes and the rest of what the save keeps by name.
+/// Only what the save already holds is listed; nothing is added to it.
+fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
+    use crate::fmt::hades_data as data;
+    let st = "/GameState";
+    let general: Vec<(&str, String)> = vec![
+        ("God Mode level", join(st, "EasyModeLevel")),
+        ("Hell Mode", join(&join(st, "Flags"), "HardMode")),
+        ("Grasp limit", join(st, "MetaUpgradeLimitLevel")),
+    ]
+    .into_iter()
+    .filter(|(_, p)| cx.get(p).is_some())
+    .collect();
+    if !general.is_empty() {
+        panel(ui, "Progress", |ui| {
+            grid(ui, cx, "hades_progress", &general);
+            if two {
+                ui.weak(tr("The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks."));
+            }
+        });
+    }
+    let mu = join(st, "MetaUpgradeState");
+    let cards: Vec<(&str, String, String)> = data::ARCANA
+        .iter()
+        .map(|(k, n)| (*n, join(&join(&mu, k), "Level"), join(&join(&mu, k), "Unlocked")))
+        .filter(|(_, lv, _)| cx.get(lv).is_some())
+        .collect();
+    if two && !cards.is_empty() {
+        panel(ui, "Arcana", |ui| {
+            ui.weak(tr("Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed."));
+            ui.set_min_width(ui.available_width());
+            egui::Grid::new("hades_arcana").num_columns(3).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+                ui.strong(tr("Card"));
+                ui.strong(tr("Rank"));
+                ui.strong(tr("Unlocked"));
+                ui.end_row();
+                for (name, level, unlocked) in &cards {
+                    cx.label(ui, name, level);
+                    cx.compact(ui, level, 70.0);
+                    if cx.get(unlocked).is_some() {
+                        cx.editor(ui, unlocked, 40.0);
+                    } else {
+                        ui.weak("\u{2013}");
+                    }
+                    ui.end_row();
+                }
+            });
+        });
+    }
+    let kc = join(st, "KeepsakeChambers");
+    let mut keeps: Vec<String> = keys(cx, &kc);
+    keeps.sort_by_key(|k| (!data::KEEPSAKES2.iter().any(|x| x.0 == k.as_str()), hades_keepsake(k, two)));
+    if !keeps.is_empty() {
+        panel(ui, "Keepsakes", |ui| {
+            ui.weak(tr("Chambers cleared with each keepsake equipped; the game works its rank out from this count."));
+            ui.set_min_width(ui.available_width());
+            // On a narrow screen the "Received" column is left out so the names keep their room.
+            let narrow = ui.available_width() < 560.0;
+            egui::Grid::new("hades_keepsakes").num_columns(if narrow { 2 } else { 3 }).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+                ui.strong(tr("Keepsake"));
+                ui.strong(tr("Chambers cleared"));
+                if !narrow {
+                    ui.strong(tr("Received"));
+                }
+                ui.end_row();
+                for k in &keeps {
+                    let count = join(&kc, k);
+                    let got = join(&join(st, "GiftPresentation"), k);
+                    cx.label(ui, &hades_keepsake(k, two), &count);
+                    cx.compact(ui, &count, 80.0);
+                    if !narrow {
+                        if cx.get(&got).is_some() {
+                            cx.editor(ui, &got, 40.0);
+                        } else {
+                            ui.weak("\u{2013}");
+                        }
+                    }
+                    ui.end_row();
+                }
+            });
+        });
+    }
+    let su = join(st, "ShrineUpgrades");
+    let vows: Vec<(&str, &str, i64)> = data::VOWS.iter().filter(|v| cx.get(&join(&su, v.0)).is_some()).map(|v| (v.0, v.1, v.2)).collect();
+    if two && !vows.is_empty() {
+        panel(ui, "Vows", |ui| {
+            ui.weak(tr("Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed."));
+            ui.set_min_width(ui.available_width());
+            egui::Grid::new("hades_vows").num_columns(3).striped(true).spacing([18.0, 4.0]).show(ui, |ui| {
+                ui.strong(tr("Vow"));
+                ui.strong(tr("Rank"));
+                ui.strong(tr("Highest rank"));
+                ui.end_row();
+                for (k, name, max) in &vows {
+                    let p = join(&su, k);
+                    cx.label(ui, name, &p);
+                    cx.compact(ui, &p, 70.0);
+                    ui.weak(max.to_string());
+                    ui.end_row();
+                }
+            });
+        });
+    }
+    if !two {
+        let rel: Vec<(&str, String)> = data::GIFTS1.iter().map(|(k, n)| (*n, join(&join(&join(st, "Gift"), k), "Value"))).filter(|(_, p)| cx.get(p).is_some()).collect();
+        if !rel.is_empty() {
+            panel(ui, "Relationships", |ui| {
+                ui.weak(tr("Gift points with each character; the game works the relationship rank out from them."));
+                grid(ui, cx, "hades_gifts", &rel);
+            });
+        }
+        let fish: Vec<(&str, String)> = data::FISH1.iter().map(|(k, n)| (*n, join(&join(st, "CaughtFish"), k))).filter(|(_, p)| cx.get(p).is_some()).collect();
+        if !fish.is_empty() {
+            panel(ui, "Fish caught", |ui| grid(ui, cx, "hades_fish", &fish));
+        }
+    }
 }
 
 // ------------------------------------------------------------------ Stardew Valley

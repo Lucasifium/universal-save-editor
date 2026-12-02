@@ -27397,8 +27397,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton용 게임 화면: 크레딧, 스킬 포인트, 생체전기 에너지, 신체 부위별 체력, 탄약, 의료 키트 및 기타 아이템 수, 스킬과 증강 레벨(게임이 생략한 값은 설정할 수 없음). 편집은 게임에서 아직 시험하지 않았습니다
 
-Game screen for characters saved with profile versions 33 to 37: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; newer characters open read-only. Not yet tried in the game
-= 프로필 버전 33~37로 저장된 캐릭터용 게임 화면: 체력, 스태미나, 스킬, 아이템 스택(골드는 Coins), 품질과 내구도. SHA-512를 다시 기록하며, 제작 재료 최대로 버튼은 보유한 나무, 돌, 광석, 금속, 가죽 및 기타 일반 재료를 스택 크기까지 채우고 보스 드랍, 소환 아이템, 열쇠 조각은 건드리지 않습니다. 더 최신 캐릭터는 읽기 전용으로 열립니다. 게임에서는 아직 시험하지 않았습니다
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
+= 프로필 버전 33~47(현재 게임 버전 포함)로 저장된 캐릭터용 게임 화면: 체력, 스태미나, 스킬, 아이템 스택(골드는 Coins), 품질과 내구도. SHA-512를 다시 기록하며, 제작 재료 최대로 버튼은 보유한 나무, 돌, 광석, 금속, 가죽 및 기타 일반 재료를 스택 크기까지 채우고 보스 드랍, 소환 아이템, 열쇠 조각은 건드리지 않습니다. 구조를 알 수 없는 캐릭터는 읽기 전용으로 열립니다. 게임에서는 아직 시험하지 않았습니다
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao 가든 파일용 게임 화면: 각 Chao의 레벨과 모든 능력치(수영, 비행, 달리기, 파워, 스태미나, 운, 지능)의 포인트. 가든의 체크섬은 다시 기록됩니다. 메인 세이브(링, 엠블럼)는 아직 편집하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -32891,8 +32891,8 @@ Roster size
 
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Checked on a public map file, not yet tried in the game
-= 게임 화면: 과학 포인트와 온화한 계절, 가뭄, 배드타이드의 기간. .timber zip을 열고 나머지는 그대로 둔 채 다시 압축합니다. 공개된 맵 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
+= 게임 화면: 과학 포인트와 온화한 계절, 가뭄, 배드타이드의 기간. .timber zip을 열고 나머지는 그대로 둔 채 다시 압축합니다. 직접 만든 파일로만 시험했으며(공개된 정착지 세이브를 찾지 못함) 게임에서는 아직 시험하지 않았습니다
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement>의 <settlement>.timber입니다 (zip 파일이며 world.json을 편집하고 나머지는 그대로 둡니다). 과학 포인트와 계절 길이(일 단위)를 편집합니다. 비축물, 비버, 맵은 트리에 남아 있습니다. 원본을 보관하세요. 게임 업데이트 후 세이브가 불러와지지 않을 수 있습니다. 먼저 게임을 종료하세요.
@@ -35664,6 +35664,99 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = 게임 화면: 슬롯별 목숨, 스타 조각, 코인, 사망 횟수, 배고픈 치코, 파워 스타 문, 월드별 파워 스타와 코멧 메달. Wii의 복호화된 GameData.bin을 열며, 새 파워 스타를 넣으면 월드맵이 해금된 것으로 표시되고 파일의 검사값을 다시 계산합니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
 
+# Dragon Age: The Veilguard
+<save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
+= Documents\BioWare\Dragon Age The Veilguard\save games의 <세이브>.csav입니다. 루크의 레벨, 경험치, 스킬 포인트와 세이브에 이미 있는 동료의 스킬 포인트, 루크가 가진 화폐와 제작 재료, 세이브 목록에 표시되는 레벨(레벨과 함께 바꾸세요)을 편집합니다. 숫자와 스위치는 제자리에서 편집되고 텍스트와 ID는 읽기 전용이며 나머지는 트리에 있습니다. 클라우드 세이브(EA 앱, Steam)가 이전 파일을 되돌릴 수 있습니다. 먼저 게임을 종료하세요.
+
+Bellara
+= Bellara
+
+Companion skill points
+= 동료 스킬 포인트
+
+Currencies and materials
+= 화폐와 재료
+
+Davrin
+= 다브린
+
+Emmrich
+= 엠릭
+
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
+= 게임 화면: 루크의 레벨, 경험치, 스킬 포인트와 세이브에 있는 동료의 스킬 포인트, 화폐와 제작 재료, 세이브 목록에 표시되는 레벨. 압축된 세이브를 열어 제자리에서 편집하고 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Harding
+= 하딩
+
+Level shown in the save list
+= 세이브 목록에 표시되는 레벨
+
+Lucanis
+= 루카니스
+
+Neve
+= 네브
+
+Rook
+= 루크
+
+Taash
+= 타쉬
+
+# Elden Ring Nightreign
+Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 게임 화면: 모든 캐릭터의 머크와 시그, 유물 개수. 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Murks
+= 머크
+
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID>의 NR0000.sl2입니다. 세이브 안 모든 캐릭터의 머크와 시그를 편집하며 유물 개수가 표시됩니다. 수정한 능력치나 아이템으로 온라인에서 플레이하면 계정이 정지될 수 있습니다(Easy Anti-Cheat). 오프라인으로 플레이하는 세이브만 편집하고 이후에도 오프라인으로 플레이하세요. 유물, 그릇 등 세이브의 나머지는 그대로 유지됩니다. 먼저 게임을 종료하세요.
+
+Sigs
+= 시그
+
+# Phantom Blade Zero
+Dust
+= 먼지
+
+Game screen: Dust, remaining days and Spirit Shadow of every save in the file. The encrypted slots are opened and sealed again; slots packed with Oodle need the copy the game installs. Checked on a public save, not yet tried in the game
+= 게임 화면: 파일 안 모든 세이브의 먼지, 남은 일수, 영혼 그림자. 암호화된 슬롯을 열고 다시 봉인합니다. Oodle로 압축된 슬롯에는 게임이 설치하는 사본이 필요합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+PBZSaveGame.sav from <Steam library>\\steamapps\\common\\PBZ\\ProjectPBZ\\Saved\\SaveGames\\Steam\\<Steam id>. Dust, remaining days and Spirit Shadow of every save in the file (autosaves and manual saves). The game packs most saves with Oodle: the editor uses the copy the game installs on this computer, found automatically. Weapons, items and the rest stay in the Tree. Steam Cloud can bring back the old file. Close the game first.
+= <Steam 라이브러리>\steamapps\common\PBZ\ProjectPBZ\Saved\SaveGames\Steam\<Steam ID>의 PBZSaveGame.sav입니다. 파일 안 모든 세이브(자동 저장과 수동 저장)의 먼지, 남은 일수, 영혼 그림자를 편집합니다. 게임은 대부분의 세이브를 Oodle로 압축합니다. 편집기는 게임이 이 컴퓨터에 설치한 사본을 자동으로 찾아 사용합니다. 무기, 아이템 등은 트리에 남아 있습니다. Steam 클라우드가 이전 파일을 되돌릴 수 있습니다. 먼저 게임을 종료하세요.
+
+Remaining days
+= 남은 일수
+
+Spirit Shadow
+= 영혼 그림자
+
+# Titan Quest II
+<hero>_Data_Player.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). Level, level progress, the attribute points earned and spent, and the gold and Embers of Night carried. An attribute still at 0 isn't in the save and can't be raised here. Unspent points are the points earned minus the ones spent. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead (it writes a new Saving.sav). Skill points are in the hero's _Data_PlayerLocal.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames의 <영웅>_Data_Player.sav입니다(앞서 해보기 세이브이며, 이후 게임 업데이트로 구조가 바뀔 수 있습니다). 레벨, 레벨 진행도, 얻은 속성 포인트와 사용한 속성 포인트, 가지고 있는 골드와 밤의 잉걸불을 편집합니다. 아직 0인 속성은 세이브에 없어 여기서 올릴 수 없습니다. 남은 포인트는 얻은 포인트에서 사용한 포인트를 뺀 값입니다. 저장한 뒤 같은 폴더의 Saving.sav를 삭제하세요. 그러지 않으면 게임이 대신 .bak 사본을 불러올 수 있습니다(게임이 새 Saving.sav를 씁니다). 스킬 포인트는 영웅의 _Data_PlayerLocal.sav에 있습니다. 먼저 게임을 종료하세요.
+
+<hero>_Data_PlayerLocal.sav from %LOCALAPPDATA%\\TQ2\\Saved\\SaveGames (Early Access saves; a later game update may change the layout). The skill points still to spend; the points put into each mastery and skill are in the Tree. A kind of point the hero has none of isn't in the save and can't be raised here. After saving, delete Saving.sav in the same folder, or the game may load its .bak copy instead. Level and attributes are in the hero's _Data_Player.sav. Close the game first.
+= %LOCALAPPDATA%\TQ2\Saved\SaveGames의 <영웅>_Data_PlayerLocal.sav입니다(앞서 해보기 세이브이며, 이후 게임 업데이트로 구조가 바뀔 수 있습니다). 아직 사용하지 않은 스킬 포인트를 편집합니다. 각 마스터리와 스킬에 넣은 포인트는 트리에 있습니다. 영웅이 하나도 갖고 있지 않은 종류의 포인트는 세이브에 없어 여기서 올릴 수 없습니다. 저장한 뒤 같은 폴더의 Saving.sav를 삭제하세요. 그러지 않으면 게임이 대신 .bak 사본을 불러올 수 있습니다. 레벨과 속성은 영웅의 _Data_Player.sav에 있습니다. 먼저 게임을 종료하세요.
+
+Active skill points
+= 액티브 스킬 포인트
+
+Attribute points earned
+= 얻은 속성 포인트
+
+Attribute points spent
+= 사용한 속성 포인트
+
+Game screens: level, level progress, attribute points and the gold and Embers of Night carried (_Data_Player.sav), and the skill points to spend (_Data_PlayerLocal.sav). Early Access saves; delete Saving.sav after saving. Checked on public saves, not yet tried in the game
+= 게임 화면: 레벨, 레벨 진행도, 속성 포인트, 가지고 있는 골드와 밤의 잉걸불(_Data_Player.sav), 사용할 스킬 포인트(_Data_PlayerLocal.sav). 앞서 해보기 세이브이며 저장한 뒤 Saving.sav를 삭제하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Level progress
+= 레벨 진행도
+
+Points to spend
+= 사용할 포인트
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = 본편 요리책 해금
@@ -35769,3 +35862,534 @@ The name and house the game uses. The game's save list shows a separate copy of 
 
 saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
 = %APPDATA%\\HelloGames\\NMS\\st_<id>(Steam)의 saveN.hg와, 그에 맞게 갱신되는 옆의 mf_saveN.hg. 유닛, 나나이트, 퀵실버, 그리고 엑소슈트, 우주선, 멀티툴, 화물선, 보관 컨테이너의 모든 인벤토리: 수량, 빈칸에 원자재 추가, 제작 재료 최대, 기술 수리 및 충전. 먼저 게임을 종료하세요.
+
+# Madden NFL screen
+Players
+= 선수
+
+Overall
+= 종합
+
+Acceleration
+= 가속력
+
+Throw power
+= 송구력
+
+Throw accuracy short
+= 단거리 패스 정확도
+
+Throw accuracy mid
+= 중거리 패스 정확도
+
+Throw accuracy deep
+= 장거리 패스 정확도
+
+Throw on the run
+= 러닝 스로
+
+Throw under pressure
+= 압박 속 송구
+
+Play action
+= 플레이 액션
+
+Break sack
+= 색 회피
+
+Carrying
+= 볼 캐링
+
+Break tackle
+= 태클 돌파
+
+Trucking
+= 트러킹
+
+Juke move
+= 주크 무브
+
+Spin move
+= 스핀 무브
+
+Stiff arm
+= 스티프 암
+
+Ball carrier vision
+= 볼 캐리어 시야
+
+Catching
+= 캐칭
+
+Catch in traffic
+= 경합 캐치
+
+Spectacular catch
+= 환상적인 캐치
+
+Short route running
+= 숏 루트 러닝
+
+Medium route running
+= 미디엄 루트 러닝
+
+Deep route running
+= 딥 루트 러닝
+
+Release
+= 릴리스
+
+Run block
+= 런 블록
+
+Run block power
+= 런 블록 파워
+
+Run block finesse
+= 런 블록 기술
+
+Pass block
+= 패스 블록
+
+Pass block power
+= 패스 블록 파워
+
+Pass block finesse
+= 패스 블록 기술
+
+Impact blocking
+= 임팩트 블로킹
+
+Tackle
+= 태클
+
+Hit power
+= 히트 파워
+
+Power moves
+= 파워 무브
+
+Finesse moves
+= 피네스 무브
+
+Block shedding
+= 블록 떨쳐내기
+
+Pursuit
+= 추격
+
+Play recognition
+= 플레이 인식
+
+Man coverage
+= 맨 커버리지
+
+Zone coverage
+= 존 커버리지
+
+Press
+= 프레스
+
+Kick power
+= 킥 파워
+
+Kick accuracy
+= 킥 정확도
+
+Quarterbacks
+= 쿼터백
+
+Running backs
+= 러닝백
+
+Receivers
+= 리시버
+
+Offensive line
+= 공격 라인
+
+Defensive line
+= 수비 라인
+
+Linebackers
+= 라인배커
+
+Defensive backs
+= 디펜시브 백
+
+Kickers, punters and snappers
+= 키커, 펀터, 롱 스내퍼
+
+CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' ratings, age, years pro, jersey number, height and weight; overall is worked out by the game and shown only. Franchise files only (Ultimate Team and online franchises live on EA's servers). Close the game first.
+= Documents\Madden NFL 26\saves(또는 Madden NFL 25)의 CAREER-<name>. 선수의 능력치, 나이, 프로 연차, 등번호, 키, 몸무게. 종합은 게임이 계산하므로 표시만 됩니다. 프랜차이즈 파일만 해당(Ultimate Team과 온라인 프랜차이즈는 EA 서버에 있습니다). 먼저 게임을 종료하세요.
+
+Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
+= 게임 화면: 프랜차이즈 파일에 있는 모든 선수의 능력치, 나이, 프로 연차, 등번호, 키, 몸무게를 포지션 그룹별로 표시(종합은 표시만 되며 게임이 계산합니다). 파일은 게임이 쓰는 방식대로 풀고 다시 압축합니다. 계약, 팀, 자금은 읽지 않습니다. 공개된 프랜차이즈 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+# Atelier Ryza
+Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
+= 먼저 게임을 종료하십시오. 압축된 세이브는 자동으로 풀고 다시 압축합니다. 아이템 품질과 레시피는 건드리지 않습니다.
+
+GameData<n>\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza (the original 2019 game; Ryza 2 and 3 have their own entries). Cole, with the save slot's preview kept in step. Item qualities and recipes are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza의 GameData<n>\data.dat(2019년 오리지널 게임, Ryza 2와 3은 별도 항목). Cole. 세이브 슬롯 미리보기도 함께 갱신합니다. 아이템 품질과 레시피는 건드리지 않습니다. 먼저 게임을 종료하십시오.
+
+Game screen (original 2019 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities and recipes are left alone. Checked on a public save, not yet tried in the game
+= 게임 화면(2019년 오리지널 출시판): Cole. 압축되고 체크섬이 있는 세이브를 열어 다시 쓰며, 불러오기 메뉴의 미리보기도 함께 갱신합니다. 아이템 품질과 레시피는 건드리지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Atelier Ryza 2
+GameData<n>\\data.dat and AutoSave\\data.dat from Documents\\KoeiTecmo\\Atelier Ryza 2 (the original 2020 game). Cole, with the save slot's preview kept in step. Item qualities, recipes and the alchemy tree are left alone. Close the game first.
+= Documents\KoeiTecmo\Atelier Ryza 2의 GameData<n>\data.dat와 AutoSave\data.dat(2020년 오리지널 게임). Cole. 세이브 슬롯 미리보기도 함께 갱신합니다. 아이템 품질, 레시피, 연금 트리는 건드리지 않습니다. 먼저 게임을 종료하십시오.
+
+Game screen (original 2020 release): Cole. The packed, checksummed save is opened and written back with its load-menu preview kept in step; item qualities, recipes and the alchemy tree are left alone. Checked on a public autosave, not yet tried in the game
+= 게임 화면(2020년 오리지널 출시판): Cole. 압축되고 체크섬이 있는 세이브를 열어 다시 쓰며, 불러오기 메뉴의 미리보기도 함께 갱신합니다. 아이템 품질, 레시피, 연금 트리는 건드리지 않습니다. 공개 자동 저장으로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Dragon Ball Xenoverse 2
+TP medals
+= TP 메달
+
+Ki
+= 기
+
+Basic attack
+= 기본 공격
+
+Strike supers
+= 타격 슈퍼
+
+Ki blast supers
+= 기탄 슈퍼
+
+Close the game first and edit offline only: the online modes check your account. The encryption and the header sums are redone for you.
+= 먼저 게임을 종료하고 오프라인에서만 편집하십시오. 온라인 모드는 계정을 확인합니다. 암호화와 헤더 합계는 자동으로 다시 만들어집니다.
+
+DBXV2.sav from Steam\\userdata\\<id>\\454650\\remote\\DBXV2 (the encrypted save of version 1.0; later versions use the same offsets). Zeni, TP medals, and the level, experience, attribute points and six attributes of each custom character. The encryption and the header sums are redone for you. Edit offline only: the online modes check your account. Close the game first.
+= Steam\userdata\<id>\454650\remote\DBXV2의 DBXV2.sav(버전 1.0의 암호화된 세이브, 이후 버전도 같은 오프셋 사용). 제니, TP 메달, 각 커스텀 캐릭터의 레벨, 경험치, 능력 포인트와 여섯 가지 능력치. 암호화와 헤더 합계는 자동으로 다시 만들어집니다. 오프라인에서만 편집하십시오. 온라인 모드는 계정을 확인합니다. 먼저 게임을 종료하십시오.
+
+Game screen: Zeni, TP medals and each custom character's level, experience, attribute points and six attributes. The encrypted save is opened and encrypted again with its header sums and MD5. Checked on a public save, not yet tried in the game. The online modes check your account, so edit offline only
+= 게임 화면: 제니, TP 메달, 각 커스텀 캐릭터의 레벨, 경험치, 능력 포인트와 여섯 가지 능력치. 암호화된 세이브를 열고 헤더 합계와 MD5와 함께 다시 암호화합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다. 온라인 모드는 계정을 확인하므로 오프라인에서만 편집하십시오
+
+# Disgaea PC
+HIT
+= 명중
+
+RES
+= 저항
+
+HP now
+= 현재 HP
+
+SP now
+= 현재 SP
+
+Close the game first. The packed save is opened and packed again for you.
+= 먼저 게임을 종료하십시오. 압축된 세이브는 자동으로 풀고 다시 압축합니다.
+
+SAVE<n>.DAT from Documents\\Disgaea PC. Each character's level, experience, current HP and SP, the eight stats as the character screen shows them (equipment included) and mana. The save is packed again with the game's own codes, so the file can change in size. Close the game first.
+= Documents\Disgaea PC의 SAVE<n>.DAT. 각 캐릭터의 레벨, 경험치, 현재 HP와 SP, 캐릭터 화면에 표시되는 여덟 가지 능력치(장비 포함), 마나. 세이브는 게임 고유의 코드로 다시 압축되므로 파일 크기가 달라질 수 있습니다. 먼저 게임을 종료하십시오.
+
+Game screen: each character's level, experience, current HP and SP, the eight stats and mana. The save's own compression is unpacked and packed again. Checked on public saves, not yet tried in the game
+= 게임 화면: 각 캐릭터의 레벨, 경험치, 현재 HP와 SP, 여덟 가지 능력치, 마나. 세이브 고유의 압축을 풀고 다시 압축합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Hyperdimension Neptunia Re;Birth1
+Close the game first. The MD5 kept in the .savslot file beside the save is written again for you.
+= 먼저 게임을 종료하십시오. 세이브 옆 .savslot 파일에 있는 MD5는 자동으로 다시 기록됩니다.
+
+Game screen: credits, and each party member's level, experience, HP and SP. The MD5 in the .savslot beside the save is kept in step. Checked on public saves, not yet tried in the game
+= 게임 화면: 크레딧과 각 파티원의 레벨, 경험치, HP, SP. 세이브 옆 .savslot의 MD5도 함께 맞춰집니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to it. Credits, and each party member's level, experience, HP and SP. The MD5 kept in the .savslot file is written again for you. Close the game first.
+= Documents\Neptunia ReBirth1의 dataNNNN.sav와 그 옆의 dataNNNN.savslot. 크레딧과 각 파티원의 레벨, 경험치, HP, SP. .savslot 파일에 있는 MD5는 자동으로 다시 기록됩니다. 먼저 게임을 종료하십시오.
+
+# Trials of Mana
+Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= 게임 화면: Lucre와 각 파티원의 레벨 및 총 경험치. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Lucre
+= Lucre
+
+SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
+= SDAT00.sav … SDAT11.sav (ADAT.sav와 DAT.sav는 자동 저장과 설정)
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames의 SDAT<nn>.sav. Lucre와 각 파티원의 레벨 및 총 경험치. 다른 능력치는 레벨에 맞춰 다시 계산되지 않습니다. 먼저 게임을 종료하십시오.
+
+# Spiritfarer
+Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
+= 게임 화면: SF_SAVE_GAME<n>.sav의 글림, 이름, 플레이 시간, 완료한 의뢰, 이동 거리 (게임의 Odin Serializer 데이터이며, 숫자와 텍스트는 제자리에서 바뀌고 아이템은 트리에 남습니다). 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Glims
+= 글림
+
+SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav is the game's backup)
+= SF_SAVE_GAME<n>.sav (SF_SAVE_GAME_BACKUP<n>.sav는 게임의 백업입니다)
+
+SF_SAVE_GAME<n>.sav from AppData\\LocalLow\\Thunder Lotus Games\\Spiritfarer (SF_SAVE_GAME_BACKUP<n>.sav beside it is the game's own backup). Your Glims, name, play time and quests done. Items, spirits and the rest of the boat sit in the game's own item hashes and nested blocks, so they stay in the Tree, read only. Close the game first.
+= AppData\LocalLow\Thunder Lotus Games\Spiritfarer의 SF_SAVE_GAME<n>.sav (옆의 SF_SAVE_GAME_BACKUP<n>.sav는 게임 자체 백업입니다). 글림, 이름, 플레이 시간, 완료한 의뢰. 아이템, 영혼, 배의 나머지는 게임의 아이템 해시와 중첩 블록에 들어 있어 트리에서 읽기 전용으로 남습니다. 먼저 게임을 닫으세요.
+
+# Big Ambitions
+<name>.hsg (the .hsg.meta beside it is separate)
+= <name>.hsg (옆의 .hsg.meta는 별도 파일입니다)
+
+<name>.hsg from AppData\\LocalLow\\Hovgaard Games\\Big Ambitions\\SaveGames\\<id> (a gzip file around the game's binary data; the .hsg.meta beside it is separate). Your cash, needs, happiness and the day. Businesses, employees, items and skills stay in the Tree. Close the game first.
+= AppData\LocalLow\Hovgaard Games\Big Ambitions\SaveGames\<id>의 <name>.hsg (게임의 바이너리 데이터를 감싼 gzip 파일이며, 옆의 .hsg.meta는 별도 파일입니다). 돈, 욕구, 행복도, 날짜. 사업체, 직원, 아이템, 스킬은 트리에 남습니다. 먼저 게임을 닫으세요.
+
+Game screen: money, energy, hunger, happiness and the day from a .hsg save (gzip around the game's Odin Serializer data; the numbers you change are patched in place and the file is compressed again). Checked on a public Early Access save, not yet tried in the game
+= 게임 화면: .hsg 저장 파일의 돈, 에너지, 배고픔, 행복도, 날짜 (게임의 Odin Serializer 데이터를 감싼 gzip이며, 바꾼 숫자는 제자리에서 바뀌고 파일은 다시 압축됩니다). 공개된 앞서 해보기 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+# BALL x PIT
+Elevator level
+= 엘리베이터 레벨
+
+Game screen: the homestead's money, rice, wood and stone, the day, and each character's level, experience and unlock from meta1.yankai (the game's Odin Serializer data; only the numbers you change are rewritten). Checked on a public save of version 1.301, not yet tried in the game
+= 게임 화면: meta1.yankai의 농장 돈, 쌀, 나무, 돌, 날짜, 각 캐릭터의 레벨, 경험치, 해금 (게임의 Odin Serializer 데이터이며, 바꾼 숫자만 다시 기록됩니다). 공개된 1.301 버전 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Homestead
+= 농장
+
+Rice
+= 쌀
+
+War room level
+= 작전실 레벨
+
+meta1.yankai (meta1_backup.yankai is the game's second copy)
+= meta1.yankai (meta1_backup.yankai는 게임의 두 번째 사본입니다)
+
+meta1.yankai from AppData\\LocalLow\\Kenny Sun\\BALL x PIT (meta1_backup.yankai is the game's second copy; edit both the same way if the game loads it instead). Your homestead's resources, the day, and each character's level and experience. The format changes between updates, so a file the editor can't read is left alone. Close the game first.
+= AppData\LocalLow\Kenny Sun\BALL x PIT의 meta1.yankai (meta1_backup.yankai는 게임의 두 번째 사본이며, 게임이 그것을 불러오면 둘 다 똑같이 수정하세요). 농장 자원, 날짜, 각 캐릭터의 레벨과 경험치. 형식은 업데이트마다 바뀌며, 편집기가 읽을 수 없는 파일은 그대로 둡니다. 먼저 게임을 닫으세요.
+
+# Dakar Desert Rally
+Dakar Points
+= 다카르 포인트
+
+DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
+= %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>의 DakarDR<name>Slot.sav. 다카르 포인트, 레벨, 경험치. 커리어 슬롯(차량, 팀, 부품, 스테이지 결과)은 크기 때문에 트리에 남습니다. 저장 파일이 20MB가 넘어 트리로 열려면 여유 메모리가 충분해야 합니다. 먼저 게임을 닫으세요.
+
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
+= 게임 화면: DakarDRSave1Slot.sav의 다카르 포인트, 플레이어 레벨, 경험치 (언리얼 저장 파일이며, 커리어 슬롯은 트리에 남고 20MB 파일을 트리로 열려면 여유 메모리가 충분해야 합니다). 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Player name
+= 플레이어 이름
+
+# WWE 2K Battlegrounds
+Campaign unlocked
+= 캠페인 해금
+
+Game screen: whether the campaign is unlocked for each wrestler the save lists, from WWE2KBATTLEGROUNDS.sav (an Unreal save; the lists of unlocked wrestlers, outfits and arenas stay in the Tree, and the game has no currency). Checked on a public save, not yet tried in the game
+= 게임 화면: WWE2KBATTLEGROUNDS.sav에 나열된 각 레슬러의 캠페인 해금 여부 (언리얼 저장 파일이며, 해금된 레슬러, 의상, 경기장 목록은 트리에 남고 게임에는 화폐가 없습니다). 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Offline wrestlers
+= 오프라인 레슬러
+
+WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Whether the campaign is unlocked for each wrestler the save lists. The game keeps what is unlocked as lists (wrestlers, outfits, arenas, power-ups) and has no currency, so those stay in the Tree. Close the game first.
+= %LOCALAPPDATA%\WWEPlaygrounds\Saved\SaveGames의 WWE2KBATTLEGROUNDS.sav. 저장 파일에 나열된 각 레슬러의 캠페인 해금 여부. 게임은 해금 내용을 목록(레슬러, 의상, 경기장, 파워업)으로 보관하며 화폐가 없으므로 트리에 남습니다. 먼저 게임을 닫으세요.
+
+Wrestlers
+= 레슬러
+# Super Mario RPG
+Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
+= 먼저 에뮬레이터를 닫으세요. 게임의 체크섬은 저장할 때 다시 계산되며, 이 화면에 표시되지 않는 부분은 그대로 유지됩니다.
+
+Frog Coins
+= 개구리 코인
+
+Flower points
+= 플라워 포인트
+
+Flower points (max)
+= 플라워 포인트 (최대)
+
+Magic Attack
+= 마법 공격
+
+Magic Defense
+= 마법 방어
+
+Slot 1 party
+= 슬롯 1: 파티
+
+Slot 2 party
+= 슬롯 2: 파티
+
+Slot 3 party
+= 슬롯 3: 파티
+
+Slot 4 party
+= 슬롯 4: 파티
+
+A SNES emulator's .srm / .sav save. Per used slot: the coins, Frog Coins, flower points and Star Pieces, and each party member's level, experience, HP and stats.
+= SNES 에뮬레이터의 .srm / .sav 세이브입니다. 사용 중인 슬롯마다 코인, 개구리 코인, 플라워 포인트, Star Pieces, 각 파티원의 레벨, 경험치, HP, 능력치를 다룹니다.
+
+Game screen: for each used slot the coins, Frog Coins, flower points and Star Pieces, and every party member's level, experience, HP and stats. Checked on a public save, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 코인, 개구리 코인, 플라워 포인트, Star Pieces, 각 파티원의 레벨, 경험치, HP, 능력치. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Paper Mario: The Thousand-Year Door
+Shine Sprites
+= 샤인 스프라이트
+
+Star Power
+= 스타 파워
+
+Star Power (max)
+= 스타 파워 (최대)
+
+A GameCube .gci save (139,328 bytes). Per used slot: the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power.
+= 게임큐브 .gci 세이브(139,328바이트)입니다. 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워를 다룹니다.
+
+Game screen: for each used slot the coins, Shine Sprites, Star Pieces, Mario's level, Star Points, HP, FP, BP and Star Power; both of the slot's sums are made again. Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 코인, 샤인 스프라이트, Star Pieces, 마리오의 레벨, 스타 포인트, HP, FP, BP, 스타 파워. 슬롯의 체크섬 두 개가 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Castlevania: Aria of Sorrow
+A GBA emulator's .sav save. Per used slot: the level, experience, gold, HP, MP and the four stats; the level and gold are also written to the slot's save preview.
+= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종을 다루며, 레벨과 골드는 세이브 미리보기에도 기록됩니다.
+
+Game screen: for each used slot the level, experience, gold, HP, MP and the four stats (the level and gold also in the save preview). Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, 골드, HP, MP, 능력치 4종(레벨과 골드는 미리보기에도 반영). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Advance Wars
+COs
+= CO
+
+Battle maps
+= 배틀 맵
+
+Special maps
+= 스페셜 맵
+
+Vs. maps
+= 대전 맵
+
+Pre-deployed maps
+= 사전 배치 맵
+
+3-player maps
+= 3인용 맵
+
+4-player maps
+= 4인용 맵
+
+War Room maps
+= 작전실 맵
+
+Andy
+= Andy
+
+Drake
+= Drake
+
+Eagle
+= Eagle
+
+Kanbei
+= Kanbei
+
+Nell
+= Nell
+
+Olaf
+= Olaf
+
+Sami
+= Sami
+
+Sonja
+= Sonja
+
+Sturm
+= Sturm
+
+A GBA emulator's .sav save. The newest save's coins and points, the unlocked COs and the unlocked groups of battle maps.
+= GBA 에뮬레이터의 .sav 세이브입니다. 가장 최근 세이브의 코인과 포인트, 해금된 CO, 해금된 배틀 맵 그룹을 다룹니다.
+
+Game screen: the newest save's coins and points, the unlocked COs and the unlocked battle map groups; the sector's check is made again. Checked on public saves, not yet tried in the game
+= 게임 화면: 가장 최근 세이브의 코인과 포인트, 해금된 CO와 배틀 맵 그룹. 섹터의 체크섬이 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Fire Emblem: The Blazing Blade
+Strength / Magic
+= 힘 / 마력
+
+Slot 1 units
+= 슬롯 1: 유닛
+
+Slot 2 units
+= 슬롯 2: 유닛
+
+Slot 3 units
+= 슬롯 3: 유닛
+
+A GBA emulator's .sav save. Per used slot: the funds and each unit's level, experience, maximum HP and stats. A suspended chapter keeps its own copy of the units: restart the chapter to see the changes.
+= GBA 에뮬레이터의 .sav 세이브입니다. 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 능력치를 다룹니다. 중단 저장은 유닛의 사본을 따로 가지므로, 변경을 보려면 챕터를 다시 시작하세요.
+
+Game screen: for each used slot the funds and every unit's level, experience, maximum HP, strength / magic, skill, speed, luck, defense and resistance; the slot's check is made again. Checked on a public save, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 자금과 각 유닛의 레벨, 경험치, 최대 HP, 힘 / 마력, 기술, 속도, 행운, 수비, 마방. 슬롯의 체크가 다시 계산됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# Kingdom Hearts Chain of Memories
+Riku 1
+= Riku 1
+
+Riku 2
+= Riku 2
+
+Sora 1
+= Sora 1
+
+Sora 2
+= Sora 2
+
+Moogle Points
+= 모그리 포인트
+
+Attack Points
+= 공격 포인트
+
+Dark Points
+= 다크 포인트
+
+A GBA emulator's .sav save (Kingdom Hearts: Chain of Memories). Per used slot: the level, experience, HP, and Sora's CP and Moogle Points or Riku's Attack and Dark Points; the level is also written to the save preview.
+= GBA 에뮬레이터의 .sav 세이브(킹덤 하츠 체인 오브 메모리즈)입니다. 사용 중인 슬롯마다 레벨, 경험치, HP, 소라의 CP와 모그리 포인트 또는 리쿠의 공격 포인트와 다크 포인트를 다룹니다. 레벨은 세이브 미리보기에도 기록됩니다.
+
+Game screen: for each used slot the level, experience, HP, Sora's CP and Moogle Points, Riku's Attack and Dark Points. Each edited slot's checks are made again; the cards and items are left as they are. Checked on public saves, not yet tried in the game
+= 게임 화면: 사용 중인 슬롯마다 레벨, 경험치, HP, 소라의 CP와 모그리 포인트, 리쿠의 공격 포인트와 다크 포인트. 편집한 슬롯의 체크는 다시 계산되며 카드와 아이템은 그대로 둡니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+# src/game_ui/dashboards.rs (Hades ranks, keepsakes, vows)
+Arcana
+= 아르카나
+
+Card ranks go from 0 to 3 (the game marks a save as cheated above rank III). Only cards the save already holds are listed.
+= 카드 랭크는 0에서 3까지입니다(랭크 III를 넘으면 게임이 세이브를 변조된 것으로 표시합니다). 세이브에 이미 있는 카드만 표시됩니다.
+
+Chambers cleared
+= 클리어한 방
+
+Chambers cleared with each keepsake equipped; the game works its rank out from this count.
+= 각 기념품을 장착하고 클리어한 방의 수이며, 게임은 이 수로 랭크를 계산합니다.
+
+Fish caught
+= 낚은 물고기
+
+Gift points with each character; the game works the relationship rank out from them.
+= 각 캐릭터에게 준 선물 포인트이며, 게임은 이 값으로 관계 랭크를 계산합니다.
+
+Highest rank
+= 최고 랭크
+
+Keepsake
+= 기념품
+
+Keepsakes
+= 기념품
+
+Received
+= 받음
+
+Relationships
+= 관계
+
+The game marks a save as cheated for good when a value goes past its own limit, so these boxes stop at the limits the game checks.
+= 값이 게임의 자체 한도를 넘으면 게임이 세이브를 영구히 변조된 것으로 표시하므로, 이 칸들은 게임이 확인하는 한도에서 멈춥니다.
+
+Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds are listed.
+= 서약 랭크는 0부터 각 서약의 최고 랭크까지입니다. 세이브에 이미 있는 서약만 표시됩니다.
+
+Vows
+= 서약
+

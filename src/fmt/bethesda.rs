@@ -50,17 +50,10 @@ impl R<'_> {
     fn f32(&mut self) -> Result<f32, String> {
         Ok(f32::from_le_bytes(self.bytes(4)?.try_into().unwrap()))
     }
-    /// u16 length + text: UTF-8 when the bytes are valid UTF-8 (Russian and other non-Latin games write it),
-    /// otherwise Windows-1252.
+    /// u16 length + text, see `legacy_text`.
     fn wstring(&mut self) -> Result<String, String> {
         let n = self.u16()? as usize;
-        let b = self.bytes(n)?;
-        if !b.is_ascii() {
-            if let Ok(s) = std::str::from_utf8(b) {
-                return Ok(s.to_string());
-            }
-        }
-        Ok(b.iter().map(|&b| cp1252(b)).collect())
+        Ok(legacy_text(self.bytes(n)?))
     }
     /// Variable-size value: low two bits give the width (1, 2 or 4 bytes).
     fn vsval(&mut self) -> Result<u32, String> {
@@ -71,6 +64,51 @@ impl R<'_> {
             _ => (b0 | (self.u8()? as u32) << 8 | (self.u16()? as u32) << 16) >> 2,
         })
     }
+}
+
+/// Text the games write in the code page of the player's Windows: UTF-8 when the bytes are valid
+/// UTF-8 (the newer games), Windows-1251 when they read as Cyrillic (the high bytes are all
+/// Cyrillic letters, at least two of them side by side), otherwise Windows-1252.
+pub(super) fn legacy_text(b: &[u8]) -> String {
+    if !b.is_ascii() {
+        if let Ok(s) = std::str::from_utf8(b) {
+            return s.to_string();
+        }
+        if reads_as_cp1251(b) {
+            return b.iter().map(|&c| cp1251(c)).collect();
+        }
+    }
+    b.iter().map(|&c| cp1252(c)).collect()
+}
+
+/// The Cyrillic letters of Windows-1251 (Russian, Ukrainian, Belarusian, Bulgarian, Serbian).
+fn cyrillic(b: u8) -> bool {
+    matches!(b, 0xC0..=0xFF | 0xA8 | 0xB8 | 0xA5 | 0xB4 | 0xAA | 0xBA | 0xAF | 0xBF | 0xB2 | 0xB3)
+}
+
+fn reads_as_cp1251(b: &[u8]) -> bool {
+    let high = b.iter().filter(|&&c| c >= 0x80).count();
+    // A word with an accent among Latin letters ("pää") is Latin, not Cyrillic.
+    let mixed = b.split(|c| !c.is_ascii_alphanumeric() && *c < 0x80).any(|w| w.iter().any(|&c| c >= 0x80) && w.iter().any(|c| c.is_ascii_alphabetic()));
+    high >= 2 && !mixed && b.iter().filter(|&&c| c >= 0x80).all(|&c| cyrillic(c)) && b.windows(2).any(|w| w[0] >= 0x80 && w[1] >= 0x80)
+}
+
+fn cp1251(b: u8) -> char {
+    let c = match b {
+        0xC0..=0xFF => 0x0410 + (b as u32 - 0xC0),
+        0xA8 => 0x0401,
+        0xB8 => 0x0451,
+        0xA5 => 0x0490,
+        0xB4 => 0x0491,
+        0xAA => 0x0404,
+        0xBA => 0x0454,
+        0xAF => 0x0407,
+        0xBF => 0x0457,
+        0xB2 => 0x0406,
+        0xB3 => 0x0456,
+        _ => b as u32,
+    };
+    char::from_u32(c).unwrap_or('?')
 }
 
 pub(super) fn cp1252(b: u8) -> char {
@@ -425,6 +463,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn cyrillic_code_page_names_are_not_garbled() {
+        // "Привет" and "Ёжик" in Windows-1251, a Latin name with one accent, and a lone accented letter.
+        assert_eq!(super::legacy_text(&[0xCF, 0xF0, 0xE8, 0xE2, 0xE5, 0xF2]), "Привет");
+        assert_eq!(super::legacy_text(&[0xA8, 0xE6, 0xE8, 0xEA]), "Ёжик");
+        assert_eq!(super::legacy_text(&[b'Z', b'o', 0xEB]), "Zoë");
+        assert_eq!(super::legacy_text(&[b'p', 0xE4, 0xE4]), "pää");
+        assert_eq!(super::legacy_text(b"Plain"), "Plain");
+        assert_eq!(super::legacy_text("Привет".as_bytes()), "Привет");
+    }
+
     #[test]
     fn header_text_is_utf8_or_cp1252() {
         let mut d = vec![0u8, 0];
