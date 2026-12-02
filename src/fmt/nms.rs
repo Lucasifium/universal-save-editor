@@ -74,6 +74,93 @@ pub fn unpack(d: &[u8]) -> Option<Vec<u8>> {
     (out.first() == Some(&b'{')).then_some(out)
 }
 
+/// First code point of the private-use range that stands in for stray bytes (0x80 to 0xFF)
+/// inside text: a save can hold a damaged item id with bytes that are not UTF-8, and the game
+/// reads it back as it is.
+const STRAY: u32 = 0xF700;
+
+/// The text as UTF-8 with every byte that isn't valid UTF-8 shown as `STRAY + byte`; `None`
+/// if the text already uses that range (so the mapping could not be undone).
+fn show_stray_bytes(text: &[u8]) -> Option<String> {
+    let clashes = |s: &str| s.chars().any(|c| (STRAY + 0x80..=STRAY + 0xFF).contains(&(c as u32)));
+    let mut out = String::with_capacity(text.len());
+    let mut rest = text;
+    while !rest.is_empty() {
+        let (good, bad) = match std::str::from_utf8(rest) {
+            Ok(s) => (s, 0),
+            Err(e) => (std::str::from_utf8(&rest[..e.valid_up_to()]).ok()?, e.error_len().unwrap_or(rest.len() - e.valid_up_to())),
+        };
+        if clashes(good) {
+            return None;
+        }
+        out.push_str(good);
+        for &b in &rest[good.len()..good.len() + bad] {
+            out.push(char::from_u32(STRAY + b as u32)?);
+        }
+        rest = &rest[good.len() + bad..];
+    }
+    Some(out)
+}
+
+/// Undoes `show_stray_bytes` on the JSON text before it is packed.
+fn restore_stray_bytes(text: Vec<u8>) -> Vec<u8> {
+    // U+F780..U+F7FF are EF 9E 80..EF 9F BF in UTF-8.
+    if !text.windows(3).any(|w| w[0] == 0xEF && (w[1] == 0x9E || w[1] == 0x9F)) {
+        return text;
+    }
+    let mut out = Vec::with_capacity(text.len());
+    let mut i = 0;
+    while i < text.len() {
+        if text[i] == 0xEF && i + 2 < text.len() && (text[i + 1] == 0x9E || text[i + 1] == 0x9F) && text[i + 2] & 0xC0 == 0x80 {
+            let cp = 0xF000 | ((text[i + 1] as u32 & 0x3F) << 6) | (text[i + 2] as u32 & 0x3F);
+            if (STRAY + 0x80..=STRAY + 0xFF).contains(&cp) {
+                out.push((cp - STRAY) as u8);
+                i += 3;
+                continue;
+            }
+        }
+        out.push(text[i]);
+        i += 1;
+    }
+    out
+}
+
+/// The three currencies are unsigned 32-bit numbers in the game, but the save text holds them
+/// as signed ones, so 4,294,967,294 units are written as -2.
+const CURRENCIES: [&str; 3] = ["Units", "Nanites", "Specials"];
+const STATES: [&str; 3] = ["/PlayerStateData", "/BaseContext/PlayerStateData", "/ExpeditionContext/PlayerStateData"];
+
+/// Shows a negative currency as the unsigned number the game means.
+fn currencies_unsigned(v: &mut serde_json::Value) {
+    for st in STATES {
+        for c in CURRENCIES {
+            if let Some(n) = v.pointer_mut(&format!("{st}/{c}")) {
+                if let Some(i) = n.as_i64().filter(|i| (i32::MIN as i64..0).contains(i)) {
+                    *n = serde_json::Value::from(i + (1i64 << 32));
+                }
+            }
+        }
+    }
+}
+
+/// Writes the currencies back the way the game stores them; refuses anything outside 0 to 4,294,967,295.
+fn currencies_signed(v: &mut serde_json::Value) -> Result<(), String> {
+    for st in STATES {
+        for c in CURRENCIES {
+            if let Some(n) = v.pointer_mut(&format!("{st}/{c}")) {
+                let Some(i) = n.as_i64() else { continue };
+                if !(0..=u32::MAX as i64).contains(&i) {
+                    return Err(format!("{c} must be between 0 and 4,294,967,295"));
+                }
+                if i > i32::MAX as i64 {
+                    *n = serde_json::Value::from(i - (1i64 << 32));
+                }
+            }
+        }
+    }
+    Ok(())
+}
+
 pub fn pack_chunks(text: &[u8]) -> Vec<u8> {
     let mut all = text.to_vec();
     all.push(0);
@@ -114,23 +201,25 @@ fn rename(v: &mut serde_json::Value, map: &HashMap<&str, &str>) {
 /// The save's JSON with real key names, and whether its keys were scrambled (so `pack` scrambles
 /// them again); `None` when this is not a save.
 pub fn open(d: &[u8]) -> Option<(Vec<u8>, bool)> {
-    let text = unpack(d)?;
-    let mut v: serde_json::Value = serde_json::from_slice(&text).ok()?;
+    let text = show_stray_bytes(&unpack(d)?)?;
+    let mut v: serde_json::Value = serde_json::from_str(&text).ok()?;
     // Saves with real names already (older builds) have nothing to rename.
     let scrambled = v.get("F2P").is_some();
     if scrambled {
         rename(&mut v, &names().plain);
     }
+    currencies_unsigned(&mut v);
     Some((serde_json::to_vec(&v).ok()?, scrambled))
 }
 
 /// The file bytes for the JSON text shown in the editor.
 pub fn pack(json: &[u8], scrambled: bool) -> Result<Vec<u8>, String> {
     let mut v: serde_json::Value = serde_json::from_slice(json).map_err(|e| e.to_string())?;
+    currencies_signed(&mut v)?;
     if scrambled {
         rename(&mut v, &names().scrambled);
     }
-    Ok(pack_chunks(&serde_json::to_vec(&v).map_err(|e| e.to_string())?))
+    Ok(pack_chunks(&restore_stray_bytes(serde_json::to_vec(&v).map_err(|e| e.to_string())?)))
 }
 
 // ---------------------------------------------------------------- metadata (mf_save*.hg)
@@ -263,6 +352,39 @@ mod tests {
     }
 
     #[test]
+    fn stray_bytes_in_an_item_id_survive_opening_and_saving() {
+        let mut raw = br#"{"F2P":4713,"6f=":{"wGS":123,";l5":{":No":[{"b2n":"^"#.to_vec();
+        raw.extend_from_slice(&[0x80, 0x80, 0xC5, 0xAD, 0xD4, 0xFF]);
+        raw.extend_from_slice(br#"#00000","1o9":1}]}}}"#);
+        let file = pack_chunks(&raw);
+        let (shown, scrambled) = open(&file).expect("a save with stray bytes still opens");
+        assert!(scrambled);
+        let back = pack(&shown, true).unwrap();
+        assert_eq!(unpack(&back).unwrap(), raw, "the stray bytes are written back exactly");
+        // Text that already uses the stand-in range can't be told apart, so it stays unopened.
+        let clash = pack_chunks("{\"F2P\":1,\"a\":\"\u{F790}\"}".as_bytes());
+        assert!(open(&clash).is_none());
+    }
+
+    #[test]
+    fn currencies_are_unsigned_on_screen_and_never_written_negative() {
+        let raw = br#"{"F2P":4713,"6f=":{"wGS":-2,"7QL":216,"kN;":0}}"#;
+        let (shown, _) = open(&pack_chunks(raw)).unwrap();
+        let v: serde_json::Value = serde_json::from_slice(&shown).unwrap();
+        assert_eq!(v["PlayerStateData"]["Units"], 4_294_967_294u64);
+        // Unchanged: written back as the game wrote it.
+        assert_eq!(unpack(&pack(&shown, true).unwrap()).unwrap(), raw);
+        let set = |n: i64| {
+            let mut v = v.clone();
+            v["PlayerStateData"]["Units"] = serde_json::json!(n);
+            pack(&serde_json::to_vec(&v).unwrap(), true)
+        };
+        assert!(set(-5).is_err() && set(4_294_967_296).is_err());
+        assert!(unpack(&set(4_294_967_295).unwrap()).unwrap().windows(7).any(|w| w == b"wGS\":-1"));
+        assert!(unpack(&set(1_000).unwrap()).unwrap().windows(9).any(|w| w == b"wGS\":1000"));
+    }
+
+    #[test]
     fn keys_are_shown_by_name_and_scrambled_again() {
         let file = pack_chunks(SAMPLE.as_bytes());
         let (shown, was) = open(&file).unwrap();
@@ -346,19 +468,22 @@ mod tests {
             let mut d = crate::formats::decode(&raw);
             assert!(d.layers.iter().any(|l| matches!(l, crate::formats::Layer::Nms { .. })), "{name}");
             let crate::formats::Content::Json { value, .. } = &mut d.content else { panic!("{name} is not JSON") };
-            assert!(value.pointer("/PlayerStateData/Inventory/Slots/0/Amount").is_some(), "{name}");
+            // Saves made since Worlds Part I keep the player's state under /BaseContext.
+            let base = if value.pointer("/BaseContext/PlayerStateData").is_some() { "/BaseContext/PlayerStateData" } else { "/PlayerStateData" };
+            assert!(value.pointer(&format!("{base}/Inventory/Slots/0/Amount")).is_some(), "{name}");
             let game = crate::game_ui::detect("JSON", value);
             assert!(game.is_some(), "{name}: no screen");
-            *value.pointer_mut("/PlayerStateData/Units").unwrap() = serde_json::json!(4242);
+            *value.pointer_mut(&format!("{base}/Units")).unwrap() = serde_json::json!(4242);
             let out = crate::formats::encode(&d.layers, &d.content).unwrap();
             let back = crate::formats::decode(&out);
             let crate::formats::Content::Json { value: v2, .. } = &back.content else { panic!() };
-            assert_eq!(v2.pointer("/PlayerStateData/Units").unwrap(), &serde_json::json!(4242));
+            assert_eq!(v2.pointer(&format!("{base}/Units")).unwrap(), &serde_json::json!(4242));
             // Nothing else moved: the same text once the one edit is undone.
             let orig = unpack(&raw).unwrap();
-            let mut v: serde_json::Value = serde_json::from_slice(&orig).unwrap();
-            *v.pointer_mut("/6f=/wGS").unwrap() = serde_json::json!(4242);
-            assert_eq!(unpack(&out).unwrap(), serde_json::to_vec(&v).unwrap(), "{name}");
+            let mut v: serde_json::Value = serde_json::from_str(&show_stray_bytes(&orig).unwrap()).unwrap();
+            let raw_path: String = format!("{base}/Units").split('/').map(|k| names().scrambled.get(k).copied().unwrap_or(k)).collect::<Vec<_>>().join("/");
+            *v.pointer_mut(&raw_path).unwrap() = serde_json::json!(4242);
+            assert_eq!(unpack(&out).unwrap(), restore_stray_bytes(serde_json::to_vec(&v).unwrap()), "{name}");
             // The game's own metadata already agrees with its own save: nothing to rewrite.
             if let Ok(mf) = std::fs::read(e.path().with_file_name(format!("mf_{name}"))) {
                 assert!(updated_meta(&mf, slot_of(&name).unwrap(), orig.len(), raw.len()).is_none(), "{name}: metadata size");

@@ -325,15 +325,22 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     let st_next = st_key + 4 + STORAGE_KEY_CAP * ENTRY;
     let mut used_end = None;
     let mut flags_at = None;
-    if n_ammo < 0x1000
-        && st_next + 8 <= d.len()
-        && used(d, st + 4, STORAGE_CAP) == Some(u32_at(d, st) as usize)
-        && used(d, st_key + 4, STORAGE_KEY_CAP) == Some(u32_at(d, st_key) as usize)
-    {
-        lists.push(List { section: "Storage", start: st + 4, cap: STORAGE_CAP, count_at: st, next_at: st_next });
-        if let Some((f, e)) = walk(d, st_next + 8) {
-            flags_at = Some(f);
-            used_end = Some(e);
+    if n_ammo < 0x1000 && st_next + 8 <= d.len() {
+        let storage = used(d, st + 4, STORAGE_CAP);
+        let storage_key = used(d, st_key + 4, STORAGE_KEY_CAP);
+        // The storage boxes are listed only when their entry counts add up. Some saves from
+        // late patches have a count a few higher than the entries present; the section after
+        // them sits at a fixed place, so the flags are still found (and checked by `walk`).
+        if storage.is_some() && storage_key.is_some() {
+            let counted = storage == Some(u32_at(d, st) as usize) && storage_key == Some(u32_at(d, st_key) as usize);
+            if counted {
+                lists.push(List { section: "Storage", start: st + 4, cap: STORAGE_CAP, count_at: st, next_at: st_next });
+            }
+            if let Some((f, e)) = walk(d, st_next + 8) {
+                flags_at = Some(f);
+                // Adding gear shifts the data after the storage boxes, so it needs them listed.
+                used_end = counted.then_some(e);
+            }
         }
     }
     Some(Located { lists, equipped, used_end, flags_at })
