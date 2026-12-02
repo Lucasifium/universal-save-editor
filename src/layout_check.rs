@@ -243,7 +243,9 @@ fn problems(d: &Drawn, panels: &[PanelSeen], wide: bool) -> Vec<String> {
     if let Some((x, _, what)) = past {
         bad.push(format!("past the right edge: {what} reaches {x:.0}, the window's content ends at {:.0}", d.right));
     }
-    if wide {
+    // Chinese, Japanese and Korean need far less room than English, so a panel that is full in
+    // English can look half empty there; that says nothing about the layout.
+    if wide && !crate::i18n::current().cjk {
         for p in panels {
             let rows = ((p.content.height() - 24.0) / 24.0).floor();
             let used = p.content.right() - p.inner.left();
@@ -508,7 +510,11 @@ fn allowed(name: &str, problem: &str) -> bool {
 }
 
 fn sweep(only: Option<&str>) {
-    let lang = std::env::var("LAYOUT_LANG").unwrap_or_else(|_| "en".to_string());
+    sweep_in(&std::env::var("LAYOUT_LANG").unwrap_or_else(|_| "en".to_string()), only);
+}
+
+fn sweep_in(lang: &str, only: Option<&str>) {
+    let lang = lang.to_string();
     let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     crate::i18n::set(Some(&lang));
     let start = std::time::Instant::now();
@@ -587,4 +593,20 @@ fn sweep(only: Option<&str>) {
 #[test]
 fn every_screen_lays_out_evenly() {
     sweep(std::env::var("LAYOUT_ONLY").ok().as_deref());
+}
+
+/// Every game screen in every language but English, where longer (or shorter) words show what
+/// English happens to fit. Slow, so run by hand:
+///
+///     cargo test --lib every_screen_lays_out_in_every_language -- --ignored --nocapture
+#[test]
+#[ignore]
+fn every_screen_lays_out_in_every_language() {
+    let mut failed = vec![];
+    for lang in crate::i18n::LANGS.iter().map(|l| l.code).filter(|c| *c != "en") {
+        if std::panic::catch_unwind(|| sweep_in(lang, std::env::var("LAYOUT_ONLY").ok().as_deref())).is_err() {
+            failed.push(lang);
+        }
+    }
+    assert!(failed.is_empty(), "layout problems in: {failed:?}");
 }

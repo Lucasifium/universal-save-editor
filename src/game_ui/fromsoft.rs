@@ -530,7 +530,9 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
 }
 
 fn egui_grid(ui: &mut Ui, cx: &mut GameCtx, rows: &[(&str, &str)]) {
-    eframe::egui::Grid::new(("fs_grid", rows.len())).num_columns(2).spacing([16.0, 8.0]).show(ui, |ui| {
+    // A long (translated) label wraps instead of pushing the box and its −/+ past a phone's edge.
+    let label_w = (ui.available_width() - 120.0 - 84.0 - 16.0).max(90.0);
+    eframe::egui::Grid::new(("fs_grid", rows.len())).num_columns(2).spacing([16.0, 8.0]).max_col_width(label_w).show(ui, |ui| {
         for (label, p) in rows {
             cx.grid_row(ui, label, p, 120.0);
         }
