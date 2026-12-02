@@ -10976,9 +10976,6 @@ The dated saves are the game's autosaves. Cairn continues from the newest save i
 The deadline counts in-game minutes: a day is 1,080, so 3,240 is the full three days.
 = Son tarih oyun dakikasıyla sayılır: bir gün 1.080'dir, yani 3.240 tam üç gündür.
 
-The eddies in V's own inventory. Everything else in this save is in the Hex view: use Value search with a number you know.
-= V'nin kendi envanterindeki eddie'ler. Bu kayıttaki her şey Hex görünümünde: bildiğiniz bir sayıyla Değer arama'yı kullanın.
-
 The five kinds of experience you spend in the Growth menu, in the order the save keeps them.
 = Gelişim menüsünde harcadığınız beş deneyim türü, kaydın tuttuğu sırayla.
 
@@ -29870,9 +29867,6 @@ The player faction's cats. Each squad's characters (stats, health) are in the sa
 This character comes from an early-access version of Starbound (before 1.0); the game converts it when it loads, and the screen shows only what that older layout has.
 = Bu karakter Starbound'un erken erişim sürümünden (1.0 öncesi) geliyor; oyun yüklerken onu dönüştürür ve ekran yalnızca o eski düzenin sahip olduğunu gösterir.
 
-V's eurodollars, from the player's own inventory. Other values: use Value search with a number you know.
-= V'nin euro dolarları, oyuncunun kendi envanterinden. Diğer değerler: bildiğiniz bir sayıyla Değer arama'yı kullanın.
-
 Variables are named by the hash of their Lua name; the few the Player screen uses are named. \n         The save's MD5 and encryption are redone on save. Turn off Steam Cloud first, and edit the file the game reads (in 311340\\remote for the PC version), not only the backup copy.
 = Değişkenler Lua adlarının hash'iyle adlandırılır; Oyuncu ekranının kullandığı birkaçının adı vardır. \n         Kaydın MD5'i ve şifrelemesi kaydederken yeniden yapılır. Önce Steam Cloud'u kapatın ve yalnızca yedek kopyayı değil, oyunun okuduğu dosyayı (PC sürümü için 311340\remote içinde) düzenleyin.
 
@@ -29963,17 +29957,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = Her üretim malzemesini oyunun gösterdiği sınır olan 999'a çıkarır (tamamlanmış bir kayıtta çoğu 999'dadır), henüz sahip olmadıklarınız da dahil.
 
-Exosuit cargo
-= Exosuit kargosu
-
-Exosuit inventory
-= Exosuit envanteri
-
-Freighter inventory
-= Yük gemisi envanteri
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= Oyun ekranı: birimler, nanitler ve quicksilver ile Exosuit, kargo, yük gemisi ve ilk iki depolama konteynerindeki her yığının miktarı, Üretim malzemelerini en üste çıkar düğmesiyle (her yığın kendisiyle saklanan sınıra kadar). Kaydın LZ4 blokları adlarıyla gösterilen karıştırılmış anahtarlarla açılır ve yeniden paketlenir, yanındaki mf_ dosyası da uyumlu hâle getirilir. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= Oyun ekranı: birimler, nanitler ve quicksilver ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: yığın miktarları, boş yuvalara ham madde ekleme, Üretim malzemelerini en üste çıkar düğmesi (her yığın kendisiyle saklanan sınıra kadar), teknoloji onarma ve şarj etme. Kaydın LZ4 blokları adlarıyla gösterilen karıştırılmış anahtarlarla açılır ve yeniden paketlenir, yanındaki mf_ dosyası da uyumlu hâle getirilir. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
 
 Nanites
 = Nanitler
@@ -29984,17 +29969,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Bu envanterde zaten elinizde bulunan her ham maddeyi (elementler, rafine metaller, bitkiler) o yığınla saklanan yığın sınırına çıkarır. Hikâye eşyaları, kurtarılanlar ve hurda olduğu gibi bırakılır.
 
-Storage container 1
-= Depolama konteyneri 1
-
-Storage container 2
-= Depolama konteyneri 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg … (yanlarında mf_save*.hg ile)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= %APPDATA%\HelloGames\NMS\st_<id> (Steam) içinden saveN.hg ve yanındaki, onunla uyumlu hâle getirilen mf_saveN.hg. Birimler, nanitler, quicksilver ve Exosuit, kargo, yük gemisi ve ilk iki depolama konteynerindeki miktar, her konteyner için Üretim malzemelerini en üste çıkar düğmesiyle. Önce oyunu kapatın.
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = AppData\Local\DH\Saved\SaveGames içinden bir kayıt (DevAutoSave ve numaralı kayıtlar; SaveOptions yalnızca ayarları tutar). Crypto'nun DNA'sı, silah, uçan daire ve yetenek yükseltmelerine harcanan para birimi. Önce oyunu kapatın.
@@ -35676,6 +35653,41 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Wii'nin çözülmüş GameData.bin dosyasını açar; yeni bir Güç Yıldızıyla dünya haritası açık işaretlenir ve dosyanın sağlaması yeniden hesaplanır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
 
+
+# src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Crafting components
+= Üretim bileşenleri
+
+Other items
+= Diğer eşyalar
+
+Quest items
+= Görev eşyaları
+
+V's inventory
+= V'nin envanteri
+
+Eurodollars in the stash
+= Depodaki eurodolarlar
+
+No stackable items here.
+= Burada yığılabilen eşya yok.
+
+V's inventory has no stackable items in this save. Other values: use Value search with a number you know.
+= Bu kayıtta V'nin envanterinde yığılabilen eşya yok. Diğer değerler: bildiğiniz bir sayıyla Değer aramasını kullanın.
+
+V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
+= V en fazla 1.000 tabanca ve ağır mermisi, 200 pompalı tüfek ve 100 keskin nişancı mermisi taşır.
+
+Shown only: the story checks for these, so their counts aren't changed.
+= Yalnızca gösterilir: hikâye bunları kontrol eder, bu yüzden sayıları değiştirilmez.
+
+Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
+= Her eşyanın sayısı. Yalnızca V'de zaten olan eşyalar listelenir; adı bilinmeyen eşyalar oyun kimliğiyle gösterilir.
+
+V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V'nin eurodolarları ve V'nin envanterinde ve depoda yığılabilen her eşya (üretim bileşenleri, mermi, tüketilebilirler ve geri kalanı). Diğer değerler: bildiğiniz bir sayıyla Değer aramasını kullanın.
+
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
 = Documents\BioWare\Dragon Age The Veilguard\save games içindeki <kayıt>.csav. Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta zaten bulunan yoldaşların yetenek puanları, Rook'un sahip olduğu para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye (seviyeyle birlikte değiştirin). Sayılar ve anahtarlar yerinde düzenlenir; metinler ve kimlikler salt okunurdur, geri kalan her şey Ağaç'tadır. Bulut kayıtları (EA uygulaması, Steam) eski dosyayı geri getirebilir. Önce oyunu kapatın.
@@ -35811,6 +35823,69 @@ Map fragments
 
 New Game+ cycle
 = Yeni Oyun+ döngüsü
+
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= Teknolojiyi onar ve şarj et
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= Bu envanterdeki hasarlı veya tamamlanmamış her teknolojiyi onarır ve şarjı olanların şarjını doldurur.
+
+Cargo
+= Kargo
+
+Technology
+= Teknoloji
+
+Starship {0}
+= Yıldız gemisi {0}
+
+Multi-tool {0}
+= Çoklu alet {0}
+
+Multi-tool
+= Çoklu alet
+
+Storage container {0}
+= Depolama konteyneri {0}
+
+Ingredient storage
+= Malzeme deposu
+
+Exosuit
+= Exosuit
+
+Starships
+= Yıldız gemileri
+
+Multi-tools
+= Çoklu aletler
+
+Freighter
+= Yük gemisi
+
+{0} of {1} slots used
+= {1} yuvadan {0} tanesi dolu
+
+The number beside a technology is its charge; the ones without a number hold none.
+= Bir teknolojinin yanındaki sayı şarjıdır; sayısı olmayanların şarjı yoktur.
+
+This inventory is empty.
+= Bu envanter boş.
+
+Puts a new stack in the first empty slot of this inventory.
+= Bu envanterin ilk boş yuvasına yeni bir yığın koyar.
+
+Every unlocked slot of this inventory is in use.
+= Bu envanterin açılmış tüm yuvaları dolu.
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= Oyunun kullandığı ad ve bina. Oyunun kayıt listesi bunların ayrı bir kopyasını gösterir.
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) içindeki saveN.hg ve yanındaki, ona uyacak şekilde güncellenen mf_saveN.hg. Units, nanit ve cıva ile Exosuit, yıldız gemileri, çoklu aletler, yük gemisi ve depolama konteynerlerinin her envanteri: miktarlar, boş yuvalara ham madde ekleme, en fazla üretim malzemesi, teknoloji onarma ve şarj etme. Önce oyunu kapatın.
 
 # Palworld world screen
 
@@ -36535,3 +36610,9 @@ SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: th
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Önce oyunu kapatın. Kaydın sağlama toplamı yeniden yazılır. Para iki kez tutulur (miktar ve ekrandaki rakam); ikisi de ayarlanır.
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= Kayıttaki her envanterde bulunan her ham maddeyi (elementler, rafine metaller, bitkiler) yığınıyla saklanan sınıra çıkarır. Hikâye eşyaları, kurtarma malzemeleri ve hurdalar olduğu gibi kalır.
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= Kayıttaki tüm envanterlerde hasarlı veya tamamlanmamış her teknolojiyi onarır ve şarjı olanların şarjını doldurur.
