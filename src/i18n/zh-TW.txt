@@ -30008,17 +30008,8 @@ Raises every gift to 999, the most the game holds, including ones you don't own 
 Raises every crafting material to 999, the limit the game shows (many are at 999 in a completed save), including ones you don't own yet.
 = 將每種製作材料提升到遊戲顯示的上限 999（在已通關的存檔中許多都是 999），包括你還沒有的。
 
-Exosuit cargo
-= 外骨骼服貨艙
-
-Exosuit inventory
-= 外骨骼服庫存
-
-Freighter inventory
-= 貨運飛船庫存
-
-Game screen: units, nanites and quicksilver, and the amount in each stack of the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button (each stack to the limit stored with it). The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
-= 遊戲畫面:單位、奈米機器人和水銀,以及外骨骼服、貨艙、貨運飛船和前兩個儲存容器中每個堆疊的數量,帶有「最大製作材料」按鈕(每個堆疊提升到其儲存的上限)。存檔的 LZ4 資料塊會被解壓,加擾的鍵以名稱顯示並重新壓縮,旁邊的 mf_ 檔案也會同步調整。已在公開存檔上檢查,尚未在遊戲中試過
+Game screen: units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: stack amounts, raw materials added to empty slots, a Max crafting materials button (each stack to the limit stored with it) and technology repaired and recharged. The save's LZ4 chunks are unpacked with the scrambled keys shown by name and packed again, and the mf_ file beside it is made to agree. Checked on a public save, not yet tried in the game
+= 遊戲畫面:單位、奈米機器人和水銀,以及外骨骼服、星艦、多功能工具、貨運飛船和儲存容器的每個庫存:堆疊數量、向空格加入原材料、「最大製作材料」按鈕(每個堆疊提升到其儲存的上限)以及修復並充能科技。存檔的 LZ4 資料塊會被解壓,加擾的鍵以名稱顯示並重新壓縮,旁邊的 mf_ 檔案也會同步調整。已在公開存檔上檢查,尚未在遊戲中試過
 
 Nanites
 = 奈米機器人
@@ -30029,17 +30020,9 @@ Quicksilver
 Raises every raw material in this inventory that you already hold (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = 把此庫存中你已持有的每種原材料(元素、精煉金屬、植物)提升到該堆疊所儲存的上限。劇情物品、打撈物和垃圾不會改動。
 
-Storage container 1
-= 儲存容器 1
-
-Storage container 2
-= 儲存容器 2
-
 save.hg, save2.hg … (with mf_save*.hg beside them)
 = save.hg, save2.hg …(旁邊有 mf_save*.hg)
 
-saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites, quicksilver and the amount in the Exosuit, cargo, freighter and first two storage containers, with a Max crafting materials button for every container. Close the game first.
-= 來自 %APPDATA%\\HelloGames\\NMS\\st_<id>(Steam)的 saveN.hg,以及旁邊的 mf_saveN.hg(會同步調整)。單位、奈米機器人、水銀,以及外骨骼服、貨艙、貨運飛船和前兩個儲存容器中的數量,每個容器都有「最大製作材料」按鈕。請先關閉遊戲。
 # data/games, src/games.rs (open-source sweep games)
 A save from AppData\\Local\\DH\\Saved\\SaveGames (the DevAutoSave and numbered saves; SaveOptions holds only settings). Crypto's DNA, the currency spent on weapon, saucer and ability upgrades. Close the game first.
 = AppData\Local\DH\Saved\SaveGames 中的存檔（DevAutoSave 和編號存檔；SaveOptions 僅含設定）。克里普託的 DNA，用於升級武器、飛碟和能力的貨幣。請先關閉遊戲。
@@ -35892,6 +35875,69 @@ Map fragments
 New Game+ cycle
 = 週目（NG+）
 
+
+# src/game_ui/nms.rs
+
+Repair and recharge technology
+= 修復並充能科技
+
+Repairs every damaged or unfinished technology in this inventory and fills the charge of those that hold one.
+= 修復此庫存中所有損壞或未完成的科技，並為有充能的科技充滿。
+
+Cargo
+= 貨艙
+
+Technology
+= 科技
+
+Starship {0}
+= 星艦 {0}
+
+Multi-tool {0}
+= 多功能工具 {0}
+
+Multi-tool
+= 多功能工具
+
+Storage container {0}
+= 儲存容器 {0}
+
+Ingredient storage
+= 食材儲存
+
+Exosuit
+= 外骨骼服
+
+Starships
+= 星艦
+
+Multi-tools
+= 多功能工具
+
+Freighter
+= 貨運飛船
+
+{0} of {1} slots used
+= 已用 {0}/{1} 格
+
+The number beside a technology is its charge; the ones without a number hold none.
+= 科技旁邊的數字是其充能；沒有數字的科技沒有充能。
+
+This inventory is empty.
+= 此庫存為空。
+
+Puts a new stack in the first empty slot of this inventory.
+= 在此庫存的第一個空格中放入新的一堆。
+
+Every unlocked slot of this inventory is in use.
+= 此庫存所有已解鎖的格子都已占用。
+
+The name and house the game uses. The game's save list shows a separate copy of them.
+= 遊戲使用的名字和學院。遊戲的存檔列表顯示的是它們的另一份副本。
+
+saveN.hg from %APPDATA%\\HelloGames\\NMS\\st_<id> (Steam) with the mf_saveN.hg beside it, which is made to agree with it. Units, nanites and quicksilver, and every inventory of the Exosuit, starships, multi-tools, freighter and storage containers: amounts, raw materials added to empty slots, Max crafting materials, and technology repaired and recharged. Close the game first.
+= %APPDATA%\\HelloGames\\NMS\\st_<id>（Steam）中的 saveN.hg，以及旁邊會隨之更新的 mf_saveN.hg。單位、奈米機器、水銀，以及外骨骼服、星艦、多功能工具、貨運飛船和儲存容器的每個庫存：數量、向空格加入原材料、製作材料加滿、修復並充能科技。請先關閉遊戲。
+
 # Palworld world screen
 
 Players
@@ -36511,3 +36557,9 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 誓約
 
+
+Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
+= 將存檔中每個庫存裡的原材料(元素、精煉金屬、植物)提升到其堆疊儲存的上限。劇情物品、打撈物和雜物保持不變。
+
+Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
+= 修復存檔中所有庫存裡損壞或未完成的科技，並為有充能的科技充滿。
