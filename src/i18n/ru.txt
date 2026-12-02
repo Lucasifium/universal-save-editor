@@ -36815,6 +36815,72 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST (в папке saveslot00) из Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Четыре суммы брони. Сохранение расшифровывается и шифруется снова, а его контрольная сумма записывается за вас; остальная часть файла остаётся как есть. Сначала закройте игру.
+# Vintage Story
+Saturation
+= Насыщение
+
+Max saturation
+= Макс. насыщение
+
+Base max health
+= Базовое макс. здоровье
+
+Fruit
+= Фрукты
+
+Vegetables
+= Овощи
+
+Grain
+= Зерно
+
+Protein
+= Белки
+
+Dairy
+= Молочные продукты
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= <мир>.vcdbs в %APPDATA%\VintagestoryData\Saves. Здоровье и сытость первого игрока и размер каждой стопки на панели быстрого доступа и в рюкзаке с сумками (игра может уменьшить стопку сверх лимита). Сначала закройте игру.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Экран игры: здоровье и сытость первого игрока и размер каждой стопки на панели быстрого доступа и в рюкзаке с сумками (названия из списка предметов самого мира), изменяются прямо в базе данных мира. Проверено на публичном мире, в игре пока не проверялось
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= players/<Steam ID>.dat в папке сохранения мира. Здоровье и мана персонажа и количество в каждой стопке основного инвентаря (лимиты стопок зависят от предмета, поэтому не выходите за пределы, допустимые игрой). Сначала закройте игру.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= Экран игры: здоровье и мана персонажа и количество в каждой стопке основного инвентаря из файла игрока мира (обычный текст, правится на месте). Проверено на публичных файлах игрока, в игре пока не проверялось
+
+# F1 Manager 2022
+Manager
+= Менеджер
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= *.sav в %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. Менеджер, команда и сезон, а также деньги вашей команды. Упакованная база данных сохранения открывается, изменяется и упаковывается снова; две её резервные копии остаются без изменений. Сначала закройте игру.
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= Экран игры: менеджер, команда и сезон, а также деньги вашей команды; упакованная база данных сохранения распаковывается, изменяется и упаковывается снова. Проверено на публичном сохранении F1 Manager 22, в игре пока не проверялось (игры 2023 и 2024 используют тот же контейнер, но не тестировались)
+
+# Hitman: Blood Money
+Slot 1 money
+= Деньги, слот 1
+
+Slot 2 money
+= Деньги, слот 2
+
+Slot 3 money
+= Деньги, слот 3
+
+Slot 4 money
+= Деньги, слот 4
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= Profile.pro в папке профиля внутри папки установки игры (Profiles\<имя>). Деньги в каждом из четырёх слотов сохранения. Сначала закройте игру.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= Экран игры: деньги в каждом из четырёх слотов сохранения профиля (простой двоичный файл, правится на месте). Проверено на публичном профиле, в игре пока не проверялось
 
 # src/game_ui/stardew.rs
 

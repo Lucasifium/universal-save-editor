@@ -36865,6 +36865,72 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST(位于saveslot00文件夹),路径:Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。四项护甲总值。存档会被解密后重新加密,校验和也会为你写好;文件的其余部分保持原样。请先关闭游戏。
+# Vintage Story
+Saturation
+= 饱食度
+
+Max saturation
+= 最大饱食度
+
+Base max health
+= 基础最大生命值
+
+Fruit
+= 水果
+
+Vegetables
+= 蔬菜
+
+Grain
+= 谷物
+
+Protein
+= 蛋白质
+
+Dairy
+= 乳制品
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves 中的 <世界>.vcdbs。第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（超过上限的堆叠可能被游戏削减）。请先关闭游戏。
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= 游戏界面：第一位玩家的生命值和食物，以及快捷栏和背包（含包袋）中每个堆叠的数量（名称来自世界自带的物品列表），直接在世界数据库中修改。已在公开世界上检查，尚未在游戏中试过
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= 世界存档文件夹中的 players/<Steam ID>.dat。角色的生命值和魔力，以及主物品栏中每个堆叠的数量（堆叠上限因物品而异，请保持在游戏允许的范围内）。请先关闭游戏。
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= 游戏界面：从世界的玩家文件（纯文本，原位修改）读取角色的生命值和魔力，以及主物品栏中每个堆叠的数量。已在公开玩家文件上检查，尚未在游戏中试过
+
+# F1 Manager 2022
+Manager
+= 经理
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames 中的 *.sav。经理、车队和赛季，以及你车队的资金。存档中打包的数据库会被打开、修改并重新打包；其两份备份保持原样。请先关闭游戏。
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= 游戏界面：经理、车队和赛季，以及你车队的资金；存档中打包的数据库会被解包、修改并重新打包。已在公开的《F1车队经理22》存档上检查，尚未在游戏中试过（2023和2024版使用相同容器，但未测试）
+
+# Hitman: Blood Money
+Slot 1 money
+= 存档位1的金钱
+
+Slot 2 money
+= 存档位2的金钱
+
+Slot 3 money
+= 存档位3的金钱
+
+Slot 4 money
+= 存档位4的金钱
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= 游戏安装文件夹内档案文件夹中的 Profile.pro（Profiles\<名称>）。四个存档位各自保存的金钱。请先关闭游戏。
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= 游戏界面：配置文件四个存档位各自保存的金钱（普通二进制文件，原位修改）。已在公开配置文件上检查，尚未在游戏中试过
 
 # src/game_ui/stardew.rs
 

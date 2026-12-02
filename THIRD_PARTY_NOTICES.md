@@ -10783,6 +10783,9 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [c4lib (Civilization IV: Beyond the Sword save layout from BTS.schema, the MD5 checksum recipe and the chunked sync-flushed zlib stream, ported)](https://github.com/hankinsohl/c4lib) | David Hankins | MIT |
 | [factorio-save-parser (Factorio 2.x save header field order; facts only, no code; its sample save used for checks only, not included)](https://github.com/CommanderRedYT/factorio-save-parser) | CommanderRedYT | AGPL-3.0 (facts only) |
 | [civ4save (the sizes of the unmodded Beyond the Sword info lists, from vanilla/enums.py)](https://github.com/danofsteel32/civ4save) | danofsteel32 | GPL-3.0 |
+| [go-vintagestory (Vintage Story save database: player data and ID lists, facts)](https://github.com/Rethunk-Tech/go-vintagestory) | Rethunk.Tech | MIT |
+| [F1-Manager-2022-SaveFile-Repacker (F1 Manager save container: marker, sizes and zlib stream)](https://github.com/xAranaktu/F1-Manager-2022-SaveFile-Repacker) | xAranaktu | MIT |
+| [BloodMoneySaveEditorWeb (Hitman: Blood Money Profile.pro slot header and money offsets, facts only; code written fresh)](https://github.com/ReGlacier/BloodMoneySaveEditorWeb) | ReGlacier | no licence given |
 
 ## Metal Gear Solid V save variable names
 

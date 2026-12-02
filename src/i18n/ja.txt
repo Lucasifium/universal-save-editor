@@ -37054,4 +37054,70 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST(saveslot00フォルダー内)、場所は Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。4つのアーマー合計。セーブは復号して再び暗号化され、チェックサムも書き直されます。ファイルのそれ以外の部分はそのまま残ります。先にゲームを閉じてください。
+# Vintage Story
+Saturation
+= 満腹度
+
+Max saturation
+= 最大満腹度
+
+Base max health
+= 基本最大体力
+
+Fruit
+= 果物
+
+Vegetables
+= 野菜
+
+Grain
+= 穀物
+
+Protein
+= タンパク質
+
+Dairy
+= 乳製品
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves の <ワールド名>.vcdbs。最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数。上限を超えたスタックはゲームが減らす場合があります。先にゲームを終了してください。
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）を、ワールドのデータベース内で直接変更します。公開ワールドで確認済み、ゲーム内ではまだ試していません
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= ワールドのセーブフォルダ内の players/<SteamID>.dat。キャラクターの体力とマナ、メインインベントリの各スタックの数量（スタック上限はアイテムごとに異なるので、ゲームが許す範囲にしてください）。先にゲームを終了してください。
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= ゲーム画面：ワールドのプレイヤーファイル（プレーンテキスト、その場で変更）から、キャラクターの体力とマナ、メインインベントリの各スタックの数量。公開プレイヤーファイルで確認済み、ゲーム内ではまだ試していません
+
+# F1 Manager 2022
+Manager
+= マネージャー
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames の *.sav。マネージャー、チーム、シーズン、そして自チームの資金。セーブの圧縮データベースを開いて変更し、再び圧縮します。2つのバックアップはそのままです。先にゲームを終了してください。
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= ゲーム画面：マネージャー、チーム、シーズン、そして自チームの資金。セーブの圧縮データベースを展開して変更し、再び圧縮します。公開されたF1 Manager 22のセーブで確認済み、ゲーム内ではまだ試していません（2023と2024は同じコンテナですが未検証です）
+
+# Hitman: Blood Money
+Slot 1 money
+= スロット1の所持金
+
+Slot 2 money
+= スロット2の所持金
+
+Slot 3 money
+= スロット3の所持金
+
+Slot 4 money
+= スロット4の所持金
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= ゲームのインストールフォルダ内のプロフィールフォルダにある Profile.pro（Profiles\<名前>）。4つのセーブスロットそれぞれの所持金。先にゲームを終了してください。
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
 

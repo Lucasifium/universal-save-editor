@@ -190,6 +190,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
+| F1 Manager 2022 | *Team*: your team's money, with the manager, team and season shown; the save's packed database is opened and packed again (checked on a public F1 Manager 22 save, not yet tried in the game; the 2023 and 2024 games use the same container but are untested) |
 | Fable: The Lost Chapters | *Albion*: the hero's gold, morality, renown level and age; the save's packing and checksum are handled for you (checked on public saves, not yet tried in the game) |
 | Factorio | *Save* (read only): the game version, scenario and mods from a Factorio 2.x save's `level-init.dat`; nothing is edited (checked on a public save) |
 | Fallout 3 | Bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill (checked on real saves, not yet tried in the game) |
@@ -241,7 +242,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (20)</summary>
+<summary><strong>H</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
@@ -253,6 +254,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Hearts of Iron IV | *Empire*: political power, stability, war support, command power and experience. Binary saves (the game's default, and ironman) are edited in place and stay binary; fields outside this screen show as numbers (checked on public saves, not yet tried in the game) |
 | Heroes of Might and Magic III | *Heroes*: every player's gold and resources, and every hero's level, experience, attack, defense, spell power, knowledge, spell points, movement, army (creature and count) and the skills they already have, from a `.GM1`, `.CGM` or `.GM2` save (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+; the game's gzip packing is opened and closed for you; checked on public saves, not yet tried in the game) |
 | High on Life | Pesos. Every other inventory count and story flag is in the Tree. Checked on public saves, not yet tried in the game |
+| Hitman: Blood Money | *Agent*: the money kept in each of the four save slots of a profile's `Profile.pro` (checked on a public profile, not yet tried in the game) |
 | Hogwarts Legacy | *Character*: gold, experience, talent points, first and last name and house (the save list keeps its own copy), every resource in the bag (with a **Max crafting materials** button that fills ingredients, beast by-products and Moonstone to 999, an estimate) and talent levels, from the game's own database inside the save (unpacked and packed again when you save); if the database can't be opened, the load-screen name, house and level |
 | Hollow Knight | Geo, masks, notches, abilities and charms; spell levels, nail arts, Steel Soul mode, Kingsoul state and stag stations (those this save lists); a *Max upgrade materials* button (all 6 Pale Ore) |
 | Hollow Knight: Silksong | Rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Not yet tried in the game |
@@ -394,10 +396,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (12)</summary>
+<summary><strong>N</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
+| Necesse | *Player*: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (checked on public player files, not yet tried in the game) |
 | Necromunda: Hired Gun | *Hired Gun*: credits, level, experience and each faction's reputation experience (checked on a public save, not yet tried in the game) |
 | Need for Speed: Most Wanted (2005) | *Driver*: money and pursuit bounty of a profile file (63,596 bytes on PC, 62,689 on PlayStation 2), with the file's MD5 made again on save. Opens by its layout, wherever the file is kept; built from the published offsets, not yet tried on a real profile |
 | Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC), with the file's three checksums made again on save; the career stage is shown. Opens by its layout, wherever the file is kept; checked on a public profile, not yet tried in the game |
@@ -629,7 +632,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>V</strong> (5)</summary>
+<summary><strong>V</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
@@ -637,6 +640,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Vampire Survivors | Coins, power-up ranks and what's unlocked; the checksum is worked out again on save. Not yet tried in the game |
 | Vampire: The Masquerade - Bloodlines | *Kindred*: money, experience to spend, humanity, and every attribute, ability and discipline, from `Vampire-NNN.sav` (base and current copies written together; the save's map file is packed again; checked on 35 public saves, not yet tried in the game) |
 | Vikings: Wolves of Midgard | *Clan*: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs, from the plain JSON `game_….sav` (checked on a public save, not yet tried in the game) |
+| Vintage Story | *Player*: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags, changed in the world's `.vcdbs` database (checked on a public world, not yet tried in the game) |
 | Voices of the Void | *Base*: points, food, sleep, suit battery, the moon phase and the level of each base upgrade you have bought, from `s_<name>.sav`; *Statistics*: the lifetime totals in `data.sav` (points earned and spent, signals found and processed, servers repaired, distance, play time…). Plain Unreal GVAS (checked on public saves, not yet tried in the game) |
 
 </details>

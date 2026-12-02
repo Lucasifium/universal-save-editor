@@ -36815,6 +36815,72 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST (saveslot00 klasöründe), konum: Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Dört zırh toplamı. Kayıt çözülüp yeniden şifrelenir ve sağlama toplamı sizin için yazılır; dosyanın geri kalanı olduğu gibi korunur. Önce oyunu kapatın.
+# Vintage Story
+Saturation
+= Tokluk
+
+Max saturation
+= Maks. tokluk
+
+Base max health
+= Temel maks. sağlık
+
+Fruit
+= Meyve
+
+Vegetables
+= Sebze
+
+Grain
+= Tahıl
+
+Protein
+= Protein
+
+Dairy
+= Süt ürünleri
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves içindeki <dünya>.vcdbs. İlk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (oyun, sınırı aşan bir yığını kırpabilir). Önce oyunu kapatın.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden), dünyanın veritabanında yerinde değiştirilir. Herkese açık bir dünyada denendi, oyunda henüz denenmedi
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= Bir dünyanın kayıt klasöründeki players/<Steam kimliği>.dat. Karakterin sağlığı ve manası ile ana envanterdeki her yığının miktarı (yığın sınırları eşyaya göre değişir, oyunun izin verdiği aralıkta kalın). Önce oyunu kapatın.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= Oyun ekranı: bir dünyanın oyuncu dosyasından karakterin sağlığı ve manası ile ana envanterdeki her yığının miktarı (düz metin, yerinde değiştirilir). Herkese açık oyuncu dosyalarında denendi, oyunda henüz denenmedi
+
+# F1 Manager 2022
+Manager
+= Menajer
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames içindeki *.sav. Menajer, takım ve sezon ile takımınızın parası. Kaydın paketlenmiş veritabanı açılır, değiştirilir ve yeniden paketlenir; iki yedek kopyası olduğu gibi bırakılır. Önce oyunu kapatın.
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= Oyun ekranı: menajer, takım ve sezon ile takımınızın parası; kaydın paketlenmiş veritabanı açılır, değiştirilir ve yeniden paketlenir. Herkese açık bir F1 Manager 22 kaydında denendi, oyunda henüz denenmedi (2023 ve 2024 oyunları aynı kapsayıcıyı kullanır ancak test edilmedi)
+
+# Hitman: Blood Money
+Slot 1 money
+= Yuva 1 parası
+
+Slot 2 money
+= Yuva 2 parası
+
+Slot 3 money
+= Yuva 3 parası
+
+Slot 4 money
+= Yuva 4 parası
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= Oyunun kurulum klasöründeki profil klasöründe Profile.pro (Profiles\<ad>). Dört kayıt yuvasının her birinde tutulan para. Önce oyunu kapatın.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= Oyun ekranı: bir profilin dört kayıt yuvasının her birinde tutulan para (düz ikili dosya, yerinde değiştirilir). Herkese açık bir profilde denendi, oyunda henüz denenmedi
 
 # src/game_ui/stardew.rs
 

@@ -36814,6 +36814,72 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST (im Ordner saveslot00) aus Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Die vier Rüstungssummen. Der Spielstand wird entschlüsselt und wieder verschlüsselt, seine Prüfsumme wird für dich geschrieben; der Rest der Datei bleibt unverändert. Spiel zuerst schließen.
+# Vintage Story
+Saturation
+= Sättigung
+
+Max saturation
+= Max. Sättigung
+
+Base max health
+= Basis-Maximalgesundheit
+
+Fruit
+= Obst
+
+Vegetables
+= Gemüse
+
+Grain
+= Getreide
+
+Protein
+= Protein
+
+Dairy
+= Milchprodukte
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= <Welt>.vcdbs in %APPDATA%\VintagestoryData\Saves. Gesundheit und Nahrung des ersten Spielers und die Größe jedes Stapels in der Schnellleiste und im Rucksack mit seinen Taschen (das Spiel kürzt Stapel über seinem Limit eventuell). Schließe zuerst das Spiel.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Spielansicht: Gesundheit und Nahrung des ersten Spielers und die Größe jedes Stapels in der Schnellleiste und im Rucksack mit seinen Taschen (benannt nach der Gegenstandsliste der Welt), direkt in der Datenbank der Welt geändert. An einer öffentlichen Welt geprüft, noch nicht im Spiel getestet
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= players/<Steam-ID>.dat im Speicherordner einer Welt. Gesundheit und Mana der Figur und die Menge jedes Stapels im Hauptinventar (Stapelgrenzen unterscheiden sich je Gegenstand, bleibe also im erlaubten Rahmen). Schließe zuerst das Spiel.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= Spielansicht: Gesundheit und Mana einer Figur und die Menge jedes Stapels im Hauptinventar, aus der Spielerdatei einer Welt (Klartext, direkt geändert). An öffentlichen Spielerdateien geprüft, noch nicht im Spiel getestet
+
+# F1 Manager 2022
+Manager
+= Manager
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= *.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. Manager, Team und Saison sowie das Geld deines Teams. Die gepackte Datenbank des Spielstands wird geöffnet, geändert und wieder gepackt; ihre beiden Sicherungskopien bleiben unverändert. Schließe zuerst das Spiel.
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= Spielansicht: Manager, Team und Saison sowie das Geld deines Teams; die gepackte Datenbank des Spielstands wird entpackt, geändert und wieder gepackt. An einem öffentlichen F1-Manager-22-Spielstand geprüft, noch nicht im Spiel getestet (die Spiele 2023 und 2024 nutzen denselben Container, sind aber ungetestet)
+
+# Hitman: Blood Money
+Slot 1 money
+= Geld Platz 1
+
+Slot 2 money
+= Geld Platz 2
+
+Slot 3 money
+= Geld Platz 3
+
+Slot 4 money
+= Geld Platz 4
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= Profile.pro im Profilordner im Installationsordner des Spiels (Profiles\<Name>). Das Geld in jedem der vier Speicherplätze. Schließe zuerst das Spiel.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= Spielansicht: das Geld in jedem der vier Speicherplätze eines Profils (eine einfache Binärdatei, direkt geändert). An einem öffentlichen Profil geprüft, noch nicht im Spiel getestet
 
 # src/game_ui/stardew.rs
 

@@ -423,6 +423,12 @@ pub mod wasteland3;
 pub mod xml;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod zomboid;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod vintagestory;
+pub mod necesse;
+pub mod bloodmoney;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod f1manager;
 pub mod yaml;
 pub mod bl4;
 
@@ -705,6 +711,17 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if bloodmoney::looks(d) {
+        if let Ok(t) = bloodmoney::parse(d) {
+            return Some(t);
+        }
+    }
+    #[cfg(not(target_arch = "wasm32"))]
+    if f1manager::looks(d) {
+        if let Ok(t) = f1manager::parse(d) {
+            return Some(t);
+        }
+    }
     if d.starts_with(b"SQLite format 3\0") {
         #[cfg(not(target_arch = "wasm32"))]
         {
@@ -715,6 +732,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
             if gdt::looks(d) {
                 if let Ok(t) = gdt::parse(d) {
+                    return Some(t);
+                }
+            }
+            if vintagestory::looks(d) {
+                if let Ok(t) = vintagestory::parse(d) {
                     return Some(t);
                 }
             }
@@ -1861,6 +1883,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     }
     if roadhog::looks(text.as_bytes()) {
         if let Ok(doc) = roadhog::parse(text.as_bytes()) {
+            return Some(doc);
+        }
+    }
+    if necesse::looks(text.as_bytes()) {
+        if let Ok(doc) = necesse::parse(text.as_bytes()) {
             return Some(doc);
         }
     }
