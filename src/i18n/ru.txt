@@ -37154,3 +37154,77 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = Предметов будет положено в банк при сохранении: {0}.
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Этапы
+
+MAM research
+= Исследования MAM
+
+Alternate recipes
+= Альтернативные рецепты
+
+AWESOME Shop
+= Магазин AWESOME
+
+Other unlocks
+= Другие открытия
+
+Blue power slugs
+= Синие энергослизни
+
+Yellow power slugs
+= Жёлтые энергослизни
+
+Purple power slugs
+= Фиолетовые энергослизни
+
+Inventories
+= Инвентари
+
+Dimensional Depot
+= Пространственное хранилище
+
+{0} h
+= {0} ч
+
+Space Elevator phase
+= Фаза космического лифта
+
+No inventories in this save.
+= В этом сохранении нет инвентарей.
+
+item or building
+= предмет или здание
+
+No stacks match the filter.
+= Ни одна стопка не подходит под фильтр.
+
+{0} stacks
+= Стопок: {0}
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= Энергослизни, подобранные в этом мире, по списку собранных объектов в сохранении. Только для просмотра.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= Количество можно задать до размера стопки предмета. Жидкости и предметы, которых редактор не знает, только показываются.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= Предел хранилища зависит от ваших улучшений, поэтому его количества только показываются.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= Что открыто в сохранении, только для просмотра: остальное открывается в игре.
+
+
+Material
+= Материал
+
+Stack size
+= Размер стопки
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Экран игры: предметы в инвентаре и в каждом контейнере хранения (количество до размера стопки, с кнопкой «Максимум материалов для крафта»), пространственное хранилище, открытые этапы, исследования МАМ, альтернативные рецепты и покупки в магазине AWESOME, а также собранные энергетические слизни. Сохранения от Update 6 до 1.2; проверено на публичных сохранениях, в игре ещё не опробовано

@@ -37153,3 +37153,77 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = {0} Gegenstand/Gegenstände werden beim Speichern in die Bank gelegt.
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Meilensteine
+
+MAM research
+= MAM-Forschung
+
+Alternate recipes
+= Alternative Rezepte
+
+AWESOME Shop
+= AWESOME-Shop
+
+Other unlocks
+= Weitere Freischaltungen
+
+Blue power slugs
+= Blaue Energie-Schnecken
+
+Yellow power slugs
+= Gelbe Energie-Schnecken
+
+Purple power slugs
+= Lila Energie-Schnecken
+
+Inventories
+= Inventare
+
+Dimensional Depot
+= Dimensionsdepot
+
+{0} h
+= {0} Std.
+
+Space Elevator phase
+= Weltraumlift-Phase
+
+No inventories in this save.
+= Keine Inventare in diesem Spielstand.
+
+item or building
+= Gegenstand oder Gebäude
+
+No stacks match the filter.
+= Keine Stapel passen zum Filter.
+
+{0} stacks
+= {0} Stapel
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= In dieser Welt aufgesammelte Energie-Schnecken, gezählt aus der Liste gesammelter Objekte im Spielstand. Nur Anzeige.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= Anzahlen gehen bis zur Stapelgröße des Gegenstands. Flüssigkeiten und Gegenstände, die der Editor nicht kennt, werden nur angezeigt.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= Die Grenze des Depots hängt von deinen Upgrades ab, daher werden seine Anzahlen nur angezeigt.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= Was der Spielstand freigeschaltet hat, nur zur Anzeige: Weiteres schaltest du im Spiel frei.
+
+
+Material
+= Material
+
+Stack size
+= Stapelgröße
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Spielbildschirm: die Gegenstände in deinem Inventar und in jedem Lagercontainer (Anzahlen bis zur Stapelgröße, mit Max. Herstellungsmaterialien), das Dimensionsdepot, freigeschaltete Meilensteine, MAM-Forschung, alternative Rezepte und Käufe im AWESOME-Shop sowie die aufgesammelten Energie-Schnecken. Spielstände von Update 6 bis 1.2; an öffentlichen Spielständen geprüft, noch nicht im Spiel getestet

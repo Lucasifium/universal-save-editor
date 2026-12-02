@@ -37205,3 +37205,77 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = 儲存時將有 {0} 件物品放入銀行。
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= 里程碑
+
+MAM research
+= MAM 研究
+
+Alternate recipes
+= 替代配方
+
+AWESOME Shop
+= AWESOME 商店
+
+Other unlocks
+= 其他解鎖
+
+Blue power slugs
+= 藍色能量蛞蝓
+
+Yellow power slugs
+= 黃色能量蛞蝓
+
+Purple power slugs
+= 紫色能量蛞蝓
+
+Inventories
+= 物品欄
+
+Dimensional Depot
+= 維度倉庫
+
+{0} h
+= {0} 小時
+
+Space Elevator phase
+= 太空電梯階段
+
+No inventories in this save.
+= 此存檔中沒有物品欄。
+
+item or building
+= 物品或建築
+
+No stacks match the filter.
+= 沒有符合篩選的堆疊。
+
+{0} stacks
+= {0} 個堆疊
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= 在此世界中撿到的能量蛞蝓，依存檔的已收集物件清單計數。僅顯示。
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= 數量最多可設為物品的堆疊上限。液體和編輯器不認識的物品僅顯示。
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= 倉庫的上限取決於你的升級，因此其數量僅顯示。
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= 存檔已解鎖的內容，僅顯示：更多解鎖需在遊戲中完成。
+
+
+Material
+= 材料
+
+Stack size
+= 堆疊上限
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= 遊戲畫面：物品欄和每個儲物箱中的物品（數量可設到堆疊上限，支援「製作材料拉滿」）、維度倉庫、已解鎖的里程碑、MAM 研究、替代配方和 AWESOME 商店購買，以及拾取的能量蛞蝓。支援 Update 6 到 1.2 的存檔；已用公開存檔檢查，尚未在遊戲中試過

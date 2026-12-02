@@ -507,7 +507,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (45)</summary>
+<summary><strong>S</strong> (46)</summary>
 
 | Game | Screen |
 |---|---|
@@ -519,6 +519,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Samurai Warriors 4-II | *Army*: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the cipher, section sums and checksum are handled for you (checked on a public save, not yet tried in the game) |
 | Samurai Warriors 5 | *Resources*: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the castle's lumber, mineral and fabric (with *Max crafting materials*, 9,999 each); the save is decrypted with your Steam account number (it is found from the Steam accounts on your computer or the `steam_autocloud.vdf` beside the file) and encrypted again on save (checked on a public save, not yet tried in the game) |
 | Satellite Reign | *Syndicate*: your funds and the researcher, scientist, doctor and kill counters (checked on a public save, not yet tried in the game) |
+| Satisfactory | *Factory*: the items in your inventory and in every storage container by name, each count editable up to the item's stack size, with a filter by item or building and a *Max crafting materials* button (ores, ingots and parts to their stack size; fluids, radioactive items, Space Elevator parts, ammunition and equipment are left alone). Also shows the Dimensional Depot, the game version, play time and Space Elevator phase, every unlocked milestone, MAM research, alternate recipe and AWESOME Shop purchase, and the blue, yellow and purple power slugs picked up. Large worlds open without copying the untouched parts; the save is unpacked and packed again for you (saves from Update 6 to 1.2; checked on 27 public saves, not yet tried in the game) |
 | Schedule I | One screen per save file: *Money* (bank balance, net worth, lifetime earnings, weekly deposits), *Rank* (rank, tier, XP), *Time* (days, time of day, play time) and *Game* (organisation name, seed, console). Cash you carry is in the player's own files and isn't covered (checked on a public sample save, not yet tried in the game) |
 | Sea of Stars | *Party*: the party's level, total experience, gold and deaths, from the length-prefixed JSON `SOS_SaveSlotN.sos` (unpacked and packed again; checked on a public save, not yet tried in the game) |
 | Sekiro | Sen, Attack Power, carried Spirit Emblems, skill points to spend, skill experience (points earned and total experience shown), Vitality and Posture; items, key items and storage as grids with an item picker and quantity; a *Max upgrade materials* button (the nine prosthetic materials to the 99 you can hold); skills and prosthetic tools |

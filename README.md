@@ -229,12 +229,12 @@ save. Built from the published layout and not yet tried on a real save.
 
 **Compressed containers opened for Value search**: Remnant 2 (`profile.sav`, `save_N.sav`; the unpacked data is
 searched and its CRC-32 is made again on save), Astroneer (`.savegame`, written back as zlib with the
-4 KiB window header the game wants), Satisfactory (`.sav`, 128 KiB zlib chunks, header kept), Kingdom Come: Deliverance and Deliverance II (`.whs`,
+4 KiB window header the game wants), Kingdom Come: Deliverance and Deliverance II (`.whs`,
 32 KiB zlib pieces; the save description in front of the second game's pieces and the trailer are kept) and
 Civilization VII (`.Civ7Save`, chunked zlib between a header and a footer; each player's gold and influence
 are on the Tree where the save keeps them in the known place). Craftopia's `.ocs` is gzip over JSON and opens
 by name. Avatar: Frontiers of Pandora, Final Fantasy VIII Remastered and Okami HD are listed with their save
-folders and open in the Hex view for Value search. The Satisfactory, Civilization VII and Kingdom Come: Deliverance II containers were checked on public sample saves (unpack, repack and
+folders and open in the Hex view for Value search. The Civilization VII and Kingdom Come: Deliverance II containers were checked on public sample saves (unpack, repack and
 read back); none has been tried in its game yet.
 
 **S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat)**: the `.sav`/`.scop` LZO container is unpacked

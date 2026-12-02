@@ -37160,3 +37160,77 @@ Very rare
 
 {0} item(s) will be put in the bank when you save.
 = {0} objet(s) seront mis dans la banque à l'enregistrement.
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Jalons
+
+MAM research
+= Recherches du MAM
+
+Alternate recipes
+= Recettes alternatives
+
+AWESOME Shop
+= Boutique AWESOME
+
+Other unlocks
+= Autres déblocages
+
+Blue power slugs
+= Limaces d'énergie bleues
+
+Yellow power slugs
+= Limaces d'énergie jaunes
+
+Purple power slugs
+= Limaces d'énergie violettes
+
+Inventories
+= Inventaires
+
+Dimensional Depot
+= Dépôt dimensionnel
+
+{0} h
+= {0} h
+
+Space Elevator phase
+= Phase de l'ascenseur spatial
+
+No inventories in this save.
+= Aucun inventaire dans cette sauvegarde.
+
+item or building
+= objet ou bâtiment
+
+No stacks match the filter.
+= Aucune pile ne correspond au filtre.
+
+{0} stacks
+= {0} piles
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= Limaces d'énergie ramassées dans ce monde, comptées d'après la liste des objets ramassés de la sauvegarde. Affichage seul.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= Les quantités vont jusqu'à la taille de pile de l'objet. Les fluides et les objets que l'éditeur ne connaît pas sont seulement affichés.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= La limite du dépôt dépend de vos améliorations, ses quantités sont donc seulement affichées.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= Ce que la sauvegarde a débloqué, en affichage seul : le reste se débloque dans le jeu.
+
+
+Material
+= Matériau
+
+Stack size
+= Taille de pile
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Écran du jeu : les objets de votre inventaire et de chaque conteneur de stockage (quantités jusqu'à la taille de pile, avec Matériaux d'artisanat au maximum), le dépôt dimensionnel, les jalons débloqués, les recherches du MAM, les recettes alternatives et les achats de la boutique AWESOME, et les limaces d'énergie ramassées. Sauvegardes de l'Update 6 à la 1.2 ; vérifié sur des sauvegardes publiques, pas encore essayé en jeu
