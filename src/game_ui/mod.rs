@@ -1301,18 +1301,17 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
         if side {
             // Drawn over the right of the title's lines, which are taller than the facts.
             let top = egui::pos2(ui.max_rect().right(), top_right.y);
-            let rect = egui::Rect::from_min_max(egui::pos2(top.x - facts_w, top.y), egui::pos2(top.x, top.y + 60.0));
-            let mut right = ui.new_child(egui::UiBuilder::new().max_rect(rect).layout(egui::Layout::right_to_left(egui::Align::Min)));
-            right.spacing_mut().item_spacing.x = 24.0;
+            // Each fact gets its own column, at the width it was measured at, from the right.
+            let mut x = top.x;
             for (c, v, tip) in facts.iter().rev() {
-                let r = right
-                    .vertical(|ui| {
-                        ui.label(crate::theme::caption(c.as_str()).color(caption_color(ui)));
-                        ui.label(RichText::new(v.as_str()).size(crate::theme::size::BODY).color(ui.visuals().strong_text_color()));
-                    })
-                    .response;
+                let w = measure(ui, c, crate::theme::size::CAPTION).max(measure(ui, v, crate::theme::size::BODY));
+                let rect = egui::Rect::from_min_max(egui::pos2(x - w - 2.0, top.y), egui::pos2(x, top.y + 60.0));
+                x -= w + 24.0;
+                let mut col = ui.new_child(egui::UiBuilder::new().max_rect(rect).layout(egui::Layout::top_down(egui::Align::Min)));
+                col.label(crate::theme::caption(c.as_str()).color(caption_color(&col)));
+                col.label(RichText::new(v.as_str()).size(crate::theme::size::BODY).color(col.visuals().strong_text_color()));
                 if !tip.is_empty() {
-                    r.on_hover_text(tip.as_str());
+                    col.interact(col.min_rect(), col.id().with("fact_tip"), egui::Sense::hover()).on_hover_text(tip.as_str());
                 }
             }
         }
