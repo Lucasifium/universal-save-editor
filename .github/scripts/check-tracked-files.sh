@@ -5,7 +5,7 @@
 # absolute paths into a personal user folder, and real-looking Steam account ids.
 #
 # Usage: check-tracked-files.sh [<base-ref>]
-#   With a base ref, the commit messages in <base-ref>..HEAD are checked too.
+#   With a base ref, the commit messages (subject and body) in <base-ref>..HEAD are checked too.
 set -uo pipefail
 cd "$(git rev-parse --show-toplevel)"
 self=".github/scripts/check-tracked-files.sh"
@@ -33,10 +33,15 @@ allowed='76561197960265728|76561197960265729|76561197960265730|76561198000000000
 ids=$(git grep -hoIP '(?<![0-9])7656119[0-9]{10}(?![0-9])' -- . ":!$self" | sort -u | grep -vxE "$allowed" || true)
 [ -n "$ids" ] && report "Steam account ids that are not placeholders (use 76561197960265729):"$'\n'"$ids"
 
-# 3. Commit messages of a pull request.
+# 3. Commit messages (subject and body) of the commits after <base-ref>.
 if [ $# -ge 1 ]; then
-  msgs=$(git log --format='%h %B' "$1..HEAD" | grep -iE 'co-authored-by:|claude-session:|generated (with|by) \[?claude|claude\.ai/code' || true)
-  [ -n "$msgs" ] && report "Commit messages carry tool attribution lines:"$'\n'"$msgs"
+  pat='co-authored-by:|claude-session:|generated (with|by) \[?claude|claude\.ai/code|session_[0-9a-z]{16,}|\bclaude/|project-thread\b|worktree-agent'
+  msgs=""
+  for c in $(git rev-list "$1..HEAD"); do
+    hit=$(git log -1 --format=%B "$c" | grep -iE "$pat" | sed "s/^/$(git rev-parse --short "$c") /" || true)
+    [ -n "$hit" ] && msgs+="$hit"$'\n'
+  done
+  [ -n "$msgs" ] && report "Commit messages with working-branch names or attribution lines:"$'\n'"$msgs"
 fi
 
 [ $fail -eq 0 ] && echo "No stray working files, personal paths or attribution lines found."

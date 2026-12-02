@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: No stray working files, personal paths or attribution lines
+      - name: No stray working files, personal paths, attribution lines or working-branch names in commit messages
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
