@@ -13,6 +13,8 @@ mod layout_check;
 #[cfg(test)]
 mod sample_check;
 #[cfg(test)]
+mod stress;
+#[cfg(test)]
 mod synthetic;
 #[cfg(test)]
 mod site;

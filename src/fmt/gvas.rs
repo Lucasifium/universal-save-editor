@@ -47,6 +47,9 @@ struct TypeName {
 }
 
 /// UE 5.4 property tag flags.
+/// The most numbers of one array that are listed one by one (the rest of a longer array is kept as it is).
+const MAX_LISTED: usize = 100_000;
+
 const TAG_ARRAY_INDEX: u8 = 0x01;
 const TAG_GUID: u8 = 0x02;
 const TAG_EXTENSIONS: u8 = 0x04;
@@ -793,6 +796,13 @@ impl P<'_> {
                 self.pos = end;
                 return Ok(Value::String(format!("<{n} bytes of compressed Unreal data>")));
             }
+            // A long byte array is an embedded blob (a packed record list, a picture): listed byte
+            // by byte it takes hundreds of times its size and a byte there means nothing on its
+            // own. It is kept as it is, like the long arrays inside maps.
+            "ByteProperty" if end - self.pos == n && n > 4096 => {
+                self.pos = end;
+                return Ok(Value::String(format!("<{n} bytes>")));
+            }
             "ByteProperty" if end - self.pos == n => (0..n).try_for_each(|i| self.scalar(Kind::U8, &item(i), sizes).map(|v| out.push(v)))?,
             "NameProperty" if self.pal && pal::passive_list(ptr) => {
                 for i in 0..n {
@@ -812,6 +822,14 @@ impl P<'_> {
             }
             other => {
                 let k = Self::kind_of(other).ok_or("unsupported array type")?;
+                // Every listed number is an editable value of its own, about a hundred bytes of
+                // tree: a count that is damaged (or a list of millions) would take gigabytes.
+                // A long list that fills the property is kept as it is.
+                let room = end.saturating_sub(self.pos);
+                if n > MAX_LISTED && room % n == 0 && (1..=8).contains(&(room / n)) {
+                    self.pos = end;
+                    return Ok(Value::String(format!("<{n} values>")));
+                }
                 (0..n).try_for_each(|i| self.scalar(k, &item(i), sizes).map(|v| out.push(v)))?;
             }
         }
@@ -1345,6 +1363,62 @@ pub(crate) mod tests {
         v.extend(fs("None"));
         v.extend(0i32.to_le_bytes());
         v
+    }
+
+    /// A long byte array (here 2 MB, as a damaged packed save would leave) is kept as bytes, not
+    /// listed one value per byte: the file opens holding a few times its size.
+    #[test]
+    fn a_long_byte_array_is_not_listed_byte_by_byte() {
+        let mut v = b"GVAS".to_vec();
+        v.extend(3i32.to_le_bytes());
+        v.extend(522i32.to_le_bytes());
+        v.extend(1009i32.to_le_bytes());
+        v.extend([5, 0, 1, 0, 1, 0, 1, 2, 3, 4]);
+        v.extend(fs("++UE5+Release-5.1"));
+        v.extend(3i32.to_le_bytes());
+        v.extend(0i32.to_le_bytes());
+        v.extend(fs("/Script/Game.SaveGame"));
+        let blob: Vec<u8> = (0..2 << 20).map(|i: u32| (i.wrapping_mul(2654435761) >> 13) as u8).collect();
+        let mut value = (blob.len() as i32).to_le_bytes().to_vec();
+        value.extend(&blob);
+        v.extend(prop("Blob", "ArrayProperty", &fs("ByteProperty"), &value, false));
+        v.extend(prop("Small", "ArrayProperty", &fs("ByteProperty"), &[3, 0, 0, 0, 1, 2, 3], false));
+        v.extend(fs("None"));
+        v.extend(0i32.to_le_bytes());
+        let copy = v.clone();
+        let (t, peak) = crate::alloc_count::peak(|| parse_owned(copy).ok().expect("opens"));
+        assert!(peak < 8 * v.len(), "held {} MB for a {} MB file", peak >> 20, v.len() >> 20);
+        assert_eq!(t.view.pointer("/Blob").and_then(Value::as_str), Some("<2097152 bytes>"));
+        assert_eq!(t.view.pointer("/Small").and_then(Value::as_array).map(Vec::len), Some(3));
+        assert_eq!(t.to_bytes().unwrap(), v, "unchanged writes back the same");
+    }
+
+    /// A list of two million numbers (or a damaged count that claims one) is kept as it is, not
+    /// listed as editable values that take a hundred times the file's size.
+    #[test]
+    fn a_very_long_number_list_is_not_listed_one_by_one() {
+        let mut v = b"GVAS".to_vec();
+        v.extend(3i32.to_le_bytes());
+        v.extend(522i32.to_le_bytes());
+        v.extend(1009i32.to_le_bytes());
+        v.extend([5, 0, 1, 0, 1, 0, 1, 2, 3, 4]);
+        v.extend(fs("++UE5+Release-5.1"));
+        v.extend(3i32.to_le_bytes());
+        v.extend(0i32.to_le_bytes());
+        v.extend(fs("/Script/Game.SaveGame"));
+        let n = 2_000_000usize;
+        let mut value = (n as i32).to_le_bytes().to_vec();
+        value.extend((0..n as u32).flat_map(|i| i.to_le_bytes()));
+        v.extend(prop("Big", "ArrayProperty", &fs("IntProperty"), &value, false));
+        v.extend(prop("Few", "ArrayProperty", &fs("IntProperty"), &[2, 0, 0, 0, 7, 0, 0, 0, 8, 0, 0, 0], false));
+        v.extend(fs("None"));
+        v.extend(0i32.to_le_bytes());
+        let copy = v.clone();
+        let (t, peak) = crate::alloc_count::peak(|| parse_owned(copy).ok().expect("opens"));
+        assert!(peak < 4 * v.len(), "held {} MB for a {} MB file", peak >> 20, v.len() >> 20);
+        assert_eq!(t.view.pointer("/Big").and_then(Value::as_str), Some("<2000000 values>"));
+        assert_eq!(t.view.pointer("/Few/1"), Some(&Value::from(8)));
+        assert_eq!(t.to_bytes().unwrap(), v, "unchanged writes back the same");
     }
 
     /// A world of thousands of Pals opens holding no more than twice its size besides the save

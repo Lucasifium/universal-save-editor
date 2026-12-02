@@ -396,7 +396,8 @@ fn gunzip(d: &[u8], len: usize) -> Result<Vec<u8>, String> {
     if len > 256 << 20 {
         return Err("the save says its data is larger than any save".into());
     }
-    let mut out = Vec::with_capacity(len);
+    // Room is made only as far as saves pack in practice; more grows as it goes.
+    let mut out = Vec::with_capacity(len.min(d.len().saturating_mul(32).saturating_add(1 << 20)));
     flate2::read::GzDecoder::new(d).take(len as u64 + 1).read_to_end(&mut out).map_err(|e| format!("the save's data doesn't unpack ({e})"))?;
     if out.len() != len {
         return Err("the save's data has the wrong size".into());
@@ -521,6 +522,19 @@ pub(crate) mod tests {
         out.extend(pm);
         out.extend(pd);
         out
+    }
+
+    /// A declared size of 200 MB over a few bytes of data is refused without making room for it.
+    #[test]
+    fn a_huge_declared_size_does_not_reserve_memory() {
+        use std::io::Write;
+        let mut gz = flate2::write::GzEncoder::new(vec![], flate2::Compression::default());
+        gz.write_all(&[7u8; 1000]).unwrap();
+        let gz = gz.finish().unwrap();
+        let (r, peak) = crate::alloc_count::peak(|| gunzip(&gz, 200 << 20));
+        assert!(r.is_err());
+        assert!(peak < 8 << 20, "held {} MB", peak >> 20);
+        assert_eq!(gunzip(&gz, 1000).unwrap().len(), 1000);
     }
 
     #[test]

@@ -3450,11 +3450,13 @@ fn inflate_raw(d: &[u8]) -> std::io::Result<Vec<u8>> {
 }
 
 /// Decompress a zlib stream that covers the whole input, into room for `hint` bytes (the size
-/// a header says, taken only as far as the input could unpack to).
+/// a header says, taken only as far as saves unpack in practice: 32 times the input, with the
+/// largest known world at 14 times; a stream that really does unpack further grows as it goes,
+/// and a damaged header can't ask for gigabytes up front).
 fn inflate_sized(d: &[u8], hint: usize) -> std::io::Result<Vec<u8>> {
     let mut out = Vec::new();
     // Room that can't be had now is left to grow as it goes.
-    let _ = out.try_reserve_exact(hint.min(d.len().saturating_mul(1032)).min(1 << 31));
+    let _ = out.try_reserve_exact(hint.min(d.len().saturating_mul(32).saturating_add(1 << 20)).min(1 << 31));
     let mut dec = ZlibDecoder::new(d);
     dec.read_to_end(&mut out)?;
     match dec.into_inner() {
@@ -4066,6 +4068,23 @@ mod tests {
             let d = decode(&raw);
             assert_eq!(d.layers, vec![Layer::Palworld { double }]);
             assert!(same_data(&d.content, &content));
+        }
+    }
+
+    #[test]
+    fn a_huge_size_in_a_palworld_header_does_not_reserve_gigabytes() {
+        // Data that doesn't pack, so the old allowance (1032 times the input) is far over the bound.
+        let mut x = 0x2545_F491_4F6C_DD1Du64;
+        let noise: Vec<u8> = (0..64 << 10).map(|_| { x ^= x << 13; x ^= x >> 7; x ^= x << 17; x as u8 }).collect();
+        let content = Content::Binary(noise);
+        for double in [false, true] {
+            let mut raw = encode(&[Layer::Palworld { double }], &content).unwrap();
+            for size in [[0xFE, 0xFF, 0xFF, 0xFF], [0, 0, 0, 0x80]] {
+                raw[0..4].copy_from_slice(&size);
+                let (d, peak) = crate::alloc_count::peak(|| decode(&raw));
+                assert!(peak < 32 << 20, "{peak} bytes held for a {} byte file", raw.len());
+                assert!(!matches!(d.layers.first(), Some(Layer::Palworld { .. })), "a wrong size is not accepted");
+            }
         }
     }
 

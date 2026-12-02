@@ -288,25 +288,39 @@ pub fn child(ptr: &str, key: &str) -> String {
 
 /// Insert under a key that isn't taken yet ("name", "name (2)", …); returns the key used.
 pub fn insert_unique(map: &mut Map<String, Value>, key: &str, v: Value) -> String {
-    let mut k = key.to_string();
-    let mut n = 2;
-    while map.contains_key(&k) {
-        k = format!("{key} ({n})");
-        n += 1;
-    }
+    let k = unique_key(map, key);
     map.insert(k.clone(), v);
     k
 }
 
-/// The key `insert_unique` would choose, without inserting.
+/// The key `insert_unique` would choose, without inserting. The first few numbers are tried
+/// in turn; a name that repeats thousands of times (a damaged or huge file) is found by
+/// doubling and halving, so reading n repeats costs n lookups in all, not n squared.
 pub fn unique_key(map: &Map<String, Value>, key: &str) -> String {
-    let mut k = key.to_string();
-    let mut n = 2;
-    while map.contains_key(&k) {
-        k = format!("{key} ({n})");
-        n += 1;
+    let name = |n: usize| format!("{key} ({n})");
+    if !map.contains_key(key) {
+        return key.to_string();
     }
-    k
+    for n in 2..=33 {
+        let k = name(n);
+        if !map.contains_key(&k) {
+            return k;
+        }
+    }
+    let (mut taken, mut free) = (33usize, 64usize);
+    while map.contains_key(&name(free)) {
+        taken = free;
+        free = free.saturating_mul(2);
+    }
+    while free - taken > 1 {
+        let mid = taken + (free - taken) / 2;
+        if map.contains_key(&name(mid)) {
+            taken = mid;
+        } else {
+            free = mid;
+        }
+    }
+    name(free)
 }
 
 /// Text from text formats (XML, INI) shown with a useful editor: plain whole numbers,
@@ -483,6 +497,30 @@ impl Patches {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_name_repeated_many_times_gets_numbered_quickly() {
+        let mut m = Map::new();
+        let t = std::time::Instant::now();
+        let mut first = vec![];
+        for i in 0..100_000 {
+            let k = insert_unique(&mut m, "Name", Value::from(i));
+            if i < 4 {
+                first.push(k);
+            }
+        }
+        assert_eq!(first, ["Name", "Name (2)", "Name (3)", "Name (4)"]);
+        assert_eq!(m.len(), 100_000);
+        assert!(t.elapsed().as_secs() < 20, "took {:?}", t.elapsed());
+        // A taken number in the middle is skipped, and the result is never an existing key.
+        let mut m = Map::new();
+        for n in [2, 3, 70, 71] {
+            m.insert(format!("k ({n})"), Value::Null);
+        }
+        m.insert("k".into(), Value::Null);
+        let k = unique_key(&m, "k");
+        assert!(!m.contains_key(&k));
+    }
 
     #[test]
     fn text_values() {
