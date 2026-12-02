@@ -746,6 +746,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
+<summary><strong>PlayStation 4</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Bloodborne | *Hunter*: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage; health and stamina are shown only. Opens a decrypted PS4 save or a shadPS4 save (the file has no checksum; checked on public saves, not yet tried in the game; changing a save on a PlayStation Network profile you play online with can get the account banned) |
+
+</details>
+
+<details>
 <summary><strong>SNES</strong> (7)</summary>
 
 | Game | Screen |

@@ -36746,3 +36746,32 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect のセーブフォルダー（420、856 または 969）にある番号付きの .save ファイル。エイジェイのお金をその場で変更します。進行度はセーブ一覧と同じように表示されます。
+
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 復号済みのPS4セーブ(先に復号してください)、または shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 のshadPS4セーブ。血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫にある消耗品と素材の個数を編集できます。体力とスタミナは表示のみです。ファイルにチェックサムはありません。先にゲームを閉じ、オンラインで遊ぶPlayStation Networkのプロフィールに編集済みセーブを置かないでください。
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 復号済みのPS4セーブ、または shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 血の遺志
+
+Bloodtinge
+= 血質
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
+
+Insight
+= 啓蒙
+
+New Game cycle
+= 周回数
+
+the save data file (about 1.25 MB)
+= セーブデータのファイル(約1.25 MB)
+

@@ -36672,3 +36672,32 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Fichiers .save numérotés dans le dossier de sauvegardes d'Ubisoft Connect (420, 856 ou 969). L'argent d'Ajay, modifié sur place ; la progression est affichée comme dans la liste des sauvegardes.
+
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= Une sauvegarde PS4 déchiffrée (déchiffrez-la d'abord) ou une sauvegarde shadPS4 de shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Échos de sang, perspicacité, niveau, les six attributs et le nombre de consommables et de matériaux que vous portez et gardez en réserve ; la santé et l'endurance sont affichées seulement. Le fichier n'a pas de somme de contrôle. Fermez d'abord le jeu et ne mettez pas une sauvegarde modifiée sur un profil PlayStation Network avec lequel vous jouez en ligne.
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= Une sauvegarde PS4 déchiffrée, ou shadPS4\user\savedata\1\<id CUSA>\SPRJ0005
+
+Blood echoes
+= Échos de sang
+
+Bloodtinge
+= Bloodtinge
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= Fermez d'abord le jeu. C'est une sauvegarde déchiffrée : le fichier PS4 doit d'abord être déchiffré, ou c'est une sauvegarde shadPS4. Modifier un vrai profil PlayStation Network et jouer en ligne peut entraîner un bannissement du compte.
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Écran de jeu : échos de sang, perspicacité, niveau, les six attributs et le nombre de consommables et de matériaux de l'inventaire et de la réserve (la santé et l'endurance sont affichées seulement). Ouvre une sauvegarde PS4 déchiffrée ou une sauvegarde shadPS4 ; le fichier n'a pas de somme de contrôle. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu. Modifier une sauvegarde sur un profil PlayStation Network avec lequel vous jouez en ligne peut entraîner un bannissement du compte
+
+Insight
+= Perspicacité
+
+New Game cycle
+= Cycle de Nouvelle partie
+
+the save data file (about 1.25 MB)
+= le fichier de données de la sauvegarde (environ 1,25 Mo)
+

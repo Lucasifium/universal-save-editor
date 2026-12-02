@@ -49,6 +49,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Black Mesa", "shooter"),
     ("Black Myth: Wukong", "soulslike"),
     ("Blasphemous", "soulslike"),
+    ("Bloodborne (PS4, decrypted saves)", "soulslike"),
     ("Bloodstained: Ritual of the Night", "action"),
     ("Borderlands (2009) and Borderlands Game of the Year Enhanced", "shooter"),
     ("Borderlands 2", "shooter"),

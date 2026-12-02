@@ -10695,6 +10695,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [Bayo1-editor (Bayonetta save offsets: halos and the item-count table; the check word at 0x14 found on public PC saves)](https://github.com/type0dev/Bayo1-editor) | type0dev | GPL-3.0 |
 | [GTAMods wiki: Saves (GTA 4), List of statistics (GTA4), List of Weapons (GTA4) (GTA IV save sections, player info, statistics and weapon ids, as facts only)](https://gtamods.com/wiki/Saves_(GTA_4)) | GTAMods wiki contributors | no licence stated (facts only) |
 | [vantage-editor-mafia-iii (Mafia III save: the CRC-32 over the whole file before its last four bytes, and the wallet and stash member names)](https://github.com/XB36Hazard/vantage-editor-mafia-iii) | XB36Hazard | GPL-3.0 |
+| [Bloodborne-save-editor (Bloodborne decrypted-save offsets: the name, stats, inventory slot layout, play time and New Game cycle, and the consumable and material item names)](https://github.com/Noxde/Bloodborne-save-editor) | Noxde | GPL-3.0 |
 | [far-cry-primal-map (Dunia engine save tree: node, value and count layout)](https://github.com/programgames/far-cry-primal-map) | programgames | MIT |
 
 ## Metal Gear Solid V save variable names

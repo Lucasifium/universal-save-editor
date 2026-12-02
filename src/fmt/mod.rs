@@ -328,6 +328,7 @@ pub mod neptunia;
 pub mod wo4;
 pub mod ninokuni;
 pub mod bayonetta;
+pub mod bloodborne;
 pub mod nioh2;
 pub mod legendofmana;
 pub mod mafia3;
@@ -1051,6 +1052,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if bayonetta::looks(d) {
         if let Ok(t) = bayonetta::parse(d) {
+            return Some(t);
+        }
+    }
+    if bloodborne::looks(d) {
+        if let Ok(t) = bloodborne::parse(d) {
             return Some(t);
         }
     }
