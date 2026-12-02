@@ -1295,6 +1295,29 @@ fn newest_html(games: &[&GameInfo]) -> String {
     format!("<h2>Newest added</h2>\n<ul class=\"grid newest\">{items}</ul>\n")
 }
 
+/// The page-queue names whose page is already published, given whether a path under docs/ exists.
+/// A queued name that is already live must not be skipped: the rebuild starts from an empty docs/
+/// and would delete the live page.
+fn live_queue_names(skip: &[String], exists: &dyn Fn(&str) -> bool) -> Vec<String> {
+    let page = |dir: &str| exists(&format!("{dir}/index.html"));
+    let game_dir = |g: &GameInfo| format!("{}-save-editor", slug(&search_name(g.name)));
+    skip.iter()
+        .filter(|name| {
+            if let Some(g) = GAMES.iter().find(|g| g.name == name.as_str()) {
+                return page(&game_dir(g));
+            }
+            if let Some(g) = guides::own_pages().find(|g| &guide_queue_name(g) == *name) {
+                return page(g.slug.trim_end_matches('/'));
+            }
+            lang::LANGS.iter().any(|l| {
+                (&lang::queue_name(l, None) == *name && page(l.dir))
+                    || lang::top_games().iter().any(|g| &lang::queue_name(l, Some(g)) == *name && page(&format!("{}/{}", l.dir, game_dir(g))))
+            })
+        })
+        .cloned()
+        .collect()
+}
+
 #[test]
 #[ignore]
 fn build_site() {
@@ -1310,6 +1333,15 @@ fn build_site() {
         if fixed != text {
             std::fs::write(&path, fixed).unwrap();
         }
+    }
+    // SITE_SKIP="Game A|Game B" leaves those games off the site for now. A name whose page is
+    // already live is not skipped (the rebuild would delete the page); it is reported instead so
+    // the queue can be pruned.
+    let mut skip: Vec<String> = std::env::var("SITE_SKIP").unwrap_or_default().split('|').map(|s| s.trim().to_string()).filter(|s| !s.is_empty()).collect();
+    let stale = live_queue_names(&skip, &|p| out.join(p).exists());
+    if !stale.is_empty() {
+        println!("page queue names whose page is already live (remove them from the queue): {stale:?}");
+        skip.retain(|n| !stale.contains(n));
     }
     // Start over, except for the browser version (web/build.sh builds it separately) and the game pictures.
     for e in std::fs::read_dir(&out).into_iter().flatten().flatten() {
@@ -1363,8 +1395,6 @@ fn build_site() {
     // Console games go under their console instead (by position in the console list).
     let mut console_cards: std::collections::BTreeMap<usize, (usize, String)> = Default::default();
     let mut unmatched = vec![];
-    // SITE_SKIP="Game A|Game B" leaves those games off the site for now.
-    let skip: Vec<String> = std::env::var("SITE_SKIP").unwrap_or_default().split('|').map(|s| s.trim().to_string()).filter(|s| !s.is_empty()).collect();
     let mut games: Vec<&GameInfo> = GAMES.iter().filter(|g| !skip.iter().any(|s| s == g.name)).collect();
     games.sort_by_key(|g| (!has_screen(g), g.name.to_lowercase()));
 
@@ -1661,12 +1691,18 @@ fn build_site() {
     std::fs::write(out.join("sitemap.xml"), sm).unwrap();
     std::fs::write(out.join("robots.txt"), format!("User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")).unwrap();
     println!("{} pages; full-editor games without a README row: {unmatched:?}", urls.len());
-    // Every page needs its own slug.
-    let mut slugs: Vec<String> = GAMES.iter().map(|g| slug(&search_name(g.name))).collect();
-    slugs.sort();
-    let n = slugs.len();
-    slugs.dedup();
-    assert_eq!(n, slugs.len(), "two games share a page name");
+}
+
+/// Every game gets a page of its own: no two catalog entries may share a page name.
+#[test]
+fn every_game_has_its_own_page_name() {
+    let mut seen: std::collections::HashMap<String, &str> = std::collections::HashMap::new();
+    for g in GAMES {
+        let s = slug(&search_name(g.name));
+        if let Some(other) = seen.insert(s.clone(), g.name) {
+            panic!("{other:?} and {:?} share the page name {s:?}: give one a distinct name in search_name", g.name);
+        }
+    }
 }
 
 /// Every name in the confirmed-in-game list is a game in the catalog.
@@ -2029,5 +2065,63 @@ fn engine_guides_have_short_titles_and_belong_to_pages() {
             }
         }
         assert!(tags_balanced(&guide_block(g)), "{}: unbalanced tags", g.anchor);
+    }
+}
+
+/// A queued name whose page is already published is never skipped, so a rebuild cannot delete it.
+#[test]
+fn queued_names_with_a_live_page_are_not_skipped() {
+    let game = GAMES.iter().find(|g| g.name == "Terraria (worlds)").unwrap();
+    let live_game = format!("{}-save-editor/index.html", slug(&search_name(game.name)));
+    let l = &lang::LANGS[0];
+    let live_home = format!("{}/index.html", l.dir);
+    let queue = vec![game.name.to_string(), lang::queue_name(l, None), "No Such Game".to_string(), GAMES[0].name.to_string()];
+    let live = live_queue_names(&queue, &|p| p == live_game || p == live_home);
+    assert_eq!(live, vec![game.name.to_string(), lang::queue_name(l, None)]);
+    assert!(live_queue_names(&queue, &|_| false).is_empty());
+}
+
+/// Every "N+ (M)" game count in the README, GAMES.md, Cargo.toml and the published pages equals
+/// the number of games in the catalog (the one source), whatever the words around it.
+#[test]
+fn every_published_game_count_matches_the_catalog() {
+    fn counts(text: &str) -> Vec<(usize, usize)> {
+        let b = text.as_bytes();
+        let mut out = vec![];
+        let mut i = 0;
+        while i < b.len() {
+            if b[i] == b'+' && b.get(i + 1) == Some(&b' ') && b.get(i + 2) == Some(&b'(') && i > 0 && b[i - 1].is_ascii_digit() {
+                let digits = |from: usize| text[from..].bytes().take_while(u8::is_ascii_digit).count();
+                let n = digits(i + 3);
+                if n > 0 && text.as_bytes().get(i + 3 + n) == Some(&b')') {
+                    out.push((i, text[i + 3..i + 3 + n].parse().unwrap()));
+                }
+            }
+            i += 1;
+        }
+        out
+    }
+    fn walk(dir: &std::path::Path, files: &mut Vec<std::path::PathBuf>) {
+        for e in std::fs::read_dir(dir).into_iter().flatten().flatten() {
+            let p = e.path();
+            if p.is_dir() {
+                walk(&p, files);
+            } else if p.extension().is_some_and(|x| x == "html" || x == "xml") {
+                files.push(p);
+            }
+        }
+    }
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let mut files: Vec<std::path::PathBuf> = ["README.md", "GAMES.md", "Cargo.toml"].iter().map(|f| root.join(f)).collect();
+    walk(&root.join("docs"), &mut files);
+    for f in files {
+        // The browser version is built separately.
+        if f.starts_with(root.join("docs/app")) {
+            continue;
+        }
+        let Ok(text) = std::fs::read_to_string(&f) else { continue };
+        for (at, n) in counts(&text) {
+            assert_eq!(n, GAMES.len(), "{}: stale game count {n} at byte {at}: run `cargo test --release --lib build_site -- --ignored`", f.display());
+        }
     }
 }
