@@ -36666,3 +36666,17 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = 修复存档中所有库存里损坏或未完成的科技，并为有充能的科技充满。
+
+# src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
+
+Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
+= 游戏界面：职业生涯档案文件（PC 版）的金钱和车手名称；文件的三个校验和会在保存时重新计算，并显示生涯阶段。已用公开档案检查，尚未在游戏中试过
+
+A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC 版的职业生涯档案（54,966 字节，无扩展名）；文件的三个校验和会在保存时重新计算。生涯阶段仅显示（0 为开场，1 到 5 为生涯，6 为生涯结束后）。
+
+Driver name
+= 车手名称
+
+Career stage
+= 生涯阶段

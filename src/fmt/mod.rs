@@ -33,6 +33,7 @@ pub mod xenoverse1;
 pub mod ys8;
 pub mod tld;
 pub mod nfsmw;
+pub mod nfsu2;
 pub mod es2;
 pub mod re5;
 pub mod anno;
@@ -620,6 +621,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
         return Some(t);
     }
     if let Some(t) = nfsmw::parse(d) {
+        return Some(t);
+    }
+    if let Some(t) = nfsu2::parse(d) {
         return Some(t);
     }
     if slime::looks(d) {

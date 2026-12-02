@@ -36616,3 +36616,17 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = Чинит все повреждённые или недостроенные технологии во всех инвентарях сохранения и заполняет заряд тех, у которых он есть.
+
+# src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
+
+Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
+= Экран игры: деньги и имя гонщика из файла профиля карьеры (игра для ПК); три контрольные суммы файла пересчитываются при сохранении, этап карьеры показывается. Проверено на общедоступном профиле, в игре ещё не испытано
+
+A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Профиль карьеры из игры для ПК (54 966 байт, без расширения); три контрольные суммы файла пересчитываются при сохранении. Этап карьеры только показывается (0 — вступление, от 1 до 5 — карьера, 6 — после неё).
+
+Driver name
+= Имя гонщика
+
+Career stage
+= Этап карьеры

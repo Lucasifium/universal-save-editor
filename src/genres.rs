@@ -330,6 +330,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("My Hero One's Justice 2", "action"),
     ("My Summer Car", "survival"),
     ("Necromunda: Hired Gun", "shooter"),
+    ("Need for Speed: Underground 2", "simulation"),
     ("Neverwinter Nights: Enhanced Edition", "rpg"),
     ("NieR Replicant ver.1.22474487139...", "rpg"),
     ("NieR:Automata", "rpg"),
