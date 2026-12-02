@@ -85,6 +85,8 @@ pub struct Leaf {
     pub names: Option<Arc<Vec<String>>>,
     /// Other places that hold a copy of the same value (written too).
     pub also: Vec<usize>,
+    /// Copies kept as another type (e.g. a float copy of a whole number), written too.
+    pub also_as: Vec<(usize, Kind)>,
     /// For a pick list: the raw value each name stands for (instead of 0, 1, 2…).
     pub values: Option<Arc<Vec<u64>>>,
     /// A choice with no bytes of its own (see `Builder::option`): its tag and chosen name are
@@ -294,6 +296,12 @@ impl Backend for FieldsBackend {
                 }
                 touched.push(at);
             }
+            for &(at, kind) in &l.also_as {
+                let copy = Leaf { at, kind, also: vec![], also_as: vec![], bits: None, ..l.clone() };
+                let bytes = encode(&copy, v)?;
+                out[at..at + kind.size()].copy_from_slice(&bytes);
+                touched.push(at);
+            }
         }
         if let (Some(post), false) = (self.post, chosen.is_empty()) {
             post(&mut out, &chosen)?;
@@ -402,7 +410,7 @@ impl<'a> Builder<'a> {
         let values: Arc<Vec<u64>> = Arc::new(options.iter().map(|(_, v)| *v).collect());
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], values: Some(values), tag: None, bits: None });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], values: Some(values), tag: None, bits: None });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         let shown = Value::String(options[i].0.clone());
@@ -417,7 +425,7 @@ impl<'a> Builder<'a> {
         let Some(first) = names.first().cloned() else { return };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(Arc::new(names)), also: vec![], values: None, tag: Some(tag.into()), bits: None });
+        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(Arc::new(names)), also: vec![], also_as: vec![], values: None, tag: Some(tag.into()), bits: None });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         if let Some(m) = self.slot(path) {
@@ -438,7 +446,7 @@ impl<'a> Builder<'a> {
         };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range, names, also: vec![], values: None, tag: None, bits: None });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range, names, also: vec![], also_as: vec![], values: None, tag: None, bits: None });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown);
@@ -453,7 +461,7 @@ impl<'a> Builder<'a> {
         let shown = Value::from(((raw >> shift) & ((1u64 << width) - 1)) as i64 + bias);
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], values: None, tag: None, bits: Some((shift, width, bias)) });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], values: None, tag: None, bits: Some((shift, width, bias)) });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown.clone());
@@ -468,7 +476,7 @@ impl<'a> Builder<'a> {
         let values: Arc<Vec<u64>> = Arc::new(options.iter().map(|(_, v)| *v).collect());
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], values: Some(values), tag: None, bits: Some((shift, width, 0)) });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], values: Some(values), tag: None, bits: Some((shift, width, 0)) });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         let shown = Value::String(options[i].0.clone());
@@ -482,6 +490,16 @@ impl<'a> Builder<'a> {
         if let Some(&id) = self.editable.get(&ptr) {
             if at + self.leaves[id].kind.size() <= self.d.len() {
                 self.leaves[id].also.push(at);
+            }
+        }
+    }
+
+    /// Like `mirror`, for a copy the game keeps as another type (`kind`).
+    pub fn mirror_as(&mut self, path: &[&str], at: usize, kind: Kind) {
+        let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
+        if let Some(&id) = self.editable.get(&ptr) {
+            if at + kind.size() <= self.d.len() {
+                self.leaves[id].also_as.push((at, kind));
             }
         }
     }

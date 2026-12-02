@@ -35732,11 +35732,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = 仅显示：剧情会检查这些物品，因此不会更改其数量。
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= 每件物品的数量。只列出 V 已有的物品；名称未知的物品以游戏内 ID 显示。
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= 每件物品的数量。只列出 V 已拥有的物品；制作配方和名称未知的物品不列出。
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= V 的欧元，以及 V 的物品栏和储物箱中所有可堆叠的物品（制作组件、弹药、消耗品等）。其他数值：请用你知道的数字进行数值搜索。
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V 的等级、街头声望、属性和未使用点数、欧元，以及 V 的物品栏和储物箱中所有可堆叠的物品（制作组件、弹药、消耗品等）。其他数值：用你知道的数字进行数值搜索。
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -36562,3 +36562,25 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = 修复存档中所有库存里损坏或未完成的科技，并为有充能的科技充满。
+
+Technical Ability
+= 技术能力
+
+Unspent perk points
+= 未使用的专长点
+
+Unspent relic points
+= 未使用的遗物点
+
+Street Cred
+= 街头声望
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= 属性范围为 3 到 20，等级最高 60，街头声望最高 50。升级会获得一个属性点和一个专长点；在这里修改等级不会获得，所以请同时提高未使用的点数。
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= 没有剩余点数的点数池不会保存在存档中，因此无法在此提高：请先在游戏中获得一点。
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= 2.0 及更早版本的存档以未经核实的方式保存等级、街头声望和属性，因此只显示不可编辑。
+

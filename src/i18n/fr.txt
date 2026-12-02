@@ -35688,11 +35688,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = Affichés seulement : l'histoire les vérifie, leurs quantités ne sont donc pas modifiées.
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= La quantité de chaque objet. Seuls les objets que V possède déjà sont listés ; ceux sans nom connu sont affichés avec leur identifiant de jeu.
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= La quantité de chaque objet. Seuls les objets que V possède déjà sont listés ; les plans de fabrication et les objets sans nom connu sont omis.
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Les eurodollars de V et chaque objet empilable (composants de fabrication, munitions, consommables et le reste) de l'inventaire de V et de la planque. Autres valeurs : utilisez la recherche de valeur avec un nombre que vous connaissez.
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Le niveau, la réputation, les attributs et les points non dépensés de V, les eurodollars et chaque objet qui s'empile (composants de fabrication, munitions, consommables et le reste) dans l'inventaire de V et la réserve. Autres valeurs : utilisez la recherche de valeur avec un nombre que vous connaissez.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -36518,3 +36518,25 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = Répare toute technologie endommagée ou inachevée dans tous les inventaires de la sauvegarde et remplit la charge de celles qui en ont une.
+
+Technical Ability
+= Capacités techniques
+
+Unspent perk points
+= Points d'aptitude non dépensés
+
+Unspent relic points
+= Points de relique non dépensés
+
+Street Cred
+= Réputation
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= Les attributs vont de 3 à 20, le niveau jusqu'à 60 et la réputation jusqu'à 50. Une montée de niveau donne un point d'attribut et un point d'aptitude ; changer le niveau ici ne le fait pas, alors augmentez aussi les points non dépensés.
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= Une réserve sans point restant n'est pas enregistrée dans la sauvegarde, elle ne peut donc pas être augmentée ici : gagnez d'abord un point dans le jeu.
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= Les sauvegardes du patch 2.0 et antérieures stockent le niveau, la réputation et les attributs d'une façon qui n'a pas été vérifiée, ils sont donc seulement affichés.
+

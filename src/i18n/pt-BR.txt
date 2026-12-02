@@ -35648,11 +35648,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = Apenas exibidos: a história verifica esses itens, então as quantidades não são alteradas.
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= A quantidade de cada item. Só aparecem itens que V já tem; itens sem nome conhecido aparecem pelo id do jogo.
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= A quantidade de cada item. Só aparecem os itens que V já tem; especificações de criação e itens sem nome conhecido ficam de fora.
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Os eurodólares de V e todo item empilhável (componentes de criação, munição, consumíveis e o resto) no inventário de V e no estoque. Outros valores: use a busca de valores com um número que você conhece.
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= O nível, a credibilidade de rua, os atributos e os pontos não gastos de V, os eurodólares e todo item que se empilha (componentes de criação, munição, consumíveis e o resto) no inventário de V e no depósito. Outros valores: use a busca de valores com um número que você conhece.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -36478,3 +36478,25 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = Repara toda tecnologia danificada ou inacabada em todos os inventários do save e enche a carga das que têm uma.
+
+Technical Ability
+= Habilidade Técnica
+
+Unspent perk points
+= Pontos de vantagem não gastos
+
+Unspent relic points
+= Pontos de relíquia não gastos
+
+Street Cred
+= Credibilidade de Rua
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= Os atributos vão de 3 a 20, o nível até 60 e a credibilidade de rua até 50. Subir de nível dá um ponto de atributo e um ponto de vantagem; mudar o nível aqui não dá, então aumente também os pontos não gastos.
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= Um conjunto sem pontos restantes não é guardado no save, então não pode ser aumentado aqui: ganhe primeiro um ponto no jogo.
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= Saves do patch 2.0 e anteriores guardam o nível, a credibilidade de rua e os atributos de um jeito que não foi verificado, então eles são só exibidos.
+

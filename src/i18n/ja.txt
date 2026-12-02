@@ -35759,11 +35759,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = 表示のみ：ストーリーがこれらを確認するため、個数は変更しません。
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= 各アイテムの個数。Vがすでに持っているアイテムだけが表示されます。名前が不明なアイテムはゲーム内IDで表示されます。
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= 各アイテムの個数です。Vがすでに持っているアイテムのみ表示されます。クラフト設計図と名前が不明なアイテムは除外されます。
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Vのエディーと、Vの所持品とスタッシュにあるスタックできるすべてのアイテム（クラフト用部品、弾薬、消耗品など）。その他の値：知っている数値で値の検索を使ってください。
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vのレベル、ストリートクレド、能力値、未使用ポイント、ユーロドル、そしてVのインベントリと保管庫にあるスタックできるすべてのアイテム(クラフト素材、弾薬、消耗品など)。その他の値: 分かっている数値で値の検索を使ってください。
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -36589,3 +36589,25 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = セーブ内のすべてのインベントリで、損傷した、または未完成のテクノロジーを修理し、充電を持つものは満タンにします。
+
+Technical Ability
+= テクニカル能力
+
+Unspent perk points
+= 未使用のパークポイント
+
+Unspent relic points
+= 未使用のレリックポイント
+
+Street Cred
+= ストリートクレド
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= 能力値は3〜20、レベルは60まで、ストリートクレドは50までです。レベルアップでは能力値ポイントとパークポイントが1つずつ得られますが、ここでレベルを変えても得られないので、未使用ポイントも増やしてください。
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= ポイントが残っていないプールはセーブに保存されないため、ここでは増やせません。先にゲーム内でポイントを1つ獲得してください。
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= パッチ2.0以前のセーブは、レベル、ストリートクレド、能力値を未確認の方法で保存しているため、表示のみです。
+
