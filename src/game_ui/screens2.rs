@@ -979,17 +979,17 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
         let Some(who) = members.get(c) else { return };
         let p = join(&party, who);
         let at = |k: &str| join(&p, k);
-        egui::Grid::new(("ff7_top", t, c)).num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+        super::row_grid(ui, ("ff7_top", t, c), [14.0, 4.0], 100.0).show(ui, |ui| {
             for k in ["Level", "Experience", "Kills", "Limit level", "Limit gauge"] {
                 cx.grid_row(ui, k, &at(k), if k == "Experience" { 100.0 } else { 56.0 });
             }
         });
         ui.add_space(6.0);
-        egui::Grid::new(("ff7_hp", t, c)).num_columns(4).spacing([14.0, 4.0]).show(ui, |ui| {
+        super::fit_grid(ui, ("ff7_hp", t, c), 4, [14.0, 4.0]).show(ui, |ui| {
             ui.label("");
-            ui.strong(tr("Now"));
-            ui.strong(tr("Max"));
-            ui.strong(tr("Base max"));
+            super::grid_head(ui, &tr("Now"));
+            super::grid_head(ui, &tr("Max"));
+            super::grid_head(ui, &tr("Base max"));
             ui.end_row();
             for (n, cur, max, base) in [("HP", "HP", "Max HP", "Base max HP"), ("MP", "MP", "Max MP", "Base max MP")] {
                 ui.label(crate::i18n::tr_any(n));

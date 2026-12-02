@@ -69,7 +69,7 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
             });
         } else {
             panel(ui, "Character", |ui| {
-                egui::Grid::new(("dos2_char", t)).num_columns(2).spacing([14.0, 6.0]).show(ui, |ui| {
+                super::row_grid(ui, ("dos2_char", t), [14.0, 6.0], 120.0).show(ui, |ui| {
                     cx.grid_row(ui, "Experience", &at("Experience"), 120.0);
                     cx.grid_row(ui, "Vitality", &at("Vitality"), 100.0);
                     for k in ["Attribute points", "Combat ability points", "Civil ability points", "Talent points"] {
@@ -87,7 +87,7 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
             return;
         }
         super::row_columns(ui, 380.0, piles.len(), |ui, range, col| {
-            egui::Grid::new(("dos2_gold", t, col)).num_columns(2).spacing([14.0, 6.0]).show(ui, |ui| {
+            super::row_grid(ui, ("dos2_gold", t, col), [14.0, 6.0], 120.0).show(ui, |ui| {
                 for k in &piles[range] {
                     cx.grid_row(ui, k, &format!("{base}/Gold/{}", esc(k)), 120.0);
                 }

@@ -160,7 +160,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
         if let (Some(c), Some(m)) = (cx.num(&sub2("Stats", "Current HP")), cx.num(&sub2("Stats", "Max HP")).filter(|&m| m > 0.0)) {
             meter(ui, "HP", c, m, Color32::from_rgb(80, 180, 90));
         }
-        egui::Grid::new((id, "main")).num_columns(2).spacing([10.0, 4.0]).show(ui, |ui| {
+        super::row_grid(ui, (id, "main"), [10.0, 4.0], 150.0).show(ui, |ui| {
             cx.grid_row(ui, "Nickname", &sub("Nickname"), 150.0);
             cx.grid_row(ui, "Held item", &sub("Held item"), 150.0);
             for k in ["Gender", "Nature", "Ability"] {
@@ -198,7 +198,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
             let groups: Vec<String> = keys(cx, p).into_iter().filter(|k| matches!(cx.get(&sub(k)), Some(Value::Object(_))) && k != "Moves").collect();
             for g in groups {
                 ui.label(RichText::new(&g).strong());
-                egui::Grid::new((id, g.as_str())).num_columns(2).spacing([10.0, 3.0]).show(ui, |ui| {
+                super::row_grid(ui, (id, g.as_str()), [10.0, 3.0], 90.0).show(ui, |ui| {
                     for k in keys(cx, &sub(&g)) {
                         cx.grid_row(ui, &k, &format!("{}/{}", sub(&g), pointer_escape(&k)), 90.0);
                     }
@@ -208,7 +208,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, p: &str, id: &str) {
             let other: Vec<String> = keys(cx, p).into_iter().filter(|k| !skip.contains(&k.as_str()) && !matches!(cx.get(&sub(k)), Some(Value::Object(_)))).collect();
             if !other.is_empty() {
                 ui.label(RichText::new(tr("Other")).strong());
-                egui::Grid::new((id, "other")).num_columns(2).spacing([10.0, 3.0]).show(ui, |ui| {
+                super::row_grid(ui, (id, "other"), [10.0, 3.0], 120.0).show(ui, |ui| {
                     for k in other {
                         cx.grid_row(ui, &k, &sub(&k), 120.0);
                     }

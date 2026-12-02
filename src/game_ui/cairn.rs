@@ -67,26 +67,33 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
 
     if cx.get("/Buffs").is_some() {
         panel(ui, "Buffs", |ui| {
+            // The three boxes shrink on a phone, and the rest of the width goes to the buff's name.
+            let narrow = ui.available_width() < 470.0;
+            let (w_secs, w_from, w_str) = if narrow { (52.0, 84.0, 44.0) } else { (80.0, 200.0, 70.0) };
+            let name_w = (ui.available_width() - (w_secs + w_from + w_str + 3.0 * 12.0 + if narrow { 84.0 } else { 70.0 })).max(50.0);
             egui::Grid::new("cairn_buffs").num_columns(4).striped(true).spacing([12.0, 6.0]).show(ui, |ui| {
-                ui.strong(tr("Buff"));
-                ui.strong(tr("Seconds left"));
-                ui.strong(tr("From"));
-                ui.strong(tr("Strength"));
+                ui.set_max_width(ui.available_width());
+                for (h, w) in [(tr("Buff"), name_w), (tr("Seconds left"), w_secs), (tr("From"), w_from), (tr("Strength"), w_str)] {
+                    ui.add_sized([w, 0.0], egui::Label::new(RichText::new(h).strong()).truncate()).on_hover_text(h);
+                }
                 ui.end_row();
                 for name in crate::fmt::cairn::BUFFS {
                     let base = format!("/Buffs/{}", pointer_escape(name));
                     let secs = cx.int(&format!("{base}/Seconds left")).unwrap_or(0);
                     let stacked = cx.int(&format!("{base}/Stacked")).unwrap_or(0);
-                    cx.label(ui, name, &format!("{base}/Seconds left"));
+                    ui.scope(|ui| {
+                        ui.set_max_width(name_w);
+                        cx.label(ui, name, &format!("{base}/Seconds left"));
+                    });
                     ui.horizontal(|ui| {
-                        cx.compact(ui, &format!("{base}/Seconds left"), 80.0);
-                        if secs > 0 {
+                        cx.compact(ui, &format!("{base}/Seconds left"), w_secs);
+                        if secs > 0 && !narrow {
                             let shown = format!("{}:{:02}", secs / 60, secs % 60);
                             ui.weak(if stacked > 1 { trf("{0} ({1} stacked)", &[&shown, &stacked]) } else { shown });
                         }
                     });
-                    cx.compact(ui, &format!("{base}/From"), 200.0);
-                    cx.compact(ui, &format!("{base}/Strength"), 70.0);
+                    cx.compact(ui, &format!("{base}/From"), w_from);
+                    cx.compact(ui, &format!("{base}/Strength"), w_str);
                     ui.end_row();
                 }
             });

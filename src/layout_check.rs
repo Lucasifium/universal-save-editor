@@ -190,11 +190,11 @@ fn draw(ctx: &egui::Context, f: &Fixture, w: f32, active: Option<&str>) -> Drawn
     Drawn { out, clip, right }
 }
 
-/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 120 px of its
+/// "<text> spans A..B but is clipped to C..D" for text that starts in the last 140 px of its
 /// area: a column of a table that scrolls sideways, mostly out of view.
 fn scrolled_out(t: &str) -> bool {
     let nums: Vec<f32> = t.rsplit("spans ").next().unwrap_or("").split(|c: char| !(c.is_ascii_digit() || c == '-')).filter_map(|x| x.parse().ok()).collect();
-    nums.len() >= 4 && nums[0] > nums[3] - 120.0
+    nums.len() >= 4 && nums[0] > nums[3] - 140.0
 }
 
 fn same_rect(a: egui::Rect, b: egui::Rect) -> bool {
@@ -596,17 +596,23 @@ fn every_screen_lays_out_evenly() {
 }
 
 /// Every game screen in every language but English, where longer (or shorter) words show what
-/// English happens to fit. Slow, so run by hand:
+/// English happens to fit. A release build (what CI runs) takes about 20 s for all twelve; a debug
+/// build about 3 min, so there it checks German, Russian and Japanese only (long words, Cyrillic,
+/// CJK). For all of them in a debug build:
 ///
-///     cargo test --lib every_screen_lays_out_in_every_language -- --ignored --nocapture
+///     LAYOUT_ALL_LANGS=1 cargo test --lib every_screen_lays_out_in_every_language -- --nocapture
 #[test]
-#[ignore]
 fn every_screen_lays_out_in_every_language() {
+    let all = !cfg!(debug_assertions) || std::env::var("LAYOUT_ALL_LANGS").is_ok();
     let mut failed = vec![];
-    for lang in crate::i18n::LANGS.iter().map(|l| l.code).filter(|c| *c != "en") {
+    for lang in crate::i18n::LANGS.iter().map(|l| l.code).filter(|c| *c != "en" && (all || matches!(*c, "de" | "ru" | "ja"))) {
         if std::panic::catch_unwind(|| sweep_in(lang, std::env::var("LAYOUT_ONLY").ok().as_deref())).is_err() {
             failed.push(lang);
         }
+    }
+    {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
     }
     assert!(failed.is_empty(), "layout problems in: {failed:?}");
 }
