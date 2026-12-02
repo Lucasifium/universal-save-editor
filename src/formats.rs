@@ -2516,7 +2516,8 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         if u64_at(q)? != 0x9E2A_83C1 {
             return None;
         }
-        block = u64_at(q + 8)?;
+        // Block 0 stands for the uncompressed database, so a packed chunk must name a real size.
+        block = u64_at(q + 8).filter(|&b| b != 0)?;
         let (c, u) = (u64_at(q + 16)? as usize, u64_at(q + 24)? as usize);
         if u64_at(q + 32)? as usize != c || u64_at(q + 40)? as usize != u {
             return None;
