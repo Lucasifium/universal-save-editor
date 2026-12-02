@@ -36576,3 +36576,14 @@ Halos
 
 Bayonetta
 = Bayonetta
+
+# Mafia III: Definitive Edition
+Close the game first. The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 请先关闭游戏。存档的 CRC 会自动重新写入。请为该游戏关闭 Steam 云，否则云端副本可能会替换已编辑的存档。
+
+Game screen: the money in your wallet and in your stash. The save's CRC is written again. Checked on public saves, not yet tried in the game
+= 游戏界面：钱包和藏匿处中的钱。存档的 CRC 会重新写入。已用公开存档检查，尚未在游戏中试过
+
+save0.sav to save2.sav from %LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\<Steam id>\\gamesaves\\default\\aslot. The money in your wallet and in your stash. The save's CRC is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= %LOCALAPPDATA%\2K Games\Mafia III\Data\<Steam ID>\gamesaves\default\aslot 中的 save0.sav 至 save2.sav。钱包和藏匿处中的钱。存档的 CRC 会自动重新写入。编辑前请为该游戏关闭 Steam 云，并先关闭游戏。
+

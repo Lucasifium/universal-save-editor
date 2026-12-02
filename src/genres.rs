@@ -290,6 +290,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Luck be a Landlord", "roguelike"),
     ("Mad Max", "action"),
     ("Madden NFL 25 and 26", "simulation"),
+    ("Mafia III: Definitive Edition", "action"),
     ("Magicraft", "roguelike"),
     ("Maneater", "action"),
     ("Marvel's Midnight Suns", "strategy"),
