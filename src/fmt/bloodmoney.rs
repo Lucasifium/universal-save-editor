@@ -31,11 +31,12 @@ pub fn looks(d: &[u8]) -> bool {
     if d.len() < MIN_LEN || d.len() > 40_000 || name(d).is_none() {
         return false;
     }
-    // The counters in every header are small, and the money is never negative.
+    // The counters in every header are small (the second one can be -1 for none), and the
+    // money is never negative.
     (0..SLOTS).all(|s| {
         let b = NAME + s * HEADER;
-        let count = |o: usize| u32::from_le_bytes(d[b + o..b + o + 4].try_into().unwrap_or([0xff; 4]));
-        count(40) <= 13 && count(44) <= 64 && count(48) <= 64 && money_at(d, s).is_some_and(|m| m >= 0)
+        let count = |o: usize| i32::from_le_bytes(d[b + o..b + o + 4].try_into().unwrap_or([0x7f; 4]));
+        (0..=13).contains(&count(40)) && (-1..=64).contains(&count(44)) && (0..=64).contains(&count(48)) && money_at(d, s).is_some_and(|m| m >= 0)
     })
 }
 
@@ -89,6 +90,18 @@ mod tests {
         let mut d = made();
         d[NAME + 5872 * 2 + MONEY + 3] = 0x80;
         assert!(!looks(&d));
+        let mut d = made();
+        d[NAME + 5872 + 40..NAME + 5872 + 44].copy_from_slice(&(-1i32).to_le_bytes());
+        assert!(!looks(&d), "only the second counter may be -1");
+    }
+
+    /// A public profile has -1 in the second counter of one slot.
+    #[test]
+    fn a_minus_one_counter_still_opens() {
+        let mut d = made();
+        d[NAME + 3 * HEADER + 44..NAME + 3 * HEADER + 48].copy_from_slice(&(-1i32).to_le_bytes());
+        assert!(looks(&d));
+        assert_eq!(parse(&d).unwrap().to_bytes().unwrap(), d);
     }
 
     /// A real profile: `BM_PROFILE=path cargo test --release --lib bloodmoney_real -- --ignored --nocapture`.

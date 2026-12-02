@@ -108,7 +108,14 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
     if count == 0 || count > 10_000 {
         return None;
     }
-    let mut items = secs[inv + 1..].iter().filter(|s| s.name == "itemData");
+    // The items are the `itemData` sections inside the inventory's bytes, in file order; each
+    // item is the first of them that starts at or after the reading position (the table can
+    // list other `itemData` sections between them, so they are matched by place, not by count).
+    let start = secs[inv].offset;
+    let end = start.checked_add(secs[inv].size)?;
+    let mut places: Vec<&Section> = secs[inv + 1..].iter().filter(|s| s.name == "itemData" && s.offset >= start && s.offset < end).collect();
+    places.sort_by_key(|s| s.offset);
+    let mut next = 0;
     let mut out = vec![];
     for _ in 0..count {
         let id = u64::from(u32_at(data, p)?) | (u64::from(u32_at(data, p + 4)?) << 32);
@@ -119,7 +126,11 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
         }
         let mut list = vec![];
         for _ in 0..n {
-            let s = items.next()?;
+            while places.get(next)?.offset.checked_sub(head)? < p {
+                next += 1;
+            }
+            let s = places[next];
+            next += 1;
             let o = s.offset.checked_sub(head)?;
             p = o.checked_add(s.size)?;
             if s.size < 29 || p > data.len() {
@@ -137,8 +148,131 @@ fn stacks(data: &[u8], head: usize, secs: &[Section], inv: usize) -> Option<Vec<
     Some(out)
 }
 
-/// `head` is the file before the compressed data (section offsets count from its start).
-pub fn parse(data: &[u8], head: usize, tail: &[u8]) -> Option<TreeDoc> {
+/// The oldest save version whose items have the layout read here (patch 1.6 writes 224, 2.x
+/// 254). Saves of patch 1.0x (version 193) lay an item out without the item-flags byte, so the
+/// quantity sits one byte earlier: their inventory is not read rather than misread.
+const MIN_VERSION: u32 = 224;
+
+/// The save version in the file's header (`VASC`, then the version), if it has one.
+pub fn save_version(prefix: &[u8]) -> Option<u32> {
+    (prefix.get(..4)? == b"VASC").then(|| u32_at(prefix, 4)).flatten()
+}
+
+/// Group name of V's level, street cred, attributes and unspent points.
+pub const CHARACTER: &str = crate::i18n::tx("Character");
+
+/// The attributes, by the game's stat name, with the name the game shows.
+const ATTRIBUTES: [(&str, &str); 5] = [
+    ("Strength", crate::i18n::tx("Body")),
+    ("Reflexes", crate::i18n::tx("Reflexes")),
+    ("TechnicalAbility", crate::i18n::tx("Technical Ability")),
+    ("Intelligence", crate::i18n::tx("Intelligence")),
+    ("Cool", crate::i18n::tx("Cool")),
+];
+
+/// Unspent point pools, by development point type (`""`: the type's first value, which the
+/// save leaves out).
+const POINTS: [(&str, &str); 3] = [
+    ("", crate::i18n::tx("Unspent attribute points")),
+    ("Primary", crate::i18n::tx("Unspent perk points")),
+    ("Espionage", crate::i18n::tx("Unspent relic points")),
+];
+
+/// FNV-1a 64 of a stat name (how `StatsSystem` names its stat modifiers).
+fn fnv1a64(s: &str) -> u64 {
+    s.bytes().fold(0xcbf2_9ce4_8422_2325, |h, b| (h ^ u64::from(b)).wrapping_mul(0x100_0000_01b3))
+}
+
+/// The data of the node named `name`: where it starts in `data`, and its bytes.
+fn node<'a>(data: &'a [u8], head: usize, secs: &[Section], name: &str) -> Option<(usize, &'a [u8])> {
+    let s = secs.iter().find(|s| s.name == name)?;
+    let o = s.offset.checked_sub(head)?;
+    Some((o, data.get(o..o.checked_add(s.size)?)?))
+}
+
+/// Where `StatsSystem` keeps constant modifiers of each stat (a float copy of V's level, street
+/// cred and attributes): `"gameConstantStatModifier"`, the stat's FNV-1a 64 hash, the modifier
+/// type (u32), then the value (f32). Saves from patch 2.1 on keep one per stat (two in a save
+/// made right at the start); 2.0 and older keep none.
+fn stat_copies(data: &[u8], head: usize, secs: &[Section]) -> std::collections::HashMap<u64, Vec<usize>> {
+    const TAG: &[u8] = b"\x98gameConstantStatModifier";
+    let mut hits: std::collections::HashMap<u64, Vec<usize>> = Default::default();
+    if let Some((o, b)) = node(data, head, secs, "StatsSystem") {
+        let mut pos = 0;
+        while let Some(k) = b.get(pos..).and_then(|r| r.windows(TAG.len()).position(|w| w == TAG)) {
+            let at = pos + k + TAG.len();
+            pos = at;
+            if let Some(h) = b.get(at..at + 8).filter(|_| at + 16 <= b.len()) {
+                hits.entry(u64::from_le_bytes(h.try_into().unwrap_or_default())).or_default().push(o + at + 12);
+            }
+        }
+    }
+    hits
+}
+
+/// V's level, street cred, attributes and unspent points, from `PlayerDevelopmentData` in the
+/// `ScriptableSystemsContainer` package (layout from cp2077-save-editor, MIT; WolvenKit, GPL-3.0).
+/// The level, street cred and attributes are also kept as floats in `StatsSystem` (and the
+/// level in `LevelAssignmentSystem_Ver1`); those copies are written too, and a value with no
+/// copy found is shown but not editable. A value the save leaves out (0) is shown only.
+fn character(b: &mut Builder, data: &[u8], head: usize, secs: &[Section]) {
+    let Some((o, n)) = node(data, head, secs, "ScriptableSystemsContainer") else { return };
+    let Some(pkg) = n.get(8..) else { return };
+    let Some(chunks) = super::redpkg::chunks_of(pkg, "PlayerDevelopmentData") else { return };
+    let base = o + 8;
+    // V's copy: entity id 1 (older saves also keep some for other characters).
+    let owner = |c: &&super::redpkg::Val| c.get("ownerID").and_then(|i| i.get("hash")).and_then(|h| h.u64_at()).and_then(|at| Some(u64::from_le_bytes(pkg.get(at..at + 8)?.try_into().ok()?)));
+    // With a single chunk and no owner stored, that chunk is V's.
+    let Some(pdd) = chunks.iter().find(|c| owner(c) == Some(1)).or(if chunks.len() == 1 && owner(&&chunks[0]).is_none() { chunks.first() } else { None }) else { return };
+    let copies = stat_copies(data, head, secs);
+    let level_copy = node(data, head, secs, "LevelAssignmentSystem_Ver1").filter(|(_, b)| b.len() == 9).map(|(o, _)| o + 4);
+    let ch = CHARACTER;
+    let put = |b: &mut Builder, label: &str, at: Option<usize>, lo: i64, hi: i64, stat: Option<&str>, extra: Option<usize>| {
+        let Some(at) = at.map(|a| base + a) else { return };
+        let Some(now) = super::fields::read(data, at, Kind::I32, false).and_then(|v| v.as_i64()) else { return };
+        let same = |c: &usize| super::fields::read(data, *c, Kind::F32, false).and_then(|v| v.as_f64()) == Some(now as f64);
+        let copies: Vec<usize> = match stat {
+            None => vec![],
+            Some(s) => match copies.get(&fnv1a64(s)) {
+                Some(c) if c.iter().all(same) => c.clone(),
+                // No float copy (patch 2.0 and older), or one that doesn't match: shown only.
+                _ => {
+                    b.info(&[ch, label], now);
+                    return;
+                }
+            },
+        };
+        // Saves from games with mods that lift the caps keep their higher values editable.
+        b.ranged(&[ch, label], at, Kind::I32, lo, hi.max(now));
+        // The level-scaling copy can sit a hair under the level (50.999996 for 51).
+        let near = |c: &usize| super::fields::read(data, *c, Kind::F32, false).and_then(|v| v.as_f64()).is_some_and(|f| (f - now as f64).abs() < 0.5);
+        for c in copies.into_iter().chain(extra.filter(near)) {
+            b.mirror_as(&[ch, label], c, Kind::F32);
+        }
+    };
+    let prof = |ty: &str| pdd.get("proficiencies")?.items().iter().find(|p| p.get("type").and_then(|t| t.enum_name()) == Some(ty))?.get("currentLevel")?.i32_at();
+    put(b, crate::i18n::tx("Level"), prof("Level"), 1, 60, Some("Level"), level_copy);
+    put(b, crate::i18n::tx("Street Cred"), prof("StreetCred"), 1, 50, Some("StreetCred"), None);
+    for (stat, label) in ATTRIBUTES {
+        let at = pdd.get("attributes").and_then(|a| a.items().iter().find(|x| x.get("attributeName").and_then(|n| n.enum_name()) == Some(stat))).and_then(|x| x.get("value")?.i32_at());
+        put(b, label, at, 3, 20, Some(stat), None);
+    }
+    let pools = pdd.get("devPoints").map(|d| d.items()).unwrap_or_default();
+    for (ty, label) in POINTS {
+        let Some(pool) = pools.iter().find(|p| p.get("type").and_then(|t| t.enum_name()).unwrap_or("") == ty) else { continue };
+        match pool.get("unspent").and_then(|u| u.i32_at()) {
+            Some(at) => put(b, label, Some(at), 0, i32::MAX as i64, None, None),
+            None => b.info(&[ch, label], 0),
+        }
+    }
+}
+
+/// `head` is the file before the compressed data (section offsets count from its start);
+/// `version` the save version from its header.
+pub fn parse(data: &[u8], head: usize, tail: &[u8], version: Option<u32>) -> Option<TreeDoc> {
+    if version.is_some_and(|v| v < MIN_VERSION) {
+        return None;
+    }
     let secs = sections(tail)?;
     let inv = secs.iter().position(|s| s.name == "inventory")?;
     let subs = stacks(data, head, &secs, inv)?;
@@ -147,6 +281,7 @@ pub fn parse(data: &[u8], head: usize, tail: &[u8]) -> Option<TreeDoc> {
     }
     let money = tdbid("Items.money");
     let mut b = Builder::new(data);
+    character(&mut b, data, head, &secs);
     for (sub, owner) in [(PLAYER, "V"), (STASH, "Stash")] {
         let Some((_, list)) = subs.iter().find(|(id, _)| *id == sub) else { continue };
         let mut seen: std::collections::HashMap<(&str, String), usize> = Default::default();
@@ -155,10 +290,10 @@ pub fn parse(data: &[u8], head: usize, tail: &[u8]) -> Option<TreeDoc> {
                 b.ranged(&[owner, "Eurodollars"], s.count_at, Kind::U32, 0, i32::MAX as i64);
                 continue;
             }
-            let (cat, name) = match name_of(s.id) {
-                Some((c, n)) => (c, n.to_string()),
-                None => (3, format!("Item {:010X}", s.id)),
-            };
+            // Items without a known name are left out: in 2.x saves they're crafting specs
+            // (kept as inventory items) and the game's own records such as V's head.
+            let Some((cat, name)) = name_of(s.id) else { continue };
+            let name = name.to_string();
             let group = match cat {
                 0 => COMPONENTS,
                 1 => AMMO,
@@ -184,7 +319,7 @@ pub fn parse(data: &[u8], head: usize, tail: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     #[rustfmt::skip]
-    let note = crate::i18n::tx("V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.");
+    let note = crate::i18n::tx("V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.");
     Some(b.finish("Cyberpunk 2077 game data", Checksum::None).with_note(note))
 }
 
@@ -198,6 +333,11 @@ pub mod tests {
     /// A small made-up `sav.dat`: V carries eddies, components, ammo, a consumable and a quest
     /// item; the stash holds more components.
     pub fn synthetic() -> Vec<u8> {
+        synthetic_with(b"CSAV")
+    }
+
+    /// The made-up save with `magic` (the file's header up to its chunk table) in front.
+    fn synthetic_with(magic: &[u8]) -> Vec<u8> {
         let item = |id: u64, qty: u32, quest: bool| {
             let mut n = 7u32.to_le_bytes().to_vec();
             n.extend(id.to_le_bytes());
@@ -217,7 +357,7 @@ pub mod tests {
             ]),
             (1_000_000, vec![(id_named("Tier 3 Item Components"), 20, false)]),
         ];
-        let head = 28usize;
+        let head = magic.len() + 24;
         let mut plain = vec![0u8; 16];
         let inv_at = plain.len();
         plain.extend(0u32.to_le_bytes());
@@ -233,7 +373,7 @@ pub mod tests {
             }
         }
         nodes[0].2 = plain.len() - inv_at;
-        let mut out = b"CSAV".to_vec();
+        let mut out = magic.to_vec();
         out.extend(b"FZLC");
         out.extend(1u32.to_le_bytes());
         out.extend((head as u32).to_le_bytes());
@@ -305,6 +445,20 @@ pub mod tests {
         assert_eq!(t2.view["Stash"][super::COMPONENTS]["Tier 3 Item Components"], 20);
     }
 
+    /// Patch 1.0x saves (version 193) lay items out differently: their inventory is not read.
+    /// Patch 1.6 (224) and later are.
+    #[test]
+    fn old_save_versions_are_not_read() {
+        use crate::formats::{decode_with, Content, Options};
+        let header = |v: u32| [b"VASC".as_slice(), &v.to_le_bytes(), &7u32.to_le_bytes()].concat();
+        assert_eq!(super::save_version(&header(193)), Some(193));
+        let old = decode_with(&synthetic_with(&header(193)), &Options::default());
+        assert!(!matches!(old.content, Content::Tree(_)), "a version 193 save must not show its items");
+        let new = decode_with(&synthetic_with(&header(224)), &Options::default());
+        let Content::Tree(t) = &new.content else { panic!("a version 224 save must open") };
+        assert_eq!(t.view["V"]["Eurodollars"], 12345);
+    }
+
     #[test]
     fn tweakdb_id() {
         // Items.money: CRC-32 0xF5E188EC, length 11.
@@ -337,6 +491,43 @@ pub mod tests {
             let comps = t.view[owner][super::COMPONENTS].as_object().cloned().unwrap_or_default();
             let total: usize = ["V", "Stash"].iter().map(|o| t.view.get(*o).and_then(|v| v.as_object()).map_or(0, |m| m.values().map(|g| g.as_object().map_or(0, |g| g.len())).sum())).sum();
             println!("{}: {} components in {owner}, {total} entries, {}", p.display(), comps.len(), t.view["V"].get("Eurodollars").map_or("no eddies".into(), |v| v.to_string()));
+            // Character values: an edit lands in V's development data and in every float copy.
+            let ptr = format!("/{}/Level", super::CHARACTER);
+            if !t.editable.contains_key(&ptr) {
+                println!("{}: level shown only ({:?})", p.display(), t.view.pointer(&ptr));
+            }
+            if let Some(level) = t.view.pointer(&ptr).and_then(|v| v.as_i64()).filter(|_| t.editable.contains_key(&ptr)) {
+                let mut t = t.clone();
+                let new = if level >= 60 { level - 1 } else { level + 1 };
+                t.set(&ptr, new.into()).unwrap();
+                let body = format!("/{}/Body", super::CHARACTER);
+                if t.editable.contains_key(&body) {
+                    t.set(&body, 17.into()).unwrap();
+                }
+                let out = encode(&d.layers, &Content::Tree(Box::new(t.clone()))).unwrap();
+                let again = decode_with(&out, &Options::default());
+                let Content::Tree(t2) = &again.content else { panic!("re-read") };
+                assert_eq!(t2.view, t.view, "{}: character edit", p.display());
+                let (head, plain, tail) = crate::formats::cdpr_plain(&out).unwrap();
+                let secs = super::sections(&tail).unwrap();
+                let copies = super::stat_copies(&plain, head, &secs);
+                let f = |at: usize| f32::from_le_bytes(plain[at..at + 4].try_into().unwrap());
+                for &at in &copies[&super::fnv1a64("Level")] {
+                    assert_eq!(f(at), new as f32, "{}: level copy", p.display());
+                }
+                if let Some((o, _)) = super::node(&plain, head, &secs, "LevelAssignmentSystem_Ver1").filter(|(_, b)| b.len() == 9) {
+                    // Written when it held (about) the old level; a save whose mods lift the
+                    // level past 60 keeps 60 there, and that stays.
+                    let (_, before, _) = crate::formats::cdpr_plain(&raw).unwrap();
+                    let was = f32::from_le_bytes(before[o + 4..o + 8].try_into().unwrap());
+                    let want = if (was - level as f32).abs() < 0.5 { new as f32 } else { was };
+                    assert_eq!(f(o + 4), want, "{}: level assignment", p.display());
+                }
+                if t.editable.contains_key(&body) {
+                    assert!(copies[&super::fnv1a64("Strength")].iter().all(|&at| f(at) == 17.0), "{}: body copy", p.display());
+                }
+                println!("{}: level {level} -> {new} written with its copies", p.display());
+            }
             let Some(first) = comps.keys().next().cloned() else { continue };
             let ptr = format!("/{owner}/{}/{}", super::COMPONENTS, crate::tree::esc(&first));
             t.set(&ptr, serde_json::Value::from(4321)).unwrap();

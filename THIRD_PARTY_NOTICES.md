@@ -8,6 +8,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 |---|---|---|
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
 | [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
+| [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |
 | [PKHeX (Pokémon Generation IV–IX save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
@@ -33,6 +34,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [P4G Save Tool (Persona 4 Golden field positions)](https://github.com/fendevel/P4G-Save-Tool) | Jack P. Fenech | MIT |
 | [Daggerfall Unity (save field names and value ranges of SaveData.txt, read as facts; no code ported)](https://github.com/Interkarma/daggerfall-unity) | Daggerfall Workshop and contributors | MIT (Copyright (c) 2009-2023 Daggerfall Workshop) |
 | Morrowind and Oblivion save layouts (record framing, the player's NPC change record; worked out on public sample saves, with Wrye Bash's save reader as the reference for the Oblivion record layout) | Wrye Bash contributors | GPL-3.0 (layouts and field order ported with credit) |
+| [Nickeno's Oblivion Converter (Oblivion Remastered `.sav` container layout and the stored-block packing; format notes only, no code copied)](https://github.com/nickeno/oblivion-converter) | nickeno | GPL-3.0 |
+| [ORSE (Oblivion Remastered `.sav` container layout; format notes only, no code copied)](https://github.com/Microb4ek/OblivionRemastered-save-editor-ORSE) | ORSE contributors | MIT |
 | [OpenRCT2 (RollerCoaster Tycoon 2 .SV6 chunk coding, the scrambled cash and the park field positions; the packing is reimplemented, not copied)](https://github.com/OpenRCT2/OpenRCT2) | OpenRCT2 developers | GPL-3.0 |
 | [OpenXcom (save layout: funds, soldiers, base stores)](https://github.com/OpenXcom/OpenXcom) and [openxcom-save-editor (field names, checked on its sample)](https://github.com/aaronjacobs-chelt/openxcom-save-editor) | OpenXcom developers; OpenXCom Save Editor contributors | GPL-3.0; MIT |
 | [xcom2edi (X-COM saved game file layouts, funds in LIGLOB.DAT)](https://github.com/bovine/xcom2edi) | Jeff Lawson | BSD-3-Clause |
@@ -65,6 +68,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [civ6-save-parser (Civilization VI save layout, ported)](https://github.com/pydt/civ6-save-parser) | Mike Rosack and playyourdamnturn.com | MIT |
 | [halbu (Diablo II character layout, skill names)](https://github.com/feored/halbu) | feor | MIT |
 | [d2s (Diablo II save layout)](https://github.com/dschu012/d2s) | dschu012 | facts only (file layouts, ids and names), credited |
+| [d2s-rs (Diablo II and Resurrected characters and shared stashes, items read and written; used as a library)](https://github.com/ResurrectedTrader/d2s-rs) | ResurrectedTrader | MIT |
+| [d2savior (Diablo II: Resurrected item, affix, stat and skill names, taken as facts from the game tables it publishes)](https://github.com/connormclaud/d2savior) | simshi | MIT |
+| [D2CE (Diablo II quest "done" values and the stash gold limit, ported)](https://github.com/WalterCouto/D2CE) | Walter Couto | GPL-3.0 |
 | [Universal Save Editor by DanCarrillo11 (Red Dead Redemption 2 PC save layout, checksum, structure and script-global locations, item names, compendium flags and adding satchel stacks, ported)](https://github.com/DanCarrillo11/UniversalSaveEditor) | DanCarrillo11 | GPL-3.0 |
 | [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture and challenge names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
 | [RDR Save Crypto (Red Dead Redemption and Red Dead Redemption 2 save keys)](https://github.com/Dxian998/RDR-Save-Crypto) | Dxian998 | MIT |
@@ -239,7 +245,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [Yurei (Phasmophobia save values: prestige and its badge)](https://github.com/AbstractUmbra/Yurei) | AbstractUmbra | facts only (value names), credited |
 | [jomini (Paradox binary save layout: lexeme ids, number encodings, the `SAV` header and Europa Universalis V's string table)](https://github.com/rakaly/jomini) | Nick Babcock | MIT |
 | [CEParser (field ids for the Europa Universalis IV, Hearts of Iron IV and Crusader Kings II values the game screens show)](https://github.com/wbudz/CEParser) | Witold Budziszewski | MIT |
-| [Kingdom Save Editor (Final Fantasy VII Remake item names, inventory layout)](https://github.com/Xeeynamo/KingdomSaveEditor) | Luciano Ciccariello and contributors | GPL-3.0-or-later |
+| [Kingdom Save Editor (Final Fantasy VII Remake item names, inventory layout; Persona 5 Royal Persona, skill and trait names)](https://github.com/Xeeynamo/KingdomSaveEditor) | Luciano Ciccariello and contributors | GPL-3.0-or-later |
 | [FF7 Rebirth Save Editor (Final Fantasy VII Rebirth item IDs, names and inventory types; facts only, no code)](https://ff-7-rebirth-save-editor.vercel.app/) | its author | facts only (file layouts, ids and names), credited |
 | [PotionCraft_save_decoder (Potion Craft .pcsave encoding and key)](https://github.com/Varisox137/PotionCraft_save_decoder) | Varisox137 | MIT |
 | [World-War-Z-Save-Editor (World War Z profile file key)](https://github.com/Chase-Simmons/World-War-Z-Save-Editor) | Chase-Simmons | MIT |
@@ -274,6 +280,8 @@ Copyright notices of the projects above whose code or tables were used:
 - rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums): Copyright (c) 2023 James. Licensed under MIT.
 - civ6-save-parser (Civilization VI save layout, ported): Copyright (c) 2017 Mike Rosack and playyourdamnturn.com. Licensed under MIT.
 - halbu (Diablo II character layout, skill names): Copyright (c) 2023 feor. Licensed under MIT.
+- d2s-rs (Diablo II save files): Copyright (c) 2026 ResurrectedTrader. Licensed under MIT.
+- d2savior (Diablo II: Resurrected names): Copyright (c) 2026 simshi. Licensed under MIT.
 - W3SavegameEditor (The Witcher 3 save layout): Copyright (c) 2015 Atvaark. Licensed under MIT.
 - RE_RSZ (RE Engine field names): Copyright (c) 2021 alphazolam. Licensed under MIT.
 - grim-dawn-save-editor (Grim Dawn character block layouts, ported): Copyright (c) 2026 Zez (kraken444444). Licensed under MIT.
@@ -371,6 +379,7 @@ Item, tile and element names and ids are facts about each game, used only so the
 | crypto-bigint | 0.5.5 | Apache-2.0 OR MIT |
 | crypto-common | 0.1.7 | MIT OR Apache-2.0 |
 | cursor-icon | 1.2.0 | MIT OR Apache-2.0 OR Zlib |
+| d2s | 0.1.1 | MIT |
 | der | 0.7.10 | Apache-2.0 OR MIT |
 | des | 0.8.1 | MIT OR Apache-2.0 |
 | deranged | 0.5.9 | MIT OR Apache-2.0 |
@@ -1511,6 +1520,32 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+```
+
+### Used by: d2s 0.1.1
+
+```text
+MIT License
+
+Copyright (c) 2026 ResurrectedTrader
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ### Used by: arboard 3.6.1

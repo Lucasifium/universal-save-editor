@@ -814,6 +814,8 @@ mod tests {
 
     #[test]
     fn numbers_parse_strictly() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         // In the interface language's style (English in tests); every language has its own
         // table in number_input.
         assert_eq!(parse_number("2,500", true), Some(Value::from(2500)));

@@ -121,6 +121,7 @@ pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
 // u32 at 0x35C0.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::p5r_tables::{PERSONAS, SKILLS, TRAITS};
 use crate::tree::TreeDoc;
 
 pub const DATA_LEN: usize = 0x30720;
@@ -129,6 +130,20 @@ const COPY: usize = 0x18528;
 const REC: usize = 0x2B0;
 const MONEY: usize = 0x35C0;
 const NAMES: [&str; 10] = ["Joker", "Ryuji", "Morgana", "Ann", "Yusuke", "Makoto", "Haru", "Futaba", "Akechi", "Kasumi"];
+
+/// The choices for a Persona, trait or skill field, sorted by name; the current value is
+/// always one of them (an id missing from the table shows as "#id"), and "None" is id 0.
+fn options(table: &[(u16, &str)], none: bool, cur: u16) -> Vec<(String, u64)> {
+    let mut v: Vec<(String, u64)> = table.iter().map(|&(i, n)| (n.to_string(), u64::from(i))).collect();
+    v.sort_by_key(|a| a.0.to_lowercase());
+    if none {
+        v.insert(0, ("None".to_string(), 0));
+    }
+    if !v.iter().any(|(_, i)| *i == u64::from(cur)) {
+        v.insert(0, (format!("#{cur}"), u64::from(cur)));
+    }
+    v
+}
 
 fn id(d: &[u8], c: usize) -> usize {
     u32_at(d, TABLE + REC * c + 0x10)
@@ -165,7 +180,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if pid == 0 {
                 continue;
             }
-            let label = if c == 0 { format!("Persona {:02} (#{pid})", slot + 1) } else { "Persona".to_string() };
+            let label = if c == 0 { format!("Persona {:02}", slot + 1) } else { "Persona".to_string() };
             let mut g = |k: &str, o: usize, kind: Kind, lo: i64, hi: i64, n: usize| {
                 b.ranged(&[who, &label, k], r + p + o, kind, lo, hi);
                 if same(p + o, n) {
@@ -176,6 +191,19 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             g("Experience", 8, Kind::I32, 0, 99_999_999, 4);
             for (i, s) in ["Strength", "Magic", "Endurance", "Agility", "Luck"].into_iter().enumerate() {
                 g(s, 0x1C + i, Kind::U8, 1, 99, 1);
+            }
+            // Names: the Persona (id +2), its trait (+6) and eight skills (+0x0C).
+            let mut pk = |k: &str, o: usize, table: &[(u16, &str)], none: bool| {
+                let cur = u16::from_le_bytes([d[r + p + o], d[r + p + o + 1]]);
+                let list = options(table, none, cur);
+                if b.pick(&[who, &label, k], r + p + o, Kind::U16, &list).is_some() && same(p + o, 2) {
+                    b.mirror(&[who, &label, k], twin + p + o);
+                }
+            };
+            pk("Persona", 2, PERSONAS, false);
+            pk("Trait", 6, TRAITS, true);
+            for i in 0..8 {
+                pk(&format!("Skill {}", i + 1), 0x0C + 2 * i, SKILLS, true);
             }
         }
     }
@@ -214,6 +242,48 @@ mod tests {
         assert_eq!(pack(&h, &d), file);
     }
 
+    /// Persona, trait and skill ids show as names, can be changed to another name, and
+    /// both copies of the table are written.
+    #[test]
+    fn names_for_personas_traits_and_skills() {
+        let mut d = vec![0u8; DATA_LEN];
+        for c in 0..10 {
+            d[TABLE + REC * c + 0x10] = c as u8 + 1;
+        }
+        let slot = TABLE + 0x4C;
+        let put = |d: &mut Vec<u8>, o: usize, v: u16| d[o..o + 2].copy_from_slice(&v.to_le_bytes());
+        put(&mut d, slot + 2, 81);
+        d[slot + 4] = 14;
+        put(&mut d, slot + 6, 78);
+        put(&mut d, slot + 0x0C, 82);
+        put(&mut d, slot + 0x0E, 9999);
+        let (a, b) = (COPY..COPY + REC * 10, TABLE..TABLE + REC * 10);
+        let table = d[b.clone()].to_vec();
+        d[a].copy_from_slice(&table);
+        let mut doc = parse(&d).unwrap();
+        let get = |doc: &TreeDoc, k: &str| doc.view.pointer(&format!("/Joker/Persona 01/{k}")).cloned();
+        assert_eq!(get(&doc, "Persona"), Some("Inugami".into()));
+        assert_eq!(get(&doc, "Trait"), Some("Foul Odor".into()));
+        assert_eq!(get(&doc, "Skill 1"), Some("Pulinpa".into()));
+        assert_eq!(get(&doc, "Skill 2"), Some("#9999".into()));
+        assert_eq!(get(&doc, "Skill 3"), Some("None".into()));
+        doc.set("/Joker/Persona 01/Persona", "Lucifer (#230)".into()).unwrap();
+        doc.set("/Joker/Persona 01/Skill 3", "Agi".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        for base in [slot, slot - TABLE + COPY] {
+            assert_eq!(u16::from_le_bytes([out[base + 2], out[base + 3]]), 230);
+            assert_eq!(u16::from_le_bytes([out[base + 0x10], out[base + 0x11]]), 10);
+            assert_eq!(u16::from_le_bytes([out[base + 0x0E], out[base + 0x0F]]), 9999);
+        }
+        // Names are unique, so every one maps back to a single id.
+        for t in [PERSONAS, SKILLS, TRAITS] {
+            let mut n: Vec<&str> = t.iter().map(|e| e.1).collect();
+            n.sort();
+            n.dedup();
+            assert_eq!(n.len(), t.len());
+        }
+    }
+
     /// Research aid: SAVE_EDITOR_P5R = a DATA.DAT; writes the data next to it as .plain.
     #[test]
     #[ignore]
@@ -224,6 +294,11 @@ mod tests {
         println!("head {} data {} flags {:x}", h.len(), data.len(), u32_at(&h, 0x2C));
         let again = pack(&h, &data);
         assert_eq!(unpack(&again).unwrap().1, data);
+        let doc = parse(&data).unwrap();
+        for k in ["Persona", "Trait", "Skill 1", "Skill 8"] {
+            println!("{k}: {:?}", doc.view.pointer(&format!("/Joker/Persona 01/{k}")));
+        }
+        println!("{:?}", doc.view.pointer("/Ryuji/Persona"));
         std::fs::write(format!("{path}.plain"), &data).unwrap();
         std::fs::write(format!("{path}.head"), &h).unwrap();
     }

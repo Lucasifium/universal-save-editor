@@ -940,7 +940,213 @@ pub fn diablo2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("A waypoint you can use in that difficulty. The character still has to be able to reach the act."));
         });
     }
+    if cx.get("/Progress/Difficulty unlocked").is_some() || cx.get("/Quests: Normal").is_some() {
+        panel(ui, "Quests", |ui| {
+            cx.difficulty(ui, crate::i18n::tx("Difficulty unlocked"), "/Progress/Difficulty unlocked", &[("Normal", Value::from(0)), ("Nightmare", Value::from(1)), ("Hell", Value::from(2))]);
+            ui.weak(tr("Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here."));
+            for diff in ["Normal", "Nightmare", "Hell"] {
+                let base = format!("/Quests: {diff}");
+                let keys = keys_of(cx, &base);
+                if keys.is_empty() {
+                    continue;
+                }
+                let on = keys.iter().filter(|k| cx.flag(&join(&base, k))).count();
+                egui::CollapsingHeader::new(trf("{0}  ({1} of {2})", &[&d2_label(diff), &on, &keys.len()])).id_salt(("d2_q", diff)).show(ui, |ui| {
+                    ui.horizontal_wrapped(|ui| {
+                        for k in &keys {
+                            cx.chip(ui, k, &join(&base, k), accent);
+                        }
+                    });
+                });
+            }
+            ui.weak(tr("A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again."));
+        });
+    }
+    if let Some(Value::Array(items)) = cx.get("/Items").cloned() {
+        panel(ui, &trf("Items ({0})", &[&items.len()]), |ui| {
+            d2_items(ui, cx, "d2_items", "/Items", &items, true);
+        });
+    } else if let Some(n) = cx.text("/Items note") {
+        ui.weak(crate::i18n::tr_any(&n));
+    }
     ui.weak(tr("Changing the level doesn't change experience: set both. Gold on the character can be at most 10,000 per level."));
+}
+
+/// The words the item reader writes (places, slots, qualities), translated.
+fn d2_label(s: &str) -> &str {
+    match s {
+        "All" => tr("All"),
+        "Equipped" => tr("Equipped"),
+        "Belt" => tr("Belt"),
+        "Inventory" => tr("Inventory"),
+        "Stash" => tr("Stash"),
+        "Horadric Cube" => tr("Horadric Cube"),
+        "Mercenary" => tr("Mercenary"),
+        "Corpse" => tr("Corpse"),
+        "Iron Golem" => tr("Iron Golem"),
+        "Other" => tr("Other"),
+        "Low quality" => tr("Low quality"),
+        "Normal" => tr("Normal"),
+        "Superior" => tr("Superior"),
+        "Magic" => tr("Magic"),
+        "Set" => tr("Set"),
+        "Rare" => tr("Rare"),
+        "Unique" => tr("Unique"),
+        "Crafted" => tr("Crafted"),
+        "Tempered" => tr("Tempered"),
+        "Runeword" => tr("Runeword"),
+        "Head" => tr("Head"),
+        "Amulet" => tr("Amulet"),
+        "Body armor" => tr("Body armor"),
+        "Right hand" => tr("Right hand"),
+        "Left hand" => tr("Left hand"),
+        "Right ring" => tr("Right ring"),
+        "Left ring" => tr("Left ring"),
+        "Boots" => tr("Boots"),
+        "Gloves" => tr("Gloves"),
+        "Right hand (switch)" => tr("Right hand (switch)"),
+        "Left hand (switch)" => tr("Left hand (switch)"),
+        "Nightmare" => tr("Nightmare"),
+        "Hell" => tr("Hell"),
+        other => other,
+    }
+}
+
+/// Item colours by quality, as the game draws names.
+fn d2_quality_color(ui: &Ui, q: &str) -> Color32 {
+    let dark = ui.visuals().dark_mode;
+    let c = match q {
+        "Unique" | "Runeword" => if dark { Color32::from_rgb(199, 179, 119) } else { Color32::from_rgb(130, 105, 40) },
+        "Set" => if dark { Color32::from_rgb(80, 200, 80) } else { Color32::from_rgb(20, 120, 20) },
+        "Rare" => if dark { Color32::from_rgb(230, 220, 90) } else { Color32::from_rgb(140, 120, 0) },
+        "Magic" => if dark { Color32::from_rgb(120, 130, 255) } else { Color32::from_rgb(40, 50, 200) },
+        "Crafted" | "Tempered" => if dark { Color32::from_rgb(230, 150, 60) } else { Color32::from_rgb(170, 90, 0) },
+        _ => ui.visuals().text_color(),
+    };
+    c
+}
+
+/// The item table (one row per item, filtered by place and name) and the chosen item's details.
+fn d2_items(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, items: &[Value], by_place: bool) {
+    let text = |v: &Value, k: &str| v.get(k).and_then(Value::as_str).unwrap_or_default().to_string();
+    let mut places: Vec<String> = vec![];
+    if by_place {
+        for it in items {
+            let p = text(it, "Where");
+            if !places.contains(&p) {
+                places.push(p);
+            }
+        }
+        places.insert(0, "All".to_string());
+    }
+    let shown_places: Vec<String> = places.iter().map(|p| d2_label(p).to_string()).collect();
+    let place = if places.len() > 2 { places[tabs(ui, &format!("{id}_place"), &shown_places)].clone() } else { "All".to_string() };
+    let q = filter_box(ui, id, &tr("item name"));
+    let shown: Vec<usize> = (0..items.len())
+        .filter(|&i| place == "All" || text(&items[i], "Where") == place)
+        .filter(|&i| q.is_empty() || text(&items[i], "Name").to_lowercase().contains(&q) || text(&items[i], "Base").to_lowercase().contains(&q))
+        .collect();
+    let mut chosen = super::selection(ui, id).filter(|i| shown.contains(i));
+    egui::ScrollArea::vertical().show_list(ui, &format!("{id}_list"), 320.0, |ui| {
+        egui::Grid::new(format!("{id}_grid")).num_columns(6).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            for h in [tr("Item"), tr("Quality"), tr("Where"), tr("Item level"), tr("Quantity"), tr("Sockets")] {
+                super::grid_head(ui, h);
+            }
+            ui.end_row();
+            for &i in &shown {
+                let it = &items[i];
+                let p = format!("{base}/{i}");
+                let quality = text(it, "Quality");
+                let name = text(it, "Name");
+                let label = RichText::new(&name).color(d2_quality_color(ui, &quality));
+                if ui.selectable_label(chosen == Some(i), label).clicked() {
+                    chosen = if chosen == Some(i) { None } else { Some(i) };
+                }
+                ui.label(d2_label(&quality)); // i18n-ok: translated by d2_label
+                let mut wh = d2_label(&text(it, "Where")).to_string();
+                if let Some(slot) = it.get("Slot").and_then(Value::as_str) {
+                    wh = format!("{wh} \u{00B7} {}", d2_label(slot));
+                }
+                ui.label(wh); // i18n-ok: a name or value from the save, or already translated
+                for k in ["Item level", "Quantity", "Sockets"] {
+                    if it.get(k).is_some() {
+                        cx.compact(ui, &join(&p, k), 56.0);
+                    } else {
+                        ui.label("");
+                    }
+                }
+                ui.end_row();
+            }
+        });
+    });
+    super::select(ui, id, chosen);
+    match chosen.and_then(|i| items.get(i)) {
+        Some(it) => {
+            ui.add_space(6.0);
+            ui.label(RichText::new(text(it, "Name")).strong().color(d2_quality_color(ui, &text(it, "Quality"))));
+            let mut facts = vec![text(it, "Base")];
+            if let Some(d) = it.get("Defense").and_then(Value::as_i64) {
+                facts.push(trf("Defense {0}", &[&d]));
+            }
+            if let Some(d) = it.get("Durability").and_then(Value::as_str) {
+                facts.push(trf("Durability {0}", &[&d]));
+            }
+            if let Some(n) = it.get("Stack").and_then(Value::as_i64) {
+                facts.push(trf("Stack of {0}", &[&n]));
+            }
+            if it.get("Ethereal").and_then(Value::as_bool) == Some(true) {
+                facts.push(tr("Ethereal").into());
+            }
+            ui.weak(facts.join("  \u{00B7}  "));
+            if let Some(Value::Array(s)) = it.get("Socketed") {
+                let names: Vec<&str> = s.iter().filter_map(Value::as_str).collect();
+                ui.label(trf("Socketed: {0}", &[&names.join(", ")]));
+            }
+            for line in it.get("Properties").and_then(Value::as_array).into_iter().flatten().filter_map(Value::as_str) {
+                ui.label(line); // i18n-ok: a name or value from the save, or already translated
+            }
+        }
+        None => {
+            ui.weak(tr("Click an item to see its properties."));
+        }
+    }
+    ui.weak(tr("Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows."));
+}
+
+// ------------------------------------------------------------------ Diablo II: Resurrected shared stash
+
+pub fn diablo2_stash(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(170, 40, 30);
+    let n = cx.int("/Stash/Tabs").unwrap_or(0);
+    hero(ui, accent, &tr("Shared stash"), &trf("{0} tabs", &[&n]), |ui| {
+        cx.tile(ui, "Gold", "/Tabs/0/Gold", accent);
+    });
+    let tabs_v: Vec<Value> = match cx.get("/Tabs") {
+        Some(Value::Array(t)) => t.clone(),
+        _ => vec![],
+    };
+    if tabs_v.is_empty() {
+        return;
+    }
+    let names: Vec<String> = tabs_v
+        .iter()
+        .enumerate()
+        .map(|(i, t)| match t.get("Kind").and_then(Value::as_str) {
+            Some("Materials") => tr("Materials").to_string(),
+            Some("Chronicle") => tr("Chronicle").to_string(),
+            _ => trf("Tab {0}", &[&(i + 1)]),
+        })
+        .collect();
+    panel(ui, "Items", |ui| {
+        let t = tabs(ui, "d2_stash_tab", &names);
+        let items: Vec<Value> = tabs_v[t].get("Items").and_then(Value::as_array).cloned().unwrap_or_default();
+        if items.is_empty() {
+            ui.weak(tr("This tab is empty."));
+            return;
+        }
+        d2_items(ui, cx, &format!("d2_stash_items{t}"), &format!("/Tabs/{t}/Items"), &items, false);
+    });
+    ui.weak(tr("The shared gold is kept on the first tab; the game allows at most 2,500,000."));
 }
 
 // ------------------------------------------------------------------ Final Fantasy VII (PC)
@@ -979,17 +1185,17 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
         let Some(who) = members.get(c) else { return };
         let p = join(&party, who);
         let at = |k: &str| join(&p, k);
-        egui::Grid::new(("ff7_top", t, c)).num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+        super::row_grid(ui, ("ff7_top", t, c), [14.0, 4.0], 100.0).show(ui, |ui| {
             for k in ["Level", "Experience", "Kills", "Limit level", "Limit gauge"] {
                 cx.grid_row(ui, k, &at(k), if k == "Experience" { 100.0 } else { 56.0 });
             }
         });
         ui.add_space(6.0);
-        egui::Grid::new(("ff7_hp", t, c)).num_columns(4).spacing([14.0, 4.0]).show(ui, |ui| {
+        super::fit_grid(ui, ("ff7_hp", t, c), 4, [14.0, 4.0]).show(ui, |ui| {
             ui.label("");
-            ui.strong(tr("Now"));
-            ui.strong(tr("Max"));
-            ui.strong(tr("Base max"));
+            super::grid_head(ui, &tr("Now"));
+            super::grid_head(ui, &tr("Max"));
+            super::grid_head(ui, &tr("Base max"));
             ui.end_row();
             for (n, cur, max, base) in [("HP", "HP", "Max HP", "Base max HP"), ("MP", "MP", "Max MP", "Base max MP")] {
                 ui.label(crate::i18n::tr_any(n));
@@ -1379,14 +1585,38 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 // ------------------------------------------------------------------ Cyberpunk 2077
 
 pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
-    use crate::fmt::cyberpunk::{AMMO, COMPONENTS, CONSUMABLES, OTHER, QUEST};
+    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, OTHER, QUEST};
     let accent = Color32::from_rgb(230, 210, 40);
-    hero(ui, accent, "Cyberpunk 2077", "V", |ui| {
+    let ch = join("", CHARACTER);
+    let level = cx.int(&join(&ch, "Level")).map(|l| trf("Level {0}", &[&l])).unwrap_or_else(|| "V".to_string());
+    hero(ui, accent, "Cyberpunk 2077", &level, |ui| {
         cx.tile(ui, "Eurodollars", "/V/Eurodollars", accent);
         if cx.get("/Stash/Eurodollars").is_some() {
             cx.tile(ui, "Eurodollars in the stash", "/Stash/Eurodollars", accent);
         }
+        for (caption, key) in [("Level", "Level"), ("Street Cred", "Street Cred")] {
+            if cx.get(&join(&ch, key)).is_some() {
+                cx.tile(ui, caption, &join(&ch, key), accent);
+            }
+        }
     });
+    if let Some(Value::Object(m)) = cx.get(&ch) {
+        let keys: Vec<String> = m.keys().cloned().collect();
+        let order = ["Body", "Reflexes", "Technical Ability", "Intelligence", "Cool", "Unspent attribute points", "Unspent perk points", "Unspent relic points"];
+        let rows: Vec<(String, String)> = order.iter().filter(|k| keys.iter().any(|x| x == *k)).map(|k| (k.to_string(), join(&ch, k))).collect();
+        let read_only_points = order[5..].iter().any(|k| cx.get(&join(&ch, k)).is_some() && !cx.can_edit(&join(&ch, k)));
+        let read_only_stats = ["Level", "Street Cred"].iter().chain(&order[..5]).any(|k| cx.get(&join(&ch, k)).is_some() && !cx.can_edit(&join(&ch, k)));
+        panel(ui, "Character", |ui| {
+            value_rows(ui, cx, "cp_char", &rows);
+            ui.weak(tr("Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well."));
+            if read_only_stats {
+                ui.weak(tr("Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only."));
+            }
+            if read_only_points {
+                ui.weak(tr("A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first."));
+            }
+        });
+    }
     let groups = [COMPONENTS, AMMO, CONSUMABLES, OTHER, QUEST];
     let owners: Vec<String> = ["V", "Stash"]
         .into_iter()
@@ -1420,7 +1650,6 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
         rows.sort_by_key(|(k, _)| k.to_lowercase());
         egui::ScrollArea::vertical().show_list(ui, ("cp_items_s", o, t), 380.0, |ui| value_rows(ui, cx, &format!("cp_it{o}_{t}"), &rows));
         match present[t].as_str() {
-            COMPONENTS => super::crafting::offer(super::Game::Cyberpunk, ui, cx),
             AMMO => {
                 ui.weak(tr("V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo."));
             }
@@ -1429,7 +1658,7 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
             }
             _ => {}
         }
-        ui.weak(tr("Each item's count. Only items V already has are listed; items without a known name are shown by their game id."));
+        ui.weak(tr("Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out."));
     });
 }
 
@@ -1725,7 +1954,35 @@ pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
     if !personas.is_empty() {
         panel(ui, "Joker's Personas", |ui| {
             grid(ui, cx, "p5r_personas", &personas, false);
-            ui.weak(tr("The number after each slot is the Persona's id in the game's compendium."));
+        });
+    }
+    // Who each Persona is, its trait and its skills (names from the game's tables).
+    let mut named: Vec<(String, String)> = party.clone();
+    named.extend(personas);
+    named.retain(|(_, base)| cx.get(&join(base, "Persona")).is_some());
+    if !named.is_empty() {
+        panel(ui, "Personas, traits and skills", |ui| {
+            egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("p5r_names_s").show_locked(ui, |ui| {
+                egui::Grid::new("p5r_names").striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
+                    ui.label("");
+                    ui.strong(tr("Persona"));
+                    ui.strong(tr("Trait"));
+                    for i in 1..=8 {
+                        ui.strong(trf("Skill {0}", &[&i]));
+                    }
+                    ui.end_row();
+                    for (label, base) in &named {
+                        ui.label(label); // i18n-ok: a name or value from the save, or already translated
+                        cx.compact(ui, &join(base, "Persona"), 150.0);
+                        cx.compact(ui, &join(base, "Trait"), 150.0);
+                        for i in 1..=8 {
+                            cx.compact(ui, &join(base, &format!("Skill {i}")), 130.0);
+                        }
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game."));
         });
     }
 }

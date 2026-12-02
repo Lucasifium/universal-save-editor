@@ -157,6 +157,17 @@ pub fn community_center(ui: &mut Ui, cx: &mut GameCtx) {
     if rooms.is_empty() {
         return;
     }
+    if joja_route(cx) {
+        panel(ui, "Community Center", |ui| {
+            for room in &rooms {
+                let (done, all) = room.progress(cx);
+                ui.label(format!("{}: {}", room.name, trf("{0} of {1} bundles", &[&done, &all]))); // i18n-ok: a name from the save
+            }
+            ui.add_space(4.0);
+            ui.weak(tr("This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off."));
+        });
+        return;
+    }
     if super::quick_button(ui, tr("Complete the Community Center"), tr("Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.")) {
         for r in 0..rooms.len() {
             finish_room(cx, &cc, &rooms, r);
@@ -247,7 +258,15 @@ fn bundle_rooms(cx: &GameCtx) -> Vec<Room> {
     rooms
 }
 
+/// Whether the player bought the JojaMart membership, which replaces the Community Center bundles.
+fn joja_route(cx: &GameCtx) -> bool {
+    cx.flag("/Unlocks/mail/JojaMember")
+}
+
 fn finish_room(cx: &mut GameCtx, cc: &str, rooms: &[Room], r: usize) {
+    if joja_route(cx) {
+        return;
+    }
     let room = &rooms[r];
     for (_, flags, _) in &room.bundles {
         for p in flags {
@@ -362,5 +381,19 @@ pub mod tests {
         let rooms = bundle_rooms(&cx);
         assert_eq!(rooms[1].progress(&cx), (1, 1));
         assert_eq!(rooms[0].progress(&cx), (0, 1));
+    }
+
+    #[test]
+    fn joja_route_leaves_the_bundles_alone() {
+        let text = String::from_utf8(sample()).unwrap().replace("<string>Pierre_Introduction</string>", "<string>Pierre_Introduction</string><string>JojaMember</string>");
+        let doc = crate::fmt::xml::parse(&text).unwrap();
+        let mut cx = ctx_for(&doc);
+        assert!(joja_route(&cx));
+        let cc = community_center_path(&cx).unwrap();
+        let rooms = bundle_rooms(&cx);
+        for r in 0..rooms.len() {
+            finish_room(&mut cx, &cc, &rooms, r);
+        }
+        assert!(cx.edits.is_empty(), "a Joja save must not get Community Center edits");
     }
 }

@@ -14,15 +14,19 @@
 //! This layer hands the `.ess` to the classic Oblivion reader (`oblivion.rs`), which edits it in
 //! place, so its length never changes and everything around it is written back as it was. Only
 //! the outer byte array is rebuilt: the segments are unpacked with the Oodle library the user's
-//! games install (see `oodle.rs`) and packed again with it, or written as stored Kraken blocks
-//! (header `CC 06` and the raw bytes, a valid stream that needs no compressor) when no library is
-//! found. The layout follows the public format notes of ORSE (MIT) and Nickeno's Oblivion
+//! games install (see `oodle.rs`) and written as stored Kraken blocks (header `CC 06` and the raw
+//! bytes, a valid stream that needs no compressor). Stored blocks are what a public converter
+//! writes and has recorded as loading in the game; packing with Oodle (`PACK_WITH_OODLE`) stays
+//! off until a real save has been checked with the `real_save` test. The layout follows the public format notes of ORSE (MIT) and Nickeno's Oblivion
 //! Converter (GPL-3.0); no code was taken from either.
 
 const TAG: u64 = 0x2222_2222_9E2A_83C1;
 const CHUNK: usize = 0x20000;
 const OODLE: u8 = 2;
 const CLASS: &[u8] = b"/Script/Altar.VAltarSaveContainer";
+/// Compress the segments with the Oodle library instead of storing them. Off: stored blocks are
+/// the packing known to load in the game.
+const PACK_WITH_OODLE: bool = false;
 /// Real saves unpack to about 20 MB; this stops a broken file from asking for gigabytes.
 const MAX_RAW: usize = 512 << 20;
 
@@ -160,7 +164,10 @@ fn decode(d: &[u8]) -> Result<Vec<u8>, String> {
 /// Packs the data again as segments of one chunk each, as the game writes them.
 fn encode(payload: &[u8]) -> Vec<u8> {
     let parts: Vec<&[u8]> = payload.chunks(CHUNK).collect();
-    let packed = crate::par::map(&parts, |p| crate::oodle::compress(p).filter(|c| c.len() < p.len()).unwrap_or_else(|| stored(p)));
+    let packed = crate::par::map(&parts, |p| {
+        let squeezed = if PACK_WITH_OODLE { crate::oodle::compress(p).filter(|c| c.len() < p.len()) } else { None };
+        squeezed.unwrap_or_else(|| stored(p))
+    });
     let mut out = vec![];
     for (raw, c) in parts.iter().zip(&packed) {
         out.extend(TAG.to_le_bytes());
@@ -291,10 +298,8 @@ pub mod tests {
         assert!(looks(&d));
         let (l, inner) = unpack(&d).unwrap();
         assert_eq!(&inner[..ess.len()], ess.as_slice());
-        // Without an Oodle library the blocks are stored again exactly as they were.
-        if crate::oodle::location().is_none() {
-            assert_eq!(pack(&l, &inner).unwrap(), d);
-        }
+        // Stored blocks are written again exactly as they were.
+        assert_eq!(pack(&l, &inner).unwrap(), d);
         assert_eq!(unpack(&pack(&l, &inner).unwrap()).unwrap().1, inner);
         assert!(pack(&l, &inner[1..]).is_err());
     }

@@ -11048,8 +11048,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = I nomi sono le variabili del gioco; passa il mouse sul flag di una sezione per intuire cosa fa, oppure lascia stare il resto.
 
-The number after each slot is the Persona's id in the game's compendium.
-= Il numero dopo ogni slot è l'id della Persona nel compendio del gioco.
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Il numero è l'id della voce nel database del gioco (l'ordine dell'elenco nell'editor, a partire da 1). La maggior parte dei giochi limita una pila a 99.
@@ -35635,7 +35633,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Schermata del gioco: per ogni slot le vite, i frammenti di stella, le monete, le morti, i Lumas affamati, i cancelli delle Power Star, e ogni Power Star e medaglia cometa per mondo. Apre un GameData.bin decifrato della Wii; con una nuova Power Star la mappa del mondo viene segnata come sbloccata e il controllo del file viene ricalcolato. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = Componenti di creazione
@@ -35664,11 +35661,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = Solo mostrati: la storia li controlla, quindi le loro quantità non vengono cambiate.
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= La quantità di ogni oggetto. Sono elencati solo gli oggetti che V ha già; quelli senza un nome noto sono mostrati con il loro id di gioco.
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= La quantità di ogni oggetto. Sono elencati solo gli oggetti che V possiede già; i progetti di creazione e gli oggetti senza un nome noto sono esclusi.
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Gli eurodollari di V e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa la ricerca valori con un numero che conosci.
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Il livello, la credibilità di strada, gli attributi e i punti non spesi di V, gli eurodollari e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa Cerca valore con un numero che conosci.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -35689,8 +35686,8 @@ Davrin
 Emmrich
 = Emmrich
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= Schermata del gioco: livello, esperienza e punti abilità di Rook e quelli dei compagni quando il salvataggio li contiene, le valute e i materiali di creazione, e il livello mostrato nell'elenco dei salvataggi. Il salvataggio compresso viene aperto, modificato sul posto e i suoi checksum riscritti. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= Schermata del gioco: livello, esperienza e punti abilità di Rook e quelli dei compagni quando il salvataggio li contiene, le valute e i materiali di creazione, e il livello mostrato nell'elenco dei salvataggi. Il salvataggio compresso viene aperto, modificato sul posto e i suoi checksum riscritti. Verificato su salvataggi pubblici dell'inizio del gioco, che contengono solo il livello dell'elenco dei salvataggi, quindi gli altri valori non sono ancora stati visti in un salvataggio reale; non ancora provato nel gioco
 
 Harding
 = Harding
@@ -35805,7 +35802,6 @@ Map fragments
 
 New Game+ cycle
 = Ciclo di Nuova partita+
-
 
 # src/game_ui/nms.rs
 
@@ -36299,8 +36295,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = DakarDR<name>Slot.sav da %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>. I tuoi Punti Dakar, livello ed esperienza. Gli slot di carriera (veicoli, squadre, pezzi, risultati delle tappe) sono grandi e restano nell'Albero. Il salvataggio supera i 20 MB e serve molta memoria libera per aprirlo come albero. Chiudi prima il gioco.
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= Schermata di gioco: Punti Dakar, livello del giocatore ed esperienza da DakarDRSave1Slot.sav (un salvataggio Unreal; gli slot di carriera restano nell'Albero e il file da 20 MB richiede molta memoria libera per aprirsi come albero). Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= Schermata del gioco: Dakar Points, livello ed esperienza del giocatore da DakarDRSave1Slot.sav (un salvataggio Unreal; gli slot carriera restano nell'Albero). Un salvataggio diventato grande si apre solo in esadecimale: quello pubblico da 23 MB lo ha fatto anche con 14 GB di memoria libera, quindi la schermata è stata verificata su una sua copia ridotta. Non ancora provato nel gioco
 
 Player name
 = Nome del giocatore
@@ -36599,6 +36595,27 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = Ripara ogni tecnologia danneggiata o incompleta in tutti gli inventari del salvataggio e riempie la carica di quelle che ne hanno una.
 
+Technical Ability
+= Abilità tecnica
+
+Unspent perk points
+= Punti talento non spesi
+
+Unspent relic points
+= Punti reliquia non spesi
+
+Street Cred
+= Credibilità di strada
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= Gli attributi vanno da 3 a 20, il livello fino a 60 e la credibilità di strada fino a 50. Salire di livello dà un punto attributo e un punto talento; cambiare il livello qui no, quindi aumenta anche i punti non spesi.
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= Una riserva senza punti rimasti non viene salvata nel salvataggio, quindi qui non si può aumentare: guadagna prima un punto nel gioco.
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= I salvataggi della patch 2.0 e precedenti conservano livello, credibilità di strada e attributi in un modo non ancora verificato, quindi vengono solo mostrati.
+
 # src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
 
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
@@ -36666,7 +36683,6 @@ Health (%)
 Stalker
 = Stalker
 
-
 # Civilization IV
 
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
@@ -36683,7 +36699,6 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 
 Gold per turn
 = Oro per turno
-
 
 # Factorio
 
@@ -36796,7 +36811,6 @@ New Game cycle
 
 the save data file (about 1.25 MB)
 = il file dei dati di salvataggio (circa 1,25 MB)
-
 
 # Earth Defense Force 5
 Air Raider
@@ -37041,6 +37055,9 @@ Trapper
 Vault
 = Vault
 
+This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
+= Questa fattoria ha scelto la via Joja (ha l'abbonamento JojaMart), quindi i pacchetti del Centro comunitario non sono in gioco. Completarli qui mescolerebbe le due vie, perciò è disattivato.
+
 # src/fmt + game_ui borderlands gear
 Add gear from codes
 = Aggiungi equipaggiamento da codici
@@ -37239,7 +37256,6 @@ The depot's limit depends on your upgrades, so its counts are shown only.
 
 What the save has unlocked, shown only: unlocking more is done in the game.
 = Ciò che il salvataggio ha sbloccato, solo visualizzazione: il resto si sblocca nel gioco.
-
 
 Material
 = Materiale
@@ -37658,3 +37674,154 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = I bisogni vanno da -100 a 100. Le abilità si impostano per livello: il Sim riceve i punti da cui parte quel livello, senza le ricompense che il gioco dà lungo la strada. Le abilità dei pacchetti di cui non si conosce il livello massimo sono elencate ma non modificate, e tratti e lavori sono solo mostrati. I fondi arrivano a 99.999.999. Al salvataggio i dati di gioco vengono memorizzati non compressi, quindi il file cresce. Chiudi prima il gioco. Non ancora provato nel gioco.
+
+Persona
+= Persona
+
+Trait
+= Tratto
+
+Skill {0}
+= Abilità {0}
+
+Personas, traits and skills
+= Persona, tratti e abilità
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= Cambiare una Persona non modifica livello, statistiche, abilità e tratto: impostali a parte. I nomi, le abilità e i tratti vengono dalle tabelle del gioco. Non ancora provato nel gioco.
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= Schermata di gioco: denaro e, per Joker e ogni membro del gruppo, PV, PS, livelli, esperienza e statistiche delle loro Persona, con ogni Persona, il suo tratto e le sue otto abilità scelti per nome da elenchi (comprese le Persona di Joker). Il salvataggio cifrato e compresso viene aperto e ricompattato con i checksum corretti. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= Posizione
+
+Item level
+= Livello oggetto
+
+Sockets
+= Incavi
+
+Belt
+= Cintura
+
+Horadric Cube
+= Cubo Horadrico
+
+Mercenary
+= Mercenario
+
+Corpse
+= Cadavere
+
+Iron Golem
+= Golem di ferro
+
+Low quality
+= Bassa qualità
+
+Superior
+= Superiore
+
+Unique
+= Unico
+
+Crafted
+= Creato
+
+Tempered
+= Temprato
+
+Runeword
+= Parola runica
+
+Amulet
+= Amuleto
+
+Body armor
+= Armatura
+
+Right ring
+= Anello destro
+
+Left ring
+= Anello sinistro
+
+Right hand (switch)
+= Mano destra (cambio)
+
+Left hand (switch)
+= Mano sinistra (cambio)
+
+Ethereal
+= Etereo
+
+Chronicle
+= Cronaca
+
+Shared stash
+= Scrigno condiviso
+
+Difficulty unlocked
+= Difficoltà sbloccata
+
+Nightmare
+= Incubo
+
+Hell
+= Inferno
+
+Tab {0}
+= Scheda {0}
+
+{0} tabs
+= {0} schede
+
+This tab is empty.
+= Questa scheda è vuota.
+
+Defense {0}
+= Difesa {0}
+
+Durability {0}
+= Durabilità {0}
+
+Socketed: {0}
+= Incastonato: {0}
+
+Stack of {0}
+= Pila di {0}
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= Apre Incubo o Inferno nella schermata di selezione del personaggio, come se gli atti precedenti fossero completati. Qui si può solo alzare.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= Una missione segnata come completata qui non dà la sua ricompensa (punti abilità, punti attributo, resistenze); togliendo il segno la si può rifare.
+
+Click an item to see its properties.
+= Fai clic su un oggetto per vederne le proprietà.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= Si possono cambiare livello oggetto, dimensione della pila e incavi vuoti; nomi e proprietà sono come nel gioco, in inglese. Gli incavi non scendono sotto quelli occupati né oltre quanto consente l'oggetto base.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= L'oro condiviso è nella prima scheda; il gioco ne consente al massimo 2.500.000.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= Gli oggetti sono mostrati ma non si possono modificare in questo file: non viene riscritto esattamente come è stato letto.
+
+The items in this file couldn't be read, so they aren't shown.
+= Gli oggetti di questo file non si sono potuti leggere, quindi non sono mostrati.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= Lo scrigno condiviso: oro (al massimo 2.500.000) e livelli oggetto, dimensioni delle pile e incavi vuoti. Chiudi il gioco prima di salvare.
+
+Diablo II shared stash
+= Scrigno condiviso di Diablo II
+
+Properties
+= Proprietà
+
+Socketed
+= Incastonato

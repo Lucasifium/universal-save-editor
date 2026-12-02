@@ -11048,8 +11048,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 이름은 게임 자체의 변수입니다. 섹션의 플래그에 마우스를 올려 기능을 추측하거나, 나머지는 건드리지 마세요.
 
-The number after each slot is the Persona's id in the game's compendium.
-= 각 슬롯 뒤의 숫자는 게임 도감에 있는 Persona의 id입니다.
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 이 숫자는 게임 데이터베이스에 있는 항목의 id입니다 (편집기의 목록 순서이며 1부터 시작). 대부분의 게임은 스택을 99로 제한합니다.
@@ -35635,7 +35633,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = 게임 화면: 슬롯별 목숨, 스타 조각, 코인, 사망 횟수, 배고픈 치코, 파워 스타 문, 월드별 파워 스타와 코멧 메달. Wii의 복호화된 GameData.bin을 열며, 새 파워 스타를 넣으면 월드맵이 해금된 것으로 표시되고 파일의 검사값을 다시 계산합니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = 제작 부품
@@ -35664,11 +35661,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = 표시만 됨: 스토리가 이 아이템들을 확인하므로 개수를 바꾸지 않습니다.
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= 각 아이템의 개수. V가 이미 가진 아이템만 표시되며, 이름을 모르는 아이템은 게임 ID로 표시됩니다.
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= 각 아이템의 개수입니다. V가 이미 가진 아이템만 표시되며, 제작 설계도와 이름을 알 수 없는 아이템은 제외됩니다.
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= V의 에디와 V의 인벤토리 및 보관함에 있는 겹쳐지는 모든 아이템(제작 부품, 탄약, 소모품 등). 다른 값: 알고 있는 숫자로 값 검색을 사용하세요.
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V의 레벨, 스트리트 크레드, 능력치와 사용하지 않은 포인트, 유로달러, 그리고 V의 인벤토리와 보관함에 있는 겹쳐지는 모든 아이템(제작 부품, 탄약, 소모품 등). 다른 값: 알고 있는 숫자로 값 검색을 사용하세요.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -35689,8 +35686,8 @@ Davrin
 Emmrich
 = 엠릭
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= 게임 화면: 루크의 레벨, 경험치, 스킬 포인트와 세이브에 있는 동료의 스킬 포인트, 화폐와 제작 재료, 세이브 목록에 표시되는 레벨. 압축된 세이브를 열어 제자리에서 편집하고 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= 게임 화면: 루크의 레벨, 경험치, 스킬 포인트와 세이브에 있는 동료의 스킬 포인트, 화폐와 제작 재료, 세이브 목록에 표시되는 레벨. 압축된 세이브를 열어 제자리에서 편집하고 체크섬을 다시 씁니다. 게임 초반의 공개 세이브로 확인했지만 세이브 목록의 레벨만 들어 있어 다른 값은 아직 실제 세이브에서 보지 못했습니다. 게임에서는 아직 시험하지 않았습니다
 
 Harding
 = 하딩
@@ -35805,7 +35802,6 @@ Map fragments
 
 New Game+ cycle
 = 회차(NG+)
-
 
 # src/game_ui/nms.rs
 
@@ -36299,8 +36295,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id>의 DakarDR<name>Slot.sav. 다카르 포인트, 레벨, 경험치. 커리어 슬롯(차량, 팀, 부품, 스테이지 결과)은 크기 때문에 트리에 남습니다. 저장 파일이 20MB가 넘어 트리로 열려면 여유 메모리가 충분해야 합니다. 먼저 게임을 닫으세요.
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= 게임 화면: DakarDRSave1Slot.sav의 다카르 포인트, 플레이어 레벨, 경험치 (언리얼 저장 파일이며, 커리어 슬롯은 트리에 남고 20MB 파일을 트리로 열려면 여유 메모리가 충분해야 합니다). 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= 게임 화면: DakarDRSave1Slot.sav의 다카르 포인트, 플레이어 레벨과 경험치(Unreal 세이브, 커리어 슬롯은 트리에 남음). 커진 세이브는 16진수로만 열립니다. 공개된 23 MB 세이브는 여유 메모리가 14 GB여도 그랬기 때문에 화면은 그 축소 사본으로 확인했습니다. 아직 게임에서 시험하지 않음
 
 Player name
 = 플레이어 이름
@@ -36599,6 +36595,27 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = 세이브의 모든 인벤토리에서 손상되었거나 완성되지 않은 기술을 모두 수리하고, 충전량이 있는 기술은 가득 채웁니다.
 
+Technical Ability
+= 기술 능력
+
+Unspent perk points
+= 사용하지 않은 특전 포인트
+
+Unspent relic points
+= 사용하지 않은 유물 포인트
+
+Street Cred
+= 스트리트 크레드
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= 능력치는 3~20, 레벨은 60까지, 스트리트 크레드는 50까지입니다. 레벨이 오르면 능력치 포인트와 특전 포인트를 하나씩 얻지만, 여기서 레벨을 바꾸면 얻지 못하므로 사용하지 않은 포인트도 함께 올리세요.
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= 남은 포인트가 없는 항목은 저장 파일에 기록되지 않아 여기서 올릴 수 없습니다. 먼저 게임에서 포인트를 하나 얻으세요.
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= 패치 2.0 이하의 저장 파일은 레벨, 스트리트 크레드, 능력치를 확인되지 않은 방식으로 저장하므로 표시만 됩니다.
+
 # src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
 
 Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
@@ -36666,7 +36683,6 @@ Health (%)
 Stalker
 = 스토커
 
-
 # Civilization IV
 
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
@@ -36683,7 +36699,6 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 
 Gold per turn
 = 턴당 금
-
 
 # Factorio
 
@@ -36796,7 +36811,6 @@ New Game cycle
 
 the save data file (about 1.25 MB)
 = 세이브 데이터 파일(약 1.25 MB)
-
 
 # Earth Defense Force 5
 Air Raider
@@ -37041,6 +37055,9 @@ Trapper
 Vault
 = Vault
 
+This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
+= 이 농장은 조자 루트를 선택했습니다(조자마트 회원). 그래서 커뮤니티 센터 꾸러미는 사용되지 않습니다. 여기서 완료하면 두 루트가 섞이므로 꺼져 있습니다.
+
 # src/fmt + game_ui borderlands gear
 Add gear from codes
 = 코드로 장비 추가
@@ -37239,7 +37256,6 @@ The depot's limit depends on your upgrades, so its counts are shown only.
 
 What the save has unlocked, shown only: unlocking more is done in the game.
 = 저장 파일에서 잠금 해제된 항목(표시만 됨): 추가 잠금 해제는 게임에서 합니다.
-
 
 Material
 = 재료
@@ -37658,3 +37674,154 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 욕구는 -100에서 100까지입니다. 기술은 레벨로 설정합니다. 심은 해당 레벨이 시작되는 포인트를 받지만, 그 과정에서 게임이 주는 보상은 받지 않습니다. 최고 레벨을 알 수 없는 팩 기술은 목록에만 표시되고 변경되지 않으며, 특성과 직업은 표시만 됩니다. 자금은 99,999,999까지입니다. 저장할 때 게임 데이터가 압축되지 않은 상태로 저장되므로 파일이 커집니다. 먼저 게임을 종료하세요. 아직 게임에서 확인하지 않았습니다.
+
+Persona
+= 페르소나
+
+Trait
+= 특성
+
+Skill {0}
+= 스킬 {0}
+
+Personas, traits and skills
+= 페르소나, 특성, 스킬
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= 페르소나를 바꿔도 레벨, 능력치, 스킬, 특성은 그대로입니다. 필요하면 따로 설정하세요. 이름, 스킬, 특성은 게임 자체의 표에서 가져왔습니다. 아직 게임에서 시험하지 않았습니다.
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= 게임 화면: 돈, 그리고 조커와 각 파티원의 페르소나 HP, SP, 레벨, 경험치, 능력치. 페르소나, 특성, 스킬 8개를 목록에서 이름으로 고를 수 있습니다(조커 본인의 페르소나 포함). 암호화·압축된 세이브를 열고 체크섬을 올바르게 유지한 채 다시 묶습니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= 위치
+
+Item level
+= 아이템 레벨
+
+Sockets
+= 소켓
+
+Belt
+= 허리띠
+
+Horadric Cube
+= 호라드림 함
+
+Mercenary
+= 용병
+
+Corpse
+= 시체
+
+Iron Golem
+= 강철 골렘
+
+Low quality
+= 저품질
+
+Superior
+= 상급
+
+Unique
+= 고유
+
+Crafted
+= 제작
+
+Tempered
+= 담금질
+
+Runeword
+= 룬어
+
+Amulet
+= 목걸이
+
+Body armor
+= 갑옷
+
+Right ring
+= 오른쪽 반지
+
+Left ring
+= 왼쪽 반지
+
+Right hand (switch)
+= 오른손 (교체)
+
+Left hand (switch)
+= 왼손 (교체)
+
+Ethereal
+= 에테리얼
+
+Chronicle
+= 연대기
+
+Shared stash
+= 공유 보관함
+
+Difficulty unlocked
+= 해금된 난이도
+
+Nightmare
+= 악몽
+
+Hell
+= 지옥
+
+Tab {0}
+= 탭 {0}
+
+{0} tabs
+= 탭 {0}개
+
+This tab is empty.
+= 이 탭은 비어 있습니다.
+
+Defense {0}
+= 방어력 {0}
+
+Durability {0}
+= 내구도 {0}
+
+Socketed: {0}
+= 장착: {0}
+
+Stack of {0}
+= {0}개 묶음
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= 이전 막을 모두 마친 것처럼 캐릭터 선택 화면에서 악몽 또는 지옥을 엽니다. 여기서는 올리기만 할 수 있습니다.
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= 여기서 완료로 표시한 퀘스트는 보상(기술 포인트, 능력치 포인트, 저항)을 주지 않습니다. 해제하면 다시 할 수 있습니다.
+
+Click an item to see its properties.
+= 아이템을 클릭하면 속성이 표시됩니다.
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= 아이템 레벨, 묶음 크기, 빈 소켓을 바꿀 수 있습니다. 이름과 속성은 게임에 나오는 대로 영어로 표시됩니다. 소켓은 장착된 수보다 줄이거나 기본 아이템이 허용하는 수보다 늘릴 수 없습니다.
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= 공유 골드는 첫 번째 탭에 있습니다. 게임에서는 최대 2,500,000까지 허용됩니다.
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= 아이템은 표시되지만 이 파일에서는 바꿀 수 없습니다. 읽은 그대로 다시 저장되지 않기 때문입니다.
+
+The items in this file couldn't be read, so they aren't shown.
+= 이 파일의 아이템을 읽을 수 없어 표시하지 않습니다.
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= 공유 보관함: 골드(최대 2,500,000)와 아이템 레벨, 묶음 크기, 빈 소켓. 저장하기 전에 게임을 종료하세요.
+
+Diablo II shared stash
+= Diablo II 공유 보관함
+
+Properties
+= 속성
+
+Socketed
+= 장착됨

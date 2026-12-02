@@ -11141,8 +11141,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名前はゲーム独自の変数です。各セクションのフラグにカーソルを合わせて役割を推測するか、それ以外は触らないでください。
 
-The number after each slot is the Persona's id in the game's compendium.
-= 各スロットの後ろの数字は、ゲームの悪魔全書におけるペルソナのIDです。
 
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = この数字はゲームのデータベースにおけるエントリのIDです(エディタ内のリスト順で、1から始まります)。ほとんどのゲームでスタックの上限は99です。
@@ -35712,7 +35710,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = クラフト用部品
@@ -35741,11 +35738,11 @@ V carries at most 1,000 handgun and heavy ammo, 200 shotgun and 100 sniper ammo.
 Shown only: the story checks for these, so their counts aren't changed.
 = 表示のみ：ストーリーがこれらを確認するため、個数は変更しません。
 
-Each item's count. Only items V already has are listed; items without a known name are shown by their game id.
-= 各アイテムの個数。Vがすでに持っているアイテムだけが表示されます。名前が不明なアイテムはゲーム内IDで表示されます。
+Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
+= 各アイテムの個数です。Vがすでに持っているアイテムのみ表示されます。クラフト設計図と名前が不明なアイテムは除外されます。
 
-V's eurodollars and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Vのエディーと、Vの所持品とスタッシュにあるスタックできるすべてのアイテム（クラフト用部品、弾薬、消耗品など）。その他の値：知っている数値で値の検索を使ってください。
+V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vのレベル、ストリートクレド、能力値、未使用ポイント、ユーロドル、そしてVのインベントリと保管庫にあるスタックできるすべてのアイテム(クラフト素材、弾薬、消耗品など)。その他の値: 分かっている数値で値の検索を使ってください。
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -35766,8 +35763,8 @@ Davrin
 Emmrich
 = エムリック
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves, not yet tried in the game
-= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。公開セーブで確認済み、ゲーム内では未確認
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game
+= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。ゲーム序盤の公開セーブで確認済みですが、セーブ一覧のレベルしか含まれていないため、ほかの値は実際のセーブではまだ確認されていません。ゲーム内では未確認
 
 Harding
 = ハーディング
@@ -35882,7 +35879,6 @@ Map fragments
 
 New Game+ cycle
 = 周回(NG+)
-
 
 # src/game_ui/nms.rs
 
@@ -36336,8 +36332,8 @@ Dakar Points
 DakarDR<name>Slot.sav from %LOCALAPPDATA%\\Dakar2Game\\Saved\\SaveGames\\<Steam id>. Your Dakar Points, level and experience. The career slots (vehicles, teams, parts, stage results) are big and stay in the Tree. The save is over 20 MB, so it needs plenty of free memory to open as a tree. Close the game first.
 = %LOCALAPPDATA%\Dakar2Game\Saved\SaveGames\<Steam id> の DakarDR<name>Slot.sav。ダカールポイント、レベル、経験値。キャリアスロット（車両、チーム、パーツ、ステージ結果）は大きいためツリーに残ります。セーブは 20 MB を超えるので、ツリーで開くには空きメモリが十分に必要です。先にゲームを閉じてください。
 
-Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree, and the 20 MB file needs plenty of free memory to open as a tree). Checked on a public save, not yet tried in the game
-= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残り、20 MB のファイルをツリーで開くには空きメモリが十分に必要です）。公開セーブで確認済み、ゲーム内ではまだ試していません
+Game screen: Dakar Points, the player level and experience from DakarDRSave1Slot.sav (an Unreal save; the career slots stay in the Tree). A save that has grown large opens only as hex: the public 23 MB save did, even with 14 GB of memory free, so the screen was checked on a trimmed copy of it. Not yet tried in the game
+= ゲーム画面：DakarDRSave1Slot.sav のダカールポイント、プレイヤーレベル、経験値（Unreal のセーブで、キャリアスロットはツリーに残ります）。大きくなったセーブは16進表示でしか開けません。公開の 23 MB のセーブは空きメモリ 14 GB でもそうなったため、画面はその縮小コピーで確認しました。ゲーム内ではまだ試していません
 
 Player name
 = プレイヤー名
@@ -36609,7 +36605,6 @@ Dragonborn
 Sole Survivor
 = Sole Survivor
 
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 先にゲームを閉じてください。このゲームの Steam クラウド同期をオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
@@ -36722,6 +36717,27 @@ Raises every raw material you hold in every inventory of the save (elements, ref
 
 Repairs every damaged or unfinished technology in every inventory of the save and fills the charge of those that hold one.
 = セーブ内のすべてのインベントリで、損傷した、または未完成のテクノロジーを修理し、充電を持つものは満タンにします。
+
+Technical Ability
+= テクニカル能力
+
+Unspent perk points
+= 未使用のパークポイント
+
+Unspent relic points
+= 未使用のレリックポイント
+
+Street Cred
+= ストリートクレド
+
+Attributes go from 3 to 20, the level to 60 and street cred to 50. A level-up gives one attribute point and one perk point; changing the level here doesn't, so raise the unspent points as well.
+= 能力値は3〜20、レベルは60まで、ストリートクレドは50までです。レベルアップでは能力値ポイントとパークポイントが1つずつ得られますが、ここでレベルを変えても得られないので、未使用ポイントも増やしてください。
+
+A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first.
+= ポイントが残っていないプールはセーブに保存されないため、ここでは増やせません。先にゲーム内でポイントを1つ獲得してください。
+
+Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
+= パッチ2.0以前のセーブは、レベル、ストリートクレド、能力値を未確認の方法で保存しているため、表示のみです。
 
 # src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
 
@@ -36967,7 +36983,6 @@ Health (%)
 Stalker
 = ストーカー
 
-
 # Civilization IV
 
 <name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
@@ -36984,7 +36999,6 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 
 Gold per turn
 = ターンごとのゴールド
-
 
 # Factorio
 
@@ -37035,7 +37049,6 @@ New Game cycle
 
 the save data file (about 1.25 MB)
 = セーブデータのファイル(約1.25 MB)
-
 
 # Earth Defense Force 5
 Air Raider
@@ -37122,6 +37135,9 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
 = ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
 
+
+This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
+= この牧場はJojaルートを選んでいます(JojaMartの会員です)。そのため公民館のバンドルは使われません。ここで完成させると2つのルートが混ざるため、無効になっています。
 
 # src/fmt + game_ui borderlands gear
 Add gear from codes
@@ -37321,7 +37337,6 @@ The depot's limit depends on your upgrades, so its counts are shown only.
 
 What the save has unlocked, shown only: unlocking more is done in the game.
 = セーブデータでアンロック済みの内容（表示のみ）。追加のアンロックはゲーム内で行います。
-
 
 Material
 = 素材
@@ -37740,3 +37755,154 @@ Household funds, needs and skill levels are saved back into the game data, which
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、特質と仕事は表示のみです。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。
+
+Persona
+= ペルソナ
+
+Trait
+= 特性
+
+Skill {0}
+= スキル {0}
+
+Personas, traits and skills
+= ペルソナ・特性・スキル
+
+Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
+= ペルソナを変更しても、レベル・能力値・スキル・特性はそのままです。必要に応じて個別に設定してください。名前・スキル・特性はゲーム自身のデータ表に基づきます。ゲーム内ではまだ未確認です。
+
+Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= ゲーム画面：お金と、ジョーカーおよび各仲間のペルソナのHP・SP・レベル・経験値・能力値。ペルソナ本体・特性・8つのスキルを一覧から名前で選べます（ジョーカー自身のペルソナを含む）。暗号化・圧縮されたセーブを開き、チェックサムを正しく保ったまま再度パックします。公開セーブで確認済み。ゲーム内ではまだ未確認です
+
+# src/game_ui/screens2.rs (Diablo II items)
+Where
+= 場所
+
+Item level
+= アイテムレベル
+
+Sockets
+= ソケット
+
+Belt
+= ベルト
+
+Horadric Cube
+= ホラドリック・キューブ
+
+Mercenary
+= 傭兵
+
+Corpse
+= 死体
+
+Iron Golem
+= アイアン・ゴーレム
+
+Low quality
+= 低品質
+
+Superior
+= 上質
+
+Unique
+= ユニーク
+
+Crafted
+= クラフト
+
+Tempered
+= 強化
+
+Runeword
+= ルーンワード
+
+Amulet
+= アミュレット
+
+Body armor
+= 鎧
+
+Right ring
+= 右の指輪
+
+Left ring
+= 左の指輪
+
+Right hand (switch)
+= 右手（持ち替え）
+
+Left hand (switch)
+= 左手（持ち替え）
+
+Ethereal
+= エセリアル
+
+Chronicle
+= クロニクル
+
+Shared stash
+= 共有収納箱
+
+Difficulty unlocked
+= 解放済みの難易度
+
+Nightmare
+= ナイトメア
+
+Hell
+= ヘル
+
+Tab {0}
+= タブ {0}
+
+{0} tabs
+= {0} タブ
+
+This tab is empty.
+= このタブは空です。
+
+Defense {0}
+= 防御力 {0}
+
+Durability {0}
+= 耐久度 {0}
+
+Socketed: {0}
+= ソケット内: {0}
+
+Stack of {0}
+= {0} 個のスタック
+
+Opens Nightmare or Hell on the character select screen, as if the acts before were done. It can only be raised here.
+= 前の章をクリアしたものとして、キャラクター選択画面でナイトメアまたはヘルを選べるようにします。ここでは上げることしかできません。
+
+A quest marked done here doesn't give its reward (skill points, stat points, resistances); clearing one lets you do it again.
+= ここで完了にしたクエストの報酬（スキルポイント、ステータスポイント、耐性）はもらえません。完了を外すともう一度挑戦できます。
+
+Click an item to see its properties.
+= アイテムをクリックすると特性が表示されます。
+
+Item level, stack size and empty sockets can be changed; names and properties are as the game shows them, in English. Sockets can't go below what's socketed, or past what the base item allows.
+= アイテムレベル、スタック数、空きソケットを変更できます。名前と特性はゲームの表示どおり英語です。ソケットははめ込み済みの数より減らせず、ベースアイテムの上限も超えられません。
+
+The shared gold is kept on the first tab; the game allows at most 2,500,000.
+= 共有ゴールドは最初のタブにあります。ゲームの上限は 2,500,000 です。
+
+Items are shown but can't be changed in this file: it isn't written back exactly as it was read.
+= アイテムは表示されますが、このファイルでは変更できません。読み込んだとおりに書き戻せないためです。
+
+The items in this file couldn't be read, so they aren't shown.
+= このファイルのアイテムは読み込めなかったため表示されません。
+
+The shared stash: gold (at most 2,500,000) and item levels, stack sizes and empty sockets. Close the game before saving.
+= 共有収納箱：ゴールド（最大 2,500,000）と、アイテムレベル、スタック数、空きソケット。保存する前にゲームを終了してください。
+
+Diablo II shared stash
+= Diablo II の共有収納箱
+
+Properties
+= 特性
+
+Socketed
+= ソケット内
