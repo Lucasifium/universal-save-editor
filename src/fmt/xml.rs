@@ -8,6 +8,8 @@ use crate::tree::{child, text_to_value, value_to_text, Backend, Patches, TreeDoc
 use serde_json::{Map, Value};
 use std::collections::HashMap;
 
+mod sets;
+
 #[derive(Clone, Debug)]
 enum Leaf {
     /// Text between tags (`cdata` = inside <![CDATA[ ]]>, written unescaped).
@@ -16,6 +18,18 @@ enum Leaf {
     Attr { start: usize, end: usize, quote: u8, orig: String },
     /// `<name/>` with no attributes — becomes `<name>text</name>` when given a value.
     Empty { start: usize, end: usize, name: String },
+    /// An entry of a list that is present or not (see `sets`); `spans` are its elements in the file.
+    Member { container: usize, key: String, spans: Vec<(usize, usize)> },
+}
+
+impl Leaf {
+    /// Where the leaf's text starts, for the leaves that rewrite some.
+    fn start(&self) -> Option<usize> {
+        match self {
+            Leaf::Text { start, .. } | Leaf::Attr { start, .. } | Leaf::Empty { start, .. } => Some(*start),
+            Leaf::Member { .. } => None,
+        }
+    }
 }
 
 struct Elem {
@@ -350,6 +364,8 @@ struct XmlBackend {
     /// A value that is also written where its twin lives (Dragon's Dogma keeps the player's data
     /// twice): leaf → twin leaf.
     twins: HashMap<usize, usize>,
+    /// The lists whose entries can be added and removed.
+    containers: Vec<sets::Container>,
 }
 
 impl Backend for XmlBackend {
@@ -359,8 +375,34 @@ impl Backend for XmlBackend {
             .iter()
             .filter_map(|(id, v)| self.twins.get(id).filter(|t| !changes.iter().any(|(c, _)| c == *t)).map(|t| (*t, v)))
             .collect();
+        // Entries added to or removed from a list: one patch per list.
+        let mut cut: Vec<(usize, usize)> = vec![];
+        for (ci, c) in self.containers.iter().enumerate() {
+            let (mut add, mut del): (Vec<&str>, Vec<(usize, usize)>) = (vec![], vec![]);
+            for &m in &c.members {
+                let Leaf::Member { container, key, spans } = &self.leaves[m] else { continue };
+                debug_assert_eq!(*container, ci);
+                let Some((_, v)) = changes.iter().find(|(id, _)| *id == m) else { continue };
+                match (v.as_bool().unwrap_or(!spans.is_empty()), spans.is_empty()) {
+                    (true, true) => add.push(key),
+                    (false, false) => del.extend(spans.iter().copied()),
+                    _ => {}
+                }
+            }
+            for (s, e, b) in c.patch(&self.raw, &add, &del) {
+                if b.is_empty() {
+                    cut.push((s, e));
+                }
+                p.add(s, e, b);
+            }
+        }
         for (id, v) in changes.iter().map(|(i, v)| (i, v)).chain(twinned.iter().map(|(i, v)| (i, *v))) {
+            // An edit inside an entry that is being removed goes with it.
+            if self.leaves[*id].start().is_some_and(|s| cut.iter().any(|&(a, b)| s >= a && s < b)) {
+                continue;
+            }
             match &self.leaves[*id] {
+                Leaf::Member { .. } => {}
                 Leaf::Text { start, end, cdata, orig } => {
                     let t = value_to_text(orig, v);
                     p.add(*start, *end, if *cdata { t } else { escape(&t, None) }.into_bytes());
@@ -379,7 +421,16 @@ impl Backend for XmlBackend {
         p.apply(&self.raw)
     }
 
+    /// The lists' entries, and the ordinary values inside a list element, change what the file
+    /// reads back as when entries are added or removed.
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf], Leaf::Member { .. }) || self.leaves[leaf].start().is_some_and(|s| self.containers.iter().any(|c| s >= c.tag.0 && s < c.tag.1))
+    }
+
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if matches!(self.leaves[leaf], Leaf::Member { .. }) && !v.is_boolean() {
+            return Err("this is on or off".into());
+        }
         if let (Leaf::Text { cdata: true, .. }, Some(s)) = (&self.leaves[leaf], v.as_str()) {
             if s.contains("]]>") {
                 return Err("CDATA text can't contain \"]]>\"".into());
@@ -407,8 +458,13 @@ pub fn parse_with(text: &str, raw: &[u8], lists: &'static [&'static str]) -> Res
     let ptr = child("", &root.name);
     let v = b.view(&root, &ptr);
     map.insert(root.name.clone(), v);
-    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new() };
-    Ok(TreeDoc::new(Value::Object(map), b.editable, "XML", Box::new(backend)))
+    // Stardew Valley's lists of professions, recipes and mail flags.
+    let stardew = lists.is_empty() && root.name == "SaveGame" && root.children.iter().any(|c| c.name == "player") && raw == text.as_bytes();
+    let containers = if stardew { sets::add(&mut b, &root, raw, &crate::game_ui::stardew::offered, &mut map) } else { vec![] };
+    let has_sets = !containers.is_empty();
+    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new(), containers };
+    let doc = TreeDoc::new(Value::Object(map), b.editable, "XML", Box::new(backend));
+    Ok(if has_sets { doc.with_advanced(vec!["Unlocks".into()]) } else { doc })
 }
 
 /// Dragon's Dogma: Dark Arisen XML (see `view_named`). The save holds the player's data twice,
@@ -423,7 +479,7 @@ pub fn parse_named(text: &str, kind: &str) -> Result<TreeDoc, String> {
     map.insert(name.clone(), v);
     let (a, z) = (format!("{ptr}/mPlayerDataManual/"), format!("{ptr}/mPlayerDataBase/"));
     let twins: HashMap<usize, usize> = b.editable.iter().filter_map(|(p, id)| p.strip_prefix(&a).and_then(|rest| b.editable.get(&format!("{z}{rest}"))).map(|t| (*id, *t))).collect();
-    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins };
+    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins, containers: vec![] };
     Ok(TreeDoc::new(Value::Object(map), b.editable, kind, Box::new(backend)))
 }
 

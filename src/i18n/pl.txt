@@ -17573,9 +17573,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = Każdy rodzaj tytanitu, Dragon Scales i Demon Titanite, każdy do 99, czyli tyle, ile można unieść.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= Wyposażenie jest odczytywane z numeru seryjnego każdego przedmiotu (poziom i jego kontrola); nazwy wymagają tabel części gry, więc nie są pokazywane, a wyposażenia się nie edytuje. Przedmiotów w banku: {0}.
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = Ile z każdego przedmiotu ta postać nosi bezpośrednio (przedmioty w torbach nie są wymienione), pod nazwą z wpisu przedmiotu w grze. Zmień rozmiar stosu lub dodaj przedmioty poniżej; gra może przyciąć stos do tego, na co pozwala przedmiot.
 
@@ -27892,8 +27889,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Ekran gry: złoto, Bei, płomienie szefa kuchni, punkty badań i zaufania oraz zapas każdego składnika sushi z przyciskiem Maksymalna liczba materiałów do wytwarzania (999, stos pokazywany przez grę). Szyfrowanie XOR zapisu jest usuwane i przywracane przy zapisie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= Ekran gry: złoto, Qi Gems, Golden Walnuts, zdrowie, energia, umiejętności i szczegóły farmy, z przyciskiem Maksymalna liczba materiałów do wytwarzania, który uzupełnia do 999 drewno, kamień, włókno, glinę, rudy, sztabki i łupy z potworów w plecaku, pomijając przedmioty zadaniowe, minerały i artefakty (sprawdzono na publicznych zapisach 1.5; jeszcze nie wypróbowano w grze)
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= Ekran gry: złoto, Qi Gems, Golden Walnuts, zdrowie, energia, umiejętności i szczegóły farmy, z przyciskiem Maksymalna liczba materiałów do wytwarzania, który uzupełnia do 999 drewno, kamień, włókno, glinę, rudy, sztabki i łupy z potworów w plecaku, pomijając przedmioty zadaniowe, minerały i artefakty; można też zmieniać zawody, znane przepisy, paczki Centrum Społeczności i flagi poczty (sprawdzono na publicznych zapisach 1.5; jeszcze nie wypróbowano w grze)
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Ekran gry: złoto, doświadczenie, wartości zdolności, punkty życia, charakter, umiejętności i rozmiary stosów przedmiotów gracza (plik .sav modułu, z aktualizowanym player.bic) lub postaci z vaultu (.bic). Jeszcze nie wypróbowano w grze
@@ -27994,9 +27991,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = Ekran gry: poziom i doświadczenie (do 40), punkty umiejętności, złoto, księżycowe kule i amunicja; sprzęt jest wymieniany (slot, ulubiony/śmieć), nie edytowany. Szyfrowane ponownie przy zapisie. Edytowane zapisy nie były jeszcze wypróbowane w grze
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= Ekran gry: poziom i doświadczenie, punkty umiejętności, pieniądze, Eridium, amunicja i poziomy SDU; sprzęt jest wymieniany (slot, ulubiony/śmieć), nie edytowany. Szyfrowane ponownie przy zapisie. Edytowane zapisy nie były jeszcze wypróbowane w grze
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = Ekran gry: poziom, XP, serca i żarliwość, wiara kultu, poziom i poziomy doktryn oraz ekwipunek według nazw przedmiotów, z przyciskiem Maksymalna liczba materiałów do wytwarzania, który uzupełnia do 999 drewno, kamień, kości, trawę, deski, bloki kamienne, złoto, odłamki kryształów, pajęczy jedwab i muszle (szacunkowo). Sprawdzono na publicznym przykładowym zapisie, jeszcze nie wypróbowano w grze
 
@@ -28014,9 +28008,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = Ekran gry: poziom, doświadczenie, pieniądze, niewydane punkty, pięć atrybutów i poziomy umiejętności (pliki skrytki nie są odczytywane). Jeszcze nie wypróbowano w grze
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= Ekran gry: poziom, doświadczenie, punkty umiejętności, pieniądze, Eridium (Moonstone w The Pre-Sequel; kryształy Seraph i żetony Torgue w Borderlands 2), amunicja i SDU amunicji; w Borderlands 2 i The Pre-Sequel także SDU plecaka i banku (z miejscem, które dają), sloty broni i ukończone przejścia (co odblokowuje True i Ultimate Vault Hunter Mode); sprzęt jest wymieniany (poziom, slot), nie edytowany. Pakowanie i sumy kontrolne są wykonywane ponownie przy zapisie. Edytowane zapisy nie były jeszcze wypróbowane w grze
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = Ekran gry: poziom, doświadczenie, punkty umiejętności, pieniądze, poziomy umiejętności i amunicja każdego zapisu postaci. Przedmioty i bronie pozostają bez zmian. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
@@ -33064,11 +33055,11 @@ Special weapons used
 Times hurt
 = Razy zraniony
 
-Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
-= Ekran gry: liczba zapisów, czas gry, ranga i punkty rangi, zabici wrogowie, oddane i celne strzały, użyte przedmioty lecznicze i inne statystyki oraz ilości w ekwipunku i skrzyni (przedmioty według kodów gry). Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= Ekran gry: liczba zapisów, czas gry, ranga i punkty rangi, zabici wrogowie, oddane i celne strzały, użyte przedmioty lecznicze i inne statystyki oraz ilości w ekwipunku i skrzyni (przedmioty i bronie z nazwy). Zapis jest odszyfrowywany kluczem gry, a jego suma kontrolna liczona od nowa przy zapisie. Sprawdzone na publicznych zapisach, jeszcze nie w grze
 
-data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
-= data000.bin (autozapis) i dataNNNslot.bin w Steam\userdata\<account>\883710\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Statystyki, ranga i czas gry oraz ilości w ekwipunku i skrzyni. Przedmioty są pokazane kodami gry (przedmiot, potem broń). Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= data000.bin (autozapis) i dataNNNslot.bin w Steam\userdata\<account>\883710\remote\win64_save. Otwiera go klucz gry, a suma kontrolna jest liczona od nowa przy zapisie; zapis pozostaje związany z kontem, które go utworzyło. Statystyki, ranga i czas gry oraz ilości w ekwipunku i skrzyni. Przedmioty i bronie są pokazane z nazwy; taki bez znanej nazwy pojawia się jako „Item <id>”. Sprawdzone na publicznych zapisach, jeszcze nie w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
 
 # Resident Evil 3 (2020)
 data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
@@ -35653,7 +35644,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = Ekran gry: dla każdego slotu życia, gwiezdne okruchy, monety, liczba śmierci, Głodne Lumy, bramy Gwiazd Mocy oraz każda Gwiazda Mocy i medal komety według świata. Otwiera odszyfrowany GameData.bin z Wii; z nową Gwiazdą Mocy mapa świata jest oznaczana jako odblokowana, a suma kontrolna pliku jest liczona od nowa. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = Komponenty rzemieślnicze
@@ -35823,7 +35813,6 @@ Map fragments
 
 New Game+ cycle
 = Cykl Nowej gry+
-
 
 # src/game_ui/nms.rs
 
@@ -36216,6 +36205,46 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
 = Ekran gry: Lucre oraz poziom i całkowite doświadczenie każdego członka drużyny. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= Najpierw zamknij grę. Wyłącz synchronizację Steam Cloud dla tej gry, bo kopia z chmury może zastąpić edytowany zapis.
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= Ekran gry: poziom, HP, MP i sześć statystyk każdej postaci i chowańca. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= savedata00 i pozostałe sloty z Steam\userdata\<konto>\798460\remote. Poziom, HP, MP i sześć statystyk każdej postaci i chowańca. Przed edycją wyłącz Steam Cloud dla tej gry i zamknij grę.
+
+Trick
+= Spryt
+
+Toughness
+= Wytrzymałość
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= Najpierw zamknij grę. Edytowane są ilości przedmiotów, które już są w torbie, według numeru przedmiotu; nazw przedmiotów nie ma w zapisie. Ustawienie ilości 0 zostawia miejsce w torbie.
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= Ekran gry: ile każdego przedmiotu jest w torbie, według numeru przedmiotu (zapis nie zawiera nazw przedmiotów). Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= saveNNN.dat z Saved Games\FALCOM\ed8_psv3. Ilość każdego przedmiotu, który już jest w torbie, według numeru przedmiotu: nazwy przedmiotów nie są zapisane w pliku. Najpierw zamknij grę.
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= saveNNN.dat z Saved Games\FALCOM\ed8_psv4 (autosave00.dat to zapis automatyczny). Ilość każdego przedmiotu, który już jest w torbie, według numeru przedmiotu: nazwy przedmiotów nie są zapisane w pliku. Najpierw zamknij grę.
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Najpierw zamknij grę. Suma kontrolna zapisu jest za ciebie zapisywana na nowo. Wyłącz Steam Cloud dla tej gry, bo kopia z chmury może zastąpić edytowany zapis.
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= Ekran gry: twoje Lucre. Suma kontrolna zapisu jest zapisywana na nowo. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= data_000_NNNN.bin z Documents\Legend of Mana\Steam\<ID Steam> (remaster z 2021). Twoje Lucre. Suma kontrolna zapisu jest za ciebie zapisywana na nowo. Przed edycją wyłącz Steam Cloud dla tej gry i zamknij grę.
+
 Lucre
 = Lucre
 
@@ -36506,6 +36535,70 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = Przysięgi
 
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= Najpierw zamknij grę. Edytuj tylko offline: Nioh 2 ma grę online, a zmienione wartości mogą zostać oznaczone. Zapis jest za ciebie odszyfrowywany i szyfrowany ponownie.
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Ekran gry: amrita, złoto, poziom, osiem atrybutów i doświadczenie każdej biegłości broni, ninjutsu i onmyo. Zapis jest odszyfrowywany i szyfrowany ponownie. Edytuj tylko offline. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= SAVEDATA.BIN z Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, złoto, poziom, osiem atrybutów i doświadczenie każdej biegłości broni, ninjutsu i onmyo. Edytuj tylko offline i najpierw zamknij grę.
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= Podwójne miecze
+
+Hatchet
+= Toporek
+
+Onmyo magic
+= Magia onmyo
+
+Proficiency experience
+= Doświadczenie biegłości
+
+Samurai
+= Samuraj
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Najpierw zamknij grę. Słowo kontrolne zapisu jest za ciebie zapisywane na nowo. Wyłącz Steam Cloud dla tej gry, bo kopia z chmury może zastąpić edytowany zapis.
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= Ekran gry: halo i liczba każdego przedmiotu (do 99). Słowo kontrolne zapisu jest zapisywane na nowo. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= data00 (i pozostałe pliki data) z Steam\userdata\<konto>\460790\remote. Twoje halo i liczba każdego noszonego przedmiotu (do 99). Słowo kontrolne zapisu jest za ciebie zapisywane na nowo. Przed edycją wyłącz Steam Cloud dla tej gry i zamknij grę.
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Ekran gry: pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni oraz główne statystyki (postęp, misje, dni, zabójstwa); suma kontrolna zapisu jest zapisywana na nowo. Sprawdzone na publicznym zapisie, jeszcze niewypróbowane w grze
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn w Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (starsze wersje: folder savegames). Pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni; statystyki są pokazywane, nie edytowane. Suma kontrolna zapisu jest zapisywana na nowo. Jeśli Rockstar Games Launcher trzyma zapisy w chmurze, może przywrócić własną kopię.
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= Najpierw zamknij grę. Suma kontrolna zapisu jest zapisywana na nowo. Pieniądze są zapisane dwa razy (kwota i liczba na ekranie); ustawiane są obie.
 
 Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = Podnosi każdy surowiec, który masz w dowolnym ekwipunku zapisu (pierwiastki, rafinowane metale, rośliny), do limitu zapisanego przy jego stosie. Przedmioty fabularne, złom i odzysk zostają bez zmian.
@@ -36533,4 +36626,634 @@ A pool with no points left isn't stored in the save, so it can't be raised here:
 
 Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
 = Zapisy z patcha 2.0 i starsze przechowują poziom, Street Cred i atrybuty w sposób, który nie został sprawdzony, więc są tylko wyświetlane.
+
+# src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
+
+Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
+= Ekran gry: pieniądze i nazwa kierowcy z pliku profilu kariery (gra na PC); trzy sumy kontrolne pliku są liczone ponownie przy zapisie, a etap kariery jest wyświetlany. Sprawdzono na publicznym profilu, jeszcze nie wypróbowano w grze
+
+A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= Profil kariery z gry na PC (54 966 bajtów, bez rozszerzenia); trzy sumy kontrolne pliku są liczone ponownie przy zapisie. Etap kariery jest tylko wyświetlany (0 to intro, od 1 do 5 kariera, 6 po niej).
+
+Driver name
+= Nazwa kierowcy
+
+Career stage
+= Etap kariery
+
+# Mafia III: Definitive Edition
+Close the game first. The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= Najpierw zamknij grę. CRC zapisu zostanie zapisane ponownie za ciebie. Wyłącz Steam Cloud dla gry, inaczej kopia z chmury może zastąpić edytowany zapis.
+
+Game screen: the money in your wallet and in your stash. The save's CRC is written again. Checked on public saves, not yet tried in the game
+= Ekran gry: pieniądze w portfelu i w skrytce. CRC zapisu jest zapisywane ponownie. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+save0.sav to save2.sav from %LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\<Steam id>\\gamesaves\\default\\aslot. The money in your wallet and in your stash. The save's CRC is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= save0.sav do save2.sav z %LOCALAPPDATA%\2K Games\Mafia III\Data\<ID Steam>\gamesaves\default\aslot. Pieniądze w portfelu i w skrytce. CRC zapisu zostanie zapisane ponownie za ciebie. Przed edycją wyłącz Steam Cloud dla gry i najpierw zamknij grę.
+
+# Watch Dogs
+Aiden
+= Aiden
+
+Close the game and turn off Ubisoft Connect cloud saves first. Each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= Najpierw zamknij grę i wyłącz zapisy w chmurze Ubisoft Connect. Każda liczba zajmuje tylko tyle bajtów, ile potrzebuje, więc małą wartość można podnieść tylko do 255 lub 65 535, dopóki gra sama nie zapisze większej.
+
+Game screen: money, unspent skill points and experience, changed in place in the save's object tree. Checked on a public save, not yet tried in the game
+= Ekran gry: pieniądze, niewydane punkty umiejętności i doświadczenie, zmieniane w miejscu w drzewie obiektów zapisu. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
+= Numerowane pliki .save w folderze zapisów Ubisoft Connect (274 albo 541 i inne numery regionalne). Pieniądze, niewydane punkty umiejętności i doświadczenie.
+
+# Far Cry 4
+Ajay
+= Ajay
+
+Close the game and turn off Ubisoft Connect cloud saves first. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= Najpierw zamknij grę i wyłącz zapisy w chmurze Ubisoft Connect. Pieniądze zajmują tylko tyle bajtów, ile potrzebują, więc małą kwotę można podnieść tylko do 255 lub 65 535, dopóki gra sama nie zapisze większej.
+
+Game screen: Ajay's money (with the completion shown), changed in place in the save's object tree. Checked on public saves, not yet tried in the game
+= Ekran gry: pieniądze Ajaya (z pokazanym postępem), zmieniane w miejscu w drzewie obiektów zapisu. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
+= Numerowane pliki .save w folderze zapisów Ubisoft Connect (420, 856 lub 969). Pieniądze Ajaya, zmieniane w miejscu; postęp jest pokazany tak jak na liście zapisów.
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= <name>.sav (Shadow of Chernobyl, Clear Sky) lub <name>.scop (Call of Pripyat) z folderu savedgames gry. Twoje pieniądze; noszone przedmioty są wymienione pod nazwami z gry. Zapis jest rozpakowywany i pakowany ponownie. Najpierw zamknij grę.
+
+Close the game first. The save is packed again for you; only the money is changed.
+= Najpierw zamknij grę. Zapis jest pakowany ponownie; zmieniają się tylko pieniądze.
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= Ekran gry: pieniądze postaci, z imieniem, zdrowiem, rangą, reputacją i noszonymi przedmiotami (tylko do odczytu). Zapis jest rozpakowywany i pakowany ponownie (LZO). Sprawdzone na publicznych zapisach wszystkich trzech gier, jeszcze nie wypróbowane w grze
+
+Health (%)
+= Zdrowie (%)
+
+Stalker
+= Stalker
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave z Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). Złoto pierwszego gracza (w grze jednoosobowej twoje). Dane gry są pakowane ponownie, a suma kontrolna zapisu jest zapisywana na nowo. Zapisy zrobione z modem lub w scenariuszu z własnymi danymi gry nie są otwierane. Najpierw zamknij grę.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Najpierw zamknij grę. Dane gry są pakowane ponownie, a suma kontrolna zapisu jest zapisywana na nowo. Odczytywane jest tylko złoto pierwszego gracza.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (także auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Ekran gry: złoto pierwszego gracza (w grze jednoosobowej twoje), z przywódcą, złotem na turę i populacją. Dane gry są rozpakowywane i pakowane ponownie, a suma MD5 zapisu jest zapisywana na nowo. Zapisy zrobione z modem lub w scenariuszu z własnymi danymi gry nie są otwierane. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+Gold per turn
+= Złoto na turę
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= <name>.zip z %APPDATA%\Factorio\saves (Factorio 2.x). Tylko do odczytu: wersja gry, scenariusz i mody, z którymi zrobiono zapis. W zapisie nic się nie zmienia.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Tylko do odczytu: nagłówek zapisu (wersja gry, scenariusz i mody). W zapisie nic się nie zmienia.
+
+Base mod
+= Mod bazowy
+
+Loaded from
+= Wczytany z
+
+Mods
+= Mody
+
+Scenario
+= Scenariusz
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Ekran gry (tylko do odczytu): wersja gry, scenariusz i mody z pliku level-init.dat zapisu (Factorio 2.x). Nic nie jest edytowane. Sprawdzone na publicznym zapisie
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
+
+Text encoding
+= Kodowanie tekstu
+
+Auto
+= Automatyczne
+
+Western
+= Zachodnioeuropejskie
+
+Cyrillic
+= Cyrylica
+
+Central European
+= Środkowoeuropejskie
+
+Greek
+= Greckie
+
+Turkish
+= Tureckie
+
+Japanese
+= Japońskie
+
+Simplified Chinese
+= Chiński uproszczony
+
+Traditional Chinese
+= Chiński tradycyjny
+
+Korean
+= Koreańskie
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= Jeśli nazwa lub lokacja wyświetla złe litery, wybierz język, na który był ustawiony Windows podczas zapisu. Zmienia to tylko sposób wyświetlania tekstu; zapis nie jest zmieniany.
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= Odszyfrowany zapis PS4 (najpierw go odszyfruj) lub zapis shadPS4 z shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Echa krwi, wgląd, poziom, sześć atrybutów oraz liczba przedmiotów jednorazowych i materiałów w ekwipunku i schowku; zdrowie i wytrzymałość są tylko wyświetlane. Plik nie ma sumy kontrolnej. Najpierw zamknij grę i nie wkładaj edytowanego zapisu do profilu PlayStation Network, z którym grasz online.
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= Odszyfrowany zapis PS4 lub shadPS4\user\savedata\1\<ID CUSA>\SPRJ0005
+
+Blood echoes
+= Echa krwi
+
+Bloodtinge
+= Bloodtinge
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= Najpierw zamknij grę. To odszyfrowany zapis: plik PS4 trzeba najpierw odszyfrować albo jest to zapis shadPS4. Zmiana prawdziwego profilu PlayStation Network i granie online może skutkować banem konta.
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= Ekran gry: echa krwi, wgląd, poziom, sześć atrybutów oraz liczba przedmiotów jednorazowych i materiałów w ekwipunku i schowku (zdrowie i wytrzymałość są tylko wyświetlane). Otwiera odszyfrowany zapis PS4 lub zapis shadPS4; plik nie ma sumy kontrolnej. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze. Edycja zapisu w profilu PlayStation Network, z którym grasz online, może skutkować banem konta
+
+Insight
+= Wgląd
+
+New Game cycle
+= Cykl Nowej gry
+
+the save data file (about 1.25 MB)
+= plik danych zapisu (około 1,25 MB)
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= Najpierw zamknij grę. Zapis jest odszyfrowywany i szyfrowany ponownie, a jego suma kontrolna jest zapisywana za ciebie. Znane są tylko cztery sumy pancerza; reszta pliku zostaje bez zmian.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= Ekran gry: cztery sumy pancerza (Ranger, Wing Diver, Air Raider, Fencer) z MAIN.GST. Zapis jest odszyfrowywany i szyfrowany ponownie, a suma kontrolna zapisywana; reszta pliku zostaje bez zmian. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST (w folderze saveslot00) z Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Cztery sumy pancerza. Zapis jest odszyfrowywany i szyfrowany ponownie, a jego suma kontrolna jest zapisywana za ciebie; reszta pliku zostaje bez zmian. Najpierw zamknij grę.
+# Vintage Story
+Saturation
+= Sytość
+
+Max saturation
+= Maks. sytość
+
+Base max health
+= Bazowe maks. zdrowie
+
+Fruit
+= Owoce
+
+Vegetables
+= Warzywa
+
+Grain
+= Zboża
+
+Protein
+= Białko
+
+Dairy
+= Nabiał
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= <świat>.vcdbs w %APPDATA%\VintagestoryData\Saves. Zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (gra może przyciąć stos powyżej limitu). Najpierw zamknij grę.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Widok gry: zdrowie i jedzenie pierwszego gracza oraz rozmiar każdego stosu na pasku szybkiego dostępu i w plecaku z torbami (nazwy z listy przedmiotów świata), zmieniane w bazie danych świata. Sprawdzono na publicznym świecie, jeszcze nie wypróbowano w grze
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= players/<id Steam>.dat w folderze zapisu świata. Zdrowie i mana postaci oraz ilość w każdym stosie głównego ekwipunku (limity stosów różnią się zależnie od przedmiotu, więc trzymaj się tego, na co pozwala gra). Najpierw zamknij grę.
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= Widok gry: zdrowie i mana postaci oraz ilość w każdym stosie głównego ekwipunku, z pliku gracza świata (zwykły tekst, zmieniany w miejscu). Sprawdzono na publicznych plikach gracza, jeszcze nie wypróbowano w grze
+
+# F1 Manager 2022
+Manager
+= Menedżer
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= *.sav w %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. Menedżer, zespół i sezon oraz pieniądze twojego zespołu. Spakowana baza danych zapisu jest otwierana, zmieniana i pakowana ponownie; jej dwie kopie zapasowe pozostają bez zmian. Najpierw zamknij grę.
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= Widok gry: menedżer, zespół i sezon oraz pieniądze twojego zespołu; spakowana baza danych zapisu jest rozpakowywana, zmieniana i pakowana ponownie. Sprawdzono na publicznym zapisie F1 Manager 22, jeszcze nie wypróbowano w grze (gry 2023 i 2024 używają tego samego kontenera, ale nie były testowane)
+
+# Hitman: Blood Money
+Slot 1 money
+= Pieniądze, slot 1
+
+Slot 2 money
+= Pieniądze, slot 2
+
+Slot 3 money
+= Pieniądze, slot 3
+
+Slot 4 money
+= Pieniądze, slot 4
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= Profile.pro w folderze profilu w folderze instalacyjnym gry (Profiles\<nazwa>). Pieniądze zapisane w każdym z czterech slotów. Najpierw zamknij grę.
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= Widok gry: pieniądze zapisane w każdym z czterech slotów profilu (zwykły plik binarny, zmieniany w miejscu). Sprawdzono na publicznym profilu, jeszcze nie wypróbowano w grze
+
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= Przepis usunięty z listy zostaje zapomniany; dodany pokazuje się w grze jako znany, ale nigdy nieprzygotowany. Przepisy, których gra uczy później, za przyjaźń lub wydarzenia, też można tu dodać.
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= Dodaje wszystkie przepisy kulinarne i rzemieślnicze, których gracz jeszcze nie zna. Znane już przepisy zachowują licznik.
+
+Community Center
+= Centrum Społeczności
+
+Complete room
+= Ukończ pomieszczenie
+
+Complete the Community Center
+= Ukończ Centrum Społeczności
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= Ukończenie pomieszczenia wypełnia wszystkie składniki jego paczek, oznacza je jako odnowione i ustawia jego flagę poczty. Scenka i listy z nagrodami nie są odtwarzane; odbierz nagrody z samych paczek, jeśli się należą.
+
+Cooking recipes: {0} of {1} known
+= Przepisy kulinarne: znanych {0} z {1}
+
+Crafting recipes: {0} of {1} known
+= Przepisy rzemieślnicze: znanych {0} z {1}
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= Kończy wszystkie pomieszczenia: wszystkie paczki, znaczniki odnowienia i flagi poczty. Scenki i listy Lewisa nie są odtwarzane.
+
+Learn all recipes
+= Naucz się wszystkich przepisów
+
+Mail flags
+= Flagi poczty
+
+Professions
+= Zawody
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= Zawody zwykle pochodzą z wyborów przy awansie na poziom 5 i 10; zaznaczenie tutaj pomija wybór. Utrzymaj umiejętność na poziomie 5 lub wyższym (10 dla drugiego wyboru), aby gra pozostała spójna.
+
+Recipes
+= Przepisy
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= Własne znaczniki gry dla otrzymanych listów, widzianych wydarzeń i odblokowanych rzeczy. Usunięcie jednego sprawia, że gra uzna to za jeszcze niezaistniałe; zmieniaj je tylko wiedząc, co robi flaga.
+
+e.g. cc, Introduction
+= np. cc, Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0} jest poniżej poziomu, na którym wybiera się te zawody (5 dla pierwszego, 10 dla drugiego).
+
+{0} of {1} bundles
+= {0} z {1} paczek
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= Dodaj ekwipunek z kodów
+
+Add gear to the bank
+= Dodaj ekwipunek do banku
+
+All gear to level {0}
+= Cały ekwipunek na poziom {0}
+
+Artifact
+= Artefakt
+
+Bank ({0})
+= Bank ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= SDU banku sięgają 28, a SDU zgubionych łupów 10.
+
+Bank and lost loot
+= Bank i zgubione łupy
+
+Class mod
+= Mod klasy
+
+Code
+= Kod
+
+Common
+= Pospolity
+
+Diamond keys
+= Diamentowe klucze
+
+Don't add
+= Nie dodawaj
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= Suma kontrolna i wersja każdego kodu są sprawdzane przed dodaniem. Kod może jednak zawierać ekwipunek, którego gra by nie stworzyła (części z innego edytora), więc dodawaj tylko zaufane kody.
+
+Forget the codes added so far.
+= Zapomnij dotąd dodane kody.
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= Ekran gry: poziom i doświadczenie, punkty umiejętności, pieniądze, eridium, amunicja i poziomy SDU; ekwipunek z nazwą, rzadkością i producentem: zmiana poziomu każdego przedmiotu, usuwanie niezałożonego ekwipunku, kopiowanie kodów ekwipunku BL3(…) i dodawanie ekwipunku z kodów. Profil (profile.sav): złote, diamentowe i Vault Card klucze, żetony rangi strażnika, SDU banku i zgubionych łupów oraz ekwipunek w banku w ten sam sposób. Szyfrowany ponownie przy zapisie. Edytowane zapisy nie były jeszcze sprawdzone w grze
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Ekran gry: poziom, doświadczenie, punkty umiejętności, pieniądze, eridium, kryształy serafinów i żetony Torgue, amunicja i SDU amunicji, SDU plecaka i banku (z miejscem, które dają), miejsca na broń i ukończone przejścia (które otwierają tryb Prawdziwego i Ostatecznego Łowcy Krypty); ekwipunek w plecaku i banku: zmiana poziomu każdego przedmiotu, usuwanie niezałożonego ekwipunku, kopiowanie kodów ekwipunku BL2(…) i dodawanie ekwipunku z kodów. Pakowanie i sumy kontrolne są odtwarzane przy zapisie. Edytowane zapisy nie były jeszcze sprawdzone w grze
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Ekran gry: poziom, doświadczenie, punkty umiejętności, pieniądze, kamień księżycowy, amunicja i SDU amunicji, SDU plecaka i banku (z miejscem, które dają), miejsca na broń i ukończone przejścia; ekwipunek jest wyświetlany (poziom, miejsce), nie edytowany. Pakowanie i sumy kontrolne są odtwarzane przy zapisie. Edytowane zapisy nie były jeszcze sprawdzone w grze
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= Ekwipunek jest odczytywany z numeru seryjnego każdego przedmiotu (poziom i jego suma kontrolna); nazwy wymagają tabel części gry, więc nie są pokazywane, a ekwipunek z The Pre-Sequel nie jest edytowany.
+
+Golden keys
+= Złote klucze
+
+Grenade mod
+= Mod granatu
+
+Guardian Rank
+= Ranga strażnika
+
+Heavy weapon
+= Broń ciężka
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= Klucze są wspólne dla wszystkich postaci tego profilu. Złote klucze otwierają złotą skrzynię w Sanktuarium; klucze Vault Card otwierają skrzynie swojego sezonu.
+
+Legendary
+= Legendarny
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= Można zmienić poziom (przez doświadczenie), punkty umiejętności, pieniądze, eridium, amunicję, poziomy SDU i poziom każdej części ekwipunku, a ekwipunek dodać z kodów lub usunąć; zapis jest ponownie szyfrowany przy zapisie. Najpierw wyłącz zapis w chmurze dla gry, bo stary zapis może wrócić.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= Poziom wynosi od 1 do {0}; części, namaszczenia i poziom chaosu zostają bez zmian. {1} przedmiot(ów) czeka w maszynie zgubionych łupów (widać je w grze, nie tutaj).
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Można zmienić poziom, doświadczenie, punkty umiejętności, pieniądze, eridium, amunicję, poziomy SDU amunicji i poziom każdej części ekwipunku, a ekwipunek dodać z kodów lub usunąć; dane postaci są ponownie kodowane, a ich sumy kontrolne (CRC-32 i SHA-1) zapisywane przy zapisie. Najpierw wyłącz Steam Cloud dla gry, bo może przywrócić stary zapis.
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Można zmienić poziom, doświadczenie, punkty umiejętności, pieniądze, kamień księżycowy, amunicję i poziomy SDU amunicji; dane postaci są ponownie kodowane, a ich sumy kontrolne (CRC-32 i SHA-1) zapisywane przy zapisie. Broń i przedmioty są pokazywane, nie edytowane. Najpierw wyłącz Steam Cloud dla gry, bo może przywrócić stary zapis.
+
+Manufacturer
+= Producent
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= Wklej jeden lub więcej kodów, np. BL2(BwAAAAD…)
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= Wklej jeden lub więcej kodów, np. BL3(AwAAAAB…)
+
+Rare
+= Rzadki
+
+Rarity
+= Rzadkość
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= Ustawia poziom całego wymienionego tu ekwipunku na poziom postaci, tak jak gra upuściłaby go teraz.
+
+Spent on rewards
+= Wydane na nagrody
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= Żetony wydaje się w grze na nagrody rangi strażnika. Ranga to suma wydanych i pozostałych żetonów, więc dodanie żetonów ją podnosi; tutaj nigdy nie jest obniżana. Postacie mają własną kopię, którą gra może przywrócić po wczytaniu postaci z wyższą rangą.
+
+Uncommon
+= Niepospolity
+
+Very rare
+= Bardzo rzadki
+
+{0} code(s) ready to add.
+= {0} kod(ów) gotowych do dodania.
+
+{0} item(s) will be put in the backpack when you save.
+= {0} przedmiot(ów) trafi do plecaka przy zapisie.
+
+{0} item(s) will be put in the bank when you save.
+= {0} przedmiot(ów) trafi do banku przy zapisie.
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= Kamienie milowe
+
+MAM research
+= Badania MAM
+
+Alternate recipes
+= Alternatywne receptury
+
+AWESOME Shop
+= Sklep AWESOME
+
+Other unlocks
+= Inne odblokowania
+
+Blue power slugs
+= Niebieskie ślimaki energii
+
+Yellow power slugs
+= Żółte ślimaki energii
+
+Purple power slugs
+= Fioletowe ślimaki energii
+
+Inventories
+= Ekwipunki
+
+Dimensional Depot
+= Magazyn wymiarowy
+
+{0} h
+= {0} godz.
+
+Space Elevator phase
+= Faza windy kosmicznej
+
+No inventories in this save.
+= Brak ekwipunków w tym zapisie.
+
+item or building
+= przedmiot lub budynek
+
+No stacks match the filter.
+= Żaden stos nie pasuje do filtra.
+
+{0} stacks
+= Stosy: {0}
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= Ślimaki energii zebrane w tym świecie, policzone z listy zebranych obiektów w zapisie. Tylko do podglądu.
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= Liczby sięgają rozmiaru stosu przedmiotu. Płyny i przedmioty, których edytor nie zna, są tylko wyświetlane.
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= Limit magazynu zależy od ulepszeń, więc jego liczby są tylko wyświetlane.
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= To, co zapis już odblokował, tylko do podglądu: resztę odblokowuje się w grze.
+
+Material
+= Materiał
+
+Stack size
+= Rozmiar stosu
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= Ekran gry: przedmioty w ekwipunku i w każdym kontenerze magazynowym (ilości do rozmiaru stosu, z przyciskiem Maksymalna liczba materiałów do wytwarzania), magazyn wymiarowy, odblokowane kamienie milowe, badania MAM, alternatywne receptury i zakupy w sklepie AWESOME oraz zebrane ślimaki energii. Zapisy od Update 6 do 1.2; sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
+
+# Kingdom Come: Deliverance II
+Groschen
+= Grosze
+
+Henry
+= Henryk
+
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <name>.whs z Saved Games\kingdomcome2\saves\playline<n>. Grosze Henryka; zapis jest rozpakowywany, zmieniany i pakowany ponownie, a jego suma MD5 jest liczona od nowa. Najpierw zamknij grę.
+
+Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= Ekran gry: grosze Henryka. Zapis jest rozpakowywany, zmieniany w miejscu i pakowany ponownie, z nowo policzoną sumą MD5. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze
 

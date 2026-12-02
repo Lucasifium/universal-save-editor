@@ -25,6 +25,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums)](https://github.com/plyrthn/rgg_save_tool_py) | James and contributors | MIT |
 | [W3SavegameEditor (The Witcher 3 save layout)](https://github.com/Atvaark/W3SavegameEditor) | Atvaark | MIT |
 | [RE_RSZ (RE Engine field names)](https://github.com/alphazolam/RE_RSZ) | alphazolam | MIT |
+| [Resident Evil 2 (2019) item and weapon ids (a community id list posted on the FearLess Cheat Engine forum, used for the names of `data/games/resident-evil-2-2019.toml`; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=8539&start=45) | CJBok | facts only (ids and names), credited |
 | [P3R Save Lab (Persona 3 Reload save layout and field positions; sample saves used for checks only, not included)](https://github.com/Luckyseer/p3r-save-editor) | P3R Save Lab contributors | MIT |
 | [HyoutaTools (Tales of Vesperia save section table and field positions)](https://github.com/AdmiralCurtiss/HyoutaTools) | AdmiralCurtiss | MIT |
 | [sa2-gardening-tools and SA2SaveUtility (Sonic Adventure 2 Chao garden checksum and field positions, ported)](https://github.com/mattadatta/sa2-gardening-tools) | mattadatta, dfrood | GPL-3.0 |
@@ -150,9 +151,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dragon-age-save-editor (Dragon Age: Origins stat ids, approval and campaign ids)](https://github.com/AlekseiTovkachev/dragon-age-save-editor) | Aleksei Tovkachev | MIT |
 | [xoreos (GFF V4 layout and field ids)](https://github.com/xoreos/xoreos) | xoreos team | facts only (file layouts, ids and names), credited |
 | [God of War (2018) and Ragnarök save editors "Forja" (item ids and names; credits kg971 and xcier)](https://github.com/wilypizza-svg) | wilypizza-svg (José Murilo) | facts only (file layouts, ids and names), credited |
-| [Gibbed.Borderlands2 (Borderlands 2 / The Pre-Sequel save container, Huffman coding, field numbers; no code)](https://github.com/gibbed/Gibbed.Borderlands2) | Rick (gibbed) | Zlib (facts used, no code) |
+| [Gibbed.Borderlands2 (Borderlands 2 / The Pre-Sequel save container, Huffman coding, field numbers; item serial encryption, check and level fields and BL2 gear codes, ported)](https://github.com/gibbed/Gibbed.Borderlands2) | Rick (gibbed) | Zlib |
 | [borderlands2 (black market order, ammo capacities, currency slots, item header bit widths)](https://github.com/apocalyptech/borderlands2) | CJ Kucera (apocalyptech) | facts only (file layouts, ids and names), credited |
-| [bl3-cli-saveedit (Borderlands 3 save keys, currency hashes, experience table, SDU limits, item flags)](https://github.com/apocalyptech/bl3-cli-saveedit) | CJ Kucera (apocalyptech) | Zlib |
+| [bl3-cli-saveedit (Borderlands 3 save and profile keys, currency and key hashes, experience table, SDU limits, item flags, item serial layout and gear codes; the gear tables in src/fmt/bl3_gear.txt come from its inventory serial database and balance name mapping)](https://github.com/apocalyptech/bl3-cli-saveedit) | CJ Kucera (apocalyptech) | Zlib |
 | [Borderlands3Protos (Borderlands 3 protobuf field numbers)](https://github.com/gibbed/Borderlands3Protos) | Rick (gibbed) | facts only (file layouts, ids and names), credited |
 | [grim-dawn-save-editor (Grim Dawn character block layouts, ported)](https://github.com/kraken444444/grim-dawn-save-editor) | Zez (kraken444444) | MIT |
 | [gd-edit (Grim Dawn item, stash tab, skill and hotbar layouts of Fangs of Asterkarn saves)](https://github.com/GrimDawn-max/gd-edit) | GrimDawn-max and gd-edit contributors | facts only (file layouts, ids and names), credited |
@@ -194,6 +195,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [lib.remnant2.saves (Remnant 2 save header, chunks and CRC-32; facts, no code)](https://github.com/AndrewSav/lib.remnant2.saves) | Andrew Savinykh | MIT |
 | [Graveyard-Keeper-Savefile-Editor (Graveyard Keeper `.dat` layout, value types and the list of field-name hashes, ported)](https://github.com/NetroScript/Graveyard-Keeper-Savefile-Editor) | NetroScript | MIT |
 | [nfsmw-save-editor (Need for Speed: Most Wanted profile offsets and MD5 range; facts, no code)](https://github.com/x07x08/nfsmw-save-editor) | x07x08 | Unlicense |
+| [NFSU2-Savegame-Editor (Need for Speed: Underground 2 `20CM` container, checksums, money, career stage and name offsets; facts, no code)](https://github.com/hackch/NFSU2-Savegame-Editor) | Christopher Hack | MIT |
 | [RE5-Save-Editor (Resident Evil 5 Steam save cipher, checksum ranges, money and points offsets; facts, no code)](https://github.com/shinneider/RE5-Save-Editor) | shinneider | MIT |
 | [FableDecomp (Fable: The Lost Chapters save container, checksum, entity cells and hero stat fields; facts, no code)](https://github.com/BuffJesus/FableDecomp) | FableDecomp contributors | MIT |
 | [HZDCoreEditor (Horizon Zero Dawn save layout; facts, no code)](https://github.com/Nukem9/HZDCoreEditor) | Nukem9 | No licence stated; facts only |
@@ -202,7 +204,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [FileDBReader (Anno FileDB / BBDom layout; facts, no code)](https://github.com/anno-mods/FileDBReader) | anno-mods | facts only (no licence file; no code used) |
 | [RDAExplorer (Anno RDA 2.2 archive layout; facts, no code)](https://github.com/lysannschlegel/RDAExplorer) | lysannschlegel | facts only (no licence file; no code used) |
 | [astroneer-save (Astroneer container: magic, sizes and the 4 KiB zlib window; facts, no code)](https://github.com/NotFabii/astroneer-save-editor) | NotFabii | MIT |
-| [satisfactory-file-parser (Satisfactory save chunk layout; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
+| [satisfactory-file-parser (Satisfactory save chunk layout, levels, object headers and property tags; facts, no code)](https://github.com/etothepii4/satisfactory-file-parser) | etothepii4 | MIT |
+| [SatisfactoryTools (Satisfactory item names, stack sizes, fluid and radioactive flags; facts from its game data, no code or images)](https://github.com/greeny/SatisfactoryTools) | greeny | MIT |
 | [civ7-save-editor (Civilization VII container, markers and 24-bit values; facts, no code)](https://github.com/iqqmuT/civ7-save-editor) and [civ7-save-parser (sample saves used for checking, not included)](https://github.com/pydt/civ7-save-parser) | Tuomas Jaakola; Mike Rosack and playyourdamnturn.com | MIT |
 | [CraftopiaSavefileEditor (.ocs is gzip over JSON; facts only)](https://github.com/rinjugatla/CraftopiaSavefileEditor) | rinjugatla | MIT |
 | [The Long Dark Save Editor (save layering: LZF, base64 and JSON in strings; facts, no code)](https://github.com/FINDarkside/TLD-Save-Editor) | FINDarkside | MIT |
@@ -279,7 +282,8 @@ Copyright notices of the projects above whose code or tables were used:
 - P3R Save Lab (Persona 3 Reload save layout and field positions): Copyright (c) 2026 P3R Save Lab contributors. Licensed under MIT.
 - P3R-Save-EnDecryptor (Persona 3 Reload Steam save encryption): Copyright (c) 2024 illusion0001. Licensed under MIT.
 - P4G Save Tool (Persona 4 Golden field positions): Copyright (c) 2016 Jack P. Fenech. Licensed under MIT.
-- bl3-cli-saveedit (Borderlands 3 save keys, currency hashes, experience table, SDU limits, item flags): Copyright (c) 2020-2021 CJ Kucera (cj@apocalyptech.com). Licensed under Zlib.
+- bl3-cli-saveedit (Borderlands 3 save and profile keys, currency and key hashes, experience table, SDU limits, item flags, item serial layout, gear codes and gear tables): Copyright (c) 2020-2021 CJ Kucera (cj@apocalyptech.com). Licensed under Zlib. Altered: rewritten in Rust; the tables were trimmed to object names.
+- Gibbed.Borderlands2 (Borderlands 2 item serial encryption, check and gear codes): Copyright (c) 2019 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib. Altered: rewritten in Rust.
 - fallout-se (Fallout and Fallout 2 save layout and name tables): Copyright (c) 2026 Ali Raheem. Licensed under MIT OR Apache-2.0.
 - dragon-age-save-editor (Dragon Age: Origins stat ids, approval and campaign ids): Copyright (c) 2026 Aleksei Tovkachev. Licensed under MIT.
 - vampire-survivors-save-editor (Vampire Survivors checksum and number styles): Copyright (c) 2026 chrisdfennell. Licensed under MIT.
@@ -383,6 +387,7 @@ Item, tile and element names and ids are facts about each game, used only so the
 | egui_glow | 0.29.1 | MIT OR Apache-2.0 |
 | elliptic-curve | 0.13.8 | Apache-2.0 OR MIT |
 | emath | 0.29.1 | MIT OR Apache-2.0 |
+| encoding_rs | 0.8.44 | (Apache-2.0 OR MIT) AND BSD-3-Clause |
 | epaint | 0.29.1 | MIT OR Apache-2.0 |
 | epaint_default_fonts | 0.29.1 | (MIT OR Apache-2.0) AND OFL-1.1 AND LicenseRef-UFL-1.0 |
 | equivalent | 1.0.2 | Apache-2.0 OR MIT |
@@ -3994,6 +3999,85 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+```
+
+### Used by: encoding_rs 0.8.44
+
+```text
+encoding_rs is copyright Mozilla Foundation.
+
+Licensed under the Apache License, Version 2.0
+<LICENSE-APACHE or
+https://www.apache.org/licenses/LICENSE-2.0> or the MIT
+license <LICENSE-MIT or https://opensource.org/licenses/MIT>,
+at your option. All files in the project carrying such
+notice may not be copied, modified, or distributed except
+according to those terms.
+
+This crate includes data derived from the data files supplied
+with the WHATWG Encoding Standard, which, when incorporated into
+source code, are licensed under the BSD 3-Clause License
+<LICENSE-WHATWG>.
+
+Test code within encoding_rs is dedicated to the Public Domain when so
+designated (see the individual files for PD/CC0-dedicated sections).
+```
+
+```text
+Copyright Mozilla Foundation
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+```
+
+```text
+Copyright © WHATWG (Apple, Google, Mozilla, Microsoft).
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
 ### Used by: equivalent 1.0.2
@@ -10687,6 +10771,24 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [disgaeareporter (Disgaea PC save field names and header words, as facts only)](https://github.com/Herringway/disgaeareporter) | Herringway | BSL-1.0 (facts only) |
 | [Neptunia Re;Birth1 save notes (the credits, character record and savslot MD5 offsets, as facts only; no licence stated)](https://github.com/AnzoDK) | AnzoDK | no licence (facts only) |
 | [ToM_GVAS_Converter (Trials of Mana save: which node holds Lucre, as facts only; no licence stated)](https://github.com/uawha/ToM_GVAS_Converter) | uawha | no licence (facts only) |
+| [NiNoKuni (Ni no Kuni character record: the stat offsets and their ranges, from the Switch editor; the PC record start and stride found on a public PC save)](https://github.com/turtle-insect/NiNoKuni) | turtle-insect | GPL-3.0 |
+| [Cold-Steel-3-Inventory-Editor (Trails of Cold Steel III inventory table: its position and 32-byte record layout)](https://github.com/Sqzzzzzzz/Cold-Steel-3-Inventory-Editor-RU-ENG-) | Sqzzzzzzz | MIT |
+| [Cold-Steel-IV-Save-Editor (Trails of Cold Steel IV inventory table, the 99 and 999 stack limits, and the checksum recipe)](https://github.com/Sqzzzzzzz/Cold-Steel-IV-Save-Editor) | Sqzzzzzzz | MIT |
+| [LegendofMana (Legend of Mana 2021 save: the Lucre offset, the 0x58D0 sum recipe and the hero record position)](https://github.com/turtle-insect/LegendofMana) | turtle-insect | GPL-3.0 |
+| [Nioh-2-Save-Editor (Nioh 2 decrypted-save offsets: amrita, gold, level, attributes and proficiency experience)](https://github.com/alfizari/Nioh-2-Save-Editor) | alfizari | Apache-2.0 |
+| [Bayo1-editor (Bayonetta save offsets: halos and the item-count table; the check word at 0x14 found on public PC saves)](https://github.com/type0dev/Bayo1-editor) | type0dev | GPL-3.0 |
+| [GTAMods wiki: Saves (GTA 4), List of statistics (GTA4), List of Weapons (GTA4) (GTA IV save sections, player info, statistics and weapon ids, as facts only)](https://gtamods.com/wiki/Saves_(GTA_4)) | GTAMods wiki contributors | no licence stated (facts only) |
+| [vantage-editor-mafia-iii (Mafia III save: the CRC-32 over the whole file before its last four bytes, and the wallet and stash member names)](https://github.com/XB36Hazard/vantage-editor-mafia-iii) | XB36Hazard | GPL-3.0 |
+| [Bloodborne-save-editor (Bloodborne decrypted-save offsets: the name, stats, inventory slot layout, play time and New Game cycle, and the consumable and material item names)](https://github.com/Noxde/Bloodborne-save-editor) | Noxde | GPL-3.0 |
+| [EDFSaveEditor (Earth Defense Force 5 save: the AES-256 counter-mode key recipe, the checksum range and the armor total offsets)](https://github.com/FevGrave/EDFSaveEditor) | FevGrave | CC0-1.0 |
+| [far-cry-primal-map (Dunia engine save tree: node, value and count layout)](https://github.com/programgames/far-cry-primal-map) | programgames | MIT |
+| [S.T.A.L.K.E.R.-Save-Editor (X-Ray saves: the LZO container, the chunk list, the server object records and the actor STATE layout up to the money, ported)](https://github.com/Dmitriy-DE/S.T.A.L.K.E.R.-Save-Editor) | Dmitriy-DE | GPL-3.0 |
+| [c4lib (Civilization IV: Beyond the Sword save layout from BTS.schema, the MD5 checksum recipe and the chunked sync-flushed zlib stream, ported)](https://github.com/hankinsohl/c4lib) | David Hankins | MIT |
+| [factorio-save-parser (Factorio 2.x save header field order; facts only, no code; its sample save used for checks only, not included)](https://github.com/CommanderRedYT/factorio-save-parser) | CommanderRedYT | AGPL-3.0 (facts only) |
+| [civ4save (the sizes of the unmodded Beyond the Sword info lists, from vanilla/enums.py)](https://github.com/danofsteel32/civ4save) | danofsteel32 | GPL-3.0 |
+| [go-vintagestory (Vintage Story save database: player data and ID lists, facts)](https://github.com/Rethunk-Tech/go-vintagestory) | Rethunk.Tech | MIT |
+| [F1-Manager-2022-SaveFile-Repacker (F1 Manager save container: marker, sizes and zlib stream)](https://github.com/xAranaktu/F1-Manager-2022-SaveFile-Repacker) | xAranaktu | MIT |
+| [BloodMoneySaveEditorWeb (Hitman: Blood Money Profile.pro slot header and money offsets, facts only; code written fresh)](https://github.com/ReGlacier/BloodMoneySaveEditorWeb) | ReGlacier | no licence given |
 
 ## Metal Gear Solid V save variable names
 

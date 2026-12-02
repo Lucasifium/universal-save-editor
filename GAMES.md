@@ -53,7 +53,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>B</strong> (18)</summary>
+<summary><strong>B</strong> (20)</summary>
 
 | Game | Screen |
 |---|---|
@@ -62,6 +62,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | BALL x PIT | *Homestead*: money, rice, wood, stone, the day, elevator and war room levels; *Characters*: level, experience and unlock of each character, from `meta1.yankai` (checked on a public save of version 1.301, not yet tried in the game) |
 | Barotrauma | *Campaign*: money, levels passed and reputation with each faction; *Crew*: each hired crew member's experience, talent points, salary and skills, from the campaign's `.save` (the gzip bundle is opened and packed again with the submarine kept as it was; checked on public saves, not yet tried in the game) |
 | Batman: Arkham City | *Progress*: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again (saves of a brand-new game have no experience yet; checked on public saves, not yet tried in the game) |
+| Bayonetta | *Bayonetta*: halos and how many of each item you carry (up to 99) from `data00` and the other data files; the save's check word is written again (checked on public saves, not yet tried in the game) |
 | BeamNG.drive | *Career*: career money and BeamXP from `career/playerAttributes.json` of a save slot; the other career values (branch levels, vehicles) open by name in the Tree. Written from the game's own Lua source, not yet checked on a real save |
 | Big Ambitions | *Player*: money, energy, hunger, happiness and the day, from a `.hsg` save (gzip is written again; checked on a public Early Access save, not yet tried in the game) |
 | BioShock Infinite | *Booker*: Silver Eagles (up to 99,999), salts, lockpicks and the Health, Shield and Salts infusion levels (0 to 10; a kind never picked has no entry yet); unpacked and packed again with the save's MD5. Not yet tried in the game |
@@ -70,7 +71,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Black Myth: Wukong | *Destined One*: Will, Sparks, level, experience and play time from `ArchiveSaveFile.<n>.sav`; the header checksum is written again when you save. checked on a public sample save, not yet tried in the game |
 | Blasphemous | *Penitent One*: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time (the base64 wrapping is handled); owned beads, prayers and relics are in the Tree. checked on a public save, not yet tried in the game |
 | Borderlands (2009) and Borderlands Game of the Year Enhanced | *Vault Hunter*: level, experience, skill points, money, skill levels and ammunition from the character saves `Save0001.sav` ... (items and weapons are left as they are; checked on public saves, not yet tried in the game) |
-| Borderlands 2 | *Vault Hunter*: level, experience, skill points; money, Eridium, Seraph crystals and Torgue tokens; ammo and ammo SDUs, with buttons to fill ammo and max the SDUs; backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed, which opens True and Ultimate Vault Hunter Mode; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game |
+| Borderlands 2 | *Vault Hunter*: level, experience, skill points; money, Eridium, Seraph crystals and Torgue tokens; ammo and ammo SDUs, with buttons to fill ammo and max the SDUs; backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed, which opens True and Ultimate Vault Hunter Mode; *Loot*: weapons, items and the bank, with each item's level (1 to 80, or all gear to the character's level at once), removing gear that isn't equipped, copying an item's BL2(…) gear code and adding gear from codes (each code's check and version are tested first). Packing and checksums are redone on save. Edited saves not yet tried in the game |
+| Borderlands 3 | *Vault Hunter*: level and experience, skill points, money, Eridium, ammo and SDU levels; *Loot*: each item by name, rarity and maker, with its level (1 to 72, or all gear to the character's level at once), removing gear that isn't equipped, copying an item's BL3(…) gear code and adding gear from codes. *Profile* (`profile.sav`): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and the bank's gear the same way. Encrypted again on save. Edited saves not yet tried in the game |
 | Borderlands 4 | *Character*: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition, from each character's `.sav`. The file is unlocked with the Steam account named in its folder and packed again when you save. checked on public sample saves, not yet tried in the game |
 | Borderlands: The Pre-Sequel | *Vault Hunter*: level, experience, skill points; money and Moonstone; ammo and ammo SDUs; backpack and bank SDUs, weapon slots and playthroughs completed; gear is listed, not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game |
 | Bravely Default II | *Party*: pg (money), the difficulty, each party member's level, experience, HP, MP, special ability points and stat raises, and how many of each item the party carries; the `SAVE` header and zlib packing are handled for you (checked on a public save, not yet tried in the game) |
@@ -79,7 +81,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (17)</summary>
+<summary><strong>C</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -90,6 +92,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cave Story+ | *Quote*: every save slot's difficulty (Normal, Easy or Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are listed. The freeware Cave Story's `Profile.dat` opens too (checked on public saves, not yet tried in the game) |
 | Celeste | *Save*: strawberries, deaths, jumps and the other totals, chapters unlocked, the assist options, and for every chapter the cassette and the A, B and C sides' completion, full clear and heart. Open `0.celeste` (checked on a public save, not yet tried in the game) |
 | Chef: A Restaurant Tycoon Game | *Restaurant*: the budget, ingredient points, restaurant level, rating, seats and city map points (checked on a public save, not yet tried in the game) |
+| Civilization IV: Beyond the Sword | *Empire*: the first player's gold (yours in a single-player game), with the leader's name, gold per turn and population. The game data is unpacked and packed again and the save's MD5 checksum is written again; saves made with a mod or a scenario with its own game data are not opened (checked on public saves, not yet tried in the game) |
 | Clair Obscur: Expedition 33 | Gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts, with a **Max crafting materials** button that fills every Chroma Catalyst you have to 999 (an estimate: the game states no limit) (checked on a real save, not yet tried in the game) |
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and every hero's and outsider's level from the Steam version's save (the base64 and deflate packing is handled). checked on a public save, not yet tried in the game |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building, in the text from Options > Export save (checked on a public save, not yet tried in the game) |
@@ -162,10 +165,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (13)</summary>
+<summary><strong>E</strong> (14)</summary>
 
 | Game | Screen |
 |---|---|
+| Earth Defense Force 5 | *Armor*: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of `MAIN.GST`; the file is decrypted and encrypted again and its checksum is written, the rest is kept as it is (checked on public saves, not yet tried in the game) |
 | Elden Ring Nightreign | *Characters*: Murks and Sigs of every character in `NR0000.sl2`, with the number of relics shown (the encrypted save is opened and its checksums written again; relics, vessels and the rest stay as they are). Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play (checked on a public save, not yet tried in the game) |
 | Elden Ring, Dark Souls III / II / I | Name, class and level; currency; attribute bars (level follows); HP / FP / Stamina meters; runes or souls to the next level (Elden Ring, Dark Souls III and I); inventory grids (with a search box across every list) for items, key items, storage, weapons (level and affinity / infusion), armor and talismans / rings; a *Max upgrade materials* button (Elden Ring: every Smithing Stone, Somber Smithing Stone and Glovewort to 999; Dark Souls: every titanite to 99); Elden Ring also has a **Max crafting materials** button that fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999, leaving key items alone |
 | Elden Ring, Dark Souls III / II / I | Name, class and level; currency; attribute bars (level follows); HP / FP / Stamina meters; runes or souls to the next level (Elden Ring, Dark Souls III and I); inventory grids (with a search box across every list) for items, key items, storage, weapons (level and affinity / infusion), armor and talismans / rings; a *Max upgrade materials* button (Elden Ring: every Smithing Stone, Somber Smithing Stone and Glovewort to 999; Dark Souls: every titanite to 99); Elden Ring also has a **Max crafting materials** button that fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999, leaving key items alone; Elden Ring also edits the character name and New Game+ cycle, and ticks Sites of Grace, bosses, cookbooks, whetblades and map fragments (base game and Shadow of the Erdtree) |
@@ -183,15 +187,18 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>F</strong> (19)</summary>
+<summary><strong>F</strong> (22)</summary>
 
 | Game | Screen |
 |---|---|
+| F1 Manager 2022 | *Team*: your team's money, with the manager, team and season shown; the save's packed database is opened and packed again (checked on a public F1 Manager 22 save, not yet tried in the game; the 2023 and 2024 games use the same container but are untested) |
 | Fable: The Lost Chapters | *Albion*: the hero's gold, morality, renown level and age; the save's packing and checksum are handled for you (checked on public saves, not yet tried in the game) |
+| Factorio | *Save* (read only): the game version, scenario and mods from a Factorio 2.x save's `level-init.dat`; nothing is edited (checked on a public save) |
 | Fallout 3 | Bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill (checked on real saves, not yet tried in the game) |
 | Fallout Shelter | *Vault*: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum; every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. The save's encryption is removed and put back on save (checked on a public sample save, not yet tried in the game) |
 | Fallout, Fallout 2 | *Pip-Boy*: level, experience, skill points, hit points, radiation, poison, S.P.E.C.I.A.L., skills, the two traits, the tagged skills, every perk's rank, kill counts, bottle caps and the count of each item carried (with loaded rounds). The save's own layout is worked out each time, so mods that add items still open |
 | Fallout: New Vegas | Bottle caps, experience, karma, S.P.E.C.I.A.L. and the points added to each skill; fame and infamy with each faction you have dealt with (NCR, Caesar's Legion, the Strip, the Brotherhood and nine more) (checked on real saves, not yet tried in the game) |
+| Far Cry 4 | *Ajay*: money, changed in place in the save's object tree, with the completion shown (checked on public saves without the Ubisoft Connect header, not yet tried in the game) |
 | Final Fantasy IX (Steam) | *Party*: every saved game in `SavedData_ww.dat` (decrypted and encrypted again): gil, and each character's level, experience, HP / MP and base stats |
 | Final Fantasy Pixel Remaster (I–VI, PC) | *Party*: one save slot, decrypted (PBKDF2 key, Rijndael with a 256-bit block, deflate) with the character and inventory data that the game keeps as text inside it opened too, and encrypted again on save; gil, total gil, steps, battle and chest counters, every character's experience, HP / MP and bonus stats, and the item and key-item counts. Checked on public sample saves of FF I–IV against the reference tool's own decryption; not yet tried in the game |
 | Final Fantasy Resonance | *Party*: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats, plus the equipped weapon and armor ids; each Vision's awakening and mastery points; item quantities with a **Max consumables** button (99 each, key items left alone); the artifacts you hold, switched on or off. The save (an SVHD header around AES-256 encrypted Unreal data) is decrypted and encrypted again with its checksum rewritten. The game has no crafting. Checked on a synthetic test save built from the public format notes, not on a real save or in the game |
@@ -210,7 +217,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (17)</summary>
+<summary><strong>G</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -225,6 +232,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | God of War (2018) | *Kratos*: every save in `game.sav` (newest first, by title and date): XP, hacksilver, every resource and Yggdrasil's dew (a **Max crafting materials** button fills the crafting resources to 999, an estimate, leaving the story-locked Frozen and Chaos Flames alone), the equipment each save owns, and armour, pommels and talismans it doesn't have yet to add (at their base level) |
 | God of War Ragnarök | *Kratos*: XP for Kratos, Atreus and Freya, hacksilver and divine ashes, resources (a **Max crafting materials** button fills the crafting resources to 999, an estimate), Yggdrasil's dew, health and rage, the level of every weapon, armour piece, attachment, shield and relic, and new armour, shields and attachments to add at any level (campaign saves; a piece of the same type you own is the model) |
 | Grand Theft Auto III | *Player*: money (both copies the game keeps), hidden packages, and the statistics (progress, missions, stunt jumps, days, times arrested and died, kills); the save's checksum is rewritten (checked on public saves, not yet tried in the game) |
+| Grand Theft Auto IV | *Player*: money (both copies the game keeps), health and armor; *Statistics*: progress, missions passed, days, kills, times busted, stunt jumps and hours played (shown, not edited); *Weapons*: the ammunition of each weapon held; the save's checksum is rewritten (checked on a public save, not yet tried in the game) |
 | Grand Theft Auto: San Andreas | *Player*: money (both copies the game keeps), health and armor, fat, stamina, muscle, respect, sex appeal and story line; *Skills*: driving, flying, lung, bike, cycling, gambling and every weapon skill; *Time and statistics*; *Options*; *Weapons*: weapon and ammunition per slot; the save's checksum is rewritten (the 2005 PC release; checked on a public save, not yet tried in the game) |
 | Grand Theft Auto: Vice City | *Player*: money (both copies the game keeps), hidden packages, and the statistics (progress, stunt jumps, days, times arrested and died, kills); the save's checksum is rewritten (checked on public saves, not yet tried in the game) |
 | Grandia HD Remaster | *Party*: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack and every learned skill (checked on a real save, not yet tried in the game) |
@@ -235,7 +243,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>H</strong> (20)</summary>
+<summary><strong>H</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
@@ -247,6 +255,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Hearts of Iron IV | *Empire*: political power, stability, war support, command power and experience. Binary saves (the game's default, and ironman) are edited in place and stay binary; fields outside this screen show as numbers (checked on public saves, not yet tried in the game) |
 | Heroes of Might and Magic III | *Heroes*: every player's gold and resources, and every hero's level, experience, attack, defense, spell power, knowledge, spell points, movement, army (creature and count) and the skills they already have, from a `.GM1`, `.CGM` or `.GM2` save (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+; the game's gzip packing is opened and closed for you; checked on public saves, not yet tried in the game) |
 | High on Life | Pesos. Every other inventory count and story flag is in the Tree. Checked on public saves, not yet tried in the game |
+| Hitman: Blood Money | *Agent*: the money kept in each of the four save slots of a profile's `Profile.pro` (checked on a public profile, not yet tried in the game) |
 | Hogwarts Legacy | *Character*: gold, experience, talent points, first and last name and house (the save list keeps its own copy), every resource in the bag (with a **Max crafting materials** button that fills ingredients, beast by-products and Moonstone to 999, an estimate) and talent levels, from the game's own database inside the save (unpacked and packed again when you save); if the database can't be opened, the load-screen name, house and level |
 | Hollow Knight | Geo, masks, notches, abilities and charms; spell levels, nail arts, Steel Soul mode, Kingsoul state and stag stations (those this save lists); a *Max upgrade materials* button (all 6 Pale Ore) |
 | Hollow Knight: Silksong | Rosaries, shell shards, masks, silk, needle, abilities, crests, tools and items; decrypted and encrypted again on save. Not yet tried in the game |
@@ -289,7 +298,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>K</strong> (12)</summary>
+<summary><strong>K</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
@@ -297,6 +306,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kerbal Space Program | *Space Center*: funds, science, reputation, the level of each Space Center facility, and a table of every Kerbal (courage, stupidity, veteran, extra XP, trait, state). The `persistent.sfs` text is read as a tree and only the values you change are rewritten (checked on real career saves, not yet tried in the game) |
 | Kerbal Space Program | *Space program*: career funds, science and reputation, from the save's ConfigNode text (only the values you change are rewritten; every other value, vessel and Kerbal is in the Tree). Checked on public sample saves, not yet tried in the game |
 | King Arthur: Knight's Tale | *Camelot*: gold, relic dust, soul, spire shards and every hero's level, experience and skill points; the save container is opened and packed again (checked on public saves, not yet tried in the game) |
+| Kingdom Come: Deliverance II | *Henry*: groschen, from a `.whs` save (unpacked, changed in place and packed again, with its MD5 check made again; the place and the number of items carried are shown too). Checked on public saves, not yet tried in the game |
 | Kingdom Hearts Final Mix (1.5+2.5 ReMIX, PC) | *Sora*: munny, difficulty, magic levels, the ten party members' level, experience, HP, MP, AP, strength, defense and weapon, and the stock of every item, for each save slot in `KHFM_WW.png` (checked on a real save, not yet tried in the game) |
 | Kingdom Hearts II Final Mix (1.5+2.5 ReMIX, PC) | *Sora*: munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, for each save slot in `KHIIFM_WW.png`; both checksums are written again (checked on a real save, not yet tried in the game) |
 | Kingdom Hearts III (PC) | *Sora*: decrypted (the key comes from the Steam id in the save's folder, or Epic's) and encrypted again with its CRC and MD5; munny (with the earned and spent totals kept in step), level, EXP, the bonus stats, Sora, Donald and Goofy's HP and MP, every synthesis material with a *Max crafting materials* button, and the items already held. Checked against the reference editor's test vectors; not yet tried on a real save |
@@ -309,12 +319,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>L</strong> (32)</summary>
+<summary><strong>L</strong> (33)</summary>
 
 | Game | Screen |
 |---|---|
 | Last Epoch | *Character*: level, experience, deaths, respecs, class id and the hardcore and masochist flags of an offline character (the `EPOCH` header is kept); items, passives and the monolith are in the Tree. checked on a public save, not yet tried in the game |
 | Legend of Grimrock | *Party*: each member's health and energy (current and maximum), strength, dexterity, vitality and willpower, unused skill points and every skill's level, with the class, level and experience shown; the `GRIM` header and zlib data are unpacked and packed again (checked on public saves, not yet tried in the game) |
+| Legend of Mana | *Party*: your Lucre from `data_000_NNNN.bin`; the save's sum is written again (checked on a public save, not yet tried in the game) |
 | Legends of Kingdom Rush | *Heroes*: each hero's experience and unlocked flag, and the gems, stars, food, loot, fame and guild experience of a run in progress (checked on a public save, not yet tried in the game) |
 | LEGO Batman 2: DC Super Heroes | *Studs*: the stud wallet (the save has no checksum). Checked on public saves, not yet tried in the game |
 | LEGO Batman 3: Beyond Gotham | *Studs*: the stud wallet (the game keeps it in several places in the save; all of them are written). Checked on public saves, not yet tried in the game |
@@ -349,12 +360,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>M</strong> (29)</summary>
+<summary><strong>M</strong> (30)</summary>
 
 | Game | Screen |
 |---|---|
 | Mad Max | *Road warrior*: scrap, from `GameSave01.sav` to `GameSave10.sav` (the scrambling is undone and redone and the check value kept valid; checked on a public save, not yet tried in the game; switch Steam Cloud off for the game) |
 | Madden NFL 25 and 26 | *Roster*: every player's ratings (throwing, running, catching, blocking, pass rush, coverage, kicking and the physical ones), age, years pro, jersey number, height and weight from a `CAREER-<name>` franchise file, in tables by position group; overall is shown only (the game works it out). The file is unpacked and packed again the way the game writes it; contracts, teams and money are not read, and other Madden years are refused rather than guessed (checked on public franchise files, not yet tried in the game) |
+| Mafia III: Definitive Edition | *Money*: the money in your wallet and in your stash, from `save0.sav` to `save2.sav`; the save's CRC is written again (checked on public saves of the original release and the Definitive Edition, not yet tried in the game; switch Steam Cloud off for the game) |
 | Magicraft | *Wizard*: magic crystals, ancient blood, chaos cores, the permanent upgrade levels, deaths and play time, from `WorldData0.Json` (its XOR key is removed and put back; checked on a public save, not yet tried in the game) |
 | Maneater | *Shark*: shark level, play time and story progress, from `_<Steam id>_maneater_save_0.sav` to `_2.sav` (checked on a public save, not yet tried in the game) |
 | Marvel's Midnight Suns | *Abbey*: gloss, credits, attack, skill and heroic essence, intel and the count of every reagent you have, from `ManualSave_<n>__<name>.sav` and the auto saves (the two compressed layers and the save's two checksums are made again; hero levels, friendship and cards are not edited; checked on a public save, not yet tried in the game) |
@@ -372,7 +384,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Mon Bazou | *Driver*: cash, the player's meters and the hard mode and permadeath flags, from `marguerite.txt` (.NET BinaryFormatter, read and written in place; the vehicle, parts and garden files open for Tree editing; checked on a public save, not yet tried in the game) |
 | Monster Hunter Rise | *Hunter*: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names, from `data001Slot.bin` to `data003Slot.bin` (decrypted with your Steam account, encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too; checked on a public save, not yet tried in the game) |
 | Monster Hunter Wilds | *Hunter*: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names, from `data001Slot.bin` (decrypted with your Steam account, encrypted again on save; checked on a public template save, not yet tried in the game) |
-| Monster Hunter: World | *Hunters*: each hunter's zenny and research points (rank and play time shown) and the stacks in the item, ammo, material and decoration boxes, from `SAVEDATA1000` saves from before Iceborne (the Blowfish layer is undone and redone with the SHA-1 signature; checked on a public save, not yet tried in the game; let Steam Cloud finish syncing). Saves written since Iceborne are not supported yet |
+| Monster Hunter: World | *Hunters*: each hunter's zenny and research points (rank and play time shown) and the stacks in the item, ammo, material and decoration boxes, from `SAVEDATA1000` saves from before Iceborne (the Blowfish layer is undone and redone with the SHA-1 signature; checked on a public save, not yet tried in the game; let Steam Cloud finish syncing). Only saves the game last wrote before the Iceborne update open: every save it has written since then, with or without the expansion, has a second encryption layer that isn't supported yet, so a save from a current install opens only as raw data |
 | Monster Train 2 | The Covenant level you play at, the highest Covenant unlocked and the story progress. Plain JSON; checked on a public save, not yet tried in the game |
 | Moonlighter | *Will*: gold, days passed and the banker's invested money; the backpack and equipped items by name with count (enchantment levels in the Tree). The `gameslot` file opens as JSON (checked on a public save, not yet tried in the game) |
 | Mortal Shell | *Fallgrim*: Tar, the shell points of each shell, max health, deaths, New Game+ level, and the Storm Mode run's Tar and Glimpses in `GPData_<slot>.sav` (inventory item names are stored as game text and aren't shown; checked on public saves, not yet tried in the game) |
@@ -386,16 +398,20 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>N</strong> (9)</summary>
+<summary><strong>N</strong> (13)</summary>
 
 | Game | Screen |
 |---|---|
+| Necesse | *Player*: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (checked on public player files, not yet tried in the game) |
 | Necromunda: Hired Gun | *Hired Gun*: credits, level, experience and each faction's reputation experience (checked on a public save, not yet tried in the game) |
 | Need for Speed: Most Wanted (2005) | *Driver*: money and pursuit bounty of a profile file (63,596 bytes on PC, 62,689 on PlayStation 2), with the file's MD5 made again on save. Opens by its layout, wherever the file is kept; built from the published offsets, not yet tried on a real profile |
+| Need for Speed: Underground 2 | *Driver*: money and driver name of a career profile (54,966 bytes, PC), with the file's three checksums made again on save; the career stage is shown. Opens by its layout, wherever the file is kept; checked on a public profile, not yet tried in the game |
 | Neverwinter Nights: Enhanced Edition | *Character*: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game |
+| Ni no Kuni: Wrath of the White Witch Remastered | *Party*: each character's and familiar's level, HP, MP and six stats, from `savedata00` and the other slots (checked on a public save, not yet tried in the game; turn Steam Cloud off for the game first) |
 | NieR Replicant ver.1.22474487139... | *Slots*: health, level, experience, money, recovery items and materials with Max crafting materials (99 each), from `GAMEDATA` (checked on a public save, not yet tried in the game) |
 | NieR:Automata | Money, experience (with the level it gives), item and material counts (99 each), weapon levels (1–4) and a *Max crafting materials* button for the Materials list; no checksum (checked on a real save, not yet tried in the game) |
 | Nine Sols | *Yi*: gold, level, experience, skill points left, total skill level and the death count; *Story*: the credits, second playthrough and ending flags, from `flags.sav` (raw deflate over MessagePack; gold, level, experience and skill points are changed in both places the game keeps them; checked on a public save, not yet tried in the game) |
+| Nioh 2 | *Samurai*: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency from `SAVEDATA.BIN` (decrypted and encrypted again; edit offline only; checked on a public save, not yet tried in the game) |
 | No Man's Sky | *Currencies*: units, nanites and quicksilver. *Exosuit* (general, cargo and technology), *Starships* (each owned ship), *Multi-tools*, *Freighter* and *Storage* (every storage container and ingredient storage): the amount in every stack; **Add material** puts a new stack of a raw material in the first empty unlocked slot; a **Max crafting materials** button per inventory raises the raw materials you hold (elements, refined metals, plants; story items, salvage and junk are left alone) to the limit stored with each stack; **Repair and recharge technology** clears damage, finishes unfinished installs and fills charge. The save's LZ4 chunks are unpacked with the scrambled key names shown, and packed again; the `mf_` file beside it is made to agree (checked on public saves, not yet tried in the game) |
 | Noita | *Player*: gold, gold spent, health and maximum health (the game shows 25 times the stored value) from `player.xml`; wands, spells and perks are in the Tree. checked on a public save, not yet tried in the game |
 | Nuclear Throne | *Mutants*: each mutant's runs, wins, deaths and kills from `nuclearthrone.sav` (plain JSON, written back without the game's spacing; checked on a public save, not yet tried in the game) |
@@ -470,7 +486,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Red Dead Redemption (PC; the PS4 and Switch release uses the same format) | *John*: money, honor, fame and the Dead Eye meter; *Consumables*: snake oil, moonshine, chewing tobacco, medicine, tonics, bait, apples and horse pills; weapons, horses and kit are listed as owned. Story, Hardcore and Undead Nightmare saves; the save is decrypted and encrypted again with its CRC-32 (checked on real saves, not yet tried in the game) |
 | Red Dead Redemption 2 (PC, story mode) | *Arthur*: cash, honor (its saved statistic kept in step), the health, stamina and Dead Eye cores and XP, weight and saved health; *Camp*: camp funds; the satchel's ammunition, consumables, herbs and provisions, with a Max crafting materials button for herbs, feathers and animal fat (99, the Legend of the East satchel's stack size); horses' dirt and hunger; 17 statistics; the clock; bounties are shown. Supplies the satchel lacks can be added (experimental: the save grows). *Challenges*: the rank (0 to 10) of the nine story challenges. *Compendium*: studied/discovered ticks for animals, plants, fish and horses, and owned ticks for weapons and equipment. Every checksum is written again and the save encrypted (checked on real saves, not yet tried in the game) |
 | Ren'Py visual novels | *Story*: the game's numbers, flags and text variables with a filter, money and the like up front |
-| Resident Evil 2 (2019) | *Records*: times saved, play time, rank and rank points, enemies killed, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps; the counts in both inventory lists and the item box, by the game's item and weapon codes (`data000.bin` and `dataNNNslot.bin`; decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
+| Resident Evil 2 (2019) | *Records*: times saved, play time, rank and rank points, enemies killed, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps; the counts in both inventory lists and the item box, with item and weapon names (an id without a known name shows as "Item <id>"; `data000.bin` and `dataNNNslot.bin`; decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
 | Resident Evil 3 (2020) | *Records*: times saved, play time, rank and rank points, enemies killed, Nemesis downs, emergency dodges, deaths, shots fired and hit, item box opened, healing and special weapons used, times hurt, counterattacks and steps; the counts in both inventory lists and the item box, by the game's item and weapon codes (`data000.bin` and `dataNNNSlot.bin`; decrypted with the game's key, checksum made again; checked on public saves, not yet tried in the game) |
 | Resident Evil 4 (2023) | *Inventory*: pesetas, spinels and the item counts in the attaché case, from `data000.bin` or a `data0NNSlot.bin` (decrypted with your Steam account, encrypted again on save; checked on a public save, not yet tried in the game) |
 | Resident Evil 5 | *BSAA*: money and exchange points (Steam `savedata.bin`); the save is decrypted and its checksum made again for you (checked on a public save, not yet tried in the game) |
@@ -492,10 +508,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>S</strong> (44)</summary>
+<summary><strong>S</strong> (46)</summary>
 
 | Game | Screen |
 |---|---|
+| S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat) | *Stalker*: your money, with your character's name, health, rank and reputation and the carried items (read only); the save is unpacked and packed again (checked on public saves of all three games, not yet tried in the game) |
 | Saints Row IV | *President*: cash (the game keeps it in cents), data clusters, respect level and respect (`sr4save_N.sr4s_pc`); the save's CRC-32 is rewritten (checked on public saves, not yet tried in the game) |
 | Saints Row: The Third (and Remastered) | *Boss*: cash and the crib stash (the game keeps them in cents), respect level and respect, stunt jumps, barnstorms and difficulty (`sr3save_NN.sr3s_pc`); the save's CRC-32 is rewritten (checked on public saves, not yet tried in the game) |
 | Salt and Sanctuary | *Character*: level, salt, gold, kills, deaths, sanctuary rests, corruption and the playthrough number from `datN.slv` (items and the skill tree are not edited yet; checked on public saves, not yet tried in the game) |
@@ -503,13 +520,14 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Samurai Warriors 4-II | *Army*: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the cipher, section sums and checksum are handled for you (checked on a public save, not yet tried in the game) |
 | Samurai Warriors 5 | *Resources*: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the castle's lumber, mineral and fabric (with *Max crafting materials*, 9,999 each); the save is decrypted with your Steam account number (it is found from the Steam accounts on your computer or the `steam_autocloud.vdf` beside the file) and encrypted again on save (checked on a public save, not yet tried in the game) |
 | Satellite Reign | *Syndicate*: your funds and the researcher, scientist, doctor and kill counters (checked on a public save, not yet tried in the game) |
+| Satisfactory | *Factory*: the items in your inventory and in every storage container by name, each count editable up to the item's stack size, with a filter by item or building and a *Max crafting materials* button (ores, ingots and parts to their stack size; fluids, radioactive items, Space Elevator parts, ammunition and equipment are left alone). Also shows the Dimensional Depot, the game version, play time and Space Elevator phase, every unlocked milestone, MAM research, alternate recipe and AWESOME Shop purchase, and the blue, yellow and purple power slugs picked up. Large worlds open without copying the untouched parts; the save is unpacked and packed again for you (saves from Update 6 to 1.2; checked on 27 public saves, not yet tried in the game) |
 | Schedule I | One screen per save file: *Money* (bank balance, net worth, lifetime earnings, weekly deposits), *Rank* (rank, tier, XP), *Time* (days, time of day, play time) and *Game* (organisation name, seed, console). Cash you carry is in the player's own files and isn't covered (checked on a public sample save, not yet tried in the game) |
 | Sea of Stars | *Party*: the party's level, total experience, gold and deaths, from the length-prefixed JSON `SOS_SaveSlotN.sos` (unpacked and packed again; checked on a public save, not yet tried in the game) |
 | Sekiro | Sen, Attack Power, carried Spirit Emblems, skill points to spend, skill experience (points earned and total experience shown), Vitality and Posture; items, key items and storage as grids with an item picker and quantity; a *Max upgrade materials* button (the nine prosthetic materials to the 99 you can hold); skills and prosthetic tools |
 | Shadow Warrior 2 | *Lo Wang*: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each `.bin` save is a zip whose text is opened and packed again for you (checked on a public save, not yet tried in the game) |
 | Shape of Dreams | *Traveler*: stardust, spent stardust, completed reveries, preferred traveler and difficulty from `r_profile<id>.json`; mastery level, mastery points and the record of every traveler from `r_stats<id>.json` (the unlocked items are in an encrypted file that is not opened; checked on public saves, not yet tried in the game) |
 | Single Player Tarkov (SPT) | *Character*: level, experience, skills, trader standing and loyalty, health, and the roubles, dollars and euros stacks in the stash; a plain JSON profile (checked on a public profile, not yet tried in the game) |
-| Skyrim, Fallout 4 | Character header; game time; every statistic. Skyrim: the character's real level (in the character itself and the header) |
+| Skyrim, Fallout 4 | Character header; game time; every statistic. Skyrim: the character's real level (in the character itself and the header). Names written on a non-Latin Windows can be shown in the right text encoding (Central European, Greek, Turkish, Japanese, Chinese, Korean and more) without changing the save |
 | Slay the Spire | Gold, HP, potion slots; the deck, relics and potions (change an id or upgrade level, add a card, relic or potion by its internal id, remove one); ascension level, floor, act, shop removal cost and the three Heart keys |
 | Slay the Spire 2 | *Progress*: each character's highest and preferred Ascension, wins, losses, win streaks and play time, plus the profile's score, from `progress.save` (plain JSON). checked on a public save, not yet tried in the game |
 | Sleeping Dogs: Definitive Edition | *Wei*: money and face, cop and triad XP (checked on public saves and a real save, not yet tried in the game) |
@@ -528,7 +546,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Star Wars: Knights of the Old Republic | *Party*: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries, from SAVEGAME.sav; credits and party XP from PARTYTABLE.res; every story variable (the global flags and numbers: choices, quest steps) by the game's own name from GLOBALVARS.res. Not yet tried in the game |
 | Star Wars: Knights of the Old Republic II | *Party*: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries, from SAVEGAME.sav; every story variable (global flags and numbers) from GLOBALVARS.res; credits, party XP, influence, components and chemicals from PARTYTABLE.res, with a **Max crafting materials** button that fills components and chemicals to 9999 (an estimate). Not yet tried in the game |
 | Starbound | Pixels and the other currencies; item counts in every bag, with a **Max crafting materials** button that fills ores, bars, fabric, leather, silk, plant fibre, wire, glass and other base-game materials to 1000, the usual stack size; health, energy and food; ship level, crew and fuel; deaths and play time (checked on a real character save, not yet tried in the game) |
-| Stardew Valley | Gold, Qi Gems, casino coins, Golden Walnuts; health and energy; every villager's friendship points (shown as hearts, with a raise-everyone-to-8-hearts button); the whole backpack with stack sizes, item quality and tool levels; the six skills (level and XP, with the XP the next level needs); farm details; the crafting materials in the backpack (wood, stone, fiber, clay, ores, bars, monster loot…) with a **Max crafting materials** button that fills them to 999, leaving quest items, minerals and artifacts alone |
+| Stardew Valley | Gold, Qi Gems, casino coins, Golden Walnuts; health and energy; every villager's friendship points (shown as hearts, with a raise-everyone-to-8-hearts button); the whole backpack with stack sizes, item quality and tool levels; the six skills (level and XP, with the XP the next level needs); farm details; the crafting materials in the backpack (wood, stone, fiber, clay, ores, bars, monster loot…) with a **Max crafting materials** button that fills them to 999, leaving quest items, minerals and artifacts alone; the professions, known cooking and crafting recipes, Community Center bundles and mail flags (adding one inserts its entry in the XML) |
 | Stellar Blade | *Eve*: health, shield, stamina, the Beta, Burst and Tachy gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels; the save's CRC-32 is written again (checked on a real early-game save, not yet tried in the game) |
 | Stellaris | *Empire*: energy, minerals, food, alloys, consumer goods, influence and unity up front, and every resource in the stockpile. Ironman saves are text like any other Stellaris save and open the same way (checked on saves with the ironman flag set; no save from a real ironman campaign has been tried yet); the game may stop awarding achievements for an edited campaign |
 | Stoneshard | *Character*: level, experience, ability points, unspent attribute points and the six attributes of a character's `data.sav`, which is unpacked (zlib) and packed again with its MD5 (the salt comes from the save's folder names, so open it from its own folder). Built from the published layout; not yet tried on a real save |
@@ -544,7 +562,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (51)</summary>
+<summary><strong>T</strong> (53)</summary>
 
 | Game | Screen |
 |---|---|
@@ -564,6 +582,8 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Forest | *Survivor*: every item the player carries (named from the game's own ids) with its amount and the limit the game stores for it, with a **Max crafting materials** button that raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those stored limits; the Base64 and UnitySerializer wrapping is untouched (checked on public single-player and multiplayer saves, not yet tried in the game) |
 | The Legend of Heroes: Trails in the Sky the 3rd | *Party*: Mira, the seven kinds of sepith, each character's level and how many of every item, quartz, weapon and meal the party carries, by name (checked on public saves, not yet tried in the game) |
 | The Legend of Heroes: Trails of Cold Steel | *Party*: Mira, the eight kinds of sepith, each party member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag, by name (checked on a public save, not yet tried in the game) |
+| The Legend of Heroes: Trails of Cold Steel III | *Bag*: how many of every item is in the bag, by item number (the save does not hold the game's item names), from `saveNNN.dat` (checked on public saves, not yet tried in the game) |
+| The Legend of Heroes: Trails of Cold Steel IV | *Bag*: how many of every item is in the bag, by item number (the save does not hold the game's item names; U-Material goes to 999), from `saveNNN.dat` and `autosaveNN.dat`; the save's checksum is written again (checked on public saves, not yet tried in the game) |
 | The Legend of Zelda: Breath of the Wild | *Player*: rupees, monster parts, max hearts and stamina, Korok seeds, Hinox, Talus and Molduga counts, play time, and the amounts of materials (with a Max crafting materials button at 999), food and arrows by name (Wii U or Switch `game_data.sav`, any game version; checked on a public save, not yet tried in the game) |
 | The Legend of Zelda: Tears of the Kingdom | *Player*: rupees, max hearts, max stamina, battery size, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits: 999, or 999999 for Zonaite) and arrows by name (decrypted Switch `progress.sav`, any game version; checked on a public save, not yet tried in the game) |
 | The Long Drive | *Driver*: health, food, water and sleep, the distance driven and the world time, from `TLDsaveData.tlds` and `TLDsaveProp.tldsp` (.NET BinaryFormatter, read and written in place; checked on a public save, not yet tried in the game) |
@@ -615,7 +635,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>V</strong> (5)</summary>
+<summary><strong>V</strong> (6)</summary>
 
 | Game | Screen |
 |---|---|
@@ -623,12 +643,13 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Vampire Survivors | Coins, power-up ranks and what's unlocked; the checksum is worked out again on save. Not yet tried in the game |
 | Vampire: The Masquerade - Bloodlines | *Kindred*: money, experience to spend, humanity, and every attribute, ability and discipline, from `Vampire-NNN.sav` (base and current copies written together; the save's map file is packed again; checked on 35 public saves, not yet tried in the game) |
 | Vikings: Wolves of Midgard | *Clan*: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs, from the plain JSON `game_….sav` (checked on a public save, not yet tried in the game) |
+| Vintage Story | *Player*: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags, changed in the world's `.vcdbs` database (checked on a public world, not yet tried in the game) |
 | Voices of the Void | *Base*: points, food, sleep, suit battery, the moon phase and the level of each base upgrade you have bought, from `s_<name>.sav`; *Statistics*: the lifetime totals in `data.sav` (points earned and spent, signals found and processed, servers repaired, distance, play time…). Plain Unreal GVAS (checked on public saves, not yet tried in the game) |
 
 </details>
 
 <details>
-<summary><strong>W</strong> (20)</summary>
+<summary><strong>W</strong> (21)</summary>
 
 | Game | Screen |
 |---|---|
@@ -642,6 +663,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Warriors Orochi 4 | *Resources*: Gems, Crystals, Growth Points, Skill Orbs (lower only), the weapon-element stacks you own (with *Max crafting materials*, 999 each) and each progressed officer's skill points; works for the original and Ultimate saves, both AES blocks and their seeds are handled for you (checked on public saves of both, not yet tried in the game) |
 | Wasteland 2 | *Rangers*: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes (skills and items are in the Tree); the save's `<@>` name markers are kept as they are (checked on a public save, not yet tried in the game) |
 | Wasteland 3 | *Rangers*: money; each ranger's level, XP, hit points, attributes, unspent points and skills by name (Automatic Weapons, First Aid, Lockpicking and the rest); item quantities in the inventory and stash; Fame and each faction's reputation (negative allowed) and the quest counters the game keeps. Unpacked (LZF) and packed again on save. Not yet tried in the game |
+| Watch Dogs | *Aiden*: money, unspent skill points and experience, changed in place in the save's object tree (checked on a public save, not yet tried in the game) |
 | Watch Dogs 2 | *Marcus*: money, followers and research points (while some are unspent), and the lifetime totals, changed in place in the save's object tree (checked on public saves, not yet tried in the game) |
 | West of Loathing | *Cowpoke*: meat (money), level, experience, the class and resistances, and the stats, skills and perks by name; the inventory with quantities (the game stores most numbers as text) (checked on a public save, not yet tried in the game) |
 | Wizard of Legend | *Wizard*: chaos gems, play time and the unlocked outfits, from `GameData.gd` (.NET BinaryFormatter, read and written in place; checked on a public save, not yet tried in the game) |
@@ -730,6 +752,15 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Kingdom Hearts II (PlayStation 2) | *Sora* (PlayStation 2 `.psu`, `.psv` or memory card save, USA, Europe, Japanese and Final Mix releases): munny, difficulty, magic levels, each party member's level, experience, HP, MP and bonuses, and the stock of every item, weapon, armor, accessory, key item and synthesis material, with a **Max crafting materials** button for the synthesis materials (99 each, the most the stock holds; an estimate, no public source states it). The save's checksum is written again (checked on public saves, not yet tried in the game) |
 | Shin Megami Tensei: Lucifer's Call (PlayStation 2) | *Party* (PlayStation 2 `.psu`, `.psv` or memory card save, USA and Europe): Macca and the playthrough cycle, the protagonist's and each demon's level, experience, HP, MP, stats and skills, the stock of every item and gem, and the special items |
 | The Bouncer (PlayStation 2) | *Sion Barzahd* (PlayStation 2 `.psu`, `.psv` or memory card save, USA, Europe and Japan; the save file holds 16 slots): each slot's clear count, the Bouncer Points of Sion, Volt and Kou, their stat levels, ranks and skills, the unlocked stages, characters and costumes, and the survival mode records |
+
+</details>
+
+<details>
+<summary><strong>PlayStation 4</strong> (1)</summary>
+
+| Game | Screen |
+|---|---|
+| Bloodborne | *Hunter*: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage; health and stamina are shown only. Opens a decrypted PS4 save or a shadPS4 save (the file has no checksum; checked on public saves, not yet tried in the game; changing a save on a PlayStation Network profile you play online with can get the account banned) |
 
 </details>
 

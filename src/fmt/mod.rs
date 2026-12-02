@@ -2,6 +2,8 @@
 
 pub mod bethesda;
 pub mod borderlands;
+pub mod bl_serial;
+pub mod bl3_gear;
 pub mod borderlands3;
 pub mod sii;
 pub mod totalwar;
@@ -33,6 +35,7 @@ pub mod xenoverse1;
 pub mod ys8;
 pub mod tld;
 pub mod nfsmw;
+pub mod nfsu2;
 pub mod es2;
 pub mod re5;
 pub mod anno;
@@ -159,6 +162,7 @@ pub(crate) mod er_items;
 mod sekiro_items;
 pub mod gvas;
 pub mod gvas_pal;
+pub mod satisfactory;
 pub mod gff;
 pub mod kotor;
 pub mod nwn;
@@ -326,6 +330,19 @@ pub mod disgaea;
 pub mod xenoverse2;
 pub mod neptunia;
 pub mod wo4;
+pub mod ninokuni;
+pub mod bayonetta;
+pub mod bloodborne;
+pub mod edf5;
+pub mod nioh2;
+pub mod legendofmana;
+pub mod mafia3;
+pub mod farcry4;
+pub mod lzo1x;
+pub mod stalker;
+pub mod civ4;
+pub mod factorio;
+pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
 pub mod dw7xl;
@@ -365,6 +382,7 @@ pub mod dbpf;
 pub mod pvz;
 pub mod gta3;
 pub mod gtasa;
+pub mod gta4;
 pub mod arkhamcity;
 pub mod deadspace2;
 pub mod bloodlines;
@@ -409,6 +427,13 @@ pub mod wasteland3;
 pub mod xml;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod zomboid;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod vintagestory;
+pub mod necesse;
+pub mod bloodmoney;
+pub mod kcd2;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod f1manager;
 pub mod yaml;
 pub mod bl4;
 
@@ -617,6 +642,9 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     if let Some(t) = nfsmw::parse(d) {
         return Some(t);
     }
+    if let Some(t) = nfsu2::parse(d) {
+        return Some(t);
+    }
     if slime::looks(d) {
         if let Some(t) = slime::parse(d) {
             return Some(t);
@@ -688,6 +716,22 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if kcd2::looks(d) {
+        if let Ok(t) = kcd2::parse(d) {
+            return Some(t);
+        }
+    }
+    if bloodmoney::looks(d) {
+        if let Ok(t) = bloodmoney::parse(d) {
+            return Some(t);
+        }
+    }
+    #[cfg(not(target_arch = "wasm32"))]
+    if f1manager::looks(d) {
+        if let Ok(t) = f1manager::parse(d) {
+            return Some(t);
+        }
+    }
     if d.starts_with(b"SQLite format 3\0") {
         #[cfg(not(target_arch = "wasm32"))]
         {
@@ -698,6 +742,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
             if gdt::looks(d) {
                 if let Ok(t) = gdt::parse(d) {
+                    return Some(t);
+                }
+            }
+            if vintagestory::looks(d) {
+                if let Ok(t) = vintagestory::parse(d) {
                     return Some(t);
                 }
             }
@@ -1015,6 +1064,71 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wo4::looks(d) {
         if let Ok(t) = wo4::parse(d) {
+            return Some(t);
+        }
+    }
+    if factorio::looks(d) {
+        if let Ok(t) = factorio::parse(d) {
+            return Some(t);
+        }
+    }
+    if civ4::looks(d) {
+        if let Ok(t) = civ4::parse(d) {
+            return Some(t);
+        }
+    }
+    if stalker::looks(d) {
+        if let Ok(t) = stalker::parse(d) {
+            return Some(t);
+        }
+    }
+    if legendofmana::looks(d) {
+        if let Ok(t) = legendofmana::parse(d) {
+            return Some(t);
+        }
+    }
+    if mafia3::looks(d) {
+        if let Ok(t) = mafia3::parse(d) {
+            return Some(t);
+        }
+    }
+    if farcry4::looks(d) {
+        if let Ok(t) = farcry4::parse(d) {
+            return Some(t);
+        }
+    }
+    if nioh2::looks(d) {
+        if let Ok(t) = nioh2::parse(d) {
+            return Some(t);
+        }
+    }
+    if bayonetta::looks(d) {
+        if let Ok(t) = bayonetta::parse(d) {
+            return Some(t);
+        }
+    }
+    if edf5::looks(d) {
+        if let Ok(t) = edf5::parse(d) {
+            return Some(t);
+        }
+    }
+    if bloodborne::looks(d) {
+        if let Ok(t) = bloodborne::parse(d) {
+            return Some(t);
+        }
+    }
+    if ninokuni::looks(d) {
+        if let Ok(t) = ninokuni::parse(d) {
+            return Some(t);
+        }
+    }
+    if falcom_cs::looks_cs4(d) {
+        if let Ok(t) = falcom_cs::parse_cs4(d) {
+            return Some(t);
+        }
+    }
+    if falcom_cs::looks_cs3(d) {
+        if let Ok(t) = falcom_cs::parse_cs3(d) {
             return Some(t);
         }
     }
@@ -1484,6 +1598,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if gta4::looks(d) {
+        if let Ok(t) = gta4::parse(d) {
+            return Some(t);
+        }
+    }
     if gta3::looks(d) {
         if let Ok(t) = gta3::parse(d) {
             return Some(t);
@@ -1774,6 +1893,11 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     }
     if roadhog::looks(text.as_bytes()) {
         if let Ok(doc) = roadhog::parse(text.as_bytes()) {
+            return Some(doc);
+        }
+    }
+    if necesse::looks(text.as_bytes()) {
+        if let Ok(doc) = necesse::parse(text.as_bytes()) {
             return Some(doc);
         }
     }

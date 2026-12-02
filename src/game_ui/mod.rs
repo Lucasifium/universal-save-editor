@@ -13,6 +13,7 @@ pub mod crafting;
 mod darkest;
 mod dead_rising;
 mod dashboards;
+pub mod stardew;
 mod deus_ex;
 mod dragon_age;
 mod fallout12;
@@ -31,6 +32,7 @@ mod oni_map;
 mod pathfinder;
 mod planet_crafter;
 pub mod nms;
+mod satisfactory;
 pub mod raft;
 mod raft_items;
 mod infinite_fusion;
@@ -228,6 +230,7 @@ pub enum Game {
     DeadRising2,
     LegoBatman,
     PlanetCrafter,
+    Satisfactory,
     FfResonance,
     Ff16,
     /// A table-driven screen (see `simple.rs`).
@@ -344,6 +347,7 @@ impl Game {
             Game::DeadRising | Game::DeadRising2 => crate::i18n::tx("Survivor"),
             Game::LegoBatman => crate::i18n::tx("Studs"),
             Game::PlanetCrafter => crate::i18n::tx("Terraformer"),
+            Game::Satisfactory => crate::i18n::tx("Factory"),
             Game::FfResonance => crate::i18n::tx("Party"),
             Game::Ff16 => crate::i18n::tx("Clive"),
             Game::Simple(i) => simple::tab_label(i),
@@ -418,7 +422,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "God of War Ragnarök save" => Game::GowRagnarok,
         "Cairn save" => Game::Cairn,
         crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS => Game::Borderlands,
-        crate::fmt::borderlands3::KIND => Game::Borderlands3,
+        crate::fmt::borderlands3::KIND | crate::fmt::borderlands3::KIND_PROFILE => Game::Borderlands3,
         crate::fmt::borderlands3::KIND_WL => Game::Wonderlands,
         crate::fmt::sii::KIND => Game::TruckSim,
         crate::fmt::totalwar::KIND => Game::TotalWar,
@@ -452,6 +456,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         crate::fmt::dead_rising::KIND_DR2 | crate::fmt::dead_rising::KIND_OTR => Game::DeadRising2,
         crate::fmt::ttgames::KIND => Game::LegoBatman,
         crate::fmt::planet_crafter::KIND => Game::PlanetCrafter,
+        crate::fmt::satisfactory::KIND if satisfactory::is_save(root) => Game::Satisfactory,
         crate::fmt::ffr::KIND => Game::FfResonance,
         crate::fmt::ff16::KIND => Game::Ff16,
         crate::fmt::goldensun::KIND_GS1 | crate::fmt::goldensun::KIND_GS2 => Game::GoldenSun,
@@ -858,6 +863,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DeadRising2 => dead_rising::dead_rising2(ui, cx),
         Game::LegoBatman => lego::show(ui, cx),
         Game::PlanetCrafter => planet_crafter::show(ui, cx),
+        Game::Satisfactory => satisfactory::show(ui, cx),
         Game::FfResonance => ffr::show(ui, cx),
         Game::Ff16 => ff16::show(ui, cx),
         Game::Simple(i) => simple::show(i, ui, cx),

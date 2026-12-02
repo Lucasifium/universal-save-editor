@@ -17660,9 +17660,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = すべての種類のTitanite、Dragon Scale、Demon Titaniteを、所持上限の99個まで増やします。
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= 装備は各アイテムのシリアルから読み取ります（レベルとそのチェック）。名前にはゲームのパーツテーブルが必要なため表示されず、装備は編集できません。バンクにアイテムが{0}個あります。
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = このキャラクターが直接持っている各アイテムの数（バッグの中のアイテムは表示されません）。名前はゲームのアイテム項目です。スタック数を変更するか、下でアイテムを追加できます。ゲームはスタックをアイテムの上限まで減らすことがあります。
 
@@ -27982,8 +27979,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック (ゲームが表示するスタック数の 999 まで増やす「クラフト素材を最大に」ボタン付き)。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone (checked on public 1.5 saves; not yet tried in the game)
-= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません)
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
+= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません)
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = ゲーム画面: プレイヤー (モジュールの .sav。player.bic も連動して更新) または保管庫キャラクター (.bic) のゴールド、経験値、能力値、ヒットポイント、属性、スキル、アイテムのスタック数。ゲームではまだ試していません
@@ -28084,9 +28081,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = ゲーム画面: レベルと経験値 (40 まで)、スキルポイント、ゴールド、ムーンオーブ、弾薬。ギアは一覧表示のみ (スロット、お気に入り/ジャンク) で、編集はできません。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= ゲーム画面: レベルと経験値、スキルポイント、所持金、Eridium、弾薬、SDU レベル。ギアは一覧表示のみ (スロット、お気に入り/ジャンク) で、編集はできません。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = ゲーム画面: レベル、XP、ハートと熱情、教団の信仰、レベルと教義レベル、アイテム名別のインベントリ。木材、石、骨、草、板、石ブロック、ゴールド、クリスタルの破片、蜘蛛の糸、貝殻を 999 まで増やす「クラフト素材を最大に」ボタン付き (推定値)。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
 
@@ -28104,9 +28098,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = ゲーム画面: レベル、経験値、所持金、未使用のポイント、5 つの能力値、スキルレベル (ストッシュファイルは読み込みません)。ゲームではまだ試していません
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= ゲーム画面: レベル、経験値、スキルポイント、所持金、Eridium (The Pre-Sequel では Moonstone。Borderlands 2 では Seraph クリスタルと Torgue トークン)、弾薬と弾薬 SDU。Borderlands 2 と The Pre-Sequel ではさらに、バックパックと銀行の SDU (それによる空き容量付き)、武器スロット、クリア済みのプレイスルー数 (True と Ultimate Vault Hunter Mode が開放されます)。ギアは一覧表示のみ (レベル、スロット) で、編集はできません。圧縮とチェックサムは保存時にやり直されます。編集したセーブはゲームではまだ試していません
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = ゲーム画面: 各キャラクターセーブのレベル、経験値、スキルポイント、所持金、スキルレベル、弾薬。アイテムと武器はそのままです。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -33141,11 +33132,11 @@ Special weapons used
 Times hurt
 = 被ダメージ回数
 
-Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
-= ゲーム画面：セーブ回数、プレイ時間、ランクとランクポイント、倒した敵、発砲数と命中数、回復アイテム使用数などの記録、インベントリとアイテムボックスの個数（アイテムはゲーム内コードで表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= ゲーム画面：セーブ回数、プレイ時間、ランクとランクポイント、倒した敵、発砲数と命中数、回復アイテム使用数などの記録、インベントリとアイテムボックスの個数（アイテムと武器は名前で表示）。セーブデータはゲームの鍵で復号し、保存時にチェックサムを作り直します。公開セーブデータで確認済み、ゲーム内では未確認
 
-data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\883710\remote\win64_save の data000.bin（オートセーブ）と dataNNNslot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムはゲーム内コード（アイテム、次に武器）で表示されます。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save の data000.bin（オートセーブ）と dataNNNslot.bin。ゲームの鍵で開き、保存時にチェックサムを作り直します。セーブは作成したアカウントに結び付いたままです。記録、ランク、プレイ時間、インベントリとアイテムボックスの個数。アイテムと武器は名前で表示されます。名前が分からないものは「Item <id>」と表示されます。公開セーブデータで確認済み、ゲーム内では未確認。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
 
 # Resident Evil 3 (2020)
 data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
@@ -35730,7 +35721,6 @@ Game screen: for each slot and for Mario and Luigi the Star Bits, deaths, the Hu
 Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas, the Power Star gates, and every Power Star and Comet Medal by world. Opens a decrypted GameData.bin of the Wii; the world map is marked unlocked with a new Power Star and the file's check is made again. Checked on a public save, not yet tried in the game
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
-
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
 Crafting components
 = クラフト用部品
@@ -35900,7 +35890,6 @@ Map fragments
 
 New Game+ cycle
 = 周回(NG+)
-
 
 # src/game_ui/nms.rs
 
@@ -36583,7 +36572,157 @@ Vow ranks from 0 up to each vow's highest rank. Only vows the save already holds
 Vows
 = 誓い
 
+# src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
+Text encoding
+= 文字コード
+
+Auto
+= 自動
+
+Western
+= 西欧
+
+Cyrillic
+= キリル文字
+
+Central European
+= 中欧
+
+Greek
+= ギリシャ語
+
+Turkish
+= トルコ語
+
+Japanese
+= 日本語
+
+Simplified Chinese
+= 簡体字中国語
+
+Traditional Chinese
+= 繁体字中国語
+
+Korean
+= 韓国語
+
+If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
+= 名前や場所の文字が化けている場合は、セーブした時の Windows の言語を選んでください。表示が変わるだけで、セーブデータは変更されません。
+
+Dragonborn
+= Dragonborn
+
+Sole Survivor
+= Sole Survivor
+
+# Ni no Kuni: Wrath of the White Witch Remastered
+Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
+= 先にゲームを閉じてください。このゲームの Steam クラウド同期をオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
+
+Game screen: each character's and familiar's level, HP, MP and six stats. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターと使い魔のレベル、HP、MP、6 つのステータス。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+savedata00 and its slots from Steam\\userdata\\<account>\\798460\\remote. Each character's and familiar's level, HP, MP and six stats. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<アカウント>\798460\remote の savedata00 とその他のスロット。各キャラクターと使い魔のレベル、HP、MP、6 つのステータス。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
+
+Trick
+= トリック
+
+Toughness
+= タフネス
+
+# The Legend of Heroes: Trails of Cold Steel III
+Close the game first. Counts of items already in the bag are edited by item number; the game's item names are not in the save. Setting a count to 0 leaves the slot in the bag.
+= 先にゲームを閉じてください。すでにバッグに入っているアイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに含まれていません。個数を 0 にしてもスロットはバッグに残ります。
+
+Game screen: how many of every item is in the bag, by item number (the save does not hold the game's item names). Checked on a public save, not yet tried in the game
+= ゲーム画面: バッグ内の各アイテムの個数をアイテム番号ごとに表示（アイテム名はセーブデータに含まれません）。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv3. The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv3 の saveNNN.dat。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。
+
+# The Legend of Heroes: Trails of Cold Steel IV
+saveNNN.dat from Saved Games\\FALCOM\\ed8_psv4 (autosave00.dat is the autosave). The count of every item already in the bag, by item number: the game's item names are not stored in the save. Close the game first.
+= Saved Games\FALCOM\ed8_psv4 の saveNNN.dat（autosave00.dat はオートセーブ）。すでにバッグにある各アイテムの個数をアイテム番号ごとに編集します。アイテム名はセーブデータに保存されていません。先にゲームを閉じてください。
+
+# Legend of Mana
+Close the game first. The save's sum is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 先にゲームを閉じてください。セーブデータのチェックサムは自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
+
+Game screen: your Lucre. The save's sum is written again. Checked on a public save, not yet tried in the game
+= ゲーム画面: 所持金（ルク）。セーブデータのチェックサムは書き直されます。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+data_000_NNNN.bin from Documents\\Legend of Mana\\Steam\\<Steam id> (the 2021 remaster). Your Lucre. The save's sum is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Documents\Legend of Mana\Steam\<Steam ID> の data_000_NNNN.bin（2021 年のリマスター版）。所持金（ルク）。セーブデータのチェックサムは自動で書き直されます。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
+
+Lucre
+= Lucre
+
+# Nioh 2
+Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
+= 先にゲームを閉じてください。編集はオフラインでのみ行ってください。Nioh 2 にはオンラインプレイがあり、編集した値が検出される場合があります。セーブデータは自動で復号・再暗号化されます。
+
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。セーブデータは復号・再暗号化されます。編集はオフラインでのみ行ってください。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 の SAVEDATA.BIN。アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。編集はオフラインでのみ行い、先にゲームを閉じてください。
+
+Amrita
+= Amrita
+
+Kusarigama
+= Kusarigama
+
+Odachi
+= Odachi
+
+Tonfa
+= Tonfa
+
+Ninjutsu
+= Ninjutsu
+
+Dual swords
+= 二刀
+
+Hatchet
+= 手斧
+
+Onmyo magic
+= 陰陽術
+
+Proficiency experience
+= 熟練度経験値
+
+Samurai
+= 侍
+
+# Bayonetta
+Close the game first. The save's check word is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 先にゲームを閉じてください。セーブデータのチェック値は自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
+
+Game screen: halos and the count of each item (up to 99). The save's check word is written again. Checked on a public save, not yet tried in the game
+= ゲーム画面: ハロとアイテムごとの所持数（最大 99）。セーブデータのチェック値は書き直されます。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+data00 (and the other data files) from Steam\\userdata\\<account>\\460790\\remote. Your halos and how many of each item you carry (up to 99). The save's check word is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= Steam\userdata\<アカウント>\460790\remote の data00（およびその他の data ファイル）。ハロと所持アイテムの個数（最大 99）。セーブデータのチェック値は自動で書き直されます。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
+
+Halos
+= Halos
+
+Bayonetta
+= Bayonetta
+# Grand Theft Auto IV
+Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= ゲーム画面: 所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。主な統計 (進行度、ミッション、日数、殺害数) も表示します。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
+
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> の SGTA4nn (旧バージョン: savegames フォルダー)。所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。統計は表示のみで編集はしません。セーブのチェックサムは書き直されます。Rockstar Games Launcher がクラウドセーブを保持している場合、自身のコピーで上書きすることがあります。
+
+Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
+= 先にゲームを閉じてください。セーブのチェックサムは書き直されます。所持金は 2 か所 (金額と画面上の数値) に保持されており、両方が設定されます。
 Raises every raw material you hold in every inventory of the save (elements, refined metals, plants) to the stack limit stored with that stack. Story items, salvage and junk are left alone.
 = セーブ内のすべてのインベントリにある原材料(元素、精製金属、植物)を、各スタックに保存された上限まで増やします。ストーリーアイテム、サルベージ品、ガラクタはそのままです。
 
@@ -36610,4 +36749,591 @@ A pool with no points left isn't stored in the save, so it can't be raised here:
 
 Saves from patch 2.0 and older keep the level, street cred and attributes in a way that hasn't been checked, so they are shown only.
 = パッチ2.0以前のセーブは、レベル、ストリートクレド、能力値を未確認の方法で保存しているため、表示のみです。
+
+# src/game_ui/simple/hardpc_specs.rs (Need for Speed: Underground 2)
+
+Game screen: money and driver name of a career profile file (the PC game); the file's three checksums are made again on save, and the career stage is shown. Checked on a public profile, not yet tried in the game
+= ゲーム画面: キャリアプロファイルファイル(PC版)の所持金とドライバー名。ファイルの3つのチェックサムは保存時に再計算され、キャリアの段階が表示されます。公開されているプロファイルで確認済みですが、ゲームではまだ試していません
+
+A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it).
+= PC版のキャリアプロファイル(54,966バイト、拡張子なし)。ファイルの3つのチェックサムは保存時に再計算されます。キャリアの段階は表示のみです(0はイントロ、1〜5はキャリア、6はその後)。
+
+Driver name
+= ドライバー名
+
+Career stage
+= キャリアの段階
+
+# Mafia III: Definitive Edition
+Close the game first. The save's CRC is written again for you. Turn Steam Cloud off for the game, or the cloud copy may replace an edited save.
+= 先にゲームを閉じてください。セーブデータの CRC は自動で書き直されます。このゲームの Steam クラウドをオフにしないと、編集したセーブがクラウド上のコピーで置き換えられることがあります。
+
+Game screen: the money in your wallet and in your stash. The save's CRC is written again. Checked on public saves, not yet tried in the game
+= ゲーム画面: 財布と隠し場所のお金。セーブデータの CRC は書き直されます。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+save0.sav to save2.sav from %LOCALAPPDATA%\\2K Games\\Mafia III\\Data\\<Steam id>\\gamesaves\\default\\aslot. The money in your wallet and in your stash. The save's CRC is written again for you. Turn Steam Cloud off for the game before editing, and close the game first.
+= %LOCALAPPDATA%\2K Games\Mafia III\Data\<Steam ID>\gamesaves\default\aslot の save0.sav から save2.sav。財布と隠し場所のお金。セーブデータの CRC は自動で書き直されます。編集する前にこのゲームの Steam クラウドをオフにし、ゲームを閉じてください。
+
+# Watch Dogs
+Aiden
+= Aiden
+
+Close the game and turn off Ubisoft Connect cloud saves first. Each number is stored in only as many bytes as it needs, so a small value can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= 先にゲームを閉じ、Ubisoft Connect のクラウドセーブをオフにしてください。各数値は必要なバイト数だけで保存されるため、小さな値はゲーム自身がより大きな値を保存するまで 255 または 65,535 までしか上げられません。
+
+Game screen: money, unspent skill points and experience, changed in place in the save's object tree. Checked on a public save, not yet tried in the game
+= ゲーム画面: お金、未使用のスキルポイント、経験値。セーブデータのオブジェクトツリー内でその場で変更します。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+Numbered .save files in the Ubisoft Connect save folder (274, or 541 and the other regional numbers). Money, unspent skill points and experience.
+= Ubisoft Connect のセーブフォルダー（274、または 541 などの地域別番号）にある番号付きの .save ファイル。お金、未使用のスキルポイント、経験値。
+
+# Far Cry 4
+Ajay
+= Ajay
+
+Close the game and turn off Ubisoft Connect cloud saves first. Money is stored in only as many bytes as it needs, so a small amount can be raised only up to 255 or 65,535 until the game itself saves a bigger one.
+= 先にゲームを閉じ、Ubisoft Connect のクラウドセーブをオフにしてください。お金は必要なバイト数だけで保存されるため、少ない金額はゲーム自身がより大きな値を保存するまで 255 または 65,535 までしか上げられません。
+
+Game screen: Ajay's money (with the completion shown), changed in place in the save's object tree. Checked on public saves, not yet tried in the game
+= ゲーム画面: エイジェイのお金（進行度も表示）。セーブデータのオブジェクトツリー内でその場で変更します。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
+
+Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
+= Ubisoft Connect のセーブフォルダー（420、856 または 969）にある番号付きの .save ファイル。エイジェイのお金をその場で変更します。進行度はセーブ一覧と同じように表示されます。
+
+# src/game_ui/stardew.rs
+
+A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
+= リストから外したレシピは忘れられます。追加したレシピは、ゲーム内では覚えているが一度も作っていない状態になります。友情やイベントで後から覚えるレシピもここで追加できます。
+
+Adds every cooking and crafting recipe the player does not know yet. Recipes already known keep their crafted count.
+= プレイヤーがまだ知らない料理と製作のレシピをすべて追加します。すでに覚えているレシピは作成回数を保ちます。
+
+Community Center
+= コミュニティセンター
+
+Complete room
+= 部屋を完了
+
+Complete the Community Center
+= コミュニティセンターを完了
+
+Completing a room fills every ingredient of its bundles, marks the room restored and sets its mail flag. The game's cutscene and reward letters do not play, so collect the rewards from the bundles' own screens if they are due.
+= 部屋を完了すると、その部屋のバンドルの材料をすべて埋め、部屋を修復済みにし、メールフラグを設定します。ゲームの演出と報酬の手紙は再生されません。報酬が残っている場合はバンドル自体から受け取ってください。
+
+Cooking recipes: {0} of {1} known
+= 料理レシピ：{1}件中{0}件習得
+
+Crafting recipes: {0} of {1} known
+= 製作レシピ：{1}件中{0}件習得
+
+Finishes every room: all bundles, the rooms' restored marks and their mail flags. The cutscenes and Lewis's letters do not play.
+= すべての部屋を完了します。全バンドル、部屋の修復マーク、メールフラグが対象です。演出とルイスの手紙は再生されません。
+
+Learn all recipes
+= すべてのレシピを覚える
+
+Mail flags
+= メールフラグ
+
+Professions
+= 職業
+
+Professions normally come from the level-up choices at 5 and 10; ticking one here skips the choice. Keep the skill's level at 5 or more (10 for the second pick) so the game stays consistent.
+= 職業は通常、レベル5と10のレベルアップ時の選択で得ます。ここでチェックすると選択を飛ばします。ゲームの整合性のため、スキルはレベル5以上（2つ目の選択ではレベル10以上）にしてください。
+
+Recipes
+= レシピ
+
+The game's own markers for letters received, events seen and things unlocked. Removing one makes the game treat it as not yet happened; change them only when you know what a flag does.
+= 受け取った手紙、見たイベント、解放した要素に対するゲーム独自の印です。外すとゲームはまだ起きていないものとして扱います。フラグの意味が分かる場合のみ変更してください。
+
+e.g. cc, Introduction
+= 例：cc、Introduction
+
+{0} is below the level these professions are chosen at (5 for the first, 10 for the second).
+= {0}は、これらの職業を選ぶレベル（1つ目は5、2つ目は10）に達していません。
+
+{0} of {1} bundles
+= バンドル{1}件中{0}件
+
+Acrobat
+= Acrobat
+
+Agriculturist
+= Agriculturist
+
+Artisan
+= Artisan
+
+Blacksmith
+= Blacksmith
+
+Boiler Room
+= Boiler Room
+
+Botanist
+= Botanist
+
+Brute
+= Brute
+
+Bulletin Board
+= Bulletin Board
+
+Coopmaster
+= Coopmaster
+
+Crafts Room
+= Crafts Room
+
+Defender
+= Defender
+
+Desperado
+= Desperado
+
+Excavator
+= Excavator
+
+Fish Tank
+= Fish Tank
+
+Fisher
+= Fisher
+
+Forester
+= Forester
+
+Gatherer
+= Gatherer
+
+Gemologist
+= Gemologist
+
+Geologist
+= Geologist
+
+Lumberjack
+= Lumberjack
+
+Luremaster
+= Luremaster
+
+Mariner
+= Mariner
+
+Miner
+= Miner
+
+Pantry
+= Pantry
+
+Pirate
+= Pirate
+
+Prospector
+= Prospector
+
+Rancher
+= Rancher
+
+Scout
+= Scout
+
+Shepherd
+= Shepherd
+
+Tapper
+= Tapper
+
+Tiller
+= Tiller
+
+Tracker
+= Tracker
+
+Trapper
+= Trapper
+
+Vault
+= Vault
+
+# S.T.A.L.K.E.R.
+
+<name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
+= ゲームの savedgames フォルダーの <name>.sav（Shadow of Chernobyl、Clear Sky）または <name>.scop（Call of Pripyat）。所持金。持ち物はゲーム内の名前で一覧表示されます。セーブは展開され、再圧縮されます。先にゲームを終了してください。
+
+Close the game first. The save is packed again for you; only the money is changed.
+= 先にゲームを終了してください。セーブは再圧縮されます。変更されるのは所持金だけです。
+
+Game screen: the money of the player's character, with name, health, rank, reputation and the carried items (read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
+= ゲーム画面：主人公の所持金と、名前、体力、ランク、評判、持ち物（読み取りのみ）。セーブは展開して再圧縮されます（LZO）。3 作すべての公開セーブで確認済み、ゲーム内では未確認
+
+Health (%)
+= 体力 (%)
+
+Stalker
+= ストーカー
+
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem など）の <name>.CivBeyondSwordSave。最初のプレイヤーのゴールド（シングルプレイではあなたのもの）。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。先にゲームを終了してください。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 先にゲームを終了してください。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。読み取るのは最初のプレイヤーのゴールドだけです。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（auto、pbem、hotseat も）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= ゲーム画面：最初のプレイヤーのゴールド（シングルプレイではあなたのもの）と、指導者、ターンごとのゴールド、人口。ゲームデータは展開して再圧縮され、セーブの MD5 チェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。公開セーブで確認済み、ゲーム内では未確認
+
+Gold per turn
+= ターンごとのゴールド
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves の <name>.zip（Factorio 2.x）。読み取りのみ：セーブを作ったゲームのバージョン、シナリオ、Mod。セーブは何も変更されません。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 読み取りのみ：セーブのヘッダー（ゲームのバージョン、シナリオ、Mod）。セーブは何も変更されません。
+
+Base mod
+= ベース Mod
+
+Loaded from
+= 読み込み元
+
+Mods
+= Mod
+
+Scenario
+= シナリオ
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません。公開セーブで確認済み
+# Bloodborne
+A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
+= 復号済みのPS4セーブ(先に復号してください)、または shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 のshadPS4セーブ。血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫にある消耗品と素材の個数を編集できます。体力とスタミナは表示のみです。ファイルにチェックサムはありません。先にゲームを閉じ、オンラインで遊ぶPlayStation Networkのプロフィールに編集済みセーブを置かないでください。
+
+A decrypted PS4 save, or shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005
+= 復号済みのPS4セーブ、または shadPS4\user\savedata\1\<CUSA ID>\SPRJ0005
+
+Blood echoes
+= 血の遺志
+
+Bloodtinge
+= 血質
+
+Close the game first. This is a decrypted save: the PS4 file must be decrypted first, or it is a shadPS4 save. Changing a real PlayStation Network profile and going online can get the account banned.
+= 先にゲームを閉じてください。これは復号済みのセーブです。PS4のファイルは先に復号するか、shadPS4のセーブを使ってください。実際のPlayStation Networkのプロフィールを変更してオンラインで遊ぶと、アカウントがBANされることがあります。
+
+Game screen: blood echoes, insight, level, the six attributes and the counts of the consumables and materials in your inventory and storage (health and stamina are shown only). Opens a decrypted PS4 save or a shadPS4 save; the file has no checksum. Checked on public saves, not yet tried in the game. Editing a save on a PlayStation Network profile you play online with can get the account banned
+= ゲーム画面:血の遺志、啓蒙、レベル、6つの能力値、所持品と倉庫の消耗品と素材の個数(体力とスタミナは表示のみ)。復号済みのPS4セーブまたはshadPS4セーブを開きます。ファイルにチェックサムはありません。公開セーブで確認済みで、ゲーム内ではまだ試していません。オンラインで遊ぶPlayStation Networkのプロフィール上のセーブを編集すると、アカウントがBANされることがあります
+
+Insight
+= 啓蒙
+
+New Game cycle
+= 周回数
+
+the save data file (about 1.25 MB)
+= セーブデータのファイル(約1.25 MB)
+
+# Earth Defense Force 5
+Air Raider
+= エアレイダー
+
+Fencer
+= フェンサー
+
+Wing Diver
+= ウイングダイバー
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 先にゲームを閉じてください。セーブは復号して再び暗号化され、チェックサムも書き直されます。判明しているのは4つのアーマー合計だけで、ファイルのそれ以外の部分はそのまま残ります。
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= ゲーム画面:MAIN.GSTの4つのアーマー合計(レンジャー、ウイングダイバー、エアレイダー、フェンサー)。セーブは復号して再び暗号化され、チェックサムも書き直されます。ファイルのそれ以外の部分はそのまま残ります。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(saveslot00フォルダー内)、場所は Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。4つのアーマー合計。セーブは復号して再び暗号化され、チェックサムも書き直されます。ファイルのそれ以外の部分はそのまま残ります。先にゲームを閉じてください。
+# Vintage Story
+Saturation
+= 満腹度
+
+Max saturation
+= 最大満腹度
+
+Base max health
+= 基本最大体力
+
+Fruit
+= 果物
+
+Vegetables
+= 野菜
+
+Grain
+= 穀物
+
+Protein
+= タンパク質
+
+Dairy
+= 乳製品
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves の <ワールド名>.vcdbs。最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数。上限を超えたスタックはゲームが減らす場合があります。先にゲームを終了してください。
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）を、ワールドのデータベース内で直接変更します。公開ワールドで確認済み、ゲーム内ではまだ試していません
+
+# Necesse
+players/<steam id>.dat inside a world's save folder. The character's health and mana and the amount of every stack in the main inventory (stack limits differ per item, so keep to what the game allows). Close the game first.
+= ワールドのセーブフォルダ内の players/<SteamID>.dat。キャラクターの体力とマナ、メインインベントリの各スタックの数量（スタック上限はアイテムごとに異なるので、ゲームが許す範囲にしてください）。先にゲームを終了してください。
+
+Game screen: a character's health and mana and the amount of every stack in the main inventory, from a world's player file (plain text, changed in place). Checked on public player files, not yet tried in the game
+= ゲーム画面：ワールドのプレイヤーファイル（プレーンテキスト、その場で変更）から、キャラクターの体力とマナ、メインインベントリの各スタックの数量。公開プレイヤーファイルで確認済み、ゲーム内ではまだ試していません
+
+# F1 Manager 2022
+Manager
+= マネージャー
+
+*.sav in %LOCALAPPDATA%\F1Manager22\Saved\SaveGames. The manager, team and season, and your team's money. The save's packed database is opened, changed and packed again; its two backup copies are left as they are. Close the game first.
+= %LOCALAPPDATA%\F1Manager22\Saved\SaveGames の *.sav。マネージャー、チーム、シーズン、そして自チームの資金。セーブの圧縮データベースを開いて変更し、再び圧縮します。2つのバックアップはそのままです。先にゲームを終了してください。
+
+Game screen: the manager, team and season, and your team's money; the save's packed database is unpacked, changed and packed again. Checked on a public F1 Manager 22 save, not yet tried in the game (the 2023 and 2024 games use the same container but are untested)
+= ゲーム画面：マネージャー、チーム、シーズン、そして自チームの資金。セーブの圧縮データベースを展開して変更し、再び圧縮します。公開されたF1 Manager 22のセーブで確認済み、ゲーム内ではまだ試していません（2023と2024は同じコンテナですが未検証です）
+
+# Hitman: Blood Money
+Slot 1 money
+= スロット1の所持金
+
+Slot 2 money
+= スロット2の所持金
+
+Slot 3 money
+= スロット3の所持金
+
+Slot 4 money
+= スロット4の所持金
+
+Profile.pro in the profile's folder in the game's install folder (Profiles\<name>). The money kept in each of the four save slots. Close the game first.
+= ゲームのインストールフォルダ内のプロフィールフォルダにある Profile.pro（Profiles\<名前>）。4つのセーブスロットそれぞれの所持金。先にゲームを終了してください。
+
+Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
+= ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= コードから装備を追加
+
+Add gear to the bank
+= 銀行に装備を追加
+
+All gear to level {0}
+= すべての装備をレベル {0} に
+
+Artifact
+= アーティファクト
+
+Bank ({0})
+= 銀行 ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= 銀行の SDU は 28 まで、落とし物の SDU は 10 までです。
+
+Bank and lost loot
+= 銀行と落とし物
+
+Class mod
+= クラスMOD
+
+Code
+= コード
+
+Common
+= コモン
+
+Diamond keys
+= ダイヤモンドキー
+
+Don't add
+= 追加しない
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= 各コードのチェックとバージョンは追加前に確認します。それでもコードにはゲームが作らない装備 (別のエディターのパーツ) が入っていることがあるので、信頼できるコードだけを追加してください。
+
+Forget the codes added so far.
+= これまでに追加したコードを取り消します。
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= ゲーム画面: レベルと経験値、スキルポイント、所持金、Eridium、弾薬、SDU レベル。装備は名前、レアリティ、メーカー付きで表示: 各アイテムのレベル変更、装備していない装備の削除、BL3(…) 装備コードのコピー、コードからの装備追加。プロフィール (profile.sav): ゴールデン、ダイヤモンド、Vault Card のキー、Guardian Rank トークン、銀行と落とし物の SDU、銀行の装備も同じように。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= ゲーム画面: レベル、経験値、スキルポイント、所持金、Eridium、Seraph クリスタルと Torgue トークン、弾薬と弾薬 SDU、バックパックと銀行の SDU (増える枠数付き)、武器スロット、クリアした周回 (True と Ultimate Vault Hunter Mode が開きます)。バックパックと銀行の装備: 各アイテムのレベル変更、装備していない装備の削除、BL2(…) 装備コードのコピー、コードからの装備追加。保存時にパッキングとチェックサムを作り直します。編集したセーブはゲームではまだ試していません
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= ゲーム画面: レベル、経験値、スキルポイント、所持金、Moonstone、弾薬と弾薬 SDU、バックパックと銀行の SDU (増える枠数付き)、武器スロット、クリアした周回。装備は一覧表示のみ (レベル、スロット) で、編集はできません。保存時にパッキングとチェックサムを作り直します。編集したセーブはゲームではまだ試していません
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= 装備は各アイテムのシリアル (レベルとそのチェック) から読み取ります。名前にはゲームのパーツ表が必要なため表示せず、Pre-Sequel の装備は編集しません。
+
+Golden keys
+= ゴールデンキー
+
+Grenade mod
+= グレネードMOD
+
+Guardian Rank
+= Guardian Rank
+
+Heavy weapon
+= ヘビーウェポン
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= キーはこのプロフィールのすべてのキャラクターで共有されます。ゴールデンキーは Sanctuary の金の宝箱を開け、Vault Card のキーはそのシーズンの宝箱を開けます。
+
+Legendary
+= レジェンダリー
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= レベル (経験値で設定)、スキルポイント、所持金、Eridium、弾薬、SDU レベル、各装備のレベルを変更でき、装備はコードから追加または削除できます。保存時にセーブを再び暗号化します。先にゲームのクラウドセーブをオフにしてください。そうしないと古いセーブが戻ることがあります。
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= レベルは 1 から {0} まで。パーツ、エンチャント、Mayhem レベルはそのまま残ります。落とし物マシンに {1} 個のアイテムが待っています (ゲーム内で表示され、ここには表示されません)。
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= レベル、経験値、スキルポイント、所持金、Eridium、弾薬、弾薬 SDU レベル、各装備のレベルを変更でき、装備はコードから追加または削除できます。保存時にキャラクターデータを再エンコードし、チェックサム (CRC-32 と SHA-1) を書き込みます。先にゲームの Steam Cloud をオフにしてください。そうしないと古いセーブが戻されることがあります。
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= レベル、経験値、スキルポイント、所持金、Moonstone、弾薬、弾薬 SDU レベルを変更できます。保存時にキャラクターデータを再エンコードし、チェックサム (CRC-32 と SHA-1) を書き込みます。武器とアイテムは表示のみで、編集はできません。先にゲームの Steam Cloud をオフにしてください。そうしないと古いセーブが戻されることがあります。
+
+Manufacturer
+= メーカー
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= BL2(BwAAAAD…) のようなコードを 1 つ以上貼り付けてください
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= BL3(AwAAAAB…) のようなコードを 1 つ以上貼り付けてください
+
+Rare
+= レア
+
+Rarity
+= レアリティ
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= ここにあるすべての装備のレベルをキャラクターのレベルに合わせます。今ドロップした場合と同じです。
+
+Spent on rewards
+= 報酬に使用済み
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= トークンはゲーム内で Guardian Rank の報酬に使います。ランクは使ったトークンと残りのトークンの合計なので、トークンを追加するとランクが上がります。ここで下がることはありません。キャラクターも自分用のコピーを持っており、より高いランクのキャラクターを読み込むとゲームがそれを戻すことがあります。
+
+Uncommon
+= アンコモン
+
+Very rare
+= ベリーレア
+
+{0} code(s) ready to add.
+= {0} 個のコードを追加できます。
+
+{0} item(s) will be put in the backpack when you save.
+= 保存時に {0} 個のアイテムがバックパックに入ります。
+
+{0} item(s) will be put in the bank when you save.
+= 保存時に {0} 個のアイテムが銀行に入ります。
+# src/game_ui/satisfactory.rs
+
+Satisfactory
+= Satisfactory
+
+Milestones
+= マイルストーン
+
+MAM research
+= MAMリサーチ
+
+Alternate recipes
+= 代替レシピ
+
+AWESOME Shop
+= AWESOMEショップ
+
+Other unlocks
+= その他のアンロック
+
+Blue power slugs
+= 青のパワースラッグ
+
+Yellow power slugs
+= 黄のパワースラッグ
+
+Purple power slugs
+= 紫のパワースラッグ
+
+Inventories
+= インベントリ
+
+Dimensional Depot
+= 次元保管庫
+
+{0} h
+= {0}時間
+
+Space Elevator phase
+= 宇宙エレベーターのフェーズ
+
+No inventories in this save.
+= このセーブデータにはインベントリがありません。
+
+item or building
+= アイテムまたは建物
+
+No stacks match the filter.
+= フィルターに一致するスタックはありません。
+
+{0} stacks
+= {0}スタック
+
+Power slugs picked up in this world, counted from the save's list of collected objects. Shown only.
+= このワールドで拾ったパワースラッグ。セーブデータの回収済みオブジェクト一覧から数えています。表示のみです。
+
+Counts go up to the item's stack size. Fluids and items the editor doesn't know are shown only.
+= 数はアイテムのスタック上限まで設定できます。液体とエディターが知らないアイテムは表示のみです。
+
+The depot's limit depends on your upgrades, so its counts are shown only.
+= 保管庫の上限はアップグレードによって変わるため、その数は表示のみです。
+
+What the save has unlocked, shown only: unlocking more is done in the game.
+= セーブデータでアンロック済みの内容（表示のみ）。追加のアンロックはゲーム内で行います。
+
+Material
+= 素材
+
+Stack size
+= スタック上限
+
+Game screen: the items in your inventory and every storage container (counts up to the stack size, with Max crafting materials), the Dimensional Depot, unlocked milestones, MAM research, alternate recipes and AWESOME Shop purchases, and the power slugs picked up. Saves from Update 6 to 1.2; checked on public saves, not yet tried in the game
+= ゲーム画面: インベントリとすべての保管コンテナ内のアイテム（数はスタック上限まで、クラフト素材を最大に対応）、次元保管庫、アンロック済みのマイルストーン、MAMリサーチ、代替レシピ、AWESOMEショップでの購入、拾ったパワースラッグ。Update 6から1.2までのセーブに対応。公開セーブで確認済み、ゲーム内では未確認
+
+# Kingdom Come: Deliverance II
+Groschen
+= グロッシェン
+
+Henry
+= ヘンリー
+
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome2\saves\playline<n> の <name>.whs。ヘンリーのグロッシェン。セーブを展開して変更し、再び圧縮してMD5チェックを作り直します。先にゲームを終了してください。
+
+Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= ゲーム画面：ヘンリーのグロッシェン。セーブを展開してその場で変更し、再び圧縮してMD5チェックを作り直します。公開セーブで確認済み、ゲーム内ではまだ試していません
 

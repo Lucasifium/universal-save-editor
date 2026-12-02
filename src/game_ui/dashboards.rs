@@ -2,7 +2,7 @@
 //! the values players care about, laid out like the game shows them. Everything is
 //! looked up by name and simply left out when a save doesn't have it.
 
-use crate::i18n::{tr, trf};
+use crate::i18n::{tr, tr_any, trf};
 use crate::widgets::ListBox;
 use super::{cell_grid, columns, fact, fmt_num, hero, meter, panel, select, selection, tabs, words, Cell, GameCtx};
 use crate::json_view::pointer_escape;
@@ -39,10 +39,15 @@ fn object_columns(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, label: im
 pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
     let fallout = cx.tree.is_some_and(|t| t.kind_name.starts_with("Fallout"));
     let accent = if fallout { Color32::from_rgb(90, 190, 110) } else { Color32::from_rgb(150, 170, 200) };
-    let name = cx.text("/Save/Player name").filter(|n| !n.is_empty()).unwrap_or_else(|| if fallout { "Sole Survivor".into() } else { "Dragonborn".into() });
+    // The header text in the encoding the player picked (only how it's shown; never written).
+    let texts = cx.tree.and_then(|t| t.attachment()).and_then(|a| a.downcast::<crate::fmt::bethesda::HeaderText>().ok());
+    let enc_id = egui::Id::new(("beth_text_encoding", texts.as_ref().map_or(0, |t| t.id())));
+    let enc = ui.data(|d| d.get_temp::<usize>(enc_id)).unwrap_or(0);
+    let text = |p: &str| texts.as_ref().and_then(|t| t.get(p.trim_start_matches("/Save/"), enc)).or_else(|| cx.text(p));
+    let name = text("/Save/Player name").filter(|n| !n.is_empty()).unwrap_or_else(|| if fallout { "Sole Survivor".into() } else { "Dragonborn".into() });
     let sub: Vec<String> = ["/Save/Race", "/Save/Sex", "/Save/Location"]
         .iter()
-        .filter_map(|p| cx.text(p))
+        .filter_map(|p| text(p))
         .map(|s| s.strip_suffix("Race").map(words).unwrap_or(s))
         .filter(|s| !s.is_empty())
         .collect();
@@ -59,6 +64,23 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
+    if texts.as_ref().is_some_and(|t| t.needs_choice()) {
+        let mut pick = enc;
+        ui.horizontal(|ui| {
+            ui.label(tr("Text encoding"));
+            let names = crate::fmt::bethesda::TEXT_ENCODINGS;
+            egui::ComboBox::from_id_salt("beth_text_encoding").selected_text(tr_any(names[enc.min(names.len() - 1)])).show_ui(ui, |ui| {
+                for (i, n) in names.iter().enumerate() {
+                    ui.selectable_value(&mut pick, i, tr_any(n));
+                }
+            })
+            .response
+            .on_hover_text(tr("If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed."));
+        });
+        if pick != enc {
+            ui.data_mut(|d| d.insert_temp(enc_id, pick));
+        }
+    }
     ui.add_space(6.0);
     if cx.get("/Game time").is_some() {
         panel(ui, "Game time", |ui| object_columns(ui, cx, "beth_time", "/Game time", |k| k.to_string()));
@@ -381,6 +403,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
         left(ui, cx);
         right(ui, cx);
     }
+    super::stardew::professions(ui, cx);
     panel(ui, "Farm", |ui| {
         grid(ui, cx, "sdv_farm", &[("Total earned", join(p, "totalMoneyEarned")), ("Favorite thing", join(p, "favoriteThing")), ("Raining", join(g, "isRaining")), ("Daily luck", join(g, "dailyLuck"))]);
     });
@@ -467,6 +490,9 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
             super::crafting::button(super::Game::Stardew, ui, cx);
         });
     }
+    super::stardew::recipes(ui, cx);
+    super::stardew::community_center(ui, cx);
+    super::stardew::mail(ui, cx);
 }
 
 // ------------------------------------------------------------------ Minecraft

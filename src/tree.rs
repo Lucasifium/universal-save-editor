@@ -459,6 +459,10 @@ impl Patches {
     pub fn add(&mut self, start: usize, end: usize, bytes: Vec<u8>) {
         self.0.push((start, end, bytes));
     }
+    /// Add another set of edits after these (at an equal start, these come first).
+    pub fn append(&mut self, other: Patches) {
+        self.0.extend(other.0);
+    }
     pub fn apply(mut self, raw: &[u8]) -> Result<Vec<u8>, String> {
         self.0.sort_by_key(|p| p.0);
         let mut out = Vec::with_capacity(raw.len() + 64);

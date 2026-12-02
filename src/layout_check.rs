@@ -86,7 +86,7 @@ const HAND: &[Game] = &[
     Game::DarkestDungeon2, Game::Octopath, Game::Dos2, Game::Bg3, Game::Wasteland3, Game::Valheim, Game::GoldenSun, Game::Torment,
     Game::Starbound, Game::Expedition33, Game::Phasmophobia, Game::LethalCompany, Game::Repo, Game::Fallout3Nv, Game::Nier,
     Game::WorldOfHorror, Game::Sims1, Game::Sims2, Game::Sims4, Game::Sims3, Game::DeadRising, Game::DeadRising2, Game::LegoBatman,
-    Game::PlanetCrafter, Game::FfResonance, Game::Ff16,
+    Game::PlanetCrafter, Game::FfResonance, Game::Ff16, Game::Satisfactory,
 ];
 
 /// A new variant must be added to `HAND` (this match has no catch-all, so it won't build otherwise).
@@ -102,7 +102,7 @@ fn listed(g: Game) -> bool {
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
         | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | DarkestDungeon | DarkestDungeon2 | Octopath | Dos2 | Bg3
         | Wasteland3 | Valheim | GoldenSun | Torment | Starbound | Expedition33 | Phasmophobia | LethalCompany | Repo | Fallout3Nv | Nier
-        | WorldOfHorror | Sims1 | Sims2 | Sims4 | Sims3 | DeadRising | DeadRising2 | LegoBatman | PlanetCrafter | FfResonance | Ff16 => true,
+        | WorldOfHorror | Sims1 | Sims2 | Sims4 | Sims3 | DeadRising | DeadRising2 | LegoBatman | PlanetCrafter | FfResonance | Ff16 | Satisfactory => true,
         Simple(_) => false,
     }
 }
@@ -342,6 +342,7 @@ fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (me1::tests::sample(), "save.MassEffectSave"),
         (pdxbin::tests::eu4(), "save.eu4"),
         (ds2::tests::data(), "checkpoint.dat"),
+        (crate::game_ui::stardew::tests::sample(), "Test_123456"),
     ]
 }
 

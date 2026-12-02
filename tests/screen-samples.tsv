@@ -55,6 +55,7 @@ Celeste	none	no public save found
 Chef: A Restaurant Tycoon Game	none	no public save found
 Chrono Cross	sample	public fixture from the game-tools-collection repository
 Chrono Trigger (SNES)	sample	public fixture from the Game-Saves repository
+Civilization IV: Beyond the Sword	sample	public fixtures from the c4lib and civ4save repositories (12 unmodded saves)
 Civ6	sample	public fixture from the civ6-save-parser repository
 Clicker Heroes	sample	public fixture from the clicker-heroes-save-decoder repository
 Cookie Clicker	none	no public save found
@@ -118,6 +119,7 @@ Everspace 2	none	no public save found
 Expedition33	sample	public fixture from the Game-Saves repository
 F-Zero X	sample	public fixture from the game-tools-collection repository
 Fable: The Lost Chapters	sample	public practice/speedrun save pack
+Factorio	sample	public fixture from the factorio-save-parser repository (Factorio 2.0.72)
 Fallout Shelter	sample	public fixture from the shelter-editor-gh-pages-wegame repository
 Fallout12	sample	public fixture from the fallout-se repository
 Fallout3Nv	none	no public save found
@@ -156,6 +158,7 @@ Gow2018	sample	public fixture from the Game-Saves repository
 GowRagnarok	none	no public save found
 Gran Turismo	sample	public fixture from the game-tools-collection repository
 Grand Theft Auto III	sample	public practice/speedrun save pack
+Grand Theft Auto IV	sample	public 100% save from savegameworld.com (pc-grand-theft-auto-4-savegame-100; older GTA IV 1.0 layout)
 Grand Theft Auto: San Andreas	none	no public save found
 Grand Theft Auto: Vice City	none	no public save found
 Grandia	sample	public fixture from the game-tools-collection repository
@@ -240,6 +243,7 @@ Mystic Quest (SNES)	sample	public fixture from the game-tools-collection reposit
 Mystical Ninja Starring Goemon	sample	public fixture from the game-tools-collection repository
 Necromunda: Hired Gun	none	no public save found
 Need for Speed: Most Wanted (2005)	sample	public fixture from the Savegames repository
+Need for Speed: Underground 2	sample	public career profile from savegame.pro
 NieR Replicant ver.1.22474487139...	none	no public save found
 Nier	none	no public save found
 No Man's Sky	none	no public save found
@@ -307,6 +311,7 @@ RollerCoaster Tycoon	none	no public save found
 RollerCoaster Tycoon 2	none	no public save found
 RpgMaker	sample	public fixture from the rpgmaker-save-editor repository
 Rune Factory 4 Special	none	no public save found
+S.T.A.L.K.E.R.	sample	public saves from savegameworld (Shadow of Chernobyl, Clear Sky, Call of Pripyat)
 Saints Row IV	sample	public practice/speedrun save pack
 Saints Row: The Third (and Remastered)	sample	public practice/speedrun save pack
 Salt and Sanctuary	none	no public save found
@@ -314,6 +319,7 @@ Samurai Warriors 2	none	no public save found
 Samurai Warriors 4-II	none	no public save found
 Samurai Warriors 5	none	no public save found
 Satellite Reign	none	no public save found
+Satisfactory	sample	public test saves (Update 6 to 1.2) from the satisfactory-file-parser repository
 Schedule I: game	none	no public save found
 Schedule I: money	none	no public save found
 Schedule I: rank	none	no public save found
@@ -509,3 +515,19 @@ Castlevania: Aria of Sorrow	sample	public fixtures from the game-tools-collectio
 Advance Wars	sample	public fixtures from the game-tools-collection repository (USA, Europe and Japan saves)
 Fire Emblem: The Blazing Blade	sample	public fixture from the game-tools-collection repository (new-game save, Japanese version)
 Kingdom Hearts: Chain of Memories	sample	public fixtures from the game-tools-collection repository (saves in three regions)
+Ni no Kuni: Wrath of the White Witch Remastered	sample	public save from savegame.pro (pc-ni-no-kuni-wrath-of-the-white-witch-remastered-savegame)
+The Legend of Heroes: Trails of Cold Steel III	sample	public saves from savegame.pro (pc-the-legend-of-heroes-trails-of-cold-steel-iii-savegame)
+The Legend of Heroes: Trails of Cold Steel IV	sample	public saves from savegameworld.com (Trails of Cold Steel 4 saves)
+Legend of Mana	sample	public saves from savegame.pro (pc-legend-of-mana-savegame)
+Nioh 2	sample	public save from savegame.pro (pc-nioh-2-complete-edition-savegame)
+Bayonetta	sample	public saves from savegame.pro (pc-bayonetta-savegame)
+Mafia III: Definitive Edition	sample	public saves from savegameworld.com (pc-mafia-3-savegame-100, pc-mafia-3-definitive-edition-savegame)
+Watch Dogs	sample	public save from savegameworld.com (pc-watch-dogs-savegame-100)
+Far Cry 4	sample	public saves from savegameworld.com (pc-far-cry-4-savegame-45)
+Bloodborne (PS4, decrypted saves)	sample	public test saves from the Bloodborne-save-editor repository (src-tauri/saves)
+Earth Defense Force 5	sample	public saves from savegame.pro (pc-earth-defense-force-5-savegame)
+F1 Manager 2022	sample	public F1 Manager 22 save from the F1Manager2023Mod repository on GitHub (Ferrari 2023 start)
+Kingdom Come: Deliverance II	sample	public saves from savegameworld.com (pc-kingdom-come-deliverance-ii-savegame-100)
+Hitman: Blood Money	sample	public profile from savegameworld.com (pc-hitman-blood-money-savegame-100)
+Necesse	sample	public world with four player files from the necesse-saves repository on GitHub
+Vintage Story	sample	public world (.vcdbs) from the VintageStorySaves repository on GitHub

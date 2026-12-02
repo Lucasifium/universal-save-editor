@@ -42,6 +42,32 @@ pub const GTASA: Spec = Spec {
     ],
 };
 
+// ------------------------------------------------------------------ Grand Theft Auto IV
+
+pub const GTA4: Spec = Spec {
+    name: "Grand Theft Auto IV",
+    tab: "Player",
+    accent: (200, 160, 70),
+    kind: Some(crate::fmt::gta4::KIND),
+    markers: &["/Player/Money", "/Player/Health"],
+    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
+    tiles: &[(tx("Money"), "/Player/Money"), (tx("Progress"), "/Statistics/Progress"), (tx("Days passed"), "/Statistics/Days passed")],
+    sections: &[
+    Section { title: tx("Player"), rows: &[
+        (tx("Money"), "/Player/Money"), (tx("Health"), "/Player/Health"), (tx("Armor"), "/Player/Armor"), (tx("Maximum health"), "/Player/Maximum health"),
+    ] },
+    Section { title: tx("Statistics"), rows: &[
+        (tx("Progress"), "/Statistics/Progress"), (tx("Missions passed"), "/Statistics/Missions passed"), (tx("Days passed"), "/Statistics/Days passed"),
+        (tx("People killed"), "/Statistics/People killed"), (tx("Times busted"), "/Statistics/Times busted"),
+        (tx("Unique stunt jumps found"), "/Statistics/Unique stunt jumps found"), (tx("Hours played"), "/Statistics/Hours played"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[
+    Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Ammo"), "/Ammo")], only: &[], names: &[] },
+    ],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {
@@ -275,6 +301,23 @@ pub const PWAAT: Spec = Spec {
         (tx("Music volume"), "/Options/Music volume"), (tx("Sound effects volume"), "/Options/Sound effects volume"),
         (tx("Resolution width"), "/Options/Resolution width"), (tx("Resolution height"), "/Options/Resolution height"),
     ] },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
+// ------------------------------------------------------------------ Need for Speed: Underground 2
+
+pub const NFSU2: Spec = Spec {
+    name: "Need for Speed: Underground 2",
+    tab: "Driver",
+    accent: (60, 140, 230),
+    kind: Some(crate::fmt::nfsu2::KIND),
+    markers: &["/Profile/Career stage"],
+    subtitle: tx("A career profile of the PC game (54,966 bytes, no extension); the file's three checksums are made again on save. The career stage is shown only (0 is the intro, 1 to 5 the career, 6 after it)."),
+    tiles: &[(tx("Money"), "/Profile/Money"), (tx("Career stage"), "/Profile/Career stage")],
+    sections: &[
+    Section { title: tx("Driver"), rows: &[(tx("Driver name"), "/Profile/Driver name"), (tx("Money"), "/Profile/Money"), (tx("Career stage"), "/Profile/Career stage")] },
     ],
     lists: &[],
     tables: &[],

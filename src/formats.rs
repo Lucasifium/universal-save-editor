@@ -735,8 +735,19 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
     if opts.read_as == ReadAs::Unpacked {
         return Decoded { layers, content: Content::Binary(data), zip_entries: ctx.zip_entries, hint: None };
     }
+    // Satisfactory: the world is read in place, taking the unpacked data rather than copying
+    // it (a world can be over 100 MB); when it can't be read, it is shown as bytes.
+    let mut satisfactory = None;
+    if let Some(Layer::Satisfactory { info }) = layers.last() {
+        if !info.r2 {
+            match fmt::satisfactory::parse(std::mem::take(&mut data), &info.header) {
+                Ok(doc) => satisfactory = Some(doc),
+                Err(back) => data = back,
+            }
+        }
+    }
     // Cyberpunk 2077 keeps its table of sections in the file's tail, outside the packed data.
-    let cyberpunk = match layers.last() {
+    let cyberpunk = if satisfactory.is_some() { satisfactory } else { match layers.last() {
         Some(Layer::Cdpr { prefix, footer, .. }) => fmt::cyberpunk::parse(&data, prefix.len(), footer),
         // Larian saves: the screen also reads the package's other files (summary, metadata).
         Some(Layer::Larian { archive, file }) => fmt::larian::parse(&data, archive, file),
@@ -757,7 +768,7 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
             fmt::pdxbin::parse_with_meta(&data, &meta).ok()
         }
         _ => None,
-    };
+    } };
     // A template the player wrote for this game comes before the editor's own guesses.
     let cyberpunk = cyberpunk.or_else(|| {
         let (t, file) = fmt::template::find(&data, &opts.ext)?;
@@ -3490,6 +3501,31 @@ mod tests {
     fn gzip() { roundtrip(&[Layer::Gzip]); }
     #[test]
     fn zlib() { roundtrip(&[Layer::Zlib]); }
+
+    /// Crystal Dynamics saves (Tomb Raider 2013, Rise and Shadow of the Tomb Raider): the whole
+    /// file is one zlib stream around a fixed-size binary blob that starts with a FILETIME.
+    #[test]
+    fn crystal_dynamics_blob_unpacks_and_packs_again() {
+        let mut blob = vec![0u8; 1_310_760];
+        blob[..8].copy_from_slice(&0x01D9_2537_B429_1300u64.to_le_bytes());
+        blob[8..10].copy_from_slice(&2023u16.to_le_bytes());
+        for (i, b) in blob.iter_mut().enumerate().skip(0x40).step_by(97) {
+            *b = (i % 251) as u8;
+        }
+        let file = compress(ZlibEncoder::new(Vec::new(), Compression::new(6)), &blob).unwrap().finish().unwrap();
+        let mut d = decode(&file);
+        assert_eq!(d.layers, vec![Layer::Zlib]);
+        assert!(same_data(&d.content, &Content::Binary(blob.clone())));
+        let Content::Binary(b) = &mut d.content else { panic!("expected bytes") };
+        b[0x1234] = 0x2A;
+        let out = encode(&d.layers, &d.content).unwrap();
+        let again = decode(&out);
+        assert_eq!(again.layers, vec![Layer::Zlib]);
+        let Content::Binary(b) = again.content else { panic!("expected bytes") };
+        assert_eq!(b.len(), blob.len(), "the blob keeps its size");
+        assert_eq!(b[0x1234], 0x2A);
+        assert_eq!(b[..0x1234], blob[..0x1234]);
+    }
     #[test]
     fn everspace_2_wrapper() { roundtrip(&[Layer::Es2Wrap { version: 2 }]); }
     #[test]

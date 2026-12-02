@@ -2,7 +2,7 @@
 name = "universal_save_editor"
 version = "0.9.5"
 edition = "2021"
-description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 640+ (648) PC games"
+description = "Universal Save Editor: a free, offline save editor and manager (with backups and restore) for 670+ (674) PC games"
 license = "GPL-3.0-or-later"
 repository = "https://github.com/Lucasifium/universal-save-editor"
 
@@ -65,6 +65,8 @@ lzokay-native = "0.1"
 # More wrappers: CBOR documents, Snappy frames and Brotli streams.
 ciborium = "0.2"
 snap = "1"
+# Text in the Windows code page of the player's system (Bethesda save headers, shown in the chosen encoding).
+encoding_rs = "0.8"
 
 # Not in the browser version: SQLite is C built against the platform's C library, and there
 # are no installed games to load Oodle from.
