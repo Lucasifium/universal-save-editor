@@ -330,7 +330,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Spiritfarer | `SF_SAVE_GAME<n>.sav` (Odin Serializer binary; numbers and text patched in place) | public sample, round-trip tests |
 | TUNIC | `.tunic` (plain text lines, a name and a value each) | sample saves, round-trip tests |
 | 7 Days to Die | `Player/<id>.ttp` (the progression block, found by structure and patched in place) | public player files (1.0 to 2.x), round-trip tests |
-| Monster Hunter: World | `SAVEDATA1000` from before Iceborne (Blowfish with SHA-1 signature; saves since Iceborne not supported yet) | a public save (byte-identical re-encryption), round-trip tests |
+| Monster Hunter: World | `SAVEDATA1000` last written before the Iceborne update (Blowfish with SHA-1 signature; every save written since, with or without the expansion, is not supported yet) | a public save (byte-identical re-encryption), round-trip tests |
 | Nine Sols | `flags.sav` (raw deflate over MessagePack with a JSON slot summary) | sample save, round-trip tests |
 | Gears Tactics | `geargamesavegame_slot_<n>` (old-layout Unreal GVAS) | public samples |
 | Split Fiction | `SaveData.Split` (tab-indented text flags and counters) | public samples |

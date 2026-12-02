@@ -33115,11 +33115,11 @@ Special weapons used
 Times hurt
 = 受傷次數
 
-Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items by the game's codes). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
-= 遊戲畫面：存檔次數、遊戲時間、等級與等級點數、擊殺敵人數、開槍與命中次數、使用回復道具等紀錄，以及物品欄和道具箱中的數量（物品以遊戲代碼顯示）。存檔以遊戲自帶的金鑰解密，儲存時重新計算校驗和。已用公開存檔檢查，尚未在遊戲中試過
+Game screen: times saved, play time, rank and rank points, enemies killed, shots fired and hit, healing items used and other records, and the counts in the inventory and the item box (items and weapons by name). The save is decrypted with the game's key and its checksum made again on save. Checked on public saves, not yet tried in the game
+= 遊戲畫面：存檔次數、遊戲時間、等級與等級點數、擊殺敵人數、開槍與命中次數、使用回復道具等紀錄，以及物品欄和道具箱中的數量（物品和武器按名稱顯示）。存檔以遊戲自帶的金鑰解密，儲存時重新計算校驗和。已用公開存檔檢查，尚未在遊戲中試過
 
-data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
-= Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自動存檔）和 dataNNNslot.bin。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和；存檔仍與建立它的帳號綁定。紀錄、等級和遊戲時間，以及物品欄和道具箱中的數量。物品以遊戲代碼列出（物品，然後是武器）。已用公開存檔檢查，尚未在遊戲中試過。請先關閉遊戲，並為它關閉 Steam 雲端。
+data000.bin (the autosave) and dataNNNslot.bin in Steam\\userdata\\<account>\\883710\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items and weapons are listed by name; one without a known name shows as "Item <id>". Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.
+= Steam\userdata\<account>\883710\remote\win64_save 中的 data000.bin（自動存檔）和 dataNNNslot.bin。以遊戲自帶的金鑰開啟，儲存時重新計算校驗和；存檔仍與建立它的帳號綁定。紀錄、等級和遊戲時間，以及物品欄和道具箱中的數量。物品和武器按名稱列出；名稱未知的顯示為「Item <id>」。已用公開存檔檢查，尚未在遊戲中試過。請先關閉遊戲，並為它關閉 Steam 雲端。
 
 # Resident Evil 3 (2020)
 data000.bin (the autosave) and dataNNNSlot.bin in Steam\\userdata\\<account>\\952060\\remote\\win64_save. The save's own key opens it and its checksum is made again on save; it stays tied to the account that made it. Records, rank and play time, and the counts in the inventory and the item box. Items are listed by the game's codes (item, then weapon). Checked on public saves, not yet tried in the game. Close the game and turn Steam Cloud off for it first.

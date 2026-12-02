@@ -425,6 +425,23 @@ fn set_count(cx: &mut GameCtx, l: &List, count_path: &str, v: Value) {
     cx.set(count_path, v);
 }
 
+/// The name a table row is shown with. A table with a names table shows an id it has no name
+/// for as "Item <id>": its name text is the id, once empty fields (`0`, `-1`) are left out, so
+/// Resident Evil 2's "15 -1" (an item) and "0 21" (a weapon) give "Item 15" and "Item 21".
+fn table_row_name(t: &Table, name: String) -> String {
+    if let Some((_, n)) = t.names.iter().find(|(id, _)| *id == name) {
+        return n.to_string();
+    }
+    if t.names.is_empty() {
+        return name;
+    }
+    let parts: Vec<&str> = name.split(' ').filter(|p| !matches!(*p, "0" | "-1")).collect();
+    match parts.as_slice() {
+        [id] if id.parse::<i64>().is_ok() => format!("Item {id}"),
+        _ => name,
+    }
+}
+
 /// Whether a table row is shown under `only`, given its names (its id and the name it is shown
 /// with): names starting with `!` are left out (empty slots, say), and any other names, when
 /// there are some, are the only rows shown.
@@ -623,7 +640,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         // `only` may give the row's id or the name it is shown with.
                         let raw = row_name(cx, key, key_name);
                         let shown = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
-                        let shown = t.names.iter().find(|(id, _)| *id == shown).map_or(shown, |(_, n)| n.to_string());
+                        let shown = table_row_name(t, shown);
                         only_keeps(t.only, &[&raw, &shown])
                     }).map(|(r, (key, key_name))| (r, key, key_name)).collect();
                 let n = rows.len();
@@ -656,12 +673,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 })
                                 .collect();
                             for (r, key, key_name) in rows.iter() {
-                                let (r, name) = (*r, row_name(cx, key, key_name));
-                                if !q.is_empty() && !name.to_lowercase().contains(&q) {
+                                let (r, raw) = (*r, row_name(cx, key, key_name));
+                                let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
+                                let name = table_row_name(t, name);
+                                // The search finds a row by the name it is shown with or by its id.
+                                if !q.is_empty() && !name.to_lowercase().contains(&q) && !raw.to_lowercase().contains(&q) {
                                     continue;
                                 }
-                                let name = choices::lookup_name(cx.root, s.name, t.path, &name).unwrap_or(name);
-                                let name = t.names.iter().find(|(id, _)| *id == name).map_or(name, |(_, n)| n.to_string());
                                 if name.is_empty() {
                                     ui.label(format!("#{}", r + 1));
                                 } else {
@@ -887,6 +905,22 @@ pub(crate) mod tests {
         assert!(only_keeps(&["a", "!b"], &["a"]) && !only_keeps(&["a", "!b"], &["b"]) && !only_keeps(&["a", "!b"], &["c"]));
         // A row listed by the name it is shown with (an id with a name table).
         assert!(only_keeps(&["Roubles"], &["5449016a4bdc2d6f028b456f", "Roubles"]));
+    }
+
+    /// Resident Evil 2 names its items ("id -1") and weapons ("0 id"); an id without a name
+    /// shows as "Item <id>", and a table without names keeps its text as it is.
+    #[test]
+    fn resident_evil_2_rows_are_named() {
+        let s = all().iter().find(|s| s.name == "Resident Evil 2 (2019)").unwrap();
+        for t in s.tables {
+            assert_eq!(table_row_name(t, "15 -1".into()), "Handgun Ammo");
+            assert_eq!(table_row_name(t, "0 21".into()), "MQ 11");
+            assert_eq!(table_row_name(t, "0 1".into()), "Matilda");
+            assert_eq!(table_row_name(t, "999 -1".into()), "Item 999");
+            assert_eq!(table_row_name(t, "0 998".into()), "Item 998");
+        }
+        let re3 = all().iter().find(|s| s.name == "Resident Evil 3 (2020)").unwrap();
+        assert_eq!(table_row_name(&re3.tables[0], "151 -1".into()), "151 -1");
     }
 
     /// Resident Evil 2 and 3 keep every inventory and item box slot, empty ones as item 0 and
