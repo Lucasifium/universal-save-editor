@@ -428,7 +428,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Palworld | *Player*: technology points, ancient technology points, Lifmunk effigies and the record counters |
+| Palworld | *World*: each player's level, experience and stat points, and each Pal's level, experience, rank, talents (IVs), souls and up to four passive skills picked by name, from a list you can filter (`Level.sav`). A value the save leaves out because it is at its default (a Pal at level 1, a stat at 0) is added when you change it, and a new level moves the experience to match. *Player* (`Players\*.sav`): technology points, ancient technology points, Lifmunk effigies and the record counters. Checked on public saves, not yet tried in the game |
 | Pathfinder: Kingmaker, Wrath of the Righteous | *Party*: money; the player and each companion's ability scores, experience, classes and levels, and base hit points (Wrath: mythic rank too). Kingmaker: a *Story flags* list of the save's named story and unlock flags (romances, kingdom buildings, quest choices) |
 | Pathway | *Expedition*: cash, fuel, ammunition, supplies and the day of the expedition (checked on a public save, not yet tried in the game) |
 | PAYDAY 2 | *Crew*: spending cash, offshore account, level, infamy rank and points, skill points and Continental coins, from `saveNNN.sav` (the XOR encryption, block checksums and closing hash are handled for you; checked on a public save, not yet tried in the game) |

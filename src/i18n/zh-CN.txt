@@ -32873,7 +32873,6 @@ Red goo destroyed
 Bricks destroyed
 = 摧毁的砖块
 
-
 # Nuclear Throne screen
 Game screen: each mutant's runs, wins, deaths and kills. Plain JSON, written back without the game's spacing; turn Steam Cloud off before editing. Checked on a public save, not yet tried in the game
 = 游戏界面：每个变异体的游玩局数、胜利、死亡和击杀。纯 JSON，写回时不保留游戏原有的空格；编辑前请关闭 Steam 云存档。已在公开存档上验证，尚未在游戏中试过
@@ -32883,7 +32882,6 @@ nuclearthrone.sav from %LOCALAPPDATA%\\nuclearthrone (not the backup beside it; 
 
 Mutants
 = 变异体
-
 
 # Split Fiction screen
 Game screen: jumps, trick points, the cats found and the phone game's progress. The text values are read as numbers and on/off flags and written back in the game's own layout. Checked on public saves, not yet tried in the game
@@ -32916,7 +32914,6 @@ Baba Yaga cat
 Garden cat
 = 花园的猫
 
-
 # ICARUS screen
 Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
 = 游戏界面：每个角色的经验、经验债务和死亡或放弃标记（Characters.json），以及账号的信用点、奇异物质、退款代币和许可证（Profile.json）。该游戏以联网为主：只编辑离线或单人存档。依据游戏开源编辑器记录的结构制作；未找到这些文件的公开存档，因此仅在自制文件上测试过
@@ -32936,7 +32933,6 @@ Abandoned
 Account resources
 = 账号资源
 
-
 # Gears Tactics screen
 Game screen: each soldier's health, accuracy, strength, movement and ability points, and the roster size. The plain Unreal save is edited in place. Checked on a public save, not yet tried in the game
 = 游戏界面：每名士兵的生命值、命中率、力量、移动力和技能点，以及小队规模。普通的虚幻引擎存档直接原位编辑。已在公开存档上验证，尚未在游戏中试过
@@ -32949,7 +32945,6 @@ Movement
 
 Roster size
 = 小队规模
-
 
 # Timberborn screen
 Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
@@ -35895,6 +35890,95 @@ Map fragments
 
 New Game+ cycle
 = 周目（NG+）
+
+# Palworld world screen
+
+Players
+= 玩家
+
+Pals
+= 帕鲁
+
+No players in this world yet.
+= 这个世界还没有玩家。
+
+No Pals in this world yet.
+= 这个世界还没有帕鲁。
+
+Player {0}
+= 玩家 {0}
+
+Unused stat points
+= 未分配属性点
+
+Stat points spent
+= 已分配属性点
+
+Extra stat points
+= 额外属性点
+
+Capture rate
+= 捕获率
+
+Work speed
+= 工作速度
+
+Hunger reduction
+= 饥饿减缓
+
+Swim speed
+= 游泳速度
+
+Food decay reduction
+= 食物腐坏减缓
+
+Jump power
+= 跳跃力
+
+Glide speed
+= 滑翔速度
+
+Climb speed
+= 攀爬速度
+
+Status resistance
+= 异常状态抗性
+
+EXP bonus
+= 经验加成
+
+Rainbow passive chance
+= 彩虹词条概率
+
+Movement speed
+= 移动速度
+
+Sphere homing
+= 帕鲁球追踪
+
+Stamina use reduction
+= 耐力消耗减少
+
+name or passive
+= 名称或词条
+
+Showing {0} of {1}; type in the filter to find the rest.
+= 显示 {1} 个中的 {0} 个；在筛选框中输入以找到其余的。
+
+Pick a Pal to edit it.
+= 选择一只帕鲁进行编辑。
+
+Talents (IVs)
+= 个体值 (IV)
+
+Passive skills
+= 被动技能
+
+This Pal has no passive skills, and the save has no list to add them to.
+= 这只帕鲁没有被动技能，存档里也没有可添加的列表。
+
+Raising the level doesn't give the stat points the game hands out on level-up: add them to Unused stat points.
+= 提高等级不会获得游戏升级时发放的属性点：请把它们加到未分配属性点。
 
 # Madden NFL screen
 Players
