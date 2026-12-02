@@ -715,6 +715,18 @@ pub fn set_data_version(ctx: &egui::Context, v: u64) {
     ctx.data_mut(|d| d.insert_temp(egui::Id::new(DATA_VERSION), v));
 }
 
+/// Whether two tab titles name the same tab: equal, or equal but for the count at their end
+/// ("Loot (2)" and "Loot (1)" once a piece is removed), so the open tab stays open as it changes.
+pub fn same_tab(a: &str, b: &str) -> bool {
+    fn stem(t: &str) -> &str {
+        match t.strip_suffix(')').and_then(|r| r.rsplit_once(" (")) {
+            Some((head, n)) if n.starts_with(|c: char| c.is_ascii_digit()) => head,
+            _ => t,
+        }
+    }
+    a == b || stem(a) == stem(b)
+}
+
 /// Draws a top-level panel's body as a tab: in place when it is the open tab, out of sight (and
 /// not clickable) when it isn't. Both take the same ids, so what a panel remembers (an open
 /// group, a scroll position) survives switching tabs.
@@ -728,7 +740,7 @@ fn tab_body(ui: &mut Ui, title: &str, body: impl FnOnce(&mut Ui)) {
     let edits = edits_so_far(ui);
     // The open tab; a title the screen no longer draws leaves the first one open.
     let shown = sections(&ctx);
-    let open = active_section(&ctx).filter(|_| !shown.is_empty() && page_tabs(&ctx).is_none()).map(|a| if shown.iter().any(|s| s.title == a) { a } else { shown[0].title.clone() });
+    let open = active_section(&ctx).filter(|_| !shown.is_empty() && page_tabs(&ctx).is_none()).map(|a| shown.iter().find(|s| s.title == a).or_else(|| shown.iter().find(|s| same_tab(&s.title, &a))).unwrap_or(&shown[0]).title.clone());
     let hidden = open.as_ref().is_some_and(|o| o != title);
     // A hidden tab whose data hasn't changed since it was last laid out isn't laid out again:
     // its edit mark and quick actions are taken from then (a screen with hundreds of tabs took
@@ -1115,11 +1127,9 @@ impl GameCtx<'_> {
         let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p, w)| (l.as_ref(), p.as_ref(), *w)).filter(|(_, p, _)| self.get(p).is_some()).collect();
         let widest = rows.iter().map(|r| r.2).fold(0.0, f32::max);
         row_columns(ui, 360.0, rows.len(), |ui, range, col| {
-            let mut grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]);
-            // On a phone a long label is held to the room left of its box (and −/+) and wraps.
-            if ui.ctx().screen_rect().width() < 640.0 {
-                grid = grid.max_col_width((ui.available_width() - widest - 12.0 - 84.0).max(90.0));
-            }
+            // A long label is held to the room left of its box (and −/+) and wraps: on a phone it went
+            // past the edge, on a desktop it left the panel one half-empty column.
+            let grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]).max_col_width((ui.available_width() - widest - 12.0 - 84.0).max(90.0));
             grid.show(ui, |ui| {
                 for (label, p, w) in &rows[range] {
                     self.grid_row(ui, label, p, *w);
@@ -1147,7 +1157,8 @@ impl GameCtx<'_> {
         ui.horizontal(|ui| {
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().strong_text_color() };
             let box_w = if n.fract().abs() > 1e-9 { 84.0 } else { 52.0 };
-            let label_w = attribute_label_width(ui, group, name, box_w);
+            // A bar takes at least 38 px after the box, so the name leaves room for it too.
+            let label_w = attribute_label_width(ui, group, name, box_w + if cap.is_some() { 38.0 } else { 0.0 });
             ui.allocate_ui_with_layout(egui::vec2(label_w, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(name).color(c)).truncate());
@@ -1922,6 +1933,17 @@ mod tests {
     }
 
     #[test]
+    fn a_tab_stays_open_when_its_count_changes() {
+        assert!(super::same_tab("Loot (2)", "Loot (1)"));
+        assert!(super::same_tab("Bank (1,024)", "Bank (999)"));
+        assert!(super::same_tab("Inventory (12 stacks)", "Inventory (11 stacks)"));
+        assert!(super::same_tab("Skills", "Skills"));
+        assert!(!super::same_tab("Loot (2)", "Bank (2)"));
+        assert!(!super::same_tab("Slot 1 (Main)", "Slot 1 (Alt)"));
+        assert!(!super::same_tab("Skills", "Skills (old)"));
+    }
+
+    #[test]
     fn friendly_words() {
         assert_eq!(words("MetaCardPointsCommon"), "Meta card points common");
         assert_eq!(words("current_health"), "Current health");
@@ -1932,7 +1954,8 @@ mod tests {
 
 /// The width for the name of an attribute line: 110 px, or what the longest name among the
 /// lines of the same column needed on the last frame (a translated name is often longer), as
-/// far as the value box and its −/+ leave room. All lines of a column get the same width, so
+/// far as the value box (and a bar after it: `box_w` is all of what follows the name) and its −/+
+/// leave room. All lines of a column get the same width, so
 /// their boxes stay in one line.
 fn attribute_label_width(ui: &Ui, group: egui::Id, name: &str, box_w: f32) -> f32 {
     const BASE: f32 = 110.0;
@@ -1943,7 +1966,9 @@ fn attribute_label_width(ui: &Ui, group: egui::Id, name: &str, box_w: f32) -> f3
     let (last, now, at) = ui.ctx().data(|d| d.get_temp::<(f32, f32, u64)>(key)).unwrap_or((0.0, 0.0, frame));
     let (last, now) = if at == frame { (last, now.max(text_w)) } else { (now, text_w) };
     ui.ctx().data_mut(|d| d.insert_temp(key, (last, now, frame)));
-    let room = (ui.available_width() - box_w - 84.0).max(BASE);
+    // On a phone a name that needs more than the room left is shortened (in full on hover) rather
+    // than pushing the box and its −/+ past the edge.
+    let room = (ui.available_width() - box_w - 84.0 - 2.0 * ui.spacing().item_spacing.x).max(60.0);
     BASE.max(last).max(text_w).min(room)
 }
 
