@@ -17573,9 +17573,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = Her tür titanite, Dragon Scales ve Demon Titanite, her biri taşıyabileceğiniz 99'a kadar.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= Teçhizat her eşyanın seri numarasından (seviye ve kontrolü) okunur; adlar oyunun parça tablolarını gerektirir, bu yüzden gösterilmez ve teçhizat düzenlenmez. Bankada {0} eşya.
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = Bu karakterin doğrudan taşıdığı her eşyadan kaç tane olduğu (çantalardaki eşyalar listelenmez), oyunun eşya girdisindeki adla. Bir yığın boyutunu değiştirin veya aşağıdan eşya ekleyin; oyun bir yığını eşyanın izin verdiği kadara kırpabilir.
 
@@ -27994,9 +27991,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = Oyun ekranı: seviye ve deneyim (40'a kadar), yetenek puanları, altın, ay küreleri ve cephane; teçhizat listelenir (slot, favori/çöp), düzenlenmez. Kaydederken yeniden şifrelenir. Düzenlenmiş kayıtlar oyunda henüz denenmedi
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= Oyun ekranı: seviye ve deneyim, yetenek puanları, para, Eridium, cephane ve SDU seviyeleri; teçhizat listelenir (slot, favori/çöp), düzenlenmez. Kaydederken yeniden şifrelenir. Düzenlenmiş kayıtlar oyunda henüz denenmedi
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = Oyun ekranı: seviye, XP, kalpler ve coşku, tarikat inancı, seviye ve doktrin seviyeleri ile eşya adına göre envanter; kereste, taş, kemik, ot, tahta, taş blok, altın, kristal kırıkları, örümcek ipeği ve kabukları 999'a dolduran (tahmini) bir Üretim malzemelerini en üste çıkar düğmesiyle. Herkese açık bir örnek kayıtta denetlendi, oyunda henüz denenmedi
 
@@ -28014,9 +28008,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = Oyun ekranı: seviye, deneyim, para, harcanmamış puanlar, beş nitelik ve yetenek seviyeleri (depo dosyaları okunmaz). Oyunda henüz denenmedi
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= Oyun ekranı: seviye, deneyim, yetenek puanları, para, Eridium (The Pre-Sequel'de Moonstone; Borderlands 2'de Seraph kristalleri ve Torgue jetonları), cephane ve cephane SDU'ları; Borderlands 2 ve The Pre-Sequel'de ayrıca sırt çantası ve banka SDU'ları (sağladıkları yerle), silah slotları ve tamamlanan oyun turları (True ve Ultimate Vault Hunter Mode'u açar); teçhizat listelenir (seviye, slot), düzenlenmez. Paketleme ve sağlama toplamları kaydederken yeniden yapılır. Düzenlenmiş kayıtlar oyunda henüz denenmedi
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = Oyun ekranı: her karakter kaydının seviyesi, deneyimi, yetenek puanları, parası, yetenek seviyeleri ve cephanesi. Eşyalar ve silahlar olduğu gibi bırakılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
@@ -37039,3 +37030,127 @@ Trapper
 
 Vault
 = Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= Kodlardan teçhizat ekle
+
+Add gear to the bank
+= Bankaya teçhizat ekle
+
+All gear to level {0}
+= Tüm teçhizatı {0}. seviyeye getir
+
+Artifact
+= Eser
+
+Bank ({0})
+= Banka ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= Banka SDU'ları 28'e, kayıp ganimet SDU'ları 10'a kadar çıkar.
+
+Bank and lost loot
+= Banka ve kayıp ganimet
+
+Class mod
+= Sınıf modu
+
+Code
+= Kod
+
+Common
+= Sıradan
+
+Diamond keys
+= Elmas anahtarlar
+
+Don't add
+= Ekleme
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= Her kodun sağlaması ve sürümü eklenmeden önce denetlenir. Yine de bir kod, oyunun üretmeyeceği teçhizat (başka bir düzenleyicinin parçaları) içerebilir; yalnızca güvendiğiniz kodları ekleyin.
+
+Forget the codes added so far.
+= Şimdiye kadar eklenen kodları unut.
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= Oyun ekranı: seviye ve deneyim, yetenek puanları, para, eridyum, cephane ve SDU seviyeleri; ad, nadirlik ve üreticiyle teçhizat: her eşyanın seviyesini değiştirme, kuşanılmamış teçhizatı kaldırma, BL3(…) teçhizat kodlarını kopyalama ve kodlardan teçhizat ekleme. Profil (profile.sav): altın, elmas ve Vault Card anahtarları, Muhafız Rütbesi jetonları, banka ve kayıp ganimet SDU'ları ve banka teçhizatı aynı şekilde. Kaydederken yeniden şifrelenir. Düzenlenen kayıtlar henüz oyunda denenmedi
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Oyun ekranı: seviye, deneyim, yetenek puanları, para, eridyum, Seraph kristalleri ve Torgue jetonları, cephane ve cephane SDU'ları, sırt çantası ve banka SDU'ları (verdikleri yerle), silah yuvaları ve tamamlanan oynanışlar (Gerçek ve Nihai Kasa Avcısı modlarını açar); sırt çantası ve bankadaki teçhizat: her eşyanın seviyesini değiştirme, kuşanılmamış teçhizatı kaldırma, BL2(…) teçhizat kodlarını kopyalama ve kodlardan teçhizat ekleme. Paketleme ve sağlamalar kaydederken yeniden yapılır. Düzenlenen kayıtlar henüz oyunda denenmedi
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Oyun ekranı: seviye, deneyim, yetenek puanları, para, ay taşı, cephane ve cephane SDU'ları, sırt çantası ve banka SDU'ları (verdikleri yerle), silah yuvaları ve tamamlanan oynanışlar; teçhizat listelenir (seviye, yuva), düzenlenmez. Paketleme ve sağlamalar kaydederken yeniden yapılır. Düzenlenen kayıtlar henüz oyunda denenmedi
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= Teçhizat her eşyanın seri numarasından okunur (seviye ve sağlaması); adlar oyunun parça tablolarını gerektirdiğinden gösterilmez ve The Pre-Sequel teçhizatı düzenlenmez.
+
+Golden keys
+= Altın anahtarlar
+
+Grenade mod
+= Bomba modu
+
+Guardian Rank
+= Muhafız Rütbesi
+
+Heavy weapon
+= Ağır silah
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= Anahtarlar bu profildeki tüm karakterlerce paylaşılır. Altın anahtarlar Sanctuary'deki altın sandığı açar; Vault Card anahtarları kendi sezonlarının sandıklarını açar.
+
+Legendary
+= Efsanevi
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= Seviye (deneyim üzerinden), yetenek puanları, para, eridyum, cephane, SDU seviyeleri ve her teçhizat parçasının seviyesi değiştirilebilir, teçhizat kodlardan eklenebilir veya kaldırılabilir; kayıt kaydederken yeniden şifrelenir. Önce oyunun bulut kaydını kapatın, yoksa eski kayıt geri gelebilir.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= Seviye 1 ile {0} arasındadır; parçalar, kutsamalar ve Kargaşa seviyesi olduğu gibi kalır. {1} eşya kayıp ganimet makinesinde bekliyor (oyunda görünür, burada değil).
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Seviye, deneyim, yetenek puanları, para, eridyum, cephane, cephane SDU seviyeleri ve her teçhizat parçasının seviyesi değiştirilebilir, teçhizat kodlardan eklenebilir veya kaldırılabilir; karakter verisi yeniden kodlanır ve sağlamaları (CRC-32 ve SHA-1) kaydederken yazılır. Önce oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri koyabilir.
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Seviye, deneyim, yetenek puanları, para, ay taşı, cephane ve cephane SDU seviyeleri değiştirilebilir; karakter verisi yeniden kodlanır ve sağlamaları (CRC-32 ve SHA-1) kaydederken yazılır. Silahlar ve eşyalar gösterilir, düzenlenmez. Önce oyun için Steam Cloud'u kapatın, yoksa eski kaydı geri koyabilir.
+
+Manufacturer
+= Üretici
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= Bir veya daha fazla kod yapıştırın, örneğin BL2(BwAAAAD…)
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= Bir veya daha fazla kod yapıştırın, örneğin BL3(AwAAAAB…)
+
+Rare
+= Nadir
+
+Rarity
+= Nadirlik
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= Burada listelenen tüm teçhizatın seviyesini karakterin seviyesine ayarlar; oyunun şimdi düşüreceği gibi.
+
+Spent on rewards
+= Ödüllere harcanan
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= Jetonlar oyunda Muhafız Rütbesi ödüllerine harcanır. Rütbe, harcanan ve kalan jetonların toplamıdır; jeton eklemek onu yükseltir, burada asla düşürülmez. Karakterler kendi kopyalarını tutar ve daha yüksek rütbeli biri yüklendiğinde oyun onu geri getirebilir.
+
+Uncommon
+= Sıra dışı
+
+Very rare
+= Çok nadir
+
+{0} code(s) ready to add.
+= Eklenmeye hazır {0} kod.
+
+{0} item(s) will be put in the backpack when you save.
+= Kaydederken {0} eşya sırt çantasına konacak.
+
+{0} item(s) will be put in the bank when you save.
+= Kaydederken {0} eşya bankaya konacak.

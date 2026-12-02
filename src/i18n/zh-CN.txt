@@ -17633,9 +17633,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = 所有种类的 Titanite、Dragon Scale 和 Demon Titanite，各补到可携带的 99 个。
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= 装备从每件物品的序列号中读取（等级及其校验）；名称需要游戏的零件表，因此不显示，装备也无法编辑。银行中有 {0} 件物品。
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = 该角色直接携带的每种物品数量（包内物品不列出），以游戏的物品条目命名。可更改堆叠数量，或在下方添加物品；游戏可能会把堆叠削减到该物品允许的数量。
 
@@ -28057,9 +28054,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = 游戏界面：等级和经验（最高 40 级）、技能点、金币、moon orbs 和弹药；装备只列出（栏位、收藏/垃圾标记），不可编辑。保存时会重新加密。编辑后的存档尚未在游戏中测试
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= 游戏界面：等级和经验、技能点、金钱、Eridium、弹药和 SDU 等级；装备只列出（栏位、收藏/垃圾标记），不可编辑。保存时会重新加密。编辑后的存档尚未在游戏中测试
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = 游戏界面：等级、XP、心和 fervour、教团信仰、等级和教义等级，以及按物品名称列出的物品栏，并带有“制作材料拉满”按钮，可将木材、石头、骨头、草、木板、石砖、金子、水晶碎片、蜘蛛丝和贝壳补满至 999（为估计值）。已在公开的样本存档上检查，尚未在游戏中测试
 
@@ -28077,9 +28071,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = 游戏界面：等级、经验、金钱、未分配点数、五项属性和技能等级（不读取仓库文件）。尚未在游戏中测试
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= 游戏界面：等级、经验、技能点、金钱、Eridium（The Pre-Sequel 中为 Moonstone；Borderlands 2 中为 Seraph crystals 和 Torgue tokens）、弹药和弹药 SDU；在 Borderlands 2 和 The Pre-Sequel 中还有背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目数（可开启 True 和 Ultimate Vault Hunter Mode）；装备只列出（等级、栏位），不可编辑。保存时会重新打包并重新生成校验和。编辑后的存档尚未在游戏中测试
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = 游戏界面：每个角色存档的等级、经验、技能点、金钱、技能等级和弹药。物品和武器保持原样。已在公开存档上检查，尚未在游戏中测试
@@ -37089,3 +37080,127 @@ Trapper
 
 Vault
 = Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= 从代码添加装备
+
+Add gear to the bank
+= 向银行添加装备
+
+All gear to level {0}
+= 所有装备设为等级 {0}
+
+Artifact
+= 神器
+
+Bank ({0})
+= 银行（{0}）
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= 银行 SDU 最高 28 级，失物 SDU 最高 10 级。
+
+Bank and lost loot
+= 银行和失物
+
+Class mod
+= 职业模组
+
+Code
+= 代码
+
+Common
+= 普通
+
+Diamond keys
+= 钻石钥匙
+
+Don't add
+= 不添加
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= 添加前会检查每个代码的校验值和版本。代码仍可能包含游戏不会生成的装备（来自其他编辑器的部件），所以只添加你信任的代码。
+
+Forget the codes added so far.
+= 放弃目前已添加的代码。
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= 游戏界面：等级和经验、技能点、金钱、Eridium、弹药和 SDU 等级；装备显示名称、稀有度和制造商：可更改每件物品的等级、移除未装备的装备、复制 BL3(…) 装备代码以及从代码添加装备。档案（profile.sav）：金色、钻石和 Vault Card 钥匙、Guardian Rank 代币、银行和失物 SDU，以及以同样方式处理的银行装备。保存时会重新加密。编辑后的存档尚未在游戏中测试
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 游戏界面：等级、经验、技能点、金钱、Eridium、Seraph 水晶和 Torgue 代币、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目（解锁 True 和 Ultimate Vault Hunter Mode）；背包和银行中的装备：可更改每件物品的等级、移除未装备的装备、复制 BL2(…) 装备代码以及从代码添加装备。保存时会重做打包和校验和。编辑后的存档尚未在游戏中测试
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 游戏界面：等级、经验、技能点、金钱、Moonstone、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目；装备只列出（等级、栏位），不可编辑。保存时会重做打包和校验和。编辑后的存档尚未在游戏中测试
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= 装备从每件物品的序列号读取（等级及其校验）；名称需要游戏的部件表，因此不显示，Pre-Sequel 的装备不可编辑。
+
+Golden keys
+= 金色钥匙
+
+Grenade mod
+= 手雷模组
+
+Guardian Rank
+= Guardian Rank
+
+Heavy weapon
+= 重武器
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= 钥匙由此档案的所有角色共享。金色钥匙可打开 Sanctuary 的金色宝箱；Vault Card 钥匙可打开该赛季的宝箱。
+
+Legendary
+= 传奇
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= 等级（通过经验设置）、技能点、金钱、Eridium、弹药、SDU 等级和每件装备的等级都可以更改，装备可以从代码添加或移除；保存时会重新加密存档。请先关闭游戏的云存档，否则旧存档可能会回来。
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= 等级范围为 1 到 {0}；部件、附魔和 Mayhem 等级保持不变。失物机里有 {1} 件物品在等待（在游戏中显示，不在这里显示）。
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 等级、经验、技能点、金钱、Eridium、弹药、弹药 SDU 等级和每件装备的等级都可以更改，装备可以从代码添加或移除；保存时会重新编码角色数据并写入其校验和（CRC-32 和 SHA-1）。请先关闭游戏的 Steam 云，否则它可能会把旧存档放回来。
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 等级、经验、技能点、金钱、Moonstone、弹药和弹药 SDU 等级可以更改；保存时会重新编码角色数据并写入其校验和（CRC-32 和 SHA-1）。武器和物品只显示，不可编辑。请先关闭游戏的 Steam 云，否则它可能会把旧存档放回来。
+
+Manufacturer
+= 制造商
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= 粘贴一个或多个代码，例如 BL2(BwAAAAD…)
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= 粘贴一个或多个代码，例如 BL3(AwAAAAB…)
+
+Rare
+= 稀有
+
+Rarity
+= 稀有度
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= 将此处列出的所有装备的等级设为角色等级，就像现在掉落的一样。
+
+Spent on rewards
+= 已用于奖励
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= 代币在游戏中用于 Guardian Rank 奖励。等级等于已用代币加剩余代币，所以添加代币会提升等级；这里永远不会降低它。角色也各自保存一份副本，载入等级更高的角色时游戏可能会把它恢复。
+
+Uncommon
+= 罕见
+
+Very rare
+= 非常稀有
+
+{0} code(s) ready to add.
+= {0} 个代码可以添加。
+
+{0} item(s) will be put in the backpack when you save.
+= 保存时将有 {0} 件物品放入背包。
+
+{0} item(s) will be put in the bank when you save.
+= 保存时将有 {0} 件物品放入银行。

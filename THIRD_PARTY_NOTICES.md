@@ -150,9 +150,9 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [dragon-age-save-editor (Dragon Age: Origins stat ids, approval and campaign ids)](https://github.com/AlekseiTovkachev/dragon-age-save-editor) | Aleksei Tovkachev | MIT |
 | [xoreos (GFF V4 layout and field ids)](https://github.com/xoreos/xoreos) | xoreos team | facts only (file layouts, ids and names), credited |
 | [God of War (2018) and Ragnarök save editors "Forja" (item ids and names; credits kg971 and xcier)](https://github.com/wilypizza-svg) | wilypizza-svg (José Murilo) | facts only (file layouts, ids and names), credited |
-| [Gibbed.Borderlands2 (Borderlands 2 / The Pre-Sequel save container, Huffman coding, field numbers; no code)](https://github.com/gibbed/Gibbed.Borderlands2) | Rick (gibbed) | Zlib (facts used, no code) |
+| [Gibbed.Borderlands2 (Borderlands 2 / The Pre-Sequel save container, Huffman coding, field numbers; item serial encryption, check and level fields and BL2 gear codes, ported)](https://github.com/gibbed/Gibbed.Borderlands2) | Rick (gibbed) | Zlib |
 | [borderlands2 (black market order, ammo capacities, currency slots, item header bit widths)](https://github.com/apocalyptech/borderlands2) | CJ Kucera (apocalyptech) | facts only (file layouts, ids and names), credited |
-| [bl3-cli-saveedit (Borderlands 3 save keys, currency hashes, experience table, SDU limits, item flags)](https://github.com/apocalyptech/bl3-cli-saveedit) | CJ Kucera (apocalyptech) | Zlib |
+| [bl3-cli-saveedit (Borderlands 3 save and profile keys, currency and key hashes, experience table, SDU limits, item flags, item serial layout and gear codes; the gear tables in src/fmt/bl3_gear.txt come from its inventory serial database and balance name mapping)](https://github.com/apocalyptech/bl3-cli-saveedit) | CJ Kucera (apocalyptech) | Zlib |
 | [Borderlands3Protos (Borderlands 3 protobuf field numbers)](https://github.com/gibbed/Borderlands3Protos) | Rick (gibbed) | facts only (file layouts, ids and names), credited |
 | [grim-dawn-save-editor (Grim Dawn character block layouts, ported)](https://github.com/kraken444444/grim-dawn-save-editor) | Zez (kraken444444) | MIT |
 | [gd-edit (Grim Dawn item, stash tab, skill and hotbar layouts of Fangs of Asterkarn saves)](https://github.com/GrimDawn-max/gd-edit) | GrimDawn-max and gd-edit contributors | facts only (file layouts, ids and names), credited |
@@ -280,7 +280,8 @@ Copyright notices of the projects above whose code or tables were used:
 - P3R Save Lab (Persona 3 Reload save layout and field positions): Copyright (c) 2026 P3R Save Lab contributors. Licensed under MIT.
 - P3R-Save-EnDecryptor (Persona 3 Reload Steam save encryption): Copyright (c) 2024 illusion0001. Licensed under MIT.
 - P4G Save Tool (Persona 4 Golden field positions): Copyright (c) 2016 Jack P. Fenech. Licensed under MIT.
-- bl3-cli-saveedit (Borderlands 3 save keys, currency hashes, experience table, SDU limits, item flags): Copyright (c) 2020-2021 CJ Kucera (cj@apocalyptech.com). Licensed under Zlib.
+- bl3-cli-saveedit (Borderlands 3 save and profile keys, currency and key hashes, experience table, SDU limits, item flags, item serial layout, gear codes and gear tables): Copyright (c) 2020-2021 CJ Kucera (cj@apocalyptech.com). Licensed under Zlib. Altered: rewritten in Rust; the tables were trimmed to object names.
+- Gibbed.Borderlands2 (Borderlands 2 item serial encryption, check and gear codes): Copyright (c) 2019 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib. Altered: rewritten in Rust.
 - fallout-se (Fallout and Fallout 2 save layout and name tables): Copyright (c) 2026 Ali Raheem. Licensed under MIT OR Apache-2.0.
 - dragon-age-save-editor (Dragon Age: Origins stat ids, approval and campaign ids): Copyright (c) 2026 Aleksei Tovkachev. Licensed under MIT.
 - vampire-survivors-save-editor (Vampire Survivors checksum and number styles): Copyright (c) 2026 chrisdfennell. Licensed under MIT.

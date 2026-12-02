@@ -17573,9 +17573,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = 모든 종류의 티타나이트, Dragon Scales, Demon Titanite를 각각 소지 가능한 99개까지.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= 장비는 각 아이템의 시리얼(레벨과 그 검증값)에서 읽습니다. 이름에는 게임의 파츠 테이블이 필요해 표시되지 않으며 장비는 편집되지 않습니다. 은행에 아이템 {0}개.
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = 이 캐릭터가 직접 소지한 각 아이템의 개수입니다(가방 안의 아이템은 나열되지 않음). 게임의 아이템 항목 이름으로 표시됩니다. 스택 크기를 변경하거나 아래에서 아이템을 추가하세요. 게임이 아이템이 허용하는 만큼으로 스택을 줄일 수 있습니다.
 
@@ -27994,9 +27991,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = 게임 화면: 레벨과 경험치(40까지), 스킬 포인트, 골드, 달 오브, 탄약. 장비는 나열만 하며(슬롯, 즐겨찾기/잡동사니) 편집하지 않습니다. 저장할 때 다시 암호화합니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= 게임 화면: 레벨과 경험치, 스킬 포인트, 돈, Eridium, 탄약, SDU 레벨. 장비는 나열만 하며(슬롯, 즐겨찾기/잡동사니) 편집하지 않습니다. 저장할 때 다시 암호화합니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = 게임 화면: 레벨, XP, 하트와 열정, 교단 신앙, 레벨, 교리 레벨, 그리고 아이템 이름별 인벤토리. 제작 재료 최대로 버튼은 목재, 돌, 뼈, 풀, 판자, 석재 블록, 금, 크리스털 조각, 거미줄, 조개껍데기를 999까지 채웁니다(추정치). 공개 샘플 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
@@ -28014,9 +28008,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = 게임 화면: 레벨, 경험치, 돈, 미사용 포인트, 다섯 가지 속성, 스킬 레벨(보관함 파일은 읽지 않음). 게임에서는 아직 시험하지 않았습니다
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Eridium(The Pre-Sequel에서는 Moonstone, Borderlands 2에서는 Seraph 크리스털과 Torgue 토큰), 탄약, 탄약 SDU. Borderlands 2와 The Pre-Sequel에서는 배낭 및 은행 SDU(늘어나는 공간 포함), 무기 슬롯, 완료한 플레이스루(True 및 Ultimate Vault Hunter Mode가 열림)도 포함합니다. 장비는 나열만 하며(레벨, 슬롯) 편집하지 않습니다. 압축과 체크섬은 저장할 때 다시 처리됩니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = 게임 화면: 각 캐릭터 세이브의 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 아이템과 무기는 그대로 둡니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -37039,3 +37030,127 @@ Trapper
 
 Vault
 = Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= 코드로 장비 추가
+
+Add gear to the bank
+= 은행에 장비 추가
+
+All gear to level {0}
+= 모든 장비를 레벨 {0}(으)로
+
+Artifact
+= 아티팩트
+
+Bank ({0})
+= 은행 ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= 은행 SDU는 28까지, 분실물 SDU는 10까지입니다.
+
+Bank and lost loot
+= 은행과 분실물
+
+Class mod
+= 클래스 모드
+
+Code
+= 코드
+
+Common
+= 일반
+
+Diamond keys
+= 다이아몬드 열쇠
+
+Don't add
+= 추가 안 함
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= 각 코드의 검사값과 버전은 추가하기 전에 확인합니다. 그래도 코드에 게임이 만들지 않는 장비(다른 편집기의 부품)가 들어 있을 수 있으니 믿을 수 있는 코드만 추가하세요.
+
+Forget the codes added so far.
+= 지금까지 추가한 코드를 취소합니다.
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= 게임 화면: 레벨과 경험치, 스킬 포인트, 돈, Eridium, 탄약, SDU 레벨. 장비는 이름, 희귀도, 제조사와 함께 표시: 각 아이템의 레벨 변경, 장착하지 않은 장비 제거, BL3(…) 장비 코드 복사, 코드로 장비 추가. 프로필(profile.sav): 골든, 다이아몬드, Vault Card 열쇠, Guardian Rank 토큰, 은행과 분실물 SDU, 은행 장비도 같은 방식으로. 저장할 때 다시 암호화합니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Eridium, Seraph 크리스탈과 Torgue 토큰, 탄약과 탄약 SDU, 배낭과 은행 SDU(늘어나는 칸 수 포함), 무기 슬롯, 완료한 회차(True 및 Ultimate Vault Hunter Mode가 열림). 배낭과 은행의 장비: 각 아이템의 레벨 변경, 장착하지 않은 장비 제거, BL2(…) 장비 코드 복사, 코드로 장비 추가. 저장할 때 패킹과 체크섬을 다시 만듭니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= 게임 화면: 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약과 탄약 SDU, 배낭과 은행 SDU(늘어나는 칸 수 포함), 무기 슬롯, 완료한 회차. 장비는 나열만 하며(레벨, 슬롯) 편집하지 않습니다. 저장할 때 패킹과 체크섬을 다시 만듭니다. 편집한 세이브는 게임에서 아직 시험하지 않았습니다
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= 장비는 각 아이템의 시리얼(레벨과 그 검사값)에서 읽습니다. 이름은 게임의 부품 표가 필요해서 표시하지 않으며, Pre-Sequel 장비는 편집하지 않습니다.
+
+Golden keys
+= 골든 열쇠
+
+Grenade mod
+= 수류탄 모드
+
+Guardian Rank
+= Guardian Rank
+
+Heavy weapon
+= 중화기
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= 열쇠는 이 프로필의 모든 캐릭터가 함께 씁니다. 골든 열쇠는 Sanctuary의 황금 상자를 열고, Vault Card 열쇠는 해당 시즌의 상자를 엽니다.
+
+Legendary
+= 전설
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= 레벨(경험치로 설정), 스킬 포인트, 돈, Eridium, 탄약, SDU 레벨, 각 장비의 레벨을 바꿀 수 있고, 장비를 코드로 추가하거나 제거할 수 있습니다. 저장할 때 세이브를 다시 암호화합니다. 먼저 게임의 클라우드 저장을 끄세요. 그렇지 않으면 예전 세이브가 돌아올 수 있습니다.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= 레벨은 1부터 {0}까지입니다. 부품, 인챈트, Mayhem 레벨은 그대로 유지됩니다. 분실물 기계에 아이템 {1}개가 기다리고 있습니다(게임에서 보이며 여기에는 표시되지 않음).
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 레벨, 경험치, 스킬 포인트, 돈, Eridium, 탄약, 탄약 SDU 레벨, 각 장비의 레벨을 바꿀 수 있고, 장비를 코드로 추가하거나 제거할 수 있습니다. 저장할 때 캐릭터 데이터를 다시 인코딩하고 체크섬(CRC-32와 SHA-1)을 기록합니다. 먼저 게임의 Steam Cloud를 끄세요. 그렇지 않으면 예전 세이브를 되돌릴 수 있습니다.
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= 레벨, 경험치, 스킬 포인트, 돈, Moonstone, 탄약, 탄약 SDU 레벨을 바꿀 수 있습니다. 저장할 때 캐릭터 데이터를 다시 인코딩하고 체크섬(CRC-32와 SHA-1)을 기록합니다. 무기와 아이템은 표시만 하고 편집하지 않습니다. 먼저 게임의 Steam Cloud를 끄세요. 그렇지 않으면 예전 세이브를 되돌릴 수 있습니다.
+
+Manufacturer
+= 제조사
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= BL2(BwAAAAD…) 같은 코드를 하나 이상 붙여넣으세요
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= BL3(AwAAAAB…) 같은 코드를 하나 이상 붙여넣으세요
+
+Rare
+= 희귀
+
+Rarity
+= 희귀도
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= 여기 있는 모든 장비의 레벨을 캐릭터 레벨로 맞춥니다. 지금 드롭되는 것과 같습니다.
+
+Spent on rewards
+= 보상에 사용함
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= 토큰은 게임에서 Guardian Rank 보상에 씁니다. 랭크는 쓴 토큰과 남은 토큰의 합이라서 토큰을 추가하면 랭크가 오릅니다. 여기서 낮아지지는 않습니다. 캐릭터도 자기 사본을 가지고 있어서, 랭크가 더 높은 캐릭터를 불러오면 게임이 그 값을 되돌릴 수 있습니다.
+
+Uncommon
+= 고급
+
+Very rare
+= 매우 희귀
+
+{0} code(s) ready to add.
+= 추가할 코드 {0}개가 준비되었습니다.
+
+{0} item(s) will be put in the backpack when you save.
+= 저장할 때 아이템 {0}개가 배낭에 들어갑니다.
+
+{0} item(s) will be put in the bank when you save.
+= 저장할 때 아이템 {0}개가 은행에 들어갑니다.

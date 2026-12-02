@@ -13,6 +13,7 @@
 //! black market (SDU) order, currency slots, ammo capacities and item header bit widths
 //! from apocalyptech's borderlands2 (facts only), checked against sample saves.
 
+use super::bl_serial;
 use crate::tree::{Backend, Patches, TreeDoc};
 use serde_json::{Map, Value};
 use std::collections::HashMap;
@@ -453,42 +454,101 @@ fn ammo_name(resource: &str) -> String {
 }
 
 /// What an inventory serial says once de-obfuscated: is its check right, is it a weapon,
-/// and its level (0: the item has none).
+/// its version, and its level (0: the item has none). The level is kept twice, as the
+/// manufacturer grade and the game stage; both are normally the same.
 pub struct Serial {
     pub ok: bool,
     pub weapon: bool,
+    pub version: u8,
     pub level: u32,
+    pub stage: u32,
+}
+
+/// The serial version Borderlands 2 writes (the Pre-Sequel's gear has its own tables).
+pub const BL2_SERIAL_VERSION: u8 = 7;
+/// The highest level gear can have (Ultimate Vault Hunter Mode with all Overpower levels).
+pub const MAX_GEAR_LEVEL: i64 = 80;
+
+/// Bit position of the level in a decrypted serial: after the header (5 bytes), the check
+/// (2), then, least significant bit first: set (8), type (17, or 13 for weapons), balance
+/// (20) and manufacturer (11). The game stage follows it.
+fn level_at(weapon: bool) -> usize {
+    56 + if weapon { 8 + 13 + 20 + 11 } else { 8 + 17 + 20 + 11 }
 }
 
 pub fn serial(s: &[u8]) -> Option<Serial> {
-    if s.len() < 8 {
-        return None;
-    }
-    let seed = i32::from_be_bytes(s[1..5].try_into().ok()?);
-    let mut t = s[5..].to_vec();
-    let mut x = ((seed >> 5) as u32) as u64;
-    for b in t.iter_mut() {
-        x = (x * 0x10A8_60C1) % 0xFFFF_FFFB;
-        *b ^= x as u8;
-    }
-    let r = (seed as u32 & 31) as usize % t.len();
-    t.rotate_right(r);
-    let check = u16::from_be_bytes([t[0], t[1]]);
-    let mut b = s[..5].to_vec();
-    b.extend([0xFF, 0xFF]);
-    b.extend_from_slice(&t[2..]);
-    if b.len() < 40 {
-        b.resize(40, 0xFF);
-    }
-    let c = crc32(&b);
+    let plain = bl_serial::decrypt(s)?;
     let weapon = s[0] & 0x80 != 0;
-    // Bit fields after the check, least significant bit first: set (8), type (17, or 13
-    // for weapons), balance (20), manufacturer (11), then the level (7).
-    let at = if weapon { 8 + 13 + 20 + 11 } else { 8 + 17 + 20 + 11 };
-    let bits = &t[2..];
-    let level = (0..7).map(|k| at + k).fold(0u32, |v, i| v | (u32::from(bits.get(i / 8).map_or(0, |b| (b >> (i % 8)) & 1)) << (i - at)));
-    Some(Serial { ok: ((c >> 16) ^ (c & 0xFFFF)) as u16 == check, weapon, level })
+    // Bits past the stored end read as 1s: the game pads serials with 0xFF.
+    let mut padded = plain.clone();
+    padded.resize(padded.len().max(40), 0xFF);
+    let at = level_at(weapon);
+    let level = bl_serial::bits(&padded, at, 7)? as u32;
+    let stage = bl_serial::bits(&padded, at + 7, 7)? as u32;
+    Some(Serial { ok: bl_serial::check_ok(&plain, true), weapon, version: s[0] & 0x7F, level, stage })
 }
+
+/// Can this serial's level be changed here: a Borderlands 2 serial whose check is right,
+/// with a level (grade and game stage) inside what is stored.
+fn level_editable(s: &[u8]) -> bool {
+    serial(s).is_some_and(|x| x.ok && x.version == BL2_SERIAL_VERSION && x.level >= 1 && x.stage >= 1)
+        && s.len() * 8 >= level_at(s[0] & 0x80 != 0) + 14
+}
+
+/// The serial with a new level (grade and game stage), same seed.
+pub fn with_level(s: &[u8], level: i64) -> Result<Vec<u8>, String> {
+    if !level_editable(s) {
+        return Err("this item's level can't be changed".into());
+    }
+    let mut plain = bl_serial::decrypt(s).ok_or("unreadable item")?;
+    let at = level_at(s[0] & 0x80 != 0);
+    bl_serial::set_bits(&mut plain, at, 7, level as u64);
+    bl_serial::set_bits(&mut plain, at + 7, 7, level as u64);
+    bl_serial::seal(&mut plain, true);
+    Ok(bl_serial::encrypt(&plain))
+}
+
+/// The item as a shareable "BL2(…)" code: seed 0, trailing padding dropped (as Gibbed's
+/// editor writes them).
+pub fn gear_code(s: &[u8]) -> Option<String> {
+    let mut plain = bl_serial::decrypt(s)?;
+    plain[1..5].fill(0);
+    while plain.len() > 7 && plain.last() == Some(&0xFF) {
+        plain.pop();
+    }
+    bl_serial::seal(&mut plain, true);
+    Some(bl_serial::code("BL2", &plain))
+}
+
+/// Check a code's serial and give it a fresh seed (`n`: its place among the added items).
+pub fn import_serial(code: &[u8], n: usize) -> Result<Vec<u8>, String> {
+    if !(8..=40).contains(&code.len()) {
+        return Err("a gear code doesn't have the right length".into());
+    }
+    let plain = bl_serial::decrypt(code).ok_or("a gear code couldn't be read")?;
+    if !bl_serial::check_ok(&plain, true) {
+        return Err("a gear code's check doesn't match (is it complete?)".into());
+    }
+    if code[0] & 0x7F != BL2_SERIAL_VERSION {
+        return Err("a gear code isn't from Borderlands 2".into());
+    }
+    let mut plain = plain;
+    plain[1..5].copy_from_slice(&bl_serial::new_seed(code, n).to_be_bytes());
+    bl_serial::seal(&mut plain, true);
+    Ok(bl_serial::encrypt(&plain))
+}
+
+/// Every BL2 code in `text`, checked and re-seeded.
+pub fn import_codes(text: &str) -> Result<Vec<Vec<u8>>, String> {
+    let codes = bl_serial::parse_codes("BL2", text)?;
+    if codes.len() > MAX_ADDED {
+        return Err(format!("at most {MAX_ADDED} codes at once"));
+    }
+    codes.iter().enumerate().map(|(i, c)| import_serial(c, i)).collect()
+}
+
+/// The most gear codes added in one go.
+pub const MAX_ADDED: usize = 200;
 
 // ------------------------------------------------------------------ editable document
 
@@ -504,7 +564,17 @@ enum Target {
     Ammo(usize),
     /// How many weapons can be readied (field 2 of the inventory slot data, field 13).
     GunSlots,
+    /// The level of the `idx`th entry of gear list `list` (54 weapons, 53 items, 41 bank),
+    /// whose serial is `serial`.
+    GearLevel { list: u32, idx: usize, serial: Arc<Vec<u8>> },
+    /// Take that entry out of the save.
+    Remove { list: u32, idx: usize },
+    /// Gear codes to add to the backpack (text with "BL2(…)" codes).
+    AddCodes,
 }
+
+/// Gear lists: protobuf field, view key.
+const GEAR_LISTS: [(u32, &str); 3] = [(54, "Weapons"), (53, "Items"), (41, "Bank items")];
 
 /// Backpack and bank black market slots, and the room each level gives: the backpack
 /// starts at 12 and grows by 3, the bank starts at 6 and grows by 2 (figures from
@@ -543,6 +613,8 @@ impl Bl2Backend {
             Target::BlackMarket(_) => (0, MAX_AMMO_SDU),
             Target::Ammo(_) => (0, 99_999),
             Target::GunSlots => (2, 4),
+            Target::GearLevel { .. } => (1, MAX_GEAR_LEVEL),
+            Target::Remove { .. } | Target::AddCodes => (0, 1),
         }
     }
 }
@@ -565,8 +637,24 @@ impl Backend for Bl2Backend {
         // New values for fields 1 (backpack room) and 2 (weapon slots) of the slot data.
         let mut slots: [Option<u64>; 2] = [None, None];
         let mut bank = None;
+        let mut levels: HashMap<(u32, usize), Vec<u8>> = HashMap::new();
+        let mut removed: std::collections::HashSet<(u32, usize)> = Default::default();
+        let mut added: Vec<Vec<u8>> = vec![];
         for (leaf, v) in changes {
             let t = &self.targets[*leaf];
+            match t {
+                Target::Remove { list, idx } => {
+                    if v.as_bool() == Some(true) {
+                        removed.insert((*list, *idx));
+                    }
+                    continue;
+                }
+                Target::AddCodes => {
+                    added = import_codes(v.as_str().unwrap_or(""))?;
+                    continue;
+                }
+                _ => {}
+            }
             let n = whole(v)?;
             let (lo, hi) = self.range(t);
             if n < lo || n > hi {
@@ -596,8 +684,53 @@ impl Backend for Bl2Backend {
                 }
                 Target::Ammo(at) => patches.add(*at, *at + 4, (n as f32).to_le_bytes().to_vec()),
                 Target::GunSlots => slots[1] = Some(n as u64),
+                Target::GearLevel { list, idx, serial } => {
+                    levels.insert((*list, *idx), with_level(serial, n)?);
+                }
+                Target::Remove { .. } | Target::AddCodes => {}
             }
         }
+        // Added gear goes after the last entry of its list (weapons or items), or at the end.
+        let mut inserts = Patches::default();
+        if !added.is_empty() {
+            for (num, weapons) in [(54u32, true), (53, false)] {
+                let mut body = vec![];
+                for s in added.iter().filter(|s| (s[0] & 0x80 != 0) == weapons) {
+                    // Weapons: serial, no quick slot, standard mark. Items: serial, quantity 1,
+                    // not equipped, standard mark.
+                    let mut e = pb::bytes_field(1, s);
+                    if weapons {
+                        e.extend(pb::int_field(2, 0));
+                        e.extend(pb::int_field(3, 1));
+                    } else {
+                        e.extend(pb::int_field(2, 1));
+                        e.extend(pb::int_field(3, 0));
+                        e.extend(pb::int_field(4, 1));
+                    }
+                    body.extend(pb::bytes_field(num, &e));
+                }
+                if !body.is_empty() {
+                    let at = pb::all(&top, num).last().map_or(proto.len(), |f| f.end);
+                    inserts.add(at, at, body);
+                }
+            }
+        }
+        let mut count: HashMap<u32, usize> = HashMap::new();
+        for f in &top {
+            if !GEAR_LISTS.iter().any(|g| g.0 == f.num) {
+                continue;
+            }
+            let i = *count.entry(f.num).and_modify(|c| *c += 1).or_insert(0);
+            if removed.contains(&(f.num, i)) {
+                patches.add(f.start, f.end, vec![]);
+            } else if let Some(s) = levels.get(&(f.num, i)) {
+                let msg = pb::replace(f.bytes().ok_or("unreadable gear")?, 1, &pb::bytes_field(1, s)).ok_or("unreadable gear")?;
+                patches.add(f.start, f.end, pb::bytes_field(f.num, &msg));
+            }
+        }
+        // Insertions first, so one at the end of an edited entry sorts before the next edit.
+        inserts.append(std::mem::take(&mut patches));
+        let mut patches = inserts;
         if slots.iter().any(Option::is_some) {
             let f = pb::first(&top, 13).ok_or("missing inventory slot data")?;
             let inner = pb::fields(f.bytes().ok_or("missing inventory slot data")?).ok_or("the inventory slot data couldn't be read")?;
@@ -640,12 +773,35 @@ impl Backend for Bl2Backend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        match &self.targets[leaf] {
+            Target::Remove { .. } => return v.as_bool().map(|_| ()).ok_or_else(|| "expected yes or no".to_string()),
+            Target::AddCodes => return import_codes(v.as_str().ok_or("expected text")?).map(|_| ()),
+            _ => {}
+        }
         let n = whole(v)?;
         let (lo, hi) = self.range(&self.targets[leaf]);
         if n < lo || n > hi {
             return Err(format!("must be between {lo} and {hi}"));
         }
         Ok(())
+    }
+
+    /// An item's code follows its level.
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let Target::GearLevel { list, idx, serial } = &self.targets[leaf] else { return vec![] };
+        let key = GEAR_LISTS.iter().find(|g| g.0 == *list).map_or("", |g| g.1);
+        let base = format!("/{}/{idx}", crate::tree::esc(key));
+        let Some(lv) = view.pointer(&format!("{base}/Level")).and_then(Value::as_i64) else { return vec![] };
+        match with_level(serial, lv).ok().and_then(|s| gear_code(&s)) {
+            Some(c) => vec![(format!("{base}/Code"), c.into())],
+            None => vec![],
+        }
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        // Gear levels too: after a removal the rows below move up, so their levels are
+        // compared by row only when nothing was added or removed.
+        matches!(self.targets[leaf], Target::GearLevel { .. } | Target::Remove { .. } | Target::AddCodes)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -735,34 +891,70 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         add(&mut view, "Character", "Bank room", n.into(), None);
     }
 
-    let item_view = |f: pb::Field, weapon_list: bool| -> Option<Value> {
-        let inner = pb::fields(f.bytes()?)?;
-        let s = serial(pb::first(&inner, 1)?.bytes()?)?;
-        let mut m = Map::new();
-        m.insert("Level".into(), s.level.into());
-        if weapon_list {
-            m.insert("Quick slot".into(), pb::first(&inner, 2).and_then(|f| f.int()).unwrap_or(0).into());
-        } else {
-            m.insert("Quantity".into(), pb::first(&inner, 2).and_then(|f| f.int()).unwrap_or(0).into());
-            m.insert("Equipped".into(), (pb::first(&inner, 3).and_then(|f| f.int()).unwrap_or(0) != 0).into());
+    // Gear: one row per entry (an unreadable one too, so rows line up with the save's lists).
+    // Borderlands 2 gear can have its level changed, be removed when it isn't equipped,
+    // and be shared as codes; the Pre-Sequel's is only shown.
+    for (num, key) in GEAR_LISTS {
+        let mut rows = vec![];
+        for (i, f) in pb::all(&top, num).enumerate() {
+            let inner = f.bytes().and_then(pb::fields).unwrap_or_default();
+            let raw = pb::first(&inner, 1).and_then(|x| x.bytes());
+            let s = raw.and_then(serial);
+            let mut m = Map::new();
+            m.insert("Level".into(), s.as_ref().map_or(0, |s| s.level).into());
+            let int = |n: u32| pb::first(&inner, n).and_then(|x| x.int()).unwrap_or(0);
+            let equipped = match num {
+                54 => {
+                    m.insert("Quick slot".into(), int(2).into());
+                    int(2) != 0
+                }
+                53 => {
+                    m.insert("Quantity".into(), int(2).into());
+                    m.insert("Equipped".into(), (int(3) != 0).into());
+                    int(3) != 0
+                }
+                _ => false,
+            };
+            m.insert("Weapon".into(), s.as_ref().is_some_and(|s| s.weapon).into());
+            m.insert("Serial check".into(), match &s { Some(s) if s.ok => "OK", Some(_) => "doesn't match", None => "unreadable" }.into());
+            let ptr = |k: &str| format!("/{}/{i}/{k}", crate::tree::esc(key));
+            if let (Some(raw), false) = (raw, tps) {
+                if s.as_ref().is_some_and(|s| s.ok && s.version == BL2_SERIAL_VERSION) {
+                    if let Some(c) = gear_code(raw) {
+                        m.insert("Code".into(), c.into());
+                    }
+                }
+                if level_editable(raw) {
+                    editable.insert(ptr("Level"), targets.len());
+                    targets.push(Target::GearLevel { list: num, idx: i, serial: Arc::new(raw.to_vec()) });
+                }
+            }
+            if !tps && !equipped {
+                m.insert("Remove".into(), false.into());
+                editable.insert(ptr("Remove"), targets.len());
+                targets.push(Target::Remove { list: num, idx: i });
+            }
+            rows.push(Value::Object(m));
         }
-        m.insert("Weapon".into(), s.weapon.into());
-        m.insert("Serial check".into(), if s.ok { "OK" } else { "doesn't match" }.into());
-        Some(Value::Object(m))
-    };
-    let weapons: Vec<Value> = pb::all(&top, 54).filter_map(|f| item_view(f, true)).collect();
-    let items: Vec<Value> = pb::all(&top, 53).filter_map(|f| item_view(f, false)).collect();
-    view.insert("Weapons".into(), Value::Array(weapons));
-    view.insert("Items".into(), Value::Array(items));
+        view.insert(key.into(), Value::Array(rows));
+    }
     view.insert("Bank".into(), Value::from(pb::all(&top, 41).count()));
+    if !tps {
+        let mut add_gear = Map::new();
+        add_gear.insert("Codes".into(), "".into());
+        view.insert("Add gear".into(), Value::Object(add_gear));
+        editable.insert("/Add gear/Codes".into(), targets.len());
+        targets.push(Target::AddCodes);
+    }
 
     let backend = Bl2Backend { blob: Arc::new(d.to_vec()), proto: Arc::new(proto), targets, max_level: if tps { 70 } else { 80 } };
     let kind = if tps { KIND_TPS } else { KIND_BL2 };
-    let currency_name = if tps { "moonstone" } else { "Eridium" };
-    Ok(TreeDoc::new(Value::Object(view), editable, kind, Box::new(backend)).with_note(format!(
-        "Level, experience, skill points, money, {currency_name}, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums \
-         (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back."
-    )))
+    let note = if tps {
+        crate::i18n::tx("Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.")
+    } else {
+        crate::i18n::tx("Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.")
+    };
+    Ok(TreeDoc::new(Value::Object(view), editable, kind, Box::new(backend)).with_note(note))
 }
 
 #[cfg(test)]
@@ -796,8 +988,9 @@ pub(crate) mod tests {
         // One weapon: header byte (weapon, version 7), seed 0, check, then bit fields.
         let mut body = vec![0u8; 30];
         let at = 8 + 13 + 20 + 11;
-        for k in 0..7 {
-            if (30 >> k) & 1 == 1 {
+        // Grade and game stage, both 30.
+        for k in 0..14 {
+            if (30 >> (k % 7)) & 1 == 1 {
                 body[(at + k) / 8] |= 1 << ((at + k) % 8);
             }
         }
@@ -891,6 +1084,52 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn gear() {
+        let blob = sample_blob(false);
+        let mut doc = parse(&blob).unwrap();
+        let code = doc.view.pointer("/Weapons/0/Code").and_then(Value::as_str).unwrap().to_string();
+        assert!(code.starts_with("BL2("));
+        // Equipped (quick slot 1): its level can change, but it can't be removed.
+        assert!(doc.editable.contains_key("/Weapons/0/Level"));
+        assert!(!doc.editable.contains_key("/Weapons/0/Remove"));
+        assert!(doc.set("/Weapons/0/Level", 81.into()).is_err());
+        doc.set("/Weapons/0/Level", 72.into()).unwrap();
+        let code72 = doc.view.pointer("/Weapons/0/Code").and_then(Value::as_str).unwrap().to_string();
+        assert_ne!(code72, code, "the code follows the level");
+        // Add the old code twice (to the weapons) and a bad one is refused.
+        assert!(doc.set("/Add gear/Codes", "BL2(AAAA)".into()).is_err());
+        doc.set("/Add gear/Codes", format!("{code}\n{code}").into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let again = parse(&out).unwrap();
+        assert!(doc.agrees_with(&again));
+        let w = again.view["Weapons"].as_array().unwrap();
+        assert_eq!(w.len(), 3);
+        assert_eq!(w[0]["Level"], 72);
+        assert_eq!(w[0]["Code"], code72.as_str());
+        assert!(w.iter().all(|x| x["Serial check"] == "OK"));
+        assert_eq!(w[1]["Level"], 30);
+        assert_eq!(w[1]["Code"], code.as_str(), "an added item's code is the code it came from");
+        assert_eq!(w[1]["Quick slot"], 0);
+        let (s1, s2) = {
+            let p = decode(&out).unwrap();
+            let top = pb::fields(&p).unwrap();
+            let ser: Vec<Vec<u8>> = pb::all(&top, 54).map(|f| pb::first(&pb::fields(f.bytes().unwrap()).unwrap(), 1).unwrap().bytes().unwrap().to_vec()).collect();
+            (ser[1].clone(), ser[2].clone())
+        };
+        assert_ne!(s1[1..5], s2[1..5], "each added item gets its own seed");
+        // Remove the first added copy; the rest stay in order.
+        let mut doc = again;
+        doc.set("/Weapons/1/Remove", true.into()).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view["Weapons"].as_array().unwrap().len(), 2);
+        assert_eq!(back.view["Weapons"][0]["Level"], 72);
+        assert_eq!(back.view["Currency"], doc.view["Currency"]);
+        // The Pre-Sequel's gear is only shown.
+        let tps = parse(&sample_blob(true)).unwrap();
+        assert!(!tps.editable.keys().any(|k| k.starts_with("/Weapons") || k.starts_with("/Add gear")));
+    }
+
+    #[test]
     fn tps_names() {
         let doc = parse(&sample_blob(true)).unwrap();
         assert_eq!(doc.kind_name, KIND_TPS);
@@ -938,6 +1177,23 @@ pub(crate) mod tests {
                 v["Items"].as_array().unwrap().len()
             );
             assert!(v["Weapons"].as_array().unwrap().iter().chain(v["Items"].as_array().unwrap()).all(|i| i["Serial check"] == "OK"));
+            // Grade and game stage agree on every item that has a level (the bit layout is right).
+            let p0 = decode(&unpack(&raw).unwrap()).unwrap();
+            for (num, _) in GEAR_LISTS {
+                for f in pb::all(&pb::fields(&p0).unwrap(), num) {
+                    let s = pb::first(&pb::fields(f.bytes().unwrap()).unwrap(), 1).unwrap().bytes().unwrap().to_vec();
+                    let x = serial(&s).unwrap();
+                    let pl = bl_serial::decrypt(&s).unwrap();
+                    let fields: Vec<u64> = [8usize, if x.weapon { 13 } else { 17 }, 20, 11, 7, 7].iter().scan(56usize, |at, n| { let v = bl_serial::bits(&pl, *at, *n); *at += n; v }).collect();
+                    println!("  list {num}: version {} weapon {} level {} stage {} len {} fields {fields:?}", x.version, x.weapon, x.level, x.stage, s.len());
+                    // A code reads back as the same item.
+                    if let Some(c) = gear_code(&s) {
+                        let back = import_codes(&c).unwrap();
+                        let y = serial(&back[0]).unwrap();
+                        assert_eq!((y.level, y.stage, y.weapon), (x.level, x.stage, x.weapon));
+                    }
+                }
+            }
             assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "unchanged save writes back byte for byte");
             let mut doc = doc.as_ref().clone();
             let money = doc.view.pointer("/Currency/Money").and_then(Value::as_i64).unwrap();
@@ -960,6 +1216,31 @@ pub(crate) mod tests {
                     assert_eq!(&p0[a.start..a.end], &p1[b.start..b.end], "field {}", a.num);
                 }
             }
+            // Every gear level to 50, one item removed, one added from a code: reads back.
+            let mut doc = again.as_ref().clone();
+            let levels: Vec<String> = doc.editable.keys().filter(|k| k.ends_with("/Level") && !k.starts_with("/Character")).cloned().collect();
+            for k in &levels {
+                doc.set(k, 50.into()).unwrap();
+            }
+            let code = doc.view["Weapons"].as_array().unwrap().iter().chain(doc.view["Items"].as_array().unwrap()).find_map(|i| i["Code"].as_str()).map(str::to_string);
+            let added_weapon = code.as_ref().is_some_and(|c| import_codes(c).unwrap()[0][0] & 0x80 != 0);
+            if let Some(code) = code.clone() {
+                doc.set("/Add gear/Codes", code.into()).unwrap();
+            }
+            let rm = doc.editable.keys().find(|k| k.starts_with("/Items/") && k.ends_with("/Remove")).cloned();
+            if let Some(rm) = &rm {
+                doc.set(rm, true.into()).unwrap();
+            }
+            let out2 = encode(&d.layers, &Content::Tree(Box::new(doc.clone()))).unwrap();
+            let back2 = decode_with(&out2, &Options::for_path(&f));
+            let Content::Tree(g) = &back2.content else { panic!("gear-edited save doesn't open") };
+            assert!(doc.agrees_with(g));
+            let n = |doc: &Value, k: &str| doc[k].as_array().unwrap().len();
+            assert_eq!(n(&g.view, "Weapons"), n(v, "Weapons") + usize::from(code.is_some() && added_weapon));
+            assert_eq!(n(&g.view, "Items") + usize::from(rm.is_some()), n(v, "Items") + usize::from(code.is_some() && !added_weapon));
+            let all: Vec<&Value> = g.view["Weapons"].as_array().unwrap().iter().chain(g.view["Items"].as_array().unwrap()).collect();
+            assert!(all.iter().all(|i| i["Serial check"] == "OK"));
+            assert!(all.iter().filter(|i| i["Level"].as_i64().unwrap() > 1).all(|i| i["Level"] == 50), "{}", f.display());
             if let Ok(o) = std::env::var("SAVE_EDITOR_BL2_OUT") {
                 std::fs::write(std::path::Path::new(&o).join(f.file_name().unwrap()), &out).unwrap();
             }

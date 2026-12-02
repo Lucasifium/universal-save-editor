@@ -17573,9 +17573,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = Все виды титанита, Dragon Scales и Demon Titanite — по 99, сколько можно нести.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= Снаряжение читается по серийному номеру предмета (уровень и его проверка); для названий нужны таблицы частей игры, поэтому они не показываются, а снаряжение не редактируется. Предметов в банке: {0}.
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = Сколько каждого предмета этот персонаж несёт непосредственно (предметы внутри сумок не перечислены), под названием из записи предмета в игре. Измените размер стопки или добавьте предметы ниже; игра может обрезать стопку до допустимого для предмета.
 
@@ -27994,9 +27991,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = Экран игры: уровень и опыт (до 40), очки навыков, золото, лунные сферы и боеприпасы; снаряжение перечисляется (слот, избранное/хлам), но не правится. Снова шифруется при сохранении. Изменённые сохранения в игре ещё не пробовались
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= Экран игры: уровень и опыт, очки навыков, деньги, Eridium, боеприпасы и уровни SDU; снаряжение перечисляется (слот, избранное/хлам), но не правится. Снова шифруется при сохранении. Изменённые сохранения в игре ещё не пробовались
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = Экран игры: уровень, XP, сердца и пыл, вера культа, уровень и уровни доктрин, а также инвентарь по названиям предметов, с кнопкой «Максимум материалов для крафта», которая доводит до 999 брёвна, камень, кости, траву, доски, каменные блоки, золото, осколки кристаллов, паутинный шёлк и ракушки (оценка). Проверено на публичном образце сохранения, в игре ещё не пробовалось
 
@@ -28014,9 +28008,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = Экран игры: уровень, опыт, деньги, нераспределённые очки, пять атрибутов и уровни навыков (файлы хранилища не читаются). В игре ещё не пробовалось
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= Экран игры: уровень, опыт, очки навыков, деньги, Eridium (Moonstone в The Pre-Sequel; кристаллы Seraph и жетоны Torgue в Borderlands 2), боеприпасы и SDU боеприпасов; в Borderlands 2 и The Pre-Sequel также SDU рюкзака и банка (с вместимостью, которую они дают), слоты оружия и пройденные прохождения (что открывает True и Ultimate Vault Hunter Mode); снаряжение перечисляется (уровень, слот), но не правится. Упаковка и контрольные суммы переделываются при сохранении. Изменённые сохранения в игре ещё не пробовались
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = Экран игры: уровень, опыт, очки навыков, деньги, уровни навыков и боеприпасы в сохранении каждого персонажа. Предметы и оружие остаются как есть. Проверено на публичных сохранениях, в игре ещё не пробовалось
@@ -37039,3 +37030,127 @@ Trapper
 
 Vault
 = Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= Добавить снаряжение из кодов
+
+Add gear to the bank
+= Добавить снаряжение в банк
+
+All gear to level {0}
+= Всё снаряжение на уровень {0}
+
+Artifact
+= Артефакт
+
+Bank ({0})
+= Банк ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= SDU банка доходят до 28, SDU потерянной добычи — до 10.
+
+Bank and lost loot
+= Банк и потерянная добыча
+
+Class mod
+= Классовый мод
+
+Code
+= Код
+
+Common
+= Обычный
+
+Diamond keys
+= Алмазные ключи
+
+Don't add
+= Не добавлять
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= Проверка и версия каждого кода проверяются перед добавлением. Код всё равно может содержать снаряжение, которое игра не создала бы (детали из другого редактора), поэтому добавляйте только коды, которым доверяете.
+
+Forget the codes added so far.
+= Забыть уже добавленные коды.
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= Экран игры: уровень и опыт, очки навыков, деньги, Eridium, боеприпасы и уровни SDU; снаряжение с названием, редкостью и производителем: изменение уровня каждого предмета, удаление неэкипированного снаряжения, копирование кодов снаряжения BL3(…) и добавление снаряжения из кодов. Профиль (profile.sav): золотые, алмазные ключи и ключи Vault Card, жетоны Guardian Rank, SDU банка и потерянной добычи, а также снаряжение в банке. Снова шифруется при сохранении. Изменённые сохранения в игре ещё не пробовались
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Экран игры: уровень, опыт, очки навыков, деньги, Eridium, кристаллы Seraph и жетоны Torgue, боеприпасы и SDU боеприпасов, SDU рюкзака и банка (с местом, которое они дают), слоты оружия и пройденные прохождения (открывают True и Ultimate Vault Hunter Mode); снаряжение в рюкзаке и банке: изменение уровня каждого предмета, удаление неэкипированного снаряжения, копирование кодов снаряжения BL2(…) и добавление снаряжения из кодов. Упаковка и контрольные суммы пересоздаются при сохранении. Изменённые сохранения в игре ещё не пробовались
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Экран игры: уровень, опыт, очки навыков, деньги, Moonstone, боеприпасы и SDU боеприпасов, SDU рюкзака и банка (с местом, которое они дают), слоты оружия и пройденные прохождения; снаряжение перечисляется (уровень, слот), но не правится. Упаковка и контрольные суммы пересоздаются при сохранении. Изменённые сохранения в игре ещё не пробовались
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= Снаряжение читается из серийного номера каждого предмета (уровень и его проверка); для названий нужны таблицы деталей игры, поэтому они не показываются, а снаряжение Pre-Sequel не правится.
+
+Golden keys
+= Золотые ключи
+
+Grenade mod
+= Модификатор гранаты
+
+Guardian Rank
+= Guardian Rank
+
+Heavy weapon
+= Тяжёлое оружие
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= Ключи общие для всех персонажей этого профиля. Золотые ключи открывают золотой сундук в Sanctuary; ключи Vault Card открывают сундуки своего сезона.
+
+Legendary
+= Легендарный
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= Уровень (через опыт), очки навыков, деньги, Eridium, боеприпасы, уровни SDU и уровень каждого предмета снаряжения можно изменить, снаряжение можно добавить из кодов или удалить; при сохранении файл снова шифруется. Сначала отключите облачные сохранения для игры, иначе старое сохранение может вернуться.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= Уровень от 1 до {0}; детали, наложения и уровень Mayhem остаются как есть. В автомате потерянной добычи ждут предметов: {1} (видны в игре, не здесь).
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Уровень, опыт, очки навыков, деньги, Eridium, боеприпасы, уровни SDU боеприпасов и уровень каждого предмета снаряжения можно изменить, снаряжение можно добавить из кодов или удалить; при сохранении данные персонажа снова кодируются и записываются их контрольные суммы (CRC-32 и SHA-1). Сначала отключите Steam Cloud для игры, иначе он может вернуть старое сохранение.
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Уровень, опыт, очки навыков, деньги, Moonstone, боеприпасы и уровни SDU боеприпасов можно изменить; при сохранении данные персонажа снова кодируются и записываются их контрольные суммы (CRC-32 и SHA-1). Оружие и предметы показываются, но не правятся. Сначала отключите Steam Cloud для игры, иначе он может вернуть старое сохранение.
+
+Manufacturer
+= Производитель
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= Вставьте один или несколько кодов, например BL2(BwAAAAD…)
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= Вставьте один или несколько кодов, например BL3(AwAAAAB…)
+
+Rare
+= Редкий
+
+Rarity
+= Редкость
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= Установить уровень всего снаряжения здесь равным уровню персонажа, как если бы оно выпало сейчас.
+
+Spent on rewards
+= Потрачено на награды
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= Жетоны тратятся в игре на награды Guardian Rank. Ранг — это потраченные жетоны плюс оставшиеся, поэтому добавление жетонов повышает его; здесь он никогда не понижается. У персонажей есть своя копия, которую игра может вернуть, если загрузить персонажа с более высоким рангом.
+
+Uncommon
+= Необычный
+
+Very rare
+= Очень редкий
+
+{0} code(s) ready to add.
+= Кодов готово к добавлению: {0}.
+
+{0} item(s) will be put in the backpack when you save.
+= Предметов будет положено в рюкзак при сохранении: {0}.
+
+{0} item(s) will be put in the bank when you save.
+= Предметов будет положено в банк при сохранении: {0}.

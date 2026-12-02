@@ -17573,9 +17573,6 @@ Every Smithing Stone and Somber Smithing Stone (Ancient Dragon ones too) for wea
 Every kind of titanite, Dragon Scales and Demon Titanite, each to the 99 you can carry.
 = Ogni tipo di titanite, Dragon Scales e Demon Titanite, ciascuna fino a 99, il massimo trasportabile.
 
-Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and gear isn't edited. {0} item(s) in the bank.
-= L'equipaggiamento viene letto dal seriale di ogni oggetto (livello e relativo controllo); i nomi richiedono le tabelle dei componenti del gioco, quindi non vengono mostrati, e l'equipaggiamento non si modifica. {0} oggetto/i in banca.
-
 How many of each item this character carries directly (items inside bags aren't listed), named by the game's item entry. Change a stack size, or add items below; the game may trim a stack to what the item allows.
 = Quanti di ciascun oggetto porta direttamente questo personaggio (gli oggetti nelle borse non sono elencati), con il nome della voce oggetto del gioco. Cambia la dimensione di una pila o aggiungi oggetti qui sotto; il gioco può ridurre una pila a quanto l'oggetto consente.
 
@@ -27994,9 +27991,6 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
 = Schermata del gioco: livello ed esperienza (fino a 40), punti abilità, oro, sfere lunari e munizioni; l'equipaggiamento è elencato (slot, preferito/spazzatura), non modificato. Cifrato di nuovo al salvataggio. Salvataggi modificati non ancora provati nel gioco
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= Schermata del gioco: livello ed esperienza, punti abilità, denaro, Eridium, munizioni e livelli SDU; l'equipaggiamento è elencato (slot, preferito/spazzatura), non modificato. Cifrato di nuovo al salvataggio. Salvataggi modificati non ancora provati nel gioco
-
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = Schermata del gioco: livello, XP, cuori e fervore, fede del culto, livello e livelli di dottrina, e l'inventario per nome di oggetto, con un pulsante Materiali di creazione al massimo che porta a 999 legname, pietra, ossa, erba, assi, blocchi di pietra, oro, frammenti di cristallo, seta di ragno e conchiglie (una stima). Verificato su un salvataggio di esempio pubblico, non ancora provato nel gioco
 
@@ -28014,9 +28008,6 @@ Game screen: level, experience, money, crystal points, perk points, health, mana
 
 Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read). Not yet tried in the game
 = Schermata del gioco: livello, esperienza, denaro, punti non spesi, i cinque attributi e i livelli delle abilità (i file del deposito non vengono letti). Non ancora provato nel gioco
-
-Game screen: level, experience, skill points, money, Eridium (Moonstone in The Pre-Sequel; Seraph crystals and Torgue tokens in Borderlands 2), ammo and ammo SDUs; in Borderlands 2 and The Pre-Sequel also the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
-= Schermata del gioco: livello, esperienza, punti abilità, denaro, Eridium (Moonstone in The Pre-Sequel; cristalli Seraph e gettoni Torgue in Borderlands 2), munizioni e SDU delle munizioni; in Borderlands 2 e The Pre-Sequel anche gli SDU dello zaino e della banca (con lo spazio che danno), gli slot delle armi e le partite completate (che sblocca la True e Ultimate Vault Hunter Mode); l'equipaggiamento è elencato (livello, slot), non modificato. Compressione e checksum vengono rifatti al salvataggio. Salvataggi modificati non ancora provati nel gioco
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves, not yet tried in the game
 = Schermata del gioco: livello, esperienza, punti abilità, denaro, livelli delle abilità e munizioni di ogni salvataggio di personaggio. Oggetti e armi restano invariati. Verificato su salvataggi pubblici, non ancora provato nel gioco
@@ -37039,3 +37030,127 @@ Trapper
 
 Vault
 = Vault
+
+# src/fmt + game_ui borderlands gear
+Add gear from codes
+= Aggiungi equipaggiamento da codici
+
+Add gear to the bank
+= Aggiungi equipaggiamento alla banca
+
+All gear to level {0}
+= Tutto l'equipaggiamento al livello {0}
+
+Artifact
+= Artefatto
+
+Bank ({0})
+= Banca ({0})
+
+Bank SDUs go up to 28 and lost loot SDUs up to 10.
+= Le SDU della banca arrivano a 28, quelle degli oggetti smarriti a 10.
+
+Bank and lost loot
+= Banca e oggetti smarriti
+
+Class mod
+= Mod di classe
+
+Code
+= Codice
+
+Common
+= Comune
+
+Diamond keys
+= Chiavi di diamante
+
+Don't add
+= Non aggiungere
+
+Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust.
+= Controllo e versione di ogni codice vengono verificati prima dell'aggiunta. Un codice può comunque contenere equipaggiamento che il gioco non creerebbe (parti di un altro editor), quindi aggiungi solo codici fidati.
+
+Forget the codes added so far.
+= Dimentica i codici aggiunti finora.
+
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
+= Schermata del gioco: livello ed esperienza, punti abilità, soldi, eridio, munizioni e livelli SDU; equipaggiamento con nome, rarità e produttore: cambia il livello di ogni oggetto, rimuovi l'equipaggiamento non equipaggiato, copia i codici BL3(…) e aggiungi equipaggiamento da codici. Il profilo (profile.sav): chiavi d'oro, di diamante e Vault Card, gettoni del grado di guardiano, SDU di banca e oggetti smarriti, e l'equipaggiamento della banca allo stesso modo. Cifrato di nuovo al salvataggio. Salvataggi modificati non ancora provati nel gioco
+
+Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Schermata del gioco: livello, esperienza, punti abilità, soldi, eridio, cristalli serafini e gettoni Torgue, munizioni e SDU delle munizioni, SDU di zaino e banca (con lo spazio che danno), slot armi e partite completate (che aprono le modalità Vero e Ultimo Cacciatore della Cripta); equipaggiamento nello zaino e in banca: cambia il livello di ogni oggetto, rimuovi l'equipaggiamento non equipaggiato, copia i codici BL2(…) e aggiungi equipaggiamento da codici. Impacchettamento e checksum vengono rifatti al salvataggio. Salvataggi modificati non ancora provati nel gioco
+
+Game screen: level, experience, skill points, money, Moonstone, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed; gear is listed (level, slot), not edited. Packing and checksums are redone on save. Edited saves not yet tried in the game
+= Schermata del gioco: livello, esperienza, punti abilità, soldi, pietra lunare, munizioni e SDU delle munizioni, SDU di zaino e banca (con lo spazio che danno), slot armi e partite completate; l'equipaggiamento è elencato (livello, slot), non modificato. Impacchettamento e checksum vengono rifatti al salvataggio. Salvataggi modificati non ancora provati nel gioco
+
+Gear is read from each item's serial (level and its check); names need the game's part tables, so they aren't shown, and Pre-Sequel gear isn't edited.
+= L'equipaggiamento è letto dal seriale di ogni oggetto (livello e il suo controllo); i nomi richiedono le tabelle delle parti del gioco, quindi non sono mostrati, e l'equipaggiamento di The Pre-Sequel non viene modificato.
+
+Golden keys
+= Chiavi d'oro
+
+Grenade mod
+= Mod granata
+
+Guardian Rank
+= Grado di guardiano
+
+Heavy weapon
+= Arma pesante
+
+Keys are shared by every character on this profile. Golden keys open the golden chest in Sanctuary; Vault Card keys open that season's chests.
+= Le chiavi sono condivise da tutti i personaggi di questo profilo. Le chiavi d'oro aprono la cassa d'oro nel Santuario; le chiavi Vault Card aprono le casse della loro stagione.
+
+Legendary
+= Leggendario
+
+Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.
+= Si possono cambiare livello (tramite l'esperienza), punti abilità, soldi, eridio, munizioni, livelli SDU e il livello di ogni pezzo di equipaggiamento, e aggiungere equipaggiamento da codici o rimuoverlo; il salvataggio viene cifrato di nuovo al salvataggio. Disattiva prima il salvataggio nel cloud per il gioco, o il vecchio salvataggio potrebbe tornare.
+
+Level goes from 1 to {0}; parts, anointments and Mayhem level are kept as they are. {1} item(s) wait in the lost loot machine (shown in the game, not here).
+= Il livello va da 1 a {0}; parti, unzioni e livello Caos restano come sono. {1} oggetto/i aspettano nella macchina degli oggetti smarriti (visibili nel gioco, non qui).
+
+Level, experience, skill points, money, Eridium, ammo, ammo SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Si possono cambiare livello, esperienza, punti abilità, soldi, eridio, munizioni, livelli SDU delle munizioni e il livello di ogni pezzo di equipaggiamento, e aggiungere equipaggiamento da codici o rimuoverlo; i dati del personaggio vengono ricodificati e i loro checksum (CRC-32 e SHA-1) scritti al salvataggio. Disattiva prima Steam Cloud per il gioco, o potrebbe rimettere il vecchio salvataggio.
+
+Level, experience, skill points, money, moonstone, ammo and ammo SDU levels can be changed; the character data is coded again and its checksums (CRC-32 and SHA-1) are written when you save. Weapons and items are shown, not edited. Turn off Steam Cloud for the game first, or it may put the old save back.
+= Si possono cambiare livello, esperienza, punti abilità, soldi, pietra lunare, munizioni e livelli SDU delle munizioni; i dati del personaggio vengono ricodificati e i loro checksum (CRC-32 e SHA-1) scritti al salvataggio. Armi e oggetti sono mostrati, non modificati. Disattiva prima Steam Cloud per il gioco, o potrebbe rimettere il vecchio salvataggio.
+
+Manufacturer
+= Produttore
+
+Paste one or more codes, such as BL2(BwAAAAD…)
+= Incolla uno o più codici, come BL2(BwAAAAD…)
+
+Paste one or more codes, such as BL3(AwAAAAB…)
+= Incolla uno o più codici, come BL3(AwAAAAB…)
+
+Rare
+= Raro
+
+Rarity
+= Rarità
+
+Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.
+= Porta il livello di tutto l'equipaggiamento elencato qui al livello del personaggio, come lo farebbe cadere il gioco adesso.
+
+Spent on rewards
+= Spesi in ricompense
+
+Tokens are spent in the game on Guardian Rank rewards. The rank is the tokens spent plus those left, so adding tokens raises it; it is never lowered here. Characters keep a copy of their own, which the game may bring back when one with a higher rank is loaded.
+= I gettoni si spendono nel gioco in ricompense del grado di guardiano. Il grado è la somma dei gettoni spesi e rimasti, quindi aggiungerne lo alza; qui non viene mai abbassato. I personaggi ne tengono una copia propria, che il gioco può ripristinare quando se ne carica uno con grado più alto.
+
+Uncommon
+= Non comune
+
+Very rare
+= Molto raro
+
+{0} code(s) ready to add.
+= {0} codice/i pronto/i da aggiungere.
+
+{0} item(s) will be put in the backpack when you save.
+= {0} oggetto/i verranno messi nello zaino al salvataggio.
+
+{0} item(s) will be put in the bank when you save.
+= {0} oggetto/i verranno messi in banca al salvataggio.
