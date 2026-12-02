@@ -36694,3 +36694,23 @@ New Game cycle
 the save data file (about 1.25 MB)
 = die Spielstanddatei (etwa 1,25 MB)
 
+
+# Earth Defense Force 5
+Air Raider
+= Air Raider
+
+Fencer
+= Fencer
+
+Wing Diver
+= Wing Diver
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= Spiel zuerst schließen. Der Spielstand wird entschlüsselt und wieder verschlüsselt, seine Prüfsumme wird für dich geschrieben. Nur die vier Rüstungssummen sind bekannt; der Rest der Datei bleibt unverändert.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= Spielansicht: die vier Rüstungssummen (Ranger, Wing Diver, Air Raider, Fencer) von MAIN.GST. Der Spielstand wird entschlüsselt und wieder verschlüsselt und seine Prüfsumme geschrieben; der Rest der Datei bleibt unverändert. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST (im Ordner saveslot00) aus Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Die vier Rüstungssummen. Der Spielstand wird entschlüsselt und wieder verschlüsselt, seine Prüfsumme wird für dich geschrieben; der Rest der Datei bleibt unverändert. Spiel zuerst schließen.
+

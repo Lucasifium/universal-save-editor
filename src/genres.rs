@@ -147,6 +147,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Dynasty Warriors 4 Hyper", "action"),
     ("Dynasty Warriors 7: Xtreme Legends Definitive Edition", "action"),
     ("Dynasty Warriors 8: Xtreme Legends Complete Edition", "action"),
+    ("Earth Defense Force 5", "action"),
     ("Eiyuden Chronicle: Hundred Heroes", "rpg"),
     ("Elden Ring", "rpg"),
     ("Elden Ring Nightreign", "rpg"),

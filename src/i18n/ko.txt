@@ -36695,3 +36695,23 @@ New Game cycle
 the save data file (about 1.25 MB)
 = 세이브 데이터 파일(약 1.25 MB)
 
+
+# Earth Defense Force 5
+Air Raider
+= 에어레이더
+
+Fencer
+= 펜서
+
+Wing Diver
+= 윙다이버
+
+Close the game first. The save is decrypted and encrypted again and its checksum is written for you. Only the four armor totals are known; the rest of the file is kept as it is.
+= 먼저 게임을 닫으세요. 세이브는 복호화한 뒤 다시 암호화되고 체크섬도 다시 기록됩니다. 알려진 것은 네 가지 방어력 합계뿐이며, 파일의 나머지는 그대로 유지됩니다.
+
+Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of MAIN.GST. The save is decrypted and encrypted again and its checksum is written; the rest of the file is kept as it is. Checked on public saves, not yet tried in the game
+= 게임 화면: MAIN.GST의 네 가지 방어력 합계(레인저, 윙다이버, 에어레이더, 펜서). 세이브는 복호화한 뒤 다시 암호화되고 체크섬도 기록됩니다. 파일의 나머지는 그대로 유지됩니다. 공개 세이브로 확인했으며 아직 게임에서는 시험하지 않았습니다
+
+MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
+= MAIN.GST(saveslot00 폴더) 위치: Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. 네 가지 방어력 합계. 세이브는 복호화한 뒤 다시 암호화되고 체크섬도 기록됩니다. 파일의 나머지는 그대로 유지됩니다. 먼저 게임을 닫으세요.
+

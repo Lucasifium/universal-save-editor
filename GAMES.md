@@ -163,10 +163,11 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>E</strong> (13)</summary>
+<summary><strong>E</strong> (14)</summary>
 
 | Game | Screen |
 |---|---|
+| Earth Defense Force 5 | *Armor*: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of `MAIN.GST`; the file is decrypted and encrypted again and its checksum is written, the rest is kept as it is (checked on public saves, not yet tried in the game) |
 | Elden Ring Nightreign | *Characters*: Murks and Sigs of every character in `NR0000.sl2`, with the number of relics shown (the encrypted save is opened and its checksums written again; relics, vessels and the rest stay as they are). Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play (checked on a public save, not yet tried in the game) |
 | Elden Ring, Dark Souls III / II / I | Name, class and level; currency; attribute bars (level follows); HP / FP / Stamina meters; runes or souls to the next level (Elden Ring, Dark Souls III and I); inventory grids (with a search box across every list) for items, key items, storage, weapons (level and affinity / infusion), armor and talismans / rings; a *Max upgrade materials* button (Elden Ring: every Smithing Stone, Somber Smithing Stone and Glovewort to 999; Dark Souls: every titanite to 99); Elden Ring also has a **Max crafting materials** button that fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999, leaving key items alone |
 | Elden Ring, Dark Souls III / II / I | Name, class and level; currency; attribute bars (level follows); HP / FP / Stamina meters; runes or souls to the next level (Elden Ring, Dark Souls III and I); inventory grids (with a search box across every list) for items, key items, storage, weapons (level and affinity / infusion), armor and talismans / rings; a *Max upgrade materials* button (Elden Ring: every Smithing Stone, Somber Smithing Stone and Glovewort to 999; Dark Souls: every titanite to 99); Elden Ring also has a **Max crafting materials** button that fills the cookbook materials you carry or store (meat, bones, flowers, mushrooms, butterflies, stones…) to 999, leaving key items alone; Elden Ring also edits the character name and New Game+ cycle, and ticks Sites of Grace, bosses, cookbooks, whetblades and map fragments (base game and Shadow of the Erdtree) |

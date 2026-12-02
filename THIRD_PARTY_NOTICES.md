@@ -10696,6 +10696,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [GTAMods wiki: Saves (GTA 4), List of statistics (GTA4), List of Weapons (GTA4) (GTA IV save sections, player info, statistics and weapon ids, as facts only)](https://gtamods.com/wiki/Saves_(GTA_4)) | GTAMods wiki contributors | no licence stated (facts only) |
 | [vantage-editor-mafia-iii (Mafia III save: the CRC-32 over the whole file before its last four bytes, and the wallet and stash member names)](https://github.com/XB36Hazard/vantage-editor-mafia-iii) | XB36Hazard | GPL-3.0 |
 | [Bloodborne-save-editor (Bloodborne decrypted-save offsets: the name, stats, inventory slot layout, play time and New Game cycle, and the consumable and material item names)](https://github.com/Noxde/Bloodborne-save-editor) | Noxde | GPL-3.0 |
+| [EDFSaveEditor (Earth Defense Force 5 save: the AES-256 counter-mode key recipe, the checksum range and the armor total offsets)](https://github.com/FevGrave/EDFSaveEditor) | FevGrave | CC0-1.0 |
 | [far-cry-primal-map (Dunia engine save tree: node, value and count layout)](https://github.com/programgames/far-cry-primal-map) | programgames | MIT |
 
 ## Metal Gear Solid V save variable names
