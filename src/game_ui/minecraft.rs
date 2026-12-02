@@ -27,7 +27,8 @@ pub fn is_player_file(root: &Value) -> bool {
 /// A `level.dat` without the single-player character (worlds that keep every player in a file).
 pub fn is_world_only(root: &Value) -> bool {
     let d = root.pointer("/Data");
-    d.is_some_and(|d| d.get("LevelName").is_some() && d.get("SpawnX").is_some() && d.get("Player").is_none())
+    // 26.1 and later keep the spawn point as a `spawn` compound instead of SpawnX/Y/Z.
+    d.is_some_and(|d| d.get("LevelName").is_some() && (d.get("SpawnX").is_some() || d.get("spawn").is_some_and(Value::is_object)) && d.get("Player").is_none())
 }
 
 /// Where the player's tags are: inside `level.dat`, or at the top of a player file.
@@ -144,7 +145,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     if let Some(v) = cx.text("/Data/Version/Name") {
         sub.push(trf("Java {0}", &[&v]));
     }
-    if cx.flag(&join(d, "hardcore")) {
+    if cx.flag(&join(d, "hardcore")) || cx.flag("/Data/difficulty_settings/hardcore") {
         sub.push(tr("Hardcore").into());
     }
     sub.retain(|s| !s.is_empty());
@@ -171,11 +172,17 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     };
     let right = |ui: &mut Ui, cx: &mut GameCtx| {
-        if cx.get(&join(d, "Difficulty")).is_none() && cx.get(&join(d, "DayTime")).is_none() {
+        let named = "/Data/difficulty_settings/difficulty".to_string();
+        if cx.get(&join(d, "Difficulty")).is_none() && cx.get(&named).is_none() && cx.get(&join(d, "DayTime")).is_none() {
             return;
         }
         panel(ui, "World", |ui| {
-            cx.difficulty(ui, "Difficulty", &join(d, "Difficulty"), &[("Peaceful", 0.into()), ("Easy", 1.into()), ("Normal", 2.into()), ("Hard", 3.into())]);
+            // 26.1 and later store the difficulty by name inside `difficulty_settings`.
+            if cx.get(&named).is_some() {
+                cx.difficulty(ui, "Difficulty", &named, &[("Peaceful", "peaceful".into()), ("Easy", "easy".into()), ("Normal", "normal".into()), ("Hard", "hard".into())]);
+            } else {
+                cx.difficulty(ui, "Difficulty", &join(d, "Difficulty"), &[("Peaceful", 0.into()), ("Easy", 1.into()), ("Normal", 2.into()), ("Hard", 3.into())]);
+            }
             let rows = [("Cheats", join(d, "allowCommands")), ("Day time", join(d, "DayTime")), ("Raining", join(d, "raining")), ("Thundering", join(d, "thundering"))];
             let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p)| (*l, p.as_str(), 160.0)).collect();
             cx.value_grid(ui, "mc_world", &rows);
@@ -262,6 +269,9 @@ mod tests {
         assert!(is_world_only(&json!({"Data": {"LevelName": "W", "SpawnX": 0}})));
         assert!(!is_world_only(&json!({"Data": {"LevelName": "W", "SpawnX": 0, "Player": {}}})));
         assert!(!is_world_only(&json!({"LevelName": "Bedrock", "SpawnX": 0})));
+        // 26.1 and later: a spawn compound instead of SpawnX.
+        assert!(is_world_only(&json!({"Data": {"LevelName": "W", "spawn": {"pos": [0, 64, 0]}}})));
+        assert!(!is_world_only(&json!({"Data": {"LevelName": "W", "spawn": {"pos": [0, 64, 0]}, "Player": {}}})));
     }
 
     #[test]

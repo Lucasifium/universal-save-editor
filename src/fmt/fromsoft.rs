@@ -733,6 +733,29 @@ mod tests {
     }
 
     #[test]
+    fn elden_ring_flags_found_when_storage_count_is_off() {
+        use crate::fmt::er_inv::tests::{blank, mark_end, storage_at, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        let base = with_table(&mut d, &[(0x8080_0010, 1_000_000)]);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        blank(&mut d, base, 0);
+        mark_end(&mut d, base);
+        let with = |d: &[u8]| parse(d).unwrap().view;
+        let ok = with(&d);
+        assert!(ok.get("Storage").is_some() && ok.get("Sites of Grace").is_some());
+        // Late-patch saves can count a couple more storage entries than are present.
+        let at = storage_at(&d, base).unwrap();
+        put32(&mut d, at, 2);
+        let off = with(&d);
+        assert!(off.get("Storage").is_none(), "an unchecked storage list isn't shown");
+        assert_eq!(off.get("Sites of Grace"), ok.get("Sites of Grace"), "the flags are still read");
+    }
+
+    #[test]
     fn elden_ring_weapons_and_armor() {
         use crate::fmt::er_equip::{ARMOR, TALISMANS, WEAPONS};
         use crate::fmt::er_inv::tests::{add_handle, blank, mark_end, wear, with_table};
