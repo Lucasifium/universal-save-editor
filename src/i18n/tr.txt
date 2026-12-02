@@ -36666,3 +36666,35 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect kayıt klasöründeki numaralı .save dosyaları (420, 856 veya 969). Ajay'in parası yerinde değiştirilir; tamamlanma oranı kayıt listesindeki gibi gösterilir.
+
+# Vintage Story
+Saturation
+= Tokluk
+
+Max saturation
+= Maks. tokluk
+
+Base max health
+= Temel maks. sağlık
+
+Fruit
+= Meyve
+
+Vegetables
+= Sebze
+
+Grain
+= Tahıl
+
+Protein
+= Protein
+
+Dairy
+= Süt ürünleri
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves içindeki <dünya>.vcdbs. İlk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (oyun, sınırı aşan bir yığını kırpabilir). Önce oyunu kapatın.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Oyun ekranı: ilk oyuncunun sağlığı ve yiyeceği ile hızlı çubuktaki ve çantalarıyla sırt çantasındaki her yığının boyutu (adlar dünyanın kendi eşya listesinden), dünyanın veritabanında yerinde değiştirilir. Herkese açık bir dünyada denendi, oyunda henüz denenmedi
+

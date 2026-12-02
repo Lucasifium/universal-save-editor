@@ -36746,3 +36746,35 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect のセーブフォルダー（420、856 または 969）にある番号付きの .save ファイル。エイジェイのお金をその場で変更します。進行度はセーブ一覧と同じように表示されます。
+
+# Vintage Story
+Saturation
+= 満腹度
+
+Max saturation
+= 最大満腹度
+
+Base max health
+= 基本最大体力
+
+Fruit
+= 果物
+
+Vegetables
+= 野菜
+
+Grain
+= 穀物
+
+Protein
+= タンパク質
+
+Dairy
+= 乳製品
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves の <ワールド名>.vcdbs。最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数。上限を超えたスタックはゲームが減らす場合があります。先にゲームを終了してください。
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= ゲーム画面：最初のプレイヤーの体力と食事、ホットバーとバックパック（バッグ含む）の各スタックの数（名前はワールド自身のアイテム一覧から）を、ワールドのデータベース内で直接変更します。公開ワールドで確認済み、ゲーム内ではまだ試していません
+

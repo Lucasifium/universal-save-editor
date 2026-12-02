@@ -36666,3 +36666,35 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Пронумерованные файлы .save в папке сохранений Ubisoft Connect (420, 856 или 969). Деньги Аджая, изменяемые на месте; прогресс показан так же, как в списке сохранений.
+
+# Vintage Story
+Saturation
+= Насыщение
+
+Max saturation
+= Макс. насыщение
+
+Base max health
+= Базовое макс. здоровье
+
+Fruit
+= Фрукты
+
+Vegetables
+= Овощи
+
+Grain
+= Зерно
+
+Protein
+= Белки
+
+Dairy
+= Молочные продукты
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= <мир>.vcdbs в %APPDATA%\VintagestoryData\Saves. Здоровье и сытость первого игрока и размер каждой стопки на панели быстрого доступа и в рюкзаке с сумками (игра может уменьшить стопку сверх лимита). Сначала закройте игру.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Экран игры: здоровье и сытость первого игрока и размер каждой стопки на панели быстрого доступа и в рюкзаке с сумками (названия из списка предметов самого мира), изменяются прямо в базе данных мира. Проверено на публичном мире, в игре пока не проверялось
+

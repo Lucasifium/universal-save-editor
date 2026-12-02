@@ -36658,3 +36658,35 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Archivos .save numerados en la carpeta de partidas de Ubisoft Connect (420, 856 o 969). El dinero de Ajay, cambiado en el sitio; el progreso se muestra como en la lista de partidas.
+
+# Vintage Story
+Saturation
+= Saturación
+
+Max saturation
+= Saturación máx.
+
+Base max health
+= Salud máx. base
+
+Fruit
+= Fruta
+
+Vegetables
+= Verduras
+
+Grain
+= Cereales
+
+Protein
+= Proteínas
+
+Dairy
+= Lácteos
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= <mundo>.vcdbs en %APPDATA%\VintagestoryData\Saves. La salud y la comida del primer jugador y el tamaño de cada pila de la barra rápida y la mochila con sus bolsas (el juego puede recortar una pila que supere su límite). Cierra primero el juego.
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= Pantalla del juego: la salud y la comida del primer jugador y el tamaño de cada pila de la barra rápida y la mochila con sus bolsas (con los nombres de la lista de objetos del propio mundo), cambiados en la base de datos del mundo. Comprobado con un mundo público, aún no probado en el juego
+

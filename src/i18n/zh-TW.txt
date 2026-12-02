@@ -36717,3 +36717,35 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect 存檔資料夾（420、856 或 969）中帶編號的 .save 檔案。阿傑的金錢，就地修改；完成度依存檔列表中的樣子顯示。
+
+# Vintage Story
+Saturation
+= 飽食度
+
+Max saturation
+= 最大飽食度
+
+Base max health
+= 基礎最大生命值
+
+Fruit
+= 水果
+
+Vegetables
+= 蔬菜
+
+Grain
+= 穀物
+
+Protein
+= 蛋白質
+
+Dairy
+= 乳製品
+
+<world>.vcdbs in %APPDATA%\VintagestoryData\Saves. The first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (the game may trim a stack above its own limit). Close the game first.
+= %APPDATA%\VintagestoryData\Saves 中的 <世界>.vcdbs。第一位玩家的生命值和食物，以及快捷列和背包（含包袋）中每個堆疊的數量（超過上限的堆疊可能被遊戲削減）。請先關閉遊戲。
+
+Game screen: the first player's health and food, and the size of every stack in the hotbar and the backpack with its bags (named from the world's own item list), changed in place in the world's database. Checked on a public world, not yet tried in the game
+= 遊戲介面：第一位玩家的生命值和食物，以及快捷列和背包（含包袋）中每個堆疊的數量（名稱來自世界自帶的物品清單），直接在世界資料庫中修改。已在公開世界上檢查，尚未在遊戲中試過
+

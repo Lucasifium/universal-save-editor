@@ -417,6 +417,8 @@ pub mod wasteland3;
 pub mod xml;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod zomboid;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod vintagestory;
 pub mod yaml;
 pub mod bl4;
 
@@ -709,6 +711,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             }
             if gdt::looks(d) {
                 if let Ok(t) = gdt::parse(d) {
+                    return Some(t);
+                }
+            }
+            if vintagestory::looks(d) {
+                if let Ok(t) = vintagestory::parse(d) {
                     return Some(t);
                 }
             }
