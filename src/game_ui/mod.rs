@@ -715,6 +715,18 @@ pub fn set_data_version(ctx: &egui::Context, v: u64) {
     ctx.data_mut(|d| d.insert_temp(egui::Id::new(DATA_VERSION), v));
 }
 
+/// Whether two tab titles name the same tab: equal, or equal but for the count at their end
+/// ("Loot (2)" and "Loot (1)" once a piece is removed), so the open tab stays open as it changes.
+pub fn same_tab(a: &str, b: &str) -> bool {
+    fn stem(t: &str) -> &str {
+        match t.strip_suffix(')').and_then(|r| r.rsplit_once(" (")) {
+            Some((head, n)) if n.starts_with(|c: char| c.is_ascii_digit()) => head,
+            _ => t,
+        }
+    }
+    a == b || stem(a) == stem(b)
+}
+
 /// Draws a top-level panel's body as a tab: in place when it is the open tab, out of sight (and
 /// not clickable) when it isn't. Both take the same ids, so what a panel remembers (an open
 /// group, a scroll position) survives switching tabs.
@@ -728,7 +740,7 @@ fn tab_body(ui: &mut Ui, title: &str, body: impl FnOnce(&mut Ui)) {
     let edits = edits_so_far(ui);
     // The open tab; a title the screen no longer draws leaves the first one open.
     let shown = sections(&ctx);
-    let open = active_section(&ctx).filter(|_| !shown.is_empty() && page_tabs(&ctx).is_none()).map(|a| if shown.iter().any(|s| s.title == a) { a } else { shown[0].title.clone() });
+    let open = active_section(&ctx).filter(|_| !shown.is_empty() && page_tabs(&ctx).is_none()).map(|a| shown.iter().find(|s| s.title == a).or_else(|| shown.iter().find(|s| same_tab(&s.title, &a))).unwrap_or(&shown[0]).title.clone());
     let hidden = open.as_ref().is_some_and(|o| o != title);
     // A hidden tab whose data hasn't changed since it was last laid out isn't laid out again:
     // its edit mark and quick actions are taken from then (a screen with hundreds of tabs took
@@ -1918,6 +1930,17 @@ mod tests {
         assert_eq!(ctx.data(|d| d.get_temp::<usize>(egui::Id::new(FIND_SEEN))), Some(2));
         begin_find(&ctx, "", 0);
         assert_eq!(ctx.data(|d| d.get_temp::<usize>(egui::Id::new(FIND_COUNT))), Some(2), "last frame's count is kept for the find box");
+    }
+
+    #[test]
+    fn a_tab_stays_open_when_its_count_changes() {
+        assert!(super::same_tab("Loot (2)", "Loot (1)"));
+        assert!(super::same_tab("Bank (1,024)", "Bank (999)"));
+        assert!(super::same_tab("Inventory (12 stacks)", "Inventory (11 stacks)"));
+        assert!(super::same_tab("Skills", "Skills"));
+        assert!(!super::same_tab("Loot (2)", "Bank (2)"));
+        assert!(!super::same_tab("Slot 1 (Main)", "Slot 1 (Alt)"));
+        assert!(!super::same_tab("Skills", "Skills (old)"));
     }
 
     #[test]
