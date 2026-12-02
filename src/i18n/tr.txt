@@ -36562,3 +36562,27 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 Gold per turn
 = Tur başına altın
 
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves içindeki <name>.zip (Factorio 2.x). Salt okunur: kaydın yapıldığı oyun sürümü, senaryo ve modlar. Kayıtta hiçbir şey değişmez.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Salt okunur: kaydın başlığı (oyun sürümü, senaryo ve modlar). Kayıtta hiçbir şey değişmez.
+
+Base mod
+= Temel mod
+
+Loaded from
+= Yüklendiği sürüm
+
+Mods
+= Modlar
+
+Scenario
+= Senaryo
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Oyun ekranı (salt okunur): kaydın level-init.dat dosyasındaki oyun sürümü, senaryo ve modlar (Factorio 2.x). Hiçbir şey düzenlenmez. Herkese açık bir kayıtta denetlendi
+

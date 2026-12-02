@@ -36562,3 +36562,27 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 Gold per turn
 = 턴당 금
 
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves의 <name>.zip(Factorio 2.x). 읽기 전용: 세이브를 만든 게임 버전, 시나리오, 모드. 세이브는 전혀 바뀌지 않습니다.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 읽기 전용: 세이브의 헤더(게임 버전, 시나리오, 모드). 세이브는 전혀 바뀌지 않습니다.
+
+Base mod
+= 기본 모드
+
+Loaded from
+= 불러온 버전
+
+Mods
+= 모드
+
+Scenario
+= 시나리오
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= 게임 화면(읽기 전용): 세이브의 level-init.dat에 있는 게임 버전, 시나리오, 모드(Factorio 2.x). 아무것도 편집하지 않습니다. 공개 세이브로 확인했습니다
+

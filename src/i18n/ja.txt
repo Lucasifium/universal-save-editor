@@ -36643,3 +36643,27 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 Gold per turn
 = ターンごとのゴールド
 
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves の <name>.zip（Factorio 2.x）。読み取りのみ：セーブを作ったゲームのバージョン、シナリオ、Mod。セーブは何も変更されません。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 読み取りのみ：セーブのヘッダー（ゲームのバージョン、シナリオ、Mod）。セーブは何も変更されません。
+
+Base mod
+= ベース Mod
+
+Loaded from
+= 読み込み元
+
+Mods
+= Mod
+
+Scenario
+= シナリオ
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= ゲーム画面（読み取りのみ）：セーブの level-init.dat にあるゲームのバージョン、シナリオ、Mod（Factorio 2.x）。何も編集しません。公開セーブで確認済み
+

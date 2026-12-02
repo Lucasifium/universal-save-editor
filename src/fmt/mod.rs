@@ -330,6 +330,7 @@ pub mod nioh2;
 pub mod legendofmana;
 pub mod stalker;
 pub mod civ4;
+pub mod factorio;
 pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
@@ -1020,6 +1021,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wo4::looks(d) {
         if let Ok(t) = wo4::parse(d) {
+            return Some(t);
+        }
+    }
+    if factorio::looks(d) {
+        if let Ok(t) = factorio::parse(d) {
             return Some(t);
         }
     }

@@ -36568,3 +36568,27 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 Gold per turn
 = Or par tour
 
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= <name>.zip dans %APPDATA%\Factorio\saves (Factorio 2.x). Lecture seule : la version du jeu, le scénario et les mods avec lesquels la sauvegarde a été faite. Rien n'est modifié dans la sauvegarde.
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= Lecture seule : l'en-tête de la sauvegarde (version du jeu, scénario et mods). Rien n'est modifié dans la sauvegarde.
+
+Base mod
+= Mod de base
+
+Loaded from
+= Chargée depuis
+
+Mods
+= Mods
+
+Scenario
+= Scénario
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= Écran de jeu (lecture seule) : la version du jeu, le scénario et les mods du level-init.dat de la sauvegarde (Factorio 2.x). Rien n'est modifié. Vérifié sur une sauvegarde publique
+

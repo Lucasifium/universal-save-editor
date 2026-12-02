@@ -162,6 +162,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("EVERSPACE", "simulation"),
     ("Everspace 2", "simulation"),
     ("Fable: The Lost Chapters", "rpg"),
+    ("Factorio", "simulation"),
     ("Fallout (1997)", "rpg"),
     ("Fallout 2", "rpg"),
     ("Fallout 3", "rpg"),

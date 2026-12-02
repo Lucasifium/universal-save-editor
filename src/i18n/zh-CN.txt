@@ -36612,3 +36612,27 @@ Game screen: the first player's gold (yours in a single-player game), with the l
 Gold per turn
 = 每回合金币
 
+
+# Factorio
+
+<name>.zip from %APPDATA%\\Factorio\\saves (Factorio 2.x). Read only: the game version, the scenario and the mods the save was made with. Nothing in the save is changed.
+= %APPDATA%\Factorio\saves 中的 <name>.zip（Factorio 2.x）。只读：制作存档时的游戏版本、剧本和模组。存档不会有任何改动。
+
+Read only: the save's header (game version, scenario and mods). Nothing in the save is changed.
+= 只读：存档的头部（游戏版本、剧本和模组）。存档不会有任何改动。
+
+Base mod
+= 基础模组
+
+Loaded from
+= 载入自
+
+Mods
+= 模组
+
+Scenario
+= 剧本
+
+Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
+= 游戏界面（只读）：存档 level-init.dat 中的游戏版本、剧本和模组（Factorio 2.x）。不做任何编辑。已用公开存档检查
+
