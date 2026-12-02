@@ -6257,9 +6257,6 @@ Funds
 Funds (§)
 = 资金(§)
 
-Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Sim skills and traits aren't mapped yet. Not yet tried in the game.
-= 资金最高 99,999,999。保存时游戏数据以未压缩形式存储,因此文件会变大。Sim 的技能和特质尚未映射。尚未在游戏中测试。
-
 GMP
 = GMP
 
@@ -6873,9 +6870,6 @@ Hot
 
 House value
 = 房屋价值
-
-Household members
-= 家庭成员
 
 Hover Boots
 = 悬浮靴
@@ -28243,8 +28237,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 游戏界面：nuggets、胜场、死亡次数和游戏局数，以及每个 agent、物品、特质和楼层的解锁状态及其花费。已在公开的解锁文件上检查，尚未在游戏中测试
 
-Game screen: one tab per household with its funds and its Sims (names, age, gender). The funds are written back into the game data, which is stored uncompressed, so the file grows; skills and traits aren't mapped. Checked on a real save, not yet tried in the game
-= 游戏界面：每个家庭一个标签页，显示其资金和 Sim（姓名、年龄、性别）。资金会写回游戏数据，该数据以未压缩形式存储，因此文件会变大；技能和特质未映射。已在真实存档上检查，尚未在游戏中测试
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= 游戏界面：每个家庭一个标签页，显示资金，以及每个模拟市民的需求和技能等级（所有技能最大化、填满所有需求）、特征和工作。修改会写回游戏数据，数据以未压缩形式保存，因此文件会变大。已用游戏版本 1.112 至 1.124 的公开存档检查，尚未在游戏中试过
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = 游戏界面：总分、已解锁的面具、关卡和武器、隐藏谜题的字母，以及每个关卡的评级和最高分；除你修改的数值外，存档的文件包保持原样。已在公开存档上检查，尚未在游戏中测试
@@ -29812,9 +29806,6 @@ Gil, the inventory and materia (add, remove and change amounts), party levels, H
 
 HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \n         value together. Values the game left at their default aren't written in the save, so they can't be changed here.
 = 可以更改总部资源和士兵（等级、击杀、任务、属性）。一项属性会同时设置其当前值、最大值和基础\n         值。游戏保持默认的数值不会写入存档，因此无法在此更改。
-
-Household funds are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Sim skills and traits aren't mapped yet.
-= 家庭资金会保存回游戏数据，这些数据在包中以未压缩形式存放（文件会变大）。请先关闭游戏。Sim 的技能和特质尚未映射。
 
 Kiryu's and Majima's money and CP, the takings waiting in the real estate and cabaret businesses, and the difficulty.
 = Kiryu 和 Majima 的金钱与 CP、不动产和夜总会生意中等待领取的收入，以及难度。
@@ -37303,3 +37294,376 @@ Henry
 Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = 游戏界面：亨利的格罗申。存档会被解包、原地修改并重新打包，并重新计算 MD5 校验。已用公开存档检查，尚未在游戏中试过
 
+# src/fmt/sims4.rs
+
+Actor
+= 演员
+
+Adult
+= 成年人
+
+Adventurous
+= 爱冒险
+
+Ambitious
+= 雄心勃勃
+
+Animal Enthusiast
+= 动物爱好者
+
+Archaeology
+= 考古学
+
+Art Lover
+= 艺术爱好者
+
+Astronaut
+= 宇航员
+
+Athlete
+= 运动员
+
+Baby
+= 婴儿
+
+Baking
+= 烘焙
+
+Bookworm
+= 书虫
+
+Bowling
+= 保龄球
+
+Bro
+= 好兄弟
+
+Business
+= 商业
+
+Cat Lover
+= 爱猫人士
+
+Cheerful
+= 开朗
+
+Child
+= 儿童
+
+Child of the Islands
+= 海岛之子
+
+Childish
+= 幼稚
+
+Civil Designer
+= 城市设计师
+
+Clumsy
+= 笨手笨脚
+
+Comedy
+= 喜剧
+
+Conservationist
+= 环保主义者
+
+Criminal
+= 罪犯
+
+Critic
+= 评论家
+
+Cross-Stitch
+= 十字绣
+
+Culinary
+= 烹饪
+
+DJ Mixing
+= DJ混音
+
+Dance Machine
+= 舞蹈机器
+
+Doctor
+= 医生
+
+Dog Lover
+= 爱狗人士
+
+Education
+= 教育
+
+Elder
+= 老年人
+
+Entertainer
+= 艺人
+
+Entrepreneur
+= 创业
+
+Erratic
+= 反复无常
+
+Evil
+= 邪恶
+
+Fabrication
+= 制造
+
+Family-Oriented
+= 顾家
+
+Fitness
+= 健身
+
+Flower Arranging
+= 插花
+
+Foodie
+= 美食家
+
+Freegan
+= 免费主义者
+
+Gardener
+= 园丁
+
+Geek
+= 极客
+
+Genius
+= 天才
+
+Gloomy
+= 忧郁
+
+Glutton
+= 贪吃鬼
+
+Goofball
+= 开心果
+
+Gourmet Cooking
+= 美食烹饪
+
+Green Fiend
+= 环保狂人
+
+Hates Children
+= 讨厌小孩
+
+Herbalism
+= 草药学
+
+High-Maintenance
+= 难伺候
+
+Horse Lover
+= 爱马人士
+
+Horse Riding
+= 骑马
+
+Hot-Headed
+= 暴躁
+
+Infant
+= 婴幼儿
+
+Interior Decorator
+= 室内装潢师
+
+Jealous
+= 善妒
+
+Juice Fizzing
+= 果汁气泡
+
+Kleptomaniac
+= 盗窃癖
+
+Knitting
+= 编织
+
+Lactose Intolerant
+= 乳糖不耐受
+
+Lazy
+= 懒惰
+
+Loner
+= 独行侠
+
+Loves the Outdoors
+= 热爱户外
+
+Loyal
+= 忠诚
+
+Maker
+= 创客
+
+Male
+= 男
+
+Materialistic
+= 物质主义
+
+Mean
+= 刻薄
+
+Media Production
+= 媒体制作
+
+Mischief
+= 恶作剧
+
+Music Lover
+= 音乐爱好者
+
+Neat
+= 整洁
+
+Noncommittal
+= 恐婚
+
+Other skills: {0}
+= 其他技能：{0}
+
+Outgoing
+= 外向
+
+Overachiever
+= 超常发挥者
+
+Painter
+= 画家
+
+Paranoid
+= 多疑
+
+Parenting
+= 育儿
+
+Party Animal
+= 派对动物
+
+Perfectionist
+= 完美主义
+
+Pet Training
+= 宠物训练
+
+Pipe Organ
+= 管风琴
+
+Politician
+= 政治家
+
+Programming
+= 编程
+
+Proper
+= 得体
+
+Recycle Disciple
+= 回收信徒
+
+Research & Debate
+= 研究与辩论
+
+Robotics
+= 机器人技术
+
+Rock Climbing
+= 攀岩
+
+Rocket Science
+= 火箭科学
+
+Romantic
+= 浪漫
+
+Salaryperson
+= 上班族
+
+Scientist
+= 科学家
+
+Self-Assured
+= 自信
+
+Selvadoradian Culture
+= 赛尔瓦多拉达文化
+
+Skiing
+= 滑雪
+
+Slob
+= 邋遢
+
+Snob
+= 势利
+
+Snowboarding
+= 单板滑雪
+
+Social Media
+= 社交媒体
+
+Socially Awkward
+= 社交笨拙
+
+Squeamish
+= 胆小
+
+Style Influencer
+= 时尚达人
+
+Tech Guru
+= 科技达人
+
+Teen
+= 青少年
+
+Toddler
+= 幼儿
+
+Traits: {0}
+= 特征：{0}
+
+Unflirty
+= 不善调情
+
+Unknown age
+= 年龄未知
+
+Vegetarian
+= 素食者
+
+Veterinarian
+= 兽医
+
+Violin
+= 小提琴
+
+Wellness
+= 健康
+
+Writer
+= 作家
+
+Young adult
+= 青年
+
+{0} (level {1})
+= {0}（等级 {1}）
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
+= 家庭资金、需求和技能等级会写回游戏数据，数据以未压缩形式存放在包中（文件会变大）。请先关闭游戏。特征和工作只显示，不会更改。
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。最高等级未知的资料片技能只列出、不更改，特征和工作仅显示。资金最多 99,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。尚未在游戏中试过。
