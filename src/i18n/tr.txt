@@ -36711,3 +36711,22 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Ad veya konum yanlış harflerle görünüyorsa, kayıt yapıldığında Windows'un ayarlı olduğu dili seçin. Bu yalnızca metnin nasıl gösterildiğini değiştirir; kayıt değiştirilmez.
 
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= Ateşler
+
+Unlock base game bonfires
+= Ana oyunun ateşlerinin kilidini aç
+
+Unlock DLC bonfires
+= DLC ateşlerinin kilidini aç
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= İşaretli bir bölgenin tüm ateşleri yanar, böylece oralara ışınlanabilirsiniz. (DLC) ile işaretli bölgeler için DLC gerekir. Yalnızca bazı ateşleri yanan bir bölge işaretsiz görünür.
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= İşaretli bir patron yenilmiş sayılır: dövüş ortadan kalkar, ödülleri ve hikâye adımları gerçekleşmez; bu yüzden bir patronu bekleyen görevler takılabilir. İşareti kaldırmak patronu yeniden dövüşmek için geri getirir.
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= New Game+ döngüsü, oyunu bir sonraki yüklediğinizde düşmanların ne kadar güçlü olacağını belirler; 0 ilk oynayıştır. Hikâye ilerlemeniz değişmez.
+

@@ -80,6 +80,8 @@ impl Game {
 pub const ER_SLOT: usize = 0x28_0000;
 const DS3_SLOT: usize = 0xC_0010;
 const SEKIRO_SLOT: usize = 0x10_0000;
+/// Sekiro: the New Game+ cycle lies this far before the health values.
+const SEKIRO_NG_BEFORE_HP: usize = 0x538;
 /// Dark Souls Remastered, decrypted (a length, the data, padding).
 const DS1_SLOT: usize = 0x6_0010;
 
@@ -499,9 +501,14 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
 fn parse_ds3(d: &[u8]) -> Result<TreeDoc, String> {
     let base = find_ds3(d).ok_or("no Dark Souls III character in this slot")?;
     let mut b = Builder::new(d);
-    b.show("Character", "Name", name_at(d, base + 0x44).unwrap_or_default());
+    b.text("Character", "Name", base + 0x44, 0x20, 16);
     b.num("Character", "Soul level", &[base + 0x2C], 4, (1, 802), "Soul level");
     b.num("Character", "Souls", &[base + 0x30], 4, CURRENCY, "Souls");
+    // Only with the item lists found: the walk to the cycle starts from them.
+    let scanned = ds3_inv::build(d, base, 0, &mut Map::new(), &mut HashMap::new()).is_some();
+    if let Some(l) = ds3_inv::layout(d, base).filter(|_| scanned) {
+        b.num("Character", "New Game+ cycle", &[l.new_game_plus], 2, (0, 7), "New Game+ cycle");
+    }
     b.show("Character", "Soul memory", b.read(base + 0x34, 4));
     let attrs: Vec<usize> = DS3_ATTRS.iter().map(|(a, o)| b.num("Attributes", a, &[base + o], 4, ATTR, "Attributes")).collect();
     pools(&mut b, &[("HP", base - 0x2C), ("FP", base - 0x20), ("Stamina", base - 0x10)]);
@@ -578,6 +585,10 @@ fn parse_sekiro(d: &[u8]) -> Result<TreeDoc, String> {
     let o = find_sekiro(d).ok_or("no Sekiro character in this slot")?;
     let mut b = Builder::new(d);
     b.num("Character", "Sen", &[o + 0x64], 4, CURRENCY, "Sen");
+    // One byte 0x538 before the health values (alfizari's Sekiro-Save-Editor).
+    if let Some(ng) = o.checked_sub(SEKIRO_NG_BEFORE_HP).filter(|&n| d[n] <= 7) {
+        b.num("Character", "New Game+ cycle", &[ng], 1, (0, 7), "New Game+ cycle");
+    }
     b.num("Character", "Attack Power", &[o + 0x30], 4, (1, 99), "Attack Power");
     // How many Spirit Emblems can be carried; those carried are an item (Items, Spirit Emblem).
     b.num("Character", "Spirit Emblem capacity", &[o + 0x12E], 1, (0, 99), "Spirit Emblem capacity");
@@ -959,6 +970,71 @@ mod tests {
         assert_eq!(u32_at(&out, base + 0x2C), 19);
         assert_eq!(u32_at(&out, base + 0x30), 123_456);
         assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
+    #[test]
+    fn dark_souls_3_flags_name_and_cycle() {
+        use crate::fmt::ds3_inv::tests::with_table;
+        let mut d = vec![0u8; DS3_SLOT];
+        let base = with_table(&mut d, &[]);
+        for (i, v) in [12u32, 10, 11, 13, 12, 9, 9, 7].iter().enumerate() {
+            put32(&mut d, base + i * 4, *v);
+        }
+        put32(&mut d, base + 0x28, 15);
+        put32(&mut d, base + 0x2C, 9);
+        put_name(&mut d, base + 0x44, "Ash");
+        let l = ds3_inv::layout(&d, base).expect("the flags are inside the slot");
+        d[l.new_game_plus] = 2;
+        // Iudex Gundyr's byte holds other bits too; High Wall's bonfires are a 16-bit value, Road of Sacrifices only half set.
+        d[l.flags + 23254] = 0xFF;
+        d[l.flags + 3953..l.flags + 3955].copy_from_slice(&0xEC40u16.to_le_bytes());
+        d[l.flags + 11633..l.flags + 11635].copy_from_slice(&0x0080u16.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Character/New Game+ cycle").unwrap(), 2);
+        assert_eq!(doc.view.pointer("/Bosses defeated/Iudex Gundyr").unwrap(), true);
+        assert_eq!(doc.view.pointer("/Bosses defeated/Vordt of the Boreal Valley").unwrap(), false);
+        assert_eq!(doc.view.pointer("/Bonfires/High Wall of Lothric").unwrap(), true);
+        assert_eq!(doc.view.pointer("/Bonfires/Road of Sacrifices").unwrap(), false);
+        doc.set("/Bosses defeated/Iudex Gundyr", Value::from(false)).unwrap();
+        doc.set("/Bosses defeated/Vordt of the Boreal Valley", Value::from(true)).unwrap();
+        doc.set("/Bonfires/Road of Sacrifices", Value::from(true)).unwrap();
+        doc.set("/Bonfires/High Wall of Lothric", Value::from(false)).unwrap();
+        assert!(doc.set("/Bonfires/Road of Sacrifices", Value::from("yes")).is_err());
+        doc.set("/Character/New Game+ cycle", Value::from(5)).unwrap();
+        assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
+        doc.set("/Character/Name", Value::from("Maiden \u{00C9}lise")).unwrap();
+        assert!(doc.set("/Character/Name", Value::from("")).is_err());
+        assert!(doc.set("/Character/Name", Value::from("12345678901234567")).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[l.flags + 23254], 0x1F, "only the boss's own bits are cleared");
+        assert_eq!(out[l.flags + 4054], 0xC0);
+        assert_eq!(u16_at(&out, l.flags + 11633), 0xFF80);
+        assert_eq!(u16_at(&out, l.flags + 3953), 0);
+        assert_eq!(out[l.new_game_plus], 5);
+        assert_eq!(out[l.new_game_plus + 1], 0);
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view.pointer("/Character/Name").unwrap(), "Maiden \u{00C9}lise");
+        assert_eq!(back.view, doc.view);
+        // A cycle that isn't a number a game could hold is not trusted.
+        d[l.new_game_plus] = 200;
+        d[l.new_game_plus + 1] = 1;
+        assert!(parse(&d).unwrap().view.pointer("/Character/New Game+ cycle").is_none());
+    }
+
+    #[test]
+    fn sekiro_new_game_plus() {
+        let mut d = sekiro_slot(0x8F70C);
+        let o = find_sekiro(&d).unwrap();
+        d[o - SEKIRO_NG_BEFORE_HP] = 3;
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Character/New Game+ cycle").unwrap(), 3);
+        doc.set("/Character/New Game+ cycle", Value::from(7)).unwrap();
+        assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[o - SEKIRO_NG_BEFORE_HP], 7);
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        d[o - SEKIRO_NG_BEFORE_HP] = 99;
+        assert!(parse(&d).unwrap().view.pointer("/Character/New Game+ cycle").is_none());
     }
 
     #[test]

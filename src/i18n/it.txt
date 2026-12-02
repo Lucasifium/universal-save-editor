@@ -36711,3 +36711,22 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Se il nome o il luogo mostrano lettere sbagliate, scegli la lingua di Windows al momento del salvataggio. Cambia solo come viene mostrato il testo; il salvataggio non viene modificato.
 
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= Falò
+
+Unlock base game bonfires
+= Sblocca i falò del gioco base
+
+Unlock DLC bonfires
+= Sblocca i falò del DLC
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= Un'area spuntata ha tutti i falò accesi, così puoi raggiungerli con il viaggio rapido. Le aree contrassegnate con (DLC) richiedono il DLC. Un'area con solo alcuni falò accesi appare senza spunta.
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= Un boss spuntato risulta sconfitto: lo scontro scompare, le sue ricompense e i passaggi della storia non avvengono, quindi le missioni che aspettano un boss possono bloccarsi. Togliendo la spunta il boss torna e si può combattere di nuovo.
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= Il ciclo di New Game+ stabilisce quanto sono forti i nemici al prossimo caricamento della partita; 0 è la prima partita. I progressi della storia non cambiano.
+

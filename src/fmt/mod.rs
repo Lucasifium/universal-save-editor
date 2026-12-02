@@ -130,6 +130,7 @@ pub mod ds2_inv;
 pub mod ds1_inv;
 mod ds2_items;
 mod ds1_items;
+mod ds3_flags;
 mod ds3_items;
 mod er_equip;
 mod er_flags;

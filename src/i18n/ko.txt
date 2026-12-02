@@ -36711,3 +36711,22 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 이름이나 위치의 글자가 깨져 보이면 저장할 때의 Windows 언어를 선택하세요. 표시만 바뀌며 세이브 파일은 변경되지 않습니다.
 
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= 화톳불
+
+Unlock base game bonfires
+= 기본 게임 화톳불 해금
+
+Unlock DLC bonfires
+= DLC 화톳불 해금
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= 체크한 지역은 모든 화톳불이 켜진 상태가 되어 그곳으로 이동할 수 있습니다. (DLC)로 표시된 지역은 DLC가 필요합니다. 일부 화톳불만 켜진 지역은 체크 해제로 표시됩니다.
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= 체크한 보스는 처치한 것으로 표시됩니다. 전투가 사라지고 보상과 스토리 진행도 일어나지 않으므로, 보스를 기다리는 퀘스트가 막힐 수 있습니다. 체크를 해제하면 보스가 돌아와 다시 싸울 수 있습니다.
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= 뉴 게임+ 회차는 다음에 게임을 불러올 때 적이 얼마나 강한지를 정합니다. 0은 첫 번째 플레이입니다. 스토리 진행 상황은 바뀌지 않습니다.
+

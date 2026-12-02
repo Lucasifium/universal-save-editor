@@ -36761,3 +36761,22 @@ Sole Survivor
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 如果名称或地点显示为乱码，请选择存档时 Windows 所用的语言。这只改变文字的显示方式，不会修改存档。
 
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= 篝火
+
+Unlock base game bonfires
+= 解锁基础游戏篝火
+
+Unlock DLC bonfires
+= 解锁 DLC 篝火
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= 勾选的区域所有篝火都会被点燃，你可以传送过去。标有 (DLC) 的区域需要 DLC。只点燃了部分篝火的区域显示为未勾选。
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= 勾选的首领会被标记为已击败：战斗不再出现，奖励和剧情步骤也不会发生，因此等待该首领的任务可能卡住。取消勾选会让首领回来，可以再次挑战。
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= New Game+ 周目决定下次载入游戏时敌人的强度；0 表示第一周目。你的剧情进度不会改变。
+

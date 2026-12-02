@@ -1444,3 +1444,48 @@ fn er_flag_pack_save() {
         println!("  -> {changed} bytes changed; after: name {} ng {:?} cookbooks {:?} maps {:?}", back.view["Character"]["Name"], back.view["Character"].get("New Game+ cycle"), count(&back, "Cookbooks"), count(&back, "Map fragments"));
     }
 }
+
+/// Research aid: Dark Souls III bonfire and boss flags, name and New Game+ edits, or Sekiro's
+/// New Game+ edit, saved through the archive and read back (checksum checked by `bnd4_open`).
+#[test]
+#[ignore]
+fn souls_flag_save() {
+    let path = std::env::var("SAVE_EDITOR_SOULS").expect("SAVE_EDITOR_SOULS");
+    let raw = std::fs::read(&path).unwrap();
+    let mut file = raw.clone();
+    for e in crate::fmt::containers::bnd4_entries(&raw).unwrap() {
+        let Some((plain, key, iv)) = crate::fmt::containers::bnd4_open(&raw, &e) else { continue };
+        let Ok(mut doc) = crate::fmt::fromsoft::parse(&plain) else { continue };
+        assert_eq!(doc.to_bytes().unwrap(), plain, "{} must round-trip", e.name);
+        let count = |doc: &crate::tree::TreeDoc, s: &str| doc.view.get(s).and_then(Value::as_object).map_or((0, 0), |m| (m.values().filter(|v| v == &&Value::Bool(true)).count(), m.len()));
+        println!("{}: {} name {} ng {:?} bonfires {:?} bosses {:?}", e.name, doc.kind_name, doc.view["Character"].get("Name").unwrap_or(&Value::Null), doc.view["Character"].get("New Game+ cycle"), count(&doc, "Bonfires"), count(&doc, "Bosses defeated"));
+        for s in ["Bonfires", "Bosses defeated"] {
+            if let Some(m) = doc.view.get(s).and_then(Value::as_object) {
+                println!("   {s}: {}", m.iter().map(|(k, v)| format!("{}={}", k, v)).collect::<Vec<_>>().join(", "));
+            }
+        }
+        for s in ["Bonfires", "Bosses defeated"] {
+            let keys: Vec<String> = doc.view.get(s).and_then(Value::as_object).map(|m| m.keys().cloned().collect()).unwrap_or_default();
+            for k in keys {
+                doc.set(&format!("/{s}/{}", k.replace('~', "~0").replace('/', "~1")), Value::Bool(true)).unwrap();
+            }
+        }
+        if doc.view["Character"].get("Name").is_some() {
+            doc.set("/Character/Name", Value::from("Test Name")).unwrap();
+            assert!(doc.set("/Character/Name", Value::from("12345678901234567")).is_err());
+        }
+        if doc.view["Character"].get("New Game+ cycle").is_some() {
+            doc.set("/Character/New Game+ cycle", Value::from(3)).unwrap();
+            assert!(doc.set("/Character/New Game+ cycle", Value::from(8)).is_err());
+        }
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), plain.len());
+        let changed = (0..out.len()).filter(|&i| out[i] != plain[i]).count();
+        file = crate::fmt::containers::bnd4_replace(&file, &e.name, &out, key, &iv).unwrap();
+        let ent = crate::fmt::containers::bnd4_entries(&file).unwrap().into_iter().find(|x| x.name == e.name).unwrap();
+        let (again, _, _) = crate::fmt::containers::bnd4_open(&file, &ent).expect("checksum ok after the edit");
+        let back = crate::fmt::fromsoft::parse(&again).unwrap();
+        assert_eq!(back.view, doc.view, "{}: reads back", e.name);
+        println!("  -> {changed} bytes changed; after: name {} ng {:?} bonfires {:?} bosses {:?}", back.view["Character"].get("Name").unwrap_or(&Value::Null), back.view["Character"].get("New Game+ cycle"), count(&back, "Bonfires"), count(&back, "Bosses defeated"));
+    }
+}

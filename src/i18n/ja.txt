@@ -36790,3 +36790,23 @@ Game screen: Ajay's money (with the completion shown), changed in place in the s
 
 Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay's money, changed in place; the completion is shown as the save list shows it.
 = Ubisoft Connect のセーブフォルダー（420、856 または 969）にある番号付きの .save ファイル。エイジェイのお金をその場で変更します。進行度はセーブ一覧と同じように表示されます。
+
+# src/game_ui/fromsoft.rs (Dark Souls III event flags and the Sekiro cycle)
+Bonfires
+= 篝火
+
+Unlock base game bonfires
+= 基本ゲームの篝火を解放
+
+Unlock DLC bonfires
+= DLCの篝火を解放
+
+A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked.
+= チェックしたエリアはすべての篝火が灯った状態になり、そこへ移動できます。(DLC) と付いたエリアにはDLCが必要です。一部の篝火だけが灯っているエリアはチェックなしと表示されます。
+
+A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again.
+= チェックしたボスは撃破済みになります。戦闘は発生せず、報酬もストーリーの進行も起こらないため、そのボスを待つクエストが進行不能になることがあります。チェックを外すとボスが復活し、再び戦えます。
+
+The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed.
+= ニューゲーム+の周回数は、次にゲームを読み込んだときの敵の強さを決めます。0は1周目です。ストーリーの進行状況は変わりません。
+

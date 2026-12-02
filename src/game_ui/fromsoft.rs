@@ -148,6 +148,10 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             Game::Sekiro => {
                 ui.weak(tr("The size of each bar. Prayer Beads and Gourd Seeds raise them in the game."));
                 egui_grid(ui, cx, &[("Vitality", "/Status/Vitality"), ("Posture", "/Status/Posture"), ("Spirit Emblem capacity", "/Character/Spirit Emblem capacity")]);
+                if cx.get("/Character/New Game+ cycle").is_some() {
+                    egui_grid(ui, cx, &[(tr("New Game+ cycle"), "/Character/New Game+ cycle")]);
+                    ui.weak(tr("The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed."));
+                }
                 if cx.get("/Skills").is_some() {
                     ui.add_space(8.0);
                     ui.label(RichText::new(tr("Skills")).strong());
@@ -176,11 +180,14 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                 }
                 ui.add_space(4.0);
                 ui.weak(tr("Worked out by the game from your attributes when it loads."));
-                if g == Game::EldenRing && cx.get("/Character/Name").is_some() {
+                if matches!(g, Game::EldenRing | Game::DarkSouls3) && cx.get("/Character/Name").is_some() {
                     ui.add_space(8.0);
                     let rows: Vec<(&str, &str)> = [("Name", "/Character/Name"), (tr("New Game+ cycle"), "/Character/New Game+ cycle")].into_iter().filter(|(_, p)| cx.get(p).is_some()).collect();
                     egui_grid(ui, cx, &rows);
                     ui.weak(tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters."));
+                    if cx.get("/Character/New Game+ cycle").is_some() {
+                        ui.weak(tr("The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed."));
+                    }
                 }
             }
         });
@@ -194,7 +201,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
         attributes(ui, cx);
         status(ui, cx);
     }
-    progress(ui, cx);
+    progress(g, ui, cx);
     item_lists(g, ui, cx, lk.accent);
     if g != Game::Sekiro {
         ui.label(RichText::new(trf("Raise attributes here and your {0} follows; change your {1} in the tile above.", &[&lk.level.to_lowercase(), &lk.currency.to_lowercase()])).weak());
@@ -454,15 +461,20 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     });
 }
 
-/// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades and map fragments, as ticks.
-fn progress(ui: &mut Ui, cx: &mut GameCtx) {
-    let lists = ["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments"];
+/// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades and map fragments, as ticks;
+/// Dark Souls III: bonfires and bosses.
+fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
+    let lists: &[&str] = match g {
+        Game::EldenRing => &["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments"],
+        Game::DarkSouls3 => &["Bonfires", "Bosses defeated"],
+        _ => return,
+    };
     if cx.get(lists[0]).is_none() && cx.get(&format!("/{}", lists[0])).is_none() {
         return;
     }
     panel(ui, "Progress", |ui| {
         let names: Vec<String> = lists.iter().map(|s| s.to_string()).collect();
-        let t = tabs(ui, "er_progress_tab", &names);
+        let t = tabs(ui, if g == Game::DarkSouls3 { "ds3_progress_tab" } else { "er_progress_tab" }, &names);
         let base = format!("/{}", lists[t]);
         let Some(serde_json::Value::Object(m)) = cx.get(&base).cloned() else { return };
         let on = m.values().filter(|v| v.as_bool() == Some(true)).count();
@@ -475,6 +487,19 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             };
             let dlc_extra: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_extras().collect();
+            let ds3_dlc: std::collections::HashSet<&str> = crate::fmt::ds3_inv::dlc_flags().collect();
+            if g == Game::DarkSouls3 {
+                if t == 0 {
+                    if super::quick_button(ui, tr("Unlock base game bonfires"), "") {
+                        tick(cx, &|k| !ds3_dlc.contains(k));
+                    }
+                    if super::quick_button(ui, tr("Unlock DLC bonfires"), tr("Only useful if you own the DLC")) {
+                        tick(cx, &|k| ds3_dlc.contains(k));
+                    }
+                } else if super::quick_button(ui, tr("Mark every boss defeated"), tr("Bosses marked defeated stay gone; their rewards aren't given.")) {
+                    tick(cx, &|_| true);
+                }
+            } else {
             match t {
                 0 => {
                     if super::quick_button(ui, tr("Unlock base game graces"), "") {
@@ -511,6 +536,7 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 }
             }
+            }
         });
         egui::ScrollArea::vertical().show_list(ui, ("er_progress", t), 320.0, |ui| {
             for (k, v) in &m {
@@ -522,11 +548,13 @@ fn progress(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        ui.weak(match t {
-            0 => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
-            1 => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
-            2 => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
-            3 => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
+        ui.weak(match (g, t) {
+            (Game::DarkSouls3, 0) => tr("A ticked area has all its bonfires lit, so you can warp to them. Areas marked (DLC) need the DLC. An area with only some bonfires lit shows unticked."),
+            (Game::DarkSouls3, _) => tr("A ticked boss is marked defeated: the fight is gone and its rewards and story steps don't happen, so quests that wait for a boss can get stuck. Unticking brings the boss back to fight again."),
+            (_, 0) => tr("Graces you unlock show up on the map for fast travel. Shadow of the Erdtree graces need the DLC."),
+            (_, 1) => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
+            (_, 2) => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
+            (_, 3) => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
     });
