@@ -80,7 +80,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>C</strong> (17)</summary>
+<summary><strong>C</strong> (18)</summary>
 
 | Game | Screen |
 |---|---|
@@ -91,6 +91,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Cave Story+ | *Quote*: every save slot's difficulty (Normal, Easy or Hard), health, max health and Whimsical Stars, and each weapon's type, level, energy and ammo; equipment, items and the stage are listed. The freeware Cave Story's `Profile.dat` opens too (checked on public saves, not yet tried in the game) |
 | Celeste | *Save*: strawberries, deaths, jumps and the other totals, chapters unlocked, the assist options, and for every chapter the cassette and the A, B and C sides' completion, full clear and heart. Open `0.celeste` (checked on a public save, not yet tried in the game) |
 | Chef: A Restaurant Tycoon Game | *Restaurant*: the budget, ingredient points, restaurant level, rating, seats and city map points (checked on a public save, not yet tried in the game) |
+| Civilization IV: Beyond the Sword | *Empire*: the first player's gold (yours in a single-player game), with the leader's name, gold per turn and population. The game data is unpacked and packed again and the save's MD5 checksum is written again; saves made with a mod or a scenario with its own game data are not opened (checked on public saves, not yet tried in the game) |
 | Clair Obscur: Expedition 33 | Gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts, with a **Max crafting materials** button that fills every Chroma Catalyst you have to 999 (an estimate: the game states no limit) (checked on a real save, not yet tried in the game) |
 | Clicker Heroes | *Clicker*: gold, rubies, hero souls, ancient souls, primal souls, the highest zones, multipliers, and every hero's and outsider's level from the Steam version's save (the base64 and deflate packing is handled). checked on a public save, not yet tried in the game |
 | Cookie Clicker | *Bakery*: cookies in the bank and baked, counters, ascensions and the number of every building, in the text from Options > Export save (checked on a public save, not yet tried in the game) |

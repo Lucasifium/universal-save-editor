@@ -68,6 +68,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Celeste", "action"),
     ("Chef: A Restaurant Tycoon Game", "simulation"),
     ("Chronicon", "rpg"),
+    ("Civilization IV: Beyond the Sword", "strategy"),
     ("Civilization V", "strategy"),
     ("Civilization VI", "strategy"),
     ("Clair Obscur: Expedition 33", "rpg"),

@@ -329,6 +329,7 @@ pub mod bayonetta;
 pub mod nioh2;
 pub mod legendofmana;
 pub mod stalker;
+pub mod civ4;
 pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
@@ -1019,6 +1020,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if wo4::looks(d) {
         if let Ok(t) = wo4::parse(d) {
+            return Some(t);
+        }
+    }
+    if civ4::looks(d) {
+        if let Ok(t) = civ4::parse(d) {
             return Some(t);
         }
     }

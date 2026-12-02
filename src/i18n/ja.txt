@@ -36626,3 +36626,20 @@ Stalker
 = ストーカー
 
 
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem など）の <name>.CivBeyondSwordSave。最初のプレイヤーのゴールド（シングルプレイではあなたのもの）。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。先にゲームを終了してください。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 先にゲームを終了してください。ゲームデータは再圧縮され、セーブのチェックサムも書き直されます。読み取るのは最初のプレイヤーのゴールドだけです。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（auto、pbem、hotseat も）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= ゲーム画面：最初のプレイヤーのゴールド（シングルプレイではあなたのもの）と、指導者、ターンごとのゴールド、人口。ゲームデータは展開して再圧縮され、セーブの MD5 チェックサムも書き直されます。Mod や独自のゲームデータを持つシナリオで作られたセーブは開きません。公開セーブで確認済み、ゲーム内では未確認
+
+Gold per turn
+= ターンごとのゴールド
+

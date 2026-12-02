@@ -36595,3 +36595,20 @@ Stalker
 = 潜行者
 
 
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= Documents\My Games\Beyond the Sword\Saves（single、auto、pbem 等）中的 <name>.CivBeyondSwordSave。第一位玩家的金币（单人游戏中就是你的）。游戏数据会重新压缩，存档校验和也会为你重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。请先关闭游戏。
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= 请先关闭游戏。游戏数据会重新压缩，存档校验和也会为你重新写入。只读取第一位玩家的金币。
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single（还有 auto、pbem、hotseat）
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= 游戏界面：第一位玩家的金币（单人游戏中就是你的），以及领袖、每回合金币和人口。游戏数据会解包并重新压缩，存档的 MD5 校验和会重新写入。用模组或带有自己游戏数据的剧本制作的存档不会打开。已用公开存档检查，尚未在游戏中试过
+
+Gold per turn
+= 每回合金币
+

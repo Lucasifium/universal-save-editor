@@ -36537,3 +36537,20 @@ Stalker
 = Stalker
 
 
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave de Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). El oro del primer jugador (en una partida de un jugador, el tuyo). Los datos de la partida se vuelven a comprimir y la suma de comprobación de la partida se vuelve a escribir por ti. Las partidas hechas con un mod o un escenario con sus propios datos de juego no se abren. Cierra el juego primero.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Cierra el juego primero. Los datos de la partida se vuelven a comprimir y la suma de comprobación se vuelve a escribir por ti. Solo se lee el oro del primer jugador.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (también auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el oro del primer jugador (el tuyo en una partida de un jugador), con el líder, el oro por turno y la población. Los datos de la partida se descomprimen y se vuelven a comprimir, y se vuelve a escribir la suma MD5 de la partida. Las partidas hechas con un mod o un escenario con sus propios datos de juego no se abren. Comprobado con partidas públicas, aún no probado en el juego
+
+Gold per turn
+= Oro por turno
+

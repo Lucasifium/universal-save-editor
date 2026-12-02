@@ -36544,3 +36544,20 @@ Stalker
 = Stalker
 
 
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave aus Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). Das Gold des ersten Spielers (in einem Einzelspielerspiel deines). Die Spieldaten werden für dich neu gepackt und die Prüfsumme des Spielstands neu geschrieben. Spielstände mit einer Mod oder einem Szenario mit eigenen Spieldaten werden nicht geöffnet. Schließe zuerst das Spiel.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Schließe zuerst das Spiel. Die Spieldaten werden für dich neu gepackt und die Prüfsumme des Spielstands neu geschrieben. Nur das Gold des ersten Spielers wird gelesen.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (auch auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Spielansicht: das Gold des ersten Spielers (in einem Einzelspielerspiel deines), mit Anführer, Gold pro Runde und Bevölkerung. Die Spieldaten werden entpackt und neu gepackt, und die MD5-Prüfsumme des Spielstands wird neu geschrieben. Spielstände mit einer Mod oder einem Szenario mit eigenen Spieldaten werden nicht geöffnet. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+Gold per turn
+= Gold pro Runde
+

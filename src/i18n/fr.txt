@@ -36551,3 +36551,20 @@ Stalker
 = Stalker
 
 
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave dans Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). L'or du premier joueur (le vôtre dans une partie solo). Les données de la partie sont recompressées et la somme de contrôle de la sauvegarde est réécrite pour vous. Les sauvegardes faites avec un mod ou un scénario qui a ses propres données de jeu ne sont pas ouvertes. Fermez d'abord le jeu.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Fermez d'abord le jeu. Les données de la partie sont recompressées et la somme de contrôle de la sauvegarde est réécrite pour vous. Seul l'or du premier joueur est lu.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (aussi auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Écran de jeu : l'or du premier joueur (le vôtre dans une partie solo), avec le dirigeant, l'or par tour et la population. Les données de la partie sont décompressées puis recompressées et la somme MD5 de la sauvegarde est réécrite. Les sauvegardes faites avec un mod ou un scénario qui a ses propres données de jeu ne sont pas ouvertes. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
+
+Gold per turn
+= Or par tour
+

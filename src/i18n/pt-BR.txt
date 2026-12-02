@@ -36511,3 +36511,20 @@ Stalker
 = Stalker
 
 
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave em Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). O ouro do primeiro jogador (num jogo de um jogador, o seu). Os dados da partida são compactados de novo e a soma de verificação do save é reescrita para você. Saves feitos com um mod ou um cenário com dados de jogo próprios não são abertos. Feche o jogo primeiro.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Feche o jogo primeiro. Os dados da partida são compactados de novo e a soma de verificação do save é reescrita para você. Só o ouro do primeiro jogador é lido.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (também auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Tela do jogo: o ouro do primeiro jogador (o seu num jogo de um jogador), com o líder, o ouro por turno e a população. Os dados da partida são descompactados e compactados de novo, e a soma MD5 do save é reescrita. Saves feitos com um mod ou um cenário com dados de jogo próprios não são abertos. Verificado em saves públicos, ainda não testado no jogo
+
+Gold per turn
+= Ouro por turno
+

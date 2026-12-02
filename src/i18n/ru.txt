@@ -36545,3 +36545,20 @@ Stalker
 = Сталкер
 
 
+# Civilization IV
+
+<name>.CivBeyondSwordSave from Documents\\My Games\\Beyond the Sword\\Saves (single, auto, pbem ...). The first player's gold (in a single-player game, yours). The game data is packed again and the save's checksum is written again for you. Saves made with a mod or a scenario with its own game data are not opened. Close the game first.
+= <name>.CivBeyondSwordSave из Documents\My Games\Beyond the Sword\Saves (single, auto, pbem ...). Золото первого игрока (в одиночной игре — ваше). Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Сохранения, сделанные с модом или в сценарии со своими игровыми данными, не открываются. Сначала закройте игру.
+
+Close the game first. The game data is packed again and the save's checksum is written again for you. Only the first player's gold is read.
+= Сначала закройте игру. Данные игры сжимаются заново, а контрольная сумма сохранения переписывается за вас. Читается только золото первого игрока.
+
+Documents\\My Games\\Beyond the Sword\\Saves\\single (also auto, pbem, hotseat)
+= Documents\My Games\Beyond the Sword\Saves\single (а также auto, pbem, hotseat)
+
+Game screen: the first player's gold (yours in a single-player game), with the leader, gold per turn and population. The game data is unpacked, packed again and the save's MD5 checksum is written again. Saves made with a mod or a scenario with its own game data are not opened. Checked on public saves, not yet tried in the game
+= Экран игры: золото первого игрока (в одиночной игре — ваше), с лидером, золотом за ход и населением. Данные игры распаковываются и сжимаются заново, контрольная сумма MD5 сохранения переписывается. Сохранения, сделанные с модом или в сценарии со своими игровыми данными, не открываются. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+Gold per turn
+= Золото за ход
+
