@@ -592,12 +592,11 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             let shown: Vec<&(&str, String)> = rows.iter().filter(|(_, p)| cx.get(p).is_some()).collect();
             // In columns where the window is wide, so a long panel doesn't leave most of it empty.
             super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
-                // On a phone a long label ("Max health (sixteenths of a heart)") pushed its box off the
-                // right edge; there the label column is held to the room left of the box and wraps.
-                let mut grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]);
-                if ui.ctx().screen_rect().width() < 640.0 {
-                    grid = grid.max_col_width((ui.available_width() - 110.0 - 14.0 - 24.0).max(90.0));
-                }
+                // A long label ("Max health (sixteenths of a heart)", longer still translated) pushed its
+                // box off the right edge on a phone, and on a desktop made the panel drop to one half-empty
+                // column; the label column is held to the room left of the box (and its −/+) and wraps.
+                let steppers = if ui.ctx().screen_rect().width() < 640.0 { 24.0 } else { 84.0 };
+                let grid = egui::Grid::new(("simple_grid", i, k, col)).num_columns(2).spacing([14.0, 5.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - steppers).max(90.0));
                 grid.show(ui, |ui| {
                     for (label, p) in &shown[range] {
                         cx.grid_row(ui, &tr_text(label), p, 110.0);
@@ -660,8 +659,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("simple_table_scroll", i, ti)).show_locked(ui, |ui| {
                         egui::Grid::new(("simple_table", i, ti)).num_columns(t.cols.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
                             ui.label("");
+                            // A long (often translated) heading wraps instead of widening its column, so a
+                            // table that fits in English still fits in German or Russian.
                             for (h, _) in t.cols {
-                                ui.label(egui::RichText::new(tr_text(h)).strong());
+                                ui.scope(|ui| {
+                                    ui.set_max_width(HEADING_W);
+                                    ui.add(egui::Label::new(egui::RichText::new(tr_text(h)).strong()).wrap());
+                                });
                             }
                             ui.end_row();
                             let mixed: Vec<bool> = t
@@ -739,11 +743,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     let shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (name_of(l, id), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty.
                     super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
-                        // On a phone a long item name is held to the room left of its box and wraps.
-                        let mut grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]);
-                        if ui.ctx().screen_rect().width() < 640.0 {
-                            grid = grid.max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
-                        }
+                        // A long item name is held to the room left of its box and wraps (on a desktop too,
+                        // where it otherwise left the panel one half-empty column).
+                        let grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
                         grid.show(ui, |ui| {
                             for (name, p) in &shown[range] {
                                 cx.label(ui, name, p);
@@ -764,6 +766,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
 }
+
+/// The widest a table's column heading gets before it wraps.
+const HEADING_W: f32 = 120.0;
 
 #[cfg(test)]
 pub(crate) mod tests {

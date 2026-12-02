@@ -1115,11 +1115,9 @@ impl GameCtx<'_> {
         let rows: Vec<(&str, &str, f32)> = rows.iter().map(|(l, p, w)| (l.as_ref(), p.as_ref(), *w)).filter(|(_, p, _)| self.get(p).is_some()).collect();
         let widest = rows.iter().map(|r| r.2).fold(0.0, f32::max);
         row_columns(ui, 360.0, rows.len(), |ui, range, col| {
-            let mut grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]);
-            // On a phone a long label is held to the room left of its box (and −/+) and wraps.
-            if ui.ctx().screen_rect().width() < 640.0 {
-                grid = grid.max_col_width((ui.available_width() - widest - 12.0 - 84.0).max(90.0));
-            }
+            // A long label is held to the room left of its box (and −/+) and wraps: on a phone it went
+            // past the edge, on a desktop it left the panel one half-empty column.
+            let grid = egui::Grid::new((id, col)).num_columns(2).spacing([12.0, 6.0]).max_col_width((ui.available_width() - widest - 12.0 - 84.0).max(90.0));
             grid.show(ui, |ui| {
                 for (label, p, w) in &rows[range] {
                     self.grid_row(ui, label, p, *w);
@@ -1147,7 +1145,8 @@ impl GameCtx<'_> {
         ui.horizontal(|ui| {
             let c = if self.modified(p) { theme::fg(ui, theme::MODIFIED) } else { ui.visuals().strong_text_color() };
             let box_w = if n.fract().abs() > 1e-9 { 84.0 } else { 52.0 };
-            let label_w = attribute_label_width(ui, group, name, box_w);
+            // A bar takes at least 38 px after the box, so the name leaves room for it too.
+            let label_w = attribute_label_width(ui, group, name, box_w + if cap.is_some() { 38.0 } else { 0.0 });
             ui.allocate_ui_with_layout(egui::vec2(label_w, 24.0), egui::Layout::left_to_right(egui::Align::Center), |ui| {
                 ui.set_width(label_w);
                 let r = ui.add(egui::Label::new(RichText::new(name).color(c)).truncate());
@@ -1932,7 +1931,8 @@ mod tests {
 
 /// The width for the name of an attribute line: 110 px, or what the longest name among the
 /// lines of the same column needed on the last frame (a translated name is often longer), as
-/// far as the value box and its −/+ leave room. All lines of a column get the same width, so
+/// far as the value box (and a bar after it: `box_w` is all of what follows the name) and its −/+
+/// leave room. All lines of a column get the same width, so
 /// their boxes stay in one line.
 fn attribute_label_width(ui: &Ui, group: egui::Id, name: &str, box_w: f32) -> f32 {
     const BASE: f32 = 110.0;
@@ -1943,7 +1943,9 @@ fn attribute_label_width(ui: &Ui, group: egui::Id, name: &str, box_w: f32) -> f3
     let (last, now, at) = ui.ctx().data(|d| d.get_temp::<(f32, f32, u64)>(key)).unwrap_or((0.0, 0.0, frame));
     let (last, now) = if at == frame { (last, now.max(text_w)) } else { (now, text_w) };
     ui.ctx().data_mut(|d| d.insert_temp(key, (last, now, frame)));
-    let room = (ui.available_width() - box_w - 84.0).max(BASE);
+    // On a phone a name that needs more than the room left is shortened (in full on hover) rather
+    // than pushing the box and its −/+ past the edge.
+    let room = (ui.available_width() - box_w - 84.0 - 2.0 * ui.spacing().item_spacing.x).max(60.0);
     BASE.max(last).max(text_w).min(room)
 }
 

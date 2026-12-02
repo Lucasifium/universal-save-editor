@@ -502,12 +502,15 @@ fn fixtures(ctx: &egui::Context) -> Vec<Fixture> {
 }
 
 fn allowed(name: &str, problem: &str) -> bool {
-    ALLOW.iter().any(|(s, needle, _)| *s == name && problem.contains(needle))
+    // A panel is named by its title in the language checked.
+    let translated = |needle: &str| needle.strip_prefix("panel \"").and_then(|t| t.strip_suffix('"')).map(|t| format!("panel \"{}\"", crate::i18n::tr_any(t)));
+    ALLOW.iter().any(|(s, needle, _)| *s == name && (problem.contains(needle) || translated(needle).is_some_and(|n| problem.contains(&n))))
 }
 
 fn sweep(only: Option<&str>) {
+    let lang = std::env::var("LAYOUT_LANG").unwrap_or_else(|_| "en".to_string());
     let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
-    crate::i18n::set(Some("en"));
+    crate::i18n::set(Some(&lang));
     let start = std::time::Instant::now();
     let ctx = new_ctx();
     let mut all = fixtures(&ctx);
@@ -526,8 +529,9 @@ fn sweep(only: Option<&str>) {
             .into_iter()
             .map(|w| {
                 let all = &all;
+                let lang = lang.clone();
                 sc.spawn(move || {
-                    crate::i18n::set(Some("en"));
+                    crate::i18n::set(Some(&lang));
                     let ctx = new_ctx();
                     let mut res = vec![];
                     for (k, f) in all.iter().enumerate() {
@@ -576,7 +580,8 @@ fn sweep(only: Option<&str>) {
 }
 
 /// Every game screen, at a desktop and a phone width. `LAYOUT_ONLY=<part of a screen's name>`
-/// checks only those screens.
+/// checks only those screens; `LAYOUT_LANG=de` (or any other language code) checks them in that
+/// language, where longer words show what English fits.
 ///
 ///     cargo test --lib every_screen_lays_out_evenly -- --nocapture
 #[test]
