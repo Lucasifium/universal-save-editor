@@ -452,6 +452,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
         }
+        // Which soldiers have camaraderie open (the others show as "?" in the game's list). Besides the
+        // friendship list's 0-36 and Nifa, five more characters (48-51 and 55) are opened the same way; opening them
+        // showed their faces in the game's list. The game
+        // writes 0xFF once a soldier is open; a few story characters hold other bit patterns, kept as
+        // "Partly unlocked" until you choose one of the two.
+        if p.len() >= CAM2 + CAM_RECORDS2 * CAM_STRIDE2 {
+            for id in (0..CHAR_COUNT2).chain([CAM_NIFA2, 48, 49, 50, 51, 55]) {
+                let at = CAM2 + id * CAM_STRIDE2 + CAM_FLAG2;
+                let mut options = vec![(crate::i18n::tx("Locked").to_string(), 0u64), (crate::i18n::tx("Unlocked").to_string(), 0xFF)];
+                if !matches!(p[at], 0 | 0xFF) {
+                    options.push((crate::i18n::tx("Partly unlocked").to_string(), u64::from(p[at])));
+                }
+                b.pick(&["Camaraderie unlock", cam_name(id).as_str(), "Status"], at, Kind::U8, &options);
+            }
+        }
         for (bit, name) in SKILL_BITS2 {
             super::retro::flag(&mut b, &["Skills", name, "Equipped"], SKILLS2 + bit / 8, (bit % 8) as u32);
         }
@@ -719,6 +734,35 @@ mod tests {
         assert_eq!(w16(&q, slot(1, 37)), 149);
         assert_eq!(w16(&q, slot(37, 1)), 149);
         assert_eq!(w16(&q, slot(37, 47)), 10);
+    }
+
+    /// Unlocking a soldier writes only that soldier's flag byte; a soldier holding another bit
+    /// pattern is shown as partly unlocked and can still be set either way.
+    #[test]
+    fn second_game_camaraderie_unlock() {
+        let flag = |id: usize| CAM2 + id * CAM_STRIDE2 + CAM_FLAG2;
+        let mut p = blank(false);
+        p[flag(37)] = 0xFF;
+        p[flag(1)] = 0xFF;
+        p[flag(0)] = 0x35;
+        pack(&mut p);
+        let mut doc = parse(&p).unwrap();
+        assert_eq!(doc.view.pointer("/Camaraderie unlock/Mikasa Ackermann/Status").unwrap(), "Unlocked");
+        assert_eq!(doc.view.pointer("/Camaraderie unlock/Armin Arlelt/Status").unwrap(), "Locked");
+        assert_eq!(doc.view.pointer("/Camaraderie unlock/Eren Jaeger/Status").unwrap(), "Partly unlocked");
+        assert_eq!(doc.view.pointer("/Camaraderie unlock/Nifa/Status").unwrap(), "Locked");
+        assert_eq!(doc.to_bytes().unwrap(), p);
+        doc.set("/Camaraderie unlock/Armin Arlelt/Status", "Unlocked".into()).unwrap();
+        doc.set("/Camaraderie unlock/Eren Jaeger/Status", "Unlocked".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let (q, _) = unpack(&out).unwrap();
+        assert_eq!(q[flag(2)], 0xFF);
+        assert_eq!(q[flag(0)], 0xFF);
+        let (before, _) = unpack(&p).unwrap();
+        let changed: Vec<usize> = (0..q.len()).filter(|&i| q[i] != before[i] && i >= P).collect();
+        assert!(changed.iter().all(|&i| i == flag(2) || i == flag(0) || i < P + 4), "only the flag bytes (and the checksum) change: {changed:?}");
+        // Once both ends are open, the pair appears with its XP.
+        assert_eq!(parse(&out).unwrap().view.pointer("/Camaraderie/Player & Armin Arlelt").unwrap(), 0);
     }
 
     #[test]
