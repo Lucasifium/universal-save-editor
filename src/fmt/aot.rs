@@ -139,17 +139,25 @@ const CAM_MAX2: u16 = 150;
 const CAM_PLAYER2: usize = 37;
 const CAM_NIFA2: usize = 47;
 
+/// A soldier's name as shown in the Camaraderie parts: the first name only, as several soldiers
+/// (Ymir, Levi, Nanaba, Nifa...) have no other. The ones that share a first name keep the game's
+/// own tag.
 fn cam_name(id: usize) -> String {
+    let first = |name: &str| name.split_whitespace().next().unwrap_or(name).to_string();
     match id {
         CAM_PLAYER2 => "Player".to_string(),
         CAM_NIFA2 => "Nifa".to_string(),
-        // Matched from the game's Camaraderie list by giving each a different XP: 48 is Zeke; 54 shows a young
-        // Keith and 55 an older Eren. The other extras (49-51) are left unnamed.
-        48 => "Zeke Yeager".to_string(),
-        54 => "Young Keith Sadies".to_string(),
-        55 => "Older Eren Jaeger".to_string(),
+        // The Final Battle additions, matched from the game's Camaraderie list by giving each extra a
+        // different XP: 48 is Zeke, 54 the young Keith and 55 the long-haired Eren; 49-51 follow the
+        // game's own roster order (Kenny, Caven, Floch) and agree with the faces.
+        48 => "Zeke".to_string(),
+        49 => "Kenny".to_string(),
+        50 => "Traute".to_string(),
+        51 => "Floch".to_string(),
+        54 => "Keith (Young)".to_string(),
+        55 => "Eren (Long Hair)".to_string(),
         // Only 0-36 are known to share the friendship list's numbering (47 is Nifa here, not the pastor).
-        _ => FRIEND_NAMES2.iter().take(CHAR_COUNT2).find(|(n, _)| *n == id).map_or_else(|| format!("Character {id}"), |(_, name)| name.to_string()),
+        _ => FRIEND_NAMES2.iter().take(CHAR_COUNT2).find(|(n, _)| *n == id).map_or_else(|| format!("Character {id}"), |(_, name)| first(name)),
     }
 }
 
@@ -724,16 +732,16 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), p);
         // The player's pairs with no XP yet are still listed (with either side's id); two other
         // characters' empty pair isn't.
-        assert_eq!(doc.view.pointer("/Camaraderie/Player & Armin Arlelt").unwrap(), 0);
-        assert_eq!(doc.view.pointer("/Camaraderie/Player & Zeke Yeager").unwrap(), 0);
-        assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Armin Arlelt").is_none());
-        assert!(doc.view.pointer("/Camaraderie/Nifa & Zeke Yeager").is_none());
-        assert_eq!(doc.view.pointer("/Camaraderie/Player & Mikasa Ackermann").unwrap(), 22);
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Armin").unwrap(), 0);
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Zeke").unwrap(), 0);
+        assert!(doc.view.pointer("/Camaraderie/Mikasa & Armin").is_none());
+        assert!(doc.view.pointer("/Camaraderie/Nifa & Zeke").is_none());
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Mikasa").unwrap(), 22);
         assert_eq!(doc.view.pointer("/Camaraderie/Player & Nifa").unwrap(), 10);
-        assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Sasha Braus").is_none());
-        assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Nifa").is_none());
-        doc.set("/Camaraderie/Player & Mikasa Ackermann", 149.into()).unwrap();
-        assert!(doc.set("/Camaraderie/Player & Mikasa Ackermann", 151.into()).is_err());
+        assert!(doc.view.pointer("/Camaraderie/Mikasa & Sasha").is_none());
+        assert!(doc.view.pointer("/Camaraderie/Mikasa & Nifa").is_none());
+        doc.set("/Camaraderie/Player & Mikasa", 149.into()).unwrap();
+        assert!(doc.set("/Camaraderie/Player & Mikasa", 151.into()).is_err());
         let out = doc.to_bytes().unwrap();
         let (q, _) = unpack(&out).unwrap();
         assert_eq!(w16(&q, slot(1, 37)), 149);
@@ -752,13 +760,13 @@ mod tests {
         p[flag(0)] = 0x35;
         pack(&mut p);
         let mut doc = parse(&p).unwrap();
-        assert_eq!(doc.view.pointer("/Camaraderie unlock/Mikasa Ackermann/Status").unwrap(), "Unlocked");
-        assert_eq!(doc.view.pointer("/Camaraderie unlock/Armin Arlelt/Status").unwrap(), "Locked");
-        assert_eq!(doc.view.pointer("/Camaraderie unlock/Eren Jaeger/Status").unwrap(), "Partly unlocked");
+        assert_eq!(doc.view.pointer("/Camaraderie unlock/Mikasa/Status").unwrap(), "Unlocked");
+        assert_eq!(doc.view.pointer("/Camaraderie unlock/Armin/Status").unwrap(), "Locked");
+        assert_eq!(doc.view.pointer("/Camaraderie unlock/Eren/Status").unwrap(), "Partly unlocked");
         assert_eq!(doc.view.pointer("/Camaraderie unlock/Nifa/Status").unwrap(), "Locked");
         assert_eq!(doc.to_bytes().unwrap(), p);
-        doc.set("/Camaraderie unlock/Armin Arlelt/Status", "Unlocked".into()).unwrap();
-        doc.set("/Camaraderie unlock/Eren Jaeger/Status", "Unlocked".into()).unwrap();
+        doc.set("/Camaraderie unlock/Armin/Status", "Unlocked".into()).unwrap();
+        doc.set("/Camaraderie unlock/Eren/Status", "Unlocked".into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let (q, _) = unpack(&out).unwrap();
         assert_eq!(q[flag(2)], 0xFF);
@@ -767,7 +775,7 @@ mod tests {
         let changed: Vec<usize> = (0..q.len()).filter(|&i| q[i] != before[i] && i >= P).collect();
         assert!(changed.iter().all(|&i| i == flag(2) || i == flag(0) || i < P + 4), "only the flag bytes (and the checksum) change: {changed:?}");
         // Once both ends are open, the pair appears with its XP.
-        assert_eq!(parse(&out).unwrap().view.pointer("/Camaraderie/Player & Armin Arlelt").unwrap(), 0);
+        assert_eq!(parse(&out).unwrap().view.pointer("/Camaraderie/Player & Armin").unwrap(), 0);
     }
 
     #[test]
