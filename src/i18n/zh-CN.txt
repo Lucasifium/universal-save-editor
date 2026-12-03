@@ -28115,11 +28115,20 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 游戏界面：金钱（以铜币计）、制作室、酒馆楼层和地窖的升级，以及按物品 ID 列出的物品栏和动作栏及其堆叠数量。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place
-= 游戏界面：金钱（leaves）以及八位旅行者的等级、EXP、JP 和当前 HP/SP，就地修改
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
+= 游戏界面：金钱（叶子）、八位旅人的等级、EXP、JP 和当前 HP/SP，以及按名称列出的道具数量（带制作材料全满按钮），原地修改
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= 游戏界面：金钱（leaves）以及八位旅行者的等级、EXP、JP 和当前 HP/SP，就地修改。读取自样本存档；修改后的效果尚未在游戏中测试
+Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
+= 将你已携带的调合素材（药师使用的叶、花、种子、粉末、血清等）提升到背包上限 99。其他道具、贵重品和知识保持不变。
+
+e.g. grape
+= 例如 grape
+
+Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
+= 只列出已经携带的道具，每种最多 99 个。贵重品和知识保持不变。
+
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= 游戏界面：金钱（叶子）、八位旅人的等级、EXP、JP 和当前 HP/SP，以及按名称列出的道具数量（带制作材料全满按钮），原地修改。读取自样本存档；修改后的效果尚未在游戏中测试
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = 游戏界面：金钱和兑换点数（Steam 版）；存档会被解密，并重新生成校验和。不支持旧的 Games for Windows Live 存档。已在公开存档上检查，尚未在游戏中测试

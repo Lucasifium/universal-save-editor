@@ -28058,11 +28058,20 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld (in Kupfer), die Upgrades von Handwerksraum, Tavernenetage und Keller sowie Inventar und Aktionsleiste nach Gegenstands-ID mit ihren Stapelgrößen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place
-= Spielansicht: Geld (Blätter) sowie Level, EXP, JP und aktuelle HP/SP der acht Reisenden, direkt geändert
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
+= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen mit der Schaltfläche „Handwerksmaterialien maximieren“, direkt geändert
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Spielansicht: Geld (Blätter) sowie Level, EXP, JP und aktuelle HP/SP der acht Reisenden, direkt geändert. Aus einem Beispielspielstand gelesen; das Ändern wurde noch nicht im Spiel getestet
+Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
+= Hebt die Mischzutaten, die du schon bei dir hast (Blätter, Blüten, Samen, Pulver, Seren und den Rest für den Apotheker) auf 99 an, das Höchste, was die Tasche fasst. Andere Gegenstände, Wertsachen und Wissen bleiben unberührt.
+
+e.g. grape
+= z. B. grape
+
+Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
+= Nur Gegenstände, die du schon bei dir hast, werden aufgeführt, bis zu 99 je Sorte. Wertsachen und Wissen bleiben unberührt.
+
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen mit der Schaltfläche „Handwerksmaterialien maximieren“, direkt geändert. Aus einem Beispielspielstand gelesen; das Ändern wurde noch nicht im Spiel getestet
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld und Tauschpunkte (Steam-Version); der Spielstand wird entschlüsselt und seine Prüfsumme neu berechnet. Der alte Games-for-Windows-Live-Spielstand wird nicht unterstützt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet

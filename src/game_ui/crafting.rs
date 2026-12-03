@@ -123,6 +123,7 @@ pub fn about(game: Game) -> &'static str {
             "Raises every kind of Chroma Catalyst (the weapon upgrade materials) to 999, an estimate since the \
              game states no limit. Lumina, Recoat and story items are left alone."
         }
+        Game::Octopath => crate::i18n::tx("Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone."),
         Game::Onimusha => {
             "Sets the upgrade materials on hand in the save slot you're viewing (Hempen, Cotton and Fine Silk Cloth, \
              Leather, Whetstone, Iron, Tempered Iron, Tamahagane, Malicite, Malicite Mass, Byakue's Talisman \
@@ -167,6 +168,7 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Starbound => Ok(starbound(cx)),
         Game::Expedition33 => Ok(expedition33(cx)),
         Game::Onimusha => Ok(onimusha(cx)),
+        Game::Octopath => Ok(octopath(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
         Game::Ff7Remake => Err(crate::i18n::tr("Only Final Fantasy VII Rebirth has crafting materials.")),
         _ => Err(crate::i18n::tr("This game has no crafting materials list.")),
@@ -249,6 +251,18 @@ fn object_keys(cx: &GameCtx, p: &str) -> Vec<String> {
         Some(Value::Object(m)) => m.keys().cloned().collect(),
         _ => vec![],
     }
+}
+
+// ------------------------------------------------------------------ Octopath Traveler
+
+fn octopath(cx: &GameCtx) -> Vec<Stack> {
+    use crate::fmt::octopath as ot;
+    let kind = cx.tree.map_or_else(String::new, |t| t.kind_name.clone());
+    ot::held(cx.root, &kind)
+        .into_iter()
+        .filter(|h| h.kind == ot::MATERIAL)
+        .map(|h| Stack { paths: vec![h.count], name: h.name.to_string(), have: h.have, cap: ot::STACK, create: vec![] })
+        .collect()
 }
 
 // ------------------------------------------------------------------ Terraria

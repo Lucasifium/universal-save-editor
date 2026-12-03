@@ -5,6 +5,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Attack on Titan 2: unlocking soldiers saved nothing ("the new file didn't read back exactly as edited"); the pair list no longer depends on who is unlocked, so the save is written
+- Octopath Traveler and Octopath Traveler II: item counts by name, and a Max crafting materials button for the concocting materials
 
 ## 0.9.7
 

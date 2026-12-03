@@ -28142,11 +28142,20 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = ゲーム画面: 所持金 (銅貨単位)、クラフト部屋、酒場のフロアと地下室のアップグレード、アイテム ID 別のインベントリとアクションバー (スタック数付き)。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place
-= ゲーム画面: 所持金 (リーフ) と 8 人の旅人のレベル、EXP、JP、現在の HP/SP。その場で変更します
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
+= ゲーム画面: 所持金（リーフ）、8人の旅人のレベル、EXP、JP、現在のHP/SP、名前ごとのアイテム所持数（素材を最大にするボタン付き）。その場で書き換えます
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= ゲーム画面: 所持金 (リーフ) と 8 人の旅人のレベル、EXP、JP、現在の HP/SP。その場で変更します。サンプルのセーブから読み取っており、変更はゲームではまだ試していません
+Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
+= すでに持っている調合素材（薬師が使う葉、花、種、粉、血清など）を、バッグの上限である 99 にします。その他のアイテム、貴重品、知識は変更しません。
+
+e.g. grape
+= 例: grape
+
+Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
+= すでに持っているアイテムだけが表示されます（各 99 個まで）。貴重品と知識は変更しません。
+
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= ゲーム画面: 所持金（リーフ）、8人の旅人のレベル、EXP、JP、現在のHP/SP、名前ごとのアイテム所持数（素材を最大にするボタン付き）。その場で書き換えます。サンプルのセーブから読み取っており、変更はゲームではまだ試していません
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = ゲーム画面: 所持金と交換ポイント (Steam 版)。セーブは復号し、チェックサムを作り直します。旧 Games for Windows Live のセーブには対応していません。公開セーブで確認済みですが、ゲームではまだ試していません

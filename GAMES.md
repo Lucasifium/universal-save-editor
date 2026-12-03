@@ -422,7 +422,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Octopath Traveler, Octopath Traveler II | Money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place. Read from a sample save; not yet tried in the game |
+| Octopath Traveler, Octopath Traveler II | Money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and the count of every item you carry by name (up to 99) with a **Max crafting materials** button, changed in place. Read from a sample save; not yet tried in the game |
 | Older LEGO games (TT Games: Harry Potter Collection, Marvel's Avengers, Worlds) | The saves are found for you (Find my game's saves); they open in the Hex view for Value search. No dedicated screen yet |
 | OMORI | *OMORI*: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm by name, in `file1.rpgsave`… (`www\save` in the game folder) (checked on public saves, not yet tried in the game) |
 | One Piece: Pirate Warriors 3 | *Characters*: each of the 47 character slots' health, attack, defence, special bars and skill slots (a level-up may reset the stats); the Beli is shown but not editable. The encrypted save is opened and its checksum kept right (checked on a public save, not yet tried in the game) |

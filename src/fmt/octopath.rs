@@ -35,7 +35,45 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Only the first game's names (inside the top-level structs) carry a suffix.
     let first = ptr(&doc.view, "", "PlayerBackpack").and_then(|p| doc.view.pointer(&p)?.as_object().map(|m| m.keys().any(|k| bare(k) != k))).unwrap_or(false);
     doc.kind_name = (if first { OT1 } else { OT2 }).into();
+    // A count already above the limit (edited elsewhere) stays free, so it can be put back.
+    let counts: Vec<String> = held(&doc.view, &doc.kind_name).into_iter().filter(|h| h.have <= STACK).map(|h| h.count).collect();
+    doc.limit(&counts, 1, STACK);
     Ok(doc)
+}
+
+/// The most of one item the bag holds.
+pub const STACK: i64 = 99;
+/// The item kind of the concocting ingredients (see `octopath_items`).
+pub const MATERIAL: u8 = 11;
+/// Valuables and knowledge: story items, left alone.
+const STORY: [u8; 2] = [12, 13];
+
+/// A stack in the bag.
+pub struct Held {
+    /// Pointer of its count.
+    pub count: String,
+    pub have: i64,
+    pub kind: u8,
+    pub name: &'static str,
+}
+
+/// The stacks of known items in the bag, story items left out, in the save's order.
+pub fn held(root: &Value, kind_name: &str) -> Vec<Held> {
+    let table: &[(i32, u8, &str)] = if kind_name == OT1 { &super::octopath_items::OT1_ITEMS } else { &super::octopath_items::OT2_ITEMS };
+    let Some(list) = ptr(root, "", "PlayerBackpack").and_then(|b| ptr(root, &b, "ItemList")) else { return vec![] };
+    let n = root.pointer(&list).and_then(Value::as_array).map_or(0, Vec::len);
+    (0..n)
+        .filter_map(|i| {
+            let entry = format!("{list}/{i}");
+            // `ItemID` in the first game, `ItemId` in the second.
+            let id = ptr(root, &entry, "ItemID").or_else(|| ptr(root, &entry, "ItemId")).and_then(|p| root.pointer(&p)?.as_i64())?;
+            let count = ptr(root, &entry, "Num")?;
+            let have = root.pointer(&count)?.as_i64()?;
+            let at = table.binary_search_by_key(&id, |e| i64::from(e.0)).ok()?;
+            let (_, kind, name) = table[at];
+            (have > 0 && !STORY.contains(&kind)).then_some(Held { count, have, kind, name })
+        })
+        .collect()
 }
 
 /// The property's bare name: `Level_7_2387E075…` → `Level`, `PlayerMember (3)` → `PlayerMember`.
@@ -146,6 +184,48 @@ mod tests {
         o
     }
 
+    /// An array property of structs, one per body.
+    fn structs(name: &str, ty: &str, bodies: Vec<Vec<u8>>) -> Vec<u8> {
+        let count = bodies.len() as i32;
+        let elems: Vec<u8> = bodies.into_iter().flat_map(|mut b| {
+            b.extend(fs("None"));
+            b
+        }).collect();
+        let mut arr = count.to_le_bytes().to_vec();
+        arr.extend(fs(name));
+        arr.extend(fs("StructProperty"));
+        arr.extend((elems.len() as i32).to_le_bytes());
+        arr.extend(0i32.to_le_bytes());
+        arr.extend(fs(ty));
+        arr.extend([0u8; 16]);
+        arr.push(0);
+        arr.extend(elems);
+        let mut o = fs(name);
+        o.extend(fs("ArrayProperty"));
+        o.extend((arr.len() as i32).to_le_bytes());
+        o.extend(0i32.to_le_bytes());
+        o.extend(fs("StructProperty"));
+        o.push(0);
+        o.extend(arr);
+        o
+    }
+
+    #[test]
+    fn bag_counts_stop_at_99_and_story_items_are_left_out() {
+        for first in [false, true] {
+            let d = sample(first);
+            let mut doc = parse(&d).unwrap();
+            let bag = held(&doc.view, &doc.kind_name);
+            assert_eq!(bag.iter().map(|h| (h.have, h.kind == MATERIAL)).collect::<Vec<_>>(), vec![(3, false), (4, true)]);
+            let count = bag[1].count.clone();
+            assert!(doc.set(&count, Value::from(100)).is_err());
+            assert!(doc.set(&count, Value::from(0)).is_err());
+            doc.set(&count, Value::from(99)).unwrap();
+            let again = parse(&doc.to_bytes().unwrap()).unwrap();
+            assert_eq!(again.view.pointer(&count), Some(&Value::from(99)));
+        }
+    }
+
     /// A synthetic save shaped like either game's: money, the party members (an array of
     /// structs) and the front row. The first game suffixes the names inside the structs.
     pub fn sample(first_game: bool) -> Vec<u8> {
@@ -158,34 +238,22 @@ mod tests {
         v.extend(3i32.to_le_bytes());
         v.extend(0i32.to_le_bytes());
         v.extend(fs("/Game/System/BP/SaveLoad/KSSaveGameBP.KSSaveGameBP_C"));
-        v.extend(strukt("PlayerBackpack", "KSPlayerBackpack", int(&n("Money", 2), 1500)));
+        // The bag: a healing item, a concocting ingredient, a story item and an empty entry.
+        let id = if first_game { "ItemID" } else { "ItemId" };
+        let held = if first_game { [(1, 3), (2500, 4), (332, 1), (0, 0)] } else { [(1904, 3), (10569, 4), (302, 1), (0, 0)] };
+        let mut backpack = int(&n("Money", 2), 1500);
+        backpack.extend(structs(&n("ItemList", 8), "KSItemData", held.map(|(i, count)| [int(&n(id, 8), i), int(&n("Num", 5), count)].concat()).to_vec()));
+        v.extend(strukt("PlayerBackpack", "KSPlayerBackpack", backpack));
         // PlayerMember: an array of three structs.
-        let mut elems = vec![];
-        for i in 0..3 {
+        let members = (0..3).map(|i| {
             let mut m = int(&n("CharacterID", 6), i + 1);
             m.extend(int(&n("Level", 7), 10 + i));
             m.extend(int(&n("Exp", 63), 500 + i));
             m.extend(int(&n("FirstJobID", 90), [2, 3, 7][i as usize]));
             m.extend(int(&n("JobPoint", 119), 40));
-            m.extend(fs("None"));
-            elems.extend(m);
-        }
-        let mut arr = 3i32.to_le_bytes().to_vec();
-        arr.extend(fs("PlayerMember"));
-        arr.extend(fs("StructProperty"));
-        arr.extend((elems.len() as i32).to_le_bytes());
-        arr.extend(0i32.to_le_bytes());
-        arr.extend(fs("KSPlayerMember"));
-        arr.extend([0u8; 16]);
-        arr.push(0);
-        arr.extend(elems);
-        v.extend(fs("PlayerMember"));
-        v.extend(fs("ArrayProperty"));
-        v.extend((arr.len() as i32).to_le_bytes());
-        v.extend(0i32.to_le_bytes());
-        v.extend(fs("StructProperty"));
-        v.push(0);
-        v.extend(arr);
+            m
+        });
+        v.extend(structs("PlayerMember", "KSPlayerMember", members.collect()));
         // The front row: a list of member indexes.
         let mut row = 2i32.to_le_bytes().to_vec();
         row.extend(2i32.to_le_bytes());
