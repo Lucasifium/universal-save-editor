@@ -2,9 +2,11 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
-## Unreleased
+## 0.9.7
 
-- Attack on Titan 2: soldiers still shown as "?" in the Camaraderie list can be unlocked one by one or with an Unlock all soldiers button
+> Attack on Titan 2: unlock the soldiers still shown as "?", plus Dark Souls III, Sekiro and Elden Ring updates
+
+- Attack on Titan 2: soldiers still shown as "?" in the Camaraderie list (including the Final Battle extras) can be unlocked one by one or with an Unlock all soldiers button. Opening a soldier only shows their card; it gives no XP. Tested on one save in the game; keep a backup
 - Dark Souls III: editable character name and New Game+ cycle, and ticks for bonfire areas and bosses (base game and DLC); Sekiro: the New Game+ cycle. Dark Souls III saves from early 2017 patches open for Value search only
 - Elden Ring: saves from late patches whose storage box count doesn't add up now show their graces, bosses, cookbooks and map fragments again (the storage grid stays hidden and gear can't be added on such a slot)
 - No Man's Sky: saves from 2026 with stray bytes in an item id open on the game screen and are written back unchanged; units, nanites and quicksilver above 2,147,483,647 are shown as the large numbers they are instead of negative ones
