@@ -452,11 +452,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
         }
-        // Which soldiers have camaraderie open (the others show as "?" in the game's list). The game
+        // Which soldiers have camaraderie open (the others show as "?" in the game's list). Besides the
+        // friendship list's 0-36 and Nifa, five more characters (48-51 and 55) are opened the same way; opening them
+        // showed their faces in the game's list. The game
         // writes 0xFF once a soldier is open; a few story characters hold other bit patterns, kept as
         // "Partly unlocked" until you choose one of the two.
         if p.len() >= CAM2 + CAM_RECORDS2 * CAM_STRIDE2 {
-            for id in (0..CHAR_COUNT2).chain([CAM_NIFA2]) {
+            for id in (0..CHAR_COUNT2).chain([CAM_NIFA2, 48, 49, 50, 51, 55]) {
                 let at = CAM2 + id * CAM_STRIDE2 + CAM_FLAG2;
                 let mut options = vec![(crate::i18n::tx("Locked").to_string(), 0u64), (crate::i18n::tx("Unlocked").to_string(), 0xFF)];
                 if !matches!(p[at], 0 | 0xFF) {
