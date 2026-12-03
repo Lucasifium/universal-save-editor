@@ -28052,11 +28052,20 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro (in rame), la stanza di creazione, il piano della taverna e i potenziamenti della cantina, e l'inventario e la barra azioni per id oggetto con le dimensioni delle pile. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place
-= Schermata del gioco: denaro (foglie) e livello, EXP, JP e PV/PS attuali degli otto viaggiatori, modificati sul posto
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
+= Schermata del gioco: denaro (foglie), livello, EXP, JP e HP/SP attuali degli otto viaggiatori e quantità di oggetti per nome con un pulsante per massimizzare i materiali di creazione, modificati sul posto
 
-Game screen: money (leaves) and the eight travellers' level, EXP, JP and current HP/SP, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Schermata del gioco: denaro (foglie) e livello, EXP, JP e PV/PS attuali degli otto viaggiatori, modificati sul posto. Letto da un salvataggio di esempio; la loro modifica non è ancora stata provata nel gioco
+Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
+= Porta a 99, il massimo della borsa, gli ingredienti da miscela che hai già (foglie, fiori, semi, polveri, sieri e il resto per lo speziale). Gli altri oggetti, i preziosi e le conoscenze restano invariati.
+
+e.g. grape
+= es. grape
+
+Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
+= Sono elencati solo gli oggetti che hai già con te, fino a 99 ciascuno. Preziosi e conoscenze restano invariati.
+
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= Schermata del gioco: denaro (foglie), livello, EXP, JP e HP/SP attuali degli otto viaggiatori e quantità di oggetti per nome con un pulsante per massimizzare i materiali di creazione, modificati sul posto. Letto da un salvataggio di esempio; la loro modifica non è ancora stata provata nel gioco
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro e punti di scambio (edizione Steam); il salvataggio viene decifrato e il suo checksum rifatto. Il vecchio salvataggio Games for Windows Live non è supportato. Verificato su un salvataggio pubblico, non ancora provato nel gioco

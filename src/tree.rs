@@ -60,6 +60,51 @@ impl Clone for Box<dyn Backend> {
     }
 }
 
+/// A format's own backend, with some of its numbers held to a range the game keeps.
+#[derive(Debug)]
+struct Limited {
+    inner: Box<dyn Backend>,
+    leaves: std::collections::HashSet<usize>,
+    lo: i64,
+    hi: i64,
+}
+
+impl Backend for Limited {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        self.inner.write(view, changes)
+    }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        self.inner.normalize(leaf, v)
+    }
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if self.leaves.contains(&leaf) && !v.as_i64().is_some_and(|n| (self.lo..=self.hi).contains(&n)) {
+            return Err(format!("Must be between {} and {}", self.lo, self.hi));
+        }
+        self.inner.check(leaf, v)
+    }
+    fn linked(&self, leaf: usize) -> usize {
+        self.inner.linked(leaf)
+    }
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        self.inner.derived(leaf, view)
+    }
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.inner.choices(leaf, view)
+    }
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.inner.reshapes(leaf)
+    }
+    fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
+        self.inner.attachment()
+    }
+    fn read_only_reason(&self, view: &Value, ptr: &str) -> Option<String> {
+        self.inner.read_only_reason(view, ptr)
+    }
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(Limited { inner: self.inner.clone(), leaves: self.leaves.clone(), lo: self.lo, hi: self.hi })
+    }
+}
+
 #[derive(Clone, Debug)]
 pub struct TreeDoc {
     /// Friendly display tree shown/edited in the UI.
@@ -193,6 +238,13 @@ impl TreeDoc {
         if let Some(t) = self.view.pointer_mut(ptr) {
             *t = v;
         }
+    }
+
+    /// Holds the whole numbers at `pointers` to `lo..=hi`, on top of what the format allows.
+    pub fn limit(&mut self, pointers: &[String], lo: i64, hi: i64) {
+        let leaves = pointers.iter().filter_map(|p| self.editable.get(p).copied()).collect();
+        self.backend = Box::new(Limited { inner: self.backend.clone(), leaves, lo, hi });
+        self.ranges = Default::default();
     }
 
     /// The values that changed along with the last `set`, as (pointer, before, after).

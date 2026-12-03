@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Octopath Traveler and Octopath Traveler II: item counts by name, and a Max crafting materials button for the concocting materials
 - Final Fantasy IX: item counts by name and party records (frogs caught, dragons defeated, escapes, card games); the screen's note is now translated
 - Attack on Titan 2: soldiers still shown as "?" in the Camaraderie list can be unlocked one by one or with an Unlock all soldiers button
 - Final Fantasy XIII: each party member's CP, HP, strength and magic, item and upgrade component counts by name, and a Max crafting materials button for the components

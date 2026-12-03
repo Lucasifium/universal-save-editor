@@ -2,7 +2,8 @@
 //! money and the eight travellers' level, EXP, job points, and current HP/SP.
 
 use crate::i18n::{tr, tr_any, trf};
-use crate::widgets::ScrollLock;
+use crate::widgets::{ListBox, ScrollLock};
+use super::screens2::{filter_box, value_rows};
 use super::{fact, hero, panel, GameCtx};
 use crate::fmt::octopath::{self as ot, OT1};
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -57,6 +58,27 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Octopath Traveler (2018): these values are read from the save as it is; changing them hasn't been tried in the game yet."));
         }
     });
+    let held = ot::held(root, &kind);
+    if !held.is_empty() {
+        panel(ui, "Items", |ui| {
+            super::crafting::button(super::Game::Octopath, ui, cx);
+            let q = filter_box(ui, "ot_items_q", tr("e.g. grape"));
+            let mut seen = std::collections::HashMap::new();
+            let rows: Vec<(String, String)> = held
+                .into_iter()
+                .map(|h| {
+                    // A few different items share a name.
+                    let n: &mut u32 = seen.entry(h.name).or_default();
+                    *n += 1;
+                    let label = if *n > 1 { format!("{} ({n})", h.name) } else { h.name.to_string() };
+                    (label, h.count)
+                })
+                .filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q))
+                .collect();
+            egui::ScrollArea::vertical().show_list(ui, "ot_items", 320.0, |ui| value_rows(ui, cx, "ot_items_grid", &rows));
+            ui.weak(tr("Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone."));
+        });
+    }
     if let Some(n) = ot::ptr(root, "", "FirstSelectCharacterID").and_then(|p| cx.int(&p)).filter(|_| !first) {
         if let Some(name) = ot::character(&kind, n) {
             ui.horizontal_wrapped(|ui| fact(ui, "Started with", name, accent));
