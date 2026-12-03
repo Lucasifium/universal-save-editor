@@ -36,6 +36,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [ff9SaveLib (Final Fantasy IX save field order, used to place the item list and party records)](https://github.com/EuanFH/ff9SaveLib) | EuanFH | GPL-3.0 |
 | [Memoria (Final Fantasy IX item names)](https://github.com/Albeoris/Memoria) | Albeoris and contributors | MIT |
 | [game-tools-collection (Octopath Traveler and Octopath Traveler II item ids, kinds, names and the 99 stack limit)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
+| [game-tools-collection (Final Fantasy VII item and materia names; its test save used for checks only, not included)](https://github.com/RyudoSynbios/game-tools-collection) | RyudoSynbios | MIT |
 | [Daggerfall Unity (save field names and value ranges of SaveData.txt, read as facts; no code ported)](https://github.com/Interkarma/daggerfall-unity) | Daggerfall Workshop and contributors | MIT (Copyright (c) 2009-2023 Daggerfall Workshop) |
 | Morrowind and Oblivion save layouts (record framing, the player's NPC change record; worked out on public sample saves, with Wrye Bash's save reader as the reference for the Oblivion record layout) | Wrye Bash contributors | GPL-3.0 (layouts and field order ported with credit) |
 | [Nickeno's Oblivion Converter (Oblivion Remastered `.sav` container layout and the stored-block packing; format notes only, no code copied)](https://github.com/nickeno/oblivion-converter) | nickeno | GPL-3.0 |

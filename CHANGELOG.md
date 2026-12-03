@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Final Fantasy VII: item, weapon, armor and accessory counts by name and materia AP; empty save slots are no longer given a checksum when saving
 - Octopath Traveler and Octopath Traveler II: item counts by name, and a Max crafting materials button for the concocting materials
 
 ## 0.9.7

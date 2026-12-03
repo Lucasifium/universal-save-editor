@@ -2,6 +2,7 @@
 //! 9-byte header and 15 save slots of 0x10F4 bytes, each starting with a CRC-16 of the
 //! rest. Layout as documented on the Qhimm wiki ("FF7/Savemap").
 
+use super::ff7_tables::{ITEMS, MATERIA};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
@@ -9,6 +10,10 @@ pub(crate) const HEADER: usize = 9;
 pub(crate) const SLOT: usize = 0x10F4;
 pub(crate) const SLOTS: usize = 15;
 const RECORD: usize = 0x84;
+/// 320 inventory entries of 16 bits: the item id in the low 9, the count in the high 7.
+const INVENTORY: usize = 0x4FC;
+/// 200 materia of four bytes: the id, then 24 bits of AP (all ones: mastered).
+const MATERIA_AT: usize = 0x77C;
 const ROSTER: [&str; 11] = ["Cloud", "Barret", "Tifa", "Aerith", "Red XIII", "Yuffie", "Cait Sith", "Vincent", "Cid", "Young Cloud", "Sephiroth"];
 
 fn crc(b: &[u8]) -> u16 {
@@ -28,6 +33,10 @@ fn fix_checksums(d: &mut Vec<u8>) {
         let s = HEADER + i * SLOT;
         if d.len() < s + SLOT {
             break;
+        }
+        // An empty slot stays all zero, checksum included.
+        if d[s + 4..s + SLOT].iter().all(|&b| b == 0) {
+            continue;
         }
         let c = crc(&d[s + 4..s + 4 + 0x10F0]);
         d[s..s + 2].copy_from_slice(&c.to_le_bytes());
@@ -76,6 +85,28 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.mirror(&[sl, "Gil"], s + 0x20);
         b.ranged(&[sl, "Play time (seconds)"], s + 0xB80, Kind::U32, 0, 359_999);
         b.mirror(&[sl, "Play time (seconds)"], s + 0x24);
+        let mut seen = std::collections::HashMap::new();
+        // A name met again in the same list gets its number: "Fire (2)".
+        let mut label = |list: u8, name: &str| {
+            let n: &mut u32 = seen.entry((list, name.to_string())).or_default();
+            *n += 1;
+            if *n > 1 { format!("{name} ({n})") } else { name.to_string() }
+        };
+        for k in 0..320 {
+            let at = s + INVENTORY + 2 * k;
+            let raw = u16::from_le_bytes([d[at], d[at + 1]]);
+            let (id, count) = (raw & 0x1FF, raw >> 9);
+            let Ok(i) = ITEMS.binary_search_by_key(&id, |e| e.0) else { continue };
+            if count == 0 || count > 99 {
+                continue;
+            }
+            b.bits(&[sl, "Items", &label(0, ITEMS[i].1)], at, Kind::U16, 9, 7, 0, 1, 99);
+        }
+        for k in 0..200 {
+            let at = s + MATERIA_AT + 4 * k;
+            let Ok(i) = MATERIA.binary_search_by_key(&d[at], |e| e.0) else { continue };
+            b.bits(&[sl, "Materia AP", &label(1, MATERIA[i].1)], at, Kind::U32, 8, 24, 0, 0, 0xFF_FFFF);
+        }
         for c in 0..9 {
             let r = s + 0x54 + c * RECORD;
             let id = d[r] as usize;
@@ -131,6 +162,31 @@ mod tests {
     fn checksum_matches_reference() {
         // CRC-16 (0x1021, init and final xor 0xFFFF) of "123456789".
         assert_eq!(crc(b"123456789"), 0xD64E);
+    }
+
+    #[test]
+    fn items_and_materia_change_only_their_own_bits() {
+        let mut d = vec![0u8; HEADER + SLOTS * SLOT];
+        let s = HEADER;
+        d[s + INVENTORY..s + INVENTORY + 640].fill(0xFF);
+        d[s + MATERIA_AT..s + MATERIA_AT + 800].fill(0xFF);
+        // Potion x5, an empty entry, Hi-Potion x2; Fire materia with 100 AP.
+        d[s + INVENTORY..s + INVENTORY + 2].copy_from_slice(&(5u16 << 9).to_le_bytes());
+        d[s + INVENTORY + 4..s + INVENTORY + 6].copy_from_slice(&(1u16 | 2 << 9).to_le_bytes());
+        d[s + MATERIA_AT..s + MATERIA_AT + 4].copy_from_slice(&[0x31, 100, 0, 0]);
+        fix_checksums(&mut d);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Slot 1/Items").unwrap().as_object().unwrap().len(), 2);
+        assert_eq!(doc.view.pointer("/Slot 1/Materia AP/Fire").unwrap(), 100);
+        assert!(doc.set("/Slot 1/Items/Hi-Potion", serde_json::Value::from(100)).is_err());
+        doc.set("/Slot 1/Items/Hi-Potion", serde_json::Value::from(99)).unwrap();
+        doc.set("/Slot 1/Materia AP/Fire", serde_json::Value::from(35000)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(u16::from_le_bytes([out[s + INVENTORY + 4], out[s + INVENTORY + 5]]), 1 | 99 << 9);
+        assert_eq!(out[s + MATERIA_AT..s + MATERIA_AT + 4], [0x31, 0xB8, 0x88, 0]);
+        assert_eq!(out[s + INVENTORY..s + INVENTORY + 4], d[s + INVENTORY..s + INVENTORY + 4]);
+        assert!(out[HEADER + SLOT..].iter().all(|&b| b == 0), "empty slots stay untouched");
     }
 
     /// Research aid: SAVE_EDITOR_FF7 = a save00.ff7 to read.

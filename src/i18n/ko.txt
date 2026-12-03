@@ -37879,3 +37879,15 @@ Every soldier is already unlocked.
 
 Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list. Back up the save first and close the game.
 = 게임의 동료애 목록에서 "?"로 표시된 모든 병사의 동료애를 엽니다. 먼저 세이브를 백업하고 게임을 닫으세요.
+
+e.g. fire
+= 예: fire
+
+Items, weapons, armor and accessories you already carry, up to 99 of each.
+= 이미 가지고 있는 아이템, 무기, 방어구, 액세서리이며 각각 최대 99개입니다.
+
+The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
+= 장착하지 않은 각 마테리아의 AP입니다. 16,777,215는 마스터를 뜻합니다.
+
+Materia
+= 마테리아

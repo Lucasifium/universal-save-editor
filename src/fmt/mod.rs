@@ -233,6 +233,7 @@ mod rdr2_names;
 mod rdr2_compendium;
 pub mod xcom_eu;
 pub mod ff7;
+pub mod ff7_tables;
 pub mod ff7r;
 mod ff7r_items;
 pub mod ff9;

@@ -1219,6 +1219,30 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
         }
         ui.weak(tr("Stats go up to 255. The game works out max HP/MP again from the base max and equipment, so raise the base max to make a higher maximum stick."));
     });
+    let rows = |cx: &GameCtx, path: &str| -> Vec<(String, String)> {
+        match cx.get(path) {
+            Some(Value::Object(m)) => m.keys().map(|k| (k.clone(), join(path, k))).collect(),
+            _ => vec![],
+        }
+    };
+    let items = rows(cx, &format!("{base}/Items"));
+    if !items.is_empty() {
+        panel(ui, "Items", |ui| {
+            let q = filter_box(ui, "ff7_items_q", tr("e.g. potion"));
+            let shown: Vec<(String, String)> = items.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
+            egui::ScrollArea::vertical().show_list(ui, ("ff7_items", t), 320.0, |ui| value_rows(ui, cx, "ff7_items_grid", &shown));
+            ui.weak(tr("Items, weapons, armor and accessories you already carry, up to 99 of each."));
+        });
+    }
+    let materia = rows(cx, &format!("{base}/Materia AP"));
+    if !materia.is_empty() {
+        panel(ui, "Materia", |ui| {
+            let q = filter_box(ui, "ff7_materia_q", tr("e.g. fire"));
+            let shown: Vec<(String, String)> = materia.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
+            egui::ScrollArea::vertical().show_list(ui, ("ff7_materia", t), 320.0, |ui| value_rows(ui, cx, "ff7_materia_grid", &shown));
+            ui.weak(tr("The AP of each materia that isn't equipped; 16,777,215 marks it as mastered."));
+        });
+    }
 }
 
 // ------------------------------------------------------------------ FF7 Remake / Rebirth

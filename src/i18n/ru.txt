@@ -37879,3 +37879,15 @@ Every soldier is already unlocked.
 
 Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list. Back up the save first and close the game.
 = Открывает товарищество у каждого солдата, показанного как "?" в списке товарищества игры. Сначала сделайте резервную копию сохранения и закройте игру.
+
+e.g. fire
+= напр. fire
+
+Items, weapons, armor and accessories you already carry, up to 99 of each.
+= Предметы, оружие, броня и аксессуары, которые уже есть у вас, до 99 каждого.
+
+The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
+= AP каждой неэкипированной материи; 16 777 215 означает, что она освоена.
+
+Materia
+= Материя

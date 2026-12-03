@@ -37930,3 +37930,15 @@ Every soldier is already unlocked.
 
 Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list. Back up the save first and close the game.
 = 為遊戲羈絆清單中顯示為"?"的每位士兵開啟羈絆。請先備份存檔並關閉遊戲。
+
+e.g. fire
+= 例如 fire
+
+Items, weapons, armor and accessories you already carry, up to 99 of each.
+= 已經攜帶的道具、武器、防具和飾品，每種最多 99 個。
+
+The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
+= 每顆未裝備魔石的 AP；16,777,215 表示已精通。
+
+Materia
+= 魔石
