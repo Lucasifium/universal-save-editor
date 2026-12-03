@@ -143,6 +143,11 @@ fn cam_name(id: usize) -> String {
     match id {
         CAM_PLAYER2 => "Player".to_string(),
         CAM_NIFA2 => "Nifa".to_string(),
+        // Matched from the game's Camaraderie list by giving each a different XP: 48 is Zeke; 54 shows a young
+        // Keith and 55 an older Eren. The other extras (49-51) are left unnamed.
+        48 => "Zeke Yeager".to_string(),
+        54 => "Young Keith Sadies".to_string(),
+        55 => "Older Eren Jaeger".to_string(),
         // Only 0-36 are known to share the friendship list's numbering (47 is Nifa here, not the pastor).
         _ => FRIEND_NAMES2.iter().take(CHAR_COUNT2).find(|(n, _)| *n == id).map_or_else(|| format!("Character {id}"), |(_, name)| name.to_string()),
     }
@@ -453,12 +458,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
         // Which soldiers have camaraderie open (the others show as "?" in the game's list). Besides the
-        // friendship list's 0-36 and Nifa, five more characters (48-51 and 55) are opened the same way; opening them
+        // friendship list's 0-36 and Nifa, six more characters (48-51, 54 and 55) are opened the same way; opening them
         // showed their faces in the game's list. The game
         // writes 0xFF once a soldier is open; a few story characters hold other bit patterns, kept as
         // "Partly unlocked" until you choose one of the two.
         if p.len() >= CAM2 + CAM_RECORDS2 * CAM_STRIDE2 {
-            for id in (0..CHAR_COUNT2).chain([CAM_NIFA2, 48, 49, 50, 51, 55]) {
+            for id in (0..CHAR_COUNT2).chain([CAM_NIFA2, 48, 49, 50, 51, 54, 55]) {
                 let at = CAM2 + id * CAM_STRIDE2 + CAM_FLAG2;
                 let mut options = vec![(crate::i18n::tx("Locked").to_string(), 0u64), (crate::i18n::tx("Unlocked").to_string(), 0xFF)];
                 if !matches!(p[at], 0 | 0xFF) {
@@ -720,9 +725,9 @@ mod tests {
         // The player's pairs with no XP yet are still listed (with either side's id); two other
         // characters' empty pair isn't.
         assert_eq!(doc.view.pointer("/Camaraderie/Player & Armin Arlelt").unwrap(), 0);
-        assert_eq!(doc.view.pointer("/Camaraderie/Player & Character 48").unwrap(), 0);
+        assert_eq!(doc.view.pointer("/Camaraderie/Player & Zeke Yeager").unwrap(), 0);
         assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Armin Arlelt").is_none());
-        assert!(doc.view.pointer("/Camaraderie/Nifa & Character 48").is_none());
+        assert!(doc.view.pointer("/Camaraderie/Nifa & Zeke Yeager").is_none());
         assert_eq!(doc.view.pointer("/Camaraderie/Player & Mikasa Ackermann").unwrap(), 22);
         assert_eq!(doc.view.pointer("/Camaraderie/Player & Nifa").unwrap(), 10);
         assert!(doc.view.pointer("/Camaraderie/Mikasa Ackermann & Sasha Braus").is_none());
