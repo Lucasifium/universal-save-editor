@@ -29742,8 +29742,29 @@ GLOBALVARS.res: the story's global flags and numbers (who you saved, light and d
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve iblis puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali en üste çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açan bir düğme, Mother Base ve ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır. Ground Zeroes kayıtları (Steam\userdata\<account>\311340\remote içinde mgsv_gz_save_data_gl_en0/1) onaltılık görünüm için çözülür, sağlama toplamı yazarken yeniden yapılır. Gerçek bir kayıtta denendi
 
-Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
-= Gil ile Yuna, Rikku ve Paine'in seviyesi, deneyimi, HP/MP'si ve temel istatistikleri. Kaydın sağlama toplamı \n         kaydettiğinizde güncellenir.
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
+= Gil, eşyalar, aksesuarlar, dressphere'ler, giysi ızgaraları ile Yuna, Rikku ve Paine'in seviyesi, deneyimi, HP/MP ve temel değerleri. Kaydın sağlama toplamı kaydederken güncellenir.
+
+Only what you already have is listed, up to 99 of each.
+= Yalnızca zaten sahip olduklarınız listelenir; her biri en fazla 99.
+
+Dresspheres
+= Dressphere'ler
+
+How many of each dressphere you hold. At 0 you don't have it.
+= Her dressphere'den kaç tane olduğu. 0 ise sizde yoktur.
+
+Garment grids
+= Giysi ızgaraları
+
+A garment grid that is switched on is yours. Leave on any that someone is wearing.
+= Açık olan giysi ızgarası sizindir. Birinin giydiği ızgarayı açık bırakın.
+
+e.g. ribbon
+= örn. ribbon
+
+e.g. First Steps
+= örn. First Steps
 
 Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Gil, eşyalar, grup rekorları ile dosyadaki her kayıtlı oyun için her karakterin seviyesi, deneyimi, HP/MP'si ve temel istatistikleri. Yükleme ekranı kendi özetini tutar; bu özet oyunda bir sonraki kaydetmenizde güncellenir.

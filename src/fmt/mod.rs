@@ -251,6 +251,7 @@ pub mod ao;
 pub mod p3p;
 mod p3p_tables;
 pub mod ffx2;
+pub mod ffx2_tables;
 pub mod dead_rising;
 pub mod ff13;
 pub mod ff13_tables;

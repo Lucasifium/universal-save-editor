@@ -29742,8 +29742,29 @@ GLOBALVARS.res: the story's global flags and numbers (who you saved, light and d
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 게임 화면: GMP(와 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 직원(등급, 스킬, 부문, 사기, 숙련도, 능력치 보너스; 모두를 S++로 승급하고 사기를 최대로 올리는 버튼), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부문을 여는 버튼, Mother Base와 통산 통계 카운터를 편집합니다. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다. Ground Zeroes 세이브(Steam\userdata\<계정>\311340\remote의 mgsv_gz_save_data_gl_en0/1)는 헥스 보기용으로 복호화되며 체크섬은 기록할 때 다시 처리됩니다. 실제 세이브로 시험했습니다
 
-Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
-= Gil과 Yuna, Rikku, Paine의 레벨, 경험치, HP/MP, 기본 능력치입니다. 세이브의 체크섬은 \n         저장할 때 갱신됩니다.
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
+= 길, 아이템, 액세서리, 드레스피어, 드레스 그리드, 유나·류크·페인의 레벨, 경험치, HP/MP, 기본 능력치. 저장할 때 세이브의 체크섬을 갱신합니다.
+
+Only what you already have is listed, up to 99 of each.
+= 이미 가진 것만 표시하며 각각 최대 99개입니다.
+
+Dresspheres
+= 드레스피어
+
+How many of each dressphere you hold. At 0 you don't have it.
+= 각 드레스피어의 보유 수입니다. 0이면 없는 것입니다.
+
+Garment grids
+= 드레스 그리드
+
+A garment grid that is switched on is yours. Leave on any that someone is wearing.
+= 켜져 있는 드레스 그리드는 보유한 것입니다. 누군가 착용 중인 것은 켜 두세요.
+
+e.g. ribbon
+= 예: ribbon
+
+e.g. First Steps
+= 예: First Steps
 
 Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = 파일에 저장된 모든 게임의 Gil, 아이템, 파티 기록, 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치입니다. 불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.

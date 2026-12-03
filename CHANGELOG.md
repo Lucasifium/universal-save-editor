@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Final Fantasy X-2: item and accessory counts by name, dresspheres and garment grids
 - Final Fantasy VII: item, weapon, armor and accessory counts by name and materia AP; empty save slots are no longer given a checksum when saving
 
 ## 0.9.8

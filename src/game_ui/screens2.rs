@@ -1956,6 +1956,37 @@ pub fn ffx2(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Stats are the base values before the dressphere and accessories."));
     });
+    for (group, title, id, hint) in [("/Items", tr("Items"), "ffx2_items", tr("e.g. potion")), ("/Accessories", tr("Accessories"), "ffx2_accessories", tr("e.g. ribbon"))] {
+        let rows: Vec<(String, String)> = keys_of(cx, group).into_iter().map(|k| (k.clone(), join(group, &k))).collect();
+        if rows.is_empty() {
+            continue;
+        }
+        panel(ui, title, |ui| {
+            let q = filter_box(ui, id, hint);
+            let shown: Vec<(String, String)> = rows.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
+            egui::ScrollArea::vertical().show_list(ui, id, 320.0, |ui| value_rows(ui, cx, id, &shown));
+            ui.weak(tr("Only what you already have is listed, up to 99 of each."));
+        });
+    }
+    let dresspheres: Vec<(String, String)> = keys_of(cx, "/Dresspheres").into_iter().map(|k| (k.clone(), join("/Dresspheres", &k))).collect();
+    if !dresspheres.is_empty() {
+        panel(ui, tr("Dresspheres"), |ui| {
+            value_rows(ui, cx, "ffx2_dresspheres", &dresspheres);
+            ui.weak(tr("How many of each dressphere you hold. At 0 you don't have it."));
+        });
+    }
+    let grids = keys_of(cx, "/Garment grids");
+    if !grids.is_empty() {
+        panel(ui, tr("Garment grids"), |ui| {
+            let q = filter_box(ui, "ffx2_grids", tr("e.g. First Steps"));
+            ui.horizontal_wrapped(|ui| {
+                for k in grids.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)) {
+                    cx.chip(ui, k, &join("/Garment grids", k), accent);
+                }
+            });
+            ui.weak(tr("A garment grid that is switched on is yours. Leave on any that someone is wearing."));
+        });
+    }
 }
 
 // ------------------------------------------------------------------ Persona 5 Royal

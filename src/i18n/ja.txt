@@ -29826,8 +29826,29 @@ GLOBALVARS.res: the story's global flags and numbers (who you saved, light and d
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = ゲーム画面：GMP（と FOB ウォレット）、英雄ポイントと悪魔ポイント、マザーベースの全スタッフ（ランク、スキル、部門、士気、熟練度、ステータスボーナス。全員を S++ に昇進・士気を最大にするボタン付き）、「クラフト素材を最大に」ボタン付きのリソース備蓄、マザーベースの全部門を開くボタン、マザーベースと通算統計のカウンター。セーブ内のその他の変数はすべて、ゲーム自身の変数名でツリーにあります。セーブの暗号化とチェックサムは書き込み時にやり直されます。Ground Zeroes のセーブ (Steam\\userdata\\<account>\\311340\\remote 内の mgsv_gz_save_data_gl_en0/1) は16進ビュー用に復号され、チェックサムは書き込み時にやり直されます。実際のセーブで試しました
 
-Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
-= ギルと、ユウナ、リュック、パインのレベル、経験値、HP/MP、基本ステータス。セーブのチェックサムは\n保存時に更新されます。
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
+= ギル、アイテム、アクセサリ、ドレスフィア、リザルトプレート、ユウナ・リュック・パインのレベル、経験値、HP/MP、基本能力値。保存時にセーブのチェックサムを更新します。
+
+Only what you already have is listed, up to 99 of each.
+= すでに持っているものだけを表示します。各 99 まで。
+
+Dresspheres
+= ドレスフィア
+
+How many of each dressphere you hold. At 0 you don't have it.
+= 各ドレスフィアの所持数。0 は未所持です。
+
+Garment grids
+= リザルトプレート
+
+A garment grid that is switched on is yours. Leave on any that someone is wearing.
+= オンになっているリザルトプレートは所持扱いです。装備中のものはオンのままにしてください。
+
+e.g. ribbon
+= 例: ribbon
+
+e.g. First Steps
+= 例: First Steps
 
 Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = ギル、アイテム、パーティの記録、各キャラクターのレベル、経験値、HP/MP、基本ステータス（ファイル内のすべてのセーブゲーム分）。ロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。

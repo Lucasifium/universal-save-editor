@@ -5,13 +5,23 @@
 //! evasion, luck and level). A CRC-16 (polynomial 0x1021, start and final XOR 0xFFFF, and
 //! the game's own table, whose last entry is 0)
 //! of 0x40..0x1626C, worked out with its own place zeroed, is stored at 0x16268 and 0x1A.
+//!
+//! The inventory: 256 item slots of (id, 0x20) at 0x7980 with their counts at 0x7B80,
+//! 128 accessory slots of (id, 0x90) at 0x7CC0 with counts at 0x7DC0, the garment grids
+//! as 64 bits at 0x7844 and one count per dressphere from 0x784D.
 
+use super::ffx2_tables::{ACCESSORIES, DRESSPHERES, GARMENT_GRIDS, ITEMS};
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 
 const CRC_AT: usize = 0x16268;
 const GIL: usize = 0x7818;
 const CHARS: usize = 0x8204;
+const GRIDS: usize = 0x7844;
+const DRESS: usize = 0x784D;
+/// (panel, names, first slot, marker byte of a filled slot, first count, slots)
+const BAGS: [(&str, &[&str], usize, u8, usize, usize); 2] =
+    [("Items", &ITEMS, 0x7980, 0x20, 0x7B80, 256), ("Accessories", &ACCESSORIES, 0x7CC0, 0x90, 0x7DC0, 128)];
 
 fn crc16(d: &[u8]) -> u16 {
     static TABLE: std::sync::OnceLock<[u16; 256]> = std::sync::OnceLock::new();
@@ -79,9 +89,25 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             f(s, 25 + i, Kind::U8, 0, 255);
         }
     }
+    for (group, names, slots, marker, counts, n) in BAGS {
+        let mut seen = std::collections::HashSet::new();
+        for i in 0..n {
+            let (id, mark) = (d[slots + 2 * i] as usize, d[slots + 2 * i + 1]);
+            if mark == marker && id < names.len() && d[counts + i] > 0 && seen.insert(id) {
+                b.ranged(&[group, names[id]], counts + i, Kind::U8, 1, 99);
+            }
+        }
+    }
+    for (i, name) in DRESSPHERES {
+        // One already held may be worn, so it can't be taken away.
+        let lowest = i64::from(d[DRESS + i] > 0);
+        b.ranged(&["Dresspheres", name], DRESS + i, Kind::U8, lowest, 99);
+    }
+    for (i, name) in GARMENT_GRIDS.iter().enumerate() {
+        b.bits(&["Garment grids", name], GRIDS + i / 8, Kind::U8, (i % 8) as u32, 1, 0, 0, 1);
+    }
     Ok(b.finish("Final Fantasy X-2 save", Checksum::Custom(fix)).with_note(
-        crate::i18n::tx("Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \
-         when you save."),
+        crate::i18n::tx("Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save."),
     ))
 }
 
@@ -235,6 +261,31 @@ mod tests {
         assert!(looks(&out), "the checksum was updated");
         assert_eq!(i32::from_le_bytes(out[0x14..0x18].try_into().unwrap()), 250000);
         assert_eq!(i32::from_le_bytes(out[GIL..GIL + 4].try_into().unwrap()), 250000);
+    }
+
+    #[test]
+    fn inventory_edits_only_what_is_held() {
+        let mut d = vec![0u8; CRC_AT + 0x100];
+        // Slot 3 holds 5 Ethers (id 4); slot 0 is empty; accessory slot 1 holds a Ribbon.
+        d[0x7980 + 6..0x7980 + 8].copy_from_slice(&[4, 0x20]);
+        d[0x7B80 + 3] = 5;
+        d[0x7CC0 + 2..0x7CC0 + 4].copy_from_slice(&[86, 0x90]);
+        d[0x7DC0 + 1] = 1;
+        d[GRIDS] = 0b1;
+        fix(&mut d);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Items").unwrap().as_object().unwrap().len(), 1);
+        assert_eq!(doc.view.pointer("/Accessories/Ribbon").unwrap(), 1);
+        assert_eq!(doc.view.pointer("/Garment grids/First Steps").unwrap(), 1);
+        assert!(doc.set("/Items/Ether", serde_json::Value::from(100)).is_err());
+        doc.set("/Items/Ether", serde_json::Value::from(99)).unwrap();
+        doc.set("/Dresspheres/Festivalist", serde_json::Value::from(1)).unwrap();
+        doc.set("/Garment grids/Vanguard", serde_json::Value::from(1)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(out[0x7B80 + 3], 99);
+        assert_eq!(out[DRESS + 28], 1);
+        assert_eq!(out[GRIDS], 0b11);
     }
 
     #[test]

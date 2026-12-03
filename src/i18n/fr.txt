@@ -29755,8 +29755,29 @@ GLOBALVARS.res: the story's global flags and numbers (who you saved, light and d
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Écran de jeu : GMP (et le portefeuille FOB), points d'héroïsme et de démon, chaque membre du personnel de Mother Base (rang, compétence, section, moral, maîtrise, bonus de stat ; boutons pour promouvoir tout le monde en S++ et moral max), stocks de ressources avec un bouton Max crafting materials, un bouton pour ouvrir toutes les sections de Mother Base, et les compteurs de Mother Base et de statistiques cumulées ; toutes les autres variables de la sauvegarde sont dans l'Arbre sous les noms de variables propres au jeu. Le chiffrement et la somme de contrôle de la sauvegarde sont refaits à l'écriture. Les sauvegardes de Ground Zeroes (mgsv_gz_save_data_gl_en0/1 dans Steam\\userdata\\<account>\\311340\\remote) sont déchiffrées pour la vue hexadécimale, avec la somme de contrôle refaite à l'écriture. Essayé sur une vraie sauvegarde
 
-Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
-= Gils, et niveau, expérience, PV/PM et stats de base de Yuna, Rikku et Paine. La somme de contrôle de la sauvegarde est mise à jour \n         à l'enregistrement.
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
+= Gils, objets, accessoires, vêtisphères, grilles et le niveau, l'expérience, les PV/PM et les stats de base de Yuna, Rikku et Paine. La somme de contrôle de la sauvegarde est mise à jour à l'enregistrement.
+
+Only what you already have is listed, up to 99 of each.
+= Seul ce que vous possédez déjà est listé, jusqu'à 99 de chaque.
+
+Dresspheres
+= Vêtisphères
+
+How many of each dressphere you hold. At 0 you don't have it.
+= Combien vous avez de chaque vêtisphère. À 0, vous ne l'avez pas.
+
+Garment grids
+= Grilles de vêtements
+
+A garment grid that is switched on is yours. Leave on any that someone is wearing.
+= Une grille activée est à vous. Laissez activée toute grille portée par quelqu'un.
+
+e.g. ribbon
+= p. ex. ribbon
+
+e.g. First Steps
+= p. ex. First Steps
 
 Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Gils, objets, records de l'équipe, et niveau, expérience, PV/PM et stats de base de chaque personnage, pour chaque partie enregistrée du fichier. L'écran de chargement garde son propre résumé, qui se met à jour au prochain enregistrement dans le jeu.

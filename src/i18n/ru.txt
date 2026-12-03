@@ -29742,8 +29742,29 @@ GLOBALVARS.res: the story's global flags and numbers (who you saved, light and d
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Экран игры: GMP (и кошелёк FOB), очки героизма и демона, каждый член персонала Mother Base (ранг, навык, отдел, боевой дух, квалификация, бонус к характеристике; кнопки для повышения всех до S++ и максимального боевого духа), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка для открытия всех секций Mother Base, а также счётчики Mother Base и статистики за всё время; все остальные переменные сохранения находятся в дереве под собственными названиями переменных игры. Шифрование и контрольная сумма сохранения переделываются при записи. Сохранения Ground Zeroes (mgsv_gz_save_data_gl_en0/1 в Steam\userdata\<аккаунт>\311340\remote) расшифровываются для шестнадцатеричного просмотра, а контрольная сумма переделывается при записи. Опробовано на реальном сохранении
 
-Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
-= Гил и уровень, опыт, HP/MP и базовые характеристики Юны, Рикку и Пэйн. Контрольная сумма сохранения обновляется \n         при сохранении.
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
+= Гили, предметы, аксессуары, сферы костюмов, костюмные сетки, а также уровень, опыт, ОЗ/ОМ и базовые характеристики Юны, Рикку и Пейн. Контрольная сумма сохранения обновляется при записи.
+
+Only what you already have is listed, up to 99 of each.
+= Показано только то, что уже есть, до 99 штук каждого.
+
+Dresspheres
+= Сферы костюмов
+
+How many of each dressphere you hold. At 0 you don't have it.
+= Сколько у вас каждой сферы костюма. При 0 её нет.
+
+Garment grids
+= Костюмные сетки
+
+A garment grid that is switched on is yours. Leave on any that someone is wearing.
+= Включённая костюмная сетка принадлежит вам. Не выключайте ту, что на ком-то надета.
+
+e.g. ribbon
+= напр. ribbon
+
+e.g. First Steps
+= напр. First Steps
 
 Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP и базовые характеристики каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.

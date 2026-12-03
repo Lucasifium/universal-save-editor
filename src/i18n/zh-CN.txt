@@ -29799,8 +29799,29 @@ GLOBALVARS.res: the story's global flags and numbers (who you saved, light and d
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\\userdata\\<account>\\311340\\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 游戏画面：GMP（以及 FOB 钱包）、英雄值和恶魔点数、每位 Mother Base 员工（等级、技能、部门、士气、熟练度、属性加成；有按钮可将所有人晋升为 S++ 并将士气拉满）、资源储备（带“最大制作材料”按钮）、一个开启所有 Mother Base 部门的按钮，以及 Mother Base 和生涯统计计数；存档中的其他所有变量都在“树状”中，使用游戏自己的变量名。写入时会重新完成存档的加密和校验和。Ground Zeroes 存档（Steam\\userdata\\<account>\\311340\\remote 中的 mgsv_gz_save_data_gl_en0/1）会为十六进制视图解密，写入时重做校验和。已在真实存档上试过
 
-Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
-= Gil 以及 Yuna、Rikku 和 Paine 的等级、经验、HP/MP 和基础属性。存档的校验和会在\n         保存时更新。
+Gil, items, accessories, dresspheres, garment grids and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated when you save.
+= Gil、道具、饰品、换装球、换装盘，以及尤娜、琉库和佩茵的等级、经验、HP/MP 和基础能力值。保存时会更新存档的校验和。
+
+Only what you already have is listed, up to 99 of each.
+= 只列出你已拥有的，每种最多 99。
+
+Dresspheres
+= 换装球
+
+How many of each dressphere you hold. At 0 you don't have it.
+= 每种换装球的持有数量。为 0 时表示没有。
+
+Garment grids
+= 换装盘
+
+A garment grid that is switched on is yours. Leave on any that someone is wearing.
+= 已开启的换装盘即为你所有。正在被装备的请保持开启。
+
+e.g. ribbon
+= 例如 ribbon
+
+e.g. First Steps
+= 例如 First Steps
 
 Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
 = 文件中每个已保存游戏的 Gil、道具、队伍记录以及各角色的等级、经验、HP/MP 和基础属性。读取画面有自己的摘要，会在你下次于游戏中保存时更新。
