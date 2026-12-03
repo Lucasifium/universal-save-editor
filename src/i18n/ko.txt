@@ -29889,8 +29889,8 @@ Peaceful
 atwin0000.dat from Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA. Your funds and the quantity of every item you own; the stream cipher and word checksum are handled.
 = Documents\KoeiTecmo\Attack on Titan\SAVEDATA의 atwin0000.dat입니다. 자금과 보유한 모든 아이템의 수량을 편집하며, 스트림 암호와 워드 체크섬은 처리됩니다.
 
-Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 999 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999,999).
-= Documents\KoeiTecmo\Attack on Titan2_AOT2\SAVEDATA (Final Battle)의 Attack on Titan2_AOT2_PK_WIN0000.dat입니다. 조사병단 자금, Wings of Freedom(최대 999), 플레이어 레벨(최대 120)과 경험치, 각 캐릭터의 Another Mode EXP(최대 472,000, 최대 버튼 있음; 계급은 게임이 알아서 올립니다), Training Field 각 코스의 훈련 포인트(최대 3,000, 레벨당 100), Titan Research Room의 레벨(최대 10)과 EXP(최대 33,000), 만난 모든 캐릭터의 우정 포인트(최대 1,000), 아직 갖고 있지 않은 것도 포함한 모든 제작 재료(이름별, 제작 재료 최대로 버튼 있음, 각 999), 장착한 스킬, 그리고 아직 갖고 있지 않은 것도 포함한 모든 선물(이름별, 각 최대 999)을 편집하며, 스트림 암호와 워드 체크섬은 처리됩니다. 전우애: 전우애가 열려 있는 모든 병사 쌍의 XP(최대 150)를 두 병사 모두에게 기록합니다. 기지 물자(최대 999,999).
+Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 999 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999,999). Unlock all soldiers opens camaraderie for the soldiers still shown as "?".
+= Documents\KoeiTecmo\Attack on Titan2_AOT2\SAVEDATA (Final Battle)의 Attack on Titan2_AOT2_PK_WIN0000.dat입니다. 조사병단 자금, Wings of Freedom(최대 999), 플레이어 레벨(최대 120)과 경험치, 각 캐릭터의 Another Mode EXP(최대 472,000, 최대 버튼 있음; 계급은 게임이 알아서 올립니다), Training Field 각 코스의 훈련 포인트(최대 3,000, 레벨당 100), Titan Research Room의 레벨(최대 10)과 EXP(최대 33,000), 만난 모든 캐릭터의 우정 포인트(최대 1,000), 아직 갖고 있지 않은 것도 포함한 모든 제작 재료(이름별, 제작 재료 최대로 버튼 있음, 각 999), 장착한 스킬, 그리고 아직 갖고 있지 않은 것도 포함한 모든 선물(이름별, 각 최대 999)을 편집하며, 스트림 암호와 워드 체크섬은 처리됩니다. 전우애: 전우애가 열려 있는 모든 병사 쌍의 XP(최대 150)를 두 병사 모두에게 기록합니다. 기지 물자(최대 999,999). '모든 병사 해금'은 아직 "?"로 표시된 병사의 동료애를 엽니다.
 
 Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again. Camaraderie XP only fills the bar: the game pays a rank-up's rewards (Regiment Funds, Skill Points) itself, so a rank you only set here may give none. Rank 1 begins at 10 XP and the top rank at 150.
 = 먼저 게임을 종료하세요. 훈련 포인트, Research Room, 우정 포인트는 막대만 채웁니다. 게임이 직접 도달하지 않은 레벨은 보상(능력치, 스킬, 임무, 대화)을 주지 않으므로 레벨 업은 게임이 하도록 두세요. 모든 재료와 선물이 나열되며, 갖고 있지 않은 것에 수량을 주면 추가됩니다. 스킬 장착은 SP를 확인하지 않습니다. 스트림 암호와 워드 체크섬은 다시 기록됩니다. 전우애 XP는 게이지만 채웁니다. 랭크 상승 보상(병단 자금, 스킬 포인트)은 게임이 직접 지급하므로, 여기서 랭크만 설정하면 보상이 없을 수 있습니다. 랭크 1은 10 XP, 최고 랭크는 150에서 시작합니다.
@@ -29901,8 +29901,8 @@ Close the game first. The stream cipher and the word checksum are written again.
 Game screen: funds and the quantity of every item you own; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = 게임 화면: 자금과 보유한 모든 아이템의 수량. 스트림 암호와 워드 체크섬은 다시 기록됩니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen (Final Battle): regiment funds, Wings of Freedom, level and experience, Another Mode EXP of each character, Training Field points, Titan Research Room level and EXP, friendship points, every crafting material and gift by name with a Max crafting materials button, your Blades, Scabbards and ODM gear (upgrade them, add pieces or use a Max gear upgrades button), and equipped skills with an Equip all skills button; the stream cipher and word checksum are rewritten. Checked on public saves and in the game
-= 게임 화면 (Final Battle): 조사병단 자금, Wings of Freedom, 레벨과 경험치, 각 캐릭터의 Another Mode EXP, Training Field 포인트, Titan Research Room 레벨과 EXP, 우정 포인트, 제작 재료 최대로 버튼이 있는 모든 제작 재료와 선물(이름별), 블레이드, 칼집, ODM 장비(업그레이드, 부품 추가 또는 장비 최대 업그레이드 버튼 사용), 모든 스킬 장착 버튼이 있는 장착 스킬. 스트림 암호와 워드 체크섬은 다시 기록됩니다. 공개된 세이브와 게임에서 확인했습니다
+Game screen (Final Battle): regiment funds, Wings of Freedom, level and experience, Another Mode EXP of each character, Training Field points, Titan Research Room level and EXP, friendship points, every crafting material and gift by name with a Max crafting materials button, your Blades, Scabbards and ODM gear (upgrade them, add pieces or use a Max gear upgrades button), and equipped skills with an Equip all skills button; the stream cipher and word checksum are rewritten. Checked on public saves and in the game. Soldiers still shown as "?" in the Camaraderie list can be unlocked
+= 게임 화면 (Final Battle): 조사병단 자금, Wings of Freedom, 레벨과 경험치, 각 캐릭터의 Another Mode EXP, Training Field 포인트, Titan Research Room 레벨과 EXP, 우정 포인트, 제작 재료 최대로 버튼이 있는 모든 제작 재료와 선물(이름별), 블레이드, 칼집, ODM 장비(업그레이드, 부품 추가 또는 장비 최대 업그레이드 버튼 사용), 모든 스킬 장착 버튼이 있는 장착 스킬. 스트림 암호와 워드 체크섬은 다시 기록됩니다. 공개된 세이브와 게임에서 확인했습니다. 동료애 목록에서 아직 "?"로 표시된 병사를 해금할 수 있습니다
 
 Another Mode characters
 = Another Mode 캐릭터
@@ -37828,3 +37828,18 @@ Socketed
 
 This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
 = 이 월드는 너무 커서 이 컴퓨터의 여유 메모리로는 플레이어와 팰을 읽을 수 없습니다. 다른 프로그램을 닫고 다시 열면 편집할 수 있습니다. 파일은 변경되지 않습니다.
+
+Camaraderie: soldiers unlocked
+= 동료애: 해금된 병사
+
+Partly unlocked
+= 일부 해금
+
+Unlock all soldiers
+= 모든 병사 해금
+
+Every soldier is already unlocked.
+= 모든 병사가 이미 해금되었습니다.
+
+Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list. Back up the save first and close the game.
+= 게임의 동료애 목록에서 "?"로 표시된 모든 병사의 동료애를 엽니다. 먼저 세이브를 백업하고 게임을 닫으세요.
