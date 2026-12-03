@@ -29949,8 +29949,8 @@ Peaceful
 atwin0000.dat from Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA. Your funds and the quantity of every item you own; the stream cipher and word checksum are handled.
 = 来自 Documents\\KoeiTecmo\\Attack on Titan\\SAVEDATA 的 atwin0000.dat。资金以及你拥有的每件物品的数量；流加密和字校验和会自动处理。
 
-Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 999 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999,999).
-= 来自 Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA 的 Attack on Titan2_AOT2_PK_WIN0000.dat（Final Battle）。兵团资金、自由之翼（最多 999）、玩家等级（最高 120）和经验值、每个角色的另一模式经验值（最高 472,000，带最大化按钮；等级由游戏自动提升）、训练场每项训练的训练点数（最多 3,000，每 100 点一级）、巨人研究室的等级（最高 10）和经验值（最多 33,000）、你遇到过的每个角色的友好度点数（最多 1,000）、每种制作材料，包括你还没有的（显示名称，每种最多 999，带最大化材料按钮）、已装备的技能以及每件礼物，包括你还没有的（显示名称，每件最多 999）；流加密和字校验和会自动处理。 情谊:每对已开启情谊的士兵的经验值(最高150),会同时写入两名士兵。基地物资(最多999,999)。
+Attack on Titan2_AOT2_PK_WIN0000.dat from Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA (Final Battle). Regiment funds, Wings of Freedom (up to 999), your player level (up to 120) and experience, each character's Another Mode EXP (up to 472,000, with a Max button; the game ranks them up itself), the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, every crafting material, including ones you don't own yet, by name, with a Max crafting materials button (999 each), which skills are equipped, and every gift by name, up to 999 each, including ones you don't own yet; the stream cipher and word checksum are handled. Camaraderie: the XP (up to 150) of every pair of soldiers who have it open, written for both soldiers. Base supplies (up to 999,999). Unlock all soldiers opens camaraderie for the soldiers still shown as "?".
+= 来自 Documents\\KoeiTecmo\\Attack on Titan2_AOT2\\SAVEDATA 的 Attack on Titan2_AOT2_PK_WIN0000.dat（Final Battle）。兵团资金、自由之翼（最多 999）、玩家等级（最高 120）和经验值、每个角色的另一模式经验值（最高 472,000，带最大化按钮；等级由游戏自动提升）、训练场每项训练的训练点数（最多 3,000，每 100 点一级）、巨人研究室的等级（最高 10）和经验值（最多 33,000）、你遇到过的每个角色的友好度点数（最多 1,000）、每种制作材料，包括你还没有的（显示名称，每种最多 999，带最大化材料按钮）、已装备的技能以及每件礼物，包括你还没有的（显示名称，每件最多 999）；流加密和字校验和会自动处理。 情谊:每对已开启情谊的士兵的经验值(最高150),会同时写入两名士兵。基地物资(最多999,999)。 “解锁所有士兵”会为仍显示为"?"的士兵开启羁绊。
 
 Close the game first. Training points, the Research Room and friendship points only fill the bars: a level the game didn't reach itself gives none of its rewards (stats, skills, missions or conversations), so let the game level up. Every material and gift is listed; giving one you don't own a quantity adds it. Equipping skills doesn't check your SP. The stream cipher and the word checksum are written again. Camaraderie XP only fills the bar: the game pays a rank-up's rewards (Regiment Funds, Skill Points) itself, so a rank you only set here may give none. Rank 1 begins at 10 XP and the top rank at 150.
 = 请先关闭游戏。训练点数、研究室和友好度点数只会填满进度条：不是游戏自己达到的等级不会给予其奖励（属性、技能、任务或对话），所以请在游戏中升级。所有材料和礼物都会列出；给你没有的填入数量即可添加。装备技能时不会检查你的 SP。流加密和字校验和会重新写入。 情谊经验值只会填满进度条:升级的奖励(兵团资金、技能点)由游戏自己发放,因此仅在这里设定的等级可能不会给出奖励。等级1从10经验值开始,最高等级为150。
@@ -29961,8 +29961,8 @@ Close the game first. The stream cipher and the word checksum are written again.
 Game screen: funds and the quantity of every item you own; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = 游戏界面：资金以及你拥有的每件物品的数量；流加密和字校验和会重新写入。已在公开存档上验证，尚未在游戏中试过
 
-Game screen (Final Battle): regiment funds, Wings of Freedom, level and experience, Another Mode EXP of each character, Training Field points, Titan Research Room level and EXP, friendship points, every crafting material and gift by name with a Max crafting materials button, your Blades, Scabbards and ODM gear (upgrade them, add pieces or use a Max gear upgrades button), and equipped skills with an Equip all skills button; the stream cipher and word checksum are rewritten. Checked on public saves and in the game
-= 游戏界面（Final Battle）：兵团资金、自由之翼、等级和经验值、每个角色的另一模式经验值、训练场训练点数、巨人研究室等级和经验值、友好度点数、显示名称的每种制作材料和礼物（带最大化材料按钮）、你的刀刃、刀鞘和立体机动装置（可强化、添加装备，或用装备全部强化至最高按钮），以及已装备的技能（带装备全部技能按钮）；流加密和字校验和会重新写入。已在公开存档和游戏中验证
+Game screen (Final Battle): regiment funds, Wings of Freedom, level and experience, Another Mode EXP of each character, Training Field points, Titan Research Room level and EXP, friendship points, every crafting material and gift by name with a Max crafting materials button, your Blades, Scabbards and ODM gear (upgrade them, add pieces or use a Max gear upgrades button), and equipped skills with an Equip all skills button; the stream cipher and word checksum are rewritten. Checked on public saves and in the game. Soldiers still shown as "?" in the Camaraderie list can be unlocked
+= 游戏界面（Final Battle）：兵团资金、自由之翼、等级和经验值、每个角色的另一模式经验值、训练场训练点数、巨人研究室等级和经验值、友好度点数、显示名称的每种制作材料和礼物（带最大化材料按钮）、你的刀刃、刀鞘和立体机动装置（可强化、添加装备，或用装备全部强化至最高按钮），以及已装备的技能（带装备全部技能按钮）；流加密和字校验和会重新写入。已在公开存档和游戏中验证。羁绊列表中仍显示为"?"的士兵可以解锁
 
 Another Mode characters
 = 另一模式角色
@@ -37881,3 +37881,18 @@ Socketed
 
 This world is too big to read its players and Pals with the memory this computer has free. Close other programs and open it again to edit them. Nothing in the file is changed.
 = 这个世界太大，以这台电脑的可用内存无法读取其中的玩家和帕鲁。关闭其他程序后重新打开即可编辑。文件不会被更改。
+
+Camaraderie: soldiers unlocked
+= 羁绊：已解锁的士兵
+
+Partly unlocked
+= 部分解锁
+
+Unlock all soldiers
+= 解锁所有士兵
+
+Every soldier is already unlocked.
+= 所有士兵都已解锁。
+
+Opens camaraderie for every soldier shown as "?" in the game's Camaraderie list. Back up the save first and close the game.
+= 为游戏羁绊列表中显示为"?"的每个士兵开启羁绊。请先备份存档并关闭游戏。

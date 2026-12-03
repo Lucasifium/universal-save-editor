@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Attack on Titan 2: soldiers still shown as "?" in the Camaraderie list can be unlocked one by one or with an Unlock all soldiers button
 - Final Fantasy XIII: each party member's CP, HP, strength and magic, item and upgrade component counts by name, and a Max crafting materials button for the components
 - Dark Souls III: editable character name and New Game+ cycle, and ticks for bonfire areas and bosses (base game and DLC); Sekiro: the New Game+ cycle. Dark Souls III saves from early 2017 patches open for Value search only
 - Elden Ring: saves from late patches whose storage box count doesn't add up now show their graces, bosses, cookbooks and map fragments again (the storage grid stays hidden and gear can't be added on such a slot)

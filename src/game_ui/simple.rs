@@ -466,6 +466,22 @@ fn equip_all_skills(ui: &Ui, cx: &mut GameCtx, t_path: &str, rows: &[(String, St
     }
 }
 
+/// Attack on Titan 2's "Unlock all soldiers" button: opens camaraderie for every soldier still
+/// locked (the "?" cards in the game's list). It greys out once all are unlocked.
+fn unlock_all_soldiers(ui: &Ui, cx: &mut GameCtx, t_path: &str, keys: &[String]) {
+    let locked: Vec<String> = keys
+        .iter()
+        .map(|key| format!("{t_path}/{key}/Status"))
+        .filter(|p| cx.get(p).and_then(Value::as_str).is_some_and(|s| s != "Unlocked"))
+        .collect();
+    let tip = tr("Opens camaraderie for every soldier shown as \"?\" in the game's Camaraderie list. Back up the save first and close the game.");
+    if super::quick_action(ui, tr("Unlock all soldiers"), tip, !locked.is_empty(), tr("Every soldier is already unlocked.")) {
+        for p in locked {
+            cx.set(&p, Value::from("Unlocked"));
+        }
+    }
+}
+
 /// Attack on Titan 2's "Max gear upgrades" button: every Blade, Scabbard and ODM gear piece you
 /// own gets the highest upgrade the game shows ("+99" with a star). Free rows are left alone.
 fn max_gear_upgrades(ui: &Ui, cx: &mut GameCtx) {
@@ -649,6 +665,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 panel(ui, &format!("{} ({n})", tr_text(t.title)), |ui| {
                     if lists_first && t.path == "/Skills" {
                         equip_all_skills(ui, cx, t_path, &rows.iter().map(|(_, k, n)| (k.clone(), n.clone())).collect::<Vec<_>>());
+                    }
+                    if lists_first && t.path == "/Camaraderie unlock" {
+                        unlock_all_soldiers(ui, cx, t_path, &rows.iter().map(|(_, k, _)| k.clone()).collect::<Vec<_>>());
                     }
                     if lists_first && t.path == "/Blades" {
                         max_gear_upgrades(ui, cx);
