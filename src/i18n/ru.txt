@@ -29736,8 +29736,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = Гил и уровень, опыт, HP/MP и базовые характеристики Юны, Рикку и Пэйн. Контрольная сумма сохранения обновляется \n         при сохранении.
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= Гил и уровень, опыт, HP/MP и базовые характеристики каждого персонажа для всех сохранённых игр в файле. \n         Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Гил, предметы, рекорды отряда, а также уровень, опыт, HP/MP и базовые характеристики каждого персонажа для всех сохранённых игр в файле. Экран загрузки хранит собственную сводку, которая обновится при следующем сохранении в игре.
+
+e.g. potion
+= напр. potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= Показаны только предметы, которые уже есть у вас, до 99 каждого. Ключевые предметы и карты не меняются.
+
+Frogs caught
+= Поймано лягушек
+
+Dragons defeated
+= Побеждено драконов
+
+Card games won
+= Выиграно карточных партий
+
+Card games lost
+= Проиграно карточных партий
+
+Card games drawn
+= Карточных партий вничью
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= Некоторые умения становятся сильнее с этими счётчиками, например Frog Drop — с числом пойманных лягушек.
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Гил, очки способностей, медали, опыт каждого персонажа, ожидающий зачисления (потратьте его, отдохнув), и количество предметов. Уровни, HP и характеристики показаны; игра вычисляет их из опыта.

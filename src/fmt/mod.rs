@@ -235,6 +235,7 @@ pub mod ff7;
 pub mod ff7r;
 mod ff7r_items;
 pub mod ff9;
+pub mod ff9_tables;
 pub mod sgd;
 pub mod dl1;
 pub mod witcher3;

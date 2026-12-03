@@ -1499,6 +1499,39 @@ pub fn ff9(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Strength, Magic, Spirit and Speed are the base values before equipment and abilities. Level 99, HP 9999 and MP 999 are the game's limits."));
     });
+    let rows = |path: &str, cx: &GameCtx| -> Vec<(String, String)> {
+        match cx.get(path) {
+            Some(Value::Object(m)) => m.keys().map(|k| (k.clone(), join(path, k))).collect(),
+            _ => vec![],
+        }
+    };
+    let items = rows(&format!("{base}/Items"), cx);
+    if !items.is_empty() {
+        panel(ui, "Items", |ui| {
+            let q = filter_box(ui, "ff9_items_q", tr("e.g. potion"));
+            let shown: Vec<(String, String)> = items.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
+            egui::ScrollArea::vertical().show_list(ui, ("ff9_items", t), 320.0, |ui| value_rows(ui, cx, "ff9_items_grid", &shown));
+            ui.weak(tr("Only items you already carry are listed, up to 99 of each. Key items and cards are left alone."));
+        });
+    }
+    let records: Vec<(String, String)> = [
+        ("Frogs caught", tr("Frogs caught")),
+        ("Dragons defeated", tr("Dragons defeated")),
+        ("Escapes", tr("Escapes")),
+        ("Card games won", tr("Card games won")),
+        ("Card games lost", tr("Card games lost")),
+        ("Card games drawn", tr("Card games drawn")),
+    ]
+    .iter()
+    .map(|(key, shown)| (shown.to_string(), join(&format!("{base}/Records"), key)))
+    .filter(|(_, p)| cx.get(p).is_some())
+    .collect();
+    if !records.is_empty() {
+        panel(ui, "Records", |ui| {
+            value_rows(ui, cx, "ff9_records", &records);
+            ui.weak(tr("Some abilities grow stronger with these totals, such as Frog Drop with frogs caught."));
+        });
+    }
 }
 
 // ------------------------------------------------------------------ Dying Light 2

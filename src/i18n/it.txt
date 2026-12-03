@@ -29736,8 +29736,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = Gil e livello, esperienza, HP/MP e statistiche base di Yuna, Rikku e Paine. Il checksum del salvataggio viene aggiornato \n         quando salvi.
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil e livello, esperienza, HP/MP e statistiche base di ogni personaggio, per ogni partita salvata nel file. \n         La schermata di caricamento tiene un proprio riepilogo, che si aggiorna al prossimo salvataggio nel gioco.
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, oggetti, record del gruppo e livello, esperienza, HP/MP e statistiche base di ogni personaggio, per ogni partita salvata nel file. La schermata di caricamento tiene un proprio riepilogo, che si aggiorna al prossimo salvataggio nel gioco.
+
+e.g. potion
+= es. potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= Sono elencati solo gli oggetti che hai già con te, fino a 99 ciascuno. Oggetti chiave e carte restano invariati.
+
+Frogs caught
+= Rane catturate
+
+Dragons defeated
+= Draghi sconfitti
+
+Card games won
+= Partite a carte vinte
+
+Card games lost
+= Partite a carte perse
+
+Card games drawn
+= Partite a carte pareggiate
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= Alcune abilità diventano più forti con questi totali, come Frog Drop con le rane catturate.
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, punti abilità, medaglie, l'esperienza di ogni personaggio in attesa di essere incassata (spendila riposando) e le quantità degli oggetti. Livelli, HP e statistiche sono mostrati; il gioco li calcola dall'esperienza.
