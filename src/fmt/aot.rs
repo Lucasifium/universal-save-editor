@@ -161,22 +161,26 @@ fn cam_name(id: usize) -> String {
     }
 }
 
-/// The camaraderie pairs both characters have open, as (offset in the first's record, in the second's, name).
+/// Every soldier camaraderie is shown for: the friendship list's 0-36, the player, Nifa and the
+/// Final Battle additions. Whether a soldier is open is deliberately not part of this, so that
+/// unlocking one (the flag byte) never adds or removes a row of the pair list.
+fn cam_soldiers() -> impl Iterator<Item = usize> {
+    (0..=CAM_PLAYER2).chain([CAM_NIFA2, 48, 49, 50, 51, 54, 55])
+}
+
+/// The camaraderie pairs, as (offset in the first's record, in the second's, name). A pair is
+/// listed when both copies agree and stay within the game's top; pairs without XP are listed only
+/// for the player, so a quiet game isn't buried in zeros.
 fn cam_pairs(p: &[u8]) -> Vec<(usize, usize, String)> {
-    let open = |id: usize| p[CAM2 + id * CAM_STRIDE2 + CAM_FLAG2] == 0xFF;
+    let ids: Vec<usize> = cam_soldiers().collect();
     let mut out = vec![];
-    for a in 0..CAM_PARTNER_COUNT2 {
-        for b in a + 1..CAM_PARTNER_COUNT2 {
-            if !open(a) || !open(b) {
-                continue;
-            }
+    for (n, &a) in ids.iter().enumerate() {
+        for &b in &ids[n + 1..] {
             let x = CAM2 + a * CAM_STRIDE2 + CAM_PARTNERS2 + 2 * b;
             let y = CAM2 + b * CAM_STRIDE2 + CAM_PARTNERS2 + 2 * a;
-            // Both copies must agree and stay within the game's top, or the pair is left alone.
             if w16(p, x) != w16(p, y) || w16(p, x) > CAM_MAX2 {
                 continue;
             }
-            // Pairs without XP are listed only for the player, so a quiet game isn't buried in zeros.
             if w16(p, x) == 0 && a != CAM_PLAYER2 && b != CAM_PLAYER2 {
                 continue;
             }
@@ -774,8 +778,9 @@ mod tests {
         let (before, _) = unpack(&p).unwrap();
         let changed: Vec<usize> = (0..q.len()).filter(|&i| q[i] != before[i] && i >= P).collect();
         assert!(changed.iter().all(|&i| i == flag(2) || i == flag(0) || i < P + 4), "only the flag bytes (and the checksum) change: {changed:?}");
-        // Once both ends are open, the pair appears with its XP.
-        assert_eq!(parse(&out).unwrap().view.pointer("/Camaraderie/Player & Armin").unwrap(), 0);
+        // The pair list doesn't depend on who is open, so the written file reads back exactly as edited.
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+        assert_eq!(parse(&p).unwrap().view.pointer("/Camaraderie/Player & Armin").unwrap(), 0);
     }
 
     #[test]
@@ -822,6 +827,15 @@ mod tests {
             let out = t.to_bytes().unwrap();
             assert_eq!(out.len(), raw.len());
             assert!(looks(&out));
+            if !first {
+                // Unlock every soldier, as the button does, and read the file back as edited.
+                let keys: Vec<String> = t.view.pointer("/Camaraderie unlock").and_then(|v| v.as_object()).map(|o| o.keys().cloned().collect()).unwrap_or_default();
+                for k in keys {
+                    t.set(&format!("/Camaraderie unlock/{k}/Status"), "Unlocked".into()).unwrap();
+                }
+                let out = t.to_bytes().unwrap();
+                assert_eq!(parse(&out).unwrap().view, t.view, "{f}: unlocked file reads back as edited");
+            }
         }
     }
 }
