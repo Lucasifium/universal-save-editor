@@ -12163,8 +12163,11 @@ e.g. Smithing
 edition
 = エディション
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで。
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat。セーブは編集のために復号され、保存時に再び暗号化されます。ギルは 9,999,999 まで、アイテムと素材は 99 まで。HP・物理・魔力は武器やアクセサリを除いたキャラクター自身の値です。
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= 所持している素材と触媒をすべて、ゲームの上限である 99 にします。アイテムと大切なものは変更しません。
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = セーブスロットフォルダ内の generalprogress.bepis。各武器バリアントは所持なら 1、未所持なら 0 です。レベルファイル（lvlNprogress.bepis）にはランクとシークレットが入っています。
@@ -27944,8 +27947,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = ゲーム画面: ギル、ストーリーの進行状況と Triple Triad の記録、パーティの経験値、HP、ステータスボーナス、ストックしているすべての魔法、ガーディアンフォース (経験値、HP、入手状況)、198 個すべてのバッグスロット、各 Triple Triad カードの枚数。セーブの CRC は書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= ゲーム画面: ギル。セーブは復号して編集し、チェックサムを書き直して再び暗号化します。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= ゲーム画面: ギル、各メンバーの CP・HP・物理・魔力、アイテムと素材の所持数（素材を最大にするボタン付き）。セーブは復号して編集し、チェックサムを書き直して再び暗号化します。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールドとコイン、各パーティメンバーのレベル、経験値、HP、MP、SP、能力値、装備、状態異常、すべてのアイテム、武器、防具、アクセサリー、マナの卵、貴重品のストック。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -29679,8 +29682,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = 保存前にゲームを閉じてください。リソースやアップグレードは名前で検索できます (Ctrl+F)。ゲームの状態は大きいためです。
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= 先にゲームを閉じてください（Steam クラウドセーブもオフに）。今のところ表示されるのはギルのみです。
+Close the game first (and turn off Steam cloud saves).
+= 先にゲームを閉じてください（Steam クラウドセーブもオフに）。
 
 Close the game first.
 = 先にゲームを閉じてください。

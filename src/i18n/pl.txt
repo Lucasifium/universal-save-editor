@@ -12065,8 +12065,11 @@ e.g. Smithing
 edition
 = edycja
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat. Zapis jest odszyfrowywany na czas edycji i szyfrowany ponownie przy zapisie. Gil sięga do 9 999 999.
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat. Zapis jest odszyfrowywany na czas edycji i szyfrowany ponownie przy zapisie. Gil sięga do 9 999 999, przedmioty i komponenty do 99. PŻ, siła i magia to własne wartości postaci, bez broni i akcesoriów.
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= Podnosi do 99, najwyższej wartości w grze, każdy komponent i katalizator, który już masz. Przedmioty i przedmioty kluczowe pozostają bez zmian.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis w folderze slotu zapisu. Każdy wariant broni ma wartość 1, gdy jest posiadany, i 0, gdy nie; pliki poziomów (lvlNprogress.bepis) zawierają rangi i sekrety.
@@ -27854,8 +27857,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = Ekran gry: gil, postęp fabuły i rekord Triple Triad, doświadczenie, HP i premie do statystyk drużyny, każda zgromadzona magia, Guardian Forces (doświadczenie, HP, zdobyte), wszystkie 198 slotów torby i ilość każdej karty Triple Triad. CRC zapisu jest zapisywane ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= Ekran gry: gil. Zapis jest odszyfrowywany, edytowany i szyfrowany ponownie, z ponownie zapisaną sumą kontrolną. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= Ekran gry: gil, PK, PŻ, siła i magia każdego członka drużyny oraz liczby przedmiotów i komponentów z przyciskiem maksymalizacji materiałów do wytwarzania. Zapis jest odszyfrowywany, edytowany i szyfrowany ponownie, z ponownie zapisaną sumą kontrolną. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = Ekran gry: złoto i monety, poziom, doświadczenie, HP, MP, SP, atrybuty, wyposażenie i stany każdego członka drużyny oraz zapas każdego przedmiotu, broni, zbroi, akcesorium, jaja many i kosztowności. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
@@ -29595,8 +29598,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = Zamknij grę przed zapisem. Szukaj zasobu lub ulepszenia po nazwie (Ctrl+F) — stan gry jest duży.
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= Najpierw zamknij grę (i wyłącz zapisy w chmurze Steam). Na razie pokazywany jest tylko gil.
+Close the game first (and turn off Steam cloud saves).
+= Najpierw zamknij grę (i wyłącz zapisy w chmurze Steam).
 
 Close the game first.
 = Najpierw zamknij grę.

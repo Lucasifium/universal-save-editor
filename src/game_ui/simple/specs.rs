@@ -1438,11 +1438,33 @@ const FF13: Spec = Spec {
     accent: (110, 170, 230),
     kind: Some(crate::fmt::ff13::KIND),
     markers: &["/Party/Gil"],
-    subtitle: "ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.",
+    subtitle: "ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.",
     tiles: &[("Gil", "/Party/Gil")],
-    sections: &[Section { title: "Party", rows: &[("Gil", "/Party/Gil")] }],
-    lists: &[],
-    tables: &[],
+    sections: &[],
+    lists: &[
+        List { title: "Items", path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List {
+            title: "Components",
+            path: "/Components",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max {
+                ids: crate::fmt::ff13_tables::COMPONENT_NAMES,
+                cap: crate::fmt::ff13::STACK,
+                caps: &[],
+                estimate: false,
+                about: "Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.",
+            }),
+        },
+    ],
+    tables: &[Table {
+        title: "Characters",
+        path: "/Characters",
+        name: &[],
+        only: &[],
+        cols: &[("CP", "/CP"), ("HP", "/HP"), ("Strength", "/Strength"), ("Magic", "/Magic")],
+        names: &[],
+    }],
 };
 
 // ------------------------------------------------------------------ Sonic Mania

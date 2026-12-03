@@ -12065,8 +12065,11 @@ e.g. Smithing
 edition
 = издание
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat. Для редактирования сохранение расшифровывается, а при сохранении шифруется снова. Гил достигает 9 999 999.
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat. Для редактирования сохранение расшифровывается, а при сохранении шифруется снова. Гил достигает 9 999 999, предметы и компоненты — 99. ОЗ, сила и магия — собственные значения персонажа без оружия и аксессуаров.
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= Поднимает каждый уже имеющийся компонент и катализатор до 99 — предела игры. Предметы и ключевые предметы не меняются.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis в папке слота сохранения. Каждый вариант оружия равен 1, если он есть, и 0, если нет; файлы уровней (lvlNprogress.bepis) хранят ранги и секреты.
@@ -27854,8 +27857,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = Экран игры: gil, прогресс сюжета и рекорд Triple Triad, опыт, HP и бонусы к характеристикам отряда, каждая имеющаяся магия, Guardian Forces (опыт, HP, получены ли), все 198 слотов сумки и количество каждой карты Triple Triad. CRC сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= Экран игры: gil. Сохранение расшифровывается, правится и снова шифруется, контрольная сумма переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= Экран игры: гил, CP, ОЗ, сила и магия каждого члена отряда, количество предметов и компонентов с кнопкой максимума материалов для крафта. Сохранение расшифровывается, правится и снова шифруется, контрольная сумма переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = Экран игры: золото и монеты, а также уровень, опыт, HP, MP, SP, атрибуты, снаряжение и состояния каждого члена отряда и запас каждого предмета, оружия, брони, аксессуара, mana egg и ценности. Проверено на публичных сохранениях, в игре ещё не пробовалось
@@ -29595,8 +29598,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = Закройте игру перед сохранением. Ищите ресурс или улучшение по названию (Ctrl+F) — состояние игры велико.
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= Сначала закройте игру (и отключите облачные сохранения Steam). Пока показаны только гил.
+Close the game first (and turn off Steam cloud saves).
+= Сначала закройте игру (и отключите облачные сохранения Steam).
 
 Close the game first.
 = Сначала закройте игру.
