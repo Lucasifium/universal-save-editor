@@ -2,6 +2,10 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## Unreleased
+
+- Attack on Titan 2: unlocking soldiers saved nothing ("the new file didn't read back exactly as edited"); the pair list no longer depends on who is unlocked, so the save is written
+
 ## 0.9.7
 
 > Attack on Titan 2: unlock the soldiers still shown as "?", plus Final Fantasy IX and XIII, Dark Souls III, Sekiro and Elden Ring updates
