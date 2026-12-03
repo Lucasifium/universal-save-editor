@@ -12065,8 +12065,11 @@ e.g. Smithing
 edition
 = 에디션
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat입니다. 세이브는 편집을 위해 복호화되고 저장할 때 다시 암호화됩니다. 길은 최대 9,999,999까지 올릴 수 있습니다.
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat입니다. 세이브는 편집을 위해 복호화되고 저장할 때 다시 암호화됩니다. 길은 최대 9,999,999, 아이템과 소재는 최대 99까지 올릴 수 있습니다. HP, 힘, 마력은 무기와 액세서리를 뺀 캐릭터 자체 수치입니다.
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= 이미 가진 모든 소재와 촉매를 게임의 한도인 99로 올립니다. 아이템과 중요한 물건은 그대로 둡니다.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = 세이브 슬롯 폴더의 generalprogress.bepis입니다. 각 무기 종류는 보유 시 1, 미보유 시 0이며, 레벨 파일(lvlNprogress.bepis)에 랭크와 비밀이 들어 있습니다.
@@ -27854,8 +27857,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = 게임 화면: gil, 스토리 진행도와 Triple Triad 기록, 파티의 경험치, HP, 능력치 보너스, 보유한 모든 마법, Guardian Forces(경험치, HP, 획득 여부), 198개 가방 슬롯 전체와 각 Triple Triad 카드의 수량. 세이브의 CRC는 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= 게임 화면: gil. 세이브는 복호화, 편집 후 다시 암호화하며 체크섬을 다시 기록합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= 게임 화면: 길, 파티원별 CP, HP, 힘, 마력, 아이템과 소재 개수(제작 재료 최대 버튼 포함). 세이브는 복호화, 편집 후 다시 암호화하며 체크섬을 다시 기록합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = 게임 화면: 골드와 코인, 각 파티원의 레벨, 경험치, HP, MP, SP, 속성, 장비, 상태, 그리고 모든 아이템, 무기, 방어구, 액세서리, mana egg, 귀중품의 재고. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -29595,8 +29598,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = 저장하기 전에 게임을 종료하세요. 자원이나 업그레이드를 이름으로 검색하세요 (Ctrl+F). 게임 상태가 큽니다.
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= 먼저 게임을 종료하세요 (그리고 Steam 클라우드 세이브를 끄세요). 지금은 길만 표시됩니다.
+Close the game first (and turn off Steam cloud saves).
+= 먼저 게임을 종료하세요 (그리고 Steam 클라우드 세이브를 끄세요).
 
 Close the game first.
 = 먼저 게임을 종료하세요.

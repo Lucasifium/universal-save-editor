@@ -1,5 +1,5 @@
 //! Raft's item ids: name and stack size (the most one slot holds), as the game's item
-//! table lists them. One item per line, "id|name|stack", sorted by id.
+//! table lists them. One item per line, `id|name|stack`, sorted by id.
 
 pub const TABLE: &str = "\
 1|Wooden floor|1\n\

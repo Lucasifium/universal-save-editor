@@ -12088,8 +12088,11 @@ e.g. Smithing
 edition
 = edição
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat. O save é descriptografado para editar e criptografado de novo ao salvar. Gil vai até 9.999.999.
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat. O save é descriptografado para editar e criptografado de novo ao salvar. Gil vai até 9.999.999; itens e componentes, até 99. HP, força e magia são os valores do próprio personagem, sem armas nem acessórios.
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= Leva a 99, o máximo do jogo, cada componente e catalisador que você já tem. Itens e itens-chave não são alterados.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis na pasta do slot do save. Cada variante de arma é 1 quando possuída e 0 quando não; os arquivos de fase (lvlNprogress.bepis) guardam ranks e segredos.
@@ -27833,8 +27836,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = Tela do jogo: gil, progresso da história e recorde de Triple Triad, a experiência, HP e bônus de atributos do grupo, cada magia estocada, as Guardian Forces (experiência, HP, obtida), todos os 198 slots da bolsa e a quantidade de cada carta de Triple Triad. O CRC do save é gravado de novo. Verificado em saves públicos, ainda não testado no jogo
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= Tela do jogo: gil. O save é descriptografado, editado e criptografado de novo, com o checksum regravado. Verificado em saves públicos, ainda não testado no jogo
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= Tela do jogo: gil, CP, HP, força e magia de cada membro do grupo, e quantidades de itens e componentes com um botão para maximizar os materiais de criação. O save é descriptografado, editado e criptografado de novo, com o checksum regravado. Verificado em saves públicos, ainda não testado no jogo
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = Tela do jogo: ouro e moedas, o nível, experiência, HP, MP, SP, atributos, equipamento e condições de cada membro do grupo, e o estoque de cada item, arma, armadura, acessório, mana egg e objeto de valor. Verificado em saves públicos, ainda não testado no jogo
@@ -29568,8 +29571,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = Feche o jogo antes de salvar. Procure um recurso ou melhoria pelo nome (Ctrl+F) — o estado do jogo é grande.
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= Feche o jogo primeiro (e desative os saves na nuvem do Steam). Por enquanto só o gil é mostrado.
+Close the game first (and turn off Steam cloud saves).
+= Feche o jogo primeiro (e desative os saves na nuvem do Steam).
 
 Close the game first.
 = Feche o jogo primeiro.

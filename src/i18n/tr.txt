@@ -12065,8 +12065,11 @@ e.g. Smithing
 edition
 = sürüm
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat. Kayıt düzenlemek için çözülür ve kaydederken yeniden şifrelenir. Gil 9.999.999'a kadar çıkar.
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat. Kayıt düzenlemek için çözülür ve kaydederken yeniden şifrelenir. Gil 9.999.999'a, eşya ve bileşenler 99'a kadar çıkar. HP, güç ve büyü, silah ve aksesuarlar hariç karakterin kendi değerleridir.
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= Zaten sahip olduğunuz her bileşeni ve katalizörü oyunun sınırı olan 99'a yükseltir. Eşyalar ve anahtar eşyalar olduğu gibi kalır.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = Kayıt slotu klasöründeki generalprogress.bepis. Her silah varyantı sahipken 1, değilken 0'dır; seviye dosyaları (lvlNprogress.bepis) rütbeleri ve sırları tutar.
@@ -27854,8 +27857,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad rekoru, partinin deneyimi, HP'si ve istatistik bonusları, stoktaki her büyü, Guardian Force'lar (deneyim, HP, edinilen), tüm 198 çanta slotu ve her Triple Triad kartının miktarı. Kaydın CRC'si yeniden yazılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= Oyun ekranı: gil. Kaydın şifresi çözülür, düzenlenir ve sağlama toplamı yeniden yazılarak yeniden şifrelenir. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= Oyun ekranı: gil, her grup üyesinin CP, HP, güç ve büyü değerleri, eşya ve bileşen sayıları ile üretim malzemelerini en üste çıkarma düğmesi. Kaydın şifresi çözülür, düzenlenir ve sağlama toplamı yeniden yazılarak yeniden şifrelenir. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = Oyun ekranı: altın ve jetonlar, her parti üyesinin seviyesi, deneyimi, HP'si, MP'si, SP'si, nitelikleri, ekipmanı ve durumları ile her eşya, silah, zırh, aksesuar, mana yumurtası ve değerli eşyanın stoku. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
@@ -29595,8 +29598,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = Kaydetmeden önce oyunu kapatın. Bir kaynağı veya yükseltmeyi adıyla arayın (Ctrl+F) — oyun durumu büyüktür.
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= Önce oyunu kapatın (ve Steam bulut kayıtlarını kapatın). Şimdilik yalnızca gil gösteriliyor.
+Close the game first (and turn off Steam cloud saves).
+= Önce oyunu kapatın (ve Steam bulut kayıtlarını kapatın).
 
 Close the game first.
 = Önce oyunu kapatın.

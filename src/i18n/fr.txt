@@ -12077,8 +12077,11 @@ e.g. Smithing
 edition
 = édition
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat. La sauvegarde est déchiffrée pour l'édition et rechiffrée à l'enregistrement. Les gils vont jusqu'à 9 999 999.
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat. La sauvegarde est déchiffrée pour l'édition et rechiffrée à l'enregistrement. Les gils vont jusqu'à 9 999 999 ; les objets et composants jusqu'à 99. Les PV, la force et la magie sont les valeurs propres du personnage, sans armes ni accessoires.
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= Porte à 99, le maximum du jeu, chaque composant et catalyseur que vous possédez déjà. Les objets et les objets clés ne sont pas touchés.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis dans le dossier de l'emplacement de sauvegarde. Chaque variante d'arme vaut 1 si possédée et 0 sinon ; les fichiers de niveau (lvlNprogress.bepis) contiennent rangs et secrets.
@@ -27867,8 +27870,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = Écran de jeu : gils, progression de l'histoire et record de Triple Triad, expérience, PV et bonus de stats du groupe, chaque magie en stock, les Guardian Forces (expérience, PV, obtenues), les 198 emplacements du sac et la quantité de chaque carte Triple Triad. Le CRC de la sauvegarde est réécrit. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= Écran de jeu : gils. La sauvegarde est déchiffrée, modifiée et rechiffrée, avec sa somme de contrôle réécrite. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= Écran de jeu : gils, PC, PV, force et magie de chaque membre de l'équipe, et quantités d'objets et de composants avec un bouton pour remplir les matériaux d'artisanat. La sauvegarde est déchiffrée, modifiée et rechiffrée, avec sa somme de contrôle réécrite. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = Écran de jeu : or et pièces, niveau, expérience, PV, PM, PC, attributs, équipement et états de chaque membre du groupe, et le stock de chaque objet, arme, armure, accessoire, œuf de mana et objet de valeur. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
@@ -29608,8 +29611,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = Fermez le jeu avant d'enregistrer. Cherchez une ressource ou une amélioration par son nom (Ctrl+F) — l'état du jeu est volumineux.
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= Fermez d'abord le jeu (et désactivez les sauvegardes Steam Cloud). Seuls les gils sont affichés pour l'instant.
+Close the game first (and turn off Steam cloud saves).
+= Fermez d'abord le jeu (et désactivez les sauvegardes Steam Cloud).
 
 Close the game first.
 = Fermez d'abord le jeu.

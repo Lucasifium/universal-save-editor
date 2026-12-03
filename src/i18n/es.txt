@@ -12099,8 +12099,11 @@ e.g. Smithing
 edition
 = edición
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat. La partida se descifra para editarla y se vuelve a cifrar al guardar. Los gil llegan hasta 9.999.999.
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat. La partida se descifra para editarla y se vuelve a cifrar al guardar. Los gil llegan hasta 9.999.999; los objetos y componentes, hasta 99. Los PV, la fuerza y la magia son los valores propios del personaje, sin armas ni accesorios.
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= Sube a 99, el máximo del juego, cada componente y catalizador que ya tengas. Los objetos y los objetos clave no se tocan.
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = generalprogress.bepis en la carpeta de la ranura de partida. Cada variante de arma es 1 si se tiene y 0 si no; los archivos de nivel (lvlNprogress.bepis) guardan rangos y secretos.
@@ -27859,8 +27862,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = Pantalla del juego: gil, progreso de la historia y récord de Triple Triad, la experiencia, HP y bonificaciones de estadísticas del grupo, cada magia almacenada, las Guardian Forces (experiencia, HP, obtenida), las 198 ranuras de la bolsa y la cantidad de cada carta de Triple Triad. Se reescribe el CRC de la partida. Comprobado con partidas públicas, aún no probado en el juego
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= Pantalla del juego: gil. La partida se descifra, se edita y se cifra de nuevo, con su suma de verificación reescrita. Comprobado con partidas públicas, aún no probado en el juego
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= Pantalla del juego: gil, PC, PV, fuerza y magia de cada miembro del grupo, y cantidades de objetos y componentes con un botón para maximizar los materiales de fabricación. La partida se descifra, se edita y se cifra de nuevo, con su suma de verificación reescrita. Comprobado con partidas públicas, aún no probado en el juego
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = Pantalla del juego: oro y monedas, el nivel, experiencia, HP, MP, SP, atributos, equipo y estados de cada miembro del grupo, y las existencias de cada objeto, arma, armadura, accesorio, huevo de maná y objeto de valor. Comprobado con partidas públicas, aún no probado en el juego
@@ -29594,8 +29597,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = Cierra el juego antes de guardar. Busca un recurso o mejora por nombre (Ctrl+F): el estado del juego es grande.
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= Cierra primero el juego (y desactiva las partidas en la nube de Steam). Por ahora solo se muestra el gil.
+Close the game first (and turn off Steam cloud saves).
+= Cierra primero el juego (y desactiva las partidas en la nube de Steam).
 
 Close the game first.
 = Cierra primero el juego.

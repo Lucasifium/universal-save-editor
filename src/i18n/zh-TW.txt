@@ -12131,8 +12131,11 @@ e.g. Smithing
 edition
 = 版本
 
-ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999.
-= ff13-NN.dat。編輯時會解密存檔，儲存時重新加密。Gil 上限為 9,999,999。
+ff13-NN.dat. The save is decrypted to edit and encrypted again on save. Gil goes up to 9,999,999; items and components up to 99. HP, strength and magic are the character's own values, before weapons and accessories.
+= ff13-NN.dat。編輯時會解密存檔，儲存時重新加密。Gil 上限為 9,999,999，道具和素材上限為 99。HP、力量和魔力是角色自身的數值，不含武器和飾品。
+
+Raises every component and catalyst you already have to 99, the most the game holds. Items and key items are left alone.
+= 將你已擁有的每種素材和催化劑提升到遊戲上限 99。道具和重要物品保持不變。
 
 generalprogress.bepis in the save slot folder. Each weapon variant is 1 when owned and 0 when not; the level files (lvlNprogress.bepis) hold ranks and secrets.
 = 存檔位資料夾中的 generalprogress.bepis。每種武器變體擁有時為 1，否則為 0；關卡檔案（lvlNprogress.bepis）儲存評級和秘密。
@@ -27911,8 +27914,8 @@ Game screen: gil, Ability Points, consumables and materials, and Max crafting ma
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces (experience, HP, obtained), all 198 bag slots and the quantity of each Triple Triad card. The save's CRC is written again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：gil、劇情進度和 Triple Triad 戰績、隊伍的經驗、HP 和屬性加成、每種庫存魔法、Guardian Force（經驗、HP、是否已獲得）、全部 198 個背包欄位以及每張 Triple Triad 卡牌的數量。存檔的 CRC 會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gil. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
-= 遊戲畫面：gil。存檔會被解密、編輯並重新加密，同時重新寫入總和檢查碼。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: gil, each party member's CP, HP, strength and magic, and item and component counts with a Max crafting materials button. The save is decrypted, edited and encrypted again, with its checksum rewritten. Checked on public saves, not yet tried in the game
+= 遊戲畫面：gil、每位隊員的 CP、HP、力量和魔力，以及道具和素材數量（附製作材料全滿按鈕）。存檔會被解密、編輯並重新加密，同時重新寫入總和檢查碼。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: gold and coins, each party member's level, experience, HP, MP, SP, attributes, equipment and conditions, and the stock of every item, weapon, armor, accessory, mana egg and valuable. Checked on public saves, not yet tried in the game
 = 遊戲畫面：金幣和硬幣、每位隊伍成員的等級、經驗、HP、MP、SP、屬性、裝備和狀態，以及每件物品、武器、護甲、飾品、mana egg 和貴重物品的庫存。已在公開存檔上檢查，尚未在遊戲中測試
@@ -29646,8 +29649,8 @@ Close the game and turn off Ubisoft Connect cloud saves first. Followers raise y
 Close the game before saving. Search for a resource or upgrade by name (Ctrl+F) — the game state is large.
 = 儲存前請關閉遊戲。請按名稱搜尋資源或升級（Ctrl+F）——遊戲狀態很大。
 
-Close the game first (and turn off Steam cloud saves). Only gil is shown so far.
-= 請先關閉遊戲（並關閉 Steam 雲存檔）。目前只顯示 gil。
+Close the game first (and turn off Steam cloud saves).
+= 請先關閉遊戲（並關閉 Steam 雲存檔）。
 
 Close the game first.
 = 請先關閉遊戲。
