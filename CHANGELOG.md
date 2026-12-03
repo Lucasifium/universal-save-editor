@@ -2,7 +2,9 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
-## Unreleased
+## 0.9.8
+
+> Fixes saving after unlocking Attack on Titan 2 soldiers, plus Octopath Traveler item counts
 
 - Attack on Titan 2: unlocking soldiers saved nothing ("the new file didn't read back exactly as edited"); the pair list no longer depends on who is unlocked, so the save is written
 - Final Fantasy VII: item, weapon, armor and accessory counts by name and materia AP; empty save slots are no longer given a checksum when saving
