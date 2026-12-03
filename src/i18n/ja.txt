@@ -29820,8 +29820,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = ギルと、ユウナ、リュック、パインのレベル、経験値、HP/MP、基本ステータス。セーブのチェックサムは\n保存時に更新されます。
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= ギルと各キャラクターのレベル、経験値、HP/MP、基本ステータス（ファイル内のすべてのセーブゲーム分）。\nロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= ギル、アイテム、パーティの記録、各キャラクターのレベル、経験値、HP/MP、基本ステータス（ファイル内のすべてのセーブゲーム分）。ロード画面は独自のサマリーを保持しており、ゲームで次に保存したときに更新されます。
+
+e.g. potion
+= 例: potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= すでに持っているアイテムだけが表示されます（各 99 個まで）。大切なものとカードは変更しません。
+
+Frogs caught
+= 捕まえたカエルの数
+
+Dragons defeated
+= 倒したドラゴンの数
+
+Card games won
+= カードゲームの勝利数
+
+Card games lost
+= カードゲームの敗北数
+
+Card games drawn
+= カードゲームの引き分け数
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= 捕まえたカエルの数で威力が上がるカエル落としのように、これらの合計で強くなるアビリティがあります。
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = ギル、アビリティポイント、メダル、各キャラクターの未精算の経験値（休憩で消費）、アイテムの数量。レベル、HP、ステータスは表示されますが、ゲームが経験値から計算します。

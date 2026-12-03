@@ -29736,8 +29736,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = Gil과 Yuna, Rikku, Paine의 레벨, 경험치, HP/MP, 기본 능력치입니다. 세이브의 체크섬은 \n         저장할 때 갱신됩니다.
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= 파일에 저장된 모든 게임의 Gil과 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치입니다. \n         불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= 파일에 저장된 모든 게임의 Gil, 아이템, 파티 기록, 각 캐릭터의 레벨, 경험치, HP/MP, 기본 능력치입니다. 불러오기 화면은 자체 요약을 보관하며, 게임에서 다음에 저장할 때 갱신됩니다.
+
+e.g. potion
+= 예: potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= 이미 가지고 있는 아이템만 표시되며 각각 최대 99개입니다. 중요한 물건과 카드는 그대로 둡니다.
+
+Frogs caught
+= 잡은 개구리
+
+Dragons defeated
+= 쓰러뜨린 드래곤
+
+Card games won
+= 카드 게임 승리
+
+Card games lost
+= 카드 게임 패배
+
+Card games drawn
+= 카드 게임 무승부
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= 잡은 개구리 수에 따라 강해지는 Frog Drop처럼, 이 합계로 강해지는 어빌리티가 있습니다.
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, 어빌리티 포인트, 메달, 정산 대기 중인 각 캐릭터의 경험치(휴식으로 소비), 아이템 수량입니다. 레벨, HP, 능력치는 표시되며 게임이 경험치로 계산합니다.

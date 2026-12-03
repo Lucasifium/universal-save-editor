@@ -29749,8 +29749,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = Gils, et niveau, expérience, PV/PM et stats de base de Yuna, Rikku et Paine. La somme de contrôle de la sauvegarde est mise à jour \n         à l'enregistrement.
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= Gils, et niveau, expérience, PV/PM et stats de base de chaque personnage, pour chaque partie enregistrée du fichier. \n         L'écran de chargement garde son propre résumé, qui se met à jour au prochain enregistrement dans le jeu.
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gils, objets, records de l'équipe, et niveau, expérience, PV/PM et stats de base de chaque personnage, pour chaque partie enregistrée du fichier. L'écran de chargement garde son propre résumé, qui se met à jour au prochain enregistrement dans le jeu.
+
+e.g. potion
+= p. ex. potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= Seuls les objets que vous portez déjà sont listés, jusqu'à 99 de chaque. Les objets clés et les cartes ne sont pas touchés.
+
+Frogs caught
+= Grenouilles attrapées
+
+Dragons defeated
+= Dragons vaincus
+
+Card games won
+= Parties de cartes gagnées
+
+Card games lost
+= Parties de cartes perdues
+
+Card games drawn
+= Parties de cartes nulles
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= Certaines compétences gagnent en puissance avec ces totaux, comme Frog Drop avec les grenouilles attrapées.
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gils, points de capacité, médailles, expérience de chaque personnage en attente d'être mise en banque (dépensez-la en vous reposant) et quantités d'objets. Les niveaux, PV et stats sont affichés ; le jeu les calcule à partir de l'expérience.

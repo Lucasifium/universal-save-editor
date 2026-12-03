@@ -29709,8 +29709,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = Gil e o nível, experiência, HP/MP e atributos base de Yuna, Rikku e Paine. O checksum do save é atualizado \n         ao salvar.
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil e o nível, experiência, HP/MP e atributos base de cada personagem, para cada jogo salvo no arquivo. \n         A tela de carregar mantém seu próprio resumo, que é atualizado na próxima vez que você salvar no jogo.
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, itens, recordes do grupo e o nível, experiência, HP/MP e atributos base de cada personagem, para cada jogo salvo no arquivo. A tela de carregar mantém seu próprio resumo, que é atualizado na próxima vez que você salvar no jogo.
+
+e.g. potion
+= ex.: potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= Só aparecem os itens que você já carrega, até 99 de cada. Itens-chave e cartas não são alterados.
+
+Frogs caught
+= Sapos capturados
+
+Dragons defeated
+= Dragões derrotados
+
+Card games won
+= Jogos de cartas vencidos
+
+Card games lost
+= Jogos de cartas perdidos
+
+Card games drawn
+= Jogos de cartas empatados
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= Algumas habilidades ficam mais fortes com esses totais, como Frog Drop com os sapos capturados.
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, pontos de habilidade, medalhas, a experiência de cada personagem esperando para ser acumulada (gaste-a descansando) e quantidades de itens. Níveis, HP e atributos são mostrados; o jogo os calcula a partir da experiência.

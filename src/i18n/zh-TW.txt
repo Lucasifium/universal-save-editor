@@ -29787,8 +29787,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = Gil 以及 Yuna、Rikku 和 Paine 的等級、經驗、HP/MP 和基礎屬性。存檔的總和檢查碼會在\n         儲存時更新。
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= 檔案中每個已儲存遊戲的 Gil 以及各角色的等級、經驗、HP/MP 和基礎屬性。\n         讀取畫面有自己的摘要，會在你下次於遊戲中儲存時更新。
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= 檔案中每個已儲存遊戲的 Gil、道具、隊伍紀錄以及各角色的等級、經驗、HP/MP 和基礎屬性。讀取畫面有自己的摘要，會在你下次於遊戲中儲存時更新。
+
+e.g. potion
+= 例如 potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= 只列出已經攜帶的道具，每種最多 99 個。重要物品和卡片保持不變。
+
+Frogs caught
+= 捕獲的青蛙
+
+Dragons defeated
+= 擊敗的龍
+
+Card games won
+= 卡牌對戰勝場
+
+Card games lost
+= 卡牌對戰敗場
+
+Card games drawn
+= 卡牌對戰平手
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= 部分能力會隨這些累計數值變強，例如 Frog Drop 隨捕獲的青蛙數增強。
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil、技能點、獎牌、每個角色等待入帳的經驗（透過休息花掉）和物品數量。等級、HP 和屬性會顯示；遊戲根據經驗計算它們。

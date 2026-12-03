@@ -29736,8 +29736,32 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Gil and Yuna, Rikku and Paine's level, experience, HP/MP and base stats. The save's checksum is updated \n         when you save.
 = Gil ile Yuna, Rikku ve Paine'in seviyesi, deneyimi, HP/MP'si ve temel istatistikleri. Kaydın sağlama toplamı \n         kaydettiğinizde güncellenir.
 
-Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \n         The load screen keeps its own summary, which updates the next time you save in the game.
-= Gil ile dosyadaki her kayıtlı oyun için her karakterin seviyesi, deneyimi, HP/MP'si ve temel istatistikleri. \n         Yükleme ekranı kendi özetini tutar; bu özet oyunda bir sonraki kaydetmenizde güncellenir.
+Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game.
+= Gil, eşyalar, grup rekorları ile dosyadaki her kayıtlı oyun için her karakterin seviyesi, deneyimi, HP/MP'si ve temel istatistikleri. Yükleme ekranı kendi özetini tutar; bu özet oyunda bir sonraki kaydetmenizde güncellenir.
+
+e.g. potion
+= örn. potion
+
+Only items you already carry are listed, up to 99 of each. Key items and cards are left alone.
+= Yalnızca hâlihazırda taşıdığınız eşyalar listelenir, her birinden en çok 99. Anahtar eşyalar ve kartlar olduğu gibi kalır.
+
+Frogs caught
+= Yakalanan kurbağalar
+
+Dragons defeated
+= Yenilen ejderhalar
+
+Card games won
+= Kazanılan kart oyunları
+
+Card games lost
+= Kaybedilen kart oyunları
+
+Card games drawn
+= Berabere biten kart oyunları
+
+Some abilities grow stronger with these totals, such as Frog Drop with frogs caught.
+= Bazı yetenekler bu toplamlarla güçlenir; örneğin Frog Drop yakalanan kurbağalarla.
 
 Gil, ability points, medals, each character's experience waiting to be banked (spend it by resting) and item amounts. Levels, HP and stats are shown; the game works them out from experience.
 = Gil, yetenek puanları, madalyalar, her karakterin bankaya yatırılmayı bekleyen deneyimi (dinlenerek harcayın) ve eşya miktarları. Seviyeler, HP ve istatistikler gösterilir; oyun bunları deneyimden hesaplar.

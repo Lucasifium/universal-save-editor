@@ -6,6 +6,7 @@
 //! field positions inside a slot were matched value by value against a decoded slot.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::ff9_tables::ITEMS;
 use crate::tree::TreeDoc;
 use aes::cipher::{block_padding::Pkcs7, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 
@@ -90,6 +91,11 @@ pub fn looks(plain: &[u8]) -> bool {
 const GIL: usize = 5235;
 const FIRST_NAME: usize = 5808;
 const MEMBER: usize = 244;
+/// 256 inventory entries of two bytes each: the count, then the item id.
+const INVENTORY: usize = 5239;
+/// 16-bit totals kept for the whole party (escapes is unsigned, the others signed).
+const RECORDS: [(usize, &str); 6] =
+    [(5233, "Frogs caught"), (5229, "Dragons defeated"), (5231, "Escapes"), (5227, "Card games won"), (5225, "Card games lost"), (5223, "Card games drawn")];
 
 pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
     if !looks(plain) {
@@ -107,6 +113,20 @@ pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
         let slot = if i == 0 { "Autosave".to_string() } else { format!("Slot {}", (i - 1) / 15 + 1) + &format!(" file {}", (i - 1) % 15 + 1) };
         let sl = slot.as_str();
         b.ranged(&[sl, "Gil"], s + GIL, Kind::U32, 0, 9_999_999);
+        for (at, label) in RECORDS {
+            let kind = if label == "Escapes" { Kind::U16 } else { Kind::I16 };
+            b.ranged(&[sl, "Records", label], s + at, kind, 0, 9999);
+        }
+        let mut seen = std::collections::HashSet::new();
+        for k in 0..256 {
+            let at = s + INVENTORY + 2 * k;
+            let (count, id) = (plain[at], plain[at + 1] as usize);
+            if count == 0 || id >= ITEMS.len() {
+                continue;
+            }
+            let name = if seen.insert(id) { ITEMS[id].to_string() } else { format!("{} ({})", ITEMS[id], k + 1) };
+            b.ranged(&[sl, "Items", &name], at, Kind::U8, 1, 99);
+        }
         for m in 0..9 {
             let r = s + FIRST_NAME + m * MEMBER;
             let name: String = plain[r..r + 12].iter().take_while(|&&c| c != 0).map(|&c| c as char).collect();
@@ -133,8 +153,7 @@ pub fn parse(plain: &[u8]) -> Result<TreeDoc, String> {
         return Err("no saved games in this file".into());
     }
     Ok(b.finish("Final Fantasy IX save", Checksum::None).with_note(
-        crate::i18n::tx("Gil and each character's level, experience, HP/MP and base stats, for every saved game in the file. \
-         The load screen keeps its own summary, which updates the next time you save in the game."),
+        crate::i18n::tx("Gil, items, party records and each character's level, experience, HP/MP and base stats, for every saved game in the file. The load screen keeps its own summary, which updates the next time you save in the game."),
     ))
 }
 
@@ -156,15 +175,23 @@ mod tests {
         plain[s + GIL..s + GIL + 4].copy_from_slice(&1234u32.to_le_bytes());
         plain[s + FIRST_NAME..s + FIRST_NAME + 6].copy_from_slice(b"Zidane");
         plain[s + FIRST_NAME - 9] = 12;
+        plain[s + INVENTORY..s + INVENTORY + 4].copy_from_slice(&[12, 237, 3, 255]);
         let file = encrypt(&plain).unwrap();
         assert_eq!(file.len(), FILE_LEN);
         assert_eq!(decrypt(&file).unwrap(), plain);
         let mut doc = parse(&plain).unwrap();
         assert_eq!(doc.view.pointer("/Slot 1 file 2/Gil").unwrap(), 1234);
         assert_eq!(doc.view.pointer("/Slot 1 file 2/Party/Zidane/Level").unwrap(), 12);
+        let items = doc.view.pointer("/Slot 1 file 2/Items").unwrap().as_object().unwrap();
+        assert_eq!(items.len(), 1, "the empty-slot id is not an item");
+        assert_eq!(items[ITEMS[237]], 12);
         doc.set("/Slot 1 file 2/Gil", serde_json::Value::from(99999)).unwrap();
+        doc.set(&format!("/Slot 1 file 2/Items/{}", ITEMS[237]), serde_json::Value::from(50)).unwrap();
+        doc.set("/Slot 1 file 2/Records/Frogs caught", serde_json::Value::from(99)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(u32::from_le_bytes(out[s + GIL..s + GIL + 4].try_into().unwrap()), 99999);
+        assert_eq!(out[s + INVENTORY..s + INVENTORY + 4], [50, 237, 3, 255]);
+        assert_eq!(i16::from_le_bytes([out[s + 5233], out[s + 5234]]), 99);
     }
 
     /// Research aid: SAVE_EDITOR_FF9 = a SavedData_ww.dat.
