@@ -45,8 +45,8 @@ My favourites so far:
 - **Terraria world editor and map editor**: paint blocks, walls and liquids on the map, with points of
   interest (Shimmer, Plantera bulbs, Enchanted Sword shrines, chests). Characters have their own
   Terraria character editor.
-- **Onimusha: Way of the Sword save editor**: it just came out, so many fields are still missing as
-  far as I can tell. It can add upgrade materials you don't have yet, and has a Max crafting materials
+- **Onimusha: Way of the Sword save editor**: its save fields are figured out, including slots, red souls,
+  items and charms. It can add upgrade materials you don't have yet, and has a Max crafting materials
   button for them. An Appearances panel unlocks the base-game sword looks, outfits and haori coats.
 - **RimWorld save editor**
 - **Stardew Valley save editor**: skills, friendships, backpack, professions, known recipes, Community Center
