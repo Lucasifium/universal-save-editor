@@ -2,7 +2,9 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
-## Unreleased
+## 0.9.9
+
+> Attack on Titan 3 is supported: money, renown, every item and the motivation points, plus Final Fantasy VII and X-2 items
 
 - Attack on Titan 3 (A.O.T. 3): money, renown, every item by name in the inventory's tabs with a Max all button per tab (never key items), and the Bravery, Knowledge and Leadership points; the save's encryption is handled for you
 - Final Fantasy X-2: item and accessory counts by name, dresspheres and garment grids
