@@ -181,6 +181,28 @@ pub fn open(d: &[u8]) -> Option<Vec<u8>> {
     serde_json::to_vec(&v).ok()
 }
 
+/// The game writes a float's exponent without a plus sign (`3.4028234663852886e38`); the JSON writer adds
+/// one. Outside of text, `e+` between digits goes back to `e`, so an unchanged chunk reads back byte for byte.
+fn game_exponents(json: Vec<u8>) -> Vec<u8> {
+    let mut out = Vec::with_capacity(json.len());
+    let (mut in_text, mut escaped) = (false, false);
+    for (i, &b) in json.iter().enumerate() {
+        if in_text {
+            escaped = !escaped && b == b'\\';
+            if b == b'"' && !escaped {
+                in_text = false;
+            }
+        } else if b == b'"' {
+            in_text = true;
+            escaped = false;
+        } else if b == b'+' && i > 0 && json[i - 1] == b'e' && i > 1 && json[i - 2].is_ascii_digit() && json.get(i + 1).is_some_and(u8::is_ascii_digit) {
+            continue;
+        }
+        out.push(b);
+    }
+    out
+}
+
 /// The file again, from the original file and the edited JSON text of `open`.
 pub fn close(original: &[u8], edited: &[u8]) -> Result<Vec<u8>, String> {
     let (tag, full) = plain_json(original).ok_or("This is not an Attack on Titan 3 save file")?;
@@ -215,7 +237,7 @@ pub fn close(original: &[u8], edited: &[u8]) -> Result<Vec<u8>, String> {
             }
         }
     }
-    let plain = serde_json::to_vec(&rest).map_err(|e| e.to_string())?;
+    let plain = game_exponents(serde_json::to_vec(&rest).map_err(|e| e.to_string())?);
     encrypt(tag, &plain, original.len())
 }
 
@@ -285,6 +307,15 @@ mod tests {
         assert_eq!(back.pointer(&format!("/0/{ITEMS}/1")), Some(&Value::from(25)));
         assert_eq!(back.pointer(&format!("/0/{ITEMS}/120")), Some(&Value::from(0)));
         assert_eq!(back.pointer(&format!("/0/{OWNED}/flag0")).and_then(Value::as_u64), Some(18));
+    }
+
+    #[test]
+    fn keeps_the_games_exponent_style() {
+        let json = "[{\"a\":3.4028234663852886e38,\"b\":\"x1e+5\",\"c\":[0.5,1e-7]}]";
+        let d = encrypt(20, json.as_bytes(), 4096).unwrap();
+        let out = close(&d, &open(&d).unwrap()).unwrap();
+        assert_eq!(out, d);
+        assert_eq!(game_exponents(b"[1.5e+10,\"2e+3\"]".to_vec()), b"[1.5e10,\"2e+3\"]".to_vec());
     }
 
     #[test]
