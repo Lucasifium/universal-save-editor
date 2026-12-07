@@ -37,28 +37,33 @@ for lit in literals:
 REGEX = [re.compile(p, re.I) for p in PATTERNS]
 
 
+def scan_members(label, data):
+    """The (name, bytes) members of a zip or tar.gz, or None when `data` is neither."""
+    try:
+        if data[:4] == b"PK\x03\x04":
+            with zipfile.ZipFile(io.BytesIO(data)) as z:
+                return [(n, z.read(n)) for n in z.namelist()]
+        if data[:2] == b"\x1f\x8b":
+            with tarfile.open(fileobj=io.BytesIO(data)) as t:
+                return [(m.name, t.extractfile(m).read()) for m in t.getmembers() if m.isfile()]
+    except (zipfile.BadZipFile, tarfile.TarError, OSError):
+        pass
+    return None
+
+
 def scan_bytes(label, data, problems):
+    # An archive is checked through its members: its own compressed bytes are noise in which a
+    # short pattern turns up by chance.
+    members = scan_members(label, data)
+    if members is not None:
+        for n, content in members:
+            scan_bytes(f"{label}!{n}", content, problems)
+        return
     for text in (data, data.decode("utf-16-le", "ignore").encode("latin-1", "ignore")):
         for rx in REGEX:
             m = rx.search(text)
             if m:
                 problems.append(f"{label}: matches {m.group(0)[:60]!r}")
-    # archives inside archives, and compressed members
-    if data[:4] == b"PK\x03\x04":
-        try:
-            with zipfile.ZipFile(io.BytesIO(data)) as z:
-                for n in z.namelist():
-                    scan_bytes(f"{label}!{n}", z.read(n), problems)
-        except zipfile.BadZipFile:
-            pass
-    elif data[:2] == b"\x1f\x8b":
-        try:
-            with tarfile.open(fileobj=io.BytesIO(data)) as t:
-                for m in t.getmembers():
-                    if m.isfile():
-                        scan_bytes(f"{label}!{m.name}", t.extractfile(m).read(), problems)
-        except tarfile.TarError:
-            pass
 
 
 def main(paths):
