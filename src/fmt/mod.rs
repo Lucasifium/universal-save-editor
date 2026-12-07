@@ -355,6 +355,8 @@ pub mod factorio;
 pub mod falcom_cs;
 pub mod sw4ii;
 pub mod aot;
+pub mod aot3;
+mod aot3_tables;
 pub mod dw7xl;
 pub mod wo3u;
 pub mod sw5;

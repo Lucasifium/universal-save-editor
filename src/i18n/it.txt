@@ -37912,3 +37912,28 @@ The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
 
 Materia
 = Materia
+
+00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.
+= 00000005.bin in una cartella SAVEDATA di %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (la cifratura del salvataggio viene tolta e rimessa per te). Denaro, fama e quantità di ogni oggetto per nome. La fama cambia solo il tuo grado e la capacità di abilità: le arti di combattimento e i miglioramenti di una vera promozione non vengono concessi. Gli oggetti senza nome noto compaiono come Item N in Other items. Non ancora provato nel gioco. Chiudi prima il gioco.
+
+00000007.bin in the same SAVEDATA folder (the save's encryption is undone and redone for you). The Bravery, Knowledge and Leadership points. Not yet tried in the game. Close the game first.
+= 00000007.bin nella stessa cartella SAVEDATA (la cifratura del salvataggio viene tolta e rimessa per te). I punti di Coraggio, Conoscenza e Comando. Non ancora provato nel gioco. Chiudi prima il gioco.
+
+Max all
+= Massimizza tutto
+
+Sets every named item in this tab to 999, the most the game keeps of one item. Key items and items we have not named are left alone.
+= Porta a 999 ogni oggetto con nome di questa scheda, il massimo che il gioco tiene di un oggetto. Gli oggetti chiave e gli oggetti senza nome noto restano invariati.
+
+Regiment
+= Reggimento
+
+Recon squad supplies
+= Rifornimenti del Corpo di Ricerca
+
+Training manuals
+= Manuali di addestramento
+
+Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
+= Schermata del gioco: denaro, fama e quantità di ogni oggetto per nome nelle schede dell'inventario (con un pulsante «Massimizza tutto» per scheda, mai per gli oggetti chiave) e i punti motivazione di Coraggio, Conoscenza e Comando. La cifratura del salvataggio viene tolta e rimessa. La fama cambia solo il grado e la capacità di abilità, non le ricompense di una vera promozione. Non ancora provato nel gioco
+

@@ -37912,3 +37912,28 @@ The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
 
 Materia
 = Материя
+
+00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.
+= 00000005.bin в папке SAVEDATA в %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (шифрование сохранения снимается и возвращается за вас). Деньги, известность и количество каждого предмета по названию. Известность меняет только ваш ранг и вместимость навыков: боевые приёмы и улучшения настоящего повышения ранга не выдаются. Предметы без известного названия показаны как Item N в Other items. Ещё не проверено в игре. Сначала закройте игру.
+
+00000007.bin in the same SAVEDATA folder (the save's encryption is undone and redone for you). The Bravery, Knowledge and Leadership points. Not yet tried in the game. Close the game first.
+= 00000007.bin в той же папке SAVEDATA (шифрование сохранения снимается и возвращается за вас). Очки Храбрости, Знаний и Лидерства. Ещё не проверено в игре. Сначала закройте игру.
+
+Max all
+= Максимум для всех
+
+Sets every named item in this tab to 999, the most the game keeps of one item. Key items and items we have not named are left alone.
+= Устанавливает каждому названному предмету на этой вкладке значение 999 — больше игра не хранит. Ключевые предметы и предметы без известного названия не затрагиваются.
+
+Regiment
+= Полк
+
+Recon squad supplies
+= Припасы Разведкорпуса
+
+Training manuals
+= Учебные пособия
+
+Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
+= Экран игры: деньги, известность и количество каждого предмета по названию на вкладках инвентаря (с кнопкой «Максимум для всех» на каждой вкладке, никогда для ключевых предметов), а также очки мотивации Храбрости, Знаний и Лидерства. Шифрование сохранения снимается и возвращается. Известность меняет только ранг и вместимость навыков, но не награды настоящего повышения. Ещё не проверено в игре
+

@@ -9,7 +9,7 @@ The games below open on a screen of their own (the first tab: *Character*, *Trai
 undo and checksums as everywhere else, and the *Values* and *Tree* tabs still show everything.
 
 <details>
-<summary><strong>A</strong> (36)</summary>
+<summary><strong>A</strong> (37)</summary>
 
 | Game | Screen |
 |---|---|
@@ -48,6 +48,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Atomic Heart | *P-3*: metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics with a Max crafting materials button, plus neural modules and neuropolymer (stacks the save already holds). The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and its SHA-1 is made again (checked on public and real saves, not yet tried in the game) |
 | Attack on Titan (A.O.T.: Wings of Freedom) | *Resources*: funds and the quantity of every item you own, shown by number rather than name; the stream cipher and word checksum are handled for you (checked on a public save, not yet tried in the game) |
 | Attack on Titan 2 | *Resources*: regiment funds, base supplies (up to 999,999) and Wings of Freedom (up to 999), your player level (up to 120) and experience, the training points of each Training Field course (up to 3,000, 100 per level), the Titan Research Room's level (up to 10) and EXP (up to 33,000), the friendship points (up to 1,000) of every character you've met, the camaraderie XP (up to 150) of every pair of soldiers, written for both soldiers, which soldiers have camaraderie unlocked (with an Unlock all soldiers button), every crafting material by name, including ones you don't own yet, with a *Max crafting materials* button (999 each), every gift by name (up to 999 each, including ones you don't own yet), your Blades, Scabbards and ODM gear by name (change a piece's upgrade up to +99 with a star, add pieces into free slots, or raise them all with a Max gear upgrades button), and which skills are equipped (with an Equip all skills button), in the Final Battle save; the stream cipher and word checksum are handled for you (checked on public saves and in the game) |
+| Attack on Titan 3 (A.O.T. 3) | *Regiment*: money and renown (renown moves only the rank and skill capacity, not the rewards of a real rank-up), the count of every item by name in the inventory's tabs (materials, ingredients, Recon Squad supplies, training manuals, gifts and key items), with a *Max all* button per tab that never touches key items or items we have not named; *Motivation*: the Bravery, Knowledge and Leadership points; the save's encryption is handled for you (not yet tried in the game) |
 | Axiom Verge | *Trace*: deaths, screens explored, red goo and bricks destroyed from `Save<n>.sav` (the Steam save's fixed-key encryption is undone and redone; checked on a public save, not yet tried in the game) |
 
 </details>

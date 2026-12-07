@@ -76,6 +76,9 @@ pub struct MaxDef {
     pub caps: Vec<(String, i64)>,
     #[serde(default)]
     pub estimate: bool,
+    /// The button's own text; leave out for "Max crafting materials".
+    #[serde(default)]
+    pub label: String,
     pub about: String,
 }
 
@@ -170,7 +173,7 @@ impl Def {
                             cap: m.cap,
                             caps: Box::leak(m.caps.iter().map(|(i, c)| (leak(i), *c)).collect::<Vec<_>>().into_boxed_slice()),
                             estimate: m.estimate,
-                            about: leak(&m.about),
+                            label: leak(&m.label), about: leak(&m.about),
                         }),
                     })
                     .collect::<Vec<_>>()
@@ -219,7 +222,7 @@ impl Def {
                         empty,
                         qty_key,
                         names: pairs(l.names),
-                        max: l.max.as_ref().map(|m| MaxDef { ids: strs(m.ids), cap: m.cap, caps: m.caps.iter().map(|(i, c)| (i.to_string(), *c)).collect(), estimate: m.estimate, about: m.about.into() }),
+                        max: l.max.as_ref().map(|m| MaxDef { ids: strs(m.ids), cap: m.cap, caps: m.caps.iter().map(|(i, c)| (i.to_string(), *c)).collect(), estimate: m.estimate, label: m.label.into(), about: m.about.into() }),
                     }
                 })
                 .collect(),
@@ -275,6 +278,9 @@ impl Def {
                 }
                 if m.estimate {
                     o.push_str("estimate = true\n");
+                }
+                if !m.label.is_empty() {
+                    o.push_str(&format!("label = {}\n", q(&m.label)));
                 }
                 o.push_str(&format!("about = {}\n", q(&m.about)));
             }

@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Attack on Titan 3 (A.O.T. 3): money, renown, every item by name in the inventory's tabs with a Max all button per tab (never key items), and the Bravery, Knowledge and Leadership points; the save's encryption is handled for you
 - Final Fantasy X-2: item and accessory counts by name, dresspheres and garment grids
 - Final Fantasy VII: item, weapon, armor and accessory counts by name and materia AP; empty save slots are no longer given a checksum when saving
 

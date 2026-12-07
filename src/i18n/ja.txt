@@ -37993,3 +37993,28 @@ The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
 
 Materia
 = マテリア
+
+00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.
+= %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> 内の SAVEDATA フォルダにある 00000005.bin（セーブの暗号化は自動で解除され、元に戻されます）。お金、名声、すべてのアイテムの所持数を名前で表示します。名声を変えても階級とスキル容量が変わるだけで、本当の階級アップで得られる戦闘技や強化は付与されません。名前が分からないアイテムは Other items に Item N として表示されます。ゲームではまだ試していません。先にゲームを閉じてください。
+
+00000007.bin in the same SAVEDATA folder (the save's encryption is undone and redone for you). The Bravery, Knowledge and Leadership points. Not yet tried in the game. Close the game first.
+= 同じ SAVEDATA フォルダにある 00000007.bin（セーブの暗号化は自動で解除され、元に戻されます）。勇気、知識、統率のポイントです。ゲームではまだ試していません。先にゲームを閉じてください。
+
+Max all
+= すべて最大に
+
+Sets every named item in this tab to 999, the most the game keeps of one item. Key items and items we have not named are left alone.
+= このタブの名前が分かっているアイテムをすべて、ゲームが1種類につき保持できる上限の999にします。重要アイテムと名前が分からないアイテムは変更しません。
+
+Regiment
+= 兵団
+
+Recon squad supplies
+= 調査兵団の物資
+
+Training manuals
+= 訓練教本
+
+Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
+= ゲーム画面：お金、名声、インベントリの各タブのアイテム所持数を名前で表示（タブごとの「すべて最大に」ボタン付き、重要アイテムには使いません）、および勇気・知識・統率の動機づけポイント。セーブの暗号化は解除され、元に戻されます。名声は階級とスキル容量だけを変え、本当の階級アップの報酬は付与されません。ゲームではまだ試していません
+

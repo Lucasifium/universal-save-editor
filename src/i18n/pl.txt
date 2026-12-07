@@ -37912,3 +37912,28 @@ The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
 
 Materia
 = Materia
+
+00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.
+= 00000005.bin w folderze SAVEDATA w %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (szyfrowanie zapisu jest zdejmowane i zakładane z powrotem za ciebie). Pieniądze, rozgłos i liczba każdego przedmiotu według nazwy. Rozgłos zmienia tylko twoją rangę i pojemność umiejętności: sztuki walki i ulepszenia prawdziwego awansu nie są przyznawane. Przedmioty bez znanej nazwy pojawiają się jako Item N w Other items. Jeszcze nie sprawdzone w grze. Najpierw zamknij grę.
+
+00000007.bin in the same SAVEDATA folder (the save's encryption is undone and redone for you). The Bravery, Knowledge and Leadership points. Not yet tried in the game. Close the game first.
+= 00000007.bin w tym samym folderze SAVEDATA (szyfrowanie zapisu jest zdejmowane i zakładane z powrotem za ciebie). Punkty Odwagi, Wiedzy i Przywództwa. Jeszcze nie sprawdzone w grze. Najpierw zamknij grę.
+
+Max all
+= Maksymalizuj wszystko
+
+Sets every named item in this tab to 999, the most the game keeps of one item. Key items and items we have not named are left alone.
+= Ustawia każdy nazwany przedmiot z tej zakładki na 999, czyli tyle, ile gra przechowuje jednego przedmiotu. Przedmioty fabularne i przedmioty bez znanej nazwy pozostają bez zmian.
+
+Regiment
+= Regiment
+
+Recon squad supplies
+= Zaopatrzenie Zwiadowców
+
+Training manuals
+= Podręczniki szkoleniowe
+
+Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
+= Ekran gry: pieniądze, rozgłos i liczba każdego przedmiotu według nazwy w zakładkach ekwipunku (z przyciskiem „Maksymalizuj wszystko” dla każdej zakładki, nigdy dla przedmiotów fabularnych) oraz punkty motywacji Odwagi, Wiedzy i Przywództwa. Szyfrowanie zapisu jest zdejmowane i zakładane z powrotem. Rozgłos zmienia tylko rangę i pojemność umiejętności, a nie nagrody prawdziwego awansu. Jeszcze nie sprawdzone w grze
+
