@@ -70,10 +70,11 @@ fn decrypt(d: &[u8]) -> Option<Vec<u8>> {
     let idx = tag_index(d)?;
     let len_bytes = tail_decrypt(&d[8..12], &IV[idx]);
     let len = u32::from_le_bytes(len_bytes.try_into().ok()?) as usize;
-    if len < 2 || 12 + len > d.len() {
+    let end = len.checked_add(12)?;
+    if len < 2 || end > d.len() {
         return None;
     }
-    let body = &d[12..12 + len];
+    let body = &d[12..end];
     let iv = IV[(len + 1) & 0xff];
     let n = len / 16;
     let aes = cipher();
@@ -93,7 +94,7 @@ fn decrypt(d: &[u8]) -> Option<Vec<u8>> {
 
 fn encrypt(tag: usize, plain: &[u8], size: usize) -> Result<Vec<u8>, String> {
     let len = plain.len();
-    if 12 + len > size {
+    if len.checked_add(12).is_none_or(|n| n > size) {
         return Err("The edited data no longer fits in this save file".into());
     }
     let aes = cipher();
@@ -322,5 +323,10 @@ mod tests {
     fn refuses_other_files() {
         assert!(open(b"MOTI\x02\0\0\0 not a save").is_none());
         assert!(open(&[0u8; 64]).is_none());
+        // A length field that decrypts to a huge number must not overflow or panic.
+        let mut d = b"MOTI\x02\0\0\0".to_vec();
+        d.extend(tail_encrypt(&0xFFFF_FFF8u32.to_le_bytes(), &IV[5]));
+        d.extend([0u8; 32]);
+        assert!(open(&d).is_none());
     }
 }
