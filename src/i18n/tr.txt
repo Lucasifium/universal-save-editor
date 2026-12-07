@@ -37912,3 +37912,28 @@ The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
 
 Materia
 = Materia
+
+00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.
+= %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> altındaki bir SAVEDATA klasöründe 00000005.bin (kayıt şifrelemesi senin için çözülür ve geri konur). Para, ün ve her eşyanın adıyla sayısı. Ün yalnızca rütbeni ve beceri kapasiteni değiştirir: gerçek bir rütbe atlamasının verdiği dövüş sanatları ve geliştirmeler verilmez. Adı bilinmeyen eşyalar Other items altında Item N olarak görünür. Oyunda henüz denenmedi. Önce oyunu kapat.
+
+00000007.bin in the same SAVEDATA folder (the save's encryption is undone and redone for you). The Bravery, Knowledge and Leadership points. Not yet tried in the game. Close the game first.
+= Aynı SAVEDATA klasöründe 00000007.bin (kayıt şifrelemesi senin için çözülür ve geri konur). Cesaret, Bilgi ve Liderlik puanları. Oyunda henüz denenmedi. Önce oyunu kapat.
+
+Max all
+= Hepsini en yükseğe
+
+Sets every named item in this tab to 999, the most the game keeps of one item. Key items and items we have not named are left alone.
+= Bu sekmedeki adı bilinen her eşyayı 999 yapar; oyunun bir eşyadan tuttuğu en yüksek sayı budur. Anahtar eşyalar ve adı bilinmeyen eşyalar olduğu gibi kalır.
+
+Regiment
+= Alay
+
+Recon squad supplies
+= Keşif Birliği malzemeleri
+
+Training manuals
+= Eğitim kitapları
+
+Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
+= Oyun ekranı: para, ün ve envanter sekmelerinde her eşyanın adıyla sayısı (her sekme için bir «Hepsini en yükseğe» düğmesiyle, anahtar eşyalar için asla) ve Cesaret, Bilgi ve Liderlik motivasyon puanları. Kayıt şifrelemesi çözülür ve geri konur. Ün yalnızca rütbeyi ve beceri kapasitesini değiştirir, gerçek bir rütbe atlamasının ödüllerini değil. Oyunda henüz denenmedi
+

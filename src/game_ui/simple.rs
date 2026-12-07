@@ -68,6 +68,8 @@ pub struct Max {
     pub caps: &'static [(&'static str, i64)],
     /// True when no public source states the cap and it is an estimate.
     pub estimate: bool,
+    /// The button's own text ("Max all" for gifts and the like); empty reads "Max crafting materials".
+    pub label: &'static str,
     /// What the button does, for its hover text.
     pub about: &'static str,
 }
@@ -748,11 +750,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                         let tip = format!("{}{}", crate::i18n::tr_any(m.about), if m.estimate { format!(" {}", crate::i18n::tr("The cap is an estimate from community guides.")) } else { String::new() });
                         // With several lists, the label names which one the action is for.
                         let many = s.lists.iter().filter(|x| x.max.is_some()).count() > 1;
+                        let base = if m.label.is_empty() { tr("Max crafting materials") } else { crate::i18n::tr_any(m.label) };
                         let label = match (many, m.cap) {
-                            (true, 0) => format!("{}: {}", tr("Max crafting materials"), crate::i18n::tr_any(l.title)),
-                            (false, 0) => tr("Max crafting materials").to_string(),
-                            (true, c) => format!("{}: {} ({})", tr("Max crafting materials"), crate::i18n::tr_any(l.title), c),
-                            (false, c) => format!("{} ({})", tr("Max crafting materials"), c),
+                            (true, 0) => format!("{}: {}", base, crate::i18n::tr_any(l.title)),
+                            (false, 0) => base.to_string(),
+                            (true, c) => format!("{}: {} ({})", base, crate::i18n::tr_any(l.title), c),
+                            (false, c) => format!("{} ({})", base, c),
                         };
                         if super::quick_button(ui, label, tip) {
                             apply_max(cx, l);
@@ -1262,6 +1265,9 @@ pub fn texts() -> Vec<&'static str> {
             out.push(l.title);
             if let Some(m) = &l.max {
                 out.push(m.about);
+                if !m.label.is_empty() {
+                    out.push(m.label);
+                }
             }
         }
         for t in s.tables {

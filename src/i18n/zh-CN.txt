@@ -37962,3 +37962,28 @@ The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
 
 Materia
 = 魔晶石
+
+00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.
+= %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> 下 SAVEDATA 文件夹中的 00000005.bin（存档的加密会为你解除并重新加上）。金钱、声望，以及每件物品按名称显示的数量。声望只会改变军衔和技能容量：真正晋升军衔获得的战斗技巧和强化不会发放。没有已知名称的物品会在 Other items 下显示为 Item N。尚未在游戏中试过。请先关闭游戏。
+
+00000007.bin in the same SAVEDATA folder (the save's encryption is undone and redone for you). The Bravery, Knowledge and Leadership points. Not yet tried in the game. Close the game first.
+= 同一 SAVEDATA 文件夹中的 00000007.bin（存档的加密会为你解除并重新加上）。勇气、知识和统率点数。尚未在游戏中试过。请先关闭游戏。
+
+Max all
+= 全部最大化
+
+Sets every named item in this tab to 999, the most the game keeps of one item. Key items and items we have not named are left alone.
+= 把此标签页中每件已知名称的物品设为 999，即游戏对单个物品保留的上限。关键物品和没有已知名称的物品保持不变。
+
+Regiment
+= 兵团
+
+Recon squad supplies
+= 调查兵团物资
+
+Training manuals
+= 训练教材
+
+Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
+= 游戏界面：金钱、声望，以及背包各标签页中每件物品按名称显示的数量（每个标签页有“全部最大化”按钮，绝不用于关键物品），还有勇气、知识和统率的动机点数。存档的加密会解除并重新加上。声望只改变军衔和技能容量，不发放真正晋升的奖励。尚未在游戏中试过
+

@@ -349,6 +349,8 @@ pub enum Layer {
     Katana { kind: fmt::katana::Kind, plain: Arc<Vec<u8>> },
     /// LEGO Batman: Legacy of the Dark Knight: the whole save RC4-encrypted (an Unreal GVAS save).
     LegoTt,
+    /// Attack on Titan 3: one AES-encrypted JSON chunk file; the original file is kept to put the edit back.
+    Aot3 { original: Arc<Vec<u8>> },
     /// A checksum found with Tools › Find checksum, written again on save.
     Sum(fmt::sumfind::Sum),
     /// One file on a PlayStation 2 memory card image: the image and the file.
@@ -569,6 +571,7 @@ impl Layer {
             Layer::Haxe { .. } => "Haxe serialized save (OpenFL, HaxeFlixel)".into(),
             Layer::DeadCells { .. } => "Dead Cells save (zlib, SHA-1)".into(),
             Layer::LegoTt => "LEGO Batman: Legacy of the Dark Knight save encryption".into(),
+            Layer::Aot3 { .. } => "Attack on Titan 3 save encryption".into(),
             Layer::Katana { kind, .. } => format!("Koei Tecmo encryption ({})", kind.name()),
             Layer::Sum(s) => format!("Checksum kept fixed ({})", s.describe()),
             Layer::Ps2Card { file, .. } => format!("PlayStation 2 memory card ({})", file.name),
@@ -1334,6 +1337,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::DeadCells { header } => fmt::deadcells::close(header, &data)?,
         Layer::Katana { kind, plain } => fmt::katana::close(*kind, plain, &data)?,
         Layer::LegoTt => fmt::ttgames::close(&data),
+        Layer::Aot3 { original } => fmt::aot3::close(original, &data)?,
         Layer::Sum(s) => {
             let mut d = data;
             s.fix(&mut d)?;
@@ -1783,6 +1787,10 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(at) = fmt::memcard::dsv_split(data) {
         return Some((Layer::Dsv { footer: Arc::new(data[at..].to_vec()) }, data[..at].to_vec()));
+    }
+    if let Some(json) = fmt::aot3::open(data) {
+        ctx.hint = Some("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.".into());
+        return Some((Layer::Aot3 { original: Arc::new(data.to_vec()) }, json));
     }
     if let Some(plain) = fmt::ttgames::open(data) {
         ctx.hint = Some("LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.".into());

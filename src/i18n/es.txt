@@ -37904,3 +37904,28 @@ The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
 
 Materia
 = Materia
+
+00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.
+= 00000005.bin en una carpeta SAVEDATA de %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (el cifrado de la partida se quita y se vuelve a poner por ti). Dinero, renombre y la cantidad de cada objeto por nombre. El renombre solo cambia tu rango y la capacidad de habilidades: las artes de combate y mejoras que da un ascenso real no se conceden. Los objetos sin nombre conocido aparecen como Item N en Other items. Aún no probado en el juego. Cierra primero el juego.
+
+00000007.bin in the same SAVEDATA folder (the save's encryption is undone and redone for you). The Bravery, Knowledge and Leadership points. Not yet tried in the game. Close the game first.
+= 00000007.bin en la misma carpeta SAVEDATA (el cifrado de la partida se quita y se vuelve a poner por ti). Los puntos de Valentía, Conocimiento y Liderazgo. Aún no probado en el juego. Cierra primero el juego.
+
+Max all
+= Maximizar todo
+
+Sets every named item in this tab to 999, the most the game keeps of one item. Key items and items we have not named are left alone.
+= Pone cada objeto con nombre de esta pestaña en 999, lo máximo que el juego guarda de un objeto. Los objetos clave y los objetos sin nombre conocido no se tocan.
+
+Regiment
+= Regimiento
+
+Recon squad supplies
+= Suministros de la Legión de Reconocimiento
+
+Training manuals
+= Manuales de entrenamiento
+
+Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
+= Pantalla del juego: dinero, renombre y la cantidad de cada objeto por nombre en las pestañas del inventario (con un botón «Maximizar todo» por pestaña, nunca para objetos clave) y los puntos de motivación de Valentía, Conocimiento y Liderazgo. El cifrado de la partida se quita y se vuelve a poner. El renombre solo cambia el rango y la capacidad de habilidades, no las recompensas de un ascenso real. Aún no probado en el juego
+

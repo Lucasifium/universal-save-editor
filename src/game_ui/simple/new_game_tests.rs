@@ -301,3 +301,35 @@ mod timberborn {
         assert_eq!(screen_name("JSON", &root), None);
     }
 }
+
+/// Edits one value of a chunk file, saves and reopens it; the new file keeps its size and reads back as edited.
+fn edit_chunk(name: &str, bytes: &[u8], pointer: &str, value: Value) -> Value {
+    let opts = Options::for_path(Path::new(name));
+    let mut d = decode_with(bytes, &opts);
+    match &mut d.content {
+        Content::Json { value: root, .. } => *root.pointer_mut(pointer).expect("value present") = value,
+        other => panic!("{name}: opened as {}", other.kind()),
+    }
+    let out = encode(&d.layers, &d.content).expect("writes");
+    assert_eq!(out.len(), bytes.len());
+    match decode_with(&out, &opts).content {
+        Content::Json { value, .. } => value,
+        other => panic!("{name}: reopened as {}", other.kind()),
+    }
+}
+
+#[test]
+fn attack_on_titan_3_chunks_open_on_their_screens() {
+    let items: String = (0..300).map(|i| format!("\"{i}\":{}", if i == 4 { 9 } else { 0 })).collect::<Vec<_>>().join(",");
+    let moti = format!(
+        "[{{\"9A4299A5\":500,\"F9F252DF\":384,\"CD7F1003\":{{{items}}},\"090A4893\":{{\"flag0\":16,\"flag1\":0}}}}]"
+    );
+    let bytes = crate::fmt::aot3::synthetic(5, &moti, 30_000);
+    let root = edit_chunk("00000005.bin", &bytes, "/0/Items/Materials/4", json!(999));
+    assert_eq!(root.pointer("/0/Items/Materials/4"), Some(&json!(999)));
+    assert_eq!(screen_name("JSON", &root), Some("Attack on Titan 3"));
+    let pure = crate::fmt::aot3::synthetic(7, "[{\"64D38067\":{\"0\":15,\"1\":31,\"2\":20,\"3\":0,\"4\":0}}]", 30_000);
+    let root = edit_chunk("00000007.bin", &pure, "/0/64D38067/1", json!(50));
+    assert_eq!(root.pointer("/0/64D38067/1"), Some(&json!(50)));
+    assert_eq!(screen_name("JSON", &root), Some("Attack on Titan 3 (Motivation)"));
+}
