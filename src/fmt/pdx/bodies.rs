@@ -69,8 +69,11 @@ pub(super) fn marked(p: &str) -> bool {
         let Some(rest) = rest.strip_prefix('/') else { return rest.is_empty() };
         return match rest.split_once('/') {
             None => true,
-            Some((_, k)) => matches!(k, "name" | "moons" | "last_bombardment" | "entity_name"),
+            Some((_, k)) => matches!(k, "name" | "moons" | "last_bombardment" | "entity_name" | "entity" | "deposits"),
         };
+    }
+    if p == "/deposit" || p.starts_with("/country/") && p.ends_with("/name") && p.matches('/').count() == 3 {
+        return true;
     }
     if let Some(rest) = p.strip_prefix("/galactic_object/") {
         if let Some((_, k)) = rest.split_once('/') {
@@ -152,6 +155,9 @@ pub(super) struct Bodies {
     end: Option<(usize, u32, Vec<u8>)>,
     /// The `entity_name` lines of planets, by their `planet_class` leaf: a new class drops it.
     pub(super) models: HashMap<usize, (usize, usize)>,
+    /// Where new deposits go in the `deposit` table (the start of its closing line), the
+    /// first free slot past the highest, and the entries' indentation.
+    deposit_end: Option<(usize, u32, Vec<u8>)>,
 }
 
 #[derive(Debug)]
@@ -189,6 +195,10 @@ struct Body {
     name: (usize, usize),
     /// The `NUMERAL` its name holds (a roman number for a planet, a letter for a moon).
     numeral: Option<String>,
+    /// Its `deposits` list: the ids and the list's whole lines, or (none yet) the start of the
+    /// line after `entity`, where one goes.
+    deposits: Vec<u32>,
+    deposits_at: Result<(usize, usize), usize>,
 }
 
 fn line_start(d: &[u8], at: usize) -> usize {
@@ -304,6 +314,18 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
             }
         }
     }
+    // The deposit table: new deposits go past its highest slot.
+    if let (Some(&(_, close)), Some(Value::Object(m))) = (b.marks.get("/deposit"), view.get("deposit")) {
+        let ls = line_start(d, toks[close].start);
+        let ind = &d[ls..toks[close].start];
+        if ind.iter().all(|c| matches!(c, b' ' | b'\t')) {
+            let high = m.keys().filter_map(|k| k.parse::<u32>().ok()).map(|id| id & SLOT_MASK).max();
+            let mut indent = ind.to_vec();
+            indent.push(b'\t');
+            out.deposit_end = Some((ls, high.map_or(0, |h| h + 1), indent));
+        }
+    }
+    let mut new_deposits: Vec<String> = vec![];
     let planets = view.pointer("/planets/planet").and_then(Value::as_object).cloned().unwrap_or_default();
     let mut drop_leaves: Vec<String> = vec![];
     let Some(systems) = view.get_mut("galactic_object").and_then(Value::as_object_mut) else { return out };
@@ -389,6 +411,37 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
                 (line_start(d, s), line_end(d, e))
             });
             let coord = |k: &str| pv.get("coordinate").and_then(|c| c.get(k)).and_then(Value::as_f64).unwrap_or(0.0);
+            let deposits_at = match (b.marks.get(&format!("{base}/deposits")), b.marks.get(&format!("{base}/entity"))) {
+                // Only where the statement has its lines to itself.
+                (Some(&m), _) => {
+                    let (s, e) = stmt(m);
+                    let (a, z) = (line_start(d, s), line_end(d, e));
+                    if d[a..s].iter().all(|c| matches!(c, b' ' | b'\t')) && d[e..z].iter().all(u8::is_ascii_whitespace) {
+                        Ok((a, z))
+                    } else {
+                        Err(usize::MAX)
+                    }
+                }
+                (None, Some(&m)) => {
+                    let (s, e) = stmt(m);
+                    let z = line_end(d, e);
+                    if d[line_start(d, s)..s].iter().all(|c| matches!(c, b' ' | b'\t')) && d[e..z].iter().all(u8::is_ascii_whitespace) {
+                        Err(z)
+                    } else {
+                        Err(usize::MAX)
+                    }
+                }
+                (None, None) => Err(usize::MAX),
+            };
+            if deposits_at != Err(usize::MAX) && out.deposit_end.is_some() {
+                new_deposits.push(pk.clone());
+                let ptr = format!("{base}/new_deposits");
+                let at = stmt(entry).0;
+                b.editable.insert(ptr.clone(), b.leaves.len());
+                b.leaf_ptrs.push(ptr);
+                b.leaves.push(Leaf { start: at, end: at, kind: Kind::Deposits(pid) });
+                drop_leaves.push(format!("{base}/deposits/"));
+            }
             out.planets.insert(
                 pid,
                 Body {
@@ -403,6 +456,8 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
                     entry: stmt(entry),
                     name: value(nm),
                     numeral: numeral(pv.get("name")),
+                    deposits: pv.get("deposits").and_then(Value::as_array).into_iter().flatten().filter_map(Value::as_u64).map(|x| x as u32).collect(),
+                    deposits_at,
                 },
             );
             if b.marks.contains_key(&format!("{base}/moons")) {
@@ -422,6 +477,13 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
             drop_leaves.push(format!("/galactic_object/{sid}/{k}"));
         }
         out.systems.push(sys_out);
+    }
+    if let Some(Value::Object(m)) = view.pointer_mut("/planets/planet") {
+        for pk in new_deposits {
+            if let Some(Value::Object(po)) = m.get_mut(&pk) {
+                po.insert("new_deposits".into(), Value::from(""));
+            }
+        }
     }
     // A planet's own model, dropped with a new class.
     for (p, &mk) in &b.marks {
@@ -456,6 +518,59 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
 }
 
 impl Bodies {
+    /// The deposit kinds of a `new_deposits` value, checked: `d_…` ids, at most 20.
+    pub(super) fn deposit_kinds(&self, v: &Value) -> Result<Vec<String>, String> {
+        let s = v.as_str().ok_or("expected deposit kinds separated by spaces")?;
+        let kinds: Vec<String> = s.split_whitespace().map(str::to_string).collect();
+        if kinds.len() > 20 {
+            return Err("at most 20 new deposits at a time".into());
+        }
+        for k in &kinds {
+            if !k.starts_with("d_") || !k.bytes().all(|c| c.is_ascii_alphanumeric() || c == b'_') {
+                return Err(format!("{k} is not a deposit kind"));
+            }
+        }
+        Ok(kinds)
+    }
+
+    /// The edits that give planets new deposits: entries past the end of the `deposit`
+    /// table, held by the planet, and the planet's `deposits` list. Planets in `gone` (taken
+    /// out in the same save) get none.
+    pub(super) fn deposit_patches(&self, changed: &[(u32, Vec<String>)], gone: &[(usize, usize)]) -> Result<Vec<(usize, usize, Vec<u8>)>, String> {
+        let mut out = vec![];
+        let Some((end, mut next, indent)) = self.deposit_end.clone() else {
+            return if changed.iter().all(|c| c.1.is_empty()) { Ok(out) } else { Err("this save's deposits can't be added to".into()) };
+        };
+        let ind = String::from_utf8_lossy(&indent).into_owned();
+        let mut table = String::new();
+        let mut order: Vec<&(u32, Vec<String>)> = changed.iter().filter(|c| !c.1.is_empty()).collect();
+        order.sort_by_key(|c| c.0);
+        for (pid, kinds) in order {
+            let b = self.planets.get(pid).ok_or("a planet that can't be read")?;
+            if gone.iter().any(|&(a, z)| a <= b.entry.0 && b.entry.1 <= z) {
+                continue;
+            }
+            let mut list = b.deposits.clone();
+            for k in kinds {
+                let id = next;
+                next += 1;
+                table += &format!("{ind}{id}=\n{ind}{{\n{ind}\ttype=\"{k}\"\n{ind}\tdeposit_holder=\n{ind}\t{{\n{ind}\t\ttype=0\n{ind}\t\tid={pid}\n{ind}\t}}\n{ind}}}\n");
+                list.push(id);
+            }
+            let pi = String::from_utf8_lossy(&b.indent).into_owned();
+            let ids: Vec<String> = list.iter().map(u32::to_string).collect();
+            let text = format!("{pi}deposits=\n{pi}{{\n{pi}\t{} \n{pi}}}\n", ids.join(" "));
+            match b.deposits_at {
+                Ok((a, z)) => out.push((a, z, text.into_bytes())),
+                Err(at) => out.push((at, at, text.into_bytes())),
+            }
+        }
+        if !table.is_empty() {
+            out.push((end, end, table.into_bytes()));
+        }
+        Ok(out)
+    }
+
     /// The items of a `bodies` value, checked: the system's own bodies, each once; a body
     /// taken out only if it is an ordinary one (with all its moons, if it has any); a new
     /// body of a plain class, about the star or one of the system's planets.
@@ -505,7 +620,7 @@ impl Bodies {
     /// The edits that give systems these bodies, and the entries of the bodies taken out
     /// (edits inside them are dropped).
     #[allow(clippy::type_complexity)]
-    pub(super) fn patches(&self, d: &[u8], changed: &[(usize, Vec<Item>)]) -> Result<(Vec<(usize, usize, Vec<u8>)>, Vec<(usize, usize)>), String> {
+    pub(super) fn patches(&self, d: &[u8], changed: &[(usize, Vec<Item>)], renamed: &HashMap<usize, Vec<u8>>) -> Result<(Vec<(usize, usize, Vec<u8>)>, Vec<(usize, usize)>), String> {
         let mut out: Vec<(usize, usize, Vec<u8>)> = vec![];
         let mut gone = vec![];
         if changed.is_empty() {
@@ -588,11 +703,11 @@ impl Bodies {
                             hi.max(b'a' - 1 + pb.moons.len().min(25) as u8)
                         });
                         *l = (*l + 1).min(b'z');
-                        name_block(d, &k, "SUBPLANET_NAME_FORMAT", pb.name, &String::from_utf8_lossy(&pb.indent), &(*l as char).to_string())
+                        name_block(d, renamed, &k, "SUBPLANET_NAME_FORMAT", pb.name, &String::from_utf8_lossy(&pb.indent), &(*l as char).to_string())
                     }
                     _ => {
                         numeral += 1;
-                        name_block(d, &k, "PLANET_NAME_FORMAT", s.name, &sind, &roman(numeral))
+                        name_block(d, renamed, &k, "PLANET_NAME_FORMAT", s.name, &sind, &roman(numeral))
                     }
                 };
                 let mut e = format!("{id}=\n{entry_indent}{{\n{k}planet_class=\"{class}\"\n{k}planet_size={size}\n{k}carrier_binary_flags=1\n{name}");
@@ -651,8 +766,9 @@ impl Bodies {
 
 /// A body's `name` block (with its `name=` line, at indentation `k`): `format` with the
 /// `PARENT` block copied from `parent` (its keys indented `parent_ind`) and a `NUMERAL`.
-fn name_block(d: &[u8], k: &str, format: &str, parent: (usize, usize), parent_ind: &str, numeral: &str) -> String {
-    let src = String::from_utf8_lossy(&d[parent.0..parent.1]);
+fn name_block(d: &[u8], renamed: &HashMap<usize, Vec<u8>>, k: &str, format: &str, parent: (usize, usize), parent_ind: &str, numeral: &str) -> String {
+    // A parent given a new name in the same save lends that one.
+    let src = String::from_utf8_lossy(renamed.get(&parent.0).map_or(&d[parent.0..parent.1], Vec::as_slice));
     // Move the copied block to where it now stands.
     let to = format!("{k}\t\t\t");
     let mut block = String::new();
@@ -673,6 +789,64 @@ fn name_block(d: &[u8], k: &str, format: &str, parent: (usize, usize), parent_in
     format!(
         "{k}name=\n{k}{{\n{k}\tkey=\"{format}\"\n{k}\tvariables=\n{k}\t{{\n{k}\t\t\n{k}\t\t{{\n{k}\t\t\tkey=\"PARENT\"\n{k}\t\t\tvalue=\n{k}\t\t\t{block}\n{k}\t\t}}\n \n{k}\t\t{{\n{k}\t\t\tkey=\"NUMERAL\"\n{k}\t\t\tvalue=\n{k}\t\t\t{{\n{k}\t\t\t\tkey=\"{numeral}\"\n{k}\t\t\t\tliteral=yes\n{k}\t\t\t}}\n{k}\t\t}}\n \n{k}\t}}\n{k}}}\n"
     )
+}
+
+/// A new name for a system, body or empire: its synthetic `new_name` value (empty: the name
+/// stays). Written over the `name` block as the game writes a name the player typed,
+/// `{ key="…" literal=yes }`.
+pub(super) fn name_leaves(b: &mut Builder, view: &mut Value) {
+    let d = b.d;
+    let mut names: Vec<(String, usize)> = vec![];
+    for (p, &(k, e)) in &b.marks {
+        let Some(base) = p.strip_suffix("/name") else { continue };
+        let ok = base.starts_with("/country/") || base.starts_with("/galactic_object/") || base.starts_with("/planets/planet/") && base[16..].chars().all(|c| c.is_ascii_digit());
+        if ok && b.toks.get(k + 2).is_some_and(|t| t.kind == super::Tok::Open) && e > k + 2 {
+            names.push((base.to_string(), k));
+        }
+    }
+    if names.is_empty() {
+        return;
+    }
+    let mut inner: Vec<String> = vec![];
+    for (base, k) in names {
+        let (open, close) = (b.toks[k + 2].start, b.toks[b.marks[&format!("{base}/name")].1].end);
+        let ls = line_start(d, open);
+        if !d[ls..open].iter().all(|c| matches!(c, b' ' | b'\t')) {
+            continue;
+        }
+        let Some(Value::Object(obj)) = view.pointer_mut(&base) else { continue };
+        obj.insert("new_name".into(), Value::from(""));
+        let ptr = format!("{base}/new_name");
+        b.editable.insert(ptr.clone(), b.leaves.len());
+        b.leaf_ptrs.push(ptr);
+        b.leaves.push(Leaf { start: open, end: close, kind: Kind::Name });
+        inner.push(format!("{base}/name/"));
+    }
+    // The old name's own values are written through `new_name`.
+    let inner: HashSet<String> = inner.into_iter().collect();
+    for p in &b.leaf_ptrs {
+        if let Some(i) = p.find("/name/") {
+            if inner.contains(&p[..i + 6]) {
+                b.editable.remove(p);
+            }
+        }
+    }
+}
+
+/// The `name` block for a typed name, its closing brace at the indentation of `open`'s line.
+pub(super) fn literal_name(d: &[u8], utf8: bool, open: usize, name: &str) -> Result<String, String> {
+    let name = name.trim();
+    if name.is_empty() {
+        return Err("a name can't be empty".into());
+    }
+    if name.chars().any(char::is_control) || !utf8 && name.chars().any(|c| crate::fmt::bethesda_cp1252_encode(c).is_none()) {
+        return Err("this save can't hold some of these letters".into());
+    }
+    if name.contains(['"', '\n', '\r', '\\']) || name.chars().count() > 64 {
+        return Err("a name can't have quotes or line breaks, and is at most 64 letters".into());
+    }
+    let ind = String::from_utf8_lossy(&d[line_start(d, open)..open]).into_owned();
+    Ok(format!("{{\n{ind}\tkey=\"{name}\"\n{ind}\tliteral=yes\n{ind}}}"))
 }
 
 #[cfg(test)]

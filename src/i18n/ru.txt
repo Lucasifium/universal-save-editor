@@ -38207,3 +38207,33 @@ Add this body to the system
 {0} deposits
 = Месторождений: {0}
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= Добавить месторождение
+
+Don't add these deposits
+= Не добавлять эти месторождения
+
+Empire name
+= Название империи
+
+Its planets keep their names.
+= Его планеты сохраняют свои названия.
+
+Name:
+= Название:
+
+New: {0}
+= Новые: {0}
+
+Type a new name; it is kept when you leave the field.
+= Введите новое название; оно сохранится, когда вы покинете поле.
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= Тело:
+

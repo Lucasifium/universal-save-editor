@@ -38258,3 +38258,33 @@ Add this body to the system
 {0} deposits
 = {0} 個礦藏
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= 新增礦藏
+
+Don't add these deposits
+= 不要新增這些礦藏
+
+Empire name
+= 帝國名稱
+
+Its planets keep their names.
+= 其行星保留原名。
+
+Name:
+= 名稱：
+
+New: {0}
+= 新增：{0}
+
+Type a new name; it is kept when you leave the field.
+= 輸入新名稱；離開輸入框時生效。
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= 天體：
+

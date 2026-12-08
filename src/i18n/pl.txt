@@ -38207,3 +38207,33 @@ Add this body to the system
 {0} deposits
 = Złoża: {0}
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= Dodaj złoże
+
+Don't add these deposits
+= Nie dodawaj tych złóż
+
+Empire name
+= Nazwa imperium
+
+Its planets keep their names.
+= Jego planety zachowują swoje nazwy.
+
+Name:
+= Nazwa:
+
+New: {0}
+= Nowe: {0}
+
+Type a new name; it is kept when you leave the field.
+= Wpisz nową nazwę; zostanie zachowana po opuszczeniu pola.
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= Ciało:
+

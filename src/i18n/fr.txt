@@ -38213,3 +38213,33 @@ Add this body to the system
 {0} deposits
 = {0} gisements
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= Ajouter un gisement
+
+Don't add these deposits
+= Ne pas ajouter ces gisements
+
+Empire name
+= Nom de l'empire
+
+Its planets keep their names.
+= Ses planètes gardent leur nom.
+
+Name:
+= Nom :
+
+New: {0}
+= Nouveau : {0}
+
+Type a new name; it is kept when you leave the field.
+= Tapez un nouveau nom ; il est gardé quand vous quittez le champ.
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= Corps :
+

@@ -1250,6 +1250,11 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
             2 => return super::stellaris::leaders(ui, cx, id),
             _ => {}
         }
+        if cx.get(&format!("{c}/new_name")).is_some() {
+            panel(ui, "Empire name", |ui| {
+                super::stellaris::name_field(ui, cx, &c, 260.0);
+            });
+        }
         panel(ui, "All resources", |ui| {
             if cx.get(&res).is_none() {
                 ui.weak(tr("This empire has no stockpiles in the save."));

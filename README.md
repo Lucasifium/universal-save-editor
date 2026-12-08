@@ -54,8 +54,8 @@ My favourites so far:
 - **Oxygen Not Included save editor and map editor**: paint elements, temperature and mass on every
   asteroid and rocket interior, plus duplicants, rockets and world settings.
 - **Stellaris save editor and galaxy map editor**: a clickable galaxy map with every empire's territory;
-  change planet classes and sizes, add or remove planets and moons, swap deposits, add or cut hyperlanes,
-  and edit resources and leaders.
+  change planet classes and sizes, add or remove planets and moons, swap or add deposits, rename systems,
+  planets and your empire, add or cut hyperlanes, and edit resources and leaders.
 
 ## Run
 

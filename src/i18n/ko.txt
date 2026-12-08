@@ -38207,3 +38207,33 @@ Add this body to the system
 {0} deposits
 = 매장지 {0}개
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= 매장지 추가
+
+Don't add these deposits
+= 이 매장지를 추가하지 않기
+
+Empire name
+= 제국 이름
+
+Its planets keep their names.
+= 행성들은 이름을 유지합니다.
+
+Name:
+= 이름:
+
+New: {0}
+= 새로 추가: {0}
+
+Type a new name; it is kept when you leave the field.
+= 새 이름을 입력하세요. 입력란을 벗어나면 적용됩니다.
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= 천체:
+

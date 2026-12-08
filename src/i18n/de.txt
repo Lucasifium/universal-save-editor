@@ -38206,3 +38206,33 @@ Add this body to the system
 {0} deposits
 = {0} Vorkommen
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= Vorkommen hinzufügen
+
+Don't add these deposits
+= Diese Vorkommen nicht hinzufügen
+
+Empire name
+= Name des Imperiums
+
+Its planets keep their names.
+= Seine Planeten behalten ihre Namen.
+
+Name:
+= Name:
+
+New: {0}
+= Neu: {0}
+
+Type a new name; it is kept when you leave the field.
+= Einen neuen Namen eingeben; er wird übernommen, wenn du das Feld verlässt.
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= Himmelskörper:
+

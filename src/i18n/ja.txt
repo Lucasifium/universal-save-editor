@@ -38288,3 +38288,33 @@ Add this body to the system
 {0} deposits
 = 資源 {0} 件
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= 資源を追加
+
+Don't add these deposits
+= これらの資源を追加しない
+
+Empire name
+= 帝国名
+
+Its planets keep their names.
+= 惑星の名前はそのままです。
+
+Name:
+= 名前:
+
+New: {0}
+= 新規: {0}
+
+Type a new name; it is kept when you leave the field.
+= 新しい名前を入力してください。欄を離れると反映されます。
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= 天体:
+

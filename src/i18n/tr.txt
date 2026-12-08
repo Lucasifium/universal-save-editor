@@ -38207,3 +38207,33 @@ Add this body to the system
 {0} deposits
 = {0} yatak
 
+
+# src/game_ui/stellaris.rs
+
+Add a deposit
+= Yatak ekle
+
+Don't add these deposits
+= Bu yatakları ekleme
+
+Empire name
+= İmparatorluk adı
+
+Its planets keep their names.
+= Gezegenleri adlarını korur.
+
+Name:
+= Ad:
+
+New: {0}
+= Yeni: {0}
+
+Type a new name; it is kept when you leave the field.
+= Yeni bir ad yazın; alandan çıkınca kaydedilir.
+
+
+# src/game_ui/stellaris.rs
+
+Body:
+= Gök cismi:
+

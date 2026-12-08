@@ -98,6 +98,10 @@ enum Kind {
     Lanes(usize),
     /// A Stellaris system's bodies (index into `PdxBackend::bodies`), as `bodies::Item`s.
     Bodies(usize),
+    /// A new name typed for a Stellaris system, body or empire, written over its `name` block.
+    Name,
+    /// Deposits to add to a Stellaris body (its id), as kinds separated by spaces.
+    Deposits(u32),
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -659,6 +663,11 @@ impl PdxBackend {
                 self.bodies.items(i, v)?;
                 return Ok(vec![]);
             }
+            Kind::Deposits(_) => {
+                self.bodies.deposit_kinds(v)?;
+                return Ok(vec![]);
+            }
+            Kind::Name => bodies::literal_name(&self.data, self.utf8, leaf.start, v.as_str().ok_or("expected a name")?)?,
             Kind::Word => {
                 let s = match v {
                     Value::String(s) => s.clone(),
@@ -684,13 +693,14 @@ impl Backend for PdxBackend {
         if changes.is_empty() {
             return Ok(self.data.as_ref().clone());
         }
-        let (mut lanes, mut systems) = (vec![], vec![]);
+        let (mut lanes, mut systems, mut deposits) = (vec![], vec![], vec![]);
         let mut edits: Vec<(Leaf, Vec<u8>)> = vec![];
         for (l, v) in changes {
             let leaf = self.leaves[*l];
             match leaf.kind {
                 Kind::Lanes(i) => lanes.push((i, self.lanes.targets(i, v)?)),
                 Kind::Bodies(i) => systems.push((i, self.bodies.items(i, v)?)),
+                Kind::Deposits(p) => deposits.push((p, self.bodies.deposit_kinds(v)?)),
                 _ => {
                     edits.push((leaf, self.encode(&leaf, v)?));
                     // A new class takes its own model, as the game's `change_pc` gives it.
@@ -701,8 +711,12 @@ impl Backend for PdxBackend {
             }
         }
         let mut patches = self.lanes.patches(&self.data, &lanes);
-        let (more, gone) = self.bodies.patches(&self.data, &systems)?;
+        // New names, by where the old one starts: a new body named after its system or planet
+        // takes the new one.
+        let renamed: HashMap<usize, Vec<u8>> = edits.iter().filter(|(l, _)| l.kind == Kind::Name).map(|(l, b)| (l.start, b.clone())).collect();
+        let (more, gone) = self.bodies.patches(&self.data, &systems, &renamed)?;
         patches.extend(more);
+        patches.extend(self.bodies.deposit_patches(&deposits, &gone)?);
         // Edits inside a body taken out go with it.
         edits.retain(|(l, _)| !gone.iter().any(|&(a, b)| a <= l.start && l.end <= b));
         for (start, end, bytes) in patches {
@@ -745,7 +759,7 @@ impl Backend for PdxBackend {
     /// Hyperlanes rewrite whole blocks (at both ends of a lane), so the file reads back with
     /// more changed than the one value edited.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_)) || self.bodies.models.contains_key(&leaf)
+        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_) | Kind::Name | Kind::Deposits(_)) || self.bodies.models.contains_key(&leaf)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -819,6 +833,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut view = b.block("", true);
     let lanes = lane_leaves(&mut b, &mut view);
     let bodies = bodies::body_leaves(&mut b, &mut view);
+    bodies::name_leaves(&mut b, &mut view);
     if view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox save".into());
     }
@@ -1036,6 +1051,49 @@ mod tests {
         let last = parse(&again.to_bytes().unwrap()).unwrap();
         assert!(last.view["planets"]["planet"]["2"].get("moons").is_none());
         assert_eq!(last.view["planets"]["planet"][moon], "none");
+    }
+
+    #[test]
+    fn names_can_be_typed() {
+        let planets = body(1, "pc_g_star", "key=\"Sol\"", 0.0, "") + &body(2, "pc_barren", "key=\"Old\"", 40.0, "");
+        let t = star_system("\t\tplanet=1\n\t\tplanet=2\n", &planets);
+        let mut doc = parse(t.as_bytes()).unwrap();
+        assert_eq!(doc.view["planets"]["planet"]["2"]["new_name"], "");
+        assert!(!doc.editable.contains_key("/planets/planet/2/name/key"));
+        for bad in ["", "  ", "a\"b"] {
+            assert!(doc.set("/planets/planet/2/new_name", Value::from(bad)).is_err(), "{bad}");
+        }
+        doc.set("/planets/planet/2/new_name", Value::from("New Eden")).unwrap();
+        doc.set("/galactic_object/0/new_name", Value::from("Haven")).unwrap();
+        doc.set("/galactic_object/0/bodies", Value::from("1 2 +pc_toxic:9:90:10")).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("\t\tname=\n\t\t{\n\t\t\tkey=\"Haven\"\n\t\t\tliteral=yes\n\t\t}\n"), "{out}");
+        let back = parse(out.as_bytes()).unwrap();
+        assert!(doc.reshaped() && doc.agrees_with(&back));
+        assert_eq!(back.view["planets"]["planet"]["2"]["name"], serde_json::json!({"key": "New Eden", "literal": true}));
+        // A planet added in the same save is named after the new name.
+        assert_eq!(back.view["planets"]["planet"]["3"]["name"]["variables"][0]["value"]["key"], "Haven");
+    }
+
+    #[test]
+    fn deposits_can_be_added() {
+        let planets = body(1, "pc_g_star", "key=\"Sol\"", 0.0, "") + &body(2, "pc_barren", "key=\"Rock\"", 40.0, "");
+        let t = star_system("\t\tplanet=1\n\t\tplanet=2\n", &planets).replace("\t\t\tentity=0\n\t\t}\n\t\t2=", "\t\t\tentity=0\n\t\t\tdeposits=\n\t\t\t{\n\t\t\t\t0 \n\t\t\t}\n\t\t}\n\t\t2=")
+            + "deposit=\n{\n\t0=\n\t{\n\t\ttype=\"d_energy_4\"\n\t\tdeposit_holder=\n\t\t{\n\t\t\ttype=0\n\t\t\tid=1\n\t\t}\n\t}\n}\n";
+        let mut doc = parse(t.as_bytes()).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        for bad in ["energy", "d_x y", "d_\"q"] {
+            assert!(doc.set("/planets/planet/2/new_deposits", Value::from(bad)).is_err(), "{bad}");
+        }
+        doc.set("/planets/planet/1/new_deposits", Value::from("d_minerals_5")).unwrap();
+        doc.set("/planets/planet/2/new_deposits", Value::from("d_energy_4 d_physics_3")).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.reshaped() && doc.agrees_with(&back));
+        let v = &back.view;
+        assert_eq!(v["planets"]["planet"]["1"]["deposits"], serde_json::json!([0, 1]));
+        assert_eq!(v["planets"]["planet"]["2"]["deposits"], serde_json::json!([2, 3]));
+        assert_eq!((v["deposit"]["3"]["type"].as_str(), v["deposit"]["3"]["deposit_holder"]["id"].as_i64()), (Some("d_physics_3"), Some(2)));
+        assert_eq!(v["deposit"]["1"]["type"], "d_minerals_5");
     }
 
     #[test]
