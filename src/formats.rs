@@ -961,7 +961,32 @@ fn zip_entry_close(archive: &[u8], name: &str, data: &[u8]) -> Result<Vec<u8>, S
             return rezip_after(Vec::new(), archive, &[(name, data), ("saveinfo.xml", &info)], false);
         }
     }
+    // Stellaris: the load menu reads the save's name from `meta`, which follows the game
+    // state's own `name` line.
+    if name == "gamestate" {
+        if let Some(meta) = read("meta").and_then(|m| pdx_meta_named(&m, data)) {
+            return rezip_after(Vec::new(), archive, &[(name, data), ("meta", &meta)], false);
+        }
+    }
     rezip(archive, name, data, false)
+}
+
+/// The top `name="…"` line of a Paradox game state, near its start.
+fn pdx_name_line(d: &[u8]) -> Option<(usize, usize)> {
+    let head = &d[..d.len().min(4096)];
+    let start = if head.starts_with(b"name=\"") { 0 } else { head.windows(7).position(|w| w == b"\nname=\"")? + 1 };
+    let end = head[start..].iter().position(|&c| c == b'\n').map(|i| start + i)?;
+    Some((start, end))
+}
+
+/// `meta` with the game state's `name` line, when the two differ.
+fn pdx_meta_named(meta: &[u8], state: &[u8]) -> Option<Vec<u8>> {
+    let (a, b) = pdx_name_line(state)?;
+    let (c, e) = pdx_name_line(meta)?;
+    if meta[c..e] == state[a..b] {
+        return None;
+    }
+    Some([&meta[..c], &state[a..b], &meta[e..]].concat())
 }
 
 /// Rebuild a zip, replacing `name` with `data` (and re-signing Ren'Py saves).
@@ -4366,6 +4391,26 @@ mod speed_tests {
     /// linear work, or slow work on the whole file, before saying no makes every save slow to
     /// open. The bound is many times what a debug build takes (about a quarter of a second each
     /// when this was written), so only such a reader trips it.
+    #[test]
+    fn stellaris_meta_follows_the_save_name() {
+        let meta = b"version=\"v4.6.0\"\nname=\"Old Empire\"\ndate=\"2200.01.01\"\n";
+        let state = b"version=\"v4.6.0\"\nname=\"New Empire\"\ndate=\"2200.01.01\"\nplayer={ }\n";
+        assert_eq!(pdx_meta_named(meta, state).unwrap(), b"version=\"v4.6.0\"\nname=\"New Empire\"\ndate=\"2200.01.01\"\n");
+        assert!(pdx_meta_named(state, state).is_none());
+        // Through the archive: the meta entry is rewritten with the game state.
+        let mut w = zip::ZipWriter::new(Cursor::new(Vec::new()));
+        for (n, d) in [("meta", &meta[..]), ("gamestate", &b"version=\"v4.6.0\"\nname=\"Old Empire\"\n"[..])] {
+            w.start_file(n, zip::write::SimpleFileOptions::default()).unwrap();
+            w.write_all(d).unwrap();
+        }
+        let zip = w.finish().unwrap().into_inner();
+        let out = zip_entry_close(&zip, "gamestate", state).unwrap();
+        let mut z = zip::ZipArchive::new(Cursor::new(out)).unwrap();
+        let mut m = Vec::new();
+        z.by_name("meta").unwrap().read_to_end(&mut m).unwrap();
+        assert!(m.windows(17).any(|w| w == b"name=\"New Empire\""));
+    }
+
     #[test]
     fn unrelated_data_is_turned_down_quickly() {
         const LEN: usize = 1 << 20;

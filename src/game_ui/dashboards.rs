@@ -1253,6 +1253,12 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
         if cx.get(&format!("{c}/new_name")).is_some() {
             panel(ui, "Empire name", |ui| {
                 super::stellaris::name_field(ui, cx, &c, 260.0);
+                // The save's own name (shown in the game's load menu) follows the empire's.
+                if let Some(n) = cx.text(&format!("{c}/new_name")).map(|n| n.trim().to_string()).filter(|n| !n.is_empty()) {
+                    if cx.text("/name").is_some_and(|old| old != n) && cx.can_edit("/name") {
+                        cx.set("/name", Value::from(n));
+                    }
+                }
             });
         }
         panel(ui, "All resources", |ui| {

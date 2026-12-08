@@ -130,6 +130,12 @@ pub fn label(id: &str) -> String {
 }
 
 /// The bodies of a system, in the order the save lists them.
+/// The planet of an empire's capital. A country's `capital` names its capital colony, so the
+/// planet is the one whose `colony` is that id.
+fn capital_planet(planets: Option<&Value>, colony: i64) -> Option<i64> {
+    planets?.as_object()?.iter().find(|(_, p)| p.get("colony").and_then(Value::as_i64) == Some(colony)).and_then(|(id, _)| id.parse().ok())
+}
+
 fn system_planets(cx: &GameCtx, sys: &str) -> Vec<i64> {
     match cx.get(sys) {
         Some(Value::Object(m)) => m.iter().filter(|(k, _)| k.as_str() == "planet" || k.starts_with("planet (")).filter_map(|(_, v)| v.as_i64()).collect(),
@@ -212,7 +218,7 @@ pub fn systems(ui: &mut Ui, cx: &mut GameCtx, player: i64, accent: Color32) {
     let sel_id = egui::Id::new("st_system_sel");
     // At first the system of the empire's capital.
     let mut sel: Option<String> = ui.data(|d| d.get_temp(sel_id)).or_else(|| {
-        let capital = cx.int(&format!("/country/{player}/capital"))?;
+        let capital = capital_planet(cx.get("/planets/planet"), cx.int(&format!("/country/{player}/capital"))?)?;
         ids.iter().find(|id| system_planets(cx, &join("/galactic_object", id)).contains(&capital)).cloned()
     });
     // Side by side when there is room: the map and list on the left, the system on the right.
@@ -994,7 +1000,7 @@ mod tests {
         assert_eq!(doc.kind_name, "Stellaris save");
         let v = doc.view.clone();
         let player = v["player"][0]["country"].as_i64().unwrap();
-        let capital = v["country"][player.to_string()]["capital"].as_i64().unwrap();
+        let capital = capital_planet(v.get("planets").and_then(|p| p.get("planet")), v["country"][player.to_string()]["capital"].as_i64().unwrap()).expect("capital planet");
         let systems = v["galactic_object"].as_object().unwrap();
         let in_sys = |s: &Value| s.as_object().unwrap().iter().filter(|(k, _)| k.as_str() == "planet" || k.starts_with("planet (")).filter_map(|(_, p)| p.as_i64()).collect::<Vec<_>>();
         let (home, sys) = systems.iter().find(|(_, s)| in_sys(s).contains(&capital)).expect("capital system");
@@ -1065,6 +1071,7 @@ mod tests {
         doc.set(&format!("/galactic_object/{home}/new_name"), Value::from("Test Haven")).unwrap();
         doc.set(&format!("/planets/planet/{capital}/new_name"), Value::from("Test Capital")).unwrap();
         doc.set(&format!("/country/{player}/new_name"), Value::from("Test Empire")).unwrap();
+        doc.set("/name", Value::from("Test Empire")).unwrap();
         doc.set(&format!("/planets/planet/{capital}/new_deposits"), Value::from("d_minerals_5")).unwrap();
         said.push("- the system is now Test Haven, the capital Test Capital and the empire Test Empire; the capital has a new Minerals 5 deposit".into());
         let out = encode(&d.layers, &d.content).unwrap();
@@ -1087,6 +1094,10 @@ mod tests {
         assert_eq!(name_of(bv["galactic_object"][home].get("name")), "Test Haven");
         assert_eq!(name_of(bv["planets"]["planet"][capital.to_string()].get("name")), "Test Capital");
         assert_eq!(name_of(bv["country"][player.to_string()].get("name")), "Test Empire");
+        // The load menu's name, in the archive's meta entry, follows.
+        let mut meta = String::new();
+        std::io::Read::read_to_string(&mut zip::ZipArchive::new(std::io::Cursor::new(&out)).unwrap().by_name("meta").unwrap(), &mut meta).unwrap();
+        assert!(meta.contains("name=\"Test Empire\""));
         let deps = bv["planets"]["planet"][capital.to_string()]["deposits"].as_array().unwrap();
         assert_eq!(bv["deposit"][deps.last().unwrap().to_string()]["type"], "d_minerals_5");
         let now: Vec<i64> = bv["galactic_object"][home]["bodies"].as_str().unwrap().split_whitespace().map(|w| w.parse().unwrap()).collect();
