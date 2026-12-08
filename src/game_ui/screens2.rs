@@ -1914,6 +1914,10 @@ pub fn p3r(ui: &mut Ui, cx: &mut GameCtx) {
 
 // ------------------------------------------------------------------ Persona 4 Golden
 
+/// The item categories of the Persona 4 Golden save, listed so their names are translated.
+#[allow(dead_code)] // read by the translation test
+const P4G_CATEGORIES: [&str; 5] = [crate::i18n::tx("Skill cards"), crate::i18n::tx("Books"), crate::i18n::tx("Bugs"), crate::i18n::tx("Costumes"), crate::i18n::tx("Shelf items")];
+
 pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(230, 190, 30);
     hero(ui, accent, "Persona 4 Golden", "Protagonist", |ui| {
@@ -1926,6 +1930,36 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
         value_rows(ui, cx, "p4g_soc", &rows);
         ui.weak(tr("These are the points behind each stat's rank. The level follows the experience when the game loads it, so change both together."));
     });
+    let slots = keys_of(cx, "/Personas");
+    if !slots.is_empty() {
+        panel(ui, "Personas", |ui| {
+            let i = tabs(ui, "p4g_persona", &slots);
+            let base = join("/Personas", &slots[i]);
+            let stats: Vec<(String, String)> = ["Level", "Total experience", "Strength", "Magic", "Endurance", "Agility", "Luck"].iter().map(|k| (k.to_string(), join(&base, k))).collect();
+            value_rows(ui, cx, "p4g_persona_stats", &stats);
+            let skills: Vec<(String, String)> = (1..=8).map(|n| (format!("Skill {n}"), join(&base, &format!("Skill {n}")))).collect();
+            value_rows(ui, cx, "p4g_persona_skills", &skills);
+            ui.weak(tr("Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels."));
+        });
+    }
+    let cats = keys_of(cx, "/Items");
+    if !cats.is_empty() {
+        panel(ui, "Items", |ui| {
+            let labels: Vec<String> = cats
+                .iter()
+                .map(|c| match c.strip_suffix(" weapons") {
+                    Some(who) => trf("{0} weapons", &[&who]),
+                    None => c.clone(),
+                })
+                .collect();
+            let i = tabs(ui, "p4g_item_cat", &labels);
+            let q = filter_box(ui, "p4g_items_q", tr("e.g. potion"));
+            let base = join("/Items", &cats[i]);
+            let rows: Vec<(String, String)> = keys_of(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+            egui::ScrollArea::vertical().show_list(ui, ("p4g_items", i), 320.0, |ui| value_rows(ui, cx, "p4g_items_grid", &rows));
+            ui.weak(tr("The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game."));
+        });
+    }
 }
 
 // ------------------------------------------------------------------ Final Fantasy X-2

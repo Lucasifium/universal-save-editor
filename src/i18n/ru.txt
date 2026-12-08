@@ -12203,8 +12203,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Сохранение .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Монеты — деньги вашей компании; значение на экране загрузки меняется вместе с ними. Другие количества на складе вашей компании находятся в Дереве, по GUID.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= Файл .sav в %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (первая игра; Slime Rancher 2 пока не поддерживается). Значение newbucks на экране загрузки меняется вместе с вашим. Энергию выше вашего максимума игра обрежет.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= Файл .sav в %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (первая игра; Slime Rancher 2 пока не поддерживается). Значение newbucks на экране загрузки меняется вместе с вашим. Энергию выше вашего максимума игра обрежет. В слоты пылесоса вводится ID предмета игры (в списке показано название); слот без предмета или без количества очищается, а количество больше размера бака игра может обрезать.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Файл .savegame из Saved Games\Tyranny (zip; редактируется его MobileObjects.save, остальное сохраняется). Деньги, походные припасы, а также опыт, атрибуты, очки навыков и навыки каждого персонажа.
@@ -28178,8 +28178,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = Экран игры: имя, золото, опыт, время игры, члены отряда и идентификаторы предметов, оружия и брони; данные .NET BinaryFormatter в сохранении открываются и записываются обратно. Проверено на публичных сохранениях, в игре пока не проверялось
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= Экран игры: newbucks (копия на экране загрузки обновляется следом), здоровье, энергия, радиация и ключи слизи, изменяются на месте. Проверено на публичных сохранениях версии 1.4, в игре пока не проверялось; Slime Rancher 2 пока не читается
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= Экран игры: newbucks (копия на экране загрузки обновляется следом), здоровье, энергия, радиация и ключи слизи, изменяются на месте. Проверено на публичных сохранениях версии 1.4, в игре пока не проверялось; Slime Rancher 2 пока не читается (улучшения пылесоса и предметы в его слотах и в слотах хранилища ранчо, меняются на месте)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Экран игры: самородки, победы, смерти и сыгранные игры, а также каждый агент, предмет, особенность и этаж с отметкой о разблокировке и стоимостью. Проверено на публичном файле разблокировок, в игре пока не проверялось
@@ -29913,8 +29913,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: при сохранении файл переписывается, поэтому комментарии и пользовательское форматирование не сохраняются.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= Иены, уровень, опыт и социальные характеристики. Контрольная сумма соответствующего файла .binslot обновляется при сохранении.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Иены, уровень, опыт, социальные характеристики, используемые слоты Персон и количество каждого предмета. Контрольная сумма соответствующего файла .BINslot обновляется при сохранении. Ключевые предметы не включены (игре нужен ещё и флаг).
@@ -38036,3 +38034,101 @@ system name
 {0} bodies
 = Тел: {0}
 
+Health 1
+= Здоровье 1
+
+Health 2
+= Здоровье 2
+
+Health 3
+= Здоровье 3
+
+Health 4
+= Здоровье 4
+
+Energy 1
+= Энергия 1
+
+Energy 2
+= Энергия 2
+
+Energy 3
+= Энергия 3
+
+Tank 1
+= Бак 1
+
+Tank 2
+= Бак 2
+
+Tank 3
+= Бак 3
+
+Tank 4
+= Бак 4
+
+Run 1
+= Бег 1
+
+Run 2
+= Бег 2
+
+Cracker 1
+= Вскрыватель 1
+
+Cracker 2
+= Вскрыватель 2
+
+Cracker 3
+= Вскрыватель 3
+
+Jetpack
+= Реактивный ранец
+
+Jetpack efficiency
+= Эффективность ранца
+
+Air burst
+= Воздушный выброс
+
+Water tank slot
+= Слот бака для воды
+
+Vacpack slots
+= Слоты пылесоса
+
+Ranch storage slots
+= Слоты хранилища ранчо
+
+Item id
+= ID предмета
+
+Skill cards
+= Карты навыков
+
+Books
+= Книги
+
+Bugs
+= Насекомые
+
+Costumes
+= Костюмы
+
+Shelf items
+= Предметы с полки
+
+Personas
+= Персоны
+
+{0} weapons
+= Оружие: {0}
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= Уровень и опыт не вычисляются друг из друга, поэтому меняйте оба. Навыки Персоны — это восемь выученных сейчас; остальные игра дает по мере роста уровня.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= Количество каждого предмета, который можно носить, от 0 до 99. Ключевые предметы исключены. В игре ещё не проверено.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= Иены, уровень, опыт, социальные характеристики, занятые слоты Персон (уровень, опыт, характеристики, навыки) и количество предметов. Контрольная сумма соответствующего файла .binslot обновляется при сохранении. Ключевые предметы исключены.

@@ -12203,8 +12203,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7s 세이브입니다(Documents\Anno 1800\accounts\<id>\<profile>\savegame). 코인은 회사의 자금이며, 불러오기 화면에 표시되는 수치도 이에 따라 바뀝니다. 회사 창고의 다른 수량은 트리에서 GUID별로 볼 수 있습니다.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher의 .sav입니다(첫 번째 게임이며 Slime Rancher 2는 아직 읽지 않습니다). 불러오기 화면의 newbucks는 내 newbucks에 따라 바뀝니다. 최대치를 넘는 에너지는 게임에서 잘라냅니다.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher의 .sav입니다(첫 번째 게임이며 Slime Rancher 2는 아직 읽지 않습니다). 불러오기 화면의 newbucks는 내 newbucks에 따라 바뀝니다. 최대치를 넘는 에너지는 게임에서 잘라냅니다. 진공 가방 칸에는 게임의 아이템 ID를 넣습니다(목록에 이름이 표시됨). 아이템이나 수량이 없는 칸은 비워지며, 탱크 크기를 넘는 수량은 게임이 줄일 수 있습니다.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny의 .savegame입니다(zip이며 그 안의 MobileObjects.save를 편집하고 나머지는 그대로 둡니다). 돈, 야영 물자, 각 캐릭터의 경험치, 능력치, 스킬 포인트, 스킬이 들어 있습니다.
@@ -28178,8 +28178,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = 게임 화면: 이름, 골드, 경험치, 플레이 시간, 파티원, 아이템/무기/방어구 ID. 세이브의 .NET BinaryFormatter 데이터를 열고 다시 기록합니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= 게임 화면: newbucks(로드 화면의 사본도 함께 변경), 체력, 에너지, 방사능, 슬라임 열쇠. 제자리에서 변경됩니다. 버전 1.4의 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Slime Rancher 2는 아직 읽을 수 없습니다
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= 게임 화면: newbucks(로드 화면의 사본도 함께 변경), 체력, 에너지, 방사능, 슬라임 열쇠. 제자리에서 변경됩니다. 버전 1.4의 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Slime Rancher 2는 아직 읽을 수 없습니다 (진공 가방 업그레이드와 진공 가방 칸 및 목장 저장 칸의 아이템을 그 자리에서 변경)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 게임 화면: 너깃, 승리, 사망, 플레이한 게임 수, 그리고 모든 요원, 아이템, 특성, 층의 해금 여부와 비용. 공개된 해금 파일로 확인했으며, 게임에서는 아직 시험하지 않았습니다
@@ -29913,8 +29913,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: 저장하면 파일이 다시 쓰이므로 주석과 사용자 지정 서식은 유지되지 않습니다.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= 엔, 레벨, 경험치, 사회 능력치입니다. 짝이 되는 .binslot 파일의 체크섬은 저장할 때 갱신됩니다.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯, 모든 아이템 수량입니다. 짝이 되는 .BINslot 파일의 체크섬은 저장할 때 갱신됩니다. 핵심 아이템은 제외됩니다 (게임에는 플래그도 필요합니다).
@@ -38036,3 +38034,101 @@ system name
 {0} bodies
 = 천체 {0}개
 
+Health 1
+= 체력 1
+
+Health 2
+= 체력 2
+
+Health 3
+= 체력 3
+
+Health 4
+= 체력 4
+
+Energy 1
+= 에너지 1
+
+Energy 2
+= 에너지 2
+
+Energy 3
+= 에너지 3
+
+Tank 1
+= 탱크 1
+
+Tank 2
+= 탱크 2
+
+Tank 3
+= 탱크 3
+
+Tank 4
+= 탱크 4
+
+Run 1
+= 달리기 1
+
+Run 2
+= 달리기 2
+
+Cracker 1
+= 보물 깨기 1
+
+Cracker 2
+= 보물 깨기 2
+
+Cracker 3
+= 보물 깨기 3
+
+Jetpack
+= 제트팩
+
+Jetpack efficiency
+= 제트팩 효율
+
+Air burst
+= 에어 버스트
+
+Water tank slot
+= 물탱크 칸
+
+Vacpack slots
+= 진공 가방 칸
+
+Ranch storage slots
+= 목장 저장 칸
+
+Item id
+= 아이템 ID
+
+Skill cards
+= 스킬 카드
+
+Books
+= 책
+
+Bugs
+= 벌레
+
+Costumes
+= 의상
+
+Shelf items
+= 선반 아이템
+
+Personas
+= 페르소나
+
+{0} weapons
+= {0}의 무기
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= 레벨과 경험치는 서로에게서 계산되지 않으므로 둘 다 바꾸세요. 페르소나의 스킬은 현재 배운 여덟 개이며, 레벨이 오르면 게임이 나머지를 가르쳐 줍니다.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= 소지할 수 있는 각 아이템의 수(0~99). 키 아이템은 제외됩니다. 아직 게임에서 시험해 보지 않았습니다.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯(레벨, 경험치, 능력치, 스킬), 아이템 수. 저장할 때 해당 .binslot 파일의 체크섬이 갱신됩니다. 키 아이템은 제외됩니다.

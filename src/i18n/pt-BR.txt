@@ -12226,8 +12226,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Um save .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). As moedas são o dinheiro da sua empresa; o valor da tela de carregamento muda com elas. Outras quantidades do estoque da sua empresa estão na Árvore, por GUID.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= Um .sav em %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (o primeiro jogo; Slime Rancher 2 ainda não é lido). Os newbucks da tela de carregamento mudam junto com os seus. A energia acima do seu máximo é reduzida pelo jogo.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= Um .sav em %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (o primeiro jogo; Slime Rancher 2 ainda não é lido). Os newbucks da tela de carregamento mudam junto com os seus. A energia acima do seu máximo é reduzida pelo jogo. Os espaços da mochila aceitam um ID de item do jogo (a lista mostra o nome); um espaço sem item ou sem quantidade é esvaziado, e o jogo pode cortar quantidades acima do tamanho do tanque.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Um .savegame de Saved Games\Tyranny (um zip; seu MobileObjects.save é editado e o resto é mantido). Dinheiro, suprimentos de acampamento e, de cada personagem, experiência, atributos, pontos de habilidade e habilidades.
@@ -28157,8 +28157,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = Tela do jogo: nome, ouro, experiência, tempo de jogo, membros do grupo e os ids de itens, armas e armaduras; os dados .NET BinaryFormatter do save são abertos e gravados de volta. Verificado em saves públicos, ainda não testado no jogo
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= Tela do jogo: newbucks (a cópia da tela de carregamento acompanha), saúde, energia, radiação e chaves de slime, alterados no próprio arquivo. Verificado em saves públicos da versão 1.4, ainda não testado no jogo; o Slime Rancher 2 ainda não é lido
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= Tela do jogo: newbucks (a cópia da tela de carregamento acompanha), saúde, energia, radiação e chaves de slime, alterados no próprio arquivo. Verificado em saves públicos da versão 1.4, ainda não testado no jogo; o Slime Rancher 2 ainda não é lido (as melhorias da mochila aspiradora e os itens nos espaços dela e do armazenamento do rancho, alterados no lugar)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Tela do jogo: nuggets, vitórias, mortes e partidas jogadas, e cada agente, item, traço e andar com a indicação de se está desbloqueado e seu custo. Verificado em um arquivo público de desbloqueios, ainda não testado no jogo
@@ -29886,8 +29886,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: salvar reescreve o arquivo, então comentários e formatação personalizada não são mantidos.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= Ienes, nível, experiência e atributos sociais. O checksum do arquivo .binslot correspondente é atualizado ao salvar.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Ienes, nível, experiência, atributos sociais, os slots de Persona em uso e a contagem de cada item. O checksum do arquivo .BINslot correspondente é atualizado ao salvar. Os itens-chave ficam de fora (o jogo precisa também de uma flag).
@@ -38002,3 +38000,101 @@ system name
 {0} bodies
 = {0} corpos
 
+Health 1
+= Saúde 1
+
+Health 2
+= Saúde 2
+
+Health 3
+= Saúde 3
+
+Health 4
+= Saúde 4
+
+Energy 1
+= Energia 1
+
+Energy 2
+= Energia 2
+
+Energy 3
+= Energia 3
+
+Tank 1
+= Tanque 1
+
+Tank 2
+= Tanque 2
+
+Tank 3
+= Tanque 3
+
+Tank 4
+= Tanque 4
+
+Run 1
+= Corrida 1
+
+Run 2
+= Corrida 2
+
+Cracker 1
+= Quebrador 1
+
+Cracker 2
+= Quebrador 2
+
+Cracker 3
+= Quebrador 3
+
+Jetpack
+= Jetpack
+
+Jetpack efficiency
+= Eficiência do jetpack
+
+Air burst
+= Rajada de ar
+
+Water tank slot
+= Espaço do tanque de água
+
+Vacpack slots
+= Espaços da mochila aspiradora
+
+Ranch storage slots
+= Espaços de armazenamento do rancho
+
+Item id
+= ID do item
+
+Skill cards
+= Cartas de habilidade
+
+Books
+= Livros
+
+Bugs
+= Insetos
+
+Costumes
+= Trajes
+
+Shelf items
+= Itens da estante
+
+Personas
+= Personas
+
+{0} weapons
+= Armas de {0}
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= Nível e experiência não são calculados um a partir do outro, então altere os dois. As habilidades de uma Persona são as oito que ela aprendeu agora; o jogo ensina o resto conforme ela sobe de nível.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= A quantidade de cada item que você pode carregar, de 0 a 99. Itens-chave ficam de fora. Ainda não testado no jogo.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= Ienes, nível, experiência, atributos sociais, os espaços de Persona em uso (nível, experiência, atributos, habilidades) e as quantidades de itens. A soma de verificação do arquivo .binslot correspondente é atualizada ao salvar. Itens-chave ficam de fora.

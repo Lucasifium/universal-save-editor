@@ -12269,8 +12269,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7s存檔（Documents\Anno 1800\accounts\<id>\<profile>\savegame）。金幣是貴公司的資金；載入介面顯示的金額隨之改變。公司倉庫中的其他數量在樹中按GUID列出。
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的.sav（第一部遊戲；暫不支援讀取Slime Rancher 2）。載入介面的newbucks隨您的一同更改。超過最大值的能量會被遊戲削減。
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 中的.sav（第一部遊戲；暫不支援讀取Slime Rancher 2）。載入介面的newbucks隨您的一同更改。超過最大值的能量會被遊戲削減。吸塵背包欄位填入遊戲的物品ID（清單會顯示名稱）；沒有物品或數量的欄位會被清空，超過儲罐容量的數量可能被遊戲削減。
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny中的.savegame（zip；編輯其中的MobileObjects.save，其餘保持不變）。金錢、露營補給，以及每個角色的經驗、屬性、技能點和技能。
@@ -28235,8 +28235,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = 遊戲畫面：名稱、金幣、經驗、遊戲時間、隊伍成員以及物品、武器和護甲的 ID；存檔的 .NET BinaryFormatter 資料會被開啟並寫回。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= 遊戲畫面：newbucks（讀取畫面中的副本會隨之更新）、生命值、能量、輻射和史萊姆鑰匙，就地修改。已在 1.4 版的公開存檔上檢查，尚未在遊戲中測試；暫不讀取 Slime Rancher 2
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= 遊戲畫面：newbucks（讀取畫面中的副本會隨之更新）、生命值、能量、輻射和史萊姆鑰匙，就地修改。已在 1.4 版的公開存檔上檢查，尚未在遊戲中測試；暫不讀取 Slime Rancher 2 (吸塵背包升級，以及背包欄位和牧場儲存欄位中的物品，就地修改)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 遊戲畫面：nuggets、勝場、死亡次數和遊戲局數，以及每個 agent、物品、特質和樓層的解鎖狀態及其花費。已在公開的解鎖檔案上檢查，尚未在遊戲中測試
@@ -29964,8 +29964,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：儲存會重寫檔案，因此註釋和自定義格式不會保留。
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= 日元、等級、經驗和社交屬性。儲存時會更新對應 .binslot 檔案的總和檢查碼。
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 日元、等級、經驗、社交屬性、使用中的 Persona 欄位和每個物品的數量。儲存時會更新對應 .BINslot 檔案的總和檢查碼。關鍵物品不包含在內（遊戲還需要一個標記）。
@@ -38087,3 +38085,101 @@ system name
 {0} bodies
 = {0} 個天體
 
+Health 1
+= 生命 1
+
+Health 2
+= 生命 2
+
+Health 3
+= 生命 3
+
+Health 4
+= 生命 4
+
+Energy 1
+= 能量 1
+
+Energy 2
+= 能量 2
+
+Energy 3
+= 能量 3
+
+Tank 1
+= 儲罐 1
+
+Tank 2
+= 儲罐 2
+
+Tank 3
+= 儲罐 3
+
+Tank 4
+= 儲罐 4
+
+Run 1
+= 奔跑 1
+
+Run 2
+= 奔跑 2
+
+Cracker 1
+= 開寶 1
+
+Cracker 2
+= 開寶 2
+
+Cracker 3
+= 開寶 3
+
+Jetpack
+= 噴射背包
+
+Jetpack efficiency
+= 噴射背包效率
+
+Air burst
+= 空氣爆發
+
+Water tank slot
+= 水箱欄位
+
+Vacpack slots
+= 吸塵背包欄位
+
+Ranch storage slots
+= 牧場儲存欄位
+
+Item id
+= 物品ID
+
+Skill cards
+= 技能卡
+
+Books
+= 書籍
+
+Bugs
+= 昆蟲
+
+Costumes
+= 服裝
+
+Shelf items
+= 架上物品
+
+Personas
+= Persona
+
+{0} weapons
+= {0}的武器
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= 等級和經驗值不會互相推算,請兩者一起修改。Persona 的技能是它目前學會的八個;升級時遊戲會繼續教它其餘的技能。
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= 你可攜帶的每種物品的數量,0 到 99。關鍵物品不包含在內。尚未在遊戲中試過。
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= 日圓、等級、經驗值、社交能力、使用中的 Persona 欄位(等級、經驗值、能力值、技能)和物品數量。儲存時會更新對應 .binslot 檔案的校驗和。關鍵物品不包含在內。
