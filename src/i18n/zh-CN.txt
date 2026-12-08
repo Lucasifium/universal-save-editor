@@ -27782,8 +27782,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = 游戏界面：金币、Bei、厨师火焰、研究点数和信任点数，以及每种寿司食材的库存。存档的 XOR 加密会被去除，并在保存时重新加上。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
-= 游戏界面：金币、Qi Gems、Golden Walnuts、生命值、体力、技能和农场详情，并带有“制作材料拉满”按钮，可将背包中的木材、石头、纤维、黏土、矿石、金属锭和怪物战利品补满至 999，任务物品、矿物和古物不受影响；还可以修改职业、已学会的食谱、社区中心捆绑包和邮件标记（已在公开的 1.5 版存档上检查；尚未在游戏中测试）
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
+= 游戏界面：金币、Qi Gems、Golden Walnuts、生命值、体力、技能和农场详情，并带有“制作材料拉满”按钮，可将背包中的木材、石头、纤维、黏土、矿石、金属锭和怪物战利品补满至 999，任务物品、矿物和古物不受影响；还可以修改职业、已学会的食谱、社区中心捆绑包和邮件标记（已在公开的 1.5 版存档上检查；尚未在游戏中测试） 载入菜单的摘要文件（SaveGameInfo）会与存档保持同步。
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = 游戏界面：玩家（模块 .sav，player.bic 会同步更新）或 vault 角色（.bic）的金币、经验、属性值、生命值、阵营、技能和物品堆叠数量。尚未在游戏中测试

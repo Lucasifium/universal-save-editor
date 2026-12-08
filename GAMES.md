@@ -247,7 +247,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Hades, Hades II | Main currencies; Hades II Arcana ranks, keepsakes and vows; runs, play time and last death; all resources by kind; God Mode and Grasp limit; Hades relationships and fish. Arcana ranks are held to the game's own rank III limit, and other Hades II values the game checks stop at its limits. Only what the save already holds is listed. Not yet tried in the game |
+| Hades, Hades II | Main currencies; Hades II Arcana ranks, keepsakes and vows (Hades keepsake names are not yet checked against the game); runs, play time and last death; all resources by kind; God Mode and Grasp limit; Hades relationships and fish. Arcana ranks are held to the game's own rank III limit, and other Hades II values the game checks stop at its limits. Only what the save already holds is listed. Not yet tried in the game |
 | Half-Life / Opposing Force / Blue Shift | *Save*: difficulty (Easy, Medium, Hard); *Player*: health, armour and flashlight; spare ammo by type; each carried weapon's magazine, with the weapon in hand marked. Read from the current map's state and changed in place |
 | Half-Life 2 / Episode One / Episode Two | *Player*: health, armour and suit power; spare ammo by type (pulse rounds, SMG grenades, energy balls and the rest); each carried weapon's two magazines, with the weapon in hand marked. Changed in place |
 | Half-Life: Alyx | *Player*: health and resin; pistol, shotgun and rapidfire ammo in the backpack; the weapons Alyx has. Changed in place |

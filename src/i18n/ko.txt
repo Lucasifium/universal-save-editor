@@ -27719,8 +27719,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = 게임 화면: 골드, Bei, 셰프 불꽃, 연구 및 신뢰 포인트, 모든 스시 재료의 재고. 세이브의 XOR 암호화는 제거했다가 저장할 때 다시 적용합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
-= 게임 화면: 골드, Qi Gems, Golden Walnuts, 체력, 에너지, 스킬, 농장 정보. 제작 재료 최대로 버튼은 배낭의 나무, 돌, 섬유, 점토, 광석, 주괴, 몬스터 전리품을 999까지 채우며 퀘스트 아이템, 광물, 유물은 건드리지 않습니다(공개 1.5 세이브로 확인, 게임에서는 아직 시험하지 않음; 직업, 습득한 레시피, 커뮤니티 센터 번들, 우편 플래그도 바꿀 수 있습니다)
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
+= 게임 화면: 골드, Qi Gems, Golden Walnuts, 체력, 에너지, 스킬, 농장 정보. 제작 재료 최대로 버튼은 배낭의 나무, 돌, 섬유, 점토, 광석, 주괴, 몬스터 전리품을 999까지 채우며 퀘스트 아이템, 광물, 유물은 건드리지 않습니다(공개 1.5 세이브로 확인, 게임에서는 아직 시험하지 않음; 직업, 습득한 레시피, 커뮤니티 센터 번들, 우편 플래그도 바꿀 수 있습니다) 불러오기 메뉴의 요약 파일(SaveGameInfo)이 세이브와 함께 갱신됩니다.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = 게임 화면: 플레이어(모듈 .sav, player.bic도 함께 맞춤) 또는 보관소 캐릭터(.bic)의 골드, 경험치, 능력치, 체력, 성향, 스킬, 아이템 스택 크기. 게임에서는 아직 시험하지 않았습니다
