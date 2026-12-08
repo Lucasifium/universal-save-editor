@@ -38291,3 +38291,39 @@ A colony is offered planet features only: resource deposits are mined from orbit
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 자원 매장지는 궤도에서 채굴되고, 행성 특성은 천체를 식민화하면 효과가 납니다.
 
+
+# src/game_ui/stellaris.rs
+
+Click where the new system goes
+= 새 성계를 놓을 곳을 클릭하세요
+
+New system {0}
+= 새 성계 {0}
+
+Click an empty spot on the map.
+= 지도의 빈 곳을 클릭하세요.
+
+Add a system
+= 성계 추가
+
+Pick a place on the map for a new star system
+= 새 항성계를 놓을 곳을 지도에서 고르기
+
+Add system
+= 성계 추가
+
+Too close to another system; pick a spot further away.
+= 다른 성계와 너무 가깝습니다. 더 떨어진 곳을 고르세요.
+
+A name can't be empty or hold quotes, semicolons or backslashes.
+= 이름은 비어 있을 수 없고 따옴표, 세미콜론, 백슬래시를 쓸 수 없습니다.
+
+Don't add this system
+= 이 성계 추가 안 함
+
+A new system is written with its star when you save; open the save again to add its planets.
+= 새 성계는 저장할 때 항성과 함께 기록됩니다. 행성을 추가하려면 세이브를 다시 여세요.
+
+New systems
+= 새 성계
+

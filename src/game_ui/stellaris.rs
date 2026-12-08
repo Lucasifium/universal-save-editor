@@ -259,7 +259,15 @@ pub fn systems(ui: &mut Ui, cx: &mut GameCtx, player: i64, accent: Color32) {
 
 /// The galaxy map and the list of systems.
 fn browse(ui: &mut Ui, cx: &mut GameCtx, ids: &[String], player: i64, accent: Color32, sel: &mut Option<String>) {
-    panel(ui, "Galaxy map", |ui| galaxy_map(ui, cx, ids, player, accent, sel));
+    let placing_id = egui::Id::new("st_placing");
+    let mut placing: bool = ui.data(|d| d.get_temp(placing_id)).unwrap_or(false);
+    panel(ui, "Galaxy map", |ui| {
+        let placed = galaxy_map(ui, cx, ids, player, accent, sel, placing && cx.can_edit("/new_systems"));
+        if cx.can_edit("/new_systems") {
+            new_systems_panel(ui, cx, ids, &mut placing, placed);
+        }
+    });
+    ui.data_mut(|d| d.insert_temp(placing_id, placing));
     panel(ui, "Systems", |ui| {
         let q = filter_box(ui, "st_systems", &tr("system name"));
         let mine_id = egui::Id::new("st_systems_mine");
@@ -365,7 +373,7 @@ fn empire_colour(id: i64) -> Color32 {
 
 /// The galaxy as the game's map shows it: systems, hyperlanes and who holds what. A click
 /// opens a system; the one open is ringed.
-fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Color32, sel: &mut Option<String>) {
+fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Color32, sel: &mut Option<String>, placing: bool) -> Option<(f64, f64)> {
     let pos = |id: &str| -> Option<(f32, f32)> {
         let x = cx.num(&format!("/galactic_object/{id}/coordinate/x"))?;
         let y = cx.num(&format!("/galactic_object/{id}/coordinate/y"))?;
@@ -374,7 +382,7 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
     };
     let pts: Vec<(&String, (f32, f32))> = ids.iter().filter_map(|id| Some((id, pos(id)?))).collect();
     if pts.is_empty() {
-        return;
+        return None;
     }
     let (mut x0, mut y0, mut x1, mut y1) = (f32::MAX, f32::MAX, f32::MIN, f32::MIN);
     for (_, (x, y)) in &pts {
@@ -461,6 +469,16 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
             }
         }
     }
+    // Systems to be added when the file is saved: rings, with their lanes dashed.
+    for n in pending_systems(cx) {
+        let q = at((-n.x as f32, n.y as f32));
+        for t in &n.lanes {
+            if let Some(o) = index.get(t.to_string().as_str()) {
+                painter.add(egui::Shape::dashed_line(&[q, at(*o)], egui::Stroke::new(1.0_f32, accent), 4.0, 3.0));
+            }
+        }
+        painter.circle_stroke(q, 4.0, egui::Stroke::new(1.5_f32, accent));
+    }
     let empty = ui.visuals().weak_text_color();
     let held = owners(ui, cx, ids);
     let mut hovered: Option<(&String, f32)> = None;
@@ -497,7 +515,19 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
             painter.circle_stroke(q, 8.0, egui::Stroke::new(2.0_f32, ui.visuals().strong_text_color()));
         }
     }
-    if let Some((id, _)) = hovered {
+    // Placing a new system: a click marks the spot (the game's x grows to the left).
+    let mut placed = None;
+    if placing {
+        if let Some(m) = resp.hover_pos() {
+            painter.circle_stroke(m, 5.0, egui::Stroke::new(1.5_f32, accent));
+            if resp.clicked() {
+                let w = centre + (m - rect.center()) / scale;
+                placed = Some((-w.x as f64, w.y as f64));
+            }
+        }
+        let resp = resp.on_hover_text_at_pointer(tr("Click where the new system goes"));
+        let _ = resp;
+    } else if let Some((id, _)) = hovered {
         let name = shown(cx, &format!("/galactic_object/{id}"));
         let tip = match held.get(id.as_str()).copied() {
             Some(o) if o == player => format!("{name}  \u{00B7}  {}", tr("You")),
@@ -518,6 +548,131 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
         ui.add_space(10.0);
         ui.weak(tr("Other colours are other empires. Click a system to open it."));
     });
+    placed
+}
+
+/// The systems the file will gain when it is saved.
+fn pending_systems(cx: &GameCtx) -> Vec<bodies::NewSystem> {
+    cx.text("/new_systems").and_then(|t| bodies::NewSystem::parse_all(&t).ok()).unwrap_or_default()
+}
+
+/// A new system being set up after its place was picked on the map.
+#[derive(Clone)]
+struct SystemDraft {
+    x: f64,
+    y: f64,
+    star: usize,
+    name: String,
+    /// The nearest systems, with whether a hyperlane goes to each.
+    near: Vec<(u32, f64, bool)>,
+}
+
+/// New systems: pick a place on the map, then the star, name and hyperlanes. They are written
+/// when the file is saved, each with its star; planets can be added once it is reopened.
+fn new_systems_panel(ui: &mut Ui, cx: &mut GameCtx, ids: &[String], placing: &mut bool, placed: Option<(f64, f64)>) {
+    let draft_id = egui::Id::new("st_new_system");
+    let mut draft: Option<SystemDraft> = ui.data(|d| d.get_temp(draft_id));
+    let pending = pending_systems(cx);
+    let spot = |cx: &GameCtx, id: &str| Some((cx.num(&format!("/galactic_object/{id}/coordinate/x"))?, cx.num(&format!("/galactic_object/{id}/coordinate/y"))?));
+    if let Some((x, y)) = placed {
+        *placing = false;
+        // The six nearest systems that have hyperlanes, the nearest one linked.
+        let mut near: Vec<(u32, f64, bool)> = ids
+            .iter()
+            .filter(|id| cx.get(&format!("/galactic_object/{id}/hyperlane_targets")).is_some())
+            .filter_map(|id| {
+                let (sx, sy) = spot(cx, id)?;
+                Some((id.parse().ok()?, (sx - x).hypot(sy - y), false))
+            })
+            .collect();
+        near.sort_by(|a, b| a.1.total_cmp(&b.1));
+        near.truncate(6);
+        if let Some(n) = near.first_mut() {
+            n.2 = true;
+        }
+        let name = trf("New system {0}", &[&(pending.len() + 1)]);
+        draft = Some(SystemDraft { x, y, star: 0, name, near });
+    }
+    ui.horizontal_wrapped(|ui| {
+        if *placing {
+            ui.label(RichText::new(tr("Click an empty spot on the map.")).strong());
+            if ui.button(tr("Cancel")).clicked() {
+                *placing = false;
+            }
+        } else if draft.is_none() && ui.button(tr("Add a system")).on_hover_text(tr("Pick a place on the map for a new star system")).clicked() {
+            *placing = true;
+        }
+    });
+    let mut close = false;
+    if let Some(dr) = draft.as_mut() {
+        let names = |cx: &GameCtx, id: u32| {
+            let n = shown(cx, &format!("/galactic_object/{id}"));
+            if n.is_empty() { id.to_string() } else { n }
+        };
+        ui.horizontal_wrapped(|ui| {
+            ui.label(tr("Star"));
+            let stars: Vec<String> = bodies::STARS.iter().map(|s| label(s)).collect();
+            if let Some(Value::String(pick)) = widgets::choice_editor(ui, "st_new_star", &stars[dr.star], &stars, 140.0) {
+                if let Some(i) = stars.iter().position(|s| *s == pick) {
+                    dr.star = i;
+                }
+            }
+            ui.label(tr("Name:"));
+            ui.add(egui::TextEdit::singleline(&mut dr.name).desired_width(160.0).char_limit(64));
+        });
+        ui.horizontal_wrapped(|ui| {
+            ui.label(tr("Hyperlanes to:"));
+            for (id, dist, on) in dr.near.iter_mut() {
+                widgets::checkbox(ui, on, trf("{0}  ({1} away)", &[&names(cx, *id), &format!("{dist:.0}")]));
+            }
+        });
+        let clash = dr.near.first().is_some_and(|n| n.1 < 5.0) || pending.iter().any(|p| (p.x - dr.x).hypot(p.y - dr.y) < 5.0);
+        let name = dr.name.trim().to_string();
+        let bad_name = name.is_empty() || name.contains(['"', ';', '\\']) || name.chars().any(char::is_control);
+        ui.horizontal_wrapped(|ui| {
+            let ok = !clash && !bad_name;
+            if ui.add_enabled(ok, egui::Button::new(tr("Add system"))).clicked() {
+                let mut all = pending.clone();
+                all.push(bodies::NewSystem { x: (dr.x * 100.0).round() / 100.0, y: (dr.y * 100.0).round() / 100.0, star: bodies::STARS[dr.star].to_string(), lanes: dr.near.iter().filter(|n| n.2).map(|n| n.0).collect(), name: name.clone() });
+                cx.set("/new_systems", Value::from(bodies::NewSystem::text_all(&all)));
+                close = true;
+            }
+            if ui.button(tr("Cancel")).clicked() {
+                close = true;
+            }
+            if clash {
+                ui.weak(tr("Too close to another system; pick a spot further away."));
+            } else if bad_name {
+                ui.weak(tr("A name can't be empty or hold quotes, semicolons or backslashes."));
+            }
+        });
+    }
+    if close {
+        draft = None;
+    }
+    match draft {
+        Some(d) => ui.data_mut(|m| m.insert_temp(draft_id, d)),
+        None => ui.data_mut(|m| m.remove::<SystemDraft>(draft_id)),
+    }
+    // Those waiting to be saved, each one that can be taken back.
+    if !pending.is_empty() {
+        let mut drop = None;
+        for (i, n) in pending.iter().enumerate() {
+            ui.horizontal_wrapped(|ui| {
+                super::note_edited(ui);
+                ui.label(trf("New: {0}", &[&format!("{}  \u{00B7}  {}", n.name, label(&n.star))]));
+                if ui.small_button(tr("Undo")).on_hover_text(tr("Don't add this system")).clicked() {
+                    drop = Some(i);
+                }
+            });
+        }
+        if let Some(i) = drop {
+            let mut all = pending.clone();
+            all.remove(i);
+            cx.set("/new_systems", Value::from(bodies::NewSystem::text_all(&all)));
+        }
+        ui.weak(tr("A new system is written with its star when you save; open the save again to add its planets."));
+    }
 }
 
 fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Color32, sel: &mut Option<String>) {
@@ -953,6 +1108,10 @@ pub fn change_line(now: &Value, was: &Value, p: &str) -> Option<(String, String,
         }
         ["country", _, "new_name"] => (tr("Empire name").to_string(), none(), text(now, p)),
         ["name"] => (tr("Save name").to_string(), text(was, p), text(now, p)),
+        ["new_systems"] => {
+            let list = bodies::NewSystem::parse_all(&text(now, p)).unwrap_or_default();
+            (tr("New systems").to_string(), none(), or_none(list.iter().map(|n| format!("{} ({})", n.name, label(&n.star))).collect::<Vec<_>>().join(", ")))
+        }
         _ => return None,
     })
 }
@@ -1328,6 +1487,18 @@ mod tests {
         let feature = if kinds.contains(&"d_mineral_fields") { "d_mineral_fields" } else { kinds[0] };
         doc.set(&format!("/planets/planet/{capital}/new_deposits"), Value::from(feature)).unwrap();
         said.push(format!("- the system is now Test Haven, the capital Test Capital and the empire Test Empire; the capital has a new {} feature", label(feature)));
+        // A new system near home, linked to it: the first clear spot on a ring round it.
+        let (hx, hy) = (sys["coordinate"]["x"].as_f64().unwrap(), sys["coordinate"]["y"].as_f64().unwrap());
+        let spot = (0..72)
+            .map(|i| {
+                let a = (i as f64 * 37.0).to_radians();
+                let r = 20.0 + (i / 12) as f64 * 5.0;
+                (((hx + r * a.cos()) * 100.0).round() / 100.0, ((hy + r * a.sin()) * 100.0).round() / 100.0)
+            })
+            .find(|(x, y)| systems.values().all(|o| (o["coordinate"]["x"].as_f64().unwrap_or(1e9) - x).hypot(o["coordinate"]["y"].as_f64().unwrap_or(1e9) - y) >= 12.0))
+            .expect("a clear spot");
+        doc.set("/new_systems", Value::from(format!("{}:{}:sc_pulsar:{home}:Test Pulsar", spot.0, spot.1))).unwrap();
+        said.push("- a new system, Test Pulsar (a pulsar), sits near home with a hyperlane to it".into());
         let rich = host.filter(|h| planet(*h)["colony"].is_null());
         if let Some(h) = rich {
             doc.set(&format!("/planets/planet/{h}/new_deposits"), Value::from("d_minerals_5")).unwrap();
@@ -1339,7 +1510,8 @@ mod tests {
         let Content::Tree(back) = &again.content else { panic!("edited save doesn't open") };
         assert!(crate::formats::verified(&again.content, &d.content), "the check before writing refuses it");
         let bv = &back.view;
-        assert_eq!(bv["galactic_object"][home]["hyperlane_targets"], mine.join(" "));
+        // Home's lanes as edited, then the new system's.
+        assert_eq!(bv["galactic_object"][home]["hyperlane_targets"], format!("{} {}", mine.join(" "), bv["last_created_system"]));
         if let Some((k, _)) = near {
             assert!(bv["galactic_object"][k]["hyperlane_targets"].as_str().unwrap().split_whitespace().any(|x| x == home));
         }
@@ -1359,6 +1531,9 @@ mod tests {
         assert!(meta.contains("name=\"Test Empire\""));
         let deps = bv["planets"]["planet"][capital.to_string()]["deposits"].as_array().unwrap();
         assert_eq!(bv["deposit"][deps.last().unwrap().to_string()]["type"], feature);
+        let pulsar = bv["galactic_object"].as_object().unwrap().iter().find(|(_, o)| name_of(o.get("name")) == "Test Pulsar").map(|(k, _)| k.clone()).expect("the new system");
+        assert_eq!(bv["galactic_object"][&pulsar]["hyperlane_targets"], home.as_str());
+        assert_eq!(bv["last_created_system"].as_i64().unwrap().to_string(), pulsar);
         if let Some(h) = rich {
             let deps = bv["planets"]["planet"][h.to_string()]["deposits"].as_array().unwrap();
             assert_eq!(bv["deposit"][deps.last().unwrap().to_string()]["type"], "d_minerals_5");

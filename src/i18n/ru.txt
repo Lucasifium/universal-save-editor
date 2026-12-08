@@ -38291,3 +38291,39 @@ A colony is offered planet features only: resource deposits are mined from orbit
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Месторождения ресурсов добываются с орбиты; особенности планеты действуют, когда тело колонизировано.
 
+
+# src/game_ui/stellaris.rs
+
+Click where the new system goes
+= Щёлкните там, где будет новая система
+
+New system {0}
+= Новая система {0}
+
+Click an empty spot on the map.
+= Щёлкните по пустому месту на карте.
+
+Add a system
+= Добавить систему
+
+Pick a place on the map for a new star system
+= Выбрать место на карте для новой звёздной системы
+
+Add system
+= Добавить систему
+
+Too close to another system; pick a spot further away.
+= Слишком близко к другой системе; выберите место дальше.
+
+A name can't be empty or hold quotes, semicolons or backslashes.
+= Имя не может быть пустым и содержать кавычки, точки с запятой или обратные косые черты.
+
+Don't add this system
+= Не добавлять эту систему
+
+A new system is written with its star when you save; open the save again to add its planets.
+= Новая система записывается со своей звездой при сохранении; откройте сохранение снова, чтобы добавить планеты.
+
+New systems
+= Новые системы
+

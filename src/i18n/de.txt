@@ -38290,3 +38290,39 @@ A colony is offered planet features only: resource deposits are mined from orbit
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Ressourcenvorkommen werden aus dem Orbit abgebaut; Planetenmerkmale wirken, sobald der Himmelskörper kolonisiert ist.
 
+
+# src/game_ui/stellaris.rs
+
+Click where the new system goes
+= Klicke dorthin, wo das neue System hin soll
+
+New system {0}
+= Neues System {0}
+
+Click an empty spot on the map.
+= Klicke auf eine freie Stelle der Karte.
+
+Add a system
+= System hinzufügen
+
+Pick a place on the map for a new star system
+= Einen Platz auf der Karte für ein neues Sternsystem wählen
+
+Add system
+= System hinzufügen
+
+Too close to another system; pick a spot further away.
+= Zu nah an einem anderen System; wähle eine Stelle weiter weg.
+
+A name can't be empty or hold quotes, semicolons or backslashes.
+= Ein Name darf nicht leer sein und keine Anführungszeichen, Semikolons oder Backslashes enthalten.
+
+Don't add this system
+= Dieses System nicht hinzufügen
+
+A new system is written with its star when you save; open the save again to add its planets.
+= Ein neues System wird beim Speichern mit seinem Stern geschrieben; öffne den Spielstand erneut, um Planeten hinzuzufügen.
+
+New systems
+= Neue Systeme
+

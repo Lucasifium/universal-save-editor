@@ -38291,3 +38291,39 @@ A colony is offered planet features only: resource deposits are mined from orbit
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Kaynak yatakları yörüngeden çıkarılır; gezegen özellikleri cisim kolonileştirilince işe yarar.
 
+
+# src/game_ui/stellaris.rs
+
+Click where the new system goes
+= Yeni sistemin gideceği yere tıklayın
+
+New system {0}
+= Yeni sistem {0}
+
+Click an empty spot on the map.
+= Haritada boş bir yere tıklayın.
+
+Add a system
+= Sistem ekle
+
+Pick a place on the map for a new star system
+= Haritada yeni bir yıldız sistemi için yer seçin
+
+Add system
+= Sistemi ekle
+
+Too close to another system; pick a spot further away.
+= Başka bir sisteme çok yakın; daha uzak bir yer seçin.
+
+A name can't be empty or hold quotes, semicolons or backslashes.
+= Ad boş olamaz; tırnak, noktalı virgül veya ters eğik çizgi içeremez.
+
+Don't add this system
+= Bu sistemi ekleme
+
+A new system is written with its star when you save; open the save again to add its planets.
+= Yeni sistem kaydedince yıldızıyla birlikte yazılır; gezegen eklemek için kaydı yeniden açın.
+
+New systems
+= Yeni sistemler
+

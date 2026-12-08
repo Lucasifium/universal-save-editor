@@ -55,7 +55,7 @@ My favourites so far:
   asteroid and rocket interior, plus duplicants, rockets and world settings.
 - **Stellaris save editor and galaxy map editor**: a clickable, zoomable galaxy map with every empire's territory;
   change planet classes and sizes, add or remove planets and moons, swap or add deposits, rename systems,
-  planets and your empire, add or cut hyperlanes, and edit resources and leaders.
+  planets and your empire, add or cut hyperlanes, add new star systems, and edit resources and leaders.
 
 ## Run
 

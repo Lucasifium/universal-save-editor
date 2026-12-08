@@ -38341,3 +38341,39 @@ A colony is offered planet features only: resource deposits are mined from orbit
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 资源从轨道上开采；行星特征在天体被殖民后生效。
 
+
+# src/game_ui/stellaris.rs
+
+Click where the new system goes
+= 点击新星系要放的位置
+
+New system {0}
+= 新星系 {0}
+
+Click an empty spot on the map.
+= 请点击地图上的空白处。
+
+Add a system
+= 添加星系
+
+Pick a place on the map for a new star system
+= 在地图上为新的恒星系选一个位置
+
+Add system
+= 添加星系
+
+Too close to another system; pick a spot further away.
+= 离其他星系太近；请选更远的位置。
+
+A name can't be empty or hold quotes, semicolons or backslashes.
+= 名称不能为空，也不能包含引号、分号或反斜杠。
+
+Don't add this system
+= 不添加这个星系
+
+A new system is written with its star when you save; open the save again to add its planets.
+= 新星系会在保存时连同恒星一起写入；重新打开存档即可为它添加行星。
+
+New systems
+= 新星系
+

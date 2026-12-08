@@ -72,7 +72,7 @@ pub(super) fn marked(p: &str) -> bool {
             Some((_, k)) => matches!(k, "name" | "moons" | "last_bombardment" | "entity_name" | "entity" | "deposits"),
         };
     }
-    if p == "/deposit" || p.starts_with("/country/") && (p.ends_with("/name") || p.ends_with("/surveyed_deposit_holders")) && p.matches('/').count() == 3 {
+    if p == "/deposit" || p == "/galactic_object" || p == "/last_created_system" || p.starts_with("/country/") && (p.ends_with("/name") || p.ends_with("/surveyed_deposit_holders")) && p.matches('/').count() == 3 {
         return true;
     }
     if let Some(rest) = p.strip_prefix("/galactic_object/") {
@@ -129,6 +129,61 @@ impl Item {
 }
 
 /// A number as the game writes coordinates: up to five decimals, no trailing zeros.
+/// The stars a new system can have: the single stars, black holes, pulsars and neutron stars.
+pub const STARS: &[&str] = &["sc_g", "sc_k", "sc_m", "sc_f", "sc_a", "sc_b", "sc_m_giant", "sc_t", "sc_black_hole", "sc_pulsar", "sc_neutron_star"];
+
+/// The class of the body that is a system's star.
+fn star_body(star: &str) -> String {
+    let s = star.strip_prefix("sc_").unwrap_or(star);
+    if matches!(s, "black_hole" | "pulsar" | "neutron_star") {
+        format!("pc_{s}")
+    } else {
+        format!("pc_{s}_star")
+    }
+}
+
+/// A new star system, one of the `new_systems` value's entries `x:y:star:lanes:name` (lanes
+/// are system ids separated by spaces; entries are separated by `;`).
+#[derive(Clone, Debug, PartialEq)]
+pub struct NewSystem {
+    pub x: f64,
+    pub y: f64,
+    pub star: String,
+    pub lanes: Vec<u32>,
+    pub name: String,
+}
+
+impl NewSystem {
+    pub fn parse_all(s: &str) -> Result<Vec<NewSystem>, String> {
+        let mut out = vec![];
+        for e in s.split(';').map(str::trim).filter(|e| !e.is_empty()) {
+            let f: Vec<&str> = e.splitn(5, ':').collect();
+            let [x, y, star, lanes, name] = f.as_slice() else { return Err(format!("{e} is not a new system")) };
+            let x: f64 = x.parse().map_err(|_| format!("{e} has no place"))?;
+            let y: f64 = y.parse().map_err(|_| format!("{e} has no place"))?;
+            let lanes = lanes.split_whitespace().map(|w| w.parse::<u32>().map_err(|_| format!("{w} is not a system id"))).collect::<Result<Vec<_>, _>>()?;
+            out.push(NewSystem { x, y, star: star.to_string(), lanes, name: name.trim().to_string() });
+        }
+        Ok(out)
+    }
+
+    pub fn text_all(list: &[NewSystem]) -> String {
+        list.iter().map(|n| format!("{}:{}:{}:{}:{}", num(n.x), num(n.y), n.star, n.lanes.iter().map(u32::to_string).collect::<Vec<_>>().join(" "), n.name)).collect::<Vec<_>>().join(";")
+    }
+}
+
+/// Where new systems go: the start of the `galactic_object` table's closing line, its entries'
+/// indentation, the first free id, the `last_created_system` value, and every system's place
+/// and `index` (a new system takes its nearest neighbour's).
+#[derive(Debug, Default)]
+pub(super) struct Galaxy {
+    end: usize,
+    indent: Vec<u8>,
+    next: u32,
+    last_created: Option<(usize, usize)>,
+    points: Vec<(u32, f64, f64, Option<i64>)>,
+}
+
 fn num(f: f64) -> String {
     let s = format!("{f:.5}");
     let s = s.trim_end_matches('0').trim_end_matches('.');
@@ -161,6 +216,8 @@ pub(super) struct Bodies {
     /// Each empire's list of the bodies it has surveyed: the empire, those bodies, where a new
     /// one goes (the start of the list's closing line) and the entries' indentation.
     surveys: Vec<(u32, HashSet<u32>, usize, Vec<u8>)>,
+    /// Where new systems go, when the galaxy can take them.
+    pub(super) galaxy: Option<Galaxy>,
 }
 
 #[derive(Debug)]
@@ -328,6 +385,41 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
             let mut indent = ind.to_vec();
             indent.push(b'\t');
             out.deposit_end = Some((ls, high.map_or(0, |h| h + 1), indent));
+        }
+    }
+    // New systems go at the end of the `galactic_object` table, with the next free id.
+    if let (Some(&(_, close)), Some(Value::Object(m))) = (b.marks.get("/galactic_object"), view.get("galactic_object")) {
+        let ls = line_start(d, toks[close].start);
+        let first = m.keys().next().and_then(|k| b.marks.get(&format!("/galactic_object/{k}/name"))).map(|_| ());
+        let entry_indent = {
+            let mut i = d[ls..toks[close].start].to_vec();
+            i.push(b'\t');
+            i
+        };
+        if d[ls..toks[close].start].iter().all(|c| matches!(c, b' ' | b'\t')) && first.is_some() {
+            let high = m.keys().filter_map(|k| k.parse::<u32>().ok()).max();
+            let last_created = b.marks.get("/last_created_system").map(|&mk| value(mk));
+            let last_n = last_created.and_then(|(a, z)| std::str::from_utf8(&d[a..z]).ok()?.parse::<u32>().ok());
+            let next = high.map_or(0, |h| h + 1).max(last_n.map_or(0, |n| n + 1));
+            let points = m
+                .iter()
+                .filter_map(|(k, v)| {
+                    let c = v.get("coordinate")?;
+                    Some((k.parse().ok()?, c.get("x")?.as_f64()?, c.get("y")?.as_f64()?, v.get("index").and_then(Value::as_i64)))
+                })
+                .collect();
+            out.galaxy = Some(Galaxy { end: ls, indent: entry_indent, next, last_created, points });
+        }
+    }
+    if out.galaxy.is_some() {
+        let at = out.galaxy.as_ref().unwrap().end;
+        b.editable.insert("/new_systems".into(), b.leaves.len());
+        b.leaf_ptrs.push("/new_systems".into());
+        b.leaves.push(Leaf { start: at, end: at, kind: Kind::Systems });
+        // Moved on with each new system.
+        b.editable.remove("/last_created_system");
+        if let Some(o) = view.as_object_mut() {
+            o.insert("new_systems".into(), Value::from(""));
         }
     }
     // What each empire has surveyed: a body added to a system it has surveyed is surveyed too,
@@ -658,11 +750,49 @@ impl Bodies {
     /// The edits that give systems these bodies, and the entries of the bodies taken out
     /// (edits inside them are dropped).
     #[allow(clippy::type_complexity)]
-    pub(super) fn patches(&self, d: &[u8], changed: &[(usize, Vec<Item>)], renamed: &HashMap<usize, Vec<u8>>) -> Result<(Vec<(usize, usize, Vec<u8>)>, Vec<(usize, usize)>), String> {
+    /// New systems, checked: a star they can have, a place clear of other systems, lanes to
+    /// systems that exist (none twice) and a name the save can hold.
+    pub(super) fn new_systems(&self, v: &Value, utf8: bool) -> Result<Vec<NewSystem>, String> {
+        let g = self.galaxy.as_ref().ok_or("this save's galaxy can't take new systems")?;
+        let list = NewSystem::parse_all(v.as_str().ok_or("expected new systems")?)?;
+        if list.len() > 50 {
+            return Err("at most 50 new systems at a time".into());
+        }
+        let mut placed: Vec<(f64, f64)> = vec![];
+        for n in &list {
+            if !STARS.contains(&n.star.as_str()) {
+                return Err(format!("{} is not a star a new system can have", n.star));
+            }
+            if !n.x.is_finite() || !n.y.is_finite() || n.x.abs() > 3000.0 || n.y.abs() > 3000.0 {
+                return Err("a new system has to be in the galaxy".into());
+            }
+            if g.points.iter().map(|p| (p.1, p.2)).chain(placed.iter().copied()).any(|(x, y)| (x - n.x).hypot(y - n.y) < 5.0) {
+                return Err("a new system can't sit on top of another".into());
+            }
+            placed.push((n.x, n.y));
+            for (i, l) in n.lanes.iter().enumerate() {
+                if !g.points.iter().any(|p| p.0 == *l) {
+                    return Err(format!("there is no system {l}"));
+                }
+                if n.lanes[..i].contains(l) {
+                    return Err(format!("system {l} is listed twice"));
+                }
+            }
+            if n.name.contains(';') {
+                return Err("a name can't have a semicolon".into());
+            }
+            literal_name(b"", utf8, 0, &n.name)?;
+        }
+        Ok(list)
+    }
+
+    #[allow(clippy::type_complexity)]
+    pub(super) fn patches(&self, d: &[u8], changed: &[(usize, Vec<Item>)], renamed: &HashMap<usize, Vec<u8>>, new_sys: &[NewSystem]) -> Result<(Vec<(usize, usize, Vec<u8>)>, Vec<(usize, usize)>, Vec<(u32, f64, f64, Vec<u32>)>), String> {
         let mut out: Vec<(usize, usize, Vec<u8>)> = vec![];
         let mut gone = vec![];
-        if changed.is_empty() {
-            return Ok((out, gone));
+        let mut made: Vec<(u32, f64, f64, Vec<u32>)> = vec![];
+        if changed.is_empty() && new_sys.is_empty() {
+            return Ok((out, gone, made));
         }
         let mut dead = self.dead.iter();
         let mut appended: Vec<String> = vec![];
@@ -816,6 +946,59 @@ impl Bodies {
                 None => out.push((b.after_bombardment, b.after_bombardment, text.into_bytes())),
             }
         }
+        // New systems, each with its star as its one body.
+        if !new_sys.is_empty() {
+            let g = self.galaxy.as_ref().ok_or("this save's galaxy can't take new systems")?;
+            if self.end.is_none() {
+                return Err("this save's list of planets can't be added to".into());
+            }
+            let gi = String::from_utf8_lossy(&g.indent).into_owned();
+            let gk = format!("{gi}\t");
+            let k = format!("{entry_indent}\t");
+            let mut text = String::new();
+            for (n_i, n) in new_sys.iter().enumerate() {
+                let sid = g.next + n_i as u32;
+                let (star, tomb) = match dead.next() {
+                    Some(&(old, span)) => ((old & SLOT_MASK) | (((old >> GENERATION_SHIFT) + 1) << GENERATION_SHIFT), Some(span)),
+                    None => {
+                        next += 1;
+                        (next - 1, None)
+                    }
+                };
+                let name = &n.name;
+                let e = format!(
+                    "{star}=\n{entry_indent}{{\n{k}planet_class=\"{}\"\n{k}planet_size=25\n{k}carrier_binary_flags=3\n{k}name=\n{k}{{\n{k}\tkey=\"{name}\"\n{k}\tliteral=yes\n{k}}}\n{k}coordinate=\n{k}{{\n{k}\tx=0\n{k}\ty=0\n{k}\torigin={sid}\n{k}\trandomized=no\n{k}}}\n{k}orbit=0\n{k}last_bombardment=\t\t\t\"0.01.01\"\n{k}planet_orbitals=\n{k}{{\n{k}}}\n{k}bombardment_damage=0\n{k}entity=0\n{entry_indent}}}",
+                    star_body(&n.star)
+                );
+                match tomb {
+                    Some((a, z)) => out.push((a, z, e.into_bytes())),
+                    None => appended.push(format!("{entry_indent}{e}\n")),
+                }
+                // Its `index` is its nearest neighbour's.
+                let index = g.points.iter().filter_map(|p| p.3.map(|i| ((p.1 - n.x).hypot(p.2 - n.y), i))).min_by(|a, b| a.0.total_cmp(&b.0)).map_or(0, |p| p.1);
+                let mut lanes = String::new();
+                if !n.lanes.is_empty() {
+                    lanes += &format!("{gk}hyperlane=\n{gk}{{\n{gk}\t\n");
+                    for t in &n.lanes {
+                        let o = g.points.iter().find(|p| p.0 == *t).ok_or_else(|| format!("there is no system {t}"))?;
+                        let length = (n.x - o.1).hypot(n.y - o.2).floor() as i64;
+                        lanes += &format!("{gk}\t{{\n{gk}\t\tto={t}\n{gk}\t\tlength={length}\n{gk}\t}}\n \n");
+                    }
+                    lanes += &format!("{gk}}}\n");
+                }
+                text += &format!(
+                    "{gi}{sid}=\n{gi}{{\n{gk}coordinate=\n{gk}{{\n{gk}\tx={}\n{gk}\ty={}\n{gk}\torigin=4294967295\n{gk}\trandomized=no\n{gk}}}\n{gk}name=\n{gk}{{\n{gk}\tkey=\"{name}\"\n{gk}\tliteral=yes\n{gk}}}\n{gk}planet={star}\n{gk}star_class=\"{}\"\n{lanes}{gk}flags=\n{gk}{{\n{gk}}}\n{gk}initializer=\"basic_init_01\"\n{gk}inner_radius=150\n{gk}outer_radius=250\n{gk}starbases=\n{gk}{{\n{gk}\t4294967295 \n{gk}}}\n{gk}sector=4294967295\n{gk}index={index}\n{gk}storm=4294967295\n{gi}}}\n",
+                    num(n.x),
+                    num(n.y),
+                    n.star
+                );
+                made.push((sid, n.x, n.y, n.lanes.clone()));
+            }
+            out.push((g.end, g.end, text.into_bytes()));
+            if let Some((a, z)) = g.last_created {
+                out.push((a, z, (g.next + new_sys.len() as u32 - 1).to_string().into_bytes()));
+            }
+        }
         if !appended.is_empty() {
             out.push((end_at, end_at, appended.concat().into_bytes()));
         }
@@ -823,7 +1006,7 @@ impl Bodies {
             let at = self.surveys[i].2;
             out.push((at, at, text.into_bytes()));
         }
-        Ok((out, gone))
+        Ok((out, gone, made))
     }
 }
 

@@ -38372,3 +38372,39 @@ A colony is offered planet features only: resource deposits are mined from orbit
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 資源は軌道上から採掘されます。惑星の特徴は天体に植民すると効果を発揮します。
 
+
+# src/game_ui/stellaris.rs
+
+Click where the new system goes
+= 新しい星系を置く場所をクリック
+
+New system {0}
+= 新しい星系 {0}
+
+Click an empty spot on the map.
+= マップの空いている場所をクリックしてください。
+
+Add a system
+= 星系を追加
+
+Pick a place on the map for a new star system
+= 新しい恒星系を置く場所をマップで選ぶ
+
+Add system
+= 星系を追加
+
+Too close to another system; pick a spot further away.
+= 他の星系に近すぎます。もっと離れた場所を選んでください。
+
+A name can't be empty or hold quotes, semicolons or backslashes.
+= 名前は空にできず、引用符・セミコロン・バックスラッシュは使えません。
+
+Don't add this system
+= この星系を追加しない
+
+A new system is written with its star when you save; open the save again to add its planets.
+= 新しい星系は保存時に恒星とともに書き込まれます。惑星を追加するにはセーブを開き直してください。
+
+New systems
+= 新しい星系
+

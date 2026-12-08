@@ -102,6 +102,8 @@ enum Kind {
     Name,
     /// Deposits to add to a Stellaris body (its id), as kinds separated by spaces.
     Deposits(u32),
+    /// New Stellaris star systems, as `bodies::NewSystem`s.
+    Systems,
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -589,11 +591,22 @@ impl Lanes {
 
     /// The edits that give systems these lanes: the systems changed, and the systems at the
     /// other end of a lane added or cut, so every lane runs both ways as the game keeps them.
-    fn patches(&self, d: &[u8], changed: &[(usize, Vec<u32>)]) -> Vec<(usize, usize, Vec<u8>)> {
+    #[allow(clippy::type_complexity)]
+    fn patches(&self, d: &[u8], changed: &[(usize, Vec<u32>)], made: &[(u32, f64, f64, Vec<u32>)]) -> Result<Vec<(usize, usize, Vec<u8>)>, String> {
         let orig = |i: usize| self.systems[i].entries.iter().map(|e| e.0).collect::<Vec<u32>>();
         let mut now: HashMap<usize, Vec<u32>> = HashMap::new();
         for (i, t) in changed {
             now.insert(*i, t.clone());
+        }
+        // New systems' lanes, at the systems they lead to.
+        for (id, _, _, to) in made {
+            for t in to {
+                let j = *self.by_id.get(t).ok_or_else(|| format!("system {t}'s hyperlanes can't be changed"))?;
+                let list = now.entry(j).or_insert_with(|| orig(j));
+                if !list.contains(id) {
+                    list.push(*id);
+                }
+            }
         }
         for (i, t) in changed {
             let before = orig(*i);
@@ -628,8 +641,11 @@ impl Lanes {
                 let entry = match s.entries.iter().find(|e| e.0 == to) {
                     Some((_, (a, b))) => String::from_utf8_lossy(&d[*a..*b]).into_owned(),
                     None => {
-                        let o = &self.systems[self.by_id[&to]];
-                        let length = (s.x - o.x).hypot(s.y - o.y).floor() as i64;
+                        let (ox, oy) = match self.by_id.get(&to) {
+                            Some(&j) => (self.systems[j].x, self.systems[j].y),
+                            None => made.iter().find(|m| m.0 == to).map(|m| (m.1, m.2)).ok_or_else(|| format!("there is no system {to}"))?,
+                        };
+                        let length = (s.x - ox).hypot(s.y - oy).floor() as i64;
                         format!("{{\n{ind}\t\tto={to}\n{ind}\t\tlength={length}\n{ind}\t}}")
                     }
                 };
@@ -641,7 +657,7 @@ impl Lanes {
             }
             out.push((s.span.0, s.span.1, text.into_bytes()));
         }
-        out
+        Ok(out)
     }
 }
 
@@ -665,6 +681,10 @@ impl PdxBackend {
             }
             Kind::Deposits(_) => {
                 self.bodies.deposit_kinds(v)?;
+                return Ok(vec![]);
+            }
+            Kind::Systems => {
+                self.bodies.new_systems(v, self.utf8)?;
                 return Ok(vec![]);
             }
             Kind::Name => bodies::literal_name(&self.data, self.utf8, leaf.start, v.as_str().ok_or("expected a name")?)?,
@@ -693,7 +713,7 @@ impl Backend for PdxBackend {
         if changes.is_empty() {
             return Ok(self.data.as_ref().clone());
         }
-        let (mut lanes, mut systems, mut deposits) = (vec![], vec![], vec![]);
+        let (mut lanes, mut systems, mut deposits, mut new_sys) = (vec![], vec![], vec![], vec![]);
         let mut edits: Vec<(Leaf, Vec<u8>)> = vec![];
         for (l, v) in changes {
             let leaf = self.leaves[*l];
@@ -701,6 +721,7 @@ impl Backend for PdxBackend {
                 Kind::Lanes(i) => lanes.push((i, self.lanes.targets(i, v)?)),
                 Kind::Bodies(i) => systems.push((i, self.bodies.items(i, v)?)),
                 Kind::Deposits(p) => deposits.push((p, self.bodies.deposit_kinds(v)?)),
+                Kind::Systems => new_sys = self.bodies.new_systems(v, self.utf8)?,
                 _ => {
                     edits.push((leaf, self.encode(&leaf, v)?));
                     // A new class takes its own model, as the game's `change_pc` gives it.
@@ -710,11 +731,12 @@ impl Backend for PdxBackend {
                 }
             }
         }
-        let mut patches = self.lanes.patches(&self.data, &lanes);
         // New names, by where the old one starts: a new body named after its system or planet
         // takes the new one.
         let renamed: HashMap<usize, Vec<u8>> = edits.iter().filter(|(l, _)| l.kind == Kind::Name).map(|(l, b)| (l.start, b.clone())).collect();
-        let (more, gone) = self.bodies.patches(&self.data, &systems, &renamed)?;
+        let (more, gone, made) = self.bodies.patches(&self.data, &systems, &renamed, &new_sys)?;
+        // A new system's lanes are written at their far ends with the other lane changes.
+        let mut patches = self.lanes.patches(&self.data, &lanes, &made)?;
         patches.extend(more);
         patches.extend(self.bodies.deposit_patches(&deposits, &gone)?);
         // Edits inside a body taken out go with it.
@@ -759,7 +781,7 @@ impl Backend for PdxBackend {
     /// Hyperlanes rewrite whole blocks (at both ends of a lane), so the file reads back with
     /// more changed than the one value edited.
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_) | Kind::Name | Kind::Deposits(_)) || self.bodies.models.contains_key(&leaf)
+        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_) | Kind::Name | Kind::Deposits(_) | Kind::Systems) || self.bodies.models.contains_key(&leaf)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -824,6 +846,8 @@ const STELLARIS_FIELDS: &[&str] = &[
     "/country/*/name",
     "/country/*/surveyed_deposit_holders",
     "/planets/planet/*/surveyed_by",
+    "/galactic_object/*/index",
+    "/last_created_system",
 ];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -1053,6 +1077,42 @@ mod tests {
         let last = parse(&again.to_bytes().unwrap()).unwrap();
         assert!(last.view["planets"]["planet"]["2"].get("moons").is_none());
         assert_eq!(last.view["planets"]["planet"][moon], "none");
+    }
+
+    #[test]
+    fn systems_can_be_added() {
+        let planets = body(1, "pc_g_star", "key=\"Sol\"", 0.0, "");
+        let t = star_system("\t\tplanet=1\n", &planets).replace("\t\tstar_class=\"sc_g\"\n", "\t\tstar_class=\"sc_g\"\n\t\tindex=7\n") + "last_created_system=0\n";
+        let mut doc = parse(t.as_bytes()).unwrap();
+        assert_eq!(doc.view["new_systems"], "");
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        for bad in ["100:0:sc_q::Nova", "1:1:sc_k::Nova", "100:0:sc_k:5:Nova", "100:0:sc_k:0 0:Nova", "100:0:sc_k::", "100:0:sc_k::a\"b", "100:0", "100:0:sc_k::A;100:2:sc_k::B"] {
+            assert!(doc.set("/new_systems", Value::from(bad)).is_err(), "{bad}");
+        }
+        doc.set("/new_systems", Value::from("-100:0:sc_k:0:Nova;0:-200:sc_black_hole::Void")).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        if std::env::var("SHOW_BODIES").is_ok() {
+            println!("{out}");
+        }
+        let back = parse(out.as_bytes()).unwrap();
+        assert!(doc.reshaped() && doc.agrees_with(&back));
+        let v = &back.view;
+        let nova = &v["galactic_object"]["1"];
+        assert_eq!((nova["name"]["key"].as_str(), nova["star_class"].as_str(), nova["coordinate"]["x"].as_f64(), nova["index"].as_i64()), (Some("Nova"), Some("sc_k"), Some(-100.0), Some(7)));
+        assert_eq!((nova["hyperlane_targets"].as_str(), v["galactic_object"]["0"]["hyperlane_targets"].as_str()), (Some("0"), Some("1")));
+        assert_eq!(v["galactic_object"]["0"]["hyperlane"][0]["length"], 100);
+        assert_eq!(v["galactic_object"]["2"]["star_class"], "sc_black_hole");
+        assert!(v["galactic_object"]["2"].get("hyperlane").is_none());
+        // Each with its star, the next free bodies, and the counter moved on.
+        let star = nova["bodies"].as_str().unwrap().to_string();
+        assert_eq!(v["planets"]["planet"][&star]["planet_class"], "pc_k_star");
+        assert_eq!(v["planets"]["planet"][&star]["coordinate"]["origin"], 1);
+        assert_eq!(v["planets"]["planet"][v["galactic_object"]["2"]["bodies"].as_str().unwrap()]["planet_class"], "pc_black_hole");
+        assert_eq!(v["last_created_system"], 2);
+        // A new system's planets can then be added like any other's.
+        let mut again = parse(out.as_bytes()).unwrap();
+        again.set("/galactic_object/1/bodies", Value::from(format!("{star} +pc_barren:10:60:0"))).unwrap();
+        parse(&again.to_bytes().unwrap()).unwrap();
     }
 
     #[test]
