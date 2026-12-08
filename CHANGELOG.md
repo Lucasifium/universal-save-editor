@@ -2,6 +2,10 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## Unreleased
+
+- Slime Rancher: the vacpack upgrades (health, energy, tank size, jetpack, run, treasure cracker and more) can be switched on or off, and the items and counts in the vacpack slots and the ranch's storage slots can be changed by item name; not yet tried in the game
+
 ## 0.9.9
 
 > Attack on Titan 3 is supported: money, renown, every item and the motivation points, plus Final Fantasy VII and X-2 items

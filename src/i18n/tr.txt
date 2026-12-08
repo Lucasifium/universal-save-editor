@@ -12203,8 +12203,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Bir .a7s kaydı (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Jetonlar şirketinizin parasıdır; yükleme ekranındaki rakam bunlarla değişir. Şirketinizin deposundaki diğer miktarlar Ağaç'ta GUID'ye göre bulunur.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun; Slime Rancher 2 henüz okunmuyor). Yükleme ekranındaki newbuck değeri sizinkilerle değişir. Maksimumunuzun üzerindeki enerji oyun tarafından kısılır.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher içindeki bir .sav (ilk oyun; Slime Rancher 2 henüz okunmuyor). Yükleme ekranındaki newbuck değeri sizinkilerle değişir. Maksimumunuzun üzerindeki enerji oyun tarafından kısılır. Sırt çantası yuvaları oyunun eşya kimliğini alır (liste adı gösterir); eşyası veya miktarı olmayan yuva boşaltılır ve tank boyutunu aşan miktarları oyun kısaltabilir.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny içindeki bir .savegame (bir zip; MobileObjects.save dosyası düzenlenir, geri kalanı korunur). Para, kamp malzemeleri ve her karakterin deneyimi, özellikleri, yetenek puanları ve yetenekleri.
@@ -28178,8 +28178,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = Oyun ekranı: ad, altın, deneyim, oynama süresi, ekip üyeleri ile eşya, silah ve zırh kimlikleri; kaydın .NET BinaryFormatter verisi açılır ve geri yazılır. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= Oyun ekranı: newbucks (yükleme ekranındaki kopya onu izler), can, enerji, radyasyon ve balçık anahtarları, yerinde değiştirilir. 1.4 sürümünün herkese açık kayıtlarında denetlendi, henüz oyunda denenmedi; Slime Rancher 2 henüz okunmuyor
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= Oyun ekranı: newbucks (yükleme ekranındaki kopya onu izler), can, enerji, radyasyon ve balçık anahtarları, yerinde değiştirilir. 1.4 sürümünün herkese açık kayıtlarında denetlendi, henüz oyunda denenmedi; Slime Rancher 2 henüz okunmuyor (süpürge yükseltmeleri ile süpürgenin ve çiftlik deposunun yuvalarındaki eşyalar, yerinde değiştirilir)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Oyun ekranı: külçeler, galibiyetler, ölümler ve oynanan oyunlar ile her ajan, eşya, özellik ve kat için kilidinin açık olup olmadığı ve maliyeti. Herkese açık bir kilit açma dosyasında denetlendi, henüz oyunda denenmedi
@@ -37937,3 +37937,72 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Oyun ekranı: para, ün ve envanter sekmelerinde her eşyanın adıyla sayısı (her sekme için bir «Hepsini en yükseğe» düğmesiyle, anahtar eşyalar için asla) ve Cesaret, Bilgi ve Liderlik motivasyon puanları. Kayıt şifrelemesi çözülür ve geri konur. Ün yalnızca rütbeyi ve beceri kapasitesini değiştirir, gerçek bir rütbe atlamasının ödüllerini değil. Oyunda henüz denenmedi
 
+
+Health 1
+= Sağlık 1
+
+Health 2
+= Sağlık 2
+
+Health 3
+= Sağlık 3
+
+Health 4
+= Sağlık 4
+
+Energy 1
+= Enerji 1
+
+Energy 2
+= Enerji 2
+
+Energy 3
+= Enerji 3
+
+Tank 1
+= Tank 1
+
+Tank 2
+= Tank 2
+
+Tank 3
+= Tank 3
+
+Tank 4
+= Tank 4
+
+Run 1
+= Koşu 1
+
+Run 2
+= Koşu 2
+
+Cracker 1
+= Kıran 1
+
+Cracker 2
+= Kıran 2
+
+Cracker 3
+= Kıran 3
+
+Jetpack
+= Jetpack
+
+Jetpack efficiency
+= Jetpack verimi
+
+Air burst
+= Hava patlaması
+
+Water tank slot
+= Su tankı yuvası
+
+Vacpack slots
+= Elektrikli süpürge yuvaları
+
+Ranch storage slots
+= Çiftlik depo yuvaları
+
+Item id
+= Eşya kimliği

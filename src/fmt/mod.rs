@@ -43,6 +43,7 @@ pub mod re5;
 pub mod anno;
 pub mod fable;
 pub mod slime;
+pub mod slime_items;
 pub mod hzd;
 pub mod hzd_items;
 pub mod sleeping_dogs;

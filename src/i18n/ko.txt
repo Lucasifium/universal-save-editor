@@ -12203,8 +12203,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7s 세이브입니다(Documents\Anno 1800\accounts\<id>\<profile>\savegame). 코인은 회사의 자금이며, 불러오기 화면에 표시되는 수치도 이에 따라 바뀝니다. 회사 창고의 다른 수량은 트리에서 GUID별로 볼 수 있습니다.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher의 .sav입니다(첫 번째 게임이며 Slime Rancher 2는 아직 읽지 않습니다). 불러오기 화면의 newbucks는 내 newbucks에 따라 바뀝니다. 최대치를 넘는 에너지는 게임에서 잘라냅니다.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher의 .sav입니다(첫 번째 게임이며 Slime Rancher 2는 아직 읽지 않습니다). 불러오기 화면의 newbucks는 내 newbucks에 따라 바뀝니다. 최대치를 넘는 에너지는 게임에서 잘라냅니다. 진공 가방 칸에는 게임의 아이템 ID를 넣습니다(목록에 이름이 표시됨). 아이템이나 수량이 없는 칸은 비워지며, 탱크 크기를 넘는 수량은 게임이 줄일 수 있습니다.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyranny의 .savegame입니다(zip이며 그 안의 MobileObjects.save를 편집하고 나머지는 그대로 둡니다). 돈, 야영 물자, 각 캐릭터의 경험치, 능력치, 스킬 포인트, 스킬이 들어 있습니다.
@@ -28178,8 +28178,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = 게임 화면: 이름, 골드, 경험치, 플레이 시간, 파티원, 아이템/무기/방어구 ID. 세이브의 .NET BinaryFormatter 데이터를 열고 다시 기록합니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= 게임 화면: newbucks(로드 화면의 사본도 함께 변경), 체력, 에너지, 방사능, 슬라임 열쇠. 제자리에서 변경됩니다. 버전 1.4의 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Slime Rancher 2는 아직 읽을 수 없습니다
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= 게임 화면: newbucks(로드 화면의 사본도 함께 변경), 체력, 에너지, 방사능, 슬라임 열쇠. 제자리에서 변경됩니다. 버전 1.4의 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Slime Rancher 2는 아직 읽을 수 없습니다 (진공 가방 업그레이드와 진공 가방 칸 및 목장 저장 칸의 아이템을 그 자리에서 변경)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 게임 화면: 너깃, 승리, 사망, 플레이한 게임 수, 그리고 모든 요원, 아이템, 특성, 층의 해금 여부와 비용. 공개된 해금 파일로 확인했으며, 게임에서는 아직 시험하지 않았습니다
@@ -37937,3 +37937,72 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = 게임 화면: 돈, 명성, 인벤토리 탭별 모든 아이템의 보유 수를 이름으로 표시(탭마다 «모두 최대로» 버튼이 있으며 핵심 아이템에는 쓰지 않음), 그리고 용기·지식·통솔 동기 포인트. 저장 파일의 암호화는 풀렸다가 다시 적용됩니다. 명성은 계급과 스킬 용량만 바꾸며 진짜 계급 상승의 보상은 주어지지 않습니다. 게임에서는 아직 시험하지 않았습니다
 
+
+Health 1
+= 체력 1
+
+Health 2
+= 체력 2
+
+Health 3
+= 체력 3
+
+Health 4
+= 체력 4
+
+Energy 1
+= 에너지 1
+
+Energy 2
+= 에너지 2
+
+Energy 3
+= 에너지 3
+
+Tank 1
+= 탱크 1
+
+Tank 2
+= 탱크 2
+
+Tank 3
+= 탱크 3
+
+Tank 4
+= 탱크 4
+
+Run 1
+= 달리기 1
+
+Run 2
+= 달리기 2
+
+Cracker 1
+= 보물 깨기 1
+
+Cracker 2
+= 보물 깨기 2
+
+Cracker 3
+= 보물 깨기 3
+
+Jetpack
+= 제트팩
+
+Jetpack efficiency
+= 제트팩 효율
+
+Air burst
+= 에어 버스트
+
+Water tank slot
+= 물탱크 칸
+
+Vacpack slots
+= 진공 가방 칸
+
+Ranch storage slots
+= 목장 저장 칸
+
+Item id
+= 아이템 ID

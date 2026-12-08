@@ -12301,8 +12301,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = .a7sセーブ（Documents\Anno 1800\accounts\<id>\<profile>\savegame）。コインは会社のお金で、ロード画面の金額もこれで変わります。会社の倉庫にあるその他の数量はツリーにGUIDごとに表示されます。
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 内の.sav（初代ゲーム。Slime Rancher 2にはまだ対応していません）。ロード画面のnewbucksはあなたのnewbucksと一緒に変わります。最大値を超えたエネルギーはゲームにより引き下げられます。
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher 内の.sav（初代ゲーム。Slime Rancher 2にはまだ対応していません）。ロード画面のnewbucksはあなたのnewbucksと一緒に変わります。最大値を超えたエネルギーはゲームにより引き下げられます。バキュームの枠にはゲームのアイテムIDを入れます（一覧に名前が表示されます）。アイテムまたは数量のない枠は空になり、タンクの容量を超える数量はゲームにより切り詰められることがあります。
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Saved Games\Tyrannyの.savegame（zip。そのMobileObjects.saveを編集し、残りは保持されます）。お金、キャンプ用品、各キャラクターの経験値、能力値、スキルポイント、スキル。
@@ -28268,8 +28268,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = ゲーム画面: 名前、ゴールド、経験値、プレイ時間、パーティメンバー、アイテム、武器、防具の ID。セーブの .NET BinaryFormatter データを開き、書き戻します。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= ゲーム画面: newbuck (ロード画面側のコピーも連動)、体力、エネルギー、放射線とスライムのキー。その場で変更します。バージョン 1.4 の公開セーブで確認済みですが、ゲームではまだ試していません。Slime Rancher 2 にはまだ対応していません
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= ゲーム画面: newbuck (ロード画面側のコピーも連動)、体力、エネルギー、放射線とスライムのキー。その場で変更します。バージョン 1.4 の公開セーブで確認済みですが、ゲームではまだ試していません。Slime Rancher 2 にはまだ対応していません (バキュームの強化、バキュームの枠と牧場の貯蔵枠の中身を、その場で変更)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = ゲーム画面: ナゲット、勝利数、死亡回数、プレイしたゲーム数、およびすべてのエージェント、アイテム、特性、フロアのアンロック状況とコスト。公開されているアンロックファイルで確認済みですが、ゲームではまだ試していません
@@ -38018,3 +38018,72 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = ゲーム画面：お金、名声、インベントリの各タブのアイテム所持数を名前で表示（タブごとの「すべて最大に」ボタン付き、重要アイテムには使いません）、および勇気・知識・統率の動機づけポイント。セーブの暗号化は解除され、元に戻されます。名声は階級とスキル容量だけを変え、本当の階級アップの報酬は付与されません。ゲームではまだ試していません
 
+
+Health 1
+= 体力 1
+
+Health 2
+= 体力 2
+
+Health 3
+= 体力 3
+
+Health 4
+= 体力 4
+
+Energy 1
+= エネルギー 1
+
+Energy 2
+= エネルギー 2
+
+Energy 3
+= エネルギー 3
+
+Tank 1
+= タンク 1
+
+Tank 2
+= タンク 2
+
+Tank 3
+= タンク 3
+
+Tank 4
+= タンク 4
+
+Run 1
+= ラン 1
+
+Run 2
+= ラン 2
+
+Cracker 1
+= 宝箱開け 1
+
+Cracker 2
+= 宝箱開け 2
+
+Cracker 3
+= 宝箱開け 3
+
+Jetpack
+= ジェットパック
+
+Jetpack efficiency
+= ジェットパック効率
+
+Air burst
+= エアバースト
+
+Water tank slot
+= 水タンク枠
+
+Vacpack slots
+= バキューム枠
+
+Ranch storage slots
+= 牧場の貯蔵枠
+
+Item id
+= アイテムID

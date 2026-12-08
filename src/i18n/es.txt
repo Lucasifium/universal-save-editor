@@ -12237,8 +12237,8 @@ userN.dat. Money is stored divided by 10; the game's cap is 99,990.
 A .a7s save (Documents\\Anno 1800\\accounts\\<id>\\<profile>\\savegame). Coins are your company's money; the load screen's figure is changed with them. Other amounts of your company's storage are in the Tree, by GUID.
 = Una partida .a7s (Documents\Anno 1800\accounts\<id>\<profile>\savegame). Las monedas son el dinero de su empresa; con ellas se cambia la cifra de la pantalla de carga. Otras cantidades del almacén de su empresa están en el Árbol, por GUID.
 
-A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game.
-= Un .sav en %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (el primer juego; Slime Rancher 2 aún no se lee). Los newbucks de la pantalla de carga se cambian con los suyos. El juego reduce la energía que supere su máximo.
+A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game; Slime Rancher 2 isn't read yet). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Vacpack slots take a game item id (the list shows the name); a slot with no item or no count is emptied, and counts above your tank's size may be cut back by the game.
+= Un .sav en %USERPROFILE%\AppData\LocalLow\Monomi Park\Slime Rancher (el primer juego; Slime Rancher 2 aún no se lee). Los newbucks de la pantalla de carga se cambian con los suyos. El juego reduce la energía que supere su máximo. Los huecos de la mochila toman un ID de objeto del juego (la lista muestra el nombre); un hueco sin objeto o sin cantidad se vacía, y el juego puede recortar cantidades superiores al tamaño de tu tanque.
 
 A .savegame from Saved Games\\Tyranny (a zip; its MobileObjects.save is edited, the rest is kept). Money, camping supplies, and each character's experience, attributes, skill points and skills.
 = Un .savegame de Saved Games\Tyranny (un zip; se edita su MobileObjects.save y se conserva el resto). Dinero, suministros de acampada y la experiencia, los atributos, los puntos de habilidad y las habilidades de cada personaje.
@@ -28183,8 +28183,8 @@ Game screen: munny, difficulty, magic levels, the ten party members' level, expe
 Game screen: name, gold, experience, play time, party members and the item, weapon and armor ids; the save's .NET BinaryFormatter data is opened and written back. Checked on public saves, not yet tried in the game
 = Pantalla del juego: nombre, oro, experiencia, tiempo de juego, miembros del grupo y los ids de objetos, armas y armaduras; los datos .NET BinaryFormatter de la partida se abren y se escriben de nuevo. Comprobado con partidas públicas, aún no probado en el juego
 
-Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
-= Pantalla del juego: newbucks (la copia de la pantalla de carga las sigue), salud, energía, radiación y llaves de slime, modificados en el sitio. Comprobado con partidas públicas de la versión 1.4, aún no probado en el juego; Slime Rancher 2 aún no se lee
+Game screen: newbucks (the load screen's copy follows), health, energy, radiation and slime keys, the vacpack upgrades, and the items in the vacpack's slots and the ranch's storage slots, changed in place. Checked on public saves of version 1.4, not yet tried in the game; Slime Rancher 2 isn't read yet
+= Pantalla del juego: newbucks (la copia de la pantalla de carga las sigue), salud, energía, radiación y llaves de slime, modificados en el sitio. Comprobado con partidas públicas de la versión 1.4, aún no probado en el juego; Slime Rancher 2 aún no se lee (las mejoras de la mochila aspiradora y los objetos de sus huecos y de los huecos de almacén del rancho, cambiados en el sitio)
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Pantalla del juego: pepitas, victorias, muertes y partidas jugadas, y cada agente, objeto, rasgo y piso con si está desbloqueado y su coste. Comprobado con un archivo de desbloqueos público, aún no probado en el juego
@@ -37929,3 +37929,72 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Pantalla del juego: dinero, renombre y la cantidad de cada objeto por nombre en las pestañas del inventario (con un botón «Maximizar todo» por pestaña, nunca para objetos clave) y los puntos de motivación de Valentía, Conocimiento y Liderazgo. El cifrado de la partida se quita y se vuelve a poner. El renombre solo cambia el rango y la capacidad de habilidades, no las recompensas de un ascenso real. Aún no probado en el juego
 
+
+Health 1
+= Salud 1
+
+Health 2
+= Salud 2
+
+Health 3
+= Salud 3
+
+Health 4
+= Salud 4
+
+Energy 1
+= Energía 1
+
+Energy 2
+= Energía 2
+
+Energy 3
+= Energía 3
+
+Tank 1
+= Tanque 1
+
+Tank 2
+= Tanque 2
+
+Tank 3
+= Tanque 3
+
+Tank 4
+= Tanque 4
+
+Run 1
+= Carrera 1
+
+Run 2
+= Carrera 2
+
+Cracker 1
+= Cascador 1
+
+Cracker 2
+= Cascador 2
+
+Cracker 3
+= Cascador 3
+
+Jetpack
+= Jetpack
+
+Jetpack efficiency
+= Eficiencia del jetpack
+
+Air burst
+= Ráfaga de aire
+
+Water tank slot
+= Hueco del tanque de agua
+
+Vacpack slots
+= Huecos de la mochila aspiradora
+
+Ranch storage slots
+= Huecos de almacén del rancho
+
+Item id
+= ID de objeto
