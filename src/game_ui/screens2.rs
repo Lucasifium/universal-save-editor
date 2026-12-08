@@ -1464,7 +1464,6 @@ pub fn hogwarts_db(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("No resources in the bag."));
         }
         value_rows(ui, cx, "hl_res", &rows);
-        super::crafting::offer(super::Game::HogwartsDb, ui, cx);
         ui.weak(tr("How many of each ingredient and material you carry. The game caps most stacks at its own limits."));
     });
     let perks: Vec<(String, String)> = cx
@@ -2575,7 +2574,6 @@ pub fn death_stranding1(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
         ui.weak(tr("Facilities you have found or connected, with the materials stored at each. Connection level runs 0\u{2013}5."));
-        super::crafting::offer(super::Game::DeathStranding1, ui, cx);
     });
     ui.weak(tr("Needs the compression library that many games install (found automatically). The save's MD5 is written again when you save. Not yet tried in the game."));
 }
@@ -2730,7 +2728,6 @@ pub fn gow2018(ui: &mut Ui, cx: &mut GameCtx) {
     if !rows.is_empty() {
         panel(ui, "Resources", |ui| {
             value_rows(ui, cx, "gow_res", &rows);
-            super::crafting::gow2018_button(ui, cx, &slots[t]);
             ui.weak(tr("Includes Yggdrasil's dew (the stat boosts). Resources this save hasn't found yet aren't listed."));
         });
     }
@@ -2786,9 +2783,6 @@ pub fn gow_ragnarok(ui: &mut Ui, cx: &mut GameCtx) {
         }
         panel(ui, group, |ui| {
             value_rows(ui, cx, id, &rows);
-            if group == "Resources" {
-                super::crafting::offer(super::Game::GowRagnarok, ui, cx);
-            }
             if !note.is_empty() {
                 ui.weak(note); // i18n-ok: a name or value from the save, or already translated
             }

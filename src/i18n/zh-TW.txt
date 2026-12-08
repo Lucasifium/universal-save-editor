@@ -6047,9 +6047,6 @@ Fill every tank
 Filler
 = 填充物
 
-Fills Stagnant and Furious Blight to 999, the most players report the game holds. Ancient Souls (found once each) are left alone.
-= 將 Stagnant Blight 和 Furious Blight 設為 999,這是玩家反饋的遊戲上限。Ancient Soul(每種僅能獲得一次)不受影響。
-
 Final Fantasy IX
 = 最終幻想IX
 
@@ -9036,14 +9033,8 @@ Raise: P.Def
 Raise: Speed
 = 提升：速度
 
-Raises Bismor, Magnite, Croppa, Umanite, Jadiz, Enor Pearl, Phazyonite and the four brewing ingredients you already have. Credits, Data Cells, Error Cubes and Blank Cores are left alone.
-= 提升已擁有的 Bismor、Magnite、Croppa、Umanite、Jadiz、Enor Pearl、Phazyonite 以及四種釀造原料。積分、Data Cells、Error Cubes 和 Blank Cores 不受影響。
-
 Raises every crafting and upgrade material you already have to 999, the game's stack limit. Food, seafood, ammunition and the valuables are left alone.
 = 將已擁有的所有制作和升級材料提升到 999（遊戲的堆疊上限）。食物、海鮮、彈藥和貴重物品不受影響。
-
-Raises every fish and farm ingredient you already have, the stock the sushi bar cooks from. Gold, Bei and gear are left alone.
-= 提升已擁有的所有魚類和農場食材，即壽司店烹飪所用的庫存。金幣、Bei 和裝備不受影響。
 
 Raises every weapon element you already own to 999, the stack limit in the official manual (Ultimate allows 9,999; 999 is safe for both). Elements you don't own are left alone.
 = 將已擁有的所有武器元素提升到 999（官方手冊中的堆疊上限；Ultimate 允許 9,999，999 對兩者都安全）。未擁有的元素不受影響。
@@ -9051,23 +9042,8 @@ Raises every weapon element you already own to 999, the stack limit in the offic
 Raises logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin you already carry to the game's own carrying limit for each. Weapons, ammo, food, blueprints and story items are left alone.
 = 將已攜帶的原木、木棍、石頭、骨頭、布料、電路板、電線、強力膠帶、繩索、羽毛、樹葉、小石子、科技網、Solafite 礦石和印表機樹脂提升到遊戲對各自的攜帶上限。武器、彈藥、食物、藍圖和劇情物品不受影響。
 
-Raises lumber, stone, bones, grass, wooden planks, stone blocks, gold nuggets, gold bars, crystal shards, spider silk and shells you already have. Coins, food, seeds, gifts, necklaces, boss items and key items are left alone.
-= 提升已擁有的木材、石頭、骨頭、草、木板、石塊、金塊、金條、水晶碎片、蜘蛛絲和貝殼。硬幣、食物、種子、禮物、項鍊、Boss 物品和關鍵物品不受影響。
-
-Raises metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics you already hold to 999 (an estimate: no public source states the stack limit, and saves with 437 are known). Neural modules are left alone.
-= 將已持有的金屬部件、合成材料、生物材料、超導體、化學品、能量電池和微電子元件提升到 999（估計值：沒有公開來源說明堆疊上限，已知有 437 的存檔）。神經模組不受影響。
-
 Raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to the limit the game stores for each in the save. Items with no limit (cloth, leaves, feathers, teeth, sap, tape), tools, weapons, food and story items are left alone.
 = 將石頭、木棍、頭骨、繩索、骨頭、獸皮、兔毛和電路板提升到遊戲在存檔中為各自儲存的上限。無上限的物品（布料、樹葉、羽毛、牙齒、樹液、膠帶）、工具、武器、食物和劇情物品不受影響。
-
-Raises scrap and weapon parts to 999 (an estimate: no public source states a cap). Medpacks, artifacts, notes and gear are left alone.
-= 將廢料和武器部件提升到 999（估計值：沒有公開來源說明上限）。醫療包、神器、筆記和裝備不受影響。
-
-Raises the Moonstones for normal and special weapons and Legion Calibers you already have. Quest items, Quartz and consumables are left alone.
-= 提升已擁有的普通武器和特殊武器月石以及軍團口徑。任務物品、石英和消耗品不受影響。
-
-Raises the Tarforge smithing materials (Ventrium, Laterite, Dorsalite, Thoracium and Thoracium Prime) you already have. Keys, artifacts, tools and upgrade items are left alone.
-= 提升已擁有的 Tarforge 鍛造材料（Ventrium、Laterite、Dorsalite、Thoracium 和 Thoracium Prime）。鑰匙、神器、工具和升級物品不受影響。
 
 Raises the consumable stacks you already carry to 99. Key items are left alone.
 = 將已攜帶的消耗品堆疊提升到 99。關鍵物品不受影響。
@@ -9075,14 +9051,8 @@ Raises the consumable stacks you already carry to 99. Key items are left alone.
 Raises the count of each item you already hold to 99.
 = 將已擁有的每種物品數量提升到 99。
 
-Raises the ores, crystals, scrap metal and basic crafting resources you already have to 99,999 (the game states no cap, so this is an estimate). Catalysts, components, rift and faction resources and story items are left alone.
-= 將已擁有的礦石、水晶、廢金屬和基礎製作資源提升到 99,999（遊戲未說明上限，因此為估計值）。催化劑、元件、裂隙與陣營資源和劇情物品不受影響。
-
-Raises the plain building and crafting materials in the bag (wood, stone, clay, leather, straw, salt, fur, wool, daub, feathers, thread) to 999, an estimate: the game limits what fits by weight and no public source gives a stack cap. Money, tools, food and clothing are left alone.
-= 將背包中的基礎建築和製作材料（木材、石頭、黏土、皮革、稻草、鹽、毛皮、羊毛、抹灰泥、羽毛、線）提升到 999，此為估計值：遊戲按重量限制容量，且沒有公開來源說明堆疊上限。金錢、工具、食物和衣物不受影響。
-
-Raises the six nano-element and polymer crafting materials you already have to 9,999. The game's stack figure for them is 1,000 per slot but real saves hold more, so the cap is an estimate. Gold, cores, bait, grenades, potions, gear and key items are left alone.
-= 將已擁有的六種奈米元素和聚合物製作材料提升到 9,999。遊戲中每格的堆疊數為 1,000，但實際存檔中有更多，因此該上限為估計值。金幣、核心、魚餌、手雷、藥水、裝備和關鍵物品不受影響。
+Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
+= 將已擁有的六種奈米元素和聚合物製作材料提升到 1,000,即遊戲材料資料庫列出的堆疊數。金幣、核心、魚餌、手雷、藥水、裝備和關鍵物品不受影響。
 
 Range, damage and size upgrades
 = 射程、傷害和體型升級
@@ -9705,14 +9675,8 @@ Set every stack to 99
 Set your treasury to 9,999,999
 = 將國庫設為 9,999,999
 
-Sets Raw Whalebone to 999. The game shows no limit and no public source states one, so 999 is a safe three-digit amount.
-= 將 Raw Whalebone 設為 999。遊戲未顯示上限,也沒有公開資料給出上限,因此 999 是安全的三位數。
-
 Sets all eight sepith to 9,999, the most the game holds.
 = 將八種 Sepith 全部設為 9,999,即遊戲可容納的最大值。
-
-Sets crafting parts to 999, the stack size players report (no official figure, so this is an estimate).
-= 將製作零件設為 999,即玩家報告的堆疊上限(無官方資料,僅為估計)。
 
 Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
 = 將鞍囊中的每種草藥、羽毛和動物脂肪堆疊設為 99,這是製作出 Legend of the East 鞍囊後物品的最大堆疊數。Rockstar 未公佈各物品更小的上限;使用較小的鞍囊時,遊戲可能在讀取存檔時削減堆疊。
@@ -9729,17 +9693,11 @@ Sets every area's fiends to 10 captured. The arena's own creations are left alon
 Sets every synthesis material to 99, the stack the game's menus show as full.
 = 將每種合成材料設為99，即遊戲選單中顯示的滿堆疊數量。
 
-Sets leather, metal, chemicals and silk to 9,999. No public source states a limit, so this is an estimate. Unique materials such as black pearls are left alone.
-= 將皮革、金屬、化學品和絲綢設為9,999。沒有公開資料給出上限，因此這是估計值。黑珍珠等獨特材料不受影響。
-
 Sets lumber and material stone to 50,000, the most the game keeps. Fertilizer is left alone.
 = 將木材和材料石設為50,000，即遊戲上限。肥料不受影響。
 
 Sets money to 999,999, the most the game holds
 = 將金錢設為999,999，即遊戲上限
-
-Sets the six crafting materials to 99,999. No public source states a limit (real saves hold over 60,000), so this is an estimate.
-= 將六種製作材料設為99,999。沒有公開資料給出上限（真實存檔中超過60,000），因此這是估計值。
 
 Sets wood, metal and cloth to 2,000, what the Jackdaw's fully upgraded hold takes. Rum and sugar are trade goods and are left alone.
 = 將木材、金屬和布料設為2,000，即完全升級後的Jackdaw貨艙容量。朗姆酒和糖是貿易品，不受影響。
@@ -12735,9 +12693,6 @@ Adaptability
 
 Administrative
 = 行政
-
-Aegir's Gold
-= Aegir's Gold
 
 Aeonian Butterfly
 = Aeonian Butterfly
@@ -22863,9 +22818,6 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = 來自 %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id> 的 PlayerSave_N.sav。儲藏庫中的資源和背包中的物品。請先關閉遊戲。
 
-Raises carbon, silicon, aluminium and alien alloy to 9,999. Fruit and every other item are left alone.
-= 將碳、矽、鋁和外星合金提升到 9,999。水果和其他所有物品保持不變。
-
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = 來自 %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id> 的 systemdata.sav。現金。請先關閉遊戲。
 
@@ -26855,8 +26807,8 @@ Format version
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend. The save's checksum is made again on save.
 = Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav 或 auto.sav：物資、花、戰鬼之花、製作材料和可用技能點。儲存時會重新計算存檔的總和檢查碼。
 
-Raises supplies to 9999 and bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500 (fan wikis give 500 as the carry limit and full saves hold 500; the game states no limit itself). Amounts above that are kept. Flowers and Ghost Flowers are left alone.
-= 將物資提高到 9999,將竹子、紫杉木、漆樹木、鐵、鋼、金、亞麻、皮革、絲綢和猛獸皮提高到 500(粉絲維基稱攜帶上限為 500,完成度高的存檔也是 500;遊戲本身未說明上限)。已超過的數量保持不變。花和戰鬼之花不做改動。
+Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
+= 將竹子、紫杉木、漆樹木、鐵、鋼、金、亞麻、皮革、絲綢和猛獸皮提高到 500,即粉絲維基給出的攜帶上限。已超過的數量保持不變。花和戰鬼之花不做改動。
 
 Supplies, flowers, crafting materials and technique points. The checksum is made again on save. Checked on public saves, not yet tried in the game.
 = 物資、花、製作材料和技能點。儲存時重新計算總和檢查碼。已用公開存檔檢查,尚未在遊戲中試過。
@@ -27488,8 +27440,8 @@ Game screen: DNA fragments, the pilot's records and every perk with its level an
 Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions, not yet tried in the game
 = 遊戲畫面：適用於 Rebirth、Afterbirth、Afterbirth+ 和 Repentance：Eden 代幣、連勝次數、死亡次數及其他計數器，以及每項成就、已見收藏品和挑戰的解鎖標誌。存檔的總和檢查碼會重新寫入。已在全部四個版本的公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: Ergo, level, humanity, the six stats, and every item's count, with a Max crafting materials button for Moonstones and Legion Calibers (99, an estimate). Checked on a public save, not yet tried in the game
-= 遊戲畫面：Ergo、等級、humanity、六項屬性以及每件物品的數量，並帶有針對 Moonstones 和 Legion Calibers 的「製作材料拉滿」按鈕（99，為估計值）。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save, not yet tried in the game
+= 遊戲畫面：Ergo、等級、humanity、六項屬性以及每件物品的數量。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save, not yet tried in the game
 = 遊戲畫面：Eve 的生命值、護盾、計量條、等級、經驗和技能點、遊戲時間和難度，以及帶數量和等級的物品欄表格（物品名稱為遊戲內部 ID）。存檔的 CRC-32 會重新寫入。已在真實的遊戲前期存檔上檢查，尚未在遊戲中測試
@@ -27512,8 +27464,8 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten. Checked on a synthetic test save built from the public format notes, not yet on a real save or in the game
 = 遊戲畫面：Gil 和遊戲時間；每位角色的等級（根據經驗顯示）、經驗、HP、MP、擊敗的敵人數和額外屬性；每個 Vision 的覺醒點數和精通點數；物品數量（帶有「消耗品拉滿」按鈕，每種 99，關鍵道具不受影響）；你持有的神器，可開啟或關閉。會解密並重新加密，同時重新寫入總和檢查碼。已在根據公開格式說明構建的合成測試存檔上檢查，尚未在真實存檔或遊戲中測試
 
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal, with a Max crafting materials button for the Tarforge smithing materials (99, an estimate). Checked on public saves, not yet tried in the game
-= 遊戲畫面：Gold、Gloom 和 Glimpses 及其累計總量、每件物品的數量以及每個已解鎖的 shell、武器和 seal，並帶有針對 Tarforge 鍛造材料的「製作材料拉滿」按鈕（99，為估計值）。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Gold、Gloom 和 Glimpses 及其累計總量、每件物品的數量以及每個已解鎖的 shell、武器和 seal。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = 遊戲畫面：Gold、五本戰略書，以及每位武將的 Health、Attack、Defense、Riding 和 Speed 加成；流密碼、分段求和值和總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
@@ -27536,8 +27488,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file. Checked on public saves, not yet tried in the game
 = 遊戲畫面：存檔檔案中的 LV、EXP、金幣、HP 及其他屬性、裝備名稱、八個物品欄位和遊戲時間。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls with a Max crafting materials button, and every spirit's level. Checked on public saves, not yet tried in the game
-= 遊戲畫面：Lily 的等級、blight（經驗）和祈禱治療次數，帶有「製作材料拉滿」按鈕的 Stagnant Blight、Furious Blight 和 Ancient Souls，以及每個 spirit 的等級。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Lily 的等級、blight（經驗）和祈禱治療次數，Stagnant Blight、Furious Blight 和 Ancient Souls，以及每個 spirit 的等級。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree. Checked on a public profile, not yet tried in the game
 = 遊戲畫面：個人資料 XML 中的 Lunar coins、已收集的硬幣、遊玩次數和遊戲時間。解鎖項和日誌清單在樹狀檢視中。已在公開的個人資料上檢查，尚未在遊戲中測試
@@ -27551,8 +27503,8 @@ Game screen: Mira, the eight kinds of sepith, each Class VII member's level, exp
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves, not yet tried in the game
 = 遊戲畫面：Mira、七種 sepith、每位角色的等級，以及隊伍攜帶的每種物品、quartz、武器和料理的數量（帶名稱）。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: Raw Whalebone with a Max crafting materials button, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
-= 遊戲畫面（Dishonored 2）：帶有「製作材料拉滿」按鈕的 Raw Whalebone、符文，以及弩箭、子彈、手雷、彈簧剃刀和眩暈地雷（均可補至玩家的攜帶上限），另有地圖和已學會的骨符特性數量。checkpoint.dat 會解包，並在儲存時連同校驗值重新打包；game.details 以數值形式開啟（章節、混亂等級…）。已在真實存檔上檢查，並已在遊戲中測試
+Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
+= 遊戲畫面（Dishonored 2）：Raw Whalebone、符文，以及弩箭、子彈、手雷、彈簧剃刀和眩暈地雷（均可補至玩家的攜帶上限），另有地圖和已學會的骨符特性數量。checkpoint.dat 會解包，並在儲存時連同校驗值重新打包；game.details 以數值形式開啟（章節、混亂等級…）。已在真實存檔上檢查，並已在遊戲中測試
 
 Game screen: Residuum, stress level, the loop's day and location, and the progress flags (first loop, Golden Loop, Julianna, void essence ability). The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and the file's checksum is made again. Checked on a real save and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = 遊戲畫面：Residuum、壓力等級、迴圈的日期和地點，以及進度標誌（第一次迴圈、Golden Loop、Julianna、void essence 能力）。存檔的 壓縮資料會使用本機上任一遊戲自帶的 壓縮庫解包並重新打包，檔案的總和檢查碼也會重新生成。已在真實存檔和遊戲中檢查。請先關閉遊戲併為其關閉 Steam 雲存檔，否則 Steam 可能會恢復舊存檔
@@ -27686,8 +27638,8 @@ Game screen: cookies in the bank and baked, counters, ascensions and the number 
 Game screen: credits and the minerals, player and class ranks with their XP, stat upgrade levels. Checked on a real save, not yet tried in the game
 = 遊戲畫面：credits 和礦物、玩家和職業等級及其 XP、屬性升級等級。已在真實存檔上檢查，尚未在遊戲中測試
 
-Game screen: credits, Praxis kits, crafting parts (with a Max crafting materials button) and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
-= 遊戲畫面：credits、Praxis 套件、製作部件（帶有「製作材料拉滿」按鈕）和彈藥堆疊；會顯示經驗。遊戲狀態會被解包，並在儲存時重新打包。已在真實存檔和遊戲中檢查。請先關閉遊戲併為其關閉 Steam 雲存檔，否則 Steam 可能會恢復舊存檔
+Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
+= 遊戲畫面：credits、Praxis 套件、製作部件和彈藥堆疊；會顯示經驗。遊戲狀態會被解包，並在儲存時重新打包。已在真實存檔和遊戲中檢查。請先關閉遊戲併為其關閉 Steam 雲存檔，否則 Steam 可能會恢復舊存檔
 
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
 = 遊戲畫面：credits、天數、每個駕照測試的獎牌，以及每個聯賽、特別賽事和單場比賽的成績；存檔的總和檢查碼會重新寫入。車輛和改裝部件暫不支援編輯。已在公開存檔上檢查，尚未在遊戲中測試
@@ -27695,14 +27647,14 @@ Game screen: credits, days, every licence test medal and the result of every lea
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = 遊戲畫面：來自 career.cres 的 credits、經驗和錦標賽名望（區塊壓縮的檔案會被解包、編輯，並連同新的總和檢查碼重新打包）。車庫和部件檔案以十六進位開啟。已在公開的全新個人資料上檢查，尚未在遊戲中測試
 
-Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name with a Max crafting materials button (ores, crystals, scrap and basic resources). The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
-= 遊戲畫面：credits、等級、經驗和裝置升級代幣，以及按名稱列出的製作資源（帶有「製作材料拉滿」按鈕，涵蓋礦石、水晶、廢料和基礎資源）。打包的存檔會為你解包並重新打包；飛船和物品在樹狀檢視中。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
+= 遊戲畫面：credits、等級、經驗和裝置升級代幣，以及按名稱列出的製作資源。打包的存檔會為你解包並重新打包；飛船和物品在樹狀檢視中。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: credits, level, experience and each faction's reputation experience. Checked on a public save, not yet tried in the game
 = 遊戲畫面：credits、等級、經驗以及每個派系的聲望經驗。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients, with a Max crafting materials button that fills Bismor, Magnite, Croppa, Umanite, Jadiz, Enor, Phazyonite and the brewing ingredients to 9999 (an estimate). Checked on a public sample save, not yet tried in the game
-= 遊戲畫面：credits、特技點、vanity mastery 和鍛造 XP、每位矮人的 XP 和退役次數，以及礦物和釀造原料，並帶有「製作材料拉滿」按鈕，可將 Bismor、Magnite、Croppa、Umanite、Jadiz、Enor、Phazyonite 和釀造原料補滿至 9999（為估計值）。已在公開的樣本存檔上檢查，尚未在遊戲中測試
+Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients. Checked on a public sample save, not yet tried in the game
+= 遊戲畫面：credits、特技點、vanity mastery 和鍛造 XP、每位矮人的 XP 和退役次數，以及礦物和釀造原料。已在公開的樣本存檔上檢查，尚未在遊戲中測試
 
 Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels). Checked on a real save, not yet tried in the game
 = 遊戲畫面：credits、日期和時間、難度選項，以及每艘飛船船員的表格（生命值、食物、休息、舒適度、情緒、四項屬性和技能等級）。已在真實存檔上檢查，尚未在遊戲中測試
@@ -27716,8 +27668,8 @@ Game screen: currency, coins, account level and the class perk levels. The progr
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened. Checked on public saves, not yet tried in the game
 = 遊戲畫面：難度、經驗、玩家等級以及為 Batman 和 Catwoman 購買的升級；經 LZO 壓縮的存檔會被解包並重新打包。全新遊戲的存檔尚無經驗值，無法開啟。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets) with a Max crafting materials button (99,999, an estimate). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
-= 遊戲畫面：drachmae、XP 和能力點，以及六種製作材料（橄欖木、鐵、軟皮革、黑曜石玻璃、珍貴寶石、古代石板），帶有「製作材料拉滿」按鈕（99,999，為估計值）。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
+= 遊戲畫面：drachmae、XP 和能力點，以及六種製作材料（橄欖木、鐵、軟皮革、黑曜石玻璃、珍貴寶石、古代石板）。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: drachmae, XP, ability points and hard leather. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = 遊戲畫面：drachmae、XP、能力點和硬皮革。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。已在公開存檔上檢查，尚未在遊戲中測試。存檔末尾有一個尚未弄清含義的 4 位元組值，會原樣保留
@@ -27932,8 +27884,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves, not yet tried in the game
 = 遊戲畫面：金幣、每位角色的等級、經驗、HP、SP 和屬性、魔法和武器等級、裝備、每個背包中的物品以及每項已學會的技能。支援西方版和日版存檔位；已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
-= 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，以及每種壽司食材的庫存，並帶有「製作材料拉滿」按鈕（999，即遊戲顯示的堆疊上限）。存檔的 XOR 加密會被去除，並在儲存時重新加上。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
+= 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，以及每種壽司食材的庫存。存檔的 XOR 加密會被去除，並在儲存時重新加上。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
 = 遊戲畫面：金幣、Qi Gems、Golden Walnuts、生命值、體力、技能和農場詳情，並帶有「製作材料拉滿」按鈕，可將背包中的木材、石頭、纖維、黏土、礦石、金屬錠和怪物戰利品補滿至 999，任務物品、礦物和古物不受影響；還可以修改職業、已學會的食譜、社區中心包裹和郵件標記（已在公開的 1.5 版存檔上檢查；尚未在遊戲中測試）
@@ -27959,8 +27911,8 @@ Game screen: gold, level, experience, the four attributes and the attribute and 
 Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣、遊戲時間、每位角色的等級、經驗和額外經驗，以及 ether cylinder、gem crystal 和收藏品的數量（按 ID，最多到遊戲的堆疊上限）。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions) with a Max crafting materials button for the plant, mushroom and crystal ingredients. The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
-= 遊戲畫面：金幣、人氣、業力、經驗和整個物品欄（原料、已製作的藥水），並帶有針對植物、蘑菇和水晶原料的「製作材料拉滿」按鈕。.pcsave 會被解碼為 JSON，並在儲存時重新編碼。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金幣、人氣、業力、經驗和整個物品欄（原料、已製作的藥水）。.pcsave 會被解碼為 JSON，並在儲存時重新編碼。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：金幣、relic dust、soul、spire shards 以及每位英雄的等級、經驗和技能點。存檔容器會被開啟並重新打包。已在公開存檔上檢查，尚未在遊戲中測試
@@ -27983,8 +27935,8 @@ Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣、木材、鐵、石頭、法力水晶、貸款和天數。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out), with a Max crafting materials button that fills Chroma Catalysts to 999 (an estimate). Checked on a real save, not yet tried in the game
-= 遊戲畫面：金幣；每位隊伍成員的等級、經驗、行動點數、生命值、屬性點以及來自 Colours of Lumina 的 Lumina；每件武器的等級；物品數量（不含外觀物品），並帶有「製作材料拉滿」按鈕，可將 Chroma Catalysts 補滿至 999（為估計值）。已在真實存檔上檢查，尚未在遊戲中測試
+Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out). Checked on a real save, not yet tried in the game
+= 遊戲畫面：金幣；每位隊伍成員的等級、經驗、行動點數、生命值、屬性點以及來自 Colours of Lumina 的 Lumina；每件武器的等級；物品數量（不含外觀物品）。已在真實存檔上檢查，尚未在遊戲中測試
 
 Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save). Checked on public saves, not yet tried in the game
 = 遊戲畫面：green gel、陷阱部件、手槍、霰彈槍、步槍、馬格南和 Agony Crossbow 的武器升級等級，以及來自 inventory.zwei 的屬性升級（其總和檢查碼會在儲存時重新寫入）。已在公開存檔上檢查，尚未在遊戲中測試
@@ -28016,11 +27968,11 @@ Game screen: health, level, experience and money of each used slot, plus recover
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = 遊戲畫面：生命值、氧氣、食物和水及其上限、玩家物品欄以及每個儲物櫃、載具和儲存容器，在存檔中就地修改（已在真實的搶先體驗存檔上檢查；需要任一已安裝遊戲自帶的 壓縮庫，與遊戲讀取它的方式相同）
 
-Game screen: health, resin (with a Max crafting materials button that fills it to 999, an estimate), and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
-= 遊戲畫面：生命值、resin（帶有「製作材料拉滿」按鈕，可補滿至 999，為估計值），以及背包中的手槍、霰彈槍和速射槍彈藥，就地修改；會列出 Alyx 擁有的武器。在遊戲再次存檔之前，讀取選單仍會顯示舊數值。尚未在遊戲中測試
+Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
+= 遊戲畫面：生命值、resin，以及背包中的手槍、霰彈槍和速射槍彈藥，就地修改；會列出 Alyx 擁有的武器。在遊戲再次存檔之前，讀取選單仍會顯示舊數值。尚未在遊戲中測試
 
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item), with a Max crafting materials button. Checked on a public save, not yet tried in the game
-= 遊戲畫面：生命值、耐力、食物和水、聲望、稅收、科技點數、技能等級以及背包中的每個堆疊（金錢即 Coin 物品），並帶有「製作材料拉滿」按鈕。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item). Checked on a public save, not yet tried in the game
+= 遊戲畫面：生命值、耐力、食物和水、聲望、稅收、科技點數、技能等級以及背包中的每個堆疊（金錢即 Coin 物品）。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics. Checked on a public save, not yet tried in the game
 = 遊戲畫面：心、獻給 Palutena 和 Viridi 的心，以及遊玩統計資料。已在公開存檔上檢查，尚未在遊戲中測試
@@ -28037,8 +27989,8 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic (profile checked on made-up files only, as no public one was found). Encrypted again on save. Edited saves not yet tried in the game
 = 遊戲畫面：等級和經驗（最高 40 級）、技能點、金幣（最多 20 億）、月之寶珠（最多 16,000）、迷失之魂、六項英雄屬性（1 到 30）、最高到已解鎖等級的混亂等級和彈藥；裝備只列出（欄位、收藏/垃圾標記），不可編輯。設定檔（profile.sav）：骷髏鑰匙、神話等級、銀行和失物招領 SDU，以及解鎖全部外觀（因未找到公開設定檔，設定檔只用構造的檔案檢查過）。儲存時會重新加密。編輯後的存檔尚未在遊戲中測試
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
-= 遊戲畫面：等級、XP、心和 fervour、教團信仰、等級和教義等級，以及按物品名稱列出的物品欄，並帶有「製作材料拉滿」按鈕，可將木材、石頭、骨頭、草、木板、石磚、金子、水晶碎片、蜘蛛絲和貝殼補滿至 999（為估計值）。已在公開的樣本存檔上檢查，尚未在遊戲中測試
+Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save, not yet tried in the game
+= 遊戲畫面：等級、XP、心和 fervour、教團信仰、等級和教義等級，以及按物品名稱列出的物品欄。已在公開的樣本存檔上檢查，尚未在遊戲中測試
 
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = 遊戲畫面：等級、經驗、能力點、生命和能量單元、keystone、mapstone、死亡次數，以及每項可勾選開關的技能和能力樹升級；讀取選單中的生命和能量副本會同步更新。適用於 Definitive Edition 和原版。已在公開存檔上檢查，尚未在遊戲中測試
@@ -28277,8 +28229,8 @@ Game screen: points (P) and every weapon variant and arm you own (generalprogres
 Game screen: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item; the collection flags and the save's checksum are written again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：點數、遊戲局數、遊戲時間和遊玩次數、已解鎖的角色和選單、每位格鬥家已解鎖的服裝和劇情通關記錄，以及每個收藏品的數量；收藏標誌和存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: pounds, crafting materials (leather, metal, chemicals, silk) with a Max crafting materials button (9,999, an estimate), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
-= 遊戲畫面：英鎊、製作材料（皮革、金屬、化學品、絲綢，帶有「製作材料拉滿」按鈕，9,999，為估計值）、煙霧彈、飛鏢、藥品、子彈和伏打炸彈。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。已在公開存檔上檢查，尚未在遊戲中測試。存檔末尾有一個尚未弄清含義的 4 位元組值，會原樣保留
+Game screen: pounds, crafting materials (leather, metal, chemicals, silk), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
+= 遊戲畫面：英鎊、製作材料（皮革、金屬、化學品、絲綢）、煙霧彈、飛鏢、藥品、子彈和伏打炸彈。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。已在公開存檔上檢查，尚未在遊戲中測試。存檔末尾有一個尚未弄清含義的 4 位元組值，會原樣保留
 
 Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting materials button that fills the hold to 2,000), rum and sugar, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, harpoons…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
 = 遊戲畫面：reales、Jackdaw 的木材、金屬和布料（帶有「製作材料拉滿」按鈕，可將貨艙補滿至 2,000）、朗姆酒和糖，以及彈藥（煙霧彈、繩鏢、子彈、迫擊炮彈、重型炮彈、魚叉…）。存檔會被解除混淆（帳戶金鑰從檔案中推算得出）、解包，並在儲存時連同區塊校驗重新打包。已在公開存檔上檢查，尚未在遊戲中測試
@@ -28298,8 +28250,8 @@ Game screen: score, lives, level, health, mana, the four stats, points to spend 
 Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games; no Rogue Trader save has been tried yet
 = 遊戲畫面：scrap、Profit Factor、Navigator 的 insight、難度設定以及與各派系的聲望；其他所有數值都在樹狀檢視中。讀取自與 Pathfinder 系列遊戲相同的存檔家族；尚未測試過任何 Rogue Trader 存檔
 
-Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points, with a Max crafting materials button for scrap and weapon parts. Checked on a public save, not yet tried in the game
-= 遊戲畫面：scrap、武器部件和醫療包、Ark 的神器點數、人口和等級、小隊等級，以及每位小隊成員的等級、XP、生命值、理智和變異點數，並帶有針對 scrap 和武器部件的「製作材料拉滿」按鈕。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points. Checked on a public save, not yet tried in the game
+= 遊戲畫面：scrap、武器部件和醫療包、Ark 的神器點數、人口和等級、小隊等級，以及每位小隊成員的等級、XP、生命值、理智和變異點數。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = 遊戲畫面：scrap。存檔的混淆會被還原並重新應用，其校驗值會保持有效（該值的兩份副本都會寫入）；存檔的其餘部分保持不變。已在公開存檔上檢查，尚未在遊戲中測試。Steam 雲存檔會用舊存檔覆蓋已編輯的存檔，因此請為該遊戲關閉它
@@ -28316,8 +28268,8 @@ Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt 
 Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = 遊戲畫面：技能點（未使用的和總數）、治療針、生命值和原力升級、秘密和地圖進度、死亡次數。經 zlib 壓縮的角色記錄會被解開，並在儲存時重新壓縮。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage, with a Max crafting materials button. Items are named from their game ids. Checked on a public save, not yet tried in the game
-= 遊戲畫面：每位角色的技能點、經驗、等級和物品欄數量、製作資源庫存和安全屋儲物，並帶有「製作材料拉滿」按鈕。物品名稱取自其遊戲內 ID。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids. Checked on a public save, not yet tried in the game
+= 遊戲畫面：每位角色的技能點、經驗、等級和物品欄數量、製作資源庫存和安全屋儲物。物品名稱取自其遊戲內 ID。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = 遊戲畫面：souls、硬幣、鑰匙、生命藥水、騎士們的能力，以及 Strife 和 War 的 wrath 和生命碎片。已在公開存檔上檢查，尚未在遊戲中測試
@@ -28424,8 +28376,8 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you; checked on a public save, not yet tried in the game
 = 遊戲畫面：隊伍的等級和經驗、金幣和死亡次數。帶長度字首的 JSON 會為你解包並重新打包；已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res, with a Max crafting materials button that fills KOTOR II's components and chemicals to 9999 (an estimate). Not yet tried in the game
-= 遊戲畫面：來自 SAVEGAME.sav 的玩家和隊伍成員（屬性、技能、HP 和原力點數、XP）以及隊伍攜帶的每種物品的數量；來自 GLOBALVARS.res 的每個劇情變數（全域性標誌和數字：選擇和任務步驟，使用遊戲自身的名稱）；來自 PARTYTABLE.res 的 credits、隊伍 XP 以及（KOTOR II）影響力、元件和化學品，並帶有「製作材料拉滿」按鈕，可將 KOTOR II 的元件和化學品補滿至 9999（為估計值）。尚未在遊戲中測試
+Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res. Not yet tried in the game
+= 遊戲畫面：來自 SAVEGAME.sav 的玩家和隊伍成員（屬性、技能、HP 和原力點數、XP）以及隊伍攜帶的每種物品的數量；來自 GLOBALVARS.res 的每個劇情變數（全域性標誌和數字：選擇和任務步驟，使用遊戲自身的名稱）；來自 PARTYTABLE.res 的 credits、隊伍 XP 以及（KOTOR II）影響力、元件和化學品。尚未在遊戲中測試
 
 Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS; checked on public saves, not yet tried in the game
 = 遊戲畫面：玩家和車站的金錢、人氣和車站等級。純 Unreal GVAS；已在公開存檔上檢查，尚未在遊戲中測試
@@ -28442,8 +28394,8 @@ Game screen: the script variables of the save (chapter, quest and story flags) a
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used. Checked on a public save, not yet tried in the game
 = 遊戲畫面：小隊的經驗、每名士兵的經驗、擊殺數、受傷情況和任務結果、教義點數以及已使用的星級。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: the stash resources (carbon, silicon, aluminium, alien alloy) with a Max crafting materials button (9,999, an estimate), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
-= 遊戲畫面：倉庫資源（碳、矽、鋁、外星合金，帶有「製作材料拉滿」按鈕，9,999，為估計值）、背包物品和完成百分比。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
+= 遊戲畫面：倉庫資源（碳、矽、鋁、外星合金）、背包物品和完成百分比。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: the stud counter (the save's checksum is rewritten). Checked on public saves, not yet tried in the game
 = 遊戲畫面：studs 計數器（存檔的總和檢查碼會重新寫入）。已在公開存檔上檢查，尚未在遊戲中測試
@@ -28511,8 +28463,8 @@ Game screen: your funds and the researcher, scientist, doctor and kill counters.
 Game screen: your gold, each character's HP, stats and equipment, and every inventory slot (materials, weapons, armor, accessories) and element slot. The save's packed data and checksum are written again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：你的金幣、每位角色的 HP、屬性和裝備，以及每個物品欄位（材料、武器、護甲、飾品）和元素欄位。存檔的打包資料和總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics with a Max crafting materials button, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
-= 遊戲畫面：你的金屬部件、合成材料、生物材料、超導體、化學品、能量電池和微電子元件（帶有「製作材料拉滿」按鈕），以及神經聚合物。存檔的 壓縮資料會被解包並重新打包（需要本機上任一遊戲自帶的 壓縮庫），其 SHA-1 也會重新生成。已在公開存檔和真實存檔上檢查，尚未在遊戲中測試
+Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
+= 遊戲畫面：你的金屬部件、合成材料、生物材料、超導體、化學品、能量電池和微電子元件，以及神經聚合物。存檔的 壓縮資料會被解包並重新打包（需要本機上任一遊戲自帶的 壓縮庫），其 SHA-1 也會重新生成。已在公開存檔和真實存檔上檢查，尚未在遊戲中測試
 
 Game screen: your money, with the map, mount, play time and difficulty shown; the save's zlib wrapping is removed and put back. Checked on public saves, not yet tried in the game
 = 遊戲畫面：你的金錢，並顯示地圖、坐騎、遊戲時間和難度；存檔的 zlib 外層會被去除並重新套上。已在公開存檔上檢查，尚未在遊戲中測試
@@ -30305,8 +30257,8 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 <slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). The save's checksum is made again on save. Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.
 = Documents\Horizon Forbidden West Complete Edition\<Steam ID> 中的 <slot>.dat（自動存檔、手動存檔、快速存檔和禮遇存檔）。儲存時會重新生成存檔的總和檢查碼。等級和經驗僅顯示，不會更改。資源按名稱列出；存檔中尚沒有的資源無法在此新增。
 
-Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists (an estimate: no data file states them, and saves made with other tools hold more). Legendary resources, food, ammunition, outfits and key items are left alone.
-= 將普通和不常見資源提高到 200，稀有資源提高到 35，非常稀有資源提高到 15，這是 Horizon 維基列出的資源袋最大容量（估計值：沒有資料檔案給出這些數字，用其他工具製作的存檔數量更多）。傳奇資源、食物、彈藥、服裝和關鍵物品保持不變。
+Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
+= 將普通和不常見資源提高到 200，稀有資源提高到 35，非常稀有資源提高到 15，這是 Horizon 維基列出的資源袋最大容量。傳奇資源、食物、彈藥、服裝和關鍵物品保持不變。
 
 Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save. Built from published offsets, not yet tried on a real profile
 = 遊戲畫面：配置檔案的金錢和追捕懸賞（PC 和 PlayStation 2 格式）；儲存時重新計算檔案的 MD5。依據公開的偏移量構建，尚未在真實配置檔案上試過

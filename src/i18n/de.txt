@@ -6081,9 +6081,6 @@ Fill every tank
 Filler
 = Füller
 
-Fills Stagnant and Furious Blight to 999, the most players report the game holds. Ancient Souls (found once each) are left alone.
-= Setzt Stagnant und Furious Blight auf 999, den höchsten Wert, den laut Spielern das Spiel fasst. Ancient Souls (jeweils nur einmal zu finden) bleiben unverändert.
-
 Final Fantasy IX
 = Final Fantasy IX
 
@@ -9019,14 +9016,8 @@ Raise: P.Def
 Raise: Speed
 = Erhöhen: Tempo
 
-Raises Bismor, Magnite, Croppa, Umanite, Jadiz, Enor Pearl, Phazyonite and the four brewing ingredients you already have. Credits, Data Cells, Error Cubes and Blank Cores are left alone.
-= Erhöht Bismor, Magnite, Croppa, Umanite, Jadiz, Enor Pearl, Phazyonite und die vier Braugrundstoffe, die Sie bereits haben. Credits, Data Cells, Error Cubes und Blank Cores bleiben unberührt.
-
 Raises every crafting and upgrade material you already have to 999, the game's stack limit. Food, seafood, ammunition and the valuables are left alone.
 = Erhöht alle Handwerks- und Verbesserungsmaterialien, die Sie bereits haben, auf 999, das Stapellimit des Spiels. Essen, Meeresfrüchte, Munition und Wertgegenstände bleiben unberührt.
-
-Raises every fish and farm ingredient you already have, the stock the sushi bar cooks from. Gold, Bei and gear are left alone.
-= Erhöht alle Fische und Hofzutaten, die Sie bereits haben, also den Vorrat, aus dem die Sushi-Bar kocht. Gold, Bei und Ausrüstung bleiben unberührt.
 
 Raises every weapon element you already own to 999, the stack limit in the official manual (Ultimate allows 9,999; 999 is safe for both). Elements you don't own are left alone.
 = Erhöht alle Waffenelemente, die Sie bereits besitzen, auf 999, das Stapellimit laut offiziellem Handbuch (Ultimate erlaubt 9.999; 999 ist für beide sicher). Elemente, die Sie nicht besitzen, bleiben unberührt.
@@ -9034,23 +9025,8 @@ Raises every weapon element you already own to 999, the stack limit in the offic
 Raises logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin you already carry to the game's own carrying limit for each. Weapons, ammo, food, blueprints and story items are left alone.
 = Erhöht Baumstämme, Stöcke, Steine, Knochen, Stoff, Platinen, Draht, Panzerband, Seil, Federn, Blätter, kleine Steine, Tech-Gitter, Solafit-Erz und Druckerharz, die Sie bereits tragen, auf das jeweilige Tragelimit des Spiels. Waffen, Munition, Essen, Baupläne und Story-Gegenstände bleiben unberührt.
 
-Raises lumber, stone, bones, grass, wooden planks, stone blocks, gold nuggets, gold bars, crystal shards, spider silk and shells you already have. Coins, food, seeds, gifts, necklaces, boss items and key items are left alone.
-= Erhöht Holz, Stein, Knochen, Gras, Holzbretter, Steinblöcke, Goldklumpen, Goldbarren, Kristallsplitter, Spinnenseide und Muscheln, die Sie bereits haben. Münzen, Essen, Samen, Geschenke, Halsketten, Boss-Gegenstände und Schlüsselgegenstände bleiben unberührt.
-
-Raises metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics you already hold to 999 (an estimate: no public source states the stack limit, and saves with 437 are known). Neural modules are left alone.
-= Erhöht Metallteile, synthetisches Material, Biomaterial, Supraleiter, Chemikalien, Energiezellen und Mikroelektronik, die Sie bereits besitzen, auf 999 (eine Schätzung: keine öffentliche Quelle nennt das Stapellimit, und Spielstände mit 437 sind bekannt). Neuralmodule bleiben unberührt.
-
 Raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to the limit the game stores for each in the save. Items with no limit (cloth, leaves, feathers, teeth, sap, tape), tools, weapons, food and story items are left alone.
 = Erhöht Steine, Stöcke, Schädel, Seil, Knochen, Felle, Kaninchenfell und Platinen auf das Limit, das das Spiel für jedes im Spielstand speichert. Gegenstände ohne Limit (Stoff, Blätter, Federn, Zähne, Harz, Klebeband), Werkzeuge, Waffen, Essen und Story-Gegenstände bleiben unberührt.
-
-Raises scrap and weapon parts to 999 (an estimate: no public source states a cap). Medpacks, artifacts, notes and gear are left alone.
-= Erhöht Schrott und Waffenteile auf 999 (eine Schätzung: keine öffentliche Quelle nennt ein Limit). Medipacks, Artefakte, Notizen und Ausrüstung bleiben unberührt.
-
-Raises the Moonstones for normal and special weapons and Legion Calibers you already have. Quest items, Quartz and consumables are left alone.
-= Erhöht die Mondsteine für normale und besondere Waffen sowie Legion-Kaliber, die Sie bereits haben. Questgegenstände, Quarz und Verbrauchsgüter bleiben unberührt.
-
-Raises the Tarforge smithing materials (Ventrium, Laterite, Dorsalite, Thoracium and Thoracium Prime) you already have. Keys, artifacts, tools and upgrade items are left alone.
-= Erhöht die Tarforge-Schmiedematerialien (Ventrium, Laterite, Dorsalite, Thoracium und Thoracium Prime), die Sie bereits haben. Schlüssel, Artefakte, Werkzeuge und Aufwertungsgegenstände bleiben unberührt.
 
 Raises the consumable stacks you already carry to 99. Key items are left alone.
 = Erhöht die verbrauchbaren Stapel, die Sie bereits tragen, auf 99. Schlüsselgegenstände bleiben unberührt.
@@ -9058,14 +9034,8 @@ Raises the consumable stacks you already carry to 99. Key items are left alone.
 Raises the count of each item you already hold to 99.
 = Erhöht die Anzahl jedes Gegenstands, den Sie bereits besitzen, auf 99.
 
-Raises the ores, crystals, scrap metal and basic crafting resources you already have to 99,999 (the game states no cap, so this is an estimate). Catalysts, components, rift and faction resources and story items are left alone.
-= Erhöht die Erze, Kristalle, den Metallschrott und einfache Handwerksressourcen, die Sie bereits haben, auf 99.999 (das Spiel nennt kein Limit, daher ist dies eine Schätzung). Katalysatoren, Komponenten, Riss- und Fraktionsressourcen und Story-Gegenstände bleiben unberührt.
-
-Raises the plain building and crafting materials in the bag (wood, stone, clay, leather, straw, salt, fur, wool, daub, feathers, thread) to 999, an estimate: the game limits what fits by weight and no public source gives a stack cap. Money, tools, food and clothing are left alone.
-= Erhöht die einfachen Bau- und Handwerksmaterialien in der Tasche (Holz, Stein, Lehm, Leder, Stroh, Salz, Fell, Wolle, Lehmflechtwerk, Federn, Faden) auf 999, eine Schätzung: Das Spiel begrenzt, was nach Gewicht hineinpasst, und keine öffentliche Quelle nennt ein Stapellimit. Geld, Werkzeuge, Essen und Kleidung bleiben unberührt.
-
-Raises the six nano-element and polymer crafting materials you already have to 9,999. The game's stack figure for them is 1,000 per slot but real saves hold more, so the cap is an estimate. Gold, cores, bait, grenades, potions, gear and key items are left alone.
-= Erhöht die sechs Nanoelement- und Polymer-Handwerksmaterialien, die Sie bereits haben, auf 9.999. Der Stapelwert des Spiels beträgt 1.000 pro Slot, doch echte Spielstände enthalten mehr, daher ist das Limit eine Schätzung. Gold, Kerne, Köder, Granaten, Tränke, Ausrüstung und Schlüsselgegenstände bleiben unberührt.
+Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
+= Erhöht die sechs Nanoelement- und Polymer-Handwerksmaterialien, die Sie bereits haben, auf 1.000, den Stapelwert laut Materialdatenbank des Spiels. Gold, Kerne, Köder, Granaten, Tränke, Ausrüstung und Schlüsselgegenstände bleiben unberührt.
 
 Range, damage and size upgrades
 = Reichweiten-, Schadens- und Größenaufwertungen
@@ -9694,14 +9664,8 @@ Set every stack to 99
 Set your treasury to 9,999,999
 = Staatskasse auf 9.999.999 setzen
 
-Sets Raw Whalebone to 999. The game shows no limit and no public source states one, so 999 is a safe three-digit amount.
-= Setzt Raw Whalebone auf 999. Das Spiel zeigt kein Limit an und keine öffentliche Quelle nennt eines, daher ist 999 ein sicherer dreistelliger Wert.
-
 Sets all eight sepith to 9,999, the most the game holds.
 = Setzt alle acht Sepith auf 9.999, das Maximum, das das Spiel fasst.
-
-Sets crafting parts to 999, the stack size players report (no official figure, so this is an estimate).
-= Setzt Bauteile auf 999, die von Spielern gemeldete Stapelgröße (keine offizielle Angabe, also eine Schätzung).
 
 Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
 = Setzt jeden Kräuter-, Federn- und Tierfett-Stapel, den die Satteltasche enthält, auf 99, das Maximum, auf das ein Gegenstand stapelt, sobald die Legend-of-the-East-Satteltasche hergestellt ist. Rockstar nennt keine kleineren Limits je Gegenstand; bei kleineren Satteltaschen kürzt das Spiel Stapel beim Laden des Spielstands möglicherweise.
@@ -9718,17 +9682,11 @@ Sets every area's fiends to 10 captured. The arena's own creations are left alon
 Sets every synthesis material to 99, the stack the game's menus show as full.
 = Setzt jedes Synthesematerial auf 99, den Stapel, den die Spielmenüs als voll anzeigen.
 
-Sets leather, metal, chemicals and silk to 9,999. No public source states a limit, so this is an estimate. Unique materials such as black pearls are left alone.
-= Setzt Leder, Metall, Chemikalien und Seide auf 9.999. Keine öffentliche Quelle nennt ein Limit, daher ist dies eine Schätzung. Einzigartige Materialien wie Schwarze Perlen bleiben unverändert.
-
 Sets lumber and material stone to 50,000, the most the game keeps. Fertilizer is left alone.
 = Setzt Holz und Materialstein auf 50,000, das Maximum des Spiels. Dünger bleibt unverändert.
 
 Sets money to 999,999, the most the game holds
 = Setzt das Geld auf 999,999, den Höchstwert des Spiels
-
-Sets the six crafting materials to 99,999. No public source states a limit (real saves hold over 60,000), so this is an estimate.
-= Setzt die sechs Handwerksmaterialien auf 99.999. Keine öffentliche Quelle nennt ein Limit (echte Spielstände enthalten über 60.000), daher ist dies eine Schätzung.
 
 Sets wood, metal and cloth to 2,000, what the Jackdaw's fully upgraded hold takes. Rum and sugar are trade goods and are left alone.
 = Setzt Holz, Metall und Stoff auf 2,000, was der voll ausgebaute Laderaum der Jackdaw fasst. Rum und Zucker sind Handelsgüter und bleiben unverändert.
@@ -12675,9 +12633,6 @@ Adaptability
 
 Administrative
 = Administrativ
-
-Aegir's Gold
-= Aegir's Gold
 
 Aeonian Butterfly
 = Aeonian Butterfly
@@ -22815,9 +22770,6 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = PlayerSave_N.sav aus %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<ID>. Die Rohstoffe im Lager und die Gegenstände im Beutel. Zuerst das Spiel schließen.
 
-Raises carbon, silicon, aluminium and alien alloy to 9,999. Fruit and every other item are left alone.
-= Erhöht Kohlenstoff, Silizium, Aluminium und Alienlegierung auf 9.999. Früchte und alle anderen Gegenstände bleiben unverändert.
-
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = systemdata.sav aus %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<ID>. Bargeld. Zuerst das Spiel schließen.
 
@@ -26804,8 +26756,8 @@ Format version
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend. The save's checksum is made again on save.
 = Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav oder auto.sav: Vorräte, Blumen, Geisterblumen, Handwerksmaterialien und verfügbare Technikpunkte. Die Prüfsumme des Spielstands wird beim Speichern neu berechnet.
 
-Raises supplies to 9999 and bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500 (fan wikis give 500 as the carry limit and full saves hold 500; the game states no limit itself). Amounts above that are kept. Flowers and Ghost Flowers are left alone.
-= Setzt Vorräte auf 9999 und Bambus, Eibenholz, Wachsholz, Eisen, Stahl, Gold, Leinen, Leder, Seide und Raubtierfelle auf 500 (Fan-Wikis nennen 500 als Traglimit und vollständige Spielstände haben 500; das Spiel selbst nennt kein Limit). Höhere Mengen bleiben erhalten. Blumen und Geisterblumen bleiben unverändert.
+Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
+= Setzt Bambus, Eibenholz, Wachsholz, Eisen, Stahl, Gold, Leinen, Leder, Seide und Raubtierfelle auf 500, das Traglimit laut Fan-Wikis. Höhere Mengen bleiben erhalten. Blumen und Geisterblumen bleiben unverändert.
 
 Supplies, flowers, crafting materials and technique points. The checksum is made again on save. Checked on public saves, not yet tried in the game.
 = Vorräte, Blumen, Handwerksmaterialien und Technikpunkte. Die Prüfsumme wird beim Speichern neu berechnet. Mit öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert.
@@ -27437,8 +27389,8 @@ Game screen: DNA fragments, the pilot's records and every perk with its level an
 Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions, not yet tried in the game
 = Spielansicht: Eden-Token, Siegesserien, Tode und die übrigen Zähler sowie jeder Erfolg, jedes gesehene Sammelobjekt und jede Herausforderung als Freischaltungs-Flag, für Rebirth, Afterbirth, Afterbirth+ und Repentance. Die Prüfsumme des Spielstands wird neu geschrieben. An öffentlichen Spielständen aller vier Versionen geprüft, noch nicht im Spiel getestet
 
-Game screen: Ergo, level, humanity, the six stats, and every item's count, with a Max crafting materials button for Moonstones and Legion Calibers (99, an estimate). Checked on a public save, not yet tried in the game
-= Spielansicht: Ergo, Level, Humanity, die sechs Werte und die Anzahl jedes Gegenstands, mit einer Schaltfläche Max. Herstellungsmaterialien für Moonstones und Legion Calibers (99, eine Schätzung). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save, not yet tried in the game
+= Spielansicht: Ergo, Level, Humanity, die sechs Werte und die Anzahl jedes Gegenstands. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save, not yet tried in the game
 = Spielansicht: Eves Gesundheit, Schild, Anzeigen, Level, Erfahrung und Skillpunkte, die Spielzeit und der Schwierigkeitsgrad sowie eine Inventartabelle mit Anzahlen und Leveln (Gegenstandsnamen sind die internen IDs des Spiels). Die CRC-32 des Spielstands wird neu geschrieben. An einem echten Spielstand vom Spielanfang geprüft, noch nicht im Spiel getestet
@@ -27461,8 +27413,8 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten. Checked on a synthetic test save built from the public format notes, not yet on a real save or in the game
 = Spielansicht: Gil und Spielzeit; Level jedes Charakters (aus der Erfahrung angezeigt), Erfahrung, HP, MP, besiegte Gegner und Bonuswerte; Erwachens- und Meisterschaftspunkte jeder Vision; Gegenstandsmengen mit einer Schaltfläche Max. Verbrauchsgüter (je 99, Schlüsselgegenstände bleiben unberührt); die Artefakte, die Sie besitzen, ein- oder ausgeschaltet. Entschlüsselt und wieder verschlüsselt, mit neu geschriebener Prüfsumme. An einem synthetischen Testspielstand geprüft, der aus den öffentlichen Formatnotizen gebaut wurde, noch nicht an einem echten Spielstand oder im Spiel
 
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal, with a Max crafting materials button for the Tarforge smithing materials (99, an estimate). Checked on public saves, not yet tried in the game
-= Spielansicht: Gold, Gloom und Glimpses, ihre Gesamtsummen, die Anzahl jedes Gegenstands und jede freigeschaltete Shell, Waffe und jedes Siegel, mit einer Schaltfläche Max. Herstellungsmaterialien für die Schmiedematerialien der Tarforge (99, eine Schätzung). An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves, not yet tried in the game
+= Spielansicht: Gold, Gloom und Glimpses, ihre Gesamtsummen, die Anzahl jedes Gegenstands und jede freigeschaltete Shell, Waffe und jedes Siegel. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht: Gold, die fünf Strategiebücher und die Boni für Gesundheit, Angriff, Verteidigung, Reiten und Tempo jedes Offiziers; die Stromchiffre, Abschnittssummen und Prüfsumme werden neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27485,8 +27437,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file. Checked on public saves, not yet tried in the game
 = Spielansicht: LV, EXP, Gold, HP und die übrigen Werte, Ausrüstungsnamen, die acht Gegenstandsplätze und die Spielzeit aus der Spielstanddatei. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls with a Max crafting materials button, and every spirit's level. Checked on public saves, not yet tried in the game
-= Spielansicht: Lilys Level, Blight (Erfahrung) und Gebetsheilungen, Stagnant Blight, Furious Blight und Ancient Souls mit einer Schaltfläche Max. Herstellungsmaterialien sowie das Level jedes Geistes. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level. Checked on public saves, not yet tried in the game
+= Spielansicht: Lilys Level, Blight (Erfahrung) und Gebetsheilungen, Stagnant Blight, Furious Blight und Ancient Souls sowie das Level jedes Geistes. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree. Checked on a public profile, not yet tried in the game
 = Spielansicht: Mondmünzen, gesammelte Münzen, Runs und Spielzeit eines Profil-XML. Freischaltungen und Logbuchlisten stehen im Baum. An einem öffentlichen Profil geprüft, noch nicht im Spiel getestet
@@ -27500,8 +27452,8 @@ Game screen: Mira, the eight kinds of sepith, each Class VII member's level, exp
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves, not yet tried in the game
 = Spielansicht: Mira, die sieben Arten von Sepith, das Level jedes Charakters sowie wie viele von jedem Gegenstand, Quarz, jeder Waffe und Mahlzeit die Gruppe bei sich trägt (mit Namen). An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: Raw Whalebone with a Max crafting materials button, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
-= Spielansicht: Raw Whalebone mit einer Schaltfläche Max. Herstellungsmaterialien, Runen sowie Bolzen, Kugeln, Granaten, Federklingen und Betäubungsminen (je bis zu dem, was der Spieler tragen kann), dazu die Karte und wie viele Bonecharm-Eigenschaften gelernt sind, für Dishonored 2. checkpoint.dat wird beim Speichern entpackt und mit seinem Prüfwert wieder gepackt; game.details öffnet sich als Werte (Kapitel, Chaos-Stufe …). An echten Spielständen geprüft und im Spiel getestet
+Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
+= Spielansicht: Raw Whalebone, Runen sowie Bolzen, Kugeln, Granaten, Federklingen und Betäubungsminen (je bis zu dem, was der Spieler tragen kann), dazu die Karte und wie viele Bonecharm-Eigenschaften gelernt sind, für Dishonored 2. checkpoint.dat wird beim Speichern entpackt und mit seinem Prüfwert wieder gepackt; game.details öffnet sich als Werte (Kapitel, Chaos-Stufe …). An echten Spielständen geprüft und im Spiel getestet
 
 Game screen: Residuum, stress level, the loop's day and location, and the progress flags (first loop, Golden Loop, Julianna, void essence ability). The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and the file's checksum is made again. Checked on a real save and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Spielansicht: Residuum, Stressniveau, Tag und Ort der Schleife sowie die Fortschritts-Flags (erste Schleife, Golden Loop, Julianna, Void-Essenz-Fähigkeit). Die komprimierten Daten des Spielstands werden mit der Komprimierungsbibliothek eines beliebigen Spiels auf diesem PC entpackt und wieder gepackt, und die Prüfsumme der Datei wird neu erzeugt. An einem echten Spielstand und im Spiel geprüft. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten, sonst bringt Steam möglicherweise den alten Spielstand zurück
@@ -27635,8 +27587,8 @@ Game screen: cookies in the bank and baked, counters, ascensions and the number 
 Game screen: credits and the minerals, player and class ranks with their XP, stat upgrade levels. Checked on a real save, not yet tried in the game
 = Spielansicht: Credits und die Mineralien, Spieler- und Klassenränge mit ihrer XP, Werte-Upgrade-Stufen. An einem echten Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: credits, Praxis kits, crafting parts (with a Max crafting materials button) and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
-= Spielansicht: Credits, Praxis-Kits, Herstellungsteile (mit einer Schaltfläche Max. Herstellungsmaterialien) und Munitionsstapel; die Erfahrung wird angezeigt. Der Spielzustand wird beim Speichern entpackt und wieder gepackt. An echten Spielständen und im Spiel geprüft. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten, sonst bringt Steam möglicherweise den alten Spielstand zurück
+Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
+= Spielansicht: Credits, Praxis-Kits, Herstellungsteile und Munitionsstapel; die Erfahrung wird angezeigt. Der Spielzustand wird beim Speichern entpackt und wieder gepackt. An echten Spielständen und im Spiel geprüft. Zuerst das Spiel schließen und Steam Cloud dafür ausschalten, sonst bringt Steam möglicherweise den alten Spielstand zurück
 
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
 = Spielansicht: Credits, Tage, jede Medaille der Lizenztests und das Ergebnis jeder Liga, jedes Sonderevents und jedes Spot-Rennens; die Prüfsumme des Spielstands wird neu geschrieben. Autos und Tuningteile werden noch nicht bearbeitet. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -27644,14 +27596,14 @@ Game screen: credits, days, every licence test medal and the result of every lea
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = Spielansicht: Credits, Erfahrung und Turnierruhm aus career.cres (die blockkomprimierte Datei wird entpackt, bearbeitet und mit neuen Prüfsummen wieder gepackt). Die Garagen- und Teiledateien öffnen sich als Hex. An einem öffentlichen frischen Profil geprüft, noch nicht im Spiel getestet
 
-Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name with a Max crafting materials button (ores, crystals, scrap and basic resources). The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
-= Spielansicht: Credits, Level, Erfahrung und Geräte-Upgrade-Token sowie die Herstellungsressourcen nach Namen mit einer Schaltfläche Max. Herstellungsmaterialien (Erze, Kristalle, Schrott und Basisressourcen). Der gepackte Spielstand wird für Sie entpackt und wieder gepackt; Schiffe und Gegenstände stehen im Baum. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
+= Spielansicht: Credits, Level, Erfahrung und Geräte-Upgrade-Token sowie die Herstellungsressourcen nach Namen. Der gepackte Spielstand wird für Sie entpackt und wieder gepackt; Schiffe und Gegenstände stehen im Baum. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: credits, level, experience and each faction's reputation experience. Checked on a public save, not yet tried in the game
 = Spielansicht: Credits, Level, Erfahrung und die Ruf-Erfahrung jeder Fraktion. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients, with a Max crafting materials button that fills Bismor, Magnite, Croppa, Umanite, Jadiz, Enor, Phazyonite and the brewing ingredients to 9999 (an estimate). Checked on a public sample save, not yet tried in the game
-= Spielansicht: Credits, Perk-Punkte, Vanity-Meisterschaft und Schmiede-XP, XP und Ruhestände jedes Zwergs sowie die Mineralien und Brauzutaten, mit einer Schaltfläche Max. Herstellungsmaterialien, die Bismor, Magnite, Croppa, Umanite, Jadiz, Enor, Phazyonite und die Brauzutaten auf 9999 füllt (eine Schätzung). An einem öffentlichen Beispielspielstand geprüft, noch nicht im Spiel getestet
+Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients. Checked on a public sample save, not yet tried in the game
+= Spielansicht: Credits, Perk-Punkte, Vanity-Meisterschaft und Schmiede-XP, XP und Ruhestände jedes Zwergs sowie die Mineralien und Brauzutaten. An einem öffentlichen Beispielspielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels). Checked on a real save, not yet tried in the game
 = Spielansicht: Credits, Tag und Uhrzeit, die Schwierigkeitsoptionen und eine Tabelle der Besatzung jedes Schiffs (Gesundheit, Nahrung, Ruhe, Komfort, Stimmung, die vier Attribute und die Fertigkeitsstufen). An einem echten Spielstand geprüft, noch nicht im Spiel getestet
@@ -27665,8 +27617,8 @@ Game screen: currency, coins, account level and the class perk levels. The progr
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened. Checked on public saves, not yet tried in the game
 = Spielansicht: Schwierigkeitsgrad, Erfahrung, Spielerlevel und die für Batman und Catwoman gekauften Upgrades; der LZO-gepackte Spielstand wird entpackt und wieder gepackt. Spielstände eines brandneuen Spiels haben noch keine Erfahrung und werden nicht geöffnet. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets) with a Max crafting materials button (99,999, an estimate). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
-= Spielansicht: Drachmen, XP und Fähigkeitspunkte sowie die sechs Herstellungsmaterialien (Olivenholz, Eisen, weiches Leder, Obsidianglas, Edelsteine, antike Tafeln) mit einer Schaltfläche Max. Herstellungsmaterialien (99.999, eine Schätzung). Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
+= Spielansicht: Drachmen, XP und Fähigkeitspunkte sowie die sechs Herstellungsmaterialien (Olivenholz, Eisen, weiches Leder, Obsidianglas, Edelsteine, antike Tafeln). Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen: drachmae, XP, ability points and hard leather. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = Spielansicht: Drachmen, XP, Fähigkeitspunkte und hartes Leder. Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert beibehalten wird
@@ -27881,8 +27833,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves, not yet tried in the game
 = Spielansicht: Goldstücke, Level, Erfahrung, HP, SP und Attribute jedes Charakters, Magie- und Waffenlevel, Ausrüstung, die Gegenstände in jedem Pack und jede erlernte Fertigkeit. Westliche und japanische Spielstand-Slots; an öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
-= Spielansicht: Gold, Bei, Chef-Flammen, Forschungs- und Vertrauenspunkte sowie der Vorrat jeder Sushi-Zutat, mit einer Schaltfläche Max. Herstellungsmaterialien (999, der im Spiel angezeigte Stapel). Die XOR-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
+= Spielansicht: Gold, Bei, Chef-Flammen, Forschungs- und Vertrauenspunkte sowie der Vorrat jeder Sushi-Zutat. Die XOR-Verschlüsselung des Spielstands wird entfernt und beim Speichern wieder angebracht. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
 = Spielansicht: Gold, Qi Gems, Golden Walnuts, Gesundheit, Energie, Fertigkeiten und Hofdetails, mit einer Schaltfläche Max. Herstellungsmaterialien, die Holz, Stein, Fasern, Ton, Erze, Barren und Monsterbeute im Rucksack auf 999 füllt und Questgegenstände, Mineralien und Artefakte unberührt lässt; Berufe, bekannte Rezepte, Gemeinschaftszentrum-Bündel und Post-Flags lassen sich ebenfalls ändern (an öffentlichen 1.5-Spielständen geprüft; noch nicht im Spiel getestet)
@@ -27908,8 +27860,8 @@ Game screen: gold, level, experience, the four attributes and the attribute and 
 Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save, not yet tried in the game
 = Spielansicht: Gold, Spielzeit, Level, Erfahrung und Bonuserfahrung jedes Charakters sowie die Mengen an Äther-Zylindern, Edelsteinkristallen und Sammelobjekten (nach ID, bis zur Stapelgröße des Spiels). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions) with a Max crafting materials button for the plant, mushroom and crystal ingredients. The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
-= Spielansicht: Gold, Beliebtheit, Karma, Erfahrung und das gesamte Inventar (Zutaten, hergestellte Tränke) mit einer Schaltfläche Max. Herstellungsmaterialien für die Pflanzen-, Pilz- und Kristallzutaten. Die .pcsave wird zu JSON dekodiert und beim Speichern wieder kodiert. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
+= Spielansicht: Gold, Beliebtheit, Karma, Erfahrung und das gesamte Inventar (Zutaten, hergestellte Tränke). Die .pcsave wird zu JSON dekodiert und beim Speichern wieder kodiert. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again. Checked on public saves, not yet tried in the game
 = Spielansicht: Gold, Relic Dust, Seele, Spire-Splitter sowie Level, Erfahrung und Skillpunkte jedes Helden. Der Spielstand-Container wird geöffnet und wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -27932,8 +27884,8 @@ Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save, not yet tried in the game
 = Spielansicht: Gold, Holz, Eisen, Stein, Manakristalle, Darlehen und der Tag. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out), with a Max crafting materials button that fills Chroma Catalysts to 999 (an estimate). Checked on a real save, not yet tried in the game
-= Spielansicht: Gold; Level, Erfahrung, Aktionspunkte, Gesundheit, Attributpunkte und Lumina jedes Gruppenmitglieds aus Colours of Lumina; Level jeder Waffe; Gegenstandsanzahlen (Kosmetik ausgenommen), mit einer Schaltfläche Max. Herstellungsmaterialien, die Chroma Catalysts auf 999 füllt (eine Schätzung). An einem echten Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out). Checked on a real save, not yet tried in the game
+= Spielansicht: Gold; Level, Erfahrung, Aktionspunkte, Gesundheit, Attributpunkte und Lumina jedes Gruppenmitglieds aus Colours of Lumina; Level jeder Waffe; Gegenstandsanzahlen (Kosmetik ausgenommen). An einem echten Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save). Checked on public saves, not yet tried in the game
 = Spielansicht: grünes Gel, Fallenteile, Waffen-Upgrade-Stufen für Handfeuerwaffe, Schrotflinte, Gewehr, Magnum und Agony-Armbrust sowie Werte-Upgrades aus inventory.zwei (seine Prüfsumme wird beim Speichern neu geschrieben). An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -27965,11 +27917,11 @@ Game screen: health, level, experience and money of each used slot, plus recover
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Spielansicht: Gesundheit, Sauerstoff, Nahrung und Wasser mit ihren Maxima, das Spielerinventar und jeder Spind, jedes Fahrzeug und jeder Lagerbehälter, direkt im Spielstand geändert (an einem echten Early-Access-Spielstand geprüft; benötigt die Komprimierungsbibliothek eines beliebigen installierten Spiels, so wie das Spiel sie liest)
 
-Game screen: health, resin (with a Max crafting materials button that fills it to 999, an estimate), and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
-= Spielansicht: Gesundheit, Harz (mit einer Schaltfläche Max. Herstellungsmaterialien, die es auf 999 füllt, eine Schätzung) sowie Pistolen-, Schrotflinten- und Schnellfeuermunition im Rucksack, direkt geändert; die Waffen, die Alyx hat, werden aufgelistet. Das Lade-Menü zeigt weiterhin die alten Zahlen, bis das Spiel erneut speichert. Noch nicht im Spiel getestet
+Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
+= Spielansicht: Gesundheit, Harz sowie Pistolen-, Schrotflinten- und Schnellfeuermunition im Rucksack, direkt geändert; die Waffen, die Alyx hat, werden aufgelistet. Das Lade-Menü zeigt weiterhin die alten Zahlen, bis das Spiel erneut speichert. Noch nicht im Spiel getestet
 
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item), with a Max crafting materials button. Checked on a public save, not yet tried in the game
-= Spielansicht: Gesundheit, Ausdauer, Nahrung und Wasser, Ruf, Steuer, die Technologiepunkte, die Fertigkeitsstufen und jeder Stapel im Beutel (Geld ist der Gegenstand Coin), mit einer Schaltfläche Max. Herstellungsmaterialien. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item). Checked on a public save, not yet tried in the game
+= Spielansicht: Gesundheit, Ausdauer, Nahrung und Wasser, Ruf, Steuer, die Technologiepunkte, die Fertigkeitsstufen und jeder Stapel im Beutel (Geld ist der Gegenstand Coin). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics. Checked on a public save, not yet tried in the game
 = Spielansicht: Herzen, an Palutena und Viridi geopferte Herzen und die Spielstatistiken. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27986,8 +27938,8 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic (profile checked on made-up files only, as no public one was found). Encrypted again on save. Edited saves not yet tried in the game
 = Spielansicht: Level und Erfahrung (bis 40), Skillpunkte, Gold (bis 2 Milliarden), Mond-Orbs (bis 16.000), Verlorene Seelen, die sechs Heldenwerte (1 bis 30), die Chaosstufe bis zur höchsten freigeschalteten und Munition; die Ausrüstung wird aufgelistet (Slot, Favorit/Plunder), nicht bearbeitet. Das Profil (profile.sav): Skelettschlüssel, Mythosrang, Bank- und Fundsachen-SDUs und das Freischalten aller Kosmetika (das Profil nur an erfundenen Dateien geprüft, da kein öffentliches gefunden wurde). Beim Speichern wieder verschlüsselt. Bearbeitete Spielstände noch nicht im Spiel getestet
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
-= Spielansicht: Level, XP, Herzen und Inbrunst, Kultglaube, Level und Doktrinstufen sowie das Inventar nach Gegenstandsnamen, mit einer Schaltfläche Max. Herstellungsmaterialien, die Bauholz, Stein, Knochen, Gras, Bretter, Steinblöcke, Gold, Kristallsplitter, Spinnenseide und Muscheln auf 999 füllt (eine Schätzung). An einem öffentlichen Beispielspielstand geprüft, noch nicht im Spiel getestet
+Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save, not yet tried in the game
+= Spielansicht: Level, XP, Herzen und Inbrunst, Kultglaube, Level und Doktrinstufen sowie das Inventar nach Gegenstandsnamen. An einem öffentlichen Beispielspielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Spielansicht: Level, Erfahrung, Fähigkeitspunkte, Leben- und Energiezellen, Schlüsselsteine, Kartensteine, Tode sowie jedes Fertigkeits- und Fähigkeitenbaum-Upgrade zum Ein- oder Ausschalten; die Kopie von Leben und Energie im Lade-Menü wird synchron gehalten. Definitive Edition und das Original. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -28226,8 +28178,8 @@ Game screen: points (P) and every weapon variant and arm you own (generalprogres
 Game screen: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item; the collection flags and the save's checksum are written again. Checked on public saves, not yet tried in the game
 = Spielansicht: Punkte, gespielte Partien, Spielzeit und Spielanzahlen, die freigeschalteten Charaktere und Menüs, die freigeschalteten Kostüme und Story-Abschlüsse jedes Kämpfers sowie die Anzahl jedes Sammelobjekts; die Sammlungs-Flags und die Prüfsumme des Spielstands werden neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: pounds, crafting materials (leather, metal, chemicals, silk) with a Max crafting materials button (9,999, an estimate), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
-= Spielansicht: Pfund, Herstellungsmaterialien (Leder, Metall, Chemikalien, Seide) mit einer Schaltfläche Max. Herstellungsmaterialien (9.999, eine Schätzung), Rauchbomben, Darts, Medizin, Kugeln und Voltaic-Bomben. Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert beibehalten wird
+Game screen: pounds, crafting materials (leather, metal, chemicals, silk), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
+= Spielansicht: Pfund, Herstellungsmaterialien (Leder, Metall, Chemikalien, Seide), Rauchbomben, Darts, Medizin, Kugeln und Voltaic-Bomben. Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet. Der Spielstand endet mit einem 4-Byte-Wert, der noch nicht verstanden ist und unverändert beibehalten wird
 
 Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting materials button that fills the hold to 2,000), rum and sugar, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, harpoons…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
 = Spielansicht: Reales, Holz, Metall und Stoff der Jackdaw (mit einer Schaltfläche Max. Herstellungsmaterialien, die den Laderaum auf 2.000 füllt), Rum und Zucker sowie Munition (Rauchbomben, Seildarts, Kugeln, Mörserschüsse, schwere Geschosse, Harpunen …). Der Spielstand wird entwürfelt (der Schlüssel des Kontos wird aus der Datei berechnet), entpackt und mit seinen Blockprüfungen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -28247,8 +28199,8 @@ Game screen: score, lives, level, health, mana, the four stats, points to spend 
 Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games; no Rogue Trader save has been tried yet
 = Spielansicht: Schrott, Profit Factor, die Einsicht des Navigators, Schwierigkeitseinstellungen und Ruf bei jeder Fraktion; jeder andere Wert steht im Baum. Aus derselben Spielstandfamilie wie die Pathfinder-Spiele gelesen; bisher wurde kein Rogue-Trader-Spielstand getestet
 
-Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points, with a Max crafting materials button for scrap and weapon parts. Checked on a public save, not yet tried in the game
-= Spielansicht: Schrott, Waffenteile und Medipacks, die Artefaktpunkte der Arche, Bevölkerung und Level, das Trupplevel sowie Level, XP, Gesundheit, Verstand und Mutationspunkte jedes Truppmitglieds, mit einer Schaltfläche Max. Herstellungsmaterialien für Schrott und Waffenteile. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points. Checked on a public save, not yet tried in the game
+= Spielansicht: Schrott, Waffenteile und Medipacks, die Artefaktpunkte der Arche, Bevölkerung und Level, das Trupplevel sowie Level, XP, Gesundheit, Verstand und Mutationspunkte jedes Truppmitglieds. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = Spielansicht: Schrott. Die Verschleierung des Spielstands wird rückgängig gemacht und wieder angewendet und sein Prüfwert bleibt gültig (beide Kopien des Werts werden geschrieben); der Rest des Spielstands bleibt erhalten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet. Steam Cloud stellt alte Spielstände über bearbeitete wieder her, daher für das Spiel ausschalten
@@ -28265,8 +28217,8 @@ Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt 
 Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Spielansicht: Skillpunkte (nicht ausgegebene und gesamt), Stims, Gesundheits- und Macht-Upgrades, Geheimnisse und Kartenfortschritt, Tode. Die zlib-gepackten Actor-Datensätze werden geöffnet und beim Speichern wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage, with a Max crafting materials button. Items are named from their game ids. Checked on a public save, not yet tried in the game
-= Spielansicht: Skillpunkte, Erfahrung, Level und Inventarmengen jedes Charakters, der Herstellungsressourcen-Vorrat und das Lager des Verstecks, mit einer Schaltfläche Max. Herstellungsmaterialien. Gegenstände werden nach ihren Spiel-IDs benannt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids. Checked on a public save, not yet tried in the game
+= Spielansicht: Skillpunkte, Erfahrung, Level und Inventarmengen jedes Charakters, der Herstellungsressourcen-Vorrat und das Lager des Verstecks. Gegenstände werden nach ihren Spiel-IDs benannt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = Spielansicht: Seelen, Münzen, Schlüssel, Heiltränke, die Kräfte der Reiter sowie die Zorn- und Gesundheitssplitter von Strife und War. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -28373,8 +28325,8 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you; checked on a public save, not yet tried in the game
 = Spielansicht: Level und Erfahrung der Gruppe, Gold und Tode. Das längenpräfigierte JSON wird für Sie entpackt und wieder gepackt; an einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res, with a Max crafting materials button that fills KOTOR II's components and chemicals to 9999 (an estimate). Not yet tried in the game
-= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, HP und Machtpunkte, XP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-XP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res, mit einer Schaltfläche Max. Herstellungsmaterialien, die die Komponenten und Chemikalien von KOTOR II auf 9999 füllt (eine Schätzung). Noch nicht im Spiel getestet
+Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res. Not yet tried in the game
+= Spielansicht: der Spieler und die Gruppenmitglieder (Attribute, Fertigkeiten, HP und Machtpunkte, XP) und wie viele von jedem Gegenstand die Gruppe trägt, aus SAVEGAME.sav; jede Story-Variable (die globalen Flags und Zahlen: Entscheidungen und Queststufen, mit den eigenen Namen des Spiels) aus GLOBALVARS.res; Credits, Gruppen-XP und (KOTOR II) Einfluss, Komponenten und Chemikalien aus PARTYTABLE.res. Noch nicht im Spiel getestet
 
 Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS; checked on public saves, not yet tried in the game
 = Spielansicht: das Geld, die Beliebtheit und das Stationslevel des Spielers und der Station. Reines Unreal GVAS; an öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -28391,8 +28343,8 @@ Game screen: the script variables of the save (chapter, quest and story flags) a
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used. Checked on a public save, not yet tried in the game
 = Spielansicht: die Erfahrung des Trupps sowie Erfahrung, Kills, Verletzungen und Missionsergebnisse jedes Soldaten, die Doktrinpunkte und die verwendeten Sterne. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: the stash resources (carbon, silicon, aluminium, alien alloy) with a Max crafting materials button (9,999, an estimate), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
-= Spielansicht: die Lagerressourcen (Kohlenstoff, Silizium, Aluminium, Alienlegierung) mit einer Schaltfläche Max. Herstellungsmaterialien (9.999, eine Schätzung), die Gegenstände im Beutel und der Abschlussprozentsatz. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
+= Spielansicht: die Lagerressourcen (Kohlenstoff, Silizium, Aluminium, Alienlegierung), die Gegenstände im Beutel und der Abschlussprozentsatz. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: the stud counter (the save's checksum is rewritten). Checked on public saves, not yet tried in the game
 = Spielansicht: der Stud-Zähler (die Prüfsumme des Spielstands wird neu geschrieben). An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -28460,8 +28412,8 @@ Game screen: your funds and the researcher, scientist, doctor and kill counters.
 Game screen: your gold, each character's HP, stats and equipment, and every inventory slot (materials, weapons, armor, accessories) and element slot. The save's packed data and checksum are written again. Checked on public saves, not yet tried in the game
 = Spielansicht: Ihr Gold, HP, Werte und Ausrüstung jedes Charakters sowie jeder Inventarplatz (Materialien, Waffen, Rüstungen, Accessoires) und Elementplatz. Die gepackten Daten und die Prüfsumme des Spielstands werden neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics with a Max crafting materials button, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
-= Spielansicht: Ihre Metallteile, synthetisches Material, Biomaterial, Supraleiter, Chemikalien, Energiezellen und Mikroelektronik mit einer Schaltfläche Max. Herstellungsmaterialien, dazu Neuropolymer. Die komprimierten Daten des Spielstands werden entpackt und wieder gepackt (benötigt die Komprimierungsbibliothek eines beliebigen Spiels auf diesem PC), und sein SHA-1 wird neu berechnet. An öffentlichen und echten Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
+= Spielansicht: Ihre Metallteile, synthetisches Material, Biomaterial, Supraleiter, Chemikalien, Energiezellen und Mikroelektronik, dazu Neuropolymer. Die komprimierten Daten des Spielstands werden entpackt und wieder gepackt (benötigt die Komprimierungsbibliothek eines beliebigen Spiels auf diesem PC), und sein SHA-1 wird neu berechnet. An öffentlichen und echten Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen: your money, with the map, mount, play time and difficulty shown; the save's zlib wrapping is removed and put back. Checked on public saves, not yet tried in the game
 = Spielansicht: Ihr Geld, mit angezeigter Karte, Reittier, Spielzeit und Schwierigkeitsgrad; die zlib-Hülle des Spielstands wird entfernt und wieder angebracht. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -30260,8 +30212,8 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 <slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). The save's checksum is made again on save. Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.
 = <slot>.dat in Documents\Horizon Forbidden West Complete Edition\<Steam ID> (Autosave, manueller Spielstand, Schnellspeicherung und Kulanzspeicherung). Die Prüfsumme des Spielstands wird beim Speichern neu erzeugt. Stufe und Erfahrung werden angezeigt, aber nicht geändert. Ressourcen sind nach Namen aufgelistet; eine Ressource, die der Spielstand noch nicht enthält, lässt sich hier nicht hinzufügen.
 
-Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists (an estimate: no data file states them, and saves made with other tools hold more). Legendary resources, food, ammunition, outfits and key items are left alone.
-= Setzt gewöhnliche und ungewöhnliche Ressourcen auf 200, seltene auf 35 und sehr seltene auf 15, die größten Fassungsvermögen des Ressourcenbeutels laut Horizon-Wiki (eine Schätzung: keine Datendatei nennt sie, und mit anderen Werkzeugen erstellte Spielstände enthalten mehr). Legendäre Ressourcen, Nahrung, Munition, Outfits und Schlüsselgegenstände bleiben unberührt.
+Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
+= Setzt gewöhnliche und ungewöhnliche Ressourcen auf 200, seltene auf 35 und sehr seltene auf 15, die größten Fassungsvermögen des Ressourcenbeutels laut Horizon-Wiki. Legendäre Ressourcen, Nahrung, Munition, Outfits und Schlüsselgegenstände bleiben unberührt.
 
 Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save. Built from published offsets, not yet tried on a real profile
 = Spielbildschirm: Geld und Fahndungsprämie einer Profildatei (PC- und PlayStation-2-Aufbau); die MD5 der Datei wird beim Speichern neu berechnet. Nach veröffentlichten Offsets gebaut, noch nicht an einem echten Profil getestet

@@ -26,7 +26,6 @@ pub const MATERIAL_LIMIT: i64 = 9_999;
 /// What the Max crafting materials button raises materials to (fan wikis give 500 as the carry
 /// limit and many full saves hold exactly 500; one known save holds 819 Yew Wood).
 pub const MATERIAL_MAX: i64 = 500;
-pub const SUPPLIES_MAX: i64 = 9_999;
 
 /// `(save name, shown name, field limit)`.
 pub const RESOURCES: &[(&str, &str, i64)] = &[
