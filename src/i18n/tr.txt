@@ -12635,9 +12635,6 @@ Sparks
 Experience (this level)
 = Deneyim (bu seviye)
 
-ArchiveSaveFile.<n>.sav from b1\Saved\SaveGames\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= b1\Saved\SaveGames\<Steam id> içindeki ArchiveSaveFile.<n>.sav. Will, Sparks, seviye, deneyim ve oynama süresi; dosyanın sağlama toplamı kaydettiğinizde yeniden yazılır. Önce oyunu kapatın ve yedeği saklayın. Seviyeyi yükseltmek sizin yerinize Sparks veya deneyim eklemez.
-
 # generic names and labels
 
 A rescued NPC can move in once there's a free house.
@@ -27521,9 +27518,6 @@ Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thi
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
 = Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle Ağaç'ta. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: Will, Sparks, level, experience and play time from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
-= Oyun ekranı: ArchiveSaveFile.<n>.sav'dan Will, Sparks, seviye, deneyim ve oynama süresi. Dosyanın sağlama toplamı kaydettiğinizde yeniden yazılır. Herkese açık bir örnek kayıtta denetlendi, oyunda henüz denenmedi
-
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Oyun ekranı: Yagami'nin parası ve HP'si; oyunun anahtarıyla şifresi çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta. 40 herkese açık kayıtta denetlendi, oyunda henüz denenmedi
 
@@ -29546,9 +29540,6 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx, geçerli haritada kaydedildiği haliyle. Kaydın oyunun Yükle menüsündeki açıklaması (sağlığı, reçinesi ve mühimmatı) oyun kaydettiğinde yazılır, bu yüzden yeniden kaydedene kadar eski sayıları gösterir.
-
-ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= b1\Saved\SaveGames\<Steam id> içinden ArchiveSaveFile.<n>.sav. Will, Sparks, seviye, deneyim ve oynama süresi; dosyanın sağlama toplamı kaydettiğinizde yeniden yazılır. Önce oyunu kapatın ve yedeği saklayın. Seviyeyi yükseltmek sizin yerinize Sparks veya deneyim eklemez.
 
 Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
 = Büyük bölümler ilk birkaç bin değeri gösterir; kendi ülkeniz tam olarak gösterilir. \n         Oyun, düzenlenmiş bir ironman kampanyası için başarım vermeyi bırakabilir.
@@ -38333,3 +38324,20 @@ New systems
 Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
 = Deneysel: oyun eklenen gezegeni veya ayı tutar, ancak henüz sistem haritasında göstermeyebilir.
 
+ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
+= b1\\Saved\\SaveGames\\<Steam kimliği> içindeki ArchiveSaveFile.<n>.sav. İrade, kıvılcımlar, seviye, deneyim, oynama süresi, eşya sayıları ve henüz sahip olmadığın ruhlar, nadide eşyalar, su kabakları ve kaplar; kaydederken dosyanın sağlama toplamı yeniden yazılır. Önce oyunu kapat ve yedeği sakla. Seviyeyi yükseltmek kendiliğinden kıvılcım ya da deneyim eklemez. Bir hapın yedek stoğu, bir tapınakta dinlendiğinde sayısını doldurur.
+
+Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
+= Oyun ekranı: ArchiveSaveFile.<n>.sav dosyasından irade, kıvılcımlar, seviye, deneyim, oynama süresi, adlarıyla eşya sayıları ve eklenebilen ruhlar, nadide eşyalar, su kabakları ve kaplar. Kaydederken dosyanın sağlama toplamı yeniden yazılır. Herkese açık örnek bir kayıtla denetlendi, oyunda henüz denenmedi
+
+Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
+= Elinde olan ve sınırı 999 olan şifalı otları ile silah, zırh ve ruh yükseltme malzemelerini (meyan kökü, yaşlı ginseng, iplik, ipek, taş ruhu, yaoguai özü ve benzerleri) 999'a çıkarır. Haplar, tohumlar, demlikler, nadir boss malzemeleri ve önemli eşyalar değiştirilmez.
+
+Curios
+= Nadide eşyalar
+
+Gourds
+= Su kabakları
+
+Vessels
+= Kaplar

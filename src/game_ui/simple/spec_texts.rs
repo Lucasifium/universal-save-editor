@@ -195,7 +195,6 @@ pub fn all() -> Vec<&'static str> {
         tr("Sparks"),
         tr("Experience (this level)"),
         tr("Experience (total)"),
-        tr("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you."),
         tr("Crew"),
         tr("saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first."),
         tr("Spending cash"),

@@ -12731,9 +12731,6 @@ Sparks
 Experience (this level)
 = 経験値（現在のレベル）
 
-ArchiveSaveFile.<n>.sav from b1\Saved\SaveGames\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= b1\Saved\SaveGames\<Steam ID> にある ArchiveSaveFile.<n>.sav。霊蘊、霊光、レベル、経験値、プレイ時間を編集できます。保存時にファイルのチェックサムも書き直されます。先にゲームを終了し、バックアップを残してください。レベルを上げても霊光や経験値は自動では増えません。
-
 # generic names and labels
 
 A rescued NPC can move in once there's a free house.
@@ -27611,9 +27608,6 @@ Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thi
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
 = ゲーム画面: Will のゴールド、経過日数、銀行家への投資額、バックパックと装備中のアイテム (名前付き。数と付呪レベルはツリー内)。JSON として開き、同じ形式で書き戻します。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: Will, Sparks, level, experience and play time from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
-= ゲーム画面: ArchiveSaveFile.<n>.sav の Will、Sparks、レベル、経験値、プレイ時間。保存時にファイルのチェックサムが書き直されます。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
-
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = ゲーム画面: Yagami の所持金と HP。ゲームのキーで復号し、チェックサムを正しく保ちます。その他の値はすべてツリーに表示されます。公開セーブ 40 件で確認済みですが、ゲームではまだ試していません
 
@@ -29630,9 +29624,6 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 現在のマップに保存されている Alyx。ゲームのロードメニューに出るセーブの説明（体力、レジン、弾薬）はゲームが保存するときに書き込まれるため、再度保存するまで古い数値のままです。
-
-ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= b1\\Saved\\SaveGames\\<Steam id> の ArchiveSaveFile.<n>.sav。Will、Sparks、レベル、経験値、プレイ時間。ファイルのチェックサムは保存時に書き直されます。先にゲームを閉じ、バックアップを残してください。レベルを上げても Sparks や経験値は自動では増えません。
 
 Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
 = 大きなセクションは最初の数千個の値のみ表示されます。自国は全件表示されます。\nアイアンマンキャンペーンを編集すると、ゲームが実績を付与しなくなることがあります。
@@ -38414,3 +38405,20 @@ New systems
 Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
 = 試験的機能：追加した惑星や衛星はゲームに残りますが、星系マップにはまだ表示されない場合があります。
 
+ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
+= b1\\Saved\\SaveGames\\<Steam ID> の ArchiveSaveFile.<n>.sav。霊蘊、霊光点、レベル、経験値、プレイ時間、アイテムの数、まだ持っていない精魂・珍品・瓢箪・法宝を編集できます。保存時にファイルのチェックサムを書き直します。先にゲームを閉じ、バックアップを残してください。レベルを上げても霊光点や経験値は増えません。丸薬の予備は祠で休むと数に補充されます。
+
+Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
+= ゲーム画面：ArchiveSaveFile.<n>.sav の霊蘊、霊光点、レベル、経験値、プレイ時間、名前付きのアイテム数、追加できる精魂・珍品・瓢箪・法宝。保存時にファイルのチェックサムを書き直します。公開サンプルのセーブで確認済み、ゲーム内では未確認
+
+Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
+= すでに持っている上限 999 の薬草と、武器・防具・精魂の強化素材（甘草、老山参、綿糸、絹、精石、妖核など）を 999 にします。丸薬、種、浸け物、ボスの希少素材、重要アイテムは変更しません。
+
+Curios
+= 珍品
+
+Gourds
+= 瓢箪
+
+Vessels
+= 法宝

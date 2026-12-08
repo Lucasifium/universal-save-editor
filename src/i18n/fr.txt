@@ -12657,9 +12657,6 @@ Sparks
 Experience (this level)
 = Expérience (ce niveau)
 
-ArchiveSaveFile.<n>.sav from b1\Saved\SaveGames\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= ArchiveSaveFile.<n>.sav dans b1\Saved\SaveGames\<ID Steam>. Volonté, étincelles, niveau, expérience et temps de jeu ; la somme de contrôle du fichier est réécrite à l'enregistrement. Fermez d'abord le jeu et gardez la sauvegarde. Augmenter le niveau n'ajoute pas d'étincelles ni d'expérience.
-
 # generic names and labels
 
 A rescued NPC can move in once there's a free house.
@@ -27534,9 +27531,6 @@ Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thi
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
 = Écran de jeu : or de Will, jours écoulés, argent investi du banquier, et objets du sac à dos et équipés par leur nom avec leurs quantités et niveaux d'enchantement dans l'Arbre. S'ouvre en JSON, réécrit de la même façon. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-Game screen: Will, Sparks, level, experience and play time from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
-= Écran de jeu : Will, Sparks, niveau, expérience et temps de jeu issus de ArchiveSaveFile.<n>.sav. La somme de contrôle du fichier est réécrite à l'enregistrement. Vérifié sur un exemple de sauvegarde public, pas encore essayé dans le jeu
-
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Écran de jeu : argent et PV de Yagami ; déchiffrée avec la clé du jeu et la somme de contrôle maintenue correcte, toutes les autres valeurs dans l'Arbre. Vérifié sur 40 sauvegardes publiques, pas encore essayé dans le jeu
 
@@ -29559,9 +29553,6 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx telle qu'enregistrée dans la carte actuelle. La description de la sauvegarde dans le menu Charger du jeu (sa santé, sa résine et ses munitions) est écrite quand le jeu enregistre, donc elle affiche les anciens chiffres jusqu'au prochain enregistrement.
-
-ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= ArchiveSaveFile.<n>.sav de b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, niveau, expérience et temps de jeu ; la somme de contrôle du fichier est réécrite à l'enregistrement. Fermez d'abord le jeu et conservez la copie de secours. Augmenter le niveau n'ajoute ni Sparks ni expérience à votre place.
 
 Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
 = Les grandes sections affichent leurs premiers milliers de valeurs ; votre propre pays est affiché en entier. \n         Le jeu peut cesser d'attribuer des succès pour une campagne ironman modifiée.
@@ -38339,3 +38330,20 @@ New systems
 Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
 = Expérimental : le jeu conserve une planète ou une lune ajoutée, mais ne l’affiche peut-être pas encore sur la carte du système.
 
+ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
+= ArchiveSaveFile.<n>.sav dans b1\\Saved\\SaveGames\\<identifiant Steam>. Volonté, étincelles, niveau, expérience, temps de jeu, quantités d'objets, et les esprits, curiosités, gourdes et vaisseaux que vous n'avez pas encore ; la somme de contrôle du fichier est réécrite à l'enregistrement. Fermez d'abord le jeu et gardez la sauvegarde. Monter le niveau n'ajoute pas d'étincelles ni d'expérience. La réserve d'une pilule recharge sa quantité quand vous vous reposez à un sanctuaire.
+
+Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
+= Écran de jeu : volonté, étincelles, niveau, expérience, temps de jeu, quantités d'objets avec leurs noms, et esprits, curiosités, gourdes et vaisseaux à ajouter, depuis ArchiveSaveFile.<n>.sav. La somme de contrôle du fichier est réécrite à l'enregistrement. Vérifié sur une sauvegarde publique d'exemple, pas encore essayé en jeu
+
+Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
+= Monte à 999 les herbes et les matériaux d'amélioration d'armes, d'armures et d'esprits que vous avez déjà et dont la limite est 999 (réglisse, vieux ginseng, fil, soie, esprit de pierre, noyau de yaoguai, etc.). Les pilules, graines, macérations, matériaux rares de boss et objets clés ne sont pas touchés.
+
+Curios
+= Curiosités
+
+Gourds
+= Gourdes
+
+Vessels
+= Vaisseaux

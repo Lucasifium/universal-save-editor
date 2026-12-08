@@ -12656,9 +12656,6 @@ Sparks
 Experience (this level)
 = Experiência (este nível)
 
-ArchiveSaveFile.<n>.sav from b1\Saved\SaveGames\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= ArchiveSaveFile.<n>.sav em b1\Saved\SaveGames\<ID da Steam>. Vontade, faíscas, nível, experiência e tempo de jogo; a soma de verificação do arquivo é gravada de novo ao salvar. Feche o jogo antes e mantenha o backup. Subir o nível não adiciona faíscas nem experiência por conta própria.
-
 # generic names and labels
 
 A rescued NPC can move in once there's a free house.
@@ -27500,9 +27497,6 @@ Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thi
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
 = Tela do jogo: ouro de Will, dias passados, o dinheiro investido do banqueiro, e a mochila e os itens equipados por nome com suas quantidades e níveis de encantamento na Árvore. Abre como JSON, gravado de volta da mesma forma. Verificado em um save público, ainda não testado no jogo
 
-Game screen: Will, Sparks, level, experience and play time from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
-= Tela do jogo: Will, Sparks, nível, experiência e tempo de jogo a partir de ArchiveSaveFile.<n>.sav. O checksum do arquivo é gravado de novo quando você salva. Verificado em um save de exemplo público, ainda não testado no jogo
-
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Tela do jogo: dinheiro e HP de Yagami; descriptografado com a chave do jogo e o checksum mantido correto, todos os outros valores na Árvore. Verificado em 40 saves públicos, ainda não testado no jogo
 
@@ -29519,9 +29513,6 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx como salva no mapa atual. A descrição do save no menu Carregar do jogo (saúde, resina e munição) é escrita quando o jogo salva, então mostra os números antigos até você salvar de novo.
-
-ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= ArchiveSaveFile.<n>.sav de b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, nível, experiência e tempo de jogo; o checksum do arquivo é gravado de novo ao salvar. Feche o jogo primeiro e guarde o backup. Aumentar o nível não adiciona Sparks nem experiência por você.
 
 Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
 = As seções grandes mostram seus primeiros milhares de valores; o seu próprio país é mostrado por inteiro. \n         O jogo pode parar de conceder conquistas em uma campanha ironman editada.
@@ -38299,3 +38290,20 @@ New systems
 Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
 = Experimental: o jogo mantém um planeta ou lua adicionado, mas talvez ainda não o desenhe no mapa do sistema.
 
+ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
+= ArchiveSaveFile.<n>.sav de b1\\Saved\\SaveGames\\<ID da Steam>. Vontade, centelhas, nível, experiência, tempo de jogo, quantidades de itens e os espíritos, curiosidades, cabaças e vasos que você ainda não tem; a soma de verificação do arquivo é reescrita ao salvar. Feche o jogo antes e guarde o backup. Subir o nível não adiciona centelhas nem experiência. A reserva de uma pílula repõe a quantidade quando você descansa num santuário.
+
+Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
+= Tela do jogo: vontade, centelhas, nível, experiência, tempo de jogo, quantidades de itens com nomes e espíritos, curiosidades, cabaças e vasos que você pode adicionar, de ArchiveSaveFile.<n>.sav. A soma de verificação do arquivo é reescrita ao salvar. Verificado num save público de exemplo, ainda não testado no jogo
+
+Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
+= Eleva a 999 as ervas e os materiais de aprimoramento de armas, armaduras e espíritos que você já tem e cujo limite é 999 (alcaçuz, ginseng envelhecido, fio, seda, espírito de pedra, núcleo yaoguai e afins). Pílulas, sementes, infusões, materiais raros de chefes e itens-chave não são alterados.
+
+Curios
+= Curiosidades
+
+Gourds
+= Cabaças
+
+Vessels
+= Vasos

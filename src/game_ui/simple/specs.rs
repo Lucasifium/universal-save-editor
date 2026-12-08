@@ -6718,7 +6718,7 @@ const WUKONG: Spec = Spec {
     accent: (210, 160, 80),
     kind: Some("Black Myth: Wukong save"),
     markers: &["/Will", "/Sparks", "/Experience (total)"],
-    subtitle: "ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.",
+    subtitle: tx("ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine."),
     tiles: &[("Will", "/Will"), ("Sparks", "/Sparks"), ("Level", "/Level")],
     sections: &[
         Section {
@@ -6733,8 +6733,26 @@ const WUKONG: Spec = Spec {
             ],
         },
     ],
-    lists: &[],
-    tables: &[],
+    lists: &[List {
+        title: tx("Items"),
+        path: "/Items",
+        shape: Shape::Records { qty_key: "Count" },
+        names: crate::fmt::wukong::ITEMS,
+        max: Some(Max {
+            ids: crate::fmt::wukong::MATERIALS_999,
+            cap: 999,
+            caps: &[],
+            estimate: false,
+            label: "",
+            about: tx("Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone."),
+        }),
+    }],
+    tables: &[
+        Table { title: tx("Spirits"), path: "/Spirits", name: &[], cols: &[(tx("Owned"), "/Owned")], only: &[], names: crate::fmt::wukong::SPIRITS },
+        Table { title: tx("Curios"), path: "/Curios", name: &[], cols: &[(tx("Owned"), "/Owned")], only: &[], names: crate::fmt::wukong::CURIOS },
+        Table { title: tx("Gourds"), path: "/Gourds", name: &[], cols: &[(tx("Owned"), "/Owned")], only: &[], names: crate::fmt::wukong::GOURDS },
+        Table { title: tx("Vessels"), path: "/Vessels", name: &[], cols: &[(tx("Owned"), "/Owned")], only: &[], names: crate::fmt::wukong::VESSELS },
+    ],
 };
 
 // ------------------------------------------------------------------ The Legend of Zelda: Breath of the Wild

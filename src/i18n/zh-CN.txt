@@ -12707,9 +12707,6 @@ Sparks
 Experience (this level)
 = 经验值（当前等级）
 
-ArchiveSaveFile.<n>.sav from b1\Saved\SaveGames\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= b1\Saved\SaveGames\<Steam ID> 中的 ArchiveSaveFile.<n>.sav。可编辑灵蕴、灵光、等级、经验值和游戏时长；保存时会重新写入文件校验值。请先关闭游戏并保留备份。提高等级不会自动增加灵光或经验值。
-
 # generic names and labels
 
 A rescued NPC can move in once there's a free house.
@@ -27584,9 +27581,6 @@ Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thi
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
 = 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及树状视图中按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: Will, Sparks, level, experience and play time from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
-= 游戏界面：来自 ArchiveSaveFile.<n>.sav 的 Will、Sparks、等级、经验和游戏时间。保存时文件的校验和会重新写入。已在公开的样本存档上检查，尚未在游戏中测试
-
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 游戏界面：Yagami 的金钱和 HP；会用游戏的密钥解密并保持校验和正确，其他所有数值都在树状视图中。已在 40 个公开存档上检查，尚未在游戏中测试
 
@@ -29603,9 +29597,6 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx 在当前地图中的存档状态。游戏“读取”菜单中显示的存档描述（生命、树脂和弹药）是在游戏保存时写入的，因此再次保存前仍显示旧数字。
-
-ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= 来自 b1\\Saved\\SaveGames\\<Steam id> 的 ArchiveSaveFile.<n>.sav。Will、Sparks、等级、经验和游戏时间；保存时会重新写入文件校验和。请先关闭游戏并保留备份。提升等级不会自动增加 Sparks 或经验。
 
 Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
 = 较大的部分只显示前几千个数值；你自己的国家会完整显示。\n         编辑过的铁人战役可能不再获得游戏成就。
@@ -38383,3 +38374,20 @@ New systems
 Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
 = 实验性功能：游戏会保留新增的行星或卫星，但可能暂时不会在星系地图上显示。
 
+ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
+= b1\\Saved\\SaveGames\\<Steam ID> 中的 ArchiveSaveFile.<n>.sav。灵蕴、灵光点、等级、经验、游戏时长、道具数量，以及尚未拥有的精魄、珍玩、葫芦和法宝；保存时会重新写入文件的校验值。请先关闭游戏并保留备份。提升等级不会自动增加灵光点或经验。丹药的仓储数量会在土地庙休息时补回携带数量。
+
+Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
+= 游戏页面：ArchiveSaveFile.<n>.sav 中的灵蕴、灵光点、等级、经验、游戏时长、带名称的道具数量，以及可添加的精魄、珍玩、葫芦和法宝。保存时会重新写入文件的校验值。已用公开示例存档检查，尚未在游戏中试过
+
+Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
+= 把你已有的、上限为 999 的药材以及兵器、防具和精魄升级材料（甘草、老山参、绵纱、蚕丝、精石、妖核等）提升到 999。丹药、种子、泡酒物、Boss 珍稀材料和要紧物事不变。
+
+Curios
+= 珍玩
+
+Gourds
+= 葫芦
+
+Vessels
+= 法宝

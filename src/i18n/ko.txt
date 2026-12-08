@@ -12635,9 +12635,6 @@ Sparks
 Experience (this level)
 = 경험치 (이 레벨)
 
-ArchiveSaveFile.<n>.sav from b1\Saved\SaveGames\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= b1\Saved\SaveGames\<Steam id>의 ArchiveSaveFile.<n>.sav입니다. Will, Sparks, 레벨, 경험치, 플레이 시간이 들어 있으며 파일의 체크섬은 저장할 때 다시 기록됩니다. 먼저 게임을 종료하고 백업을 보관하세요. 레벨을 올려도 Sparks나 경험치는 자동으로 추가되지 않습니다.
-
 # generic names and labels
 
 A rescued NPC can move in once there's a free house.
@@ -27521,9 +27518,6 @@ Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thi
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
 = 게임 화면: Will의 골드, 경과 일수, 은행가가 투자한 돈, 그리고 배낭과 장착한 아이템의 이름별 개수와 트리의 마법 부여 레벨. JSON으로 열리며 같은 방식으로 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Will, Sparks, level, experience and play time from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
-= 게임 화면: ArchiveSaveFile.<n>.sav의 Will, Sparks, 레벨, 경험치, 플레이 시간. 파일의 체크섬은 저장할 때 다시 기록됩니다. 공개 샘플 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
-
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 게임 화면: Yagami의 돈과 HP. 게임의 키로 복호화하고 체크섬은 올바르게 유지되며 나머지 값은 모두 트리에 있습니다. 공개 세이브 40개로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
@@ -29546,9 +29540,6 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 현재 맵에 저장된 상태의 Alyx입니다. 게임 불러오기 메뉴에 표시되는 세이브 설명(체력, 수지, 탄약)은 게임이 저장할 때 기록되므로 다시 저장하기 전까지는 이전 숫자가 표시됩니다.
-
-ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= b1\Saved\SaveGames\<Steam id>의 ArchiveSaveFile.<n>.sav입니다. Will, Sparks, 레벨, 경험치, 플레이 시간을 편집하며, 파일의 체크섬은 저장할 때 다시 기록됩니다. 먼저 게임을 종료하고 백업을 보관하세요. 레벨을 올려도 Sparks나 경험치는 자동으로 늘어나지 않습니다.
 
 Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
 = 큰 섹션은 처음 몇천 개의 값만 표시하며, 자신의 국가는 전체가 표시됩니다. \n         편집한 아이언맨 캠페인에서는 게임이 업적 부여를 중단할 수 있습니다.
@@ -38333,3 +38324,20 @@ New systems
 Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
 = 실험적 기능: 추가한 행성이나 위성은 게임에 남지만, 아직 성계 지도에 표시되지 않을 수 있습니다.
 
+ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
+= b1\\Saved\\SaveGames\\<Steam ID>의 ArchiveSaveFile.<n>.sav. 영온, 불씨, 레벨, 경험치, 플레이 시간, 아이템 개수, 아직 없는 정혼·진품·호리병·법보를 편집합니다. 저장할 때 파일 체크섬을 다시 씁니다. 먼저 게임을 닫고 백업을 보관하세요. 레벨을 올려도 불씨나 경험치가 저절로 늘지 않습니다. 환약의 예비분은 사당에서 쉴 때 개수로 채워집니다.
+
+Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
+= 게임 화면: ArchiveSaveFile.<n>.sav의 영온, 불씨, 레벨, 경험치, 플레이 시간, 이름이 붙은 아이템 개수, 추가할 수 있는 정혼·진품·호리병·법보. 저장할 때 파일 체크섬을 다시 씁니다. 공개 샘플 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
+= 이미 가진 한도 999의 약초와 무기·방어구·정혼 강화 재료(감초, 노산삼, 면사, 비단, 정석, 요핵 등)를 999로 올립니다. 환약, 씨앗, 담금 재료, 보스 희귀 재료, 중요 아이템은 그대로 둡니다.
+
+Curios
+= 진품
+
+Gourds
+= 호리병
+
+Vessels
+= 법보

@@ -12641,9 +12641,6 @@ Sparks
 Experience (this level)
 = Erfahrung (diese Stufe)
 
-ArchiveSaveFile.<n>.sav from b1\Saved\SaveGames\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= ArchiveSaveFile.<n>.sav aus b1\Saved\SaveGames\<Steam-ID>. Willenskraft, Funken, Stufe, Erfahrung und Spielzeit; die Prüfsumme der Datei wird beim Speichern neu geschrieben. Schließe zuerst das Spiel und behalte die Sicherung. Eine höhere Stufe gibt dir nicht automatisch Funken oder Erfahrung.
-
 # generic names and labels
 
 A rescued NPC can move in once there's a free house.
@@ -27527,9 +27524,6 @@ Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thi
 Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
 = Spielansicht: Wills Gold, vergangene Tage, das investierte Geld beim Bankier sowie Rucksack und ausgerüstete Gegenstände nach Namen, mit ihren Anzahlen und Verzauberungsstufen im Baum. Öffnet sich als JSON und wird genauso zurückgeschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: Will, Sparks, level, experience and play time from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
-= Spielansicht: Will, Sparks, Level, Erfahrung und Spielzeit aus ArchiveSaveFile.<n>.sav. Die Prüfsumme der Datei wird beim Speichern neu geschrieben. An einem öffentlichen Beispielspielstand geprüft, noch nicht im Spiel getestet
-
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Spielansicht: Yagamis Geld und HP; mit dem Schlüssel des Spiels entschlüsselt und die Prüfsumme bleibt korrekt, jeder andere Wert im Baum. An 40 öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
@@ -29552,9 +29546,6 @@ A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Sav
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx, wie in der aktuellen Karte gespeichert. Die Beschreibung des Spielstands im Laden-Menü des Spiels (Gesundheit, Harz und Munition) wird beim Speichern des Spiels geschrieben und zeigt daher die alten Zahlen, bis erneut gespeichert wird.
-
-ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience and play time; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you.
-= ArchiveSaveFile.<n>.sav aus b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, Stufe, Erfahrung und Spielzeit; die Prüfsumme der Datei wird beim Speichern neu geschrieben. Zuerst das Spiel schließen und die Sicherung behalten. Eine höhere Stufe fügt nicht automatisch Sparks oder Erfahrung hinzu.
 
 Big sections show their first few thousand values; your own country is shown in full. \n         The game may stop awarding achievements for an edited ironman campaign.
 = Große Abschnitte zeigen ihre ersten paar tausend Werte; das eigene Land wird vollständig angezeigt. \n         Das Spiel vergibt für eine bearbeitete Ironman-Kampagne möglicherweise keine Erfolge mehr.
@@ -38332,3 +38323,20 @@ New systems
 Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
 = Experimentell: Das Spiel behält einen hinzugefügten Planeten oder Mond, zeigt ihn auf der Systemkarte aber eventuell noch nicht an.
 
+ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
+= ArchiveSaveFile.<n>.sav aus b1\\Saved\\SaveGames\\<Steam-ID>. Willenskraft, Funken, Stufe, Erfahrung, Spielzeit, Gegenstandsanzahlen sowie Geister, Kuriositäten, Kürbisflaschen und Gefäße, die du noch nicht hast; die Prüfsumme der Datei wird beim Speichern neu geschrieben. Schließe zuerst das Spiel und behalte die Sicherung. Eine höhere Stufe gibt dir nicht automatisch Funken oder Erfahrung. Der Vorrat einer Pille füllt ihre Anzahl auf, wenn du an einem Schrein rastest.
+
+Game screen: Will, Sparks, level, experience, play time, item counts with names, and spirits, curios, gourds and vessels you can add, from ArchiveSaveFile.<n>.sav. The file's checksum is written again when you save. Checked on a public sample save, not yet tried in the game
+= Spielansicht: Willenskraft, Funken, Stufe, Erfahrung, Spielzeit, Gegenstandsanzahlen mit Namen sowie Geister, Kuriositäten, Kürbisflaschen und Gefäße zum Hinzufügen, aus ArchiveSaveFile.<n>.sav. Die Prüfsumme der Datei wird beim Speichern neu geschrieben. An einem öffentlichen Beispielspielstand geprüft, noch nicht im Spiel getestet
+
+Raises the herbs and the weapon, armour and spirit upgrade materials you already have whose limit is 999 (Licorice, Aged Ginseng, Yarn, Silk, Stone Spirit, Yaoguai Core and the like) to 999. Pills, seeds, soaks, rare boss materials and key items are left alone.
+= Hebt die Kräuter sowie die Waffen-, Rüstungs- und Geister-Aufwertungsmaterialien, die du schon hast und deren Grenze 999 ist (Süßholz, Alter Ginseng, Garn, Seide, Steingeist, Yaoguai-Kern und ähnliche), auf 999. Pillen, Samen, Einlagen, seltene Boss-Materialien und Schlüsselgegenstände bleiben unberührt.
+
+Curios
+= Kuriositäten
+
+Gourds
+= Kürbisflaschen
+
+Vessels
+= Gefäße
