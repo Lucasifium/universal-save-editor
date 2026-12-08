@@ -37937,3 +37937,102 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Oyun ekranı: para, ün ve envanter sekmelerinde her eşyanın adıyla sayısı (her sekme için bir «Hepsini en yükseğe» düğmesiyle, anahtar eşyalar için asla) ve Cesaret, Bilgi ve Liderlik motivasyon puanları. Kayıt şifrelemesi çözülür ve geri konur. Ün yalnızca rütbeyi ve beceri kapasitesini değiştirir, gerçek bir rütbe atlamasının ödüllerini değil. Oyunda henüz denenmedi
 
+
+# src/game_ui/stellaris.rs
+
+A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
+= Bir koloninin sınıfı yalnızca yaşanabilir sınıflar arasında değişebilir; yıldızlar, habitatlar, halka dünyalar ve diğer inşa edilmiş ya da özel cisimler kendi sınıfını korur. Yaşanabilirliği, bölgeleri ve işleri oyun kendisi yeniden hesaplar. Bir kaynak yatağını değiştirmek onu galakside zaten olan başka bir türle değiştirir. Bir hiper şerit iki uçta birlikte eklenir ya da kesilir; yenisinin uzunluğu iki sistem arasındaki mesafedir.
+
+Add a hyperlane to:
+= Hiper şerit ekle:
+
+Bodies
+= Gök cisimleri
+
+Cut this hyperlane
+= Bu hiper şeridi kes
+
+Deposits
+= Yataklar
+
+Empire {0}
+= İmparatorluk {0}
+
+Galaxy map
+= Galaksi haritası
+
+Hyperlanes to:
+= Hiper şeritler:
+
+Leaders
+= Liderler
+
+No planets or stars in this system.
+= Bu sistemde gezegen ya da yıldız yok.
+
+No system matches.
+= Eşleşen sistem yok.
+
+Only your systems
+= Yalnızca sizin sistemleriniz
+
+Open this system
+= Bu sistemi aç
+
+Other colours are other empires. Click a system to open it.
+= Diğer renkler diğer imparatorluklardır. Açmak için bir sisteme tıklayın.
+
+Owner
+= Sahibi
+
+Pick a system to see and edit its planets.
+= Gezegenlerini görmek ve düzenlemek için bir sistem seçin.
+
+Star
+= Yıldız
+
+Systems
+= Sistemler
+
+This save has no star systems.
+= Bu kayıtta yıldız sistemi yok.
+
+Traits
+= Özellikler
+
+Traits are shown, not edited. A leader's age counts toward the end of their life span.
+= Özellikler gösterilir, düzenlenmez. Bir liderin yaşı ömrünün sonuna yaklaştırır.
+
+Unclaimed
+= Sahipsiz
+
+Your empire has no leaders in this save.
+= İmparatorluğunuzun bu kayıtta lideri yok.
+
+Your leaders
+= Liderleriniz
+
+Your systems
+= Sistemleriniz
+
+a nearby system
+= yakın bir sistem
+
+d_energy_4
+= d_energy_4
+
+none
+= yok
+
+pc_gas_giant
+= pc_gas_giant
+
+system name
+= sistem adı
+
+{0}  ({1} away)
+= {0}  ({1} uzakta)
+
+{0} bodies
+= {0} cisim
+

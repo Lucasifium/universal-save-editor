@@ -37937,3 +37937,102 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = 게임 화면: 돈, 명성, 인벤토리 탭별 모든 아이템의 보유 수를 이름으로 표시(탭마다 «모두 최대로» 버튼이 있으며 핵심 아이템에는 쓰지 않음), 그리고 용기·지식·통솔 동기 포인트. 저장 파일의 암호화는 풀렸다가 다시 적용됩니다. 명성은 계급과 스킬 용량만 바꾸며 진짜 계급 상승의 보상은 주어지지 않습니다. 게임에서는 아직 시험하지 않았습니다
 
+
+# src/game_ui/stellaris.rs
+
+A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
+= 식민지의 등급은 거주 가능한 등급 사이에서만 바꿀 수 있습니다. 항성, 거주구, 고리 세계 등 건설되거나 특별한 천체는 그대로 유지됩니다. 거주 적합도, 구역, 일자리는 게임이 직접 다시 계산합니다. 매장지를 바꾸면 은하에 이미 있는 다른 종류로 교체됩니다. 하이퍼레인은 양쪽 끝에서 함께 추가되거나 끊기며, 새 레인의 길이는 두 성계 사이의 거리입니다.
+
+Add a hyperlane to:
+= 하이퍼레인 추가:
+
+Bodies
+= 천체
+
+Cut this hyperlane
+= 이 하이퍼레인 끊기
+
+Deposits
+= 매장지
+
+Empire {0}
+= 제국 {0}
+
+Galaxy map
+= 은하 지도
+
+Hyperlanes to:
+= 하이퍼레인 연결:
+
+Leaders
+= 지도자
+
+No planets or stars in this system.
+= 이 성계에는 행성이나 항성이 없습니다.
+
+No system matches.
+= 일치하는 성계가 없습니다.
+
+Only your systems
+= 내 성계만
+
+Open this system
+= 이 성계 열기
+
+Other colours are other empires. Click a system to open it.
+= 다른 색은 다른 제국입니다. 성계를 클릭하면 열립니다.
+
+Owner
+= 소유자
+
+Pick a system to see and edit its planets.
+= 성계를 고르면 행성을 보고 편집할 수 있습니다.
+
+Star
+= 항성
+
+Systems
+= 성계
+
+This save has no star systems.
+= 이 세이브에는 항성계가 없습니다.
+
+Traits
+= 특성
+
+Traits are shown, not edited. A leader's age counts toward the end of their life span.
+= 특성은 표시만 되고 편집되지 않습니다. 지도자의 나이는 수명에 영향을 줍니다.
+
+Unclaimed
+= 미점유
+
+Your empire has no leaders in this save.
+= 이 세이브에는 당신 제국의 지도자가 없습니다.
+
+Your leaders
+= 내 지도자
+
+Your systems
+= 내 성계
+
+a nearby system
+= 가까운 성계
+
+d_energy_4
+= d_energy_4
+
+none
+= 없음
+
+pc_gas_giant
+= pc_gas_giant
+
+system name
+= 성계 이름
+
+{0}  ({1} away)
+= {0}  ({1} 거리)
+
+{0} bodies
+= 천체 {0}개
+

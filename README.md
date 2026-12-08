@@ -4,7 +4,7 @@
 > rate limits. If anyone is charging you for this, it isn't from here.
 
 An offline save editor and save manager for 670+ (676) PC games (edit saves, and back up, name and restore them): Cairn, Terraria (characters and a world map editor),
-Oxygen Not Included, RimWorld, Stardew Valley, Onimusha: Way of the Sword, Elden Ring, Dark Souls,
+Oxygen Not Included, RimWorld, Stardew Valley, Stellaris (a galaxy map editor), Onimusha: Way of the Sword, Elden Ring, Dark Souls,
 Cyberpunk 2077, the Persona, Yakuza and Final Fantasy games, Ren'Py visual novels, RPG Maker games
 and more (see the [full list](GAMES.md)). Written in Rust (egui). Nothing is uploaded anywhere, and there are
 no rate limits.
@@ -53,6 +53,8 @@ My favourites so far:
   bundles and mail flags.
 - **Oxygen Not Included save editor and map editor**: paint elements, temperature and mass on every
   asteroid and rocket interior, plus duplicants, rockets and world settings.
+- **Stellaris save editor and galaxy map editor**: a clickable galaxy map with every empire's territory;
+  change planet classes and sizes, swap deposits, add or cut hyperlanes, and edit resources and leaders.
 
 ## Run
 

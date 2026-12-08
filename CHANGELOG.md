@@ -2,6 +2,10 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## Unreleased
+
+- Stellaris: a Systems tab with a clickable galaxy map (systems, hyperlanes and each empire's territory) and a searchable system list; for each system, change its planets' class and size, swap their deposits, and add or cut hyperlanes (both ends at once, with the length the game would give). A Leaders tab sets your leaders' level and age. Every system and planet is read, however big the galaxy
+
 ## 0.9.9
 
 > Attack on Titan 3 is supported: money, renown, every item and the motivation points, plus Final Fantasy VII and X-2 items

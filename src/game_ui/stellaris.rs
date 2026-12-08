@@ -282,7 +282,7 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
             // Each lane once.
             if to.as_str() > id.as_str() {
                 if let Some(q) = index.get(to.as_str()) {
-                    painter.line_segment([at(*p), at(*q)], egui::Stroke::new(1.0, lane));
+                    painter.line_segment([at(*p), at(*q)], egui::Stroke::new(1.0_f32, lane));
                 }
             }
         }
@@ -306,7 +306,7 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
             }
         }
         if sel.as_deref() == Some(id.as_str()) {
-            painter.circle_stroke(q, 8.0, egui::Stroke::new(2.0, ui.visuals().strong_text_color()));
+            painter.circle_stroke(q, 8.0, egui::Stroke::new(2.0_f32, ui.visuals().strong_text_color()));
         }
     }
     if let Some((id, _)) = hovered {
@@ -337,7 +337,7 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
     let name = name_of(cx.get(&format!("{sys}/name")));
     let planets = system_planets(cx, &sys);
     // Every deposit kind in this save, for the drop-downs: only ids the game already uses.
-    let kinds = deposit_kinds(cx);
+    let kinds = deposit_kinds(ui, cx);
     panel(ui, &name, |ui| {
         ui.horizontal_wrapped(|ui| {
             if let Some(s) = cx.text(&format!("{sys}/star_class")) {
@@ -415,7 +415,7 @@ fn hyperlanes(ui: &mut Ui, cx: &mut GameCtx, id: &str, sel: &mut Option<String>)
     let mut near: Vec<(f64, String)> = vec![];
     if let (Some((x, y)), Some(Value::Object(all))) = (pos(cx, id), cx.get("/galactic_object")) {
         for k in all.keys() {
-            if k == id || lanes.contains(k) || lanes_of(cx, k).is_none() {
+            if k == id || lanes.contains(k) || cx.get(&format!("/galactic_object/{k}/hyperlane_targets")).is_none() {
                 continue;
             }
             if let Some((ox, oy)) = pos(cx, k) {
@@ -446,19 +446,27 @@ fn hyperlanes(ui: &mut Ui, cx: &mut GameCtx, id: &str, sel: &mut Option<String>)
         mine.push(to.clone());
         set_lanes(cx, id, &mine);
         if let Some(mut back) = lanes_of(cx, &to) {
-            back.push(id.to_string());
-            set_lanes(cx, &to, &back);
+            if !back.iter().any(|b| b == id) {
+                back.push(id.to_string());
+                set_lanes(cx, &to, &back);
+            }
         }
     }
 }
 
-fn deposit_kinds(cx: &GameCtx) -> Vec<String> {
+fn deposit_kinds(ui: &Ui, cx: &GameCtx) -> std::sync::Arc<Vec<String>> {
+    let key = egui::Id::new(("st_deposit_kinds", cx.root as *const Value as usize, cx.text("/date")));
+    if let Some(k) = ui.data(|d| d.get_temp(key)) {
+        return k;
+    }
     let mut out: Vec<String> = match cx.get("/deposit") {
         Some(Value::Object(m)) => m.values().filter_map(|d| d.get("type").and_then(Value::as_str)).map(str::to_string).collect(),
         _ => vec![],
     };
     out.sort_unstable();
     out.dedup();
+    let out = std::sync::Arc::new(out);
+    ui.data_mut(|d| d.insert_temp(key, out.clone()));
     out
 }
 

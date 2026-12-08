@@ -37943,3 +37943,102 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Écran du jeu : argent, renommée et quantité de chaque objet par nom dans les onglets de l'inventaire (avec un bouton « Tout maximiser » par onglet, jamais pour les objets clés) et les points de motivation de Bravoure, de Savoir et de Commandement. Le chiffrement de la sauvegarde est retiré puis remis. La renommée ne change que le rang et la capacité de compétences, pas les récompenses d'une vraie montée de rang. Pas encore essayé dans le jeu
 
+
+# src/game_ui/stellaris.rs
+
+A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
+= Une colonie ne peut changer de classe qu'entre les classes habitables ; les étoiles, habitats, mondes-anneaux et autres corps construits ou spéciaux gardent la leur. Le jeu recalcule lui-même l'habitabilité, les districts et les emplois. Changer un gisement le remplace par un autre type que la galaxie possède déjà. Une hyperroute est ajoutée ou coupée aux deux bouts ; une nouvelle est aussi longue que la distance entre les deux systèmes.
+
+Add a hyperlane to:
+= Ajouter une hyperroute vers :
+
+Bodies
+= Corps
+
+Cut this hyperlane
+= Couper cette hyperroute
+
+Deposits
+= Gisements
+
+Empire {0}
+= Empire {0}
+
+Galaxy map
+= Carte de la galaxie
+
+Hyperlanes to:
+= Hyperroutes vers :
+
+Leaders
+= Dirigeants
+
+No planets or stars in this system.
+= Aucune planète ni étoile dans ce système.
+
+No system matches.
+= Aucun système ne correspond.
+
+Only your systems
+= Seulement vos systèmes
+
+Open this system
+= Ouvrir ce système
+
+Other colours are other empires. Click a system to open it.
+= Les autres couleurs sont d'autres empires. Cliquez sur un système pour l'ouvrir.
+
+Owner
+= Propriétaire
+
+Pick a system to see and edit its planets.
+= Choisissez un système pour voir et modifier ses planètes.
+
+Star
+= Étoile
+
+Systems
+= Systèmes
+
+This save has no star systems.
+= Cette sauvegarde n'a pas de systèmes stellaires.
+
+Traits
+= Traits
+
+Traits are shown, not edited. A leader's age counts toward the end of their life span.
+= Les traits sont affichés, pas modifiés. L'âge d'un dirigeant compte pour la fin de sa vie.
+
+Unclaimed
+= Non revendiqué
+
+Your empire has no leaders in this save.
+= Votre empire n'a pas de dirigeants dans cette sauvegarde.
+
+Your leaders
+= Vos dirigeants
+
+Your systems
+= Vos systèmes
+
+a nearby system
+= un système proche
+
+d_energy_4
+= d_energy_4
+
+none
+= aucune
+
+pc_gas_giant
+= pc_gas_giant
+
+system name
+= nom du système
+
+{0}  ({1} away)
+= {0}  (à {1})
+
+{0} bodies
+= {0} corps
+

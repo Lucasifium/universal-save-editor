@@ -37988,3 +37988,102 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = 遊戲畫面：金錢、聲望，以及背包各分頁中每件物品依名稱顯示的數量（每個分頁有「全部最大化」按鈕，絕不用於關鍵物品），還有勇氣、知識和統率的動機點數。存檔的加密會解除並重新加上。聲望只改變軍階和技能容量，不發放真正晉升的獎勵。尚未在遊戲中試過
 
+
+# src/game_ui/stellaris.rs
+
+A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
+= 殖民地只能在宜居類別之間更換類別；恆星、棲息地、環形世界及其他建造或特殊天體維持原樣。宜居度、區劃和職位由遊戲自行重新計算。更改礦藏會把它換成銀河中已有的另一種。超空間航道會在兩端同時新增或切斷；新航道的長度等於兩個星系之間的距離。
+
+Add a hyperlane to:
+= 新增超空間航道到：
+
+Bodies
+= 天體
+
+Cut this hyperlane
+= 切斷這條超空間航道
+
+Deposits
+= 礦藏
+
+Empire {0}
+= 帝國 {0}
+
+Galaxy map
+= 銀河地圖
+
+Hyperlanes to:
+= 超空間航道通往：
+
+Leaders
+= 領袖
+
+No planets or stars in this system.
+= 這個星系沒有行星或恆星。
+
+No system matches.
+= 沒有符合的星系。
+
+Only your systems
+= 只顯示你的星系
+
+Open this system
+= 開啟這個星系
+
+Other colours are other empires. Click a system to open it.
+= 其他顏色是其他帝國。點擊星系即可開啟。
+
+Owner
+= 擁有者
+
+Pick a system to see and edit its planets.
+= 選擇一個星系以檢視和編輯其行星。
+
+Star
+= 恆星
+
+Systems
+= 星系
+
+This save has no star systems.
+= 這個存檔沒有星系。
+
+Traits
+= 特質
+
+Traits are shown, not edited. A leader's age counts toward the end of their life span.
+= 特質只顯示不編輯。領袖的年齡會接近其壽命終點。
+
+Unclaimed
+= 無主
+
+Your empire has no leaders in this save.
+= 你的帝國在這個存檔中沒有領袖。
+
+Your leaders
+= 你的領袖
+
+Your systems
+= 你的星系
+
+a nearby system
+= 附近的星系
+
+d_energy_4
+= d_energy_4
+
+none
+= 無
+
+pc_gas_giant
+= pc_gas_giant
+
+system name
+= 星系名稱
+
+{0}  ({1} away)
+= {0}  （距離 {1}）
+
+{0} bodies
+= {0} 個天體
+

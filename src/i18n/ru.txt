@@ -37937,3 +37937,102 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Экран игры: деньги, известность и количество каждого предмета по названию на вкладках инвентаря (с кнопкой «Максимум для всех» на каждой вкладке, никогда для ключевых предметов), а также очки мотивации Храбрости, Знаний и Лидерства. Шифрование сохранения снимается и возвращается. Известность меняет только ранг и вместимость навыков, но не награды настоящего повышения. Ещё не проверено в игре
 
+
+# src/game_ui/stellaris.rs
+
+A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
+= Колония может менять класс только между пригодными для жизни классами; звёзды, поселения, кольцевые миры и другие построенные или особые тела сохраняют свой. Пригодность, районы и рабочие места игра пересчитает сама. Смена месторождения заменяет его другим видом, который уже есть в галактике. Гиперпуть добавляется или обрывается с обоих концов; длина нового равна расстоянию между системами.
+
+Add a hyperlane to:
+= Добавить гиперпуть к:
+
+Bodies
+= Тела
+
+Cut this hyperlane
+= Оборвать этот гиперпуть
+
+Deposits
+= Месторождения
+
+Empire {0}
+= Империя {0}
+
+Galaxy map
+= Карта галактики
+
+Hyperlanes to:
+= Гиперпути к:
+
+Leaders
+= Лидеры
+
+No planets or stars in this system.
+= В этой системе нет планет и звёзд.
+
+No system matches.
+= Нет подходящих систем.
+
+Only your systems
+= Только ваши системы
+
+Open this system
+= Открыть эту систему
+
+Other colours are other empires. Click a system to open it.
+= Другие цвета — другие империи. Нажмите на систему, чтобы открыть её.
+
+Owner
+= Владелец
+
+Pick a system to see and edit its planets.
+= Выберите систему, чтобы увидеть и изменить её планеты.
+
+Star
+= Звезда
+
+Systems
+= Системы
+
+This save has no star systems.
+= В этом сохранении нет звёздных систем.
+
+Traits
+= Черты
+
+Traits are shown, not edited. A leader's age counts toward the end of their life span.
+= Черты показаны, но не изменяются. Возраст лидера приближает конец его жизни.
+
+Unclaimed
+= Ничейная
+
+Your empire has no leaders in this save.
+= У вашей империи нет лидеров в этом сохранении.
+
+Your leaders
+= Ваши лидеры
+
+Your systems
+= Ваши системы
+
+a nearby system
+= ближайшая система
+
+d_energy_4
+= d_energy_4
+
+none
+= нет
+
+pc_gas_giant
+= pc_gas_giant
+
+system name
+= название системы
+
+{0}  ({1} away)
+= {0}  ({1} отсюда)
+
+{0} bodies
+= Тел: {0}
+

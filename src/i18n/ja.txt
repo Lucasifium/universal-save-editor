@@ -38018,3 +38018,102 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = ゲーム画面：お金、名声、インベントリの各タブのアイテム所持数を名前で表示（タブごとの「すべて最大に」ボタン付き、重要アイテムには使いません）、および勇気・知識・統率の動機づけポイント。セーブの暗号化は解除され、元に戻されます。名声は階級とスキル容量だけを変え、本当の階級アップの報酬は付与されません。ゲームではまだ試していません
 
+
+# src/game_ui/stellaris.rs
+
+A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
+= 植民地のクラスは居住可能なクラスの間でのみ変更できます。恒星、ハビタット、リングワールドなど建造された特殊な天体はそのままです。居住性、地区、職業はゲームが自動で再計算します。資源を変えると、銀河にすでにある別の種類に置き換わります。ハイパーレーンは両端で追加・切断され、新しいレーンの長さは2つの星系の距離になります。
+
+Add a hyperlane to:
+= ハイパーレーンを追加:
+
+Bodies
+= 天体
+
+Cut this hyperlane
+= このハイパーレーンを切断
+
+Deposits
+= 資源
+
+Empire {0}
+= 帝国 {0}
+
+Galaxy map
+= 銀河マップ
+
+Hyperlanes to:
+= ハイパーレーンの接続先:
+
+Leaders
+= 指導者
+
+No planets or stars in this system.
+= この星系には惑星も恒星もありません。
+
+No system matches.
+= 一致する星系がありません。
+
+Only your systems
+= 自分の星系のみ
+
+Open this system
+= この星系を開く
+
+Other colours are other empires. Click a system to open it.
+= 他の色は他の帝国です。星系をクリックすると開きます。
+
+Owner
+= 所有者
+
+Pick a system to see and edit its planets.
+= 星系を選ぶと惑星を表示・編集できます。
+
+Star
+= 恒星
+
+Systems
+= 星系
+
+This save has no star systems.
+= このセーブには星系がありません。
+
+Traits
+= 特性
+
+Traits are shown, not edited. A leader's age counts toward the end of their life span.
+= 特性は表示のみで編集できません。指導者の年齢は寿命に影響します。
+
+Unclaimed
+= 未領有
+
+Your empire has no leaders in this save.
+= このセーブにはあなたの帝国の指導者がいません。
+
+Your leaders
+= あなたの指導者
+
+Your systems
+= あなたの星系
+
+a nearby system
+= 近くの星系
+
+d_energy_4
+= d_energy_4
+
+none
+= なし
+
+pc_gas_giant
+= pc_gas_giant
+
+system name
+= 星系名
+
+{0}  ({1} away)
+= {0}  (距離 {1})
+
+{0} bodies
+= 天体 {0}
+

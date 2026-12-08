@@ -526,12 +526,6 @@ fn lane_leaves(b: &mut Builder, view: &mut Value) -> Lanes {
             continue;
         };
         let text = block.entries.iter().map(|e| e.0.to_string()).collect::<Vec<_>>().join(" ");
-        // The lanes' own values are written through this one.
-        let inner = format!("/galactic_object/{sid}/hyperlane/");
-        let gone: Vec<usize> = b.leaf_ptrs.iter().enumerate().filter(|(_, p)| p.starts_with(&inner)).map(|(i, _)| i).collect();
-        for i in gone {
-            b.editable.remove(&b.leaf_ptrs[i]);
-        }
         let ptr = format!("/galactic_object/{sid}/hyperlane_targets");
         b.editable.insert(ptr.clone(), b.leaves.len());
         b.leaf_ptrs.push(ptr);
@@ -539,6 +533,14 @@ fn lane_leaves(b: &mut Builder, view: &mut Value) -> Lanes {
         obj.insert("hyperlane_targets".into(), Value::from(text));
         out.by_id.insert(id, out.systems.len());
         out.systems.push(block);
+    }
+    // The lanes' own values are written through `hyperlane_targets`: one pass over the leaves.
+    for p in &b.leaf_ptrs {
+        let Some(rest) = p.strip_prefix("/galactic_object/") else { continue };
+        let Some((sid, tail)) = rest.split_once('/') else { continue };
+        if tail.starts_with("hyperlane/") && sid.parse::<u32>().is_ok_and(|id| out.by_id.contains_key(&id)) {
+            b.editable.remove(p);
+        }
     }
     out
 }

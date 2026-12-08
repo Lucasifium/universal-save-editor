@@ -37937,3 +37937,102 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Schermata del gioco: denaro, fama e quantità di ogni oggetto per nome nelle schede dell'inventario (con un pulsante «Massimizza tutto» per scheda, mai per gli oggetti chiave) e i punti motivazione di Coraggio, Conoscenza e Comando. La cifratura del salvataggio viene tolta e rimessa. La fama cambia solo il grado e la capacità di abilità, non le ricompense di una vera promozione. Non ancora provato nel gioco
 
+
+# src/game_ui/stellaris.rs
+
+A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
+= Una colonia può cambiare classe solo tra le classi abitabili; stelle, habitat, mondi anello e altri corpi costruiti o speciali mantengono la propria. Il gioco ricalcola da solo abitabilità, distretti e lavori. Cambiare un giacimento lo sostituisce con un altro tipo già presente nella galassia. Un'iperrotta viene aggiunta o tagliata a entrambe le estremità; una nuova è lunga quanto la distanza tra i due sistemi.
+
+Add a hyperlane to:
+= Aggiungi un'iperrotta verso:
+
+Bodies
+= Corpi
+
+Cut this hyperlane
+= Taglia questa iperrotta
+
+Deposits
+= Giacimenti
+
+Empire {0}
+= Impero {0}
+
+Galaxy map
+= Mappa della galassia
+
+Hyperlanes to:
+= Iperrotte verso:
+
+Leaders
+= Leader
+
+No planets or stars in this system.
+= Nessun pianeta o stella in questo sistema.
+
+No system matches.
+= Nessun sistema corrisponde.
+
+Only your systems
+= Solo i tuoi sistemi
+
+Open this system
+= Apri questo sistema
+
+Other colours are other empires. Click a system to open it.
+= Gli altri colori sono altri imperi. Fai clic su un sistema per aprirlo.
+
+Owner
+= Proprietario
+
+Pick a system to see and edit its planets.
+= Scegli un sistema per vedere e modificare i suoi pianeti.
+
+Star
+= Stella
+
+Systems
+= Sistemi
+
+This save has no star systems.
+= Questo salvataggio non ha sistemi stellari.
+
+Traits
+= Tratti
+
+Traits are shown, not edited. A leader's age counts toward the end of their life span.
+= I tratti sono mostrati, non modificati. L'età di un leader conta verso la fine della sua vita.
+
+Unclaimed
+= Non rivendicato
+
+Your empire has no leaders in this save.
+= Il tuo impero non ha leader in questo salvataggio.
+
+Your leaders
+= I tuoi leader
+
+Your systems
+= I tuoi sistemi
+
+a nearby system
+= un sistema vicino
+
+d_energy_4
+= d_energy_4
+
+none
+= nessuna
+
+pc_gas_giant
+= pc_gas_giant
+
+system name
+= nome del sistema
+
+{0}  ({1} away)
+= {0}  (a {1})
+
+{0} bodies
+= {0} corpi
+
