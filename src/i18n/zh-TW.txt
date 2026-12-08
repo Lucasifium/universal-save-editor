@@ -12790,9 +12790,6 @@ Arteria Leaf
 Ascension level
 = 進階等級
 
-Asgardian Ingot
-= Asgardian Ingot
-
 Ash
 = 灰燼
 
@@ -12913,14 +12910,8 @@ Beast
 Beast Blood
 = Beast Blood
 
-Beast Bones
-= Beast Bones
-
 Beast Liver
 = Beast Liver
-
-Beast Scraps
-= Beast Scraps
 
 Beginner's luck
 = 新手運氣
@@ -12949,9 +12940,6 @@ Black Gunpowder
 Blackwood
 = Blackwood
 
-Blazing Embers
-= Blazing Embers
-
 Blood-Tainted Excrement
 = Blood-Tainted Excrement
 
@@ -12969,9 +12957,6 @@ Blue Titanite Slab
 
 Blueprints
 = 藍圖
-
-Bonded Leather
-= Bonded Leather
 
 Bone Fragment
 = 骨頭碎片
@@ -13080,9 +13065,6 @@ Casino coins
 
 Cave Moss
 = Cave Moss
-
-Celestial Fossil
-= Celestial Fossil
 
 Chain
 = 鎖鏈
@@ -13255,12 +13237,6 @@ Crystal Cave Moss
 Crystal Heart
 = Crystal Heart
 
-Crystalline Fragment
-= Crystalline Fragment
-
-Crystalline Shard
-= Crystalline Shard
-
 Cunning
 = 狡詐
 
@@ -13426,9 +13402,6 @@ Dohatsu-ten's Horn
 Dragon Age: Origins
 = Dragon Age: Origins
 
-Dragon Claw
-= Dragon Claw
-
 Dragon Scale
 = Dragon Scale
 
@@ -13455,9 +13428,6 @@ Drones unlocked
 
 Duration
 = 持續時間
-
-Dwarven Steel
-= Dwarven Steel
 
 Dye Chestplate
 = Dye Chestplate
@@ -13654,26 +13624,17 @@ Floral Scents
 Flukenest
 = Flukenest
 
-Folkvangr Whetstone
-= Folkvangr Whetstone
-
 Food Poisoning
 = 食物中毒
 
 Foraging
 = 採集
 
-Forged Iron
-= Forged Iron
-
 Former Geophysics Research Lab
 = Former Geophysics Research Lab
 
 Formic Rock
 = Formic Rock
-
-Fortified Remnants
-= Fortified Remnants
 
 Four-Toed Fowl Foot
 = Four-Toed Fowl Foot
@@ -13759,14 +13720,8 @@ Germs
 Glacier
 = 冰川
 
-Gleaming Crystal
-= Gleaming Crystal
-
 Glintstone Firefly
 = Glintstone Firefly
-
-Glowing Embers
-= Glowing Embers
 
 Glowing Womb
 = Glowing Womb
@@ -13906,9 +13861,6 @@ Hard
 Hard Ass
 = Hard Ass
 
-Hardened Remnants
-= Hardened Remnants
-
 Hardmode
 = 困難模式
 
@@ -13979,9 +13931,6 @@ Hollow Knight
 
 Hollow Knight: Silksong
 = Hollow Knight: Silksong
-
-Honed Metal
-= Honed Metal
 
 Hook
 = 鉤子
@@ -14250,9 +14199,6 @@ Lumafly Lantern
 Lumina from Colours of Lumina
 = Lumina from Colours of Lumina
 
-Luminous Alloy
-= Luminous Alloy
-
 Lump of Fat Wax
 = Lump of Fat Wax
 
@@ -14493,9 +14439,6 @@ Nerd Stuff
 New Game+
 = 新遊戲+
 
-Nidavellir Core
-= Nidavellir Core
-
 No item matches.
 = 沒有匹配的物品。
 
@@ -14534,12 +14477,6 @@ Old Fang
 
 Only Final Fantasy VII Rebirth has crafting materials.
 = 只有 Final Fantasy VII Rebirth 有製作材料。
-
-Only Half-Life: Alyx has a crafting material (resin).
-= 只有 Half-Life: Alyx 有製作材料（樹脂）。
-
-Only KOTOR II's party table has components and chemicals.
-= 只有 KOTOR II 的隊伍表有元件和化學品。
 
 Ooze
 = 黏液
@@ -14627,9 +14564,6 @@ Pet
 
 Pet dye
 = 寵物染料
-
-Petrified Bones
-= Petrified Bones
 
 Petrified Dragon Bone
 = Petrified Dragon Bone
@@ -14724,9 +14658,6 @@ Proteins
 Psi
 = Psi
 
-Purified Crystalline
-= Purified Crystalline
-
 Purple suit
 = 紫色套裝
 
@@ -14777,9 +14708,6 @@ Random seed
 
 Ravenclaw
 = 拉文克勞
-
-Rawhide
-= 生皮
 
 Reagents
 = 試劑
@@ -14988,9 +14916,6 @@ Shell Shards
 Shepard
 = Shepard
 
-Shining Crystal
-= Shining Crystal
-
 Shinjiro
 = Shinjiro
 
@@ -15039,9 +14964,6 @@ Sites of Grace
 Size
 = 大小
 
-Skap Slag
-= Skap Slag
-
 Skill 
 = 技能 
 
@@ -15062,9 +14984,6 @@ Skills known
 
 Skip
 = 跳過
-
-Slag Deposits
-= 礦渣礦床
 
 Slay the Spire
 = Slay the Spire
@@ -15092,9 +15011,6 @@ Small Arms
 
 Smoldering Butterfly
 = Smoldering Butterfly
-
-Smoldering Embers
-= Smoldering Embers
 
 Sneaky Shit
 = Sneaky Shit
@@ -15132,9 +15048,6 @@ Souls
 Sound volume (0–1)
 = 音量（0–1）
 
-Sovereign Coals
-= Sovereign Coals
-
 Sp. Atk
 = 特攻
 
@@ -15143,9 +15056,6 @@ Sp. Def
 
 Space trading unlocked
 = 已解鎖太空貿易
-
-Sparkling Crystal
-= Sparkling Crystal
 
 Spawn
 = 生成
@@ -15264,9 +15174,6 @@ Stellaris save
 Stone
 = 石頭
 
-Stonewood
-= Stonewood
-
 Storm
 = 風暴
 
@@ -15335,9 +15242,6 @@ Temperature
 
 Tempered Iron
 = Tempered Iron
-
-Tempered Remnants
-= Tempered Remnants
 
 Terminal
 = 終端
@@ -15606,9 +15510,6 @@ When you die
 Whetstone
 = 磨刀石
 
-Whispering Slab
-= Whispering Slab
-
 White Titanite Chunk
 = White Titanite Chunk
 
@@ -15679,9 +15580,6 @@ Yakuza 0 save
 
 Yakuza Kiwami save
 = Yakuza Kiwami 存檔
-
-Ydalir Timber
-= Ydalir Timber
 
 Year
 = 年

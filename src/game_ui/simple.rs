@@ -865,6 +865,13 @@ pub(crate) mod tests {
                 }
             }
         }
+        // A list without a Max button may sit over a marker; the marker still has to be there.
+        for m in s.markers {
+            let in_maxed_list = s.lists.iter().any(|l| l.max.is_some() && m.starts_with(l.path));
+            if !in_maxed_list && root.pointer(&resolve(&root, m)).is_none() {
+                put(&mut root, m, json!(5));
+            }
+        }
         root
     }
 

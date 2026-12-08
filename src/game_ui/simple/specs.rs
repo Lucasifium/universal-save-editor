@@ -3145,7 +3145,7 @@ const GHOST_OF_TSUSHIMA: Spec = Spec {
     tab: "Jin Sakai",
     accent: (190, 40, 40),
     kind: Some(crate::fmt::ghost_tsushima::KIND),
-    markers: &["/Resources/Supplies"],
+    markers: &["/Resources/Bamboo"],
     subtitle: "Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend. The save's checksum is made again on save.",
     tiles: &[("Supplies", "/Resources/Supplies"), ("Technique points to spend", "/Progress/Technique points to spend")],
     sections: &[Section {
