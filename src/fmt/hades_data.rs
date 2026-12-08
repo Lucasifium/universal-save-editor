@@ -2,6 +2,25 @@
 //!
 //! Names and limits from Dospacite/hades-save-editor (MIT), which reads them from the game.
 
+/// Hades keepsakes (key, name) for the ones whose key reads differently from the name. A
+/// keepsake not listed is shown by its spelled-out key.
+pub const KEEPSAKES1: [(&str, &str); 14] = [
+    ("MaxHealthKeepsake", "Old Spiked Collar"),
+    ("DirectionalArmorKeepsake", "Myrmidon Bracer"),
+    ("BackstabAlphaStrikeKeepsake", "Black Shawl"),
+    ("PerfectClearDamageBonusKeepsake", "Pierced Butterfly"),
+    ("ReincarnationKeepsake", "Lucky Tooth"),
+    ("ForceZeusBoonKeepsake", "Thunder Signet"),
+    ("ForcePoseidonBoonKeepsake", "Conch Shell"),
+    ("ForceAthenaBoonKeepsake", "Owl Pendant"),
+    ("ForceAphroditeBoonKeepsake", "Eternal Rose"),
+    ("ForceAresBoonKeepsake", "Blood-Filled Vial"),
+    ("ForceArtemisBoonKeepsake", "Adamant Arrowhead"),
+    ("ForceDionysusBoonKeepsake", "Overflowing Cup"),
+    ("ForceHermesBoonKeepsake", "Lambent Plume"),
+    ("ForceDemeterBoonKeepsake", "Frostbitten Horn"),
+];
+
 /// Hades II keepsakes (key, name), in the order of the keepsake rack.
 pub const KEEPSAKES2: [(&str, &str); 33] = [
     ("ManaOverTimeRefundKeepsake", "Silver Wheel"),

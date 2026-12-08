@@ -38346,3 +38346,8 @@ Starting ruler
 Leader {0}
 = 指導者 {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= このセーブにはまだ村人との友好度がありません。新しい農場では、会った村人から一覧に載ります。
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= このセーブにはコミュニティセンターのバンドルデータがないため、完了できるものがありません。

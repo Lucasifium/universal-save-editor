@@ -38265,3 +38265,8 @@ Starting ruler
 Leader {0}
 = Leader {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= Nessuna amicizia con gli abitanti in questo salvataggio per ora. Una fattoria nuova elenca un abitante dopo che l'hai incontrato.
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= Questo salvataggio non ha dati dei fasci del Centro Comunitario, quindi non c'è nulla da completare.
