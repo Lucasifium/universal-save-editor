@@ -961,6 +961,9 @@ pub(crate) mod tests {
     /// weapon -1; those are left out of the tables and their counts.
     #[test]
     fn resident_evil_tables_leave_out_empty_slots() {
+        // Titles are translated, so no other test may have switched the language meanwhile.
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
         for game in ["Resident Evil 2 (2019)", "Resident Evil 3 (2020)"] {
             let i = all().iter().position(|s| s.name == game).unwrap();
             let s = &all()[i];

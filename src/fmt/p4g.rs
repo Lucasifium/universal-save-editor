@@ -16,8 +16,20 @@ const SLOTS: usize = 2700;
 const PERSONA_SIZE: usize = 48;
 
 pub fn looks(d: &[u8]) -> bool {
-    // "SG" at 8, and the protagonist's surname (the game's own text: 0x80, then the letter) at 16.
-    d.len() > 10_000 && d.get(8..10) == Some(b"SG") && d.get(16) == Some(&0x80)
+    if d.len() <= 10_000 {
+        return false;
+    }
+    // The protagonist's surname from 16: the game's own text, each letter two bytes (0x80, then
+    // the letter), ending with two zero bytes within 24 bytes.
+    let mut n = 0;
+    while n < 12 && d.get(16 + 2 * n) == Some(&0x80) && d.get(17 + 2 * n).is_some_and(|c| *c >= 0x80) {
+        n += 1;
+    }
+    let ends = d.get(16 + 2 * n..18 + 2 * n) == Some(&[0, 0]);
+    // The protagonist's level, and the first Persona slot in use with a known Persona.
+    let level = d[3290];
+    let persona = u16::from_le_bytes([d[SLOTS + 2], d[SLOTS + 3]]);
+    n > 0 && ends && (1..=99).contains(&level) && d[SLOTS] == 1 && (1..=PERSONAS.len() as u16).contains(&persona)
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -77,8 +89,7 @@ mod tests {
 
     fn sample() -> Vec<u8> {
         let mut d = vec![0u8; 12_000];
-        d[8..10].copy_from_slice(b"SG");
-        d[16] = 0x80;
+        d[16..20].copy_from_slice(&[0x80, 0xb2, 0, 0]);
         d[3290] = 12;
         d[SLOTS] = 1;
         d[SLOTS + 2] = 1; // Izanagi
@@ -107,6 +118,21 @@ mod tests {
     }
 
     #[test]
+    fn real_save_layout_is_found_without_a_marker_at_8() {
+        let mut d = sample();
+        d[8..10].copy_from_slice(&[0xc6, 0xc9]);
+        assert!(looks(&d));
+        // Not a save: no name, no level, no Persona.
+        assert!(!looks(&vec![0u8; 12_000]));
+        let mut e = d.clone();
+        e[3290] = 0;
+        assert!(!looks(&e));
+        let mut e = d.clone();
+        e[SLOTS] = 0;
+        assert!(!looks(&e));
+    }
+
+    #[test]
     fn unchanged_save_round_trips() {
         let d = sample();
         assert_eq!(parse(&d).unwrap().to_bytes().unwrap(), d);
@@ -127,5 +153,17 @@ mod tests {
         assert_eq!(&out[0].1[0x18..0x28], &md5::Md5::digest(&data)[..]);
         assert_eq!(out[0].1.len(), 884);
         let _ = std::fs::remove_dir_all(dir);
+    }
+
+    #[test]
+    #[ignore]
+    fn real_saves() {
+        for f in std::env::var("P4G_SAVES").unwrap().split(',') {
+            let d = std::fs::read(f).unwrap();
+            assert!(looks(&d), "{f}");
+            let mut t = parse(&d).unwrap();
+            println!("{}", serde_json::to_string(t.view_and_editable().0).unwrap().chars().take(900).collect::<String>());
+            assert_eq!(t.to_bytes().unwrap(), d);
+        }
     }
 }

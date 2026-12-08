@@ -448,4 +448,12 @@ mod tests {
         assert!(doc.set("/Pack/1/Item", json!(5000)).is_err());
         assert!(doc.set("/Pack/1/Count", json!(101)).is_err());
     }
+
+    #[test]
+    fn filling_an_empty_slot_step_by_step_keeps_the_item() {
+        let mut doc = parse(&sample()).unwrap();
+        doc.set("/Storage/0/Item", json!(7)).unwrap();
+        doc.set("/Storage/0/Count", json!(25)).unwrap();
+        assert_eq!(doc.view.pointer("/Storage/0"), Some(&json!({"Item": 7, "Count": 25})));
+    }
 }
