@@ -44,6 +44,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 /// The most of one item the bag holds.
 pub const STACK: i64 = 99;
 /// The item kind of the concocting ingredients (see `octopath_items`).
+#[cfg_attr(not(test), allow(dead_code))]
 pub const MATERIAL: u8 = 11;
 /// Valuables and knowledge: story items, left alone.
 const STORY: [u8; 2] = [12, 13];
@@ -53,6 +54,7 @@ pub struct Held {
     /// Pointer of its count.
     pub count: String,
     pub have: i64,
+    #[cfg_attr(not(test), allow(dead_code))]
     pub kind: u8,
     pub name: &'static str,
 }

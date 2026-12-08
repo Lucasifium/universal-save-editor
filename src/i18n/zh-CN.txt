@@ -9669,9 +9669,6 @@ Set your treasury to 9,999,999
 Sets all eight sepith to 9,999, the most the game holds.
 = 将八种 Sepith 全部设为 9,999,即游戏可容纳的最大值。
 
-Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
-= 将鞍囊中的每种草药、羽毛和动物脂肪堆叠设为 99,这是制作出 Legend of the East 鞍囊后物品的最大堆叠数。Rockstar 未公布各物品更小的上限;使用较小的鞍囊时,游戏可能在读取存档时削减堆叠。
-
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = 将每件废料的售价设为200（若低于此值）。
 
@@ -23110,18 +23107,6 @@ Dojo
 Musou
 = 无双
 
-Raises every attribute orb you already own to 99, the highest value in a completed save and the limit public patches use. Orbs you don't own are left alone.
-= 将你已拥有的每种属性宝珠提升到99,这是通关存档中的最高值,也是公开补丁使用的上限。未拥有的宝珠不受影响。
-
-Raises every crafting material you already own to 99, the highest value in a completed save and the limit public patches use. Materials you don't own are left alone.
-= 将你已拥有的每种制作材料提升到99,这是通关存档中的最高值,也是公开补丁使用的上限。未拥有的材料不受影响。
-
-Raises every material you already own to 9,999, the limit the game enforces for each material. Materials you don't own are left alone.
-= 将你已拥有的每种材料提升到9,999,这是游戏对每种材料强制的上限。未拥有的材料不受影响。
-
-Raises lumber, mineral and fabric to 9,999, the limit the game enforces when it grants them.
-= 将木材、矿石和布料提升到9,999,这是游戏在发放时强制的上限。
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
 = Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata 中的 SAVEDATA.BIN。九个使用中的战役存档位各自的金币和你拥有的材料;每个加密块及其种子都会自动处理。
 
@@ -27269,8 +27254,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = 游戏界面（与 Fallen Order 共用）：技能点（未使用的和总数）、治疗针、生命值和原力升级、秘密和地图进度、死亡次数。经 zlib 压缩的角色记录会被解开，并在保存时重新压缩。已在公开存档上检查，尚未在游戏中测试
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (with a Max crafting materials button for herbs, feathers and animal fat), horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= 游戏界面（故事模式，PC）：现金、荣誉、生命、耐力和死神之眼的核心及经验、负重、已存生命值、营地资金、挎包中的弹药、消耗品、草药和补给（草药、羽毛和动物脂肪带有“制作材料拉满”按钮）、马匹的污垢和饥饿度、17 项统计数据和时钟；会显示悬赏。缺少的补给可添加到挎包中（实验性）。九项故事挑战的挑战等级，以及图鉴的已研究、已发现和已拥有勾选项。会解密，重新写入所有校验和，并在保存时加密。已在真实存档上检查，尚未在游戏中测试
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= 游戏界面（故事模式，PC）：现金、荣誉、生命、耐力和死神之眼的核心及经验、负重、已存生命值、营地资金、挎包中的弹药、消耗品、草药和补给、马匹的污垢和饥饿度、17 项统计数据和时钟；会显示悬赏。缺少的补给可添加到挎包中（实验性）。九项故事挑战的挑战等级，以及图鉴的已研究、已发现和已拥有勾选项。会解密，重新写入所有校验和，并在保存时加密。已在真实存档上检查，尚未在游戏中测试
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = 游戏界面（2008 年原版）：共用的 Growth Points，以及每位武将的 Life、Musou、Attack、Defense 和 Speed；校验和会重新写入。已在公开存档上检查，尚未在游戏中测试
@@ -27365,8 +27350,8 @@ Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = 游戏界面：Gold、五本战略书，以及每位武将的 Health、Attack、Defense、Riding 和 Speed 加成；流密码、分段求和值和校验和会重新写入。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own (with Max crafting materials, 99 each). Checked on a public save, not yet tried in the game
-= 游戏界面：Growth Points、Gems、每位武将的生命、无双、攻击、防御和速度，以及你拥有的武器属性宝珠和制作材料（带有“制作材料拉满”，每种 99）。已在公开存档上检查，尚未在游戏中测试
+Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
+= 游戏界面：Growth Points、Gems、每位武将的生命、无双、攻击、防御和速度，以及你拥有的武器属性宝珠和制作材料。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
 = 游戏界面：HQ 资源和士兵（等级、击杀数、任务数、能力点、包括护甲和护盾在内的属性）；保存时会解包并重新打包。尚未在游戏中测试
@@ -27821,8 +27806,8 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
 = 游戏界面：金币、步数、队伍和每位角色（等级、EXP、HP、SP 和属性加成），以及你携带的物品、武器和护甲（按数据库编号）。已在公开的 To the Moon 存档上检查
 
-Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle (with Max crafting materials); decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
-= 游戏界面：金币、Dojo 的库存 EXP、共享技能点和库存武器熟练度，以及城堡的木材、矿物和布料（带有“制作材料拉满”）；使用你的 Steam 账号解密，并在保存时重新加密。已在公开存档上检查，尚未在游戏中测试
+Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
+= 游戏界面：金币、Dojo 的库存 EXP、共享技能点和库存武器熟练度，以及城堡的木材、矿物和布料；使用你的 Steam 账号解密，并在保存时重新加密。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save, not yet tried in the game
 = 游戏界面：金币、票券、锤子、零食、SP 和 spirit board 物品数量。已在公开存档上检查，尚未在游戏中测试
@@ -27950,11 +27935,8 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 游戏界面：金钱（以铜币计）、制作室、酒馆楼层和地窖的升级，以及按物品 ID 列出的物品栏和动作栏及其堆叠数量。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
-= 游戏界面：金钱（叶子）、八位旅人的等级、EXP、JP 和当前 HP/SP，以及按名称列出的道具数量（带制作材料全满按钮），原地修改
-
-Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
-= 将你已携带的调合素材（药师使用的叶、花、种子、粉末、血清等）提升到背包上限 99。其他道具、贵重品和知识保持不变。
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
+= 游戏界面：金钱（叶子）、八位旅人的等级、EXP、JP 和当前 HP/SP，以及按名称列出的道具数量，原地修改
 
 e.g. grape
 = 例如 grape
@@ -27962,8 +27944,8 @@ e.g. grape
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = 只列出已经携带的道具，每种最多 99 个。贵重品和知识保持不变。
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= 游戏界面：金钱（叶子）、八位旅人的等级、EXP、JP 和当前 HP/SP，以及按名称列出的道具数量（带制作材料全满按钮），原地修改。读取自样本存档；修改后的效果尚未在游戏中测试
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= 游戏界面：金钱（叶子）、八位旅人的等级、EXP、JP 和当前 HP/SP，以及按名称列出的道具数量，原地修改。读取自样本存档；修改后的效果尚未在游戏中测试
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = 游戏界面：金钱和兑换点数（Steam 版）；存档会被解密，并重新生成校验和。不支持旧的 Games for Windows Live 存档。已在公开存档上检查，尚未在游戏中测试
@@ -28247,8 +28229,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
 = 游戏界面：存档位文件夹（GAME_1 至 GAME_10）中 LIGLOB.DAT 里的资金；其他 .DAT 文件暂不支持编辑。尚未在该游戏的存档上检查（该文件与 Terror from the Deep 中的相同）
 
-Game screen: the gold and the materials you own (with Max crafting materials, 9,999 each) in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
-= 游戏界面：九个战役存档位各自的金币和你拥有的材料（带有“制作材料拉满”，每种 9,999）；所有加密区块及其种子都会重新写入。已在公开存档上检查，尚未在游戏中测试
+Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
+= 游戏界面：九个战役存档位各自的金币和你拥有的材料；所有加密区块及其种子都会重新写入。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves, not yet tried in the game
 = 游戏界面：主角的金币、道德值、声望等级和年龄。存档的打包和校验和会被还原，并在保存时重新生成。已在公开存档上检查，尚未在游戏中测试

@@ -40,7 +40,7 @@ const INVENTORY: (u32, u32) = (580_489_732, 1_466_939_605);
 const AMMO: u64 = 28_436_858_646_147_798;
 const PARTS: u64 = 58_420_311_722_090_081;
 
-/// Most crafting parts a stack holds: 999 by community reports (an estimate).
+/// Most crafting parts the editor writes into a stack.
 pub const PARTS_CAP: i64 = 999;
 const CREDITS_MAX: i64 = 999_999_999;
 const PRAXIS_MAX: i64 = 999;

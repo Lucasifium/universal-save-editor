@@ -9658,9 +9658,6 @@ Set your treasury to 9,999,999
 Sets all eight sepith to 9,999, the most the game holds.
 = Sekiz sepith'in hepsini oyunun tutabildiği en yüksek değer olan 9.999 yapar.
 
-Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
-= Heybenin tuttuğu her ot, tüy ve hayvan yağı yığınını, Legend of the East heybesi yapıldığında bir eşyanın istiflenebildiği en yüksek değer olan 99 yapar. Rockstar eşya başına daha küçük sınırlar yayımlamaz; daha küçük heybelerde oyun kayıt yüklenirken yığınları kırpabilir.
-
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = Değeri 200'den az olan her hurda parçasının satış değerini 200 yapar.
 
@@ -23050,18 +23047,6 @@ Dojo
 Musou
 = Musou
 
-Raises every attribute orb you already own to 99, the highest value in a completed save and the limit public patches use. Orbs you don't own are left alone.
-= Sahip olduğunuz tüm nitelik küreleri 99'a çıkarılır; bu, tamamlanmış bir kayıttaki en yüksek değerdir ve herkese açık yamaların kullandığı sınırdır. Sahip olmadığınız kürelere dokunulmaz.
-
-Raises every crafting material you already own to 99, the highest value in a completed save and the limit public patches use. Materials you don't own are left alone.
-= Sahip olduğunuz tüm üretim malzemeleri 99'a çıkarılır; bu, tamamlanmış bir kayıttaki en yüksek değerdir ve herkese açık yamaların kullandığı sınırdır. Sahip olmadığınız malzemelere dokunulmaz.
-
-Raises every material you already own to 9,999, the limit the game enforces for each material. Materials you don't own are left alone.
-= Sahip olduğunuz tüm malzemeleri, oyunun her malzeme için uyguladığı sınır olan 9.999'a çıkarır. Sahip olmadığınız malzemelere dokunulmaz.
-
-Raises lumber, mineral and fabric to 9,999, the limit the game enforces when it grants them.
-= Kereste, maden ve kumaşı, oyunun bunları verirken uyguladığı sınır olan 9.999'a çıkarır.
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
 = Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata içindeki SAVEDATA.BIN. Kullanımdaki dokuz kampanya slotunun her birindeki altın ve sahip olduğunuz malzemeler; şifreli her blok ve çekirdeği işlenir.
 
@@ -27206,8 +27191,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Oyun ekranı (Fallen Order ile ortak): yetenek puanları (harcanmamış ve toplam), stim'ler, sağlık ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (with a Max crafting materials button for herbs, feathers and animal fat), horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Oyun ekranı (hikâye modu, PC): nakit, onur, sağlık, dayanıklılık ve Dead Eye çekirdekleri ile XP, ağırlık, kayıtlı sağlık, kamp parası, heybedeki cephane, tüketilebilirler, otlar ve erzak (otlar, tüyler ve hayvan yağı için Üretim malzemelerini en üste çıkar düğmesiyle), atların kiri ve açlığı, 17 istatistik ve saat; ödül avları gösterilir. Eksik malzemeler heybeye eklenebilir (deneysel). Dokuz hikâye görevi için görev dereceleri ile rehberde incelenen, keşfedilen ve sahip olunan işaretler. Şifresi çözülür, her sağlama toplamı yeniden yazılır ve kaydederken şifrelenir. Gerçek kayıtlarda denetlendi, oyunda henüz denenmedi
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Oyun ekranı (hikâye modu, PC): nakit, onur, sağlık, dayanıklılık ve Dead Eye çekirdekleri ile XP, ağırlık, kayıtlı sağlık, kamp parası, heybedeki cephane, tüketilebilirler, otlar ve erzak, atların kiri ve açlığı, 17 istatistik ve saat; ödül avları gösterilir. Eksik malzemeler heybeye eklenebilir (deneysel). Dokuz hikâye görevi için görev dereceleri ile rehberde incelenen, keşfedilen ve sahip olunan işaretler. Şifresi çözülür, her sağlama toplamı yeniden yazılır ve kaydederken şifrelenir. Gerçek kayıtlarda denetlendi, oyunda henüz denenmedi
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Oyun ekranı (2008 orijinal sürümü): ortak Gelişim Puanları ve her subayın Can, Musou, Saldırı, Savunma ve Hız değerleri; sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -27302,8 +27287,8 @@ Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = Oyun ekranı: altın, beş strateji kitabı ve her subayın Sağlık, Saldırı, Savunma, Binicilik ve Hız bonusları; akış şifresi, bölüm toplamları ve sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own (with Max crafting materials, 99 each). Checked on a public save, not yet tried in the game
-= Oyun ekranı: Gelişim Puanları, Mücevherler, her subayın sağlığı, Musou'su, saldırısı, savunması ve hızı ile sahip olduğunuz silah nitelik küreleri ve üretim malzemeleri (Üretim malzemelerini en üste çıkar ile, her biri 99). Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
+= Oyun ekranı: Gelişim Puanları, Mücevherler, her subayın sağlığı, Musou'su, saldırısı, savunması ve hızı ile sahip olduğunuz silah nitelik küreleri ve üretim malzemeleri. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
 = Oyun ekranı: HQ kaynakları ve askerler (rütbe, öldürmeler, görevler, yetenek puanları, zırh ve kalkan dahil istatistikler); kaydederken açılır ve yeniden paketlenir. Oyunda henüz denenmedi
@@ -27758,8 +27743,8 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
 = Oyun ekranı: altın, adımlar, parti ve her aktör (seviye, EXP, HP, SP ve istatistik bonusları) ile taşıdığınız eşyalar, silahlar ve zırhlar, veri tabanı numarasına göre. Herkese açık To the Moon kayıtlarında denetlendi
 
-Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle (with Max crafting materials); decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
-= Oyun ekranı: altın, Dojo'nun stok EXP'si, ortak yetenek puanları ve stok silah ustalığı ile kalenin keresteleri, mineralleri ve kumaşları (Üretim malzemelerini en üste çıkar ile); Steam hesap numaranızla şifresi çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
+= Oyun ekranı: altın, Dojo'nun stok EXP'si, ortak yetenek puanları ve stok silah ustalığı ile kalenin keresteleri, mineralleri ve kumaşları; Steam hesap numaranızla şifresi çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save, not yet tried in the game
 = Oyun ekranı: altın, biletler, çekiçler, atıştırmalıklar, SP ve ruh tahtası eşya sayıları. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -27887,11 +27872,8 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para (bakır olarak), üretim odası, han katı ve mahzen yükseltmeleri ile eşya kimliğine göre envanter ve aksiyon çubuğu, yığın boyutlarıyla. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
-= Oyun ekranı: para (yapraklar), sekiz yolcunun seviyesi, EXP, JP ve mevcut HP/SP değerleri ile ada göre eşya sayıları ve üretim malzemelerini en üste çıkarma düğmesi; yerinde değiştirilir
-
-Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
-= Zaten taşıdığınız karışım malzemelerini (eczacının yaprakları, çiçekleri, tohumları, tozları, serumları ve diğerleri) çantanın sınırı olan 99'a yükseltir. Diğer eşyalar, değerli eşyalar ve bilgiler olduğu gibi kalır.
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
+= Oyun ekranı: para (yapraklar), sekiz yolcunun seviyesi, EXP, JP ve mevcut HP/SP değerleri ile ada göre eşya sayıları; yerinde değiştirilir
 
 e.g. grape
 = örn. grape
@@ -27899,8 +27881,8 @@ e.g. grape
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Yalnızca hâlihazırda taşıdığınız eşyalar listelenir, her birinden en çok 99. Değerli eşyalar ve bilgiler olduğu gibi kalır.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Oyun ekranı: para (yapraklar), sekiz yolcunun seviyesi, EXP, JP ve mevcut HP/SP değerleri ile ada göre eşya sayıları ve üretim malzemelerini en üste çıkarma düğmesi; yerinde değiştirilir. Bir örnek kayıttan okundu; bunları değiştirmek oyunda henüz denenmedi
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= Oyun ekranı: para (yapraklar), sekiz yolcunun seviyesi, EXP, JP ve mevcut HP/SP değerleri ile ada göre eşya sayıları; yerinde değiştirilir. Bir örnek kayıttan okundu; bunları değiştirmek oyunda henüz denenmedi
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para ve takas puanları (Steam sürümü); kaydın şifresi çözülür ve sağlama toplamı yeniden üretilir. Eski Games for Windows Live kaydı desteklenmez. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -28184,8 +28166,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
 = Oyun ekranı: bir kayıt yuvası klasöründeki (GAME_1 ile GAME_10 arası) LIGLOB.DAT dosyasından para; diğer .DAT dosyaları henüz düzenlenmiyor. Bu oyunun bir kaydında henüz denetlenmedi (dosya Terror from the Deep ile aynıdır)
 
-Game screen: the gold and the materials you own (with Max crafting materials, 9,999 each) in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
-= Oyun ekranı: dokuz kampanya yuvasının her birinde altın ve sahip olduğunuz malzemeler (Üretim malzemelerini en üste çıkar ile, her biri 9.999); tüm şifreli bloklar ve tohumları yeniden yazılır. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
+Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
+= Oyun ekranı: dokuz kampanya yuvasının her birinde altın ve sahip olduğunuz malzemeler; tüm şifreli bloklar ve tohumları yeniden yazılır. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
 
 Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves, not yet tried in the game
 = Oyun ekranı: kahramanın altını, ahlakı, şöhret seviyesi ve yaşı. Kaydın paketlemesi ve sağlama toplamı geri alınır ve kaydederken yeniden oluşturulur. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi
