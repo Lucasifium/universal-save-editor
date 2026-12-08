@@ -38327,3 +38327,9 @@ A new system is written with its star when you save; open the save again to add 
 New systems
 = 새 성계
 
+
+# src/game_ui/stellaris.rs
+
+Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
+= 실험적 기능: 추가한 행성이나 위성은 게임에 남지만, 아직 성계 지도에 표시되지 않을 수 있습니다.
+

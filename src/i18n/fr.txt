@@ -38333,3 +38333,9 @@ A new system is written with its star when you save; open the save again to add 
 New systems
 = Nouveaux systèmes
 
+
+# src/game_ui/stellaris.rs
+
+Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
+= Expérimental : le jeu conserve une planète ou une lune ajoutée, mais ne l’affiche peut-être pas encore sur la carte du système.
+

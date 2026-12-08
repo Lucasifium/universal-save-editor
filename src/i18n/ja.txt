@@ -38408,3 +38408,9 @@ A new system is written with its star when you save; open the save again to add 
 New systems
 = 新しい星系
 
+
+# src/game_ui/stellaris.rs
+
+Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
+= 試験的機能：追加した惑星や衛星はゲームに残りますが、星系マップにはまだ表示されない場合があります。
+

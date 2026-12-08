@@ -496,11 +496,11 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
         }
         painter.circle_filled(q, r, c);
         // Close in, the systems are named, as the game's map does.
-        if zoom >= 3.0 {
+        if zoom >= 4.0 {
             // A name only where it has room, so none is drawn over another.
             let g = painter.layout_no_wrap(shown(cx, &format!("/galactic_object/{id}")), crate::theme::font(crate::theme::size::CAPTION), ui.visuals().text_color());
             let r = egui::Rect::from_min_size(q + egui::vec2(10.0, -g.size().y / 2.0), g.size());
-            if !named.iter().any(|o: &egui::Rect| o.intersects(r)) {
+            if !named.iter().any(|o: &egui::Rect| o.expand(4.0).intersects(r)) {
                 named.push(r);
                 painter.galley(r.min, g, ui.visuals().text_color());
             }
@@ -626,7 +626,8 @@ fn new_systems_panel(ui: &mut Ui, cx: &mut GameCtx, ids: &[String], placing: &mu
                 widgets::checkbox(ui, on, trf("{0}  ({1} away)", &[&names(cx, *id), &format!("{dist:.0}")]));
             }
         });
-        let clash = dr.near.first().is_some_and(|n| n.1 < 5.0) || pending.iter().any(|p| (p.x - dr.x).hypot(p.y - dr.y) < 5.0);
+        // Clear of every system, as the save check wants, not only those with lanes.
+        let clash = ids.iter().filter_map(|id| spot(cx, id)).any(|(sx, sy)| (sx - dr.x).hypot(sy - dr.y) < 5.0) || pending.iter().any(|p| (p.x - dr.x).hypot(p.y - dr.y) < 5.0);
         let name = dr.name.trim().to_string();
         let bad_name = name.is_empty() || name.contains(['"', ';', '\\']) || name.chars().any(char::is_control);
         ui.horizontal_wrapped(|ui| {
@@ -716,16 +717,15 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
             ui.strong(tr("Class"));
             ui.strong(tr("Size"));
             ui.strong(tr("Owner"));
-            ui.strong(tr("Deposits"));
+            // Remove before the deposits, so an opened list never pushes it out of sight.
             ui.label("");
+            ui.strong(tr("Deposits"));
             ui.end_row();
             let mut drop: Option<usize> = None;
             for (i, it) in items.iter().enumerate() {
                 match it {
                     Item::Keep(pid) => {
-                        if !planet_row(ui, cx, *pid as i64, player, &kinds) {
-                            continue;
-                        }
+                        let mut action = |ui: &mut Ui, cx: &mut GameCtx| {
                         if can_change {
                             // Why it stays, if it does; a planet goes once its moons are gone.
                             let why = cx.text(&format!("{sys}/kept_bodies/{pid}"));
@@ -755,6 +755,10 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
                         } else {
                             ui.label("");
                         }
+                        };
+                        if !planet_row(ui, cx, *pid as i64, player, &kinds, &mut action) {
+                            continue;
+                        }
                         ui.end_row();
                     }
                     Item::New { class, size, parent, .. } => {
@@ -768,10 +772,10 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
                         ui.label(label(class)); // i18n-ok: a class id, made readable
                         ui.label(size.to_string());
                         ui.weak("\u{2014}");
-                        ui.weak("\u{2014}");
                         if ui.small_button(tr("Undo")).on_hover_text(tr("Don't add this body")).clicked() {
                             drop = Some(i);
                         }
+                        ui.weak("\u{2014}");
                         ui.end_row();
                     }
                 }
@@ -796,6 +800,7 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
     });
     ui.weak(tr("A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems."));
     ui.weak(tr("Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them."));
+    ui.label(RichText::new(tr("Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.")).color(crate::theme::fg(ui, crate::theme::WARN)));
 }
 
 /// A body to rename or give a new deposit, picked from the system's bodies.
@@ -1157,7 +1162,7 @@ fn deposit_kinds(ui: &Ui, cx: &GameCtx) -> std::sync::Arc<Vec<String>> {
 }
 
 /// A body's cells (name, class, size, owner, deposits); false when the save has no such body.
-fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[String]) -> bool {
+fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[String], action: &mut dyn FnMut(&mut Ui, &mut GameCtx)) -> bool {
     let p = planet_ptr(pid);
     if !cx.get(&p).is_some_and(Value::is_object) {
         return false;
@@ -1218,6 +1223,7 @@ fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[Str
             ui.weak("\u{2014}");
         }
     }
+    action(ui, cx);
     // Deposits.
     let deps: Vec<i64> = match cx.get(&format!("{p}/deposits")) {
         Some(Value::Array(a)) => a.iter().filter_map(Value::as_i64).collect(),

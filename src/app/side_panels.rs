@@ -54,6 +54,7 @@ impl App {
         let panel = if phone { panel.resizable(false).exact_width(ctx.screen_rect().width()) } else { panel };
         panel.show(ctx, |ui| {
             let on_game = self.tab == Tab::Game;
+            let stellaris = matches!(self.doc.as_ref().map(|d| &d.content), Some(Content::Tree(t)) if t.kind_name == "Stellaris save");
         let Some(d) = &self.doc else { return };
             ui.add_space(6.0);
             ui.horizontal(|ui| {
@@ -140,9 +141,12 @@ impl App {
                                 ui.weak(tr("Made by one button. Revert puts all of them back."));
                                 egui::CollapsingHeader::new(tr("Show values")).id_salt(("change_group", gid)).show(ui, |ui| {
                                     for p in list.iter().take(CHANGES_SHOWN) {
-                                        let name = self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(on_game, self.model.rows[i].name())).unwrap_or_else(|| (*p).clone());
-                                        let old = bv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
-                                        let new = cv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                                        let (name, old, new) = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, p)).flatten().unwrap_or_else(|| {
+                                            let name = self.model.by_ptr.get(p.as_str()).map(|&i| review::value_name(on_game, self.model.rows[i].name())).unwrap_or_else(|| (*p).clone());
+                                            let old = bv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                                            let new = cv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                                            (name, old, new)
+                                        });
                                         ui.horizontal_wrapped(|ui| {
                                             ui.label(name);
                                             ui.label(RichText::new(old).weak().strikethrough());
@@ -163,9 +167,12 @@ impl App {
                             if ptr.is_empty() {
                                 ui.label(RichText::new(tr("Whole document (Raw JSON edit)")).strong());
                             } else {
-                                let (name, context) = match self.model.by_ptr.get(ptr.as_str()) {
-                                    Some(&i) => (review::value_name(on_game, self.model.rows[i].name()), self.model.rows[i].context().to_string()),
-                                    None => (ptr.clone(), String::new()),
+                                // A Stellaris change named by its system, body or empire.
+                                let named = stellaris.then(|| crate::game_ui::stellaris::change_line(cv, bv, ptr)).flatten();
+                                let (name, context) = match (&named, self.model.by_ptr.get(ptr.as_str())) {
+                                    (Some((at, _, _)), _) => (at.clone(), String::new()),
+                                    (None, Some(&i)) => (review::value_name(on_game, self.model.rows[i].name()), self.model.rows[i].context().to_string()),
+                                    (None, None) => (ptr.clone(), String::new()),
                                 };
                                 if ui.link(RichText::new(&name).strong()).on_hover_text(tr("Show in list")).clicked() {
                                     jump = self.model.by_ptr.get(ptr.as_str()).copied();
@@ -173,8 +180,10 @@ impl App {
                                 if !context.is_empty() {
                                     ui.weak(context);
                                 }
-                                let old = bv.pointer(ptr).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
-                                let new = cv.pointer(ptr).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                                let (old, new) = match named {
+                                    Some((_, o, n)) => (o, n),
+                                    None => (bv.pointer(ptr).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into()), cv.pointer(ptr).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into())),
+                                };
                                 ui.horizontal_wrapped(|ui| {
                                     ui.label(RichText::new(old).weak().strikethrough());
                                     ui.label("\u{203A}");

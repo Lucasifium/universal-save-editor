@@ -87,7 +87,8 @@ impl App {
         } else {
             egui::Button::new(widgets::icon_text(ui, hi, icon::SAVE, &label))
         };
-        let b = ui.add_enabled(self.dirty, save_btn);
+        // As wide as "Save (999)", so the buttons after it don't move as the count changes.
+        let b = ui.add_enabled(self.dirty, save_btn.min_size(egui::vec2(count_width(ui, hi, tr("Save")), 0.0)));
         if widgets::named(b, egui::WidgetType::Button, &label).on_hover_text(tr("Save changes to the file (Ctrl+S)")).clicked() {
             self.save_clicked();
         }
@@ -108,7 +109,7 @@ impl App {
         let text = widgets::icon_text_colored(ui, hi, icon::HISTORY, &label, color);
         // A selected button is drawn square unless told otherwise: keep its neighbours' corners.
         let rounding = ui.visuals().widgets.inactive.rounding;
-        let r = ui.add(egui::Button::new(text).selected(self.show_changes).rounding(rounding));
+        let r = ui.add(egui::Button::new(text).selected(self.show_changes).rounding(rounding).min_size(egui::vec2(count_width(ui, hi, tr("Changes")), 0.0)));
         if r.clicked() {
             self.show_changes = !self.show_changes;
         }
@@ -384,4 +385,13 @@ impl App {
             });
         });
     }
+}
+
+/// The width of a toolbar button labelled `word` with a three-figure count, "Save (999)":
+/// a button whose count changes keeps this width, so the buttons beside it stay put.
+fn count_width(ui: &egui::Ui, icons: bool, word: &str) -> f32 {
+    let label = format!("{word} (999)");
+    let text = widgets::icon_text(ui, icons, icon::SAVE, &label);
+    let galley = text.into_galley(ui, Some(egui::TextWrapMode::Extend), f32::INFINITY, egui::TextStyle::Button);
+    galley.size().x + 2.0 * ui.spacing().button_padding.x
 }
