@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = Porta a 99, il massimo che il gioco consente di portare, ogni materiale che questo slot possiede già (piante, minerali, parti di animali, parti di macchine, recuperi).
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Porta a 99 i materiali di creazione che il personaggio possiede già (alluminio, uranio, tessuto, acciaio, tungsteno, gomma, adesivo, titanio, plastica, filo), la dimensione della pila di ogni oggetto nell'esempio pubblico. Armi, munizioni e altri oggetti non vengono toccati. Il gioco non indica alcun limite, quindi 99 è una stima.
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Porta a 99 i materiali di creazione che il negozio possiede già (alluminio, uranio, tessuto, acciaio, tungsteno, gomma, adesivo, titanio, plastica, filo), la dimensione della pila di ogni oggetto nell'esempio pubblico. Armi, munizioni e altri oggetti non vengono toccati. Il gioco non indica alcun limite, quindi 99 è una stima.
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= Porta a 999 gli ingredienti di piante, funghi e cristalli che possiedi già. Le pozioni e i prodotti della macchina alchemica non vengono toccati. Il gioco non indica alcun limite di pila, quindi 999 è una stima.
-
 Red orbs
 = Sfere rosse
 
