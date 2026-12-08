@@ -5,6 +5,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Slime Rancher: the vacpack upgrades (health, energy, tank size, jetpack, run, treasure cracker and more) can be switched on or off, and the items and counts in the vacpack slots and the ranch's storage slots can be changed by item name; not yet tried in the game
+- Persona 4 Golden: every Persona slot in use (level, experience, stats and skills by name) and item counts by name in tabs by category
 
 ## 0.9.9
 

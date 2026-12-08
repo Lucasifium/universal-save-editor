@@ -29970,8 +29970,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存会重写文件，因此注释和自定义格式不会保留。
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= 日元、等级、经验和社交属性。保存时会更新对应 .binslot 文件的校验和。
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 日元、等级、经验、社交属性、使用中的 Persona 栏位和每个物品的数量。保存时会更新对应 .BINslot 文件的校验和。关键物品不包含在内（游戏还需要一个标记）。
@@ -38056,3 +38054,33 @@ Ranch storage slots
 
 Item id
 = 物品ID
+
+Skill cards
+= 技能卡
+
+Books
+= 书籍
+
+Bugs
+= 昆虫
+
+Costumes
+= 服装
+
+Shelf items
+= 架子物品
+
+Personas
+= Persona
+
+{0} weapons
+= {0}的武器
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= 等级和经验值不会互相推算,请两者一起修改。Persona 的技能是它当前学会的八个;升级时游戏会继续教它其余的技能。
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= 你可携带的每种物品的数量,0 到 99。关键物品不包含在内。尚未在游戏中试过。
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= 日元、等级、经验值、社交能力、使用中的 Persona 栏位(等级、经验值、能力值、技能)和物品数量。保存时会更新对应 .binslot 文件的校验和。关键物品不包含在内。

@@ -29919,8 +29919,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: Beim Speichern wird die Datei neu geschrieben, daher gehen Kommentare und eigene Formatierung verloren.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= Yen, Stufe, Erfahrung und soziale Werte. Die Prüfsumme der zugehörigen .binslot-Datei wird beim Speichern aktualisiert.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Yen, Stufe, Erfahrung, soziale Werte, die verwendeten Persona-Slots und jede Gegenstandsanzahl. Die Prüfsumme der zugehörigen .BINslot-Datei wird beim Speichern aktualisiert. Schlüsselgegenstände bleiben außen vor (das Spiel braucht zusätzlich ein Flag).
@@ -38005,3 +38003,33 @@ Ranch storage slots
 
 Item id
 = Gegenstands-ID
+
+Skill cards
+= Skill-Karten
+
+Books
+= Bücher
+
+Bugs
+= Insekten
+
+Costumes
+= Kostüme
+
+Shelf items
+= Regalgegenstände
+
+Personas
+= Personas
+
+{0} weapons
+= Waffen: {0}
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= Level und Erfahrung werden nicht auseinander berechnet, ändere also beides. Die Fertigkeiten einer Persona sind die acht, die sie gerade gelernt hat; beim Aufsteigen bringt ihr das Spiel den Rest weiter bei.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= Die Anzahl jedes Gegenstands, den du tragen kannst, von 0 bis 99. Schlüsselgegenstände fehlen. Noch nicht im Spiel getestet.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= Yen, Level, Erfahrung, soziale Werte, die belegten Persona-Plätze (Level, Erfahrung, Werte, Fertigkeiten) und die Gegenstandsanzahlen. Die Prüfsumme der zugehörigen .binslot-Datei wird beim Speichern aktualisiert. Schlüsselgegenstände fehlen.

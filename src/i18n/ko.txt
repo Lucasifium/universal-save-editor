@@ -29913,8 +29913,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: 저장하면 파일이 다시 쓰이므로 주석과 사용자 지정 서식은 유지되지 않습니다.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= 엔, 레벨, 경험치, 사회 능력치입니다. 짝이 되는 .binslot 파일의 체크섬은 저장할 때 갱신됩니다.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯, 모든 아이템 수량입니다. 짝이 되는 .BINslot 파일의 체크섬은 저장할 때 갱신됩니다. 핵심 아이템은 제외됩니다 (게임에는 플래그도 필요합니다).
@@ -38006,3 +38004,33 @@ Ranch storage slots
 
 Item id
 = 아이템 ID
+
+Skill cards
+= 스킬 카드
+
+Books
+= 책
+
+Bugs
+= 벌레
+
+Costumes
+= 의상
+
+Shelf items
+= 선반 아이템
+
+Personas
+= 페르소나
+
+{0} weapons
+= {0}의 무기
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= 레벨과 경험치는 서로에게서 계산되지 않으므로 둘 다 바꾸세요. 페르소나의 스킬은 현재 배운 여덟 개이며, 레벨이 오르면 게임이 나머지를 가르쳐 줍니다.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= 소지할 수 있는 각 아이템의 수(0~99). 키 아이템은 제외됩니다. 아직 게임에서 시험해 보지 않았습니다.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯(레벨, 경험치, 능력치, 스킬), 아이템 수. 저장할 때 해당 .binslot 파일의 체크섬이 갱신됩니다. 키 아이템은 제외됩니다.

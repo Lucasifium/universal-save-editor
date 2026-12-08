@@ -29997,8 +29997,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存するとファイルが書き直されるため、コメントや独自の書式は保持されません。
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= 円、レベル、経験値、社会ステータス。対応する .binslot ファイルのチェックサムは保存時に更新されます。
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 円、レベル、経験値、社会ステータス、使用中のペルソナスロット、すべてのアイテム数。対応する .BINslot ファイルのチェックサムは保存時に更新されます。キーアイテムは除外されています（ゲームにはフラグも必要です）。
@@ -38087,3 +38085,33 @@ Ranch storage slots
 
 Item id
 = アイテムID
+
+Skill cards
+= スキルカード
+
+Books
+= 本
+
+Bugs
+= 虫
+
+Costumes
+= コスチューム
+
+Shelf items
+= 棚のアイテム
+
+Personas
+= ペルソナ
+
+{0} weapons
+= {0}の武器
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= レベルと経験値は互いに自動計算されないため、両方を変更してください。ペルソナのスキルは現在覚えている8つで、レベルが上がるとゲームが残りを覚えさせます。
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= 所持できる各アイテムの数(0〜99)。キーアイテムは含まれません。ゲーム内ではまだ試していません。
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= 円、レベル、経験値、社会ステータス、使用中のペルソナ枠(レベル、経験値、ステータス、スキル)、アイテム数。保存時に対応する.binslotファイルのチェックサムが更新されます。キーアイテムは含まれません。

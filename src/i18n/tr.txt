@@ -29913,8 +29913,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: kaydetme dosyayı yeniden yazar, bu yüzden yorumlar ve özel biçimlendirme korunmaz.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= Yen, seviye, deneyim ve sosyal istatistikler. Eşleşen .binslot dosyasının sağlama toplamı kaydettiğinizde güncellenir.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Yen, seviye, deneyim, sosyal istatistikler, kullanılan Persona slotları ve her eşya sayısı. Eşleşen .BINslot dosyasının sağlama toplamı kaydettiğinizde güncellenir. Anahtar eşyalar dışarıda bırakılır (oyunun ayrıca bir bayrağa ihtiyacı var).
@@ -38006,3 +38004,33 @@ Ranch storage slots
 
 Item id
 = Eşya kimliği
+
+Skill cards
+= Beceri kartları
+
+Books
+= Kitaplar
+
+Bugs
+= Böcekler
+
+Costumes
+= Kostümler
+
+Shelf items
+= Raf eşyaları
+
+Personas
+= Personalar
+
+{0} weapons
+= {0} silahları
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= Seviye ve tecrübe birbirinden hesaplanmaz, bu yüzden ikisini de değiştir. Bir Persona'nın becerileri şu an öğrendiği sekiz beceridir; oyun kalanını seviye atladıkça öğretir.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= Taşıyabileceğin her eşyanın sayısı, 0 ile 99 arası. Anahtar eşyalar dahil değildir. Oyunda henüz denenmedi.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= Yen, seviye, tecrübe, sosyal istatistikler, kullanımdaki Persona yuvaları (seviye, tecrübe, istatistikler, beceriler) ve eşya sayıları. İlgili .binslot dosyasının sağlama toplamı kaydederken güncellenir. Anahtar eşyalar dahil değildir.
