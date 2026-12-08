@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = Aumenta para 99, o máximo do jogo, todos os materiais que este slot já tem (plantas, minérios, partes de animais, peças de máquinas, sucata).
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Aumenta para 99 os materiais de criação que o personagem já tem (alumínio, urânio, tecido, aço, tungstênio, borracha, adesivo, titânio, plástico, linha), o tamanho de pilha de todos os itens do exemplo público. Armas, munição e outros itens não são alterados. O jogo não informa um limite, então 99 é uma estimativa.
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Aumenta para 99 os materiais de criação que o armazém já tem (alumínio, urânio, tecido, aço, tungstênio, borracha, adesivo, titânio, plástico, linha), o tamanho de pilha de todos os itens do exemplo público. Armas, munição e outros itens não são alterados. O jogo não informa um limite, então 99 é uma estimativa.
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= Aumenta para 999 os ingredientes de plantas, cogumelos e cristais que você já tem. Poções e produtos da máquina de alquimia não são alterados. O jogo não informa um limite de pilha, então 999 é uma estimativa.
-
 Red orbs
 = Orbes vermelhos
 

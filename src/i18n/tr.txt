@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = Bu slotun zaten sahip olduğu her malzemeyi (bitkiler, madenler, hayvan parçaları, makine parçaları, hurda) oyunun taşıdığı en yüksek değer olan 99'a yükseltir.
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Karakterin zaten sahip olduğu üretim malzemelerini (alüminyum, uranyum, tekstil, çelik, tungsten, kauçuk, yapıştırıcı, titanyum, plastik, iplik), herkese açık örnekteki her eşyanın yığın boyutu olan 99'a yükseltir. Silahlara, cephaneye ve diğer eşyalara dokunulmaz. Oyun bir sınır belirtmez, bu yüzden 99 bir tahmindir.
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Mağazanın zaten sahip olduğu üretim malzemelerini (alüminyum, uranyum, tekstil, çelik, tungsten, kauçuk, yapıştırıcı, titanyum, plastik, iplik), herkese açık örnekteki her eşyanın yığın boyutu olan 99'a yükseltir. Silahlara, cephaneye ve diğer eşyalara dokunulmaz. Oyun bir sınır belirtmez, bu yüzden 99 bir tahmindir.
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= Zaten sahip olduğunuz bitki, mantar ve kristal malzemelerini 999'a yükseltir. İksirlere ve simya makinesinin ürünlerine dokunulmaz. Oyun bir yığın sınırı belirtmez, bu yüzden 999 bir tahmindir.
-
 Red orbs
 = Kırmızı küreler
 

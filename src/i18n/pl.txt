@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = Podnosi każdy materiał, który ten slot już posiada (rośliny, rudy, części zwierząt, części maszyn, złom), do 99, czyli maksimum, jakie niesie gra.
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Podnosi materiały do wytwarzania, które postać już posiada (aluminium, uran, tekstylia, stal, wolfram, guma, klej, tytan, plastik, nić), do 99, czyli rozmiaru stosu każdego przedmiotu w publicznej próbce. Broń, amunicja i inne przedmioty pozostają bez zmian. Gra nie podaje limitu, więc 99 to szacunek.
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Podnosi materiały do wytwarzania, które sklep już posiada (aluminium, uran, tekstylia, stal, wolfram, guma, klej, tytan, plastik, nić), do 99, czyli rozmiaru stosu każdego przedmiotu w publicznej próbce. Broń, amunicja i inne przedmioty pozostają bez zmian. Gra nie podaje limitu, więc 99 to szacunek.
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= Podnosi składniki roślinne, grzybowe i kryształowe, które już masz, do 999. Eliksiry i produkty maszyny alchemicznej pozostają bez zmian. Gra nie podaje limitu stosu, więc 999 to szacunek.
-
 Red orbs
 = Czerwone kule
 

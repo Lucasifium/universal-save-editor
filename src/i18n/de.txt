@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = Setzt jedes Material, das dieser Slot bereits besitzt (Pflanzen, Erze, Tierteile, Maschinenteile, Schrott), auf 99, das Maximum des Spiels.
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Setzt die Handwerksmaterialien, die der Charakter bereits hat (Aluminium, Uran, Textil, Stahl, Wolfram, Gummi, Klebstoff, Titan, Kunststoff, Faden), auf 99, die Stapelgröße aller Gegenstände im öffentlichen Beispiel. Waffen, Munition und andere Gegenstände bleiben unverändert. Das Spiel nennt kein Limit, daher ist 99 eine Schätzung.
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Setzt die Handwerksmaterialien, die das Lager bereits hat (Aluminium, Uran, Textil, Stahl, Wolfram, Gummi, Klebstoff, Titan, Kunststoff, Faden), auf 99, die Stapelgröße aller Gegenstände im öffentlichen Beispiel. Waffen, Munition und andere Gegenstände bleiben unverändert. Das Spiel nennt kein Limit, daher ist 99 eine Schätzung.
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= Setzt die Pflanzen-, Pilz- und Kristallzutaten, die du bereits hast, auf 999. Tränke und die Produkte der Alchemiemaschine bleiben unverändert. Das Spiel nennt kein Stapellimit, daher ist 999 eine Schätzung.
-
 Red orbs
 = Rote Orbs
 

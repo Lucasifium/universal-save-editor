@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = このスロットが既に持つ素材（植物、鉱石、動物の部位、機械部品、がらくた）をすべてゲームの上限である99にします。
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= キャラクターが既に持つクラフト素材（アルミニウム、ウラン、布、鋼、タングステン、ゴム、接着剤、チタン、プラスチック、糸）を、公開サンプルの全アイテムのスタック数である99にします。武器、弾薬、その他のアイテムは変更しません。ゲームに上限の記載はないため、99は推定値です。
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= 倉庫が既に持つクラフト素材（アルミニウム、ウラン、布、鋼、タングステン、ゴム、接着剤、チタン、プラスチック、糸）を、公開サンプルの全アイテムのスタック数である99にします。武器、弾薬、その他のアイテムは変更しません。ゲームに上限の記載はないため、99は推定値です。
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= 既に持っている植物、キノコ、クリスタルの素材を999にします。ポーションと錬金装置の生成物は変更しません。ゲームにスタック上限の記載はないため、999は推定値です。
-
 Red orbs
 = 赤オーブ
 

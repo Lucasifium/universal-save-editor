@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = 將此存檔位已有的所有素材（植物、礦石、動物部位、機械零件、廢料）提高到 99，即遊戲的攜帶上限。
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= 將角色已有的製作材料（鋁、鈾、織物、鋼、鎢、橡膠、粘合劑、鈦、塑膠、線）提高到 99，即公開樣本中所有物品的堆疊數量。武器、彈藥和其他物品不受影響。遊戲未說明上限，因此 99 為估計值。
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= 將倉庫已有的製作材料（鋁、鈾、織物、鋼、鎢、橡膠、粘合劑、鈦、塑膠、線）提高到 99，即公開樣本中所有物品的堆疊數量。武器、彈藥和其他物品不受影響。遊戲未說明上限，因此 99 為估計值。
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= 將你已有的植物、蘑菇和水晶原料提高到 999。藥水和鍊金機的產物不受影響。遊戲未說明堆疊上限，因此 999 為估計值。
-
 Red orbs
 = 紅色寶珠
 

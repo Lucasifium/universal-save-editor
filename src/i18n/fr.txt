@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = Porte à 99, le maximum du jeu, chaque matériau que cet emplacement possède déjà (plantes, minerais, parties d'animaux, pièces de machines, récupération).
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Porte à 99 les matériaux d'artisanat que le personnage possède déjà (aluminium, uranium, textile, acier, tungstène, caoutchouc, adhésif, titane, plastique, fil), la taille de pile de tous les objets de l'exemple public. Les armes, les munitions et les autres objets ne sont pas modifiés. Le jeu n'indique pas de limite, 99 est donc une estimation.
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Porte à 99 les matériaux d'artisanat que la réserve possède déjà (aluminium, uranium, textile, acier, tungstène, caoutchouc, adhésif, titane, plastique, fil), la taille de pile de tous les objets de l'exemple public. Les armes, les munitions et les autres objets ne sont pas modifiés. Le jeu n'indique pas de limite, 99 est donc une estimation.
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= Porte à 999 les ingrédients de plantes, de champignons et de cristaux que vous possédez déjà. Les potions et les produits de la machine d'alchimie ne sont pas modifiés. Le jeu n'indique pas de limite de pile, 999 est donc une estimation.
-
 Red orbs
 = Orbes rouges
 

@@ -2767,15 +2767,6 @@ RQProfile.sav from %LOCALAPPDATA%\\RoboQuest\\Saved\\SaveGames. Wrenches, diffic
 Raises every material this slot already holds (plants, ores, animal parts, machine parts, salvage) to 99, the most the game carries.
 = Sube a 99, el máximo del juego, todos los materiales que esta ranura ya tiene (plantas, minerales, partes de animales, piezas de máquinas, restos).
 
-Raises the crafting materials the character already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Sube a 99 los materiales de fabricación que el personaje ya tiene (aluminio, uranio, textil, acero, tungsteno, goma, adhesivo, titanio, plástico, hilo), el tamaño de pila de todos los objetos del ejemplo público. Las armas, la munición y otros objetos no se tocan. El juego no indica un límite, así que 99 es una estimación.
-
-Raises the crafting materials the store already holds (aluminium, uranium, textile, steel, tungsten, rubber, adhesive, titanium, plastic, thread) to 99, the stack size every item in the public sample has. Weapons, ammunition and other items are left alone. The game states no limit, so 99 is an estimate.
-= Sube a 99 los materiales de fabricación que el almacén ya tiene (aluminio, uranio, textil, acero, tungsteno, goma, adhesivo, titanio, plástico, hilo), el tamaño de pila de todos los objetos del ejemplo público. Las armas, la munición y otros objetos no se tocan. El juego no indica un límite, así que 99 es una estimación.
-
-Raises the plant, mushroom and crystal ingredients you already have to 999. Potions and the alchemy machine's products are left alone. The game states no stack limit, so 999 is an estimate.
-= Sube a 999 los ingredientes de plantas, setas y cristales que ya tienes. Las pociones y los productos de la máquina de alquimia no se tocan. El juego no indica un límite de pila, así que 999 es una estimación.
-
 Red orbs
 = Orbes rojos
 
