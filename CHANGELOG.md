@@ -2,7 +2,9 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
-## Unreleased
+## 0.9.10
+
+> Stellaris galaxy editing: change planets, deposits and hyperlanes, add star systems, planets and moons, plus deeper Black Myth: Wukong, Persona 4 Golden, Slime Rancher and Borderlands 3 / Wonderlands screens
 
 - Stellaris: a Systems tab with a clickable galaxy map you can zoom and drag around (systems, hyperlanes and each empire's territory, with system names when zoomed in) and a searchable system list; for each system, change its planets' class and size (a planet with its own model takes the new class's model, as in the game), add planets and moons, remove ordinary bodies, swap their deposits or add new ones (resource deposits only where they are mined, not round a colony; a new body is surveyed by the empires that surveyed its system), rename systems and bodies (and the empire, on the Empire tab, which also renames the save in the game's load menu), and add or cut hyperlanes (both ends at once, with the length the game would give); add new star systems by clicking a spot on the map and picking the star, name and hyperlanes. A Leaders tab sets your leaders' level (1 to 10) and age. Tried in game version 4.6. Every system and planet is read, however big the galaxy
 - Max crafting materials: the button is now only offered where a public source states the game's stack size. It is removed for games with no stated cap (Cult of the Lamb, Deep Rock Galactic, Everspace 2, Generation Zero, God of War and Ragnarök, Half-Life: Alyx, Hogwarts Legacy, KOTOR II, Lies of P, Medieval Dynasty, Mortal Shell II, Mutant Year Zero, Potion Craft, Journey to the Savage Planet, Dave the Diver, Atomic Heart, Dishonored 2, Deus Ex: Mankind Divided, Clair Obscur: Expedition 33, ENDER LILIES, Death Stranding and Assassin's Creed Syndicate and Odyssey); Stellar Blade now raises to 1,000 and Ghost of Tsushima leaves supplies alone
