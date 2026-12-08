@@ -2,6 +2,10 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## Unreleased
+
+- Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
+
 ## 0.9.10
 
 > Stellaris galaxy editing: change planets, deposits and hyperlanes, add star systems, planets and moons, plus deeper Black Myth: Wukong, Persona 4 Golden, Slime Rancher and Borderlands 3 / Wonderlands screens

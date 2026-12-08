@@ -9658,9 +9658,6 @@ Set your treasury to 9,999,999
 Sets all eight sepith to 9,999, the most the game holds.
 = Setzt alle acht Sepith auf 9.999, das Maximum, das das Spiel fasst.
 
-Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
-= Setzt jeden Kräuter-, Federn- und Tierfett-Stapel, den die Satteltasche enthält, auf 99, das Maximum, auf das ein Gegenstand stapelt, sobald die Legend-of-the-East-Satteltasche hergestellt ist. Rockstar nennt keine kleineren Limits je Gegenstand; bei kleineren Satteltaschen kürzt das Spiel Stapel beim Laden des Spielstands möglicherweise.
-
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = Setzt den Verkaufswert jedes Schrottteils auf 200, falls er niedriger ist.
 
@@ -23056,18 +23053,6 @@ Dojo
 Musou
 = Musou
 
-Raises every attribute orb you already own to 99, the highest value in a completed save and the limit public patches use. Orbs you don't own are left alone.
-= Setzt jeden Attribut-Orb, den du schon besitzt, auf 99, den höchsten Wert in einem abgeschlossenen Spielstand und die Grenze öffentlicher Patches. Orbs, die du nicht besitzt, bleiben unberührt.
-
-Raises every crafting material you already own to 99, the highest value in a completed save and the limit public patches use. Materials you don't own are left alone.
-= Setzt jedes Herstellungsmaterial, das du schon besitzt, auf 99, den höchsten Wert in einem abgeschlossenen Spielstand und die Grenze öffentlicher Patches. Materialien, die du nicht besitzt, bleiben unberührt.
-
-Raises every material you already own to 9,999, the limit the game enforces for each material. Materials you don't own are left alone.
-= Setzt jedes Material, das du schon besitzt, auf 9.999, die Grenze, die das Spiel für jedes Material erzwingt. Materialien, die du nicht besitzt, bleiben unberührt.
-
-Raises lumber, mineral and fabric to 9,999, the limit the game enforces when it grants them.
-= Setzt Holz, Erz und Stoff auf 9.999, die Grenze, die das Spiel beim Vergeben erzwingt.
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
 = SAVEDATA.BIN aus Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. Das Gold und die Materialien, die du besitzt, in jedem der neun verwendeten Kampagnen-Spielstände; jeder verschlüsselte Block und sein Seed werden verarbeitet.
 
@@ -27212,8 +27197,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Spielansicht (gemeinsam mit Fallen Order): Skillpunkte (nicht ausgegebene und gesamt), Stims, Gesundheits- und Macht-Upgrades, Geheimnisse und Kartenfortschritt, Tode. Die zlib-gepackten Actor-Datensätze werden geöffnet und beim Speichern wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (with a Max crafting materials button for herbs, feathers and animal fat), horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte (mit einer Schaltfläche Max. Herstellungsmaterialien für Kräuter, Federn und Tierfett), Schmutz und Hunger der Pferde, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt. An echten Spielständen geprüft, noch nicht im Spiel getestet
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte, Schmutz und Hunger der Pferde, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt. An echten Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht (Originalversion von 2008): die gemeinsamen Growth Points und Life, Musou, Attack, Defense und Speed jedes Offiziers; die Prüfsumme wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27308,8 +27293,8 @@ Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht: Gold, die fünf Strategiebücher und die Boni für Gesundheit, Angriff, Verteidigung, Reiten und Tempo jedes Offiziers; die Stromchiffre, Abschnittssummen und Prüfsumme werden neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own (with Max crafting materials, 99 each). Checked on a public save, not yet tried in the game
-= Spielansicht: Growth Points, Gems, Gesundheit, Musou, Angriff, Verteidigung und Tempo jedes Offiziers sowie die Waffenattribut-Orbs und Herstellungsmaterialien, die Sie besitzen (mit Max. Herstellungsmaterialien, je 99). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
+= Spielansicht: Growth Points, Gems, Gesundheit, Musou, Angriff, Verteidigung und Tempo jedes Offiziers sowie die Waffenattribut-Orbs und Herstellungsmaterialien, die Sie besitzen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
 = Spielansicht: HQ-Ressourcen und Soldaten (Rang, Kills, Missionen, Fähigkeitspunkte, Werte einschließlich Rüstung und Schild); wird beim Speichern entpackt und wieder gepackt. Noch nicht im Spiel getestet
@@ -27764,8 +27749,8 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
 = Spielansicht: Gold, Schritte, die Gruppe und jeder Akteur (Level, EXP, HP, SP und Wertebonus) sowie die Gegenstände, Waffen und Rüstungen, die Sie tragen, nach Datenbanknummer. An öffentlichen To-the-Moon-Spielständen geprüft
 
-Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle (with Max crafting materials); decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
-= Spielansicht: Gold, Stock-EXP des Dojos, gemeinsame Skillpunkte und Stock-Waffenmeisterschaft sowie Holz, Mineral und Stoff der Burg (mit Max. Herstellungsmaterialien); mit Ihrer Steam-Kontonummer entschlüsselt und beim Speichern wieder verschlüsselt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
+= Spielansicht: Gold, Stock-EXP des Dojos, gemeinsame Skillpunkte und Stock-Waffenmeisterschaft sowie Holz, Mineral und Stoff der Burg; mit Ihrer Steam-Kontonummer entschlüsselt und beim Speichern wieder verschlüsselt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save, not yet tried in the game
 = Spielansicht: Gold, Tickets, Hämmer, Snacks, SP und die Gegenstandsanzahlen des Geisterbretts. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27893,11 +27878,8 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld (in Kupfer), die Upgrades von Handwerksraum, Tavernenetage und Keller sowie Inventar und Aktionsleiste nach Gegenstands-ID mit ihren Stapelgrößen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
-= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen mit der Schaltfläche „Handwerksmaterialien maximieren“, direkt geändert
-
-Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
-= Hebt die Mischzutaten, die du schon bei dir hast (Blätter, Blüten, Samen, Pulver, Seren und den Rest für den Apotheker) auf 99 an, das Höchste, was die Tasche fasst. Andere Gegenstände, Wertsachen und Wissen bleiben unberührt.
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
+= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen, direkt geändert
 
 e.g. grape
 = z. B. grape
@@ -27905,8 +27887,8 @@ e.g. grape
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Nur Gegenstände, die du schon bei dir hast, werden aufgeführt, bis zu 99 je Sorte. Wertsachen und Wissen bleiben unberührt.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen mit der Schaltfläche „Handwerksmaterialien maximieren“, direkt geändert. Aus einem Beispielspielstand gelesen; das Ändern wurde noch nicht im Spiel getestet
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen, direkt geändert. Aus einem Beispielspielstand gelesen; das Ändern wurde noch nicht im Spiel getestet
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld und Tauschpunkte (Steam-Version); der Spielstand wird entschlüsselt und seine Prüfsumme neu berechnet. Der alte Games-for-Windows-Live-Spielstand wird nicht unterstützt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -28190,8 +28172,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
 = Spielansicht: die Finanzen aus LIGLOB.DAT in einem Spielstand-Ordner (GAME_1 bis GAME_10); die übrigen .DAT-Dateien werden noch nicht bearbeitet. An einem Spielstand dieses Spiels noch nicht geprüft (die Datei ist dieselbe wie in Terror from the Deep)
 
-Game screen: the gold and the materials you own (with Max crafting materials, 9,999 each) in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
-= Spielansicht: das Gold und die Materialien, die Sie besitzen (mit Max. Herstellungsmaterialien, je 9.999), in jedem der neun Kampagnen-Slots; alle verschlüsselten Blöcke und ihre Seeds werden neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
+= Spielansicht: das Gold und die Materialien, die Sie besitzen, in jedem der neun Kampagnen-Slots; alle verschlüsselten Blöcke und ihre Seeds werden neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves, not yet tried in the game
 = Spielansicht: Gold, Moral, Ruhmlevel und Alter des Helden. Die Packung und Prüfsumme des Spielstands werden rückgängig gemacht und beim Speichern neu erzeugt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet

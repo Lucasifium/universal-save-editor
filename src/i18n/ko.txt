@@ -9658,9 +9658,6 @@ Set your treasury to 9,999,999
 Sets all eight sepith to 9,999, the most the game holds.
 = 여덟 가지 sepith를 모두 게임이 보유할 수 있는 최대치인 9,999로 설정합니다.
 
-Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
-= 가방에 든 약초, 깃털, 동물 기름 스택을 각각 99로 설정합니다. 이는 Legend of the East 가방을 제작한 뒤 아이템이 쌓일 수 있는 최대치입니다. Rockstar는 아이템별로 더 작은 한도를 공개하지 않으며, 더 작은 가방에서는 세이브를 불러올 때 게임이 스택을 줄일 수 있습니다.
-
 Sets each piece of scrap to a sell value of 200 if it is worth less.
 = 각 고철의 판매 가치가 200보다 낮으면 200으로 설정합니다.
 
@@ -23050,18 +23047,6 @@ Dojo
 Musou
 = 무쌍
 
-Raises every attribute orb you already own to 99, the highest value in a completed save and the limit public patches use. Orbs you don't own are left alone.
-= 이미 보유한 모든 속성 오브를 99까지 올립니다. 이는 완료된 세이브의 최댓값이자 공개 패치가 사용하는 한도입니다. 보유하지 않은 오브는 그대로 둡니다.
-
-Raises every crafting material you already own to 99, the highest value in a completed save and the limit public patches use. Materials you don't own are left alone.
-= 이미 보유한 모든 제작 재료를 99까지 올립니다. 이는 완료된 세이브의 최댓값이자 공개 패치가 사용하는 한도입니다. 보유하지 않은 재료는 그대로 둡니다.
-
-Raises every material you already own to 9,999, the limit the game enforces for each material. Materials you don't own are left alone.
-= 이미 보유한 모든 재료를 9,999까지 올립니다. 이는 게임이 각 재료에 적용하는 한도입니다. 보유하지 않은 재료는 그대로 둡니다.
-
-Raises lumber, mineral and fabric to 9,999, the limit the game enforces when it grants them.
-= 목재, 광물, 직물을 9,999까지 올립니다. 이는 게임이 지급할 때 적용하는 한도입니다.
-
 SAVEDATA.BIN from Documents\\KoeiTecmo\\WARRIORS ALL-STARS\\Savedata. The gold and the materials you own in each of the nine campaign slots in use; every encrypted block and its seed are handled.
 = Documents\KoeiTecmo\WARRIORS ALL-STARS\Savedata의 SAVEDATA.BIN입니다. 사용 중인 캠페인 슬롯 아홉 개 각각의 골드와 보유 재료를 편집하며, 암호화된 모든 블록과 시드를 처리합니다.
 
@@ -27206,8 +27191,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = 게임 화면(Fallen Order와 공유): 스킬 포인트(미사용 및 전체), 스팀, 체력 및 포스 강화, 비밀과 지도 진행도, 사망 횟수. zlib으로 압축된 액터 기록은 열어서 저장할 때 다시 압축합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (with a Max crafting materials button for herbs, feathers and animal fat), horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= 게임 화면(스토리 모드, PC): 현금, 명예, 체력·스태미나·Dead Eye 코어와 XP, 무게, 저장된 체력, 캠프 자금, 새들백의 탄약, 소모품, 약초, 식량(약초, 깃털, 동물 지방용 제작 재료 최대로 버튼 포함), 말의 오물과 허기, 통계 17개와 시계. 현상금이 표시됩니다. 부족한 보급품은 새들백에 추가할 수 있습니다(실험적). 스토리 도전 9개의 도전 등급, 그리고 도감의 연구함, 발견함, 보유함 표시. 복호화하고 모든 체크섬을 다시 기록하며 저장할 때 암호화합니다. 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= 게임 화면(스토리 모드, PC): 현금, 명예, 체력·스태미나·Dead Eye 코어와 XP, 무게, 저장된 체력, 캠프 자금, 새들백의 탄약, 소모품, 약초, 식량, 말의 오물과 허기, 통계 17개와 시계. 현상금이 표시됩니다. 부족한 보급품은 새들백에 추가할 수 있습니다(실험적). 스토리 도전 9개의 도전 등급, 그리고 도감의 연구함, 발견함, 보유함 표시. 복호화하고 모든 체크섬을 다시 기록하며 저장할 때 암호화합니다. 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = 게임 화면(2008년 오리지널 출시판): 공유 Growth Points와 각 장수의 Life, Musou, Attack, Defense, Speed. 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -27302,8 +27287,8 @@ Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = 게임 화면: 골드, 전략서 5권, 모든 장수의 Health, Attack, Defense, Riding, Speed 보너스. 스트림 암호, 섹션 합계, 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own (with Max crafting materials, 99 each). Checked on a public save, not yet tried in the game
-= 게임 화면: Growth Points, Gems, 각 장수의 체력, Musou, 공격, 방어, 속도, 그리고 보유한 무기 속성 오브와 제작 재료(제작 재료 최대로, 각 99개). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
+= 게임 화면: Growth Points, Gems, 각 장수의 체력, Musou, 공격, 방어, 속도, 그리고 보유한 무기 속성 오브와 제작 재료. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
 = 게임 화면: HQ 자원과 병사(계급, 처치 수, 임무, 능력 포인트, 방어구와 실드를 포함한 능력치). 열 때 압축을 풀고 저장할 때 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
@@ -27758,8 +27743,8 @@ Game screen: gold, runs, wins, streaks and play time. The JSON held inside the s
 Game screen: gold, steps, the party and every actor (level, EXP, HP, SP and stat bonuses) and the items, weapons and armour you carry, by database number. Checked on public To the Moon saves
 = 게임 화면: 골드, 걸음 수, 파티와 모든 액터(레벨, EXP, HP, SP, 능력치 보너스), 소지한 아이템, 무기, 방어구(데이터베이스 번호별). 공개 To the Moon 세이브로 확인했습니다
 
-Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle (with Max crafting materials); decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
-= 게임 화면: 골드, Dojo의 보관 EXP, 공유 스킬 포인트, 보관 무기 숙련도, 성의 목재, 광물, 직물(제작 재료 최대로 포함). Steam 계정 번호로 복호화하고 저장할 때 다시 암호화합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: gold, the Dojo's stock EXP, shared skill points and stock weapon mastery, and the lumber, mineral and fabric of the castle; decrypted with your Steam account number and encrypted again on save. Checked on a public save, not yet tried in the game
+= 게임 화면: 골드, Dojo의 보관 EXP, 공유 스킬 포인트, 보관 무기 숙련도, 성의 목재, 광물, 직물. Steam 계정 번호로 복호화하고 저장할 때 다시 암호화합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts. Checked on a public save, not yet tried in the game
 = 게임 화면: 골드, 티켓, 망치, 간식, SP, 영혼 보드 아이템 개수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -27887,11 +27872,8 @@ Game screen: money (both copies), hidden packages and the main statistics (progr
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 게임 화면: 돈(구리 단위), 제작실, 선술집 층, 지하 저장고 업그레이드, 그리고 아이템 id별 인벤토리와 액션 바의 스택 크기. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place
-= 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 이름별 아이템 개수(제작 재료 최대 버튼 포함)를 제자리에서 변경합니다
-
-Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone.
-= 이미 가진 조합 재료(약사가 쓰는 잎, 꽃, 씨앗, 가루, 혈청 등)를 가방 한도인 99로 올립니다. 다른 아이템, 귀중품, 지식은 그대로 둡니다.
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
+= 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 이름별 아이템 개수를 제자리에서 변경합니다
 
 e.g. grape
 = 예: grape
@@ -27899,8 +27881,8 @@ e.g. grape
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = 이미 가지고 있는 아이템만 표시되며 각각 최대 99개입니다. 귀중품과 지식은 그대로 둡니다.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name with a Max crafting materials button, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 이름별 아이템 개수(제작 재료 최대 버튼 포함)를 제자리에서 변경합니다. 샘플 세이브에서 읽었으며 변경은 게임에서 아직 시험하지 않았습니다
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
+= 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 이름별 아이템 개수를 제자리에서 변경합니다. 샘플 세이브에서 읽었으며 변경은 게임에서 아직 시험하지 않았습니다
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = 게임 화면: 돈과 교환 포인트(Steam 에디션). 세이브는 복호화되며 체크섬은 다시 계산됩니다. 예전 Games for Windows Live 세이브는 지원하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -28184,8 +28166,8 @@ Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10)
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
 = 게임 화면: 세이브 슬롯 폴더(GAME_1~GAME_10)의 LIGLOB.DAT에 있는 자금. 다른 .DAT 파일은 아직 편집하지 않습니다. 이 게임의 세이브로는 아직 확인하지 않았습니다(파일은 Terror from the Deep과 같습니다)
 
-Game screen: the gold and the materials you own (with Max crafting materials, 9,999 each) in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
-= 게임 화면: 골드와 보유한 재료(제작 재료 최대로 포함, 각각 9,999)를 아홉 개 캠페인 슬롯별로 표시. 모든 암호화된 블록과 시드가 다시 기록됩니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
+Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면: 골드와 보유한 재료를 아홉 개 캠페인 슬롯별로 표시. 모든 암호화된 블록과 시드가 다시 기록됩니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
 
 Game screen: the hero's gold, morality, renown level and age. The save's packing and checksum are undone and made again on save. Checked on public saves, not yet tried in the game
 = 게임 화면: 영웅의 골드, 도덕성, 명성 레벨, 나이. 세이브의 압축과 체크섬은 해제되었다가 저장할 때 다시 만들어집니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다

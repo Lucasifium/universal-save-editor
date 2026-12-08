@@ -61,7 +61,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let held = ot::held(root, &kind);
     if !held.is_empty() {
         panel(ui, "Items", |ui| {
-            super::crafting::button(super::Game::Octopath, ui, cx);
             let q = filter_box(ui, "ot_items_q", tr("e.g. grape"));
             let mut seen = std::collections::HashMap::new();
             let rows: Vec<(String, String)> = held
