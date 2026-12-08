@@ -24,12 +24,6 @@ names = [
     ["Rare_AlienAlloy", "Alien alloy"],
 ]
 
-[lists.max]
-ids = ["Base_Carbon", "Base_Silicon", "Base_Aluminium", "Rare_AlienAlloy"]
-cap = 9999
-estimate = true
-about = "Raises carbon, silicon, aluminium and alien alloy to 9,999. Fruit and every other item are left alone."
-
 [[lists]]
 title = "Bag"
 path = "/SaveGameData/LootBagInventoryItems"

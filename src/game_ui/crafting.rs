@@ -4,9 +4,8 @@
 //!
 //! Each game has its own list, made from public sources (the games' wikis) and kept to
 //! plain materials: no quest or story items, no boss summons or boss drops, no keys,
-//! no critters, nothing whose possession the game reacts to. Where no public source states a
-//! game's stack size, the cap is an estimate from community guides and editors; each such
-//! cap says so where it is defined, and the button's hover text says so too.
+//! no critters, nothing whose possession the game reacts to. A game whose stack size no public
+//! source states gets no button.
 
 use super::{Game, GameCtx};
 use crate::json_view::pointer_escape;
@@ -69,22 +68,6 @@ pub fn about(game: Game) -> &'static str {
              butterflies, stones and the rest of the base game's cookbook materials) to 999, the most a slot \
              holds. Smithing stones and gloveworts have their own button; key items are left alone."
         }
-        Game::HogwartsDb => {
-            "Raises every potion ingredient, plant ingredient, beast by-product and Moonstone in your resource \
-             bag to 999 (an estimate: the game shows no stack limit above that). Gold, seeds and potions are \
-             left alone."
-        }
-        Game::Gow2018 => {
-            "Raises the crafting resources this save has found (Dust of the Realms, the Svartalfheim steels, \
-             realm-specific ores and remnants and the rest) to 999 in the save slot you're viewing, an estimate \
-             since the game states no limit. The other slots are left as they are. Frozen Flame and Chaos Flame are story-locked and left alone, as are \
-             Yggdrasil's Dew and other stat items."
-        }
-        Game::GowRagnarok => {
-            "Raises the crafting resources this save has found (embers, timber, metals, remnants, crystals, \
-             leather, bones and the realm materials) to 999, an estimate since the game states no limit. \
-             Yggdrasil's Dew, currencies and quest items are left alone."
-        }
         Game::Andromeda => {
             "Raises the minerals, biological materials and faction materials in Ryder's inventory to 999, \
              the resource limit in the game's settings. Research data, salvage and augmentations are left alone."
@@ -94,11 +77,6 @@ pub fn about(game: Game) -> &'static str {
              facility you've found to the most that kind of facility stores at five stars (for example 960 \
              chiral crystals at a prepper, 4800 at a knot city). Below five stars the game may store less."
         }
-        Game::DeathStranding1 => {
-            "Raises the chiral crystals, resins, metals, ceramics, chemicals and special alloys stored at every \
-             facility you've found to an estimate of the most it stores at five stars (for example 2400 chiral \
-             crystals at a distribution center or prepper, 4800 at a knot city). Below five stars the game may store less."
-        }
         Game::Metro => {
             "Raises Artyom's crafting metal and chemicals (Metro Exodus) to 300 each, the most he carries on \
              Reader and Ranger Hardcore (Normal allows more)."
@@ -107,21 +85,9 @@ pub fn about(game: Game) -> &'static str {
             "Raises every treasure (the materials used for elemancy and weapon upgrades) to 99, the most one \
              item stacks to. Key items, food and recovery items are left alone."
         }
-        Game::Kotor => {
-            "Raises KOTOR II's components and chemicals (what the workbench and lab station craft with) to \
-             9999 each, an estimate since the game states no limit."
-        }
-        Game::HalfLife2 => {
-            "Raises Alyx's resin (what the upgrade stations build with) to 999, an estimate since the game \
-             states no limit."
-        }
         Game::Starbound => {
             "Raises ores, bars, fabric, leather, silk, plant fibre, wire, glass and other crafting materials in \
              every bag to 1000, the game's usual stack size for them. Quest items, fuel and currencies are left alone."
-        }
-        Game::Expedition33 => {
-            "Raises every kind of Chroma Catalyst (the weapon upgrade materials) to 999, an estimate since the \
-             game states no limit. Lumina, Recoat and story items are left alone."
         }
         Game::Octopath => crate::i18n::tx("Raises the concocting materials you already carry (the Apothecary's leaves, flowers, seeds, dusts, serums and the rest) to 99, the most the bag holds. Other items, valuables and knowledge are left alone."),
         Game::Onimusha => {
@@ -155,18 +121,11 @@ pub fn stacks(game: Game, cx: &GameCtx) -> Result<Vec<Stack>, &'static str> {
         Game::Ff16 => Ok(ff16(cx)),
         Game::Satisfactory => Ok(super::satisfactory::material_stacks(cx)),
         Game::EldenRing => Ok(elden_ring(cx)),
-        Game::HogwartsDb => Ok(hogwarts(cx)),
-        Game::Gow2018 => Ok(gow2018(cx)),
-        Game::GowRagnarok => Ok(gow_ragnarok(cx)),
         Game::Andromeda => Ok(andromeda(cx)),
         Game::DeathStranding2 => Ok(death_stranding2(cx)),
-        Game::DeathStranding1 => Ok(death_stranding1(cx)),
         Game::Metro => Ok(metro(cx)),
         Game::Ffxv => Ok(ffxv(cx)),
-        Game::Kotor => some(fixed(cx, &[("/Party/Components", "Components"), ("/Party/Chemicals", "Chemicals")], KOTOR2_CAP), "Only KOTOR II's party table has components and chemicals."),
-        Game::HalfLife2 => some(fixed(cx, &[("/Player/Resin", "Resin")], ALYX_RESIN_CAP), "Only Half-Life: Alyx has a crafting material (resin)."),
         Game::Starbound => Ok(starbound(cx)),
-        Game::Expedition33 => Ok(expedition33(cx)),
         Game::Onimusha => Ok(onimusha(cx)),
         Game::Octopath => Ok(octopath(cx)),
         Game::Ff7Remake if cx.get("/Inventory/Materials").is_some() => Ok(counts_under(cx, "/Inventory/Materials", FF7_REBIRTH_CAP, |_| true)),
@@ -229,14 +188,6 @@ pub fn onimusha_button(ui: &mut Ui, cx: &mut GameCtx, slot: usize) {
     let Some(base) = super::dashboards::ree_slots(cx.root) else { return };
     let list = onimusha_slot(cx, &base, slot);
     button_for(Game::Onimusha, Ok(list), crate::i18n::tr("this save slot"), ui, cx);
-}
-
-/// God of War (2018)'s button, for the one save slot on screen (`slot`, its key in the save).
-pub fn gow2018_button(ui: &mut Ui, cx: &mut GameCtx, slot: &str) {
-    let list = gow2018_slot(cx, slot);
-    if !list.is_empty() {
-        button_for(Game::Gow2018, Ok(list), crate::i18n::tr("this save slot"), ui, cx);
-    }
 }
 
 /// The button, only where this save has the game's crafting materials list (nothing otherwise).
@@ -403,20 +354,6 @@ fn counts_under(cx: &GameCtx, base: &str, cap: i64, keep: impl Fn(&str) -> bool)
         .collect()
 }
 
-/// `list`, or `why` when it's empty (the save has none of the game's fixed material counts).
-fn some(list: Vec<Stack>, why: &'static str) -> Result<Vec<Stack>, &'static str> {
-    if list.is_empty() {
-        Err(why)
-    } else {
-        Ok(list)
-    }
-}
-
-/// Fixed paths that hold one count each.
-fn fixed(cx: &GameCtx, paths: &[(&str, &str)], cap: i64) -> Vec<Stack> {
-    paths.iter().filter_map(|(p, n)| single(cx, p.to_string(), n.to_string(), cap)).collect()
-}
-
 // ------------------------------------------------------------------ Elden Ring
 
 /// The base game's crafting materials (cookbook ingredients). Elden Ring lets a slot hold 999
@@ -451,69 +388,6 @@ fn elden_ring(cx: &GameCtx) -> Vec<Stack> {
         }
     }
     out
-}
-
-// ------------------------------------------------------------------ Hogwarts Legacy
-
-/// Estimate: no public source states a stack limit for ingredients or Moonstone, and the
-/// inventory shows counts up to 999.
-const HOGWARTS_CAP: i64 = 999;
-
-fn hogwarts(cx: &GameCtx) -> Vec<Stack> {
-    let Some(Value::Array(rows)) = cx.get("/InventoryDynamic") else { return vec![] };
-    let field = |r: &Value, k: &str| r.get(k).and_then(Value::as_str).unwrap_or("").to_string();
-    rows.iter()
-        .enumerate()
-        .filter(|(_, r)| field(r, "CharacterID") == "Player0" && field(r, "HolderID") == "ResourceInventory")
-        .filter_map(|(i, r)| {
-            let id = field(r, "ItemID");
-            let low = id.to_ascii_lowercase();
-            if id.is_empty() || low == "knuts" || ["seed", "potion", "quest"].iter().any(|w| low.contains(w)) {
-                return None;
-            }
-            single(cx, format!("/InventoryDynamic/{i}/Count"), id, HOGWARTS_CAP)
-        })
-        .collect()
-}
-
-// ------------------------------------------------------------------ God of War (2018)
-
-/// Estimate: the game states no limit for crafting resources.
-const GOW_CAP: i64 = 999;
-
-/// Resources the 2018 game files with the crafting materials but that aren't plain materials:
-/// the two story-locked upgrade flames and the stat-boosting dews.
-fn gow2018_skip(name: &str) -> bool {
-    matches!(name, "Frozen Flame" | "Chaos Flame") || name.starts_with("Yggdrasil's Dew")
-}
-
-/// Every slot's resources (for the catalog and tests; the screen's button works on one
-/// slot, see `gow2018_slot`).
-fn gow2018(cx: &GameCtx) -> Vec<Stack> {
-    object_keys(cx, "").into_iter().flat_map(|slot| gow2018_slot(cx, &slot)).collect()
-}
-
-/// One save slot's resources (`slot` is its key in the save).
-pub fn gow2018_slot(cx: &GameCtx, slot: &str) -> Vec<Stack> {
-    counts_under(cx, &format!("/{}/Resources", pointer_escape(slot)), GOW_CAP, |k| !gow2018_skip(k))
-}
-
-// ------------------------------------------------------------------ God of War Ragnarök
-
-/// Crafting materials from public resource lists (embers, timber, metals, remnants, crystals,
-/// leather, bones and realm materials). Resources not named here (quest items, Valhalla
-/// currencies, food) are left alone.
-const GOW_RAGNAROK: [&str; 33] = [
-    "Glowing Embers", "Smoldering Embers", "Blazing Embers", "Sovereign Coals", "Stonewood", "Ydalir Timber",
-    "Folkvangr Whetstone", "Dwarven Steel", "Forged Iron", "Honed Metal", "Asgardian Ingot", "Luminous Alloy",
-    "Tempered Remnants", "Hardened Remnants", "Fortified Remnants", "Crystalline Fragment", "Crystalline Shard",
-    "Purified Crystalline", "Sparkling Crystal", "Gleaming Crystal", "Shining Crystal", "Bonded Leather", "Rawhide",
-    "Beast Scraps", "Beast Bones", "Slag Deposits", "Petrified Bones", "Celestial Fossil", "Whispering Slab",
-    "Nidavellir Core", "Dragon Claw", "Aegir's Gold", "Skap Slag",
-];
-
-fn gow_ragnarok(cx: &GameCtx) -> Vec<Stack> {
-    counts_under(cx, "/Resources", GOW_CAP, |k| GOW_RAGNAROK.contains(&k))
 }
 
 // ------------------------------------------------------------------ Mass Effect: Andromeda
@@ -567,32 +441,6 @@ fn death_stranding2(cx: &GameCtx) -> Vec<Stack> {
 
 // ------------------------------------------------------------------ Death Stranding
 
-/// Estimate: no public table gives Death Stranding's facility storage, so knot cities use
-/// Death Stranding 2's five-star knot row and every other facility its distribution-center row
-/// (public saves show preppers holding more metals than Death Stranding 2's prepper cap).
-fn ds1_caps(facility: &str) -> [i64; 6] {
-    const KNOT: [i64; 6] = [4800, 9600, 8000, 9600, 7200, 9600];
-    const OTHER: [i64; 6] = [2400, 4800, 6000, 4800, 3600, 7200];
-    if facility.ends_with("Knot City") && !facility.contains("Distribution Center") && !facility.contains("Waystation") {
-        KNOT
-    } else {
-        OTHER
-    }
-}
-
-fn death_stranding1(cx: &GameCtx) -> Vec<Stack> {
-    let mut out = vec![];
-    for f in object_keys(cx, "/Facilities") {
-        let base = format!("/Facilities/{}", pointer_escape(&f));
-        for (m, cap) in crate::fmt::ds1::MATERIALS.iter().zip(ds1_caps(&f)) {
-            if let Some(s) = single(cx, format!("{base}/{}", pointer_escape(m)), format!("{f}: {m}"), cap) {
-                out.push(s);
-            }
-        }
-    }
-    out
-}
-
 // ------------------------------------------------------------------ Metro Exodus
 
 /// The most metal and chemicals Artyom carries: 300 each on Reader and Ranger Hardcore (the
@@ -609,13 +457,6 @@ fn metro(cx: &GameCtx) -> Vec<Stack> {
 fn ffxv(cx: &GameCtx) -> Vec<Stack> {
     counts_under(cx, "/Items/Treasures", 99, |_| true)
 }
-
-// ------------------------------------------------------------------ KOTOR II, Half-Life: Alyx
-
-/// Estimate: KOTOR II states no limit for components or chemicals.
-const KOTOR2_CAP: i64 = 9999;
-/// Estimate: Half-Life: Alyx states no limit for resin.
-const ALYX_RESIN_CAP: i64 = 999;
 
 // ------------------------------------------------------------------ Starbound
 
@@ -650,13 +491,6 @@ fn starbound(cx: &GameCtx) -> Vec<Stack> {
         }
     }
     out
-}
-
-// ------------------------------------------------------------------ Clair Obscur: Expedition 33
-
-/// Estimate: the game states no limit for Chroma Catalysts.
-fn expedition33(cx: &GameCtx) -> Vec<Stack> {
-    counts_under(cx, "/InventoryItems", 999, |k| k.starts_with("UpgradeMaterial_Level"))
 }
 
 // ------------------------------------------------------------------ Onimusha: Way of the Sword
@@ -1129,53 +963,6 @@ mod tests {
     }
 
     #[test]
-    fn hogwarts_resource_bag_only() {
-        let root = json!({"InventoryDynamic": [
-            {"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "Knuts", "Count": 50},
-            {"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "Moonstone", "Count": 12},
-            {"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "MandrakeSeed", "Count": 2},
-            {"CharacterID": "Player0", "HolderID": "GearInventory", "ItemID": "Hat", "Count": 1},
-            {"CharacterID": "Player0", "HolderID": "ResourceInventory", "ItemID": "LacewingFlies_Byproduct", "Count": 3}
-        ]});
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::HogwartsDb, &mut cx), 2);
-        let e = edits(&cx);
-        assert_eq!(e["/InventoryDynamic/1/Count"], 999);
-        assert_eq!(e["/InventoryDynamic/4/Count"], 999);
-        assert_eq!(e.len(), 2);
-    }
-
-    #[test]
-    fn god_of_war_skips_story_flames_and_dew() {
-        let root = json!({"Slot 1": {"Hacksilver": 10, "Resources": {"Dust of Realms": 5, "Frozen Flame": 1, "Chaos Flame": 1, "Yggdrasil's Dew of Vitality": 1}}});
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::Gow2018, &mut cx), 1);
-        assert_eq!(edits(&cx)["/Slot 1/Resources/Dust of Realms"], GOW_CAP);
-        let root = json!({"Currency": {"Hacksilver": 3}, "Resources": {"Stonewood": 7, "Meal of Comfort": 1}, "Yggdrasil's Dew": {"Strength": 1}});
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::GowRagnarok, &mut cx), 1);
-        assert_eq!(edits(&cx)["/Resources/Stonewood"], GOW_CAP);
-    }
-
-    #[test]
-    fn god_of_war_button_touches_only_the_viewed_slot() {
-        let root = json!({
-            "Slot 1": {"Resources": {"Dust of Realms": 5, "Frozen Flame": 1}},
-            "Slot 2": {"Resources": {"Dust of Realms": 7, "Chaos Flame": 1}},
-            "Slot 3": {"Resources": {"Dust of Realms": 9}}
-        });
-        let mut cx = ctx(&root);
-        let list = gow2018_slot(&cx, "Slot 2");
-        assert_eq!(raise(&list, &mut cx), 1);
-        let e = edits(&cx);
-        assert_eq!(e.len(), 1, "only the viewed slot is written: {e:?}");
-        assert_eq!(e["/Slot 2/Resources/Dust of Realms"], GOW_CAP);
-        // Every slot together is still what the catalog and `apply` count.
-        let mut all = ctx(&root);
-        assert_eq!(apply(Game::Gow2018, &mut all), 3);
-    }
-
-    #[test]
     fn fixed_and_grouped_counts() {
         let root = json!({"Resources": {"Minerals": {"Iron": 4}, "Research data": {"Milky Way": 1}, "Salvage": {"Scrap": 2}, "Faction materials": {"Kett Alloy": 1000}}});
         let mut cx = ctx(&root);
@@ -1193,13 +980,6 @@ mod tests {
         assert_eq!(e["/Facilities/South Fort Knot (F6)/Chiral crystals"], 4800);
         assert_eq!(e["/Facilities/F7 North Distribution Center/Chiral crystals"], 2400);
         assert_eq!(e["/Facilities/Heartman's Lab/Special alloys"], 4800);
-        let root = json!({"Facilities": {"Capital Knot City": {"Metals": 1}, "Distribution Center West of Capital Knot City": {"Metals": 1}, "Engineer": {"Metals": 9000}}});
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::DeathStranding1, &mut cx), 2);
-        let e = edits(&cx);
-        assert_eq!(e["/Facilities/Capital Knot City/Metals"], 8000);
-        assert_eq!(e["/Facilities/Distribution Center West of Capital Knot City/Metals"], 6000);
-
         let root = json!({"Inventory": {"Military-grade rounds (money)": 5, "Shotgun shells": 4, "Metal (crafting)": 20, "Chemicals (crafting)": 3}});
         let mut cx = ctx(&root);
         assert_eq!(apply(Game::Metro, &mut cx), 2);
@@ -1211,20 +991,6 @@ mod tests {
         assert_eq!(apply(Game::Ffxv, &mut cx), 1);
         assert_eq!(edits(&cx)["/Items/Treasures/20"], 99);
 
-        let root = json!({"Party": {"Credits": 1, "Components": 30, "Chemicals": 2}});
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::Kotor, &mut cx), 2);
-        assert!(stacks(Game::Kotor, &ctx(&json!({"Party": {"Credits": 1}}))).is_err(), "KOTOR I has none");
-
-        let root = json!({"Player": {"Health": 50, "Resin": 26}});
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::HalfLife2, &mut cx), 1);
-        assert_eq!(edits(&cx)["/Player/Resin"], ALYX_RESIN_CAP);
-
-        let root = json!({"InventoryItems": {"UpgradeMaterial_Level1": 3, "Consumable_LuminaPoint": 2, "SkinVerso": 1}});
-        let mut cx = ctx(&root);
-        assert_eq!(apply(Game::Expedition33, &mut cx), 1);
-        assert_eq!(edits(&cx)["/InventoryItems/UpgradeMaterial_Level1"], 999);
     }
 
     #[test]
@@ -1326,16 +1092,12 @@ mod tests {
 
     #[test]
     fn lists_have_no_duplicates() {
-        for list in [&ELDEN_RING[..], &GOW_RAGNAROK[..], &STARBOUND[..]] {
+        for list in [&ELDEN_RING[..], &STARBOUND[..]] {
             assert_eq!(list.iter().collect::<HashSet<_>>().len(), list.len());
         }
         let er: HashSet<&str> = crate::fmt::er_items::GOODS.iter().map(|(_, n)| *n).collect();
         for n in ELDEN_RING {
             assert!(er.contains(n), "{n}");
-        }
-        let gowr = include_str!("../fmt/data/gowr_items.tsv");
-        for n in GOW_RAGNAROK {
-            assert!(gowr.lines().any(|l| l.split('\t').nth(1) == Some(n) && l.ends_with("Resources")), "{n}");
         }
         assert_eq!(valheim_caps().len(), VALHEIM.len());
         let mc: HashSet<_> = MINECRAFT.iter().collect();

@@ -6090,9 +6090,6 @@ Fill every tank
 Filler
 = フィラー
 
-Fills Stagnant and Furious Blight to 999, the most players report the game holds. Ancient Souls (found once each) are left alone.
-= Stagnant BlightとFurious Blightを、プレイヤーの報告でゲームが保持できる最大値の999にします。Ancient Soul(各1個のみ入手可)は変更しません。
-
 Final Fantasy IX
 = ファイナルファンタジーIX
 
@@ -9047,14 +9044,8 @@ Raise: P.Def
 Raise: Speed
 = 上昇: 速度
 
-Raises Bismor, Magnite, Croppa, Umanite, Jadiz, Enor Pearl, Phazyonite and the four brewing ingredients you already have. Credits, Data Cells, Error Cubes and Blank Cores are left alone.
-= すでに所持しているBismor、Magnite、Croppa、Umanite、Jadiz、Enor Pearl、Phazyonite、および4種の醸造素材を増やします。クレジット、Data Cell、Error Cube、Blank Coreは変更されません。
-
 Raises every crafting and upgrade material you already have to 999, the game's stack limit. Food, seafood, ammunition and the valuables are left alone.
 = すでに所持しているすべての製作・強化素材を、ゲームのスタック上限である999にします。食べ物、海産物、弾薬、貴重品は変更されません。
-
-Raises every fish and farm ingredient you already have, the stock the sushi bar cooks from. Gold, Bei and gear are left alone.
-= すでに所持しているすべての魚と農場の食材、つまり寿司バーが調理に使う在庫を増やします。ゴールド、Bei、装備は変更されません。
 
 Raises every weapon element you already own to 999, the stack limit in the official manual (Ultimate allows 9,999; 999 is safe for both). Elements you don't own are left alone.
 = すでに所持しているすべての武器エレメントを、公式マニュアルのスタック上限である999にします(Ultimateでは9,999まで可能ですが、999なら両方で安全です)。所持していないエレメントは変更されません。
@@ -9062,23 +9053,8 @@ Raises every weapon element you already own to 999, the stack limit in the offic
 Raises logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin you already carry to the game's own carrying limit for each. Weapons, ammo, food, blueprints and story items are left alone.
 = すでに所持している丸太、棒、岩、骨、布、回路基板、ワイヤー、ダクトテープ、ロープ、羽根、葉、小石、テックメッシュ、Solafite鉱石、プリンター樹脂を、それぞれゲームの所持上限まで増やします。武器、弾薬、食べ物、設計図、ストーリーアイテムは変更されません。
 
-Raises lumber, stone, bones, grass, wooden planks, stone blocks, gold nuggets, gold bars, crystal shards, spider silk and shells you already have. Coins, food, seeds, gifts, necklaces, boss items and key items are left alone.
-= すでに所持している木材、石、骨、草、木の板、石ブロック、金塊、金の延べ棒、クリスタルの欠片、蜘蛛の糸、貝殻を増やします。コイン、食べ物、種、贈り物、ネックレス、ボスアイテム、キーアイテムは変更されません。
-
-Raises metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics you already hold to 999 (an estimate: no public source states the stack limit, and saves with 437 are known). Neural modules are left alone.
-= すでに所持している金属部品、合成素材、生体素材、超伝導体、化学物質、エネルギーセル、マイクロエレクトロニクスを999にします(推定値です。スタック上限を示す公開情報はなく、437のセーブが確認されています)。ニューラルモジュールは変更されません。
-
 Raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to the limit the game stores for each in the save. Items with no limit (cloth, leaves, feathers, teeth, sap, tape), tools, weapons, food and story items are left alone.
 = 岩、棒、頭蓋骨、ロープ、骨、毛皮、ウサギの毛皮、回路基板を、ゲームがセーブに保存するそれぞれの上限まで増やします。上限のないアイテム(布、葉、羽根、歯、樹液、テープ)、道具、武器、食べ物、ストーリーアイテムは変更されません。
-
-Raises scrap and weapon parts to 999 (an estimate: no public source states a cap). Medpacks, artifacts, notes and gear are left alone.
-= スクラップと武器パーツを999にします(推定値です。上限を示す公開情報はありません)。メドパック、アーティファクト、メモ、装備は変更されません。
-
-Raises the Moonstones for normal and special weapons and Legion Calibers you already have. Quest items, Quartz and consumables are left alone.
-= すでに所持している通常武器・特殊武器用のムーンストーンとレギオンキャリバーを増やします。クエストアイテム、クォーツ、消耗品は変更されません。
-
-Raises the Tarforge smithing materials (Ventrium, Laterite, Dorsalite, Thoracium and Thoracium Prime) you already have. Keys, artifacts, tools and upgrade items are left alone.
-= すでに所持しているTarforgeの鍛冶素材(Ventrium、Laterite、Dorsalite、Thoracium、Thoracium Prime)を増やします。鍵、アーティファクト、道具、強化アイテムは変更されません。
 
 Raises the consumable stacks you already carry to 99. Key items are left alone.
 = すでに所持している消耗品のスタックを99にします。キーアイテムは変更されません。
@@ -9086,14 +9062,8 @@ Raises the consumable stacks you already carry to 99. Key items are left alone.
 Raises the count of each item you already hold to 99.
 = すでに所持している各アイテムの数を99にします。
 
-Raises the ores, crystals, scrap metal and basic crafting resources you already have to 99,999 (the game states no cap, so this is an estimate). Catalysts, components, rift and faction resources and story items are left alone.
-= すでに所持している鉱石、クリスタル、金属スクラップ、基本的な製作リソースを99,999にします(ゲームに上限の記載はないため、推定値です)。触媒、コンポーネント、裂け目・派閥リソース、ストーリーアイテムは変更されません。
-
-Raises the plain building and crafting materials in the bag (wood, stone, clay, leather, straw, salt, fur, wool, daub, feathers, thread) to 999, an estimate: the game limits what fits by weight and no public source gives a stack cap. Money, tools, food and clothing are left alone.
-= バッグ内の基本的な建築・製作素材(木材、石、粘土、革、藁、塩、毛皮、羊毛、ダブ、羽根、糸)を999にします。推定値です。ゲームは重量で入る量を制限しており、スタック上限を示す公開情報はありません。お金、道具、食べ物、衣類は変更されません。
-
-Raises the six nano-element and polymer crafting materials you already have to 9,999. The game's stack figure for them is 1,000 per slot but real saves hold more, so the cap is an estimate. Gold, cores, bait, grenades, potions, gear and key items are left alone.
-= すでに所持している6種のナノエレメント・ポリマー製作素材を9,999にします。ゲームのスタック数は1スロットあたり1,000ですが、実際のセーブにはそれ以上の数があるため、上限は推定値です。ゴールド、コア、エサ、グレネード、ポーション、装備、キーアイテムは変更されません。
+Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
+= すでに所持している6種のナノエレメント・ポリマー製作素材を1,000にします。ゲームの素材データベースに載っているスタック数です。ゴールド、コア、エサ、グレネード、ポーション、装備、キーアイテムは変更されません。
 
 Range, damage and size upgrades
 = 射程・ダメージ・サイズの強化
@@ -9727,14 +9697,8 @@ Set every stack to 99
 Set your treasury to 9,999,999
 = 国庫を9,999,999に設定
 
-Sets Raw Whalebone to 999. The game shows no limit and no public source states one, so 999 is a safe three-digit amount.
-= Raw Whaleboneを999に設定します。ゲームは上限を表示せず、公的な情報源にも記載がないため、3桁の999が安全な数量です。
-
 Sets all eight sepith to 9,999, the most the game holds.
 = 8種類すべてのセピスを、ゲームの上限である9,999に設定します。
-
-Sets crafting parts to 999, the stack size players report (no official figure, so this is an estimate).
-= クラフト部品を999に設定します。プレイヤーが報告しているスタック数で、公式の数値はないため推定値です。
 
 Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
 = サドルバッグにある薬草、羽根、動物の脂のスタックをすべて99に設定します。Legend of the Eastのサドルバッグをクラフトした後の、アイテムの最大スタック数です。Rockstarはアイテムごとのより小さい上限を公表していません。小さいバッグでは、セーブの読み込み時にゲームがスタックを減らすことがあります。
@@ -9751,17 +9715,11 @@ Sets every area's fiends to 10 captured. The arena's own creations are left alon
 Sets every synthesis material to 99, the stack the game's menus show as full.
 = すべての合成素材を99にします。ゲームのメニューで最大数として表示される数です。
 
-Sets leather, metal, chemicals and silk to 9,999. No public source states a limit, so this is an estimate. Unique materials such as black pearls are left alone.
-= 革、金属、化学薬品、絹を9,999にします。上限を示す公開情報はないため推定値です。黒真珠などの固有素材は変更しません。
-
 Sets lumber and material stone to 50,000, the most the game keeps. Fertilizer is left alone.
 = 木材と素材用の石を、ゲームの最大値である50,000にします。肥料は変更しません。
 
 Sets money to 999,999, the most the game holds
 = 所持金をゲームの最大値である999,999にします
-
-Sets the six crafting materials to 99,999. No public source states a limit (real saves hold over 60,000), so this is an estimate.
-= 6種類のクラフト素材を99,999にします。上限を示す公開情報はなく（実際のセーブでは60,000超の例あり）、推定値です。
 
 Sets wood, metal and cloth to 2,000, what the Jackdaw's fully upgraded hold takes. Rum and sugar are trade goods and are left alone.
 = 木材、金属、布を2,000にします。Jackdawの貨物庫を最大強化した際の容量です。ラム酒と砂糖は交易品のため変更しません。
@@ -12765,9 +12723,6 @@ Adaptability
 
 Administrative
 = 行政
-
-Aegir's Gold
-= Aegir's Gold
 
 Aeonian Butterfly
 = Aeonian Butterfly
@@ -22896,9 +22851,6 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id> の PlayerSave_N.sav。保管庫の資源とバッグの所持品。先にゲームを終了してください。
 
-Raises carbon, silicon, aluminium and alien alloy to 9,999. Fruit and every other item are left alone.
-= カーボン、シリコン、アルミニウム、エイリアン合金を9,999にします。果実とそれ以外のアイテムは変更しません。
-
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id> の systemdata.sav。所持金。先にゲームを終了してください。
 
@@ -26888,8 +26840,8 @@ Format version
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend. The save's checksum is made again on save.
 = Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav または auto.sav：物資、花、冥人の花、素材、未使用の技能ポイント。保存時にセーブのチェックサムを作り直します。
 
-Raises supplies to 9999 and bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500 (fan wikis give 500 as the carry limit and full saves hold 500; the game states no limit itself). Amounts above that are kept. Flowers and Ghost Flowers are left alone.
-= 物資を9999に、竹・イチイ・ハゼノキ・鉄・鋼・金・麻・革・絹・獣の毛皮を500に上げます(ファンWikiでは所持上限は500とされ、やり込みセーブも500です。ゲーム自体は上限を示していません)。それより多い量はそのままです。花と冥人の花は変更しません。
+Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
+= 竹・イチイ・ハゼノキ・鉄・鋼・金・麻・革・絹・獣の毛皮を500に上げます(ファンWikiが示す所持上限です)。それより多い量はそのままです。花と冥人の花は変更しません。
 
 Supplies, flowers, crafting materials and technique points. The checksum is made again on save. Checked on public saves, not yet tried in the game.
 = 物資、花、素材、技能ポイント。保存時にチェックサムを作り直します。公開セーブで確認済み、ゲーム内では未検証です。
@@ -27521,8 +27473,8 @@ Game screen: DNA fragments, the pilot's records and every perk with its level an
 Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions, not yet tried in the game
 = ゲーム画面: Rebirth、Afterbirth、Afterbirth+、Repentance 向けに、Eden トークン、連勝数、死亡回数などのカウンター、およびすべての実績、確認済みのコレクタブル、チャレンジをアンロックフラグとして表示。セーブのチェックサムは書き直されます。4 つのバージョンすべての公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: Ergo, level, humanity, the six stats, and every item's count, with a Max crafting materials button for Moonstones and Legion Calibers (99, an estimate). Checked on a public save, not yet tried in the game
-= ゲーム画面: Ergo、レベル、人間性、6 つのステータス、すべてのアイテムの所持数 (Moonstones と Legion Calibers 向けの クラフト素材を最大に ボタン付き。99、推定値)。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save, not yet tried in the game
+= ゲーム画面: Ergo、レベル、人間性、6 つのステータス、すべてのアイテムの所持数。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save, not yet tried in the game
 = ゲーム画面: Eve の体力、シールド、ゲージ、レベル、経験値、スキルポイント、プレイ時間、難易度、所持数とレベルを示すインベントリ表 (アイテム名はゲーム内部の ID)。セーブの CRC-32 は書き直されます。序盤の実際のセーブで確認済みですが、ゲームではまだ試していません
@@ -27545,8 +27497,8 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten. Checked on a synthetic test save built from the public format notes, not yet on a real save or in the game
 = ゲーム画面: Gil とプレイ時間、各キャラクターのレベル (経験値から算出して表示)、経験値、HP、MP、撃破した敵の数、ボーナスステータス、各 Vision の覚醒ポイントと熟練ポイント、アイテム数量 (消耗品を最大にするボタン付き。各 99、キーアイテムは変更しません)、所持しているアーティファクトのオン/オフ。復号して開き、チェックサムを書き直して再び暗号化します。公開されているフォーマットのメモから作成した合成テストセーブで確認済みで、実際のセーブやゲームではまだ試していません
 
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal, with a Max crafting materials button for the Tarforge smithing materials (99, an estimate). Checked on public saves, not yet tried in the game
-= ゲーム画面: Gold、Gloom、Glimpses とその累計、すべてのアイテムの所持数、アンロック済みのすべてのシェル、武器、シール (Tarforge の鍛冶素材向けの クラフト素材を最大に ボタン付き。99、推定値)。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves, not yet tried in the game
+= ゲーム画面: Gold、Gloom、Glimpses とその累計、すべてのアイテムの所持数、アンロック済みのすべてのシェル、武器、シール。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = ゲーム画面: Gold、5 冊の戦略書、すべての武将の Health、Attack、Defense、Riding、Speed のボーナス。ストリーム暗号、セクションの合計値、チェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -27569,8 +27521,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file. Checked on public saves, not yet tried in the game
 = ゲーム画面: セーブファイルの LV、EXP、ゴールド、HP などのステータス、装備名、8 つのアイテムスロット、プレイ時間。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls with a Max crafting materials button, and every spirit's level. Checked on public saves, not yet tried in the game
-= ゲーム画面: Lily のレベル、blight (経験値)、祈りによる回復、Stagnant Blight、Furious Blight、Ancient Souls (クラフト素材を最大に ボタン付き)、すべてのスピリットのレベル。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level. Checked on public saves, not yet tried in the game
+= ゲーム画面: Lily のレベル、blight (経験値)、祈りによる回復、Stagnant Blight、Furious Blight、Ancient Souls、すべてのスピリットのレベル。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree. Checked on a public profile, not yet tried in the game
 = ゲーム画面: プロフィール XML の Lunar coins、集めたコイン、ラン回数、プレイ時間。アンロックとログブックのリストはツリーにあります。公開プロフィールで確認済みですが、ゲームではまだ試していません
@@ -27584,8 +27536,8 @@ Game screen: Mira, the eight kinds of sepith, each Class VII member's level, exp
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves, not yet tried in the game
 = ゲーム画面: Mira、7 種類のセピス、各キャラクターのレベル、パーティが所持しているすべてのアイテム、クォーツ、武器、料理の数 (名前付き)。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: Raw Whalebone with a Max crafting materials button, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
-= Dishonored 2 のゲーム画面: Raw Whalebone (クラフト素材を最大に ボタン付き)、ルーン、ボルト、弾丸、グレネード、スプリングレイザー、スタンマイン (それぞれプレイヤーの携行上限まで)、さらにマップと習得済みのボーンチャームの特性数。checkpoint.dat は展開し、保存時にチェック値とともに再び圧縮します。game.details は値として開きます (チャプター、カオスレベルなど)。実際のセーブで確認済みで、ゲームでも試験済み
+Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
+= Dishonored 2 のゲーム画面: Raw Whalebone、ルーン、ボルト、弾丸、グレネード、スプリングレイザー、スタンマイン (それぞれプレイヤーの携行上限まで)、さらにマップと習得済みのボーンチャームの特性数。checkpoint.dat は展開し、保存時にチェック値とともに再び圧縮します。game.details は値として開きます (チャプター、カオスレベルなど)。実際のセーブで確認済みで、ゲームでも試験済み
 
 Game screen: Residuum, stress level, the loop's day and location, and the progress flags (first loop, Golden Loop, Julianna, void essence ability). The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and the file's checksum is made again. Checked on a real save and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = ゲーム画面: Residuum、ストレスレベル、ループの日付と場所、進行フラグ (最初のループ、Golden Loop、Julianna、void essence ability)。セーブの 圧縮データは、このPCにある任意のゲームの 圧縮ライブラリで展開して再び圧縮し、ファイルのチェックサムも作り直します。実際のセーブとゲームで確認済みです。先にゲームを終了し、そのゲームの Steam Cloud をオフにしてください。そうしないと Steam が古いセーブを戻すことがあります
@@ -27719,8 +27671,8 @@ Game screen: cookies in the bank and baked, counters, ascensions and the number 
 Game screen: credits and the minerals, player and class ranks with their XP, stat upgrade levels. Checked on a real save, not yet tried in the game
 = ゲーム画面: クレジットと鉱物、プレイヤーとクラスのランクおよび XP、ステータス強化のレベル。実際のセーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: credits, Praxis kits, crafting parts (with a Max crafting materials button) and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
-= ゲーム画面: クレジット、Praxis キット、クラフト部品 (「クラフト素材を最大に」ボタン付き)、弾薬のスタック。経験値は表示されます。ゲームの状態は展開し、保存時に再び圧縮します。実際のセーブとゲームで確認済みです。先にゲームを終了し、そのゲームの Steam Cloud をオフにしてください。そうしないと Steam が古いセーブを戻すことがあります
+Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
+= ゲーム画面: クレジット、Praxis キット、クラフト部品、弾薬のスタック。経験値は表示されます。ゲームの状態は展開し、保存時に再び圧縮します。実際のセーブとゲームで確認済みです。先にゲームを終了し、そのゲームの Steam Cloud をオフにしてください。そうしないと Steam が古いセーブを戻すことがあります
 
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
 = ゲーム画面: クレジット、日数、すべてのライセンステストのメダル、すべてのリーグ、スペシャルイベント、スポットレースの結果。セーブのチェックサムは書き直されます。車とチューニングパーツはまだ編集できません。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -27728,14 +27680,14 @@ Game screen: credits, days, every licence test medal and the result of every lea
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = ゲーム画面: career.cres のクレジット、経験値、トーナメントの名声 (ブロック圧縮されたファイルは展開、編集し、新しいチェックサムとともに再び圧縮します)。ガレージとパーツのファイルは 16 進で開きます。公開されている新規プロフィールで確認済みですが、ゲームではまだ試していません
 
-Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name with a Max crafting materials button (ores, crystals, scrap and basic resources). The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
-= ゲーム画面: クレジット、レベル、経験値、デバイス強化トークン、および名前付きのクラフト資源 (鉱石、クリスタル、スクラップ、基本資源向けの 「クラフト素材を最大に」ボタン付き)。圧縮されたセーブは自動で展開し、再び圧縮します。船とアイテムはツリーにあります。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
+= ゲーム画面: クレジット、レベル、経験値、デバイス強化トークン、および名前付きのクラフト資源。圧縮されたセーブは自動で展開し、再び圧縮します。船とアイテムはツリーにあります。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: credits, level, experience and each faction's reputation experience. Checked on a public save, not yet tried in the game
 = ゲーム画面: クレジット、レベル、経験値、各勢力の評判経験値。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients, with a Max crafting materials button that fills Bismor, Magnite, Croppa, Umanite, Jadiz, Enor, Phazyonite and the brewing ingredients to 9999 (an estimate). Checked on a public sample save, not yet tried in the game
-= ゲーム画面: クレジット、パークポイント、ヴァニティマスタリーと鍛冶 XP、各ドワーフの XP と引退回数、鉱物と醸造材料 (Bismor、Magnite、Croppa、Umanite、Jadiz、Enor、Phazyonite と醸造材料を 9999 まで増やす 「クラフト素材を最大に」ボタン付き。推定値)。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
+Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients. Checked on a public sample save, not yet tried in the game
+= 公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels). Checked on a real save, not yet tried in the game
 = ゲーム画面: クレジット、日付と時刻、難易度オプション、各船のクルー一覧 (体力、食料、休息、快適さ、気分、4 つの属性、スキルレベル)。実際のセーブで確認済みですが、ゲームではまだ試していません
@@ -27749,8 +27701,8 @@ Game screen: currency, coins, account level and the class perk levels. The progr
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened. Checked on public saves, not yet tried in the game
 = ゲーム画面: 難易度、経験値、プレイヤーレベル、Batman と Catwoman のために購入したアップグレード。LZO 圧縮されたセーブは展開し、再び圧縮します。新規ゲームのセーブはまだ経験値がないため開けません。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets) with a Max crafting materials button (99,999, an estimate). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
-= ゲーム画面: ドラクマ、XP、アビリティポイント、6 種類のクラフト素材 (オリーブ材、鉄、柔らかい革、黒曜石ガラス、貴石、古代の石板。クラフト素材を最大に ボタン付き、99,999、推定値)。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
+= ゲーム画面: ドラクマ、XP、アビリティポイント、6 種類のクラフト素材 (オリーブ材、鉄、柔らかい革、黒曜石ガラス、貴石、古代の石板)。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: drachmae, XP, ability points and hard leather. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = ゲーム画面: ドラクマ、XP、アビリティポイント、硬い革。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません。セーブの末尾には、まだ解析できていない 4 バイトの値があり、そのまま保たれます
@@ -27965,8 +27917,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールドピース、各キャラクターのレベル、経験値、HP、SP、能力値、魔法と武器のレベル、装備、各パックの中身、習得済みのすべてのスキル。西洋版と日本版のセーブスロットに対応。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
-= ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック (ゲームが表示するスタック数の 999 まで増やす「クラフト素材を最大に」ボタン付き)。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
+= ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
 = ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません)
@@ -27992,8 +27944,8 @@ Game screen: gold, level, experience, the four attributes and the attribute and 
 Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save, not yet tried in the game
 = ゲーム画面: ゴールド、プレイ時間、全キャラクターのレベル、経験値、ボーナス経験値、エーテルシリンダー、ジェムクリスタル、収集品の数量 (ID 別、ゲームのスタック上限まで)。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions) with a Max crafting materials button for the plant, mushroom and crystal ingredients. The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
-= ゲーム画面: ゴールド、人気、カルマ、経験値、インベントリ全体 (材料、調合したポーション)。植物、キノコ、クリスタルの材料向けの「クラフト素材を最大に」ボタン付き。.pcsave は JSON にデコードし、保存時に再びエンコードします。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
+= ゲーム画面: ゴールド、人気、カルマ、経験値、インベントリ全体 (材料、調合したポーション)。.pcsave は JSON にデコードし、保存時に再びエンコードします。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again. Checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールド、レリックダスト、ソウル、スパイアシャード、すべてのヒーローのレベル、経験値、スキルポイント。セーブコンテナーを開き、再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28016,8 +27968,8 @@ Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save, not yet tried in the game
 = ゲーム画面: ゴールド、木材、鉄、石、マナクリスタル、借金、日数。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out), with a Max crafting materials button that fills Chroma Catalysts to 999 (an estimate). Checked on a real save, not yet tried in the game
-= ゲーム画面: ゴールド、各パーティメンバーのレベル、経験値、アクションポイント、体力、能力ポイント、Colours of Lumina の Lumina、各武器のレベル、アイテム数 (コスメティックは対象外)。Chroma Catalyst を 999 まで増やす「クラフト素材を最大に」ボタン付き (推定値)。実際のセーブで確認済みですが、ゲームではまだ試していません
+Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out). Checked on a real save, not yet tried in the game
+= ゲーム画面: ゴールド、各パーティメンバーのレベル、経験値、アクションポイント、体力、能力ポイント、Colours of Lumina の Lumina、各武器のレベル、アイテム数 (コスメティックは対象外)。実際のセーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save). Checked on public saves, not yet tried in the game
 = ゲーム画面: グリーンジェル、トラップ部品、ハンドガン、ショットガン、ライフル、マグナム、Agony Crossbow の武器アップグレードレベル、inventory.zwei のステータス強化 (保存時にそのチェックサムが書き直されます)。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28049,11 +28001,11 @@ Game screen: health, level, experience and money of each used slot, plus recover
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = ゲーム画面: 体力、酸素、食料、水とそれぞれの最大値、プレイヤーのインベントリとすべてのロッカー、ビークル、収納コンテナー。セーブ内でその場で変更します (実際のアーリーアクセスのセーブで確認済み。ゲームが読み込むのと同じ方法で、インストール済みの任意のゲームの 圧縮ライブラリが必要です)
 
-Game screen: health, resin (with a Max crafting materials button that fills it to 999, an estimate), and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
-= ゲーム画面: 体力、レジン (999 まで増やす「クラフト素材を最大に」ボタン付き。推定値)、バックパック内のピストル、ショットガン、ラピッドファイアの弾薬。その場で変更します。Alyx が持っている武器が一覧表示されます。ロードメニューは、ゲームが再びセーブするまで古い数値を表示し続けます。ゲームではまだ試していません
+Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
+= ゲーム画面: 体力、レジン、バックパック内のピストル、ショットガン、ラピッドファイアの弾薬。その場で変更します。Alyx が持っている武器が一覧表示されます。ロードメニューは、ゲームが再びセーブするまで古い数値を表示し続けます。ゲームではまだ試していません
 
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item), with a Max crafting materials button. Checked on a public save, not yet tried in the game
-= ゲーム画面: 体力、スタミナ、食料と水、評判、税金、テクノロジーポイント、スキルレベル、バッグ内のすべてのスタック (所持金は Coin アイテム)。「クラフト素材を最大に」ボタン付き。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item). Checked on a public save, not yet tried in the game
+= ゲーム画面: 体力、スタミナ、食料と水、評判、税金、テクノロジーポイント、スキルレベル、バッグ内のすべてのスタック (所持金は Coin アイテム)。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics. Checked on a public save, not yet tried in the game
 = ゲーム画面: ハート、パルテナとヴィリディに捧げたハート、プレイ統計。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28070,8 +28022,8 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic (profile checked on made-up files only, as no public one was found). Encrypted again on save. Edited saves not yet tried in the game
 = ゲーム画面: レベルと経験値 (40 まで)、スキルポイント、ゴールド (20 億まで)、ムーンオーブ (16,000 まで)、ロストソウル、6 つのヒーローステータス (1〜30)、解放済みの最高値までのカオスレベル、弾薬。ギアは一覧表示のみ (スロット、お気に入り/ジャンク) で、編集はできません。プロファイル (profile.sav): スケルトンキー、ミスランク、銀行と落とし物の SDU、全コスメティックの解放 (公開されたプロファイルが見つからないため、作成したファイルでのみ確認)。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
-= ゲーム画面: レベル、XP、ハートと熱情、教団の信仰、レベルと教義レベル、アイテム名別のインベントリ。木材、石、骨、草、板、石ブロック、ゴールド、クリスタルの破片、蜘蛛の糸、貝殻を 999 まで増やす「クラフト素材を最大に」ボタン付き (推定値)。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
+Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save, not yet tried in the game
+= ゲーム画面: レベル、XP、ハートと熱情、教団の信仰、レベルと教義レベル、アイテム名別のインベントリ。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = ゲーム画面: レベル、経験値、アビリティポイント、ライフセルとエネルギーセル、キーストーン、マップストーン、死亡回数、オン/オフを切り替えられるすべてのスキルとアビリティツリーのアップグレード。ロードメニュー側のライフとエネルギーのコピーも連動して更新されます。Definitive Edition とオリジナル版に対応。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28310,8 +28262,8 @@ Game screen: points (P) and every weapon variant and arm you own (generalprogres
 Game screen: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item; the collection flags and the save's checksum are written again. Checked on public saves, not yet tried in the game
 = ゲーム画面: ポイント、プレイしたゲーム数、プレイ時間とプレイ回数、アンロック済みのキャラクターとメニュー、各ファイターのアンロック済みコスチュームとストーリークリア、すべてのコレクションアイテムの数。コレクションのフラグとセーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: pounds, crafting materials (leather, metal, chemicals, silk) with a Max crafting materials button (9,999, an estimate), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
-= ゲーム画面: ポンド、クラフト素材 (革、金属、化学物質、絹。「クラフト素材を最大に」ボタン付き、9,999、推定値)、煙幕弾、ダーツ、薬、弾丸、ボルタイックボム。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません。セーブの末尾には、まだ解析できていない 4 バイトの値があり、そのまま保たれます
+Game screen: pounds, crafting materials (leather, metal, chemicals, silk), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
+= ゲーム画面: ポンド、クラフト素材 (革、金属、化学物質、絹)、煙幕弾、ダーツ、薬、弾丸、ボルタイックボム。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません。セーブの末尾には、まだ解析できていない 4 バイトの値があり、そのまま保たれます
 
 Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting materials button that fills the hold to 2,000), rum and sugar, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, harpoons…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
 = ゲーム画面: レアル、Jackdaw の木材、金属、布 (船倉を 2,000 まで満たす「クラフト素材を最大に」ボタン付き)、ラム酒と砂糖、弾薬 (煙幕弾、ロープダーツ、弾丸、迫撃砲弾、重砲弾、銛など)。セーブのスクランブルを解除し (アカウントのキーはファイルから算出)、展開して、ブロックチェックとともに再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28331,8 +28283,8 @@ Game screen: score, lives, level, health, mana, the four stats, points to spend 
 Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games; no Rogue Trader save has been tried yet
 = ゲーム画面: スクラップ、Profit Factor、Navigator の洞察、難易度設定、各勢力との評判。その他のすべての値はツリーにあります。Pathfinder ゲームと同じセーブ系統から読み取っており、Rogue Trader のセーブはまだ試していません
 
-Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points, with a Max crafting materials button for scrap and weapon parts. Checked on a public save, not yet tried in the game
-= ゲーム画面: スクラップ、武器パーツ、メドパック、Ark のアーティファクトポイント、人口とレベル、分隊レベル、各分隊メンバーのレベル、XP、体力、正気度、ミューテーションポイント。スクラップと武器パーツ向けの「クラフト素材を最大に」ボタン付き。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points. Checked on a public save, not yet tried in the game
+= ゲーム画面: スクラップ、武器パーツ、メドパック、Ark のアーティファクトポイント、人口とレベル、分隊レベル、各分隊メンバーのレベル、XP、体力、正気度、ミューテーションポイント。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = ゲーム画面: スクラップ。セーブのスクランブルを解除して再び適用し、チェック値は有効に保たれます (値の 2 つのコピーの両方に書き込みます)。セーブのその他の部分はそのまま保たれます。公開セーブで確認済みですが、ゲームではまだ試していません。Steam Cloud は編集済みのセーブを古いセーブで上書きして復元するため、このゲームではオフにしてください
@@ -28349,8 +28301,8 @@ Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt 
 Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = ゲーム画面: スキルポイント (未使用と合計)、スティム、体力とフォースの強化、シークレットとマップの進行状況、死亡回数。zlib で圧縮されたアクターレコードは開いて、保存時に再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage, with a Max crafting materials button. Items are named from their game ids. Checked on a public save, not yet tried in the game
-= ゲーム画面: 各キャラクターのスキルポイント、経験値、レベル、インベントリの数量、クラフト資源のストックとセーフハウスの保管庫。「クラフト素材を最大に」ボタン付き。アイテムはゲーム内 ID から名前を付けています。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターのスキルポイント、経験値、レベル、インベントリの数量、クラフト資源のストックとセーフハウスの保管庫。アイテムはゲーム内 ID から名前を付けています。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = ゲーム画面: ソウル、コイン、鍵、体力ポーション、騎士たちの力、Strife と War の怒りと体力のシャード。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28457,8 +28409,8 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you; checked on a public save, not yet tried in the game
 = ゲーム画面: パーティのレベルと経験値、ゴールド、死亡回数。長さ前置の JSON は自動で展開し、再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res, with a Max crafting materials button that fills KOTOR II's components and chemicals to 9999 (an estimate). Not yet tried in the game
-= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。KOTOR II のコンポーネントと化学物質を 9999 まで増やす「クラフト素材を最大に」ボタン付き (推定値)。ゲームではまだ試していません
+Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res. Not yet tried in the game
+= ゲーム画面: SAVEGAME.sav のプレイヤーとパーティメンバー (能力値、スキル、HP とフォースポイント、XP) およびパーティが所持している各アイテムの数、GLOBALVARS.res のすべてのストーリー変数 (グローバルのフラグと数値: 選択とクエストの段階。ゲーム自身の名前で表示)、PARTYTABLE.res のクレジット、パーティ XP、(KOTOR II では) 影響力、コンポーネント、化学物質。ゲームではまだ試していません
 
 Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS; checked on public saves, not yet tried in the game
 = ゲーム画面: プレイヤーとステーションの所持金、人気、ステーションレベル。プレーンな Unreal GVAS です。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28475,8 +28427,8 @@ Game screen: the script variables of the save (chapter, quest and story flags) a
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used. Checked on a public save, not yet tried in the game
 = ゲーム画面: 分隊の経験値、各隊員の経験値、撃破数、負傷、ミッション結果、教義ポイント、使用した星。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: the stash resources (carbon, silicon, aluminium, alien alloy) with a Max crafting materials button (9,999, an estimate), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
-= ゲーム画面: 保管庫の資源 (炭素、シリコン、アルミニウム、エイリアン合金。「クラフト素材を最大に」ボタン付き、9,999、推定値)、バッグのアイテム、達成率。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
+= ゲーム画面: 保管庫の資源 (炭素、シリコン、アルミニウム、エイリアン合金)、バッグのアイテム、達成率。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: the stud counter (the save's checksum is rewritten). Checked on public saves, not yet tried in the game
 = ゲーム画面: スタッドカウンター (セーブのチェックサムは書き直されます)。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28544,8 +28496,8 @@ Game screen: your funds and the researcher, scientist, doctor and kill counters.
 Game screen: your gold, each character's HP, stats and equipment, and every inventory slot (materials, weapons, armor, accessories) and element slot. The save's packed data and checksum are written again. Checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールド、各キャラクターの HP、ステータス、装備、すべてのインベントリスロット (素材、武器、防具、アクセサリー) とエレメントスロット。セーブの圧縮データとチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics with a Max crafting materials button, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
-= ゲーム画面: 金属部品、合成素材、バイオマテリアル、超伝導体、化学物質、エネルギーセル、マイクロエレクトロニクス (「クラフト素材を最大に」ボタン付き)、およびニューロポリマー。セーブの 圧縮データは展開して再び圧縮し (このPCにある任意のゲームの 圧縮ライブラリが必要)、SHA-1 も作り直します。公開セーブと実際のセーブで確認済みですが、ゲームではまだ試していません
+Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
+= ゲーム画面: 金属部品、合成素材、バイオマテリアル、超伝導体、化学物質、エネルギーセル、マイクロエレクトロニクス、およびニューロポリマー。セーブの 圧縮データは展開して再び圧縮し (このPCにある任意のゲームの 圧縮ライブラリが必要)、SHA-1 も作り直します。公開セーブと実際のセーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: your money, with the map, mount, play time and difficulty shown; the save's zlib wrapping is removed and put back. Checked on public saves, not yet tried in the game
 = ゲーム画面: 所持金。マップ、マウント、プレイ時間、難易度も表示されます。セーブの zlib ラップは取り除かれ、元に戻されます。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -30338,8 +30290,8 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 <slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). The save's checksum is made again on save. Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.
 = Documents\Horizon Forbidden West Complete Edition\<Steam ID> の <slot>.dat（オートセーブ、手動セーブ、クイックセーブ、コーテシーセーブ）。セーブのチェックサムは保存時に作り直されます。レベルと経験値は表示のみで変更しません。リソースは名前で一覧表示されます。セーブにまだないリソースはここで追加できません。
 
-Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists (an estimate: no data file states them, and saves made with other tools hold more). Legendary resources, food, ammunition, outfits and key items are left alone.
-= 一般リソースと準レアリソースを 200、レア（希少）を 35、超レアを 15 にします。Horizon Wiki に載っているリソースポーチの最大容量です（推定値: データファイルには記載がなく、他のツールで作ったセーブにはこれより多く入っています）。伝説級のリソース、食料、弾薬、衣装、キーアイテムは変更しません。
+Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
+= 一般リソースと準レアリソースを 200、レア（希少）を 35、超レアを 15 にします。Horizon Wiki に載っているリソースポーチの最大容量です。伝説級のリソース、食料、弾薬、衣装、キーアイテムは変更しません。
 
 Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save. Built from published offsets, not yet tried on a real profile
 = ゲーム画面：プロフィールファイルの所持金と手配報奨金（PC版とPlayStation 2版の形式）。保存時にファイルのMD5を再計算します。公開されているオフセットから作成したもので、実際のプロフィールではまだ試していません

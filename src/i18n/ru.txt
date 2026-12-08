@@ -6081,9 +6081,6 @@ Fill every tank
 Filler
 = Наполнитель
 
-Fills Stagnant and Furious Blight to 999, the most players report the game holds. Ancient Souls (found once each) are left alone.
-= Заполняет Stagnant и Furious Blight до 999 — максимума, который, по сообщениям игроков, вмещает игра. Ancient Souls (находятся по одному) не затрагиваются.
-
 Final Fantasy IX
 = Final Fantasy IX
 
@@ -9019,14 +9016,8 @@ Raise: P.Def
 Raise: Speed
 = Повысить: скорость
 
-Raises Bismor, Magnite, Croppa, Umanite, Jadiz, Enor Pearl, Phazyonite and the four brewing ingredients you already have. Credits, Data Cells, Error Cubes and Blank Cores are left alone.
-= Повышает Bismor, Magnite, Croppa, Umanite, Jadiz, Enor Pearl, Phazyonite и четыре ингредиента для варки, которые у вас уже есть. Кредиты, Data Cells, Error Cubes и Blank Cores не затрагиваются.
-
 Raises every crafting and upgrade material you already have to 999, the game's stack limit. Food, seafood, ammunition and the valuables are left alone.
 = Повышает все материалы для крафта и улучшений, которые у вас уже есть, до 999 — предела стопки в игре. Еда, морепродукты, боеприпасы и ценности не затрагиваются.
-
-Raises every fish and farm ingredient you already have, the stock the sushi bar cooks from. Gold, Bei and gear are left alone.
-= Повышает всю рыбу и продукты с фермы, которые у вас уже есть, — запас, из которого готовит суши-бар. Золото, Bei и снаряжение не затрагиваются.
 
 Raises every weapon element you already own to 999, the stack limit in the official manual (Ultimate allows 9,999; 999 is safe for both). Elements you don't own are left alone.
 = Повышает все элементы оружия, которыми вы уже владеете, до 999 — предела стопки по официальному руководству (в Ultimate допускается 9 999; 999 безопасно для обеих версий). Элементы, которых у вас нет, не затрагиваются.
@@ -9034,23 +9025,8 @@ Raises every weapon element you already own to 999, the stack limit in the offic
 Raises logs, sticks, rocks, bones, cloth, circuit boards, wire, duct tape, rope, feathers, leaves, small rocks, tech mesh, Solafite ore and printer resin you already carry to the game's own carrying limit for each. Weapons, ammo, food, blueprints and story items are left alone.
 = Повышает брёвна, палки, камни, кости, ткань, электронные платы, провода, изоленту, верёвки, перья, листья, мелкие камни, технологическую сетку, руду Solafite и смолу для принтера, которые вы уже носите, до собственного предела переноски в игре для каждого предмета. Оружие, боеприпасы, еда, чертежи и сюжетные предметы не затрагиваются.
 
-Raises lumber, stone, bones, grass, wooden planks, stone blocks, gold nuggets, gold bars, crystal shards, spider silk and shells you already have. Coins, food, seeds, gifts, necklaces, boss items and key items are left alone.
-= Повышает древесину, камень, кости, траву, деревянные доски, каменные блоки, золотые самородки, золотые слитки, осколки кристаллов, паучий шёлк и ракушки, которые у вас уже есть. Монеты, еда, семена, подарки, ожерелья, предметы боссов и ключевые предметы не затрагиваются.
-
-Raises metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics you already hold to 999 (an estimate: no public source states the stack limit, and saves with 437 are known). Neural modules are left alone.
-= Повышает металлические детали, синтетический материал, биоматериал, сверхпроводники, химикаты, энергоэлементы и микроэлектронику, которые у вас уже есть, до 999 (оценка: ни один открытый источник не указывает предел стопки, а сохранения с 437 известны). Нейромодули не затрагиваются.
-
 Raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to the limit the game stores for each in the save. Items with no limit (cloth, leaves, feathers, teeth, sap, tape), tools, weapons, food and story items are left alone.
 = Повышает камни, палки, черепа, верёвки, кости, шкуры, кроличий мех и электронные платы до предела, который игра хранит для каждого в сохранении. Предметы без предела (ткань, листья, перья, зубы, сок, лента), инструменты, оружие, еда и сюжетные предметы не затрагиваются.
-
-Raises scrap and weapon parts to 999 (an estimate: no public source states a cap). Medpacks, artifacts, notes and gear are left alone.
-= Повышает лом и детали оружия до 999 (оценка: ни один открытый источник не указывает предел). Аптечки, артефакты, записки и снаряжение не затрагиваются.
-
-Raises the Moonstones for normal and special weapons and Legion Calibers you already have. Quest items, Quartz and consumables are left alone.
-= Повышает Moonstones для обычного и особого оружия и Legion Calibers, которые у вас уже есть. Предметы заданий, Quartz и расходуемые предметы не затрагиваются.
-
-Raises the Tarforge smithing materials (Ventrium, Laterite, Dorsalite, Thoracium and Thoracium Prime) you already have. Keys, artifacts, tools and upgrade items are left alone.
-= Повышает кузнечные материалы Tarforge (Ventrium, Laterite, Dorsalite, Thoracium и Thoracium Prime), которые у вас уже есть. Ключи, артефакты, инструменты и предметы улучшения не затрагиваются.
 
 Raises the consumable stacks you already carry to 99. Key items are left alone.
 = Повышает расходуемые стопки, которые вы уже носите, до 99. Ключевые предметы не затрагиваются.
@@ -9058,14 +9034,8 @@ Raises the consumable stacks you already carry to 99. Key items are left alone.
 Raises the count of each item you already hold to 99.
 = Повышает количество каждого предмета, который у вас уже есть, до 99.
 
-Raises the ores, crystals, scrap metal and basic crafting resources you already have to 99,999 (the game states no cap, so this is an estimate). Catalysts, components, rift and faction resources and story items are left alone.
-= Повышает руды, кристаллы, металлолом и базовые ресурсы для крафта, которые у вас уже есть, до 99 999 (игра не указывает предел, поэтому это оценка). Катализаторы, компоненты, ресурсы разломов и фракций и сюжетные предметы не затрагиваются.
-
-Raises the plain building and crafting materials in the bag (wood, stone, clay, leather, straw, salt, fur, wool, daub, feathers, thread) to 999, an estimate: the game limits what fits by weight and no public source gives a stack cap. Money, tools, food and clothing are left alone.
-= Повышает простые строительные и крафтовые материалы в сумке (дерево, камень, глина, кожа, солома, соль, мех, шерсть, обмазка, перья, нитки) до 999 — это оценка: игра ограничивает вместимость по весу, и ни один открытый источник не указывает предел стопки. Деньги, инструменты, еда и одежда не затрагиваются.
-
-Raises the six nano-element and polymer crafting materials you already have to 9,999. The game's stack figure for them is 1,000 per slot but real saves hold more, so the cap is an estimate. Gold, cores, bait, grenades, potions, gear and key items are left alone.
-= Повышает шесть нано-элементных и полимерных материалов для крафта, которые у вас уже есть, до 9 999. Игра указывает для них стопку в 1 000 на слот, но в реальных сохранениях больше, поэтому предел — оценка. Золото, ядра, приманка, гранаты, зелья, снаряжение и ключевые предметы не затрагиваются.
+Raises the six nano-element and polymer crafting materials you already have to 1,000, the stack size the game's materials database lists. Gold, cores, bait, grenades, potions, gear and key items are left alone.
+= Повышает шесть нано-элементных и полимерных материалов для крафта, которые у вас уже есть, до 1 000 — размера стопки из базы материалов игры. Золото, ядра, приманка, гранаты, зелья, снаряжение и ключевые предметы не затрагиваются.
 
 Range, damage and size upgrades
 = Улучшения дальности, урона и размера
@@ -9694,14 +9664,8 @@ Set every stack to 99
 Set your treasury to 9,999,999
 = Установить казну на 9 999 999
 
-Sets Raw Whalebone to 999. The game shows no limit and no public source states one, so 999 is a safe three-digit amount.
-= Устанавливает Raw Whalebone на 999. Игра не показывает предела, и ни один открытый источник его не указывает, поэтому 999 — безопасное трёхзначное количество.
-
 Sets all eight sepith to 9,999, the most the game holds.
 = Устанавливает все восемь видов sepith на 9 999 — максимум, который вмещает игра.
-
-Sets crafting parts to 999, the stack size players report (no official figure, so this is an estimate).
-= Устанавливает детали для крафта на 999 — размер стопки, о котором сообщают игроки (официальной цифры нет, поэтому это оценка).
 
 Sets each herb, feather and animal fat stack the satchel holds to 99, the most an item stacks to once the Legend of the East satchel is crafted. Rockstar publishes no smaller per-item limits; with smaller satchels the game may cut stacks down when the save loads.
 = Устанавливает каждую стопку трав, перьев и животного жира в сумке на 99 — максимум для предмета после изготовления сумки Legend of the East. Rockstar не публикует меньших пределов для отдельных предметов; при меньших сумках игра может урезать стопки при загрузке сохранения.
@@ -9718,17 +9682,11 @@ Sets every area's fiends to 10 captured. The arena's own creations are left alon
 Sets every synthesis material to 99, the stack the game's menus show as full.
 = Устанавливает каждый материал синтеза на 99 — стопку, которую меню игры показывают как полную.
 
-Sets leather, metal, chemicals and silk to 9,999. No public source states a limit, so this is an estimate. Unique materials such as black pearls are left alone.
-= Устанавливает кожу, металл, химикаты и шёлк на 9 999. Ни один открытый источник не указывает предел, поэтому это оценка. Уникальные материалы, такие как чёрный жемчуг, не затрагиваются.
-
 Sets lumber and material stone to 50,000, the most the game keeps. Fertilizer is left alone.
 = Устанавливает древесину и материальный камень на 50 000 — максимум, который хранит игра. Удобрение не затрагивается.
 
 Sets money to 999,999, the most the game holds
 = Устанавливает деньги на 999 999 — максимум, который вмещает игра
-
-Sets the six crafting materials to 99,999. No public source states a limit (real saves hold over 60,000), so this is an estimate.
-= Устанавливает шесть материалов для крафта на 99 999. Ни один открытый источник не указывает предел (в реальных сохранениях более 60 000), поэтому это оценка.
 
 Sets wood, metal and cloth to 2,000, what the Jackdaw's fully upgraded hold takes. Rum and sugar are trade goods and are left alone.
 = Устанавливает дерево, металл и ткань на 2 000 — столько вмещает полностью улучшенный трюм Jackdaw. Ром и сахар — торговые товары и не затрагиваются.
@@ -12669,9 +12627,6 @@ Adaptability
 
 Administrative
 = Административный
-
-Aegir's Gold
-= Aegir's Gold
 
 Aeonian Butterfly
 = Aeonian Butterfly
@@ -22809,9 +22764,6 @@ Stash
 PlayerSave_N.sav from %LOCALAPPDATA%\\Towers\\Saved\\SaveGames\\<id>. The resources in the stash and the items in the bag. Close the game first.
 = PlayerSave_N.sav из %LOCALAPPDATA%\Towers\Saved\SaveGames\<id>. Ресурсы в хранилище и предметы в сумке. Сначала закройте игру.
 
-Raises carbon, silicon, aluminium and alien alloy to 9,999. Fruit and every other item are left alone.
-= Повышает количество углерода, кремния, алюминия и чужеродного сплава до 9 999. Фрукты и остальные предметы не затрагиваются.
-
 systemdata.sav from %LOCALAPPDATA%\\BANDAI NAMCO Entertainment\\My Hero Ones Justice\\Saved\\SaveGames\\<id>. Cash. Close the game first.
 = systemdata.sav из %LOCALAPPDATA%\BANDAI NAMCO Entertainment\My Hero Ones Justice\Saved\SaveGames\<id>. Наличные. Сначала закройте игру.
 
@@ -26798,8 +26750,8 @@ Format version
 Documents\\Ghost of Tsushima DIRECTOR'S CUT\\<id>\\manual_NNNN.sav or auto.sav: supplies, flowers, Ghost Flowers, crafting materials and technique points to spend. The save's checksum is made again on save.
 = Documents\Ghost of Tsushima DIRECTOR'S CUT\<id>\manual_NNNN.sav или auto.sav: припасы, цветы, призрачные цветы, материалы для крафта и очки техник для траты. Контрольная сумма сохранения пересчитывается при сохранении.
 
-Raises supplies to 9999 and bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500 (fan wikis give 500 as the carry limit and full saves hold 500; the game states no limit itself). Amounts above that are kept. Flowers and Ghost Flowers are left alone.
-= Повышает припасы до 9999, а бамбук, тис, восковое дерево, железо, сталь, золото, лён, кожу, шёлк и шкуры хищников до 500 (фанатские вики называют 500 пределом переносимого, и в полных сохранениях лежит 500; сама игра предела не указывает). Большие количества сохраняются. Цветы и призрачные цветы не затрагиваются.
+Raises bamboo, yew wood, wax wood, iron, steel, gold, linen, leather, silk and predator hides to 500, the carry limit fan wikis give. Amounts above that are kept. Flowers and Ghost Flowers are left alone.
+= Повышает бамбук, тис, восковое дерево, железо, сталь, золото, лён, кожу, шёлк и шкуры хищников до 500 — предела переносимого по данным фанатских вики. Большие количества сохраняются. Цветы и призрачные цветы не затрагиваются.
 
 Supplies, flowers, crafting materials and technique points. The checksum is made again on save. Checked on public saves, not yet tried in the game.
 = Припасы, цветы, материалы для крафта и очки техник. Контрольная сумма пересчитывается при сохранении. Проверено на публичных сохранениях, в игре пока не опробовано.
@@ -27431,8 +27383,8 @@ Game screen: DNA fragments, the pilot's records and every perk with its level an
 Game screen: Eden tokens, win streaks, deaths and the other counters, and every achievement, seen collectible and challenge as an unlock flag, for Rebirth, Afterbirth, Afterbirth+ and Repentance. The save's checksum is written again. Checked on public saves of all four versions, not yet tried in the game
 = Экран игры: жетоны Эдема, серии побед, смерти и другие счётчики, а также каждое достижение, виденный предмет коллекции и испытание в виде флага открытия для Rebirth, Afterbirth, Afterbirth+ и Repentance. Контрольная сумма сохранения переписывается. Проверено на публичных сохранениях всех четырёх версий, в игре ещё не пробовалось
 
-Game screen: Ergo, level, humanity, the six stats, and every item's count, with a Max crafting materials button for Moonstones and Legion Calibers (99, an estimate). Checked on a public save, not yet tried in the game
-= Экран игры: Ergo, уровень, человечность, шесть характеристик и количество каждого предмета, с кнопкой «Максимум материалов для крафта» для Moonstones и Legion Calibers (99, оценка). Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: Ergo, level, humanity, the six stats, and every item's count. Checked on a public save, not yet tried in the game
+= Экран игры: Ergo, уровень, человечность, шесть характеристик и количество каждого предмета. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: Eve's health, shield, gauges, level, experience and skill points, the play time and difficulty, and an inventory table with counts and levels (item names are the game's internal ids). The save's CRC-32 is written again. Checked on a real early-game save, not yet tried in the game
 = Экран игры: здоровье, щит, шкалы, уровень, опыт и очки навыков Евы, время игры и сложность, а также таблица инвентаря с количеством и уровнями (названия предметов — внутренние идентификаторы игры). CRC-32 сохранения переписывается. Проверено на настоящем сохранении начала игры, в игре ещё не пробовалось
@@ -27455,8 +27407,8 @@ Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Ba
 Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten. Checked on a synthetic test save built from the public format notes, not yet on a real save or in the game
 = Экран игры: Gil и время игры; уровень каждого персонажа (показывается по опыту), опыт, HP, MP, побеждённые враги и бонусные характеристики; очки пробуждения и мастерства каждого Vision; количество предметов с кнопкой «Максимум расходников» (по 99, ключевые предметы не затрагиваются); имеющиеся артефакты, включённые или выключенные. Расшифровывается и снова шифруется, контрольная сумма переписывается. Проверено на синтетическом тестовом сохранении, созданном по публичным заметкам о формате, но не на настоящем сохранении и не в игре
 
-Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal, with a Max crafting materials button for the Tarforge smithing materials (99, an estimate). Checked on public saves, not yet tried in the game
-= Экран игры: Gold, Gloom и Glimpses, их суммарные значения за всё время, количество каждого предмета и каждая открытая раковина, оружие и печать, с кнопкой «Максимум материалов для крафта» для кузнечных материалов Tarforge (99, оценка). Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves, not yet tried in the game
+= Экран игры: Gold, Gloom и Glimpses, их суммарные значения за всё время, количество каждого предмета и каждая открытая раковина, оружие и печать. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: Gold, the five strategy tomes and every officer's Health, Attack, Defense, Riding and Speed bonuses; the stream cipher, section sums and checksum are rewritten. Checked on a public save, not yet tried in the game
 = Экран игры: золото, пять стратегических трактатов и бонусы к Health, Attack, Defense, Riding и Speed каждого офицера; потоковый шифр, суммы разделов и контрольная сумма переписываются. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -27479,8 +27431,8 @@ Game screen: Kiryu's money, the hostess club's money and his experience. The sav
 Game screen: LV, EXP, gold, HP and the other stats, equipment names, the eight item slots and play time from the save file. Checked on public saves, not yet tried in the game
 = Экран игры: LV, EXP, золото, HP и прочие характеристики, названия снаряжения, восемь слотов предметов и время игры из файла сохранения. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls with a Max crafting materials button, and every spirit's level. Checked on public saves, not yet tried in the game
-= Экран игры: уровень Лили, скверна (опыт) и молитвенные исцеления, Stagnant Blight, Furious Blight и Ancient Souls с кнопкой «Максимум материалов для крафта», а также уровень каждого духа. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: Lily's level, blight (experience) and prayer heals, Stagnant Blight, Furious Blight and Ancient Souls, and every spirit's level. Checked on public saves, not yet tried in the game
+= Экран игры: уровень Лили, скверна (опыт) и молитвенные исцеления, Stagnant Blight, Furious Blight и Ancient Souls, а также уровень каждого духа. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: Lunar coins, coins collected, runs and play time of a profile XML. Unlocks and logbook lists are in the Tree. Checked on a public profile, not yet tried in the game
 = Экран игры: лунные монеты, собранные монеты, забеги и время игры из XML профиля. Открытия и списки журнала находятся в дереве. Проверено на публичном профиле, в игре ещё не пробовалось
@@ -27494,8 +27446,8 @@ Game screen: Mira, the eight kinds of sepith, each Class VII member's level, exp
 Game screen: Mira, the seven kinds of sepith, each character's level, and how many of every item, quartz, weapon and meal the party carries (named). Checked on public saves, not yet tried in the game
 = Экран игры: Mira, семь видов сепита, уровень каждого персонажа, а также количество каждого предмета, кварца, оружия и блюда, которое несёт отряд (по названиям). Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: Raw Whalebone with a Max crafting materials button, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
-= Экран игры: Raw Whalebone с кнопкой «Максимум материалов для крафта», руны, а также болты, пули, гранаты, пружинные бритвы и оглушающие мины (каждого до того, сколько может нести игрок), плюс карта и число изученных черт костяных талисманов для Dishonored 2. checkpoint.dat распаковывается и снова упаковывается с контрольным значением при сохранении; game.details открывается как значения (глава, уровень хаоса…). Проверено на настоящих сохранениях и опробовано в игре
+Game screen: Raw Whalebone, runes, and bolts, bullets, grenades, spring razors and stun mines (each up to what the player can carry), plus the map and how many bonecharm traits are learned, for Dishonored 2. checkpoint.dat is unpacked and packed again with its check value on save; game.details opens as values (chapter, chaos level…). Checked on real saves and tried in the game
+= Экран игры: Raw Whalebone, руны, а также болты, пули, гранаты, пружинные бритвы и оглушающие мины (каждого до того, сколько может нести игрок), плюс карта и число изученных черт костяных талисманов для Dishonored 2. checkpoint.dat распаковывается и снова упаковывается с контрольным значением при сохранении; game.details открывается как значения (глава, уровень хаоса…). Проверено на настоящих сохранениях и опробовано в игре
 
 Game screen: Residuum, stress level, the loop's day and location, and the progress flags (first loop, Golden Loop, Julianna, void essence ability). The save's compressed data is unpacked and packed again with the compression library of any game on this PC, and the file's checksum is made again. Checked on a real save and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Экран игры: Residuum, уровень стресса, день и место петли и флаги прогресса (первая петля, Golden Loop, Julianna, способность void essence). Сжатые данные сохранения распаковываются и снова упаковываются библиотекой сжатия любой игры на этом ПК, а контрольная сумма файла пересчитывается. Проверено на настоящем сохранении и в игре. Сначала закройте игру и отключите для неё Steam Cloud, иначе Steam может вернуть старое сохранение
@@ -27629,8 +27581,8 @@ Game screen: cookies in the bank and baked, counters, ascensions and the number 
 Game screen: credits and the minerals, player and class ranks with their XP, stat upgrade levels. Checked on a real save, not yet tried in the game
 = Экран игры: кредиты и минералы, ранги игрока и классов с их XP, уровни улучшения характеристик. Проверено на настоящем сохранении, в игре ещё не пробовалось
 
-Game screen: credits, Praxis kits, crafting parts (with a Max crafting materials button) and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
-= Экран игры: кредиты, наборы Praxis, детали для крафта (с кнопкой «Максимум материалов для крафта») и стопки боеприпасов; опыт показывается. Состояние игры распаковывается и снова упаковывается при сохранении. Проверено на настоящих сохранениях и в игре. Сначала закройте игру и отключите для неё Steam Cloud, иначе Steam может вернуть старое сохранение
+Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
+= Экран игры: кредиты, наборы Praxis, детали для крафта и стопки боеприпасов; опыт показывается. Состояние игры распаковывается и снова упаковывается при сохранении. Проверено на настоящих сохранениях и в игре. Сначала закройте игру и отключите для неё Steam Cloud, иначе Steam может вернуть старое сохранение
 
 Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
 = Экран игры: кредиты, дни, каждая медаль лицензионных тестов и результат каждой лиги, особого события и спот-гонки; контрольная сумма сохранения переписывается. Автомобили и детали тюнинга пока не редактируются. Проверено на публичных сохранениях, в игре ещё не пробовалось
@@ -27638,14 +27590,14 @@ Game screen: credits, days, every licence test medal and the result of every lea
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = Экран игры: кредиты, опыт и турнирная слава из career.cres (сжатый блоками файл распаковывается, правится и снова упаковывается со свежими контрольными суммами). Файлы гаража и деталей открываются как hex. Проверено на публичном свежем профиле, в игре ещё не пробовалось
 
-Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name with a Max crafting materials button (ores, crystals, scrap and basic resources). The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
-= Экран игры: кредиты, уровень, опыт и жетоны улучшения устройств, а также ресурсы для крафта по названиям с кнопкой «Максимум материалов для крафта» (руды, кристаллы, металлолом и базовые ресурсы). Упакованное сохранение распаковывается и снова упаковывается за вас; корабли и предметы в дереве. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: credits, level, experience and device upgrade tokens, and the crafting resources by name. The packed save is unpacked and packed again for you; ships and items are in the Tree. Checked on a public save, not yet tried in the game
+= Экран игры: кредиты, уровень, опыт и жетоны улучшения устройств, а также ресурсы для крафта по названиям. Упакованное сохранение распаковывается и снова упаковывается за вас; корабли и предметы в дереве. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: credits, level, experience and each faction's reputation experience. Checked on a public save, not yet tried in the game
 = Экран игры: кредиты, уровень, опыт и опыт репутации каждой фракции. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients, with a Max crafting materials button that fills Bismor, Magnite, Croppa, Umanite, Jadiz, Enor, Phazyonite and the brewing ingredients to 9999 (an estimate). Checked on a public sample save, not yet tried in the game
-= Экран игры: кредиты, очки перков, vanity mastery и опыт кузницы, опыт и отставки каждого дворфа, а также минералы и ингредиенты для варки, с кнопкой «Максимум материалов для крафта», которая доводит Bismor, Magnite, Croppa, Umanite, Jadiz, Enor, Phazyonite и ингредиенты для варки до 9999 (оценка). Проверено на публичном образце сохранения, в игре ещё не пробовалось
+Game screen: credits, perk points, vanity mastery and forge XP, each dwarf's XP and retirements, and the minerals and brewing ingredients. Checked on a public sample save, not yet tried in the game
+= Экран игры: кредиты, очки перков, vanity mastery и опыт кузницы, опыт и отставки каждого дворфа, а также минералы и ингредиенты для варки. Проверено на публичном образце сохранения, в игре ещё не пробовалось
 
 Game screen: credits, the day and time, the difficulty options and a table of each ship's crew (health, food, rest, comfort, mood, the four attributes and the skill levels). Checked on a real save, not yet tried in the game
 = Экран игры: кредиты, день и время, параметры сложности и таблица экипажа каждого корабля (здоровье, еда, отдых, комфорт, настроение, четыре атрибута и уровни навыков). Проверено на настоящем сохранении, в игре ещё не пробовалось
@@ -27659,8 +27611,8 @@ Game screen: currency, coins, account level and the class perk levels. The progr
 Game screen: difficulty, experience, player level and the upgrades bought for Batman and Catwoman; the LZO-packed save is unpacked and packed again. Saves of a brand-new game have no experience yet and are not opened. Checked on public saves, not yet tried in the game
 = Экран игры: сложность, опыт, уровень игрока и купленные улучшения для Batman и Catwoman; сохранение, упакованное LZO, распаковывается и снова упаковывается. Сохранения совершенно новой игры ещё не содержат опыта и не открываются. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets) with a Max crafting materials button (99,999, an estimate). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
-= Экран игры: драхмы, XP и очки способностей, а также шесть материалов для крафта (оливковое дерево, железо, мягкая кожа, обсидиановое стекло, драгоценные камни, древние таблички) с кнопкой «Максимум материалов для крафта» (99 999, оценка). Сохранение расшифровывается (ключ учётной записи вычисляется по файлу), распаковывается и снова упаковывается с проверкой блоков. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: drachmae, XP and ability points, and the six crafting materials (olive wood, iron, soft leather, obsidian glass, precious gems, ancient tablets). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
+= Экран игры: драхмы, XP и очки способностей, а также шесть материалов для крафта (оливковое дерево, железо, мягкая кожа, обсидиановое стекло, драгоценные камни, древние таблички). Сохранение расшифровывается (ключ учётной записи вычисляется по файлу), распаковывается и снова упаковывается с проверкой блоков. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: drachmae, XP, ability points and hard leather. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
 = Экран игры: драхмы, XP, очки способностей и жёсткая кожа. Сохранение расшифровывается (ключ учётной записи вычисляется по файлу), распаковывается и снова упаковывается с проверкой блоков. Проверено на публичных сохранениях, в игре ещё не пробовалось. Сохранение заканчивается 4-байтовым значением, которое пока не понято и остаётся как есть
@@ -27875,8 +27827,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack, and every learned skill. Western and Japanese save slots; checked on public saves, not yet tried in the game
 = Экран игры: золотые монеты, а также уровень, опыт, HP, SP и атрибуты каждого персонажа, уровни магии и оружия, снаряжение, предметы в каждом мешке и каждый изученный навык. Слоты сохранений западной и японской версий; проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock with a Max crafting materials button (999, the stack the game shows). The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
-= Экран игры: золото, Bei, огоньки шефа, очки исследований и доверия, а также запас каждого ингредиента для суши с кнопкой «Максимум материалов для крафта» (999, стопка, которую показывает игра). Шифрование XOR сохранения снимается и возвращается при сохранении. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
+= Экран игры: золото, Bei, огоньки шефа, очки исследований и доверия, а также запас каждого ингредиента для суши. Шифрование XOR сохранения снимается и возвращается при сохранении. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game)
 = Экран игры: золото, Qi Gems, Golden Walnuts, здоровье, энергия, навыки и сведения о ферме, с кнопкой «Максимум материалов для крафта», которая доводит до 999 древесину, камень, волокно, глину, руды, слитки и добычу с монстров в рюкзаке, не затрагивая квестовые предметы, минералы и артефакты; также можно менять профессии, известные рецепты, пакеты Общинного центра и почтовые флаги (проверено на публичных сохранениях 1.5; в игре ещё не пробовалось)
@@ -27902,8 +27854,8 @@ Game screen: gold, level, experience, the four attributes and the attribute and 
 Game screen: gold, play time, every character's level, experience and bonus experience, and the amounts of ether cylinders, gem crystals and collectibles (by id, up to the game's stack size). Checked on a public save, not yet tried in the game
 = Экран игры: золото, время игры, уровень, опыт и бонусный опыт каждого персонажа, а также количество эфирных цилиндров, кристаллов самоцветов и коллекционных предметов (по id, до размера стопки игры). Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions) with a Max crafting materials button for the plant, mushroom and crystal ingredients. The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
-= Экран игры: золото, популярность, карма, опыт и весь инвентарь (ингредиенты, сваренные зелья) с кнопкой «Максимум материалов для крафта» для растительных, грибных и кристальных ингредиентов. Файл .pcsave декодируется в JSON и снова кодируется при сохранении. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: gold, popularity, karma, experience and the whole inventory (ingredients, crafted potions). The .pcsave is decoded to JSON and encoded again on save. Checked on a public save, not yet tried in the game
+= Экран игры: золото, популярность, карма, опыт и весь инвентарь (ингредиенты, сваренные зелья). Файл .pcsave декодируется в JSON и снова кодируется при сохранении. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: gold, relic dust, soul, spire shards and every hero's level, experience and skill points. The save container is opened and packed again. Checked on public saves, not yet tried in the game
 = Экран игры: золото, реликтовая пыль, душа, осколки шпиля, а также уровень, опыт и очки навыков каждого героя. Контейнер сохранения открывается и снова упаковывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
@@ -27926,8 +27878,8 @@ Game screen: gold, tickets, hammers, snacks, SP and the spirit board item counts
 Game screen: gold, wood, iron, stone, mana crystals, loan and the day. Checked on a public save, not yet tried in the game
 = Экран игры: золото, древесина, железо, камень, кристаллы маны, заём и день. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out), with a Max crafting materials button that fills Chroma Catalysts to 999 (an estimate). Checked on a real save, not yet tried in the game
-= Экран игры: золото; уровень, опыт, очки действий, здоровье, очки атрибутов и Lumina из Colours of Lumina каждого члена отряда; уровень каждого оружия; количество предметов (косметика пропущена), с кнопкой «Максимум материалов для крафта», которая доводит Chroma Catalysts до 999 (оценка). Проверено на настоящем сохранении, в игре ещё не пробовалось
+Game screen: gold; each party member's level, experience, action points, health, attribute points and Lumina from Colours of Lumina; each weapon's level; item counts (cosmetics left out). Checked on a real save, not yet tried in the game
+= Экран игры: золото; уровень, опыт, очки действий, здоровье, очки атрибутов и Lumina из Colours of Lumina каждого члена отряда; уровень каждого оружия; количество предметов (косметика пропущена). Проверено на настоящем сохранении, в игре ещё не пробовалось
 
 Game screen: green gel, trap parts, weapon upgrade levels for the handgun, shotgun, rifle, magnum and Agony Crossbow, and stat upgrades from inventory.zwei (its checksum is written again on save). Checked on public saves, not yet tried in the game
 = Экран игры: зелёный гель, детали ловушек, уровни улучшения оружия для пистолета, дробовика, винтовки, магнума и Agony Crossbow, а также улучшения характеристик из inventory.zwei (его контрольная сумма переписывается при сохранении). Проверено на публичных сохранениях, в игре ещё не пробовалось
@@ -27959,11 +27911,11 @@ Game screen: health, level, experience and money of each used slot, plus recover
 Game screen: health, oxygen, food and water with their maximums, the player inventory and every locker, vehicle and storage container, changed in place in the save (checked on a real early-access save; needs the compression library of any installed game, the same way the game reads it)
 = Экран игры: здоровье, кислород, еда и вода с их максимумами, инвентарь игрока и каждый шкафчик, транспортное средство и контейнер хранения, правится на месте в сохранении (проверено на настоящем сохранении раннего доступа; нужна библиотека сжатия любой установленной игры, так же, как её читает игра)
 
-Game screen: health, resin (with a Max crafting materials button that fills it to 999, an estimate), and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
-= Экран игры: здоровье, смола (с кнопкой «Максимум материалов для крафта», которая доводит её до 999, оценка), а также боеприпасы для пистолета, дробовика и скорострельного оружия в рюкзаке, правится на месте; перечисляется оружие, которое есть у Аликс. Меню загрузки продолжает показывать старые числа, пока игра не сохранится снова. В игре ещё не пробовалось
+Game screen: health, resin, and pistol, shotgun and rapidfire ammo in the backpack, changed in place; the weapons Alyx has are listed. The Load menu keeps showing the old numbers until the game saves again. Not yet tried in the game
+= Экран игры: здоровье, смола, а также боеприпасы для пистолета, дробовика и скорострельного оружия в рюкзаке, правится на месте; перечисляется оружие, которое есть у Аликс. Меню загрузки продолжает показывать старые числа, пока игра не сохранится снова. В игре ещё не пробовалось
 
-Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item), with a Max crafting materials button. Checked on a public save, not yet tried in the game
-= Экран игры: здоровье, выносливость, еда и вода, репутация, налог, очки технологий, уровни навыков и каждая стопка в сумке (деньги — предмет Coin), с кнопкой «Максимум материалов для крафта». Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: health, stamina, food and water, reputation, tax, the technology points, the skill levels and every stack in the bag (money is the Coin item). Checked on a public save, not yet tried in the game
+= Экран игры: здоровье, выносливость, еда и вода, репутация, налог, очки технологий, уровни навыков и каждая стопка в сумке (деньги — предмет Coin). Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: hearts, hearts offered to Palutena and Viridi, and the play statistics. Checked on a public save, not yet tried in the game
 = Экран игры: сердца, сердца, принесённые Palutena и Viridi, и игровая статистика. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -27980,8 +27932,8 @@ Game screen: how many episodes of each of the three games are unlocked, the volu
 Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic (profile checked on made-up files only, as no public one was found). Encrypted again on save. Edited saves not yet tried in the game
 = Экран игры: уровень и опыт (до 40), очки навыков, золото (до 2 миллиардов), лунные сферы (до 16 000), Потерянные души, шесть характеристик героя (от 1 до 30), уровень хаоса до наивысшего открытого и боеприпасы; снаряжение перечисляется (слот, избранное/хлам), но не правится. Профиль (profile.sav): ключи-скелеты, мифический ранг, SDU банка и потерянной добычи и открытие всей косметики (профиль проверен только на созданных файлах, публичного не нашлось). Снова шифруется при сохранении. Изменённые сохранения в игре ещё не пробовались
 
-Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
-= Экран игры: уровень, XP, сердца и пыл, вера культа, уровень и уровни доктрин, а также инвентарь по названиям предметов, с кнопкой «Максимум материалов для крафта», которая доводит до 999 брёвна, камень, кости, траву, доски, каменные блоки, золото, осколки кристаллов, паутинный шёлк и ракушки (оценка). Проверено на публичном образце сохранения, в игре ещё не пробовалось
+Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save, not yet tried in the game
+= Экран игры: уровень, XP, сердца и пыл, вера культа, уровень и уровни доктрин, а также инвентарь по названиям предметов. Проверено на публичном образце сохранения, в игре ещё не пробовалось
 
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Экран игры: уровень, опыт, очки способностей, ячейки жизни и энергии, keystones, mapstones, смерти, а также каждое улучшение навыков и дерева способностей, которое можно включить или выключить; копия жизни и энергии в меню загрузки синхронизируется. Definitive Edition и оригинал. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -28220,8 +28172,8 @@ Game screen: points (P) and every weapon variant and arm you own (generalprogres
 Game screen: points, games played, play time and play counts, the unlocked characters and menus, each fighter's unlocked costumes and story completions, and the count of every collection item; the collection flags and the save's checksum are written again. Checked on public saves, not yet tried in the game
 = Экран игры: очки, сыгранные игры, время игры и счётчики игр, открытые персонажи и меню, открытые костюмы и пройденные сюжеты каждого бойца, а также количество каждого предмета коллекции; флаги коллекции и контрольная сумма сохранения записываются заново. Проверено на публичных сохранениях, в игре пока не проверялось
 
-Game screen: pounds, crafting materials (leather, metal, chemicals, silk) with a Max crafting materials button (9,999, an estimate), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
-= Экран игры: фунты, материалы для крафта (кожа, металл, химикаты, шёлк) с кнопкой «Максимум материалов для крафта» (9 999, приблизительно), дымовые бомбы, дротики, лекарства, пули и вольтовы бомбы. Сохранение расшифровывается (ключ аккаунта вычисляется из файла), распаковывается и упаковывается снова с проверками блоков. Проверено на публичных сохранениях, в игре пока не проверялось. В конце сохранения стоит 4-байтовое значение, назначение которого пока не выяснено, оно остаётся как есть
+Game screen: pounds, crafting materials (leather, metal, chemicals, silk), smoke bombs, darts, medicine, bullets and voltaic bombs. The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game. The save ends with a 4-byte value that isn't understood yet and is kept as it is
+= Экран игры: фунты, материалы для крафта (кожа, металл, химикаты, шёлк), дымовые бомбы, дротики, лекарства, пули и вольтовы бомбы. Сохранение расшифровывается (ключ аккаунта вычисляется из файла), распаковывается и упаковывается снова с проверками блоков. Проверено на публичных сохранениях, в игре пока не проверялось. В конце сохранения стоит 4-байтовое значение, назначение которого пока не выяснено, оно остаётся как есть
 
 Game screen: reales, the Jackdaw's wood, metal and cloth (with a Max crafting materials button that fills the hold to 2,000), rum and sugar, and ammunition (smoke bombs, rope darts, bullets, mortar shots, heavy shot, harpoons…). The save is unscrambled (the account's key is worked out from the file), unpacked and packed again with its block checks. Checked on public saves, not yet tried in the game
 = Экран игры: реалы, дерево, металл и ткань «Джекдо» (с кнопкой «Максимум материалов для крафта», заполняющей трюм до 2 000), ром и сахар, а также боеприпасы (дымовые бомбы, верёвочные дротики, пули, мортирные снаряды, тяжёлые снаряды, гарпуны…). Сохранение расшифровывается (ключ аккаунта вычисляется из файла), распаковывается и упаковывается снова с проверками блоков. Проверено на публичных сохранениях, в игре пока не проверялось
@@ -28241,8 +28193,8 @@ Game screen: score, lives, level, health, mana, the four stats, points to spend 
 Game screen: scrap, Profit Factor, the Navigator's insight, difficulty settings and reputation with each faction; every other value is in the Tree. Read from the same save family as the Pathfinder games; no Rogue Trader save has been tried yet
 = Экран игры: лом, Profit Factor, прозрение Навигатора, настройки сложности и репутация у каждой фракции; все остальные значения — в Дереве. Читается из того же семейства сохранений, что и игры Pathfinder; сохранения Rogue Trader пока не проверялись
 
-Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points, with a Max crafting materials button for scrap and weapon parts. Checked on a public save, not yet tried in the game
-= Экран игры: лом, детали оружия и аптечки, очки артефактов Ковчега, население и уровни, уровень отряда, а также уровень, опыт, здоровье, рассудок и очки мутаций каждого члена отряда, с кнопкой «Максимум материалов для крафта» для лома и деталей оружия. Проверено на публичном сохранении, в игре пока не проверялось
+Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, population and levels, the squad level, and each squad member's level, XP, health, sanity and mutation points. Checked on a public save, not yet tried in the game
+= Экран игры: лом, детали оружия и аптечки, очки артефактов Ковчега, население и уровни, уровень отряда, а также уровень, опыт, здоровье, рассудок и очки мутаций каждого члена отряда. Проверено на публичном сохранении, в игре пока не проверялось
 
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = Экран игры: лом. Скремблирование сохранения снимается и накладывается заново, а его контрольное значение остаётся корректным (записываются обе копии значения); остальная часть сохранения остаётся как есть. Проверено на публичном сохранении, в игре пока не проверялось. Steam Cloud восстанавливает старые сохранения поверх изменённых, поэтому отключите его для этой игры
@@ -28259,8 +28211,8 @@ Game screen: silver, health, stamina, mana, hunger, thirst, sleep and the burnt 
 Game screen: skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Экран игры: очки навыков (неизрасходованные и всего), стимы, улучшения здоровья и Силы, секреты и прогресс по карте, смерти. Записи акторов, упакованные zlib, открываются и снова упаковываются при сохранении. Проверено на публичных сохранениях, в игре пока не проверялось
 
-Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage, with a Max crafting materials button. Items are named from their game ids. Checked on a public save, not yet tried in the game
-= Экран игры: очки навыков, опыт, уровень и количество предметов в инвентаре каждого персонажа, хранилище ресурсов для крафта и хранилище убежища, с кнопкой «Максимум материалов для крафта». Названия предметов берутся из их игровых идентификаторов. Проверено на публичном сохранении, в игре пока не проверялось
+Game screen: skill points, experience, level and inventory amounts of each character, the crafting resource store and the safehouse storage. Items are named from their game ids. Checked on a public save, not yet tried in the game
+= Экран игры: очки навыков, опыт, уровень и количество предметов в инвентаре каждого персонажа, хранилище ресурсов для крафта и хранилище убежища. Названия предметов берутся из их игровых идентификаторов. Проверено на публичном сохранении, в игре пока не проверялось
 
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = Экран игры: души, монеты, ключи, зелья здоровья, силы всадников, а также осколки гнева и здоровья Раздора и Войны. Проверено на публичном сохранении, в игре пока не проверялось
@@ -28367,8 +28319,8 @@ Game screen: the party's coppers; the Nameless One's and each companion's experi
 Game screen: the party's level and experience, gold and deaths. The length-prefixed JSON is unpacked and packed again for you; checked on a public save, not yet tried in the game
 = Экран игры: уровень и опыт отряда, золото и смерти. JSON с префиксом длины распаковывается и упаковывается снова за вас; проверено на публичном сохранении, в игре пока не проверялось
 
-Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res, with a Max crafting materials button that fills KOTOR II's components and chemicals to 9999 (an estimate). Not yet tried in the game
-= Экран игры: игрок и члены отряда (атрибуты, навыки, HP и очки Силы, XP) и количество каждого предмета у отряда из SAVEGAME.sav; каждая сюжетная переменная (глобальные флаги и числа: выборы и этапы заданий, по собственным названиям игры) из GLOBALVARS.res; кредиты, XP отряда и (KOTOR II) влияние, компоненты и химикаты из PARTYTABLE.res, с кнопкой «Максимум материалов для крафта», заполняющей компоненты и химикаты KOTOR II до 9999 (приблизительно). В игре пока не проверялось
+Game screen: the player and party members (attributes, skills, HP and Force points, XP) and how many of each item the party carries from SAVEGAME.sav; every story variable (the global flags and numbers: choices and quest steps, by the game's own names) from GLOBALVARS.res; credits, party XP and (KOTOR II) influence, components and chemicals from PARTYTABLE.res. Not yet tried in the game
+= Экран игры: игрок и члены отряда (атрибуты, навыки, HP и очки Силы, XP) и количество каждого предмета у отряда из SAVEGAME.sav; каждая сюжетная переменная (глобальные флаги и числа: выборы и этапы заданий, по собственным названиям игры) из GLOBALVARS.res; кредиты, XP отряда и (KOTOR II) влияние, компоненты и химикаты из PARTYTABLE.res. В игре пока не проверялось
 
 Game screen: the player's and the station's money, popularity and station level. Plain Unreal GVAS; checked on public saves, not yet tried in the game
 = Экран игры: деньги игрока и станции, популярность и уровень станции. Обычный Unreal GVAS; проверено на публичных сохранениях, в игре пока не проверялось
@@ -28385,8 +28337,8 @@ Game screen: the script variables of the save (chapter, quest and story flags) a
 Game screen: the squad's experience, each trooper's experience, kills, injuries and mission results, the doctrine points and the stars used. Checked on a public save, not yet tried in the game
 = Экран игры: опыт отряда, опыт, убийства, ранения и результаты миссий каждого бойца, очки доктрины и использованные звёзды. Проверено на публичном сохранении, в игре пока не проверялось
 
-Game screen: the stash resources (carbon, silicon, aluminium, alien alloy) with a Max crafting materials button (9,999, an estimate), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
-= Экран игры: ресурсы в хранилище (углерод, кремний, алюминий, чужеродный сплав) с кнопкой «Максимум материалов для крафта» (9 999, приблизительно), предметы в сумке и процент прохождения. Проверено на публичном сохранении, в игре пока не проверялось
+Game screen: the stash resources (carbon, silicon, aluminium, alien alloy), the bag's items and the completion percentage. Checked on a public save, not yet tried in the game
+= Экран игры: ресурсы в хранилище (углерод, кремний, алюминий, чужеродный сплав), предметы в сумке и процент прохождения. Проверено на публичном сохранении, в игре пока не проверялось
 
 Game screen: the stud counter (the save's checksum is rewritten). Checked on public saves, not yet tried in the game
 = Экран игры: счётчик шипов (контрольная сумма сохранения перезаписывается). Проверено на публичных сохранениях, в игре пока не проверялось
@@ -28454,8 +28406,8 @@ Game screen: your funds and the researcher, scientist, doctor and kill counters.
 Game screen: your gold, each character's HP, stats and equipment, and every inventory slot (materials, weapons, armor, accessories) and element slot. The save's packed data and checksum are written again. Checked on public saves, not yet tried in the game
 = Экран игры: ваше золото, HP, характеристики и снаряжение каждого персонажа, а также каждый слот инвентаря (материалы, оружие, броня, аксессуары) и слот стихий. Упакованные данные и контрольная сумма сохранения записываются заново. Проверено на публичных сохранениях, в игре пока не проверялось
 
-Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics with a Max crafting materials button, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
-= Экран игры: ваши металлические детали, синтетический материал, биоматериал, сверхпроводники, химикаты, энергоячейки и микроэлектроника с кнопкой «Максимум материалов для крафта», а также нейрополимер. Сжатые данные сохранения распаковываются и упаковываются снова (нужна библиотека сжатия любой игры на этом ПК), а его SHA-1 пересчитывается. Проверено на публичных и реальных сохранениях, в игре пока не проверялось
+Game screen: your metal parts, synthetic material, biomaterial, superconductors, chemicals, energy cells and microelectronics, plus neuropolymer. The save's compressed data is unpacked and packed again (needs the compression library of any game on this PC) and its SHA-1 is made again. Checked on public and real saves, not yet tried in the game
+= Экран игры: ваши металлические детали, синтетический материал, биоматериал, сверхпроводники, химикаты, энергоячейки и микроэлектроника, а также нейрополимер. Сжатые данные сохранения распаковываются и упаковываются снова (нужна библиотека сжатия любой игры на этом ПК), а его SHA-1 пересчитывается. Проверено на публичных и реальных сохранениях, в игре пока не проверялось
 
 Game screen: your money, with the map, mount, play time and difficulty shown; the save's zlib wrapping is removed and put back. Checked on public saves, not yet tried in the game
 = Экран игры: ваши деньги, с отображением карты, скакуна, времени игры и сложности; оболочка zlib сохранения снимается и возвращается обратно. Проверено на публичных сохранениях, в игре пока не проверялось
@@ -30254,8 +30206,8 @@ autosave1.dat, manualsave0.dat, quicksave0.dat ... (the profile file next to the
 <slot>.dat in Documents\\Horizon Forbidden West Complete Edition\\<Steam ID> (autosave, manualsave, quicksave and courtesy saves). The save's checksum is made again on save. Level and experience are shown but not changed. Resources are listed by name; a resource the save does not hold yet cannot be added here.
 = <слот>.dat в Documents\Horizon Forbidden West Complete Edition\<Steam ID> (autosave, manualsave, quicksave и courtesy saves). Контрольная сумма сохранения создаётся заново при сохранении. Уровень и опыт показаны, но не изменяются. Ресурсы перечислены по названиям; ресурс, которого в сохранении ещё нет, добавить здесь нельзя.
 
-Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists (an estimate: no data file states them, and saves made with other tools hold more). Legendary resources, food, ammunition, outfits and key items are left alone.
-= Доводит обычные и необычные ресурсы до 200, редкие до 35, а очень редкие до 15 — наибольшей вместимости Resource Pouch, указанной в вики Horizon (это оценка: ни в одном файле данных они не указаны, а сохранения, сделанные другими инструментами, содержат больше). Легендарные ресурсы, еда, боеприпасы, наряды и ключевые предметы не затрагиваются.
+Raises common and uncommon resources to 200, rare ones to 35 and very rare ones to 15, the largest Resource Pouch capacities the Horizon wiki lists. Legendary resources, food, ammunition, outfits and key items are left alone.
+= Доводит обычные и необычные ресурсы до 200, редкие до 35, а очень редкие до 15 — наибольшей вместимости Resource Pouch, указанной в вики Horizon. Легендарные ресурсы, еда, боеприпасы, наряды и ключевые предметы не затрагиваются.
 
 Game screen: money and pursuit bounty of a profile file (PC and PlayStation 2 layouts); the file's MD5 is made again on save. Built from published offsets, not yet tried on a real profile
 = Экран игры: деньги и награда за розыск в файле профиля (структуры для ПК и PlayStation 2); MD5 файла создаётся заново при сохранении. Построено по опубликованным смещениям, на реальном профиле ещё не опробовано
