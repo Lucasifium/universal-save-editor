@@ -38399,9 +38399,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= 試験的機能：追加した惑星や衛星はゲームに残りますが、星系マップにはまだ表示されない場合があります。
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = b1\\Saved\\SaveGames\\<Steam ID> の ArchiveSaveFile.<n>.sav。霊蘊、霊光点、レベル、経験値、プレイ時間、アイテムの数、まだ持っていない精魂・珍品・瓢箪・法宝を編集できます。保存時にファイルのチェックサムを書き直します。先にゲームを閉じ、バックアップを残してください。レベルを上げても霊光点や経験値は増えません。丸薬の予備は祠で休むと数に補充されます。
 
@@ -38498,4 +38495,13 @@ Weapon skins
 
 Weapon trinkets
 = 武器トリンケット
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= 初期の統治者
+
+Leader {0}
+= 指導者 {0}
 

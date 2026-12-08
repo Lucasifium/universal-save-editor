@@ -38318,9 +38318,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= Экспериментально: игра сохраняет добавленную планету или луну, но может пока не показывать их на карте системы.
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = ArchiveSaveFile.<n>.sav из b1\\Saved\\SaveGames\\<Steam ID>. Воля, искры, уровень, опыт, время игры, количество предметов, а также духи, диковины, тыквы-горлянки и сосуды, которых у вас ещё нет; контрольная сумма файла записывается заново при сохранении. Сначала закройте игру и сохраните резервную копию. Повышение уровня не добавляет искры и опыт. Запас пилюли пополняет её количество, когда вы отдыхаете у святилища.
 
@@ -38417,4 +38414,13 @@ Weapon skins
 
 Weapon trinkets
 = Брелоки оружия
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= Начальный правитель
+
+Leader {0}
+= Лидер {0}
 

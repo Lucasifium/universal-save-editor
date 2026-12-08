@@ -38318,9 +38318,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= Eksperymentalne: gra zachowuje dodaną planetę lub księżyc, ale może jeszcze nie pokazywać ich na mapie układu.
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = ArchiveSaveFile.<n>.sav z b1\\Saved\\SaveGames\\<identyfikator Steam>. Wola, iskry, poziom, doświadczenie, czas gry, liczby przedmiotów oraz duchy, osobliwości, tykwy i naczynia, których jeszcze nie masz; suma kontrolna pliku jest zapisywana ponownie przy zapisie. Najpierw zamknij grę i zachowaj kopię zapasową. Podniesienie poziomu nie dodaje iskier ani doświadczenia. Zapas pigułki uzupełnia jej liczbę, gdy odpoczywasz przy kapliczce.
 
@@ -38417,4 +38414,13 @@ Weapon skins
 
 Weapon trinkets
 = Zawieszki broni
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= Władca startowy
+
+Leader {0}
+= Przywódca {0}
 

@@ -45,6 +45,11 @@ pub fn name_of(v: Option<&Value>) -> String {
     if m.get("literal").and_then(Value::as_bool) == Some(true) {
         return key.to_string();
     }
+    // A name the game takes from its own texts for a preset empire's ruler, which the save
+    // doesn't hold.
+    if key.starts_with("PRESCRIPTED_ruler_name") {
+        return tr("Starting ruler").to_string();
+    }
     pretty(key)
 }
 
@@ -724,7 +729,25 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
             ui.strong(tr("Deposits"));
             ui.end_row();
             let mut drop: Option<usize> = None;
+            // A new moon is listed under its planet (and its other moons), not at the end.
+            let mut order: Vec<usize> = vec![];
+            let moon_of = |it: &Item| if let Item::New { parent: Some(p), .. } = it { Some(*p) } else { None };
             for (i, it) in items.iter().enumerate() {
+                if moon_of(it).is_some_and(|p| items.contains(&Item::Keep(p))) {
+                    continue;
+                }
+                order.push(i);
+                if let Item::Keep(pid) = it {
+                    // The planet's new moons come after its last moon already there.
+                    let planet = cx.int(&format!("/planets/planet/{pid}/moon_of")).filter(|&m| m != NONE).map_or(*pid, |m| m as u32);
+                    if matches!(items.get(i + 1), Some(Item::Keep(m)) if cx.int(&format!("/planets/planet/{m}/moon_of")) == Some(planet as i64)) {
+                        continue;
+                    }
+                    order.extend(items.iter().enumerate().filter(|(_, x)| moon_of(x) == Some(planet)).map(|(j, _)| j));
+                }
+            }
+            for i in order {
+                let it = &items[i];
                 match it {
                     Item::Keep(pid) => {
                         let mut action = |ui: &mut Ui, cx: &mut GameCtx| {
@@ -803,7 +826,6 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
     });
     ui.weak(tr("A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems."));
     ui.weak(tr("Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them."));
-    ui.label(RichText::new(tr("Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.")).color(crate::theme::fg(ui, crate::theme::WARN)));
 }
 
 /// A body to rename or give a new deposit, picked from the system's bodies.
@@ -938,7 +960,15 @@ fn add_body(ui: &mut Ui, cx: &GameCtx, sys: &str, items: &[Item]) -> Option<Item
         }
         if ui.button(tr("Add")).on_hover_text(tr("Add this body to the system")).clicked() {
             // Spread new bodies round their orbits.
-            let angle = ((items.len() * 137) % 360) as f64;
+            // Moons go above or beside their planet, clear of the name and icons the game
+            // draws under it; planets spread round the star.
+            let angle = match f.parent {
+                Some(p) => {
+                    let n = items.iter().filter(|it| matches!(it, Item::New { parent: Some(q), .. } if *q == p)).count() + cx.get(&format!("/planets/planet/{p}/moons")).and_then(Value::as_array).map_or(0, Vec::len);
+                    [270.0, 315.0, 225.0, 0.0, 180.0, 300.0, 240.0][n % 7]
+                }
+                None => ((items.len() * 137) % 360) as f64,
+            };
             out = Some(Item::New { class: classes[f.class].to_string(), size: f.size, orbit: f.orbit, angle, parent: f.parent });
             f.orbit = orbit_for(f.parent) + if f.parent.is_some() { 5.0 } else { 20.0 };
         }
@@ -1114,7 +1144,20 @@ pub fn change_line(now: &Value, was: &Value, p: &str) -> Option<(String, String,
             let holder = now.pointer(&format!("/deposit/{id}/deposit_holder/id")).and_then(Value::as_i64).map(|h| body_name(&h.to_string())).unwrap_or_default();
             (format!("{holder} \u{203A} {}", tr("Deposit")), label(&text(was, p)), label(&text(now, p)))
         }
-        ["country", _, "new_name"] => (tr("Empire name").to_string(), none(), text(now, p)),
+        ["country", id, "new_name"] => {
+            // The name it had: typed, from the save's texts, or the save's own name line for a
+            // preset empire.
+            let n = name_of(was.pointer(&format!("/country/{id}/name")));
+            let keyed = was.pointer(&format!("/country/{id}/name/key")).and_then(Value::as_str).is_some_and(|k| !k.contains(' ') && k.contains('_')) && was.pointer(&format!("/country/{id}/name/literal")).is_none();
+            let mine = was.pointer("/player/0/country").and_then(Value::as_i64).is_some_and(|c| c.to_string() == *id);
+            let old = if keyed && mine { text(was, "/name") } else { n };
+            (tr("Empire name").to_string(), or_none(old), text(now, p))
+        }
+        ["leaders", id, field] if matches!(*field, "level" | "age") => {
+            let n = name_of(now.pointer(&format!("/leaders/{id}/name")));
+            let who = if n.is_empty() { trf("Leader {0}", &[&id]) } else { n };
+            (format!("{who} \u{203A} {}", if *field == "level" { tr("Level") } else { tr("Age") }), was.pointer(p)?.to_string(), now.pointer(p)?.to_string())
+        }
         ["name"] => (tr("Save name").to_string(), text(was, p), text(now, p)),
         ["new_systems"] => {
             let list = bodies::NewSystem::parse_all(&text(now, p)).unwrap_or_default();
