@@ -12,6 +12,8 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 use std::sync::Arc;
 
+pub mod bodies;
+
 const SECTION_BUDGET: usize = 6_000;
 const FOCUS_BUDGET: usize = 400_000;
 
@@ -94,6 +96,8 @@ enum Kind {
     /// A Stellaris system's hyperlanes, as the ids of the systems they lead to (index into
     /// `PdxBackend::lanes`). Written by rewriting the system's `hyperlane` block.
     Lanes(usize),
+    /// A Stellaris system's bodies (index into `PdxBackend::bodies`), as `bodies::Item`s.
+    Bodies(usize),
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -122,6 +126,11 @@ struct Builder<'a> {
     /// index of the block's `hyperlane` key and of its closing `}`, or of `star_class`'s value.
     lane_blocks: HashMap<String, (usize, usize)>,
     star_classes: HashMap<String, usize>,
+    /// Statements Stellaris body edits rewrite, by path: token index of the key and of the
+    /// value's last token (see `bodies::marked`).
+    marks: HashMap<String, (usize, usize)>,
+    /// Keys of each Stellaris body (by id) beyond those every plain body holds.
+    odd: HashMap<String, Vec<String>>,
 }
 
 /// Where a path stands against the `fields` patterns.
@@ -294,6 +303,9 @@ impl Builder<'_> {
                 let key = unique_key(&kv, &name);
                 let p = format!("{ptr}/{}", esc(&key));
                 self.pos += 2;
+                if !self.fields.is_empty() && ptr.len() > 16 && ptr.starts_with("/planets/planet/") && !ptr[16..].contains('/') && !bodies::PLAIN_KEYS.contains(&name.as_str()) {
+                    self.odd.entry(ptr[16..].to_string()).or_default().push(name.clone());
+                }
                 let field = self.field(&p);
                 let focus = self.focused(&p) || field == Field::Inside;
                 if !focus && field == Field::No && self.budget == 0 {
@@ -323,6 +335,9 @@ impl Builder<'_> {
                     } else if key == "star_class" {
                         self.star_classes.insert(sys, self.pos - 1);
                     }
+                }
+                if !self.fields.is_empty() && bodies::marked(&p) {
+                    self.marks.insert(p.clone(), (at, self.pos - 1));
                 }
                 kv.insert(key, v);
             } else {
@@ -431,6 +446,7 @@ struct PdxBackend {
     /// where the metadata ends, so the length follows an edit inside it.
     meta: Option<(usize, usize)>,
     lanes: Arc<Lanes>,
+    bodies: Arc<bodies::Bodies>,
 }
 
 /// Every Stellaris system's hyperlanes, for rewriting them.
@@ -639,6 +655,10 @@ impl PdxBackend {
                 self.lanes.targets(i, v)?;
                 return Ok(vec![]);
             }
+            Kind::Bodies(i) => {
+                self.bodies.items(i, v)?;
+                return Ok(vec![]);
+            }
             Kind::Word => {
                 let s = match v {
                     Value::String(s) => s.clone(),
@@ -664,19 +684,31 @@ impl Backend for PdxBackend {
         if changes.is_empty() {
             return Ok(self.data.as_ref().clone());
         }
-        let mut lanes = vec![];
+        let (mut lanes, mut systems) = (vec![], vec![]);
         let mut edits: Vec<(Leaf, Vec<u8>)> = vec![];
         for (l, v) in changes {
             let leaf = self.leaves[*l];
             match leaf.kind {
                 Kind::Lanes(i) => lanes.push((i, self.lanes.targets(i, v)?)),
-                _ => edits.push((leaf, self.encode(&leaf, v)?)),
+                Kind::Bodies(i) => systems.push((i, self.bodies.items(i, v)?)),
+                _ => {
+                    edits.push((leaf, self.encode(&leaf, v)?));
+                    // A new class takes its own model, as the game's `change_pc` gives it.
+                    if let Some(&(a, b)) = self.bodies.models.get(l) {
+                        edits.push((Leaf { start: a, end: b, kind: Kind::Word }, vec![]));
+                    }
+                }
             }
         }
-        for (start, end, bytes) in self.lanes.patches(&self.data, &lanes) {
+        let mut patches = self.lanes.patches(&self.data, &lanes);
+        let (more, gone) = self.bodies.patches(&self.data, &systems)?;
+        patches.extend(more);
+        // Edits inside a body taken out go with it.
+        edits.retain(|(l, _)| !gone.iter().any(|&(a, b)| a <= l.start && l.end <= b));
+        for (start, end, bytes) in patches {
             edits.push((Leaf { start, end, kind: Kind::Word }, bytes));
         }
-        edits.sort_by_key(|e| e.0.start);
+        edits.sort_by_key(|e| (e.0.start, e.0.end));
         if edits.windows(2).any(|w| w[1].0.start < w[0].0.end) {
             return Err("two edits overlap in the file".into());
         }
@@ -708,6 +740,12 @@ impl Backend for PdxBackend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         self.encode(&self.leaves[leaf], v).map(|_| ())
+    }
+
+    /// Hyperlanes rewrite whole blocks (at both ends of a lane), so the file reads back with
+    /// more changed than the one value edited.
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves[leaf].kind, Kind::Lanes(_) | Kind::Bodies(_)) || self.bodies.models.contains_key(&leaf)
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -761,6 +799,12 @@ const STELLARIS_FIELDS: &[&str] = &[
     "/planets/planet/*/moon_of",
     "/planets/planet/*/orbit",
     "/planets/planet/*/megastructures",
+    "/planets/planet/*/moons",
+    "/planets/planet/*/last_bombardment",
+    "/planets/planet/*/coordinate",
+    "/galactic_object/*/inner_radius",
+    "/galactic_object/*/outer_radius",
+    "/archaeological_sites/sites/*/location",
     "/deposit/*",
     "/leaders/*",
     "/country/*/name",
@@ -771,9 +815,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let utf8 = std::str::from_utf8(d).is_ok();
     let toks = tokenize(&d[skip..]).into_iter().map(|t| Token { start: t.start + skip, end: t.end + skip, ..t }).collect();
     let fields = if magic(d).is_none() && !is_eu3(d) { STELLARIS_FIELDS } else { &[] };
-    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: HashMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new() };
+    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: HashMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new(), marks: HashMap::new(), odd: HashMap::new() };
     let mut view = b.block("", true);
     let lanes = lane_leaves(&mut b, &mut view);
+    let bodies = bodies::body_leaves(&mut b, &mut view);
     if view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox save".into());
     }
@@ -785,11 +830,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         name
     };
     let meta = super::pdxbin::SavHeader::read(d).filter(|h| h.kind == 0 && h.meta_len > 0).map(|h| (15, h.len + h.meta_len));
-    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta, lanes: Arc::new(lanes) };
-    Ok(TreeDoc::new(view, b.editable, kind, Box::new(backend)).with_note(
+    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta, lanes: Arc::new(lanes), bodies: Arc::new(bodies) };
+    let mut doc = TreeDoc::new(view, b.editable, kind, Box::new(backend)).with_note(
         crate::i18n::tx("Big sections show their first few thousand values; your own country is shown in full. \
          The game may stop awarding achievements for an edited ironman campaign."),
-    ))
+    );
+    if kind == "Stellaris save" {
+        // Leaders go from level 1 to 10.
+        let levels: Vec<String> = doc.editable.keys().filter(|p| p.starts_with("/leaders/") && p.ends_with("/level") && p.matches('/').count() == 3).cloned().collect();
+        doc.limit(&levels, 1, 10);
+    }
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -895,12 +946,96 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         let want = galaxy([system(0, 0.0, &[]), system(1, 10.0, &[(2, 15)]), system(2, 25.5, &[(1, 15)])]);
         assert_eq!(out, want);
+        // The check before writing accepts it: the far ends changed too.
+        let read = parse(out.as_bytes()).unwrap();
+        assert!(read.view != doc.view && doc.reshaped() && doc.agrees_with(&read));
         // And back: a block the game wrote stays as written.
         let mut doc = parse(out.as_bytes()).unwrap();
         doc.set("/galactic_object/1/hyperlane_targets", Value::from("2 0")).unwrap();
         let back = parse(&doc.to_bytes().unwrap()).unwrap();
         assert_eq!(back.view["galactic_object"]["0"]["hyperlane_targets"], "1");
         assert_eq!(back.view["galactic_object"]["1"]["hyperlane"][1]["length"], 10);
+    }
+
+    /// A planet entry as the game writes one (`extra` lines go after `last_bombardment`).
+    fn body(id: u32, class: &str, name: &str, x: f64, extra: &str) -> String {
+        format!("\t\t{id}=\n\t\t{{\n\t\t\tplanet_class=\"{class}\"\n\t\t\tplanet_size=10\n\t\t\tcarrier_binary_flags=1\n\t\t\tname=\n\t\t\t{{\n\t\t\t\t{name}\n\t\t\t}}\n\t\t\tcoordinate=\n\t\t\t{{\n\t\t\t\tx={x}\n\t\t\t\ty=0\n\t\t\t\torigin=0\n\t\t\t\trandomized=no\n\t\t\t}}\n\t\t\torbit={x}\n\t\t\tlast_bombardment=\t\t\t\"0.01.01\"\n{extra}\t\t\tplanet_orbitals=\n\t\t\t{{\n\t\t\t}}\n\t\t\tbombardment_damage=0\n\t\t\tentity=0\n\t\t}}\n")
+    }
+
+    fn star_system(bodies: &str, planets: &str) -> String {
+        format!(
+            "version=\"Corona Borealis v4.6.0\"\ndate=\"2200.01.01\"\nspecies_db={{ }}\ngalactic_object=\n{{\n\t0=\n\t{{\n\t\tcoordinate=\n\t\t{{\n\t\t\tx=0\n\t\t\ty=0\n\t\t}}\n\t\tname=\n\t\t{{\n\t\t\tkey=\"Sol\"\n\t\t}}\n{bodies}\t\tstar_class=\"sc_g\"\n\t\tinner_radius=150.00\n\t\touter_radius=250.00\n\t}}\n}}\nplanets=\n{{\n\tplanet=\n\t{{\n{planets}\t}}\n}}\n"
+        )
+    }
+
+    #[test]
+    fn bodies_come_and_go() {
+        let numbered = |n: &str| format!("key=\"PLANET_NAME_FORMAT\"\n\t\t\t\tvariables=\n\t\t\t\t{{\n\t\t\t\t\t{{\n\t\t\t\t\t\tkey=\"NUMERAL\"\n\t\t\t\t\t\tvalue=\n\t\t\t\t\t\t{{\n\t\t\t\t\t\t\tkey=\"{n}\"\n\t\t\t\t\t\t}}\n\t\t\t\t\t}}\n\t\t\t\t}}");
+        let planets = String::from("\t\t0=none\n")
+            + &body(1, "pc_g_star", "key=\"Sol\"", 0.0, "")
+            + &body(2, "pc_barren", &numbered("I"), 40.0, "\t\t\tmoons=\n\t\t\t{\n\t\t\t\t3 \n\t\t\t}\n")
+            + &body(3, "pc_frozen", "key=\"Moon\"", 50.0, "\t\t\tmoon_of=2\n")
+            + &body(4, "pc_toxic", &numbered("II"), 60.0, "")
+            + &body(5, "pc_molten", &numbered("III"), 70.0, "\t\t\tflags=\n\t\t\t{\n\t\t\t\tstory=1\n\t\t\t}\n")
+            + &body(6, "pc_arid", &numbered("IV"), 80.0, "\t\t\tentity_name=\"arid_special\"\n");
+        let t = star_system("\t\tplanet=1\n\t\tplanet=2\n\t\tplanet=3\n\t\tplanet=4\n\t\tplanet=5\n\t\tplanet=6\n", &planets);
+        let mut doc = parse(t.as_bytes()).unwrap();
+        assert_eq!(doc.view["galactic_object"]["0"]["bodies"], "1 2 3 4 5 6");
+        let kept = &doc.view["galactic_object"]["0"]["kept_bodies"];
+        assert_eq!((kept["1"].as_str(), kept["2"].as_str(), kept["5"].as_str(), kept["6"].as_str()), (Some("special"), Some("moons"), Some("story"), Some("story")));
+        assert!(kept.get("3").is_none() && kept.get("4").is_none());
+        assert!(!doc.editable.contains_key("/galactic_object/0/planet (2)") && !doc.editable.contains_key("/planets/planet/2/moons/0"));
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        // Refused: a star, a planet without its moon, a story body, an odd class or parent.
+        for bad in ["2 3 4 5 6", "1 3 4 5 6", "1 2 3 4 6", "1 2 3 4 5 6 +pc_g_star:10:90:0", "1 2 3 4 5 6 +pc_toxic:10:90:0:1", "1 2 3 4 5 6 +pc_toxic:10:90:0:3", "1 2 3 4 5 6 +pc_gas_giant:10:9:0:2", "1 2 2 3 4 5 6", "1 2 3 4 5 6 9"] {
+            assert!(doc.set("/galactic_object/0/bodies", Value::from(bad)).is_err(), "{bad}");
+        }
+        // Take out the moon and planet II, add a planet past the edge and a moon of planet I,
+        // and give the arid world a new class (its own model goes).
+        doc.set("/planets/planet/4/planet_size", Value::from(12)).unwrap();
+        doc.set("/galactic_object/0/bodies", Value::from("1 2 5 6 +pc_ocean:16:200:0 +pc_barren_cold:4:15:90:2")).unwrap();
+        doc.set("/planets/planet/6/planet_class", Value::from("pc_desert")).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        if std::env::var("SHOW_BODIES").is_ok() {
+            println!("{out}");
+        }
+        let back = parse(out.as_bytes()).unwrap();
+        assert!(doc.reshaped() && doc.agrees_with(&back));
+        let v = &back.view;
+        // The dead slot 0 is taken one generation on, then the slot past the last.
+        let (ocean, moon) = ("16777216", "7");
+        assert_eq!(v["galactic_object"]["0"]["bodies"], format!("1 2 5 6 {ocean} {moon}"));
+        assert_eq!(v["planets"]["planet"]["3"], "none");
+        assert_eq!(v["planets"]["planet"]["4"], "none");
+        let o = &v["planets"]["planet"][ocean];
+        assert_eq!((o["planet_class"].as_str(), o["planet_size"].as_i64(), o["coordinate"]["x"].as_f64(), o["coordinate"]["origin"].as_i64()), (Some("pc_ocean"), Some(16), Some(200.0), Some(0)));
+        assert_eq!(o["name"]["variables"][1]["value"]["key"], "V");
+        assert_eq!(o["name"]["variables"][0]["value"]["key"], "Sol");
+        let m = &v["planets"]["planet"][moon];
+        assert_eq!((m["moon_of"].as_i64(), m["binary_flags"].as_i64(), m["name"]["key"].as_str()), (Some(2), Some(576), Some("SUBPLANET_NAME_FORMAT")));
+        assert!((m["coordinate"]["x"].as_f64().unwrap() - 40.0).abs() < 1e-4 && (m["coordinate"]["y"].as_f64().unwrap() - 15.0).abs() < 1e-4);
+        assert_eq!(v["planets"]["planet"]["2"]["moons"], serde_json::json!([7]));
+        assert_eq!((v["galactic_object"]["0"]["inner_radius"].as_f64(), v["galactic_object"]["0"]["outer_radius"].as_f64()), (Some(230.0), Some(330.0)));
+        assert_eq!(v["planets"]["planet"]["6"]["planet_class"], "pc_desert");
+        assert!(v["planets"]["planet"]["6"].get("entity_name").is_none());
+        // The last body listed can go while another comes.
+        let mut tail = parse(t.as_bytes()).unwrap();
+        tail.set("/planets/planet/6/planet_class", Value::from("pc_desert")).unwrap();
+        tail.set("/galactic_object/0/bodies", Value::from("1 2 3 4 +pc_toxic:9:90:10 5")).unwrap_err();
+        tail.set("/galactic_object/0/bodies", Value::from("1 2 3 4 5 +pc_toxic:9:90:10")).unwrap_err();
+        let body6 = t.replace("\t\t\tflags=\n\t\t\t{\n\t\t\t\tstory=1\n\t\t\t}\n", "").replace("\t\t\tentity_name=\"arid_special\"\n", "");
+        let mut tail = parse(body6.as_bytes()).unwrap();
+        tail.set("/planets/planet/6/planet_size", Value::from(11)).unwrap();
+        tail.set("/galactic_object/0/bodies", Value::from("1 2 3 4 5 +pc_toxic:9:90:10")).unwrap();
+        let read = parse(&tail.to_bytes().unwrap()).unwrap();
+        assert_eq!(read.view["galactic_object"]["0"]["bodies"], "1 2 3 4 5 16777216");
+        assert_eq!(read.view["galactic_object"]["0"]["outer_radius"], 250.0);
+        // Taking the new moon out again leaves no empty list.
+        let mut again = parse(out.as_bytes()).unwrap();
+        again.set("/galactic_object/0/bodies", Value::from(format!("1 2 5 6 {ocean}"))).unwrap();
+        let last = parse(&again.to_bytes().unwrap()).unwrap();
+        assert!(last.view["planets"]["planet"]["2"].get("moons").is_none());
+        assert_eq!(last.view["planets"]["planet"][moon], "none");
     }
 
     #[test]

@@ -38182,3 +38182,78 @@ The count of each item you can carry, from 0 to 99. Key items are left out. Not 
 
 Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
 = 日元、等级、经验值、社交能力、使用中的 Persona 栏位(等级、经验值、能力值、技能)和物品数量。保存时会更新对应 .binslot 文件的校验和。关键物品不包含在内。
+
+# src/game_ui/stellaris.rs
+
+A megastructure stands on this body, so its class stays.
+= 这个天体上有巨型建筑，因此类别保持不变。
+
+A colony's class can only move between the habitable classes, and this isn't one of them.
+= 殖民地的类别只能在宜居类别之间更改，而这个类别不属于其中。
+
+Stars, habitats, ring worlds and other built or special bodies keep their class.
+= 恒星、栖息地、环形世界以及其他建造或特殊的天体保持原有类别。
+
+A colonised or occupied body can't be removed.
+= 已殖民或被占领的天体不能移除。
+
+A body with a megastructure can't be removed.
+= 有巨型建筑的天体不能移除。
+
+A body with a station or orbital defences can't be removed.
+= 有空间站或轨道防御的天体不能移除。
+
+A body with an anomaly can't be removed.
+= 有异常点的天体不能移除。
+
+A body with a dig site can't be removed.
+= 有考古遗址的天体不能移除。
+
+A body that events or the story use can't be removed.
+= 事件或剧情使用的天体不能移除。
+
+Remove its moons first.
+= 请先移除它的卫星。
+
+Stars and special bodies can't be removed.
+= 恒星和特殊天体不能移除。
+
+Cut
+= 切断
+
+Take this body out of the system
+= 把这个天体移出星系
+
+New moon of {0}
+= {0} 的新卫星
+
+New planet
+= 新行星
+
+Don't add this body
+= 不添加这个天体
+
+Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them.
+= 只能移除普通天体：恒星、殖民地，以及有空间站、巨型建筑、异常点、考古遗址或与剧情相关的天体都不能移除。新天体开始时没有资源，并像游戏一样按其星系或行星命名。
+
+{0} (the star)
+= {0}（恒星）
+
+Add a body:
+= 添加天体：
+
+Orbit
+= 轨道
+
+How far from the star, or from the planet for a moon
+= 与恒星的距离（卫星则为与行星的距离）
+
+Around
+= 环绕
+
+Add this body to the system
+= 把这个天体加入星系
+
+{0} deposits
+= {0} 个资源
+

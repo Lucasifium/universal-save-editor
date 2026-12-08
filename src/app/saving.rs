@@ -386,6 +386,8 @@ impl App {
             self.close_after_save = false;
             return false;
         }
+        // An error from an earlier try is out of date once the save went through.
+        self.banner = None;
         if instead {
             self.info(msg.join(" "));
         } else {

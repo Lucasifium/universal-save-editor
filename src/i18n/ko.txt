@@ -38132,3 +38132,78 @@ The count of each item you can carry, from 0 to 99. Key items are left out. Not 
 
 Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
 = 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯(레벨, 경험치, 능력치, 스킬), 아이템 수. 저장할 때 해당 .binslot 파일의 체크섬이 갱신됩니다. 키 아이템은 제외됩니다.
+
+# src/game_ui/stellaris.rs
+
+A megastructure stands on this body, so its class stays.
+= 이 천체에는 거대 구조물이 있어 등급이 유지됩니다.
+
+A colony's class can only move between the habitable classes, and this isn't one of them.
+= 식민지의 등급은 거주 가능한 등급 사이에서만 바꿀 수 있으며, 이 등급은 그중 하나가 아닙니다.
+
+Stars, habitats, ring worlds and other built or special bodies keep their class.
+= 항성, 거주구, 고리 세계 등 건설되거나 특별한 천체는 등급이 유지됩니다.
+
+A colonised or occupied body can't be removed.
+= 식민지가 있거나 점령된 천체는 제거할 수 없습니다.
+
+A body with a megastructure can't be removed.
+= 거대 구조물이 있는 천체는 제거할 수 없습니다.
+
+A body with a station or orbital defences can't be removed.
+= 정거장이나 궤도 방어 시설이 있는 천체는 제거할 수 없습니다.
+
+A body with an anomaly can't be removed.
+= 변칙 현상이 있는 천체는 제거할 수 없습니다.
+
+A body with a dig site can't be removed.
+= 발굴지가 있는 천체는 제거할 수 없습니다.
+
+A body that events or the story use can't be removed.
+= 이벤트나 스토리에 쓰이는 천체는 제거할 수 없습니다.
+
+Remove its moons first.
+= 위성을 먼저 제거하세요.
+
+Stars and special bodies can't be removed.
+= 항성과 특별한 천체는 제거할 수 없습니다.
+
+Cut
+= 끊기
+
+Take this body out of the system
+= 이 천체를 성계에서 제거
+
+New moon of {0}
+= {0}의 새 위성
+
+New planet
+= 새 행성
+
+Don't add this body
+= 이 천체를 추가하지 않기
+
+Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them.
+= 평범한 천체만 제거할 수 있습니다. 항성, 식민지, 정거장·거대 구조물·변칙 현상·발굴지가 있거나 스토리에 관련된 천체는 제거할 수 없습니다. 새 천체는 매장지 없이 시작하며 게임처럼 성계나 행성의 이름을 따릅니다.
+
+{0} (the star)
+= {0} (항성)
+
+Add a body:
+= 천체 추가:
+
+Orbit
+= 궤도
+
+How far from the star, or from the planet for a moon
+= 항성과의 거리 (위성은 행성과의 거리)
+
+Around
+= 공전 대상
+
+Add this body to the system
+= 이 천체를 성계에 추가
+
+{0} deposits
+= 매장지 {0}개
+

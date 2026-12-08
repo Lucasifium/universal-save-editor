@@ -38131,3 +38131,78 @@ The count of each item you can carry, from 0 to 99. Key items are left out. Not 
 
 Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
 = Yen, Level, Erfahrung, soziale Werte, die belegten Persona-Plätze (Level, Erfahrung, Werte, Fertigkeiten) und die Gegenstandsanzahlen. Die Prüfsumme der zugehörigen .binslot-Datei wird beim Speichern aktualisiert. Schlüsselgegenstände fehlen.
+
+# src/game_ui/stellaris.rs
+
+A megastructure stands on this body, so its class stays.
+= Auf diesem Himmelskörper steht eine Megastruktur, daher bleibt seine Klasse.
+
+A colony's class can only move between the habitable classes, and this isn't one of them.
+= Eine Kolonie kann ihre Klasse nur zwischen den bewohnbaren Klassen wechseln, und diese gehört nicht dazu.
+
+Stars, habitats, ring worlds and other built or special bodies keep their class.
+= Sterne, Habitate, Ringwelten und andere gebaute oder besondere Himmelskörper behalten ihre Klasse.
+
+A colonised or occupied body can't be removed.
+= Ein kolonisierter oder besetzter Himmelskörper kann nicht entfernt werden.
+
+A body with a megastructure can't be removed.
+= Ein Himmelskörper mit einer Megastruktur kann nicht entfernt werden.
+
+A body with a station or orbital defences can't be removed.
+= Ein Himmelskörper mit einer Station oder Orbitalverteidigung kann nicht entfernt werden.
+
+A body with an anomaly can't be removed.
+= Ein Himmelskörper mit einer Anomalie kann nicht entfernt werden.
+
+A body with a dig site can't be removed.
+= Ein Himmelskörper mit einer Ausgrabungsstätte kann nicht entfernt werden.
+
+A body that events or the story use can't be removed.
+= Ein Himmelskörper, den Ereignisse oder die Geschichte nutzen, kann nicht entfernt werden.
+
+Remove its moons first.
+= Zuerst seine Monde entfernen.
+
+Stars and special bodies can't be removed.
+= Sterne und besondere Himmelskörper können nicht entfernt werden.
+
+Cut
+= Kappen
+
+Take this body out of the system
+= Diesen Himmelskörper aus dem System nehmen
+
+New moon of {0}
+= Neuer Mond von {0}
+
+New planet
+= Neuer Planet
+
+Don't add this body
+= Diesen Himmelskörper nicht hinzufügen
+
+Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them.
+= Nur gewöhnliche Himmelskörper können entfernt werden: keine Sterne, Kolonien oder Himmelskörper mit Station, Megastruktur, Anomalie, Ausgrabungsstätte oder einer Rolle in der Geschichte. Ein neuer Himmelskörper hat anfangs keine Vorkommen und wird wie im Spiel nach seinem System oder Planeten benannt.
+
+{0} (the star)
+= {0} (der Stern)
+
+Add a body:
+= Himmelskörper hinzufügen:
+
+Orbit
+= Umlaufbahn
+
+How far from the star, or from the planet for a moon
+= Abstand vom Stern, bei einem Mond vom Planeten
+
+Around
+= Um
+
+Add this body to the system
+= Diesen Himmelskörper zum System hinzufügen
+
+{0} deposits
+= {0} Vorkommen
+

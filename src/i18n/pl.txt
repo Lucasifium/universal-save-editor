@@ -38132,3 +38132,78 @@ The count of each item you can carry, from 0 to 99. Key items are left out. Not 
 
 Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
 = Jeny, poziom, doświadczenie, statystyki społeczne, używane sloty Person (poziom, doświadczenie, statystyki, umiejętności) i liczby przedmiotów. Suma kontrolna pliku .binslot jest aktualizowana przy zapisie. Przedmioty fabularne są pominięte.
+
+# src/game_ui/stellaris.rs
+
+A megastructure stands on this body, so its class stays.
+= Na tym ciele stoi megastruktura, więc jego klasa się nie zmienia.
+
+A colony's class can only move between the habitable classes, and this isn't one of them.
+= Kolonia może zmieniać klasę tylko między klasami zdatnymi do zamieszkania, a ta do nich nie należy.
+
+Stars, habitats, ring worlds and other built or special bodies keep their class.
+= Gwiazdy, habitaty, światy pierścieniowe i inne zbudowane lub specjalne ciała zachowują swoją klasę.
+
+A colonised or occupied body can't be removed.
+= Nie można usunąć skolonizowanego lub okupowanego ciała.
+
+A body with a megastructure can't be removed.
+= Nie można usunąć ciała z megastrukturą.
+
+A body with a station or orbital defences can't be removed.
+= Nie można usunąć ciała ze stacją lub obroną orbitalną.
+
+A body with an anomaly can't be removed.
+= Nie można usunąć ciała z anomalią.
+
+A body with a dig site can't be removed.
+= Nie można usunąć ciała ze stanowiskiem wykopalisk.
+
+A body that events or the story use can't be removed.
+= Nie można usunąć ciała używanego przez wydarzenia lub fabułę.
+
+Remove its moons first.
+= Najpierw usuń jego księżyce.
+
+Stars and special bodies can't be removed.
+= Nie można usuwać gwiazd ani ciał specjalnych.
+
+Cut
+= Przetnij
+
+Take this body out of the system
+= Usuń to ciało z układu
+
+New moon of {0}
+= Nowy księżyc: {0}
+
+New planet
+= Nowa planeta
+
+Don't add this body
+= Nie dodawaj tego ciała
+
+Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them.
+= Usunąć można tylko zwykłe ciała: nie gwiazdy, kolonie ani ciała ze stacją, megastrukturą, anomalią, stanowiskiem wykopalisk lub rolą w fabule. Nowe ciało zaczyna bez złóż i dostaje nazwę od swojego układu lub planety, tak jak w grze.
+
+{0} (the star)
+= {0} (gwiazda)
+
+Add a body:
+= Dodaj ciało:
+
+Orbit
+= Orbita
+
+How far from the star, or from the planet for a moon
+= Odległość od gwiazdy, a dla księżyca od planety
+
+Around
+= Wokół
+
+Add this body to the system
+= Dodaj to ciało do układu
+
+{0} deposits
+= Złoża: {0}
+

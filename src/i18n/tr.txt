@@ -38132,3 +38132,78 @@ The count of each item you can carry, from 0 to 99. Key items are left out. Not 
 
 Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
 = Yen, seviye, tecrübe, sosyal istatistikler, kullanımdaki Persona yuvaları (seviye, tecrübe, istatistikler, beceriler) ve eşya sayıları. İlgili .binslot dosyasının sağlama toplamı kaydederken güncellenir. Anahtar eşyalar dahil değildir.
+
+# src/game_ui/stellaris.rs
+
+A megastructure stands on this body, so its class stays.
+= Bu gök cisminde bir megayapı var, bu yüzden sınıfı değişmez.
+
+A colony's class can only move between the habitable classes, and this isn't one of them.
+= Bir koloninin sınıfı yalnızca yaşanabilir sınıflar arasında değişebilir ve bu onlardan biri değil.
+
+Stars, habitats, ring worlds and other built or special bodies keep their class.
+= Yıldızlar, habitatlar, halka dünyalar ve diğer inşa edilmiş ya da özel gök cisimleri sınıflarını korur.
+
+A colonised or occupied body can't be removed.
+= Kolonileşmiş ya da işgal edilmiş bir gök cismi kaldırılamaz.
+
+A body with a megastructure can't be removed.
+= Megayapısı olan bir gök cismi kaldırılamaz.
+
+A body with a station or orbital defences can't be removed.
+= İstasyonu ya da yörünge savunması olan bir gök cismi kaldırılamaz.
+
+A body with an anomaly can't be removed.
+= Anomalisi olan bir gök cismi kaldırılamaz.
+
+A body with a dig site can't be removed.
+= Kazı alanı olan bir gök cismi kaldırılamaz.
+
+A body that events or the story use can't be removed.
+= Olayların ya da hikâyenin kullandığı bir gök cismi kaldırılamaz.
+
+Remove its moons first.
+= Önce uydularını kaldırın.
+
+Stars and special bodies can't be removed.
+= Yıldızlar ve özel gök cisimleri kaldırılamaz.
+
+Cut
+= Kes
+
+Take this body out of the system
+= Bu gök cismini sistemden çıkar
+
+New moon of {0}
+= {0} için yeni uydu
+
+New planet
+= Yeni gezegen
+
+Don't add this body
+= Bu gök cismini ekleme
+
+Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them.
+= Yalnızca sıradan gök cisimleri kaldırılabilir: yıldızlar, koloniler ya da istasyonu, megayapısı, anomalisi, kazı alanı olan veya hikâyede rolü bulunan cisimler kaldırılamaz. Yeni bir gök cismi yataksız başlar ve oyundaki gibi sistemine ya da gezegenine göre adlandırılır.
+
+{0} (the star)
+= {0} (yıldız)
+
+Add a body:
+= Gök cismi ekle:
+
+Orbit
+= Yörünge
+
+How far from the star, or from the planet for a moon
+= Yıldıza uzaklık, uydu için gezegene uzaklık
+
+Around
+= Etrafında
+
+Add this body to the system
+= Bu gök cismini sisteme ekle
+
+{0} deposits
+= {0} yatak
+

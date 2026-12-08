@@ -75,6 +75,12 @@ const RULES: &[Rule] = &[
         note: "Edited stats or items can get an account banned if you play online. Edit offline saves only.",
     },
     Rule {
+        kind: "stellaris",
+        keys: &["level"],
+        not: &[],
+        note: "Stellaris leaders go from level 1 to 10, so the editor keeps a leader's level in that range.",
+    },
+    Rule {
         kind: "borderlands",
         keys: &["level", "xp", "experience", "badass"],
         not: &["name", "text"],

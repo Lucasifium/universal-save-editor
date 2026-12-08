@@ -38213,3 +38213,78 @@ The count of each item you can carry, from 0 to 99. Key items are left out. Not 
 
 Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
 = 円、レベル、経験値、社会ステータス、使用中のペルソナ枠(レベル、経験値、ステータス、スキル)、アイテム数。保存時に対応する.binslotファイルのチェックサムが更新されます。キーアイテムは含まれません。
+
+# src/game_ui/stellaris.rs
+
+A megastructure stands on this body, so its class stays.
+= この天体にはメガストラクチャーがあるため、クラスは変わりません。
+
+A colony's class can only move between the habitable classes, and this isn't one of them.
+= 植民地のクラスは居住可能なクラスの間でのみ変更でき、これはその1つではありません。
+
+Stars, habitats, ring worlds and other built or special bodies keep their class.
+= 恒星、ハビタット、リングワールドなど建造された特殊な天体はクラスが変わりません。
+
+A colonised or occupied body can't be removed.
+= 植民・占領されている天体は削除できません。
+
+A body with a megastructure can't be removed.
+= メガストラクチャーのある天体は削除できません。
+
+A body with a station or orbital defences can't be removed.
+= ステーションや軌道防衛のある天体は削除できません。
+
+A body with an anomaly can't be removed.
+= アノマリーのある天体は削除できません。
+
+A body with a dig site can't be removed.
+= 発掘地のある天体は削除できません。
+
+A body that events or the story use can't be removed.
+= イベントやストーリーで使われる天体は削除できません。
+
+Remove its moons first.
+= 先に衛星を削除してください。
+
+Stars and special bodies can't be removed.
+= 恒星と特殊な天体は削除できません。
+
+Cut
+= 切断
+
+Take this body out of the system
+= この天体を星系から削除
+
+New moon of {0}
+= {0} の新しい衛星
+
+New planet
+= 新しい惑星
+
+Don't add this body
+= この天体を追加しない
+
+Only ordinary bodies can be removed: not stars, colonies, or bodies with a station, megastructure, anomaly, dig site or a part in the story. A new body starts without deposits and is named after its system or planet, as the game names them.
+= 削除できるのは通常の天体だけです。恒星、植民地、ステーション・メガストラクチャー・アノマリー・発掘地のある天体、ストーリーに関わる天体は削除できません。新しい天体は資源なしで始まり、ゲームと同じく星系や惑星にちなんで命名されます。
+
+{0} (the star)
+= {0}（恒星）
+
+Add a body:
+= 天体を追加:
+
+Orbit
+= 軌道
+
+How far from the star, or from the planet for a moon
+= 恒星からの距離（衛星の場合は惑星からの距離）
+
+Around
+= 周回先
+
+Add this body to the system
+= この天体を星系に追加
+
+{0} deposits
+= 資源 {0} 件
+

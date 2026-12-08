@@ -205,11 +205,15 @@ impl App {
             if droppable {
                 ui.horizontal_wrapped(|ui| {
                     ui.weak(tr("Untick a change to leave it out of this save."));
-                    if kept < r.lines.len() && crate::widgets::small_button(ui, tr("Tick all")).clicked() {
-                        all = true;
-                    }
-                    if kept > 0 && r.lines.len() > 1 && crate::widgets::small_button(ui, tr("Untick all")).clicked() {
-                        none = true;
+                    // Both always there (greyed when they'd do nothing), so ticking a box never
+                    // moves the rows under the pointer.
+                    if r.lines.len() > 1 {
+                        if ui.add_enabled_ui(kept < r.lines.len(), |ui| crate::widgets::small_button(ui, tr("Tick all"))).inner.clicked() {
+                            all = true;
+                        }
+                        if ui.add_enabled_ui(kept > 0, |ui| crate::widgets::small_button(ui, tr("Untick all"))).inner.clicked() {
+                            none = true;
+                        }
                     }
                 });
             }
@@ -258,8 +262,10 @@ impl App {
             if let Some(c) = crate::cloud::service_for(&r.path) {
                 ui.weak(trf("This save is in a folder that {0} syncs. If it asks which copy to keep, choose the local one.", &[&c]));
             }
-            if kept < r.lines.len() {
-                ui.weak(if kept == 0 { tr("Nothing is ticked, so saving puts every change back and writes nothing.") } else { tr("Unticked changes are put back before saving. Undo brings them back.") });
+            if droppable {
+                // The line keeps its place while everything is ticked, so the dialog doesn't grow.
+                let text = if kept == 0 { tr("Nothing is ticked, so saving puts every change back and writes nothing.") } else { tr("Unticked changes are put back before saving. Undo brings them back.") };
+                ui.add_visible(kept < r.lines.len(), egui::Label::new(RichText::new(text).weak()));
             }
             #[cfg(target_arch = "wasm32")]
             let web_note = super::in_place::save_note(self.doc.as_ref().is_some_and(|d| d.handle.is_some() && d.path == r.path));
