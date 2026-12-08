@@ -492,10 +492,11 @@ fn fixtures(ctx: &egui::Context) -> Vec<Fixture> {
     }
     let mut decoded: Vec<(Game, Decoded)> = samples().into_iter().filter_map(|(b, n)| sample(b, n)).collect();
     for &g in HAND {
-        // Every sample of the screen (a character and a profile both): the first keeps the
-        // screen's name, the others are numbered.
+        // Borderlands 3 and Wonderlands draw a character and a profile, so every sample of theirs
+        // is checked (the first keeps the screen's name, the others are numbered); other screens
+        // take their first.
         let mut n = 0usize;
-        while let Some(k) = decoded.iter().position(|(dg, _)| *dg == g) {
+        while let Some(k) = decoded.iter().position(|(dg, _)| *dg == g).filter(|_| n == 0 || matches!(g, Game::Borderlands3 | Game::Wonderlands)) {
             let (_, d) = decoded.remove(k);
             n += 1;
             let name = if n == 1 { screen_name(g) } else { format!("{} ({n})", screen_name(g)) };

@@ -416,11 +416,7 @@ fn show_profile(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     panel(ui, "Bank and lost loot", |ui| {
-        egui::Grid::new("bl3p_sdu").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
-            for k in keys(cx, "/SDU upgrades") {
-                cx.grid_row(ui, &k, &join("/SDU upgrades", &k), 56.0);
-            }
-        });
+        sdu_row(ui, cx);
         ui.weak(tr("Bank SDUs go up to 28 and lost loot SDUs up to 10."));
     });
     cosmetics_panel(ui, cx, tr("Unlocking adds every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket the game had in its last update to this profile, marked as new. Cosmetics from DLC you don't own stay locked in the game until you buy it."));
@@ -433,6 +429,18 @@ fn show_profile(ui: &mut Ui, cx: &mut GameCtx) {
     add_gear_panel(ui, cx, crate::i18n::tx("Add gear to the bank"), tr("Paste one or more codes, such as BL3(AwAAAAB…)"), crate::fmt::bl3_gear::import_codes, crate::i18n::tx("{0} item(s) will be put in the bank when you save."));
 }
 
+/// The profile's bank and lost loot SDU levels, side by side.
+fn sdu_row(ui: &mut Ui, cx: &mut GameCtx) {
+    ui.horizontal_wrapped(|ui| {
+        for k in keys(cx, "/SDU upgrades") {
+            let p = join("/SDU upgrades", &k);
+            cx.label(ui, &k, &p);
+            cx.editor(ui, &p, 56.0);
+            ui.add_space(14.0);
+        }
+    });
+}
+
 /// Cosmetics: how many of each kind the profile has, and a button to unlock the rest.
 fn cosmetics_panel(ui: &mut Ui, cx: &mut GameCtx, note: &str) {
     let kinds = keys(cx, "/Cosmetics");
@@ -440,7 +448,9 @@ fn cosmetics_panel(ui: &mut Ui, cx: &mut GameCtx, note: &str) {
         return;
     }
     panel(ui, "Cosmetics", |ui| {
-        egui::Grid::new("bl_cosmetics").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+        // A long (translated) kind name wraps on a phone instead of pushing the button past the edge.
+        let label_w = (ui.available_width() - 80.0 - 130.0 - 2.0 * 14.0).max(90.0);
+        egui::Grid::new("bl_cosmetics").num_columns(3).spacing([14.0, 4.0]).max_col_width(label_w).show(ui, |ui| {
             for k in &kinds {
                 let base = join("/Cosmetics", k);
                 let (have, total) = (cx.int(&format!("{base}/Unlocked")).unwrap_or(0), cx.int(&format!("{base}/Total")).unwrap_or(0));
@@ -512,11 +522,7 @@ fn show_wl_profile(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Skeleton keys open the chest in Brighthoof. Each Myth Rank gives a point to spend in the game; the rank can't go below the points already spent, and the experience follows it."));
     });
     panel(ui, "Bank and lost loot", |ui| {
-        egui::Grid::new("wlp_sdu").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
-            for k in keys(cx, "/SDU upgrades") {
-                cx.grid_row(ui, &k, &join("/SDU upgrades", &k), 56.0);
-            }
-        });
+        sdu_row(ui, cx);
         let (bank, lost) = (cx.int("/Bank items").unwrap_or(0), cx.int("/Lost loot").unwrap_or(0));
         ui.weak(trf("Bank SDUs go up to 23 and lost loot SDUs up to 8. The bank holds {0} item(s) and the lost loot machine {1} (shown in the game, not here).", &[&bank, &lost]));
     });
