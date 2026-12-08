@@ -12759,9 +12759,6 @@ Arteria Leaf
 Ascension level
 = Nivel de ascensión
 
-Asgardian Ingot
-= Asgardian Ingot
-
 Ash
 = Ceniza
 
@@ -12882,14 +12879,8 @@ Beast
 Beast Blood
 = Beast Blood
 
-Beast Bones
-= Beast Bones
-
 Beast Liver
 = Beast Liver
-
-Beast Scraps
-= Beast Scraps
 
 Beginner's luck
 = Suerte de principiante
@@ -12918,9 +12909,6 @@ Black Gunpowder
 Blackwood
 = Blackwood
 
-Blazing Embers
-= Blazing Embers
-
 Blood-Tainted Excrement
 = Blood-Tainted Excrement
 
@@ -12938,9 +12926,6 @@ Blue Titanite Slab
 
 Blueprints
 = Planos
-
-Bonded Leather
-= Bonded Leather
 
 Bone Fragment
 = Fragmento de hueso
@@ -13102,9 +13087,6 @@ Casino coins
 
 Cave Moss
 = Cave Moss
-
-Celestial Fossil
-= Celestial Fossil
 
 Chain
 = Cadena
@@ -13277,12 +13259,6 @@ Crystal Cave Moss
 Crystal Heart
 = Crystal Heart
 
-Crystalline Fragment
-= Crystalline Fragment
-
-Crystalline Shard
-= Crystalline Shard
-
 Cunning
 = Astucia
 
@@ -13448,9 +13424,6 @@ Dohatsu-ten's Horn
 Dragon Age: Origins
 = Dragon Age: Origins
 
-Dragon Claw
-= Dragon Claw
-
 Dragon Scale
 = Dragon Scale
 
@@ -13477,9 +13450,6 @@ Drones unlocked
 
 Duration
 = Duración
-
-Dwarven Steel
-= Dwarven Steel
 
 Dye Chestplate
 = Dye Chestplate
@@ -13676,26 +13646,17 @@ Floral Scents
 Flukenest
 = Flukenest
 
-Folkvangr Whetstone
-= Folkvangr Whetstone
-
 Food Poisoning
 = Intoxicación alimentaria
 
 Foraging
 = Recolección
 
-Forged Iron
-= Forged Iron
-
 Former Geophysics Research Lab
 = Former Geophysics Research Lab
 
 Formic Rock
 = Formic Rock
-
-Fortified Remnants
-= Fortified Remnants
 
 Four-Toed Fowl Foot
 = Four-Toed Fowl Foot
@@ -13781,14 +13742,8 @@ Germs
 Glacier
 = Glaciar
 
-Gleaming Crystal
-= Gleaming Crystal
-
 Glintstone Firefly
 = Glintstone Firefly
-
-Glowing Embers
-= Glowing Embers
 
 Glowing Womb
 = Glowing Womb
@@ -13928,9 +13883,6 @@ Hard
 Hard Ass
 = Hard Ass
 
-Hardened Remnants
-= Hardened Remnants
-
 Hardmode
 = Modo difícil
 
@@ -14001,9 +13953,6 @@ Hollow Knight
 
 Hollow Knight: Silksong
 = Hollow Knight: Silksong
-
-Honed Metal
-= Honed Metal
 
 Hook
 = Gancho
@@ -14272,9 +14221,6 @@ Lumafly Lantern
 Lumina from Colours of Lumina
 = Lumina from Colours of Lumina
 
-Luminous Alloy
-= Luminous Alloy
-
 Lump of Fat Wax
 = Lump of Fat Wax
 
@@ -14515,9 +14461,6 @@ Nerd Stuff
 New Game+
 = Nueva partida+
 
-Nidavellir Core
-= Nidavellir Core
-
 No item matches.
 = Ningún objeto coincide.
 
@@ -14556,12 +14499,6 @@ Old Fang
 
 Only Final Fantasy VII Rebirth has crafting materials.
 = Solo Final Fantasy VII Rebirth tiene materiales de fabricación.
-
-Only Half-Life: Alyx has a crafting material (resin).
-= Solo Half-Life: Alyx tiene un material de fabricación (resina).
-
-Only KOTOR II's party table has components and chemicals.
-= Solo la tabla de grupo de KOTOR II tiene componentes y sustancias químicas.
 
 Ooze
 = Cieno
@@ -14649,9 +14586,6 @@ Pet
 
 Pet dye
 = Tinte de mascota
-
-Petrified Bones
-= Petrified Bones
 
 Petrified Dragon Bone
 = Petrified Dragon Bone
@@ -14746,9 +14680,6 @@ Proteins
 Psi
 = Psi
 
-Purified Crystalline
-= Purified Crystalline
-
 Purple suit
 = Traje morado
 
@@ -14799,9 +14730,6 @@ Random seed
 
 Ravenclaw
 = Ravenclaw
-
-Rawhide
-= Cuero crudo
 
 Reagents
 = Reactivos
@@ -15010,9 +14938,6 @@ Shell Shards
 Shepard
 = Shepard
 
-Shining Crystal
-= Shining Crystal
-
 Shinjiro
 = Shinjiro
 
@@ -15061,9 +14986,6 @@ Sites of Grace
 Size
 = Tamaño
 
-Skap Slag
-= Skap Slag
-
 Skill 
 = Habilidad 
 
@@ -15084,9 +15006,6 @@ Skills known
 
 Skip
 = Omitir
-
-Slag Deposits
-= Depósitos de escoria
 
 Slay the Spire
 = Slay the Spire
@@ -15114,9 +15033,6 @@ Small Arms
 
 Smoldering Butterfly
 = Smoldering Butterfly
-
-Smoldering Embers
-= Smoldering Embers
 
 Sneaky Shit
 = Sneaky Shit
@@ -15154,9 +15070,6 @@ Souls
 Sound volume (0–1)
 = Volumen del sonido (0–1)
 
-Sovereign Coals
-= Sovereign Coals
-
 Sp. Atk
 = At. Esp.
 
@@ -15165,9 +15078,6 @@ Sp. Def
 
 Space trading unlocked
 = Comercio espacial desbloqueado
-
-Sparkling Crystal
-= Sparkling Crystal
 
 Spawn
 = Aparición
@@ -15286,9 +15196,6 @@ Stellaris save
 Stone
 = Piedra
 
-Stonewood
-= Stonewood
-
 Storm
 = Tormenta
 
@@ -15357,9 +15264,6 @@ Temperature
 
 Tempered Iron
 = Tempered Iron
-
-Tempered Remnants
-= Tempered Remnants
 
 Terminal
 = Terminal
@@ -15628,9 +15532,6 @@ When you die
 Whetstone
 = Piedra de afilar
 
-Whispering Slab
-= Whispering Slab
-
 White Titanite Chunk
 = White Titanite Chunk
 
@@ -15672,9 +15573,6 @@ Yakuza 0 save
 
 Yakuza Kiwami save
 = Partida de Yakuza Kiwami
-
-Ydalir Timber
-= Ydalir Timber
 
 Year
 = Año
