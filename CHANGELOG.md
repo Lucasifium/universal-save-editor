@@ -9,6 +9,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - The Save changes list keeps its rows in place when a change is ticked or unticked, and an error from a failed save is cleared once a later save works
 - Slime Rancher: the vacpack upgrades (health, energy, tank size, jetpack, run, treasure cracker and more) can be switched on or off, and the items and counts in the vacpack slots and the ranch's storage slots can be changed by item name; not yet tried in the game
 - Persona 4 Golden: every Persona slot in use (level, experience, stats and skills by name) and item counts by name in tabs by category
+- Fixed: Persona 4 Golden saves from the PC game now open on the Persona 4 Golden screen (they were not recognised before)
 - Black Myth: Wukong: item counts with names, a Max crafting materials button for herbs and materials (limit 999), and spirits, curios, gourds and vessels you don't have yet can be added; not yet tried in the game
 - Borderlands 3 profile: unlock every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket, kind by kind
 - Tiny Tina's Wonderlands: hero stats, Lost Souls and the chaos level (up to the highest unlocked); gold and moon orbs stop at the game's own caps
