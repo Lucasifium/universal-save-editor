@@ -3,6 +3,7 @@
 pub mod bethesda;
 pub mod borderlands;
 pub mod bl_serial;
+pub mod bl3_cosmetics;
 pub mod bl3_gear;
 pub mod borderlands3;
 pub mod sii;

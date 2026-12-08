@@ -28067,8 +28067,8 @@ Game screen: house gold and food, adventure coins and food, the current day and 
 Game screen: how many episodes of each of the three games are unlocked, the volumes and the window size. Checked on a real save, not yet tried in the game
 = ゲーム画面: 3 つのゲームそれぞれでアンロックされているエピソード数、音量、ウィンドウサイズ。実際のセーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= ゲーム画面: レベルと経験値 (40 まで)、スキルポイント、ゴールド、ムーンオーブ、弾薬。ギアは一覧表示のみ (スロット、お気に入り/ジャンク) で、編集はできません。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
+Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic (profile checked on made-up files only, as no public one was found). Encrypted again on save. Edited saves not yet tried in the game
+= ゲーム画面: レベルと経験値 (40 まで)、スキルポイント、ゴールド (20 億まで)、ムーンオーブ (16,000 まで)、ロストソウル、6 つのヒーローステータス (1〜30)、解放済みの最高値までのカオスレベル、弾薬。ギアは一覧表示のみ (スロット、お気に入り/ジャンク) で、編集はできません。プロファイル (profile.sav): スケルトンキー、ミスランク、銀行と落とし物の SDU、全コスメティックの解放 (公開されたプロファイルが見つからないため、作成したファイルでのみ確認)。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
 
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = ゲーム画面: レベル、XP、ハートと熱情、教団の信仰、レベルと教義レベル、アイテム名別のインベントリ。木材、石、骨、草、板、石ブロック、ゴールド、クリスタルの破片、蜘蛛の糸、貝殻を 999 まで増やす「クラフト素材を最大に」ボタン付き (推定値)。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
@@ -29888,9 +29888,6 @@ Kiryu's money and the experience he hasn't spent yet.
 
 Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first.
 = 桐生のお金、ホステスクラブのお金、経験値。セーブにチェックサムはありません。先にゲームを閉じてください。
-
-Level (set through experience), skill points, money, Eridium (moon orbs), ammo and SDU levels can be changed; the save is encrypted again when you save. \n         Items are shown, not edited. Turn off cloud saves for the game first, or the old save may come back.
-= レベル（経験値で設定）、スキルポイント、お金、Eridium（ムーンオーブ）、弾薬、SDU レベルを変更できます。保存時にセーブは再び暗号化されます。\nアイテムは表示のみで編集できません。先にゲームのクラウドセーブをオフにしないと、古いセーブが戻ることがあります。
 
 Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is \n         scrambled again and its checksum updated when you save.
 = レベル、経験値、名声、ゴールド、未使用ポイント、4つのステータス、体力、マナ、アイテムスタック。保存時にセーブは\n再びスクランブルされ、チェックサムが更新されます。
@@ -37228,8 +37225,8 @@ Each code's check and version are tested before it's added. A code can still hol
 Forget the codes added so far.
 = これまでに追加したコードを取り消します。
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
-= ゲーム画面: レベルと経験値、スキルポイント、所持金、Eridium、弾薬、SDU レベル。装備は名前、レアリティ、メーカー付きで表示: 各アイテムのレベル変更、装備していない装備の削除、BL3(…) 装備コードのコピー、コードからの装備追加。プロフィール (profile.sav): ゴールデン、ダイヤモンド、Vault Card のキー、Guardian Rank トークン、銀行と落とし物の SDU、銀行の装備も同じように。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, bank gear the same way, and unlocking every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket. Encrypted again on save. Edited saves not yet tried in the game
+= ゲーム画面: レベルと経験値、スキルポイント、所持金、Eridium、弾薬、SDU レベル。装備は名前、レアリティ、メーカー付きで表示: 各アイテムのレベル変更、装備していない装備の削除、BL3(…) 装備コードのコピー、コードからの装備追加。プロフィール (profile.sav): ゴールデン、ダイヤモンド、Vault Card のキー、Guardian Rank トークン、銀行と落とし物の SDU、銀行の装備も同じように、さらにキャラクタースキン、頭部、ECHO テーマ、エモート、部屋の装飾、武器スキン、トリンケットのすべてを解放。保存時に再び暗号化します。編集したセーブはゲームではまだ試していません
 
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
 = ゲーム画面: レベル、経験値、スキルポイント、所持金、Eridium、Seraph クリスタルと Torgue トークン、弾薬と弾薬 SDU、バックパックと銀行の SDU (増える枠数付き)、武器スロット、クリアした周回 (True と Ultimate Vault Hunter Mode が開きます)。バックパックと銀行の装備: 各アイテムのレベル変更、装備していない装備の削除、BL2(…) 装備コードのコピー、コードからの装備追加。保存時にパッキングとチェックサムを作り直します。編集したセーブはゲームではまだ試していません
@@ -38422,3 +38419,83 @@ Gourds
 
 Vessels
 = 法宝
+
+# src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
+Bank SDUs go up to 23 and lost loot SDUs up to 8. The bank holds {0} item(s) and the lost loot machine {1} (shown in the game, not here).
+= 銀行の SDU は 23 まで、落とし物の SDU は 8 までです。銀行には {0} 個、落とし物マシンには {1} 個のアイテムがあります（ゲーム内で表示され、ここには表示されません）。
+
+Chaos
+= カオス
+
+Character skins
+= キャラクタースキン
+
+Cosmetics
+= コスメティック
+
+Customizations
+= カスタマイズ
+
+ECHO themes
+= ECHO テーマ
+
+Each stat goes from 1 to 30 (a new character has 10); the backstory and Myth Rank add theirs on top in the game.
+= 各ステータスは 1〜30 です（新しいキャラクターは 10）。ゲーム内では生い立ちとミスランクの分が上乗せされます。
+
+Emotes
+= エモート
+
+Heads
+= 頭部
+
+Hero stats
+= ヒーローステータス
+
+Highest unlocked
+= 解放済みの最高値
+
+Keys, Guardian Rank tokens, bank and lost loot SDU levels and bank gear can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Close the game first, and turn off cloud saves for it, or the old profile may come back.
+= 鍵、ガーディアンランクのトークン、銀行と落とし物の SDU レベル、銀行の装備を変更でき、すべてのコスメティックを解放できます。保存時にプロファイルは再び暗号化されます。先にゲームを終了し、クラウドセーブをオフにしてください。そうしないと古いプロファイルが戻ることがあります。
+
+Level (set through experience), skill points, gold, moon orbs, Lost Souls, hero stats, the chaos level (up to the highest unlocked), ammo and SDU levels can be changed; the save is encrypted again when you save. Items are shown, not edited. Turn off cloud saves for the game first, or the old save may come back.
+= レベル（経験値で設定）、スキルポイント、ゴールド、ムーンオーブ、ロストソウル、ヒーローステータス、カオスレベル（解放済みの最高値まで）、弾薬、SDU レベルを変更できます。保存時にセーブは再び暗号化されます。アイテムは表示のみで編集はしません。先にゲームのクラウドセーブをオフにしてください。そうしないと古いセーブが戻ることがあります。
+
+Lost Souls
+= ロストソウル
+
+Moon orbs
+= ムーンオーブ
+
+Myth Rank
+= ミスランク
+
+Room decorations
+= 部屋の装飾
+
+Skeleton keys
+= スケルトンキー
+
+Skeleton keys open the chest in Brighthoof. Each Myth Rank gives a point to spend in the game; the rank can't go below the points already spent, and the experience follows it.
+= スケルトンキーはブライトフーフの宝箱を開けます。ミスランクが 1 上がるごとにゲーム内で使うポイントが 1 つ得られます。ランクは使用済みポイントより下げられず、経験値はランクに合わせて変わります。
+
+Skeleton keys, Myth Rank, bank and lost loot SDU levels can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Bank gear is counted, not shown. Close the game first, and turn off cloud saves for it, or the old profile may come back.
+= スケルトンキー、ミスランク、銀行と落とし物の SDU レベルを変更でき、すべてのコスメティックを解放できます。保存時にプロファイルは再び暗号化されます。銀行の装備は数のみで表示しません。先にゲームを終了し、クラウドセーブをオフにしてください。そうしないと古いプロファイルが戻ることがあります。
+
+The chaos level can be set up to the highest level this character has unlocked; higher levels are unlocked by playing.
+= カオスレベルはこのキャラクターが解放した最高レベルまで設定できます。それより上のレベルはプレイで解放されます。
+
+Unlock all
+= すべて解放
+
+Unlocking adds every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket the game had in its last update to this profile, marked as new. Cosmetics from DLC you don't own stay locked in the game until you buy it.
+= 解放すると、最新アップデート時点でゲームにあるキャラクタースキン、頭部、ECHO テーマ、エモート、部屋の装飾、武器スキン、トリンケットがすべて新着としてこのプロファイルに追加されます。所有していない DLC のコスメティックは、購入するまでゲーム内でロックされたままです。
+
+Unlocking adds every customization the game had in its last update to this profile, marked as new. Cosmetics from DLC you don't own stay locked in the game until you buy it.
+= 解放すると、最新アップデート時点でゲームにあるカスタマイズがすべて新着としてこのプロファイルに追加されます。所有していない DLC のコスメティックは、購入するまでゲーム内でロックされたままです。
+
+Weapon skins
+= 武器スキン
+
+Weapon trinkets
+= 武器トリンケット
+

@@ -28040,8 +28040,8 @@ Game screen: house gold and food, adventure coins and food, the current day and 
 Game screen: how many episodes of each of the three games are unlocked, the volumes and the window size. Checked on a real save, not yet tried in the game
 = 游戏界面：三个游戏各自已解锁的章节数、音量和窗口大小。已在真实存档上检查，尚未在游戏中测试
 
-Game screen: level and experience (to 40), skill points, gold, moon orbs and ammo; gear is listed (slot, favourite/junk), not edited. Encrypted again on save. Edited saves not yet tried in the game
-= 游戏界面：等级和经验（最高 40 级）、技能点、金币、moon orbs 和弹药；装备只列出（栏位、收藏/垃圾标记），不可编辑。保存时会重新加密。编辑后的存档尚未在游戏中测试
+Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic (profile checked on made-up files only, as no public one was found). Encrypted again on save. Edited saves not yet tried in the game
+= 游戏界面：等级和经验（最高 40 级）、技能点、金币（最多 20 亿）、月之宝珠（最多 16,000）、迷失之魂、六项英雄属性（1 到 30）、最高到已解锁等级的混乱等级和弹药；装备只列出（栏位、收藏/垃圾标记），不可编辑。档案（profile.sav）：骷髅钥匙、神话等级、银行和失物招领 SDU，以及解锁全部外观（因未找到公开档案，档案只用构造的文件检查过）。保存时会重新加密。编辑后的存档尚未在游戏中测试
 
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name, with a Max crafting materials button that fills lumber, stone, bones, grass, planks, stone blocks, gold, crystal shards, spider silk and shells to 999 (an estimate). Checked on a public sample save, not yet tried in the game
 = 游戏界面：等级、XP、心和 fervour、教团信仰、等级和教义等级，以及按物品名称列出的物品栏，并带有“制作材料拉满”按钮，可将木材、石头、骨头、草、木板、石砖、金子、水晶碎片、蜘蛛丝和贝壳补满至 999（为估计值）。已在公开的样本存档上检查，尚未在游戏中测试
@@ -29861,9 +29861,6 @@ Kiryu's money and the experience he hasn't spent yet.
 
 Kiryu's money, the hostess club's money and his experience. The save has no checksum; close the game first.
 = Kiryu 的金钱、女公关俱乐部的金钱和他的经验。存档没有校验和；请先关闭游戏。
-
-Level (set through experience), skill points, money, Eridium (moon orbs), ammo and SDU levels can be changed; the save is encrypted again when you save. \n         Items are shown, not edited. Turn off cloud saves for the game first, or the old save may come back.
-= 可以更改等级（通过经验设置）、技能点、金钱、Eridium（月球球）、弹药和 SDU 等级；保存时存档会再次加密。\n         物品只显示，不可编辑。请先关闭该游戏的云存档，否则旧存档可能会回来。
 
 Level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks. The save is \n         scrambled again and its checksum updated when you save.
 = 等级、经验、名声、金币、未分配点数、四项属性、生命、法力和物品堆。保存时存档会再次\n         打乱并更新其校验和。
@@ -37197,8 +37194,8 @@ Each code's check and version are tested before it's added. A code can still hol
 Forget the codes added so far.
 = 放弃目前已添加的代码。
 
-Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, and bank gear the same way. Encrypted again on save. Edited saves not yet tried in the game
-= 游戏界面：等级和经验、技能点、金钱、Eridium、弹药和 SDU 等级；装备显示名称、稀有度和制造商：可更改每件物品的等级、移除未装备的装备、复制 BL3(…) 装备代码以及从代码添加装备。档案（profile.sav）：金色、钻石和 Vault Card 钥匙、Guardian Rank 代币、银行和失物 SDU，以及以同样方式处理的银行装备。保存时会重新加密。编辑后的存档尚未在游戏中测试
+Game screen: level and experience, skill points, money, Eridium, ammo and SDU levels; gear by name, rarity and maker: change each item's level, remove gear that isn't equipped, copy BL3(…) gear codes and add gear from codes. The profile (profile.sav): golden, diamond and Vault Card keys, Guardian Rank tokens, bank and lost loot SDUs, bank gear the same way, and unlocking every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket. Encrypted again on save. Edited saves not yet tried in the game
+= 游戏界面：等级和经验、技能点、金钱、Eridium、弹药和 SDU 等级；装备显示名称、稀有度和制造商：可更改每件物品的等级、移除未装备的装备、复制 BL3(…) 装备代码以及从代码添加装备。档案（profile.sav）：金色、钻石和 Vault Card 钥匙、Guardian Rank 代币、银行和失物 SDU，以同样方式处理的银行装备，以及解锁全部角色皮肤、头部、ECHO 主题、表情、房间装饰、武器皮肤和挂饰。保存时会重新加密。编辑后的存档尚未在游戏中测试
 
 Game screen: level, experience, skill points, money, Eridium, Seraph crystals and Torgue tokens, ammo and ammo SDUs, the backpack and bank SDUs (with the room they give), weapon slots and playthroughs completed (which opens True and Ultimate Vault Hunter Mode); gear in the backpack and bank: change each item's level, remove gear that isn't equipped, copy BL2(…) gear codes and add gear from codes. Packing and checksums are redone on save. Edited saves not yet tried in the game
 = 游戏界面：等级、经验、技能点、金钱、Eridium、Seraph 水晶和 Torgue 代币、弹药和弹药 SDU、背包和银行 SDU（及其提供的空间）、武器栏位和已完成的周目（解锁 True 和 Ultimate Vault Hunter Mode）；背包和银行中的装备：可更改每件物品的等级、移除未装备的装备、复制 BL2(…) 装备代码以及从代码添加装备。保存时会重做打包和校验和。编辑后的存档尚未在游戏中测试
@@ -38391,3 +38388,83 @@ Gourds
 
 Vessels
 = 法宝
+
+# src/fmt/borderlands3.rs + game_ui borderlands (profiles, Wonderlands)
+Bank SDUs go up to 23 and lost loot SDUs up to 8. The bank holds {0} item(s) and the lost loot machine {1} (shown in the game, not here).
+= 银行 SDU 最高 23 级，失物招领 SDU 最高 8 级。银行里有 {0} 件物品，失物招领机里有 {1} 件（在游戏中显示，此处不显示）。
+
+Chaos
+= 混乱
+
+Character skins
+= 角色皮肤
+
+Cosmetics
+= 外观
+
+Customizations
+= 自定义外观
+
+ECHO themes
+= ECHO 主题
+
+Each stat goes from 1 to 30 (a new character has 10); the backstory and Myth Rank add theirs on top in the game.
+= 每项属性为 1 到 30（新角色为 10）；游戏中背景故事和神话等级会再加上各自的数值。
+
+Emotes
+= 表情
+
+Heads
+= 头部
+
+Hero stats
+= 英雄属性
+
+Highest unlocked
+= 已解锁的最高等级
+
+Keys, Guardian Rank tokens, bank and lost loot SDU levels and bank gear can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Close the game first, and turn off cloud saves for it, or the old profile may come back.
+= 可以修改钥匙、守护者等级代币、银行和失物招领 SDU 等级以及银行装备，并解锁全部外观；保存时会重新加密档案。请先关闭游戏并关闭它的云存档，否则旧档案可能会恢复。
+
+Level (set through experience), skill points, gold, moon orbs, Lost Souls, hero stats, the chaos level (up to the highest unlocked), ammo and SDU levels can be changed; the save is encrypted again when you save. Items are shown, not edited. Turn off cloud saves for the game first, or the old save may come back.
+= 可以修改等级（通过经验设置）、技能点、金币、月之宝珠、迷失之魂、英雄属性、混乱等级（最高到已解锁的等级）、弹药和 SDU 等级；保存时会重新加密存档。物品只显示，不编辑。请先关闭游戏的云存档，否则旧存档可能会恢复。
+
+Lost Souls
+= 迷失之魂
+
+Moon orbs
+= 月之宝珠
+
+Myth Rank
+= 神话等级
+
+Room decorations
+= 房间装饰
+
+Skeleton keys
+= 骷髅钥匙
+
+Skeleton keys open the chest in Brighthoof. Each Myth Rank gives a point to spend in the game; the rank can't go below the points already spent, and the experience follows it.
+= 骷髅钥匙可打开光明蹄的宝箱。每个神话等级会给一点可在游戏中分配的点数；等级不能低于已花费的点数，经验会随等级调整。
+
+Skeleton keys, Myth Rank, bank and lost loot SDU levels can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Bank gear is counted, not shown. Close the game first, and turn off cloud saves for it, or the old profile may come back.
+= 可以修改骷髅钥匙、神话等级、银行和失物招领 SDU 等级，并解锁全部外观；保存时会重新加密档案。银行装备只计数，不显示。请先关闭游戏并关闭它的云存档，否则旧档案可能会恢复。
+
+The chaos level can be set up to the highest level this character has unlocked; higher levels are unlocked by playing.
+= 混乱等级最高可设为该角色已解锁的最高等级；更高等级需要通过游戏解锁。
+
+Unlock all
+= 全部解锁
+
+Unlocking adds every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket the game had in its last update to this profile, marked as new. Cosmetics from DLC you don't own stay locked in the game until you buy it.
+= 解锁会把游戏最后一次更新时的所有角色皮肤、头部、ECHO 主题、表情、房间装饰、武器皮肤和挂饰加入此档案，并标记为新。未拥有的 DLC 外观在购买前仍会在游戏中保持锁定。
+
+Unlocking adds every customization the game had in its last update to this profile, marked as new. Cosmetics from DLC you don't own stay locked in the game until you buy it.
+= 解锁会把游戏最后一次更新时的所有自定义外观加入此档案，并标记为新。未拥有的 DLC 外观在购买前仍会在游戏中保持锁定。
+
+Weapon skins
+= 武器皮肤
+
+Weapon trinkets
+= 武器挂饰
+

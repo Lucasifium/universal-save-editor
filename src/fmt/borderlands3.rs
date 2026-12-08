@@ -143,7 +143,7 @@ struct Layout {
     len_at: usize,
     /// A Tiny Tina's Wonderlands save.
     wl: bool,
-    /// A Borderlands 3 profile (`profile.sav`) rather than a character.
+    /// A profile (`profile.sav`) rather than a character.
     profile: bool,
 }
 
@@ -171,8 +171,11 @@ fn layout(d: &[u8]) -> Option<Layout> {
         return None;
     }
     let (kind, at) = fstring(at + 8 + count * 20)?;
-    let wl = kind == "BPSaveGame_Default_C" && build.starts_with("DAFFODIL");
-    let profile = kind == "BP_DefaultOakProfile_C" && build.starts_with("OAK");
+    let daffodil = build.starts_with("DAFFODIL");
+    // A Wonderlands profile's save type isn't pinned down; any "…Profile_C" of a
+    // Wonderlands build is taken, and the payload must still read as a profile.
+    let profile = kind == "BP_DefaultOakProfile_C" && build.starts_with("OAK") || daffodil && kind.ends_with("Profile_C");
+    let wl = daffodil && (kind == "BPSaveGame_Default_C" || profile);
     if kind != "OakSaveGame" && !wl && !profile {
         return None;
     }
@@ -359,7 +362,22 @@ enum Target {
     Sdu(usize, i64),
     /// Backpack gear (field 10).
     Gear(Gear),
+    /// Wonderlands hero stat: field number in the hero points (field 50).
+    Hero(u32),
+    /// Wonderlands chaos level of the first playthrough, up to the highest unlocked.
+    Chaos(i64),
 }
+
+/// Wonderlands currencies: gold and moon orbs with the game's caps, and Lost Souls (no
+/// known cap).
+const LOST_SOULS: u64 = 3_866_544_553;
+const WL_GOLD_CAP: i64 = 2_000_000_000;
+const WL_ORBS_CAP: i64 = 16_000;
+
+/// Wonderlands hero stats: field in the hero points, name. Each goes from 1 to 30 before
+/// the backstory and Myth Rank add theirs.
+use crate::i18n::tx;
+const HERO_STATS: [(u32, &str); 6] = [(1, tx("Strength")), (2, tx("Dexterity")), (3, tx("Intelligence")), (4, tx("Wisdom")), (5, tx("Constitution")), (6, tx("Attunement"))];
 
 #[derive(Clone, Debug)]
 struct Bl3Backend {
@@ -378,7 +396,11 @@ impl Bl3Backend {
     fn range(&self, t: &Target) -> (i64, i64) {
         match t {
             Target::Level => (1, max_level(self.wl)),
+            Target::Currency(MONEY) if self.wl => (0, WL_GOLD_CAP),
+            Target::Currency(ERIDIUM) if self.wl => (0, WL_ORBS_CAP),
             Target::Experience | Target::SkillPoints | Target::Currency(_) => (0, i64::from(i32::MAX)),
+            Target::Hero(_) => (1, 30),
+            Target::Chaos(max) => (0, *max),
             Target::Ammo(_) => (0, 99_999),
             Target::Sdu(_, max) => (0, *max),
             Target::Gear(Gear::Level { .. }) => (1, bl3_gear::MAX_LEVEL),
@@ -402,6 +424,8 @@ impl Backend for Bl3Backend {
             Ok(pb::bytes_field(f.num, &msg))
         };
         let mut gear = GearEdits::default();
+        // Hero stats share one field-50 message, rewritten once.
+        let mut hero: Vec<(u32, u64)> = vec![];
         for (leaf, v) in changes {
             let t = &self.targets[*leaf];
             if let Target::Gear(g) = t {
@@ -443,7 +467,23 @@ impl Backend for Bl3Backend {
                     let f = pb::all(&top, 29).nth(*i).ok_or_else(bad)?;
                     patches.add(f.start, f.end, rewrite(&f, 1, &pb::int_field(1, n))?);
                 }
+                Target::Hero(num) => hero.push((*num, n)),
+                Target::Chaos(_) => {
+                    let f = pb::first(&top, 19).ok_or_else(bad)?;
+                    patches.add(f.start, f.end, rewrite(&f, 2, &pb::int_field(2, n))?);
+                }
                 Target::Gear(_) => {}
+            }
+        }
+        if !hero.is_empty() {
+            let f = pb::first(&top, 50);
+            let mut msg = f.as_ref().map_or(Some(vec![]), |f| f.bytes().map(<[u8]>::to_vec)).ok_or_else(bad)?;
+            for (num, n) in hero {
+                msg = pb::replace(&msg, num, &pb::int_field(num, n)).ok_or_else(bad)?;
+            }
+            match f {
+                Some(f) => patches.add(f.start, f.end, pb::bytes_field(50, &msg)),
+                None => patches.add(proto.len(), proto.len(), pb::bytes_field(50, &msg)),
             }
         }
         // Added gear: picked up after everything else, marked as seen.
@@ -573,9 +613,28 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             Some((pb::first(&i, 1)?.int()?, pb::first(&i, 2).and_then(|x| x.int()).unwrap_or(0)))
         })
         .collect();
-    for (hash, label) in [(MONEY, money_label), (ERIDIUM, orb_label)] {
+    let mut kinds = vec![(MONEY, money_label), (ERIDIUM, orb_label)];
+    if wl {
+        kinds.push((LOST_SOULS, tx("Lost Souls")));
+    }
+    for (hash, label) in kinds {
         let n = currencies.iter().find(|c| c.0 == hash).map_or(0, |c| c.1);
         add(&mut view, "Currency", label, n.into(), Some(Target::Currency(hash)));
+    }
+    if wl {
+        let hero = pb::first(&top, 50).and_then(|f| f.bytes()).and_then(pb::fields).unwrap_or_default();
+        for (num, label) in HERO_STATS {
+            // proto3 leaves out a 0; a new character starts at 10.
+            let n = pb::first(&hero, num).and_then(|x| x.int()).unwrap_or(0);
+            add(&mut view, "Hero stats", label, n.into(), Some(Target::Hero(num)));
+        }
+        // Chaos level: changed only up to the highest level the playthrough has unlocked.
+        if let Some(gs) = pb::first(&top, 19).and_then(|f| f.bytes()).and_then(pb::fields) {
+            let int = |n: u32| pb::first(&gs, n).and_then(|x| x.int()).map_or(0, |x| x as i32 as i64);
+            let (level, unlocked) = (int(2), int(4));
+            add(&mut view, "Chaos", "Level", level.into(), (unlocked > 0 && (0..=unlocked).contains(&level)).then_some(Target::Chaos(unlocked)));
+            add(&mut view, "Chaos", "Highest unlocked", unlocked.into(), None);
+        }
     }
 
     let mut seen = Map::new();
@@ -644,8 +703,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     let backend = Bl3Backend { file: Arc::new(d.to_vec()), proto: Arc::new(proto), len_at: lay.len_at, wl, targets };
     let note = if wl {
-        crate::i18n::tx("Level (set through experience), skill points, money, Eridium (moon orbs), ammo and SDU levels can be changed; the save is encrypted again when you save. \
-         Items are shown, not edited. Turn off cloud saves for the game first, or the old save may come back.")
+        crate::i18n::tx("Level (set through experience), skill points, gold, moon orbs, Lost Souls, hero stats, the chaos level (up to the highest unlocked), ammo and SDU levels can be changed; the save is encrypted again when you save. Items are shown, not edited. Turn off cloud saves for the game first, or the old save may come back.")
     } else {
         crate::i18n::tx("Level (set through experience), skill points, money, Eridium, ammo, SDU levels and the level of each piece of gear can be changed, gear can be added from codes or removed; the save is encrypted again when you save. Turn off cloud saves for the game first, or the old save may come back.")
     };
@@ -655,6 +713,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 // ------------------------------------------------------------------ profile
 
 pub const KIND_PROFILE: &str = "Borderlands 3 profile";
+pub const KIND_WL_PROFILE: &str = "Tiny Tina's Wonderlands profile";
 
 /// Key kinds kept in the profile (field 136), by the hash of their inventory category
 /// (`InventoryCategory_GoldenKey` and so on; hashes worked out as bl3-cli-saveedit does).
@@ -665,19 +724,130 @@ const KEYS: [(u64, &str); 5] = [
     (182_401_352, "Vault Card 2 keys"),
     (3_896_398_502, "Vault Card 3 keys"),
 ];
+/// Wonderlands keeps its Skeleton Keys under the golden key's category.
+const WL_KEYS: [(u64, &str); 1] = [(4_031_389_239, tx("Skeleton keys"))];
 
 /// Profile SDUs (field 143): object path, name, highest level.
 const PROFILE_SDUS: [(&str, &str, i64); 2] = [("/Game/Pickups/SDU/SDU_Bank.SDU_Bank", "Bank", 28), ("/Game/Pickups/SDU/SDU_LostLoot.SDU_LostLoot", "Lost loot", 10)];
+const WL_PROFILE_SDUS: [(&str, &str, i64); 2] = [("/Game/Pickups/SDU/SDU_Bank.SDU_Bank", "Bank", 23), ("/Game/Pickups/SDU/SDU_LostLoot.SDU_LostLoot", "Lost loot", 8)];
+
+/// What a cosmetics list names: object paths, or the hashes of weapon customizations.
+#[derive(Clone, Copy, Debug)]
+enum Unlocks {
+    Paths(&'static [&'static str]),
+    Hashes(&'static [u32]),
+}
+
+/// A kind of cosmetic the profile lists in field `field`, and every one the game has.
+#[derive(Debug)]
+struct Cosmetic {
+    label: &'static str,
+    field: u32,
+    list: Unlocks,
+}
+
+use super::bl3_cosmetics as cos;
+/// Character skins, heads, ECHO themes and emotes share field 144, room decorations are
+/// field 147, weapon skins and trinkets field 145 (by hash).
+const BL3_COSMETICS: [Cosmetic; 7] = [
+    Cosmetic { label: tx("Character skins"), field: 144, list: Unlocks::Paths(&cos::PROFILE_SKINS) },
+    Cosmetic { label: tx("Heads"), field: 144, list: Unlocks::Paths(&cos::PROFILE_HEADS) },
+    Cosmetic { label: tx("ECHO themes"), field: 144, list: Unlocks::Paths(&cos::PROFILE_ECHOTHEMES) },
+    Cosmetic { label: tx("Emotes"), field: 144, list: Unlocks::Paths(&cos::PROFILE_EMOTES) },
+    Cosmetic { label: tx("Room decorations"), field: 147, list: Unlocks::Paths(&cos::PROFILE_ROOMDECOS) },
+    Cosmetic { label: tx("Weapon skins"), field: 145, list: Unlocks::Hashes(&cos::PROFILE_WEAPONSKINS) },
+    Cosmetic { label: tx("Weapon trinkets"), field: 145, list: Unlocks::Hashes(&cos::PROFILE_WEAPONTRINKETS) },
+];
+const WL_COSMETICS: [Cosmetic; 1] = [Cosmetic { label: tx("Customizations"), field: 144, list: Unlocks::Paths(&cos::WL_CUSTOMIZATIONS) }];
+
+/// The paths (lower case) and hashes the profile already lists.
+#[derive(Clone, Debug, Default)]
+struct Owned {
+    paths: HashSet<String>,
+    hashes: HashSet<u64>,
+}
+
+impl Owned {
+    fn read(top: &[pb::Field]) -> Owned {
+        let mut o = Owned::default();
+        for num in [144, 147] {
+            o.paths.extend(pb::all(top, num).filter_map(|f| pb::first(&pb::fields(f.bytes()?)?, 2)?.text()).map(|p| p.to_ascii_lowercase()));
+        }
+        // proto3 leaves out a hash of 0.
+        o.hashes.extend(pb::all(top, 145).filter_map(|f| Some(pb::fields(f.bytes()?)?.iter().find(|x| x.num == 1).and_then(|x| x.int()).unwrap_or(0))));
+        o
+    }
+
+    /// The entries of `c` the profile doesn't list yet, encoded as profile fields.
+    fn missing(&self, c: &Cosmetic) -> Vec<Vec<u8>> {
+        match c.list {
+            Unlocks::Paths(list) => list
+                .iter()
+                .filter(|p| !self.paths.contains(&p.to_ascii_lowercase()))
+                .map(|p| {
+                    // is_new, then the path: the game marks it new in the menu.
+                    let mut e = pb::int_field(1, 1);
+                    e.extend(pb::bytes_field(2, p.as_bytes()));
+                    pb::bytes_field(c.field, &e)
+                })
+                .collect(),
+            Unlocks::Hashes(list) => list
+                .iter()
+                .filter(|h| !self.hashes.contains(&u64::from(**h)))
+                .map(|h| {
+                    let mut e = pb::int_field(1, u64::from(*h));
+                    e.extend(pb::int_field(2, 1));
+                    pb::bytes_field(c.field, &e)
+                })
+                .collect(),
+        }
+    }
+
+    fn total(c: &Cosmetic) -> usize {
+        match c.list {
+            Unlocks::Paths(l) => l.len(),
+            Unlocks::Hashes(l) => l.len(),
+        }
+    }
+}
+
+/// Wonderlands Myth Rank: the profile keeps only the experience (field 208, 1). The
+/// formula is ttwl-cli-saveedit's, which may ask a little more experience than the game.
+fn myth_raw(rank: i64) -> i64 {
+    (60.0 * (40.0 + rank as f64).powf(2.3)).ceil() as i64
+}
+
+fn myth_xp(rank: i64) -> i64 {
+    match rank {
+        i64::MIN..=0 => 0,
+        1 => 1,
+        _ => myth_raw(rank) - myth_raw(1),
+    }
+}
+
+fn myth_rank(xp: i64) -> i64 {
+    if xp <= 0 {
+        return 0;
+    }
+    (((xp + myth_raw(1)) as f64 / 60.0).powf(1.0 / 2.3) as i64 - 40).max(0)
+}
+
+/// The highest Myth Rank set here (the game has no cap; this keeps the experience sane).
+const MAX_MYTH_RANK: i64 = 2_000_000;
 
 #[derive(Clone, Debug)]
 enum PTarget {
     Key(u64),
     /// Unspent Guardian Rank tokens; the rank follows (rewards bought plus tokens).
     Tokens,
-    /// Index into `PROFILE_SDUS`.
+    /// Index into the SDU table.
     Sdu(usize),
     /// Bank gear (field 137).
     Gear(Gear),
+    /// Index into the cosmetics table: unlock every one of that kind.
+    Cosmetics(usize),
+    /// Wonderlands Myth Rank; the experience follows.
+    Myth,
 }
 
 #[derive(Clone, Debug)]
@@ -685,20 +855,41 @@ struct ProfileBackend {
     file: Arc<Vec<u8>>,
     proto: Arc<Vec<u8>>,
     len_at: usize,
+    wl: bool,
     targets: Vec<PTarget>,
     /// Tokens spent on Guardian Rank rewards, and the rank as saved.
     rewards: i64,
     rank: i64,
+    /// Myth Rank points spent (the rank can't go below them).
+    myth_spent: i64,
+    owned: Owned,
 }
 
 impl ProfileBackend {
+    fn sdus(&self) -> &'static [(&'static str, &'static str, i64)] {
+        if self.wl {
+            &WL_PROFILE_SDUS
+        } else {
+            &PROFILE_SDUS
+        }
+    }
+
+    fn cosmetics(&self) -> &'static [Cosmetic] {
+        if self.wl {
+            &WL_COSMETICS
+        } else {
+            &BL3_COSMETICS
+        }
+    }
+
     fn range(&self, t: &PTarget) -> (i64, i64) {
         match t {
             PTarget::Key(_) => (0, i64::from(i32::MAX)),
             PTarget::Tokens => (0, i64::from(i32::MAX) - self.rewards),
-            PTarget::Sdu(i) => (0, PROFILE_SDUS[*i].2),
+            PTarget::Sdu(i) => (0, self.sdus()[*i].2),
             PTarget::Gear(Gear::Level { .. }) => (1, bl3_gear::MAX_LEVEL),
-            PTarget::Gear(_) => (0, 1),
+            PTarget::Gear(_) | PTarget::Cosmetics(_) => (0, 1),
+            PTarget::Myth => (self.myth_spent, MAX_MYTH_RANK),
         }
     }
 
@@ -718,6 +909,8 @@ impl Backend for ProfileBackend {
         let top = pb::fields(proto).ok_or_else(bad)?;
         let mut patches = Patches::default();
         let mut gear = GearEdits::default();
+        // New cosmetics, by field: put after the last entry of that field.
+        let mut unlocks: HashMap<u32, Vec<u8>> = HashMap::new();
         for (leaf, v) in changes {
             let t = &self.targets[*leaf];
             if let PTarget::Gear(g) = t {
@@ -725,6 +918,13 @@ impl Backend for ProfileBackend {
                 continue;
             }
             self.check(*leaf, v)?;
+            if let PTarget::Cosmetics(i) = t {
+                if v.as_bool() == Some(true) {
+                    let c = &self.cosmetics()[*i];
+                    unlocks.entry(c.field).or_default().extend(self.owned.missing(c).concat());
+                }
+                continue;
+            }
             let n = whole(v)? as u64;
             match t {
                 PTarget::Key(hash) => {
@@ -748,7 +948,7 @@ impl Backend for ProfileBackend {
                     patches.add(f.start, f.end, pb::bytes_field(146, &msg));
                 }
                 PTarget::Sdu(i) => {
-                    let path = PROFILE_SDUS[*i].0;
+                    let path = self.sdus()[*i].0;
                     let found = pb::all(&top, 143).find(|f| f.bytes().and_then(pb::fields).is_some_and(|x| pb::first(&x, 2).and_then(|y| y.text()).as_deref() == Some(path)));
                     match found {
                         Some(f) => {
@@ -762,11 +962,31 @@ impl Backend for ProfileBackend {
                         }
                     }
                 }
-                PTarget::Gear(_) => {}
+                PTarget::Myth => {
+                    let xp = pb::int_field(1, myth_xp(n as i64) as u64);
+                    match pb::first(&top, 208) {
+                        Some(f) => {
+                            let msg = pb::replace(f.bytes().ok_or_else(bad)?, 1, &xp).ok_or_else(bad)?;
+                            patches.add(f.start, f.end, pb::bytes_field(208, &msg));
+                        }
+                        None => patches.add(proto.len(), proto.len(), pb::bytes_field(208, &xp)),
+                    }
+                }
+                PTarget::Gear(_) | PTarget::Cosmetics(_) => {}
             }
         }
-        let added: Vec<u8> = gear.added.iter().flat_map(|s| pb::bytes_field(137, s)).collect();
-        let mut all = gear_patches(&top, proto.len(), 137, false, &gear.levels, &gear.removed, added)?;
+        // Inserted where the next field starts: listed first, so they go before an edit of it.
+        let mut all = Patches::default();
+        let mut fields: Vec<u32> = unlocks.keys().copied().collect();
+        fields.sort_unstable();
+        for num in fields {
+            let at = pb::all(&top, num).last().map_or(proto.len(), |f| f.end);
+            all.add(at, at, unlocks.remove(&num).unwrap_or_default());
+        }
+        if !self.wl {
+            let added: Vec<u8> = gear.added.iter().flat_map(|s| pb::bytes_field(137, s)).collect();
+            all.append(gear_patches(&top, proto.len(), 137, false, &gear.levels, &gear.removed, added)?);
+        }
         all.append(patches);
         let mut payload = all.apply(proto)?;
         encrypt_with(&mut payload, true);
@@ -778,8 +998,10 @@ impl Backend for ProfileBackend {
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let t = &self.targets[leaf];
-        if let PTarget::Gear(g) = t {
-            return gear_check(g, v);
+        match t {
+            PTarget::Gear(g) => return gear_check(g, v),
+            PTarget::Cosmetics(_) => return v.as_bool().map(|_| ()).ok_or_else(|| "expected true or false".to_string()),
+            _ => {}
         }
         let n = whole(v)?;
         let (lo, hi) = self.range(t);
@@ -796,12 +1018,24 @@ impl Backend for ProfileBackend {
                 let n = view.pointer("/Guardian Rank/Tokens").and_then(Value::as_i64).unwrap_or(0);
                 vec![("/Guardian Rank/Rank".into(), self.rank_for(n).into())]
             }
+            PTarget::Myth => {
+                let n = view.pointer("/Myth Rank/Rank").and_then(Value::as_i64).unwrap_or(0);
+                vec![("/Myth Rank/Experience".into(), myth_xp(n).into())]
+            }
+            PTarget::Cosmetics(i) => {
+                let c = &self.cosmetics()[*i];
+                let base = format!("/Cosmetics/{}", crate::tree::esc(c.label));
+                let on = view.pointer(&format!("{base}/Unlock all")).and_then(Value::as_bool).unwrap_or(false);
+                let have = Owned::total(c) - self.owned.missing(c).len();
+                vec![(format!("{base}/Unlocked"), (if on { Owned::total(c) } else { have }).into())]
+            }
             _ => vec![],
         }
     }
 
     fn reshapes(&self, leaf: usize) -> bool {
-        matches!(self.targets[leaf], PTarget::Gear(_))
+        // Unlocked cosmetics read back with the switch off again.
+        matches!(self.targets[leaf], PTarget::Gear(_) | PTarget::Cosmetics(_))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -810,6 +1044,7 @@ impl Backend for ProfileBackend {
 }
 
 fn parse_profile(d: &[u8], lay: &Layout) -> Result<TreeDoc, String> {
+    let wl = lay.wl;
     let mut proto = d[lay.len_at + 4..].to_vec();
     decrypt_with(&mut proto, true);
     let top = pb::fields(&proto).ok_or("the profile couldn't be read (is this a console profile?)")?;
@@ -832,15 +1067,22 @@ fn parse_profile(d: &[u8], lay: &Layout) -> Result<TreeDoc, String> {
             .collect()
     };
     let keys = entries(136, 1, 2);
-    for (hash, label) in KEYS {
-        let n = keys.iter().find(|k| k.0 == hash).map_or(0, |k| k.1);
-        put(&mut view, "Keys", label, n.into(), Some(PTarget::Key(hash)));
+    for (hash, label) in if wl { &WL_KEYS[..] } else { &KEYS[..] } {
+        let n = keys.iter().find(|k| k.0 == *hash).map_or(0, |k| k.1);
+        put(&mut view, "Keys", label, n.into(), Some(PTarget::Key(*hash)));
     }
-    let gr = pb::first(&top, 146).and_then(|f| f.bytes()).and_then(pb::fields);
-    let (mut rewards, mut rank) = (0i64, 0i64);
-    if let Some(gr) = &gr {
-        let int = |n: u32| pb::first(gr, n).and_then(|x| x.int()).unwrap_or(0) as i64;
-        rewards = pb::all(gr, 2).filter_map(|f| pb::first(&pb::fields(f.bytes()?)?, 1)?.int()).map(|n| n as i64).sum();
+    let (mut rewards, mut rank, mut myth_spent) = (0i64, 0i64, 0i64);
+    if wl {
+        let pr = pb::first(&top, 208).and_then(|f| f.bytes()).and_then(pb::fields).unwrap_or_default();
+        let xp = pb::first(&pr, 1).and_then(|x| x.int()).unwrap_or(0) as i64;
+        // Points spent per stat: packed, or one field each.
+        myth_spent = pb::all(&pr, 3).map(|f| f.bytes().and_then(pb::packed).map_or_else(|| f.int().unwrap_or(0) as i32 as i64, |v| v.iter().map(|&n| n as i32 as i64).sum())).sum();
+        put(&mut view, "Myth Rank", "Rank", myth_rank(xp).into(), Some(PTarget::Myth));
+        put(&mut view, "Myth Rank", "Experience", xp.into(), None);
+        put(&mut view, "Myth Rank", "Points spent", myth_spent.into(), None);
+    } else if let Some(gr) = pb::first(&top, 146).and_then(|f| f.bytes()).and_then(pb::fields) {
+        let int = |n: u32| pb::first(&gr, n).and_then(|x| x.int()).unwrap_or(0) as i64;
+        rewards = pb::all(&gr, 2).filter_map(|f| pb::first(&pb::fields(f.bytes()?)?, 1)?.int()).map(|n| n as i64).sum();
         rank = int(3);
         put(&mut view, "Guardian Rank", "Rank", rank.into(), None);
         put(&mut view, "Guardian Rank", "Tokens", int(1).into(), Some(PTarget::Tokens));
@@ -852,36 +1094,64 @@ fn parse_profile(d: &[u8], lay: &Layout) -> Result<TreeDoc, String> {
             Some((pb::first(&i, 2)?.text()?, pb::first(&i, 1).and_then(|x| x.int()).unwrap_or(0)))
         })
         .collect();
-    for (i, (path, label, _)) in PROFILE_SDUS.iter().enumerate() {
+    for (i, (path, label, _)) in (if wl { &WL_PROFILE_SDUS } else { &PROFILE_SDUS }).iter().enumerate() {
         let n = sdus.iter().find(|s| s.0 == *path).map_or(0, |s| s.1);
         put(&mut view, "SDU upgrades", label, n.into(), Some(PTarget::Sdu(i)));
     }
-    let mut bank = vec![];
-    for (i, f) in pb::all(&top, 137).enumerate() {
-        let raw = f.bytes().unwrap_or_default();
+    let owned = Owned::read(&top);
+    for (i, c) in (if wl { &WL_COSMETICS[..] } else { &BL3_COSMETICS[..] }).iter().enumerate() {
+        let total = Owned::total(c);
         let mut m = Map::new();
-        if let Some(g) = gear_row(&mut m, raw, i) {
-            editable.insert(format!("/Bank/{i}/Level"), targets.len());
-            targets.push(PTarget::Gear(g));
-        }
-        let (ok, _) = serial_ok(raw).unwrap_or((false, 0));
-        m.insert("Serial check".into(), if ok { "OK" } else { "doesn't match" }.into());
-        m.insert("Remove".into(), false.into());
-        editable.insert(format!("/Bank/{i}/Remove"), targets.len());
-        targets.push(PTarget::Gear(Gear::Remove(i)));
-        bank.push(Value::Object(m));
+        m.insert("Unlocked".into(), (total - owned.missing(c).len()).into());
+        m.insert("Total".into(), total.into());
+        m.insert("Unlock all".into(), false.into());
+        view.entry("Cosmetics").or_insert_with(|| Value::Object(Map::new())).as_object_mut().unwrap().insert(c.label.into(), Value::Object(m));
+        editable.insert(format!("/Cosmetics/{}/Unlock all", crate::tree::esc(c.label)), targets.len());
+        targets.push(PTarget::Cosmetics(i));
     }
-    view.insert("Bank".into(), Value::Array(bank));
+    if wl {
+        // Wonderlands bank entries (field 212) wrap the serial like a character's backpack;
+        // its gear tables aren't known here, so the bank is only counted.
+        view.insert("Bank items".into(), Value::from(pb::all(&top, 212).count()));
+    } else {
+        let mut bank = vec![];
+        for (i, f) in pb::all(&top, 137).enumerate() {
+            let raw = f.bytes().unwrap_or_default();
+            let mut m = Map::new();
+            if let Some(g) = gear_row(&mut m, raw, i) {
+                editable.insert(format!("/Bank/{i}/Level"), targets.len());
+                targets.push(PTarget::Gear(g));
+            }
+            let (ok, _) = serial_ok(raw).unwrap_or((false, 0));
+            m.insert("Serial check".into(), if ok { "OK" } else { "doesn't match" }.into());
+            m.insert("Remove".into(), false.into());
+            editable.insert(format!("/Bank/{i}/Remove"), targets.len());
+            targets.push(PTarget::Gear(Gear::Remove(i)));
+            bank.push(Value::Object(m));
+        }
+        view.insert("Bank".into(), Value::Array(bank));
+    }
     view.insert("Lost loot".into(), Value::from(pb::all(&top, 138).count()));
-    let mut add_gear = Map::new();
-    add_gear.insert("Codes".into(), "".into());
-    view.insert("Add gear".into(), Value::Object(add_gear));
-    editable.insert("/Add gear/Codes".into(), targets.len());
-    targets.push(PTarget::Gear(Gear::Add));
-    let backend = ProfileBackend { file: Arc::new(d.to_vec()), proto: Arc::new(proto), len_at: lay.len_at, targets, rewards, rank };
-    Ok(TreeDoc::new(Value::Object(view), editable, KIND_PROFILE, Box::new(backend)).with_note(crate::i18n::tx(
-        "Keys, Guardian Rank tokens, bank and lost loot SDU levels and bank gear can be changed; the profile is encrypted again when you save. Close the game first, and turn off cloud saves for it, or the old profile may come back.",
-    )))
+    if !wl {
+        let mut add_gear = Map::new();
+        add_gear.insert("Codes".into(), "".into());
+        view.insert("Add gear".into(), Value::Object(add_gear));
+        editable.insert("/Add gear/Codes".into(), targets.len());
+        targets.push(PTarget::Gear(Gear::Add));
+    }
+    let backend = ProfileBackend { file: Arc::new(d.to_vec()), proto: Arc::new(proto), len_at: lay.len_at, wl, targets, rewards, rank, myth_spent, owned };
+    let (kind, note) = if wl {
+        (
+            KIND_WL_PROFILE,
+            crate::i18n::tx("Skeleton keys, Myth Rank, bank and lost loot SDU levels can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Bank gear is counted, not shown. Close the game first, and turn off cloud saves for it, or the old profile may come back."),
+        )
+    } else {
+        (
+            KIND_PROFILE,
+            crate::i18n::tx("Keys, Guardian Rank tokens, bank and lost loot SDU levels and bank gear can be changed and every cosmetic unlocked; the profile is encrypted again when you save. Close the game first, and turn off cloud saves for it, or the old profile may come back."),
+        )
+    };
+    Ok(TreeDoc::new(Value::Object(view), editable, kind, Box::new(backend)).with_note(note))
 }
 
 #[cfg(test)]
@@ -1156,6 +1426,172 @@ pub(crate) mod tests {
         assert_eq!(v["Lost loot"], 1);
     }
 
+    /// Made-up profiles and a Wonderlands character with hero stats, for the layout checks.
+    pub(crate) fn bl3_profile() -> Vec<u8> {
+        let mut p = vec![];
+        let mut k = pb::int_field(1, KEYS[0].0);
+        k.extend(pb::int_field(2, 12));
+        p.extend(pb::bytes_field(136, &k));
+        let mut c = pb::int_field(1, 0);
+        c.extend(pb::bytes_field(2, cos::PROFILE_SKINS[0].as_bytes()));
+        p.extend(pb::bytes_field(144, &c));
+        let mut gr = pb::int_field(1, 4);
+        gr.extend(pb::int_field(3, 14));
+        p.extend(pb::bytes_field(146, &gr));
+        wrap(b"OAK-PATCHWIN64-1\0", b"BP_DefaultOakProfile_C\0", p, true)
+    }
+
+    pub(crate) fn wl_profile() -> Vec<u8> {
+        let mut p = vec![];
+        let mut k = pb::int_field(1, WL_KEYS[0].0);
+        k.extend(pb::int_field(2, 7));
+        p.extend(pb::bytes_field(136, &k));
+        let mut pr = pb::int_field(1, myth_xp(30) as u64);
+        pr.extend(pb::packed_field(3, &[10, 5, 0, 3]));
+        p.extend(pb::bytes_field(208, &pr));
+        wrap(b"DAFFODIL-PATCHDIESEL1-67\0", b"BP_DefaultOakProfile_C\0", p, true)
+    }
+
+    pub(crate) fn wl_character() -> Vec<u8> {
+        let mut p = vec![];
+        p.extend(pb::bytes_field(4, &pb::bytes_field(1, b"/Game/PlayerCharacters/x/PlayerClassId_x.PlayerClassId_x")));
+        let mut gs = pb::int_field(2, 5);
+        gs.extend(pb::int_field(4, 20));
+        p.extend(pb::bytes_field(19, &gs));
+        let mut hero = vec![];
+        for n in 1..=6 {
+            hero.extend(pb::int_field(n, 10));
+        }
+        p.extend(pb::bytes_field(50, &hero));
+        wrap(b"DAFFODIL-PATCHDIESEL1-67\0", b"BPSaveGame_Default_C\0", p, false)
+    }
+
+    #[test]
+    fn profile_cosmetics() {
+        // One skin already unlocked (in other case), one weapon skin by hash.
+        let mut p = vec![];
+        let mut c = pb::int_field(1, 0);
+        c.extend(pb::bytes_field(2, cos::PROFILE_SKINS[0].to_ascii_uppercase().as_bytes()));
+        p.extend(pb::bytes_field(144, &c));
+        p.extend(pb::bytes_field(145, &pb::int_field(1, u64::from(cos::PROFILE_WEAPONSKINS[3]))));
+        p.extend(pb::bytes_field(146, &pb::int_field(3, 1)));
+        let d = wrap(b"OAK-PATCHWIN64-1\0", b"BP_DefaultOakProfile_C\0", p, true);
+        let mut doc = parse(&d).unwrap();
+        let v = &doc.view["Cosmetics"];
+        assert_eq!(v["Character skins"]["Unlocked"], 1);
+        assert_eq!(v["Character skins"]["Total"], cos::PROFILE_SKINS.len());
+        assert_eq!(v["Weapon skins"]["Unlocked"], 1);
+        assert_eq!(v["Emotes"]["Unlocked"], 0);
+        doc.set("/Cosmetics/Character skins/Unlock all", true.into()).unwrap();
+        doc.set("/Cosmetics/Weapon skins/Unlock all", true.into()).unwrap();
+        doc.set("/Cosmetics/Room decorations/Unlock all", true.into()).unwrap();
+        assert_eq!(doc.view["Cosmetics"]["Character skins"]["Unlocked"], cos::PROFILE_SKINS.len());
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        let v = &again.view["Cosmetics"];
+        for k in ["Character skins", "Weapon skins", "Room decorations"] {
+            assert_eq!(v[k]["Unlocked"], v[k]["Total"], "{k}");
+        }
+        assert_eq!(v["Heads"]["Unlocked"], 0);
+        assert_eq!(v["Weapon trinkets"]["Unlocked"], 0);
+        // Nothing listed twice: unlocking again adds nothing.
+        let mut twice = again.clone();
+        twice.set("/Cosmetics/Character skins/Unlock all", true.into()).unwrap();
+        assert_eq!(twice.to_bytes().unwrap().len(), doc.to_bytes().unwrap().len());
+    }
+
+    #[test]
+    fn wonderlands_profile() {
+        let mut p = vec![];
+        let mut k = pb::int_field(1, WL_KEYS[0].0);
+        k.extend(pb::int_field(2, 7));
+        p.extend(pb::bytes_field(136, &k));
+        let mut sdu = pb::int_field(1, 5);
+        sdu.extend(pb::bytes_field(2, WL_PROFILE_SDUS[1].0.as_bytes()));
+        p.extend(pb::bytes_field(143, &sdu));
+        let mut pr = pb::int_field(1, myth_xp(30) as u64);
+        pr.extend(pb::packed_field(3, &[10, 5, 0, 3]));
+        p.extend(pb::bytes_field(208, &pr));
+        let mut item = pb::bytes_field(1, &[3, 1, 2, 3]);
+        item.extend(pb::int_field(2, 1));
+        p.extend(pb::bytes_field(212, &item));
+        let d = wrap(b"DAFFODIL-PATCHDIESEL1-67\0", b"BP_DefaultOakProfile_C\0", p, true);
+        assert!(looks(&d));
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, KIND_WL_PROFILE);
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let v = &doc.view;
+        assert_eq!(v["Keys"]["Skeleton keys"], 7);
+        assert_eq!(v["Myth Rank"]["Rank"], 30);
+        assert_eq!(v["Myth Rank"]["Points spent"], 18);
+        assert_eq!(v["SDU upgrades"]["Lost loot"], 5);
+        assert_eq!(v["SDU upgrades"]["Bank"], 0);
+        assert_eq!(v["Bank items"], 1);
+        assert_eq!(v["Cosmetics"]["Customizations"]["Unlocked"], 0);
+        assert!(doc.set("/Myth Rank/Rank", 17.into()).is_err(), "below the points spent");
+        assert!(doc.set("/SDU upgrades/Bank", 24.into()).is_err());
+        doc.set("/Keys/Skeleton keys", 250.into()).unwrap();
+        doc.set("/Myth Rank/Rank", 200.into()).unwrap();
+        assert_eq!(doc.view["Myth Rank"]["Experience"], myth_xp(200));
+        doc.set("/SDU upgrades/Bank", 23.into()).unwrap();
+        doc.set("/Cosmetics/Customizations/Unlock all", true.into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&again));
+        let v = &again.view;
+        assert_eq!(v["Keys"]["Skeleton keys"], 250);
+        assert_eq!(v["Myth Rank"]["Rank"], 200);
+        assert_eq!(v["Myth Rank"]["Points spent"], 18);
+        assert_eq!(v["SDU upgrades"]["Bank"], 23);
+        assert_eq!(v["Cosmetics"]["Customizations"]["Unlocked"], cos::WL_CUSTOMIZATIONS.len());
+        // A Wonderlands character isn't taken for a profile, and the reverse.
+        assert_eq!(parse(&sample_of(b"DAFFODIL-PATCHDIESEL-82\0", b"BPSaveGame_Default_C\0")).unwrap().kind_name, KIND_WL);
+    }
+
+    #[test]
+    fn myth_rank_formula() {
+        assert_eq!(myth_xp(0), 0);
+        assert_eq!(myth_xp(1), 1);
+        for r in [0, 1, 2, 10, 100, 1_000, 50_000, MAX_MYTH_RANK] {
+            assert_eq!(myth_rank(myth_xp(r)), r, "{r}");
+        }
+        assert_eq!(myth_rank(myth_xp(100) - 1), 99);
+    }
+
+    #[test]
+    fn wonderlands_hero_stats_and_chaos() {
+        let mut p = vec![];
+        p.extend(pb::bytes_field(4, &pb::bytes_field(1, b"/Game/PlayerCharacters/x/PlayerClassId_x.PlayerClassId_x")));
+        let mut gs = pb::int_field(2, 5);
+        gs.extend(pb::int_field(4, 20));
+        p.extend(pb::bytes_field(19, &gs));
+        let mut hero = vec![];
+        for n in 1..=6 {
+            hero.extend(pb::int_field(n, 10));
+        }
+        hero.extend(pb::bytes_field(7, b"/Game/x"));
+        p.extend(pb::bytes_field(50, &hero));
+        let d = wrap(b"DAFFODIL-PATCHDIESEL1-67\0", b"BPSaveGame_Default_C\0", p, false);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.kind_name, KIND_WL);
+        assert_eq!(doc.view["Hero stats"]["Attunement"], 10);
+        assert_eq!(doc.view["Chaos"]["Level"], 5);
+        assert_eq!(doc.view["Currency"]["Lost Souls"], 0);
+        assert!(doc.set("/Hero stats/Strength", 31.into()).is_err());
+        assert!(doc.set("/Chaos/Level", 21.into()).is_err());
+        assert!(doc.set("/Currency/Moon orbs", 16_001.into()).is_err());
+        doc.set("/Hero stats/Strength", 30.into()).unwrap();
+        doc.set("/Hero stats/Attunement", 1.into()).unwrap();
+        doc.set("/Chaos/Level", 20.into()).unwrap();
+        doc.set("/Currency/Lost Souls", 300.into()).unwrap();
+        doc.set("/Currency/Moon orbs", 16_000.into()).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.agrees_with(&again));
+        assert_eq!(again.view["Hero stats"]["Strength"], 30);
+        assert_eq!(again.view["Hero stats"]["Dexterity"], 10);
+        assert_eq!(again.view["Chaos"]["Level"], 20);
+        assert_eq!(again.view["Chaos"]["Highest unlocked"], 20);
+        assert_eq!(again.view["Currency"]["Lost Souls"], 300);
+    }
+
     #[test]
     fn wonderlands() {
         let d = sample_of(b"DAFFODIL-PATCHDIESEL-82\0", b"BPSaveGame_Default_C\0");
@@ -1203,6 +1639,11 @@ pub(crate) mod tests {
                 g.set(&k, 65.into()).unwrap();
             }
         }
+        let kinds: Vec<String> = v["Cosmetics"].as_object().unwrap().keys().cloned().collect();
+        println!("  cosmetics {}", kinds.iter().map(|k| format!("{k} {}/{}", v["Cosmetics"][k]["Unlocked"], v["Cosmetics"][k]["Total"])).collect::<Vec<_>>().join(", "));
+        for k in &kinds {
+            g.set(&format!("/Cosmetics/{}/Unlock all", crate::tree::esc(k)), true.into()).unwrap();
+        }
         if !bank.is_empty() {
             let code = g.view["Bank"][0]["Code"].as_str().unwrap().to_string();
             g.set("/Add gear/Codes", code.into()).unwrap();
@@ -1216,9 +1657,49 @@ pub(crate) mod tests {
         assert_eq!(b.view["SDU upgrades"]["Bank"], 28);
         assert_eq!(b.view["Bank"].as_array().unwrap().len(), bank.len());
         assert!(b.view["Bank"].as_array().unwrap().iter().all(|x| x["Level"] == 65 && x["Serial check"] == "OK"));
+        for k in &kinds {
+            assert_eq!(b.view["Cosmetics"][k]["Unlocked"], b.view["Cosmetics"][k]["Total"], "{k}");
+        }
+        // Everything else in the profile is kept: the unlocked lists only grew.
+        let plain = |x: &[u8]| {
+            let l = layout(x).unwrap();
+            let mut p = x[l.len_at + 4..].to_vec();
+            decrypt_with(&mut p, true);
+            p
+        };
+        let (p0, p1) = (plain(raw), plain(&out));
+        let (t0, t1) = (pb::fields(&p0).unwrap(), pb::fields(&p1).unwrap());
+        for num in [144u32, 145, 147] {
+            assert!(pb::all(&t1, num).count() >= pb::all(&t0, num).count());
+        }
+        let others = |t: &[pb::Field], p: &[u8]| -> Vec<Vec<u8>> { t.iter().filter(|f| ![136, 137, 143, 144, 145, 146, 147].contains(&f.num)).map(|f| p[f.start..f.end].to_vec()).collect() };
+        assert_eq!(others(&t0, &p0), others(&t1, &p1), "other fields untouched");
     }
 
-    /// Research aid: SAVE_EDITOR_BL3 = Borderlands 3 saves separated by `|`.
+    fn real_wonderlands(f: &std::path::Path, raw: &[u8], d: &crate::formats::Decoded, doc: &TreeDoc) {
+        use crate::formats::{decode_with, encode, Content, Options};
+        let v = &doc.view;
+        println!("{}: WL {} L{} gold {} orbs {} souls {} hero {} chaos {}", f.display(), v["Character"]["Class"], v["Character"]["Level"], v["Currency"]["Gold"], v["Currency"]["Moon orbs"], v["Currency"]["Lost Souls"], v["Hero stats"], v["Chaos"]);
+        assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "unchanged save writes back byte for byte");
+        assert!(v["Hero stats"].as_object().unwrap().values().all(|x| (1..=30).contains(&x.as_i64().unwrap())), "hero stats in range");
+        let mut g = doc.clone();
+        g.set("/Hero stats/Strength", 30.into()).unwrap();
+        g.set("/Hero stats/Wisdom", 25.into()).unwrap();
+        g.set("/Currency/Lost Souls", 123.into()).unwrap();
+        g.set("/Currency/Moon orbs", 16_000.into()).unwrap();
+        if g.editable.contains_key("/Chaos/Level") {
+            let top = v["Chaos"]["Highest unlocked"].clone();
+            g.set("/Chaos/Level", top).unwrap();
+        }
+        let out = encode(&d.layers, &Content::Tree(Box::new(g.clone()))).unwrap();
+        let back = decode_with(&out, &Options::for_path(f));
+        let Content::Tree(b) = &back.content else { panic!("edited save doesn't open") };
+        assert!(g.agrees_with(b));
+        assert_eq!(b.view["Hero stats"]["Strength"], 30);
+        assert_eq!(b.view["Currency"]["Lost Souls"], 123);
+    }
+
+    /// Research aid: SAVE_EDITOR_BL3 = Borderlands 3 and Wonderlands saves and profiles separated by `|`.
     #[test]
     #[ignore]
     fn real_saves() {
@@ -1233,6 +1714,10 @@ pub(crate) mod tests {
             };
             if doc.kind_name == KIND_PROFILE {
                 real_profile(&f, &raw, &d, doc);
+                continue;
+            }
+            if doc.kind_name == KIND_WL {
+                real_wonderlands(&f, &raw, &d, doc);
                 continue;
             }
             assert_eq!(doc.kind_name, KIND);

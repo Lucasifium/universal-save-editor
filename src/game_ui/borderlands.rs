@@ -1,6 +1,7 @@
 //! Borderlands 2, The Pre-Sequel and Borderlands 3: the vault hunter, currencies, ammo
 //! with its SDU upgrades, and the gear carried (level, removal and gear codes for
-//! Borderlands 2 and 3); the Borderlands 3 profile (keys, Guardian Rank, bank).
+//! Borderlands 2 and 3); the Borderlands 3 and Wonderlands profiles (keys, Guardian or
+//! Myth Rank, bank, cosmetics).
 
 use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
@@ -68,8 +69,9 @@ fn banner(ui: &mut Ui, title: &str, subtitle: &str, add: impl FnOnce(&mut Ui)) {
 
 fn currency_color(name: &str) -> Color32 {
     match name {
-        "Money" => MONEY,
-        "Eridium" => ERIDIUM,
+        "Money" | "Gold" => MONEY,
+        "Eridium" | "Moon orbs" => ERIDIUM,
+        "Lost Souls" => MOONSTONE,
         "Moonstone" => MOONSTONE,
         "Seraph crystals" => SERAPH,
         "Torgue tokens" => TORGUE,
@@ -421,6 +423,7 @@ fn show_profile(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Bank SDUs go up to 28 and lost loot SDUs up to 10."));
     });
+    cosmetics_panel(ui, cx, tr("Unlocking adds every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket the game had in its last update to this profile, marked as new. Cosmetics from DLC you don't own stay locked in the game until you buy it."));
     let n = cx.get("/Bank").and_then(Value::as_array).map_or(0, Vec::len);
     panel(ui, &trf("Bank ({0})", &[&n]), |ui| {
         loot_table(ui, cx, "bl3p_bank", "/Bank", &["Name", "Rarity", "Manufacturer", "Level", "Serial check", "Code", "Remove"]);
@@ -430,13 +433,92 @@ fn show_profile(ui: &mut Ui, cx: &mut GameCtx) {
     add_gear_panel(ui, cx, crate::i18n::tx("Add gear to the bank"), tr("Paste one or more codes, such as BL3(AwAAAAB…)"), crate::fmt::bl3_gear::import_codes, crate::i18n::tx("{0} item(s) will be put in the bank when you save."));
 }
 
-/// Tiny Tina's Wonderlands.
+/// Cosmetics: how many of each kind the profile has, and a button to unlock the rest.
+fn cosmetics_panel(ui: &mut Ui, cx: &mut GameCtx, note: &str) {
+    let kinds = keys(cx, "/Cosmetics");
+    if kinds.is_empty() {
+        return;
+    }
+    panel(ui, "Cosmetics", |ui| {
+        egui::Grid::new("bl_cosmetics").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+            for k in &kinds {
+                let base = join("/Cosmetics", k);
+                let (have, total) = (cx.int(&format!("{base}/Unlocked")).unwrap_or(0), cx.int(&format!("{base}/Total")).unwrap_or(0));
+                let p = format!("{base}/Unlock all");
+                cx.label(ui, k, &p);
+                let text = trf("{0} of {1}", &[&have, &total]);
+                if cx.modified(&p) {
+                    ui.label(RichText::new(text).color(theme::fg(ui, theme::MODIFIED))); // i18n-ok: translated above
+                } else {
+                    ui.weak(text); // i18n-ok: translated above
+                }
+                if ui.add_enabled(have < total, egui::Button::new(tr("Unlock all"))).clicked() {
+                    cx.set(&p, true.into());
+                }
+                ui.end_row();
+            }
+        });
+        ui.weak(note); // i18n-ok: translated by the caller
+    });
+}
+
+/// Tiny Tina's Wonderlands: a character, or the profile shared by all characters.
 pub fn show_wl(ui: &mut Ui, cx: &mut GameCtx) {
+    if cx.get("/Keys").is_some() {
+        show_wl_profile(ui, cx);
+        return;
+    }
     header(ui, cx, "Tiny Tina's Wonderlands");
+    if cx.get("/Hero stats").is_some() {
+        panel(ui, "Hero stats", |ui| {
+            egui::Grid::new("wl_hero").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+                for k in keys(cx, "/Hero stats") {
+                    cx.grid_row(ui, &k, &join("/Hero stats", &k), 56.0);
+                }
+            });
+            ui.weak(tr("Each stat goes from 1 to 30 (a new character has 10); the backstory and Myth Rank add theirs on top in the game."));
+        });
+    }
+    if cx.get("/Chaos").is_some() {
+        panel(ui, "Chaos", |ui| {
+            egui::Grid::new("wl_chaos").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+                cx.grid_row(ui, "Level", "/Chaos/Level", 56.0);
+                cx.grid_row(ui, "Highest unlocked", "/Chaos/Highest unlocked", 56.0);
+            });
+            ui.weak(tr("The chaos level can be set up to the highest level this character has unlocked; higher levels are unlocked by playing."));
+        });
+    }
     ammo_panel(ui, cx, false, tr("Ammo above what the character can hold is cut back by the game. Level goes up to 40."));
     let n = cx.get("/Inventory").and_then(Value::as_array).map_or(0, Vec::len);
     panel(ui, &trf("Loot ({0})", &[&n]), |ui| {
         loot_table(ui, cx, "wl_inv", "/Inventory", &["Slot", "Favorite", "Junk", "Serial version", "Serial check"]);
         ui.weak(tr("Gear is shown with its slot, marks and serial check; its parts need the game's item database, so it isn't edited here. Level follows experience: changing one sets the other."));
     });
+}
+
+/// The Wonderlands profile: Skeleton Keys, Myth Rank, bank and lost loot room, cosmetics.
+fn show_wl_profile(ui: &mut Ui, cx: &mut GameCtx) {
+    banner(ui, tr("Profile"), "Tiny Tina's Wonderlands", |ui| {
+        cx.tile(ui, "Skeleton keys", "/Keys/Skeleton keys", YELLOW);
+        cx.tile(ui, "Myth Rank", "/Myth Rank/Rank", ERIDIUM);
+    });
+    panel(ui, "Myth Rank", |ui| {
+        egui::Grid::new("wlp_myth").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+            cx.grid_row(ui, "Skeleton keys", "/Keys/Skeleton keys", 90.0);
+            for k in ["Rank", "Experience", "Points spent"] {
+                cx.grid_row(ui, k, &join("/Myth Rank", k), 90.0);
+            }
+        });
+        ui.weak(tr("Skeleton keys open the chest in Brighthoof. Each Myth Rank gives a point to spend in the game; the rank can't go below the points already spent, and the experience follows it."));
+    });
+    panel(ui, "Bank and lost loot", |ui| {
+        egui::Grid::new("wlp_sdu").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+            for k in keys(cx, "/SDU upgrades") {
+                cx.grid_row(ui, &k, &join("/SDU upgrades", &k), 56.0);
+            }
+        });
+        let (bank, lost) = (cx.int("/Bank items").unwrap_or(0), cx.int("/Lost loot").unwrap_or(0));
+        ui.weak(trf("Bank SDUs go up to 23 and lost loot SDUs up to 8. The bank holds {0} item(s) and the lost loot machine {1} (shown in the game, not here).", &[&bank, &lost]));
+    });
+    cosmetics_panel(ui, cx, tr("Unlocking adds every customization the game had in its last update to this profile, marked as new. Cosmetics from DLC you don't own stay locked in the game until you buy it."));
 }

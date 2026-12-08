@@ -339,6 +339,9 @@ fn samples() -> Vec<(Vec<u8>, &'static str)> {
         (civ6::tests::sample(), "AutoSave.Civ6Save"),
         (titanquest::tests::sample(), "Player.chr"),
         (borderlands3::tests::sample(), "1.sav"),
+        (borderlands3::tests::bl3_profile(), "profile.sav"),
+        (borderlands3::tests::wl_profile(), "profile.sav"),
+        (borderlands3::tests::wl_character(), "1.sav"),
         (nwn::tests::save(), "savegame.sav"),
         (darkest::tests::estate(), "persist.estate.json"),
         (marshal::tests::essentials_sample(), "Game.rxdata"),
@@ -489,12 +492,18 @@ fn fixtures(ctx: &egui::Context) -> Vec<Fixture> {
     }
     let mut decoded: Vec<(Game, Decoded)> = samples().into_iter().filter_map(|(b, n)| sample(b, n)).collect();
     for &g in HAND {
-        match decoded.iter().position(|(dg, _)| *dg == g) {
-            Some(k) => {
-                let (_, d) = decoded.remove(k);
-                out.push(Fixture { game: g, name: screen_name(g), source: "sample", doc: Some(d), root: Value::Null });
-            }
-            None => {
+        // Every sample of the screen (a character and a profile both): the first keeps the
+        // screen's name, the others are numbered.
+        let mut n = 0usize;
+        while let Some(k) = decoded.iter().position(|(dg, _)| *dg == g) {
+            let (_, d) = decoded.remove(k);
+            n += 1;
+            let name = if n == 1 { screen_name(g) } else { format!("{} ({n})", screen_name(g)) };
+            out.push(Fixture { game: g, name, source: "sample", doc: Some(d), root: Value::Null });
+        }
+        match n {
+            1.. => {}
+            0 => {
                 let root = made_up(ctx, g, seed(g));
                 let source = if leaves(&root) >= 3 { "made up" } else { "empty" };
                 out.push(Fixture { game: g, name: screen_name(g), source, doc: None, root });

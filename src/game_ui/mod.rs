@@ -428,7 +428,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Cairn save" => Game::Cairn,
         crate::fmt::borderlands::KIND_BL2 | crate::fmt::borderlands::KIND_TPS => Game::Borderlands,
         crate::fmt::borderlands3::KIND | crate::fmt::borderlands3::KIND_PROFILE => Game::Borderlands3,
-        crate::fmt::borderlands3::KIND_WL => Game::Wonderlands,
+        crate::fmt::borderlands3::KIND_WL | crate::fmt::borderlands3::KIND_WL_PROFILE => Game::Wonderlands,
         crate::fmt::sii::KIND => Game::TruckSim,
         crate::fmt::totalwar::KIND => Game::TotalWar,
         "Grim Dawn character" => Game::GrimDawn,
