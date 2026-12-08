@@ -91,6 +91,9 @@ enum Kind {
     Bool,
     Quoted,
     Word,
+    /// A Stellaris system's hyperlanes, as the ids of the systems they lead to (index into
+    /// `PdxBackend::lanes`). Written by rewriting the system's `hyperlane` block.
+    Lanes(usize),
 }
 
 #[derive(Clone, Copy, Debug)]
@@ -112,6 +115,23 @@ struct Builder<'a> {
     budget: usize,
     /// Pointer of each leaf (same order as `leaves`).
     leaf_ptrs: Vec<String>,
+    /// Fields always shown, as path patterns (`*` stands for any one key): the parts of big
+    /// sections a game screen reads, such as every Stellaris planet's class and size.
+    fields: &'static [&'static str],
+    /// Stellaris systems' `hyperlane` blocks and `star_class` values, by system id: token
+    /// index of the block's `hyperlane` key and of its closing `}`, or of `star_class`'s value.
+    lane_blocks: HashMap<String, (usize, usize)>,
+    star_classes: HashMap<String, usize>,
+}
+
+/// Where a path stands against the `fields` patterns.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Field {
+    No,
+    /// On the way to a field: its block is read, the rest of it only within the budget.
+    Above,
+    /// A field or inside one: shown in full.
+    Inside,
 }
 
 fn decode(b: &[u8], utf8: bool) -> String {
@@ -209,6 +229,39 @@ impl Builder<'_> {
         }
     }
 
+    fn field(&self, ptr: &str) -> Field {
+        if self.fields.is_empty() || ptr.len() < 2 {
+            return Field::No;
+        }
+        let mut best = Field::No;
+        for pat in self.fields {
+            // Cheap test first: the pattern's first key is literal.
+            let root = pat[1..].split('/').next().unwrap_or("");
+            if !ptr[1..].starts_with(root) {
+                continue;
+            }
+            let mut have = ptr[1..].split('/');
+            let mut want = pat[1..].split('/');
+            loop {
+                match (have.next(), want.next()) {
+                    (_, None) => return Field::Inside,
+                    (None, Some(_)) => {
+                        best = Field::Above;
+                        break;
+                    }
+                    (Some(h), Some(w)) => {
+                        // A repeated key reads "planet (2)", "planet (3)", …
+                        let base = h.split(" (").next().unwrap_or(h);
+                        if w != "*" && w != base {
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+        best
+    }
+
     fn focused(&self, ptr: &str) -> bool {
         self.focus.iter().any(|f| ptr == f || ptr.starts_with(&format!("{f}/")) || f.starts_with(&format!("{ptr}/")))
     }
@@ -241,8 +294,9 @@ impl Builder<'_> {
                 let key = unique_key(&kv, &name);
                 let p = format!("{ptr}/{}", esc(&key));
                 self.pos += 2;
-                let focus = self.focused(&p);
-                if !focus && self.budget == 0 {
+                let field = self.field(&p);
+                let focus = self.focused(&p) || field == Field::Inside;
+                if !focus && field == Field::No && self.budget == 0 {
                     hidden += 1;
                     if self.peek(0).is_some_and(|n| n.kind == Tok::Open) {
                         self.pos += 1;
@@ -257,15 +311,24 @@ impl Builder<'_> {
                     self.budget = FOCUS_BUDGET;
                 }
                 self.budget = self.budget.saturating_sub(1);
+                let at = self.pos - 2;
                 let v = self.value(&p);
                 if focus {
                     self.budget = saved;
+                }
+                if !self.fields.is_empty() && ptr.starts_with("/galactic_object/") && !ptr[17..].contains('/') {
+                    let sys = ptr[17..].to_string();
+                    if key == "hyperlane" && v.is_array() {
+                        self.lane_blocks.insert(sys, (at, self.pos - 1));
+                    } else if key == "star_class" {
+                        self.star_classes.insert(sys, self.pos - 1);
+                    }
                 }
                 kv.insert(key, v);
             } else {
                 mixed |= !kv.is_empty();
                 let p = format!("{ptr}/{}", list.len());
-                if self.budget == 0 && !self.focused(&p) {
+                if self.budget == 0 && !self.focused(&p) && self.field(&p) == Field::No {
                     hidden += 1;
                     if t.kind == Tok::Open {
                         self.pos += 1;
@@ -367,6 +430,197 @@ struct PdxBackend {
     /// A `SAV…` text file: where its header keeps the metadata length (8 hex digits) and
     /// where the metadata ends, so the length follows an edit inside it.
     meta: Option<(usize, usize)>,
+    lanes: Arc<Lanes>,
+}
+
+/// Every Stellaris system's hyperlanes, for rewriting them.
+#[derive(Debug, Default)]
+struct Lanes {
+    systems: Vec<LaneBlock>,
+    by_id: HashMap<u32, usize>,
+}
+
+#[derive(Debug)]
+struct LaneBlock {
+    id: u32,
+    x: f64,
+    y: f64,
+    /// The indentation of the system's keys.
+    indent: Vec<u8>,
+    /// The `hyperlane=…}` statement, or (no lanes) the end of the `star_class` value,
+    /// where a new block goes.
+    span: (usize, usize),
+    /// Its whole lines, to take out when the last lane goes (the game writes no empty block).
+    lines: (usize, usize),
+    present: bool,
+    /// Each lane: where it leads, and its entry's text `{ … }` as written.
+    entries: Vec<(u32, (usize, usize))>,
+}
+
+/// The synthetic `hyperlane_targets` value of every system (its lanes' system ids, separated
+/// by spaces), editable in place of the lanes' own `to`/`length` values.
+fn lane_leaves(b: &mut Builder, view: &mut Value) -> Lanes {
+    let mut out = Lanes::default();
+    if b.lane_blocks.is_empty() && b.star_classes.is_empty() {
+        return out;
+    }
+    let Some(systems) = view.get_mut("galactic_object").and_then(Value::as_object_mut) else { return out };
+    let d = b.d;
+    let line_start = |at: usize| d[..at].iter().rposition(|&c| c == b'\n').map_or(0, |i| i + 1);
+    for (sid, sys) in systems.iter_mut() {
+        let (Ok(id), Some(obj)) = (sid.parse::<u32>(), sys.as_object_mut()) else { continue };
+        let coord = |k: &str| obj.get("coordinate").and_then(|c| c.get(k)).and_then(Value::as_f64);
+        let (Some(x), Some(y)) = (coord("x"), coord("y")) else { continue };
+        let block = if let Some(&(key, close)) = b.lane_blocks.get(sid) {
+            let (start, end) = (b.toks[key].start, b.toks[close].end);
+            let ls = line_start(start);
+            if !d[ls..start].iter().all(|c| matches!(c, b' ' | b'\t')) {
+                continue;
+            }
+            let le = d[end..].iter().position(|&c| c == b'\n').map_or(d.len(), |i| end + i + 1);
+            if !d[end..le].iter().all(u8::is_ascii_whitespace) {
+                continue;
+            }
+            // The entries: `{ to=N length=N … }` at depth one inside the block.
+            let mut entries = vec![];
+            let (mut depth, mut open, mut to) = (0, 0, None);
+            for i in key + 3..close {
+                let t = b.toks[i];
+                match t.kind {
+                    Tok::Open => {
+                        depth += 1;
+                        if depth == 1 {
+                            (open, to) = (t.start, None);
+                        }
+                    }
+                    Tok::Close => {
+                        if depth == 1 {
+                            match to {
+                                Some(n) => entries.push((n, (open, t.end))),
+                                None => break,
+                            }
+                        }
+                        depth -= 1;
+                    }
+                    Tok::Word if depth == 1 && &d[t.start..t.end] == b"to" && b.toks.get(i + 2).is_some_and(|v| v.kind == Tok::Word) => {
+                        let v = b.toks[i + 2];
+                        to = std::str::from_utf8(&d[v.start..v.end]).ok().and_then(|s| s.parse().ok());
+                    }
+                    _ => {}
+                }
+            }
+            let n = obj.get("hyperlane").and_then(Value::as_array).map_or(0, Vec::len);
+            if entries.len() != n {
+                continue;
+            }
+            LaneBlock { id, x, y, indent: d[ls..start].to_vec(), span: (start, end), lines: (ls, le), present: true, entries }
+        } else if let Some(&v) = b.star_classes.get(sid) {
+            let end = b.toks[v].end;
+            let ls = line_start(b.toks[v - 2].start);
+            let indent = d[ls..b.toks[v - 2].start].to_vec();
+            if !indent.iter().all(|c| matches!(c, b' ' | b'\t')) {
+                continue;
+            }
+            LaneBlock { id, x, y, indent, span: (end, end), lines: (end, end), present: false, entries: vec![] }
+        } else {
+            continue;
+        };
+        let text = block.entries.iter().map(|e| e.0.to_string()).collect::<Vec<_>>().join(" ");
+        // The lanes' own values are written through this one.
+        let inner = format!("/galactic_object/{sid}/hyperlane/");
+        let gone: Vec<usize> = b.leaf_ptrs.iter().enumerate().filter(|(_, p)| p.starts_with(&inner)).map(|(i, _)| i).collect();
+        for i in gone {
+            b.editable.remove(&b.leaf_ptrs[i]);
+        }
+        let ptr = format!("/galactic_object/{sid}/hyperlane_targets");
+        b.editable.insert(ptr.clone(), b.leaves.len());
+        b.leaf_ptrs.push(ptr);
+        b.leaves.push(Leaf { start: block.span.0, end: block.span.1, kind: Kind::Lanes(out.systems.len()) });
+        obj.insert("hyperlane_targets".into(), Value::from(text));
+        out.by_id.insert(id, out.systems.len());
+        out.systems.push(block);
+    }
+    out
+}
+
+impl Lanes {
+    /// The system ids of a `hyperlane_targets` value, checked: known systems, not the system
+    /// itself, none twice.
+    fn targets(&self, sys: usize, v: &Value) -> Result<Vec<u32>, String> {
+        let s = v.as_str().ok_or("expected system ids separated by spaces")?;
+        let mut out: Vec<u32> = vec![];
+        for w in s.split_whitespace() {
+            let id: u32 = w.parse().map_err(|_| format!("{w} is not a system id"))?;
+            if !self.by_id.contains_key(&id) {
+                return Err(format!("there is no system {id}"));
+            }
+            if id == self.systems[sys].id {
+                return Err("a system can't have a hyperlane to itself".into());
+            }
+            if out.contains(&id) {
+                return Err(format!("system {id} is listed twice"));
+            }
+            out.push(id);
+        }
+        Ok(out)
+    }
+
+    /// The edits that give systems these lanes: the systems changed, and the systems at the
+    /// other end of a lane added or cut, so every lane runs both ways as the game keeps them.
+    fn patches(&self, d: &[u8], changed: &[(usize, Vec<u32>)]) -> Vec<(usize, usize, Vec<u8>)> {
+        let orig = |i: usize| self.systems[i].entries.iter().map(|e| e.0).collect::<Vec<u32>>();
+        let mut now: HashMap<usize, Vec<u32>> = HashMap::new();
+        for (i, t) in changed {
+            now.insert(*i, t.clone());
+        }
+        for (i, t) in changed {
+            let before = orig(*i);
+            let me = self.systems[*i].id;
+            for other in t.iter().filter(|o| !before.contains(o)) {
+                let j = self.by_id[other];
+                let list = now.entry(j).or_insert_with(|| orig(j));
+                if !list.contains(&me) {
+                    list.push(me);
+                }
+            }
+            for other in before.iter().filter(|o| !t.contains(o)) {
+                let j = self.by_id[other];
+                now.entry(j).or_insert_with(|| orig(j)).retain(|&x| x != me);
+            }
+        }
+        let mut out = vec![];
+        for (i, t) in now {
+            if t == orig(i) {
+                continue;
+            }
+            let s = &self.systems[i];
+            if t.is_empty() {
+                if s.present {
+                    out.push((s.lines.0, s.lines.1, vec![]));
+                }
+                continue;
+            }
+            let ind = String::from_utf8_lossy(&s.indent).into_owned();
+            let mut text = format!("hyperlane=\n{ind}{{\n{ind}\t\n");
+            for to in t {
+                let entry = match s.entries.iter().find(|e| e.0 == to) {
+                    Some((_, (a, b))) => String::from_utf8_lossy(&d[*a..*b]).into_owned(),
+                    None => {
+                        let o = &self.systems[self.by_id[&to]];
+                        let length = (s.x - o.x).hypot(s.y - o.y).floor() as i64;
+                        format!("{{\n{ind}\t\tto={to}\n{ind}\t\tlength={length}\n{ind}\t}}")
+                    }
+                };
+                text += &format!("{ind}\t{entry}\n \n");
+            }
+            text += &format!("{ind}}}");
+            if !s.present {
+                text = format!("\n{ind}{text}");
+            }
+            out.push((s.span.0, s.span.1, text.into_bytes()));
+        }
+        out
+    }
 }
 
 impl PdxBackend {
@@ -379,6 +633,10 @@ impl PdxBackend {
             }
             Kind::Bool => (if v.as_bool().ok_or("tick or untick it")? { "yes" } else { "no" }).to_string(),
             Kind::Quoted => format!("\"{}\"", v.as_str().ok_or("expected text")?.replace('"', "\\\"")),
+            Kind::Lanes(i) => {
+                self.lanes.targets(i, v)?;
+                return Ok(vec![]);
+            }
             Kind::Word => {
                 let s = match v {
                     Value::String(s) => s.clone(),
@@ -404,8 +662,22 @@ impl Backend for PdxBackend {
         if changes.is_empty() {
             return Ok(self.data.as_ref().clone());
         }
-        let mut edits: Vec<(Leaf, Vec<u8>)> = changes.iter().map(|(l, v)| Ok((self.leaves[*l], self.encode(&self.leaves[*l], v)?))).collect::<Result<_, String>>()?;
+        let mut lanes = vec![];
+        let mut edits: Vec<(Leaf, Vec<u8>)> = vec![];
+        for (l, v) in changes {
+            let leaf = self.leaves[*l];
+            match leaf.kind {
+                Kind::Lanes(i) => lanes.push((i, self.lanes.targets(i, v)?)),
+                _ => edits.push((leaf, self.encode(&leaf, v)?)),
+            }
+        }
+        for (start, end, bytes) in self.lanes.patches(&self.data, &lanes) {
+            edits.push((Leaf { start, end, kind: Kind::Word }, bytes));
+        }
         edits.sort_by_key(|e| e.0.start);
+        if edits.windows(2).any(|w| w[1].0.start < w[0].0.end) {
+            return Err("two edits overlap in the file".into());
+        }
         let mut out = Vec::with_capacity(self.data.len() + 64);
         let (mut at, mut meta_delta) = (0, 0i64);
         for (leaf, bytes) in edits {
@@ -461,12 +733,45 @@ fn focus_paths(d: &[u8], utf8: bool) -> Vec<String> {
     out
 }
 
+/// What the Stellaris screen's Systems and Leaders pages read, in every system, planet,
+/// deposit, leader and empire (a big galaxy has thousands of planets).
+const STELLARIS_FIELDS: &[&str] = &[
+    "/galactic_object/*/name",
+    "/galactic_object/*/coordinate",
+    "/galactic_object/*/planet",
+    "/galactic_object/*/star_class",
+    "/galactic_object/*/hyperlane",
+    "/galactic_object/*/starbases",
+    "/galactic_object/*/sector",
+    "/sectors/*/owner",
+    "/starbase_mgr/starbases/*/station",
+    "/ships/*/fleet",
+    "/country/*/fleets_manager/owned_fleets",
+    "/planets/planet/*/name",
+    "/planets/planet/*/planet_class",
+    "/planets/planet/*/planet_size",
+    "/planets/planet/*/owner",
+    "/planets/planet/*/controller",
+    "/planets/planet/*/colony",
+    "/planets/planet/*/deposits",
+    "/planets/planet/*/entity",
+    "/planets/planet/*/entity_name",
+    "/planets/planet/*/moon_of",
+    "/planets/planet/*/orbit",
+    "/planets/planet/*/megastructures",
+    "/deposit/*",
+    "/leaders/*",
+    "/country/*/name",
+];
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let (name, skip) = magic(d).unwrap_or((if is_eu3(d) { "Europa Universalis III save" } else { "Paradox save" }, 0));
     let utf8 = std::str::from_utf8(d).is_ok();
     let toks = tokenize(&d[skip..]).into_iter().map(|t| Token { start: t.start + skip, end: t.end + skip, ..t }).collect();
-    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: HashMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![] };
-    let view = b.block("", true);
+    let fields = if magic(d).is_none() && !is_eu3(d) { STELLARIS_FIELDS } else { &[] };
+    let mut b = Builder { d, toks, pos: 0, utf8, leaves: vec![], editable: HashMap::new(), focus: focus_paths(d, utf8), budget: SECTION_BUDGET, leaf_ptrs: vec![], fields, lane_blocks: HashMap::new(), star_classes: HashMap::new() };
+    let mut view = b.block("", true);
+    let lanes = lane_leaves(&mut b, &mut view);
     if view.as_object().is_none_or(|m| m.len() < 2) {
         return Err("not a Paradox save".into());
     }
@@ -478,7 +783,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         name
     };
     let meta = super::pdxbin::SavHeader::read(d).filter(|h| h.kind == 0 && h.meta_len > 0).map(|h| (15, h.len + h.meta_len));
-    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta };
+    let backend = PdxBackend { data: Arc::new(d.to_vec()), utf8, leaves: b.leaves, meta, lanes: Arc::new(lanes) };
     Ok(TreeDoc::new(view, b.editable, kind, Box::new(backend)).with_note(
         crate::i18n::tx("Big sections show their first few thousand values; your own country is shown in full. \
          The game may stop awarding achievements for an edited ironman campaign."),
@@ -528,6 +833,72 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.starts_with(&format!("SAV0100aabbccdd{:08x}\n", meta.len() + 5)), "{out}");
         assert!(out.ends_with("gold=123456\n"));
+    }
+
+    #[test]
+    fn stellaris_fields_show_past_the_budget() {
+        // More planets than a section shows: each one's class and size still are, the rest
+        // of them only within the budget.
+        let mut t = String::from("version=\"Corona Borealis v4.6.0\"\ndate=\"2200.01.01\"\nspecies_db={ }\nplanets=\n{\n\tplanet=\n\t{\n");
+        for i in 0..4000 {
+            t += &format!("\t\t{i}=\n\t\t{{\n\t\t\tplanet_class=\"pc_barren\"\n\t\t\tplanet_size={}\n\t\t\tbombardment_damage=0\n\t\t\torbit=45\n\t\t}}\n", 10 + i % 7);
+        }
+        t += "\t}\n}\ndeposit=\n{\n\t5=\n\t{\n\t\ttype=\"d_energy_2\"\n\t}\n}\n";
+        let mut doc = parse(t.as_bytes()).unwrap();
+        assert_eq!(doc.kind_name, "Stellaris save");
+        assert_eq!(doc.view["planets"]["planet"]["3999"]["planet_class"], "pc_barren");
+        assert_eq!(doc.view["planets"]["planet"]["3999"]["planet_size"], 10 + 3999 % 7);
+        assert!(doc.view["planets"]["planet"]["3999"].get("bombardment_damage").is_none());
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        doc.set("/planets/planet/3999/planet_class", Value::from("pc_gaia")).unwrap();
+        doc.set("/planets/planet/3999/planet_size", Value::from(25)).unwrap();
+        doc.set("/deposit/5/type", Value::from("d_minerals_3")).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(out.len(), t.len());
+        assert!(out.contains("planet_class=\"pc_gaia\"\n\t\t\tplanet_size=25\n"));
+        assert!(out.contains("type=\"d_minerals_3\""));
+        // Other games' sections keep the budget.
+        let eu4 = format!("EU4txt\n{}", &t[t.find("planets=").unwrap()..]);
+        assert!(parse(eu4.as_bytes()).unwrap().view["planets"]["planet"].get("3999").is_none());
+    }
+
+    fn system(id: u32, x: f64, lanes: &[(u32, u32)]) -> String {
+        let mut t = format!("\t{id}=\n\t{{\n\t\tcoordinate=\n\t\t{{\n\t\t\tx={x}\n\t\t\ty=0\n\t\t}}\n\t\tstar_class=\"sc_g\"\n");
+        if !lanes.is_empty() {
+            t += "\t\thyperlane=\n\t\t{\n\t\t\t\n";
+            for (to, len) in lanes {
+                t += &format!("\t\t\t{{\n\t\t\t\tto={to}\n\t\t\t\tlength={len}\n\t\t\t}}\n \n");
+            }
+            t += "\t\t}\n";
+        }
+        t + "\t\tindex=1\n\t}\n"
+    }
+
+    #[test]
+    fn hyperlanes_change_at_both_ends() {
+        let galaxy = |s: [String; 3]| format!("version=\"Corona Borealis v4.6.0\"\ndate=\"2200.01.01\"\nspecies_db={{ }}\ngalactic_object=\n{{\n{}{}{}}}\n", s[0], s[1], s[2]);
+        let t = galaxy([system(0, 0.0, &[(1, 10)]), system(1, 10.0, &[(0, 10)]), system(2, 25.5, &[])]);
+        let mut doc = parse(t.as_bytes()).unwrap();
+        assert_eq!(doc.view["galactic_object"]["0"]["hyperlane_targets"], "1");
+        assert_eq!(doc.view["galactic_object"]["2"]["hyperlane_targets"], "");
+        assert!(!doc.editable.contains_key("/galactic_object/0/hyperlane/0/length"));
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        // Bad lists are refused.
+        for bad in ["0", "1 1", "7", "x"] {
+            assert!(doc.set("/galactic_object/0/hyperlane_targets", Value::from(bad)).is_err(), "{bad}");
+        }
+        // Cut 0-1 and link 1-2, each from one end only: the other end follows.
+        doc.set("/galactic_object/0/hyperlane_targets", Value::from("")).unwrap();
+        doc.set("/galactic_object/2/hyperlane_targets", Value::from("1")).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        let want = galaxy([system(0, 0.0, &[]), system(1, 10.0, &[(2, 15)]), system(2, 25.5, &[(1, 15)])]);
+        assert_eq!(out, want);
+        // And back: a block the game wrote stays as written.
+        let mut doc = parse(out.as_bytes()).unwrap();
+        doc.set("/galactic_object/1/hyperlane_targets", Value::from("2 0")).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view["galactic_object"]["0"]["hyperlane_targets"], "1");
+        assert_eq!(back.view["galactic_object"]["1"]["hyperlane"][1]["length"], 10);
     }
 
     #[test]
