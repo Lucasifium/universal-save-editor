@@ -38264,3 +38264,8 @@ Starting ruler
 Leader {0}
 = Anführer {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= Noch keine Dorfbewohner-Freundschaften in diesem Spielstand. Eine neue Farm listet einen Dorfbewohner erst, wenn du ihn getroffen hast.
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= Dieser Spielstand enthält keine Gemeinschaftszentrum-Bündeldaten, daher gibt es nichts abzuschließen.

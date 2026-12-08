@@ -38265,3 +38265,8 @@ Starting ruler
 Leader {0}
 = 지도자 {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= 이 세이브에는 아직 주민 호감도가 없습니다. 새 농장은 주민을 만난 뒤에 목록에 올립니다.
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= 이 세이브에는 커뮤니티 센터 꾸러미 데이터가 없어 완료할 것이 없습니다.

@@ -38265,3 +38265,8 @@ Starting ruler
 Leader {0}
 = Przywódca {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= W tym zapisie nie ma jeszcze znajomości z mieszkańcami. Nowa farma wymienia mieszkańca dopiero po poznaniu go.
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= Ten zapis nie zawiera danych paczek Centrum Społeczności, więc nie ma czego kończyć.

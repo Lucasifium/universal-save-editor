@@ -38257,3 +38257,8 @@ Starting ruler
 Leader {0}
 = Líder {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= Aún no hay amistades con aldeanos en esta partida. Una granja nueva lista a un aldeano cuando lo has conocido.
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= Esta partida no tiene datos de paquetes del Centro Comunitario, así que no hay nada que completar.

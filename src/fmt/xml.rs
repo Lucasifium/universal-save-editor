@@ -9,6 +9,7 @@ use serde_json::{Map, Value};
 use std::collections::HashMap;
 
 mod sets;
+pub mod info;
 
 #[derive(Clone, Debug)]
 enum Leaf {

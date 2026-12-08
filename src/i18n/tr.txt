@@ -38265,3 +38265,8 @@ Starting ruler
 Leader {0}
 = Lider {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= Bu kayıtta henüz köylü dostlukları yok. Yeni bir çiftlik, bir köylüyü tanıştıktan sonra listeler.
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= Bu kayıtta Topluluk Merkezi paket verisi yok, bu yüzden tamamlanacak bir şey yok.

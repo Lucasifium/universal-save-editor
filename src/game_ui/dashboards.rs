@@ -197,10 +197,9 @@ fn hades_resources(ui: &mut Ui, cx: &mut GameCtx, two: bool, all: &[String], pre
 
 /// Keepsake name from the key: the rack's name in Hades II, the key spelled out otherwise.
 fn hades_keepsake(key: &str, two: bool) -> String {
-    if two {
-        if let Some(n) = crate::fmt::hades_data::KEEPSAKES2.iter().find(|k| k.0 == key) {
-            return n.1.to_string();
-        }
+    let list: &[(&str, &str)] = if two { &crate::fmt::hades_data::KEEPSAKES2 } else { &crate::fmt::hades_data::KEEPSAKES1 };
+    if let Some(n) = list.iter().find(|k| k.0 == key) {
+        return n.1.to_string();
     }
     // The keys end in a word that only says what kind of thing it is.
     let w = words(key);
@@ -278,7 +277,7 @@ fn hades_more(ui: &mut Ui, cx: &mut GameCtx, two: bool) {
                     let count = join(&kc, k);
                     let got = join(&join(st, "GiftPresentation"), k);
                     cx.label(ui, &hades_keepsake(k, two), &count);
-                    cx.compact(ui, &count, 80.0);
+                    cx.editor(ui, &count, 80.0);
                     if !narrow {
                         if cx.get(&got).is_some() {
                             cx.editor(ui, &got, 40.0);
@@ -440,6 +439,11 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
             ui.weak(tr("250 points make a heart. 2500 is 10 hearts (3500 for a spouse); a romance candidate above 2000 needs the bouquet event first."));
+        });
+    }
+    if friends == 0 {
+        panel(ui, "Friendships", |ui| {
+            ui.weak(tr("No villager friendships in this save yet. A new farm lists a villager once you have met them."));
         });
     }
     let slots: usize = match cx.get(&join(p, "items/Item")) {
@@ -1515,4 +1519,14 @@ pub fn oxygen_not_included(ui: &mut Ui, cx: &mut GameCtx) {
         }
         ui.weak(tr("Attribute levels top out at 20 without mods. Everything else about a duplicant is in the Values tab."));
     });
+}
+
+#[cfg(test)]
+mod hades_name_tests {
+    #[test]
+    fn keepsakes_show_their_in_game_names() {
+        assert_eq!(super::hades_keepsake("ForceAresBoonKeepsake", false), "Blood-Filled Vial");
+        assert_eq!(super::hades_keepsake("ReincarnationKeepsake", false), "Lucky Tooth");
+        assert_eq!(super::hades_keepsake("ReincarnationKeepsake", true), "Luckier Tooth");
+    }
 }

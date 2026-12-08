@@ -38265,3 +38265,8 @@ Starting ruler
 Leader {0}
 = Лидер {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= В этом сохранении пока нет дружбы с жителями. Новая ферма показывает жителя после знакомства с ним.
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= В этом сохранении нет данных о наборах Общинного центра, поэтому завершать нечего.

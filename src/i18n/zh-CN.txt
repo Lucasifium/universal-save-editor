@@ -38315,3 +38315,8 @@ Starting ruler
 Leader {0}
 = 领袖 {0}
 
+No villager friendships in this save yet. A new farm lists a villager once you have met them.
+= 此存档中还没有村民好感度。新农场在你见过村民后才会列出他们。
+
+This save has no Community Center bundle data, so there is nothing to complete.
+= 此存档没有社区中心捆绑包数据，因此无需完成。

@@ -155,6 +155,9 @@ pub fn community_center(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(cc) = community_center_path(cx) else { return };
     let rooms = bundle_rooms(cx);
     if rooms.is_empty() {
+        panel(ui, "Community Center", |ui| {
+            ui.weak(tr("This save has no Community Center bundle data, so there is nothing to complete."));
+        });
         return;
     }
     if joja_route(cx) {

@@ -4300,6 +4300,8 @@ pub fn companion_files(path: &std::path::Path, bytes: &[u8]) -> Vec<(std::path::
     out.extend(fmt::mechanicus::companions(path, bytes));
     // No Man's Sky: mf_saveN.hg beside saveN.hg holds the unpacked size.
     out.extend(fmt::nms::companions(path, bytes));
+    // Stardew Valley: SaveGameInfo beside the farm save is the Load menu's summary.
+    out.extend(fmt::xml::info::companions(path, bytes));
     out
 }
 
