@@ -29964,8 +29964,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：儲存會重寫檔案，因此註釋和自定義格式不會保留。
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= 日元、等級、經驗和社交屬性。儲存時會更新對應 .binslot 檔案的總和檢查碼。
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 日元、等級、經驗、社交屬性、使用中的 Persona 欄位和每個物品的數量。儲存時會更新對應 .BINslot 檔案的總和檢查碼。關鍵物品不包含在內（遊戲還需要一個標記）。
@@ -37988,3 +37986,33 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = 遊戲畫面：金錢、聲望，以及背包各分頁中每件物品依名稱顯示的數量（每個分頁有「全部最大化」按鈕，絕不用於關鍵物品），還有勇氣、知識和統率的動機點數。存檔的加密會解除並重新加上。聲望只改變軍階和技能容量，不發放真正晉升的獎勵。尚未在遊戲中試過
 
+
+Skill cards
+= 技能卡
+
+Books
+= 書籍
+
+Bugs
+= 昆蟲
+
+Costumes
+= 服裝
+
+Shelf items
+= 架上物品
+
+Personas
+= Persona
+
+{0} weapons
+= {0}的武器
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= 等級和經驗值不會互相推算,請兩者一起修改。Persona 的技能是它目前學會的八個;升級時遊戲會繼續教它其餘的技能。
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= 你可攜帶的每種物品的數量,0 到 99。關鍵物品不包含在內。尚未在遊戲中試過。
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= 日圓、等級、經驗值、社交能力、使用中的 Persona 欄位(等級、經驗值、能力值、技能)和物品數量。儲存時會更新對應 .binslot 檔案的校驗和。關鍵物品不包含在內。

@@ -247,6 +247,7 @@ mod cyberpunk_names;
 pub mod kenshi;
 pub mod p3r;
 pub mod p4g;
+mod p4g_tables;
 pub mod ao;
 pub mod p3p;
 mod p3p_tables;

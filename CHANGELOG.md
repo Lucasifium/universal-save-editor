@@ -2,6 +2,10 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## Unreleased
+
+- Persona 4 Golden: every Persona slot in use (level, experience, stats and skills by name) and item counts by name in tabs by category
+
 ## 0.9.9
 
 > Attack on Titan 3 is supported: money, renown, every item and the motivation points, plus Final Fantasy VII and X-2 items

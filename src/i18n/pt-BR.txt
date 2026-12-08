@@ -29886,8 +29886,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: salvar reescreve o arquivo, então comentários e formatação personalizada não são mantidos.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= Ienes, nível, experiência e atributos sociais. O checksum do arquivo .binslot correspondente é atualizado ao salvar.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Ienes, nível, experiência, atributos sociais, os slots de Persona em uso e a contagem de cada item. O checksum do arquivo .BINslot correspondente é atualizado ao salvar. Os itens-chave ficam de fora (o jogo precisa também de uma flag).
@@ -37903,3 +37901,33 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Tela do jogo: dinheiro, renome e a quantidade de cada item por nome nas abas do inventário (com um botão «Maximizar tudo» por aba, nunca para itens-chave) e os pontos de motivação de Bravura, Conhecimento e Liderança. A criptografia do save é removida e recolocada. O renome só muda o posto e a capacidade de habilidades, não as recompensas de uma promoção de verdade. Ainda não testado no jogo
 
+
+Skill cards
+= Cartas de habilidade
+
+Books
+= Livros
+
+Bugs
+= Insetos
+
+Costumes
+= Trajes
+
+Shelf items
+= Itens da estante
+
+Personas
+= Personas
+
+{0} weapons
+= Armas de {0}
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= Nível e experiência não são calculados um a partir do outro, então altere os dois. As habilidades de uma Persona são as oito que ela aprendeu agora; o jogo ensina o resto conforme ela sobe de nível.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= A quantidade de cada item que você pode carregar, de 0 a 99. Itens-chave ficam de fora. Ainda não testado no jogo.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= Ienes, nível, experiência, atributos sociais, os espaços de Persona em uso (nível, experiência, atributos, habilidades) e as quantidades de itens. A soma de verificação do arquivo .binslot correspondente é atualizada ao salvar. Itens-chave ficam de fora.

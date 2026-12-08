@@ -29913,8 +29913,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: при сохранении файл переписывается, поэтому комментарии и пользовательское форматирование не сохраняются.
 
-Yen, level, experience and social stats. The matching .binslot file's checksum is updated when you save.
-= Иены, уровень, опыт и социальные характеристики. Контрольная сумма соответствующего файла .binslot обновляется при сохранении.
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Иены, уровень, опыт, социальные характеристики, используемые слоты Персон и количество каждого предмета. Контрольная сумма соответствующего файла .BINslot обновляется при сохранении. Ключевые предметы не включены (игре нужен ещё и флаг).
@@ -37937,3 +37935,33 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Экран игры: деньги, известность и количество каждого предмета по названию на вкладках инвентаря (с кнопкой «Максимум для всех» на каждой вкладке, никогда для ключевых предметов), а также очки мотивации Храбрости, Знаний и Лидерства. Шифрование сохранения снимается и возвращается. Известность меняет только ранг и вместимость навыков, но не награды настоящего повышения. Ещё не проверено в игре
 
+
+Skill cards
+= Карты навыков
+
+Books
+= Книги
+
+Bugs
+= Насекомые
+
+Costumes
+= Костюмы
+
+Shelf items
+= Предметы с полки
+
+Personas
+= Персоны
+
+{0} weapons
+= Оружие: {0}
+
+Level and experience aren't worked out from each other, so change both. A Persona's skills are the eight it has learned now; the game still teaches it the rest as it levels.
+= Уровень и опыт не вычисляются друг из друга, поэтому меняйте оба. Навыки Персоны — это восемь выученных сейчас; остальные игра дает по мере роста уровня.
+
+The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game.
+= Количество каждого предмета, который можно носить, от 0 до 99. Ключевые предметы исключены. В игре ещё не проверено.
+
+Yen, level, experience, social stats, the Persona slots in use (level, experience, stats, skills) and the item counts. The matching .binslot file's checksum is updated when you save. Key items are left out.
+= Иены, уровень, опыт, социальные характеристики, занятые слоты Персон (уровень, опыт, характеристики, навыки) и количество предметов. Контрольная сумма соответствующего файла .binslot обновляется при сохранении. Ключевые предметы исключены.
