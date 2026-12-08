@@ -38229,3 +38229,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = Cuerpo:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= Alejar
+
+Zoom in
+= Acercar
+
+Show the whole galaxy
+= Mostrar toda la galaxia
+
+Scroll or pinch to zoom; drag to move around.
+= Desplaza o pellizca para hacer zoom; arrastra para moverte.
+
+Cut when you save
+= Se corta al guardar
+
+Keep this hyperlane
+= Mantener este hiperruta
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= Cuerpo {0}
+
+System {0}
+= Sistema {0}
+
+{0} added
+= {0} añadidos
+
+{0} removed
+= {0} eliminados
+
+Hyperlanes
+= Hiperrutas
+
+New deposits
+= Depósitos nuevos
+
+Deposit
+= Depósito
+
+{0} (feature)
+= {0} (rasgo)
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= A una colonia solo se le ofrecen rasgos planetarios: los depósitos de recursos se extraen desde la órbita, y un mundo colonizado no lo hace.
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= Los depósitos de recursos se extraen desde la órbita; los rasgos planetarios funcionan cuando el cuerpo está colonizado.
+

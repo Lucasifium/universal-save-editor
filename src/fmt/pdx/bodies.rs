@@ -72,7 +72,7 @@ pub(super) fn marked(p: &str) -> bool {
             Some((_, k)) => matches!(k, "name" | "moons" | "last_bombardment" | "entity_name" | "entity" | "deposits"),
         };
     }
-    if p == "/deposit" || p.starts_with("/country/") && p.ends_with("/name") && p.matches('/').count() == 3 {
+    if p == "/deposit" || p.starts_with("/country/") && (p.ends_with("/name") || p.ends_with("/surveyed_deposit_holders")) && p.matches('/').count() == 3 {
         return true;
     }
     if let Some(rest) = p.strip_prefix("/galactic_object/") {
@@ -158,6 +158,9 @@ pub(super) struct Bodies {
     /// Where new deposits go in the `deposit` table (the start of its closing line), the
     /// first free slot past the highest, and the entries' indentation.
     deposit_end: Option<(usize, u32, Vec<u8>)>,
+    /// Each empire's list of the bodies it has surveyed: the empire, those bodies, where a new
+    /// one goes (the start of the list's closing line) and the entries' indentation.
+    surveys: Vec<(u32, HashSet<u32>, usize, Vec<u8>)>,
 }
 
 #[derive(Debug)]
@@ -199,6 +202,8 @@ struct Body {
     /// line after `entity`, where one goes.
     deposits: Vec<u32>,
     deposits_at: Result<(usize, usize), usize>,
+    /// The empire that surveyed it first.
+    surveyed_by: Option<u32>,
 }
 
 fn line_start(d: &[u8], at: usize) -> usize {
@@ -324,6 +329,38 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
             indent.push(b'\t');
             out.deposit_end = Some((ls, high.map_or(0, |h| h + 1), indent));
         }
+    }
+    // What each empire has surveyed: a body added to a system it has surveyed is surveyed too,
+    // since a system that is owned can't be surveyed again.
+    for (p, &mk) in &b.marks {
+        let Some(c) = p.strip_prefix("/country/").and_then(|r| r.strip_suffix("/surveyed_deposit_holders")).and_then(|c| c.parse::<u32>().ok()) else { continue };
+        let close = toks[mk.1];
+        if close.end == 0 || d[close.start..close.end] != *b"}" {
+            continue;
+        }
+        let ls = line_start(d, close.start);
+        let ind = &d[ls..close.start];
+        if !ind.iter().all(|c| matches!(c, b' ' | b'\t')) {
+            continue;
+        }
+        let seen: HashSet<u32> = view
+            .pointer(&format!("/country/{c}/surveyed_deposit_holders"))
+            .and_then(Value::as_array)
+            .into_iter()
+            .flatten()
+            .filter(|h| h.get("type").and_then(Value::as_i64) == Some(0))
+            .filter_map(|h| h.get("id").and_then(Value::as_u64))
+            .map(|x| x as u32)
+            .collect();
+        let mut indent = ind.to_vec();
+        indent.push(b'\t');
+        out.surveys.push((c, seen, ls, indent));
+    }
+    out.surveys.sort_by_key(|s| s.0);
+    // Its entries are written by the game; the editor only adds to it.
+    let surveyed: Vec<String> = b.leaf_ptrs.iter().filter(|p| p.starts_with("/country/") && p.contains("/surveyed_deposit_holders/")).cloned().collect();
+    for p in surveyed {
+        b.editable.remove(&p);
     }
     let mut new_deposits: Vec<String> = vec![];
     let planets = view.pointer("/planets/planet").and_then(Value::as_object).cloned().unwrap_or_default();
@@ -458,6 +495,7 @@ pub(super) fn body_leaves(b: &mut Builder, view: &mut Value) -> Bodies {
                     numeral: numeral(pv.get("name")),
                     deposits: pv.get("deposits").and_then(Value::as_array).into_iter().flatten().filter_map(Value::as_u64).map(|x| x as u32).collect(),
                     deposits_at,
+                    surveyed_by: pv.get("surveyed_by").and_then(Value::as_u64).filter(|&c| c != NONE).map(|c| c as u32),
                 },
             );
             if b.marks.contains_key(&format!("{base}/moons")) {
@@ -634,6 +672,8 @@ impl Bodies {
         };
         let mut moons_now: HashMap<u32, Vec<u32>> = HashMap::new();
         let mut removed = HashSet::new();
+        // New entries for each empire's survey list, by its place in `surveys`.
+        let mut survey_adds: HashMap<usize, String> = HashMap::new();
         let mut order: Vec<&(usize, Vec<Item>)> = changed.iter().collect();
         order.sort_by_key(|c| c.0);
         for (si, items) in order {
@@ -665,6 +705,17 @@ impl Bodies {
                 .max()
                 .unwrap_or(0)
                 .max(s.bodies.iter().filter_map(|id| self.planets.get(id)).filter(|b| b.moon_of.is_none() && !is_star(&b.class)).count() as u32);
+            // The empires that have surveyed this system, and the one named as surveying first.
+            let surveyors: Vec<usize> = self.surveys.iter().enumerate().filter(|(_, (_, seen, ..))| s.bodies.iter().any(|b| seen.contains(b))).map(|(i, _)| i).collect();
+            let first = {
+                let mut count: HashMap<u32, usize> = HashMap::new();
+                for b in s.bodies.iter().filter_map(|b| self.planets.get(b)) {
+                    if let Some(c) = b.surveyed_by.filter(|c| surveyors.iter().any(|&i| self.surveys[i].0 == *c)) {
+                        *count.entry(c).or_default() += 1;
+                    }
+                }
+                count.into_iter().max_by_key(|&(c, n)| (n, std::cmp::Reverse(c))).map(|(c, _)| c).or_else(|| surveyors.first().map(|&i| self.surveys[i].0))
+            };
             let mut letters: HashMap<u32, u8> = HashMap::new();
             let mut reach: f64 = 0.0;
             let mut lines = String::new();
@@ -720,7 +771,15 @@ impl Bodies {
                     e += &format!("{k}moon_of={p}\n");
                     moons_now.entry(*p).or_insert_with(|| self.planets[p].moons.clone()).push(id);
                 }
-                e += &format!("{k}planet_orbitals=\n{k}{{\n{k}}}\n{k}bombardment_damage=0\n{k}entity=0\n{entry_indent}}}");
+                e += &format!("{k}planet_orbitals=\n{k}{{\n{k}}}\n{k}bombardment_damage=0\n{k}entity=0\n");
+                if let Some(c) = first {
+                    e += &format!("{k}surveyed_by={c}\n");
+                }
+                e += &format!("{entry_indent}}}");
+                for &i in &surveyors {
+                    let ind = String::from_utf8_lossy(&self.surveys[i].3).into_owned();
+                    survey_adds.entry(i).or_default().push_str(&format!("{ind}{{\n{ind}\ttype=0\n{ind}\tid={id}\n{ind}}}\n"));
+                }
                 match tomb {
                     Some((a, z)) => out.push((a, z, e.into_bytes())),
                     None => appended.push(format!("{entry_indent}{e}\n")),
@@ -759,6 +818,10 @@ impl Bodies {
         }
         if !appended.is_empty() {
             out.push((end_at, end_at, appended.concat().into_bytes()));
+        }
+        for (i, text) in survey_adds {
+            let at = self.surveys[i].2;
+            out.push((at, at, text.into_bytes()));
         }
         Ok((out, gone))
     }

@@ -53,7 +53,17 @@ pub fn name_of(v: Option<&Value>) -> String {
 fn shown(cx: &GameCtx, base: &str) -> String {
     match cx.text(&format!("{base}/new_name")).filter(|n| !n.trim().is_empty()) {
         Some(n) => n.trim().to_string(),
-        None => name_of(cx.get(&format!("{base}/name"))),
+        None => {
+            let name = cx.get(&format!("{base}/name"));
+            // The player's empire named by a text key the game looks up (EMPIRE_DESIGN_…): the
+            // save's own name line holds the name as the game shows it.
+            let keyed = name.and_then(|n| n.get("key")).and_then(Value::as_str).is_some_and(|k| !k.contains(' ') && k.contains('_')) && name.and_then(|n| n.get("literal")).is_none();
+            let player = cx.int("/player/0/country").map(|c| format!("/country/{c}"));
+            match cx.text("/name").filter(|n| keyed && player.as_deref() == Some(base) && !n.trim().is_empty()) {
+                Some(n) => n,
+                None => name_of(name),
+            }
+        }
     }
 }
 
@@ -129,13 +139,13 @@ pub fn label(id: &str) -> String {
     words(s)
 }
 
-/// The bodies of a system, in the order the save lists them.
 /// The planet of an empire's capital. A country's `capital` names its capital colony, so the
 /// planet is the one whose `colony` is that id.
 fn capital_planet(planets: Option<&Value>, colony: i64) -> Option<i64> {
     planets?.as_object()?.iter().find(|(_, p)| p.get("colony").and_then(Value::as_i64) == Some(colony)).and_then(|(id, _)| id.parse().ok())
 }
 
+/// The bodies of a system, in the order the save lists them.
 fn system_planets(cx: &GameCtx, sys: &str) -> Vec<i64> {
     match cx.get(sys) {
         Some(Value::Object(m)) => m.iter().filter(|(k, _)| k.as_str() == "planet" || k.starts_with("planet (")).filter_map(|(_, v)| v.as_i64()).collect(),
@@ -370,17 +380,77 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
     for (_, (x, y)) in &pts {
         (x0, y0, x1, y1) = (x0.min(*x), y0.min(*y), x1.max(*x), y1.max(*y));
     }
+    let mid = egui::vec2((x0 + x1) / 2.0, (y0 + y1) / 2.0);
+    // The view: how far in (1 shows the whole galaxy), the galaxy point at its centre, and the
+    // system that was open last frame (so one picked from the list is brought into view).
+    let view_id = egui::Id::new("st_map_view");
+    let (mut zoom, mut centre, mut last): (f32, egui::Vec2, Option<String>) = ui.data(|d| d.get_temp(view_id)).unwrap_or((1.0, mid, None));
+    let index: std::collections::HashMap<&str, (f32, f32)> = pts.iter().map(|(k, p)| (k.as_str(), *p)).collect();
+    let picked = sel.as_deref().and_then(|s| index.get(s)).map(|&(x, y)| egui::vec2(x, y));
+    const MAX_ZOOM: f32 = 24.0;
+    let mut step: Option<f32> = None;
+    ui.horizontal_wrapped(|ui| {
+        if ui.add_enabled(zoom > 1.0, egui::Button::new("\u{2212}")).on_hover_text(tr("Zoom out")).clicked() {
+            step = Some(1.0 / 1.5);
+        }
+        if ui.add_enabled(zoom < MAX_ZOOM, egui::Button::new("+")).on_hover_text(tr("Zoom in")).clicked() {
+            step = Some(1.5);
+        }
+        if ui.add_enabled(zoom > 1.0, egui::Button::new(tr("Fit"))).on_hover_text(tr("Show the whole galaxy")).clicked() {
+            (zoom, centre) = (1.0, mid);
+        }
+        ui.weak(tr("Scroll or pinch to zoom; drag to move around."));
+    });
     let w = ui.available_width();
     let h = (w * 0.62).clamp(260.0, 560.0);
-    let (rect, resp) = ui.allocate_exact_size(egui::vec2(w, h), egui::Sense::click());
+    let (rect, resp) = ui.allocate_exact_size(egui::vec2(w, h), egui::Sense::click_and_drag());
     let pad = 12.0;
-    let scale = ((rect.width() - 2.0 * pad) / (x1 - x0).max(1.0)).min((rect.height() - 2.0 * pad) / (y1 - y0).max(1.0));
-    let off = rect.center() - egui::vec2((x0 + x1) / 2.0 * scale, (y0 + y1) / 2.0 * scale);
-    let at = |(x, y): (f32, f32)| egui::pos2(off.x + x * scale, off.y + y * scale);
+    let fit = ((rect.width() - 2.0 * pad) / (x1 - x0).max(1.0)).min((rect.height() - 2.0 * pad) / (y1 - y0).max(1.0));
+    // The buttons zoom on the open system, so it stays in view; the wheel zooms on the pointer.
+    if let Some(f) = step {
+        let new = (zoom * f).clamp(1.0, MAX_ZOOM);
+        if let Some(p) = picked {
+            centre = p + (centre - p) * (zoom / new);
+        }
+        zoom = new;
+    }
+    if resp.hovered() {
+        let (scroll, pinch) = ui.input(|i| (i.smooth_scroll_delta.y, i.zoom_delta()));
+        let factor = 1.0015f32.powf(scroll) * pinch;
+        if (factor - 1.0).abs() > 1e-4 {
+            if let Some(m) = resp.hover_pos() {
+                let before = centre + (m - rect.center()) / (fit * zoom);
+                zoom = (zoom * factor).clamp(1.0, MAX_ZOOM);
+                centre = before - (m - rect.center()) / (fit * zoom);
+            }
+            ui.input_mut(|i| i.smooth_scroll_delta = egui::Vec2::ZERO);
+        }
+    }
+    if resp.dragged() {
+        centre -= resp.drag_delta() / (fit * zoom);
+    }
+    let scale = fit * zoom;
+    // A system opened from the list, or by a hyperlane link, is brought into view.
+    if sel.as_deref() != last.as_deref() {
+        if let Some(p) = picked {
+            let q = rect.center() + (p - centre) * scale;
+            if !rect.shrink(pad).contains(q) {
+                centre = p;
+            }
+        }
+        last = sel.clone();
+    }
+    // Keep the galaxy on the map.
+    centre.x = centre.x.clamp(x0, x1);
+    centre.y = centre.y.clamp(y0, y1);
+    if zoom <= 1.0 {
+        centre = mid;
+    }
+    ui.data_mut(|d| d.insert_temp(view_id, (zoom, centre, last)));
+    let at = |(x, y): (f32, f32)| rect.center() + (egui::vec2(x, y) - centre) * scale;
     let painter = ui.painter_at(rect);
     painter.rect_filled(rect, 6.0, ui.visuals().extreme_bg_color);
     let lane = ui.visuals().weak_text_color().gamma_multiply(0.45);
-    let index: std::collections::HashMap<&str, (f32, f32)> = pts.iter().map(|(k, p)| (k.as_str(), *p)).collect();
     for (id, p) in &pts {
         for to in lanes_of(cx, id).unwrap_or_default() {
             // Each lane once.
@@ -394,6 +464,7 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
     let empty = ui.visuals().weak_text_color();
     let held = owners(ui, cx, ids);
     let mut hovered: Option<(&String, f32)> = None;
+    let mut named: Vec<egui::Rect> = vec![];
     let mouse = resp.hover_pos();
     for (id, p) in &pts {
         let (c, r) = match held.get(id.as_str()).copied() {
@@ -402,7 +473,20 @@ fn galaxy_map(ui: &mut Ui, cx: &GameCtx, ids: &[String], player: i64, accent: Co
             None => (empty, 2.0),
         };
         let q = at(*p);
+        if !rect.expand(10.0).contains(q) {
+            continue;
+        }
         painter.circle_filled(q, r, c);
+        // Close in, the systems are named, as the game's map does.
+        if zoom >= 3.0 {
+            // A name only where it has room, so none is drawn over another.
+            let g = painter.layout_no_wrap(shown(cx, &format!("/galactic_object/{id}")), crate::theme::font(crate::theme::size::CAPTION), ui.visuals().text_color());
+            let r = egui::Rect::from_min_size(q + egui::vec2(10.0, -g.size().y / 2.0), g.size());
+            if !named.iter().any(|o: &egui::Rect| o.intersects(r)) {
+                named.push(r);
+                painter.galley(r.min, g, ui.visuals().text_color());
+            }
+        }
         if let Some(m) = mouse {
             let d = m.distance(q);
             if d < 14.0 && hovered.is_none_or(|h| d < h.1) {
@@ -522,7 +606,7 @@ fn system_card(ui: &mut Ui, cx: &mut GameCtx, id: &str, player: i64, accent: Col
                         ui.horizontal(|ui| {
                             super::note_edited(ui);
                             ui.label(match parent {
-                                Some(p) => format!("\u{21B3} {}", trf("New moon of {0}", &[&shown(cx, &format!("/planets/planet/{p}"))])),
+                                Some(p) => trf("New moon of {0}", &[&shown(cx, &format!("/planets/planet/{p}"))]),
                                 None => tr("New planet").to_string(),
                             });
                         });
@@ -575,6 +659,7 @@ fn body_tools(ui: &mut Ui, cx: &mut GameCtx, sys: &str, items: &[Item], kinds: &
             names[i] = format!("{}  #{}", names[i], ids[i]);
         }
     }
+    let mut hint_line = None;
     ui.horizontal_wrapped(|ui| {
         ui.label(tr("Body:"));
         let cur = ids.iter().position(|p| *p == pick).unwrap_or(0);
@@ -590,17 +675,24 @@ fn body_tools(ui: &mut Ui, cx: &mut GameCtx, sys: &str, items: &[Item], kinds: &
         if cx.can_edit(&np) && !kinds.is_empty() {
             let adding: Vec<String> = cx.text(&np).map(|t| t.split_whitespace().map(str::to_string).collect()).unwrap_or_default();
             if adding.len() < 20 {
-                let shown: Vec<String> = kinds.iter().map(|k| label(k)).collect();
+                let colony = colonised(cx, &p);
+                let choices = deposit_choices(kinds, !colony, true);
+                let shown: Vec<String> = choices.iter().map(|k| if is_resource(k) { label(k) } else { trf("{0} (feature)", &[&label(k)]) }).collect();
+                let hint = if colony { tr("A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.") } else { tr("Resource deposits are mined from orbit; planet features work once the body is colonised.") };
                 if let Some(Value::String(k)) = widgets::choice_editor(ui, &format!("st_dep_add_{sys}"), &tr("Add a deposit"), &shown, 150.0) {
                     if let Some(i) = shown.iter().position(|s| *s == k) {
                         let mut all = adding;
-                        all.push(kinds[i].clone());
+                        all.push(choices[i].clone());
                         cx.set(&np, Value::from(all.join(" ")));
                     }
                 }
+                hint_line = Some(hint);
             }
         }
     });
+    if let Some(h) = hint_line {
+        ui.weak(h); // i18n-ok: text made with tr() above
+    }
     ui.data_mut(|d| d.insert_temp(key, pick));
 }
 
@@ -697,6 +789,17 @@ fn lanes_of(cx: &GameCtx, sys: &str) -> Option<Vec<String>> {
     cx.text(&format!("/galactic_object/{sys}/hyperlane_targets")).map(|s| s.split_whitespace().map(str::to_string).collect())
 }
 
+/// A system's hyperlanes as they were when the save was opened or last saved.
+fn base_lanes(cx: &GameCtx, sys: &str) -> Vec<String> {
+    cx.baseline.pointer(&format!("/galactic_object/{sys}/hyperlane_targets")).and_then(Value::as_str).map(|s| s.split_whitespace().map(str::to_string).collect()).unwrap_or_default()
+}
+
+/// Lanes put back in their saved order; new ones keep their own order after them.
+fn in_saved_order(base: &[String], mut lanes: Vec<String>) -> Vec<String> {
+    lanes.sort_by_key(|l| base.iter().position(|b| b == l).unwrap_or(usize::MAX));
+    lanes
+}
+
 fn set_lanes(cx: &mut GameCtx, sys: &str, lanes: &[String]) {
     cx.set(&format!("/galactic_object/{sys}/hyperlane_targets"), Value::from(lanes.join(" ")));
 }
@@ -714,21 +817,35 @@ fn hyperlanes(ui: &mut Ui, cx: &mut GameCtx, id: &str, sel: &mut Option<String>)
         }
     };
     let mut cut: Option<String> = None;
+    let mut keep: Option<String> = None;
+    // The lanes as saved, in their order, then any new ones: a cut lane keeps its place, struck
+    // through with Undo, so the other rows never move under the pointer.
+    let base = base_lanes(cx, id);
+    let rows: Vec<(&String, bool)> = base.iter().map(|l| (l, lanes.contains(l))).chain(lanes.iter().filter(|l| !base.contains(l)).map(|l| (l, true))).collect();
+    // One width for Cut and Undo, so swapping one for the other moves nothing either.
+    let bw = [tr("Cut"), tr("Undo")].into_iter().map(|t| egui::WidgetText::from(t).into_galley(ui, Some(egui::TextWrapMode::Extend), f32::INFINITY, egui::TextStyle::Button).size().x).fold(0.0, f32::max) + 8.0;
     ui.horizontal_wrapped(|ui| {
         let p = format!("/galactic_object/{id}/hyperlane_targets");
         if cx.modified(&p) {
             super::note_edited(ui);
         }
         ui.label(tr("Hyperlanes to:"));
-        if lanes.is_empty() {
+        if rows.is_empty() {
             ui.weak(tr("none"));
         }
-        for to in &lanes {
-            if ui.link(name(cx, to)).on_hover_text(tr("Open this system")).clicked() {
-                *sel = Some(to.clone());
-            }
-            if ui.small_button(tr("Cut")).on_hover_text(tr("Cut this hyperlane")).clicked() {
-                cut = Some(to.clone());
+        for (to, live) in &rows {
+            if *live {
+                if ui.link(name(cx, to)).on_hover_text(tr("Open this system")).clicked() {
+                    *sel = Some((*to).clone());
+                }
+                if ui.add(egui::Button::new(tr("Cut")).small().min_size(egui::vec2(bw, 0.0))).on_hover_text(tr("Cut this hyperlane")).clicked() {
+                    cut = Some((*to).clone());
+                }
+            } else {
+                ui.label(egui::RichText::new(name(cx, to)).strikethrough().weak()).on_hover_text(tr("Cut when you save"));
+                if ui.add(egui::Button::new(tr("Undo")).small().min_size(egui::vec2(bw, 0.0))).on_hover_text(tr("Keep this hyperlane")).clicked() {
+                    keep = Some((*to).clone());
+                }
             }
             ui.add_space(6.0);
         }
@@ -758,6 +875,18 @@ fn hyperlanes(ui: &mut Ui, cx: &mut GameCtx, id: &str, sel: &mut Option<String>)
             }
         });
     }
+    if let Some(to) = keep {
+        // Back in its old place at both ends, so an undone cut leaves nothing changed.
+        let mut mine = lanes.clone();
+        mine.push(to.clone());
+        set_lanes(cx, id, &in_saved_order(&base, mine));
+        if let Some(mut back) = lanes_of(cx, &to) {
+            if !back.iter().any(|l| l == id) {
+                back.push(id.to_string());
+            }
+            set_lanes(cx, &to, &in_saved_order(&base_lanes(cx, &to), back));
+        }
+    }
     if let Some(to) = cut {
         set_lanes(cx, id, &lanes.iter().filter(|l| **l != to).cloned().collect::<Vec<_>>());
         if let Some(back) = lanes_of(cx, &to) {
@@ -775,6 +904,81 @@ fn hyperlanes(ui: &mut Ui, cx: &mut GameCtx, id: &str, sel: &mut Option<String>)
             }
         }
     }
+}
+
+/// How the list of changes before saving names a Stellaris change: by the system, body or
+/// empire it is in, with names for ids. `None` leaves the usual line.
+pub fn change_line(now: &Value, was: &Value, p: &str) -> Option<(String, String, String)> {
+    let parts: Vec<&str> = p.trim_start_matches('/').split('/').collect();
+    let sys_name = |id: &str| {
+        let n = name_of(now.pointer(&format!("/galactic_object/{id}/new_name")).filter(|v| v.as_str().is_some_and(|s| !s.trim().is_empty())).or_else(|| now.pointer(&format!("/galactic_object/{id}/name"))));
+        if n.is_empty() { trf("System {0}", &[&id]) } else { n }
+    };
+    let body_name = |id: &str| {
+        let n = name_of(now.pointer(&format!("/planets/planet/{id}/new_name")).filter(|v| v.as_str().is_some_and(|s| !s.trim().is_empty())).or_else(|| now.pointer(&format!("/planets/planet/{id}/name"))));
+        if n.is_empty() { trf("Body {0}", &[&id]) } else { n }
+    };
+    let text = |v: &Value, p: &str| v.pointer(p).and_then(Value::as_str).unwrap_or("").to_string();
+    let none = || tr("(none)").to_string();
+    let or_none = |s: String| if s.trim().is_empty() { none() } else { s };
+    let words_of = |s: &str| s.split_whitespace().map(|k| label(k)).collect::<Vec<_>>().join(", ");
+    Some(match parts.as_slice() {
+        ["galactic_object", id, "hyperlane_targets"] => {
+            let lanes = |v: &Value| or_none(text(v, p).split_whitespace().map(|s| sys_name(s)).collect::<Vec<_>>().join(", "));
+            (format!("{} \u{203A} {}", sys_name(id), tr("Hyperlanes")), lanes(was), lanes(now))
+        }
+        ["galactic_object", id, "bodies"] => {
+            let (a, b) = (text(was, p), text(now, p));
+            let old: Vec<&str> = a.split_whitespace().collect();
+            let new: Vec<&str> = b.split_whitespace().collect();
+            let added = new.iter().filter(|x| x.starts_with('+')).count();
+            let removed = old.iter().filter(|x| !new.contains(x)).count();
+            let mut said = trf("{0} bodies", &[&new.len()]);
+            if added > 0 {
+                said += &format!(" ({})", trf("{0} added", &[&added]));
+            }
+            if removed > 0 {
+                said += &format!(" ({})", trf("{0} removed", &[&removed]));
+            }
+            (format!("{} \u{203A} {}", sys_name(id), tr("Bodies")), trf("{0} bodies", &[&old.len()]), said)
+        }
+        ["galactic_object", id, "new_name"] => (format!("{} \u{203A} {}", name_of(was.pointer(&format!("/galactic_object/{id}/name"))), tr("Name")), name_of(was.pointer(&format!("/galactic_object/{id}/name"))), text(now, p)),
+        ["planets", "planet", id, "new_name"] => (format!("{} \u{203A} {}", name_of(was.pointer(&format!("/planets/planet/{id}/name"))), tr("Name")), name_of(was.pointer(&format!("/planets/planet/{id}/name"))), text(now, p)),
+        ["planets", "planet", id, "new_deposits"] => (format!("{} \u{203A} {}", body_name(id), tr("New deposits")), none(), words_of(&text(now, p))),
+        ["planets", "planet", id, "planet_class"] => (format!("{} \u{203A} {}", body_name(id), tr("Class")), label(&text(was, p)), label(&text(now, p))),
+        ["planets", "planet", id, "planet_size"] => (format!("{} \u{203A} {}", body_name(id), tr("Size")), was.pointer(p)?.to_string(), now.pointer(p)?.to_string()),
+        ["deposit", id, "type"] => {
+            let holder = now.pointer(&format!("/deposit/{id}/deposit_holder/id")).and_then(Value::as_i64).map(|h| body_name(&h.to_string())).unwrap_or_default();
+            (format!("{holder} \u{203A} {}", tr("Deposit")), label(&text(was, p)), label(&text(now, p)))
+        }
+        ["country", _, "new_name"] => (tr("Empire name").to_string(), none(), text(now, p)),
+        ["name"] => (tr("Save name").to_string(), text(was, p), text(now, p)),
+        _ => return None,
+    })
+}
+
+/// A resource deposit, mined from orbit (minerals, energy, research, strategic resources), as
+/// against a planet feature (a volcano, ruins, farmland) that works through a colony.
+pub fn is_resource(kind: &str) -> bool {
+    let Some(rest) = kind.strip_prefix("d_") else { return false };
+    let (head, tail) = rest.rsplit_once('_').unwrap_or((rest, ""));
+    let numbered = !tail.is_empty() && tail.bytes().all(|c| c.is_ascii_digit());
+    let plain = ["minerals", "energy", "physics", "society", "engineering", "alloys", "food", "exotic_gases", "rare_crystals", "volatile_motes", "trade_value"];
+    let named = ["dark_matter_deposit", "zro_deposit", "astral_threads_deposit", "living_metal_deposit", "nanites_deposit"];
+    (numbered && (plain.contains(&head) || named.contains(&head))) || named.contains(&rest)
+}
+
+/// A colony's body, whose orbit isn't mined.
+fn colonised(cx: &GameCtx, planet: &str) -> bool {
+    cx.int(&format!("{planet}/colony")).is_some_and(|c| c != NONE)
+}
+
+/// The kinds a deposit can become or a body can be given: resource deposits only where they
+/// are mined (not round a colony), then planet features; each list as the save names them.
+fn deposit_choices(kinds: &[String], resources: bool, features: bool) -> Vec<String> {
+    let mut out: Vec<String> = kinds.iter().filter(|k| resources && is_resource(k)).cloned().collect();
+    out.extend(kinds.iter().filter(|k| features && !is_resource(k)).cloned());
+    out
 }
 
 fn deposit_kinds(ui: &Ui, cx: &GameCtx) -> std::sync::Arc<Vec<String>> {
@@ -805,12 +1009,16 @@ fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[Str
         if cx.modified(&format!("{p}/new_name")) {
             super::note_edited(ui);
         }
-        ui.label(if moon { format!("\u{21B3} {name}") } else { name }); // i18n-ok: a name from the save
+        // A moon is set in under its planet.
+        if moon {
+            ui.add_space(14.0);
+        }
+        ui.label(name); // i18n-ok: a name from the save
     });
     // Class.
     let cp = format!("{p}/planet_class");
     let class = cx.text(&cp).unwrap_or_default();
-    let colonised = cx.int(&format!("{p}/colony")).is_some_and(|c| c != NONE);
+    let colonised = colonised(cx, &p);
     let built = cx.get(&format!("{p}/megastructures")).is_some();
     let choices = class_choices(&class, colonised, built);
     match choices.filter(|_| cx.can_edit(&cp)) {
@@ -856,7 +1064,11 @@ fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[Str
         Some(Value::Array(a)) => a.iter().filter_map(Value::as_i64).collect(),
         _ => vec![],
     };
-    let shown: Vec<String> = kinds.iter().map(|k| label(k)).collect();
+    // A resource swaps for another resource and a feature for another feature.
+    let resources = deposit_choices(kinds, true, false);
+    let features = deposit_choices(kinds, false, true);
+    let shown_r: Vec<String> = resources.iter().map(|k| label(k)).collect();
+    let shown_f: Vec<String> = features.iter().map(|k| label(k)).collect();
     let list = |ui: &mut Ui, cx: &mut GameCtx| {
         for d in &deps {
             let tp = format!("/deposit/{d}/type");
@@ -869,9 +1081,10 @@ fn planet_row(ui: &mut Ui, cx: &mut GameCtx, pid: i64, player: i64, kinds: &[Str
                 if cx.modified(&tp) {
                     super::note_edited(ui);
                 }
-                if let Some(Value::String(pick)) = widgets::choice_editor(ui, &tp, &label(&kind), &shown, 140.0) {
+                let (pool, shown) = if is_resource(&kind) { (&resources, &shown_r) } else { (&features, &shown_f) };
+                if let Some(Value::String(pick)) = widgets::choice_editor(ui, &tp, &label(&kind), shown, 140.0) {
                     if let Some(i) = shown.iter().position(|s| *s == pick) {
-                        cx.set(&tp, Value::from(kinds[i].clone()));
+                        cx.set(&tp, Value::from(pool[i].clone()));
                     }
                 }
             });
@@ -955,6 +1168,36 @@ mod tests {
     use serde_json::json;
 
     #[test]
+    fn resources_are_told_from_features() {
+        for k in ["d_minerals_5", "d_energy_10", "d_trade_value_2", "d_exotic_gases_1", "d_zro_deposit_5", "d_dark_matter_deposit_10", "d_living_metal_deposit", "d_nanites_deposit", "d_astral_threads_deposit_1"] {
+            assert!(is_resource(k), "{k}");
+        }
+        for k in ["d_active_volcano", "d_city_ruins", "d_hab_alloy_4", "d_segment_rubble_1", "d_decrepit_tunnels_2", "d_mineral_fields", "minerals_5"] {
+            assert!(!is_resource(k), "{k}");
+        }
+        let kinds: Vec<String> = ["d_active_volcano", "d_minerals_5", "d_city_ruins", "d_energy_2"].iter().map(|s| s.to_string()).collect();
+        assert_eq!(deposit_choices(&kinds, true, true), ["d_minerals_5", "d_energy_2", "d_active_volcano", "d_city_ruins"]);
+        assert_eq!(deposit_choices(&kinds, false, true), ["d_active_volcano", "d_city_ruins"]);
+    }
+
+    #[test]
+    fn changes_are_listed_by_name() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
+        let was = json!({"galactic_object": {"1": {"name": {"key": "Sol"}, "hyperlane_targets": "2", "bodies": "5 6"}, "2": {"name": {"key": "Vega"}}, "3": {"name": {"key": "Deneb"}}},
+            "planets": {"planet": {"5": {"name": {"key": "Earth"}, "planet_class": "pc_continental"}}}, "name": "United Nations"});
+        let mut now = was.clone();
+        now["galactic_object"]["1"]["hyperlane_targets"] = json!("2 3");
+        now["galactic_object"]["1"]["bodies"] = json!("5 +pc_toxic:10:90:0 +pc_barren:5:15:0:5");
+        now["planets"]["planet"]["5"]["planet_class"] = json!("pc_gaia");
+        let line = |p: &str| change_line(&now, &was, p).unwrap();
+        assert_eq!(line("/galactic_object/1/hyperlane_targets"), ("Sol \u{203A} Hyperlanes".into(), "Vega".into(), "Vega, Deneb".into()));
+        assert_eq!(line("/galactic_object/1/bodies"), ("Sol \u{203A} Bodies".into(), "2 bodies".into(), "3 bodies (2 added) (1 removed)".into()));
+        assert_eq!(line("/planets/planet/5/planet_class"), ("Earth \u{203A} Class".into(), "Continental".into(), "Gaia".into()));
+        assert!(change_line(&now, &was, "/date").is_none());
+    }
+
+    #[test]
     fn names_read_like_the_game() {
         assert_eq!(name_of(Some(&json!({"key": "Haftorang"}))), "Haftorang");
         assert_eq!(name_of(Some(&json!({"key": "SPEC_Korinth_system"}))), "Korinth");
@@ -1022,7 +1265,10 @@ mod tests {
             said.push(format!("- {} was {} size {}: now a Gaia world of size 25", name_of(planet(w).get("name")), label(planet(w)["planet_class"].as_str().unwrap()), planet(w)["planet_size"]));
         }
         // A deposit swapped for another kind.
-        let dep = in_sys(sys).into_iter().filter(|id| Some(*id) != world).find_map(|id| planet(id)["deposits"].as_array().and_then(|a| a.first()).and_then(Value::as_i64).map(|d| (id, d)));
+        // A resource deposit swapped for another resource, as the page allows.
+        let dep = in_sys(sys).into_iter().filter(|id| Some(*id) != world).find_map(|id| {
+            planet(id)["deposits"].as_array()?.iter().filter_map(Value::as_i64).find(|d| v["deposit"][d.to_string()]["type"].as_str().is_some_and(is_resource)).map(|d| (id, d))
+        });
         if let Some((pid, dep)) = dep {
             let to = ["d_minerals_5", "d_energy_5", "d_physics_3"].into_iter().find(|k| v["deposit"][dep.to_string()]["type"] != *k).unwrap();
             doc.set(&format!("/deposit/{dep}/type"), Value::from(to)).unwrap();
@@ -1055,15 +1301,19 @@ mod tests {
             items.retain(|i| *i != Item::Keep(g as u32));
             said.push(format!("- {} ({}) is gone", name_of(planet(g).get("name")), label(planet(g)["planet_class"].as_str().unwrap())));
         }
-        let host = in_sys(sys).into_iter().find(|id| {
+        // The moon goes round the outermost planet that can hold one, clear of the star.
+        let orbit_of = |id: i64| planet(id)["orbit"].as_f64().unwrap_or(0.0);
+        let host = in_sys(sys).into_iter().filter(|id| {
             let p = planet(*id);
             let c = p["planet_class"].as_str().unwrap_or("");
             Some(*id) != gone && p["moon_of"].as_i64().is_none_or(|m| m == NONE) && bodies::CLASSES.contains(&c) && !c.contains("asteroid")
-        });
-        items.push(Item::New { class: "pc_toxic".into(), size: 12, orbit: 240.0, angle: 30.0, parent: None });
+        }).max_by(|a, b| orbit_of(*a).total_cmp(&orbit_of(*b)));
+        // The new planet past the outermost orbit, as the Systems page offers.
+        let far = in_sys(sys).into_iter().filter(|id| planet(*id)["moon_of"].as_i64().is_none_or(|m| m == NONE)).map(orbit_of).fold(0.0, f64::max);
+        items.push(Item::New { class: "pc_toxic".into(), size: 12, orbit: ((far + 20.0) / 5.0).round() * 5.0, angle: 30.0, parent: None });
         said.push("- a new toxic planet of size 12 circles the star further out".into());
         if let Some(h) = host {
-            items.push(Item::New { class: "pc_frozen".into(), size: 5, orbit: 20.0, angle: 90.0, parent: Some(h as u32) });
+            items.push(Item::New { class: "pc_frozen".into(), size: 5, orbit: 15.0, angle: 90.0, parent: Some(h as u32) });
             said.push(format!("- {} has a new frozen moon of size 5", name_of(planet(h).get("name"))));
         }
         doc.set(&format!("/galactic_object/{home}/bodies"), Value::from(items.iter().map(Item::text).collect::<Vec<_>>().join(" "))).unwrap();
@@ -1072,8 +1322,17 @@ mod tests {
         doc.set(&format!("/planets/planet/{capital}/new_name"), Value::from("Test Capital")).unwrap();
         doc.set(&format!("/country/{player}/new_name"), Value::from("Test Empire")).unwrap();
         doc.set("/name", Value::from("Test Empire")).unwrap();
-        doc.set(&format!("/planets/planet/{capital}/new_deposits"), Value::from("d_minerals_5")).unwrap();
-        said.push("- the system is now Test Haven, the capital Test Capital and the empire Test Empire; the capital has a new Minerals 5 deposit".into());
+        // A colony gets a planet feature (one the galaxy has); an uncolonised planet a resource.
+        let mut kinds: Vec<&str> = v["deposit"].as_object().unwrap().values().filter_map(|d| d["type"].as_str()).filter(|k| !is_resource(k)).collect();
+        kinds.sort_unstable();
+        let feature = if kinds.contains(&"d_mineral_fields") { "d_mineral_fields" } else { kinds[0] };
+        doc.set(&format!("/planets/planet/{capital}/new_deposits"), Value::from(feature)).unwrap();
+        said.push(format!("- the system is now Test Haven, the capital Test Capital and the empire Test Empire; the capital has a new {} feature", label(feature)));
+        let rich = host.filter(|h| planet(*h)["colony"].is_null());
+        if let Some(h) = rich {
+            doc.set(&format!("/planets/planet/{h}/new_deposits"), Value::from("d_minerals_5")).unwrap();
+            said.push(format!("- {} has a new Minerals 5 deposit", name_of(planet(h).get("name"))));
+        }
         let out = encode(&d.layers, &d.content).unwrap();
         // Reads back with the edits, and the far end of each lane changed with it.
         let again = decode_with(&out, &opts);
@@ -1099,7 +1358,16 @@ mod tests {
         std::io::Read::read_to_string(&mut zip::ZipArchive::new(std::io::Cursor::new(&out)).unwrap().by_name("meta").unwrap(), &mut meta).unwrap();
         assert!(meta.contains("name=\"Test Empire\""));
         let deps = bv["planets"]["planet"][capital.to_string()]["deposits"].as_array().unwrap();
-        assert_eq!(bv["deposit"][deps.last().unwrap().to_string()]["type"], "d_minerals_5");
+        assert_eq!(bv["deposit"][deps.last().unwrap().to_string()]["type"], feature);
+        if let Some(h) = rich {
+            let deps = bv["planets"]["planet"][h.to_string()]["deposits"].as_array().unwrap();
+            assert_eq!(bv["deposit"][deps.last().unwrap().to_string()]["type"], "d_minerals_5");
+            // The empires that surveyed the system know the new planet too.
+            let new_id: i64 = bv["galactic_object"][home]["bodies"].as_str().unwrap().split_whitespace().map(|w| w.parse::<i64>().unwrap()).find(|w| !in_sys(sys).contains(w)).unwrap();
+            let knows = |c: &Value| c["surveyed_deposit_holders"].as_array().is_some_and(|a| a.iter().any(|x| x["id"].as_i64() == Some(new_id)));
+            assert!(knows(&bv["country"][player.to_string()]), "the player knows the new planet");
+            assert!(bv["planets"]["planet"][new_id.to_string()]["surveyed_by"].is_i64());
+        }
         let now: Vec<i64> = bv["galactic_object"][home]["bodies"].as_str().unwrap().split_whitespace().map(|w| w.parse().unwrap()).collect();
         assert_eq!(now.len(), in_sys(sys).len() + 1 + usize::from(host.is_some()) - usize::from(gone.is_some()));
         if let Some(g) = gone {

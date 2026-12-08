@@ -38237,3 +38237,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = Ciało:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= Oddal
+
+Zoom in
+= Przybliż
+
+Show the whole galaxy
+= Pokaż całą galaktykę
+
+Scroll or pinch to zoom; drag to move around.
+= Przewiń lub uszczypnij, aby powiększyć; przeciągnij, aby się przesunąć.
+
+Cut when you save
+= Zostanie przecięty przy zapisie
+
+Keep this hyperlane
+= Zachowaj ten hipertrasę
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= Ciało {0}
+
+System {0}
+= Układ {0}
+
+{0} added
+= dodano {0}
+
+{0} removed
+= usunięto {0}
+
+Hyperlanes
+= Hipertrasy
+
+New deposits
+= Nowe złoża
+
+Deposit
+= Złoże
+
+{0} (feature)
+= {0} (cecha)
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= Kolonii proponowane są tylko cechy planety: złoża surowców wydobywa się z orbity, czego na skolonizowanym świecie się nie robi.
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= Złoża surowców wydobywa się z orbity; cechy planety działają po skolonizowaniu ciała.
+

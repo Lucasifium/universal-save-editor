@@ -38237,3 +38237,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = 천체:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= 축소
+
+Zoom in
+= 확대
+
+Show the whole galaxy
+= 은하 전체 보기
+
+Scroll or pinch to zoom; drag to move around.
+= 스크롤하거나 핀치하여 확대/축소하고, 끌어서 이동합니다.
+
+Cut when you save
+= 저장할 때 끊김
+
+Keep this hyperlane
+= 이 하이퍼레인 유지
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= 천체 {0}
+
+System {0}
+= 성계 {0}
+
+{0} added
+= {0}개 추가
+
+{0} removed
+= {0}개 제거
+
+Hyperlanes
+= 하이퍼레인
+
+New deposits
+= 새 매장지
+
+Deposit
+= 매장지
+
+{0} (feature)
+= {0} (특성)
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= 식민지에는 행성 특성만 추가할 수 있습니다. 자원 매장지는 궤도에서 채굴하는데, 식민화된 행성에서는 채굴되지 않습니다.
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= 자원 매장지는 궤도에서 채굴되고, 행성 특성은 천체를 식민화하면 효과가 납니다.
+

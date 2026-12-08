@@ -109,9 +109,12 @@ impl App {
                             }
                             None => (p.clone(), String::new(), String::new()),
                         };
-                        let old = bv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
-                        let new = cv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
-                        let at = if context.is_empty() { name } else { format!("{context} \u{203A} {name}") };
+                        let named = if kind == "Stellaris save" { crate::game_ui::stellaris::change_line(cv, bv, p) } else { None };
+                        let (at, old, new) = named.unwrap_or_else(|| {
+                            let old = bv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                            let new = cv.pointer(p).map(widgets::display_shown).unwrap_or_else(|| tr("(none)").into());
+                            (if context.is_empty() { name } else { format!("{context} \u{203A} {name}") }, old, new)
+                        });
                         Line {
                             text: format!("{at}: {old} -> {new}"),
                             change: Some((at, old, new)),

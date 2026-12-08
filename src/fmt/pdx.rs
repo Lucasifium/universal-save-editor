@@ -822,6 +822,8 @@ const STELLARIS_FIELDS: &[&str] = &[
     "/deposit/*",
     "/leaders/*",
     "/country/*/name",
+    "/country/*/surveyed_deposit_holders",
+    "/planets/planet/*/surveyed_by",
 ];
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -1051,6 +1053,25 @@ mod tests {
         let last = parse(&again.to_bytes().unwrap()).unwrap();
         assert!(last.view["planets"]["planet"]["2"].get("moons").is_none());
         assert_eq!(last.view["planets"]["planet"][moon], "none");
+    }
+
+    #[test]
+    fn new_bodies_are_surveyed_by_who_surveyed_the_system() {
+        let planets = body(1, "pc_g_star", "key=\"Sol\"", 0.0, "\t\t\tsurveyed_by=5\n") + &body(2, "pc_barren", "key=\"Old\"", 40.0, "\t\t\tsurveyed_by=5\n");
+        let holders = |ids: &[u32]| ids.iter().map(|i| format!("\t\t\t{{\n\t\t\t\ttype=0\n\t\t\t\tid={i}\n\t\t\t}}\n")).collect::<String>();
+        let countries = format!("country=\n{{\n\t5=\n\t{{\n\t\tsurveyed_deposit_holders=\n\t\t{{\n{}\t\t}}\n\t}}\n\t6=\n\t{{\n\t\tsurveyed_deposit_holders=\n\t\t{{\n{}\t\t}}\n\t}}\n\t7=\n\t{{\n\t\tsurveyed_deposit_holders=\n\t\t{{\n{}\t\t}}\n\t}}\n}}\n", holders(&[1, 2]), holders(&[2]), holders(&[9]));
+        let t = star_system("\t\tplanet=1\n\t\tplanet=2\n", &planets) + &countries;
+        let mut doc = parse(t.as_bytes()).unwrap();
+        assert!(!doc.editable.contains_key("/country/5/surveyed_deposit_holders/0/id"));
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
+        doc.set("/galactic_object/0/bodies", Value::from("1 2 +pc_toxic:9:90:10")).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert!(doc.reshaped() && doc.agrees_with(&back));
+        let v = &back.view;
+        assert_eq!(v["planets"]["planet"]["3"]["surveyed_by"], 5);
+        let seen = |c: &str| v["country"][c]["surveyed_deposit_holders"].as_array().unwrap().iter().map(|h| h["id"].as_i64().unwrap()).collect::<Vec<_>>();
+        // The two empires that surveyed the system know the new planet; the other doesn't.
+        assert_eq!((seen("5"), seen("6"), seen("7")), (vec![1, 2, 3], vec![2, 3], vec![9]));
     }
 
     #[test]

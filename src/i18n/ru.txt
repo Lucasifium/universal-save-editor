@@ -38237,3 +38237,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = Тело:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= Отдалить
+
+Zoom in
+= Приблизить
+
+Show the whole galaxy
+= Показать всю галактику
+
+Scroll or pinch to zoom; drag to move around.
+= Прокрутите или сведите пальцы для масштаба; перетащите, чтобы двигаться.
+
+Cut when you save
+= Будет оборван при сохранении
+
+Keep this hyperlane
+= Оставить этот гиперпуть
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= Тело {0}
+
+System {0}
+= Система {0}
+
+{0} added
+= добавлено: {0}
+
+{0} removed
+= удалено: {0}
+
+Hyperlanes
+= Гиперпути
+
+New deposits
+= Новые месторождения
+
+Deposit
+= Месторождение
+
+{0} (feature)
+= {0} (особенность)
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= Колонии предлагаются только особенности планеты: месторождения ресурсов добываются с орбиты, а у колонизированного мира этого не происходит.
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= Месторождения ресурсов добываются с орбиты; особенности планеты действуют, когда тело колонизировано.
+

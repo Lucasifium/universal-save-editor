@@ -38318,3 +38318,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = 天体:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= 縮小
+
+Zoom in
+= 拡大
+
+Show the whole galaxy
+= 銀河全体を表示
+
+Scroll or pinch to zoom; drag to move around.
+= スクロールまたはピンチでズーム、ドラッグで移動します。
+
+Cut when you save
+= 保存時に切断
+
+Keep this hyperlane
+= このハイパーレーンを残す
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= 天体 {0}
+
+System {0}
+= 星系 {0}
+
+{0} added
+= {0} 件追加
+
+{0} removed
+= {0} 件削除
+
+Hyperlanes
+= ハイパーレーン
+
+New deposits
+= 新しい資源
+
+Deposit
+= 資源
+
+{0} (feature)
+= {0}（特徴）
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= 植民地には惑星の特徴のみを追加できます。資源は軌道上から採掘されるため、植民済みの惑星では採掘されません。
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= 資源は軌道上から採掘されます。惑星の特徴は天体に植民すると効果を発揮します。
+

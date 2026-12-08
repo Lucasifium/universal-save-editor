@@ -38237,3 +38237,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = Gök cismi:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= Uzaklaştır
+
+Zoom in
+= Yakınlaştır
+
+Show the whole galaxy
+= Tüm galaksiyi göster
+
+Scroll or pinch to zoom; drag to move around.
+= Yakınlaştırmak için kaydırın ya da iki parmakla sıkıştırın; gezinmek için sürükleyin.
+
+Cut when you save
+= Kaydedince kesilir
+
+Keep this hyperlane
+= Bu hiper şeridi koru
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= Gök cismi {0}
+
+System {0}
+= Sistem {0}
+
+{0} added
+= {0} eklendi
+
+{0} removed
+= {0} kaldırıldı
+
+Hyperlanes
+= Hiper şeritler
+
+New deposits
+= Yeni yataklar
+
+Deposit
+= Yatak
+
+{0} (feature)
+= {0} (özellik)
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= Bir koloniye yalnızca gezegen özellikleri sunulur: kaynak yatakları yörüngeden çıkarılır, kolonileştirilmiş bir dünyada bu yapılmaz.
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= Kaynak yatakları yörüngeden çıkarılır; gezegen özellikleri cisim kolonileştirilince işe yarar.
+

@@ -38237,3 +38237,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = Corpo:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= Riduci
+
+Zoom in
+= Ingrandisci
+
+Show the whole galaxy
+= Mostra tutta la galassia
+
+Scroll or pinch to zoom; drag to move around.
+= Scorri o pizzica per lo zoom; trascina per spostarti.
+
+Cut when you save
+= Tagliata al salvataggio
+
+Keep this hyperlane
+= Mantieni questa iperrotta
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= Corpo {0}
+
+System {0}
+= Sistema {0}
+
+{0} added
+= {0} aggiunti
+
+{0} removed
+= {0} rimossi
+
+Hyperlanes
+= Iperrotte
+
+New deposits
+= Nuovi giacimenti
+
+Deposit
+= Giacimento
+
+{0} (feature)
+= {0} (caratteristica)
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= A una colonia si offrono solo caratteristiche planetarie: i giacimenti di risorse si estraggono dall’orbita, cosa che su un mondo colonizzato non avviene.
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= I giacimenti di risorse si estraggono dall’orbita; le caratteristiche planetarie agiscono quando il corpo è colonizzato.
+

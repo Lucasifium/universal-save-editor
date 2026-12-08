@@ -45,7 +45,7 @@ mod ff16;
 mod nier;
 mod sims;
 mod screens2;
-mod stellaris;
+pub mod stellaris;
 pub use screens2::STORY_BACKUP_REQUEST;
 
 /// Temp-data keys of the screen find box: needle, current match, running count, last count.

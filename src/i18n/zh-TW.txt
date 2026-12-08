@@ -38288,3 +38288,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = 天體：
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= 縮小
+
+Zoom in
+= 放大
+
+Show the whole galaxy
+= 顯示整個星系
+
+Scroll or pinch to zoom; drag to move around.
+= 捲動或雙指縮放；拖曳以移動。
+
+Cut when you save
+= 儲存時切斷
+
+Keep this hyperlane
+= 保留這條超空間航道
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= 天體 {0}
+
+System {0}
+= 星系 {0}
+
+{0} added
+= 新增 {0} 個
+
+{0} removed
+= 移除 {0} 個
+
+Hyperlanes
+= 超空間航道
+
+New deposits
+= 新礦藏
+
+Deposit
+= 礦藏
+
+{0} (feature)
+= {0}（特徵）
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= 殖民地只能加入行星特徵：礦藏是從軌道上開採的，已殖民的星球不會開採。
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= 礦藏從軌道上開採；行星特徵在天體被殖民後生效。
+

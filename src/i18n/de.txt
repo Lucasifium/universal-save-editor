@@ -38236,3 +38236,57 @@ Type a new name; it is kept when you leave the field.
 Body:
 = Himmelskörper:
 
+
+# src/game_ui/stellaris.rs
+
+Zoom out
+= Verkleinern
+
+Zoom in
+= Vergrößern
+
+Show the whole galaxy
+= Die ganze Galaxie zeigen
+
+Scroll or pinch to zoom; drag to move around.
+= Zum Zoomen scrollen oder mit zwei Fingern ziehen; zum Verschieben ziehen.
+
+Cut when you save
+= Wird beim Speichern gekappt
+
+Keep this hyperlane
+= Diese Hyperraumroute behalten
+
+
+# src/game_ui/stellaris.rs
+
+Body {0}
+= Himmelskörper {0}
+
+System {0}
+= System {0}
+
+{0} added
+= {0} hinzugefügt
+
+{0} removed
+= {0} entfernt
+
+Hyperlanes
+= Hyperraumrouten
+
+New deposits
+= Neue Vorkommen
+
+Deposit
+= Vorkommen
+
+{0} (feature)
+= {0} (Merkmal)
+
+A colony is offered planet features only: resource deposits are mined from orbit, which a colonised world isn't.
+= Einer Kolonie werden nur Planetenmerkmale angeboten: Ressourcenvorkommen werden aus dem Orbit abgebaut, und eine kolonisierte Welt wird das nicht.
+
+Resource deposits are mined from orbit; planet features work once the body is colonised.
+= Ressourcenvorkommen werden aus dem Orbit abgebaut; Planetenmerkmale wirken, sobald der Himmelskörper kolonisiert ist.
+
