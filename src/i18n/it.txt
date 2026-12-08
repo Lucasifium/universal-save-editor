@@ -38318,9 +38318,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= Sperimentale: il gioco conserva un pianeta o una luna aggiunti, ma potrebbe non mostrarli ancora sulla mappa del sistema.
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = ArchiveSaveFile.<n>.sav da b1\\Saved\\SaveGames\\<ID Steam>. Volontà, scintille, livello, esperienza, tempo di gioco, quantità degli oggetti e spiriti, curiosità, zucche e vasi che non hai ancora; il checksum del file viene riscritto al salvataggio. Chiudi prima il gioco e tieni il backup. Alzare il livello non aggiunge scintille né esperienza. La scorta di una pillola ne ricarica la quantità quando riposi a un santuario.
 
@@ -38417,4 +38414,13 @@ Weapon skins
 
 Weapon trinkets
 = Ciondoli delle armi
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= Sovrano iniziale
+
+Leader {0}
+= Leader {0}
 

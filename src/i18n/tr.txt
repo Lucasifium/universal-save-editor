@@ -38318,9 +38318,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= Deneysel: oyun eklenen gezegeni veya ayı tutar, ancak henüz sistem haritasında göstermeyebilir.
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = b1\\Saved\\SaveGames\\<Steam kimliği> içindeki ArchiveSaveFile.<n>.sav. İrade, kıvılcımlar, seviye, deneyim, oynama süresi, eşya sayıları ve henüz sahip olmadığın ruhlar, nadide eşyalar, su kabakları ve kaplar; kaydederken dosyanın sağlama toplamı yeniden yazılır. Önce oyunu kapat ve yedeği sakla. Seviyeyi yükseltmek kendiliğinden kıvılcım ya da deneyim eklemez. Bir hapın yedek stoğu, bir tapınakta dinlendiğinde sayısını doldurur.
 
@@ -38417,4 +38414,13 @@ Weapon skins
 
 Weapon trinkets
 = Silah süs eşyaları
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= Başlangıç hükümdarı
+
+Leader {0}
+= Lider {0}
 

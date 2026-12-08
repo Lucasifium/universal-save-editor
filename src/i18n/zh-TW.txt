@@ -38369,9 +38369,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= 實驗性功能：遊戲會保留新增的行星或衛星，但可能暫時不會在星系地圖上顯示。
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = b1\\Saved\\SaveGames\\<Steam ID> 中的 ArchiveSaveFile.<n>.sav。靈蘊、靈光點、等級、經驗、遊戲時長、道具數量，以及尚未擁有的精魄、珍玩、葫蘆和法寶；儲存時會重新寫入檔案的校驗值。請先關閉遊戲並保留備份。提升等級不會自動增加靈光點或經驗。丹藥的倉儲數量會在土地廟休息時補回攜帶數量。
 
@@ -38468,4 +38465,13 @@ Weapon skins
 
 Weapon trinkets
 = 武器掛飾
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= 初始統治者
+
+Leader {0}
+= 領袖 {0}
 

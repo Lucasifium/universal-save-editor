@@ -38317,9 +38317,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= Experimentell: Das Spiel behält einen hinzugefügten Planeten oder Mond, zeigt ihn auf der Systemkarte aber eventuell noch nicht an.
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = ArchiveSaveFile.<n>.sav aus b1\\Saved\\SaveGames\\<Steam-ID>. Willenskraft, Funken, Stufe, Erfahrung, Spielzeit, Gegenstandsanzahlen sowie Geister, Kuriositäten, Kürbisflaschen und Gefäße, die du noch nicht hast; die Prüfsumme der Datei wird beim Speichern neu geschrieben. Schließe zuerst das Spiel und behalte die Sicherung. Eine höhere Stufe gibt dir nicht automatisch Funken oder Erfahrung. Der Vorrat einer Pille füllt ihre Anzahl auf, wenn du an einem Schrein rastest.
 
@@ -38416,4 +38413,13 @@ Weapon skins
 
 Weapon trinkets
 = Waffenanhänger
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= Anfangsherrscher
+
+Leader {0}
+= Anführer {0}
 

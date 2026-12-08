@@ -38318,9 +38318,6 @@ New systems
 
 # src/game_ui/stellaris.rs
 
-Experimental: the game keeps an added planet or moon, but may not draw it on the system map yet.
-= 실험적 기능: 추가한 행성이나 위성은 게임에 남지만, 아직 성계 지도에 표시되지 않을 수 있습니다.
-
 ArchiveSaveFile.<n>.sav from b1\\Saved\\SaveGames\\<Steam id>. Will, Sparks, level, experience, play time, item counts, and spirits, curios, gourds and vessels you don't have yet; the file's checksum is written again when you save. Close the game first and keep the backup. Raising the level does not add Sparks or experience for you. A pill's spare stock refills its count when you rest at a shrine.
 = b1\\Saved\\SaveGames\\<Steam ID>의 ArchiveSaveFile.<n>.sav. 영온, 불씨, 레벨, 경험치, 플레이 시간, 아이템 개수, 아직 없는 정혼·진품·호리병·법보를 편집합니다. 저장할 때 파일 체크섬을 다시 씁니다. 먼저 게임을 닫고 백업을 보관하세요. 레벨을 올려도 불씨나 경험치가 저절로 늘지 않습니다. 환약의 예비분은 사당에서 쉴 때 개수로 채워집니다.
 
@@ -38417,4 +38414,13 @@ Weapon skins
 
 Weapon trinkets
 = 무기 장신구
+
+
+# src/game_ui/stellaris.rs
+
+Starting ruler
+= 시작 통치자
+
+Leader {0}
+= 지도자 {0}
 
