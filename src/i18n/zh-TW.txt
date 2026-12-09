@@ -39157,3 +39157,13 @@ Soul cores
 
 Tea sets
 = 茶具
+
+Holotapes
+= 全像磁帶
+
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
+= 可以修改瓶蓋和每種普通攜帶物品的數量；帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶只顯示。物品數量尚未在遊戲中試過。SPECIAL 和特技無法在此修改。
+
+How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
+= 角色攜帶的每種物品的數量。沒有名稱的物品(護甲、服裝、武器改裝件、模組物品)以遊戲內物品編號顯示。帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶會顯示但無法修改。
+
