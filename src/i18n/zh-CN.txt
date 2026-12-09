@@ -38566,3 +38566,26 @@ Vasco
 
 Dragon Age II
 = Dragon Age II
+
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= 箭矢和弩箭
+
+Potions and food
+= 药水和食物
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= 可以更改金币和携带的每种物品的数量。技能和天赋无法在此更改。
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= 角色携带的每种物品的数量。没有名称的物品（武器、护甲、书籍、模组物品）以游戏的物品编号显示。任务物品会显示，但无法更改。
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= 此存档中的物品、金币和技能无法读取，因此无法在此更改；可以用游戏控制台更改。
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= 可以编辑统计数据和全局变量（游戏时间、天数计数器等）。
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= 等级在角色本身中更改（游戏会重新计算所需经验）。

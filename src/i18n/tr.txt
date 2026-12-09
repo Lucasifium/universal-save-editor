@@ -38516,3 +38516,26 @@ Vasco
 
 Dragon Age II
 = Dragon Age II
+
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= Oklar ve cıvatalar
+
+Potions and food
+= İksirler ve yiyecek
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler ve yetenekler burada değiştirilemez.
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= Karakterin her eşyadan kaç tane taşıdığı. Adı olmayan eşyalar (silahlar, zırhlar, kitaplar, mod eşyaları) oyunun eşya numarasıyla gösterilir. Görev eşyaları gösterilir ama değiştirilemez.
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= Bu kayıtta eşyalar, altın ve beceriler okunamıyor, bu yüzden burada değiştirilemez; oyunun konsolu bunları değiştirebilir.
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= İstatistikler ve genel değişkenler (oyun zamanı, gün sayaçları…) düzenlenebilir.
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= Seviye karakterin kendisinde değiştirilir (oyun gereken deneyimi yeniden hesaplar).

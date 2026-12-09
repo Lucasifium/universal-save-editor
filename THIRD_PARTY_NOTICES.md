@@ -10833,6 +10833,8 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [go-vintagestory (Vintage Story save database: player data and ID lists, facts)](https://github.com/Rethunk-Tech/go-vintagestory) | Rethunk.Tech | MIT |
 | [F1-Manager-2022-SaveFile-Repacker (F1 Manager save container: marker, sizes and zlib stream)](https://github.com/xAranaktu/F1-Manager-2022-SaveFile-Repacker) | xAranaktu | MIT |
 | [BloodMoneySaveEditorWeb (Hitman: Blood Money Profile.pro slot header and money offsets, facts only; code written fresh)](https://github.com/ReGlacier/BloodMoneySaveEditorWeb) | ReGlacier | no licence given |
+| [FallrimTools / ReSaver (Skyrim save: the order of an actor reference's change form and the extra-data shapes before and inside its item list, ported)](https://github.com/mdfairch/FallrimTools) | Mark Fairchild | Apache-2.0 |
+| [UESP: Skyrim item pages (form ids and names of ingredients, materials, potions, food and ammunition, as facts only)](https://en.uesp.net/wiki/Skyrim:Items) | UESP contributors | CC BY-SA (facts only) |
 
 ## Metal Gear Solid V save variable names
 
