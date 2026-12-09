@@ -27784,8 +27784,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Schermata del gioco: salute, armatura, energia della tuta, munizioni per tipo e i caricatori di ogni arma, modificati sul posto. I valori che il gioco omette perché sono zero (nessuna armatura, caricatore vuoto) non possono essere impostati. Non ancora provato nel gioco; la build del 20° anniversario non è stata verificata
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Schermata del gioco: salute, cibo, XP, modalità di gioco, impostazioni del mondo, inventario ed ender chest con gli incantesimi e il danno di ogni oggetto, da level.dat o dai file giocatore di un mondo, con un pulsante Materiali di creazione al massimo che porta a 64 lingotti, minerali grezzi, gemme, filo, cuoio e altri materiali già trasportati, lasciando invariati perle di Ender, occhi di Ender e altri oggetti di progressione. Il pulsante non è ancora stato provato nel gioco
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries), not yet tried in the game
+= Schermata del gioco: salute, cibo, XP, modalità di gioco, impostazioni del mondo, inventario ed ender chest con gli incantesimi e il danno di ogni oggetto, da level.dat o dai file giocatore di un mondo, con un pulsante Materiali di creazione al massimo che porta a 64 lingotti, minerali grezzi, gemme, filo, cuoio e altri materiali già trasportati, lasciando invariati perle di Ender, occhi di Ender e altri oggetti di progressione. Il pulsante non è ancora stato provato nel gioco. Si apre anche la Bedrock Edition: il level.dat di un mondo (modalità di gioco, difficoltà, trucchi, regole di gioco) e un .mcworld esportato (il numero di ogni pila che porta il giocatore), non ancora provato nel gioco
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Schermata del gioco: salute, cibo, acqua, sonno, le cinque abilità e il conteggio dei giorni. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -39043,9 +39043,18 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Il tempo conta i tick di gioco: 24.000 fanno un giorno e 0 è l'alba. Attivare i trucchi disattiva per sempre gli obiettivi in questo mondo.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder), which isn't opened here. Close the world in the game first. Not yet tried in the game.
-= Un mondo Bedrock tiene i giocatori e i loro inventari nel database del mondo (la cartella db), che qui non viene aperto. Chiudi prima il mondo nel gioco. Non ancora provato nel gioco.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game.
+= Un mondo Bedrock tiene i giocatori e i loro inventari nel database del mondo (la cartella db): esporta il mondo come .mcworld e aprilo per cambiare le pile del giocatore. Chiudi prima il mondo nel gioco. Non ancora provato nel gioco.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
+
+World's game mode
+= Modalità di gioco del mondo
+
+{0} (slot {1})
+= {0} (slot {1})
+
+Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
+= Si può cambiare solo il numero di ogni pila; gli slot vuoti restano vuoti. La maggior parte delle pile arriva a 64, alcune (uova, palle di neve, perle dell'Ender, cartelli) a 16, e strumenti e armature a 1. Il database del mondo viene riscritto dentro il .mcworld al salvataggio; importa nel gioco il .mcworld modificato. Non ancora provato nel gioco.
 

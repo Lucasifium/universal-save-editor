@@ -27784,8 +27784,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Экран игры: здоровье, броня, энергия костюма, боеприпасы по типам и магазины каждого оружия, правится на месте. Значения, которые игра пропустила из-за нуля (нет брони, пустой магазин), задать нельзя. В игре ещё не пробовалось; сборка к 20-летию не проверялась
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Экран игры: здоровье, еда, XP, игровой режим, настройки мира, инвентарь и сундук Предела с зачарованиями и повреждениями каждого предмета, из level.dat или файлов игроков мира, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанные руды, самоцветы, нити, кожу и прочие уже имеющиеся материалы, не затрагивая жемчуг Предела, очи Предела и другие предметы прогресса. Кнопка в игре ещё не пробовалась
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries), not yet tried in the game
+= Экран игры: здоровье, еда, XP, игровой режим, настройки мира, инвентарь и сундук Предела с зачарованиями и повреждениями каждого предмета, из level.dat или файлов игроков мира, с кнопкой «Максимум материалов для крафта», которая доводит до 64 слитки, необработанные руды, самоцветы, нити, кожу и прочие уже имеющиеся материалы, не затрагивая жемчуг Предела, очи Предела и другие предметы прогресса. Кнопка в игре ещё не пробовалась. Открывается и Bedrock Edition: level.dat мира (режим игры, сложность, читы, правила игры) и экспортированный .mcworld (число предметов в каждой стопке игрока), в игре ещё не проверено
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Экран игры: здоровье, еда, вода, сон, пять навыков и счётчик дней. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -39041,9 +39041,18 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Время считается в игровых тиках: 24 000 — один день, 0 — рассвет. Если включить читы, достижения в этом мире будут отключены навсегда.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder), which isn't opened here. Close the world in the game first. Not yet tried in the game.
-= Мир Bedrock хранит игроков и их инвентарь в базе данных мира (папка db), которая здесь не открывается. Сначала закройте мир в игре. В игре ещё не проверено.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game.
+= Мир Bedrock хранит игроков и их инвентарь в базе данных мира (папка db): экспортируйте мир в .mcworld и откройте его, чтобы изменить стопки игрока. Сначала закройте мир в игре. В игре ещё не проверено.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
+
+World's game mode
+= Режим игры мира
+
+{0} (slot {1})
+= {0} (ячейка {1})
+
+Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
+= Меняется только число предметов в стопке; пустые ячейки остаются пустыми. Большинство стопок вмещают до 64, некоторые (яйца, снежки, жемчуг Края, таблички) 16, инструменты и броня 1. При сохранении база данных мира перезаписывается внутри .mcworld; импортируйте изменённый .mcworld в игру. В игре ещё не проверено.
 

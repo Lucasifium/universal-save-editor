@@ -24,6 +24,8 @@ num-integer = "0.1"
 base64 = "0.22"
 lz-str = "0.2"
 zip = { version = "2", default-features = false, features = ["deflate"] }
+# Minecraft Bedrock worlds keep their players in a LevelDB database (read and written in memory).
+rusty-leveldb = { version = "4", default-features = false }
 # Re-signing Ren'Py 8.1+ saves with the player's own local key (ECDSA P-256 / SHA-1).
 p256 = "0.13"
 sha1 = "0.10"
