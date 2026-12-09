@@ -218,8 +218,163 @@ fn item_names(fnv: bool) -> &'static HashMap<(String, u32), (&'static str, &'sta
     })
 }
 
+/// Perks by plugin file and the low six digits of the form id: name, number of ranks and
+/// kind. Facts from the games' own data as listed on the Fallout wiki.
+type Perks = HashMap<(String, u32), (&'static str, u8, &'static str)>;
+fn perk_table(fnv: bool) -> &'static Perks {
+    static T: [std::sync::OnceLock<Perks>; 2] = [std::sync::OnceLock::new(), std::sync::OnceLock::new()];
+    T[fnv as usize].get_or_init(|| {
+        (if fnv { include_str!("data/falloutnv_perks.tsv") } else { include_str!("data/fallout3_perks.tsv") })
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let id = u32::from_str_radix(c.next()?, 16).ok()?;
+                let (name, ranks, kind) = (c.next()?, c.next()?.parse().ok()?, c.next()?);
+                Some(((c.next()?.to_ascii_lowercase(), id), (name, ranks, kind)))
+            })
+            .collect()
+    })
+}
+
+/// The perk a form id stands for, by the plugin its first two digits point at.
+fn perk_of(form: u32, plugins: &[String], fnv: bool) -> Option<(&'static str, u8, &'static str)> {
+    let plugin = plugins.get((form >> 24) as usize)?.to_ascii_lowercase();
+    perk_table(fnv).get(&(plugin, form & 0xFF_FFFF)).copied()
+}
+
+/// The player's perk list: a count of one or two bytes, then a reference and a rank per perk, each
+/// followed by `|`. It sits among other data near the end of the player's record, so it is
+/// looked for by shape: a counted run of such pairs of which at least half are perks the
+/// tables know. The longest such run is the list; `None` when two are as long.
+/// Returns where the count is, how many bytes it takes and how many perks it holds.
+fn perk_list(d: &[u8], f: &Frame) -> Option<(usize, usize, usize)> {
+    let n_av = if f.fnv { 77 } else { 73 };
+    let end = f.player.at + f.player.len;
+    let mut best: Option<(usize, usize, usize)> = None;
+    let mut tie = false;
+    let mut i = f.player.at + 28 + 3 * n_av * 5;
+    while i + 3 < end {
+        let w = (d[i] & 3) as usize + 1;
+        let n = if w == 1 { (d[i] >> 2) as usize } else { u16::from_le_bytes([d[i], d[i + 1]]) as usize >> 2 };
+        let list = i + w + 1;
+        // A two-byte count is only written when one byte can't hold it.
+        if w <= 2 && n > 0 && (w == 1 || n > 63) && d[i + w] == 0x7C && list + 6 * n <= end {
+            let entry = |k: usize| &d[list + 6 * k..list + 6 * k + 6];
+            let shaped = (0..n).all(|k| entry(k)[3] == 0x7C && entry(k)[5] == 0x7C && (1..=10).contains(&entry(k)[4]));
+            if shaped {
+                let known = (0..n).filter(|&k| perk_of(resolve([entry(k)[0], entry(k)[1], entry(k)[2]], &f.fids), &f.plugins, f.fnv).is_some()).count();
+                if known * 2 >= n {
+                    match best {
+                        Some((_, _, m)) if m > n => {}
+                        Some((_, _, m)) if m == n => tie = true,
+                        _ => {
+                            best = Some((i, w, n));
+                            tie = false;
+                        }
+                    }
+                    i = list + 6 * n;
+                    continue;
+                }
+            }
+        }
+        i += 1;
+    }
+    best.filter(|_| !tie)
+}
+
+/// The most perks a list can hold while its count keeps its width (one or two bytes).
+fn max_perks(width: usize) -> usize {
+    if width == 1 { 63 } else { 16_383 }
+}
+
+/// Adds the perks chosen under "Add perks" to the end of the player's perk list: six bytes
+/// each, with the list's count, the record's length and the section offsets after it moved
+/// along.
+fn add_perks(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    let adds: Vec<u32> = chosen.iter().filter(|(_, c)| c == "Add").filter_map(|(t, _)| u32::from_str_radix(t.strip_prefix('P')?, 16).ok()).collect();
+    if adds.is_empty() {
+        return Ok(());
+    }
+    let f = frame(out).ok_or("the save no longer reads")?;
+    let (count_at, width, n) = perk_list(out, &f).ok_or("the perk list wasn't found")?;
+    if n + adds.len() > max_perks(width) {
+        return Err("the perk list is full".into());
+    }
+    // A perk is written as its place in the save's form id array; one the save hasn't
+    // met yet goes on the end of that array.
+    let mut fids = f.fids.clone();
+    let mut new = vec![];
+    for id in &adds {
+        let i = fids.iter().position(|x| x == id).unwrap_or_else(|| {
+            fids.push(*id);
+            fids.len() - 1
+        });
+        let r = i as u32 + 1;
+        if r >> 22 != 0 {
+            return Err("the save's form list is full".into());
+        }
+        new.extend([(r >> 16) as u8, (r >> 8) as u8, r as u8, 0x7C, 1, 0x7C]);
+    }
+    let (head, grow) = (f.player.head, new.len());
+    let len = f.player.len + grow;
+    let fits = match out[head + 7] >> 6 {
+        0 => len <= u8::MAX as usize,
+        1 => len <= u16::MAX as usize,
+        _ => len <= u32::MAX as usize,
+    };
+    if !fits {
+        return Err("the player's record has no room".into());
+    }
+    let at = count_at + width + 1 + 6 * n;
+    out.splice(at..at, new);
+    let count = (n + adds.len()) << 2;
+    if width == 1 {
+        out[count_at] = count as u8;
+    } else {
+        out[count_at..count_at + 2].copy_from_slice(&(count as u16 | 1).to_le_bytes());
+    }
+    match out[head + 7] >> 6 {
+        0 => out[head + 9] = len as u8,
+        1 => out[head + 9..head + 11].copy_from_slice(&(len as u16).to_le_bytes()),
+        _ => out[head + 9..head + 13].copy_from_slice(&(len as u32).to_le_bytes()),
+    }
+    // The offsets of the sections after the changed forms: the form id array, the table
+    // after it and the second block of global data.
+    for i in [0, 1, 4] {
+        let o = f.table + 4 * i;
+        let v = u32_at(out, o).ok_or("the save no longer reads")? as usize;
+        if v > head {
+            out[o..o + 4].copy_from_slice(&((v + grow) as u32).to_le_bytes());
+        }
+    }
+    // New form ids: after the array's last entry, with its count and the offset of the
+    // table behind it moved along.
+    let extra: Vec<u8> = fids[f.fids.len()..].iter().flat_map(|x| x.to_le_bytes()).collect();
+    if !extra.is_empty() {
+        let array = u32_at(out, f.table).ok_or("the save no longer reads")? as usize;
+        let end = array + 4 + 4 * f.fids.len();
+        if u32_at(out, array) != Some(f.fids.len() as u32) || end > out.len() {
+            return Err("the save's form list wasn't found".into());
+        }
+        out[array..array + 4].copy_from_slice(&(fids.len() as u32).to_le_bytes());
+        let o = f.table + 4;
+        let v = u32_at(out, o).ok_or("the save no longer reads")? as usize;
+        if v >= end {
+            out[o..o + 4].copy_from_slice(&((v + extra.len()) as u32).to_le_bytes());
+        }
+        out.splice(end..end, extra);
+    }
+    let again = frame(out).ok_or("the save doesn't read after adding the perks")?;
+    match perk_list(out, &again) {
+        Some((c, w, m)) if c == count_at && w == width && m == n + adds.len() => Ok(()),
+        _ => Err("the perk list doesn't read after adding the perks".into()),
+    }
+}
+
 struct Record {
     flags: u32,
+    /// Where the record's own header starts (reference, flags, type, version, length).
+    head: usize,
     at: usize,
     len: usize,
 }
@@ -228,7 +383,25 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     parse_inner(d).ok_or_else(|| "not a readable Fallout 3 / New Vegas save".to_string())
 }
 
-fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
+/// What both reading and the perk step need from a save: the header's facts, the plugin
+/// list, where the table of section offsets is, the form id array and the records used.
+struct Frame {
+    fnv: bool,
+    save_no: u32,
+    name: String,
+    karma_title: String,
+    level: u32,
+    place: String,
+    played: String,
+    plugins: Vec<String>,
+    table: usize,
+    fids: Vec<u32>,
+    player: Record,
+    base: Option<Record>,
+    reps: Vec<(&'static str, usize)>,
+}
+
+fn frame(d: &[u8]) -> Option<Frame> {
     if !looks(d) {
         return None;
     }
@@ -283,8 +456,8 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
             return None;
         }
         match (resolve(r, &fids), ty & 63) {
-            (PLAYER_REF, ACHR) => player = Some(Record { flags, at, len }),
-            (PLAYER_BASE, NPC) => base = Some(Record { flags, at, len }),
+            (PLAYER_REF, ACHR) => player = Some(Record { flags, head: p, at, len }),
+            (PLAYER_BASE, NPC) => base = Some(Record { flags, head: p, at, len }),
             (fid, REPU) if fnv && len == 10 && d[at + 4] == 0x7C && d[at + 9] == 0x7C => {
                 if let Some((_, name)) = REPUTATIONS.iter().find(|r| r.0 == fid) {
                     reps.push((*name, at));
@@ -298,6 +471,13 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         return None;
     }
     let player = player?;
+    Some(Frame { fnv, save_no, name, karma_title, level, place, played, plugins, table: o, fids, player, base, reps })
+}
+
+fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
+    let f = frame(d)?;
+    let perks = perk_list(d, &f);
+    let Frame { fnv, save_no, name, karma_title, level, place, played, plugins, fids, player, base, mut reps, .. } = f;
 
     let mut b = Builder::new(d);
     b.info(&["Character", "Game"], if fnv { "Fallout: New Vegas" } else { "Fallout 3" });
@@ -384,6 +564,47 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         }
     }
 
+    // Perks: each one's rank (changeable where the perk has several), and the regular
+    // perks the character doesn't have yet, which can be added.
+    if let Some((count_at, width, n)) = perks {
+        let mut owned = std::collections::HashSet::new();
+        let mut used = std::collections::HashSet::new();
+        for k in 0..n {
+            let e = count_at + width + 1 + 6 * k;
+            let form = resolve([d[e], d[e + 1], d[e + 2]], &fids);
+            owned.insert(form);
+            let known = perk_of(form, &plugins, fnv);
+            let plain_name = known.map_or_else(|| format!("Perk {form:08X}"), |p| p.0.to_string());
+            let (mut name, mut i) = (plain_name.clone(), 1);
+            while !used.insert(name.clone()) {
+                i += 1;
+                name = format!("{plain_name} ({form:08X}, {i})");
+            }
+            match known {
+                Some((_, ranks, _)) if ranks > 1 => {
+                    b.ranged(&["Perks", &name], e + 4, Kind::U8, 1, ranks.max(d[e + 4]) as i64);
+                }
+                _ => b.info(&["Perks", &name], d[e + 4]),
+            }
+        }
+        if n < max_perks(width) {
+            let mut addable: Vec<(&str, u32)> = perk_table(fnv)
+                .iter()
+                .filter(|(_, p)| p.2 == "Perk")
+                .filter_map(|((plugin, id), p)| {
+                    let index = plugins.iter().position(|x| x.eq_ignore_ascii_case(plugin))? as u32;
+                    Some((p.0, index << 24 | id))
+                })
+                .filter(|(name, form)| !owned.contains(form) && !used.contains(*name))
+                .collect();
+            addable.sort();
+            addable.dedup_by_key(|a| a.0);
+            for (name, form) in addable {
+                b.option(&["Add perks", name], vec!["Don't add".into(), "Add".into()], format!("P{form:08X}"));
+            }
+        }
+    }
+
     // S.P.E.C.I.A.L. in the player's base form: base data (24 bytes), the factions
     // (count, then a reference each), a byte, then the seven values.
     if let Some(base) = base.filter(|r| r.flags & 0b110 == 0b110) {
@@ -420,7 +641,7 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         b.ranged(&["Story numbers", "Reputation", &format!("{name} fame")], at, Kind::F32Int, 0, 10_000);
         b.ranged(&["Story numbers", "Reputation", &format!("{name} infamy")], at + 5, Kind::F32Int, 0, 10_000);
     }
-    Some(b.finish(KIND, Checksum::None))
+    Some(b.finish_with(KIND, Checksum::None, Some(add_perks)))
 }
 
 #[cfg(test)]
@@ -504,6 +725,9 @@ pub(crate) mod tests {
             ach.extend(extras);
         }
         ach.extend([3, 0x7C, 1, 0x7C]); // what follows the items
+        // Perks: Educated, and Toughness at rank 1 of 2.
+        ach.extend([2 << 2, 0x7C, 0x43, 0x1D, 0xD8, 0x7C, 1, 0x7C, 0x43, 0x1D, 0xE0, 0x7C, 1, 0x7C]);
+        ach.extend([0, 0x7C, 0, 0x7C]);
         d.extend([0x40, 0, 0x14]);
         d.extend(0u32.to_le_bytes());
         d.extend([1 | (1 << 6), 27]);
@@ -593,6 +817,42 @@ pub(crate) mod tests {
         assert_eq!(doc.view.pointer("/Character/Bottle caps"), Some(&Value::from(1234)));
     }
 
+    #[test]
+    fn perks_are_listed_ranked_and_added() {
+        let d = synthetic();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Perks/Educated"), Some(&Value::from(1)));
+        assert_eq!(doc.view.pointer("/Perks/Toughness"), Some(&Value::from(1)));
+        assert!(!doc.editable.contains_key("/Perks/Educated") && doc.editable.contains_key("/Perks/Toughness"));
+        assert!(doc.view.pointer("/Add perks/Educated").is_none());
+        assert_eq!(doc.view.pointer("/Add perks/Strong Back"), Some(&Value::from("Don't add")));
+        // Traits and reward perks aren't offered.
+        assert!(doc.view.pointer("/Add perks/Wild Wasteland").is_none());
+        doc.set("/Perks/Toughness", Value::from(2)).unwrap();
+        assert!(doc.set("/Perks/Toughness", Value::from(3)).is_err());
+        doc.set("/Add perks/Strong Back", Value::from("Add")).unwrap();
+        doc.set("/Add perks/Rad Resistance", Value::from("Add")).unwrap();
+        doc.set("/Character/Bottle caps", Value::from(77)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        // Six bytes per perk, and four per form id the save hadn't met.
+        assert_eq!(out.len(), d.len() + 2 * 6 + 2 * 4);
+        let again = parse(&out).unwrap();
+        assert_eq!(again.view.pointer("/Perks/Strong Back"), Some(&Value::from(1)));
+        assert_eq!(again.view.pointer("/Perks/Rad Resistance"), Some(&Value::from(1)));
+        assert_eq!(again.view.pointer("/Perks/Toughness"), Some(&Value::from(2)));
+        assert_eq!(again.view.pointer("/Perks/Educated"), Some(&Value::from(1)));
+        assert!(again.view.pointer("/Add perks/Strong Back").is_none());
+        assert_eq!(again.view.pointer("/Character/Bottle caps"), Some(&Value::from(77)));
+        assert_eq!(again.view.pointer("/S.P.E.C.I.A.L./Intelligence"), Some(&Value::from(7)));
+        assert_eq!(again.view.pointer("/Items/Aid/Stimpak"), Some(&Value::from(7)));
+        // Everything outside the player's record and the form id array is as it was.
+        let f = frame(&out).unwrap();
+        assert_eq!(f.fids.len(), 2);
+        assert_eq!(out[out.len() - 9..], d[d.len() - 9..]);
+        // Nothing chosen: the file is written back byte for byte.
+        assert_eq!(parse(&d).unwrap().to_bytes().unwrap(), d);
+    }
+
     /// Research aid: SAVE_EDITOR_FOS = `.fos` files separated by `|`. Each must read, write
     /// back byte for byte and take an edit that reads back.
     #[test]
@@ -636,6 +896,32 @@ pub(crate) mod tests {
                 }
             }
             println!("  item edits read back: {tried}");
+            let perks = doc.view.pointer("/Perks").and_then(Value::as_object).cloned().unwrap_or_default();
+            let addable = doc.view.pointer("/Add perks").and_then(Value::as_object).cloned().unwrap_or_default();
+            println!("  perks {}: {}", perks.len(), perks.iter().map(|(k, v)| format!("{k} {v}")).collect::<Vec<_>>().join(", "));
+            println!("  can add {}", addable.len());
+            assert!(!perks.is_empty() && !addable.is_empty(), "no perk list");
+            {
+                // Add three perks (first, middle, last of the list) and check that only the
+                // perks moved in the view.
+                let mut doc = parse(&d).unwrap();
+                let picks: Vec<&String> = [0, addable.len() / 2, addable.len() - 1].iter().map(|&i| addable.keys().nth(i).unwrap()).collect();
+                for k in &picks {
+                    doc.set(&format!("/Add perks/{}", k.replace('~', "~0").replace('/', "~1")), Value::from("Add")).unwrap();
+                }
+                let out = doc.to_bytes().unwrap();
+                let again = parse(&out).unwrap();
+                let now = again.view.pointer("/Perks").and_then(Value::as_object).unwrap();
+                assert_eq!(now.len(), perks.len() + 3);
+                assert!(picks.iter().all(|k| now.get(*k) == Some(&Value::from(1))) && perks.iter().all(|(k, v)| now.get(k) == Some(v)));
+                let (mut a, mut b) = (doc.view.clone(), again.view.clone());
+                for v in [&mut a, &mut b] {
+                    v.as_object_mut().unwrap().remove("Perks");
+                    v.as_object_mut().unwrap().remove("Add perks");
+                }
+                assert_eq!(a, b, "something besides the perks changed");
+                println!("  added {picks:?}: file grew by {} bytes", out.len() - d.len());
+            }
             let reps = doc.view.pointer("/Story numbers/Reputation").cloned();
             println!("  reputation: {}", reps.as_ref().map(|r| r.to_string()).unwrap_or_default());
             if let Some(k) = reps.as_ref().and_then(Value::as_object).and_then(|m| m.keys().find(|k| k.ends_with("fame")).cloned()) {

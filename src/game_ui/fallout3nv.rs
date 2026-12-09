@@ -98,6 +98,32 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number."));
         });
     }
+    let names_at = |cx: &GameCtx, base: &str| -> Vec<(String, String)> {
+        match cx.get(base) {
+            Some(serde_json::Value::Object(m)) => m.keys().map(|k| (k.clone(), format!("{base}/{}", crate::json_view::pointer_escape(k)))).collect(),
+            _ => vec![],
+        }
+    };
+    let (mut owned, mut addable) = (names_at(cx, "/Perks"), names_at(cx, "/Add perks"));
+    if !owned.is_empty() {
+        owned.sort();
+        addable.sort();
+        panel(ui, "Perks", |ui| {
+            let mut shown = vec![tr("Perks").to_string()];
+            if !addable.is_empty() {
+                shown.push(tr("Add perks").to_string());
+            }
+            let t = super::tabs(ui, "fo_perks", &shown);
+            let q = super::screens2::filter_box(ui, "fo_perks_q", tr("perk name"));
+            let rows: Vec<(String, String)> = [&owned, &addable][t].iter().filter(|(k, _)| q.is_empty() || k.to_lowercase().contains(&q)).cloned().collect();
+            egui::ScrollArea::vertical().show_list(ui, ("fo_perks_s", t), 320.0, |ui| super::fit_rows(ui, cx, ("fo_pk", t), &rows, 90.0, 84.0));
+            ui.weak(if t == 0 {
+                tr("The rank of each perk the character has. A perk with several ranks can be raised to its top rank.")
+            } else {
+                tr("Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.")
+            });
+        });
+    }
     panel(ui, "About the numbers", |ui| {
         ui.weak(tr("Experience sets the level the game works out; the level shown is from the save's header and catches up when you next gain experience. Karma runs from \u{2212}1000 to 1000."));
     });

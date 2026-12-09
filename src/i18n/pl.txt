@@ -38957,6 +38957,18 @@ Misc
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = Ile sztuk każdego przedmiotu niesie postać. Stos ze stanem lub innymi szczegółami (większość broni i pancerzy) jest pokazany, ale nie można go zmienić, podobnie jak kluczy. Przedmioty bez nazwy są pokazane pod numerem przedmiotu z gry.
 
+Add perks
+= Dodaj profity
+
+perk name
+= nazwa profitu
+
+The rank of each perk the character has. A perk with several ranks can be raised to its top rank.
+= Ranga każdego profitu postaci. Profit z kilkoma rangami można podnieść do najwyższej.
+
+Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
+= Zwykłe profity, których postać jeszcze nie ma. Wybierz „Add” i zapisz; profit dołączy do postaci z rangą 1. Wymagania poziomu i S.P.E.C.I.A.L. nie są sprawdzane. Jeszcze niesprawdzone w grze, więc zachowaj kopię zapasową tworzoną przez edytor.
+
 Command block output
 = Komunikaty bloków poleceń
 
