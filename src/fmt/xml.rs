@@ -232,6 +232,7 @@ fn escape(s: &str, quote: Option<u8>) -> String {
 }
 
 /// What one value costs in memory in the tree (measured on real saves, like the Unreal reader's).
+#[cfg_attr(test, allow(dead_code))]
 const BYTES_PER_LEAF: u64 = 1300;
 /// The error of a file whose tree would not fit in the free memory.
 pub const TOO_BIG: &str = "too big for the tree view";
@@ -247,7 +248,7 @@ fn check_size(s: &str) -> Result<(), String> {
     #[cfg(test)]
     let limit = TEST_LIMIT.with(|c| c.get()).unwrap_or(u64::MAX);
     #[cfg(not(test))]
-    let limit = crate::memory::tree_budget() / BYTES_PER_LEAF;
+    let limit = if s.len() < 1 << 20 { u64::MAX } else { crate::memory::tree_budget() / BYTES_PER_LEAF };
     if (s.len() as u64) < limit {
         return Ok(()); // every value takes at least a byte
     }
