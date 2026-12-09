@@ -10,6 +10,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - An empty (0-byte) file no longer shows the value search tools; it offers Open a file… and the Save manager instead
 - Start page: when no saves are found, the Your games card no longer repeats the Open a file… button; Search everything suggests short names when nothing is found
 - Find my game's saves: when no game matches, an "ask for this game" link opens a request with the name you typed
+- New game screens: Dragon Age II (money, level, experience, attributes, unspent points, friendship and rivalry, backpack stacks of Hawke and the companions) and GreedFall (gold, experience, attribute levels, skill points and inventory stacks); both checked on public saves, not yet tried in the game
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10

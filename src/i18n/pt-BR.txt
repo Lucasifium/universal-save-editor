@@ -38446,3 +38446,39 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Este save é compactado com uma biblioteca de compressão que este programa não inclui, e nenhuma foi encontrada neste computador. Ela é encontrada sozinha quando um jogo que a usa está instalado (por exemplo Sekiro ou jogos da Telltale); ou abra o save em um computador que a tenha.
 
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= Tela do jogo: ouro, experiência, níveis de atributos e pontos de habilidade do herói e de cada companheiro, e os tamanhos das pilhas dos inventários do grupo e do herói. Os blocos gzip do jogo salvo são descompactados e compactados de novo, mantendo o cabeçalho e a prévia. Verificado em saves públicos de fim de jogo, ainda não testado no jogo
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= Tela do jogo: dinheiro, nível, experiência, atributos e pontos de atributo e de habilidade não gastos de Hawke e de cada companheiro, amizade e rivalidade, e tamanhos das pilhas da mochila. Verificado em saves públicos de uma mesma campanha, ainda não testado no jogo
+
+Party inventory
+= Inventário do grupo
+
+savegame.das (and <number>.das auto saves)
+= savegame.das (e os saves automáticos <número>.das)
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= Arquivos de save (.fsav) de Documents\\GreedFall. Ouro, experiência, níveis de atributos e pontos de habilidade do herói e de cada companheiro, e os tamanhos das pilhas dos inventários do grupo e do herói. Os dois blocos gzip e o cabeçalho do arquivo são reescritos ao salvar. Feche o jogo antes e guarde o backup. Ainda não testado no jogo; mudar a experiência pode não dar os pontos de um aumento de nível.
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
