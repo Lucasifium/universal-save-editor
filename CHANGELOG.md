@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Wreckfest: older career files (header number 4, one block without a checksum) now open on the Career screen and are written back in the same form. Checked on a public save, not yet tried in the game
 - Terraria: a player or world saved before 1.4, which opens as hex, now says so and how to bring it up to date (load it in the current game and let it save once)
 - Don't Starve Together: a player's own file opens on a Survivor screen with health, hunger, sanity, temperature, wetness and the count of every stack in the pockets and a worn backpack. Checked on public saves, not yet tried in the game
 - Slay the Spire: the preferences folder opens on two screens: each character's file (STSDataVagabond, STSDataTheSilent, STSDataDefect, STSDataWatcher: highest Ascension unlocked, wins, losses, win streaks, floors climbed, play time) and STSUnlockProgress (each character's unlock level, progress and cost). Built from the game's documented keys; not yet tried in the game
