@@ -377,3 +377,35 @@ fn growing_the_window_back_restores_the_layout() {
     }
     assert!(problems.is_empty(), "{}", problems.join("\n"));
 }
+
+/// Ctrl+PageDown / Ctrl+PageUp step through a game screen's section tabs, then Advanced, and
+/// round again.
+#[test]
+fn ctrl_page_keys_step_through_the_section_tabs() {
+    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+    crate::i18n::set(Some("en"));
+    let path = knight_save("pagekeys");
+    let ctx = window();
+    let mut app = App::with(&ctx, Settings::default(), false);
+    app.load(&path);
+    let (w, h) = (1100.0, 900.0);
+    run_frames(&mut app, &ctx, w, h, 4);
+    let titles: Vec<String> = crate::game_ui::sections(&ctx).iter().map(|s| s.title.clone()).collect();
+    assert!(titles.len() >= 2);
+    let mut press = |app: &mut App, key: egui::Key| {
+        for pressed in [true, false] {
+            let mut raw = input(w, h);
+            raw.time = Some(ctx.input(|i| i.time) + 0.5);
+            raw.events = vec![egui::Event::Key { key, physical_key: Some(key), pressed, repeat: false, modifiers: egui::Modifiers::COMMAND }];
+            let _ = ctx.run(raw, |ctx| app.frame(ctx));
+        }
+        run_frames(app, &ctx, w, h, 2);
+    };
+    press(&mut app, egui::Key::PageDown);
+    assert_eq!((app.tab == Tab::Game, app.game_section.as_str()), (true, titles[1].as_str()));
+    press(&mut app, egui::Key::PageUp);
+    press(&mut app, egui::Key::PageUp);
+    assert!(app.tab != Tab::Game, "before the first section comes Advanced");
+    press(&mut app, egui::Key::PageDown);
+    assert_eq!((app.tab == Tab::Game, app.game_section.as_str()), (true, titles[0].as_str()));
+}

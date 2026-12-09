@@ -39092,6 +39092,14 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Passe uma civilização a um humano ou à IA, mude de quem é a vez (em partidas hotseat ou na nuvem quando alguém sai) ou defina o ouro dela. Fé, cidades e unidades ficam na parte compactada do save, ainda não mapeada.
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= Itens, Itens-chave e Armazenamento listam seus bens (itens, materiais, chaves): mude um item ou a quantidade dele (até 999), ou escolha um item para um dos espaços vazios no fim para adicioná-lo. Armas, armaduras, talismãs e Cinzas de Guerra são contados, não editados.
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= O nível é calculado a partir dos seus atributos, e PV, PF e vigor a partir deles quando o jogo carrega. A tela de carregamento continua mostrando o nível antigo até você salvar no jogo. Feche o jogo antes de salvar. Use Ferramentas › Abrir outro arquivo deste pacote para escolher outro espaço de personagem.
+
+Next / previous section of a game's screen
+= Seção seguinte / anterior da tela do jogo
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Os valores próprios do personagem (livros e bobbleheads incluídos), de 1 a 100. Valores derivados como vida e capacidade de carga acompanham no jogo. Ainda não testado no jogo.
 
