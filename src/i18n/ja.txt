@@ -38333,3 +38333,209 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = このセーブにはコミュニティセンターのバンドルデータがないため、完了できるものがありません。
+
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= 召喚の泉
+
+Colosseums
+= 闘技場
+
+Unlock base game summoning pools
+= 本編の召喚の泉を解放
+
+Unlock Land of Shadow summoning pools
+= 影の地の召喚の泉を解放
+
+Unlock every colosseum
+= すべての闘技場を解放
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= チェックした召喚の泉は有効になり、そこで協力者を呼べます。泉はエリア名で表示されます(ゲーム内に名前はありません)。
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= チェックした闘技場は、プレイヤー同士の対戦用に解放されます。
+
+Scadutree Blessing
+= 黄金樹の影の祝福
+
+Revered Spirit Ash Blessing
+= 遺灰の祝福
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Shadow of the Erdtree の祝福レベル:黄金樹の影の祝福は最大20、遺灰の祝福は最大10。DLCを所有している場合のみ意味があります。
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= ゲームの preferences フォルダにある STSDataVagabond(アイアンクラッド)、STSDataTheSilent、STSDataDefect、STSDataWatcher(プレーンなJSON。数値は文字列として保存されています)。解放済みの最高アセンション、勝敗、連勝、登った階数、プレイ時間。ゲームの公開されているキーをもとに作成。ゲーム内ではまだ試していません。先にゲームを閉じてください。
+
+Highest Ascension unlocked
+= 解放済みの最高アセンション
+
+Ascension
+= アセンション
+
+Last Ascension played
+= 最後に遊んだアセンション
+
+Highest floor
+= 最高階層
+
+Floors climbed (total)
+= 登った階数(合計)
+
+Bosses killed
+= 倒したボス
+
+Highest score
+= 最高スコア
+
+Best Daily Climb score
+= デイリークライムの最高スコア
+
+Fastest victory (seconds)
+= 最速勝利(秒)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= ゲームの preferences フォルダにある STSUnlockProgress(プレーンなJSON。数値は文字列として保存されています)。各キャラクターの解放レベルと、次の解放までの進行度とコスト。ゲームの公開されているキーをもとに作成。ゲーム内ではまだ試していません。先にゲームを閉じてください。
+
+Ironclad unlock level
+= アイアンクラッドの解放レベル
+
+The Silent unlock level
+= サイレントの解放レベル
+
+Defect unlock level
+= ディフェクトの解放レベル
+
+Watcher unlock level
+= ウォッチャーの解放レベル
+
+Ironclad
+= アイアンクラッド
+
+The Silent
+= サイレント
+
+Defect
+= ディフェクト
+
+Unlock level
+= 解放レベル
+
+Cost of the next unlock
+= 次の解放のコスト
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= ゲームのプロファイルフォルダ(1、2、3)にある profile.jkr。通算の成績、ベスト記録、各デッキのステークごとのプレイ回数と勝利数。ファイルにすでにある数値を編集してください。デッキが一度も勝っていないステークはファイルに含まれません。ゲームは進行度の合計を自分で数え直し、Steamの実績はプレイで獲得するもので、ここでは付与されません。オープンソースのBalatroエディタのファイル説明をもとに作成。ゲーム内ではまだ試していません。先にゲームを閉じてください。
+
+Rounds played
+= プレイしたラウンド
+
+Highest ante
+= 最高アンティ
+
+Hands played
+= プレイしたハンド
+
+Cards played
+= プレイしたカード
+
+Cards discarded
+= 捨てたカード
+
+Dollars earned
+= 獲得したドル
+
+Dollars spent in shops
+= ショップで使ったドル
+
+Jokers sold
+= 売ったジョーカー
+
+Vouchers bought
+= 買ったバウチャー
+
+Best runs
+= ベスト記録
+
+Highest round
+= 最高ラウンド
+
+Best hand score
+= 最高ハンドスコア
+
+Most money
+= 最大所持金
+
+Boss blind streak
+= ボスブラインド連続突破
+
+Decks
+= デッキ
+
+White stake wins
+= ホワイトステークの勝利
+
+Red stake wins
+= レッドステークの勝利
+
+Green stake wins
+= グリーンステークの勝利
+
+Black stake wins
+= ブラックステークの勝利
+
+Blue stake wins
+= ブルーステークの勝利
+
+Purple stake wins
+= パープルステークの勝利
+
+Orange stake wins
+= オレンジステークの勝利
+
+Gold stake wins
+= ゴールドステークの勝利
+
+Jokers used
+= 使ったジョーカー
+
+Consumables used
+= 使った消耗品
+
+Times used
+= 使用回数
+
+Balatro collection
+= Balatro コレクション
+
+Badge seen
+= バッジ確認済み
+
+Unlock and discover everything
+= すべて解放して発見済みにする
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= ファイルに載っているすべての項目を、解放済み・発見済み・確認済みにします。Steamの実績はプレイで獲得するもので、これでは付与されません。
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= チェックした項目は解放済みで、ランやショップに登場します。
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= チェックした項目は発見済みで、コレクションに「?」ではなく表示されます。
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= チェックした項目は「NEW」バッジを確認済みで、バッジは消えます。
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= 項目はゲーム自身のID(j_ ジョーカー、v_ バウチャー、b_ デッキ、c_ 消耗品、tag_ タグ)です。ファイルにすでにある項目だけが表示され、残りはゲームが保存時に追加します。
+
+# Lua table kind name
+
+Lua table
+= Lua テーブル

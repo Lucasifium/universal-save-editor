@@ -139,6 +139,7 @@ pub enum Game {
     Stardew,
     Minecraft,
     Balatro,
+    BalatroMeta,
     HollowKnight,
     SlayTheSpire,
     RpgMaker,
@@ -249,7 +250,7 @@ impl Game {
             Game::InfiniteFusion => "Pok\u{00E9}mon Infinite Fusion",
             Game::Stardew => "Stardew Valley",
             Game::Minecraft => "Minecraft",
-            Game::Balatro => "Balatro",
+            Game::Balatro | Game::BalatroMeta => "Balatro",
             Game::Silksong => "Hollow Knight: Silksong",
             Game::HollowKnight => "Hollow Knight",
             Game::SlayTheSpire => "Slay the Spire",
@@ -276,6 +277,7 @@ impl Game {
             Game::TerrariaWorld => crate::i18n::tx("World"),
             Game::Terraria | Game::Minecraft | Game::Stardew => crate::i18n::tx("Player"),
             Game::Balatro | Game::SlayTheSpire => crate::i18n::tx("Run"),
+            Game::BalatroMeta => crate::i18n::tx("Collection"),
             Game::Hades => crate::i18n::tx("House"),
             Game::RpgMaker => crate::i18n::tx("Party"),
             Game::Paradox => crate::i18n::tx("Empire"),
@@ -381,6 +383,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/SaveGame/player/farmName") => Game::Stardew,
         _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) => Game::Minecraft,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
+        "Lua table" if has("/unlocked") && has("/discovered") && has("/alerted") => Game::BalatroMeta,
         _ if indie::is_silksong(root) => Game::Silksong,
         _ if has("/playerData/geo") => Game::HollowKnight,
         _ if has("/current_health") && has("/relics") && has("/cards") => Game::SlayTheSpire,
@@ -802,6 +805,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Stardew => dashboards::stardew(ui, cx),
         Game::Minecraft => minecraft::show(ui, cx),
         Game::Balatro => dashboards::balatro(ui, cx),
+        Game::BalatroMeta => dashboards::balatro_meta(ui, cx),
         Game::HollowKnight => dashboards::hollow_knight(ui, cx),
         Game::SlayTheSpire => dashboards::slay_the_spire(ui, cx),
         Game::RpgMaker => dashboards::rpg_maker(ui, cx),
@@ -1848,6 +1852,7 @@ mod tests {
         assert_eq!(detect("Elden Ring character", &json!({})), Some(Game::EldenRing));
         assert_eq!(detect("Pok\u{00E9}mon Crystal", &json!({})), Some(Game::Pokemon));
         assert_eq!(detect("Lua table", &json!({"GAME": {"dollars": 4}, "cardAreas": {}})), Some(Game::Balatro));
+        assert_eq!(detect("Lua table", &json!({"unlocked": {"j_joker": true}, "discovered": {}, "alerted": {}})), Some(Game::BalatroMeta));
         assert_eq!(detect("JSON", &json!({"playerData": {"geo": 1}})), Some(Game::HollowKnight));
         assert_eq!(detect("JSON", &json!({"playerData": {"geo": 1, "silkMax": 9, "ShellShards": 0}})), Some(Game::Silksong));
         assert_eq!(detect("Undertale save", &json!({})), Some(Game::Undertale));
