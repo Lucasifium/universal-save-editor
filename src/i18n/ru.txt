@@ -39121,6 +39121,22 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Передайте цивилизацию человеку или ИИ, смените, чей ход (в играх hotseat или в облаке, когда кто-то выбыл), или задайте её золото. Вера, города и юниты находятся в сжатой части сохранения, которая ещё не разобрана.
 
+
+Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Экран игры: амрита, золото, семь характеристик и каждый предмет по названию: количество расходников и материалов можно изменить, снаряжение показано с уровнем. Сохранение расшифровывается, его контрольная сумма пересчитывается, и оно снова шифруется. Редактируйте только офлайн. Проверено на публичном сохранении, в игре ещё не опробовано
+
+Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.
+= Сначала закройте игру. Редактируйте только офлайн: в Nioh 3 есть сетевая игра, и изменённые значения могут быть отмечены. Сохранение расшифровывается, его контрольная сумма пересчитывается, и оно снова шифруется за вас.
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH3\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only, and close the game first.
+= SAVEDATA.BIN из Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00. Амрита, золото, семь характеристик и каждый предмет по названию: количество расходников и материалов, которые вы носите или храните на складе, можно изменить (от 1 до 9 999); оружие, броня, ядра душ и аксессуары показаны с уровнем. Редактируйте только офлайн и сначала закройте игру.
+
+Storehouse
+= Склад
+
+Other gear
+= Другое снаряжение
+
 Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
 = Предметы, Ключевые предметы и Хранилище показывают ваше имущество (предметы, материалы, ключи): измените предмет или его количество (до 999) или выберите предмет для одного из пустых мест в конце, чтобы добавить его. Оружие, броня, талисманы и Пепел войны считаются, но не редактируются.
 

@@ -39123,6 +39123,22 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Affida una civiltà a un umano o all'IA, cambia di chi è il turno (per partite hotseat o nel cloud quando qualcuno esce) o imposta il suo oro. Fede, città e unità sono nella parte compressa del salvataggio, non ancora mappata.
 
+
+Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Schermata del gioco: amrita, oro, i sette attributi e ogni oggetto per nome: le quantità di consumabili e materiali si possono cambiare, l'equipaggiamento è elencato con il suo livello. Il salvataggio viene decifrato, il suo checksum rifatto e cifrato di nuovo. Modifica solo offline. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.
+= Chiudi prima il gioco. Modifica solo offline: Nioh 3 ha il gioco online e i valori modificati possono essere segnalati. Il salvataggio viene decifrato, il suo checksum rifatto e cifrato di nuovo per te.
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH3\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only, and close the game first.
+= SAVEDATA.BIN da Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00. Amrita, oro, i sette attributi e ogni oggetto per nome: le quantità di consumabili e materiali che porti o tieni nel magazzino si possono cambiare (da 1 a 9.999); armi, armature, nuclei d'anima e accessori sono elencati con il loro livello. Modifica solo offline e chiudi prima il gioco.
+
+Storehouse
+= Magazzino
+
+Other gear
+= Altro equipaggiamento
+
 Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
 = Oggetti, Oggetti chiave e Deposito elencano i tuoi beni (oggetti, materiali, chiavi): cambia un oggetto o la sua quantità (fino a 999), oppure scegli un oggetto per uno degli slot vuoti alla fine per aggiungerlo. Armi, armature, talismani e Ceneri di guerra sono contati, non modificati.
 
