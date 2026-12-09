@@ -62,6 +62,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         if let Some(t) = cx.text("/Save/Play time") {
             fact(ui, "Play time", &t.split_whitespace().next().unwrap_or("").split('.').take(3).collect::<Vec<_>>().join(" "), accent);
         }
+        if cx.get("/Gold").is_some() {
+            cx.tile(ui, "Gold", "/Gold", accent);
+        }
     });
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
     if texts.as_ref().is_some_and(|t| t.needs_choice()) {
@@ -82,6 +85,29 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     ui.add_space(6.0);
+    let parts = keys(cx, "/Items");
+    if !parts.is_empty() {
+        panel(ui, "Inventory", |ui| {
+            let shown: Vec<String> = parts
+                .iter()
+                .map(|p| match p.as_str() {
+                    "Materials" => tr("Materials"),
+                    "Ingredients" => tr("Ingredients"),
+                    "Potions and food" => tr("Potions and food"),
+                    "Arrows and bolts" => tr("Arrows and bolts"),
+                    "Quest items" => tr("Quest items"),
+                    _ => tr("Other"),
+                })
+                .map(str::to_string)
+                .collect();
+            let t = tabs(ui, "beth_items", &shown);
+            let base = join("/Items", &parts[t]);
+            let q = super::screens2::filter_box(ui, "beth_items_q", tr("item name"));
+            let rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+            egui::ScrollArea::vertical().show_list(ui, ("beth_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_it", t), &rows, 90.0, 84.0));
+            ui.weak(tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed."));
+        });
+    }
     if cx.get("/Game time").is_some() {
         panel(ui, "Game time", |ui| object_columns(ui, cx, "beth_time", "/Game time", |k| k.to_string()));
     }
