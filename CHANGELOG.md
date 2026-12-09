@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Atomic Heart: saves from the early-2023 builds (zlib blocks, no SHA-1 at the end) now open and edit; Alpha Protocol: checkpoint saves with a different header number now open
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10
