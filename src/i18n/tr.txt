@@ -27784,8 +27784,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Oyun ekranı: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz. Oyunda henüz denenmedi; 20. yıl dönümü sürümü denetlenmedi
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Oyun ekranı: sağlık, yiyecek, XP, oyun modu, dünya ayarları, envanter ve ender sandığı (her eşyanın büyüleri ve hasarıyla, level.dat veya dünyanın oyuncu dosyalarından); zaten taşınan külçeleri, ham cevherleri, mücevherleri, ipi, deriyi ve diğer malzemeleri 64'e dolduran, ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle. Düğme oyunda henüz denenmedi
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries), not yet tried in the game
+= Oyun ekranı: sağlık, yiyecek, XP, oyun modu, dünya ayarları, envanter ve ender sandığı (her eşyanın büyüleri ve hasarıyla, level.dat veya dünyanın oyuncu dosyalarından); zaten taşınan külçeleri, ham cevherleri, mücevherleri, ipi, deriyi ve diğer malzemeleri 64'e dolduran, ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle. Düğme oyunda henüz denenmedi. Bedrock Edition da açılır: bir dünyanın level.dat dosyası (oyun modu, zorluk, hileler, oyun kuralları) ve dışa aktarılmış bir .mcworld (oyuncunun taşıdığı her yığının sayısı), henüz oyunda denenmedi
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Oyun ekranı: sağlık, yiyecek, su, uyku, beş yetenek ve gün sayısı. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -39069,9 +39069,18 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = Zaman oyun tiklerini sayar: 24.000 tik bir gündür, 0 gün doğumudur. Hileleri açmak bu dünyada başarımları kalıcı olarak kapatır.
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder), which isn't opened here. Close the world in the game first. Not yet tried in the game.
-= Bir Bedrock dünyası oyuncularını ve envanterlerini dünyanın veritabanında (db klasörü) tutar; bu klasör burada açılmaz. Önce dünyayı oyunda kapatın. Henüz oyunda denenmedi.
+A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game.
+= Bir Bedrock dünyası oyuncularını ve envanterlerini dünyanın veritabanında (db klasörü) tutar: oyuncunun yığınlarını değiştirmek için dünyayı .mcworld olarak dışa aktarın ve onu açın. Önce dünyayı oyunda kapatın. Henüz oyunda denenmedi.
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
+
+World's game mode
+= Dünyanın oyun modu
+
+{0} (slot {1})
+= {0} (yuva {1})
+
+Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
+= Yalnızca her yığındaki sayı değiştirilebilir; boş yuvalar boş kalır. Çoğu yığın 64'e kadar, bazıları (yumurta, kartopu, ender incisi, tabela) 16'ya kadar, aletler ve zırhlar 1 alır. Kaydettiğinizde dünyanın veritabanı .mcworld içinde yeniden yazılır; düzenlenen .mcworld'ü oyuna içe aktarın. Henüz oyunda denenmedi.
 

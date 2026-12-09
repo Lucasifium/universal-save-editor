@@ -384,7 +384,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/GameState/Resources") => Game::Hades,
         _ if has("/SaveGame/player/farmName") => Game::Stardew,
         _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) => Game::Minecraft,
-        _ if minecraft::is_bedrock_world(root) => Game::MinecraftBedrock,
+        _ if minecraft::is_bedrock_world(root) || minecraft::is_bedrock_player(root) => Game::MinecraftBedrock,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
         "Lua table" if has("/unlocked") && has("/discovered") && has("/alerted") => Game::BalatroMeta,
         _ if indie::is_silksong(root) => Game::Silksong,
