@@ -127,6 +127,17 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(about.join("  \u{00B7}  ")); // i18n-ok: a name or value from the save, or already translated
             if let Some(tr_list) = cx.text(&format!("{s}/Traits")) {
                 ui.label(trf("Traits: {0}", &[&levels(tr_list)]));
+            } else {
+                let slots = keys(cx, &format!("{s}/Traits"));
+                if !slots.is_empty() {
+                    ui.add_space(4.0);
+                    ui.strong(tr("Traits"));
+                    ui.horizontal_wrapped(|ui| {
+                        for k in &slots {
+                            cx.editor(ui, &format!("{s}/Traits/{}", pointer_escape(k)), 150.0);
+                        }
+                    });
+                }
             }
             for (g, title) in [("Needs", tr("Needs")), ("Skills", tr("Skills"))] {
                 let rows: Vec<(String, String)> = keys(cx, &format!("{s}/{g}")).into_iter().map(|k| (k.clone(), format!("{s}/{g}/{}", pointer_escape(&k)))).collect();
@@ -142,7 +153,7 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
     }
-    ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game."));
+    ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game."));
 }
 
 /// The Sims 3: one tab per household (the most-played first) with its funds and, for each
