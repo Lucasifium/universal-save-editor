@@ -15,6 +15,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - In a small window the Find on this screen box moves to its own line instead of being cut off, and Preferences scrolls instead of running off the window
 - "Couldn't open …" now says in your language when the file isn't there or can't be read; Fallout 4 and Skyrim game-time labels, the hex view's "Selected" line and Elden Ring / Dark Souls notes are translated where some words were still English
 - Backup space no longer shows "0 bytes in all: 0 backups of 0 saves" when there are no backups
+- Kingdom Rush and Kingdom Rush Frontiers: a save without a gems entry (the Frontiers PC version) now opens on the game screen
+- Phasmophobia: an older save that keeps its experience as myTotalExp now opens on the game screen
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10
