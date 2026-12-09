@@ -5,6 +5,9 @@
 //! For every file: decode, re-encode unchanged, edit a spread of values of every kind
 //! (numbers, text, switches, drop-down choices), save, re-open and compare, then
 //! feed truncated / corrupted copies to the decoder to make sure nothing panics.
+//! `SAVE_EDITOR_NO_FUZZ=1` skips the corrupted copies; `SAVE_EDITOR_EDIT_CAP=n` limits the edits per file.
+//! Every saved edit is also held to the app's write rule (`formats::verified`): the file written must read
+//! back as the edited document.
 
 use crate::formats::{decode_with, describe, encode, same_layers, Content, Decoded, Options};
 use serde_json::Value;
@@ -60,6 +63,11 @@ fn verify(bytes: &[u8], opts: &Options, d: &Decoded, ptrs: &[String]) -> Result<
     if !crate::formats::verified(&again.content, &d.content) {
         return Err("WRITE REFUSED: the saved file doesn't read back as the edited document".into());
     }
+    // An edit that changes the file's layout (adds an item, a recipe) reads back as a different shape:
+    // the app's own rule above is the whole check then.
+    if matches!(&d.content, Content::Tree(t) if t.reshaped()) {
+        return Ok(());
+    }
     let (Some(a), Some(b)) = (root(&d.content), root(&again.content)) else {
         return Err(format!("re-opened as {}", again.content.kind()));
     };
@@ -106,6 +114,11 @@ fn first_diff(a: &Value, b: &Value, at: String) -> Option<String> {
 }
 
 fn edit_test(raw: &[u8], opts: &Options, report: &mut Vec<String>) {
+    edit_test_capped(raw, opts, report, None);
+}
+
+/// `edit_test` with at most `cap` edits (`None`: as many as the file size allows).
+pub(crate) fn edit_test_capped(raw: &[u8], opts: &Options, report: &mut Vec<String>, cap: Option<usize>) {
     let d = decode_with(raw, opts);
     if let Content::Tree(t) = &d.content {
         let orphans: Vec<&String> = t.editable.keys().filter(|p| t.view.pointer(p).is_none()).take(3).collect();
@@ -163,6 +176,7 @@ fn edit_test(raw: &[u8], opts: &Options, report: &mut Vec<String>) {
         1_000_001..=5_000_000 => 30,
         _ => 8,
     };
+    let n = cap.map_or(n, |c| n.min(c));
     let step = (leaves.len() / n).max(1);
     let picks: Vec<&String> = leaves.iter().step_by(step).take(n).collect();
     let mut batch = decode_with(raw, opts);
@@ -308,7 +322,7 @@ fn bug_hunt() {
         if secs > 3.0 {
             report.push(format!("SLOW: opening took {secs:.1}s"));
         }
-        if let Err(e) = catch_unwind(AssertUnwindSafe(|| edit_test(&raw, &opts, &mut report))) {
+        if let Err(e) = catch_unwind(AssertUnwindSafe(|| edit_test_capped(&raw, &opts, &mut report, std::env::var("SAVE_EDITOR_EDIT_CAP").ok().and_then(|v| v.parse().ok())))) {
             let msg = e.downcast_ref::<String>().cloned().or_else(|| e.downcast_ref::<&str>().map(|s| s.to_string())).unwrap_or_default();
             report.push(format!("PANIC during edit test: {msg}"));
         }
@@ -1492,5 +1506,29 @@ fn souls_flag_save() {
         let back = crate::fmt::fromsoft::parse(&again).unwrap();
         assert_eq!(back.view, doc.view, "{}: reads back", e.name);
         println!("  -> {changed} bytes changed; after: name {} ng {:?} bonfires {:?} bosses {:?}", back.view["Character"].get("Name").unwrap_or(&Value::Null), back.view["Character"].get("New Game+ cycle"), count(&back, "Bonfires"), count(&back, "Bosses defeated"));
+    }
+}
+
+/// Why is one edit refused? `SAVE_EDITOR_FILE=<save> SAVE_EDITOR_PTR=/a/b SAVE_EDITOR_VALUE=<json>`
+/// prints what differs between the edited document and the file read back.
+#[test]
+#[ignore]
+fn edit_diff() {
+    let path = std::env::var("SAVE_EDITOR_FILE").expect("SAVE_EDITOR_FILE");
+    let ptr = std::env::var("SAVE_EDITOR_PTR").expect("SAVE_EDITOR_PTR");
+    let val: Value = serde_json::from_str(&std::env::var("SAVE_EDITOR_VALUE").expect("SAVE_EDITOR_VALUE")).unwrap();
+    let raw = std::fs::read(&path).unwrap();
+    let opts = Options::for_path(std::path::Path::new(&path));
+    let mut d = decode_with(&raw, &opts);
+    match &mut d.content {
+        Content::Tree(t) => t.set(&ptr, val).map(|_| ()).unwrap(),
+        Content::Json { value, .. } => *value.pointer_mut(&ptr).unwrap() = val,
+        _ => panic!("not an editable document"),
+    }
+    let bytes = encode(&d.layers, &d.content).unwrap();
+    let again = decode_with(&bytes, &opts);
+    println!("layers same: {}  verified: {}", same_layers(&again.layers, &d.layers), crate::formats::verified(&again.content, &d.content));
+    if let (Some(a), Some(b)) = (root(&d.content), root(&again.content)) {
+        println!("first difference: {:?}", first_diff(a, b, String::new()));
     }
 }
