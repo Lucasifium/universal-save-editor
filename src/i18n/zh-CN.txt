@@ -37175,17 +37175,41 @@ Game screen: the items in your inventory and every storage container (counts up 
 = 游戏界面：物品栏和每个储物箱中的物品（数量可设到堆叠上限，支持“制作材料拉满”）、维度仓库、已解锁的里程碑、MAM 研究、替代配方和 AWESOME 商店购买，以及拾取的能量蛞蝓。支持 Update 6 到 1.2 的存档；已用公开存档检查，尚未在游戏中试过
 
 # Kingdom Come: Deliverance II
+Melee weapons
+= 近战武器
+
+Ranged weapons
+= 远程武器
+
+Clothing and armour
+= 服装和护甲
+
+Horse gear
+= 马具
+
+Herbs
+= 草药
+
+Food and potions
+= 食物和药水
+
+Dice and badges
+= 骰子和徽章
+
+Unknown items
+= 未知物品
+
 Groschen
 = 格罗申
 
 Henry
 = 亨利
 
-<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
-= Saved Games\kingdomcome2\saves\playline<n> 中的 <name>.whs。亨利的格罗申；存档会被解包、修改并重新打包，并重新计算其 MD5 校验。请先关闭游戏。
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen and everything he carries, by name and in groups; the counts of ammunition, herbs, food and potions and crafting materials can be changed. The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome2\saves\playline<n> 中的 <name>.whs。亨利的格罗申以及他携带的全部物品，按名称分组显示；弹药、草药、食物和药水以及制作材料的数量可以修改。存档会被解包、修改并重新打包，其 MD5 校验也会重新计算。请先关闭游戏。
 
-Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
-= 游戏界面：亨利的格罗申。存档会被解包、原地修改并重新打包，并重新计算 MD5 校验。已用公开存档检查，尚未在游戏中试过
+Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= 游戏界面：亨利的格罗申以及他携带的全部物品（按名称），弹药、草药、食物、药水和制作材料的数量可编辑。存档会被解包、就地修改并重新打包，并重新计算其 MD5 校验。已用公开存档检查，尚未在游戏中测试
 # src/game_ui/minecraft.rs
 
 Minecraft player
@@ -38294,6 +38318,212 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = 此存档没有社区中心捆绑包数据，因此无需完成。
+
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= 召唤池
+
+Colosseums
+= 斗技场
+
+Unlock base game summoning pools
+= 解锁本体游戏的召唤池
+
+Unlock Land of Shadow summoning pools
+= 解锁影之地的召唤池
+
+Unlock every colosseum
+= 解锁所有斗技场
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= 勾选的召唤池会被激活,可在此召唤帮手。召唤池按所在区域命名,游戏本身没有给它们起名。
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= 勾选的斗技场会解锁,可进行玩家对战。
+
+Scadutree Blessing
+= 影树祝福
+
+Revered Spirit Ash Blessing
+= 崇敬灵灰祝福
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= 《Shadow of the Erdtree》的祝福等级:影树祝福最高 20,崇敬灵灰祝福最高 10。仅在拥有 DLC 时有意义。
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= 游戏 preferences 文件夹中的 STSDataVagabond(铁甲战士)、STSDataTheSilent、STSDataDefect 或 STSDataWatcher(纯 JSON;数字以文本形式保存)。已解锁的最高进阶、胜负场次、连胜、爬过的层数和游戏时间。依据游戏已有文档的键构建,尚未在游戏中试过。请先关闭游戏。
+
+Highest Ascension unlocked
+= 已解锁的最高进阶
+
+Ascension
+= 进阶
+
+Last Ascension played
+= 上次游玩的进阶
+
+Highest floor
+= 最高层数
+
+Floors climbed (total)
+= 爬过的层数(总计)
+
+Bosses killed
+= 击败的首领
+
+Highest score
+= 最高分
+
+Best Daily Climb score
+= 每日攀登最高分
+
+Fastest victory (seconds)
+= 最快胜利(秒)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= 游戏 preferences 文件夹中的 STSUnlockProgress(纯 JSON;数字以文本形式保存)。每个角色的解锁等级,以及距离下一次解锁的进度和花费。依据游戏已有文档的键构建,尚未在游戏中试过。请先关闭游戏。
+
+Ironclad unlock level
+= 铁甲战士解锁等级
+
+The Silent unlock level
+= 寂静猎人解锁等级
+
+Defect unlock level
+= 故障机器人解锁等级
+
+Watcher unlock level
+= 观者解锁等级
+
+Ironclad
+= 铁甲战士
+
+The Silent
+= 寂静猎人
+
+Defect
+= 故障机器人
+
+Unlock level
+= 解锁等级
+
+Cost of the next unlock
+= 下次解锁的花费
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= 游戏档案文件夹(1、2 或 3)中的 profile.jkr。生涯总计、最佳战绩,以及每副牌组在每个赌注下的局数和胜场。请修改文件中已有的数字;牌组从未赢过的赌注不在文件里。游戏会自己重新统计进度总数,Steam 成就要在游戏中获得,这里不会授予任何成就。依据开源 Balatro 编辑器对文件的说明构建,尚未在游戏中试过。请先关闭游戏。
+
+Rounds played
+= 游玩回合数
+
+Highest ante
+= 最高底注
+
+Hands played
+= 打出的牌型数
+
+Cards played
+= 打出的牌数
+
+Cards discarded
+= 弃掉的牌数
+
+Dollars earned
+= 赚取的美元
+
+Dollars spent in shops
+= 商店花费的美元
+
+Jokers sold
+= 卖出的小丑牌
+
+Vouchers bought
+= 购买的优惠券
+
+Best runs
+= 最佳战绩
+
+Highest round
+= 最高回合
+
+Best hand score
+= 最高牌型得分
+
+Most money
+= 最多金钱
+
+Boss blind streak
+= 首领盲注连胜
+
+Decks
+= 牌组
+
+White stake wins
+= 白注胜场
+
+Red stake wins
+= 红注胜场
+
+Green stake wins
+= 绿注胜场
+
+Black stake wins
+= 黑注胜场
+
+Blue stake wins
+= 蓝注胜场
+
+Purple stake wins
+= 紫注胜场
+
+Orange stake wins
+= 橙注胜场
+
+Gold stake wins
+= 金注胜场
+
+Jokers used
+= 使用过的小丑牌
+
+Consumables used
+= 使用过的消耗牌
+
+Times used
+= 使用次数
+
+Balatro collection
+= Balatro 收藏
+
+Badge seen
+= 已看过提示
+
+Unlock and discover everything
+= 全部解锁并发现
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= 将文件中列出的每个条目标为已解锁、已发现和已看过。游戏的 Steam 成就要在游戏中获得,这样做不会授予成就。
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= 勾选的条目已解锁,可出现在对局和商店中。
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= 勾选的条目已发现,会在收藏中显示,而不是显示为问号。
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= 勾选的条目已看过“新”提示,提示会消失。
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= 条目是游戏自己的 ID(j_ 小丑牌、v_ 优惠券、b_ 牌组、c_ 消耗牌、tag_ 标签)。只列出文件中已有的条目;其余的由游戏在保存时添加。
+
+# Lua table kind name
+
+Lua table
+= Lua 表
 
 Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
 = 等级为 1 到 {0}（游戏 1.10 版起的上限）；物品的部件和随机属性保持不变，已装备的物品在存档保存它的两处都会改变。“复制”把物品代码（@Ug…）放到剪贴板；在框中粘贴另一个代码即可把该物品放进此格。代码可能包含游戏不会生成的装备，只粘贴你信任的代码。

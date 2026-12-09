@@ -11,6 +11,9 @@
 //!
 //! The blocks are unpacked with the Oodle library the game itself installs (see `oodle.rs`);
 //! packing again re-blocks the stream, rewrites the length and makes the SHA-1 again.
+//!
+//! The first public builds (early 2023) wrote a variant: no compressor name after the class
+//! (`01 01 00 00` instead), zlib blocks, and the file ends with the last block (no SHA-1).
 
 use sha1::{Digest, Sha1};
 
@@ -22,6 +25,8 @@ const CHUNK: usize = 131_072;
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Layout {
     head: Vec<u8>,
+    /// The early-2023 variant: zlib blocks, no SHA-1 at the end.
+    zlib: bool,
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -41,18 +46,17 @@ fn start(d: &[u8]) -> Option<usize> {
     (d.get(m..m + name.len())? == name).then_some(m + name.len())
 }
 
-/// Splits the file into the part before the blocks and the unpacked stream.
-pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
-    if !looks(d) {
-        return Err("not an Atomic Heart save".into());
-    }
-    let at = start(d).ok_or("this slot file's data isn't packed in the expected way")?;
-    let total = u32::from_le_bytes(d.get(at..at + 4).ok_or("cut off")?.try_into().unwrap()) as usize;
-    let first = at + 4;
-    let end = first.checked_add(total).filter(|&e| e + 20 == d.len()).ok_or("the save's block length doesn't match its size")?;
-    if Sha1::digest(&d[..end]).as_slice() != &d[end..] {
-        return Err("the save's SHA-1 doesn't match".into());
-    }
+/// The early variant: after the class name 4 bytes (`01 01 00 00`), the block length, then
+/// zlib blocks up to the end of the file.
+fn start_zlib(d: &[u8]) -> Option<usize> {
+    let m = d.windows(MARKER.len()).position(|w| w == MARKER)? + MARKER.len() + 1;
+    let at = m + 4;
+    let total = u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?) as usize;
+    (d.get(m..m + 4)? != b"\x06\x00\x00\x00" && at.checked_add(4 + total)? == d.len() && i64_at(d, at + 4) == Some(TAG)).then_some(at)
+}
+
+/// Cuts the blocks out of `d[first..end]`: (packed bytes, unpacked size).
+fn split_blocks(d: &[u8], first: usize, end: usize) -> Result<Vec<(&[u8], usize)>, String> {
     let mut blocks: Vec<(&[u8], usize)> = vec![];
     let mut p = first;
     while p < end {
@@ -65,18 +69,62 @@ pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
         blocks.push((body, cu as usize));
         p += 48 + cc as usize;
     }
+    Ok(blocks)
+}
+
+fn zlib_unpack(b: &[u8], n: usize) -> Option<Vec<u8>> {
+    use std::io::Read;
+    let mut out = Vec::with_capacity(n);
+    flate2::read::ZlibDecoder::new(b).take(n as u64 + 1).read_to_end(&mut out).ok()?;
+    (out.len() == n).then_some(out)
+}
+
+fn zlib_pack(b: &[u8]) -> Option<Vec<u8>> {
+    use std::io::Write;
+    let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
+    e.write_all(b).ok()?;
+    e.finish().ok()
+}
+
+/// Splits the file into the part before the blocks and the unpacked stream.
+pub fn unpack(d: &[u8]) -> Result<(Layout, Vec<u8>), String> {
+    if !looks(d) {
+        return Err("not an Atomic Heart save".into());
+    }
+    if let Some(at) = start_zlib(d) {
+        let blocks = split_blocks(d, at + 4, d.len())?;
+        let mut out = Vec::with_capacity(blocks.len() * CHUNK);
+        for b in crate::par::map(&blocks, |&(b, n)| zlib_unpack(b, n)) {
+            out.extend(b.ok_or("a block of the save's data is damaged")?);
+        }
+        return Ok((Layout { head: d[..at].to_vec(), zlib: true }, out));
+    }
+    let at = start(d).ok_or("this slot file's data isn't packed in the expected way")?;
+    let total = u32::from_le_bytes(d.get(at..at + 4).ok_or("cut off")?.try_into().unwrap()) as usize;
+    let first = at + 4;
+    let end = first.checked_add(total).filter(|&e| e + 20 == d.len()).ok_or("the save's block length doesn't match its size")?;
+    if Sha1::digest(&d[..end]).as_slice() != &d[end..] {
+        return Err("the save's SHA-1 doesn't match".into());
+    }
+    let blocks = split_blocks(d, first, end)?;
     let mut out = Vec::with_capacity(blocks.len() * CHUNK);
     for b in crate::par::map(&blocks, |&(b, n)| crate::oodle::decompress(b, n)) {
         out.extend(b.ok_or("Couldn't unpack the save's data (no compression library found)")?);
     }
-    Ok((Layout { head: d[..at].to_vec() }, out))
+    Ok((Layout { head: d[..at].to_vec(), zlib: false }, out))
 }
 
 pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
     let parts: Vec<&[u8]> = stream.chunks(CHUNK).collect();
     let mut blocks = vec![];
-    for p in crate::par::map(&parts, |p| crate::oodle::compress(p)) {
-        blocks.push(p.ok_or("Couldn't pack the save again (no compression library found)")?);
+    if l.zlib {
+        for p in crate::par::map(&parts, |p| zlib_pack(p)) {
+            blocks.push(p.ok_or("Couldn't pack the save's data again")?);
+        }
+    } else {
+        for p in crate::par::map(&parts, |p| crate::oodle::compress(p)) {
+            blocks.push(p.ok_or("Couldn't pack the save again (no compression library found)")?);
+        }
     }
     let mut body = vec![];
     for (raw, packed) in parts.iter().zip(&blocks) {
@@ -88,8 +136,10 @@ pub fn pack(l: &Layout, stream: &[u8]) -> Result<Vec<u8>, String> {
     let mut out = l.head.clone();
     out.extend((body.len() as u32).to_le_bytes());
     out.extend(body);
-    let sum = Sha1::digest(&out);
-    out.extend(sum);
+    if !l.zlib {
+        let sum = Sha1::digest(&out);
+        out.extend(sum);
+    }
     Ok(out)
 }
 
@@ -105,7 +155,7 @@ pub fn stream_looks(d: &[u8]) -> bool {
     d.len() > 4096
         && i32_at(d, 0) == Some(d.len() as i32 - 4)
         && d[4..].starts_with(b"\x04\x00\x00\x00Map\x00\x0d\x00\x00\x00NameProperty\x00")
-        && d.windows(24).take(65536).any(|w| w == b"/Script/AtomicHeart.AHWo")
+        && d.windows(22).take(65536).any(|w| w == b"/Script/AtomicHeart.AH")
 }
 
 fn i32_at(d: &[u8], at: usize) -> Option<i32> {
@@ -259,5 +309,24 @@ mod tests {
         d.extend(vec![0u8; 4096]);
         assert!(looks(&d));
         assert!(!looks(b"GVAS"));
+    }
+
+    /// The early-2023 variant: no compressor name, zlib blocks, no SHA-1 at the end.
+    #[test]
+    fn early_zlib_slot_files_unpack_and_pack_again() {
+        let stream = stream(&[("DA_Item_Resources_Metal_Parts", 33), ("DA_Item_Jelly_Resource", 32)]);
+        let mut head = vec![1, 0, 0, 0, 2, 0, 0, 0];
+        head.extend(vec![0u8; 100]);
+        head.extend(fs("/Script/SaveExtension.SlotInfo"));
+        head.extend(vec![0u8; 4096]);
+        head.extend(fs("/Script/SaveExtension.SlotData"));
+        head.extend([1, 1, 0, 0]);
+        let layout = Layout { head: head.clone(), zlib: true };
+        let file = pack(&layout, &stream).unwrap();
+        assert!(file.len() > head.len() + 8);
+        let (l, back) = unpack(&file).unwrap();
+        assert!(l.zlib);
+        assert_eq!(back, stream);
+        assert_eq!(pack(&l, &back).unwrap(), file);
     }
 }
