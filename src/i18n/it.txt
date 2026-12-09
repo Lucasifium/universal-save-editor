@@ -38294,3 +38294,38 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Manca un gioco?
 
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= Schermata di gioco: oro, esperienza, livelli degli attributi e punti abilità dell'eroe e di ogni compagno, e dimensioni delle pile degli inventari del gruppo e dell'eroe. I blocchi gzip del salvataggio vengono decompressi e ricompressi, mantenendo intestazione e anteprima. Verificato su salvataggi pubblici di fine gioco, non ancora provato nel gioco
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= Schermata di gioco: denaro, livello, esperienza, attributi e punti attributo e abilità non spesi di Hawke e di ogni compagno, amicizia e rivalità, e dimensioni delle pile dello zaino. Verificato su salvataggi pubblici di una partita, non ancora provato nel gioco
+
+Party inventory
+= Inventario del gruppo
+
+savegame.das (and <number>.das auto saves)
+= savegame.das (e i salvataggi automatici <numero>.das)
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= File di salvataggio (.fsav) da Documents\\GreedFall. Oro, esperienza, livelli degli attributi e punti abilità dell'eroe e di ogni compagno, e dimensioni delle pile degli inventari del gruppo e dell'eroe. I due blocchi gzip e l'intestazione del file vengono riscritti al salvataggio. Chiudi prima il gioco e conserva il backup. Non ancora provato nel gioco; cambiare l'esperienza potrebbe non dare i punti di un aumento di livello.
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
