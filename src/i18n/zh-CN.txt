@@ -38302,3 +38302,39 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = 此存档没有社区中心捆绑包数据，因此无需完成。
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= 游戏界面：主角和每位同伴的金币、经验、属性等级和技能点，以及队伍和主角背包的堆叠数量。存档中的 gzip 块会被解压后重新压缩，文件头和预览图保持不变。已在公开的后期存档上检查，尚未在游戏中试过
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= 游戏界面：霍克和每位同伴的金钱、等级、经验、属性、未使用的属性点和能力点、友谊与竞争值，以及背包的堆叠数量。已在同一周目的公开存档上检查，尚未在游戏中试过
+
+Party inventory
+= 队伍背包
+
+savegame.das (and <number>.das auto saves)
+= savegame.das（以及 <编号>.das 自动存档）
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= 位于 Documents\\GreedFall 的存档文件（.fsav）。主角和每位同伴的金币、经验、属性等级和技能点，以及队伍和主角背包的堆叠数量。保存时会重写文件的两个 gzip 块和文件头。请先关闭游戏并保留备份。尚未在游戏中试过；修改经验可能不会获得升级所给的点数。
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
