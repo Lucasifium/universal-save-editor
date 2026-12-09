@@ -38814,3 +38814,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = 이 Terraria 월드는 1.4 이전 버전으로 저장되어(파일 버전 {0}) 16진수로 표시됩니다. 현재 게임에서 월드를 불러와 게임이 한 번 저장하게 하면 게임 화면에서 열립니다.
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= 이 세이브는 이 컴퓨터의 여유 메모리로 전체를 열기에는 너무 커서 플레이어의 크레딧만 읽고 편집합니다. 파일의 나머지는 그대로 유지됩니다.
