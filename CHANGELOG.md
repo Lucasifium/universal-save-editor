@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Terraria: a player or world saved before 1.4, which opens as hex, now says so and how to bring it up to date (load it in the current game and let it save once)
 - Don't Starve Together: a player's own file opens on a Survivor screen with health, hunger, sanity, temperature, wetness and the count of every stack in the pockets and a worn backpack. Checked on public saves, not yet tried in the game
 - Slay the Spire: the preferences folder opens on two screens: each character's file (STSDataVagabond, STSDataTheSilent, STSDataDefect, STSDataWatcher: highest Ascension unlocked, wins, losses, win streaks, floors climbed, play time) and STSUnlockProgress (each character's unlock level, progress and cost). Built from the game's documented keys; not yet tried in the game
 - Balatro: profile.jkr opens on a Profile screen (career totals, best runs, each deck's runs and wins at every stake, jokers, consumables and hands used) and meta.jkr on a Collection screen (tick what is unlocked, discovered and seen, or unlock and discover everything the file lists; the game's Steam achievements are earned in play and are not awarded). Built from an open-source editor's file description; not yet tried in the game
