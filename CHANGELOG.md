@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fallout 4: bottle caps can now be changed; checked on public saves, not yet tried in the game
 - The Sims 4: a teen's or grown-up's personality traits can be swapped one for one (Trait 1, 2, 3 on each Sim, from about 60 named traits); a trait twice or a pair the game rules out, such as Good and Evil, is refused. Checked on a public save (364 Sims), not yet tried in the game
 - Lies of P: a Weapons table with the blade level of each weapon (the checked save has 10 on regular weapons and 5 on special ones; the game's own limits are not enforced); not yet tried in the game
 - Grand Theft Auto: San Andreas: new Collectibles section (horseshoe, oyster, snapshot and unique-jump counters, written to both copies of the statistics) and Garage cars section (vehicle model and the two colours of every stored car); checked on public 100% saves, not yet tried in the game

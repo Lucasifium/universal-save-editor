@@ -38825,6 +38825,9 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = 等級在角色本身中變更（遊戲會重新計算所需經驗）。
 
+Caps can be changed. Items, SPECIAL and perks can't be changed here.
+= 可以變更瓶蓋。物品、SPECIAL 和技能無法在此變更。
+
 Game year
 = 遊戲內年份
 
