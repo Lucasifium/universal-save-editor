@@ -27875,8 +27875,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = ゲーム画面: 体力、アーマー、スーツのパワー、種類別の弾薬と各武器のマガジン。その場で変更します。ゲームが 0 のため省略した値 (アーマーなし、空のマガジン) は設定できません。ゲームではまだ試していません。20 周年記念ビルドは確認していません
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= ゲーム画面: 体力、満腹度、XP、ゲームモード、ワールド設定、インベントリ、エンダーチェスト(各アイテムのエンチャントとダメージ付き、level.dat またはワールドのプレイヤーファイルから)。すでに所持しているインゴット、原石、宝石、糸、革などの素材を 64 まで増やす「クラフト素材を最大に」ボタン付きで、エンダーパール、エンダーアイ、その他の進行用アイテムは変更しません。このボタンはゲームではまだ試していません
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries), not yet tried in the game
+= ゲーム画面: 体力、満腹度、XP、ゲームモード、ワールド設定、インベントリ、エンダーチェスト(各アイテムのエンチャントとダメージ付き、level.dat またはワールドのプレイヤーファイルから)。すでに所持しているインゴット、原石、宝石、糸、革などの素材を 64 まで増やす「クラフト素材を最大に」ボタン付きで、エンダーパール、エンダーアイ、その他の進行用アイテムは変更しません。このボタンはゲームではまだ試していません。統合版も開けます：ワールドのlevel.dat（ゲームモード、難易度、チート、ゲームルール）と、エクスポートした.mcworld（プレイヤーが持つ各スタックの個数）。ゲーム内では未確認です
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = ゲーム画面: 体力、食料、水、睡眠、5 つのスキル、日数。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -39151,9 +39151,18 @@ Bedrock Edition
 Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
 = 時間はゲームのティック数です。24,000で1日、0が日の出です。チートをオンにすると、このワールドでは実績が二度と解除できなくなります。
 
-A Bedrock world keeps its players and their inventories in the world's database (the db folder), which isn't opened here. Close the world in the game first. Not yet tried in the game.
-= 統合版のワールドは、プレイヤーとそのインベントリをワールドのデータベース(dbフォルダー)に保存しており、ここでは開きません。先にゲーム内でワールドを閉じてください。ゲーム内では未確認です。
+A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game.
+= 統合版のワールドは、プレイヤーとそのインベントリをワールドのデータベース(dbフォルダー)に保存しています。プレイヤーのスタックを変更するには、ワールドを.mcworldとしてエクスポートし、それを開いてください。先にゲーム内でワールドを閉じてください。ゲーム内では未確認です。
 
 Minecraft (Bedrock)
 = Minecraft (Bedrock)
+
+World's game mode
+= ワールドのゲームモード
+
+{0} (slot {1})
+= {0}(スロット{1})
+
+Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
+= 変更できるのは各スタックの個数だけで、空のスロットは空のままです。ほとんどのスタックは64個まで、一部(卵、雪玉、エンダーパール、看板)は16個、道具と防具は1個です。保存すると.mcworld内のワールドのデータベースが書き直されます。編集した.mcworldをゲームにインポートしてください。ゲーム内では未確認です。
 
