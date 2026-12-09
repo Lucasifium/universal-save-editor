@@ -5,6 +5,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Fallout 4: bottle caps can now be changed; checked on public saves, not yet tried in the game
+- Grand Theft Auto: San Andreas: new Collectibles section (horseshoe, oyster, snapshot and unique-jump counters, written to both copies of the statistics) and Garage cars section (vehicle model and the two colours of every stored car); checked on public 100% saves, not yet tried in the game
 - X4: Foundations: a save too big for the tree view (late-game saves pass 150 MB) now opens on the game screen with the player's credits instead of as hex, and only those numbers are rewritten. The screen also finds the faction account and statistic where real saves keep them (`universe/factions`, `stats`). Checked on public saves, not yet tried in the game
 - Skyrim (original, Special and Anniversary Edition): gold and the number of each carried item can now be changed, with about 700 items named (materials, ingredients, potions, food, arrows) and the rest listed by item number; checked on public saves, not yet tried in the game
 - Wreckfest: older career files (header number 4, one block without a checksum) now open on the Career screen and are written back in the same form. Checked on a public save, not yet tried in the game
