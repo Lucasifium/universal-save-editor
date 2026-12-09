@@ -10,7 +10,9 @@ use serde_json::{json, Value};
 const ACCENT: Color32 = Color32::from_rgb(80, 190, 230);
 
 pub fn is_x4(root: &Value) -> bool {
-    root.pointer("/savegame/info/player/@money").is_some() && root.pointer("/savegame/info/game/@build").is_some() && (root.pointer("/savegame/factions").is_some() || root.pointer("/savegame/universe/factions").is_some())
+    // X Rebirth's saves have the same layout but no game id; X4 writes id="X4".
+    let id = root.pointer("/savegame/info/game/@id").and_then(Value::as_str);
+    id.is_some_and(|i| i.eq_ignore_ascii_case("X4")) && root.pointer("/savegame/info/player/@money").is_some() && root.pointer("/savegame/info/game/@build").is_some() && (root.pointer("/savegame/factions").is_some() || root.pointer("/savegame/universe/factions").is_some())
 }
 
 /// Pointers of every place that holds the player's credits.
