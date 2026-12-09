@@ -37632,11 +37632,11 @@ Young adult
 {0} (level {1})
 = {0}（レベル{1}）
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
-= 世帯の資金、欲求、スキルレベルはゲームデータに書き戻され、データはパッケージ内に非圧縮で保存されます(サイズが大きくなります)。先にゲームを終了してください。特質と仕事は表示のみで変更されません。
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
+= 世帯の資金、欲求、スキルレベルはゲームデータに書き戻され、データはパッケージ内に非圧縮で保存されます(サイズが大きくなります)。先にゲームを終了してください。ティーン以上のシムの性格の特質は別の特質と入れ替えられます(持っているパックの特質だけを選んでください)。仕事は表示のみで変更されません。
 
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
-= 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、特質と仕事は表示のみです。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、仕事は表示のみです。ティーン以上のシムの性格の特質は1つずつ別の特質と入れ替えられます。持っているパックの特質だけを選んでください。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。
 
 Persona
 = ペルソナ
