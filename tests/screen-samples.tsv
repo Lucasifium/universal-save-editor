@@ -169,93 +169,93 @@ Grandia HD Remaster	sample	public fixture from the Game-Saves repository
 Grandia II	sample	public fixture from the game-tools-collection repository
 Graveyard Keeper	none	no public save found
 GreedFall	sample	public save-sharing pack (six late-game .fsav saves)
-GreenHell	none	no public save found
+GreenHell	sample	public save from savegame.pro (pc-green-hell-savegame)
 GrimDawn	sample	public fixture from the gd-edit repository
 Hades	sample	public fixture from the Hades-SavesExtractor repository
-HalfLife	none	no public save found
+HalfLife	sample	public saves from savegameworld.com (pc-half-life-savegame-100; 18 saves)
 HalfLife2	sample	public fixture from the Game-Saves repository
 Heroes of Might and Magic III	none	no public save found
-High on Life	none	no public save found
+High on Life	sample	public saves from savegame.pro (pc-high-on-life-savegame)
 Hogwarts	sample	public fixture from the pygvas repository
 HogwartsDb	sample	public early saves from savegame.pro (pc-hogwarts-legacy-savegame), whose database is stored uncompressed; current saves pack it with Oodle
 HollowKnight	sample	public fixture from the GAMES repository
 HoloCure - Save the Fans!	sample	public fixture from the GAMES repository
-Horizon Chase Turbo	none	no public save found
+Horizon Chase Turbo	sample	public saves from savegameworld.com (pc-horizon-chase-turbo-savegame-100; Epic Games Store profile)
 Horizon Forbidden West	sample	public 100% save pack (PC Complete Edition)
 Horizon Zero Dawn	sample	public practice/speedrun save pack
 Hotline Miami	sample	public fixture from the Savegames repository
 House Flipper	sample	public save-sharing pack (PlayerProgress.dat)
-Hunting Simulator 2	none	no public save found
+Hunting Simulator 2	sample	public save from savegame.pro (pc-hunting-simulator-2-savegame)
 ICARUS	none	no public save found; tested on made-up files
 ICARUS (account)	none	no public save found; tested on made-up files
 InfiniteFusion	none	no public save found
 Infinity	none	no public save found
 Inscryption	sample	public fixture from the Game-Saves repository
-Into the Breach	none	no public save found
+Into the Breach	sample	public profile from savegameworld.com (pc-into-the-breach-savegame)
 Journey to the Savage Planet	sample	public fixture from the pygvas repository
-Jurassic World Evolution	none	no public save found
+Jurassic World Evolution	sample	public careers from savegameworld.com (pc-jurassic-world-evolution-savegame variants)
 Kagero: Deception II	sample	public fixture from the game-tools-collection repository
-Kenshi	none	no public save found
+Kenshi	sample	public save from savegameworld.com (pc-kenshi-savegame)
 KenshiSquad	none	no public save found
-Kerbal Space Program	none	no public save found
+Kerbal Space Program	sample	public persistent.sfs fixtures from open-source repositories (KSP 1.12)
 Kid Icarus: Uprising	none	no public save found
 King Arthur: Knight's Tale	none	no public save found
 Kingdom Hearts	sample	public fixture from the game-tools-collection repository
 Kingdom Hearts II	sample	public fixture from the game-tools-collection repository
-Kingdom Hearts III	none	no public save found
-Kingdom Rush 5: Alliance TD	none	no public save found
-Kingdom Rush Origins	none	no public save found
-Kingdom Rush Vengeance	none	no public save found
-Kingdom Rush and Kingdom Rush Frontiers	none	no public save found
+Kingdom Hearts III	sample	public saves from the Game-Saves repository (two slots, Steam)
+Kingdom Rush 5: Alliance TD	sample	public saves from a public backup repository
+Kingdom Rush Origins	sample	public save from savegame.pro and a public backup repository
+Kingdom Rush Vengeance	sample	public saves from savegame.pro and a public backup repository
+Kingdom Rush and Kingdom Rush Frontiers	sample	public saves from savegame.pro and a public backup repository (the Frontiers save has no gems field)
 Kiwami	sample	public fixture from the Game-Saves repository
-Kotor	none	no public save found
-LEGO Star Wars: The Skywalker Saga	none	no public save found
+Kotor	sample	public saves from savegame.pro (pc-star-wars-knights-of-the-old-republic-savegame)
+LEGO Star Wars: The Skywalker Saga	sample	public save from savegame.pro (pc-lego-star-wars-the-skywalker-saga-savegame)
 Last Epoch	sample	public fixture from the dotfiles repository
-Legends of Kingdom Rush	none	no public save found
+Legends of Kingdom Rush	sample	public save from savegameworld.com (pc-legends-of-kingdom-rush-savegame-100)
 LegoBatman	none	no public save found
 LethalCompany	sample	public fixture from the GreatAsset repository
-Lies of P	none	no public save found
+Lies of P	sample	public saves from savegameworld.com (pc-lies-of-p-savegame)
 Like a Dragon: Ishin!	sample	public fixture from the Game-Saves repository
 Luck be a Landlord	sample	public fixture from the LuckToBeALandlord-Saves repository
 Luigi's Mansion	sample	public fixture from the game-tools-collection repository
 Mad Max	sample	public fixture from the MadMax_Savegame_Editor_Project repository
 Magicraft	none	no public save found
-Maneater	none	no public save found
+Maneater	sample	public save from savegameworld.com (pc-maneater-savegame)
 Mario & Luigi: Dream Team	none	no public save found
 Mario Kart 64	sample	public fixture from the game-tools-collection repository
 Mario Kart 7	none	no public save found
 MassEffect	sample	public fixture from the trilogy-save-editor repository
 Master of Orion II	sample	public fixture from the masteroforion2 repository
-Medieval Dynasty	none	no public save found
-Metro	none	no public save found
+Medieval Dynasty	sample	public saves from savegameworld.com (pc-medieval-dynasty-savegame)
+Metro	sample	public saves from savegameworld.com (Metro 2033 Redux, Last Light Redux and Exodus)
 Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
 Minecraft	sample	public fixture from the hematite_nbt repository; player files of Java 1.21.1 (data version 3955) from a public world repository; the item component layouts of 1.20.5 to 1.21.5+ and enchantments are synthetic
-Minecraft Dungeons	none	no public save found
-Mon Bazou	none	no public save found
+Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
+Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
 Monster Train 2	none	no public save found
-Moonlighter	none	no public save found
-Mortal Shell	none	no public save found
+Moonlighter	sample	public save from savegameworld.com (pc-moonlighter-savegame-100)
+Mortal Shell	sample	public saves from savegameworld.com (pc-mortal-shell-savegame)
 Mortal Shell II	none	no public save found
-Mutant Year Zero: Road to Eden	none	no public save found
+Mutant Year Zero: Road to Eden	sample	public saves from savegame.pro (pc-mutant-year-zero-road-to-eden-savegame)
 My Hero One's Justice	none	no public save found
-My Hero One's Justice 2	none	no public save found
-My Summer Car	none	no public save found
+My Hero One's Justice 2	sample	public save from savegameworld.com (pc-my-hero-ones-justice-2-savegame)
+My Summer Car	sample	public saves from savegameworld.com (pc-my-summer-car-savegame variants)
 Mystic Quest (SNES)	sample	public fixture from the game-tools-collection repository
 Mystical Ninja Starring Goemon	sample	public fixture from the game-tools-collection repository
-Necromunda: Hired Gun	none	no public save found
+Necromunda: Hired Gun	sample	public saves from savegame.pro (pc-necromunda-hired-gun-savegame)
 Need for Speed: Most Wanted (2005)	sample	public fixture from the Savegames repository
 Need for Speed: Underground 2	sample	public career profile from savegame.pro
-NieR Replicant ver.1.22474487139...	none	no public save found
-Nier	none	no public save found
-No Man's Sky	none	no public save found
-Noita	none	no public save found
+NieR Replicant ver.1.22474487139...	sample	public saves from savegame.pro (pc-nier-replicant-savegame)
+Nier	sample	public saves from savegameworld.com (pc-nier-automata-savegame)
+No Man's Sky	sample	public saves from savegame.pro (pc-no-mans-sky-savegame)
+Noita	sample	public player.xml from an open-source stats repository (2023 beta)
 Nuclear Throne	sample	public save from savegame.pro
 Nwn	none	no public save found
 OMORI	sample	public fixture from the GAMES repository
-ONINAKI	none	no public save found
+ONINAKI	sample	public saves from savegame.pro (pc-oninaki-savegame)
 Octopath	sample	public fixture from the Game-Saves repository
 Older LEGO games	sample	public practice/speedrun save pack
 Onimusha	none	no public save found
@@ -264,41 +264,41 @@ Oracle of Ages (Game Boy Color)	sample	public fixture from the game-tools-collec
 Oracle of Seasons (Game Boy Color)	sample	public fixture from the game-tools-collection repository
 Ori and the Blind Forest	sample	public fixture from the Game-Saves repository
 Outer Wilds	sample	public fixture from the Game-Saves repository
-Outward	none	no public save found
+Outward	sample	public saves from savegame.pro (pc-outward-savegame)
 OxygenNotIncluded	sample	public fixture from the oni-save-parser repository
 P3r	none	no public save found
 P4g	sample	public 2020 PC save pack from savegame.pro
 P5r	sample	public fixture from the persona-5-royal-save repository
-PAYDAY 2	none	no public save found
-PC Building Simulator	none	no public save found
+PAYDAY 2	sample	public save from savegameworld.com (pc-payday-2-savegame)
+PC Building Simulator	sample	public saves from savegameworld.com (pc-pc-building-simulator-savegame)
 Palworld	sample	public fixture from the pygvas repository
 PalworldWorld	sample	public fixtures from the palworld-save-tools repository
 Paper Mario	sample	public fixture from the game-tools-collection repository
 Paradox	sample	public Stellaris 4.4, 4.5 and 4.6 saves from the test data of an open-source galaxy editor
-Pathfinder	none	no public save found
-Pathway	none	no public save found
-Phasmophobia	none	no public save found
+Pathfinder	sample	public saves from savegameworld.com (Kingmaker and Wrath of the Righteous)
+Pathway	sample	public save from savegame.pro (pc-pathway-savegame)
+Phasmophobia	sample	public save from savegameworld.com (pc-phasmaphobia-savegame-180lvl; older file layout)
 Phoenix Wright: Ace Attorney Trilogy	sample	public fixture from the Game-Saves repository
 Pillars of Eternity	sample	public fixture saves from a GPL-3.0 editor repository (zipped .savegame and a Microsoft Store folder)
-Pizza Tower	none	no public save found
+Pizza Tower	sample	public saveData1.ini from an open-source stats repository
 PlanetCrafter	none	no public save found
-Planetbase	none	no public save found
+Planetbase	sample	public save from savegameworld.com (pc-planetbase-savegame)
 Plants vs. Zombies	sample	public practice/speedrun save pack
 Pokemon	sample	public fixture from the game-tools-collection repository
-Police Simulator: Patrol Officers	none	no public save found
-Potion Craft: Alchemist Simulator	none	no public save found
+Police Simulator: Patrol Officers	sample	public save from savegame.pro (pc-police-simulator-patrol-officers-savegame)
+Potion Craft: Alchemist Simulator	sample	public saves from savegame.pro (pc-potion-craft-alchemist-simulator-savegame)
 Pragmata	none	no public save found
-Prison Architect	none	no public save found
-Project Warlock	none	no public save found
+Prison Architect	sample	public saves from savegameworld.com (pc-prison-architect-savegame variants)
+Project Warlock	sample	public save from savegameworld.com (pc-project-warlock-savegame-100)
 RPG Maker XP game	sample	public fixture from the rpgmaker-save-editor repository
-Raft	none	no public save found
+Raft	sample	public saves from savegameworld.com (pc-raft-savegame variants)
 Rain World	sample	public saves from the QuitoTactico GAMES repository (both XML layouts)
 Rayman	sample	public fixture from the game-tools-collection repository
 ReSlot	none	no public save found
-Ready or Not	none	no public save found
+Ready or Not	sample	public save from savegameworld.com (pc-ready-or-not-savegame)
 Red Dead Redemption	none	no public save found
-Red Dead Redemption 2	none	no public save found
-RenPy	none	no public save found
+Red Dead Redemption 2	sample	public save from savegameworld.com (pc-red-dead-redemption-2-savegame-100)
+RenPy	sample	public saves from a public backup repository (Ren'Py visual novels)
 Repo	sample	public fixture from the R.E.P.O-Save-Editor repository
 Resident Evil	sample	public fixture from the game-tools-collection repository
 Resident Evil 2 (2019)	sample	public save from savegame.pro (pc-resident-evil-2-2019-savegame)
@@ -307,9 +307,9 @@ Resident Evil 5	sample	public fixture from the Savegames repository
 Resident Evil 7: Biohazard	sample	public save from savegame.pro (pc-resident-evil-7-biohazard-savegame)
 Resident Evil Village	sample	public save from savegame.pro (pc-resident-evil-village-savegame)
 Resident Evil Village (system data)	sample	public save from savegame.pro (pc-resident-evil-village-savegame, data00-1.bin)
-RimWorld	none	no public save found
-Risk of Rain 2	none	no public save found
-Road Redemption	none	no public save found
+RimWorld	sample	public colony fixture from an open-source repository (game version 1.6)
+Risk of Rain 2	sample	public profile from savegameworld.com (pc-risk-of-rain-2-savegame)
+Road Redemption	sample	public save from savegameworld.com (pc-road-redemption-savegame)
 Roboquest	sample	public fixture from the Roboquest-100-Save repository
 RollerCoaster Tycoon	none	no public save found
 RollerCoaster Tycoon 2	none	no public save found
