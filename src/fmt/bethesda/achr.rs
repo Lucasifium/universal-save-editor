@@ -393,9 +393,79 @@ fn extra4(r: &mut R) -> Option<()> {
     Some(())
 }
 
+/// Fallout 4's actor values list in the player's form: a counted run of (reference id,
+/// 32-bit float). It is the one run that holds the seven S.P.E.C.I.A.L. values and
+/// Experience (base-game ids 0x2C2..0x2C9); any second such run means nothing is offered.
+/// Returns where the float of each S.P.E.C.I.A.L. value is, and the stored experience.
+pub fn fallout4_special(d: &[u8]) -> Option<([usize; 7], f32)> {
+    let mut found = None;
+    for at in 0..d.len() {
+        let mut r = R { d, i: at };
+        let Ok(n) = r.vsval() else { continue };
+        if !(16..=2048).contains(&n) {
+            continue;
+        }
+        let start = r.i;
+        let Some(list) = d.get(start..start + n as usize * 7) else { continue };
+        let mut special = [usize::MAX; 7];
+        let mut xp = None;
+        let mut ok = true;
+        for (k, e) in list.chunks(7).enumerate() {
+            let v = f32::from_le_bytes([e[3], e[4], e[5], e[6]]);
+            if e[0] >> 6 == 3 || !v.is_finite() {
+                ok = false;
+                break;
+            }
+            if e[0] == 0x40 && e[1] == 0x02 && (0xC2..=0xC9).contains(&e[2]) {
+                match e[2] {
+                    0xC9 => xp = Some(v),
+                    i => special[usize::from(i - 0xC2)] = start + k * 7 + 3,
+                }
+            }
+        }
+        if ok && special.iter().all(|&a| a != usize::MAX) {
+            if let Some(xp) = xp {
+                if found.is_some() {
+                    return None;
+                }
+                found = Some((special, xp));
+            }
+        }
+    }
+    found
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn fallout4_special_is_the_one_value_list_with_all_seven() {
+        let mut d = vec![0xFFu8; 5];
+        d.push(20 << 2);
+        let mut at = [0; 7];
+        for i in 0..20u8 {
+            let id = if i < 7 { 0xC2 + i } else if i == 7 { 0xC9 } else { 0x10 + i };
+            if i < 7 {
+                at[usize::from(i)] = d.len() + 3;
+            }
+            d.extend_from_slice(&[0x40, 0x02, id]);
+            let v: f32 = if i < 7 { f32::from(i + 1) } else if i == 7 { 1234.5 } else { 0.0 };
+            d.extend_from_slice(&v.to_le_bytes());
+        }
+        d.extend_from_slice(&[9; 8]);
+        let (places, xp) = fallout4_special(&d).unwrap();
+        assert_eq!(places, at);
+        assert_eq!(xp, 1234.5);
+        assert_eq!(f32::from_le_bytes(d[places[6]..places[6] + 4].try_into().unwrap()), 7.0);
+        // A second copy of the list: nothing.
+        let twice = [d.clone(), d.clone()].concat();
+        assert!(fallout4_special(&twice).is_none());
+        // Without Experience: nothing.
+        let mut no_xp = d.clone();
+        no_xp[6 + 7 * 7 + 2] = 0x50;
+        assert!(fallout4_special(&no_xp).is_none());
+    }
 
     #[test]
     fn fallout4_item_list_reads_to_the_animation_graph() {
