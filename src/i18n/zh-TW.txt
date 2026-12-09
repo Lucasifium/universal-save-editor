@@ -29006,9 +29006,6 @@ Narrow it down
 No differences. The saves hold the same values.
 = 沒有差異。兩個存檔的數值相同。
 
-No saves of the games in the list were found in their usual places. Use Open a file… to pick a save yourself.
-= 在常用位置沒有找到清單中游戲的存檔。請使用「開啟檔案…」自行選擇存檔。
-
 Not saved: the Raw JSON text has an error. Fix it on the Raw JSON tab, then save.
 = 未儲存：Raw JSON 文字有錯誤。請在 Raw JSON 標籤頁中修正後再儲存。
 
@@ -32422,9 +32419,6 @@ Values on this save
 
 Find a menu command, a game, a recent file or a value on the open save. Up and Down pick a row, Enter runs it, Esc closes.
 = 尋找選單指令、遊戲、最近的檔案或已開啟存檔中的數值。上下鍵選擇一列，Enter 執行，Esc 關閉。
-
-Nothing found.
-= 找不到任何結果。
 
 # values that hold other values
 list of {0}
@@ -38344,4 +38338,196 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 
 Missing a game?
 = 找不到遊戲？
+
+
+# src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
+
+No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
+= 在這臺電腦的常見位置沒有找到存檔。如果你的遊戲把存檔放在別處，請使用上方的 開啟檔案…。
+
+Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
+= 沒有找到。試試少輸幾個字母，或輸入簡稱，如 bg3 或 ff7。
+
+{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.
+= {0}（{1}）存檔：儲存時用其 Apollo 補丁檔案中的程式碼重寫校驗和。
+
+{0} ({1}) save: unpacked with the codes from its Apollo patch file, and packed again the same way when you save.
+= {0}（{1}）存檔：已用其 Apollo 補丁檔案中的程式碼解包，儲存時以同樣方式重新打包。
+
+{0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
+= {0}（{1}）存檔：已用其 Apollo 補丁檔案中的程式碼解密，儲存時以同樣方式重新打包。
+
+The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
+= 模擬人生 4 存檔：顯示家庭、資金以及每個模擬市民的需求、技能、特徵和工作；資金、需求和技能等級會寫回遊戲資料，並以未壓縮方式儲存（檔案會變大）。請先關閉遊戲。
+
+The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
+= 模擬人生 3 存檔：顯示家庭、資金、模擬市民、終身獎勵點數和技能；儲存時遊戲資料以未壓縮方式儲存（檔案會變大）。請先關閉遊戲。
+
+The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
+= 模擬人生 2 社群：顯示家庭、資金和模擬市民；儲存時更改的部分以未壓縮方式儲存。請先關閉遊戲。
+
+Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Pathfinder 存檔：隊伍、金錢和檔案頭一起顯示；更改的部分連同校驗和一起寫回。
+
+Baldur's Gate 3 save: the party summary is shown read-only.
+= 博德之門 3 存檔：隊伍摘要以只讀方式顯示。
+
+Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
+= Larian 存檔包：遊戲資料在此解包，儲存時連同包校驗和重新打包。
+
+Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
+= 文明 VII 存檔：已為你解包，儲存時重新打包。如果存檔把玩家的金幣和影響力放在已知位置，它們會顯示在樹中；其他數字可用數值搜尋找到。
+
+Unreal save with a length in front: unpacked for you and packed again on save.
+= 開頭帶長度的 Unreal 存檔：已為你解包，儲存時重新打包。
+
+Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
+= Astroneer 存檔：已為你解包，儲存時重新打包。用數值搜尋找到一個你知道的數字（例如 Bytes），然後修改它。
+
+Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
+= 遺蹟 2 存檔：已為你解包；重新計算 CRC-32，儲存時重新打包。用數值搜尋找到一個你知道的數字（例如廢料），然後修改它。
+
+Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.
+= 幸福工廠存檔：已為你解包，儲存時重新打包。用數值搜尋找到一個你知道的數字，然後修改它。
+
+Stoneshard save: unpacked for you; its MD5 is worked out again and it is packed again on save.
+= Stoneshard 存檔：已為你解包；重新計算 MD5，儲存時重新打包。
+
+Stoneshard save: unpacked for you. Its checksum depends on the folder names (characters_v1\\character_N\\<save folder>\\data.sav) and didn't match here, so open the file from its own folder before saving.
+= Stoneshard 存檔：已為你解包。其校驗和取決於資料夾名稱（characters_v1\character_N\<save folder>\data.sav），這裡不匹配，因此儲存前請從它自己的資料夾開啟檔案。
+
+No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.
+= 無人深空存檔：已為你解包並按名稱顯示鍵，儲存時重新打包。存檔旁的 mf_ 檔案會同步更新。請先關閉遊戲。
+
+Minecraft Dungeons save: decrypted for you and encrypted again on save.
+= 我的世界：地下城存檔：已為你解密，儲存時重新加密。
+
+Final Fantasy Pixel Remaster save: decrypted for you (the character data kept as text inside it is opened too) and encrypted again on save.
+= 最終幻想畫素復刻版存檔：已為你解密（其中以文字儲存的角色資料也會開啟），儲存時重新加密。
+
+The Long Dark save: its compressed levels are opened for you and packed again on save.
+= 漫漫長夜存檔：其壓縮的區域已為你開啟，儲存時重新打包。
+
+Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.
+= Attack on Titan 3 存檔：已為你解密，儲存時重新加密。請先關閉遊戲。
+
+LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.
+= 樂高蝙蝠俠存檔：已為你解密，儲存時重新加密。每個 SaveSlot 檔案旁邊都有一個 BackupCopy 檔案；遊戲會檢查這一對，所以兩個都要編輯。
+
+Dreamcast VMU save: the file's CRC shows as zeros and is written again on save. Use the value search to find a number you know, and test the edit in the emulator.
+= Dreamcast VMU 存檔：檔案的 CRC 顯示為零，儲存時重寫。用數值搜尋找到一個你知道的數字，並在模擬器中測試修改。
+
+{0}: the save's data is open without its header, and its CRC is worked out again on save. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：已去掉檔案頭開啟存檔資料，儲存時重新計算其 CRC。每個遊戲檢查資料的方式不同，請使用數值搜尋並在模擬器中測試修改。
+
+{0}: the save's data is open without its header, with its block headers left out. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：已去掉檔案頭和區塊頭開啟存檔資料。每個遊戲檢查資料的方式不同，請使用數值搜尋並在模擬器中測試修改。
+
+{0}: the save's data is open without its header. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：已去掉檔案頭開啟存檔資料。每個遊戲檢查資料的方式不同，請使用數值搜尋並在模擬器中測試修改。
+
+This {0} holds no saves.
+= 此 {0} 中沒有存檔。
+
+{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：已開啟一個存檔；工具 › 開啟此壓縮包中的其他檔案 可列出其他存檔。其位元組會寫回原處，因此存檔大小不變。每個遊戲檢查資料的方式不同，請使用數值搜尋並在模擬器中測試修改。
+
+{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.
+= {0}：已開啟存檔自身的檔案。儲存時以同樣方式重新打包；每個遊戲檢查資料的方式不同，請在模擬器中測試修改。
+
+Tools › Open another file in this archive lists the rest.
+= 工具 › 開啟此壓縮包中的其他檔案 可列出其餘檔案。
+
+It is signed again for the PS3 when you save.
+= 儲存時會為 PS3 重新簽名。
+
+PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
+= PlayStation 2 記憶卡：工具 › 開啟此壓縮包中的其他檔案 可列出每個存檔資料夾中的每個檔案。儲存時重寫記憶卡的 ECC；每個遊戲檢查資料的方式不同，請在模擬器中測試修改。
+
+PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= PlayStation 記憶卡：已開啟第一個存檔；工具 › 開啟此壓縮包中的其他檔案 可列出其他存檔。每個遊戲檢查資料的方式不同，請使用數值搜尋並在模擬器中測試修改。
+
+Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
+= 王國之心 III 存檔：已為你解密；重新計算其 CRC 和 MD5，儲存時重新加密。
+
+This looks like an encrypted Kingdom Hearts III save, but the Steam account that opens it wasn't found. Open it from its own folder (…\\KINGDOM HEARTS III\\Steam\\<Steam id>\\SaveGames), or type the 17-digit Steam id into Tools › Decrypt with password.
+= 這看起來是加密的王國之心 III 存檔，但沒有找到能開啟它的 Steam 帳戶。請從它自己的資料夾（…\KINGDOM HEARTS III\Steam\<Steam id>\SaveGames）開啟，或在 工具 › 使用密碼解密 中輸入 17 位 Steam ID。
+
+FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
+= FANTASIAN Neo Dimension 存檔：已解密並開啟一個存檔位（工具 › 開啟此壓縮包中的其他檔案 可列出其他存檔位）。儲存時重新加密，其他存檔位保持不變。
+
+Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
+= 死亡細胞存檔：校驗和與壓縮會自動處理。其中的值是 hxbit 二進位制資料，請用數值搜尋查詢金幣或細胞。
+
+DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
+= 毀滅戰士：永恆存檔：已用你的 Steam 帳戶解密，儲存時重新加密。game.details 帶有編輯器不計算的校驗和，所以請在 profile.bin 中修改數值。請先關閉遊戲併為它關閉 Steam 雲。
+
+Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.
+= 中土世界：戰爭之影存檔：已用檔名中的使用者 ID 解密，儲存時重寫校驗和並重新加密。請先關閉遊戲併為它關閉 Steam 雲。
+
+This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools › Decrypt with password (0 opens a GOG save).
+= 這看起來是中土世界：戰爭之影存檔，但沒有使用者 ID 能開啟它。請保留檔案原名（<8 hex digits>_ShadowOfWar.sav），或在 工具 › 使用密碼解密 中輸入其使用者 ID（0 可開啟 GOG 存檔）。
+
+Samurai Warriors 5 save: decrypted with your Steam account number and encrypted again on save.
+= 戰國無雙 5 存檔：已用你的 Steam 帳戶號碼解密，儲存時重新加密。
+
+This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools › Decrypt with password.
+= 這看起來是戰國無雙 5 存檔，但這臺電腦上沒有 Steam 帳戶能開啟它。請從它自己的資料夾開啟（保留旁邊的 steam_autocloud.vdf），或在 工具 › 使用密碼解密 中輸入你的 Steam ID。
+
+This looks like a Borderlands 4 save, but no account found from its folder opens it. Open it from its own folder (SaveGames\\<Steam id or Epic account id>) or enter your Steam ID or Epic account ID (32 characters) in Tools › Decrypt with password.
+= 這看起來是無主之地 4 存檔，但從其資料夾找到的帳戶都打不開它。請從它自己的資料夾（SaveGames\<Steam id or Epic account id>）開啟，或在 工具 › 使用密碼解密 中輸入你的 Steam ID 或 Epic 帳戶 ID（32 個字元）。
+
+This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 這是加密的怪物獵人 崛起存檔，但這臺電腦上沒有 Steam 帳戶能開啟它。請從它自己的資料夾（Steam\userdata\<account>\1446780\remote\win64_save）開啟以便找到帳戶，或在 工具 › 使用密碼解密 中輸入你的 Steam ID（17 位）。
+
+This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
+= 這個卡車模擬存檔是遊戲的二進位制格式。在遊戲的 config.cfg 中把 g_save_format 設為 2（文字），讀取並儲存一次，然後開啟新檔案。
+
+Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
+= 荒野大鏢客存檔：已解密，儲存時連同 CRC-32 重新加密。
+
+Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.
+= 荒野大鏢客 2 存檔：已解密，儲存時重寫校驗和並重新加密。
+
+{0} save: decrypted for you and encrypted again on save.
+= {0} 存檔：已為你解密，儲存時重新加密。
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PC）：檔案中的一個存檔位，與 PlayStation 2 Final Mix 的存檔相同。請先關閉遊戲；從壓縮包列表中選擇其他存檔位。
+
+This is a Grim Dawn character, but part of it is laid out in a way this editor doesn't know ({0}), so it can't be edited safely.
+= 這是恐怖黎明的角色，但其中一部分的結構是本編輯器不瞭解的（{0}），因此無法安全編輯。
+
+This is a Torchlight II character from an older version of the game (format 0x40). Its layout is different and isn't supported.
+= 這是舊版遊戲（格式 0x40）的火炬之光 II 角色。其結構不同，不受支援。
+
+Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
+= 霍格沃茨之遺：遊戲資料庫已在此開啟（金幣、經驗、天賦點、物品欄）；按原樣以未壓縮方式寫回。
+
+Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
+= 霍格沃茨之遺把金幣、經驗和物品欄儲存在壓縮資料庫中。
+
+Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
+= 霍格沃茨之遺：遊戲資料庫已在此解包（金幣、經驗、天賦點、物品欄）；儲存時用 Oodle 重新打包。
+
+Mass Effect (Legendary Edition) save: unpacked here so Value search can find a number you know (credits, experience); it's packed again and its checksum updated when you save.
+= 質量效應（傳奇版）存檔：在此解包，以便數值搜尋找到你知道的數字（信用點、經驗）；儲存時重新打包並更新校驗和。
+
+{0} save: the game data is unpacked here so Value search can find a number you know (money, a soldier's stat); it's packed again and its checksums updated when you save.
+= {0} 存檔：遊戲資料在此解包，以便數值搜尋找到你知道的數字（金錢、士兵的屬性）；儲存時重新打包並更新校驗和。
+
+The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards — the previous version is kept as a backup.
+= 遊戲資料在此解包，以便數值搜尋找到你知道的數字（金錢、某項屬性）；儲存時重新打包。之後請在遊戲中檢查存檔 — 之前的版本會作為備份保留。
+
+{0}. The game data is unpacked here so Value search can find a number you know (gold, faith, a city's population); it's packed again when you save.
+= {0}。遊戲資料在此解包，以便數值搜尋找到你知道的數字（金幣、信仰、城市人口）；儲存時重新打包。
+
+This is an encrypted Resident Evil 4 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\2050650\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 這是加密的生化危機 4 存檔，但這臺電腦上沒有 Steam 帳戶能開啟它。請從它自己的資料夾（Steam\userdata\<account>\2050650\remote\win64_save）開啟以便找到帳戶，或在 工具 › 使用密碼解密 中輸入你的 Steam ID（17 位）。
+
+This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\<game>\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 這是加密的 Capcom（RE Engine）存檔，但這臺電腦上沒有 Steam 帳戶能開啟它。請從它自己的資料夾（Steam\userdata\<account>\<game>\remote\win64_save）開啟以便找到帳戶，或在 工具 › 使用密碼解密 中輸入你的 Steam ID（17 位）。
+
+This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
+= 此存檔用本程式不包含的壓縮庫打包，這臺電腦上也沒有找到。安裝了使用它的遊戲（例如只狼或 Telltale 遊戲）時會自動找到；或者在有該庫的電腦上開啟存檔。
 

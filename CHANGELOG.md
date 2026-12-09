@@ -6,6 +6,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 - The note about an opened file (encrypted data, a battery or memory card save, an all-zero file and others) now shows in your language
 - An empty (0-byte) file, or a .json file that isn't valid JSON, now says so and why, with the line and column where the JSON breaks
+- The notes shown when a game's save opens (Sims, Kingdom Hearts III, Hogwarts Legacy, memory cards, Apollo console saves and about 55 more) are now in your language too
+- An empty (0-byte) file no longer shows the value search tools; it offers Open a file… and the Save manager instead
+- Start page: when no saves are found, the Your games card no longer repeats the Open a file… button; Search everything suggests short names when nothing is found
 - Find my game's saves: when no game matches, an "ask for this game" link opens a request with the name you typed
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 

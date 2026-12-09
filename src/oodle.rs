@@ -117,9 +117,7 @@ pub fn location() -> Option<&'static Path> {
 }
 
 /// Why Oodle data can't be opened here (shown to the player).
-pub const MISSING: &str = "This save is packed with a compression library that this program doesn't include, and none was found \
-on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale \
-games); or open the save on a computer that has one.";
+pub const MISSING: &str = crate::i18n::tx("This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.");
 
 pub fn decompress(src: &[u8], raw_len: usize) -> Option<Vec<u8>> {
     let l = lib()?;
