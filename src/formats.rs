@@ -874,7 +874,7 @@ fn renpy_unzip(data: &[u8]) -> Option<(Layer, Vec<u8>)> {
 /// Any other zip: open the chosen entry, or the first one that decodes to something editable.
 fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let mut zip = zip::ZipArchive::new(Cursor::new(data)).ok()?;
-    let names: Vec<String> = (0..zip.len())
+    let mut names: Vec<String> = (0..zip.len())
         .filter_map(|i| zip.by_index(i).ok().filter(|f| f.is_file()).map(|f| f.name().to_string()))
         .collect();
     if names.is_empty() {
@@ -885,6 +885,18 @@ fn generic_unzip(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         zip.by_name(n).ok()?.read_to_end(&mut out).ok()?;
         Some(out)
     };
+    // A Bedrock world (.mcworld): the local player from the world's database is listed as an
+    // entry of its own and opens first.
+    if fmt::bedrock_db::is_world(&names) {
+        if let Some(player) = fmt::bedrock_db::read_player(data) {
+            let chosen = ctx.opts.zip_entry.clone().filter(|n| names.contains(n) || n == fmt::bedrock_db::PLAYER);
+            names.insert(0, fmt::bedrock_db::PLAYER.to_string());
+            let chosen = chosen.unwrap_or_else(|| fmt::bedrock_db::PLAYER.to_string());
+            let bytes = if chosen == fmt::bedrock_db::PLAYER { player } else { read(&mut zip, &chosen)? };
+            ctx.zip_entries = names;
+            return Some((Layer::ZipEntry { archive: Arc::new(data.to_vec()), name: chosen }, bytes));
+        }
+    }
     let chosen = match ctx.opts.zip_entry.as_ref().filter(|n| names.contains(n)) {
         Some(n) => n.clone(),
         None => {
@@ -961,6 +973,9 @@ fn zip_entry_close(archive: &[u8], name: &str, data: &[u8]) -> Result<Vec<u8>, S
     };
     if read(name).as_deref() == Some(data) {
         return Ok(archive.to_vec());
+    }
+    if name == fmt::bedrock_db::PLAYER {
+        return fmt::bedrock_db::write_player(archive, data);
     }
     // Pillars of Eternity: the load screen's difficulty (saveinfo.xml) follows the save's.
     if name == "MobileObjects.save" && fmt::pillars::looks(data) {
