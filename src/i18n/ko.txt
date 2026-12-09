@@ -38803,6 +38803,44 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = 이 프로그램에 읽기 권한이 없습니다(파일 권한을 확인하거나, 파일을 사용 중인 게임이나 프로그램을 닫으세요)
 
+# src/fmt/gtasa.rs
+
+Garage cars
+= 차고 차량
+
+Vehicle
+= 차량
+
+Primary colour
+= 주 색상
+
+Secondary colour
+= 보조 색상
+
+Horseshoes collected
+= 수집한 말굽
+
+Horseshoes in the world
+= 월드의 말굽
+
+Oysters collected
+= 수집한 굴
+
+Oysters in the world
+= 월드의 굴
+
+Snapshots taken
+= 찍은 사진
+
+Snapshots in the world
+= 월드의 사진
+
+Unique jumps found
+= 찾은 유니크 점프
+
+Unique jumps in the world
+= 월드의 유니크 점프
+
 The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 플레이어 폴더에서 가장 최신 번호 파일(동굴에 있으면 Caves). 체력, 허기, 정신력, 체온, 젖은 정도와 주머니 및 착용한 배낭의 각 스택 개수. 텍스트는 그 자리에서 바뀌고 파일의 길이 필드가 다시 기록됩니다. 먼저 서버(또는 게임)를 멈추세요.
 
