@@ -83,7 +83,7 @@ pub enum Layer {
     /// JSON text behind a .NET 7-bit length prefix (Sea of Stars).
     LenJson,
     /// JSON with every character XORed with 0x81 (The Messenger).
-    CharXor { newline: bool },
+    CharXor { tail: Vec<u8> },
     /// JSON text followed by NUL bytes (SnowRunner's `CompleteSave.cfg` ends in one).
     NulPadded(usize),
     /// UTF-16 text (converted to UTF-8 for editing), with or without a byte-order mark.
@@ -1084,7 +1084,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         }
         Layer::Utf8Bom => [BOM, &data].concat(),
         Layer::LenJson => fmt::lenjson::pack(&data),
-        Layer::CharXor { newline } => fmt::charxor::pack(&data, *newline)?,
+        Layer::CharXor { tail } => fmt::charxor::pack(&data, tail)?,
         Layer::JsonByPath { ends_with_newline } => json_by_path_close(&data, *ends_with_newline)?,
         Layer::Base64Values { crlf } => base64_values_close(&data, *crlf)?,
         Layer::NulPadded(n) => [data, vec![0u8; *n]].concat(),
@@ -1789,8 +1789,8 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(BOM) {
         return Some((Layer::Utf8Bom, data[BOM.len()..].to_vec()));
     }
-    if let Some((json, newline)) = fmt::charxor::open(data) {
-        return Some((Layer::CharXor { newline }, json));
+    if let Some((json, tail)) = fmt::charxor::open(data) {
+        return Some((Layer::CharXor { tail }, json));
     }
     if let Some((json, _)) = fmt::lenjson::open(data) {
         return Some((Layer::LenJson, json));

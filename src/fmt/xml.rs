@@ -231,7 +231,37 @@ fn escape(s: &str, quote: Option<u8>) -> String {
     out
 }
 
+/// What one value costs in memory in the tree (measured on real saves, like the Unreal reader's).
+const BYTES_PER_LEAF: u64 = 1300;
+/// The error of a file whose tree would not fit in the free memory.
+pub const TOO_BIG: &str = "too big for the tree view";
+
+#[cfg(test)]
+thread_local! {
+    pub(crate) static TEST_LIMIT: std::cell::Cell<Option<u64>> = const { std::cell::Cell::new(None) };
+}
+
+/// Refuses a file whose tree wouldn't fit in the free memory (a late-game X4 save is a 150 MB
+/// text and used to run the editor out of memory): values are about its `=` signs and half its tags.
+fn check_size(s: &str) -> Result<(), String> {
+    #[cfg(test)]
+    let limit = TEST_LIMIT.with(|c| c.get()).unwrap_or(u64::MAX);
+    #[cfg(not(test))]
+    let limit = crate::memory::tree_budget() / BYTES_PER_LEAF;
+    if (s.len() as u64) < limit {
+        return Ok(()); // every value takes at least a byte
+    }
+    let b = s.as_bytes();
+    let leaves = b.iter().filter(|&&c| c == b'=').count() as u64 + b.iter().filter(|&&c| c == b'<').count() as u64 / 2;
+    if leaves > limit {
+        crate::progress::note_too_big(s.len());
+        return Err(TOO_BIG.into());
+    }
+    Ok(())
+}
+
 fn parse_root(s: &str) -> Result<Elem, String> {
+    check_size(s)?;
     let mut p = P { s, b: s.as_bytes(), pos: 0 };
     p.misc()?;
     let root = p.element(0)?;
@@ -594,5 +624,14 @@ mod tests {
         assert!(parse("<a><b></a>").is_err());
         assert!(parse("<a>").is_err());
         assert!(parse("not xml").is_err());
+    }
+
+    #[test]
+    fn a_file_too_big_for_the_free_memory_is_refused_not_run_out_of_memory() {
+        TEST_LIMIT.with(|c| c.set(Some(3)));
+        let r = parse(SAMPLE);
+        TEST_LIMIT.with(|c| c.set(None));
+        assert_eq!(r.err().as_deref(), Some(TOO_BIG));
+        assert!(parse(SAMPLE).is_ok());
     }
 }

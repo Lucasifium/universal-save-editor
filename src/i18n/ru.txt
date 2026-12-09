@@ -32726,8 +32726,8 @@ Roster size
 = Размер отряда
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= Экран игры: очки науки и длительность умеренных сезонов, засух и плохих приливов. Архив .timber открывается и упаковывается снова, остальное сохраняется. Проверено только на искусственных файлах (публичного сохранения поселения не нашлось), в игре ещё не опробовано
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= Экран игры: очки науки и длительность умеренных сезонов, засух и плохих приливов. Архив .timber открывается и упаковывается снова, остальное сохраняется. Открыто и записано обратно на двух публичных поселениях 2021 года (сохранения текущей версии игры не нашлось), в игре ещё не опробовано
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber из Documents\Timberborn\Saves\<settlement> (zip-архив; правится world.json, остальное сохраняется). Очки науки и длительность сезонов в днях. Склады, бобры и карта остаются в дереве. Сохраните оригинал: после обновления игры сохранение может не загрузиться. Сначала закройте игру.

@@ -32718,8 +32718,8 @@ Roster size
 = Tamaño de la plantilla
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= Pantalla de juego: puntos de ciencia y duración de las estaciones templadas, las sequías y las mareas malas. El zip .timber se abre y se vuelve a empaquetar conservando el resto. Probado solo con archivos inventados (no se encontró ninguna partida pública de un asentamiento), aún no probado en el juego
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= Pantalla de juego: puntos de ciencia y duración de las estaciones templadas, las sequías y las mareas malas. El zip .timber se abre y se vuelve a empaquetar conservando el resto. Abierto y guardado de nuevo con dos asentamientos públicos de 2021 (no se encontró ninguna partida de la versión actual del juego), aún no probado en el juego
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber de Documents\Timberborn\Saves\<settlement> (un zip; se edita world.json y se conserva el resto). Puntos de ciencia y duración de las estaciones en días. Las reservas, los castores y el mapa están en el Árbol. Guarda el original: una partida puede no cargar tras una actualización del juego. Cierra antes el juego.
