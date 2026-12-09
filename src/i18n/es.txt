@@ -38778,3 +38778,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = Este mundo de Terraria se guardó con una versión anterior a la 1.4 (versión de archivo {0}), por eso se muestra en hexadecimal. Carga el mundo en el juego actual y deja que el juego lo guarde una vez; después se abrirá en la pantalla del juego.
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= Esta partida es demasiado grande para abrirla entera con la memoria libre de este equipo, así que solo se leen y editan los créditos del jugador; el resto del archivo se conserva exactamente como está.

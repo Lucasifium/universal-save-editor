@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- X4: Foundations: a save too big for the tree view (late-game saves pass 150 MB) now opens on the game screen with the player's credits instead of as hex, and only those numbers are rewritten. The screen also finds the faction account and statistic where real saves keep them (`universe/factions`, `stats`). Checked on public saves, not yet tried in the game
 - Wreckfest: older career files (header number 4, one block without a checksum) now open on the Career screen and are written back in the same form. Checked on a public save, not yet tried in the game
 - Terraria: a player or world saved before 1.4, which opens as hex, now says so and how to bring it up to date (load it in the current game and let it save once)
 - Don't Starve Together: a player's own file opens on a Survivor screen with health, hunger, sanity, temperature, wetness and the count of every stack in the pockets and a worn backpack. Checked on public saves, not yet tried in the game
