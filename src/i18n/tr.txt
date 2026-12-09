@@ -38902,3 +38902,20 @@ Only Confidants already met are listed. Ranks go to 10; ranks the story raises (
 
 Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
 = Para, sosyal nitelikler, sırdaş rütbeleri, eşya sayıları ve Phantom Thieves'in HP, SP, seviye, deneyim ve Persona değerleri (bir ekip üyesinin seviyesi Persona'sınınkidir).
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= Giysiler
+
+Aid
+= Yardım
+
+Weapon mods
+= Silah modları
+
+Misc
+= Çeşitli
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= Karakterin her eşyadan kaç tane taşıdığı. Durumu veya başka ayrıntıları olan bir yığın (çoğu silah ve zırh) gösterilir ama değiştirilemez; anahtarlar da öyle. Adı olmayan eşyalar oyunun eşya numarasıyla gösterilir.

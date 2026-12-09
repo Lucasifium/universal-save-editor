@@ -38870,3 +38870,20 @@ Only Confidants already met are listed. Ranks go to 10; ranks the story raises (
 
 Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
 = Dinheiro, atributos sociais, níveis de confidentes, quantidades de itens, e HP, SP, níveis, experiência e atributos de Persona dos Phantom Thieves (o nível de um membro do grupo é o da sua Persona).
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= Vestuário
+
+Aid
+= Auxílio
+
+Weapon mods
+= Modificações de armas
+
+Misc
+= Diversos
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= Quantos de cada item o personagem carrega. Uma pilha com condição ou outros detalhes (a maioria das armas e armaduras) é mostrada, mas não pode ser alterada, assim como as chaves. Itens sem nome são mostrados pelo número do item no jogo.

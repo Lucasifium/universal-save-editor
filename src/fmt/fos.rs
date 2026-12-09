@@ -13,6 +13,7 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use std::collections::HashMap;
 
 pub const KIND: &str = "Fallout 3 / New Vegas save";
 const MAGIC: &[u8] = b"FO3SAVEGAME";
@@ -68,6 +69,20 @@ impl Cur<'_> {
         self.pipe()?;
         Some(v)
     }
+    /// `n` bytes and the `|` after them.
+    fn take(&mut self, n: usize) -> Option<&[u8]> {
+        let s = self.d.get(self.o..self.o.checked_add(n)?)?;
+        self.o += n;
+        self.pipe()?;
+        Some(s)
+    }
+    /// A count whose low two bits give its width (1, 2 or 4 bytes).
+    fn count(&mut self) -> Option<usize> {
+        let n = [1, 2, 4, 4][(*self.d.get(self.o)? & 3) as usize];
+        let mut v = [0u8; 4];
+        v[..n].copy_from_slice(self.take(n)?);
+        Some(u32::from_le_bytes(v) as usize >> 2)
+    }
     fn text(&mut self) -> Option<String> {
         let n = u16::from_le_bytes(self.d.get(self.o..self.o + 2)?.try_into().ok()?) as usize;
         self.o += 2;
@@ -88,6 +103,119 @@ fn resolve(r: [u8; 3], fids: &[u32]) -> u32 {
         1 => v,
         _ => 0xFF00_0000 | v,
     }
+}
+
+/// One piece of extra data on a reference or an inventory stack: a type byte, then that
+/// type's fields, each followed by `|`. Only the kinds with a plain layout are known here;
+/// any other kind returns `None`, and the item list is then not offered.
+fn extra(c: &mut Cur) -> Option<()> {
+    let ty = c.take(1)?[0];
+    // Field widths per type; a leading 0 marks a counted list of the fields after it.
+    let fields: &[usize] = match ty {
+        0x0D => {
+            // A script's variables: an id and a number or a reference each, then two flags.
+            c.take(3)?;
+            for _ in 0..c.count()? {
+                let id = u32::from_le_bytes(c.take(4)?.try_into().ok()?);
+                c.take(if id & 0x8000_0000 != 0 { 3 } else { 8 })?;
+            }
+            if c.take(1)?[0] != 0 {
+                c.take(8)?;
+            }
+            &[1]
+        }
+        0x16 | 0x1F | 0x3E | 0x90 | 0x91 => &[],
+        0x1D | 0x7C => &[0, 3],
+        0x1B | 0x5E => &[0, 3, 1],
+        0x45 => &[0, 4],
+        0x35 => &[0, 4, 4],
+        0x26 | 0x2C | 0x4A | 0x4E | 0x8D => &[1],
+        0x50 => &[1, 1],
+        0x2A => &[1, 3, 1, 4, 4],
+        0x24 => &[2],
+        0x1A | 0x1C | 0x21 | 0x22 | 0x39 | 0x3C | 0x3F | 0x46 | 0x49 | 0x55 | 0x6C | 0x74 | 0x89 => &[3],
+        0x75 => &[3, 3, 1],
+        0x32 => &[3, 3, 3],
+        0x19 => &[3, 3, 4, 1, 1, 1],
+        0x5B | 0x6E => &[3, 4],
+        0x18 => &[3, 12, 4],
+        0x1E | 0x23 | 0x25 | 0x27 | 0x28 | 0x30 | 0x54 | 0x56 | 0x5C | 0x5D | 0x60 => &[4],
+        0x2F => &[4, 1],
+        0x92 => &[4, 4],
+        _ => return None,
+    };
+    if let [0, each @ ..] = fields {
+        for _ in 0..c.count()? {
+            for &n in each {
+                c.take(n)?;
+            }
+        }
+    } else {
+        for &n in fields {
+            c.take(n)?;
+        }
+    }
+    Some(())
+}
+
+/// One carried item: its form, where its count is, and whether the stack is plain (no
+/// condition, script or other extra data on any of it).
+struct Stack {
+    form: u32,
+    count_at: usize,
+    count: i32,
+    plain: bool,
+}
+
+/// The player's carried items. They follow the three actor value arrays: two floats and a
+/// byte, the reference's own extra data, then a counted list of stacks, each a reference,
+/// a count and a counted run of extra-data lists. `None` unless every stack reads cleanly.
+fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Vec<Stack>> {
+    let mut c = Cur { d: d.get(..end)?, o: from };
+    c.take(4)?;
+    c.take(1)?;
+    c.take(4)?;
+    for _ in 0..c.count()? {
+        extra(&mut c)?;
+    }
+    let n = c.count()?;
+    if n > 20_000 {
+        return None;
+    }
+    let mut out = Vec::with_capacity(n.min(4096));
+    for _ in 0..n {
+        let form = resolve(c.take(3)?.try_into().ok()?, fids);
+        let count_at = c.o;
+        let count = i32::from_le_bytes(c.take(4)?.try_into().ok()?);
+        let lists = c.count()?;
+        if !(-1_000_000..=10_000_000).contains(&count) || lists > 20_000 {
+            return None;
+        }
+        for _ in 0..lists {
+            for _ in 0..c.count()? {
+                extra(&mut c)?;
+            }
+        }
+        out.push(Stack { form, count_at, count, plain: lists == 0 });
+    }
+    Some(out)
+}
+
+/// Item names by plugin file and the low six digits of the form id: name, then the tab it
+/// is listed under. Facts from the games' own data as listed on the Fallout wiki.
+fn item_names(fnv: bool) -> &'static HashMap<(String, u32), (&'static str, &'static str)> {
+    static T: [std::sync::OnceLock<HashMap<(String, u32), (&'static str, &'static str)>>; 2] = [std::sync::OnceLock::new(), std::sync::OnceLock::new()];
+    T[fnv as usize].get_or_init(|| {
+        (if fnv { include_str!("data/falloutnv_items.tsv") } else { include_str!("data/fallout3_items.tsv") })
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let id = u32::from_str_radix(c.next()?, 16).ok()?;
+                let (name, kind) = (c.next()?, c.next()?);
+                Some(((c.next()?.to_ascii_lowercase(), id), (name, kind)))
+            })
+            .collect()
+    })
 }
 
 struct Record {
@@ -125,6 +253,12 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     }
     // Screenshot, form version, plugin block, then the table of section offsets.
     let mut o = 0x0F + hs + w * h * 3 + 1;
+    let plugins: Vec<String> = (|| {
+        let mut c = Cur { d, o: o + 4 };
+        let n = c.take(1)?[0];
+        (0..n).map(|_| c.text()).collect::<Option<Vec<String>>>()
+    })()
+    .unwrap_or_default();
     o += 4 + u32_at(d, o)? as usize;
     let tab = |i: usize| u32_at(d, o + 4 * i).map(|v| v as usize);
     let (fid_off, forms_off, forms_end, forms_n) = (tab(0)?, tab(3)?, tab(4)?, tab(7)?);
@@ -203,6 +337,51 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         .collect();
     if let [i] = hits[..] {
         b.ranged(&["Character", "Bottle caps"], player.at + i + 4, Kind::I32, 0, i32::MAX as i64);
+    }
+
+    // Every carried item, by name where the item is known. Plain stacks can be changed;
+    // a stack with condition or other data on it is shown only. The Pip-Boy and its glove
+    // (count 0: the save holds the difference from what the character starts with) and
+    // the caps above are left out.
+    // The list is only trusted when it agrees with the caps found above: the same place,
+    // or no caps in either.
+    let caps_at = match hits[..] {
+        [i] => Some(player.at + i + 4),
+        _ => None,
+    };
+    let agrees = |stacks: &Vec<Stack>| {
+        let mut caps = stacks.iter().filter(|s| s.form == CAPS);
+        match (caps.next(), caps.next()) {
+            (Some(c), None) => caps_at == Some(c.count_at),
+            (None, _) => hits.is_empty(),
+            _ => false,
+        }
+    };
+    if let Some(stacks) = inventory(d, player.at + from, player.at + player.len, &fids).filter(agrees) {
+        let names = item_names(fnv);
+        let mut used = std::collections::HashSet::new();
+        for s in stacks.iter().filter(|s| s.count > 0 && s.form != CAPS) {
+            let plugin = plugins.get((s.form >> 24) as usize).map(|p| p.to_ascii_lowercase()).unwrap_or_default();
+            let known = names.get(&(plugin, s.form & 0xFF_FFFF)).copied();
+            let (mut name, tab) = match known {
+                Some((n, t)) => (n.to_string(), t),
+                None => (format!("Item {:08X}", s.form), "Other"),
+            };
+            // Each row needs its own name: a second stack of an item adds the item number,
+            // any further one a running number.
+            let plain_name = name.clone();
+            let mut n = 1;
+            while !used.insert((tab, name.clone())) {
+                n += 1;
+                name = if n == 2 { format!("{plain_name} ({:08X})", s.form) } else { format!("{plain_name} ({:08X}, {n})", s.form) };
+            }
+            let path = ["Items", tab, &name];
+            if s.plain && tab != "Keys" {
+                b.ranged(&path, s.count_at, Kind::I32, 1, 999_999);
+            } else {
+                b.info(&path, s.count);
+            }
+        }
     }
 
     // S.P.E.C.I.A.L. in the player's base form: base data (24 bytes), the factions
@@ -286,9 +465,9 @@ pub(crate) mod tests {
         d.push(27);
         let mut plug = vec![1];
         pipe(&mut plug);
-        plug.extend(5u16.to_le_bytes());
+        plug.extend(13u16.to_le_bytes());
         pipe(&mut plug);
-        plug.extend(b"a.esm");
+        plug.extend(b"FalloutNV.esm");
         pipe(&mut plug);
         d.extend((plug.len() as u32).to_le_bytes());
         d.extend(&plug);
@@ -312,10 +491,19 @@ pub(crate) mod tests {
                 pipe(&mut ach);
             }
         }
-        ach.extend([0, 0, 0, 0, 0x7C, 0x00, 0x7C]);
-        ach.extend([0x40, 0, 0x0F, 0x7C]);
-        ach.extend(1234i32.to_le_bytes());
-        ach.push(0x7C);
+        ach.extend([0, 0, 0, 0, 0x7C, 0x00, 0x7C, 0, 0, 0x80, 0x3F, 0x7C]);
+        ach.extend([1 << 2, 0x7C, 0x74, 0x7C, 0x40, 0, 2, 0x7C]); // the reference's own extra data
+        // Carried: caps, Stimpaks, a pistol with a condition, the Pip-Boy (starting kit).
+        ach.extend([4 << 2, 0x7C]);
+        for (item, count, extras) in [([0x40, 0, 0x0F], 1234i32, &[][..]), ([0x41, 0x51, 0x69], 7, &[]), ([0x4E, 0x37, 0x78], 1, &[1 << 2, 0x7C, 0x25, 0x7C, 0, 0, 0x96, 0x42, 0x7C]), ([0x41, 0x50, 0x38], 0, &[])] {
+            ach.extend(item);
+            ach.push(0x7C);
+            ach.extend(count.to_le_bytes());
+            ach.push(0x7C);
+            ach.extend([(extras.len().min(1) as u8) << 2, 0x7C]);
+            ach.extend(extras);
+        }
+        ach.extend([3, 0x7C, 1, 0x7C]); // what follows the items
         d.extend([0x40, 0, 0x14]);
         d.extend(0u32.to_le_bytes());
         d.extend([1 | (1 << 6), 27]);
@@ -379,6 +567,32 @@ pub(crate) mod tests {
         assert!(parse(&d[..d.len() - 20]).is_err());
     }
 
+    #[test]
+    fn carried_items_are_listed_and_plain_stacks_can_be_changed() {
+        let d = synthetic();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Items/Aid/Stimpak"), Some(&Value::from(7)));
+        assert_eq!(doc.view.pointer("/Items/Weapons/9mm pistol"), Some(&Value::from(1)));
+        // Caps have their own field, and the starting kit (stored as 0) is not listed.
+        assert_eq!(doc.view.pointer("/Items").and_then(Value::as_object).map(|m| m.values().filter_map(Value::as_object).map(|t| t.len()).sum::<usize>()), Some(2));
+        doc.set("/Items/Aid/Stimpak", Value::from(50)).unwrap();
+        assert!(doc.set("/Items/Aid/Stimpak", Value::from(0)).is_err());
+        // A stack with a condition on it is shown only.
+        assert!(doc.editable.contains_key("/Items/Aid/Stimpak") && !doc.editable.contains_key("/Items/Weapons/9mm pistol"));
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((0..d.len()).filter(|&i| out[i] != d[i]).count(), 1);
+        let again = parse(&out).unwrap();
+        assert_eq!(again.view.pointer("/Items/Aid/Stimpak"), Some(&Value::from(50)));
+        assert_eq!(again.view.pointer("/Character/Bottle caps"), Some(&Value::from(1234)));
+        // Extra data of a kind that isn't known: the list is left out, the rest still opens.
+        let at = d.windows(3).position(|w| w == [0x25, 0x7C, 0]).unwrap();
+        let mut odd = d.clone();
+        odd[at] = 0x77;
+        let doc = parse(&odd).unwrap();
+        assert!(doc.view.pointer("/Items").is_none());
+        assert_eq!(doc.view.pointer("/Character/Bottle caps"), Some(&Value::from(1234)));
+    }
+
     /// Research aid: SAVE_EDITOR_FOS = `.fos` files separated by `|`. Each must read, write
     /// back byte for byte and take an edit that reads back.
     #[test]
@@ -401,6 +615,27 @@ pub(crate) mod tests {
                 let out = doc.to_bytes().unwrap();
                 assert_eq!(parse(&out).unwrap().view.pointer("/Character/Bottle caps"), Some(&Value::from(c + 1)));
             }
+            let items = doc.view.pointer("/Items").and_then(Value::as_object).cloned().unwrap_or_default();
+            println!("  items: {}", items.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |m| m.len()))).collect::<Vec<_>>().join(", "));
+            if std::env::var("DUMP").is_ok() {
+                println!("  {}", serde_json::to_string(&items).unwrap());
+            }
+            assert!(!items.is_empty(), "no item list");
+            let mut tried = 0;
+            for (tab, list) in &items {
+                for (name, v) in list.as_object().unwrap() {
+                    let p = format!("/Items/{tab}/{}", name.replace('~', "~0").replace('/', "~1"));
+                    let mut doc = parse(&d).unwrap();
+                    if doc.editable.contains_key(&p) {
+                        doc.set(&p, Value::from(v.as_i64().unwrap() + 5)).unwrap();
+                        let out = doc.to_bytes().unwrap();
+                        assert!((0..out.len()).filter(|&i| out[i] != d[i]).count() <= 4);
+                        assert_eq!(parse(&out).unwrap().view.pointer(&p), Some(&Value::from(v.as_i64().unwrap() + 5)), "{p}");
+                        tried += 1;
+                    }
+                }
+            }
+            println!("  item edits read back: {tried}");
             let reps = doc.view.pointer("/Story numbers/Reputation").cloned();
             println!("  reputation: {}", reps.as_ref().map(|r| r.to_string()).unwrap_or_default());
             if let Some(k) = reps.as_ref().and_then(Value::as_object).and_then(|m| m.keys().find(|k| k.ends_with("fame")).cloned()) {

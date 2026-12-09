@@ -38952,3 +38952,20 @@ Only Confidants already met are listed. Ranks go to 10; ranks the story raises (
 
 Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
 = 金钱、社会能力、协力者等级、物品数量，以及怪盗团的 HP、SP、等级、经验和人格面具能力（队员的等级就是其人格面具的等级）。
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= 服装
+
+Aid
+= 辅助品
+
+Weapon mods
+= 武器改装件
+
+Misc
+= 杂项
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= 角色携带的每种物品的数量。带有耐久或其他细节的一组物品（大多数武器和护甲）会显示但不能更改，钥匙也一样。没有名称的物品以游戏的物品编号显示。
