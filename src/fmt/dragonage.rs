@@ -1,6 +1,7 @@
-//! Dragon Age: Origins (and Awakening) `.das` saves: one GFF V4.0 file (type `SAVE`,
-//! version `V1.1`; Dragon Age II writes `V2.0` and numbers its stats differently, so it's
-//! left alone). See `gff4.rs` for the container.
+//! Dragon Age: Origins (and Awakening) and Dragon Age II `.das` saves: one GFF file (type
+//! `SAVE`; Origins writes V4.0 with version `V1.1`, Dragon Age II V4.1 with version `V2.0`).
+//! The layout is shared, but Dragon Age II numbers its stats differently (see `Edition`).
+//! See `gff4.rs` for the container.
 //!
 //! Where things are (field ids): root 16000 campaign (16014 campaign resource, 17101 area),
 //! 16002 player → 16208 the player creature, 16003 party: 16212 money in copper, 16204
@@ -10,6 +11,12 @@
 //! properties (16353 stat id, 16300 base value as a float). Stat ids as in the MIT
 //! dragon-age-save-editor by Aleksei Tovkachev: 1–6 the attributes, 15 level, 19
 //! experience, 34 / 35 / 36 / 38 attribute / skill / talent / specialization points.
+//! Dragon Age II (ids checked on a real late-game save: the mages' high stat is id 3, the
+//! warrior's id 1 and 6, the rogue's id 2; the level, experience and point ids as in the
+//! MIT editor): 1 Strength, 2 Dexterity, 3 Magic, 4 Cunning, 5 Willpower, 6 Constitution,
+//! 36 level, 35 experience, 38 attribute points, 39 ability points, 7 / 10 health and mana
+//! or stamina; its items name their resource by string-table index, and the backpack,
+//! followers, money and approval sit at the same field ids as in Origins.
 //! Values are edited in place; the file has no checksum.
 
 use super::fields::{Builder, Checksum, Kind};
@@ -18,9 +25,34 @@ use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
 pub const KIND: &str = "Dragon Age: Origins save";
+pub const KIND_2: &str = "Dragon Age II save";
+
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Edition {
+    Origins,
+    Two,
+}
+
+fn edition(d: &[u8]) -> Option<Edition> {
+    if d.len() <= 0x24 {
+        return None;
+    }
+    if d.starts_with(b"GFF V4.0PC  SAVEV1.1") {
+        Some(Edition::Origins)
+    } else if d.starts_with(b"GFF V4.1PC  SAVEV2.0") {
+        Some(Edition::Two)
+    } else {
+        None
+    }
+}
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 0x1C && d.starts_with(b"GFF V4.0PC  SAVEV1.1")
+    edition(d).is_some()
+}
+
+/// The kind a save parses as ([`KIND`] or [`KIND_2`]).
+pub fn kind_of(d: &[u8]) -> &'static str {
+    if edition(d) == Some(Edition::Two) { KIND_2 } else { KIND }
 }
 
 /// "gen_im_qck_health_101" → "Qck health 101"; "prm000im_wolf_charm" → "Wolf charm".
@@ -45,6 +77,19 @@ fn follower_name(tag: &str, res: &str) -> String {
     pretty_resref(base)
 }
 
+const STATS_2: [(u32, &str, i64); 10] = [
+    (1, "Strength", 100),
+    (2, "Dexterity", 100),
+    (3, "Magic", 100),
+    (4, "Cunning", 100),
+    (5, "Willpower", 100),
+    (6, "Constitution", 100),
+    (36, "Level", 50),
+    (35, "Experience", 10_000_000),
+    (38, "Attribute points", 999),
+    (39, "Ability points", 999),
+];
+
 const STATS: [(u32, &str, i64); 12] = [
     (1, "Strength", 100),
     (2, "Dexterity", 100),
@@ -61,7 +106,7 @@ const STATS: [(u32, &str, i64); 12] = [
 ];
 
 /// A creature's level, experience, attributes and point pools.
-fn creature(g: &Gff4, b: &mut Builder, base: &[&str], c: St) {
+fn creature(g: &Gff4, b: &mut Builder, base: &[&str], c: St, ed: Edition) {
     let path = |k: &str| -> Vec<String> { base.iter().map(|s| s.to_string()).chain(std::iter::once(k.to_string())).collect() };
     let put_info = |b: &mut Builder, k: &str, v: serde_json::Value| {
         let p = path(k);
@@ -75,24 +120,27 @@ fn creature(g: &Gff4, b: &mut Builder, base: &[&str], c: St) {
             by_id.entry(id as u32).or_insert(p);
         }
     }
-    for (id, label, hi) in STATS {
+    let table: &[(u32, &str, i64)] = if ed == Edition::Two { &STATS_2 } else { &STATS };
+    for &(id, label, hi) in table {
         let Some((at, kind)) = by_id.get(&id).and_then(|&p| g.num(p, 16300)) else { continue };
         let p = path(label);
         let p: Vec<&str> = p.iter().map(String::as_str).collect();
-        let lo = if id == 15 { 1 } else { 0 };
+        let lo = if label == "Level" { 1 } else { 0 };
         // Stored as floats; whole numbers are edited as whole numbers.
         let whole = kind == Kind::F32 && g.value(by_id[&id], 16300).is_some_and(|v| v.fract() == 0.0 && v.abs() < 16_777_216.0);
         b.ranged(&p, at, if whole { Kind::F32Int } else { kind }, lo, hi);
     }
-    for (id, label) in [(7, "Health"), (8, "Mana or stamina")] {
+    for (id, label) in [(7, "Health"), (if ed == Edition::Two { 10 } else { 8 }, "Mana or stamina")] {
         if let Some(p) = by_id.get(&id) {
             if let Some(v) = g.value(*p, 16302).or_else(|| g.value(*p, 16300)) {
                 put_info(b, label, (v.round() as i64).into());
             }
         }
     }
-    put_info(b, "Talents and spells known", (g.list_len(stats, 16306) + g.list_len(stats, 16305)).into());
-    put_info(b, "Skills known", g.list_len(stats, 16307).into());
+    if ed == Edition::Origins {
+        put_info(b, "Talents and spells known", (g.list_len(stats, 16306) + g.list_len(stats, 16305)).into());
+        put_info(b, "Skills known", g.list_len(stats, 16307).into());
+    }
     let worn: Vec<String> = g.list(c, 16219).into_iter().filter_map(|i| g.string(i, 3)).map(|r| pretty_resref(&r)).collect();
     if !worn.is_empty() {
         put_info(b, "Equipped", worn.join(", ").into());
@@ -100,9 +148,7 @@ fn creature(g: &Gff4, b: &mut Builder, base: &[&str], c: St) {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Dragon Age: Origins save".into());
-    }
+    let ed = edition(d).ok_or("not a Dragon Age save")?;
     let g = Gff4::open(d, b"SAVE")?;
     let root = g.root();
     let party = g.child(root, 16003).filter(|&p| g.label(p) == b"PRTY").ok_or("no party in this save")?;
@@ -125,9 +171,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Party", "Backpack size"], n as i64);
     }
 
-    let name = g.tlk(player, 16255).and_then(|t| t.1).filter(|s| !s.trim().is_empty()).unwrap_or_else(|| "Warden".into());
+    let name = g.tlk(player, 16255).and_then(|t| t.1).filter(|s| !s.trim().is_empty()).unwrap_or_else(|| if ed == Edition::Two { "Hawke" } else { "Warden" }.into());
     b.info(&["Player", "Name"], name);
-    creature(&g, &mut b, &["Player"], player);
+    creature(&g, &mut b, &["Player"], player, ed);
 
     // Approval by follower object id.
     let mut approval: Vec<(u32, St)> = g.list(party, 16275).into_iter().filter_map(|a| Some((g.value(a, 16276)? as u32, a))).collect();
@@ -154,7 +200,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
         }
-        creature(&g, &mut b, &["Followers", &key], f);
+        creature(&g, &mut b, &["Followers", &key], f, ed);
     }
     // Approval of followers who aren't in the party pool (left, or not met yet).
     for (id, a) in approval {
@@ -169,14 +215,16 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let res = g.string(*it, 3).unwrap_or_default();
         let key = format!("{:0width$} {}", i + 1, pretty_resref(&res));
         if let Some((at, kind)) = g.num(*it, 1002) {
-            if super::fields::read(d, at, kind, false).and_then(|v| v.as_i64()).is_some_and(|n| n >= 1) {
+            // Dragon Age II keeps gear in the same list: only stacks of two or more are edited.
+            let min = if ed == Edition::Two { 2 } else { 1 };
+            if super::fields::read(d, at, kind, false).and_then(|v| v.as_i64()).is_some_and(|n| n >= min) {
                 b.ranged(&["Backpack", &key], at, kind, 1, 999);
             } else {
                 b.info(&["Backpack", &key], super::fields::read(d, at, kind, false).unwrap_or_default());
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::None))
+    Ok(b.finish(kind_of(d), Checksum::None))
 }
 
 #[cfg(test)]
@@ -310,7 +358,7 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Followers/Alistair/Approval"), Some(&100.into()));
         assert_eq!(again.view.pointer("/Backpack/01 Qck health 101"), Some(&99.into()));
         assert_eq!(again.view.pointer("/Player/Level"), doc.view.pointer("/Player/Level"));
-        // Dragon Age II saves (type version V2.0) are left alone.
+        // A V4.0 file with the Dragon Age II type version is neither edition.
         let mut da2 = d.clone();
         da2[16..20].copy_from_slice(b"V2.0");
         assert!(!looks(&da2));
