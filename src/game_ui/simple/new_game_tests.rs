@@ -333,3 +333,47 @@ fn attack_on_titan_3_chunks_open_on_their_screens() {
     assert_eq!(root.pointer("/0/64D38067/1"), Some(&json!(50)));
     assert_eq!(screen_name("JSON", &root), Some("Attack on Titan 3 (Motivation)"));
 }
+
+#[test]
+fn slay_the_spire_preference_files_open_edit_and_save_back() {
+    let record = r#"{"TOTAL_FLOORS":"412","ENEMY_KILL":"960","WIN_COUNT":"3","LOSE_COUNT":"20","ASCENSION_LEVEL":"4","LAST_ASCENSION_LEVEL":"4","PLAYTIME":"90210"}"#;
+    let (kind, root) = edit_and_reopen("STSDataVagabond", record.as_bytes(), "/ASCENSION_LEVEL", json!("20"));
+    assert_eq!(screen_name(&kind, &root), Some("Slay the Spire character record"));
+    assert_eq!(root.pointer("/ASCENSION_LEVEL"), Some(&json!("20")));
+    assert_eq!(root.pointer("/WIN_COUNT"), Some(&json!("3")), "other values stay as text");
+    let progress = r#"{"IRONCLADUnlockLevel":"2","IRONCLADProgress":"40","IRONCLADCurrentCost":"200","THE_SILENTProgress":"10"}"#;
+    let (kind, root) = edit_and_reopen("STSUnlockProgress", progress.as_bytes(), "/IRONCLADUnlockLevel", json!("5"));
+    assert_eq!(screen_name(&kind, &root), Some("Slay the Spire unlock progress"));
+    assert_eq!(root.pointer("/IRONCLADUnlockLevel"), Some(&json!("5")));
+    // A run save and the unlock lists are not taken for them.
+    let run = r#"{"current_health":50,"max_health":80,"relics":[],"cards":[],"gold":99}"#;
+    assert_ne!(screen_name("JSON", &serde_json::from_str(run).unwrap()), Some("Slay the Spire character record"));
+    assert_eq!(screen_name("JSON", &json!({"Blue Candle": "2", "Strike_R": "1"})), None);
+}
+
+#[test]
+fn balatro_profile_opens_edits_and_saves_back_as_a_jkr() {
+    use flate2::{write::DeflateEncoder, Compression};
+    use std::io::Write;
+    let lua = r#"return {["name"]="P1",["career_stats"]={["c_wins"]=3,["c_losses"]=10,["c_rounds"]=77},["high_scores"]={["furthest_ante"]={["amt"]=8},["collection"]={["amt"]=120,["tot"]=340}},["progress"]={["challenges"]={["tally"]=1,["of"]=20},["deck_stakes"]={["tally"]=2,["of"]=120}},["deck_usage"]={["b_red"]={["count"]=9,["wins"]={[1]=2,[2]=1},["losses"]={[1]=4}},["b_blue"]={["count"]=1}},["joker_usage"]={["j_joker"]={["count"]=5}}}"#;
+    let mut enc = DeflateEncoder::new(Vec::new(), Compression::default());
+    enc.write_all(lua.as_bytes()).unwrap();
+    let jkr = enc.finish().unwrap();
+    let (kind, root) = edit_and_reopen("profile.jkr", &jkr, "/career_stats/c_wins", json!(99));
+    assert_eq!(screen_name(&kind, &root), Some("Balatro profile"));
+    assert_eq!(root.pointer("/career_stats/c_wins"), Some(&json!(99)));
+    assert_eq!(root.pointer("/deck_usage/b_red/wins/1"), Some(&json!(2)), "a deck's wins at a stake are read");
+    let (_, root) = edit_and_reopen("profile.jkr", &jkr, "/deck_usage/b_red/wins/2", json!(7));
+    assert_eq!(root.pointer("/deck_usage/b_red/wins/2"), Some(&json!(7)));
+    assert_eq!(root.pointer("/deck_usage/b_blue/count"), Some(&json!(1)));
+    // The collection file is a different screen.
+    let meta = r#"return {["unlocked"]={["j_joker"]=true,["b_red"]=false},["discovered"]={["j_joker"]=true},["alerted"]={}}"#;
+    let (kind, root) = edit_and_reopen("meta.jkr", &{
+        let mut enc = DeflateEncoder::new(Vec::new(), Compression::default());
+        enc.write_all(meta.as_bytes()).unwrap();
+        enc.finish().unwrap()
+    }, "/unlocked/b_red", json!(true));
+    assert_eq!(root.pointer("/unlocked/b_red"), Some(&json!(true)));
+    assert_eq!(super::super::detect(&kind, &root), Some(super::super::Game::BalatroMeta));
+    assert_eq!(screen_name(&kind, &root), None, "not a table-driven screen");
+}
