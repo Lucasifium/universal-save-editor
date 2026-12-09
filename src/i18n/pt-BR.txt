@@ -38826,3 +38826,20 @@ This save is too big to open whole with the memory free on this computer, so onl
 
 Blade level
 = Nível da lâmina
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= Vestuário
+
+Aid
+= Auxílio
+
+Weapon mods
+= Modificações de armas
+
+Misc
+= Diversos
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= Quantos de cada item o personagem carrega. Uma pilha com condição ou outros detalhes (a maioria das armas e armaduras) é mostrada, mas não pode ser alterada, assim como as chaves. Itens sem nome são mostrados pelo número do item no jogo.

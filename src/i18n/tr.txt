@@ -38858,3 +38858,20 @@ This save is too big to open whole with the memory free on this computer, so onl
 
 Blade level
 = Bıçak seviyesi
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= Giysiler
+
+Aid
+= Yardım
+
+Weapon mods
+= Silah modları
+
+Misc
+= Çeşitli
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= Karakterin her eşyadan kaç tane taşıdığı. Durumu veya başka ayrıntıları olan bir yığın (çoğu silah ve zırh) gösterilir ama değiştirilemez; anahtarlar da öyle. Adı olmayan eşyalar oyunun eşya numarasıyla gösterilir.

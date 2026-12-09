@@ -38908,3 +38908,20 @@ This save is too big to open whole with the memory free on this computer, so onl
 
 Blade level
 = 刀刃等级
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= 服装
+
+Aid
+= 辅助品
+
+Weapon mods
+= 武器改装件
+
+Misc
+= 杂项
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= 角色携带的每种物品的数量。带有耐久或其他细节的一组物品（大多数武器和护甲）会显示但不能更改，钥匙也一样。没有名称的物品以游戏的物品编号显示。
