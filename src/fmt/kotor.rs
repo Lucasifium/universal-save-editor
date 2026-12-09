@@ -219,7 +219,8 @@ fn parse_save(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
                 None => seen.push((tag, n)),
             }
         }
-        doc_items = seen.into_iter().map(|(t, n)| if n > 1 { format!("{t} \u{00D7}{n}") } else { t }).collect();
+        // Names only: a count here would go stale when a stack is edited and the saved file would not read back as the edited one.
+        doc_items = seen.into_iter().map(|(t, _)| t).collect();
     }
     b.info(&["Inventory"], doc_items);
     let doc = b.finish(if k2 { "Star Wars: KOTOR II save" } else { "Star Wars: KOTOR save" }, Checksum::None);
@@ -401,7 +402,7 @@ mod tests {
         assert_eq!(v.pointer("/Party/Carth/Classes"), Some(&Value::from("Scout 8 / Jedi Consular 3")));
         assert_eq!(v.pointer("/Party/Carth/Level"), Some(&Value::from(11)));
         assert_eq!(v.pointer("/Party/Carth/Health/Max FP"), Some(&Value::from(30)));
-        assert_eq!(v.pointer("/Inventory/0"), Some(&Value::from("g_i_medeqpmnt01 \u{00D7}5")));
+        assert_eq!(v.pointer("/Inventory/0"), Some(&Value::from("g_i_medeqpmnt01")));
         assert_eq!(v.pointer("/Items/g_i_medeqpmnt01"), Some(&Value::from(5)));
         doc.set("/Items/g_i_medeqpmnt01", Value::from(40)).unwrap();
         doc.set("/Player/Experience", Value::from(5000)).unwrap();
@@ -411,6 +412,9 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let again = parse(&out, None).unwrap();
+        // Values the view shows twice must not go stale, or the app refuses to write the save.
+        assert_eq!(again.view.pointer("/Inventory"), doc.view.pointer("/Inventory"));
+        assert_eq!(again.view.pointer("/Items"), doc.view.pointer("/Items"));
         assert_eq!(again.view.pointer("/Player/Experience"), Some(&Value::from(5000)));
         assert_eq!(again.view.pointer("/Party/Carth/Attributes/Dexterity"), Some(&Value::from(20)));
         assert_eq!(again.view.pointer("/Items/g_i_medeqpmnt01"), Some(&Value::from(40)));

@@ -109,7 +109,7 @@ fn character(b: &mut Builder, c: At) {
             None => seen.push((tag, n)),
         }
     }
-    b.info(&["Inventory"], seen.into_iter().map(|(t, n)| if n > 1 { format!("{t} \u{00D7}{n}") } else { t }).collect::<Vec<_>>());
+    b.info(&["Inventory"], seen.into_iter().map(|(t, _)| t).collect::<Vec<_>>());
 }
 
 pub fn parse(d: &[u8], path: Option<&Path>) -> Result<TreeDoc, String> {
@@ -223,7 +223,7 @@ pub(crate) mod tests {
         assert_eq!(v.pointer("/Character/Health/Current HP"), Some(&Value::from(-2)));
         assert_eq!(v.pointer("/Character/Skills/Spellcraft"), Some(&Value::from(1)));
         assert_eq!(v.pointer("/Character/Skills/Skill 28"), Some(&Value::from(3)));
-        assert_eq!(v.pointer("/Inventory/0"), Some(&Value::from("NW_WAMBO001 \u{00D7}99")));
+        assert_eq!(v.pointer("/Inventory/0"), Some(&Value::from("NW_WAMBO001")));
         // Nothing changed: player.bic is left alone.
         assert!(companions(&sav, &d).is_empty());
         assert_eq!(v.pointer("/Items/NW_WAMBO001"), Some(&Value::from(99)));
@@ -234,6 +234,9 @@ pub(crate) mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         let again = parse(&out, None).unwrap();
+        // Values the view shows twice must not go stale, or the app refuses to write the save.
+        assert_eq!(again.view.pointer("/Inventory"), doc.view.pointer("/Inventory"));
+        assert_eq!(again.view.pointer("/Items"), doc.view.pointer("/Items"));
         assert_eq!(again.view.pointer("/Character/Gold"), Some(&Value::from(76)));
         assert_eq!(again.view.pointer("/Items/NW_WAMBO001"), Some(&Value::from(50)));
         assert_eq!(again.view.pointer("/Character/Attributes/Dexterity"), Some(&Value::from(14)));
