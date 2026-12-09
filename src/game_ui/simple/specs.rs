@@ -846,7 +846,7 @@ const KH3: Spec = Spec {
                 ("Play time (seconds)", "/Sora/Play time (seconds)"), ("Enemies defeated", "/Sora/Enemies defeated"),
                 ("Crabs collected", "/Sora/Crabs collected"), ("Bonus HP", "/Sora/Bonus HP"), ("Bonus MP", "/Sora/Bonus MP"),
                 ("Bonus strength", "/Sora/Bonus strength"), ("Bonus magic", "/Sora/Bonus magic"), ("Bonus defense", "/Sora/Bonus defense"),
-                ("Difficulty", "/Save/Difficulty"), ("Munny earned", "/Save/Munny earned"), ("Munny spent", "/Save/Munny spent"),
+                ("Difficulty", "/Save/Difficulty"),
             ],
         },
         Section {
