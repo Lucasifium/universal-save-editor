@@ -28084,9 +28084,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = Экран игры: лом. Скремблирование сохранения снимается и накладывается заново, а его контрольное значение остаётся корректным (записываются обе копии значения); остальная часть сохранения остаётся как есть. Проверено на публичном сохранении, в игре пока не проверялось. Steam Cloud восстанавливает старые сохранения поверх изменённых, поэтому отключите его для этой игры
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= Экран игры: настройки, моды и каждая цивилизация (человек или ИИ, чей сейчас ход); золото и карта находятся в упакованной части и не сопоставлены
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = Экран игры: уровень акулы, время игры и прогресс сюжета. Дополнительные данные сохранения после свойств остаются как есть. Проверено на публичном сохранении, в игре пока не проверялось. Steam Cloud может восстановить старые сохранения поверх изменённых
 

@@ -28098,9 +28098,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = Écran de jeu : ferraille. Le brouillage de la sauvegarde est défait puis refait et sa valeur de contrôle est maintenue valide (les deux copies de la valeur sont écrites) ; le reste de la sauvegarde est conservé. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu. Steam Cloud restaure les anciennes sauvegardes par-dessus celles modifiées, désactivez-le donc pour le jeu
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= Écran de jeu : réglages, mods et chaque civilisation (humaine ou IA, à qui le tour) ; l'or et la carte sont dans la partie compressée et ne sont pas cartographiés
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = Écran de jeu : niveau du requin, temps de jeu et progression de l'histoire. Les données supplémentaires de la sauvegarde après les propriétés sont conservées. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu. Steam Cloud peut restaurer d'anciennes sauvegardes par-dessus celles modifiées
 

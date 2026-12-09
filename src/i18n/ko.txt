@@ -28084,9 +28084,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = 게임 화면: 스크랩. 세이브의 스크램블을 해제했다가 다시 적용하며 검사값이 유효하게 유지됩니다(값의 두 사본 모두 기록). 세이브의 나머지는 그대로 유지합니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Steam 클라우드는 편집한 세이브 위에 이전 세이브를 복원하므로 이 게임에서는 끄세요
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= 게임 화면: 설정, 모드, 각 문명(인간 또는 AI, 현재 차례 여부). 골드와 지도는 압축된 부분에 있어 아직 매핑되지 않았습니다
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = 게임 화면: 상어 레벨, 플레이 시간, 스토리 진행도. 속성 뒤에 있는 세이브의 추가 데이터는 그대로 유지합니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Steam 클라우드가 편집한 세이브 위에 이전 세이브를 복원할 수 있습니다
 
