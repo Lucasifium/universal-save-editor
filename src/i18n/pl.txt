@@ -38753,6 +38753,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= Strzały i bełty
+
+Potions and food
+= Mikstury i jedzenie
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= Można zmienić złoto i liczbę każdego noszonego przedmiotu. Umiejętności i atutów nie można tu zmienić.
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= Ile sztuk każdego przedmiotu nosi postać. Przedmioty bez nazwy (broń, pancerze, książki, przedmioty z modów) są pokazywane pod numerem przedmiotu z gry. Przedmioty fabularne są pokazywane, ale nie można ich zmienić.
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= Przedmiotów, złota i umiejętności nie da się odczytać w tym zapisie, więc nie można ich tu zmienić; można je zmienić konsolą gry.
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= Można edytować statystyki i zmienne globalne (czas gry, liczniki dni…).
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= Poziom jest zmieniany w samej postaci (gra ponownie przelicza potrzebne doświadczenie).
+
 Game year
 = Rok w grze
 
@@ -38826,3 +38849,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = Ten świat Terrarii został zapisany przez wersję starszą niż 1.4 (wersja pliku {0}), dlatego jest pokazany jako hex. Wczytaj świat w obecnej wersji gry i pozwól grze raz go zapisać; potem otworzy się na ekranie gry.
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= Ten zapis jest za duży, by otworzyć go w całości przy wolnej pamięci tego komputera, więc odczytywane i edytowane są tylko kredyty gracza; reszta pliku zostaje dokładnie taka, jaka jest.

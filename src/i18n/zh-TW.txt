@@ -38802,6 +38802,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= 箭矢和弩箭
+
+Potions and food
+= 藥水和食物
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= 可以變更金幣和攜帶的每種物品的數量。技能和天賦無法在此變更。
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= 角色攜帶的每種物品的數量。沒有名稱的物品（武器、護甲、書籍、模組物品）以遊戲的物品編號顯示。任務物品會顯示，但無法變更。
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= 此存檔中的物品、金幣和技能無法讀取，因此無法在此變更；可以用遊戲主控台變更。
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= 可以編輯統計資料和全域變數（遊戲時間、天數計數器等）。
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= 等級在角色本身中變更（遊戲會重新計算所需經驗）。
+
 Game year
 = 遊戲內年份
 
@@ -38875,3 +38898,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = 這個 Terraria 世界由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該世界，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= 此存檔太大，無法用這台電腦的可用記憶體完整開啟，因此只讀取和編輯玩家的信用點；檔案的其餘部分保持原樣。
