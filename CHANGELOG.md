@@ -5,6 +5,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Skyrim (original, Special and Anniversary Edition): gold and the number of each carried item can now be changed, with about 700 items named (materials, ingredients, potions, food, arrows) and the rest listed by item number; checked on public saves, not yet tried in the game
+- Borderlands 4: a Loot panel lists every piece of gear (backpack, equipped, lost loot machine, and the bank in `profile.sav`) by kind and level; change one item's level or bring all gear to the character's level (1 to 70), copy an item's code, or paste another code to swap the item. Not yet tried in the game
+- Salt and Sanctuary: characters above level 400 (the game goes up to 549) now open on the game screen
+- The Messenger: saves with Windows line endings now open on the game screen and keep their ending when written back
 - The note about an opened file (encrypted data, a battery or memory card save, an all-zero file and others) now shows in your language
 - An empty (0-byte) file, or a .json file that isn't valid JSON, now says so and why, with the line and column where the JSON breaks
 - The notes shown when a game's save opens (Sims, Kingdom Hearts III, Hogwarts Legacy, memory cards, Apollo console saves and about 55 more) are now in your language too
@@ -12,6 +15,12 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - Start page: when no saves are found, the Your games card no longer repeats the Open a file… button; Search everything suggests short names when nothing is found
 - Find my game's saves: when no game matches, an "ask for this game" link opens a request with the name you typed
 - New game screens: Dragon Age II (money, level, experience, attributes, unspent points, friendship and rivalry, backpack stacks of Hawke and the companions) and GreedFall (gold, experience, attribute levels, skill points and inventory stacks); both checked on public saves, not yet tried in the game
+- Game screens: lists of items and materials are in A to Z order, short lists no longer show a filter box, the "/ 99" limit after a field no longer runs into the next column's names, play time isn't shown twice in a game's header, and long header notes are easier to read
+- In a small window the Find on this screen box moves to its own line instead of being cut off, and Preferences scrolls instead of running off the window
+- "Couldn't open …" now says in your language when the file isn't there or can't be read; Fallout 4 and Skyrim game-time labels, the hex view's "Selected" line and Elden Ring / Dark Souls notes are translated where some words were still English
+- Backup space no longer shows "0 bytes in all: 0 backups of 0 saves" when there are no backups
+- Kingdom Rush and Kingdom Rush Frontiers: a save without a gems entry (the Frontiers PC version) now opens on the game screen
+- Phasmophobia: an older save that keeps its experience as myTotalExp now opens on the game screen
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10

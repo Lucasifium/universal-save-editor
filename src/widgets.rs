@@ -489,6 +489,24 @@ pub fn real_cap(opts: &EditOpts, ptr: &str) -> Option<(Value, Value)> {
     opts.tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))
 }
 
+/// The limit shown faintly after a field's box ("9,999"), with its value: none for a type's own
+/// range or an on/off field kept as 0 or 1. Screens that lay out columns of fields measure it.
+pub fn cap_shown(tree: Option<&crate::tree::TreeDoc>, ptr: &str) -> Option<(Value, String)> {
+    let (lo, hi) = tree.and_then(|t| t.range(ptr)).filter(|(lo, hi)| !crate::number_input::is_type_range(lo, hi))?;
+    if !hi.as_f64().is_some_and(|h| h > 1.0) || crate::number_input::is_bit_width(&lo, &hi) {
+        return None;
+    }
+    let text = match &hi {
+        // A whole-number limit of a decimal field reads like any other ("/ 9,999,999").
+        Value::Number(h) if h.as_f64().is_some_and(|f| f.fract() == 0.0 && f.abs() < 1e15) && !(h.is_i64() || h.is_u64()) => {
+            number_shown(&serde_json::Number::from(h.as_f64().unwrap_or_default() as i64))
+        }
+        Value::Number(h) => number_shown(h),
+        other => display(other),
+    };
+    Some((hi, text))
+}
+
 /// How a number reads in a box that is not being typed in: whole numbers from 10,000 up with
 /// their digits grouped by the interface language's separator. Display only.
 pub fn number_shown(n: &serde_json::Number) -> String {
@@ -683,11 +701,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
             // the value to it. Not in tight tables or on a phone-width screen, and not for on/off
             // fields kept as 0 or 1.
             if !COMPACT.with(|c| c.get()) && ui.ctx().screen_rect().width() >= 520.0 {
-                if let Some((_, hi)) = real_cap(opts, id_src).filter(|(lo, hi)| hi.as_f64().is_some_and(|h| h > 1.0) && !crate::number_input::is_bit_width(lo, hi)) {
-                    let text = match &hi {
-                        Value::Number(h) => number_shown(h),
-                        other => display(other),
-                    };
+                if let Some((hi, text)) = cap_shown(opts.tree, id_src) {
                     let r = ui.add(egui::Button::new(RichText::new(format!("/ {text}")).weak()).frame(false)).on_hover_text(trf("The most this field takes. Click to set it to {0}.", &[&text]));
                     let hi = same_kind(v, hi);
                     if r.clicked() && hi != *v {

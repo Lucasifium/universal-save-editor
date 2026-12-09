@@ -10779,6 +10779,7 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 | [ChroniconSaveEditor (Chronicon character section offsets)](https://github.com/PowerCleanX/ChroniconSaveEditor) | PowerCleanX | MIT |
 | [Sword-Art-Online-FB-Inventory-Editor (save key, checksum recipe, slot checks and item names)](https://github.com/alfizari/Sword-Art-Online-FB-Inventory-Editor) | alfizari | Apache-2.0 |
 | [Borderlands4SaveDataResigner (Borderlands 4 save encryption: key made from the Steam id, zlib stream and Adler-32 trailer; its sample saves used for checks only, not included)](https://github.com/mi5hmash/Borderlands4SaveDataResigner) | mi5hmash | MIT (layout facts, code reimplemented) |
+| [bl4 (Borderlands 4 item serial layout: Base85 alphabet, bit tokens, header fields, and the gear kind names by category id)](https://github.com/monokrome/bl4) | bl4 contributors | BSD-2-Clause (licence text below; layout reimplemented, kind names copied) |
 | [WukongMM (Black Myth: Wukong save layout: header checksum, XOR key and field numbers, bag list layout, English item names and carry limits shown in its screenshots; its sample saves used for checks only, not included)](https://github.com/aloneGtz/WukongMM) | WukongMM contributors | MIT (layout facts, code reimplemented) |
 | [black-myth-wukong-achievement-tracker (Black Myth: Wukong spirit, curio, gourd, vessel and soak names by game table id)](https://github.com/nitingururajk/black-myth-wukong-achievement-tracker) | Nitin | MIT (names only, no code used) |
 | [GothicSaveEditor (reader of the SAVEDAT.SAV script variables)](https://github.com/FlyCrafting/GothicSaveEditor) | FlyCrafting, AnImperialMan | MIT |
@@ -10839,3 +10840,34 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## Metal Gear Solid V save variable names
 
 `src/fmt/mgsv_vars.txt` is a list of the names of MGSV save variables (the game's own Lua variable names), used to name hashed fields. The file encryption, container layout and the name hash (CityHash64-based StrCode32) were worked out independently from the game's saves and public format descriptions.
+
+## Borderlands 4 gear kinds
+
+The gear kind names in `src/fmt/bl4_serial.rs` and the serial layout it reads come from the bl4 project:
+
+```text
+BSD 2-Clause License
+
+Copyright (c) 2025 bl4 Contributors
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```

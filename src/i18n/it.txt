@@ -2985,8 +2985,8 @@ SMG ammo
 Sniper ammo
 = Munizioni fucile di precisione
 
-A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= Un salvataggio di personaggio (1.sav, 2.sav …) da Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Aprilo dalla sua cartella così da poter trovare l'account che lo sblocca. Contanti, Eridium, livello, munizioni e punti abilità; gli oggetti e il resto sono nell'Albero.
+A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
+= Un salvataggio di personaggio (1.sav, 2.sav …) da Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Aprilo dalla sua cartella così da poter trovare l'account che lo sblocca. Contanti, Eridium, livello, munizioni e punti abilità, e ogni pezzo di equipaggiamento con tipo e livello; il resto è nell'Albero.
 
 # game screens (translation audit)
 
@@ -27386,8 +27386,8 @@ Game screen: cash (in cents), data clusters, respect level and respect; the save
 Game screen: cash and the crib stash (in cents), respect level and respect, stunt jumps, barnstorms and difficulty; the save's checksum (CRC-32) is rewritten. Checked on public saves, not yet tried in the game
 = Schermata del gioco: contanti e scorta della casa (in centesimi), livello di rispetto e rispetto, salti acrobatici, barnstorm e difficoltà; il checksum (CRC-32) del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
-= Schermata del gioco: contanti, Eridium, livello ed esperienza, specializzazione, punti abilità da spendere, tempo di gioco e munizioni per ogni salvataggio di personaggio. Il salvataggio viene sbloccato con l'account Steam trovato nella sua cartella e compresso di nuovo al salvataggio. Verificato su salvataggi di esempio pubblici, non ancora provato nel gioco
+Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
+= Schermata del gioco: contanti, Eridium, livello ed esperienza, specializzazione, punti abilità da spendere, tempo di gioco e munizioni per ogni salvataggio di personaggio. Inoltre ogni pezzo di equipaggiamento nello zaino, nella macchina del bottino perduto e nella banca per tipo e livello, con il livello da cambiare (l'equipaggiamento indossato in entrambi i punti in cui il salvataggio lo tiene) e il codice dell'oggetto da copiare o sostituire. Il salvataggio viene sbloccato con l'account Steam trovato nella sua cartella e compresso di nuovo al salvataggio. Verificato su salvataggi di esempio pubblici, non ancora provato nel gioco
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades. Checked on a public save, not yet tried in the game
 = Schermata del gioco: contanti, munizioni e raggio di ogni strumento, potenziamenti di danno e dimensione. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -29355,8 +29355,8 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Un file personaggio. In una cartella di salvataggi il gioco carica il giocatore dal .sav: apri quello (player.bic viene aggiornato insieme).
 
-A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= Un salvataggio personaggio (1.sav, 2.sav …) da Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Aprilo dalla sua cartella, così si può trovare l'account che lo sblocca. Contanti, Eridium, livello, munizioni e punti abilità; gli oggetti e il resto sono nell'Albero.
+A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
+= Un salvataggio personaggio (1.sav, 2.sav …) da Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Aprilo dalla sua cartella, così si può trovare l'account che lo sblocca. Contanti, Eridium, livello, munizioni e punti abilità, e ogni pezzo di equipaggiamento con tipo e livello; il resto è nell'Albero.
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx come salvata nella mappa corrente. La descrizione del salvataggio nel menu Carica del gioco (salute, resina e munizioni) viene scritta quando il gioco salva, quindi mostra i vecchi numeri finché non salvi di nuovo.
@@ -32720,8 +32720,8 @@ Roster size
 = Dimensione della squadra
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= Schermata Gioco: punti scienza e durata delle stagioni temperate, delle siccità e delle maree nocive. Lo zip .timber viene aperto e ricompresso mantenendo il resto. Testato solo su file creati apposta (nessun salvataggio pubblico di un insediamento trovato), non ancora provato nel gioco
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= Schermata Gioco: punti scienza e durata delle stagioni temperate, delle siccità e delle maree nocive. Lo zip .timber viene aperto e ricompresso mantenendo il resto. Aperto e riscritto su due insediamenti pubblici del 2021 (nessun salvataggio della versione attuale del gioco trovato), non ancora provato nel gioco
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber da Documents\Timberborn\Saves\<settlement> (uno zip; world.json viene modificato e il resto resta com'è). Punti scienza e durata delle stagioni in giorni. Scorte, castori e mappa restano nell'Albero. Conserva l'originale: un salvataggio potrebbe non caricarsi dopo un aggiornamento del gioco. Chiudi prima il gioco.
@@ -38247,6 +38247,12 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = Questo salvataggio non ha dati dei fasci del Centro Comunitario, quindi non c'è nulla da completare.
 
+Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
+= Il livello va da 1 a {0} (il limite dalla versione 1.10 del gioco); parti e valori dell'oggetto restano come sono, e un oggetto equipaggiato cambia in entrambi i punti in cui il salvataggio lo tiene. Copia mette il codice dell'oggetto (@Ug…) negli appunti; incolla un altro codice nella casella per mettere quell'oggetto nello slot. Un codice può contenere equipaggiamento che il gioco non creerebbe, quindi incolla solo codici di cui ti fidi.
+
+Lost loot
+= Bottino perduto
+
 # src/formats.rs (notes about the opened file)
 
 This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
@@ -38539,3 +38545,30 @@ Misc stats and global variables (game time, day counters…) can be edited.
 
 The level is changed in the character itself (the game recalculates the experience needed).
 = Il livello viene cambiato nel personaggio stesso (il gioco ricalcola l'esperienza necessaria).
+
+Game year
+= Anno di gioco
+
+Game month
+= Mese di gioco
+
+Game day
+= Giorno di gioco
+
+Game hour
+= Ora di gioco
+
+from
+= da
+
+value
+= valore
+
+Selected: 0x{0}
+= Selezionato: 0x{0}
+
+there is no file there (it may have been moved, renamed or deleted)
+= lì non c'è nessun file (forse è stato spostato, rinominato o eliminato)
+
+this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
+= questo programma non ha il permesso di leggerlo (controlla i permessi del file o chiudi il gioco o il programma che lo usa)
