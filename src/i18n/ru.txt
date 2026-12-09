@@ -38891,3 +38891,15 @@ Misc
 
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = Сколько каждого предмета несёт персонаж. Стопка с состоянием или другими подробностями (большинство оружия и брони) показана, но изменить её нельзя, как и ключи. Предметы без названия показаны по номеру предмета в игре.
+
+Add perks
+= Добавить способности
+
+perk name
+= название способности
+
+The rank of each perk the character has. A perk with several ranks can be raised to its top rank.
+= Ранг каждой способности персонажа. Способность с несколькими рангами можно поднять до высшего.
+
+Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
+= Обычные способности, которых у персонажа ещё нет. Выберите «Add» и сохраните: способность добавится с рангом 1. Требования к уровню и S.P.E.C.I.A.L. не проверяются. В игре ещё не проверено, поэтому сохраните резервную копию, которую делает редактор.

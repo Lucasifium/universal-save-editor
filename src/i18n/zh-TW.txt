@@ -38942,3 +38942,15 @@ Misc
 
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = 角色攜帶的每種物品的數量。帶有耐久或其他細節的一組物品（大多數武器和護甲）會顯示但不能更改，鑰匙也一樣。沒有名稱的物品以遊戲的物品編號顯示。
+
+Add perks
+= 新增技能
+
+perk name
+= 技能名稱
+
+The rank of each perk the character has. A perk with several ranks can be raised to its top rank.
+= 角色擁有的每個技能的等級。有多個等級的技能可以提升到最高等級。
+
+Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
+= 角色還沒有的一般技能。選擇「Add」並儲存，技能會以 1 級加入角色。不檢查等級和 S.P.E.C.I.A.L. 要求。尚未在遊戲中試過，請保留編輯器建立的備份。

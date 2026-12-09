@@ -38892,3 +38892,15 @@ Misc
 
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = Wie viele von jedem Gegenstand die Figur trägt. Ein Stapel mit Zustand oder anderen Details (die meisten Waffen und Rüstungen) wird angezeigt, lässt sich aber nicht ändern, ebenso wenig Schlüssel. Gegenstände ohne Namen werden mit der Gegenstandsnummer des Spiels angezeigt.
+
+Add perks
+= Vorteile hinzufügen
+
+perk name
+= Name des Vorteils
+
+The rank of each perk the character has. A perk with several ranks can be raised to its top rank.
+= Der Rang jedes Vorteils der Figur. Ein Vorteil mit mehreren Rängen lässt sich bis zum höchsten Rang anheben.
+
+Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
+= Reguläre Vorteile, die die Figur noch nicht hat. Wählen Sie „Add“ und speichern Sie; der Vorteil kommt mit Rang 1 zur Figur. Stufen- und S.P.E.C.I.A.L.-Voraussetzungen werden nicht geprüft. Noch nicht im Spiel ausprobiert, behalten Sie also die Sicherung, die der Editor anlegt.
