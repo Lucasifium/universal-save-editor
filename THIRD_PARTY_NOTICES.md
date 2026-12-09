@@ -257,6 +257,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [jomini (Paradox binary save layout: lexeme ids, number encodings, the `SAV` header and Europa Universalis V's string table)](https://github.com/rakaly/jomini) | Nick Babcock | MIT |
 | [CEParser (field ids for the Europa Universalis IV, Hearts of Iron IV and Crusader Kings II values the game screens show)](https://github.com/wbudz/CEParser) | Witold Budziszewski | MIT |
 | [Kingdom Save Editor (Final Fantasy VII Remake item names, inventory layout; Persona 5 Royal Persona, skill and trait names)](https://github.com/Xeeynamo/KingdomSaveEditor) | Luciano Ciccariello and contributors | GPL-3.0-or-later |
+| [P5RSaveEditor (Persona 5 Royal English item names, item lists, Confidant and social stat layout)](https://github.com/e7mi/P5RSaveEditor), item data from [change-of-heart](https://github.com/j0nnyDiGITAL/change-of-heart) | P5R Save Editor contributors; j0nny DiGITAL | MIT |
 | [FF7 Rebirth Save Editor (Final Fantasy VII Rebirth item IDs, names and inventory types; facts only, no code)](https://ff-7-rebirth-save-editor.vercel.app/) | its author | facts only (file layouts, ids and names), credited |
 | [PotionCraft_save_decoder (Potion Craft .pcsave encoding and key)](https://github.com/Varisox137/PotionCraft_save_decoder) | Varisox137 | MIT |
 | [World-War-Z-Save-Editor (World War Z profile file key)](https://github.com/Chase-Simmons/World-War-Z-Save-Editor) | Chase-Simmons | MIT |
