@@ -323,6 +323,8 @@ enum Field {
     /// Fallout 4 caps: the plain stack's count in the player's change form, and how many
     /// caps the other stacks hold (the game shows the sum).
     Caps { at: usize, others: i32 },
+    /// A whole number kept as a float in the player's change form (Fallout 4 S.P.E.C.I.A.L.).
+    Special { at: usize },
 }
 
 /// The player's reference change form, unpacked.
@@ -368,6 +370,13 @@ impl Backend for BethBackend {
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
                 }
+                Field::Special { at } => {
+                    let n = crate::tree::int_in(v, 1, 100, "This value")? as f32;
+                    let p = self.player.as_ref().ok_or("no item list")?;
+                    let data = player.get_or_insert_with(|| p.data.clone());
+                    data[at..at + 4].copy_from_slice(&n.to_le_bytes());
+                    continue;
+                }
                 Field::I32(at) => (at, (crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value")? as i32).to_le_bytes()),
                 Field::F32(at) => (at, (v.as_f64().ok_or("expected a number")? as f32).to_le_bytes()),
                 Field::Level { body_at, header_at } => {
@@ -399,6 +408,7 @@ impl Backend for BethBackend {
             Field::Level { .. } => crate::tree::int_in(v, 1, 32767, "The level").map(|_| ()),
             Field::Caps { others, .. } => crate::tree::int_in(v, i128::from(others), i32::MAX as i128, "Caps").map(|_| ()),
             Field::Count { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "The count").map(|_| ()),
+            Field::Special { .. } => crate::tree::int_in(v, 1, 100, "This value").map(|_| ()),
             Field::I32(_) => crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value").map(|_| ()),
             Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| "expected a number".into()),
         }
@@ -807,6 +817,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut gold = None;
     let mut player = player_form(&body, table);
     let mut fo4_list = false;
+    let mut special_map: Option<Map<String, Value>> = None;
     match player.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false)) {
         Some(Ok(Some(stacks))) if c.game == Game::Skyrim && !enderal => {
             let ids = form_ids(&body, table);
@@ -875,6 +886,36 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
                 fo4_list = true;
             }
+            // S.P.E.C.I.A.L. from the actor values, only when that list's experience is the
+            // total the header's level and progress add up to (Fallout 4 asks 200 + 75 per
+            // level before for each level).
+            let level = c.header.get("Level").and_then(Value::as_f64);
+            let progress = c.header.get("Experience").and_then(Value::as_f64);
+            let form = player.take().or_else(|| player_form(&body, table));
+            let special = form.as_ref().and_then(|p| achr::fallout4_special(&p.data)).filter(|(_, xp)| match (level, progress) {
+                (Some(l), Some(x)) if l >= 1.0 => {
+                    let l = l - 1.0;
+                    let total = 200.0 * l + 75.0 * l * (l - 1.0) / 2.0 + x;
+                    (f64::from(*xp) - total).abs() <= (total * 1e-6).max(1.0)
+                }
+                _ => false,
+            });
+            if let (Some((places, _)), Some(data)) = (special, form.as_ref().map(|p| &p.data)) {
+                let values = places.map(|at| f32::from_le_bytes([data[at], data[at + 1], data[at + 2], data[at + 3]]));
+                // Whole numbers the game can hold; anything else is left alone.
+                if values.iter().all(|v| v.fract() == 0.0 && (1.0..=100.0).contains(v)) {
+                    let mut map = Map::new();
+                    for ((name, at), v) in ["Strength", "Perception", "Endurance", "Charisma", "Intelligence", "Agility", "Luck"].into_iter().zip(places).zip(values) {
+                        editable.insert(format!("/S.P.E.C.I.A.L./{name}"), fields.len());
+                        fields.push(Field::Special { at });
+                        map.insert(name.into(), Value::from(v as i64));
+                    }
+                    special_map = Some(map);
+                }
+            }
+            if gold.is_some() || fo4_list || special_map.is_some() {
+                player = form;
+            }
         }
         _ => player = None,
     }
@@ -886,6 +927,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !items.is_empty() {
         root.insert("Items".into(), Value::Object(items));
     }
+    if let Some(m) = special_map.clone() {
+        root.insert("S.P.E.C.I.A.L.".into(), Value::Object(m));
+    }
     root.insert("Game time".into(), Value::Object(time));
     root.insert("Misc stats".into(), Value::Object(stats));
     root.insert("Global variables".into(), Value::Object(globals));
@@ -895,6 +939,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         Game::Fallout4 => "Fallout 4 save",
     };
     let has_items = player.is_some();
+    let has_special = special_map.is_some();
     let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
     use crate::i18n::tx;
@@ -902,7 +947,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if level_note {
         note.push(tx("The level is changed in the character itself (the game recalculates the experience needed)."));
     }
-    note.push(if fo4_list {
+    note.push(if fo4_list && has_special {
+        tx("Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.")
+    } else if has_special {
+        tx("Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.")
+    } else if fo4_list {
         tx("Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.")
     } else if has_items && c.game == Game::Fallout4 {
         tx("Caps can be changed. Items, SPECIAL and perks can't be changed here.")
@@ -1183,6 +1232,13 @@ mod tests {
                 let again = parse(&doc.to_bytes().unwrap()).unwrap();
                 assert_eq!(again.view, doc.view, "{}", p.display());
                 assert_eq!(again.view["Caps"], was + 5000);
+            }
+            if let Some(m) = doc.view.get("S.P.E.C.I.A.L.").and_then(Value::as_object).cloned() {
+                println!("   special {}", serde_json::to_string(&m).unwrap());
+                let mut edited = doc.clone();
+                edited.set("/S.P.E.C.I.A.L./Luck", Value::from(if m["Luck"] == 9 { 8 } else { 9 })).unwrap();
+                let again = parse(&edited.to_bytes().unwrap()).unwrap();
+                assert_eq!(again.view, edited.view, "{}", p.display());
             }
             if doc.view.get("Gold").is_none() && doc.view.get("Items").is_some() {
                 let sections: Vec<String> = doc.view["Items"].as_object().unwrap().iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();

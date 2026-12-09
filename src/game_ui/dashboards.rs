@@ -114,6 +114,12 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
     header.picker(ui);
     ui.add_space(6.0);
+    if cx.get("/S.P.E.C.I.A.L.").is_some() {
+        panel(ui, "S.P.E.C.I.A.L.", |ui| {
+            object_columns(ui, cx, "beth_special", "/S.P.E.C.I.A.L.", |k| crate::i18n::tr_any(k).to_string());
+            ui.weak(tr("The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game."));
+        });
+    }
     let mut parts = keys(cx, "/Items");
     // Tabs in a fixed order, the catch-all last.
     const ORDER: [&str; 13] = ["Weapons", "Ammo", "Aid", "Junk", "Misc", "Holotapes", "Keys", "Materials", "Ingredients", "Potions and food", "Arrows and bolts", "Quest items", "Other"];

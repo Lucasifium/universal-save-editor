@@ -39107,3 +39107,13 @@ Storehouse
 
 Other gear
 = Outro equipamento
+
+The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
+= Os valores próprios do personagem (livros e bobbleheads incluídos), de 1 a 100. Valores derivados como vida e capacidade de carga acompanham no jogo. Ainda não testado no jogo.
+
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
+= As tampinhas, o S.P.E.C.I.A.L. e a quantidade de cada item simples carregado podem ser alterados; itens com modificações, condição ou nome próprio, chaves e holofitas são apenas exibidos. As quantidades de itens e o S.P.E.C.I.A.L. ainda não foram testados no jogo. Vantagens não podem ser alteradas aqui.
+
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
+= As tampinhas e o S.P.E.C.I.A.L. podem ser alterados (S.P.E.C.I.A.L. ainda não testado no jogo). Itens e vantagens não podem ser alterados aqui.
+
