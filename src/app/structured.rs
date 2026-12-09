@@ -200,17 +200,20 @@ impl App {
     pub(super) fn game_find_box(&mut self, ui: &mut egui::Ui) {
         let id = egui::Id::new("game_find_box");
         let before = self.game_find.clone();
-        // Too little room left on the phone's tab line: the box goes on its own line.
-        // (In the phone's wrapping line, what is left of this row; the rest of a row on desktop.)
-        if narrow(ui) && ui.available_size_before_wrap().x < 110.0 {
-            ui.end_row();
-        }
-        let room = ui.available_size_before_wrap().x;
         // A phone has no Ctrl+F, and no room for the long hint.
         let hint = if narrow(ui) { tr("Find\u{2026}") } else { tr("Find on this screen  (Ctrl+F)") };
         // As wide as its hint (French and German cut it off at 200 px), within reason.
         let hint_w = ui.fonts(|f| f.layout_no_wrap(hint.to_string(), egui::TextStyle::Body.resolve(ui.style()), Color32::WHITE).size().x);
-        let w = (hint_w + 12.0).clamp(200.0, 320.0).min(room - 2.0 * ui.spacing().item_spacing.x - 12.0);
+        let want = (hint_w + 12.0).clamp(200.0, 320.0);
+        let pad = 2.0 * ui.spacing().item_spacing.x + 12.0;
+        // Too little room left after the tabs (a phone, or a small window): the box goes on a
+        // line of its own instead of being squeezed until its hint is cut off.
+        let need = if narrow(ui) { 110.0 } else { want + pad };
+        if ui.available_size_before_wrap().x < need && ui.available_size_before_wrap().x < ui.max_rect().width() - 1.0 {
+            ui.end_row();
+        }
+        let room = ui.available_size_before_wrap().x;
+        let w = want.min(room - pad);
         let r = ui.add(TextEdit::singleline(&mut self.game_find).id(id).hint_text(hint).desired_width(w));
         let r = widgets::named(r, egui::WidgetType::TextEdit, hint);
         if self.focus_game_find {

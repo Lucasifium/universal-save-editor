@@ -38516,3 +38516,30 @@ Vasco
 
 Dragon Age II
 = Dragon Age II
+
+Game year
+= Год в игре
+
+Game month
+= Месяц в игре
+
+Game day
+= День в игре
+
+Game hour
+= Час в игре
+
+from
+= от
+
+value
+= значение
+
+Selected: 0x{0}
+= Выбрано: 0x{0}
+
+there is no file there (it may have been moved, renamed or deleted)
+= там нет файла (возможно, его переместили, переименовали или удалили)
+
+this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
+= у программы нет прав на его чтение (проверьте права доступа к файлу или закройте игру или программу, которая его использует)
