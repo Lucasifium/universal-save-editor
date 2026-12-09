@@ -481,6 +481,46 @@ pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<Vec<P
     found
 }
 
+/// Skyrim's actor values list in the player's form, worked out from public saves: a
+/// counted run of (actor value index, 32-bit float), where the index is one byte stored as
+/// a sign-extended 32-bit number and the indices rise. It is the one such run holding the 18
+/// skills (indices 6 to 23); none or more than one means nothing is offered. Returns where
+/// each skill's float is, from One-handed to Enchanting.
+pub fn skyrim_skills(d: &[u8]) -> Option<[usize; 18]> {
+    let mut found = None;
+    for at in 0..d.len() {
+        let mut r = R { d, i: at };
+        let Ok(n) = r.vsval() else { continue };
+        if !(18..=255).contains(&n) {
+            continue;
+        }
+        let start = r.i;
+        let Some(list) = d.get(start..start + n as usize * 8) else { continue };
+        let mut skills = [usize::MAX; 18];
+        let mut last: Option<u8> = None;
+        let mut ok = true;
+        for (k, e) in list.chunks(8).enumerate() {
+            let pad = if e[0] < 0x80 { 0 } else { 0xFF };
+            let v = f32::from_le_bytes([e[4], e[5], e[6], e[7]]);
+            if e[1..4].iter().any(|&b| b != pad) || last.is_some_and(|l| e[0] <= l) || !v.is_finite() {
+                ok = false;
+                break;
+            }
+            last = Some(e[0]);
+            if (6..24).contains(&e[0]) {
+                skills[usize::from(e[0] - 6)] = start + k * 8 + 4;
+            }
+        }
+        if ok && skills.iter().all(|&a| a != usize::MAX) {
+            if found.is_some() {
+                return None;
+            }
+            found = Some(skills);
+        }
+    }
+    found
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -533,6 +573,28 @@ mod tests {
         let mut twice = d.clone();
         twice.extend_from_slice(&d);
         assert!(fallout4_perks(&twice, known).is_none());
+    }
+
+    #[test]
+    fn skyrim_skills_are_the_one_rising_value_list_with_all_eighteen() {
+        // Indices 0, 6..=23 and 0x85 (stored as 0xFFFFFF85), each with a float.
+        let mut d = vec![7u8, 7, 20 << 2];
+        for i in std::iter::once(0u8).chain(6..24).chain(std::iter::once(0x85)) {
+            let pad = if i < 0x80 { 0 } else { 0xFF };
+            d.extend_from_slice(&[i, pad, pad, pad]);
+            d.extend_from_slice(&f32::from(i.max(15)).to_le_bytes());
+        }
+        let places = skyrim_skills(&d).unwrap();
+        assert_eq!(places[0], 3 + 8 + 4);
+        assert_eq!(f32::from_le_bytes(d[places[17]..places[17] + 4].try_into().unwrap()), 23.0);
+        // Indices out of order: not the list.
+        let mut swapped = d.clone();
+        swapped.swap(3 + 8, 3 + 16);
+        assert!(skyrim_skills(&swapped).is_none());
+        // Two lists: nothing.
+        let mut twice = d.clone();
+        twice.extend_from_slice(&d);
+        assert!(skyrim_skills(&twice).is_none());
     }
 
     #[test]

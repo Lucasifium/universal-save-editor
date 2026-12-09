@@ -39245,3 +39245,18 @@ Bobbleheads
 The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
 = キャラクターが持つ本編の各パークのランク。雑誌の場合は読んだ号数です。すべての号が同じパークを上げる雑誌の号数だけを変更できます（ゲーム内では未確認）。アドオンのパークは表示されず、ここでパークを追加することはできません。
 
+Smithing
+= 鍛冶
+
+Enchanting
+= 付呪
+
+Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change. Not yet tried in the game.
+= 各スキルのレベル（15～100）。統計「Skill Increases」も合わせて変わります。キャラクターのレベルとパークポイントは変わりません。ゲーム内では未確認です。
+
+Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.
+= ゴールド、スキル、所持している各アイテムの数を変更できます（スキルはゲーム内で未確認）。パークはここでは変更できません。
+
+Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
+= スキルを変更できます（ゲーム内では未確認）。このセーブではアイテム、ゴールド、パークを読み取れません。
+

@@ -39165,3 +39165,18 @@ Bobbleheads
 The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
 = Ranga każdego atutu z podstawowej gry, który ma postać; w przypadku czasopisma – przeczytane numery. Zmienić można tylko liczbę numerów czasopisma, którego wszystkie numery podnoszą ten sam atut (jeszcze nie sprawdzono w grze). Atuty z dodatków nie są wymienione i nie można tu dodawać atutów.
 
+Smithing
+= Kowalstwo
+
+Enchanting
+= Zaklinanie
+
+Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change. Not yet tried in the game.
+= Poziom każdej umiejętności, od 15 do 100. Statystyka „Skill Increases” zmienia się razem z nim; poziom postaci i punkty atutów się nie zmieniają. Jeszcze nie sprawdzono w grze.
+
+Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.
+= Można zmienić złoto, umiejętności i liczbę każdego noszonego przedmiotu (umiejętności jeszcze nie sprawdzono w grze). Atutów nie można tu zmienić.
+
+Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
+= Można zmienić umiejętności (jeszcze nie sprawdzono w grze). Przedmiotów, złota i atutów nie da się odczytać w tym zapisie.
+
