@@ -28084,9 +28084,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = 게임 화면: 스크랩. 세이브의 스크램블을 해제했다가 다시 적용하며 검사값이 유효하게 유지됩니다(값의 두 사본 모두 기록). 세이브의 나머지는 그대로 유지합니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Steam 클라우드는 편집한 세이브 위에 이전 세이브를 복원하므로 이 게임에서는 끄세요
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= 게임 화면: 설정, 모드, 각 문명(인간 또는 AI, 현재 차례 여부). 골드와 지도는 압축된 부분에 있어 아직 매핑되지 않았습니다
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = 게임 화면: 상어 레벨, 플레이 시간, 스토리 진행도. 속성 뒤에 있는 세이브의 추가 데이터는 그대로 유지합니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다. Steam 클라우드가 편집한 세이브 위에 이전 세이브를 복원할 수 있습니다
 
@@ -39116,4 +39113,13 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = 캐릭터가 각 아이템을 몇 개 가지고 있는지입니다. 이름이 없는 아이템(방어구, 의류, 무기 개조 부품, 모드 아이템)은 게임의 아이템 번호로 표시됩니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시되지만 바꿀 수 없습니다.
+
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= 게임 화면: 설정, 모드, 각 문명(사람 또는 AI, 누구 차례인지, 금); 금은 압축된 게임 상태에 있으며 바뀌면 다시 압축됩니다(아직 게임에서 시험하지 않음); 신앙과 지도는 해석되지 않았습니다
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= 게임 설정과 문명입니다. 각 문명을 사람 플레이어나 AI에게 맡길 수 있고, 누구 차례인지 바꿀 수 있으며(핫시트와 Play Your Damn Turn 게임처럼), 각 문명의 금을 정할 수 있습니다(정수 금; 게임은 소수점을 가집니다). 압축된 게임 상태는 금이 바뀐 경우에만 다시 압축됩니다. 금 변경은 아직 게임에서 시험하지 않았습니다.
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= 문명을 사람이나 AI에게 맡기거나, 누구 차례인지 바꾸거나(핫시트나 클라우드 게임에서 누가 빠졌을 때), 금을 정할 수 있습니다. 신앙, 도시, 유닛은 세이브의 압축된 부분에 있으며 아직 해석되지 않았습니다.
 

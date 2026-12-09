@@ -821,9 +821,12 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
     panel(ui, "Civilizations", |ui| {
         // Wider than a phone: the table scrolls sideways instead of pushing the panel off the screen.
         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt("civ6_scroll").show_locked(ui, |ui| {
-            egui::Grid::new("civ6_grid").num_columns(6).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
-                for h in ["Civilization", "Leader", "Player", "Played by", "Their turn", "Alive"] {
-                    ui.strong(crate::i18n::tr_any(h));
+            let gold = civs.iter().any(|c| cx.get(&format!("{c}/Gold")).is_some());
+            egui::Grid::new("civ6_grid").num_columns(if gold { 7 } else { 6 }).striped(true).spacing([14.0, 6.0]).show(ui, |ui| {
+                for h in ["Civilization", "Leader", "Player", "Played by", "Their turn", "Alive", "Gold"] {
+                    if h != "Gold" || gold {
+                        ui.strong(crate::i18n::tr_any(h));
+                    }
                 }
                 ui.end_row();
                 for c in &civs {
@@ -843,11 +846,23 @@ pub fn civ6(ui: &mut Ui, cx: &mut GameCtx) {
                         Some(false) => tr("Defeated"),
                         None => "",
                     });
+                    if gold {
+                        let g = format!("{c}/Gold");
+                        if cx.get(&g).is_some() {
+                            cx.compact(ui, &g, 80.0);
+                        } else {
+                            ui.label("");
+                        }
+                    }
                     ui.end_row();
                 }
             });
         });
-        ui.weak(tr("Hand a civilisation to a human or the AI, or change whose turn it is \u{2014} for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet."));
+        if civs.iter().any(|c| cx.get(&format!("{c}/Gold")).is_some()) {
+            ui.weak(tr("Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet."));
+        } else {
+            ui.weak(tr("Hand a civilisation to a human or the AI, or change whose turn it is \u{2014} for hotseat or play-by-cloud games when someone drops out. Gold, faith, cities and units are in the packed part of the save, which isn't mapped yet."));
+        }
     });
     let mods: Vec<String> = match cx.get("/Mods") {
         Some(Value::Object(m)) => m.values().filter_map(|v| v.as_str().map(str::to_string)).collect(),

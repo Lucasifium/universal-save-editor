@@ -28175,9 +28175,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = ゲーム画面: スクラップ。セーブのスクランブルを解除して再び適用し、チェック値は有効に保たれます (値の 2 つのコピーの両方に書き込みます)。セーブのその他の部分はそのまま保たれます。公開セーブで確認済みですが、ゲームではまだ試していません。Steam Cloud は編集済みのセーブを古いセーブで上書きして復元するため、このゲームではオフにしてください
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= ゲーム画面: 設定、Mod、各文明 (人間か AI か、誰のターンか)。ゴールドとマップは圧縮された部分にあり、対応していません
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = ゲーム画面: サメのレベル、プレイ時間、ストーリーの進行状況。プロパティの後ろにあるセーブの追加データは保たれます。公開セーブで確認済みですが、ゲームではまだ試していません。Steam Cloud は編集済みのセーブを古いセーブで上書きして復元することがあります
 
@@ -39196,4 +39193,13 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = キャラクターが各アイテムをいくつ持っているかです。名前のないアイテム(防具、服、武器の改造パーツ、Mod のアイテム)はゲーム内のアイテム番号で表示されます。改造・状態・固有の名前があるアイテム、鍵、ホロテープは表示されますが変更できません。
+
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= ゲーム画面: 設定、Mod、各文明(人間か AI か、手番、ゴールド)。ゴールドは圧縮されたゲーム状態にあり、変更時に再圧縮されます(ゲーム内では未確認)。信仰とマップは未解析です
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= ゲームの設定と文明です。各文明を人間のプレイヤーか AI に任せられ、手番を変更でき(ホットシートや Play Your Damn Turn のゲームのように)、各文明のゴールドを設定できます(整数のゴールド。ゲームは端数を持ちます)。圧縮されたゲーム状態はゴールドを変えたときだけ再圧縮されます。ゴールドの変更はまだゲーム内で試していません。
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= 文明を人間か AI に任せる、手番を変える(ホットシートやクラウド対戦で誰かが抜けたとき)、またはゴールドを設定できます。信仰・都市・ユニットはセーブの圧縮部分にあり、まだ解析されていません。
 
