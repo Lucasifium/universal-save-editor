@@ -37093,17 +37093,41 @@ Game screen: the items in your inventory and every storage container (counts up 
 = Tela do jogo: os itens do seu inventário e de cada contêiner de armazenamento (quantidades até o tamanho da pilha, com Materiais de criação no máximo), o depósito dimensional, os marcos desbloqueados, a pesquisa do MAM, as receitas alternativas e as compras na loja AWESOME, e as lesmas de energia coletadas. Saves do Update 6 ao 1.2; verificado em saves públicos, ainda não testado no jogo
 
 # Kingdom Come: Deliverance II
+Melee weapons
+= Armas corpo a corpo
+
+Ranged weapons
+= Armas de longo alcance
+
+Clothing and armour
+= Roupas e armaduras
+
+Horse gear
+= Equipamento de cavalo
+
+Herbs
+= Ervas
+
+Food and potions
+= Comida e poções
+
+Dice and badges
+= Dados e emblemas
+
+Unknown items
+= Itens desconhecidos
+
 Groschen
 = Groschen
 
 Henry
 = Henry
 
-<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
-= <name>.whs em Saved Games\kingdomcome2\saves\playline<n>. Os groschen de Henry; o save é descompactado, alterado e compactado de novo, e sua verificação MD5 é refeita. Feche o jogo primeiro.
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen and everything he carries, by name and in groups; the counts of ammunition, herbs, food and potions and crafting materials can be changed. The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <name>.whs em Saved Games\kingdomcome2\saves\playline<n>. Os groschen de Henry e tudo o que ele carrega, por nome e em grupos; dá para mudar as quantidades de munição, ervas, comida e poções e materiais de criação. O save é descompactado, alterado e compactado de novo, e a verificação MD5 é refeita. Feche o jogo antes.
 
-Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
-= Tela do jogo: os groschen de Henry. O save é descompactado, alterado no lugar e compactado de novo, com a verificação MD5 refeita. Verificado em saves públicos, ainda não testado no jogo
+Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= Tela do jogo: os groschen de Henry e tudo o que ele carrega, por nome, com quantidades editáveis de munição, ervas, comida, poções e materiais de criação. O save é descompactado, alterado no lugar e compactado de novo, com a verificação MD5 refeita. Verificado em saves públicos, ainda não testado no jogo
 # src/game_ui/minecraft.rs
 
 Minecraft player
@@ -38212,6 +38236,212 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = Este save não tem dados de pacotes do Centro Comunitário, então não há nada para concluir.
+
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= Poços de invocação
+
+Colosseums
+= Coliseus
+
+Unlock base game summoning pools
+= Desbloquear os poços de invocação do jogo base
+
+Unlock Land of Shadow summoning pools
+= Desbloquear os poços de invocação da Terra das Sombras
+
+Unlock every colosseum
+= Desbloquear todos os coliseus
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= Um poço de invocação marcado fica ativado, e você pode invocar ajudantes ali. Os poços recebem o nome da área; o jogo não lhes dá nomes.
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= Um coliseu marcado fica desbloqueado para batalhas jogador contra jogador.
+
+Scadutree Blessing
+= Bênção da Árvore Scadu
+
+Revered Spirit Ash Blessing
+= Bênção das Cinzas Espirituais Reverenciadas
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Níveis de bênção de Shadow of the Erdtree: Árvore Scadu até 20 e Cinzas Espirituais Reverenciadas até 10. Só importam se você tiver a DLC.
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect ou STSDataWatcher da pasta de preferências do jogo (JSON simples; os números ficam guardados como texto). Maior Ascensão desbloqueada, vitórias e derrotas, sequências, andares subidos e tempo de jogo. Feito a partir das chaves documentadas do jogo; ainda não testado no jogo. Feche o jogo antes.
+
+Highest Ascension unlocked
+= Maior Ascensão desbloqueada
+
+Ascension
+= Ascensão
+
+Last Ascension played
+= Última Ascensão jogada
+
+Highest floor
+= Andar mais alto
+
+Floors climbed (total)
+= Andares subidos (total)
+
+Bosses killed
+= Chefes derrotados
+
+Highest score
+= Maior pontuação
+
+Best Daily Climb score
+= Melhor pontuação da Escalada Diária
+
+Fastest victory (seconds)
+= Vitória mais rápida (segundos)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSUnlockProgress da pasta de preferências do jogo (JSON simples; os números ficam guardados como texto). Nível de desbloqueio de cada personagem, e progresso e custo até o próximo desbloqueio. Feito a partir das chaves documentadas do jogo; ainda não testado no jogo. Feche o jogo antes.
+
+Ironclad unlock level
+= Nível de desbloqueio do Ironclad
+
+The Silent unlock level
+= Nível de desbloqueio do The Silent
+
+Defect unlock level
+= Nível de desbloqueio do Defect
+
+Watcher unlock level
+= Nível de desbloqueio do Watcher
+
+Ironclad
+= Ironclad
+
+The Silent
+= The Silent
+
+Defect
+= Defect
+
+Unlock level
+= Nível de desbloqueio
+
+Cost of the next unlock
+= Custo do próximo desbloqueio
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= profile.jkr da pasta de perfil do jogo (1, 2 ou 3). Totais da carreira, melhores partidas, e as partidas e vitórias de cada baralho em cada aposta. Edite os números que já estão no arquivo; uma aposta que um baralho nunca venceu não está nele. O jogo recalcula seus próprios totais de progresso, e as conquistas da Steam são ganhas jogando: nada aqui as concede. Feito a partir da descrição do arquivo do editor de Balatro de código aberto; ainda não testado no jogo. Feche o jogo antes.
+
+Rounds played
+= Rodadas jogadas
+
+Highest ante
+= Ante mais alto
+
+Hands played
+= Mãos jogadas
+
+Cards played
+= Cartas jogadas
+
+Cards discarded
+= Cartas descartadas
+
+Dollars earned
+= Dólares ganhos
+
+Dollars spent in shops
+= Dólares gastos em lojas
+
+Jokers sold
+= Coringas vendidos
+
+Vouchers bought
+= Vouchers comprados
+
+Best runs
+= Melhores partidas
+
+Highest round
+= Rodada mais alta
+
+Best hand score
+= Melhor pontuação de mão
+
+Most money
+= Mais dinheiro
+
+Boss blind streak
+= Sequência de Blinds chefe
+
+Decks
+= Baralhos
+
+White stake wins
+= Vitórias na aposta branca
+
+Red stake wins
+= Vitórias na aposta vermelha
+
+Green stake wins
+= Vitórias na aposta verde
+
+Black stake wins
+= Vitórias na aposta preta
+
+Blue stake wins
+= Vitórias na aposta azul
+
+Purple stake wins
+= Vitórias na aposta roxa
+
+Orange stake wins
+= Vitórias na aposta laranja
+
+Gold stake wins
+= Vitórias na aposta dourada
+
+Jokers used
+= Coringas usados
+
+Consumables used
+= Consumíveis usados
+
+Times used
+= Vezes usado
+
+Balatro collection
+= Coleção de Balatro
+
+Badge seen
+= Aviso visto
+
+Unlock and discover everything
+= Desbloquear e descobrir tudo
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= Marca cada entrada listada no arquivo como desbloqueada, descoberta e vista. As conquistas da Steam do jogo são ganhas jogando e isto não as concede.
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= Uma entrada marcada está desbloqueada e pode aparecer nas partidas e na loja.
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= Uma entrada marcada está descoberta e aparece na coleção em vez de um ponto de interrogação.
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= Uma entrada marcada já teve o aviso de "novo" visto, então o aviso some.
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= As entradas são os ids do próprio jogo (j_ coringas, v_ vouchers, b_ baralhos, c_ consumíveis, tag_ tags). Só aparecem as entradas que já estão no arquivo; o jogo acrescenta o resto ao salvar.
+
+# Lua table kind name
+
+Lua table
+= Tabela Lua
 
 Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
 = O nível vai de 1 a {0} (o limite desde a versão 1.10 do jogo); as peças e rolagens do item são mantidas, e um item equipado muda nos dois lugares em que o save o guarda. Copiar coloca o código do item (@Ug…) na área de transferência; cole outro código na caixa para colocar esse item no espaço. Um código pode conter equipamento que o jogo não criaria, então cole apenas códigos confiáveis.
