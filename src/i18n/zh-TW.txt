@@ -39157,3 +39157,12 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = 角色攜帶的每種物品的數量。沒有名稱的物品(護甲、服裝、武器改裝件、模組物品)以遊戲內物品編號顯示。帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶會顯示但無法修改。
 
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= 遊戲畫面:設定、模組和每個文明(人類或 AI、輪到誰、金幣);金幣位於壓縮的遊戲狀態中,修改後會重新壓縮(尚未在遊戲中試過);信仰和地圖未解析
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= 遊戲設定及其文明。每個文明可以交給人類玩家或 AI,可以更改輪到誰(如熱座和 Play Your Damn Turn 遊戲),並可設定每個文明的金幣(整數金幣;遊戲保留小數部分)。只有金幣改變時才會重新壓縮遊戲狀態。金幣修改尚未在遊戲中試過。
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= 可以把文明交給人類或 AI、更改輪到誰(熱座或雲端遊戲中有人退出時),或設定其金幣。信仰、城市和單位位於存檔的壓縮部分,尚未解析。
+

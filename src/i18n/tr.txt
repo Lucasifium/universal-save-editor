@@ -39105,3 +39105,12 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Karakterin her eşyadan kaç tane taşıdığı. Adı olmayan eşyalar (zırh, giysi, silah modları, modlardan gelen eşyalar) oyunun eşya numarasıyla gösterilir. Modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar gösterilir ama değiştirilemez.
 
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= Oyun ekranı: ayarlar, modlar ve her uygarlık (insan ya da yapay zekâ, sıranın kimde olduğu, altın); altın sıkıştırılmış oyun durumundadır ve değişince yeniden sıkıştırılır (henüz oyunda denenmedi); inanç ve harita çözülmedi
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= Oyunun ayarları ve uygarlıkları. Her uygarlık bir insan oyuncuya ya da yapay zekâya verilebilir, sıranın kimde olduğu değiştirilebilir (hotseat ve Play Your Damn Turn oyunlarındaki gibi) ve her uygarlığın altını ayarlanabilir (tam altın; oyun kesirleri tutar). Sıkıştırılmış oyun durumu yalnızca altın değiştiğinde yeniden sıkıştırılır. Altın henüz oyunda denenmedi.
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= Bir uygarlığı bir insana ya da yapay zekâya verin, sıranın kimde olduğunu değiştirin (biri ayrıldığında hotseat ya da bulut oyunları için) veya altınını ayarlayın. İnanç, şehirler ve birlikler kaydın sıkıştırılmış kısmında, henüz çözülmedi.
+
