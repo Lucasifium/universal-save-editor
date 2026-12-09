@@ -120,6 +120,8 @@ pub enum Layer {
     Ottd(fmt::ottd::Packed),
     /// Underrail `global.dat`: a 24-byte header kept as it is, then gzip around a .NET message.
     Underrail(fmt::underrail::Packed),
+    /// GreedFall `.fsav`: a 168-byte header and a trailing preview kept, gzip around a PSSG world.
+    GreedFall(fmt::greedfall::Packed),
     /// Star Wars Jedi: Fallen Order: the zlib-packed actor records behind the GVAS header.
     JediFo(fmt::jedi::Packed),
     Xz,
@@ -464,6 +466,7 @@ impl Layer {
             Layer::Grimrock(_) => "Legend of Grimrock save (GRIM header, zlib)".into(),
             Layer::Ottd(_) => "OpenTTD save compression".into(),
             Layer::Underrail(_) => "Underrail save (header and gzip)".into(),
+            Layer::GreedFall(_) => "GreedFall save (header, gzip and preview)".into(),
             Layer::JediFo(_) => "Jedi: Fallen Order actor records (zlib)".into(),
             Layer::Xz => "xz".into(),
             Layer::Mgsv { .. } => "Metal Gear Solid V save encryption".into(),
@@ -1117,6 +1120,7 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Grimrock(p) => fmt::grimrock::close(p, &data)?,
         Layer::Ottd(p) => fmt::ottd::close(p, &data)?,
         Layer::Underrail(p) => fmt::underrail::close(p, &data)?,
+        Layer::GreedFall(p) => fmt::greedfall::close(p, &data)?,
         Layer::JediFo(p) => fmt::jedi::close(p, &data)?,
         Layer::Prey { header } => fmt::prey::close(header, &data)?,
         Layer::SizedZlib => {
@@ -1601,6 +1605,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::underrail::maybe(data) {
         if let Some((p, inner)) = fmt::underrail::open(data) {
             return Some((Layer::Underrail(p), inner));
+        }
+    }
+    if fmt::greedfall::maybe(data) {
+        if let Some((p, inner)) = fmt::greedfall::open(data) {
+            return Some((Layer::GreedFall(p), inner));
         }
     }
     if fmt::ottd::maybe(data) {

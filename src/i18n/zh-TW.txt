@@ -38345,3 +38345,38 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = 找不到遊戲？
 
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= 遊戲畫面：主角與每位同伴的金幣、經驗、屬性等級與技能點，以及隊伍與主角背包的堆疊數量。存檔中的 gzip 區塊會先解壓縮再重新壓縮，檔頭與預覽圖維持不變。已在公開的後期存檔上檢查，尚未在遊戲中試過
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= 遊戲畫面：霍克與每位同伴的金錢、等級、經驗、屬性、未使用的屬性點與能力點、友誼與競爭值，以及背包的堆疊數量。已在同一輪遊玩的公開存檔上檢查，尚未在遊戲中試過
+
+Party inventory
+= 隊伍背包
+
+savegame.das (and <number>.das auto saves)
+= savegame.das（以及 <編號>.das 自動存檔）
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= 位於 Documents\\GreedFall 的存檔檔案（.fsav）。主角與每位同伴的金幣、經驗、屬性等級與技能點，以及隊伍與主角背包的堆疊數量。儲存時會重寫檔案的兩個 gzip 區塊與檔頭。請先關閉遊戲並保留備份。尚未在遊戲中試過；修改經驗可能不會獲得升級所給的點數。
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II

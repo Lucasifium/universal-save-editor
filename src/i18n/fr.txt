@@ -38300,3 +38300,38 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Un jeu manque ?
 
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= Écran de jeu : or, expérience, niveaux d'attributs et points de compétence du héros et de chaque compagnon, et tailles des piles des inventaires du groupe et du héros. Les blocs gzip de la sauvegarde sont décompressés puis recompressés, l'en-tête et l'aperçu étant conservés. Testé sur des sauvegardes publiques de fin de jeu, pas encore essayé dans le jeu
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= Écran de jeu : argent, niveau, expérience, attributs et points d'attributs et de capacités non dépensés de Hawke et de chaque compagnon, amitié et rivalité, et tailles des piles du sac à dos. Testé sur des sauvegardes publiques d'une même partie, pas encore essayé dans le jeu
+
+Party inventory
+= Inventaire du groupe
+
+savegame.das (and <number>.das auto saves)
+= savegame.das (et les sauvegardes automatiques <numéro>.das)
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= Fichiers de sauvegarde (.fsav) de Documents\\GreedFall. Or, expérience, niveaux d'attributs et points de compétence du héros et de chaque compagnon, et tailles des piles des inventaires du groupe et du héros. Les deux blocs gzip et l'en-tête du fichier sont réécrits à l'enregistrement. Fermez d'abord le jeu et gardez la sauvegarde de secours. Pas encore essayé dans le jeu ; modifier l'expérience peut ne pas donner les points d'un gain de niveau.
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
