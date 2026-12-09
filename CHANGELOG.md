@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Nioh 2: every item and piece of gear is listed by name in groups (2,043 names); the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999), and weapons, armour, soul cores, tea sets and key items are shown. Checked on a public save, not yet tried in the game
 - Grand Theft Auto: San Andreas: the collectible counters and garage cars now show on the game screen (they were only in the Advanced tab)
 - The Sims 4: a save with many households picks them from a drop-down with a search box instead of rows of tabs above the page; any game screen with more than 12 choices does the same
 - Skyrim, Fallout 3 and New Vegas inventories are in A to Z order, and the last few Skyrim statistics have readable names

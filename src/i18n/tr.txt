@@ -36410,8 +36410,8 @@ Close the game first. Edit offline only: Nioh 2 has online play, and edited valu
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Oyun ekranı: amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Kayıt çözülür ve yeniden şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
-= Documents\KoeiTecmo\NIOH2\Savedata\<kimlik>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<kimlik>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Ayrıca her eşya adıyla: sarf malzemeleri, demircilik malzemeleri ve cephanenin sayısı değiştirilebilir (1 ile 9.999 arası); silahlar, zırhlar, ruh çekirdekleri ve diğer eşyalar listelenir. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
 
 Amrita
 = Amrita
@@ -39084,3 +39084,12 @@ World's game mode
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = Yalnızca her yığındaki sayı değiştirilebilir; boş yuvalar boş kalır. Çoğu yığın 64'e kadar, bazıları (yumurta, kartopu, ender incisi, tabela) 16'ya kadar, aletler ve zırhlar 1 alır. Kaydettiğinizde dünyanın veritabanı .mcworld içinde yeniden yazılır; düzenlenen .mcworld'ü oyuna içe aktarın. Henüz oyunda denenmedi.
 
+# data/games/nioh-2.toml (items)
+Smithing materials
+= Demircilik malzemeleri
+
+Soul cores
+= Ruh çekirdekleri
+
+Tea sets
+= Çay takımları
