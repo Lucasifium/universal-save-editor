@@ -36406,8 +36406,8 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 먼저 게임을 종료하세요. 오프라인에서만 편집하세요. Nioh 2에는 온라인 플레이가 있어 편집한 값이 탐지될 수 있습니다. 저장 파일은 자동으로 복호화 및 다시 암호화됩니다.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= 게임 화면: 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 저장 파일은 복호화되고 다시 암호화됩니다. 오프라인에서만 편집하세요. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 게임 화면: 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 모든 아이템을 이름으로 표시하며, 소모품, 대장장이 재료, 탄약의 개수를 바꿀 수 있습니다. 저장 파일은 복호화되고 다시 암호화됩니다. 오프라인에서만 편집하세요. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
 = Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00의 SAVEDATA.BIN. 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 또한 모든 아이템을 이름으로 보여 줍니다. 소모품, 대장장이 재료, 탄약 개수는 바꿀 수 있고(1~9,999), 무기, 방어구, 혼대, 기타 아이템은 목록으로만 나옵니다. 오프라인에서만 편집하고 먼저 게임을 종료하세요.
