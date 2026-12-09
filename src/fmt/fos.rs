@@ -11,6 +11,7 @@
 //! from the NVForever project's clean-room save notes (facts only) and xEdit's save
 //! definitions (facts only), checked on real Fallout 3 and New Vegas saves.
 
+use super::bethesda::HeaderText;
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
@@ -84,14 +85,18 @@ impl Cur<'_> {
         Some(u32::from_le_bytes(v) as usize >> 2)
     }
     fn text(&mut self) -> Option<String> {
+        // Saves from localised games hold single-byte text; show it byte for byte.
+        Some(self.text_bytes()?.iter().map(|&b| b as char).collect())
+    }
+    /// A text field as stored (in the code page of the player's Windows).
+    fn text_bytes(&mut self) -> Option<Vec<u8>> {
         let n = u16::from_le_bytes(self.d.get(self.o..self.o + 2)?.try_into().ok()?) as usize;
         self.o += 2;
         self.pipe()?;
-        let s = self.d.get(self.o..self.o.checked_add(n)?)?;
+        let s = self.d.get(self.o..self.o.checked_add(n)?)?.to_vec();
         self.o += n;
         self.pipe()?;
-        // Saves from localised games hold single-byte text; show it byte for byte.
-        Some(s.iter().map(|&b| b as char).collect())
+        Some(s)
     }
 }
 
@@ -388,10 +393,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 struct Frame {
     fnv: bool,
     save_no: u32,
-    name: String,
-    karma_title: String,
+    /// Name, karma title and place as stored; shown through `bethesda::HeaderText`, which reads
+    /// Cyrillic and other code pages.
+    texts: HeaderText,
     level: u32,
-    place: String,
     played: String,
     plugins: Vec<String>,
     table: usize,
@@ -416,10 +421,11 @@ fn frame(d: &[u8]) -> Option<Frame> {
     }
     let (w, h) = (c.u32()? as usize, c.u32()? as usize);
     let save_no = c.u32()?;
-    let name = c.text()?;
-    let karma_title = c.text()?;
+    let name = c.text_bytes()?;
+    let karma_title = c.text_bytes()?;
     let level = c.u32()?;
-    let place = c.text()?;
+    let place = c.text_bytes()?;
+    let texts = HeaderText { fields: vec![("Name", name), ("Karma title", karma_title), ("Place", place)] };
     let played = c.text()?;
     if c.o != 0x0F + hs || w > 4096 || h > 4096 {
         return None;
@@ -471,20 +477,21 @@ fn frame(d: &[u8]) -> Option<Frame> {
         return None;
     }
     let player = player?;
-    Some(Frame { fnv, save_no, name, karma_title, level, place, played, plugins, table: o, fids, player, base, reps })
+    Some(Frame { fnv, save_no, texts, level, played, plugins, table: o, fids, player, base, reps })
 }
 
 fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     let f = frame(d)?;
     let perks = perk_list(d, &f);
-    let Frame { fnv, save_no, name, karma_title, level, place, played, plugins, fids, player, base, mut reps, .. } = f;
+    let Frame { fnv, save_no, texts, level, played, plugins, fids, player, base, mut reps, .. } = f;
 
     let mut b = Builder::new(d);
     b.info(&["Character", "Game"], if fnv { "Fallout: New Vegas" } else { "Fallout 3" });
-    b.info(&["Character", "Name"], name);
+    let auto = |k: &str| texts.get(k, 0).unwrap_or_default();
+    b.info(&["Character", "Name"], auto("Name"));
     b.info(&["Character", "Level"], level);
-    b.info(&["Character", "Karma title"], karma_title);
-    b.info(&["Character", "Place"], place);
+    b.info(&["Character", "Karma title"], auto("Karma title"));
+    b.info(&["Character", "Place"], auto("Place"));
     b.info(&["Character", "Play time"], played);
     b.info(&["Character", "Save number"], save_no);
 
@@ -641,7 +648,9 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
         b.ranged(&["Story numbers", "Reputation", &format!("{name} fame")], at, Kind::F32Int, 0, 10_000);
         b.ranged(&["Story numbers", "Reputation", &format!("{name} infamy")], at + 5, Kind::F32Int, 0, 10_000);
     }
-    Some(b.finish_with(KIND, Checksum::None, Some(add_perks)))
+    let mut doc = b.finish_with(KIND, Checksum::None, Some(add_perks));
+    doc.attach(std::sync::Arc::new(texts));
+    Some(doc)
 }
 
 #[cfg(test)]
@@ -657,15 +666,24 @@ pub(crate) mod tests {
         pipe(v);
     }
     fn text(v: &mut Vec<u8>, s: &str) {
+        text_bytes(v, s.as_bytes());
+    }
+    fn text_bytes(v: &mut Vec<u8>, s: &[u8]) {
         v.extend((s.len() as u16).to_le_bytes());
         pipe(v);
-        v.extend(s.as_bytes());
+        v.extend(s);
         pipe(v);
     }
 
     /// A small New Vegas-shaped save: a 1×1 screenshot, one plugin, the player's reference
     /// (experience, karma, caps) and the player's base form (S.P.E.C.I.A.L.).
     pub(crate) fn synthetic() -> Vec<u8> {
+        synthetic_named(b"Courier", b"Goodsprings")
+    }
+
+    /// The same save with the name and place stored as these bytes (a localised Windows
+    /// writes them in its own code page).
+    fn synthetic_named(name: &[u8], place: &[u8]) -> Vec<u8> {
         let mut h = vec![];
         u32p(&mut h, 48);
         h.extend([b'E', b'N', b'G', b'L', b'I', b'S', b'H']);
@@ -674,10 +692,10 @@ pub(crate) mod tests {
         for x in [1, 1, 7] {
             u32p(&mut h, x);
         }
-        text(&mut h, "Courier");
+        text_bytes(&mut h, name);
         text(&mut h, "Drifter");
         u32p(&mut h, 12);
-        text(&mut h, "Goodsprings");
+        text_bytes(&mut h, place);
         text(&mut h, "001.02.03");
         let mut d = b"FO3SAVEGAME".to_vec();
         d.extend((h.len() as u32).to_le_bytes());
@@ -757,6 +775,29 @@ pub(crate) mod tests {
             d[table_at + 4 * i..table_at + 4 * i + 4].copy_from_slice(&(*v as u32).to_le_bytes());
         }
         d
+    }
+
+    /// A save from a Russian Windows stores its name and place in Windows-1251: they read as
+    /// Cyrillic, the screen gets the bytes to show in another code page, and an edit leaves them
+    /// as they were.
+    #[test]
+    fn cyrillic_header_text_reads_and_is_kept() {
+        // "Иван" and "Гудспрингс" in Windows-1251.
+        let name = [0xC8, 0xE2, 0xE0, 0xED];
+        let place = [0xC3, 0xF3, 0xE4, 0xF1, 0xEF, 0xF0, 0xE8, 0xED, 0xE3, 0xF1];
+        let d = synthetic_named(&name, &place);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Character/Name"), Some(&Value::from("Иван")));
+        assert_eq!(doc.view.pointer("/Character/Place"), Some(&Value::from("Гудспрингс")));
+        let texts = doc.attachment().and_then(|a| a.downcast::<HeaderText>().ok()).expect("header text for the screen");
+        assert!(texts.needs_choice());
+        // Western (Windows-1252) reads the same bytes as accented Latin letters.
+        assert_eq!(texts.get("Name", 1).as_deref(), Some("Èâàí"));
+        assert_eq!(texts.get("Name", 2).as_deref(), Some("Иван"));
+        doc.set("/Character/Karma", Value::from(-40)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        assert!(out.windows(name.len()).any(|w| w == name) && out.windows(place.len()).any(|w| w == place));
     }
 
     #[test]
