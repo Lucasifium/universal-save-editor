@@ -194,8 +194,8 @@ fn loot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, cols: &[&str]
                 ui.label(format!("{}", i + 1));
                 for c in cols {
                     let p = format!("{base}/{i}/{}", pointer_escape(c));
-                    // An item code that can be replaced: Copy, and a box to paste another code in.
-                    if *c == "Code" && cx.can_edit(&p) {
+                    // Borderlands 4's item code: Copy, and a box to paste another code in.
+                    if *c == "Code" && id == "bl4_gear" && cx.can_edit(&p) {
                         ui.horizontal(|ui| {
                             if let Some(code) = cx.text(&p) {
                                 if ui.small_button(tr("Copy")).on_hover_text(&code).clicked() {
@@ -460,14 +460,26 @@ fn show_profile(ui: &mut Ui, cx: &mut GameCtx) {
     add_gear_panel(ui, cx, crate::i18n::tx("Add gear to the bank"), tr("Paste one or more codes, such as BL3(AwAAAAB…)"), crate::fmt::bl3_gear::import_codes, crate::i18n::tx("{0} item(s) will be put in the bank when you save."));
 }
 
-/// The profile's bank and lost loot SDU levels, side by side.
+/// The profile's bank and lost loot SDU levels: side by side, or one per row in a narrow
+/// window (a translated label can be long enough to push the pair past the edge).
 fn sdu_row(ui: &mut Ui, cx: &mut GameCtx) {
-    ui.horizontal_wrapped(|ui| {
-        for k in keys(cx, "/SDU upgrades") {
-            let p = join("/SDU upgrades", &k);
-            cx.label(ui, &k, &p);
+    let keys = keys(cx, "/SDU upgrades");
+    if ui.available_width() < 480.0 {
+        egui::Grid::new("bl_sdus").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+            for k in &keys {
+                cx.grid_row(ui, k, &join("/SDU upgrades", k), 56.0);
+            }
+        });
+        return;
+    }
+    ui.horizontal(|ui| {
+        for (i, k) in keys.iter().enumerate() {
+            if i > 0 {
+                ui.add_space(14.0);
+            }
+            let p = join("/SDU upgrades", k);
+            cx.label(ui, k, &p);
             cx.editor(ui, &p, 56.0);
-            ui.add_space(14.0);
         }
     });
 }
