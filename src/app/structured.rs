@@ -171,6 +171,34 @@ impl App {
         if tab(ui, tr("Advanced"), !on_game, false, tr("Every value and the full structure of the save, for anything this screen doesn't show")) {
             pick = Some(None);
         }
+        // Ctrl+PageDown / Ctrl+PageUp step through the tabs (Advanced last), like a browser's.
+        let step = ui.input_mut(|i| {
+            if i.consume_key(egui::Modifiers::COMMAND, egui::Key::PageDown) {
+                1
+            } else if i.consume_key(egui::Modifiers::COMMAND, egui::Key::PageUp) {
+                -1
+            } else {
+                0
+            }
+        });
+        if step != 0 && pick.is_none() {
+            if let Some((id, names)) = crate::game_ui::page_tabs(ui.ctx()) {
+                let cur = ui.ctx().data(|d| d.get_temp::<usize>(egui::Id::new(("game_sel", id.as_str())))).unwrap_or(0);
+                let at = if on_game { cur.min(names.len().saturating_sub(1)) } else { names.len() };
+                let to = (at as isize + step).rem_euclid(names.len() as isize + 1) as usize;
+                if to == names.len() {
+                    pick = Some(None);
+                } else {
+                    crate::game_ui::open_page(ui.ctx(), &id, to);
+                    pick = Some(Some(open.clone()));
+                }
+            } else {
+                let titles: Vec<String> = if list.is_empty() { vec![String::new()] } else { list.iter().map(|s| s.title.clone()).collect() };
+                let at = if !on_game { titles.len() } else { titles.iter().position(|t| *t == open).unwrap_or(0) };
+                let to = (at as isize + step).rem_euclid(titles.len() as isize + 1) as usize;
+                pick = Some(titles.get(to).cloned());
+            }
+        }
         // Testing aid, with SAVE_EDITOR_SHOT: SAVE_EDITOR_SHOT_TAB=n opens the nth tab (counting from 0; one past the last is Advanced).
         #[cfg(not(target_os = "android"))]
         if pick.is_none() && !list.is_empty() {

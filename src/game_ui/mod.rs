@@ -1327,7 +1327,25 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
             find_mark(ui, r.rect, title);
             if !subtitle.is_empty() {
                 let color = if long_subtitle { ui.visuals().text_color() } else { theme::fg(ui, accent) };
-                ui.label(RichText::new(&subtitle).size(crate::theme::size::BODY).color(color));
+                // A description longer than three lines would push the tiles out of sight on a
+                // small window: its first sentence shows, the rest behind "More" (like the note
+                // bar under the toolbar).
+                let lines = ui.fonts(|f| f.layout(subtitle.clone(), crate::theme::font(crate::theme::size::BODY), color, ui.available_width()).rows.len());
+                let first = subtitle.match_indices(". ").map(|(i, _)| i + 1).find(|&i| i >= 40 && i + 1 < subtitle.len());
+                match first.filter(|_| long_subtitle && lines > 3) {
+                    Some(cut) => {
+                        let id = egui::Id::new(("hero_more", title));
+                        let open = ui.data(|d| d.get_temp::<bool>(id)).unwrap_or(false);
+                        let shown = if open { subtitle.as_str() } else { &subtitle[..cut] };
+                        ui.label(RichText::new(shown).size(crate::theme::size::BODY).color(color));
+                        if crate::widgets::small_button(ui, if open { tr("Less") } else { tr("More") }).clicked() {
+                            ui.data_mut(|d| d.insert_temp(id, !open));
+                        }
+                    }
+                    None => {
+                        ui.label(RichText::new(&subtitle).size(crate::theme::size::BODY).color(color));
+                    }
+                }
             }
             if !side && !facts.is_empty() {
                 let line: Vec<String> = facts.iter().map(|(c, v, _)| format!("{c}: {v}")).collect();

@@ -39189,6 +39189,14 @@ Storehouse
 Other gear
 = 其他裝備
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= 物品、關鍵物品和儲存列出你的物品（物品、材料、鑰匙）：可更改物品或其數量（最多 999），或在末尾的空格中選一個物品來加入。武器、防具、護符和戰灰只計數，不可編輯。
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 等級由屬性得出，HP、FP 和耐力在遊戲載入時由屬性計算。在遊戲內存檔之前，載入畫面仍顯示舊等級。儲存前請關閉遊戲。要選擇其他角色欄位，請使用 工具 › 開啟此壓縮包中的其他檔案。
+
+Next / previous section of a game's screen
+= 遊戲畫面的下一個 / 上一個部分
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = 角色自身的數值(含書籍和搖頭娃娃加成),1 到 100。生命值和負重等衍生數值由遊戲隨之調整。尚未在遊戲中試過。
 
