@@ -194,6 +194,18 @@ fn loot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, cols: &[&str]
                 ui.label(format!("{}", i + 1));
                 for c in cols {
                     let p = format!("{base}/{i}/{}", pointer_escape(c));
+                    // An item code that can be replaced: Copy, and a box to paste another code in.
+                    if *c == "Code" && cx.can_edit(&p) {
+                        ui.horizontal(|ui| {
+                            if let Some(code) = cx.text(&p) {
+                                if ui.small_button(tr("Copy")).on_hover_text(&code).clicked() {
+                                    ui.ctx().copy_text(code);
+                                }
+                            }
+                            cx.compact(ui, &p, 150.0);
+                        });
+                        continue;
+                    }
                     if cx.can_edit(&p) {
                         ui.horizontal(|ui| cx.cell(ui, &p, if *c == "Level" { 56.0 } else { 24.0 }));
                         continue;
@@ -215,7 +227,7 @@ fn loot_table(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, cols: &[&str]
                     let text = match (c, &v) {
                         (&"Level", Some(v)) if v.as_i64() == Some(0) => "\u{2014}".to_string(),
                         (&"Quick slot", Some(v)) if v.as_i64() == Some(0) => tr("backpack").to_string(),
-                        (&"Rarity" | &"Slot", Some(Value::String(s))) => crate::i18n::tr_any(s).to_string(),
+                        (&"Rarity" | &"Slot" | &"Where", Some(Value::String(s))) => crate::i18n::tr_any(s).to_string(),
                         (&"Remove", _) => String::new(),
                         (_, Some(Value::Bool(b))) => if *b { tr("yes") } else { "" }.to_string(),
                         (_, Some(Value::String(s))) => s.clone(),
@@ -252,11 +264,15 @@ fn gear_levels(cx: &GameCtx, lists: &[&str]) -> Vec<String> {
 
 /// "All gear to level N": every gear level in `lists` set to the character's level.
 fn level_button(ui: &mut Ui, cx: &mut GameCtx, lists: &[&str], max: i64) {
+    level_button_at(ui, cx, lists, max, "/Character/Level");
+}
+
+fn level_button_at(ui: &mut Ui, cx: &mut GameCtx, lists: &[&str], max: i64, character_level: &str) {
     let ps = gear_levels(cx, lists);
     if ps.is_empty() {
         return;
     }
-    let lv = cx.int("/Character/Level").unwrap_or(1).clamp(1, max);
+    let lv = cx.int(character_level).unwrap_or(1).clamp(1, max);
     if super::quick_button(ui, trf("All gear to level {0}", &[&lv]), tr("Set the level of every piece of gear listed here to the character's level, as the game would make it drop now.")) {
         for p in ps {
             if cx.int(&p) != Some(lv) {
@@ -305,6 +321,21 @@ fn add_gear_panel(ui: &mut Ui, cx: &mut GameCtx, title: &str, hint: &str, check:
         }
         ui.data_mut(|d| d.insert_temp(sid, text));
         ui.weak(tr("Each code's check and version are tested before it's added. A code can still hold gear the game wouldn't make (another editor's parts), so only add codes you trust."));
+    });
+}
+
+/// Borderlands 4: the gear under the character screen (backpack, equipped copies, lost loot,
+/// and the bank in the profile), with each item's level and code.
+pub fn gear4(ui: &mut Ui, cx: &mut GameCtx) {
+    let n = cx.get("/Gear").and_then(Value::as_array).map_or(0, Vec::len);
+    if n == 0 {
+        return;
+    }
+    let max = crate::fmt::bl4_serial::MAX_LEVEL;
+    panel(ui, &trf("Loot ({0})", &[&n]), |ui| {
+        loot_table(ui, cx, "bl4_gear", "/Gear", &["Kind", "Level", "Where", "Equipped", "Code"]);
+        ui.horizontal_wrapped(|ui| level_button_at(ui, cx, &["/Gear"], max, "/state/experience/0/level"));
+        ui.weak(trf("Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.", &[&max]));
     });
 }
 
