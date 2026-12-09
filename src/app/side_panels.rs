@@ -232,6 +232,10 @@ impl App {
     // ------------------------------------------------------------ UI: hex
 
     pub(super) fn hex_side_panel(&mut self, ctx: &egui::Context) {
+        // An empty file has nothing to search or name: the hex tools would only get in the way.
+        if matches!(&self.doc, Some(Doc { content: Content::Binary(b), .. }) if b.is_empty()) {
+            return;
+        }
         let mut refine = false;
         let mut labels_changed = false;
         let mut byte_edit: Option<(usize, Vec<u8>)> = None;
@@ -395,7 +399,7 @@ impl App {
                     let inputs = if scanning { h.next_mode.inputs() } else { h.first_mode.inputs() };
                     if inputs > 0 {
                         ui.horizontal(|ui| {
-                            let hint = if inputs == 2 { "from" } else { "value" };
+                            let hint = if inputs == 2 { tr("from") } else { tr("value") };
                             let r = ui.add(TextEdit::singleline(&mut h.search_text).hint_text(hint).desired_width(110.0));
                             let mut enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
                             if inputs == 2 {
@@ -460,7 +464,7 @@ impl App {
 
                 theme::card(ui, |ui| {
                     ui.horizontal(|ui| {
-                        ui.label(crate::theme::panel_title(format!("Selected: 0x{:X}", h.selected)));
+                        ui.label(crate::theme::panel_title(trf("Selected: 0x{0}", &[&format!("{:X}", h.selected)])));
                         ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
                             crate::widgets::checkbox(ui, &mut h.big_endian, tr("Big-endian")).on_hover_text(tr("Most PC games use little-endian (unticked)"));
                         });

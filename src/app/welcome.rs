@@ -86,12 +86,8 @@ impl App {
                         if self.settings.favourites.iter().chain(self.settings.recent_games.iter()).any(|n| crate::games::GAMES.iter().any(|g| g.name == n)) {
                             ui.add_space(8.0);
                         }
-                        let (found, pick_file) = self.your_games(ui);
-                        if let Some(p) = found {
+                        if let Some(p) = self.your_games(ui) {
                             open = Some(p);
-                        }
-                        if pick_file {
-                            browse = Some(None);
                         }
                         if self.saves_found.is_some() {
                             ui.add_space(8.0);

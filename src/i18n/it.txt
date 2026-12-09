@@ -28949,9 +28949,6 @@ Narrow it down
 No differences. The saves hold the same values.
 = Nessuna differenza. I salvataggi contengono gli stessi valori.
 
-No saves of the games in the list were found in their usual places. Use Open a file… to pick a save yourself.
-= Nessun salvataggio dei giochi nell'elenco è stato trovato nelle posizioni consuete. Usa Apri un file… per scegliere tu stesso un salvataggio.
-
 Not saved: the Raw JSON text has an error. Fix it on the Raw JSON tab, then save.
 = Non salvato: il testo del JSON grezzo contiene un errore. Correggilo nella scheda JSON grezzo, poi salva.
 
@@ -32371,9 +32368,6 @@ Values on this save
 
 Find a menu command, a game, a recent file or a value on the open save. Up and Down pick a row, Enter runs it, Esc closes.
 = Trova un comando di menu, un gioco, un file recente o un valore nel salvataggio aperto. Su e Giù scelgono una riga, Invio la esegue, Esc chiude.
-
-Nothing found.
-= Nessun risultato.
 
 # values that hold other values
 list of {0}
@@ -38300,6 +38294,199 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Manca un gioco?
 
+
+# src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
+
+No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
+= Non sono stati trovati salvataggi nei posti soliti di questo computer. Se il tuo gioco li tiene altrove, usa Apri un file… qui sopra.
+
+Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
+= Nessun risultato. Prova con meno lettere o con un nome breve come bg3 o ff7.
+
+{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.
+= Salvataggio di {0} ({1}): i suoi checksum vengono riscritti al salvataggio, con i codici del suo file di patch Apollo.
+
+{0} ({1}) save: unpacked with the codes from its Apollo patch file, and packed again the same way when you save.
+= Salvataggio di {0} ({1}): estratto con i codici del suo file di patch Apollo e ricompresso allo stesso modo quando salvi.
+
+{0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
+= Salvataggio di {0} ({1}): decifrato con i codici del suo file di patch Apollo e ricompresso allo stesso modo quando salvi.
+
+The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
+= Salvataggio di The Sims 4: sono mostrati le famiglie, i loro soldi e i bisogni, le abilità, i tratti e i lavori di ogni Sim; soldi, bisogni e livelli di abilità vengono riscritti nei dati di gioco, salvati non compressi (il file cresce). Chiudi prima il gioco.
+
+The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
+= Salvataggio di The Sims 3: sono mostrati famiglie, soldi, Sim, punti ricompensa a vita e abilità; i dati di gioco vengono salvati non compressi (il file cresce). Chiudi prima il gioco.
+
+The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
+= Quartiere di The Sims 2: sono mostrati famiglie, soldi e Sim; le parti modificate vengono salvate non compresse. Chiudi prima il gioco.
+
+Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Salvataggio di Pathfinder: gruppo, soldi e intestazione sono mostrati insieme; le parti modificate vengono riscritte con i loro checksum.
+
+Baldur's Gate 3 save: the party summary is shown read-only.
+= Salvataggio di Baldur's Gate 3: il riepilogo del gruppo è mostrato in sola lettura.
+
+Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
+= Pacchetto di salvataggio Larian: i suoi dati di gioco vengono estratti qui e ricompressi, con il checksum del pacchetto, quando salvi.
+
+Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
+= Salvataggio di Civilization VII: estratto per te e ricompresso al salvataggio. Dove il salvataggio tiene oro e influenza dei giocatori in un punto noto, sono nell'Albero; qualsiasi altro numero si trova con la ricerca valori.
+
+Unreal save with a length in front: unpacked for you and packed again on save.
+= Salvataggio Unreal con una lunghezza davanti: estratto per te e ricompresso al salvataggio.
+
+Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
+= Salvataggio di Astroneer: estratto per te e ricompresso al salvataggio. Usa la ricerca valori per trovare un numero che conosci (ad esempio i tuoi Byte), poi modificalo.
+
+Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
+= Salvataggio di Remnant 2: estratto per te; il suo CRC-32 viene ricalcolato e viene ricompresso al salvataggio. Usa la ricerca valori per trovare un numero che conosci (ad esempio i tuoi rottami), poi modificalo.
+
+Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.
+= Salvataggio di Satisfactory: estratto per te e ricompresso al salvataggio. Usa la ricerca valori per trovare un numero che conosci, poi modificalo.
+
+Stoneshard save: unpacked for you; its MD5 is worked out again and it is packed again on save.
+= Salvataggio di Stoneshard: estratto per te; il suo MD5 viene ricalcolato e viene ricompresso al salvataggio.
+
+Stoneshard save: unpacked for you. Its checksum depends on the folder names (characters_v1\\character_N\\<save folder>\\data.sav) and didn't match here, so open the file from its own folder before saving.
+= Salvataggio di Stoneshard: estratto per te. Il suo checksum dipende dai nomi delle cartelle (characters_v1\character_N\<save folder>\data.sav) e qui non corrispondeva, quindi apri il file dalla sua cartella prima di salvare.
+
+No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.
+= Salvataggio di No Man's Sky: estratto per te con le chiavi mostrate per nome e ricompresso al salvataggio. Il file mf_ accanto viene allineato. Chiudi prima il gioco.
+
+Minecraft Dungeons save: decrypted for you and encrypted again on save.
+= Salvataggio di Minecraft Dungeons: decifrato per te e cifrato di nuovo al salvataggio.
+
+Final Fantasy Pixel Remaster save: decrypted for you (the character data kept as text inside it is opened too) and encrypted again on save.
+= Salvataggio di Final Fantasy Pixel Remaster: decifrato per te (vengono aperti anche i dati dei personaggi tenuti come testo all'interno) e cifrato di nuovo al salvataggio.
+
+The Long Dark save: its compressed levels are opened for you and packed again on save.
+= Salvataggio di The Long Dark: le sue zone compresse vengono aperte per te e ricompresse al salvataggio.
+
+Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.
+= Salvataggio di Attack on Titan 3: decifrato per te e cifrato di nuovo al salvataggio. Chiudi prima il gioco.
+
+LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.
+= Salvataggio di LEGO Batman: decifrato per te e cifrato di nuovo al salvataggio. Ogni file SaveSlot ha accanto un file BackupCopy; il gioco controlla la coppia, quindi modificali entrambi.
+
+Dreamcast VMU save: the file's CRC shows as zeros and is written again on save. Use the value search to find a number you know, and test the edit in the emulator.
+= Salvataggio VMU Dreamcast: il CRC del file appare come zeri e viene riscritto al salvataggio. Usa la ricerca valori per trovare un numero che conosci e prova la modifica nell'emulatore.
+
+{0}: the save's data is open without its header, and its CRC is worked out again on save. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: i dati del salvataggio sono aperti senza intestazione, e il suo CRC viene ricalcolato al salvataggio. Ogni gioco controlla i propri dati a modo suo, quindi usa la ricerca valori e prova la modifica nell'emulatore.
+
+{0}: the save's data is open without its header, with its block headers left out. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: i dati del salvataggio sono aperti senza intestazione, senza le intestazioni dei blocchi. Ogni gioco controlla i propri dati a modo suo, quindi usa la ricerca valori e prova la modifica nell'emulatore.
+
+{0}: the save's data is open without its header. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: i dati del salvataggio sono aperti senza intestazione. Ogni gioco controlla i propri dati a modo suo, quindi usa la ricerca valori e prova la modifica nell'emulatore.
+
+This {0} holds no saves.
+= Questo {0} non contiene salvataggi.
+
+{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: è aperto un salvataggio; Strumenti › Apri un altro file in questo archivio elenca gli altri. I suoi byte vengono riscritti dove erano, quindi il salvataggio mantiene la sua dimensione. Ogni gioco controlla i propri dati a modo suo, quindi usa la ricerca valori e prova la modifica nell'emulatore.
+
+{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.
+= {0}: è aperto il file del salvataggio. Viene ricompresso allo stesso modo al salvataggio; ogni gioco controlla i propri dati a modo suo, quindi prova la modifica nell'emulatore.
+
+Tools › Open another file in this archive lists the rest.
+= Strumenti › Apri un altro file in questo archivio elenca gli altri.
+
+It is signed again for the PS3 when you save.
+= Al salvataggio viene firmato di nuovo per PS3.
+
+PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
+= Memory card PlayStation 2: Strumenti › Apri un altro file in questo archivio elenca ogni file di ogni cartella di salvataggio. L'ECC della scheda viene riscritto al salvataggio; ogni gioco controlla i propri dati a modo suo, quindi prova la modifica nell'emulatore.
+
+PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= Memory card PlayStation: è aperto il primo salvataggio; Strumenti › Apri un altro file in questo archivio elenca gli altri. Ogni gioco controlla i propri dati a modo suo, quindi usa la ricerca valori e prova la modifica nell'emulatore.
+
+Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
+= Salvataggio di Kingdom Hearts III: decifrato per te; CRC e MD5 vengono ricalcolati e viene cifrato di nuovo al salvataggio.
+
+This looks like an encrypted Kingdom Hearts III save, but the Steam account that opens it wasn't found. Open it from its own folder (…\\KINGDOM HEARTS III\\Steam\\<Steam id>\\SaveGames), or type the 17-digit Steam id into Tools › Decrypt with password.
+= Sembra un salvataggio cifrato di Kingdom Hearts III, ma l'account Steam che lo apre non è stato trovato. Aprilo dalla sua cartella (…\KINGDOM HEARTS III\Steam\<Steam id>\SaveGames) o scrivi l'ID Steam di 17 cifre in Strumenti › Decifra con password.
+
+FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
+= Salvataggio di FANTASIAN Neo Dimension: è aperto uno slot, decifrato (Strumenti › Apri un altro file in questo archivio elenca gli altri). Viene cifrato di nuovo al salvataggio e gli altri slot restano com'erano.
+
+Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
+= Salvataggio di Dead Cells: checksum e compressione sono gestiti per te. I valori all'interno sono dati binari hxbit, quindi usa la ricerca valori per trovare oro o cellule.
+
+DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
+= Salvataggio di DOOM Eternal: decifrato con il tuo account Steam e cifrato di nuovo al salvataggio. game.details ha un checksum che l'editor non calcola, quindi modifica i valori in profile.bin. Chiudi prima il gioco e disattiva Steam Cloud per esso.
+
+Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.
+= Salvataggio di Shadow of War: decifrato con l'ID utente del nome del file e cifrato di nuovo al salvataggio, con il checksum riscritto. Chiudi prima il gioco e disattiva Steam Cloud per esso.
+
+This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools › Decrypt with password (0 opens a GOG save).
+= Sembra un salvataggio di Shadow of War, ma nessun ID utente lo apre. Mantieni il nome originale del file (<8 hex digits>_ShadowOfWar.sav) o scrivi il suo ID utente in Strumenti › Decifra con password (0 apre un salvataggio GOG).
+
+Samurai Warriors 5 save: decrypted with your Steam account number and encrypted again on save.
+= Salvataggio di Samurai Warriors 5: decifrato con il numero del tuo account Steam e cifrato di nuovo al salvataggio.
+
+This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools › Decrypt with password.
+= Sembra un salvataggio di Samurai Warriors 5, ma nessuno degli account Steam di questo computer lo apre. Aprilo dalla sua cartella (lascia steam_autocloud.vdf accanto) o scrivi il tuo ID Steam in Strumenti › Decifra con password.
+
+This looks like a Borderlands 4 save, but no account found from its folder opens it. Open it from its own folder (SaveGames\\<Steam id or Epic account id>) or enter your Steam ID or Epic account ID (32 characters) in Tools › Decrypt with password.
+= Sembra un salvataggio di Borderlands 4, ma nessun account trovato dalla sua cartella lo apre. Aprilo dalla sua cartella (SaveGames\<Steam id or Epic account id>) o scrivi il tuo ID Steam o ID account Epic (32 caratteri) in Strumenti › Decifra con password.
+
+This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= È un salvataggio cifrato di Monster Hunter Rise, ma nessuno degli account Steam di questo computer lo apre. Aprilo dalla sua cartella (Steam\userdata\<account>\1446780\remote\win64_save) così l'account viene trovato, o scrivi il tuo ID Steam (17 cifre) in Strumenti › Decifra con password.
+
+This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
+= Questo salvataggio del simulatore di camion è nel formato binario del gioco. Nel config.cfg del gioco imposta g_save_format a 2 (testo), carica e salva una volta, poi apri il nuovo file.
+
+Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
+= Salvataggio di Red Dead Redemption: decifrato, e cifrato di nuovo con il suo CRC-32 quando salvi.
+
+Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.
+= Salvataggio di Red Dead Redemption 2: decifrato; al salvataggio i suoi checksum vengono riscritti e viene cifrato di nuovo.
+
+{0} save: decrypted for you and encrypted again on save.
+= Salvataggio di {0}: decifrato per te e cifrato di nuovo al salvataggio.
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): uno slot del file, lo stesso salvataggio del Final Mix per PlayStation 2. Chiudi prima il gioco; scegli un altro slot dall'elenco dell'archivio.
+
+This is a Grim Dawn character, but part of it is laid out in a way this editor doesn't know ({0}), so it can't be edited safely.
+= È un personaggio di Grim Dawn, ma una sua parte è organizzata in un modo che questo editor non conosce ({0}), quindi non si può modificare in sicurezza.
+
+This is a Torchlight II character from an older version of the game (format 0x40). Its layout is different and isn't supported.
+= È un personaggio di Torchlight II di una versione più vecchia del gioco (formato 0x40). La sua struttura è diversa e non è supportata.
+
+Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
+= Hogwarts Legacy: il database del gioco è aperto qui (oro, esperienza, punti talento, inventario); viene riscritto com'era, non compresso.
+
+Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
+= Hogwarts Legacy tiene oro, esperienza e inventario in un database compresso.
+
+Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
+= Hogwarts Legacy: il database del gioco è estratto qui (oro, esperienza, punti talento, inventario); viene ricompresso con Oodle quando salvi.
+
+Mass Effect (Legendary Edition) save: unpacked here so Value search can find a number you know (credits, experience); it's packed again and its checksum updated when you save.
+= Salvataggio di Mass Effect (Legendary Edition): estratto qui perché la ricerca valori trovi un numero che conosci (crediti, esperienza); viene ricompresso e il suo checksum aggiornato quando salvi.
+
+{0} save: the game data is unpacked here so Value search can find a number you know (money, a soldier's stat); it's packed again and its checksums updated when you save.
+= Salvataggio di {0}: i dati di gioco sono estratti qui perché la ricerca valori trovi un numero che conosci (soldi, una statistica di un soldato); vengono ricompressi e i loro checksum aggiornati quando salvi.
+
+The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards — the previous version is kept as a backup.
+= I dati di gioco sono estratti qui perché la ricerca valori trovi un numero che conosci (soldi, una statistica); vengono ricompressi quando salvi. Controlla poi il salvataggio nel gioco — la versione precedente è tenuta come backup.
+
+{0}. The game data is unpacked here so Value search can find a number you know (gold, faith, a city's population); it's packed again when you save.
+= {0}. I dati di gioco sono estratti qui perché la ricerca valori trovi un numero che conosci (oro, fede, la popolazione di una città); vengono ricompressi quando salvi.
+
+This is an encrypted Resident Evil 4 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\2050650\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= È un salvataggio cifrato di Resident Evil 4, ma nessuno degli account Steam di questo computer lo apre. Aprilo dalla sua cartella (Steam\userdata\<account>\2050650\remote\win64_save) così l'account viene trovato, o scrivi il tuo ID Steam (17 cifre) in Strumenti › Decifra con password.
+
+This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\<game>\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= È un salvataggio Capcom (RE Engine) cifrato, ma nessuno degli account Steam di questo computer lo apre. Aprilo dalla sua cartella (Steam\userdata\<account>\<game>\remote\win64_save) così l'account viene trovato, o scrivi il tuo ID Steam (17 cifre) in Strumenti › Decifra con password.
+
+This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
+= Questo salvataggio è compresso con una libreria che questo programma non include, e su questo computer non ne è stata trovata nessuna. Viene trovata da sola quando è installato un gioco che la usa (ad esempio Sekiro o i giochi Telltale); oppure apri il salvataggio su un computer che ce l'ha.
+
+
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = Schermata di gioco: oro, esperienza, livelli degli attributi e punti abilità dell'eroe e di ogni compagno, e dimensioni delle pile degli inventari del gruppo e dell'eroe. I blocchi gzip del salvataggio vengono decompressi e ricompressi, mantenendo intestazione e anteprima. Verificato su salvataggi pubblici di fine gioco, non ancora provato nel gioco
 
@@ -38335,3 +38522,30 @@ Vasco
 
 Dragon Age II
 = Dragon Age II
+
+Game year
+= Anno di gioco
+
+Game month
+= Mese di gioco
+
+Game day
+= Giorno di gioco
+
+Game hour
+= Ora di gioco
+
+from
+= da
+
+value
+= valore
+
+Selected: 0x{0}
+= Selezionato: 0x{0}
+
+there is no file there (it may have been moved, renamed or deleted)
+= lì non c'è nessun file (forse è stato spostato, rinominato o eliminato)
+
+this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
+= questo programma non ha il permesso di leggerlo (controlla i permessi del file o chiudi il gioco o il programma che lo usa)
