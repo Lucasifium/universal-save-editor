@@ -274,7 +274,10 @@ fn cap_stacks(d: &[u8], at: usize) -> Option<Vec<(usize, i32, bool)>> {
         out.push((count_at, count, extras == 0));
     }
     // What follows is the next item: a reference id and its own small stack count.
-    r.bytes(3).ok()?;
+    let id = r.bytes(3).ok()?;
+    if id[0] >> 6 == 3 {
+        return None;
+    }
     let next = r.u32().ok()?;
     (next >= 1 && next <= 4096).then_some(out)
 }
@@ -304,7 +307,7 @@ mod tests {
         assert_eq!(stacks[0].0, 28);
         // Extra data of an unknown kind, or a second place that reads as caps: nothing is offered.
         let mut odd = d.clone();
-        odd[36] = 0x77;
+        odd[35] = 0x77;
         assert!(fallout4_caps(&odd).is_none());
         let mut twice = d.clone();
         twice.extend_from_slice(&d[20..next + 7]);
