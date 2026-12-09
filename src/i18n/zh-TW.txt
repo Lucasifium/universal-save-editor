@@ -36459,8 +36459,8 @@ Close the game first. Edit offline only: Nioh 2 has online play, and edited valu
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。存檔會解密並重新加密。請僅在離線時編輯。已在公開存檔上檢查，尚未在遊戲中測試
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
-= 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。請僅在離線時編輯，並先關閉遊戲。
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
+= 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。以及依名稱列出的每件物品：消耗品、鍛造材料和彈藥的數量可修改（1 到 9,999）；武器、防具、魂代和其他物品僅列出。請僅在離線時編輯，並先關閉遊戲。
 
 Amrita
 = Amrita
@@ -39144,6 +39144,16 @@ World's game mode
 
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = 只能修改每一堆的數量；空格子保持為空。大多數物品一堆最多 64 個，部分（雞蛋、雪球、終界珍珠、告示牌）16 個，工具和盔甲 1 個。儲存時會在 .mcworld 內重寫世界資料庫；請把編輯後的 .mcworld 匯入遊戲。尚未在遊戲中試過。
+
+# data/games/nioh-2.toml (items)
+Smithing materials
+= 鍛造材料
+
+Soul cores
+= 魂代
+
+Tea sets
+= 茶具
 
 Holotapes
 = 全像磁帶
