@@ -5,6 +5,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Atomic Heart: saves from the early-2023 builds (zlib blocks, no SHA-1 at the end) now open and edit; Alpha Protocol: checkpoint saves with a different header number now open
+- Kingdom Come: Deliverance II: everything Henry carries is listed by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more), and the counts of ammunition, herbs, food and potions and crafting materials can be changed
 - Borderlands 4: a Loot panel lists every piece of gear (backpack, equipped, lost loot machine, and the bank in `profile.sav`) by kind and level; change one item's level or bring all gear to the character's level (1 to 70), copy an item's code, or paste another code to swap the item. Not yet tried in the game
 - Salt and Sanctuary: characters above level 400 (the game goes up to 549) now open on the game screen
 - The Messenger: saves with Windows line endings now open on the game screen and keep their ending when written back
