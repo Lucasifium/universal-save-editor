@@ -60,13 +60,15 @@ impl Clone for Box<dyn Backend> {
     }
 }
 
-/// A format's own backend, with some of its numbers held to a range the game keeps.
+/// A format's own backend, with some of its numbers held to a range the game keeps, or extra
+/// data handed to its screen (`TreeDoc::attach`).
 #[derive(Debug)]
 struct Limited {
     inner: Box<dyn Backend>,
     leaves: std::collections::HashSet<usize>,
     lo: i64,
     hi: i64,
+    extra: Option<Arc<dyn std::any::Any + Send + Sync>>,
 }
 
 impl Backend for Limited {
@@ -95,13 +97,13 @@ impl Backend for Limited {
         self.inner.reshapes(leaf)
     }
     fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
-        self.inner.attachment()
+        self.extra.clone().or_else(|| self.inner.attachment())
     }
     fn read_only_reason(&self, view: &Value, ptr: &str) -> Option<String> {
         self.inner.read_only_reason(view, ptr)
     }
     fn clone_box(&self) -> Box<dyn Backend> {
-        Box::new(Limited { inner: self.inner.clone(), leaves: self.leaves.clone(), lo: self.lo, hi: self.hi })
+        Box::new(Limited { inner: self.inner.clone(), leaves: self.leaves.clone(), lo: self.lo, hi: self.hi, extra: self.extra.clone() })
     }
 }
 
@@ -243,8 +245,14 @@ impl TreeDoc {
     /// Holds the whole numbers at `pointers` to `lo..=hi`, on top of what the format allows.
     pub fn limit(&mut self, pointers: &[String], lo: i64, hi: i64) {
         let leaves = pointers.iter().filter_map(|p| self.editable.get(p).copied()).collect();
-        self.backend = Box::new(Limited { inner: self.backend.clone(), leaves, lo, hi });
+        self.backend = Box::new(Limited { inner: self.backend.clone(), leaves, lo, hi, extra: None });
         self.ranges = Default::default();
+    }
+
+    /// Hands `extra` to the game screen as `attachment()` (data it draws from that isn't in
+    /// the value tree, such as a header's text bytes). Writing is unchanged.
+    pub fn attach(&mut self, extra: Arc<dyn std::any::Any + Send + Sync>) {
+        self.backend = Box::new(Limited { inner: self.backend.clone(), leaves: Default::default(), lo: 0, hi: 0, extra: Some(extra) });
     }
 
     /// The values that changed along with the last `set`, as (pointer, before, after).
