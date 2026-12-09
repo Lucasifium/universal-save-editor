@@ -29,6 +29,7 @@ Attack on Titan 3 (Motivation)	none	no public save found; synthetic chunks only
 Axiom Verge	sample	public save from savegame.pro, decrypted with the game's fixed key
 BALL x PIT	sample	public release asset of the VdustR/game-save-ball-pit editor repository (a maxed v1.301 save)
 Balatro	none	no public save found
+BalatroMeta	none	no public meta.jkr found; synthetic only
 Banjo-Kazooie	sample	public fixture from the game-tools-collection repository
 Banjo-Tooie	sample	public fixture from the game-tools-collection repository
 Batman: Arkham City	sample	public fixture from the ArkhamSaveParser repository
@@ -114,7 +115,7 @@ Dynasty Warriors 4 Hyper	none	no public save found
 Dynasty Warriors 7: Xtreme Legends Definitive Edition	none	no public save found
 ENDER LILIES: Quietus of the Knights	none	no public save found
 EVERSPACE	none	no public save found
-EldenRing	sample	public fixture from the Game-Saves repository
+EldenRing	sample	public fixture from the Game-Saves repository; summoning pools, colosseums and blessing levels also read on a public Shadow of the Erdtree era save (six character slots)
 Enter the Gungeon	none	no public save found
 Escape from Duckov	none	no public save found
 Etherlords	none	no public save found
@@ -535,3 +536,6 @@ Kingdom Come: Deliverance II	sample	public saves from savegameworld.com (pc-king
 Hitman: Blood Money	sample	public profile from savegameworld.com (pc-hitman-blood-money-savegame-100)
 Necesse	sample	public world with four player files from the necesse-saves repository on GitHub
 Vintage Story	sample	public world (.vcdbs) from the VintageStorySaves repository on GitHub
+Slay the Spire character record	none	no public preferences file found; synthetic only
+Slay the Spire unlock progress	none	no public preferences file found; synthetic only
+Balatro profile	none	no public profile.jkr found; synthetic only

@@ -38252,3 +38252,209 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = В этом сохранении нет данных о наборах Общинного центра, поэтому завершать нечего.
+
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= Места призыва
+
+Colosseums
+= Колизеи
+
+Unlock base game summoning pools
+= Открыть места призыва базовой игры
+
+Unlock Land of Shadow summoning pools
+= Открыть места призыва Земли Теней
+
+Unlock every colosseum
+= Открыть все колизеи
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= Отмеченное место призыва активировано, и там можно призывать помощников. Места названы по области; в игре у них нет названий.
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= Отмеченный колизей открыт для сражений игроков друг с другом.
+
+Scadutree Blessing
+= Благословение Древа Скаду
+
+Revered Spirit Ash Blessing
+= Благословение почитаемого праха духа
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Уровни благословений из Shadow of the Erdtree: Древо Скаду до 20, почитаемый прах духа до 10. Важны только при наличии DLC.
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect или STSDataWatcher из папки preferences игры (обычный JSON; числа хранятся как текст). Самое высокое открытое Вознесение, победы и поражения, серии побед, пройденные этажи и время игры. Создано по документированным ключам игры, в игре пока не проверено. Сначала закройте игру.
+
+Highest Ascension unlocked
+= Самое высокое открытое Вознесение
+
+Ascension
+= Вознесение
+
+Last Ascension played
+= Последнее сыгранное Вознесение
+
+Highest floor
+= Самый высокий этаж
+
+Floors climbed (total)
+= Пройдено этажей (всего)
+
+Bosses killed
+= Убито боссов
+
+Highest score
+= Лучший счёт
+
+Best Daily Climb score
+= Лучший счёт ежедневного восхождения
+
+Fastest victory (seconds)
+= Самая быстрая победа (секунды)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSUnlockProgress из папки preferences игры (обычный JSON; числа хранятся как текст). Уровень открытия каждого персонажа, а также прогресс и стоимость до следующего открытия. Создано по документированным ключам игры, в игре пока не проверено. Сначала закройте игру.
+
+Ironclad unlock level
+= Уровень открытия Ironclad
+
+The Silent unlock level
+= Уровень открытия The Silent
+
+Defect unlock level
+= Уровень открытия Defect
+
+Watcher unlock level
+= Уровень открытия Watcher
+
+Ironclad
+= Ironclad
+
+The Silent
+= The Silent
+
+Defect
+= Defect
+
+Unlock level
+= Уровень открытия
+
+Cost of the next unlock
+= Стоимость следующего открытия
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= profile.jkr из папки профиля игры (1, 2 или 3). Итоги карьеры, лучшие забеги, а также забеги и победы каждой колоды на каждой ставке. Меняйте числа, которые уже есть в файле; ставки, которую колода ни разу не выиграла, в нём нет. Игра сама пересчитывает общие суммы прогресса, а достижения Steam зарабатываются в игре: здесь они не выдаются. Создано по описанию файла из открытого редактора Balatro, в игре пока не проверено. Сначала закройте игру.
+
+Rounds played
+= Сыграно раундов
+
+Highest ante
+= Самое высокое анте
+
+Hands played
+= Сыграно рук
+
+Cards played
+= Сыграно карт
+
+Cards discarded
+= Сброшено карт
+
+Dollars earned
+= Заработано долларов
+
+Dollars spent in shops
+= Потрачено долларов в магазинах
+
+Jokers sold
+= Продано джокеров
+
+Vouchers bought
+= Куплено ваучеров
+
+Best runs
+= Лучшие забеги
+
+Highest round
+= Самый высокий раунд
+
+Best hand score
+= Лучший счёт руки
+
+Most money
+= Больше всего денег
+
+Boss blind streak
+= Серия побед над боссами
+
+Decks
+= Колоды
+
+White stake wins
+= Победы на белой ставке
+
+Red stake wins
+= Победы на красной ставке
+
+Green stake wins
+= Победы на зелёной ставке
+
+Black stake wins
+= Победы на чёрной ставке
+
+Blue stake wins
+= Победы на синей ставке
+
+Purple stake wins
+= Победы на фиолетовой ставке
+
+Orange stake wins
+= Победы на оранжевой ставке
+
+Gold stake wins
+= Победы на золотой ставке
+
+Jokers used
+= Использованные джокеры
+
+Consumables used
+= Использованные расходники
+
+Times used
+= Раз использовано
+
+Balatro collection
+= Коллекция Balatro
+
+Badge seen
+= Значок просмотрен
+
+Unlock and discover everything
+= Открыть и обнаружить всё
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= Отмечает каждую запись из файла как открытую, обнаруженную и просмотренную. Достижения Steam зарабатываются в игре, и это их не выдаёт.
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= Отмеченная запись открыта и может появляться в забегах и магазине.
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= Отмеченная запись обнаружена и показывается в коллекции вместо вопросительного знака.
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= У отмеченной записи значок «новое» просмотрен, поэтому значок исчезает.
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= Записи — это собственные идентификаторы игры (j_ джокеры, v_ ваучеры, b_ колоды, c_ расходники, tag_ теги). Показаны только записи, уже имеющиеся в файле; остальные игра добавит при сохранении.
+
+# Lua table kind name
+
+Lua table
+= Таблица Lua

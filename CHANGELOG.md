@@ -4,6 +4,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Slay the Spire: the preferences folder opens on two screens: each character's file (STSDataVagabond, STSDataTheSilent, STSDataDefect, STSDataWatcher: highest Ascension unlocked, wins, losses, win streaks, floors climbed, play time) and STSUnlockProgress (each character's unlock level, progress and cost). Built from the game's documented keys; not yet tried in the game
+- Balatro: profile.jkr opens on a Profile screen (career totals, best runs, each deck's runs and wins at every stake, jokers, consumables and hands used) and meta.jkr on a Collection screen (tick what is unlocked, discovered and seen, or unlock and discover everything the file lists; the game's Steam achievements are earned in play and are not awarded). Built from an open-source editor's file description; not yet tried in the game
+- Elden Ring: Summoning pools and Colosseums join the Progress ticks (unlock the base game's or the Land of Shadow's pools in one click), and the Scadutree Blessing (up to 20) and Revered Spirit Ash Blessing (up to 10) levels can be edited. The blessing levels were read on a public save from the Shadow of the Erdtree patches (one character at the maximum, 20). Every pool and colosseum reads as not yet unlocked on that save, so those flag positions come from ER-Save-Editor and are not confirmed against a save that has them. Not yet tried in the game
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10

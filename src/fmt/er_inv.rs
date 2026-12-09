@@ -23,7 +23,7 @@
 //! saves, ClayAmore's ER-Save-Editor and alfizari's Elden-Ring-Save-Editor.
 
 use super::er_equip::{ARMOR, ASHES, TALISMANS, WEAPONS};
-use super::er_flags::{BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BOSSES, COOKBOOKS, GRACES, MAPS, WHETBLADES};
+use super::er_flags::{BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
 use super::er_items::GOODS;
 use super::sekiro_inv::EMPTY;
 use crate::tree::int_in;
@@ -509,7 +509,7 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
     }
     if let Some(at) = loc.flags_at {
         let leaf0 = first_leaf + inv.rows.len() * 4;
-        for (section, list) in [("Sites of Grace", GRACES), ("Bosses defeated", BOSSES), ("Cookbooks", COOKBOOKS), ("Whetblades", WHETBLADES), ("Map fragments", MAPS)] {
+        for (section, list) in [("Sites of Grace", GRACES), ("Bosses defeated", BOSSES), ("Cookbooks", COOKBOOKS), ("Whetblades", WHETBLADES), ("Map fragments", MAPS), ("Summoning pools", SUMMONING_POOLS), ("Colosseums", COLOSSEUMS)] {
             let mut m = Map::new();
             for &(name, off, bit) in list {
                 let o = at + off as usize;
@@ -528,6 +528,11 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
 /// The Shadow of the Erdtree graces, by name (the rest are the base game's).
 pub fn dlc_graces() -> impl Iterator<Item = &'static str> {
     GRACES[BASE_GRACES..].iter().map(|g| g.0)
+}
+
+/// The Shadow of the Erdtree summoning pools, by name.
+pub fn dlc_pools() -> impl Iterator<Item = &'static str> {
+    SUMMONING_POOLS[BASE_POOLS..].iter().map(|g| g.0)
 }
 
 /// The Shadow of the Erdtree cookbooks and map entries, by name.

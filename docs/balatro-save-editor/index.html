@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Balatro Save Editor: free and offline | Universal Save Editor</title>
-<meta name="description" content="Free, offline Balatro save editor for PC. Edit money, ante, hands and discards, this round, jokers and consumables, poker hand levels.">
+<meta name="description" content="Free, offline Balatro save editor for PC. Edit money, ante, hands and discards, this round, jokers and consumables and more.">
 <link rel="canonical" href="https://universalsaveeditor.com/balatro-save-editor/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Universal Save Editor">
 <meta property="og:title" content="Balatro Save Editor: free and offline | Universal Save Editor">
-<meta property="og:description" content="Free, offline Balatro save editor for PC. Edit money, ante, hands and discards, this round, jokers and consumables, poker hand levels.">
+<meta property="og:description" content="Free, offline Balatro save editor for PC. Edit money, ante, hands and discards, this round, jokers and consumables and more.">
 <meta property="og:url" content="https://universalsaveeditor.com/balatro-save-editor/">
 <meta property="og:image" content="https://universalsaveeditor.com/social-preview.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0d111f">
 <script>try{if(localStorage.getItem("use-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://universalsaveeditor.com/#website","url":"https://universalsaveeditor.com/","name":"Universal Save Editor","alternateName":["Universal Save Editor (offline)","Offline Universal Save Editor"],"inLanguage":"en"},{"downloadUrl":"https://github.com/Lucasifium/universal-save-editor/releases/latest","@type":"SoftwareApplication","name":"Universal Save Editor (Balatro save editor)","description":"Free, offline Balatro save editor for PC. Edit money, ante, hands and discards, this round, jokers and consumables, poker hand levels.","url":"https://universalsaveeditor.com/balatro-save-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux, macOS, web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"image":"https://universalsaveeditor.com/social-preview.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","isPartOf":{"@id":"https://universalsaveeditor.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Universal Save Editor","item":"https://universalsaveeditor.com/"},{"@type":"ListItem","position":2,"name":"Balatro Save Editor","item":"https://universalsaveeditor.com/balatro-save-editor/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://universalsaveeditor.com/#website","url":"https://universalsaveeditor.com/","name":"Universal Save Editor","alternateName":["Universal Save Editor (offline)","Offline Universal Save Editor"],"inLanguage":"en"},{"downloadUrl":"https://github.com/Lucasifium/universal-save-editor/releases/latest","@type":"SoftwareApplication","name":"Universal Save Editor (Balatro save editor)","description":"Free, offline Balatro save editor for PC. Edit money, ante, hands and discards, this round, jokers and consumables and more.","url":"https://universalsaveeditor.com/balatro-save-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux, macOS, web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"image":"https://universalsaveeditor.com/social-preview.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","isPartOf":{"@id":"https://universalsaveeditor.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Universal Save Editor","item":"https://universalsaveeditor.com/"},{"@type":"ListItem","position":2,"name":"Balatro Save Editor","item":"https://universalsaveeditor.com/balatro-save-editor/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,7 +42,7 @@
 <li>This round</li>
 <li>Jokers and consumables</li>
 <li>Poker hand levels</li>
-</ul></div>
+</ul><p><code>profile.jkr</code>: career totals, best runs and each deck's runs and wins per stake (numbers already in the file; the game recounts its own progress totals and the Steam achievements are earned in play). <code>meta.jkr</code>: tick or untick what is unlocked, discovered and seen, or unlock and discover everything the file lists (built from an open-source editor's file description, not yet tried in the game).</p></div>
 <figure class="gshot"><a href="../shots/balatro-2000.webp"><img src="../shots/balatro-1200.webp" srcset="../shots/balatro-640.webp 640w, ../shots/balatro-1200.webp 1200w, ../shots/balatro-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="793" alt="Balatro save editor screen with a save open: money, ante, hands and discards, this round, jokers" loading="lazy" decoding="async"></a><figcaption>The Balatro screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Balatro keeps its saves</h2>
 <div class="card"><p>Folder: <code>%APPDATA%\Balatro\&lt;profile&gt;</code></p><p>Files: <code>save.jkr (the run), profile.jkr</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Balatro, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -57,7 +57,7 @@
 <h3>Where is the Balatro save file?</h3>
 <p>Usually in <code>%APPDATA%\Balatro\&lt;profile&gt;</code>, in files named <code>save.jkr (the run), profile.jkr</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Balatro.</p>
 <h3>Will Balatro still load an edited save?</h3>
-<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
+<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Balatro saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Balatro save in the browser?</h3>

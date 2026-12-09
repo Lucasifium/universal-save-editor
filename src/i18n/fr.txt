@@ -38258,3 +38258,209 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = Cette sauvegarde n'a pas de données de paquets du Centre communautaire, il n'y a donc rien à terminer.
+
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= Bassins d'invocation
+
+Colosseums
+= Colisées
+
+Unlock base game summoning pools
+= Débloquer les bassins d'invocation du jeu de base
+
+Unlock Land of Shadow summoning pools
+= Débloquer les bassins d'invocation de la Terre des Ombres
+
+Unlock every colosseum
+= Débloquer tous les colisées
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= Un bassin d'invocation coché est activé : vous pouvez y invoquer des alliés. Les bassins portent le nom de leur zone ; le jeu ne leur donne pas de noms.
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= Un colisée coché est débloqué pour les combats joueur contre joueur.
+
+Scadutree Blessing
+= Bénédiction de l'Arbre Scadu
+
+Revered Spirit Ash Blessing
+= Bénédiction des cendres spirituelles vénérées
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Niveaux de bénédiction de Shadow of the Erdtree : Arbre Scadu jusqu'à 20 et cendres spirituelles vénérées jusqu'à 10. Ils ne comptent que si vous possédez le DLC.
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect ou STSDataWatcher du dossier de préférences du jeu (JSON brut ; les nombres sont stockés sous forme de texte). Ascension la plus haute débloquée, victoires et défaites, séries de victoires, étages gravis et temps de jeu. Construit d'après les clés documentées du jeu, pas encore essayé en jeu. Fermez d'abord le jeu.
+
+Highest Ascension unlocked
+= Ascension la plus haute débloquée
+
+Ascension
+= Ascension
+
+Last Ascension played
+= Dernière Ascension jouée
+
+Highest floor
+= Étage le plus haut
+
+Floors climbed (total)
+= Étages gravis (total)
+
+Bosses killed
+= Boss tués
+
+Highest score
+= Meilleur score
+
+Best Daily Climb score
+= Meilleur score de l'Ascension quotidienne
+
+Fastest victory (seconds)
+= Victoire la plus rapide (secondes)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSUnlockProgress du dossier de préférences du jeu (JSON brut ; les nombres sont stockés sous forme de texte). Niveau de déblocage de chaque personnage, progression et coût jusqu'au prochain déblocage. Construit d'après les clés documentées du jeu, pas encore essayé en jeu. Fermez d'abord le jeu.
+
+Ironclad unlock level
+= Niveau de déblocage d'Ironclad
+
+The Silent unlock level
+= Niveau de déblocage de The Silent
+
+Defect unlock level
+= Niveau de déblocage de Defect
+
+Watcher unlock level
+= Niveau de déblocage de Watcher
+
+Ironclad
+= Ironclad
+
+The Silent
+= The Silent
+
+Defect
+= Defect
+
+Unlock level
+= Niveau de déblocage
+
+Cost of the next unlock
+= Coût du prochain déblocage
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= profile.jkr du dossier de profil du jeu (1, 2 ou 3). Totaux de carrière, meilleures parties, et parties et victoires de chaque deck à chaque mise. Modifiez les nombres déjà présents dans le fichier ; une mise qu'un deck n'a jamais gagnée n'y figure pas. Le jeu recalcule lui-même ses totaux de progression, et les succès Steam se gagnent en jouant : rien ici n'en accorde. Construit d'après la description du fichier par l'éditeur Balatro open source, pas encore essayé en jeu. Fermez d'abord le jeu.
+
+Rounds played
+= Manches jouées
+
+Highest ante
+= Ante le plus élevé
+
+Hands played
+= Mains jouées
+
+Cards played
+= Cartes jouées
+
+Cards discarded
+= Cartes défaussées
+
+Dollars earned
+= Dollars gagnés
+
+Dollars spent in shops
+= Dollars dépensés en boutique
+
+Jokers sold
+= Jokers vendus
+
+Vouchers bought
+= Bons achetés
+
+Best runs
+= Meilleures parties
+
+Highest round
+= Manche la plus haute
+
+Best hand score
+= Meilleur score de main
+
+Most money
+= Plus d'argent
+
+Boss blind streak
+= Série de blindes de boss
+
+Decks
+= Decks
+
+White stake wins
+= Victoires à la mise blanche
+
+Red stake wins
+= Victoires à la mise rouge
+
+Green stake wins
+= Victoires à la mise verte
+
+Black stake wins
+= Victoires à la mise noire
+
+Blue stake wins
+= Victoires à la mise bleue
+
+Purple stake wins
+= Victoires à la mise violette
+
+Orange stake wins
+= Victoires à la mise orange
+
+Gold stake wins
+= Victoires à la mise dorée
+
+Jokers used
+= Jokers utilisés
+
+Consumables used
+= Consommables utilisés
+
+Times used
+= Fois utilisé
+
+Balatro collection
+= Collection Balatro
+
+Badge seen
+= Pastille vue
+
+Unlock and discover everything
+= Tout débloquer et découvrir
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= Coche chaque entrée du fichier comme débloquée, découverte et vue. Les succès Steam du jeu se gagnent en jouant et ceci n'en accorde aucun.
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= Une entrée cochée est débloquée : elle peut apparaître en partie et en boutique.
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= Une entrée cochée est découverte : elle apparaît dans la collection au lieu d'un point d'interrogation.
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= Une entrée cochée a vu sa pastille « nouveau » : la pastille disparaît.
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= Les entrées sont les identifiants du jeu (j_ jokers, v_ bons, b_ decks, c_ consommables, tag_ tags). Seules les entrées déjà dans le fichier sont listées ; le jeu ajoute le reste en sauvegardant.
+
+# Lua table kind name
+
+Lua table
+= Table Lua
