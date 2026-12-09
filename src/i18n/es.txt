@@ -39113,6 +39113,14 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Pasa una civilización a un humano o a la IA, cambia de quién es el turno (en partidas hotseat o en la nube cuando alguien se va) o fija su oro. La fe, las ciudades y las unidades están en la parte comprimida de la partida, que aún no está mapeada.
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= Objetos, Objetos clave y Almacenamiento muestran tus bienes (objetos, materiales, llaves): cambia un objeto o su cantidad (hasta 999), o elige un objeto para uno de los huecos vacíos del final para añadirlo. Las armas, armaduras, talismanes y cenizas de guerra se cuentan, no se editan.
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= El nivel se calcula a partir de tus atributos, y los PV, PF y el aguante a partir de estos al cargar el juego. La pantalla de carga sigue mostrando el nivel anterior hasta que guardes en el juego. Cierra el juego antes de guardar. Usa Herramientas › Abrir otro archivo de este paquete para elegir otra ranura de personaje.
+
+Next / previous section of a game's screen
+= Sección siguiente / anterior de la pantalla del juego
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Los valores propios del personaje (con libros y cabezones incluidos), de 1 a 100. Los valores derivados, como la salud y la capacidad de carga, los ajusta el juego. Aún no probado en el juego.
 

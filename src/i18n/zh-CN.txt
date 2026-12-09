@@ -39172,6 +39172,14 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 可以把文明交给人类或 AI、更改轮到谁(热座或云游戏中有人退出时),或设置其金币。信仰、城市和单位位于存档的压缩部分,尚未解析。
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= 物品、关键物品和存储列出你的物品（物品、材料、钥匙）：可更改物品或其数量（最多 999），或在末尾的空格中选一个物品来添加。武器、防具、护符和战灰只计数，不可编辑。
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 等级由属性得出，HP、FP 和耐力在游戏加载时由属性计算。在游戏内存档之前，加载画面仍显示旧等级。保存前请关闭游戏。要选择其他角色栏位，请使用 工具 › 打开此压缩包中的其他文件。
+
+Next / previous section of a game's screen
+= 游戏界面的下一个 / 上一个部分
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = 角色自身的数值(含书籍和摇头娃娃加成),1 到 100。生命值和负重等派生数值由游戏随之调整。尚未在游戏中试过。
 

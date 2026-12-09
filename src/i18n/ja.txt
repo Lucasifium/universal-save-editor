@@ -39203,6 +39203,14 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 文明を人間か AI に任せる、手番を変える(ホットシートやクラウド対戦で誰かが抜けたとき)、またはゴールドを設定できます。信仰・都市・ユニットはセーブの圧縮部分にあり、まだ解析されていません。
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= アイテム、大事なもの、保管庫に所持品（アイテム、素材、鍵）が並びます。アイテムやその個数（999まで）を変更するか、末尾の空きスロットにアイテムを選んで追加できます。武器、防具、タリスマン、戦灰は数えるだけで、編集はできません。
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= レベルは能力値から、HP・FP・スタミナはゲームの読み込み時にそれらから計算されます。ゲーム内でセーブするまで、ロード画面には古いレベルが表示されます。保存する前にゲームを閉じてください。別のキャラクタースロットを選ぶには ツール › このアーカイブ内の別のファイルを開く を使います。
+
+Next / previous section of a game's screen
+= ゲーム画面の次 / 前のセクション
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = キャラクター自身の値(本とボブルヘッドを含む)、1〜100。体力や所持重量などの派生値はゲーム側で追従します。まだゲーム内で試していません。
 

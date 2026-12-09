@@ -39123,6 +39123,14 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Affida una civiltà a un umano o all'IA, cambia di chi è il turno (per partite hotseat o nel cloud quando qualcuno esce) o imposta il suo oro. Fede, città e unità sono nella parte compressa del salvataggio, non ancora mappata.
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= Oggetti, Oggetti chiave e Deposito elencano i tuoi beni (oggetti, materiali, chiavi): cambia un oggetto o la sua quantità (fino a 999), oppure scegli un oggetto per uno degli slot vuoti alla fine per aggiungerlo. Armi, armature, talismani e Ceneri di guerra sono contati, non modificati.
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Il livello viene ricavato dagli attributi, e PS, PM e vigore da questi quando il gioco si carica. La schermata di caricamento mostra il livello precedente finché non salvi nel gioco. Chiudi il gioco prima di salvare. Usa Strumenti › Apri un altro file in questo archivio per scegliere un altro slot personaggio.
+
+Next / previous section of a game's screen
+= Sezione successiva / precedente della schermata del gioco
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = I valori propri del personaggio (libri e bobblehead inclusi), da 1 a 100. I valori derivati come salute e peso trasportabile seguono nel gioco. Non ancora provato nel gioco.
 

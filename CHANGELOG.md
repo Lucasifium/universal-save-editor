@@ -5,6 +5,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Fallout 4: a Perks panel shows the rank of each base-game perk the character has, with tabs for magazines, bobbleheads and companion perks (about 310 perks named). The issues read of a magazine whose issues all raise one perk can be changed. The list is only offered when every ranked perk holds all its lower ranks. Checked on 8 public saves, not yet tried in the game; perks from add-ons aren't listed and perks can't be added
+- Game screens: Ctrl+PageDown / Ctrl+PageUp step through a screen's tabs and Advanced; a long description under a game's title shows its first sentence with a More button, so the values stay in sight on small windows
+- Find my game's saves has the close button in its title bar like the other windows
+- Balatro collection: entries show a readable name ("Greedy Joker") beside the game's id
+- Elden Ring's file note, the level in FromSoft screen titles and the Skyrim / Fallout 4 file notes are now translated
 - Fallout 4: a S.P.E.C.I.A.L. panel with the character's seven values (1 to 100) to change. They are read from the character's actor values, which are only trusted when the experience stored there is exactly what the level and progress in the header add up to. Checked on 6 of 8 public saves (the other two stored other experience totals and show no panel), not yet tried in the game
 - Nioh 2: every item and piece of gear is listed by name in groups (2,043 names); the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999), and weapons, armour, soul cores, tea sets and key items are shown. Checked on a public save, not yet tried in the game
 - Civilization VI: each civilisation's gold can be set on the game screen. The gold sits in the packed game state, which is unpacked on open and packed again (and read back) only when gold changed; the place of each player's gold is found the way the open-source civ6-cheat tool finds it, and must read the same way for every player or no gold is shown. Checked on 12 public saves from launch-era to Gathering Storm, not yet tried in the game

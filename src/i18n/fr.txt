@@ -39128,6 +39128,14 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Confiez une civilisation à un humain ou à l'IA, changez à qui c'est le tour (pour les parties en hotseat ou dans le cloud quand quelqu'un part) ou fixez son or. La foi, les villes et les unités sont dans la partie compressée de la sauvegarde, pas encore décodée.
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= Objets, Objets clés et Stockage listent vos biens (objets, matériaux, clés) : changez un objet ou sa quantité (jusqu'à 999), ou choisissez un objet pour l'un des emplacements vides à la fin pour l'ajouter. Les armes, armures, talismans et cendres de guerre sont comptés, pas modifiés.
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Le niveau est calculé à partir de vos attributs, et les PV, PC et l'endurance à partir de ceux-ci au chargement du jeu. L'écran de chargement affiche l'ancien niveau jusqu'à ce que vous sauvegardiez en jeu. Fermez le jeu avant d'enregistrer. Utilisez Outils › Ouvrir un autre fichier de cette archive pour choisir un autre emplacement de personnage.
+
+Next / previous section of a game's screen
+= Section suivante / précédente de l'écran du jeu
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Les valeurs propres du personnage (livres et figurines incluses), de 1 à 100. Les valeurs dérivées comme la santé et la charge maximale suivent dans le jeu. Pas encore essayé en jeu.
 

@@ -493,17 +493,14 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     let attrs: Vec<usize> = ER_ATTRS.iter().enumerate().map(|(i, a)| b.num("Attributes", a, &[base + i * 4], 4, ATTR, "Attributes")).collect();
     pools(&mut b, &[("HP", base - 0x2C), ("FP", base - 0x20), ("Stamina", base - 0x10)]);
     b.inv = er_inv::build(d, base, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::EldenRing);
-    let items = if b.inv.is_some() {
-        "Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), \
-         or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited. "
-    } else {
-        ""
-    };
-    let note = format!(
-        "{items}Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. \
-         The load screen keeps showing the old level until you save in-game. Close the game before saving. \
-         Use Tools \u{203A} Open another file in this archive to pick another character slot."
-    );
+    use crate::i18n::{tr_any, tx};
+    // Shown as one note, each sentence group in the player's language.
+    let mut note = vec![];
+    if b.inv.is_some() {
+        note.push(tx("Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited."));
+    }
+    note.push(tx("Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools \u{203A} Open another file in this archive to pick another character slot."));
+    let note = note.into_iter().map(tr_any).collect::<Vec<_>>().join(" ");
     Ok(b.finish(Game::EldenRing, Some(("Character", "Level", 79)), attrs, &note))
 }
 

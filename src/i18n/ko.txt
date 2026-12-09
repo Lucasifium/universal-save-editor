@@ -39123,6 +39123,14 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 문명을 사람이나 AI에게 맡기거나, 누구 차례인지 바꾸거나(핫시트나 클라우드 게임에서 누가 빠졌을 때), 금을 정할 수 있습니다. 신앙, 도시, 유닛은 세이브의 압축된 부분에 있으며 아직 해석되지 않았습니다.
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= 아이템, 핵심 아이템, 보관함에 소지품(아이템, 재료, 열쇠)이 나옵니다. 아이템이나 그 수량(최대 999)을 바꾸거나, 끝의 빈 칸에 아이템을 골라 추가할 수 있습니다. 무기, 방어구, 탈리스만, 전회는 개수만 세며 편집하지 않습니다.
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= 레벨은 능력치에서, HP·FP·스태미나는 게임을 불러올 때 그 능력치에서 계산됩니다. 게임 안에서 저장하기 전까지 로딩 화면에는 이전 레벨이 표시됩니다. 저장하기 전에 게임을 닫으세요. 다른 캐릭터 슬롯을 고르려면 도구 › 이 아카이브의 다른 파일 열기를 사용하세요.
+
+Next / previous section of a game's screen
+= 게임 화면의 다음 / 이전 섹션
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = 캐릭터 자신의 수치(책과 버블헤드 포함), 1~100. 체력과 소지 무게 같은 파생 수치는 게임에서 따라갑니다. 아직 게임에서 시험하지 않았습니다.
 
