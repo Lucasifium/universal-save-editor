@@ -39113,3 +39113,12 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Affida una civiltà a un umano o all'IA, cambia di chi è il turno (per partite hotseat o nel cloud quando qualcuno esce) o imposta il suo oro. Fede, città e unità sono nella parte compressa del salvataggio, non ancora mappata.
 
+The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
+= I valori propri del personaggio (libri e bobblehead inclusi), da 1 a 100. I valori derivati come salute e peso trasportabile seguono nel gioco. Non ancora provato nel gioco.
+
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
+= Si possono modificare i tappi, lo S.P.E.C.I.A.L. e il numero di ogni oggetto semplice trasportato; gli oggetti con modifiche, condizione o un nome proprio, le chiavi e gli olonastri sono solo mostrati. Quantità degli oggetti e S.P.E.C.I.A.L. non sono ancora stati provati nel gioco. I talenti non si possono modificare qui.
+
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
+= Si possono modificare tappi e S.P.E.C.I.A.L. (S.P.E.C.I.A.L. non ancora provato nel gioco). Oggetti e talenti non si possono modificare qui.
+
