@@ -38770,6 +38770,9 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = 레벨은 캐릭터 자체에서 변경됩니다(필요 경험치는 게임이 다시 계산합니다).
 
+Caps can be changed. Items, SPECIAL and perks can't be changed here.
+= 병뚜껑을 변경할 수 있습니다. 아이템, SPECIAL, 특전은 여기서 변경할 수 없습니다.
+
 Game year
 = 게임 내 연도
 

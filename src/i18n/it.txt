@@ -38770,6 +38770,9 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = Il livello viene cambiato nel personaggio stesso (il gioco ricalcola l'esperienza necessaria).
 
+Caps can be changed. Items, SPECIAL and perks can't be changed here.
+= Si possono cambiare i tappi. Oggetti, SPECIAL e talenti non si possono cambiare qui.
+
 Game year
 = Anno di gioco
 
