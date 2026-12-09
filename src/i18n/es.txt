@@ -38793,6 +38793,44 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = este programa no tiene permiso para leerlo (revisa los permisos del archivo o cierra el juego o programa que lo usa)
 
+# src/fmt/gtasa.rs
+
+Garage cars
+= Coches de garaje
+
+Vehicle
+= Vehículo
+
+Primary colour
+= Color principal
+
+Secondary colour
+= Color secundario
+
+Horseshoes collected
+= Herraduras recogidas
+
+Horseshoes in the world
+= Herraduras en el mundo
+
+Oysters collected
+= Ostras recogidas
+
+Oysters in the world
+= Ostras en el mundo
+
+Snapshots taken
+= Fotos hechas
+
+Snapshots in the world
+= Fotos en el mundo
+
+Unique jumps found
+= Saltos únicos encontrados
+
+Unique jumps in the world
+= Saltos únicos en el mundo
+
 The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
 = El archivo numerado más reciente de la carpeta de un jugador dentro de Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves si el jugador está en las cuevas). Salud, hambre, cordura, temperatura y humedad, y la cantidad de cada pila en los bolsillos y en una mochila puesta. El texto se cambia en su sitio y el campo de longitud del archivo se vuelve a escribir. Detén antes el servidor (o el juego).
 
@@ -38801,3 +38839,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = Este mundo de Terraria se guardó con una versión anterior a la 1.4 (versión de archivo {0}), por eso se muestra en hexadecimal. Carga el mundo en el juego actual y deja que el juego lo guarde una vez; después se abrirá en la pantalla del juego.
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= Esta partida es demasiado grande para abrirla entera con la memoria libre de este equipo, así que solo se leen y editan los créditos del jugador; el resto del archivo se conserva exactamente como está.

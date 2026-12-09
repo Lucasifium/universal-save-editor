@@ -38882,6 +38882,44 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = このプログラムには読み取る権限がありません（ファイルのアクセス権を確認するか、使用中のゲームやプログラムを閉じてください）
 
+# src/fmt/gtasa.rs
+
+Garage cars
+= ガレージの車
+
+Vehicle
+= 車種
+
+Primary colour
+= メインカラー
+
+Secondary colour
+= サブカラー
+
+Horseshoes collected
+= 集めた蹄鉄
+
+Horseshoes in the world
+= 世界の蹄鉄の数
+
+Oysters collected
+= 集めた牡蠣
+
+Oysters in the world
+= 世界の牡蠣の数
+
+Snapshots taken
+= 撮影した写真
+
+Snapshots in the world
+= 世界の撮影ポイント数
+
+Unique jumps found
+= 見つけたユニークジャンプ
+
+Unique jumps in the world
+= 世界のユニークジャンプ数
+
 The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内のプレイヤーのフォルダーで番号が最も新しいファイル(洞窟にいるときは Caves)。体力、空腹、正気度、体温、濡れ具合と、ポケットと身に着けたバックパックの各スタックの数。テキストはその場で変更され、ファイルの長さの欄が書き直されます。先にサーバー(またはゲーム)を止めてください。
 
@@ -38890,3 +38928,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = この Terraria のワールドは 1.4 より前のバージョンで保存されています(ファイルバージョン {0})。そのため 16 進表示になります。現在のゲームでワールドを読み込み、一度ゲームに保存させると、ゲーム画面で開けるようになります。
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= このセーブはこのコンピューターの空きメモリでは全体を開けないほど大きいため、プレイヤーのクレジットだけを読み取って編集します。ファイルの残りはそのまま保たれます。

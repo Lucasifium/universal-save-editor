@@ -10,34 +10,38 @@ use serde_json::{json, Value};
 const ACCENT: Color32 = Color32::from_rgb(80, 190, 230);
 
 pub fn is_x4(root: &Value) -> bool {
-    root.pointer("/savegame/info/player/@money").is_some() && root.pointer("/savegame/info/game/@build").is_some() && root.pointer("/savegame/factions").is_some()
+    root.pointer("/savegame/info/player/@money").is_some() && root.pointer("/savegame/info/game/@build").is_some() && (root.pointer("/savegame/factions").is_some() || root.pointer("/savegame/universe/factions").is_some())
 }
 
 /// Pointers of every place that holds the player's credits.
 fn money_paths(cx: &GameCtx) -> Vec<String> {
     let mut v = vec!["/savegame/info/player/@money".to_string()];
-    let factions = cx.get("/savegame/factions/faction");
-    match factions {
-        Some(Value::Array(a)) => {
-            for (i, f) in a.iter().enumerate() {
-                if f.pointer("/@id").and_then(Value::as_str) == Some("player") {
-                    v.push(format!("/savegame/factions/faction/{i}/account/@amount"));
+    // Real saves keep the factions under `universe` and the statistics under `stats`.
+    for base in ["/savegame/factions/faction", "/savegame/universe/factions/faction"] {
+        match cx.get(base) {
+            Some(Value::Array(a)) => {
+                for (i, f) in a.iter().enumerate() {
+                    if f.pointer("/@id").and_then(Value::as_str) == Some("player") {
+                        v.push(format!("{base}/{i}/account/@amount"));
+                    }
                 }
             }
+            Some(f) if f.pointer("/@id").and_then(Value::as_str) == Some("player") => v.push(format!("{base}/account/@amount")),
+            _ => {}
         }
-        Some(f) if f.pointer("/@id").and_then(Value::as_str) == Some("player") => v.push("/savegame/factions/faction/account/@amount".to_string()),
-        _ => {}
     }
-    match cx.get("/savegame/statistics/stat") {
-        Some(Value::Array(a)) => {
-            for (i, s) in a.iter().enumerate() {
-                if s.pointer("/@id").and_then(Value::as_str) == Some("money_player") {
-                    v.push(format!("/savegame/statistics/stat/{i}/@value"));
+    for base in ["/savegame/statistics/stat", "/savegame/stats/stat"] {
+        match cx.get(base) {
+            Some(Value::Array(a)) => {
+                for (i, s) in a.iter().enumerate() {
+                    if s.pointer("/@id").and_then(Value::as_str) == Some("money_player") {
+                        v.push(format!("{base}/{i}/@value"));
+                    }
                 }
             }
+            Some(s) if s.pointer("/@id").and_then(Value::as_str) == Some("money_player") => v.push(format!("{base}/@value")),
+            _ => {}
         }
-        Some(s) if s.pointer("/@id").and_then(Value::as_str) == Some("money_player") => v.push("/savegame/statistics/stat/@value".to_string()),
-        _ => {}
     }
     v.retain(|p| cx.get(p).is_some());
     v
