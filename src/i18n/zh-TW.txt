@@ -38863,3 +38863,6 @@ This Terraria player was saved by a version older than 1.4 (file version {0}), s
 
 This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
 = 這個 Terraria 世界由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該世界，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= 此存檔太大，無法用這台電腦的可用記憶體完整開啟，因此只讀取和編輯玩家的信用點；檔案的其餘部分保持原樣。
