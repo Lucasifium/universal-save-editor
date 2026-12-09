@@ -348,7 +348,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | CrossCode | `cc.save` (JSON with AES-256-CBC slots, OpenSSL passphrase key) | public samples |
 | Rain World | `sav` (DataContract XML, MD5 with a salt; the 2018 plain-text `sav.txt` is not read) | public samples |
 | Madden NFL 25 and 26 | `CAREER-<name>` franchise files (`FBCHUNKS` header, zlib, `FrTk` tables with bit-packed records) | public sample files, round-trip tests |
-| Don't Starve Together | world session files (plain Lua `savedata` statements) | public samples |
+| Don't Starve Together | world session files (plain Lua `savedata` statements); player files (a 3-byte head holding the Lua text's length in 15 bits, `return { ... }`, then a binary tail kept as it is) | public samples |
 | Xenonauts | `.sav` (`onex` binary stream; funds and soldier stats patched in place) | public samples |
 | Atelier Ryza and Ryza 2 | `GameData<n>\data.dat`, `AutoSave\data.dat` (shuffled, keyed and compressed tagged tree; Cole patched in place) | public samples |
 | Dragon Ball Xenoverse 2 | `DBXV2.sav` (AES-256-CTR with a second key inside, MD5 and header sums; zeni, TP medals and custom characters patched in place) | public samples |
