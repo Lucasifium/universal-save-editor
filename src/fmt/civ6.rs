@@ -425,9 +425,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.inside(d, put);
     }
     if gold_shown {
-        return Ok(b.finish("Civilization VI save", Checksum::None).with_note(crate::i18n::tx(
-            "The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.",
-        )));
+        return Ok(b.finish("Civilization VI save", Checksum::None).with_note(crate::i18n::tx("The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.")));
     }
     Ok(b.finish("Civilization VI save", Checksum::None).with_note(
         crate::i18n::tx("The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is \

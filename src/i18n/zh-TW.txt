@@ -28142,9 +28142,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = 遊戲畫面：scrap。存檔的混淆會被還原並重新應用，其校驗值會保持有效（該值的兩份副本都會寫入）；存檔的其餘部分保持不變。已在公開存檔上檢查，尚未在遊戲中測試。Steam 雲存檔會用舊存檔覆蓋已編輯的存檔，因此請為該遊戲關閉它
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= 遊戲畫面：設定、模組和每個文明（人類或 AI、輪到誰）；金幣和地圖位於打包部分，未對映
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = 遊戲畫面：鯊魚等級、遊戲時間和劇情進度。存檔中屬性之後的額外資料會保留。已在公開存檔上檢查，尚未在遊戲中測試。Steam 雲存檔可能會用舊存檔覆蓋已編輯的存檔
 
