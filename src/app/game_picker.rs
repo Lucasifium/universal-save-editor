@@ -333,6 +333,12 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         }
                         if starred.is_empty() && found_here.is_empty() && others.is_empty() && hidden == 0 {
                             ui.weak(tr("No game matches. Use Open\u{2026} to pick the file yourself."));
+                            ui.horizontal_wrapped(|ui| {
+                                ui.weak(tr("Missing a game?"));
+                                // The request's title names what was typed, so asking takes one click.
+                                let typed: String = q.bytes().map(|b| if b.is_ascii_alphanumeric() { (b as char).to_string() } else { format!("%{b:02X}") }).collect();
+                                ui.hyperlink_to(tr("ask for this game"), format!("{}{typed}", super::tools::REQUEST_GAME));
+                            });
                         }
                     });
                 };

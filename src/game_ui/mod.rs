@@ -438,7 +438,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         k if k.starts_with("Neverwinter Nights") => Game::Nwn,
         crate::fmt::infinity::KIND => Game::Infinity,
         crate::fmt::infinity::KIND_PST => Game::Torment,
-        crate::fmt::dragonage::KIND => Game::DragonAge,
+        crate::fmt::dragonage::KIND | crate::fmt::dragonage::KIND_2 => Game::DragonAge,
         crate::fmt::half_life::KIND_GOLDSRC => Game::HalfLife,
         crate::fmt::half_life::KIND_SOURCE => Game::HalfLife2,
         crate::fmt::half_life::KIND_ALYX => Game::HalfLife2,
@@ -1890,6 +1890,7 @@ mod tests {
         assert_eq!(detect(crate::fmt::infinity::KIND, &json!({})), Some(Game::Infinity));
         assert_eq!(detect(crate::fmt::infinity::KIND_PST, &json!({})), Some(Game::Torment));
         assert_eq!(detect(crate::fmt::dragonage::KIND, &json!({})), Some(Game::DragonAge));
+        assert_eq!(detect(crate::fmt::dragonage::KIND_2, &json!({})), Some(Game::DragonAge));
         assert_eq!(detect(crate::fmt::half_life::KIND_GOLDSRC, &json!({})), Some(Game::HalfLife));
         assert_eq!(detect(crate::fmt::half_life::KIND_SOURCE, &json!({})), Some(Game::HalfLife2));
         assert_eq!(detect(crate::fmt::half_life::KIND_ALYX, &json!({})), Some(Game::HalfLife2));

@@ -1,4 +1,4 @@
-//! Dragon Age: Origins: party money, the Warden's sheet, followers (approval and stats) and
+//! Dragon Age: Origins and Dragon Age II: party money, the Warden's sheet, followers (approval and stats) and
 //! the backpack's stacks.
 
 use crate::i18n::{tr, trf};
@@ -26,12 +26,13 @@ pub fn money_text(copper: i64) -> String {
 }
 
 const ATTRS: [&str; 6] = ["Strength", "Dexterity", "Willpower", "Magic", "Cunning", "Constitution"];
-const POINTS: [&str; 4] = ["Attribute points", "Skill points", "Talent points", "Specialization points"];
+const POINTS: [&str; 5] = ["Attribute points", "Skill points", "Talent points", "Ability points", "Specialization points"];
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(150, 30, 30);
-    let name = cx.text("/Player/Name").unwrap_or_else(|| "Warden".into());
-    let mut sub = vec!["Dragon Age: Origins".to_string()];
+    let second = cx.get("/Player/Ability points").is_some();
+    let name = cx.text("/Player/Name").unwrap_or_else(|| if second { "Hawke" } else { "Warden" }.into());
+    let mut sub = vec![if second { "Dragon Age II" } else { "Dragon Age: Origins" }.to_string()];
     if let Some(l) = cx.num("/Player/Level") {
         sub.push(trf("Level {0}", &[&l]));
     }

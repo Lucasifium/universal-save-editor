@@ -1340,7 +1340,7 @@ a folder next to the save, with files no game reads as saves
 = una cartella accanto al salvataggio, con file che nessun gioco legge come salvataggi
 
 ask for this game
-= chiedi per questo gioco
+= richiedi questo gioco
 
 key: {0}\npath: {1}
 = chiave: {0}\npercorso: {1}
@@ -38258,3 +38258,79 @@ Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and
 
 Lost loot
 = Bottino perduto
+# src/formats.rs (notes about the opened file)
+
+This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
+= Sembra un salvataggio a batteria Game Boy / GBA. Usa la ricerca valori per trovare un numero che conosci (soldi, una statistica), poi modificalo. I salvataggi di Pokémon Red/Blue/Yellow, Gold/Silver/Crystal, Ruby/Sapphire/Emerald/FireRed/LeafGreen hanno automaticamente un editor completo.
+
+Checksums and encryption are handled for you. Use Value search to find a number you know (souls, a stat), edit it and save. Tools › Open another file in this archive picks another slot.
+= Checksum e cifratura sono gestiti per te. Usa la ricerca valori per trovare un numero che conosci (anime, una statistica), modificalo e salva. Strumenti › Apri un altro file in questo archivio sceglie un altro slot.
+
+This is a binary (ironman) {0} save, but its data couldn't be read, so it is shown as hex. Value search still finds a number you know.
+= È un salvataggio binario (ironman) di {0}, ma i suoi dati non si sono potuti leggere, quindi è mostrato in esadecimale. La ricerca valori trova comunque un numero che conosci.
+
+This is the emulator's memory snapshot. Use Value search to find a number you know, then load this state in mGBA.
+= È l'istantanea di memoria dell'emulatore. Usa la ricerca valori per trovare un numero che conosci, poi carica questo stato in mGBA.
+
+This data looks encrypted. If you know the game's password, use Tools › Decrypt with password.
+= Questi dati sembrano cifrati. Se conosci la password del gioco, usa Strumenti › Decifra con password.
+
+This file is all zero bytes: there's nothing in it to edit. If the game crashed while saving, its backup (a .bak file next to it) may still be good.
+= Questo file contiene solo byte a zero: non c'è niente da modificare. Se il gioco si è bloccato durante il salvataggio, il suo backup (un file .bak accanto) potrebbe essere ancora valido.
+
+This PlayStation 2 memory card holds no saves the editor can read.
+= Questa memory card PlayStation 2 non contiene salvataggi che l'editor sa leggere.
+
+This PlayStation memory card is empty.
+= Questa memory card PlayStation è vuota.
+
+This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.
+= È un salvataggio Capcom (RE Engine) cifrato di un gioco di cui l'editor non ha la chiave.
+
+This is an encrypted Godot save. Use Tools › Decrypt with password if you know the game's password.
+= È un salvataggio Godot cifrato. Usa Strumenti › Decifra con password se conosci la password del gioco.
+
+This file is empty (0 bytes): there's nothing in it to edit. Games sometimes leave an empty file for a slot that was never used, or when saving was cut short; a backup may still be good.
+= Questo file è vuoto (0 byte): non c'è niente da modificare. A volte i giochi lasciano un file vuoto per uno slot mai usato o quando il salvataggio si è interrotto; un backup potrebbe essere ancora valido.
+
+This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), so it is shown as plain text. It may be cut short or damaged; a backup may still be good.
+= Questo file dovrebbe contenere JSON ma non è stato possibile leggerlo come JSON (riga {0}, colonna {1}), quindi è mostrato come testo semplice. Potrebbe essere troncato o danneggiato; un backup potrebbe essere ancora valido.
+
+Missing a game?
+= Manca un gioco?
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= Schermata di gioco: oro, esperienza, livelli degli attributi e punti abilità dell'eroe e di ogni compagno, e dimensioni delle pile degli inventari del gruppo e dell'eroe. I blocchi gzip del salvataggio vengono decompressi e ricompressi, mantenendo intestazione e anteprima. Verificato su salvataggi pubblici di fine gioco, non ancora provato nel gioco
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= Schermata di gioco: denaro, livello, esperienza, attributi e punti attributo e abilità non spesi di Hawke e di ogni compagno, amicizia e rivalità, e dimensioni delle pile dello zaino. Verificato su salvataggi pubblici di una partita, non ancora provato nel gioco
+
+Party inventory
+= Inventario del gruppo
+
+savegame.das (and <number>.das auto saves)
+= savegame.das (e i salvataggi automatici <numero>.das)
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= File di salvataggio (.fsav) da Documents\\GreedFall. Oro, esperienza, livelli degli attributi e punti abilità dell'eroe e di ogni compagno, e dimensioni delle pile degli inventari del gruppo e dell'eroe. I due blocchi gzip e l'intestazione del file vengono riscritti al salvataggio. Chiudi prima il gioco e conserva il backup. Non ancora provato nel gioco; cambiare l'esperienza potrebbe non dare i punti di un aumento di livello.
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
