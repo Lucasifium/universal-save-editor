@@ -85,7 +85,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 Some(serde_json::Value::Object(m)) => m.keys().cloned().collect(),
                 _ => vec![],
             };
-            let rows: Vec<(String, String)> = names
+            let mut rows: Vec<(String, String)> = names
                 .into_iter()
                 .filter(|k| q.is_empty() || k.to_lowercase().contains(&q))
                 .map(|k| {
@@ -93,6 +93,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                     (k, at)
                 })
                 .collect();
+            super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("fo_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("fo_it", t), &rows, 90.0, 84.0));
             ui.weak(tr("How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number."));
         });

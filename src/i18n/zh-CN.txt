@@ -29719,9 +29719,6 @@ Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the
 Mira, the eight sepith and each character's experience, HP and EP. The save's checksum is written again on save.
 = Mira、八种 sepith 以及每个角色的经验、HP 和 EP。保存时会重新写入存档的校验和。
 
-Money, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is \n         their Persona's).
-= 金钱，以及幻影盗贼团的 HP、SP、等级、经验和 Persona 属性（队员的等级就是\n         其 Persona 的等级）。
-
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = 五位可玩角色各自的金钱、经验和技能球。存档没有校验和；请先关闭游戏。
 
@@ -37652,8 +37649,8 @@ Personas, traits and skills
 Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
 = 更换人格面具不会改变其等级、属性、技能和特性，请一并设置。名称、技能和特性来自游戏自带的数据表。尚未在游戏中试过。
 
-Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
-= 游戏界面：金钱，以及怪盗和每位队友的人格面具的 HP、SP、等级、经验和属性；人格面具本身、特性和八个技能可按名称从列表中选择（包括主角自己的人格面具）。加密压缩的存档会被打开并重新打包，校验和保持正确。已在公开存档上检查，尚未在游戏中试过
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= 游戏界面：金钱、社会能力、协力者等级和每种物品的数量（按名称），以及怪盗和每位队友的人格面具的 HP、SP、等级、经验和属性；人格面具本身、特性和八个技能可按名称从列表中选择（包括主角自己的人格面具）。加密压缩的存档会被打开并重新打包，校验和保持正确。已在公开存档上检查，尚未在游戏中试过
 
 # src/game_ui/screens2.rs (Diablo II items)
 Where
@@ -38960,6 +38957,37 @@ This save is too big to open whole with the memory free on this computer, so onl
 
 Blade level
 = 刀刃等级
+
+# src/game_ui/screens2.rs (Persona 5 Royal items and Confidants)
+Confidants and social stats
+= 协力者与社会能力
+
+Confidants
+= 协力者
+
+Guns
+= 枪械
+
+Kindness
+= 温柔
+
+Materials and treasures
+= 素材与宝物
+
+Only items you have
+= 仅显示拥有的物品
+
+Points in each social stat; the game works out the rank from them (0 to 999).
+= 各项社会能力的点数；游戏据此计算等级（0 到 999）。
+
+How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number. Not yet tried in the game.
+= 每种物品携带的数量（最多 99；服装为 0 或 1）。重要物品仅显示，不会修改。名称列表中没有的物品以物品编号显示。尚未在游戏中试过。
+
+Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock. Not yet tried in the game.
+= 只列出已经结识的协力者。等级最高 10；由剧情提升的等级（伊戈尔、摩尔加纳、卡罗莉娜与贾斯汀、三岛、吉田、冴）仅显示，不会修改。提升等级会跳过相应剧情，其带来的能力可能不会解锁。尚未在游戏中试过。
+
+Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
+= 金钱、社会能力、协力者等级、物品数量，以及怪盗团的 HP、SP、等级、经验和人格面具能力（队员的等级就是其人格面具的等级）。
 
 # src/game_ui/fallout3nv.rs
 

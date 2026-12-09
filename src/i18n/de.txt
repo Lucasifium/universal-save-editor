@@ -29669,9 +29669,6 @@ Mira, DP, medals, Sepith, play time, difficulty, every character's stats and the
 Mira, the eight sepith and each character's experience, HP and EP. The save's checksum is written again on save.
 = Mira, die acht Sepith sowie Erfahrung, HP und EP jedes Charakters. Die Prüfsumme des Spielstands wird beim Speichern neu geschrieben.
 
-Money, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is \n         their Persona's).
-= Geld sowie HP, SP, Stufen, Erfahrung und Persona-Werte der Phantom Thieves (die Stufe eines Gruppenmitglieds ist die \n         seiner Persona).
-
 Money, experience and skill orbs for each of the five playable characters. The save has no checksum; close the game first.
 = Geld, Erfahrung und Fertigkeitsorbs jedes der fünf spielbaren Charaktere. Der Spielstand hat keine Prüfsumme; zuerst das Spiel schließen.
 
@@ -37602,8 +37599,8 @@ Personas, traits and skills
 Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game.
 = Wenn du eine Persona austauschst, bleiben Stufe, Werte, Fertigkeiten und Eigenschaft unverändert: Stelle sie ebenfalls ein. Namen, Fertigkeiten und Eigenschaften stammen aus den Tabellen des Spiels. Noch nicht im Spiel ausprobiert.
 
-Game screen: money, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
-= Spielbildschirm: Geld sowie für Joker und jedes Gruppenmitglied HP, SP, Stufen, Erfahrung und Werte ihrer Personas, wobei jede Persona, ihre Eigenschaft und ihre acht Fertigkeiten per Namen aus Listen gewählt werden (auch Jokers eigene Personas). Der verschlüsselte, komprimierte Spielstand wird geöffnet und mit korrekten Prüfsummen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
+Game screen: money, social stats, Confidant ranks and the count of every item by name, and for Joker and each party member the HP, SP, levels, experience and stats of their Personas, with each Persona, its trait and its eight skills chosen by name from lists (Joker's own Personas included). The encrypted, compressed save is opened and packed again with its checksums kept right. Checked on public saves, not yet tried in the game
+= Spielbildschirm: Geld, soziale Werte, Vertrauten-Ränge und die Anzahl jedes Gegenstands mit Namen sowie für Joker und jedes Gruppenmitglied HP, SP, Stufen, Erfahrung und Werte ihrer Personas, wobei jede Persona, ihre Eigenschaft und ihre acht Fertigkeiten per Namen aus Listen gewählt werden (auch Jokers eigene Personas). Der verschlüsselte, komprimierte Spielstand wird geöffnet und mit korrekten Prüfsummen wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel ausprobiert
 
 # src/game_ui/screens2.rs (Diablo II items)
 Where
@@ -38910,6 +38907,37 @@ This save is too big to open whole with the memory free on this computer, so onl
 
 Blade level
 = Klingenstufe
+
+# src/game_ui/screens2.rs (Persona 5 Royal items and Confidants)
+Confidants and social stats
+= Vertraute und soziale Werte
+
+Confidants
+= Vertraute
+
+Guns
+= Schusswaffen
+
+Kindness
+= Güte
+
+Materials and treasures
+= Materialien und Schätze
+
+Only items you have
+= Nur Gegenstände, die du hast
+
+Points in each social stat; the game works out the rank from them (0 to 999).
+= Punkte in jedem sozialen Wert; das Spiel berechnet daraus den Rang (0 bis 999).
+
+How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number. Not yet tried in the game.
+= Wie viele du von jedem Gegenstand trägst (bis 99; Outfits 0 oder 1). Schlüsselgegenstände werden angezeigt, nicht geändert. Gegenstände, die die Namensliste nicht kennt, erscheinen mit ihrer Gegenstandsnummer. Noch nicht im Spiel ausprobiert.
+
+Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock. Not yet tried in the game.
+= Nur bereits getroffene Vertraute werden aufgeführt. Ränge gehen bis 10; Ränge, die die Geschichte erhöht (Igor, Morgana, Caroline und Justine, Mishima, Yoshida und Sae), werden angezeigt, nicht geändert. Wer einen Rang erhöht, überspringt dessen Szenen, und die Fähigkeiten daraus werden vielleicht nicht freigeschaltet. Noch nicht im Spiel ausprobiert.
+
+Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
+= Geld, soziale Werte, Vertrauten-Ränge, Gegenstandsanzahlen sowie HP, SP, Stufen, Erfahrung und Persona-Werte der Phantom Thieves (die Stufe eines Gruppenmitglieds ist die seiner Persona).
 
 # src/game_ui/fallout3nv.rs
 
