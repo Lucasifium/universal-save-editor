@@ -2,7 +2,9 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
-## Unreleased
+## 0.9.11
+
+> Fallout 3, New Vegas, Fallout 4 and Skyrim get inventories, perks and skills; new Nioh 3 screen, Nioh 2 items, Persona 5 Royal Confidants, Minecraft Bedrock worlds, Civilization VI gold, and fixes for edits that were refused on save
 
 - Skyrim: a Skills panel with the 18 skill levels (15 to 100) to change; the Skill Increases statistic moves with them. They are read from the character's actor values and only offered when they add up with that statistic (every race starts with 305 levels in all), which holds on 6 of 13 public saves (characters with legendary skills or console changes show no panel). Edits read back on all 6, not yet tried in the game; the character's level and perk points don't change
 - Fallout 4: a Perks panel shows the rank of each base-game perk the character has, with tabs for magazines, bobbleheads and companion perks (about 310 perks named). The issues read of a magazine whose issues all raise one perk can be changed. The list is only offered when every ranked perk holds all its lower ranks. Checked on 8 public saves, not yet tried in the game; perks from add-ons aren't listed and perks can't be added
