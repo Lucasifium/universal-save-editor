@@ -234,6 +234,7 @@ Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
 Minecraft	sample	public fixture from the hematite_nbt repository; player files of Java 1.21.1 (data version 3955) from a public world repository; the item component layouts of 1.20.5 to 1.21.5+ and enchantments are synthetic
+MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.20 (an R package's example data and a world converter's test fixtures); level.dat only
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
