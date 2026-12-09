@@ -96,7 +96,7 @@ Devil May Cry (PlayStation 2)	sample	public fixture from the game-tools-collecti
 Devil May Cry HD Collection (Devil May Cry 1)	sample	public fixture from the game-tools-collection repository
 Diablo2	sample	public fixtures from the PD2Smithy, d2s-rs, halbu and D2CE repositories (versions 96 to 105)
 Diablo2Stash	sample	public shared stash fixtures from the d2s-rs and d2savior repositories (versions 99 and 105)
-Disco Elysium	none	no public save found
+Disco Elysium	sample	public save-sharing pack (several .ntwtf.zip saves)
 Dishonored	none	no public save found
 Dishonored 2	none	no public save found
 Don't Starve	sample	public fixture from the StrongARM-Ports repository
@@ -106,7 +106,7 @@ Door Kickers	none	no public save found
 Dos2	sample	public practice/speedrun save pack
 Dragon Ball Z: Budokai Tenkaichi 2	sample	public fixture from the game-tools-collection repository
 Dragon Quest VIII	sample	public fixture from the game-tools-collection repository
-DragonAge	none	no public save found
+DragonAge	sample	public save-sharing packs: Dragon Age: Origins (21 saves) and Dragon Age II (8 saves of one hero)
 Drakensang	none	no public save found
 DyingLight	none	no public save found
 DyingLight2	sample	public fixture from the DL2_Save_Editor repository
@@ -168,6 +168,7 @@ Grandia	sample	public fixture from the game-tools-collection repository
 Grandia HD Remaster	sample	public fixture from the Game-Saves repository
 Grandia II	sample	public fixture from the game-tools-collection repository
 Graveyard Keeper	none	no public save found
+GreedFall	sample	public save-sharing pack (six late-game .fsav saves)
 GreenHell	none	no public save found
 GrimDawn	sample	public fixture from the gd-edit repository
 Hades	sample	public fixture from the Hades-SavesExtractor repository
@@ -183,7 +184,7 @@ Horizon Chase Turbo	none	no public save found
 Horizon Forbidden West	sample	public 100% save pack (PC Complete Edition)
 Horizon Zero Dawn	sample	public practice/speedrun save pack
 Hotline Miami	sample	public fixture from the Savegames repository
-House Flipper	none	no public save found
+House Flipper	sample	public save-sharing pack (PlayerProgress.dat)
 Hunting Simulator 2	none	no public save found
 ICARUS	none	no public save found; tested on made-up files
 ICARUS (account)	none	no public save found; tested on made-up files
@@ -484,7 +485,7 @@ Just Cause 2	sample	public saves from a save-sharing site (three slots)
 Vampire: The Masquerade - Bloodlines	sample	public saves from a save-sharing site (35 slots)
 Yu-Gi-Oh! Legacy of the Duelist	sample	public save from a save-sharing site
 Voices of the Void	sample	public saves from save-sharing repositories (game 0.9.0 and 0.5.2)
-The Witcher 2: Assassins of Kings	none	no public save found
+The Witcher 2: Assassins of Kings	sample	public save-sharing pack (Enhanced Edition autosaves)
 Stormworks: Build and Rescue	sample	public scene.xml from a save-sharing repository (survival career)
 Nine Sols	sample	public save from a save-sharing repository (one slot)
 TUNIC	sample	public saves from a save-sharing repository (two saves)
