@@ -352,6 +352,7 @@ pub mod bayonetta;
 pub mod bloodborne;
 pub mod edf5;
 pub mod nioh2;
+mod nioh2_items;
 pub mod legendofmana;
 pub mod mafia3;
 pub mod farcry4;
