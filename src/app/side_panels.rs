@@ -232,6 +232,10 @@ impl App {
     // ------------------------------------------------------------ UI: hex
 
     pub(super) fn hex_side_panel(&mut self, ctx: &egui::Context) {
+        // An empty file has nothing to search or name: the hex tools would only get in the way.
+        if matches!(&self.doc, Some(Doc { content: Content::Binary(b), .. }) if b.is_empty()) {
+            return;
+        }
         let mut refine = false;
         let mut labels_changed = false;
         let mut byte_edit: Option<(usize, Vec<u8>)> = None;

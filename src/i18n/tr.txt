@@ -28949,9 +28949,6 @@ Narrow it down
 No differences. The saves hold the same values.
 = Fark yok. Kayıtlar aynı değerleri içeriyor.
 
-No saves of the games in the list were found in their usual places. Use Open a file… to pick a save yourself.
-= Listedeki oyunların kayıtları olağan konumlarında bulunamadı. Kaydı kendiniz seçmek için Bir dosya aç… seçeneğini kullanın.
-
 Not saved: the Raw JSON text has an error. Fix it on the Raw JSON tab, then save.
 = Kaydedilmedi: Ham JSON metninde bir hata var. Ham JSON sekmesinde düzeltin, sonra kaydedin.
 
@@ -32371,9 +32368,6 @@ Values on this save
 
 Find a menu command, a game, a recent file or a value on the open save. Up and Down pick a row, Enter runs it, Esc closes.
 = Bir menü komutu, oyun, son dosya ya da açık kayıttaki bir değeri bul. Yukarı ve Aşağı bir satır seçer, Enter çalıştırır, Esc kapatır.
-
-Nothing found.
-= Hiçbir şey bulunamadı.
 
 # values that hold other values
 list of {0}
@@ -38317,6 +38311,199 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 
 Missing a game?
 = Bir oyun mu eksik?
+
+
+# src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
+
+No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
+= Bu bilgisayarda olağan yerlerde kayıt bulunamadı. Oyununuz kayıtları başka bir yerde tutuyorsa yukarıdaki Bir dosya aç…'ı kullanın.
+
+Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
+= Hiçbir şey bulunamadı. Daha az harf ya da bg3 veya ff7 gibi kısa bir ad deneyin.
+
+{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.
+= {0} ({1}) kaydı: sağlama toplamları kaydederken Apollo yama dosyasındaki kodlarla yeniden yazılır.
+
+{0} ({1}) save: unpacked with the codes from its Apollo patch file, and packed again the same way when you save.
+= {0} ({1}) kaydı: Apollo yama dosyasındaki kodlarla açıldı ve kaydederken aynı şekilde yeniden paketlenir.
+
+{0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
+= {0} ({1}) kaydı: Apollo yama dosyasındaki kodlarla şifresi çözüldü ve kaydederken aynı şekilde yeniden paketlenir.
+
+The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
+= The Sims 4 kaydı: haneler, paraları ve her Sim'in ihtiyaçları, becerileri, özellikleri ve işleri gösterilir; para, ihtiyaçlar ve beceri seviyeleri sıkıştırılmadan saklanan oyun verisine geri yazılır (dosya büyür). Önce oyunu kapatın.
+
+The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
+= The Sims 3 kaydı: haneler, para, Sim'ler, ömür boyu ödül puanları ve beceriler gösterilir; oyun verisi kaydederken sıkıştırılmadan saklanır (dosya büyür). Önce oyunu kapatın.
+
+The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
+= The Sims 2 mahallesi: aileler, para ve Sim'ler gösterilir; değişen kısımlar kaydederken sıkıştırılmadan saklanır. Önce oyunu kapatın.
+
+Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Pathfinder kaydı: grubu, parası ve başlığı birlikte gösterilir; değişen kısımlar sağlama toplamlarıyla geri yazılır.
+
+Baldur's Gate 3 save: the party summary is shown read-only.
+= Baldur's Gate 3 kaydı: grup özeti salt okunur gösterilir.
+
+Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
+= Larian kayıt paketi: oyun verisi burada açılır ve kaydederken paket sağlama toplamıyla yeniden paketlenir.
+
+Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
+= Civilization VII kaydı: sizin için açıldı ve kaydederken yeniden paketlenir. Kayıt oyuncuların altınını ve etkisini bilinen bir yerde tutuyorsa bunlar Ağaç'tadır; diğer her sayı Değer araması ile bulunabilir.
+
+Unreal save with a length in front: unpacked for you and packed again on save.
+= Başında uzunluk olan Unreal kaydı: sizin için açıldı ve kaydederken yeniden paketlenir.
+
+Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
+= Astroneer kaydı: sizin için açıldı ve kaydederken yeniden paketlenir. Bildiğiniz bir sayıyı (örneğin Byte'larınızı) Değer araması ile bulun, sonra değiştirin.
+
+Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
+= Remnant 2 kaydı: sizin için açıldı; CRC-32'si yeniden hesaplanır ve kaydederken yeniden paketlenir. Bildiğiniz bir sayıyı (örneğin hurdanızı) Değer araması ile bulun, sonra değiştirin.
+
+Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.
+= Satisfactory kaydı: sizin için açıldı ve kaydederken yeniden paketlenir. Bildiğiniz bir sayıyı Değer araması ile bulun, sonra değiştirin.
+
+Stoneshard save: unpacked for you; its MD5 is worked out again and it is packed again on save.
+= Stoneshard kaydı: sizin için açıldı; MD5'i yeniden hesaplanır ve kaydederken yeniden paketlenir.
+
+Stoneshard save: unpacked for you. Its checksum depends on the folder names (characters_v1\\character_N\\<save folder>\\data.sav) and didn't match here, so open the file from its own folder before saving.
+= Stoneshard kaydı: sizin için açıldı. Sağlama toplamı klasör adlarına bağlı (characters_v1\character_N\<save folder>\data.sav) ve burada eşleşmedi; kaydetmeden önce dosyayı kendi klasöründen açın.
+
+No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.
+= No Man's Sky kaydı: anahtarları adlarıyla gösterilerek sizin için açıldı ve kaydederken yeniden paketlenir. Kaydın yanındaki mf_ dosyası ona uygun hale getirilir. Önce oyunu kapatın.
+
+Minecraft Dungeons save: decrypted for you and encrypted again on save.
+= Minecraft Dungeons kaydı: şifresi sizin için çözüldü ve kaydederken yeniden şifrelenir.
+
+Final Fantasy Pixel Remaster save: decrypted for you (the character data kept as text inside it is opened too) and encrypted again on save.
+= Final Fantasy Pixel Remaster kaydı: şifresi sizin için çözüldü (içinde metin olarak tutulan karakter verisi de açılır) ve kaydederken yeniden şifrelenir.
+
+The Long Dark save: its compressed levels are opened for you and packed again on save.
+= The Long Dark kaydı: sıkıştırılmış bölgeleri sizin için açılır ve kaydederken yeniden paketlenir.
+
+Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.
+= Attack on Titan 3 kaydı: şifresi sizin için çözüldü ve kaydederken yeniden şifrelenir. Önce oyunu kapatın.
+
+LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.
+= LEGO Batman kaydı: şifresi sizin için çözüldü ve kaydederken yeniden şifrelenir. Her SaveSlot dosyasının yanında bir BackupCopy dosyası vardır; oyun ikisini birlikte denetler, bu yüzden ikisini de düzenleyin.
+
+Dreamcast VMU save: the file's CRC shows as zeros and is written again on save. Use the value search to find a number you know, and test the edit in the emulator.
+= Dreamcast VMU kaydı: dosyanın CRC'si sıfır olarak gösterilir ve kaydederken yeniden yazılır. Bildiğiniz bir sayıyı Değer araması ile bulun ve değişikliği emülatörde deneyin.
+
+{0}: the save's data is open without its header, and its CRC is worked out again on save. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: kaydın verisi başlığı olmadan açık ve CRC'si kaydederken yeniden hesaplanır. Her oyun kendi verisini kendi yöntemiyle denetler; Değer aramasını kullanın ve değişikliği emülatörde deneyin.
+
+{0}: the save's data is open without its header, with its block headers left out. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: kaydın verisi başlığı olmadan, blok başlıkları çıkarılarak açık. Her oyun kendi verisini kendi yöntemiyle denetler; Değer aramasını kullanın ve değişikliği emülatörde deneyin.
+
+{0}: the save's data is open without its header. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: kaydın verisi başlığı olmadan açık. Her oyun kendi verisini kendi yöntemiyle denetler; Değer aramasını kullanın ve değişikliği emülatörde deneyin.
+
+This {0} holds no saves.
+= Bu {0} hiç kayıt içermiyor.
+
+{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: bir kayıt açık; Araçlar › Bu arşivdeki başka bir dosyayı aç diğerlerini listeler. Baytları geldikleri yere geri yazılır, bu yüzden kaydın boyutu değişmez. Her oyun kendi verisini kendi yöntemiyle denetler; Değer aramasını kullanın ve değişikliği emülatörde deneyin.
+
+{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.
+= {0}: kaydın kendi dosyası açık. Kaydederken aynı şekilde yeniden paketlenir; her oyun kendi verisini kendi yöntemiyle denetler, bu yüzden değişikliği emülatörde deneyin.
+
+Tools › Open another file in this archive lists the rest.
+= Araçlar › Bu arşivdeki başka bir dosyayı aç kalanları listeler.
+
+It is signed again for the PS3 when you save.
+= Kaydederken PS3 için yeniden imzalanır.
+
+PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
+= PlayStation 2 hafıza kartı: Araçlar › Bu arşivdeki başka bir dosyayı aç her kayıt klasöründeki her dosyayı listeler. Kartın ECC'si kaydederken yeniden yazılır; her oyun kendi verisini kendi yöntemiyle denetler, bu yüzden değişikliği emülatörde deneyin.
+
+PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= PlayStation hafıza kartı: ilk kayıt açık; Araçlar › Bu arşivdeki başka bir dosyayı aç diğerlerini listeler. Her oyun kendi verisini kendi yöntemiyle denetler; Değer aramasını kullanın ve değişikliği emülatörde deneyin.
+
+Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
+= Kingdom Hearts III kaydı: şifresi sizin için çözüldü; CRC ve MD5'i yeniden hesaplanır ve kaydederken yeniden şifrelenir.
+
+This looks like an encrypted Kingdom Hearts III save, but the Steam account that opens it wasn't found. Open it from its own folder (…\\KINGDOM HEARTS III\\Steam\\<Steam id>\\SaveGames), or type the 17-digit Steam id into Tools › Decrypt with password.
+= Bu şifreli bir Kingdom Hearts III kaydına benziyor, ancak onu açan Steam hesabı bulunamadı. Kendi klasöründen açın (…\KINGDOM HEARTS III\Steam\<Steam id>\SaveGames) ya da 17 haneli Steam kimliğini Araçlar › Parolayla şifreyi çöz'e yazın.
+
+FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
+= FANTASIAN Neo Dimension kaydı: bir kayıt yuvası şifresi çözülmüş olarak açık (Araçlar › Bu arşivdeki başka bir dosyayı aç diğerlerini listeler). Kaydederken yeniden şifrelenir, diğer yuvalar olduğu gibi kalır.
+
+Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
+= Dead Cells kaydı: sağlama toplamı ve sıkıştırma sizin için halledilir. İçindeki değerler hxbit ikili verisidir; altın veya hücreleri Değer araması ile bulun.
+
+DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
+= DOOM Eternal kaydı: Steam hesabınızla şifresi çözüldü ve kaydederken yeniden şifrelenir. game.details düzenleyicinin hesaplamadığı bir sağlama toplamı taşır, bu yüzden değerleri profile.bin'de değiştirin. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.
+= Shadow of War kaydı: dosya adındaki kullanıcı kimliğiyle şifresi çözüldü ve kaydederken sağlama toplamı yeniden yazılarak yeniden şifrelenir. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın.
+
+This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools › Decrypt with password (0 opens a GOG save).
+= Bu bir Shadow of War kaydına benziyor, ancak hiçbir kullanıcı kimliği onu açmıyor. Dosyanın kendi adını koruyun (<8 hex digits>_ShadowOfWar.sav) ya da kullanıcı kimliğini Araçlar › Parolayla şifreyi çöz'e yazın (0 bir GOG kaydını açar).
+
+Samurai Warriors 5 save: decrypted with your Steam account number and encrypted again on save.
+= Samurai Warriors 5 kaydı: Steam hesap numaranızla şifresi çözüldü ve kaydederken yeniden şifrelenir.
+
+This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools › Decrypt with password.
+= Bu bir Samurai Warriors 5 kaydına benziyor, ancak bu bilgisayardaki Steam hesaplarının hiçbiri onu açmıyor. Kendi klasöründen açın (steam_autocloud.vdf yanında kalsın) ya da Steam kimliğinizi Araçlar › Parolayla şifreyi çöz'e yazın.
+
+This looks like a Borderlands 4 save, but no account found from its folder opens it. Open it from its own folder (SaveGames\\<Steam id or Epic account id>) or enter your Steam ID or Epic account ID (32 characters) in Tools › Decrypt with password.
+= Bu bir Borderlands 4 kaydına benziyor, ancak klasöründen bulunan hiçbir hesap onu açmıyor. Kendi klasöründen açın (SaveGames\<Steam id or Epic account id>) ya da Steam kimliğinizi veya Epic hesap kimliğinizi (32 karakter) Araçlar › Parolayla şifreyi çöz'e yazın.
+
+This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Bu şifreli bir Monster Hunter Rise kaydı, ancak bu bilgisayardaki Steam hesaplarının hiçbiri onu açmıyor. Hesabın bulunması için kendi klasöründen açın (Steam\userdata\<account>\1446780\remote\win64_save) ya da Steam kimliğinizi (17 hane) Araçlar › Parolayla şifreyi çöz'e yazın.
+
+This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
+= Bu kamyon simülatörü kaydı oyunun ikili biçiminde. Oyunun config.cfg dosyasında g_save_format değerini 2 (metin) yapın, bir kez yükleyip kaydedin, sonra yeni dosyayı açın.
+
+Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
+= Red Dead Redemption kaydı: şifresi çözüldü ve kaydederken CRC-32'siyle yeniden şifrelenir.
+
+Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.
+= Red Dead Redemption 2 kaydı: şifresi çözüldü; kaydederken sağlama toplamları yeniden yazılır ve yeniden şifrelenir.
+
+{0} save: decrypted for you and encrypted again on save.
+= {0} kaydı: şifresi sizin için çözüldü ve kaydederken yeniden şifrelenir.
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): dosyanın bir kayıt yuvası, PlayStation 2 Final Mix ile aynı kayıt. Önce oyunu kapatın; başka bir yuvayı arşivin listesinden seçin.
+
+This is a Grim Dawn character, but part of it is laid out in a way this editor doesn't know ({0}), so it can't be edited safely.
+= Bu bir Grim Dawn karakteri, ancak bir kısmı bu düzenleyicinin bilmediği bir şekilde düzenlenmiş ({0}), bu yüzden güvenle düzenlenemez.
+
+This is a Torchlight II character from an older version of the game (format 0x40). Its layout is different and isn't supported.
+= Bu, oyunun eski bir sürümünden (biçim 0x40) bir Torchlight II karakteri. Yapısı farklı ve desteklenmiyor.
+
+Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
+= Hogwarts Legacy: oyunun veritabanı burada açık (altın, deneyim, yetenek puanları, envanter); bulunduğu gibi, sıkıştırılmadan geri yazılır.
+
+Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
+= Hogwarts Legacy altını, deneyimi ve envanteri sıkıştırılmış bir veritabanında tutar.
+
+Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
+= Hogwarts Legacy: oyunun veritabanı burada açıldı (altın, deneyim, yetenek puanları, envanter); kaydederken Oodle ile yeniden paketlenir.
+
+Mass Effect (Legendary Edition) save: unpacked here so Value search can find a number you know (credits, experience); it's packed again and its checksum updated when you save.
+= Mass Effect (Legendary Edition) kaydı: Değer araması bildiğiniz bir sayıyı (kredi, deneyim) bulabilsin diye burada açıldı; kaydederken yeniden paketlenir ve sağlama toplamı güncellenir.
+
+{0} save: the game data is unpacked here so Value search can find a number you know (money, a soldier's stat); it's packed again and its checksums updated when you save.
+= {0} kaydı: oyun verisi, Değer araması bildiğiniz bir sayıyı (para, bir askerin özelliği) bulabilsin diye burada açıldı; kaydederken yeniden paketlenir ve sağlama toplamları güncellenir.
+
+The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards — the previous version is kept as a backup.
+= Oyun verisi, Değer araması bildiğiniz bir sayıyı (para, bir özellik) bulabilsin diye burada açıldı; kaydederken yeniden paketlenir. Sonra kaydı oyunda kontrol edin — önceki sürüm yedek olarak tutulur.
+
+{0}. The game data is unpacked here so Value search can find a number you know (gold, faith, a city's population); it's packed again when you save.
+= {0}. Oyun verisi, Değer araması bildiğiniz bir sayıyı (altın, inanç, bir şehrin nüfusu) bulabilsin diye burada açıldı; kaydederken yeniden paketlenir.
+
+This is an encrypted Resident Evil 4 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\2050650\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Bu şifreli bir Resident Evil 4 kaydı, ancak bu bilgisayardaki Steam hesaplarının hiçbiri onu açmıyor. Hesabın bulunması için kendi klasöründen açın (Steam\userdata\<account>\2050650\remote\win64_save) ya da Steam kimliğinizi (17 hane) Araçlar › Parolayla şifreyi çöz'e yazın.
+
+This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\<game>\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Bu şifreli bir Capcom (RE Engine) kaydı, ancak bu bilgisayardaki Steam hesaplarının hiçbiri onu açmıyor. Hesabın bulunması için kendi klasöründen açın (Steam\userdata\<account>\<game>\remote\win64_save) ya da Steam kimliğinizi (17 hane) Araçlar › Parolayla şifreyi çöz'e yazın.
+
+This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
+= Bu kayıt, bu programın içermediği bir sıkıştırma kitaplığıyla paketlenmiş ve bu bilgisayarda hiçbiri bulunamadı. Onu kullanan bir oyun yüklüyse kendiliğinden bulunur (örneğin Sekiro veya Telltale oyunları); ya da kaydı bu kitaplığın olduğu bir bilgisayarda açın.
+
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = Oyun ekranı: kahramanın ve her yoldaşın altını, deneyimi, nitelik seviyeleri ve beceri puanları ile grup ve kahraman envanterlerindeki yığın boyutları. Kayıttaki gzip blokları açılıp yeniden paketlenir, başlık ve önizleme korunur. Oyunun geç aşamasından herkese açık kayıtlarla denendi, henüz oyunda denenmedi

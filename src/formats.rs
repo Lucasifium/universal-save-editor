@@ -711,14 +711,11 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
         let path = path.to_string_lossy();
         if let Some(o) = crate::apollo::console::open(&path, raw) {
             ctx.hint = Some(if o.plain[..] == raw[..] {
-                format!("{} ({}) save: its checksums are written again on save, with the codes from its Apollo patch file.", o.title, o.platform)
+                crate::i18n::trf("{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.", &[&o.title, &o.platform])
+            } else if o.var.is_some() {
+                crate::i18n::trf("{0} ({1}) save: unpacked with the codes from its Apollo patch file, and packed again the same way when you save.", &[&o.title, &o.platform])
             } else {
-                format!(
-                    "{} ({}) save: {} with the codes from its Apollo patch file, and packed again the same way when you save.",
-                    o.title,
-                    o.platform,
-                    if o.var.is_some() { "unpacked" } else { "decrypted" }
-                )
+                crate::i18n::trf("{0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.", &[&o.title, &o.platform])
             });
             let file = path.replace('\\', "/").rsplit('/').next().unwrap_or_default().to_string();
             layers.push(Layer::Apollo { id: o.id, file, var: o.var, original: Arc::new(raw.to_vec()) });
@@ -1633,7 +1630,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::OblivionRemastered(Arc::new(l)), p));
             }
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
                 return None;
             }
         }
@@ -1708,18 +1705,18 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if data.starts_with(b"DBPF") {
         if fmt::sims4::looks_package(data) {
             if let Some(flat) = fmt::sims4::flatten(data) {
-                ctx.hint = Some("The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.".into());
+                ctx.hint = Some(tx("The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.").into());
                 return Some((Layer::Dbpf4 { original: Arc::new(data.to_vec()) }, flat));
             }
         }
         if fmt::sims3::looks_package(data) {
             if let Some(flat) = fmt::sims3::flatten(data) {
-                ctx.hint = Some("The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.".into());
+                ctx.hint = Some(tx("The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.").into());
                 return Some((Layer::Dbpf3 { original: Arc::new(data.to_vec()) }, flat));
             }
         }
         if let Some(flat) = fmt::sims2::flatten(data) {
-            ctx.hint = Some("The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.".into());
+            ctx.hint = Some(tx("The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.").into());
             return Some((Layer::Dbpf { original: Arc::new(data.to_vec()) }, flat));
         }
     }
@@ -1729,7 +1726,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return None;
         }
         if let Some(json) = fmt::owlcat::open(data) {
-            ctx.hint = Some("Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.".into());
+            ctx.hint = Some(tx("Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.").into());
             return Some((Layer::Owlcat { archive: Arc::new(data.to_vec()) }, json));
         }
         return renpy_unzip(data).or_else(|| generic_unzip(data, ctx));
@@ -1737,9 +1734,9 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::lspk::looks(data) {
         if let Some((file, lsf)) = fmt::larian::open(data) {
             ctx.hint = Some(if file.eq_ignore_ascii_case("meta.lsf") {
-                "Baldur's Gate 3 save: the party summary is shown read-only.".into()
+                tx("Baldur's Gate 3 save: the party summary is shown read-only.").into()
             } else {
-                "Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.".into()
+                tx("Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.").into()
             });
             return Some((Layer::Larian { archive: Arc::new(data.to_vec()), file }, lsf));
         }
@@ -1751,25 +1748,25 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if data.starts_with(b"CIV7") {
         if let Some((info, un)) = fmt::civ7::open(data) {
-            ctx.hint = Some("Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.".into());
+            ctx.hint = Some(tx("Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.").into());
             return Some((Layer::Civ7 { info }, un));
         }
     }
     if data.len() > 12 && &data[4..8] == b"GVAS" && u32::from_le_bytes([data[0], data[1], data[2], data[3]]) as usize == data.len() - 4 {
-        ctx.hint = Some("Unreal save with a length in front: unpacked for you and packed again on save.".into());
+        ctx.hint = Some(tx("Unreal save with a length in front: unpacked for you and packed again on save.").into());
         return Some((Layer::SizePrefixedGvas, data[4..].to_vec()));
     }
     if let Some(body) = fmt::uepack::astro_open(data) {
-        ctx.hint = Some("Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.".into());
+        ctx.hint = Some(tx("Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.").into());
         return Some((Layer::Astroneer, body));
     }
     // Midnight Suns saves use the same chunks but have a screen of their own.
     if data.len() > 400 && (ctx.opts.ext.eq_ignore_ascii_case("sav") || ctx.opts.ext.eq_ignore_ascii_case("save")) && !fmt::midnight_suns::looks(data) {
         if let Some((info, body)) = fmt::uepack::sat_open(data) {
             ctx.hint = Some(if info.r2 {
-                "Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.".into()
+                tx("Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.").into()
             } else {
-                "Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.".into()
+                tx("Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.").into()
             });
             return Some((Layer::Satisfactory { info }, body));
         }
@@ -1778,27 +1775,27 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         let path = ctx.opts.path.clone().unwrap_or_default();
         if let Some((salt, ok, json)) = fmt::stoneshard::open(data, &path.to_string_lossy()) {
             ctx.hint = Some(if ok {
-                "Stoneshard save: unpacked for you; its MD5 is worked out again and it is packed again on save.".into()
+                tx("Stoneshard save: unpacked for you; its MD5 is worked out again and it is packed again on save.").into()
             } else {
-                "Stoneshard save: unpacked for you. Its checksum depends on the folder names (characters_v1\\character_N\\<save folder>\\data.sav) and didn't match here, so open the file from its own folder before saving.".into()
+                tx("Stoneshard save: unpacked for you. Its checksum depends on the folder names (characters_v1\\character_N\\<save folder>\\data.sav) and didn't match here, so open the file from its own folder before saving.").into()
             });
             return Some((Layer::Stoneshard { salt }, json));
         }
     }
     if let Some((json, scrambled)) = fmt::nms::open(data) {
-        ctx.hint = Some("No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.".into());
+        ctx.hint = Some(tx("No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.").into());
         return Some((Layer::Nms { scrambled }, json));
     }
     if let Some(json) = fmt::mcd::open(data) {
-        ctx.hint = Some("Minecraft Dungeons save: decrypted for you and encrypted again on save.".into());
+        ctx.hint = Some(tx("Minecraft Dungeons save: decrypted for you and encrypted again on save.").into());
         return Some((Layer::Mcd, json));
     }
     if let Some((wrapped, json)) = fmt::ffpr::open(data) {
-        ctx.hint = Some("Final Fantasy Pixel Remaster save: decrypted for you (the character data kept as text inside it is opened too) and encrypted again on save.".into());
+        ctx.hint = Some(tx("Final Fantasy Pixel Remaster save: decrypted for you (the character data kept as text inside it is opened too) and encrypted again on save.").into());
         return Some((Layer::Ffpr { wrapped, bom: data.starts_with(b"\xEF\xBB\xBF") }, json));
     }
     if let Some((wrapped, json)) = fmt::tld::open(data) {
-        ctx.hint = Some("The Long Dark save: its compressed levels are opened for you and packed again on save.".into());
+        ctx.hint = Some(tx("The Long Dark save: its compressed levels are opened for you and packed again on save.").into());
         return Some((Layer::Tld { wrapped }, json));
     }
     if data.starts_with(BOM) {
@@ -1829,11 +1826,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Dsv { footer: Arc::new(data[at..].to_vec()) }, data[..at].to_vec()));
     }
     if let Some(json) = fmt::aot3::open(data) {
-        ctx.hint = Some("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.".into());
+        ctx.hint = Some(tx("Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.").into());
         return Some((Layer::Aot3 { original: Arc::new(data.to_vec()) }, json));
     }
     if let Some(plain) = fmt::ttgames::open(data) {
-        ctx.hint = Some("LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.".into());
+        ctx.hint = Some(tx("LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.").into());
         return Some((Layer::LegoTt, plain));
     }
     if let Some((kind, plain)) = fmt::katana::open(data) {
@@ -1847,33 +1844,26 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if matches!(ctx.opts.ext.as_str(), "vms" | "dci") {
         if let Some(off) = fmt::dreamcast::vms_header(data) {
-            ctx.hint = Some("Dreamcast VMU save: the file's CRC shows as zeros and is written again on save. Use the value search to find a number you know, and test the edit in the emulator.".into());
+            ctx.hint = Some(tx("Dreamcast VMU save: the file's CRC shows as zeros and is written again on save. Use the value search to find a number you know, and test the edit in the emulator.").into());
             return Some((Layer::Vms { off }, fmt::dreamcast::vms_open(data, off)));
         }
     }
     if let Some((kind, name, inner)) = fmt::saturn::open(data, &ctx.opts.ext) {
-        ctx.hint = Some(format!(
-            "{}: the save's data is open without its header{}. Each game checks its own data its own way, so use the value search and test the edit in the emulator.",
-            kind.label(),
-            match kind {
-                fmt::saturn::Kind::Sro => ", and its CRC is worked out again on save",
-                fmt::saturn::Kind::Cms => ", with its block headers left out",
-                _ => "",
-            }
-        ));
+        ctx.hint = Some(match kind {
+            fmt::saturn::Kind::Sro => crate::i18n::trf("{0}: the save's data is open without its header, and its CRC is worked out again on save. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&kind.label()]),
+            fmt::saturn::Kind::Cms => crate::i18n::trf("{0}: the save's data is open without its header, with its block headers left out. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&kind.label()]),
+            _ => crate::i18n::trf("{0}: the save's data is open without its header. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&kind.label()]),
+        });
         return Some((Layer::Saturn { kind, original: Arc::new(data.to_vec()), name }, inner));
     }
     if let Some((kind, saves)) = fmt::saturn::image(data) {
         if saves.is_empty() {
-            ctx.hint = Some(format!("This {} holds no saves.", kind.label()));
+            ctx.hint = Some(crate::i18n::trf("This {0} holds no saves.", &[&kind.label()]));
             return None;
         }
         let s = ctx.opts.zip_entry.as_ref().and_then(|n| saves.iter().find(|s| &s.name == n)).unwrap_or(&saves[0]).clone();
         ctx.zip_entries = saves.iter().map(|s| s.name.clone()).collect();
-        ctx.hint = Some(format!(
-            "{}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.",
-            kind.label()
-        ));
+        ctx.hint = Some(crate::i18n::trf("{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.", &[&kind.label()]));
         let inner = fmt::saturn::read(data, &s);
         return Some((Layer::SaturnImage { kind, image: Arc::new(data.to_vec()), save: s }, inner));
     }
@@ -1887,12 +1877,14 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         if files.len() > 1 {
             ctx.zip_entries = files.iter().map(|f| f.name.clone()).collect();
         }
-        ctx.hint = Some(format!(
-            "{}: the save's own file is open{}. It is packed back the same way on save{}; each game checks its own data its own way, so test the edit in the emulator.",
-            kind.label(),
-            if files.len() > 1 { " (Tools › Open another file in this archive lists the rest)" } else { "" },
-            if matches!(kind, fmt::pssave::Kind::Psv1 | fmt::pssave::Kind::Psv2) { ", and signed again for the PS3" } else { "" }
-        ));
+        let mut hint = crate::i18n::trf("{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.", &[&kind.label()]);
+        if files.len() > 1 {
+            hint = format!("{hint} {}", crate::i18n::tr("Tools › Open another file in this archive lists the rest."));
+        }
+        if matches!(kind, fmt::pssave::Kind::Psv1 | fmt::pssave::Kind::Psv2) {
+            hint = format!("{hint} {}", crate::i18n::tr("It is signed again for the PS3 when you save."));
+        }
+        ctx.hint = Some(hint);
         return Some((Layer::PsSave { kind, original: Arc::new(data.to_vec()), name: f.name }, f.data));
     }
     if let Some(card) = fmt::memcard::Ps2Card::open(data) {
@@ -1908,7 +1900,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         };
         let f = ctx.opts.zip_entry.as_ref().and_then(|n| files.iter().find(|f| &f.name == n)).or_else(|| files.iter().find(pick)).unwrap_or(&files[0]).clone();
         ctx.zip_entries = files.iter().map(|f| f.name.clone()).collect();
-        ctx.hint = Some("PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.".into());
+        ctx.hint = Some(tx("PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.").into());
         let bytes = card.read_file(data, &f)?;
         return Some((Layer::Ps2Card { image: Arc::new(data.to_vec()), file: f }, bytes));
     }
@@ -1920,7 +1912,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         }
         let s = ctx.opts.zip_entry.as_ref().and_then(|n| saves.iter().find(|s| &s.name == n)).unwrap_or(&saves[0]).clone();
         ctx.zip_entries = saves.iter().map(|s| s.name.clone()).collect();
-        ctx.hint = Some("PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.".into());
+        ctx.hint = Some(tx("PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.").into());
         let save = fmt::memcard::ps1_read(&data[offset..], &s);
         return Some((Layer::Ps1Card { image: Arc::new(data.to_vec()), offset, blocks: s.blocks }, save));
     }
@@ -1929,11 +1921,11 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         let mut extra: Vec<String> = ctx.opts.password.as_deref().map(|p| p.trim().to_string()).into_iter().collect();
         extra.extend(fmt::mandarin::accounts_for(&path).into_iter().map(|n| if n <= u32::MAX as u64 { n + 76_561_197_960_265_728 } else { n }.to_string()));
         if let Some((account, plain)) = fmt::kh3::open(data, &fmt::kh3::candidates(&path.to_string_lossy(), &extra)) {
-            ctx.hint = Some("Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.".into());
+            ctx.hint = Some(tx("Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.").into());
             return Some((Layer::Kh3 { account }, plain));
         }
         if path.to_string_lossy().to_ascii_lowercase().contains("kingdom hearts iii") {
-            ctx.hint = Some("This looks like an encrypted Kingdom Hearts III save, but the Steam account that opens it wasn't found. Open it from its own folder (…\\KINGDOM HEARTS III\\Steam\\<Steam id>\\SaveGames), or type the 17-digit Steam id into Tools \u{203A} Decrypt with password.".into());
+            ctx.hint = Some(tx("This looks like an encrypted Kingdom Hearts III save, but the Steam account that opens it wasn't found. Open it from its own folder (…\\KINGDOM HEARTS III\\Steam\\<Steam id>\\SaveGames), or type the 17-digit Steam id into Tools \u{203A} Decrypt with password.").into());
         }
     }
     if fmt::fantasian::looks(data) {
@@ -1941,14 +1933,14 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             let pick = ctx.opts.zip_entry.as_ref().and_then(|n| recs.iter().find(|r| &r.name == n)).or_else(|| recs.iter().find(|r| r.span.1 > r.span.0)).or(recs.first());
             if let Some((record, shown)) = pick.cloned().and_then(|r| fmt::fantasian::open(data, r)) {
                 ctx.zip_entries = recs.iter().map(|r| r.name.clone()).collect();
-                ctx.hint = Some("FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools \u{203A} Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.".into());
+                ctx.hint = Some(tx("FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools \u{203A} Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.").into());
                 return Some((Layer::Fantasian { original: Arc::new(data.to_vec()), record }, shown));
             }
         }
     }
     if fmt::deadcells::looks(data) {
         if let Some((header, chunks)) = fmt::deadcells::open(data) {
-            ctx.hint = Some("Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.".into());
+            ctx.hint = Some(tx("Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.").into());
             return Some((Layer::DeadCells { header: Arc::new(header) }, chunks));
         }
     }
@@ -1990,7 +1982,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if let Some(name) = ctx.opts.path.as_ref().and_then(|p| p.file_name()).map(|n| n.to_string_lossy().to_string()).filter(|n| fmt::doometernal::maybe(data, n)) {
         if let Some((steam, nonce, plain)) = fmt::doometernal::find(data, &name, &ree_accounts(ctx)) {
-            ctx.hint = Some("DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.".into());
+            ctx.hint = Some(tx("DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.").into());
             return Some((Layer::DoomEternal { steam, nonce, name }, plain));
         }
         // (the decrypted data passes through here again under the same name; keep the first hint)
@@ -1999,10 +1991,10 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::sow::maybe(data) {
         let users = fmt::sow::users(ctx.opts.path.as_deref(), ctx.opts.password.as_deref());
         if let Some((user, plain)) = fmt::sow::find(data, &users) {
-            ctx.hint = Some("Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.".into());
+            ctx.hint = Some(tx("Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.").into());
             return Some((Layer::Sow { user }, plain));
         }
-        ctx.hint = Some("This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools \u{203A} Decrypt with password (0 opens a GOG save).".into());
+        ctx.hint = Some(tx("This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools \u{203A} Decrypt with password (0 opens a GOG save).").into());
     }
     if data.len() == fmt::sw5::SIZE {
         let mut ids: Vec<u32> = vec![];
@@ -2023,10 +2015,10 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             }
         }
         if let Some((account, plain)) = fmt::sw5::find(data, &ids) {
-            ctx.hint = Some("Samurai Warriors 5 save: decrypted with your Steam account number and encrypted again on save.".into());
+            ctx.hint = Some(tx("Samurai Warriors 5 save: decrypted with your Steam account number and encrypted again on save.").into());
             return Some((Layer::Sw5 { account, seed: fmt::sw5::seed(data) }, plain));
         }
-        ctx.hint = Some("This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools \u{203A} Decrypt with password.".into());
+        ctx.hint = Some(tx("This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools \u{203A} Decrypt with password.").into());
     }
     if ctx.opts.ext == "sav" && data.len() >= 32 && data.len() % 16 == 0 {
         let mut ids: Vec<Vec<u8>> = ctx.opts.password.as_deref().and_then(fmt::bl4::typed_id).into_iter().collect();
@@ -2039,17 +2031,12 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Bl4 { user }, plain));
         }
         if ctx.opts.path.as_ref().is_some_and(|p| p.to_string_lossy().contains("Borderlands 4")) {
-            ctx.hint = Some("This looks like a Borderlands 4 save, but no account found from its folder opens it. Open it from its own folder (SaveGames\\<Steam id or Epic account id>) or enter your Steam ID or Epic account ID (32 characters) in Tools \u{203A} Decrypt with password.".into());
+            ctx.hint = Some(tx("This looks like a Borderlands 4 save, but no account found from its folder opens it. Open it from its own folder (SaveGames\\<Steam id or Epic account id>) or enter your Steam ID or Epic account ID (32 characters) in Tools \u{203A} Decrypt with password.").into());
         }
     }
     if fmt::citrus::looks(data) {
         let Some((curve, steam)) = fmt::citrus::find_key(data, &ree_accounts(ctx)) else {
-            ctx.hint = Some(
-                "This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. \
-                 Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, \
-                 or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password."
-                    .into(),
-            );
+            ctx.hint = Some(tx("This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.").into());
             return None;
         };
         let plain = fmt::citrus::decrypt(data, curve, steam)?;
@@ -2107,7 +2094,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if fmt::sii::looks_encrypted(data) {
         match fmt::sii::decrypt(data) {
             Ok(v) if v.starts_with(b"SiiN") => return Some((Layer::Scsc, v)),
-            Ok(_) => ctx.hint = Some("This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.".into()),
+            Ok(_) => ctx.hint = Some(tx("This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.").into()),
             Err(_) => {}
         }
     }
@@ -2235,7 +2222,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
             return Some((Layer::Ds1(Arc::new(w)), p));
         }
         if fmt::ds1::needs_oodle(data) {
-            ctx.hint = Some(crate::oodle::MISSING.into());
+            ctx.hint = Some(crate::i18n::tr_any(crate::oodle::MISSING).into());
             return None;
         }
     }
@@ -2281,13 +2268,13 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if fmt::rdr::looks_1(data) {
         if let Some(p) = fmt::rdr::unpack_1(data) {
-            ctx.hint = Some("Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.".into());
+            ctx.hint = Some(tx("Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.").into());
             return Some((Layer::Rdr1, p));
         }
     }
     if fmt::rdr::looks_2(data) {
         if let Some(p) = fmt::rdr::unpack_2(data) {
-            ctx.hint = Some("Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.".into());
+            ctx.hint = Some(tx("Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.").into());
             return Some((Layer::Rdr2, p));
         }
     }
@@ -2295,7 +2282,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         match fmt::pbz::unpack(data) {
             Ok((l, p)) => return Some((Layer::Pbz(Arc::new(l)), p)),
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
                 return None;
             }
         }
@@ -2306,7 +2293,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::Deathloop(Arc::new(l)), p));
             }
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
                 return None;
             }
         }
@@ -2317,7 +2304,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::AtomicHeart(Arc::new(l)), p));
             }
             Err(e) => {
-                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::oodle::MISSING) } else { e });
+                ctx.hint = Some(if e.contains("compression library") { format!("{e}. {}", crate::i18n::tr_any(crate::oodle::MISSING)) } else { e });
                 return None;
             }
         }
@@ -2341,7 +2328,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 return Some((Layer::PalworldOodle, p));
             }
         }
-        ctx.hint = Some(crate::oodle::MISSING.into());
+        ctx.hint = Some(crate::i18n::tr_any(crate::oodle::MISSING).into());
         return None;
     }
     if std::str::from_utf8(data).is_err() {
@@ -2439,7 +2426,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Es3 { password, iv }, plain));
     }
     if let Some((w, plain)) = fmt::keyed::open(data) {
-        ctx.hint = Some(format!("{} save: decrypted for you and encrypted again on save.", w.game()));
+        ctx.hint = Some(crate::i18n::trf("{0} save: decrypted for you and encrypted again on save.", &[&w.game()]));
         return Some((Layer::Keyed(w), plain));
     }
     if let Some((k, plain)) = peel_known_xor(data, json) {
@@ -2452,7 +2439,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
                 if names.len() > 1 {
                     ctx.zip_entries = names;
                 }
-                ctx.hint = Some("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.".into());
+                ctx.hint = Some(tx("Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.").into());
                 return Some((Layer::KhPng { png: Arc::new(data.to_vec()), entry, name }, plain));
             }
             Err(e) => {
@@ -2537,7 +2524,7 @@ fn peel_arpg(data: &[u8], ctx: &mut Ctx) -> Option<Option<(Layer, Vec<u8>)>> {
     match fmt::grimdawn::decrypt(data) {
         Some(Ok((seed, plain, plan))) => return Some(Some((Layer::GrimDawn { seed, plan: Arc::new(plan) }, plain))),
         Some(Err(e)) => {
-            ctx.hint = Some(format!("This is a Grim Dawn character, but part of it is laid out in a way this editor doesn't know ({e}), so it can't be edited safely."));
+            ctx.hint = Some(crate::i18n::trf("This is a Grim Dawn character, but part of it is laid out in a way this editor doesn't know ({0}), so it can't be edited safely.", &[&e]));
             return Some(None);
         }
         None => {}
@@ -2546,7 +2533,7 @@ fn peel_arpg(data: &[u8], ctx: &mut Ctx) -> Option<Option<(Layer, Vec<u8>)>> {
         return Some(Some((Layer::Torchlight2, plain)));
     }
     if fmt::torchlight2::is_old(data) {
-        ctx.hint = Some("This is a Torchlight II character from an older version of the game (format 0x40). Its layout is different and isn't supported.".into());
+        ctx.hint = Some(tx("This is a Torchlight II character from an older version of the game (format 0x40). Its layout is different and isn't supported.").into());
         return Some(None);
     }
     None
@@ -2590,7 +2577,7 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let end = start.checked_add(count).filter(|&e| e <= data.len())?;
     // Saves from the game's first months keep the database as it is, without compression.
     if data[start..end].starts_with(b"SQLite format 3\0") {
-        ctx.hint = Some("Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.".into());
+        ctx.hint = Some(tx("Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.").into());
         return Some((Layer::HogwartsDb { head: Arc::new(data[..start].to_vec()), size_at, count_at, tail: Arc::new(data[end..].to_vec()), block: 0 }, data[start..end].to_vec()));
     }
     let u64_at = |o: usize| data.get(o..o + 8).map(|b| u64::from_le_bytes(b.try_into().unwrap()));
@@ -2618,7 +2605,7 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         match b {
             Some(b) => inner.extend(b),
             None => {
-                ctx.hint = Some(format!("Hogwarts Legacy keeps gold, experience and the inventory in a compressed database. {}", crate::oodle::MISSING));
+                ctx.hint = Some(format!("{} {}", crate::i18n::tr("Hogwarts Legacy keeps gold, experience and the inventory in a compressed database."), crate::i18n::tr_any(crate::oodle::MISSING)));
                 return None;
             }
         }
@@ -2628,7 +2615,7 @@ fn peel_hogwarts(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     if !db.starts_with(b"SQLite format 3\0") {
         return None;
     }
-    ctx.hint = Some("Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.".into());
+    ctx.hint = Some(tx("Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.").into());
     Some((Layer::HogwartsDb { head: Arc::new(data[..start].to_vec()), size_at, count_at, tail: Arc::new(data[end..].to_vec()), block }, db))
 }
 
@@ -2661,10 +2648,7 @@ fn peel_me1le(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     if plain.len() != us {
         return None;
     }
-    ctx.hint = Some(
-        "Mass Effect (Legendary Edition) save: unpacked here so Value search can find a number you know (credits,          experience); it's packed again and its checksum updated when you save."
-            .into(),
-    );
+    ctx.hint = Some(tx("Mass Effect (Legendary Edition) save: unpacked here so Value search can find a number you know (credits, experience); it's packed again and its checksum updated when you save.").into());
     Some((Layer::Me1Le { block: bs as u32 }, plain))
 }
 
@@ -2704,11 +2688,7 @@ fn peel_xcom(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
         plain.extend(b?);
     }
     let sizes = blocks.iter().map(|b| b.1 as u32).collect();
-    ctx.hint = Some(format!(
-        "{} save: the game data is unpacked here so Value search can find a number you know (money, a soldier's stat); \
-         it's packed again and its checksums updated when you save.",
-        if xcom2 { "XCOM 2" } else { "XCOM: Enemy Unknown / Within" }
-    ));
+    ctx.hint = Some(crate::i18n::trf("{0} save: the game data is unpacked here so Value search can find a number you know (money, a soldier's stat); it's packed again and its checksums updated when you save.", &[&if xcom2 { "XCOM 2" } else { "XCOM: Enemy Unknown / Within" }]));
     Some((Layer::Xcom { header: Arc::new(data[..start].to_vec()), crc_at, xcom2, sizes, block }, plain))
 }
 
@@ -2750,10 +2730,7 @@ fn peel_cdpr(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     for c in crate::par::map(&parts, |&(body, un)| lz4_flex::block::decompress(body, un).ok()) {
         plain.extend(c?);
     }
-    ctx.hint = Some(format!(
-        "The game data is unpacked here so Value search can find a number you know (money, a stat); \
-         it's packed again when you save. Check the save in the game afterwards \u{2014} the previous version is kept as a backup."
-    ));
+    ctx.hint = Some(tx("The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards \u{2014} the previous version is kept as a backup.").into());
     let tagged = data[start..].starts_with(b"4ZLX");
     Some((Layer::Cdpr { prefix: Arc::new(data[..start].to_vec()), fzlc, sizes, footer: Arc::new(data[at..].to_vec()), tagged }, plain))
 }
@@ -2847,10 +2824,7 @@ fn civ5_hint(data: &[u8], at: usize, ctx: &mut Ctx) {
     if let Some(e) = words.iter().filter(|w| w.starts_with("ERA_")).last() {
         parts.push(format!("{} era", nice(e)));
     }
-    ctx.hint = Some(format!(
-        "{}. The game data is unpacked here so Value search can find a number you know (gold, faith, a city's population); it's packed again when you save.",
-        parts.join(", ")
-    ));
+    ctx.hint = Some(crate::i18n::trf("{0}. The game data is unpacked here so Value search can find a number you know (gold, faith, a city's population); it's packed again when you save.", &[&parts.join(", ")]));
 }
 
 /// Steam accounts to try on an RE Engine save: from its path, this computer, and a Steam ID
@@ -2867,12 +2841,7 @@ fn ree_accounts(ctx: &Ctx) -> Vec<u64> {
 /// Resident Evil 4 (2023): find the Steam account that opens it.
 fn peel_lime(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     let Some(user) = fmt::lime::find_user(data, &ree_accounts(ctx)) else {
-        ctx.hint = Some(
-            "This is an encrypted Resident Evil 4 save, but none of the Steam accounts on this computer opens it. \
-             Open it from its own folder (Steam\\userdata\\<account>\\2050650\\remote\\win64_save) so the account can be found, \
-             or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password."
-                .into(),
-        );
+        ctx.hint = Some(tx("This is an encrypted Resident Evil 4 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\2050650\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.").into());
         return None;
     };
     let plain = fmt::lime::decrypt(data, user)?;
@@ -2894,12 +2863,7 @@ fn peel_mandarin(data: &[u8], ctx: &mut Ctx) -> Option<(Layer, Vec<u8>)> {
     }
     let found = mandarin::find_key(data, &path.to_string_lossy(), &accounts);
     let Some((game, user)) = found else {
-        ctx.hint = Some(
-            "This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on this computer opens it. \
-             Open it from its own folder (Steam\\userdata\\<account>\\<game>\\remote\\win64_save) so the account can be found, \
-             or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password."
-                .into(),
-        );
+        ctx.hint = Some(tx("This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\<game>\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools \u{203A} Decrypt with password.").into());
         return None;
     };
     let plain = mandarin::decrypt(data, game, user)?;
