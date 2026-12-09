@@ -36532,8 +36532,8 @@ Close the game first. Edit offline only: Nioh 2 has online play, and edited valu
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = ゲーム画面: アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。セーブデータは復号・再暗号化されます。編集はオフラインでのみ行ってください。公開されているセーブデータで確認済み、ゲーム内ではまだ未確認
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
-= Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 の SAVEDATA.BIN。アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。編集はオフラインでのみ行い、先にゲームを閉じてください。
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 の SAVEDATA.BIN。アムリタ、ゴールド、レベル、8 つの能力値、各武器・忍術・陰陽術の熟練度経験値。さらに全アイテムを名前で表示：消耗品、鍛冶素材、弾薬の数を変更できます（1〜9,999）。武器、防具、魂代、その他のアイテムは一覧表示のみです。編集はオフラインでのみ行い、先にゲームを閉じてください。
 
 Amrita
 = Amrita
@@ -39174,6 +39174,16 @@ World's game mode
 
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = 変更できるのは各スタックの個数だけで、空のスロットは空のままです。ほとんどのスタックは64個まで、一部(卵、雪玉、エンダーパール、看板)は16個、道具と防具は1個です。保存すると.mcworld内のワールドのデータベースが書き直されます。編集した.mcworldをゲームにインポートしてください。ゲーム内では未確認です。
+
+# data/games/nioh-2.toml (items)
+Smithing materials
+= 鍛冶素材
+
+Soul cores
+= 魂代
+
+Tea sets
+= 茶器
 
 Holotapes
 = ホロテープ

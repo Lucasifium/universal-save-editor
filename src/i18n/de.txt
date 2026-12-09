@@ -36408,8 +36408,8 @@ Close the game first. Edit offline only: Nioh 2 has online play, and edited valu
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Spielansicht: Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Der Spielstand wird entschlüsselt und wieder verschlüsselt. Nur offline bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
-= SAVEDATA.BIN aus Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Nur offline bearbeiten und das Spiel vorher schließen.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
+= SAVEDATA.BIN aus Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Dazu jeder Gegenstand mit Namen: die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition lässt sich ändern (1 bis 9.999); Waffen, Rüstung, Seelenkerne und andere Gegenstände werden aufgeführt. Nur offline bearbeiten und das Spiel vorher schließen.
 
 Amrita
 = Amrita
@@ -39093,6 +39093,16 @@ World's game mode
 
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = Nur die Anzahl in jedem Stapel lässt sich ändern; leere Plätze bleiben leer. Die meisten Stapel fassen bis zu 64, manche (Eier, Schneebälle, Enderperlen, Schilder) 16, Werkzeuge und Rüstung 1. Die Datenbank der Welt wird beim Speichern in der .mcworld neu geschrieben; importiere die bearbeitete .mcworld ins Spiel. Noch nicht im Spiel ausprobiert.
+
+# data/games/nioh-2.toml (items)
+Smithing materials
+= Schmiedematerialien
+
+Soul cores
+= Seelenkerne
+
+Tea sets
+= Teesets
 
 Holotapes
 = Holobänder

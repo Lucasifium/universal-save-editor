@@ -36399,8 +36399,8 @@ Close the game first. Edit offline only: Nioh 2 has online play, and edited valu
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Pantalla del juego: amrita, oro, nivel, los ocho atributos y la experiencia de cada competencia de arma, ninjutsu y onmyo. La partida se descifra y se vuelve a cifrar. Edita solo sin conexión. Comprobado con una partida pública, aún no probado en el juego
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Edit offline only, and close the game first.
-= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00. Amrita, oro, nivel, los ocho atributos y la experiencia de cada competencia de arma, ninjutsu y onmyo. Edita solo sin conexión y cierra el juego antes.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
+= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<id>\SAVEDATA00. Amrita, oro, nivel, los ocho atributos y la experiencia de cada competencia de arma, ninjutsu y onmyo. Además, cada objeto por su nombre: se puede cambiar la cantidad de consumibles, materiales de herrería y munición (1 a 9.999); se listan armas, armaduras, núcleos de alma y otros objetos. Edita solo sin conexión y cierra el juego antes.
 
 Amrita
 = Amrita
@@ -39084,6 +39084,16 @@ World's game mode
 
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = Solo se puede cambiar la cantidad de cada pila; los espacios vacíos siguen vacíos. La mayoría de las pilas llegan a 64, algunas (huevos, bolas de nieve, perlas de ender, carteles) a 16, y las herramientas y armaduras a 1. La base de datos del mundo se vuelve a escribir dentro del .mcworld al guardar; importa el .mcworld editado en el juego. Aún no probado en el juego.
+
+# data/games/nioh-2.toml (items)
+Smithing materials
+= Materiales de herrería
+
+Soul cores
+= Núcleos de alma
+
+Tea sets
+= Juegos de té
 
 Holotapes
 = Holocintas
