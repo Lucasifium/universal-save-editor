@@ -27,6 +27,8 @@ enum Compression {
     Lz4,
 }
 
+mod achr;
+
 struct R<'a> {
     d: &'a [u8],
     i: usize,
@@ -315,6 +317,19 @@ enum Field {
     F32(usize),
     /// The player's level: in the player's base record (`body`, 16-bit) and the header (`raw`).
     Level { body_at: usize, header_at: usize },
+    /// An item count in the player's own change form: its position in that form's data,
+    /// and how many the character starts with (the save stores the difference from that).
+    Count { at: usize, base: i32 },
+}
+
+/// The player's reference change form, unpacked.
+#[derive(Clone, Debug)]
+struct PlayerForm {
+    form: Form,
+    /// The form's data as the game reads it (inflated when it's stored packed).
+    data: Vec<u8>,
+    /// Where the file location table is in the game data.
+    table: usize,
 }
 
 #[derive(Clone, Debug)]
@@ -323,6 +338,7 @@ struct BethBackend {
     body: Vec<u8>,
     fields: Vec<Field>,
     texts: std::sync::Arc<HeaderText>,
+    player: Option<PlayerForm>,
 }
 
 impl Backend for BethBackend {
@@ -332,8 +348,16 @@ impl Backend for BethBackend {
         }
         let mut body = self.body.clone();
         let mut raw = self.raw.clone();
+        let mut player = None;
         for (leaf, v) in changes {
             let (at, bytes) = match self.fields[*leaf] {
+                Field::Count { at, base } => {
+                    let n = crate::tree::int_in(v, 0, i32::MAX as i128, "The count")? as i32 - base;
+                    let p = self.player.as_ref().ok_or("no item list")?;
+                    let data = player.get_or_insert_with(|| p.data.clone());
+                    data[at..at + 4].copy_from_slice(&n.to_le_bytes());
+                    continue;
+                }
                 Field::I32(at) => (at, (crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value")? as i32).to_le_bytes()),
                 Field::F32(at) => (at, (v.as_f64().ok_or("expected a number")? as f32).to_le_bytes()),
                 Field::Level { body_at, header_at } => {
@@ -344,6 +368,9 @@ impl Backend for BethBackend {
                 }
             };
             body[at..at + 4].copy_from_slice(&bytes);
+        }
+        if let (Some(data), Some(p)) = (player, &self.player) {
+            body = replace_form(&body, p, &data)?;
         }
         let c = container(&raw)?;
         recompress(&raw, &c, &body)
@@ -360,6 +387,7 @@ impl Backend for BethBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.fields[leaf] {
             Field::Level { .. } => crate::tree::int_in(v, 1, 32767, "The level").map(|_| ()),
+            Field::Count { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "The count").map(|_| ()),
             Field::I32(_) => crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value").map(|_| ()),
             Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| "expected a number".into()),
         }
@@ -422,38 +450,232 @@ fn global_name(form: u32) -> Option<&'static str> {
     })
 }
 
-/// Where the player's level is in the game data: the base record NPC_ 0x000007's change
-/// form, when it holds actor base data (ACBS, level at +8) and isn't compressed. Order of
-/// a change form's data follows UESP's table (form flags first, then ACBS).
-fn player_level(body: &[u8], table: usize) -> Option<usize> {
+/// One change form's place in the game data.
+#[derive(Clone, Copy, Debug)]
+struct Form {
+    /// Start of the form's header.
+    at: usize,
+    /// Size of the header.
+    head: usize,
+    /// Stored size of the data.
+    l1: usize,
+    /// Unpacked size when the data is stored packed (zlib), else 0.
+    l2: usize,
+    flags: u32,
+    ty: u8,
+}
+
+/// Start of the change forms in the game data and how many there are. The table's
+/// offsets count from the start of the file, the game data from somewhere after it.
+fn change_form_span(body: &[u8], table: usize) -> Option<(usize, usize)> {
     let u = |o: usize| body.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()));
     let base = (u(table + 8)? as usize).checked_sub(table + 100)?;
-    let at = (u(table + 16)? as usize).checked_sub(base)?;
-    let n = u(table + 36)? as usize;
-    let mut o = at;
+    Some(((u(table + 16)? as usize).checked_sub(base)?, u(table + 36)? as usize))
+}
+
+/// The change form with this id and type, when it lies whole inside the game data.
+fn find_form(body: &[u8], table: usize, id: u32, ty: u8) -> Option<Form> {
+    let u = |o: usize| body.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()));
+    let (mut o, n) = change_form_span(body, table)?;
     for _ in 0..n {
-        let id = (u32::from(*body.get(o)?) << 16) | (u32::from(body[o + 1]) << 8) | u32::from(body[o + 2]);
+        let fid = (u32::from(*body.get(o)?) << 16) | (u32::from(*body.get(o + 1)?) << 8) | u32::from(*body.get(o + 2)?);
         let flags = u(o + 3)?;
-        let ty = *body.get(o + 7)?;
-        let (l1, l2, h) = match ty >> 6 {
+        let fty = *body.get(o + 7)?;
+        let (l1, l2, head) = match fty >> 6 {
             0 => (usize::from(*body.get(o + 9)?), usize::from(*body.get(o + 10)?), 11),
             1 => (usize::from(u16::from_le_bytes([*body.get(o + 9)?, *body.get(o + 10)?])), usize::from(u16::from_le_bytes([*body.get(o + 11)?, *body.get(o + 12)?])), 13),
             _ => (u(o + 9)? as usize, u(o + 13)? as usize, 17),
         };
-        if id == 0x40_0007 && ty & 0x3F == 9 {
-            // ACBS present, data stored as is.
-            if flags & 0x2 == 0 || l2 != 0 {
-                return None;
-            }
-            let acbs = o + h + if flags & 0x1 != 0 { 6 } else { 0 };
-            return (acbs + 24 <= o + h + l1).then_some(acbs + 8);
-        }
-        o += h + l1;
-        if o > body.len() {
+        let end = o.checked_add(head)?.checked_add(l1)?;
+        if end > body.len() {
             return None;
         }
+        if fid == id && fty & 0x3F == ty {
+            return Some(Form { at: o, head, l1, l2, flags, ty: fty });
+        }
+        o = end;
     }
     None
+}
+
+/// Where the player's level is in the game data: the base record NPC_ 0x000007's change
+/// form, when it holds actor base data (ACBS, level at +8) and isn't compressed. Order of
+/// a change form's data follows UESP's table (form flags first, then ACBS).
+fn player_level(body: &[u8], table: usize) -> Option<usize> {
+    let f = find_form(body, table, 0x40_0007, 9)?;
+    // ACBS present, data stored as is.
+    if f.flags & 0x2 == 0 || f.l2 != 0 {
+        return None;
+    }
+    let acbs = f.at + f.head + if f.flags & 0x1 != 0 { 6 } else { 0 };
+    (acbs + 24 <= f.at + f.head + f.l1).then_some(acbs + 8)
+}
+
+/// The player's own reference (0x000014) with its data unpacked.
+fn player_form(body: &[u8], table: usize) -> Option<PlayerForm> {
+    let form = find_form(body, table, 0x40_0014, 1)?;
+    let stored = &body[form.at + form.head..form.at + form.head + form.l1];
+    let data = if form.l2 > 0 {
+        let mut out = Vec::new();
+        flate2::read::ZlibDecoder::new(stored).take(form.l2 as u64 + 1).read_to_end(&mut out).ok()?;
+        if out.len() != form.l2 {
+            return None;
+        }
+        out
+    } else {
+        stored.to_vec()
+    };
+    Some(PlayerForm { form, data, table })
+}
+
+/// The game data with the player's change form holding `data` instead. A packed form is
+/// packed again; when its stored size changes, the offsets of everything after it in the
+/// file location table move by the difference.
+fn replace_form(body: &[u8], p: &PlayerForm, data: &[u8]) -> Result<Vec<u8>, String> {
+    let f = p.form;
+    if data.len() != p.data.len() {
+        return Err("the item list changed size".into());
+    }
+    let start = f.at + f.head;
+    if f.l2 == 0 {
+        let mut out = body.to_vec();
+        out[start..start + f.l1].copy_from_slice(data);
+        return Ok(out);
+    }
+    let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
+    e.write_all(data).map_err(|e| e.to_string())?;
+    let packed = e.finish().map_err(|e| e.to_string())?;
+    // The size fields keep their width.
+    let limit = match f.ty >> 6 {
+        0 => 0xFF,
+        1 => 0xFFFF,
+        _ => u32::MAX as usize,
+    };
+    if packed.len() > limit {
+        return Err("the changed item list doesn't fit its place in the save".into());
+    }
+    let mut out = Vec::with_capacity(body.len() + packed.len());
+    out.extend_from_slice(&body[..start]);
+    out.extend_from_slice(&packed);
+    out.extend_from_slice(&body[start + f.l1..]);
+    match f.ty >> 6 {
+        0 => out[f.at + 9] = packed.len() as u8,
+        1 => out[f.at + 9..f.at + 11].copy_from_slice(&(packed.len() as u16).to_le_bytes()),
+        _ => out[f.at + 9..f.at + 13].copy_from_slice(&(packed.len() as u32).to_le_bytes()),
+    }
+    // Offsets in the table count from the start of the file; this form's own, the same way.
+    let u = |o: usize| u32::from_le_bytes(body[o..o + 4].try_into().unwrap());
+    let base = u(p.table + 8) as usize - (p.table + 100);
+    let form_at = (f.at + base) as u32;
+    for i in 0..6 {
+        let o = p.table + i * 4;
+        let v = u(o);
+        if v > form_at {
+            let moved = i64::from(v) + packed.len() as i64 - f.l1 as i64;
+            out[o..o + 4].copy_from_slice(&u32::try_from(moved).map_err(|_| "the save would grow too large")?.to_le_bytes());
+        }
+    }
+    Ok(out)
+}
+
+/// The save's own form id list (items of add-ons and mods are stored as a place in it).
+fn form_ids(body: &[u8], table: usize) -> Vec<u32> {
+    let u = |o: usize| body.get(o..o + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()));
+    let read = || {
+        let base = (u(table + 8)? as usize).checked_sub(table + 100)?;
+        let at = (u(table)? as usize).checked_sub(base)?;
+        let n = u(at)? as usize;
+        if n > (body.len().saturating_sub(at + 4)) / 4 {
+            return None;
+        }
+        Some((0..n).filter_map(|i| u(at + 4 + i * 4)).collect())
+    };
+    read().unwrap_or_default()
+}
+
+/// The save's full (not light) plugin file names, lower case, in load order.
+fn plugins(body: &[u8], game: Game) -> Vec<String> {
+    let read = || -> Result<Vec<String>, String> {
+        let mut r = R { d: body, i: 1 };
+        if game == Game::Fallout4 {
+            r.wstring()?;
+        }
+        r.u32()?;
+        let n = r.u8()?;
+        (0..n).map(|_| r.wstring().map(|s| s.to_lowercase())).collect()
+    };
+    read().unwrap_or_default()
+}
+
+/// Base-game and add-on items of Skyrim: (plugin, local form id) to (name, kind).
+fn skyrim_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'static str)> {
+    static T: std::sync::OnceLock<HashMap<(&'static str, u32), (&'static str, &'static str)>> = std::sync::OnceLock::new();
+    T.get_or_init(|| {
+        include_str!("data/skyrim_items.tsv")
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let id = u32::from_str_radix(c.next()?, 16).ok()?;
+                let (name, kind) = (c.next()?, c.next()?);
+                Some(((c.next().unwrap_or(""), id), (name, kind)))
+            })
+            .collect()
+    })
+}
+
+/// How many of a base-game item Skyrim's player character starts with. The save stores
+/// each count as the difference from this starting kit (so a new character who lost the
+/// kit in the opening shows them as negative numbers). Worked out from public saves: the
+/// stored counts never go below these, and "Most Gold Carried" is the stored gold plus 140
+/// whenever the character is at their richest.
+fn skyrim_start_count(form: u32) -> i32 {
+    match form {
+        0xF => 140,                                              // gold
+        0xA => 10,                                               // lockpicks
+        0x01397D => 23,                                          // iron arrows
+        0x03EADD | 0x03EAE0 | 0x03EAE5 => 5,                     // minor healing, magicka, stamina
+        0x01D4EC | 0x039B4A => 2,                                // torches, resist fire
+        0x03EB2A | 0x03EB33 => 1,                                // potions of the warrior, light feet
+        0x012EB7 | 0x012EB6 | 0x013790 | 0x03B562 | 0x0F86FE | 0x01397E => 1, // starting gear
+        _ => 0,
+    }
+}
+
+/// Section and name an item stack is shown under, whether its count may be changed
+/// (quest items are shown only), and how many the character starts with.
+fn item_label(game: Game, item: [u8; 3], ids: &[u32], plugins: &[String]) -> (&'static str, String, bool, i32) {
+    let v = (u32::from(item[0] & 0x3F) << 16) | u32::from(item[1]) << 8 | u32::from(item[2]);
+    let full = match item[0] >> 6 {
+        1 => v,
+        0 => match ids.get((v as usize).wrapping_sub(1)) {
+            Some(id) => *id,
+            None => return ("Other", format!("Item (unlisted {v})"), true, 0),
+        },
+        _ => return ("Other", format!("Made item FF{v:06X}"), true, 0),
+    };
+    let base = if game == Game::Skyrim && full >> 24 == 0 { skyrim_start_count(full) } else { 0 };
+    let plugin = match full >> 24 {
+        0 => Some(""),
+        n => plugins.get(n as usize).map(String::as_str),
+    };
+    let known = match game {
+        Game::Skyrim => plugin.and_then(|p| skyrim_items().get(&(p, full & 0xFF_FFFF))),
+        Game::Fallout4 => None,
+    };
+    match known {
+        Some((name, kind)) => {
+            let section = match *kind {
+                "material" => "Materials",
+                "ingredient" => "Ingredients",
+                "potion" | "food" => "Potions and food",
+                "ammo" => "Arrows and bolts",
+                "quest" => "Quest items",
+                _ => "Other",
+            };
+            (section, name.to_string(), *kind != "quest", base)
+        }
+        None => ("Other", format!("Item {full:08X}"), true, base),
+    }
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -527,25 +749,71 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         _ => false,
     };
+    // Enderal runs on Skyrim and writes the same saves; its own master file is in the plugin list.
+    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| b.windows(8).any(|w| w == b"Enderal "));
+    // The player's items: only when the whole list reads cleanly. Enderal's character
+    // starts with a different kit, which isn't known, so its counts can't be worked out.
+    let mut items = Map::new();
+    let mut gold = None;
+    let mut player = player_form(&body, table);
+    match player.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false)) {
+        Some(Ok(Some(stacks))) if c.game == Game::Skyrim && !enderal => {
+            let ids = form_ids(&body, table);
+            let plugins = plugins(&body, c.game);
+            for s in stacks {
+                let (section, name, can_edit, base) = item_label(c.game, s.item, &ids, &plugins);
+                let Some(count) = s.count.checked_add(base) else { continue };
+                if name == "Gold" && gold.is_none() && count >= 0 {
+                    editable.insert("/Gold".into(), fields.len());
+                    fields.push(Field::Count { at: s.count_at, base });
+                    gold = Some(count);
+                    continue;
+                }
+                // Nothing carried (a starting item that's gone, or a stack the game emptied).
+                if count <= 0 {
+                    continue;
+                }
+                let Value::Object(map) = items.entry(section).or_insert_with(|| Value::Object(Map::new())) else { continue };
+                let key = crate::tree::unique_key(map, &name);
+                if can_edit {
+                    editable.insert(format!("/Items/{section}/{}", crate::tree::esc(&key)), fields.len());
+                    fields.push(Field::Count { at: s.count_at, base });
+                }
+                map.insert(key, Value::from(count));
+            }
+        }
+        _ => player = None,
+    }
     let mut root = Map::new();
     root.insert("Save".into(), Value::Object(c.header.clone()));
+    if let Some(g) = gold {
+        root.insert("Gold".into(), Value::from(g));
+    }
+    if !items.is_empty() {
+        root.insert("Items".into(), Value::Object(items));
+    }
     root.insert("Game time".into(), Value::Object(time));
     root.insert("Misc stats".into(), Value::Object(stats));
     root.insert("Global variables".into(), Value::Object(globals));
-    // Enderal runs on Skyrim and writes the same saves; its own master file is in the plugin list.
-    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| b.windows(8).any(|w| w == b"Enderal "));
     let name = match c.game {
         Game::Skyrim if enderal => "Enderal save",
         Game::Skyrim => "Skyrim save",
         Game::Fallout4 => "Fallout 4 save",
     };
-    let backend = BethBackend { raw: d.to_vec(), body, fields, texts };
+    let has_items = player.is_some();
+    let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
-    let level = if level_note { " The level is changed in the character itself (the game recalculates the experience needed)." } else { "" };
-    Ok(doc.with_note(format!(
-        "Misc stats and global variables (game time, day counters\u{2026}) can be edited.{level} Items, gold and skills are stored in \
-         a part of the save whose format isn't documented well enough to change safely \u{2014} use the game's console for those."
-    )))
+    use crate::i18n::tx;
+    let mut note = vec![tx("Misc stats and global variables (game time, day counters\u{2026}) can be edited.")];
+    if level_note {
+        note.push(tx("The level is changed in the character itself (the game recalculates the experience needed)."));
+    }
+    note.push(if has_items {
+        tx("Gold and the number of each carried item can be changed. Skills and perks can't be changed here.")
+    } else {
+        tx("Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.")
+    });
+    Ok(doc.with_note(note.join(" ")))
 }
 
 #[cfg(test)]
@@ -624,6 +892,81 @@ mod tests {
         body.extend_from_slice(&[0; 8]);
         d.extend_from_slice(&body);
         d
+    }
+
+    /// A Skyrim save whose player reference holds 60 stored gold and 3 iron ingots (one worn
+    /// marker on them), with the change form stored as is or packed.
+    fn synthetic_save_with_items(packed: bool) -> Vec<u8> {
+        let mut d = synthetic_save(b"Player");
+        // Drop the plain save's closing 8 bytes; the pieces below end the file instead.
+        d.truncate(d.len() - 8);
+        let body_at = d.windows(5).position(|w| w == [74, 1, 0, 0, 0]).unwrap();
+        let table = body_at + 6;
+        let mut achr = vec![0u8; 8];
+        achr.push(2 << 2); // two stacks
+        achr.extend_from_slice(&[0x40, 0x00, 0x0F]);
+        achr.extend_from_slice(&60i32.to_le_bytes());
+        achr.push(0);
+        achr.extend_from_slice(&[0x45, 0xAC, 0xE4]);
+        achr.extend_from_slice(&3i32.to_le_bytes());
+        achr.extend_from_slice(&[1 << 2, 1 << 2, 22]); // one list of one entry: worn
+        achr.extend_from_slice(&[7; 40]); // the rest of the actor, never read
+        let stored = if packed {
+            let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
+            e.write_all(&achr).unwrap();
+            e.finish().unwrap()
+        } else {
+            achr.clone()
+        };
+        let form_at = (d.len() - body_at) as u32;
+        d.extend_from_slice(&[0x40, 0x00, 0x14]);
+        d.extend_from_slice(&(1u32 << 5).to_le_bytes());
+        d.extend_from_slice(&[1 | 1 << 6, 74]);
+        d.extend_from_slice(&(stored.len() as u16).to_le_bytes());
+        d.extend_from_slice(&(if packed { achr.len() as u16 } else { 0 }).to_le_bytes());
+        d.extend_from_slice(&stored);
+        let ids_at = (d.len() - body_at) as u32;
+        d.extend_from_slice(&0u32.to_le_bytes()); // no form ids
+        d.extend_from_slice(&[0xEE; 8]);
+        let first = u32::from_le_bytes(d[table + 8..table + 12].try_into().unwrap());
+        for (i, o) in [ids_at, ids_at + 4, first, form_at, form_at, ids_at].into_iter().enumerate() {
+            d[table + i * 4..table + i * 4 + 4].copy_from_slice(&o.to_le_bytes());
+        }
+        d[table + 36..table + 40].copy_from_slice(&1u32.to_le_bytes());
+        d
+    }
+
+    #[test]
+    fn gold_and_item_counts_are_read_and_written() {
+        for packed in [false, true] {
+            let d = synthetic_save_with_items(packed);
+            let mut doc = parse(&d).unwrap();
+            // Stored gold is the difference from the 140 the character starts with.
+            assert_eq!(doc.view["Gold"], 200, "packed {packed}");
+            assert_eq!(doc.view["Items"]["Materials"]["Iron Ingot"], 3);
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            doc.set("/Gold", Value::from(1_000_000)).unwrap();
+            doc.set("/Items/Materials/Iron Ingot", Value::from(50)).unwrap();
+            doc.set("/Misc stats/Locations Discovered", Value::from(9)).unwrap();
+            assert!(doc.set("/Gold", Value::from(-1)).is_err());
+            let out = doc.to_bytes().unwrap();
+            let again = parse(&out).unwrap();
+            assert_eq!(again.view, doc.view, "packed {packed}");
+            assert_eq!(again.view["Gold"], 1_000_000);
+            // What follows the change form is still found: the tail is untouched.
+            assert_eq!(out[out.len() - 12..], d[d.len() - 12..]);
+        }
+    }
+
+    #[test]
+    fn an_item_list_that_does_not_read_cleanly_is_not_offered() {
+        let mut d = synthetic_save_with_items(false);
+        // Turn the worn marker into an extra-data kind the reader doesn't know.
+        let at = d.windows(3).rposition(|w| w == [4, 4, 22]).unwrap() + 2;
+        d[at] = 250;
+        let doc = parse(&d).unwrap();
+        assert!(doc.view.get("Gold").is_none() && doc.view.get("Items").is_none());
+        assert_eq!(doc.to_bytes().unwrap(), d);
     }
 
     fn header_text(doc: &TreeDoc) -> std::sync::Arc<HeaderText> {
@@ -705,6 +1048,58 @@ mod tests {
                 let out = doc.to_bytes().unwrap();
                 let again = parse(&out).unwrap();
                 assert_eq!(again.view, doc.view);
+            }
+        }
+    }
+
+    /// Public saves kept outside the repository: every one must give up its item list,
+    /// stay byte-identical untouched, and take a new gold count.
+    #[test]
+    #[ignore]
+    fn public_saves_items() {
+        let dir = std::env::var("BETHESDA_PUBLIC").expect("BETHESDA_PUBLIC");
+        for e in std::fs::read_dir(dir).unwrap().flatten() {
+            let p = e.path();
+            if !p.extension().is_some_and(|x| x == "ess" || x == "fos") {
+                continue;
+            }
+            let d = std::fs::read(&p).unwrap();
+            let c = container(&d).unwrap();
+            let body = decompress(&d, &c).unwrap();
+            let table = location_table(&body, c.game).unwrap();
+            let pf = player_form(&body, table);
+            let inv = pf.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false));
+            let brief = match &inv {
+                Some(Ok(Some(s))) => format!("{} stacks, gold {:?}", s.len(), s.iter().find(|s| s.item == [0x40, 0, 0xF]).map(|s| s.count)),
+                Some(Ok(None)) => "no list".into(),
+                Some(Err(e)) => format!("ERR {e}"),
+                None => "no player form".into(),
+            };
+            println!("{}: level {} | form {:?} | {brief}", p.file_name().unwrap().to_string_lossy(), c.header["Level"], pf.as_ref().map(|p| (p.form.flags, p.form.l1, p.form.l2, p.form.ty >> 6)));
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            if doc.view.get("Gold").is_some() {
+                let sections: Vec<String> = doc.view["Items"].as_object().map(|m| m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect()).unwrap_or_default();
+                println!("   gold {} | most carried {} | {}", doc.view["Gold"], doc.view["Misc stats"]["Most Gold Carried"], sections.join(", "));
+                for (sec, m) in doc.view["Items"].as_object().into_iter().flatten() {
+                    for (k, v) in m.as_object().unwrap() {
+                        assert!(v.as_i64().unwrap() > 0, "{sec}/{k} = {v}");
+                    }
+                }
+                if let Some(Ok(Some(s))) = &inv {
+                    for st in s.iter().filter(|st| st.count < 0) {
+                        let id = (u32::from(st.item[0] & 0x3F) << 16) | u32::from(st.item[1]) << 8 | u32::from(st.item[2]);
+                        assert!(st.item[0] >> 6 == 1 && st.count + skyrim_start_count(id) >= 0, "stored {} of {id:06X}", st.count);
+                    }
+                }
+                if std::env::var("DUMP").is_ok() {
+                    println!("{}", serde_json::to_string(&doc.view["Items"]).unwrap());
+                }
+                doc.set("/Gold", Value::from(123_456)).unwrap();
+                let out = doc.to_bytes().unwrap();
+                let again = parse(&out).unwrap();
+                assert_eq!(again.view, doc.view, "{}", p.display());
+                assert_eq!(again.view["Gold"], 123_456);
             }
         }
     }

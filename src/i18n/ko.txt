@@ -38753,6 +38753,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= 화살과 볼트
+
+Potions and food
+= 물약과 음식
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= 골드와 소지한 각 아이템의 개수를 변경할 수 있습니다. 스킬과 특전은 여기서 변경할 수 없습니다.
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= 캐릭터가 소지한 각 아이템의 개수입니다. 이름이 없는 아이템(무기, 방어구, 책, 모드 아이템)은 게임의 아이템 번호로 표시됩니다. 퀘스트 아이템은 표시되지만 변경할 수 없습니다.
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= 이 세이브에서는 아이템, 골드, 스킬을 읽을 수 없어 여기서 변경할 수 없습니다. 게임 콘솔로 변경할 수 있습니다.
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= 통계와 전역 변수(게임 시간, 날짜 카운터 등)를 편집할 수 있습니다.
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= 레벨은 캐릭터 자체에서 변경됩니다(필요 경험치는 게임이 다시 계산합니다).
+
 Game year
 = 게임 내 연도
 

@@ -34,7 +34,7 @@ Banjo-Kazooie	sample	public fixture from the game-tools-collection repository
 Banjo-Tooie	sample	public fixture from the game-tools-collection repository
 Batman: Arkham City	sample	public fixture from the ArkhamSaveParser repository
 BeamNG.drive	none	no public save found
-Bethesda	none	no public save found
+Bethesda	sample	public saves from a save-sharing site (Skyrim original and Special Edition, Fallout 4)
 Bg3	sample	public fixture from the bg3-savefile-parser repository
 BioShock Infinite	sample	public saves from a save-sharing site
 Bitburner	sample	public exported saves (.json.gz) from a gameplay-scripts repository

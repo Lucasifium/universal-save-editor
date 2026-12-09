@@ -38757,6 +38757,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= Flèches et carreaux
+
+Potions and food
+= Potions et nourriture
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= L'or et la quantité de chaque objet transporté peuvent être modifiés. Les compétences et les atouts ne peuvent pas être modifiés ici.
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= Le nombre d'exemplaires de chaque objet que porte le personnage. Les objets sans nom (armes, armures, livres, objets de mods) sont affichés avec le numéro d'objet du jeu. Les objets de quête sont affichés mais ne peuvent pas être modifiés.
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= Les objets, l'or et les compétences ne peuvent pas être lus dans cette sauvegarde et ne peuvent donc pas être modifiés ici ; la console du jeu permet de les modifier.
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= Les statistiques et les variables globales (temps de jeu, compteurs de jours…) peuvent être modifiées.
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= Le niveau est modifié dans le personnage lui-même (le jeu recalcule l'expérience nécessaire).
+
 Game year
 = Année du jeu
 
