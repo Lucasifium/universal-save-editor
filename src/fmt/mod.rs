@@ -448,6 +448,7 @@ pub mod vintagestory;
 pub mod necesse;
 pub mod bloodmoney;
 pub mod kcd2;
+mod kcd2_items;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod f1manager;
 pub mod yaml;

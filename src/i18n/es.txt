@@ -37117,17 +37117,41 @@ Game screen: the items in your inventory and every storage container (counts up 
 = Pantalla del juego: los objetos de tu inventario y de cada contenedor de almacenamiento (cantidades hasta el tamaño de pila, con Materiales de fabricación al máximo), el depósito dimensional, los hitos desbloqueados, la investigación del MAM, las recetas alternativas y las compras en la tienda AWESOME, y las babosas de energía recogidas. Partidas de Update 6 a 1.2; comprobado con partidas públicas, aún no probado en el juego
 
 # Kingdom Come: Deliverance II
+Melee weapons
+= Armas cuerpo a cuerpo
+
+Ranged weapons
+= Armas a distancia
+
+Clothing and armour
+= Ropa y armadura
+
+Horse gear
+= Equipo de caballo
+
+Herbs
+= Hierbas
+
+Food and potions
+= Comida y pociones
+
+Dice and badges
+= Dados e insignias
+
+Unknown items
+= Objetos desconocidos
+
 Groschen
 = Groschen
 
 Henry
 = Henry
 
-<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
-= <name>.whs en Saved Games\kingdomcome2\saves\playline<n>. Los groschen de Henry; la partida se desempaqueta, se cambia y se vuelve a empaquetar, y su comprobación MD5 se rehace. Cierra el juego primero.
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen and everything he carries, by name and in groups; the counts of ammunition, herbs, food and potions and crafting materials can be changed. The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <name>.whs de Saved Games\kingdomcome2\saves\playline<n>. Los groschen de Henry y todo lo que lleva, por nombre y en grupos; se pueden cambiar las cantidades de munición, hierbas, comida y pociones y materiales de fabricación. La partida se desempaqueta, se cambia y se vuelve a empaquetar, y su comprobación MD5 se vuelve a calcular. Cierra antes el juego.
 
-Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
-= Pantalla del juego: los groschen de Henry. La partida se desempaqueta, se cambia en su sitio y se vuelve a empaquetar, rehaciendo su comprobación MD5. Comprobado con partidas públicas, aún no probado en el juego
+Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= Pantalla del juego: los groschen de Henry y todo lo que lleva, por nombre, con cantidades editables de munición, hierbas, comida, pociones y materiales de fabricación. La partida se desempaqueta, se cambia en su sitio y se vuelve a empaquetar, con su comprobación MD5 recalculada. Probado con partidas públicas, aún no en el juego
 # src/game_ui/minecraft.rs
 
 Minecraft player
