@@ -39091,3 +39091,6 @@ Holotapes
 Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
 = Kronkorken und die Anzahl jedes einfachen getragenen Gegenstands können geändert werden; Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden nur angezeigt. Gegenstandsanzahlen sind noch nicht im Spiel ausprobiert. SPECIAL und Vorteile lassen sich hier nicht ändern.
 
+How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
+= Wie viele von jedem Gegenstand die Figur trägt. Gegenstände ohne Namen (Rüstung, Kleidung, Waffenmodifikationen, Gegenstände aus Mods) werden mit der Gegenstandsnummer des Spiels gezeigt. Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden angezeigt, lassen sich aber nicht ändern.
+

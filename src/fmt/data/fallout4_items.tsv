@@ -5,13 +5,18 @@
 00463F	Assault rifle	Weapons	fallout4.esm
 004822	10mm pistol	Weapons	fallout4.esm
 004F12	Robot repair kit	Aid	fallout4.esm
+007BC6	Acid Soaker	Weapons	dlcnukaworld.esm
+007BC8	Thirst Zapper	Weapons	dlcnukaworld.esm
 008833	Vim	Aid	dlccoast.esm
 0088A6	Vim Captain's Blend	Aid	dlccoast.esm
 0088A8	Vim Quartz	Aid	dlccoast.esm
 0088AA	Vim Refresh	Aid	dlccoast.esm
+009582	Pole hook	Weapons	dlccoast.esm
+00A6C0	Paddle ball	Weapons	dlcnukaworld.esm
 00A6C2	Paddle ball string	Ammo	dlcnukaworld.esm
 00F11D	The Captain's Feast	Aid	dlccoast.esm
 010B80	Harpoon	Ammo	dlccoast.esm
+010B81	Harpoon gun	Weapons	dlccoast.esm
 013384	Aster	Aid	dlccoast.esm
 0138C3	Bloodworm meat	Aid	dlcnukaworld.esm
 0138C4	Cave cricket meat	Aid	dlcnukaworld.esm
@@ -25,6 +30,7 @@
 01A333	Cake pan	Junk	fallout4.esm
 01A4B9	Boston Bugle	Junk	fallout4.esm
 01A4BA	Home plate	Junk	fallout4.esm
+01AABC	Disciples blade	Weapons	dlcnukaworld.esm
 01B189	Black bloodleaf	Aid	dlccoast.esm
 01C710	Raw fog crawler meat	Aid	dlccoast.esm
 01C714	Angler meat	Aid	dlccoast.esm
@@ -37,10 +43,12 @@
 01D95B	Yellow paint	Junk	fallout4.esm
 01D95C	Green paint	Misc	fallout4.esm
 01D975	Antique globe	Junk	fallout4.esm
+01DACF	Laser musket	Weapons	fallout4.esm
 01DBB7	Plasma cartridge	Ammo	fallout4.esm
 01F276	10mm	Ammo	fallout4.esm
 01F278	5.56mm	Ammo	fallout4.esm
 01F279	.50 caliber	Ammo	fallout4.esm
+01F669	Minigun	Weapons	fallout4.esm
 01F66A	.45 round	Ammo	fallout4.esm
 01F66B	.308 round	Ammo	fallout4.esm
 01F66C	5mm	Ammo	fallout4.esm
@@ -71,6 +79,7 @@
 023C34	Cracked bowl	Junk	fallout4.esm
 023C36	Glass bowl	Junk	fallout4.esm
 023C38	Cracked glass bowl	Junk	fallout4.esm
+023E60	Persuasion grenade	Weapons	dlcnukaworld.esm
 023E61	Smooth Operator	Aid	dlcnukaworld.esm
 024057	Rad-X	Aid	fallout4.esm
 024534	Nuka-Grape	Aid	dlcnukaworld.esm
@@ -79,8 +88,11 @@
 02453A	Nuka-Cola Orange	Aid	dlcnukaworld.esm
 02453D	Nuka-Cola Wild	Aid	dlcnukaworld.esm
 024544	Nuka-Cola Victory	Aid	dlcnukaworld.esm
+024F55	Pipe gun	Weapons	fallout4.esm
+025B0A	Predator grenade	Weapons	dlcnukaworld.esm
 025FC4	Radium rifle	Weapons	dlccoast.esm
 026189	Cave cricket gland	Aid	dlcnukaworld.esm
+02618B	Fury grenade	Weapons	dlcnukaworld.esm
 02689A	Cotton Candy bites	Aid	dlcnukaworld.esm
 02689B	Funnel cake	Aid	dlcnukaworld.esm
 027F90	Napkin	Misc	fallout4.esm
@@ -120,7 +132,9 @@
 030F00	Nuka-Twin	Aid	dlcnukaworld.esm
 030F01	Nuka-Fancy	Aid	dlcnukaworld.esm
 030F02	Nuka-Buzz	Aid	dlcnukaworld.esm
+031702	The Striker	Weapons	dlccoast.esm
 031AAF	Giddyup Buttercup toy parts	Junk	fallout4.esm
+032507	Defender's harpoon gun	Weapons	dlccoast.esm
 032C2E	Mirelurk jerky	Aid	dlccoast.esm
 0330F4	Bloatfly meat	Aid	fallout4.esm
 0330F6	Bubblegum	Aid	fallout4.esm
@@ -138,12 +152,13 @@
 033779	Med-X	Aid	fallout4.esm
 03377B	Mentats	Aid	fallout4.esm
 03377D	Psycho	Aid	fallout4.esm
-033905	1 + ?x151	Weapons	dlcnukaworld.esm
+033905	Fragmentation grenade MIRV	Weapons	dlcnukaworld.esm
 033B60	Handmade rifle	Weapons	dlcnukaworld.esm
-033FE0	24 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+033FE0	Machete	Weapons	fallout4.esm
 0342BA	Broken light bulb	Junk	fallout4.esm
 034603	Mole rat teeth	Junk	fallout4.esm
 034604	Deathclaw hide	Junk	fallout4.esm
+0346FC	Smart fragmentation grenade	Weapons	dlcnukaworld.esm
 0347E1	Skull	Junk	fallout4.esm
 0347E2	Right hand bones	Junk	fallout4.esm
 0347E3	Left hand bones	Junk	fallout4.esm
@@ -157,6 +172,7 @@
 0347EB	Left foot bones	Junk	fallout4.esm
 0347EC	Upper skull	Junk	fallout4.esm
 0347ED	Spine	Junk	fallout4.esm
+034E7B	Bloodletter	Weapons	dlccoast.esm
 0366BC	Squirrel bits	Aid	fallout4.esm
 0366BE	Sweet roll	Aid	fallout4.esm
 0366BF	Dirty water	Aid	fallout4.esm
@@ -169,7 +185,7 @@
 036927	Squirrel stew	Aid	fallout4.esm
 036C24	The Problem Solver	Weapons	dlcnukaworld.esm
 037897	7.62mm	Ammo	dlcnukaworld.esm
-03A388	40 + 100	Weapons	dlccoast.esm
+03A388	Atom's Judgement	Weapons	dlccoast.esm
 03B55B	Empty milk bottle	Junk	fallout4.esm
 03B8B2	Nuka-Ray	Aid	dlcnukaworld.esm
 03B8B3	Nuka-Frutti	Aid	dlcnukaworld.esm
@@ -183,9 +199,12 @@
 03D3AA	Small sauce pan lid	Junk	fallout4.esm
 03D3AB	Small covered sauce pan	Junk	fallout4.esm
 03EFB6	Longneck Lukowski's key	Keys	fallout4.esm
+03F6F8	Missile launcher	Weapons	fallout4.esm
 03F8C0	Blue table lamp	Junk	fallout4.esm
 03F8C1	Yellow table lamp	Junk	fallout4.esm
 03F8C2	Shadeless lamp	Junk	fallout4.esm
+040CDD	Nuka Cherry grenade	Weapons	dlcnukaworld.esm
+040CDE	Nuka Quantum grenade	Weapons	dlcnukaworld.esm
 0415B3	Western revolver	Weapons	dlcnukaworld.esm
 0418D1	Calmex Silk	Aid	dlcnukaworld.esm
 0423FA	Fort Strong key	Keys	fallout4.esm
@@ -196,6 +215,7 @@
 042CA1	Mystery jerky	Aid	dlcnukaworld.esm
 042CA6	Mystery bacon	Aid	dlcnukaworld.esm
 0431E0	Irish Pride key	Keys	fallout4.esm
+043416	Hub's Alien Blaster	Weapons	dlcnukaworld.esm
 043B4C	Chief's key	Keys	fallout4.esm
 043B53	Evidence locker key	Keys	fallout4.esm
 043E24	Library key	Keys	fallout4.esm
@@ -246,6 +266,7 @@
 0488DE	Small serving plate	Junk	fallout4.esm
 0488DF	Small plate	Junk	fallout4.esm
 048BD4	Agile sludgepak	Aid	dlccoast.esm
+04923C	Fencebuster	Weapons	dlccoast.esm
 0495D5	Cabot House key	Keys	fallout4.esm
 04A13F	Brahmin meat	Aid	fallout4.esm
 04A14F	Radstag meat	Aid	fallout4.esm
@@ -263,6 +284,7 @@
 04B419	Gazelle meat	Aid	dlcnukaworld.esm
 04B4B5	Strong sludge cocktail	Aid	dlccoast.esm
 04B4BB	Durable sludgepak	Aid	dlccoast.esm
+04B5F4	Meat hook	Weapons	dlccoast.esm
 04B5FA	Fire Belly	Aid	dlccoast.esm
 04BA11	Hermit crab meat	Aid	dlccoast.esm
 04BA12	Grilled hermit crab	Aid	dlccoast.esm
@@ -281,13 +303,18 @@
 04D2E7	Gulper innards	Aid	dlccoast.esm
 04D2E8	Gulper slurry	Aid	dlccoast.esm
 04E3A2	NX-42 guidance chip	Misc	fallout4.esm
+04E422	Throatslicer	Weapons	dlcnukaworld.esm
 04E424	Splattercannon	Weapons	dlcnukaworld.esm
 04E700	Prevent	Misc	fallout4.esm
+04E752	Skipper's Last Stand	Weapons	dlccoast.esm
 04E773	Raw sap	Aid	dlccoast.esm
 04EBDA	Gwinnett Brewery password	Keys	fallout4.esm
+04EC35	Aeternus	Weapons	dlcnukaworld.esm
+04F084	Cito's Shiny Slugger	Weapons	dlcnukaworld.esm
 04F46A	Hunting rifle	Weapons	fallout4.esm
 04F4A6	Stealth Boy	Aid	fallout4.esm
 04F629	Hi honey!	Holotapes	fallout4.esm
+04FA7E	The Harvester	Weapons	dlccoast.esm
 0502A9	Ice cold Nuka-Berry	Aid	dlcnukaworld.esm
 0502AC	Ice cold Nuka-Bombdrop	Aid	dlcnukaworld.esm
 0502AF	Ice cold Newka-Cola	Aid	dlcnukaworld.esm
@@ -309,21 +336,34 @@
 0502DE	Ice cold Nuka-Void	Aid	dlcnukaworld.esm
 0502E1	Ice cold Nuka-Xtreme	Aid	dlcnukaworld.esm
 050C28	Bobrov's Best moonshine	Aid	fallout4.esm
+050DD3	Sword of Wonders	Weapons	dlcnukaworld.esm
 051388	Slocum's BuzzBites recipe	Misc	fallout4.esm
+05158B	Admiral's Friend	Weapons	dlccoast.esm
+05158C	Butcher's Hook	Weapons	dlccoast.esm
+05158D	The Fish Catcher	Weapons	dlccoast.esm
 05158E	Kiloton radium rifle	Weapons	dlccoast.esm
 05158F	Old Reliable	Weapons	dlccoast.esm
+051599	Sergeant Ash	Weapons	dlccoast.esm
+05178F	Nuka-nuke launcher	Weapons	dlcnukaworld.esm
 0518BB	Berry Mentats	Aid	fallout4.esm
 0518C5	Orange Mentats	Aid	fallout4.esm
 0518D0	Jet Fuel	Aid	fallout4.esm
 0518D3	Ghoulrilla meat	Aid	dlcnukaworld.esm
 05238F	Broom	Junk	fallout4.esm
 052409	Blood pack	Aid	fallout4.esm
+052926	Commie Whacker	Weapons	dlcnukaworld.esm
+05406E	Caltrops	Weapons	dlccoast.esm
+054072	Bear trap	Weapons	dlccoast.esm
+0540ED	Poisoned caltrops	Weapons	dlccoast.esm
+0540F7	Bleeding bear trap	Weapons	dlccoast.esm
 054281	Ice cold Vim	Aid	dlccoast.esm
 054282	Ice cold Vim Captain's Blend	Aid	dlccoast.esm
 054284	Ice cold Vim Quartz	Aid	dlccoast.esm
 054286	Ice cold Vim Refresh	Aid	dlccoast.esm
 054452	Resilient sludge cocktail	Aid	dlccoast.esm
+05524B	Knuckles	Weapons	fallout4.esm
 055F10	Vault 81 cure	Aid	fallout4.esm
+056917	Vertibird signal grenade	Weapons	fallout4.esm
 056A49	Rabbit leg	Aid	dlccoast.esm
 056A4A	Chicken thigh	Aid	dlccoast.esm
 056DD6	Log - SSG Michael Daly	Holotapes	fallout4.esm
@@ -333,6 +373,7 @@
 05821C	Cigarette carton	Junk	fallout4.esm
 05821E	Cigar box	Junk	fallout4.esm
 058224	Flip lighter	Junk	fallout4.esm
+0589F2	Synth relay grenade	Weapons	fallout4.esm
 058AA3	Buffjet	Aid	fallout4.esm
 058AA5	Bufftats	Aid	fallout4.esm
 058AA7	Calmex	Aid	fallout4.esm
@@ -411,7 +452,7 @@
 05A0D9	Bag of fertilizer	Junk	fallout4.esm
 05A7CF	Jack Rockford's log	Holotapes	fallout4.esm
 05BACE	Museum balcony key	Keys	fallout4.esm
-05C250	29 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+05C250	Board	Weapons	fallout4.esm
 05C7EF	Jamaica Plain town hall key	Keys	fallout4.esm
 05E1AD	Glass rounded red vase	Junk	fallout4.esm
 05E1AE	Glass flared red vase	Junk	fallout4.esm
@@ -454,7 +495,7 @@
 060ED9	Plastic bowl	Junk	fallout4.esm
 060EDB	Silver bowl	Junk	fallout4.esm
 06167B	Atomic Command	Holotapes	fallout4.esm
-061721	36 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+061721	Swatter	Weapons	fallout4.esm
 061AB1	Empty teal rounded vase	Junk	fallout4.esm
 061AB5	Empty teal flared vase	Junk	fallout4.esm
 061AB6	Empty teal vaulted vase	Junk	fallout4.esm
@@ -489,7 +530,7 @@
 0644EB	Diamond City Radio key	Keys	fallout4.esm
 0657FB	Cutting fluid	Junk	fallout4.esm
 0657FE	Vegetable starch	Junk	fallout4.esm
-065DEC	1  + ???	Weapons	fallout4.esm
+065DEC	Homing beacon	Weapons	fallout4.esm
 06654F	Wild tarberry	Aid	fallout4.esm
 0668D2	Fugitives' holotape	Holotapes	fallout4.esm
 06858C	Skylanes cargo key	Keys	fallout4.esm
@@ -559,6 +600,7 @@
 08A1FB	Marowski Heist photo	Misc	fallout4.esm
 08A838	Pickman's key	Keys	fallout4.esm
 08BB31	Silver submachine gun prop	Misc	fallout4.esm
+08C14D	Baton	Weapons	fallout4.esm
 08C3FE	Campbell's safe password	Keys	fallout4.esm
 08C40A	University Point council meeting	Holotapes	fallout4.esm
 08C40B	Sylvia's holotape	Holotapes	fallout4.esm
@@ -569,16 +611,17 @@
 08E370	Ashtray	Junk	fallout4.esm
 08E371	Dirty ashtray	Junk	fallout4.esm
 08E59B	Gerald's barricade key	Keys	fallout4.esm
+08E736	Baseball bat	Weapons	fallout4.esm
 08FCA8	Bobby pin box	Misc	fallout4.esm
 090E5E	Shopping basket	Junk	fallout4.esm
 09139E	Poseidon radar transmitter	Misc	fallout4.esm
 09139F	FLL3 turbopump bearings	Misc	fallout4.esm
-0913CA	15 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+0913CA	Combat knife	Weapons	fallout4.esm
 0919F3	Wilson Atomatoys HQ key	Keys	fallout4.esm
 091F9A	Given's supply key	Keys	fallout4.esm
 091FD2	New power cables	Junk	fallout4.esm
 091FDE	Power relay coil	Junk	fallout4.esm
-092217	8x5.625=45	Weapons	fallout4.esm
+092217	Double-barrel shotgun	Weapons	fallout4.esm
 09221C	.44 round	Ammo	fallout4.esm
 094C1B	Blood clinic key	Keys	fallout4.esm
 096A21	Lantern	Junk	fallout4.esm
@@ -586,6 +629,7 @@
 098148	Bag of cement	Junk	fallout4.esm
 0986C8	Modified seeds	Misc	fallout4.esm
 099770	Fort Hagen key	Keys	fallout4.esm
+09983B	Laser gun	Weapons	fallout4.esm
 099CE7	U-238	Misc	fallout4.esm
 099D3E	Fort Hagen armory password	Keys	fallout4.esm
 09A5D1	Beryllium agitator	Misc	fallout4.esm
@@ -674,6 +718,7 @@
 0BA3F7	Umbrella stand	Junk	fallout4.esm
 0BA3F8	Clean umbrella stand	Junk	fallout4.esm
 0BB7B3	Captain's quarters key	Keys	fallout4.esm
+0BD56F	Fat Man	Weapons	fallout4.esm
 0BD77A	Arlen's manifesto	Holotapes	fallout4.esm
 0BD786	Marc's warning	Holotapes	fallout4.esm
 0BDA4F	Brotherhood of Steel holotag	Junk	fallout4.esm
@@ -711,12 +756,14 @@
 0D4D8F	We are done	Holotapes	fallout4.esm
 0D4D90	Welcome home!	Holotapes	fallout4.esm
 0D4D93	Eddie Winter holotape 9	Holotapes	fallout4.esm
+0D83BF	Pipe wrench	Weapons	fallout4.esm
 0D84D6	Bedford Station recording	Holotapes	fallout4.esm
+0D8576	Deathclaw gauntlet	Weapons	fallout4.esm
 0D8D3E	Overseer residence key	Keys	fallout4.esm
 0D8D3F	Overseer safe key	Keys	fallout4.esm
 0D981D	Tarberry	Aid	fallout4.esm
 0DC8E7	Deliverer	Weapons	fallout4.esm
-0DDB7C	10 + 100 (direct hit) + 23 (aoe)	Weapons	fallout4.esm
+0DDB7C	Gamma gun	Weapons	fallout4.esm
 0DED2A	Silver Shroud calling card	Misc	fallout4.esm
 0DEDD9	Bourbon	Junk	fallout4.esm
 0DEDDF	Bourbon bottle	Junk	fallout4.esm
@@ -745,6 +792,7 @@
 0E1FF8	Torque rod end	Junk	fallout4.esm
 0E1FF9	Gear	Junk	fallout4.esm
 0E210D	Memory Den key	Keys	fallout4.esm
+0E27BC	Gatling laser	Weapons	fallout4.esm
 0E2F68	Irradiated blood	Aid	fallout4.esm
 0E34E9	Mutated fern flower	Aid	fallout4.esm
 0E3760	Undamaged Abraxo cleaner	Junk	fallout4.esm
@@ -764,15 +812,20 @@
 0E45FF	Abbot's house key	Keys	fallout4.esm
 0E5081	RobCo defragmenter	Holotapes	fallout4.esm
 0E5082	Red Menace	Holotapes	fallout4.esm
-0E5750	301  + 100	Weapons	fallout4.esm
+0E56C2	Fragmentation mine	Weapons	fallout4.esm
+0E5750	Nuka grenade	Weapons	fallout4.esm
+0E5881	Flamer	Weapons	fallout4.esm
 0E69AF	HalluciGen gas canister	Junk	fallout4.esm
 0E6B2E	Mini nuke	Ammo	fallout4.esm
+0E7AB9	Sledgehammer	Weapons	fallout4.esm
 0E7E71	Enhanced targeting card	Junk	fallout4.esm
 0E9284	Deezer's Lemonade	Aid	fallout4.esm
 0E928D	Covenant house key	Keys	fallout4.esm
 0E929C	Jacob's password	Keys	fallout4.esm
 0E92A3	Map to Compound	Misc	fallout4.esm
+0E942B	Junk Jet	Weapons	fallout4.esm
 0E942C	Junk	Ammo	fallout4.esm
+0E98E5	HalluciGen gas grenade	Weapons	fallout4.esm
 0E9BB4	Jamaica Plain archives key	Keys	fallout4.esm
 0E9BC3	Sal's holotape	Holotapes	fallout4.esm
 0EAFBE	Test tube rack	Junk	fallout4.esm
@@ -793,6 +846,7 @@
 0EC8B3	Ring stand	Junk	fallout4.esm
 0EC8B6	Beaker stand	Junk	fallout4.esm
 0EC8B8	Bunsen burner	Junk	fallout4.esm
+0EEBED	Fragmentation grenade	Weapons	fallout4.esm
 0EF46E	Eager Ernie's key	Keys	fallout4.esm
 0F10DC	Gift shop key	Keys	fallout4.esm
 0F15BB	Unrusted tin can	Junk	fallout4.esm
@@ -814,29 +868,34 @@
 0F932B	Gwinnett lager	Aid	fallout4.esm
 0F932C	Gwinnett ale	Aid	fallout4.esm
 0F932D	Gwinnett brew	Aid	fallout4.esm
-0FA2F6	7 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
-0FA2FB	13 + 13	Weapons	fallout4.esm
-0FA3E8	17 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+0FA2F6	Ripper	Weapons	fallout4.esm
+0FA2FB	Shishkebab	Weapons	fallout4.esm
+0FA3E8	Pool cue	Weapons	fallout4.esm
 0FAFEB	Melon	Aid	fallout4.esm
 0FB263	Neponset cabin key	Keys	fallout4.esm
+0FC9C3	Lead pipe	Weapons	fallout4.esm
 0FCDC8	Late edition newspaper	Junk	fallout4.esm
 0FCE2F	New toy car	Junk	fallout4.esm
 0FCE31	Undamaged American flag	Junk	fallout4.esm
 0FCE33	Aluminum oil can	Junk	fallout4.esm
+0FD11B	Broadsider	Weapons	fallout4.esm
 0FD11C	Cannonball	Ammo	fallout4.esm
-0FDC81	14 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+0FDC7D	Walking cane	Weapons	fallout4.esm
+0FDC81	Switchblade	Weapons	fallout4.esm
 0FE257	Overdue book	Misc	fallout4.esm
 0FE268	Railway rifle	Weapons	fallout4.esm
 0FE269	Railway spike	Ammo	fallout4.esm
 0FE270	Unscorched oven mitt	Junk	fallout4.esm
 0FECCD	Cell key	Keys	fallout4.esm
 0FF17E	Galleria DMS override password	Keys	fallout4.esm
-0FF21F	150 , Secondary	Weapons	fallout4.esm
+0FF21D	Cryogenic grenade	Weapons	fallout4.esm
+0FF21F	Pulse grenade	Weapons	fallout4.esm
 0FF378	HalluciGen master password	Keys	fallout4.esm
-0FF964	40 + 27	Weapons	fallout4.esm
+0FF964	Super sledge	Weapons	fallout4.esm
+0FF995	Alien blaster pistol	Weapons	fallout4.esm
 0FFE09	Wooden spoon	Junk	fallout4.esm
 100289	Installation K-21B key	Keys	fallout4.esm
-100AE9	24+24	Weapons	fallout4.esm
+100AE9	Plasma gun	Weapons	fallout4.esm
 100D9F	Library storage room key	Keys	fallout4.esm
 100E19	Copper bar	Junk	fallout4.esm
 100E1C	Silver bar	Junk	fallout4.esm
@@ -855,17 +914,21 @@
 106D98	Rubber	Junk	fallout4.esm
 106D99	Concrete	Junk	fallout4.esm
 106E96	turret override.exe	Holotapes	fallout4.esm
+10771F	Bottlecap mine	Weapons	fallout4.esm
 107798	Runaway's holotape	Holotapes	fallout4.esm
+107BD6	Baseball grenade	Weapons	fallout4.esm
 1081BB	Vault 81 security key	Keys	fallout4.esm
 108B55	Turret override program	Holotapes	fallout4.esm
 10905C	Sully's journal	Holotapes	fallout4.esm
 1097E3	Cambridge Police Station key	Keys	fallout4.esm
-10A33D	150  + 150	Weapons	fallout4.esm
-10A340	301  + 100	Weapons	fallout4.esm
-10A342	150 + 150	Weapons	fallout4.esm
+10A33D	Plasma grenade	Weapons	fallout4.esm
+10A340	Nuke mine	Weapons	fallout4.esm
+10A342	Plasma mine	Weapons	fallout4.esm
+10A344	Pulse mine	Weapons	fallout4.esm
 10B9E3	Combat sentry proto MK IV holotape	Holotapes	fallout4.esm
+10C3C6	Molotov cocktail	Weapons	fallout4.esm
 10C476	Blood clinic password	Keys	fallout4.esm
-10C669	101  + Unknown chance to slow by unknown amount for unknown seconds.	Weapons	fallout4.esm
+10C669	Cryo mine	Weapons	fallout4.esm
 10DEE5	Book return token	Misc	fallout4.esm
 10FD23	Griswold's poetry collection	Holotapes	fallout4.esm
 1103A1	Overseer's room key	Keys	fallout4.esm
@@ -879,7 +942,7 @@
 117F98	Atomatoys security office password	Keys	fallout4.esm
 118ADC	Marlene's holotape	Holotapes	fallout4.esm
 118B0D	Atomatoys developer's password: Marlene	Keys	fallout4.esm
-11B336	30 (behaves like 33 due to penetration)	Weapons	fallout4.esm
+11B336	Power fist	Weapons	fallout4.esm
 11B473	Gladys's room key	Keys	fallout4.esm
 11C4EB	ArcJet lab password	Keys	fallout4.esm
 11DA0F	Blowtorch	Junk	fallout4.esm
@@ -897,6 +960,7 @@
 123867	The Bugle repertoire	Holotapes	fallout4.esm
 1291BF	Libertalia password	Keys	fallout4.esm
 12B899	Hancock's strongroom key	Keys	fallout4.esm
+12E2CA	Artillery smoke grenade	Weapons	fallout4.esm
 132245	Vault 81 key card	Keys	fallout4.esm
 132974	Burnt Manta-Man comic	Misc	fallout4.esm
 132977	Burnt Grognak comic	Misc	fallout4.esm
@@ -928,7 +992,8 @@
 141DF2	Life preserver	Junk	fallout4.esm
 142428	IV bag	Junk	fallout4.esm
 14242A	Empty blood pack	Junk	fallout4.esm
-142FAB	17 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+142FAB	Rolling pin	Weapons	fallout4.esm
+143AB5	Revolutionary sword	Weapons	fallout4.esm
 14404C	Henri's terminal password	Keys	fallout4.esm
 1443D3	Saugus roof key	Keys	fallout4.esm
 144ECD	The Treasures of Jamaica Plain	Holotapes	fallout4.esm
@@ -941,11 +1006,14 @@
 146156	Mutant hound meat	Aid	fallout4.esm
 1478C0	Trinity Tower cell key	Keys	fallout4.esm
 147B03	Jangles the Moon Monkey	Junk	fallout4.esm
+147BE4	Chinese officer sword	Weapons	fallout4.esm
 147D52	Marty Bullfinch's holotape	Holotapes	fallout4.esm
 147D5A	Shem Drowne's key	Keys	fallout4.esm
 147D5D	Shem Drowne's skull	Junk	fallout4.esm
 147D5E	Gilded grasshopper	Junk	fallout4.esm
-14831C	8x6.25=50	Weapons	fallout4.esm
+14831A	Pipe bolt-action	Weapons	fallout4.esm
+14831B	Pipe revolver	Weapons	fallout4.esm
+14831C	Combat shotgun	Weapons	fallout4.esm
 148B85	Explosive charge	Misc	fallout4.esm
 14A0E8	P.A.M. decryption program	Holotapes	fallout4.esm
 14A138	Rum bottle	Junk	fallout4.esm
@@ -994,11 +1062,13 @@
 160B47	Museum of Witchcraft key	Keys	fallout4.esm
 16277A	Josh's holotape	Holotapes	fallout4.esm
 16277B	Emma's holotape	Holotapes	fallout4.esm
+1633CC	Institute laser	Weapons	fallout4.esm
 163A12	Giddyup Buttercup	Junk	fallout4.esm
 163A13	Giddyup Buttercup head	Junk	fallout4.esm
 163A14	Giddyup Buttercup front leg	Junk	fallout4.esm
 163A15	Giddyup Buttercup back leg	Junk	fallout4.esm
 163A16	Giddyup Buttercup body	Junk	fallout4.esm
+16498F	Boxing glove	Weapons	fallout4.esm
 165326	White plate	Junk	fallout4.esm
 165327	Red plate	Junk	fallout4.esm
 165328	Yellow plate	Junk	fallout4.esm
@@ -1028,9 +1098,11 @@
 16FE33	Hobby club message Mar28	Holotapes	fallout4.esm
 16FE34	Hobby club message Apr21	Holotapes	fallout4.esm
 171947	Clean coffee cup	Junk	fallout4.esm
+171B2B	Cryolator	Weapons	fallout4.esm
 172349	Shaun's holotape	Holotapes	fallout4.esm
 173F01	Hack saw	Junk	fallout4.esm
 173F02	Saw	Junk	fallout4.esm
+174F8F	Institute beacon	Weapons	fallout4.esm
 17604F	Lab bottle	Junk	fallout4.esm
 176050	Graduated cylinder	Junk	fallout4.esm
 176051	Thin beaker	Junk	fallout4.esm
@@ -1083,7 +1155,8 @@
 17CC5A	Technical document	Misc	fallout4.esm
 17E1BF	Institute relay targeting sequence	Holotapes	fallout4.esm
 17FC7B	Railroad HQ key	Keys	fallout4.esm
-183FCD	25 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+18325E	Institute EM pulse grenade	Weapons	fallout4.esm
+183FCD	Grognak's axe	Weapons	fallout4.esm
 18443A	Joe's Spuckies basement key	Keys	fallout4.esm
 1846C4	Randolph station update #1	Holotapes	fallout4.esm
 1846C5	Randolph station update #2	Holotapes	fallout4.esm
@@ -1092,7 +1165,7 @@
 1846C8	Randolph station update #5	Holotapes	fallout4.esm
 1846C9	Randolph station update #6	Holotapes	fallout4.esm
 1847B6	Fresh mutfruit	Aid	fallout4.esm
-185D25	21 + 10 (2/sec, 5 sec)	Weapons	fallout4.esm
+185D25	Tire iron	Weapons	fallout4.esm
 188B3E	Jawless brahmin skull	Junk	fallout4.esm
 188C98	Rib cage	Junk	fallout4.esm
 188C99	Femur	Junk	fallout4.esm
@@ -1296,16 +1369,22 @@
 1E55E5	Vault-Tec lunchbox	Misc	fallout4.esm
 1E97B9	Emogene Cabot's password	Keys	fallout4.esm
 1EE1FF	Experiment NRT-001	Aid	fallout4.esm
+1F0860	Zao's sword	Weapons	fallout4.esm
 1F0FB3	Vault 81 tech password	Keys	fallout4.esm
 1F24B6	Ash blossom	Aid	fallout4.esm
+1F252E	Ashmaker	Weapons	fallout4.esm
+1F2674	Rockville Slugger	Weapons	fallout4.esm
 1F2675	Tinker Tom Special	Weapons	fallout4.esm
 1F2D2D	Sentry bot model	Misc	fallout4.esm
 1F3CA8	ArcJet project manager's password	Keys	fallout4.esm
 1F59B5	Eyebot model	Misc	fallout4.esm
+1F61E2	Old Faithful	Weapons	fallout4.esm
 1F61E3	Spray n' Pray	Weapons	fallout4.esm
+1F61E4	Justice	Weapons	fallout4.esm
+1F61E5	Partystarter	Weapons	fallout4.esm
 1F61E6	Wastelander's Friend	Weapons	fallout4.esm
 1F61E7	Overseer's Guardian	Weapons	fallout4.esm
-1F61E9	25+25	Weapons	fallout4.esm
+1F61E9	Experiment 18-A	Weapons	fallout4.esm
 1F7AA8	Sleepwalker's key	Keys	fallout4.esm
 1F932C	Ruined book	Misc	fallout4.esm
 20A222	Technician's personal log	Holotapes	fallout4.esm
@@ -1314,23 +1393,34 @@
 21188E	Mutant hound chops	Aid	fallout4.esm
 21681D	Institute bottled water	Aid	fallout4.esm
 21681E	Institute food packet	Aid	fallout4.esm
+21A53E	Big Boy	Weapons	fallout4.esm
 21C00B	Radioactive gland	Junk	fallout4.esm
 21C00C	Mirelurk queen steak	Aid	fallout4.esm
 21C986	Groundskeeper's log	Holotapes	fallout4.esm
 221235	Prototype railway rifle	Weapons	fallout4.esm
-22576D	28 + 30p + 10b	Weapons	fallout4.esm
+22537B	Good Intentions	Weapons	fallout4.esm
+22576D	Kremvh's Tooth	Weapons	fallout4.esm
+225771	Le Fusil Terribles	Weapons	fallout4.esm
 22579F	Clipboard	Junk	fallout4.esm
-22595F	15 + 35 (2/sec, 5 sec)	Weapons	fallout4.esm
-225967	24+24	Weapons	fallout4.esm
+22595F	Pickman's Blade	Weapons	fallout4.esm
+225963	Righteous Authority	Weapons	fallout4.esm
+225965	Wazer Wifle	Weapons	fallout4.esm
+225967	Sentinel's Plasmacaster	Weapons	fallout4.esm
+225969	Death From Above	Weapons	fallout4.esm
+225ABA	Virgil's rifle	Weapons	fallout4.esm
+225ABC	Survivor's Special	Weapons	fallout4.esm
+225ABE	Final Judgment	Weapons	fallout4.esm
 225AC1	Kellogg's pistol	Weapons	fallout4.esm
 225AE7	The Gainer	Weapons	fallout4.esm
 225AE9	Eddie's Peace	Weapons	fallout4.esm
 225D7B	Bonnie's holotape	Holotapes	fallout4.esm
-2266F7	10+25	Weapons	fallout4.esm
-2266FC	10 (direct hit) + 11.5 (aoe)	Weapons	fallout4.esm
+226438	2076 World Series baseball bat	Weapons	fallout4.esm
+2266F7	Lorenzo's Artifact gun	Weapons	fallout4.esm
+2266FC	Zeta gun	Weapons	fallout4.esm
 22750C	Blood can	Junk	fallout4.esm
 227814	Monsignor Plaza key	Keys	fallout4.esm
 22B603	The Last Minute	Weapons	fallout4.esm
+22B604	Reckoning	Weapons	fallout4.esm
 22B623	Brahmin hide	Junk	fallout4.esm
 22B626	Radstag hide	Junk	fallout4.esm
 22B628	Mole rat hide	Junk	fallout4.esm
@@ -1347,7 +1437,10 @@
 23C85F	40lb barbell	Junk	fallout4.esm
 23C860	80lb curlbar	Junk	fallout4.esm
 23E372	Prydwen armory key	Keys	fallout4.esm
+23E5EC	Big Jim	Weapons	fallout4.esm
+23E5EE	Prototype UP77 "Limitless Potential"	Weapons	fallout4.esm
 23E9D4	Mirelurk egg	Aid	fallout4.esm
+248387	General Chao's Revenge	Weapons	fallout4.esm
 249F8D	Herbal stimulant	Aid	fallout4.esm
 249F8E	Herbal anodyne	Aid	fallout4.esm
 249F8F	Herbal antimicrobial	Aid	fallout4.esm

@@ -88,7 +88,10 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     ui.add_space(6.0);
-    let parts = keys(cx, "/Items");
+    let mut parts = keys(cx, "/Items");
+    // Tabs in a fixed order, the catch-all last.
+    const ORDER: [&str; 13] = ["Weapons", "Ammo", "Aid", "Junk", "Misc", "Holotapes", "Keys", "Materials", "Ingredients", "Potions and food", "Arrows and bolts", "Quest items", "Other"];
+    parts.sort_by_key(|p| ORDER.iter().position(|o| o == p).unwrap_or(ORDER.len()));
     if !parts.is_empty() {
         panel(ui, "Inventory", |ui| {
             let shown: Vec<String> = parts
@@ -99,6 +102,13 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
                     "Potions and food" => tr("Potions and food"),
                     "Arrows and bolts" => tr("Arrows and bolts"),
                     "Quest items" => tr("Quest items"),
+                    "Junk" => tr("Junk"),
+                    "Ammo" => tr("Ammo"),
+                    "Weapons" => tr("Weapons"),
+                    "Aid" => tr("Aid"),
+                    "Misc" => tr("Misc"),
+                    "Holotapes" => tr("Holotapes"),
+                    "Keys" => tr("Keys"),
                     _ => tr("Other"),
                 })
                 .map(str::to_string)
@@ -109,7 +119,11 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_it", t), &rows, 90.0, 84.0));
-            ui.weak(tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed."));
+            ui.weak(if fallout {
+                tr("How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.")
+            } else {
+                tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.")
+            });
         });
     }
     if cx.get("/Game time").is_some() {

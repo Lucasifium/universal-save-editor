@@ -39092,3 +39092,6 @@ Holotapes
 Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
 = 캡과 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다. 아이템 개수 변경은 아직 게임에서 시험하지 않았습니다. S.P.E.C.I.A.L.과 퍽은 여기서 바꿀 수 없습니다.
 
+How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
+= 캐릭터가 각 아이템을 몇 개 가지고 있는지입니다. 이름이 없는 아이템(방어구, 의류, 무기 개조 부품, 모드 아이템)은 게임의 아이템 번호로 표시됩니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시되지만 바꿀 수 없습니다.
+
