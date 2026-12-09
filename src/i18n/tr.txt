@@ -37551,11 +37551,11 @@ Young adult
 {0} (level {1})
 = {0} (seviye {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
-= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Özellikler ve meslekler gösterilir ama değiştirilmez.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
+= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Bir genç veya yetişkinin kişilik özellikleri başkalarıyla değiştirilebilir (yalnızca sahip olduğunuz paketlerin özelliklerini seçin); meslekler gösterilir ama değiştirilmez.
 
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
-= İhtiyaçlar -100 ile 100 arasındadır. Beceriler seviyeyle ayarlanır: Sim o seviyenin başladığı puanları alır, oyunun yol boyunca verdiği ödüller verilmez. En yüksek seviyesi bilinmeyen paket becerileri listelenir ama değiştirilmez; özellikler ve meslekler yalnızca gösterilir. Bütçe 99.999.999'a kadar çıkar. Kaydederken oyun verisi sıkıştırılmadan saklanır, bu yüzden dosya büyür. Önce oyunu kapatın. Henüz oyunda denenmedi.
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= İhtiyaçlar -100 ile 100 arasındadır. Beceriler seviyeyle ayarlanır: Sim o seviyenin başladığı puanları alır, oyunun yol boyunca verdiği ödüller verilmez. En yüksek seviyesi bilinmeyen paket becerileri listelenir ama değiştirilmez; meslekler yalnızca gösterilir. Bir genç veya yetişkinin kişilik özellikleri birebir başkalarıyla değiştirilebilir; yalnızca sahip olduğunuz paketlerin özelliklerini seçin. Bütçe 99.999.999'a kadar çıkar. Kaydederken oyun verisi sıkıştırılmadan saklanır, bu yüzden dosya büyür. Önce oyunu kapatın. Henüz oyunda denenmedi.
 
 Persona
 = Persona
