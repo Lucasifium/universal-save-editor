@@ -39131,3 +39131,12 @@ Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; i
 Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
 = Kronkorken und S.P.E.C.I.A.L. können geändert werden (S.P.E.C.I.A.L. noch nicht im Spiel ausprobiert). Gegenstände und Vorteile lassen sich hier nicht ändern.
 
+Magazines
+= Magazine
+
+Bobbleheads
+= Wackelköpfe
+
+The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
+= Der Rang jedes Talents aus dem Hauptspiel, den die Figur hat; bei einem Magazin die gelesenen Ausgaben. Nur die Ausgaben eines Magazins, dessen Ausgaben alle dasselbe Talent steigern, lassen sich ändern (noch nicht im Spiel ausprobiert). Talente aus Add-ons werden nicht aufgeführt, und Talente können hier nicht hinzugefügt werden.
+

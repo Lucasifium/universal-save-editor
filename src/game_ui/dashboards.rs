@@ -120,6 +120,29 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game."));
         });
     }
+    let mut groups = keys(cx, "/Perks");
+    if !groups.is_empty() {
+        const PERKS: [&str; 4] = ["Perks", "Magazines", "Bobbleheads", "Companions"];
+        groups.sort_by_key(|g| PERKS.iter().position(|o| o == g).unwrap_or(PERKS.len()));
+        panel(ui, "Perks", |ui| {
+            let shown: Vec<String> = groups
+                .iter()
+                .map(|g| match g.as_str() {
+                    "Magazines" => tr("Magazines"),
+                    "Bobbleheads" => tr("Bobbleheads"),
+                    "Companions" => tr("Companions"),
+                    _ => tr("Perks"),
+                })
+                .map(str::to_string)
+                .collect();
+            let t = tabs(ui, "beth_perks", &shown);
+            let base = join("/Perks", &groups[t]);
+            let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|k| (k.clone(), join(&base, &k))).collect();
+            super::sort_by_name(&mut rows);
+            egui::ScrollArea::vertical().show_list(ui, ("beth_perks_s", t), 300.0, |ui| super::fit_rows(ui, cx, ("beth_pk", t), &rows, 90.0, 84.0));
+            ui.weak(tr("The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here."));
+        });
+    }
     let mut parts = keys(cx, "/Items");
     // Tabs in a fixed order, the catch-all last.
     const ORDER: [&str; 13] = ["Weapons", "Ammo", "Aid", "Junk", "Misc", "Holotapes", "Keys", "Materials", "Ingredients", "Potions and food", "Arrows and bolts", "Quest items", "Other"];

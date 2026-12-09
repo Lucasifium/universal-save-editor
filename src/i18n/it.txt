@@ -39132,3 +39132,12 @@ Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; i
 Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
 = Si possono modificare tappi e S.P.E.C.I.A.L. (S.P.E.C.I.A.L. non ancora provato nel gioco). Oggetti e talenti non si possono modificare qui.
 
+Magazines
+= Riviste
+
+Bobbleheads
+= Bobblehead
+
+The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
+= Il grado di ogni vantaggio del gioco base che il personaggio possiede; per una rivista, i numeri letti. Si possono cambiare solo i numeri di una rivista i cui numeri migliorano tutti lo stesso vantaggio (non ancora provato nel gioco). I vantaggi delle espansioni non sono elencati e qui non si possono aggiungere vantaggi.
+
