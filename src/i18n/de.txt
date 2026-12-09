@@ -38805,6 +38805,44 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = dieses Programm darf sie nicht lesen (prüfe die Dateirechte oder schließe das Spiel bzw. Programm, das sie benutzt)
 
+# src/fmt/gtasa.rs
+
+Garage cars
+= Garagenfahrzeuge
+
+Vehicle
+= Fahrzeug
+
+Primary colour
+= Primärfarbe
+
+Secondary colour
+= Sekundärfarbe
+
+Horseshoes collected
+= Gesammelte Hufeisen
+
+Horseshoes in the world
+= Hufeisen in der Welt
+
+Oysters collected
+= Gesammelte Austern
+
+Oysters in the world
+= Austern in der Welt
+
+Snapshots taken
+= Gemachte Fotos
+
+Snapshots in the world
+= Fotomotive in der Welt
+
+Unique jumps found
+= Gefundene Stunt-Sprünge
+
+Unique jumps in the world
+= Stunt-Sprünge in der Welt
+
 The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
 = Die neueste nummerierte Datei im Ordner eines Spielers in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves, wenn der Spieler in den Höhlen ist). Gesundheit, Hunger, geistige Gesundheit, Temperatur und Nässe sowie die Anzahl jedes Stapels in den Taschen und in einem getragenen Rucksack. Der Text wird an Ort und Stelle geändert und das Längenfeld der Datei neu geschrieben. Server (oder Spiel) vorher beenden.
 

@@ -38885,6 +38885,44 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = このプログラムには読み取る権限がありません（ファイルのアクセス権を確認するか、使用中のゲームやプログラムを閉じてください）
 
+# src/fmt/gtasa.rs
+
+Garage cars
+= ガレージの車
+
+Vehicle
+= 車種
+
+Primary colour
+= メインカラー
+
+Secondary colour
+= サブカラー
+
+Horseshoes collected
+= 集めた蹄鉄
+
+Horseshoes in the world
+= 世界の蹄鉄の数
+
+Oysters collected
+= 集めた牡蠣
+
+Oysters in the world
+= 世界の牡蠣の数
+
+Snapshots taken
+= 撮影した写真
+
+Snapshots in the world
+= 世界の撮影ポイント数
+
+Unique jumps found
+= 見つけたユニークジャンプ
+
+Unique jumps in the world
+= 世界のユニークジャンプ数
+
 The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内のプレイヤーのフォルダーで番号が最も新しいファイル(洞窟にいるときは Caves)。体力、空腹、正気度、体温、濡れ具合と、ポケットと身に着けたバックパックの各スタックの数。テキストはその場で変更され、ファイルの長さの欄が書き直されます。先にサーバー(またはゲーム)を止めてください。
 
