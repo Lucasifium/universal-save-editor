@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fallout 3 and Fallout: New Vegas: a Perks panel lists the character's perks by name with their ranks (a perk with several ranks can be raised), and an Add perks tab adds regular perks the character doesn't have yet (level and S.P.E.C.I.A.L. requirements aren't checked). Checked on 7 public saves, not yet tried in the game
 - Fallout 3 and Fallout: New Vegas: an Inventory panel lists everything the character carries by name (about 3,000 items named across both games and their add-ons, the rest by item number), in tabs; the count of plain stacks (ammo, Stimpaks, food, chems, junk) can be changed, while stacks with a condition and keys are shown only. Checked on 7 public saves, not yet tried in the game
 - Kingdom Hearts III: changing munny on a real save was refused as "didn't read back identically" because the earned/spent totals shown beside it went stale; those two display rows are gone (they still move with munny). Checked on a public real save; not yet tried in the game
 - Fallout 4: bottle caps can now be changed; checked on public saves, not yet tried in the game
