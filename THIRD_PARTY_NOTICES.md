@@ -73,6 +73,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [project-zomboid-save-editor (Project Zomboid players.db player record layout; facts only, no code; the sample database was used for checks only, not included)](https://github.com/alexjthomson/project-zomboid-save-editor) | alexjthomson | no licence given, so facts only (file layout), credited |
 | [ree-save-editor (RE Engine save layout; the Resident Evil 2, 3, 7 and Village "Autostrong" Blowfish keys and file layout, ported; public Resident Evil 2, 3, 7 and Village sample saves from savegame.pro used for checks only, not included)](https://github.com/kvasszn/ree-save-editor) | kvasszn | GPL-3.0 |
 | [civ6-save-parser (Civilization VI save layout, ported)](https://github.com/pydt/civ6-save-parser) | Mike Rosack and playyourdamnturn.com | MIT |
+| [civ6-cheat (Civilization VI gold markers and chunked packing, ported)](https://github.com/iqqmuT/civ6-cheat) | Tuomas Jaakola, Mike Rosack and playyourdamnturn.com | MIT |
 | [halbu (Diablo II character layout, skill names)](https://github.com/feored/halbu) | feor | MIT |
 | [d2s (Diablo II save layout)](https://github.com/dschu012/d2s) | dschu012 | facts only (file layouts, ids and names), credited |
 | [d2s-rs (Diablo II and Resurrected characters and shared stashes, items read and written; used as a library)](https://github.com/ResurrectedTrader/d2s-rs) | ResurrectedTrader | MIT |
@@ -291,6 +292,7 @@ Copyright notices of the projects above whose code or tables were used:
 - Gibbed.MassEffect2 / Gibbed.MassEffect3 (Mass Effect save layout): Copyright (c) 2012, 2021 Rick (rick 'at' gibbed 'dot' us). Licensed under Zlib.
 - rgg_save_tool_py (Yakuza / Like a Dragon keys and checksums): Copyright (c) 2023 James. Licensed under MIT.
 - civ6-save-parser (Civilization VI save layout, ported): Copyright (c) 2017 Mike Rosack and playyourdamnturn.com. Licensed under MIT.
+- civ6-cheat (Civilization VI gold markers and chunked packing, ported): Copyright (c) 2019 Tuomas Jaakola, Copyright (c) 2017 Mike Rosack and playyourdamnturn.com. Licensed under MIT.
 - halbu (Diablo II character layout, skill names): Copyright (c) 2023 feor. Licensed under MIT.
 - d2s-rs (Diablo II save files): Copyright (c) 2026 ResurrectedTrader. Licensed under MIT.
 - d2savior (Diablo II: Resurrected names): Copyright (c) 2026 simshi. Licensed under MIT.

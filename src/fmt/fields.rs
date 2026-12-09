@@ -40,6 +40,9 @@ pub enum Kind {
     Bcd8,
     /// A two-byte little-endian binary-coded decimal (four digits).
     Bcd16,
+    /// An unsigned 32-bit number kept in 1/256ths (Civilization VI gold), shown and edited
+    /// whole; the fraction is dropped only when the value is changed.
+    Fixed8U32,
 }
 
 fn from_bcd(mut n: u64) -> u64 {
@@ -149,6 +152,7 @@ pub fn read(d: &[u8], at: usize, kind: Kind, be: bool) -> Option<Value> {
         Kind::CentsF32 => crate::tree::num(f64::from(f32::from_bits(u(4) as u32)).round() / 100.0),
         Kind::CentsI32 => crate::tree::num(f64::from(u(4) as u32 as i32) / 100.0),
         Kind::TenthsI32 => crate::tree::num(f64::from(u(4) as u32 as i32) / 10.0),
+        Kind::Fixed8U32 => Value::from(u(4) >> 8),
     })
 }
 
@@ -207,6 +211,10 @@ fn encode(l: &Leaf, v: &Value) -> Result<Vec<u8>, String> {
         Kind::F32Int => {
             let (lo, hi) = l.range.unwrap_or((-(1 << 24), 1 << 24));
             u64::from((int_in(v, lo.into(), hi.into(), "This value")? as f32).to_bits())
+        }
+        Kind::Fixed8U32 => {
+            let (lo, hi) = l.range.map_or((0, 0xFF_FFFF), |(a, b)| (a.max(0), b.min(0xFF_FFFF)));
+            (int_in(v, lo.into(), hi.into(), "This value")? as u64) << 8
         }
         Kind::F64Int => {
             let (lo, hi) = l.range.unwrap_or((-(1 << 40), 1 << 40));

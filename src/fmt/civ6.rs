@@ -5,7 +5,8 @@
 //! player name, whether a human or the AI plays it and whose turn it is.
 //!
 //! The walk follows civ6-save-parser (Mike Rosack / playyourdamnturn.com, MIT), ported.
-//! Gold, faith and the like are in the packed game state, which isn't mapped.
+//! Gold sits in the zlib-packed game state; how it is found follows civ6-cheat (Tuomas Jaakola, MIT).
+//! Faith and the rest of that state are not mapped.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -266,10 +267,15 @@ fn mod_title(t: &str) -> String {
     })
 }
 
-pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a Civilization VI save".into());
-    }
+struct Walk {
+    game: Vec<Entry>,
+    actors: Vec<Actor>,
+    mods: Vec<String>,
+    /// Where the walk stopped: the packed game state's first chunk when it reached it.
+    end: usize,
+}
+
+fn walk(d: &[u8]) -> Result<Walk, String> {
     let mut w = W { d, pos: 0 };
     // The entries we can follow start at the game speed.
     let speed = GAME_SPEED.to_le_bytes();
@@ -325,7 +331,27 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
     }
 
-    let mut b = Builder::new(d);
+    Ok(Walk { game, actors, mods, end: w.pos })
+}
+
+pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks(d) {
+        return Err("not a Civilization VI save".into());
+    }
+    let Walk { game, actors, mods, end } = walk(d)?;
+    // The packed game state, unpacked after the file's own bytes so that settings and gold
+    // are edited in one place; it is packed again only when a value in it changed.
+    let state = unpack(d, end);
+    let golds = state.as_ref().map(|(s, _)| gold_places(s)).unwrap_or_default();
+    let mut all;
+    let mut b = match &state {
+        Some((s, _)) => {
+            all = d.to_vec();
+            all.extend_from_slice(s);
+            Builder::new(&all)
+        }
+        None => Builder::new(d),
+    };
     let gtext = |m: u32| game.iter().find(|g| g.marker == m).and_then(|g| if let Data::Text(s) = &g.data { Some(s.clone()) } else { None });
     if let Some(t) = game.iter().find(|g| g.marker == GAME_TURN) {
         if let Data::Int(v) = t.data {
@@ -348,6 +374,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 
     // Civilisations: per slot, the first full civ that has a player type.
     let mut civs = 0;
+    let mut gold_shown = false;
     for slot in 0..SLOT_HEADERS.len() {
         let Some(a) = actors.iter().find(|a| {
             a.slot == Some(slot)
@@ -384,14 +411,148 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let pp = p("Alive");
             b.info(&[&pp[0], &pp[1], &pp[2]], alive);
         }
+        // Each player's block in the game state comes in slot order.
+        if let Some(&at) = golds.get(slot) {
+            let pp = p("Gold");
+            b.ranged(&[&pp[0], &pp[1], &pp[2]], d.len() + at, Kind::Fixed8U32, 0, 1_000_000);
+            gold_shown = true;
+        }
     }
     if civs == 0 {
         return Err("no civilisations found in this Civilization VI save".into());
+    }
+    if state.is_some() {
+        b.inside(d, put);
+    }
+    if gold_shown {
+        return Ok(b.finish("Civilization VI save", Checksum::None).with_note(crate::i18n::tx(
+            "The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.",
+        )));
     }
     Ok(b.finish("Civilization VI save", Checksum::None).with_note(
         crate::i18n::tx("The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, and whose turn it is \
          can be changed (as hotseat and Play Your Damn Turn games do). Gold, faith and the map are in the packed part of the save, which isn't mapped."),
     ))
+}
+
+/// The packed game state starts at the walk's end: chunks of a 32-bit length and that many
+/// bytes, every one but the last 64 KiB, holding one zlib stream that ends in a sync flush.
+/// Returns the unpacked state and where the bytes after the chunks begin.
+fn unpack(d: &[u8], start: usize) -> Option<(Vec<u8>, usize)> {
+    const MAX: usize = 256 << 20;
+    let mut z = Vec::new();
+    let mut at = start;
+    loop {
+        let n = u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?) as usize;
+        let next = at.checked_add(4)?.checked_add(n)?;
+        z.extend_from_slice(d.get(at + 4..next)?);
+        at = next;
+        if n != CHUNK {
+            break;
+        }
+    }
+    if !z.starts_with(&[0x78, 0x9C]) || !z.ends_with(&[0, 0, 0xFF, 0xFF]) {
+        return None;
+    }
+    let mut out = Vec::with_capacity(z.len().saturating_mul(4).min(64 << 20));
+    let mut dec = flate2::Decompress::new(true);
+    loop {
+        let before = dec.total_in();
+        out.reserve(1 << 20);
+        let made = out.len();
+        dec.decompress_vec(&z[dec.total_in() as usize..], &mut out, flate2::FlushDecompress::Sync).ok()?;
+        if dec.total_in() as usize >= z.len() {
+            break;
+        }
+        if out.len() > MAX || (dec.total_in() == before && out.len() == made) {
+            return None;
+        }
+    }
+    (out.len() <= MAX).then_some((out, at))
+}
+
+const CHUNK: usize = 64 * 1024;
+
+/// Packs the state the way the game does: one zlib stream ended by a sync flush, cut into
+/// 64 KiB chunks each after its 32-bit length.
+fn pack(state: &[u8]) -> Option<Vec<u8>> {
+    let mut c = flate2::Compress::new(flate2::Compression::default(), true);
+    let mut z = Vec::with_capacity(state.len() / 4 + 1024);
+    loop {
+        z.reserve(1 << 20);
+        let used = c.total_in() as usize;
+        c.compress_vec(&state[used..], &mut z, flate2::FlushCompress::Sync).ok()?;
+        if c.total_in() as usize == state.len() && z.len() < z.capacity() {
+            break;
+        }
+    }
+    // A stream that fills its last chunk exactly would read as one more chunk to come.
+    if z.len() % CHUNK == 0 {
+        return None;
+    }
+    let mut out = Vec::with_capacity(z.len() + z.len() / CHUNK * 4 + 4);
+    for part in z.chunks(CHUNK) {
+        out.extend((part.len() as u32).to_le_bytes());
+        out.extend_from_slice(part);
+    }
+    Some(out)
+}
+
+/// The edited file and state (one after the other) back into a save: the file as it is when
+/// the state is unchanged, otherwise with the state packed again and read back.
+fn put(outer: &[u8], all: &[u8]) -> Vec<u8> {
+    let n = outer.len();
+    let Some(head) = all.get(..n) else { return vec![] };
+    let Ok(Walk { end, .. }) = walk(outer) else { return vec![] };
+    let Some((old, after)) = unpack(outer, end) else { return vec![] };
+    let state = &all[n..];
+    if state == &old[..] {
+        return head.to_vec();
+    }
+    let Some(z) = pack(state) else { return vec![] };
+    let mut out = head[..end].to_vec();
+    out.extend_from_slice(&z);
+    out.extend_from_slice(&head[after..]);
+    match unpack(&out, end) {
+        Some((back, _)) if back == state => out,
+        _ => vec![],
+    }
+}
+
+/// Where each player's gold is in the unpacked state, in player order. Gold is kept in
+/// 1/256ths. A player's money block is found by its markers (as civ6-cheat, MIT, finds it):
+/// after them a count and that many 32-bit values, the first being gold, and the block's
+/// closing marker right after those values (or after one more number). Every block must read
+/// that way exactly once, or no gold is offered.
+fn gold_places(s: &[u8]) -> Vec<usize> {
+    const M: [[u8; 4]; 4] = [[0x21, 0xC9, 0xAF, 0x2F], [0x57, 0x73, 0x4A, 0x5A], [0xB7, 0xEA, 0xA0, 0xF1], [0xBC, 0x0A, 0x2B, 0xDE]];
+    let u = |at: usize| s.get(at..at + 4).map(|b| u32::from_le_bytes(b.try_into().unwrap()));
+    let find = |from: usize, m: &[u8; 4]| s.get(from..).and_then(|t| t.windows(4).position(|w| w == m)).map(|i| i + from);
+    let mut out = Vec::new();
+    let mut pos = 0;
+    while let Some(p) = find(pos, &M[0]) {
+        pos = p + 1;
+        if s.get(p + 8..p + 12) != Some(&M[1][..]) {
+            continue;
+        }
+        // Players, city-states, free cities and barbarians: far fewer than this.
+        if out.len() >= 128 {
+            return vec![];
+        }
+        let Some(q) = find(p + 12, &M[3]) else { return vec![] };
+        let hits: Vec<usize> = (p + 16..q.saturating_sub(4))
+            .step_by(4)
+            .filter(|&a| {
+                let Some(k) = u(a - 4) else { return false };
+                (4..=16).contains(&k) && [0, 4].contains(&(q as i64 - a as i64 - 4 * i64::from(k)))
+            })
+            .collect();
+        match hits[..] {
+            [a] if u(a).is_some_and(|g| g <= 1_000_000 << 8) => out.push(a),
+            _ => return vec![],
+        }
+    }
+    out
 }
 
 #[cfg(test)]
@@ -454,6 +615,66 @@ pub(crate) mod tests {
         assert_eq!(v2.pointer("/Civilizations/01 Rome/Current turn"), Some(&false.into()));
     }
 
+    /// A money block as saves keep it: markers, a count, the values (gold first), one more
+    /// number and the closing marker.
+    fn money(o: &mut Vec<u8>, gold: u32) {
+        for m in [[0x21, 0xC9, 0xAF, 0x2F], [0x57, 0x73, 0x4A, 0x5A], [0xB7, 0xEA, 0xA0, 0xF1]] {
+            o.extend(m);
+            o.extend([0u8; 4]);
+        }
+        for v in [0u32, 1, 2, 0, 6, gold, 0, 0, 1, 0, 5132, 25] {
+            o.extend(v.to_le_bytes());
+        }
+        o.extend([0xBC, 0x0A, 0x2B, 0xDE]);
+        o.extend([0u8; 40]);
+    }
+
+    #[test]
+    fn gold_is_edited_in_the_packed_state() {
+        let mut d = sample();
+        d.truncate(d.len() - 64 - 4);
+        // Noise, so the packed state takes more than one chunk.
+        let mut x = 12345u32;
+        let mut noise = |n: usize| -> Vec<u8> {
+            (0..n)
+                .map(|_| {
+                    x = x.wrapping_mul(1_103_515_245).wrapping_add(12_345);
+                    (x >> 16) as u8 & 0x7F
+                })
+                .collect()
+        };
+        let mut state = noise(100_000);
+        money(&mut state, 431 << 8 | 0x9E);
+        state.extend(noise(70_000));
+        money(&mut state, 10 << 8);
+        let packed = pack(&state).unwrap();
+        assert_eq!(&packed[..4], &END_UNCOMPRESSED);
+        d.extend(&packed);
+        d.extend([2, 0, 0, 0, 9, 9, 9]);
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Civilizations/01 Rome/Gold"), Some(&431.into()));
+        assert_eq!(doc.view.pointer("/Civilizations/02 Egypt/Gold"), Some(&10.into()));
+        // Unchanged: the very same bytes, packed state included.
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Civilizations/02 Egypt/Played by", "Human".into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        doc.set("/Civilizations/02 Egypt/Gold", 5_000.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert!(out.ends_with(&[2, 0, 0, 0, 9, 9, 9]));
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view.pointer("/Civilizations/02 Egypt/Gold"), Some(&5_000.into()));
+        assert_eq!(back.view.pointer("/Civilizations/01 Rome/Gold"), Some(&431.into()));
+        assert_eq!(back.view.pointer("/Civilizations/02 Egypt/Played by"), Some(&"Human".into()));
+        assert!(doc.set("/Civilizations/02 Egypt/Gold", 2_000_000.into()).is_err());
+        // A block that doesn't close: no gold for anyone.
+        assert_eq!(gold_places(&state).len(), 2);
+        let mut odd = state.clone();
+        let n = odd.len();
+        odd[n - 44..n - 40].copy_from_slice(&[0; 4]);
+        assert!(gold_places(&odd).is_empty());
+    }
+
     /// Research aid: SAVE_EDITOR_CIV6 = a folder of .Civ6Save files.
     #[test]
     #[ignore]
@@ -463,9 +684,22 @@ pub(crate) mod tests {
             let p = f.unwrap().path();
             let d = std::fs::read(&p).unwrap();
             match parse(&d) {
-                Ok(doc) => {
-                    println!("{}: {}", p.display(), serde_json::to_string(&doc.view).unwrap().chars().take(900).collect::<String>());
+                Ok(mut doc) => {
+                    let golds: Vec<String> = doc.editable.keys().filter(|k| k.ends_with("/Gold")).cloned().collect();
+                    let shown: Vec<String> = golds.iter().map(|k| format!("{k}={}", doc.view.pointer(k).unwrap())).collect();
+                    println!("{}: {} gold: {}", p.display(), doc.view["Game"], shown.join(", "));
                     assert_eq!(doc.to_bytes().unwrap(), d);
+                    if let Some(k) = golds.first() {
+                        let other = golds.get(1).map(|k| doc.view.pointer(k).unwrap().clone());
+                        doc.set(k, 12_345.into()).unwrap();
+                        let out = doc.to_bytes().unwrap();
+                        let again = parse(&out).unwrap();
+                        assert_eq!(again.view.pointer(k), Some(&12_345.into()), "{}", p.display());
+                        if let Some(o) = other {
+                            assert_eq!(again.view.pointer(&golds[1]), Some(&o));
+                        }
+                        println!("   edited: {} -> {} bytes", d.len(), out.len());
+                    }
                 }
                 Err(e) => println!("{}: ERR {e}", p.display()),
             }

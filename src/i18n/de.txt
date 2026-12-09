@@ -39106,3 +39106,12 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Wie viele von jedem Gegenstand die Figur trägt. Gegenstände ohne Namen (Rüstung, Kleidung, Waffenmodifikationen, Gegenstände aus Mods) werden mit der Gegenstandsnummer des Spiels gezeigt. Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden angezeigt, lassen sich aber nicht ändern.
 
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= Spielbildschirm: Einstellungen, Mods und jede Zivilisation (Mensch oder KI, wer am Zug ist, Gold); Gold liegt im gepackten Spielstand, der bei einer Änderung neu gepackt wird (noch nicht im Spiel ausprobiert); Glaube und Karte sind nicht erfasst
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= Die Einstellungen des Spiels und seine Zivilisationen. Jede Zivilisation kann einem menschlichen Spieler oder der KI übergeben werden, wer am Zug ist, lässt sich ändern (wie bei Hotseat- und Play-Your-Damn-Turn-Spielen), und das Gold jeder Zivilisation lässt sich setzen (ganzes Gold; das Spiel führt Bruchteile). Der gepackte Spielstand wird nur neu gepackt, wenn sich Gold geändert hat. Gold ist noch nicht im Spiel ausprobiert.
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= Übergib eine Zivilisation einem Menschen oder der KI, ändere, wer am Zug ist (für Hotseat- oder Cloud-Spiele, wenn jemand aussteigt), oder setze ihr Gold. Glaube, Städte und Einheiten liegen im gepackten Teil des Spielstands, der noch nicht erfasst ist.
+
