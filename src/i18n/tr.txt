@@ -38252,3 +38252,39 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = Bu kayıtta Topluluk Merkezi paket verisi yok, bu yüzden tamamlanacak bir şey yok.
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= Oyun ekranı: kahramanın ve her yoldaşın altını, deneyimi, nitelik seviyeleri ve beceri puanları ile grup ve kahraman envanterlerindeki yığın boyutları. Kayıttaki gzip blokları açılıp yeniden paketlenir, başlık ve önizleme korunur. Oyunun geç aşamasından herkese açık kayıtlarla denendi, henüz oyunda denenmedi
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= Oyun ekranı: Hawke'un ve her yoldaşın parası, seviyesi, deneyimi, nitelikleri ile harcanmamış nitelik ve yetenek puanları, dostluk ve rekabet, sırt çantasındaki yığın boyutları. Tek bir oyun geçişinden herkese açık kayıtlarla denendi, henüz oyunda denenmedi
+
+Party inventory
+= Grup envanteri
+
+savegame.das (and <number>.das auto saves)
+= savegame.das (ve <numara>.das otomatik kayıtları)
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= Documents\\GreedFall klasöründeki kayıt dosyaları (.fsav). Kahramanın ve her yoldaşın altını, deneyimi, nitelik seviyeleri ve beceri puanları ile grup ve kahraman envanterlerindeki yığın boyutları. Dosyanın iki gzip bloğu ve başlığı kaydederken yeniden yazılır. Önce oyunu kapatın ve yedeği saklayın. Henüz oyunda denenmedi; deneyimi değiştirmek seviye atlamanın verdiği puanları vermeyebilir.
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II

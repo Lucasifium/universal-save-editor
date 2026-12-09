@@ -38333,3 +38333,39 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = このセーブにはコミュニティセンターのバンドルデータがないため、完了できるものがありません。
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= ゲーム画面：主人公と各仲間のゴールド、経験値、属性レベル、スキルポイント、パーティと主人公の所持品のスタック数。セーブのgzipブロックは展開して再び圧縮され、ヘッダーとプレビューはそのまま残ります。公開されている終盤のセーブで確認済み、ゲーム内ではまだ試していません
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= ゲーム画面：ホークと各仲間の所持金、レベル、経験値、能力値、未使用の能力値ポイントとアビリティポイント、友好度とライバル度、バックパックのスタック数。1周分の公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Party inventory
+= パーティの所持品
+
+savegame.das (and <number>.das auto saves)
+= savegame.das（および<番号>.das のオートセーブ）
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= Documents\\GreedFall のセーブファイル（.fsav）。主人公と各仲間のゴールド、経験値、属性レベル、スキルポイント、パーティと主人公の所持品のスタック数。保存時にファイルの2つのgzipブロックとヘッダーが書き直されます。先にゲームを終了し、バックアップを残してください。ゲーム内ではまだ試していません。経験値を変えてもレベルアップで得られるポイントは付かない場合があります。
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II

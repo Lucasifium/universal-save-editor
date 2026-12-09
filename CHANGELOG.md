@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- New game screens: Dragon Age II (money, level, experience, attributes, unspent points, friendship and rivalry, backpack stacks of Hawke and the companions) and GreedFall (gold, experience, attribute levels, skill points and inventory stacks); both checked on public saves, not yet tried in the game
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10

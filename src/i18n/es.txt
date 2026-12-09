@@ -38244,3 +38244,39 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = Esta partida no tiene datos de paquetes del Centro Comunitario, así que no hay nada que completar.
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= Pantalla de juego: oro, experiencia, niveles de atributos y puntos de habilidad del héroe y de cada compañero, y el tamaño de las pilas de los inventarios del grupo y del héroe. Los bloques gzip de la partida se desempaquetan y se vuelven a empaquetar conservando la cabecera y la vista previa. Probado con partidas públicas de fase avanzada, aún no probado en el juego
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= Pantalla de juego: dinero, nivel, experiencia, atributos y puntos de atributo y de habilidad sin gastar de Hawke y de cada compañero, amistad y rivalidad, y tamaño de las pilas de la mochila. Probado con partidas públicas de una misma partida completa, aún no probado en el juego
+
+Party inventory
+= Inventario del grupo
+
+savegame.das (and <number>.das auto saves)
+= savegame.das (y las partidas automáticas <número>.das)
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= Archivos de partida (.fsav) de Documents\\GreedFall. Oro, experiencia, niveles de atributos y puntos de habilidad del héroe y de cada compañero, y el tamaño de las pilas de los inventarios del grupo y del héroe. Los dos bloques gzip y la cabecera del archivo se reescriben al guardar. Cierra primero el juego y conserva la copia de seguridad. Aún no probado en el juego; cambiar la experiencia puede no dar los puntos de una subida de nivel.
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
