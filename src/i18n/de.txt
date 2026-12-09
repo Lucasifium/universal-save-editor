@@ -38775,6 +38775,9 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = Die Stufe wird in der Figur selbst geändert (das Spiel berechnet die benötigte Erfahrung neu).
 
+Caps can be changed. Items, SPECIAL and perks can't be changed here.
+= Kronkorken können geändert werden. Gegenstände, SPECIAL und Vorteile lassen sich hier nicht ändern.
+
 Game year
 = Spieljahr
 

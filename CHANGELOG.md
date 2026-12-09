@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fallout 4: bottle caps can now be changed; checked on public saves, not yet tried in the game
 - Skyrim (original, Special and Anniversary Edition): gold and the number of each carried item can now be changed, with about 700 items named (materials, ingredients, potions, food, arrows) and the rest listed by item number; checked on public saves, not yet tried in the game
 - Wreckfest: older career files (header number 4, one block without a checksum) now open on the Career screen and are written back in the same form. Checked on a public save, not yet tried in the game
 - Terraria: a player or world saved before 1.4, which opens as hex, now says so and how to bring it up to date (load it in the current game and let it save once)
