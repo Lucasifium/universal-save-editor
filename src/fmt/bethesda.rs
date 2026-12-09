@@ -634,6 +634,23 @@ fn skyrim_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'stat
     })
 }
 
+/// Fallout 4 and add-on items: (plugin, local form id) to (name, kind). Facts from the
+/// game's data as listed on the Fallout wiki.
+fn fallout4_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'static str)> {
+    static T: std::sync::OnceLock<HashMap<(&'static str, u32), (&'static str, &'static str)>> = std::sync::OnceLock::new();
+    T.get_or_init(|| {
+        include_str!("data/fallout4_items.tsv")
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let id = u32::from_str_radix(c.next()?, 16).ok()?;
+                let (name, kind, plugin) = (c.next()?, c.next()?, c.next()?);
+                Some(((plugin, id), (name, kind)))
+            })
+            .collect()
+    })
+}
+
 /// How many of a base-game item Skyrim's player character starts with. The save stores
 /// each count as the difference from this starting kit (so a new character who lost the
 /// kit in the opening shows them as negative numbers). Worked out from public saves: the
@@ -654,6 +671,17 @@ fn skyrim_start_count(form: u32) -> i32 {
 
 /// Section and name an item stack is shown under, whether its count may be changed
 /// (quest items are shown only), and how many the character starts with.
+/// The full form id a stored reference id points to: a base-game form, or one from the
+/// save's form id table. `None` for items made during play or a missing table entry.
+fn item_form(item: [u8; 3], ids: &[u32]) -> Option<u32> {
+    let v = (u32::from(item[0] & 0x3F) << 16) | u32::from(item[1]) << 8 | u32::from(item[2]);
+    match item[0] >> 6 {
+        1 => Some(v),
+        0 => ids.get((v as usize).wrapping_sub(1)).copied(),
+        _ => None,
+    }
+}
+
 fn item_label(game: Game, item: [u8; 3], ids: &[u32], plugins: &[String]) -> (&'static str, String, bool, i32) {
     let v = (u32::from(item[0] & 0x3F) << 16) | u32::from(item[1]) << 8 | u32::from(item[2]);
     let full = match item[0] >> 6 {
@@ -671,11 +699,22 @@ fn item_label(game: Game, item: [u8; 3], ids: &[u32], plugins: &[String]) -> (&'
     };
     let known = match game {
         Game::Skyrim => plugin.and_then(|p| skyrim_items().get(&(p, full & 0xFF_FFFF))),
-        Game::Fallout4 => None,
+        Game::Fallout4 => match plugin {
+            Some("") => fallout4_items().get(&("fallout4.esm", full)),
+            Some(p) => fallout4_items().get(&(p, full & 0xFF_FFFF)),
+            None => None,
+        },
     };
     match known {
         Some((name, kind)) => {
             let section = match *kind {
+                "Junk" => "Junk",
+                "Ammo" => "Ammo",
+                "Weapons" => "Weapons",
+                "Aid" => "Aid",
+                "Misc" => "Misc",
+                "Holotapes" => "Holotapes",
+                "Keys" => "Keys",
                 "material" => "Materials",
                 "ingredient" => "Ingredients",
                 "potion" | "food" => "Potions and food",
@@ -683,7 +722,7 @@ fn item_label(game: Game, item: [u8; 3], ids: &[u32], plugins: &[String]) -> (&'
                 "quest" => "Quest items",
                 _ => "Other",
             };
-            (section, name.to_string(), *kind != "quest", base)
+            (section, name.to_string(), !matches!(*kind, "quest" | "Keys" | "Holotapes"), base)
         }
         None => ("Other", format!("Item {full:08X}"), true, base),
     }
@@ -767,6 +806,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut items = Map::new();
     let mut gold = None;
     let mut player = player_form(&body, table);
+    let mut fo4_list = false;
     match player.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false)) {
         Some(Ok(Some(stacks))) if c.game == Game::Skyrim && !enderal => {
             let ids = form_ids(&body, table);
@@ -808,6 +848,33 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
                 None => player = None,
             }
+            // The whole list, only when it reads to its end and agrees with the caps found
+            // above: the same cap stacks, or no caps in either.
+            let ids = form_ids(&body, table);
+            let plugins = plugins(&body, c.game);
+            let is_caps = |item: [u8; 3]| item_form(item, &ids) == Some(0xF);
+            // A character without caps has the form dropped above: read it again for the list.
+            let form = player.take().or_else(|| player_form(&body, table));
+            let list = form.as_ref().and_then(|p| Some((achr::fallout4_items(&p.data)?, achr::fallout4_caps(&p.data).unwrap_or_default()))).filter(|(list, caps)| {
+                let mine: Vec<usize> = list.iter().filter(|s| is_caps(s.item)).map(|s| s.count_at).collect();
+                mine == caps.iter().map(|s| s.0).collect::<Vec<_>>()
+            });
+            if gold.is_some() || list.is_some() {
+                player = form;
+            }
+            if let Some((list, _)) = list {
+                for s in list.into_iter().filter(|s| s.count > 0 && !is_caps(s.item)) {
+                    let (section, name, can_edit, _) = item_label(c.game, s.item, &ids, &plugins);
+                    let Value::Object(map) = items.entry(section).or_insert_with(|| Value::Object(Map::new())) else { continue };
+                    let key = crate::tree::unique_key(map, &name);
+                    if can_edit && s.plain {
+                        editable.insert(format!("/Items/{section}/{}", crate::tree::esc(&key)), fields.len());
+                        fields.push(Field::Count { at: s.count_at, base: 0 });
+                    }
+                    map.insert(key, Value::from(s.count));
+                }
+                fo4_list = true;
+            }
         }
         _ => player = None,
     }
@@ -835,7 +902,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if level_note {
         note.push(tx("The level is changed in the character itself (the game recalculates the experience needed)."));
     }
-    note.push(if has_items && c.game == Game::Fallout4 {
+    note.push(if fo4_list {
+        tx("Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.")
+    } else if has_items && c.game == Game::Fallout4 {
         tx("Caps can be changed. Items, SPECIAL and perks can't be changed here.")
     } else if has_items {
         tx("Gold and the number of each carried item can be changed. Skills and perks can't be changed here.")
@@ -1114,6 +1183,20 @@ mod tests {
                 let again = parse(&doc.to_bytes().unwrap()).unwrap();
                 assert_eq!(again.view, doc.view, "{}", p.display());
                 assert_eq!(again.view["Caps"], was + 5000);
+            }
+            if doc.view.get("Gold").is_none() && doc.view.get("Items").is_some() {
+                let sections: Vec<String> = doc.view["Items"].as_object().unwrap().iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();
+                let paths: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Items/")).cloned().collect();
+                println!("   items: {} | {} editable", sections.join(", "), paths.len());
+                if std::env::var("DUMP").is_ok() {
+                    println!("{}", serde_json::to_string(&doc.view["Items"]).unwrap());
+                }
+                for k in &paths {
+                    let v = doc.view.pointer(k).unwrap().as_i64().unwrap();
+                    doc.set(k, Value::from(v + 7)).unwrap();
+                }
+                let again = parse(&doc.to_bytes().unwrap()).unwrap();
+                assert_eq!(again.view, doc.view, "{}", p.display());
             }
             if doc.view.get("Gold").is_some() {
                 let sections: Vec<String> = doc.view["Items"].as_object().map(|m| m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect()).unwrap_or_default();

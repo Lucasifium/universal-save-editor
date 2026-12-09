@@ -39107,3 +39107,13 @@ Soul cores
 
 Tea sets
 = Servizi da tè
+
+Holotapes
+= Olonastri
+
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
+= Si possono modificare i tappi e il numero di ogni oggetto semplice trasportato; gli oggetti con modifiche, condizione o un nome proprio, le chiavi e gli olonastri sono solo mostrati. Le quantità degli oggetti non sono ancora state provate nel gioco. SPECIAL e talenti non si possono modificare qui.
+
+How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
+= Quanti esemplari di ogni oggetto porta il personaggio. Gli oggetti senza nome (armature, vestiti, modifiche alle armi, oggetti delle mod) sono mostrati con il numero dell'oggetto nel gioco. Gli oggetti con modifiche, condizione o un nome proprio, le chiavi e gli olonastri sono mostrati ma non si possono modificare.
+

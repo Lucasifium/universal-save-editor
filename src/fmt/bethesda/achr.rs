@@ -282,9 +282,159 @@ fn cap_stacks(d: &[u8], at: usize) -> Option<Vec<(usize, i32, bool)>> {
     (next >= 1 && next <= 4096).then_some(out)
 }
 
+/// One item stack of Fallout 4's player item list.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Stack4 {
+    pub item: [u8; 3],
+    pub count: i32,
+    pub count_at: usize,
+    /// No extra data on the stack (no condition, mods, owner, name...).
+    pub plain: bool,
+}
+
+/// Fallout 4's whole item list, worked out from public saves. The list is a 32-bit item
+/// count, then per item its reference id and a 32-bit stack count, and per stack a counted
+/// run of extra data, the 32-bit count and two bytes. Right after the list comes the
+/// character's animation graph, so the list must end exactly where that block starts, and
+/// only one place in the form may read that way; otherwise nothing is offered.
+pub fn fallout4_items(d: &[u8]) -> Option<Vec<Stack4>> {
+    const GRAPH: &[u8] = b"\x13\x00BShkbAnimationGraph";
+    let mark = d.windows(GRAPH.len()).position(|w| w == GRAPH)?;
+    // Before the name: the block's reference id, a byte and a 32-bit number.
+    let end = mark.checked_sub(3 + 1 + 4)?;
+    let mut found = None;
+    for at in 0..end.saturating_sub(4) {
+        let mut r = R { d: &d[..end], i: at };
+        let Ok(n) = r.u32() else { continue };
+        if n == 0 || n > 16_384 {
+            continue;
+        }
+        if let Some(list) = items4(&mut r, n).filter(|_| r.i == end) {
+            if found.is_some() {
+                return None;
+            }
+            found = Some(list);
+        }
+    }
+    found
+}
+
+fn items4(r: &mut R, n: u32) -> Option<Vec<Stack4>> {
+    let mut out = Vec::new();
+    for _ in 0..n {
+        let item: [u8; 3] = r.bytes(3).ok()?.try_into().ok()?;
+        if item[0] >> 6 == 3 {
+            return None;
+        }
+        let stacks = r.u32().ok()?;
+        if stacks == 0 || stacks > 4096 {
+            return None;
+        }
+        for _ in 0..stacks {
+            let extras = r.vsval().ok()?;
+            if extras > 16 {
+                return None;
+            }
+            for _ in 0..extras {
+                extra4(r)?;
+            }
+            let count_at = r.i;
+            let count = r.u32().ok()? as i32;
+            if r.bytes(2).ok()?[1] != 0 {
+                return None;
+            }
+            out.push(Stack4 { item, count, count_at, plain: extras == 0 });
+        }
+    }
+    Some(out)
+}
+
+/// One entry of a stack's extra data: a type byte and its payload. Only the kinds seen in
+/// public saves are known; any other ends the read.
+fn extra4(r: &mut R) -> Option<()> {
+    let size = match r.u8().ok()? {
+        0x49 => 1,
+        0x48 | 0x8E => 3,
+        0x23 | 0x25 | 0x2E | 0x2F | 0xA0 | 0xC9 => 4,
+        0x9F => 5,
+        0x1C => 6,
+        0x21 => 7,
+        // References with a 32-bit number each.
+        0x88 => {
+            let m = r.vsval().ok()? as usize;
+            r.bytes(m.checked_mul(7)?).ok()?;
+            return Some(());
+        }
+        0x35 => {
+            r.bytes(2).ok()?;
+            let m = r.u32().ok()? as usize;
+            r.bytes(m.checked_mul(6)?).ok()?;
+            return Some(());
+        }
+        // Display name: references, a number (-2: a name of its own follows), then a
+        // counted list of (text, reference) replacements.
+        0x99 => {
+            r.bytes(6).ok()?;
+            let kind = r.u32().ok()? as i32;
+            r.bytes(2).ok()?;
+            if kind == -2 {
+                let len = r.u16().ok()? as usize;
+                r.bytes(len).ok()?;
+            }
+            for _ in 0..r.vsval().ok()? {
+                let len = r.u16().ok()? as usize;
+                r.bytes(len + 3).ok()?;
+            }
+            return Some(());
+        }
+        _ => return None,
+    };
+    r.bytes(size).ok()?;
+    Some(())
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn fallout4_item_list_reads_to_the_animation_graph() {
+        let mut d = vec![7u8; 9];
+        d.extend_from_slice(&3u32.to_le_bytes());
+        // A plain stack of 5.
+        d.extend_from_slice(&[0x40, 0x01, 0x23, 1, 0, 0, 0, 0]);
+        d.extend_from_slice(&5u32.to_le_bytes());
+        d.extend_from_slice(&[0, 0]);
+        // Two stacks: one with a name of its own and a text replacement, one plain.
+        d.extend_from_slice(&[0x40, 0x45, 0x67, 2, 0, 0, 0, 2 << 2]);
+        d.extend_from_slice(&[0x99, 0, 0, 0, 0, 0, 0, 0xFE, 0xFF, 0xFF, 0xFF, 0, 0, 3, 0, b'G', b'u', b'n', 1 << 2, 2, 0, b'I', b'0', 1, 2, 3]);
+        d.extend_from_slice(&[0x88, 1 << 2, 1, 2, 3, 4, 0, 0, 0]);
+        d.extend_from_slice(&1u32.to_le_bytes());
+        d.extend_from_slice(&[1, 0, 0]);
+        d.extend_from_slice(&9u32.to_le_bytes());
+        d.extend_from_slice(&[0, 0]);
+        // Caps.
+        d.extend_from_slice(&[0x40, 0x00, 0x0F, 1, 0, 0, 0, 0]);
+        d.extend_from_slice(&250u32.to_le_bytes());
+        d.extend_from_slice(&[0, 0]);
+        let end = d.len();
+        d.extend_from_slice(&[0x44, 1, 2, 1, 2, 0, 0, 0, 0x13, 0]);
+        d.extend_from_slice(b"BShkbAnimationGraph");
+        d.extend_from_slice(&[0; 12]);
+        let list = fallout4_items(&d).unwrap();
+        let brief: Vec<_> = list.iter().map(|s| (s.item, s.count, s.plain)).collect();
+        assert_eq!(brief, [([0x40, 1, 0x23], 5, true), ([0x40, 0x45, 0x67], 1, false), ([0x40, 0x45, 0x67], 9, true), ([0x40, 0, 0xF], 250, true)]);
+        assert_eq!(list[0].count_at, 9 + 4 + 8);
+        assert_eq!(&d[list[3].count_at..list[3].count_at + 4], &250u32.to_le_bytes());
+        // Extra data of an unknown kind, or a list that stops short of the graph: nothing.
+        let mut odd = d.clone();
+        odd[35] = 0x77;
+        assert!(fallout4_items(&odd).is_none());
+        let mut short = d.clone();
+        short.insert(end, 0);
+        assert!(fallout4_items(&short).is_none());
+        assert!(fallout4_items(&d[..end]).is_none());
+    }
 
     #[test]
     fn fallout4_caps_are_the_sum_of_their_stacks() {
