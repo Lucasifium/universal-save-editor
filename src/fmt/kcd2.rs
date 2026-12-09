@@ -195,9 +195,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Save", "Place"], p);
     }
     b.info(&["Henry", "Items carried"], inv.items as u64);
-    // The biggest stack is the purse; smaller ones (a reward not yet merged) stay in the Tree.
-    let mut stacks = inv.groschen.clone();
-    stacks.sort_by_key(|at| std::cmp::Reverse(u32_at(d, *at).unwrap_or(0)));
+    // Stacks keep the order they have in the file, so an edit never moves a stack to another
+    // row on readback (ordering by size did, when the purse was lowered below another stack).
+    let stacks = &inv.groschen;
     for (i, at) in stacks.iter().enumerate() {
         let n = format!("Stack {}", i + 1);
         let path: Vec<&str> = if i == 0 { vec!["Henry", "Groschen"] } else { vec!["Henry", "Other groschen stacks", &n] };
@@ -288,7 +288,7 @@ mod tests {
     #[test]
     fn groschen_of_the_player_are_edited_in_place() {
         let sword = [7u8; 16];
-        let d = save(&[soul("Dude", 0, &[item(&MONEY, 5)]), soul("horse", 9, &[]), soul("Dude", 30583, &[item(&sword, 1), item(&MONEY, 499), item(&MONEY, 214_493)])]);
+        let d = save(&[soul("Dude", 0, &[item(&MONEY, 5)]), soul("horse", 9, &[]), soul("Dude", 30583, &[item(&sword, 1), item(&MONEY, 214_493), item(&MONEY, 499)])]);
         assert!(looks(&d));
         let mut t = parse(&d).unwrap();
         assert_eq!(t.view.pointer("/Henry/Groschen").unwrap(), 214_493);
@@ -307,6 +307,17 @@ mod tests {
         assert_eq!(out[at..at + 4], 1_000_000u32.to_le_bytes());
         assert_eq!(out[..at], d[..at], "only the count changes");
         assert_eq!(out[at + 4..], d[at + 4..], "only the count changes");
+    }
+
+    #[test]
+    fn lowering_the_purse_below_another_stack_keeps_every_row() {
+        let d = save(&[soul("Dude", 30583, &[item(&MONEY, 214_493), item(&MONEY, 499)])]);
+        let mut t = parse(&d).unwrap();
+        t.set("/Henry/Groschen", serde_json::json!(7)).unwrap();
+        let again = parse(&t.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view, t.view, "the readback matches what was set");
+        assert_eq!(again.view.pointer("/Henry/Groschen").unwrap(), 7);
+        assert_eq!(again.view.pointer("/Henry/Other groschen stacks/Stack 2").unwrap(), 499);
     }
 
     /// A kind id as the save stores it.
@@ -422,11 +433,12 @@ mod tests {
                 assert_eq!(parse(&back).unwrap().view.pointer(&ptr).unwrap(), 77, "{ptr}");
             }
             if t.editable.contains_key("/Henry/Groschen") {
-                t.set("/Henry/Groschen", serde_json::json!(123_456)).unwrap();
+                // A low value, so the purse drops below any other stack.
+                t.set("/Henry/Groschen", serde_json::json!(7)).unwrap();
                 let edited = t.to_bytes().unwrap();
                 let out = super::super::kcd::close(&p, &edited).unwrap();
                 let (_, back) = super::super::kcd::open(&out).unwrap();
-                assert_eq!(parse(&back).unwrap().view.pointer("/Henry/Groschen").unwrap(), 123_456);
+                assert_eq!(parse(&back).unwrap().view, t.view, "{}", path.display());
             }
             n += 1;
         }

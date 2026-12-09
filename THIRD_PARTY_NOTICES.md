@@ -27,6 +27,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [RE_RSZ (RE Engine field names)](https://github.com/alphazolam/RE_RSZ) | alphazolam | MIT |
 | [Resident Evil 2 (2019) item and weapon ids (a community id list posted on the FearLess Cheat Engine forum, used for the names of `data/games/resident-evil-2-2019.toml`; facts only, checked against public saves)](https://fearlessrevolution.com/viewtopic.php?t=8539&start=45) | CJBok | facts only (ids and names), credited |
 | [Kingdom Come: Deliverance II item ids and names (the community item-id spreadsheet for the game's console commands, used for `src/fmt/kcd2_items.rs`; facts only, checked against public saves)](https://docs.google.com/spreadsheets/d/1xsfcoyXC-GfMUSIHaiDaRpRfzAvNJxG-XL4hCwj1_W4) | Toshio Riko | facts only (ids and names), credited |
+| [Resident Evil 4 (2023) item ids and English names (the game's item-name lookup table published in REEngine-Modding-Documentation, used for `data/games/resident-evil-4-2023.toml`; facts only, checked against a public save)](https://github.com/Havens-Night/REEngine-Modding-Documentation) | Havens-Night and contributors | facts only (ids and names), credited |
 | [P3R Save Lab (Persona 3 Reload save layout and field positions; sample saves used for checks only, not included)](https://github.com/Luckyseer/p3r-save-editor) | P3R Save Lab contributors | MIT |
 | [HyoutaTools (Tales of Vesperia save section table and field positions)](https://github.com/AdmiralCurtiss/HyoutaTools) | AdmiralCurtiss | MIT |
 | [sa2-gardening-tools and SA2SaveUtility (Sonic Adventure 2 Chao garden checksum and field positions, ported)](https://github.com/mattadatta/sa2-gardening-tools) | mattadatta, dfrood | GPL-3.0 |
@@ -84,6 +85,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [CodeX.Games.RDR1 (Red Dead Redemption item names, used to recognise item hashes)](https://github.com/Foxxyyy/CodeX.Games.RDR1) | Foxxyyy | facts only (names), credited |
 | [NVForever save notes (Fallout 3 / New Vegas `.fos` layout; facts only, no code)](https://github.com/LootJunkieAzza/NVForever) | LootJunkieAzza | facts only (file layouts, ids and names), credited |
 | [xEdit save definitions (Fallout 3 / New Vegas inventory extra data; facts only, no code)](https://github.com/TES5Edit/TES5Edit) | the xEdit team | facts only (file layouts, ids and names), credited |
+| [Fallout Wiki item lists (Fallout 3 / New Vegas item ids and names; facts only)](https://fallout.fandom.com/) | Fallout Wiki contributors | facts only (file layouts, ids and names), credited |
 | [py-starbound (Starbound versioned JSON save layout)](https://github.com/blixt/py-starbound) | blixt | MIT; file layout facts only, no code copied, credited |
 | [apollo-patches (Dead Rising 2 / Off the Record stat offsets and CRC-32 settings; Death Stranding facility table layout and facility order; facts only, no code)](https://github.com/bucanero/apollo-patches) | Damian Parrino (bucanero) and the code authors it credits | facts only (file layouts), credited |
 | [apollo-lib (the Apollo Save Tool's cheat patch engine: Save Wizard and BSD script codes, its hashes, ciphers and per-game decryption, ported to Rust in `src/apollo`; its test corpus used for checks)](https://github.com/bucanero/apollo-lib) | Damian Parrino (bucanero) and contributors | GPL-3.0-or-later |
@@ -143,6 +145,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [palworld-save-tools (Palworld character records inside `Level.sav`)](https://github.com/cheahjs/palworld-save-tools) | Jun Siang Cheah | MIT; layout facts only, no code copied, credited |
 | [palworld-save-pal (Palworld Pal names, passive skill names, experience table and stat limits)](https://github.com/oMaN-Rod/palworld-save-pal) | oMaN-Rod and contributors | GPL-3.0 |
 | [LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported)](https://github.com/Norbyte/lslib) | Norbyte | MIT |
+| [Norbyte's Script Extender (Original Sin 2 ability and talent numbering, `AbilityType` and `TalentType`; facts only)](https://github.com/Norbyte/ositools) | Norbyte | MIT |
+| [DoS-2-Savegame-Editor (Original Sin 2 skill and talent display names and the bit order of talents in a save; facts only)](https://github.com/NovFR/DoS-2-Savegame-Editor) | NovFR | facts only (ids and names), credited |
 | [pLarianSaveTools (Divinity: Original Sin 2 save layout)](https://github.com/patimweb-labs/pLarianSaveTools) | patimweb-labs | facts only (file layouts, ids and names), credited |
 | [bg3-savefile-parser (Baldur's Gate 3 save layout)](https://github.com/DanFinchUK/bg3-savefile-parser) | DanFinchUK | facts only (file layouts, ids and names), credited |
 | [FFXVSaveCrypt (Final Fantasy XV save encryption)](https://github.com/Surihix/FFXVSaveCrypt) | Surihix | facts only (key, footer and block shuffle), credited |
