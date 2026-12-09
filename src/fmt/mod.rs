@@ -353,6 +353,8 @@ pub mod bloodborne;
 pub mod edf5;
 pub mod nioh2;
 mod nioh2_items;
+pub mod nioh3;
+mod nioh3_items;
 pub mod legendofmana;
 pub mod mafia3;
 pub mod farcry4;
@@ -1127,6 +1129,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if nioh2::looks(d) {
         if let Ok(t) = nioh2::parse(d) {
+            return Some(t);
+        }
+    }
+    if nioh3::looks(d) {
+        if let Ok(t) = nioh3::parse(d) {
             return Some(t);
         }
     }

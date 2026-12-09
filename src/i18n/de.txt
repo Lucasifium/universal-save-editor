@@ -39122,3 +39122,18 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Übergib eine Zivilisation einem Menschen oder der KI, ändere, wer am Zug ist (für Hotseat- oder Cloud-Spiele, wenn jemand aussteigt), oder setze ihr Gold. Glaube, Städte und Einheiten liegen im gepackten Teil des Spielstands, der noch nicht erfasst ist.
 
+
+Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Amrita, Gold, die sieben Attribute und jeder Gegenstand mit Namen: Die Anzahl von Verbrauchsgegenständen und Materialien lässt sich ändern, Ausrüstung wird mit ihrer Stufe aufgeführt. Der Spielstand wird entschlüsselt, seine Prüfsumme neu berechnet und wieder verschlüsselt. Nur offline bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.
+= Spiel zuerst schließen. Nur offline bearbeiten: Nioh 3 hat Online-Spiel, und bearbeitete Werte können markiert werden. Der Spielstand wird für dich entschlüsselt, seine Prüfsumme neu berechnet und wieder verschlüsselt.
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH3\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only, and close the game first.
+= SAVEDATA.BIN aus Documents\KoeiTecmo\NIOH3\Savedata\<ID>\SAVEDATA00. Amrita, Gold, die sieben Attribute und jeder Gegenstand mit Namen: Die Anzahl der Verbrauchsgegenstände und Materialien, die du trägst oder im Lager hast, lässt sich ändern (1 bis 9.999); Waffen, Rüstung, Seelenkerne und Accessoires werden mit ihrer Stufe aufgeführt. Nur offline bearbeiten und das Spiel vorher schließen.
+
+Storehouse
+= Lager
+
+Other gear
+= Andere Ausrüstung

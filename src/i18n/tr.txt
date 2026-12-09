@@ -39121,3 +39121,18 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Bir uygarlığı bir insana ya da yapay zekâya verin, sıranın kimde olduğunu değiştirin (biri ayrıldığında hotseat ya da bulut oyunları için) veya altınını ayarlayın. İnanç, şehirler ve birlikler kaydın sıkıştırılmış kısmında, henüz çözülmedi.
 
+
+Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Oyun ekranı: amrita, altın, yedi özellik ve her eşya adıyla: tüketilebilir eşyaların ve malzemelerin sayısı değiştirilebilir, ekipman seviyesiyle listelenir. Kayıt çözülür, sağlama toplamı yeniden hesaplanır ve tekrar şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.
+= Önce oyunu kapatın. Yalnızca çevrimdışı düzenleyin: Nioh 3'te çevrimiçi oyun var ve düzenlenen değerler işaretlenebilir. Kayıt sizin için çözülür, sağlama toplamı yeniden hesaplanır ve tekrar şifrelenir.
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH3\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, yedi özellik ve her eşya adıyla: taşıdığınız ya da depoda tuttuğunuz tüketilebilir eşyaların ve malzemelerin sayısı değiştirilebilir (1 ile 9.999 arası); silahlar, zırhlar, ruh çekirdekleri ve aksesuarlar seviyeleriyle listelenir. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
+
+Storehouse
+= Depo
+
+Other gear
+= Diğer ekipman

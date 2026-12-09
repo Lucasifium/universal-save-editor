@@ -39173,3 +39173,18 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 可以把文明交給人類或 AI、更改輪到誰(熱座或雲端遊戲中有人退出時),或設定其金幣。信仰、城市和單位位於存檔的壓縮部分,尚未解析。
 
+
+Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 遊戲畫面：阿姆利塔、金錢、七項屬性，以及依名稱列出的每件物品：消耗品和材料的數量可以修改，裝備會連同等級列出。存檔會被解密、重新計算校驗和後再次加密。請只在離線時編輯。已在公開存檔上檢查，尚未在遊戲中試過
+
+Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.
+= 請先關閉遊戲。請只在離線時編輯：仁王3 有線上遊戲，修改過的數值可能被標記。存檔會自動為你解密、重新計算校驗和後再次加密。
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH3\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00 中的 SAVEDATA.BIN。阿姆利塔、金錢、七項屬性，以及依名稱列出的每件物品：隨身攜帶或存放在倉庫中的消耗品和材料數量可以修改（1 到 9,999）；武器、防具、魂核和飾品會連同等級列出。請只在離線時編輯，並先關閉遊戲。
+
+Storehouse
+= 倉庫
+
+Other gear
+= 其他裝備
