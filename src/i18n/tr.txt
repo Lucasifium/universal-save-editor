@@ -38768,6 +38768,9 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = Seviye karakterin kendisinde değiştirilir (oyun gereken deneyimi yeniden hesaplar).
 
+Caps can be changed. Items, SPECIAL and perks can't be changed here.
+= Kapaklar değiştirilebilir. Eşyalar, SPECIAL ve yetenekler burada değiştirilemez.
+
 Game year
 = Oyun yılı
 
