@@ -32919,11 +32919,11 @@ Days into the season
 Days left in the season
 = 本季剩餘天數
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= 遊戲畫面（世界工作階段檔案）：已過天數，以及本季已過和剩餘天數。Lua 文字就地編輯。已用公開存檔檢查，尚未在遊戲中測試
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= 遊戲畫面（世界工作階段檔案）：已過天數，以及本季已過和剩餘天數；玩家自己的檔案：生命值、飢餓、理智、體溫、潮濕度以及攜帶的每一堆的數量。Lua 文字就地編輯。已用公開存檔檢查，尚未在遊戲中測試
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中編號最新的檔案（洞穴分片為 Caves）。世界的已過天數，以及本季已過和剩餘天數。玩家自己的檔案（生命值、物品欄）不會被編輯，存檔旁的 .meta 檔案會在遊戲再次儲存前為伺服器清單保留舊的天數。請先停止伺服器（或遊戲）。
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中編號最新的檔案（洞穴分片為 Caves）。世界的已過天數，以及本季已過和剩餘天數。玩家自己的檔案（生命值、物品欄）會在單獨的畫面中開啟，存檔旁的 .meta 檔案會在遊戲再次儲存前為伺服器清單保留舊的天數。請先停止伺服器（或遊戲）。
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38866,3 +38866,12 @@ Unique jumps found
 
 Unique jumps in the world
 = 世界中的特技跳躍
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中某個玩家資料夾裡編號最新的檔案（玩家在洞穴時為 Caves）。生命值、飢餓、理智、體溫和潮濕度，以及口袋和所背背包中每一堆的數量。文字會原地修改，並重新寫入檔案的長度欄位。請先停止伺服器（或遊戲）。
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= 這個 Terraria 玩家由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該角色，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= 這個 Terraria 世界由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該世界，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。

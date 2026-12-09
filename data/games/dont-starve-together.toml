@@ -3,7 +3,7 @@ tab = "World"
 accent = [190, 140, 70]
 kind = "Don't Starve Together session"
 markers = ["/world_network/persistdata/clock/cycles", "/meta/session_identifier"]
-subtitle = '''The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.'''
+subtitle = '''The newest numbered file in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.'''
 tiles = [
     ["Days passed", "/world_network/persistdata/clock/cycles"],
 ]

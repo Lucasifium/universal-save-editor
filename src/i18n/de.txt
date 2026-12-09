@@ -32869,11 +32869,11 @@ Days into the season
 Days left in the season
 = Verbleibende Tage der Jahreszeit
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= Spielbildschirm (Sitzungsdatei der Welt): vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit. Der reine Lua-Text wird an Ort und Stelle bearbeitet. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Spielbildschirm (Sitzungsdatei der Welt): vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit; die eigene Datei eines Spielers: Gesundheit, Hunger, geistige Gesundheit, Temperatur, Nässe und die Anzahl jedes getragenen Stapels. Der reine Lua-Text wird an Ort und Stelle bearbeitet. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Die neueste nummerierte Datei in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves für die Höhlen-Shard). Vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit der Welt. Die eigenen Dateien der Spieler (Gesundheit, Inventar) werden nicht bearbeitet, und die .meta-Datei neben dem Spielstand behält den alten Tag für die Serverliste, bis das Spiel erneut speichert. Server (oder Spiel) vorher beenden.
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Die neueste nummerierte Datei in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves für die Höhlen-Shard). Vergangene Tage sowie die vergangenen und verbleibenden Tage der Jahreszeit der Welt. Die eigene Datei eines Spielers (Gesundheit, Inventar) öffnet sich in einer eigenen Ansicht, und die .meta-Datei neben dem Spielstand behält den alten Tag für die Serverliste, bis das Spiel erneut speichert. Server (oder Spiel) vorher beenden.
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38816,3 +38816,12 @@ Unique jumps found
 
 Unique jumps in the world
 = Stunt-Sprünge in der Welt
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Die neueste nummerierte Datei im Ordner eines Spielers in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves, wenn der Spieler in den Höhlen ist). Gesundheit, Hunger, geistige Gesundheit, Temperatur und Nässe sowie die Anzahl jedes Stapels in den Taschen und in einem getragenen Rucksack. Der Text wird an Ort und Stelle geändert und das Längenfeld der Datei neu geschrieben. Server (oder Spiel) vorher beenden.
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= Dieser Terraria-Spieler wurde von einer Version vor 1.4 gespeichert (Dateiversion {0}) und wird daher als Hex angezeigt. Lade den Charakter im aktuellen Spiel und lass das Spiel ihn einmal speichern; danach öffnet er sich in der Spielansicht.
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= Diese Terraria-Welt wurde von einer Version vor 1.4 gespeichert (Dateiversion {0}) und wird daher als Hex angezeigt. Lade die Welt im aktuellen Spiel und lass das Spiel sie einmal speichern; danach öffnet sie sich in der Spielansicht.
