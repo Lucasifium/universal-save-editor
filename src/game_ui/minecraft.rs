@@ -31,6 +31,99 @@ pub fn is_world_only(root: &Value) -> bool {
     d.is_some_and(|d| d.get("LevelName").is_some() && (d.get("SpawnX").is_some() || d.get("spawn").is_some_and(Value::is_object)) && d.get("Player").is_none())
 }
 
+/// A Bedrock Edition `level.dat`: the world's settings at the top (no `Data` compound), with
+/// the storage version Bedrock writes.
+pub fn is_bedrock_world(root: &Value) -> bool {
+    root.pointer("/Data").is_none()
+        && root.get("LevelName").is_some_and(Value::is_string)
+        && root.get("StorageVersion").is_some()
+        && root.get("SpawnX").is_some()
+        && (root.get("GameType").is_some() || root.get("commandsEnabled").is_some())
+}
+
+/// Bedrock game rules stored as on/off bytes: the key and the name shown.
+const BEDROCK_RULES: &[(&str, &str)] = &[
+    ("commandblockoutput", tx("Command block output")),
+    ("commandblocksenabled", tx("Command blocks")),
+    ("dodaylightcycle", tx("Daylight cycle")),
+    ("doentitydrops", tx("Entity drops")),
+    ("dofiretick", tx("Fire spreads")),
+    ("doimmediaterespawn", tx("Immediate respawn")),
+    ("doinsomnia", tx("Insomnia (phantoms)")),
+    ("dolimitedcrafting", tx("Limited crafting")),
+    ("domobloot", tx("Mob loot")),
+    ("domobspawning", tx("Mob spawning")),
+    ("dotiledrops", tx("Block drops")),
+    ("doweathercycle", tx("Weather cycle")),
+    ("drowningdamage", tx("Drowning damage")),
+    ("falldamage", tx("Fall damage")),
+    ("firedamage", tx("Fire damage")),
+    ("freezedamage", tx("Freeze damage")),
+    ("keepinventory", tx("Keep inventory")),
+    ("mobgriefing", tx("Mob griefing")),
+    ("naturalregeneration", tx("Natural regeneration")),
+    ("projectilescanbreakblocks", tx("Projectiles break blocks")),
+    ("pvp", tx("Player vs player")),
+    ("recipesunlock", tx("Recipes unlock")),
+    ("respawnblocksexplode", tx("Respawn blocks explode")),
+    ("sendcommandfeedback", tx("Command feedback")),
+    ("showcoordinates", tx("Show coordinates")),
+    ("showdaysplayed", tx("Show days played")),
+    ("showdeathmessages", tx("Death messages")),
+    ("showtags", tx("Show item tags")),
+    ("tntexplodes", tx("TNT explodes")),
+];
+
+/// Bedrock game rules and world values stored as numbers.
+const BEDROCK_NUMBERS: &[(&str, &str)] = &[
+    ("SpawnX", tx("Spawn X")),
+    ("SpawnY", tx("Spawn Y")),
+    ("SpawnZ", tx("Spawn Z")),
+    ("randomtickspeed", tx("Random tick speed")),
+    ("spawnradius", tx("Respawn radius")),
+    ("playerssleepingpercentage", tx("Players sleeping (%)")),
+];
+
+/// A Bedrock world's `level.dat`: game mode, difficulty, cheats, time, spawn and game rules.
+/// The player's inventory is kept in the world's database, not here.
+pub fn show_bedrock(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(100, 160, 70);
+    let world = cx.text("/LevelName").filter(|n| !n.is_empty()).unwrap_or_else(|| tr("Minecraft world").to_string());
+    let mut sub = vec![tr("Bedrock Edition").to_string()];
+    if let Some(Value::Array(v)) = cx.get("/lastOpenedWithVersion") {
+        let v: Vec<String> = v.iter().take(4).map(|x| x.to_string()).collect();
+        sub.push(v.join("."));
+    }
+    hero(ui, accent, &world, &sub.join("  \u{00B7}  "), |ui| {
+        cx.tile(ui, "Time", "/Time", accent);
+    });
+    let left = |ui: &mut Ui, cx: &mut GameCtx| {
+        panel(ui, "World", |ui| {
+            cx.difficulty(ui, "Game mode", "/GameType", &[("Survival", 0.into()), ("Creative", 1.into()), ("Adventure", 2.into())]);
+            cx.difficulty(ui, "Difficulty", "/Difficulty", &[("Peaceful", 0.into()), ("Easy", 1.into()), ("Normal", 2.into()), ("Hard", 3.into())]);
+            ui.horizontal_wrapped(|ui| cx.chip(ui, "Cheats", "/commandsEnabled", accent));
+            let rows: Vec<(&str, String, f32)> = BEDROCK_NUMBERS.iter().map(|(k, l)| (*l, format!("/{k}"), 120.0)).collect();
+            cx.value_grid(ui, "mc_bedrock_world", &rows);
+            ui.weak(tr("Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good."));
+        });
+    };
+    let right = |ui: &mut Ui, cx: &mut GameCtx| {
+        let rules: Vec<&(&str, &str)> = BEDROCK_RULES.iter().filter(|(k, _)| cx.get(&format!("/{k}")).is_some()).collect();
+        if rules.is_empty() {
+            return;
+        }
+        panel(ui, "Game rules", |ui| {
+            ui.horizontal_wrapped(|ui| {
+                for (k, l) in rules {
+                    cx.chip(ui, l, &format!("/{k}"), accent);
+                }
+            });
+        });
+    };
+    super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { right(ui, cx) });
+    ui.weak(tr("A Bedrock world keeps its players and their inventories in the world's database (the db folder), which isn't opened here. Close the world in the game first. Not yet tried in the game."));
+}
+
 /// Where the player's tags are: inside `level.dat`, or at the top of a player file.
 fn player_base(cx: &GameCtx) -> Option<&'static str> {
     if cx.get("/Data/Player/Inventory").is_some() {
@@ -129,7 +222,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let world = if player == Some("") {
         tr("Minecraft player").to_string()
     } else {
-        cx.text(&join(d, "LevelName")).unwrap_or_else(|| "Minecraft world".into())
+        cx.text(&join(d, "LevelName")).unwrap_or_else(|| tr("Minecraft world").into())
     };
     let mode = |n: Option<i64>| match n {
         Some(0) => "Survival",
@@ -269,6 +362,9 @@ mod tests {
         assert!(is_world_only(&json!({"Data": {"LevelName": "W", "SpawnX": 0}})));
         assert!(!is_world_only(&json!({"Data": {"LevelName": "W", "SpawnX": 0, "Player": {}}})));
         assert!(!is_world_only(&json!({"LevelName": "Bedrock", "SpawnX": 0})));
+        assert!(is_bedrock_world(&json!({"LevelName": "Bedrock", "SpawnX": 0, "StorageVersion": 8, "GameType": 0})));
+        assert!(!is_bedrock_world(&json!({"Data": {"LevelName": "W", "SpawnX": 0}})));
+        assert!(!is_bedrock_world(&json!({"LevelName": "W", "SpawnX": 0})));
         // 26.1 and later: a spawn compound instead of SpawnX.
         assert!(is_world_only(&json!({"Data": {"LevelName": "W", "spawn": {"pos": [0, 64, 0]}}})));
         assert!(!is_world_only(&json!({"Data": {"LevelName": "W", "spawn": {"pos": [0, 64, 0]}, "Player": {}}})));
