@@ -4,6 +4,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Grand Theft Auto: San Andreas: the collectible counters and garage cars now show on the game screen (they were only in the Advanced tab)
+- The Sims 4: a save with many households picks them from a drop-down with a search box instead of rows of tabs above the page; any game screen with more than 12 choices does the same
+- Skyrim, Fallout 3 and New Vegas inventories are in A to Z order, and the last few Skyrim statistics have readable names
+- Tables leave out columns no row has a value in (Balatro stakes no deck has won at), so the rest fit
 - Fixed saves that were refused as "didn't read back identically" after an edit: item stack counts in Star Wars: KOTOR and Neverwinter Nights saves, and the CHAPTER value in Planescape: Torment and Infinity Engine saves (a second copy shown beside the edited value went stale). Checked on public saves
 - Fallout 3 and Fallout: New Vegas: an Inventory panel lists everything the character carries by name (about 3,000 items named across both games and their add-ons, the rest by item number), in tabs; the count of plain stacks (ammo, Stimpaks, food, chems, junk) can be changed, while stacks with a condition and keys are shown only. Checked on 7 public saves, not yet tried in the game
 - Kingdom Hearts III: changing munny on a real save was refused as "didn't read back identically" because the earned/spent totals shown beside it went stale; those two display rows are gone (they still move with munny). Checked on a public real save; not yet tried in the game
