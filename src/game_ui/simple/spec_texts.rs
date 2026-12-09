@@ -509,6 +509,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Upgrade"),
         tr("(free slot)"),
         tr("None"),
+        tr("Blade level"),
         tr("+99 with star"),
     ]
 }
