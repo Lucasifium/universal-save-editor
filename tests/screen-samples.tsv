@@ -317,11 +317,11 @@ Rune Factory 4 Special	none	no public save found
 S.T.A.L.K.E.R.	sample	public saves from savegameworld (Shadow of Chernobyl, Clear Sky, Call of Pripyat)
 Saints Row IV	sample	public practice/speedrun save pack
 Saints Row: The Third (and Remastered)	sample	public practice/speedrun save pack
-Salt and Sanctuary	none	no public save found
-Samurai Warriors 2	none	no public save found
-Samurai Warriors 4-II	none	no public save found
-Samurai Warriors 5	none	no public save found
-Satellite Reign	none	no public save found
+Salt and Sanctuary	sample	public 100% save from a save-sharing site (a level 549 character)
+Samurai Warriors 2	sample	public save from a save-sharing site
+Samurai Warriors 4-II	sample	public 100% save from a save-sharing site
+Samurai Warriors 5	sample	public 100% save from a save-sharing site (its Steam account number was recovered by trying account numbers; the key check is the file's own fingerprint)
+Satellite Reign	sample	public save from a save-sharing site
 Satisfactory	sample	public test saves (Update 6 to 1.2) from the satisfactory-file-parser repository
 Schedule I: game	none	no public save found
 Schedule I: money	none	no public save found
@@ -341,12 +341,12 @@ Sims2	none	no public save found
 Sims3	sample	public practice/speedrun save pack
 Sims4	sample	public world and blank save files from a modding site (game versions 1.112 to 1.124)
 Single Player Tarkov (SPT)	none	no public save found
-Slay the Spire 2	none	no public save found
+Slay the Spire 2	sample	public progress.save from open-source repositories
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
 Slime Rancher	sample	public practice/speedrun save pack
-SnowRunner	none	no public save found
-Sonic Adventure 2	none	no public save found
+SnowRunner	sample	public CompleteSave.cfg files from three open-source repositories
+Sonic Adventure 2	sample	public save files from a save-sharing site
 Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
 Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
@@ -360,9 +360,9 @@ Starbound	sample	public fixture from the starboundSaves repository
 Stardew	sample	public fixture from the stardew-save-editor repository
 Stellar Blade	sample	public fixture from the StellarBlade-save-converter repository
 Stoneshard	none	no public save found
-Stranded Deep	none	no public save found
+Stranded Deep	sample	public save from a save-sharing site
 Streets of Rogue	sample	public fixture from the Rogue_Save_Editor_UnlockTool repository
-Subnautica	none	no public save found
+Subnautica	sample	public 100% save from a save-sharing site (only gameinfo.json is edited)
 Subnautica 2	none	no public save found
 Super Kirby Clash	none	no public save found
 Super Mario 64	sample	public fixture from the game-tools-collection repository
@@ -373,27 +373,27 @@ Super Smash Bros. Ultimate	none	no public save found
 Supermarket Simulator	none	no public save found
 Supraland	sample	public fixture from the supraland_saves repository
 Tales of Symphonia	sample	public fixture from the Game-Saves repository
-Tales of Vesperia: Definitive Edition	none	no public save found
-Tavern Master	none	no public save found
+Tales of Vesperia: Definitive Edition	sample	public 100% save from a save-sharing site
+Tavern Master	sample	public saves from a save-sharing site (slots 1 to 100%)
 Team Kirby Clash Deluxe	none	no public save found
-Teardown	none	no public save found
+Teardown	sample	public 100% save from a save-sharing site
 Tekken	sample	public fixture from the game-tools-collection repository
 Tekken 2	sample	public fixture from the game-tools-collection repository
 Tekken 3	sample	public fixture from the game-tools-collection repository
 Terra Invicta	sample	public practice/speedrun save pack
-Terraria	none	no public save found
+Terraria	sample	public player file (file version 319, Terraria 1.4.5) from an open-source repository; older 1.3 player files are not read
 TerrariaWorld	none	no public save found
 The Banner Saga 3	sample	public fixture from the Game-Saves repository
 The Binding of Isaac: Rebirth	sample	public fixture from the isaac-save-installer repository
 The Bouncer	sample	public fixture from the game-tools-collection repository
 The Elder Scrolls II: Daggerfall (Daggerfall Unity)	none	no public save found
 The Elder Scrolls III: Morrowind	sample	public fixture from the Game-Saves repository
-The Elder Scrolls IV: Oblivion	none	no public save found
+The Elder Scrolls IV: Oblivion	sample	public saves from a save-sharing site
 The Elder Scrolls IV: Oblivion Remastered	none	no public save found; synthetic saves only
-The Evil Within	none	no public save found
-The Forest	none	no public save found
-The Legend of Heroes: Trails in the Sky the 3rd	none	no public save found
-The Legend of Heroes: Trails of Cold Steel	none	no public save found
+The Evil Within	sample	public save from a save-sharing site
+The Forest	sample	public save from a save-sharing site
+The Legend of Heroes: Trails in the Sky the 3rd	sample	public save from a save-sharing site
+The Legend of Heroes: Trails of Cold Steel	sample	public 100% save from a save-sharing site
 The Legend of Zelda: A Link to the Past	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Breath of the Wild	none	no public save found
 The Legend of Zelda: Majora's Mask	sample	public fixture from the game-tools-collection repository
@@ -406,64 +406,64 @@ Super Smash Bros. Melee	sample	public fixture from the game-tools-collection rep
 Super Mario Galaxy	sample	public fixture from the game-tools-collection repository (slot 4 is a fresh test slot)
 Super Mario Galaxy 2	sample	public fixture from the game-tools-collection repository (one slot in use, fresh)
 The Long Drive	none	no public save found
-The Messenger	none	no public save found
-Thief Simulator	none	no public save found
-Thymesia	none	no public save found
-Timberborn	none	no public settlement save found; tested on made-up files (a public map file only checked the zip layout; it holds none of the edited values)
+The Messenger	sample	public save from a save-sharing site (Windows file with CRLF line ending)
+Thief Simulator	sample	public 100% save from a save-sharing site
+Thymesia	sample	public 100% save from a save-sharing site
+Timberborn	sample	public settlement files (world.json of two 2021-era settlements, re-zipped) from an open-source repository; no current-version save found
 TitanQuest	sample	public fixture from the tqrespec repository
 Tokyo Xtreme Racer (2025)	sample	public practice/speedrun save pack
 Tony Hawk's Skateboarding	sample	public fixture from the game-tools-collection repository
-Tooth and Tail	none	no public save found
-Torchlight III	none	no public save found
-Torchlight2	none	no public save found
-Torment	none	no public save found
+Tooth and Tail	sample	public save from a save-sharing site
+Torchlight III	sample	public save from a save-sharing site
+Torchlight2	sample	public saves from a save-sharing site
+Torment	sample	public save from a save-sharing site (Planescape: Torment Enhanced Edition)
 TotalWar	sample	public practice/speedrun save pack
 Touhou Luna Nights	sample	public fixture from the js-civ5save repository
 Trails in the Sky 1st Chapter	none	no public save found
-Travellers Rest	none	no public save found
+Travellers Rest	sample	public saves from a save-sharing site
 TruckSim	none	no public save found
-Tyranny	none	no public save found
-ULTRAKILL	none	no public save found
-Undertale	none	no public save found
+Tyranny	sample	public save from a save-sharing site
+ULTRAKILL	sample	public test saves from an open-source editor repository
+Undertale	sample	public save files from three open-source repositories
 Undertale Yellow	sample	public practice/speedrun save pack
 Valheim	sample	public fixture from the valheim-save-tools repository
 VampireSurvivors	none	no public save found
-Vikings: Wolves of Midgard	none	no public save found
+Vikings: Wolves of Midgard	sample	public 100% save from a save-sharing site
 Wandering Sword	none	no public save found
-Warhammer 40,000: Mechanicus	none	no public save found
+Warhammer 40,000: Mechanicus	sample	public 100% save from a save-sharing site
 Warhammer 40,000: Rogue Trader	none	no public save found
 Warm Snow	none	no public save found
-Warriors All-Stars	none	no public save found
-Warriors Orochi	none	no public save found
-Warriors Orochi 3 Ultimate Definitive Edition	none	no public save found
-Warriors Orochi 4	none	no public save found
-Wasteland 2	none	no public save found
+Warriors All-Stars	sample	public 100% save from a save-sharing site
+Warriors Orochi	sample	public save from a save-sharing site
+Warriors Orochi 3 Ultimate Definitive Edition	sample	public 100% save from a save-sharing site
+Warriors Orochi 4	sample	public save from a save-sharing site
+Wasteland 2	sample	public Director's Cut save from a save-sharing site (the pre-Director's Cut layout of the original release is not read)
 Wasteland3	sample	public fixture from the w3se repository
 Watch Dogs 2	sample	public practice/speedrun save pack
 West of Loathing	sample	public fixture from the Game-Saves repository
 Witcher3	sample	public fixture from the dotfiles repository
-Wizard of Legend	none	no public save found
+Wizard of Legend	sample	public 100% save from a save-sharing site
 Wolcen: Lords of Mayhem	sample	public fixture from the WolcenSaveEditor repository
 Wonderlands	sample	public practice/speedrun save pack
 Workshop Simulator	none	no public save found
 World War Z (and Aftermath)	none	no public save found
-WorldBox - God Simulator	none	no public save found
+WorldBox - God Simulator	sample	public 100% save from a save-sharing site
 WorldOfHorror	none	no public save found
 Wreckfest	none	no public save found
 X Rebirth	none	no public save found
 X-COM: UFO Defense and Terror from the Deep (original saves)	none	no public save found
 X4	none	no public save found
-Xcom	none	no public save found
-Xcom2	none	no public save found
-Xenoblade Chronicles 3	none	no public save found
+Xcom	sample	public saves from a save-sharing site (XCOM: Enemy Unknown)
+Xcom2	sample	public saves from a save-sharing site
+Xenoblade Chronicles 3	sample	public test save (chapter 5, save version 10) from an open-source editor repository
 Yakuza 3 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 4 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza 5 Remastered	sample	public fixture from the Game-Saves repository
 Yakuza0	sample	public fixture from the Game-Saves repository
 YakuzaDe	sample	public fixture from the Game-Saves repository
-Youtubers Life	none	no public save found
-Ys: The Oath in Felghana	none	no public save found
-theHunter: Call of the Wild	none	no public save found
+Youtubers Life	sample	public save from a save-sharing site
+Ys: The Oath in Felghana	sample	public 100% save from a save-sharing site
+theHunter: Call of the Wild	sample	public save from a save-sharing site
 Dragon's Dogma: Dark Arisen	sample	public save pack from a save-sharing site (two PC saves)
 FTL: Faster Than Light	sample	public fixture from the ftl-editor repository
 Darkwood	sample	public save pack from a save-sharing site (one PC profile)
@@ -484,7 +484,7 @@ Just Cause 2	sample	public saves from a save-sharing site (three slots)
 Vampire: The Masquerade - Bloodlines	sample	public saves from a save-sharing site (35 slots)
 Yu-Gi-Oh! Legacy of the Duelist	sample	public save from a save-sharing site
 Voices of the Void	sample	public saves from save-sharing repositories (game 0.9.0 and 0.5.2)
-The Witcher 2: Assassins of Kings	none	no public save found
+The Witcher 2: Assassins of Kings	sample	public saves from a save-sharing site (Enhanced Edition)
 Stormworks: Build and Rescue	sample	public scene.xml from a save-sharing repository (survival career)
 Nine Sols	sample	public save from a save-sharing repository (one slot)
 TUNIC	sample	public saves from a save-sharing repository (two saves)

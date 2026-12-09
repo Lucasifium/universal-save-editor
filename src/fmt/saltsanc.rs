@@ -55,7 +55,7 @@ fn layout(d: &[u8]) -> Option<Layout> {
         let level = i32_at(d, stats)?;
         let after = stats + 4 + 4 * 30 + 4 * 500 + 8 + 4 * (10 + 40 + 10);
         let (salt, gold) = (i32_at(d, after + 4 * 33)?, i32_at(d, after + 4 * 34)?);
-        if flag <= 1 && (1..=400).contains(&level) && salt >= 0 && gold >= 0 && d.len() > after + 4 * 40 {
+        if flag <= 1 && (1..=549).contains(&level) && salt >= 0 && gold >= 0 && d.len() > after + 4 * 40 {
             return Some(Layout { name, hardcore, stats, after_creeds: after });
         }
     }
@@ -72,7 +72,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Character", "Name"], l.name.clone());
     let at = |n: usize| l.hardcore + 1 + 4 * n;
     b.field(&["Character", "Hardcore"], l.hardcore, Kind::B8);
-    b.ranged(&["Character", "Level"], l.stats, Kind::I32, 1, 400);
+    b.ranged(&["Character", "Level"], l.stats, Kind::I32, 1, 549);
     b.ranged(&["Character", "Salt"], l.after_creeds + 4 * 33, Kind::I32, 0, 99_999_999);
     b.ranged(&["Character", "Gold"], l.after_creeds + 4 * 34, Kind::I32, 0, 99_999_999);
     b.ranged(&["Character", "Kills"], at(0), Kind::I32, 0, 99_999_999);
@@ -119,5 +119,17 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert_eq!(parse(&out).unwrap().view.pointer("/Character/Gold").unwrap(), 77);
+    }
+
+    #[test]
+    fn the_highest_level_the_game_reaches_opens() {
+        // Real saves reach level 549, the game's own cap.
+        let mut d = sample();
+        let at = layout(&d).unwrap().stats;
+        d[at..at + 4].copy_from_slice(&549i32.to_le_bytes());
+        assert!(looks(&d));
+        assert_eq!(parse(&d).unwrap().view.pointer("/Character/Level").unwrap(), 549);
+        d[at..at + 4].copy_from_slice(&550i32.to_le_bytes());
+        assert!(!looks(&d));
     }
 }

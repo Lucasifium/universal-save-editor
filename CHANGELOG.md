@@ -4,6 +4,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Salt and Sanctuary: characters above level 400 (the game goes up to 549) now open on the game screen
+- The Messenger: saves with Windows line endings now open on the game screen and keep their ending when written back
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10
