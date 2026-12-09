@@ -39193,3 +39193,12 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 文明を人間か AI に任せる、手番を変える(ホットシートやクラウド対戦で誰かが抜けたとき)、またはゴールドを設定できます。信仰・都市・ユニットはセーブの圧縮部分にあり、まだ解析されていません。
 
+The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
+= キャラクター自身の値(本とボブルヘッドを含む)、1〜100。体力や所持重量などの派生値はゲーム側で追従します。まだゲーム内で試していません。
+
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
+= キャップ、S.P.E.C.I.A.L.、通常の所持アイテムそれぞれの数を変更できます。改造・状態・固有の名前があるアイテム、鍵、ホロテープは表示のみです。アイテム数と S.P.E.C.I.A.L. の変更はまだゲーム内で試していません。パークはここでは変更できません。
+
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
+= キャップと S.P.E.C.I.A.L. を変更できます(S.P.E.C.I.A.L. はまだゲーム内で試していません)。アイテムとパークはここでは変更できません。
+
