@@ -39203,3 +39203,18 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 文明を人間か AI に任せる、手番を変える(ホットシートやクラウド対戦で誰かが抜けたとき)、またはゴールドを設定できます。信仰・都市・ユニットはセーブの圧縮部分にあり、まだ解析されていません。
 
+
+Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= ゲーム画面: アムリタ、金、7つの能力値、すべてのアイテムを名前で表示。消費アイテムと素材の数を変更でき、装備はレベル付きで一覧表示されます。セーブは復号され、チェックサムを作り直して再び暗号化されます。オフラインでのみ編集してください。公開セーブで確認済み、ゲーム内では未確認
+
+Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.
+= 先にゲームを閉じてください。オフラインでのみ編集してください: 仁王3にはオンラインプレイがあり、編集した値が検出されることがあります。セーブは自動で復号され、チェックサムを作り直して再び暗号化されます。
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH3\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00 にある SAVEDATA.BIN。アムリタ、金、7つの能力値、すべてのアイテムを名前で表示: 所持品や蔵にある消費アイテムと素材の数を変更できます (1〜9,999)。武器、防具、魂代、装身具はレベル付きで一覧表示されます。オフラインでのみ編集し、先にゲームを閉じてください。
+
+Storehouse
+= 蔵
+
+Other gear
+= その他の装備
