@@ -39164,3 +39164,18 @@ Bobbleheads
 The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
 = Der Rang jedes Talents aus dem Hauptspiel, den die Figur hat; bei einem Magazin die gelesenen Ausgaben. Nur die Ausgaben eines Magazins, dessen Ausgaben alle dasselbe Talent steigern, lassen sich ändern (noch nicht im Spiel ausprobiert). Talente aus Add-ons werden nicht aufgeführt, und Talente können hier nicht hinzugefügt werden.
 
+Smithing
+= Schmiedekunst
+
+Enchanting
+= Verzauberung
+
+Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change. Not yet tried in the game.
+= Die Stufe jeder Fertigkeit, 15 bis 100. Die Statistik „Skill Increases“ ändert sich mit; Stufe und Talentpunkte der Figur bleiben gleich. Noch nicht im Spiel ausprobiert.
+
+Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.
+= Gold, Fertigkeiten und die Anzahl jedes getragenen Gegenstands können geändert werden (Fertigkeiten noch nicht im Spiel ausprobiert). Talente lassen sich hier nicht ändern.
+
+Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
+= Fertigkeiten können geändert werden (noch nicht im Spiel ausprobiert). Gegenstände, Gold und Talente lassen sich in diesem Spielstand nicht lesen.
+

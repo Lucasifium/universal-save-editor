@@ -39134,3 +39134,18 @@ Bobbleheads
 The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
 = O nível de cada vantagem do jogo base que o personagem tem; numa revista, as edições lidas. Só é possível mudar as edições de uma revista cujas edições aumentam todas a mesma vantagem (ainda não testado no jogo). Vantagens de expansões não são listadas, e não é possível adicionar vantagens aqui.
 
+Smithing
+= Ferraria
+
+Enchanting
+= Encantamento
+
+Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change. Not yet tried in the game.
+= O nível de cada habilidade, de 15 a 100. A estatística "Skill Increases" muda junto; o nível do personagem e os pontos de vantagem não mudam. Ainda não testado no jogo.
+
+Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.
+= É possível mudar o ouro, as habilidades e a quantidade de cada item carregado (habilidades ainda não testadas no jogo). As vantagens não podem ser mudadas aqui.
+
+Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
+= As habilidades podem ser mudadas (ainda não testado no jogo). Itens, ouro e vantagens não podem ser lidos neste save.
+

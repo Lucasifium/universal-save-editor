@@ -120,6 +120,12 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game."));
         });
     }
+    if cx.get("/Skills").is_some() {
+        panel(ui, "Skills", |ui| {
+            object_columns(ui, cx, "beth_skills", "/Skills", |k| crate::i18n::tr_any(k).to_string());
+            ui.weak(tr("Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change. Not yet tried in the game."));
+        });
+    }
     let mut groups = keys(cx, "/Perks");
     if !groups.is_empty() {
         const PERKS: [&str; 4] = ["Perks", "Magazines", "Bobbleheads", "Companions"];

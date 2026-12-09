@@ -327,6 +327,10 @@ enum Field {
     Special { at: usize },
     /// A Fallout 4 magazine perk's rank byte (issues read), 1 to the magazine's issue count.
     PerkRank { at: usize, max: u8 },
+    /// A Skyrim skill level (a float in the player's change form, 15 to 100), and where the
+    /// "Skill Increases" statistic is in the game data: it moves by the same amount, so it
+    /// keeps agreeing with the skills (the check the skills are offered on).
+    Skill { at: usize, stat: usize },
 }
 
 /// The player's reference change form, unpacked.
@@ -356,6 +360,8 @@ impl Backend for BethBackend {
         let mut body = self.body.clone();
         let mut raw = self.raw.clone();
         let mut player = None;
+        // Skill changes, as (stat position, levels added) to settle once all edits are in.
+        let mut skill_delta: Option<(usize, i64)> = None;
         for (leaf, v) in changes {
             let (at, bytes) = match self.fields[*leaf] {
                 Field::Caps { at, others } => {
@@ -379,6 +385,16 @@ impl Backend for BethBackend {
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
                 }
+                Field::Skill { at, stat } => {
+                    let n = crate::tree::int_in(v, 15, 100, "The skill")? as f32;
+                    let p = self.player.as_ref().ok_or("no skill list")?;
+                    let was = f32::from_le_bytes(p.data.get(at..at + 4).ok_or("no skill list")?.try_into().unwrap());
+                    let data = player.get_or_insert_with(|| p.data.clone());
+                    data[at..at + 4].copy_from_slice(&n.to_le_bytes());
+                    let d = skill_delta.get_or_insert((stat, 0));
+                    d.1 += n as i64 - was as i64;
+                    continue;
+                }
                 Field::PerkRank { at, max } => {
                     let n = crate::tree::int_in(v, 1, i128::from(max), "Issues read")? as u8;
                     let p = self.player.as_ref().ok_or("no perk list")?;
@@ -396,6 +412,13 @@ impl Backend for BethBackend {
                 }
             };
             body[at..at + 4].copy_from_slice(&bytes);
+        }
+        // A change to the statistic itself in the same batch wins.
+        let stat_set = |stat: usize| changes.iter().any(|(l, _)| matches!(self.fields[*l], Field::I32(at) if at == stat));
+        if let Some((stat, delta)) = skill_delta.filter(|&(stat, _)| !stat_set(stat)) {
+            let was = i32::from_le_bytes(body.get(stat..stat + 4).ok_or("no statistics")?.try_into().unwrap());
+            let now = i32::try_from(i64::from(was) + delta).map_err(|_| "Skill Increases out of range")?;
+            body[stat..stat + 4].copy_from_slice(&now.to_le_bytes());
         }
         if let (Some(data), Some(p)) = (player, &self.player) {
             body = replace_form(&body, p, &data)?;
@@ -419,6 +442,7 @@ impl Backend for BethBackend {
             Field::Count { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "The count").map(|_| ()),
             Field::Special { .. } => crate::tree::int_in(v, 1, 100, "This value").map(|_| ()),
             Field::PerkRank { max, .. } => crate::tree::int_in(v, 1, i128::from(max), "Issues read").map(|_| ()),
+            Field::Skill { .. } => crate::tree::int_in(v, 15, 100, "The skill").map(|_| ()),
             Field::I32(_) => crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value").map(|_| ()),
             Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| "expected a number".into()),
         }
@@ -1001,6 +1025,61 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         _ => player = None,
     }
+    // Skyrim skills, only when they add up with the "Skill Increases" statistic: every race
+    // starts with 305 skill levels in all (15 each, +10 for one and +5 for five), so the
+    // levels gained are the sum less 305. Legendary skills and console changes break this,
+    // and then nothing is offered.
+    let mut skill_map: Option<Map<String, Value>> = None;
+    if c.game == Game::Skyrim && !enderal {
+        let had = player.is_some();
+        let form = player.take().or_else(|| player_form(&body, table));
+        let stat = editable.get("/Misc stats/Skill Increases").and_then(|&i| match fields[i] {
+            Field::I32(at) => Some(at),
+            _ => None,
+        });
+        let increases = stats.get("Skill Increases").and_then(Value::as_i64);
+        let found = form.as_ref().and_then(|p| {
+            let places = achr::skyrim_skills(&p.data)?;
+            Some(places.map(|at| (at, f32::from_le_bytes([p.data[at], p.data[at + 1], p.data[at + 2], p.data[at + 3]]))))
+        });
+        if let (Some(skills), Some(stat), Some(increases)) = (found, stat, increases) {
+            let whole = skills.iter().all(|&(_, v)| v.fract() == 0.0 && (15.0..=100.0).contains(&v));
+            if whole && skills.iter().map(|&(_, v)| v as i64).sum::<i64>() - 305 == increases {
+                // Marked for translation: the screen shows them in the player's language.
+                use crate::i18n::tx;
+                const NAMES: [&str; 18] = [
+                    tx("One-handed"),
+                    tx("Two-handed"),
+                    tx("Archery"),
+                    tx("Block"),
+                    tx("Smithing"),
+                    tx("Heavy Armor"),
+                    tx("Light Armor"),
+                    tx("Pickpocket"),
+                    tx("Lockpicking"),
+                    tx("Sneak"),
+                    tx("Alchemy"),
+                    tx("Speech"),
+                    tx("Alteration"),
+                    tx("Conjuration"),
+                    tx("Destruction"),
+                    tx("Illusion"),
+                    tx("Restoration"),
+                    tx("Enchanting"),
+                ];
+                let mut map = Map::new();
+                for (name, (at, v)) in NAMES.into_iter().zip(skills) {
+                    editable.insert(format!("/Skills/{name}"), fields.len());
+                    fields.push(Field::Skill { at, stat });
+                    map.insert(name.into(), Value::from(v as i64));
+                }
+                skill_map = Some(map);
+            }
+        }
+        if had || skill_map.is_some() {
+            player = form;
+        }
+    }
     let mut root = Map::new();
     root.insert("Save".into(), Value::Object(c.header.clone()));
     if let Some(g) = gold {
@@ -1015,6 +1094,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(m) = perk_map.clone() {
         root.insert("Perks".into(), Value::Object(m));
     }
+    if let Some(m) = skill_map.clone() {
+        root.insert("Skills".into(), Value::Object(m));
+    }
     root.insert("Game time".into(), Value::Object(time));
     root.insert("Misc stats".into(), Value::Object(stats));
     root.insert("Global variables".into(), Value::Object(globals));
@@ -1025,6 +1107,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     };
     let has_items = player.is_some();
     let has_special = special_map.is_some();
+    let has_skills = skill_map.is_some();
+    let has_gold = root.contains_key("Gold") || root.contains_key("Items");
     let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
     use crate::i18n::tx;
@@ -1040,6 +1124,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         tx("Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.")
     } else if has_items && c.game == Game::Fallout4 {
         tx("Caps can be changed. Items, SPECIAL and perks can't be changed here.")
+    } else if has_skills && has_gold {
+        tx("Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.")
+    } else if has_skills {
+        tx("Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.")
     } else if has_items {
         tx("Gold and the number of each carried item can be changed. Skills and perks can't be changed here.")
     } else {
@@ -1336,6 +1424,17 @@ mod tests {
                 }
                 let again = parse(&edited.to_bytes().unwrap()).unwrap();
                 assert_eq!(again.view, edited.view, "{}", p.display());
+            }
+            if let Some(m) = doc.view.get("Skills").and_then(Value::as_object).cloned() {
+                println!("   skills {}", serde_json::to_string(&m).unwrap());
+                let mut edited = doc.clone();
+                let was = m["Smithing"].as_i64().unwrap();
+                let to = if was == 100 { 90 } else { 100 };
+                edited.set("/Skills/Smithing", Value::from(to)).unwrap();
+                let again = parse(&edited.to_bytes().unwrap()).unwrap();
+                assert_eq!(again.view["Skills"], edited.view["Skills"], "{}", p.display());
+                let inc = |d: &TreeDoc| d.view["Misc stats"]["Skill Increases"].as_i64().unwrap();
+                assert_eq!(inc(&again), inc(&doc) + to - was);
             }
             if doc.view.get("Gold").is_none() && doc.view.get("Items").is_some() {
                 let sections: Vec<String> = doc.view["Items"].as_object().unwrap().iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();

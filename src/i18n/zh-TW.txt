@@ -39215,3 +39215,18 @@ Bobbleheads
 The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
 = 角色擁有的每個本體特長的等級；雜誌則為已讀期數。只有所有期數都提升同一特長的雜誌可以修改期數（尚未在遊戲中試過）。資料片中的特長不會列出，也無法在此新增特長。
 
+Smithing
+= 鍛造
+
+Enchanting
+= 附魔
+
+Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change. Not yet tried in the game.
+= 每項技能的等級，15 到 100。統計項「Skill Increases」會隨之變化；角色等級和特長點數不變。尚未在遊戲中試過。
+
+Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.
+= 可以修改金幣、技能以及攜帶的每種物品的數量（技能尚未在遊戲中試過）。特長無法在此修改。
+
+Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
+= 可以修改技能（尚未在遊戲中試過）。無法讀取此存檔中的物品、金幣和特長。
+
