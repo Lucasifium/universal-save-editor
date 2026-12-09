@@ -371,8 +371,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     // Garage cars: 4 rows of 20 garages, 64 bytes each; an empty slot has model 0.
     let models = vehicle_options();
-    for car in 0..4 {
-        for garage in 0..20 {
+    // Listed garage by garage, each garage's cars together.
+    for garage in 0..20 {
+        for car in 0..4 {
             let at = bl[3] + 0x27 + (car * 20 + garage) * 0x40;
             if d.get(at + 0x12..at + 0x14).is_none_or(|m| m == [0, 0]) {
                 continue;
@@ -389,11 +390,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
 }
 
 #[cfg(test)]
-mod tests {
+pub(crate) mod tests {
     use super::*;
     use serde_json::Value;
 
-    fn sample() -> Vec<u8> {
+    pub(crate) fn sample() -> Vec<u8> {
         let mut d = vec![0u8; SIZE];
         let mut at = 0;
         for i in 0..34 {
