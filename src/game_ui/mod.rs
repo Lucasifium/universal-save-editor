@@ -1791,12 +1791,14 @@ pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
     // Dozens of names (a Sims 4 save's households) would wrap into a wall of tabs that pushes
     // the page out of sight: they become one drop-down with a search box instead.
     if names.len() > MANY_TABS {
-        ui.horizontal(|ui| {
+        // Wrapped, so on a phone the "3 of 40" count goes under the drop-down instead of past the edge.
+        ui.horizontal_wrapped(|ui| {
             let q_id = egui::Id::new(("tabs_find", id));
             let pop = ui.make_persistent_id(("tabs_pick", id));
             // A plain ComboBox closes on any click, the search box's too: this pop-up stays open
             // until a name is picked or the click lands outside it.
-            let head = ui.add(egui::Button::new(format!("{}  \u{23F7}", tr_any(&names[cur]))).min_size(egui::vec2(280.0, 0.0)));
+            let wide = 280f32.min(ui.available_width());
+            let head = ui.add_sized([wide, ui.spacing().interact_size.y], egui::Button::new(format!("{}  \u{23F7}", tr_any(&names[cur]))).truncate());
             if head.clicked() {
                 ui.memory_mut(|m| m.toggle_popup(pop));
                 ui.data_mut(|d| d.insert_temp(pop, true));
