@@ -39037,6 +39037,18 @@ Misc
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = キャラクターが持っている各アイテムの数です。状態などの詳細が付いたスタック（ほとんどの武器と防具）は表示されますが変更できません。鍵も同様です。名前のないアイテムはゲームのアイテム番号で表示されます。
 
+Add perks
+= Perkを追加
+
+perk name
+= Perk名
+
+The rank of each perk the character has. A perk with several ranks can be raised to its top rank.
+= キャラクターが持つ各Perkのランクです。複数ランクのあるPerkは最高ランクまで上げられます。
+
+Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
+= キャラクターがまだ持っていない通常のPerkです。「Add」を選んで保存すると、そのPerkがランク1で加わります。レベルやS.P.E.C.I.A.L.の条件は確認されません。ゲーム内では未検証のため、エディターが作るバックアップを残しておいてください。
+
 Command block output
 = コマンドブロックの出力
 

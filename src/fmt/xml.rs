@@ -396,11 +396,20 @@ struct XmlBackend {
     /// A value that is also written where its twin lives (Dragon's Dogma keeps the player's data
     /// twice): leaf → twin leaf.
     twins: HashMap<usize, usize>,
+    /// For a value that is kept twice: its leaf id to (its pointer, the twin's pointer), so an edit shows in both.
+    mirrors: HashMap<usize, (String, String)>,
     /// The lists whose entries can be added and removed.
     containers: Vec<sets::Container>,
 }
 
 impl Backend for XmlBackend {
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        match self.mirrors.get(&leaf) {
+            Some((own, twin)) => view.pointer(own).map(|v| vec![(twin.clone(), v.clone())]).unwrap_or_default(),
+            None => vec![],
+        }
+    }
+
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         let twinned: Vec<(usize, &Value)> = changes
@@ -494,7 +503,7 @@ pub fn parse_with(text: &str, raw: &[u8], lists: &'static [&'static str]) -> Res
     let stardew = lists.is_empty() && root.name == "SaveGame" && root.children.iter().any(|c| c.name == "player") && raw == text.as_bytes();
     let containers = if stardew { sets::add(&mut b, &root, raw, &crate::game_ui::stardew::offered, &mut map) } else { vec![] };
     let has_sets = !containers.is_empty();
-    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new(), containers };
+    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new(), mirrors: HashMap::new(), containers };
     let doc = TreeDoc::new(Value::Object(map), b.editable, "XML", Box::new(backend));
     Ok(if has_sets { doc.with_advanced(vec!["Unlocks".into()]) } else { doc })
 }
@@ -511,7 +520,8 @@ pub fn parse_named(text: &str, kind: &str) -> Result<TreeDoc, String> {
     map.insert(name.clone(), v);
     let (a, z) = (format!("{ptr}/mPlayerDataManual/"), format!("{ptr}/mPlayerDataBase/"));
     let twins: HashMap<usize, usize> = b.editable.iter().filter_map(|(p, id)| p.strip_prefix(&a).and_then(|rest| b.editable.get(&format!("{z}{rest}"))).map(|t| (*id, *t))).collect();
-    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins, containers: vec![] };
+    let mirrors: HashMap<usize, (String, String)> = b.editable.iter().filter_map(|(p, id)| p.strip_prefix(&a).map(|rest| (*id, (p.clone(), format!("{z}{rest}"))))).filter(|(id, _)| twins.contains_key(id)).collect();
+    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins, mirrors, containers: vec![] };
     Ok(TreeDoc::new(Value::Object(map), b.editable, kind, Box::new(backend)))
 }
 
@@ -597,6 +607,8 @@ mod tests {
         doc.set("/root/mPlayerDataManual/mGold", Value::from(999)).unwrap().expect("pointer exists");
         doc.set("/root/mPlayerDataManual/mJobLevel/1", Value::from(9)).unwrap().expect("pointer exists");
         doc.set("/root/mOther", Value::from(8)).unwrap().expect("pointer exists");
+        // The twin shows the edit too, so the saved file reads back as the edited document.
+        assert_eq!(doc.view.pointer("/root/mPlayerDataBase/mGold").unwrap(), 999);
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert_eq!(out.matches("value=\"999\"").count(), 2, "{out}");
         assert_eq!(out.matches("value=\"9\"").count(), 2, "{out}");

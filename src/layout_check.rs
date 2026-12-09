@@ -304,7 +304,7 @@ fn sample(bytes: Vec<u8>, file: &str) -> Option<(Game, Decoded)> {
 }
 
 /// The samples the readers' own tests build: (bytes, a file name to open them under).
-fn samples() -> Vec<(Vec<u8>, &'static str)> {
+pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
     use crate::fmt::*;
     vec![
         (d2s::tests::sample(), "hero.d2s"),
@@ -630,4 +630,26 @@ fn every_screen_lays_out_in_every_language() {
         crate::i18n::set(Some("en"));
     }
     assert!(failed.is_empty(), "layout problems in: {failed:?}");
+}
+
+/// Every sample the readers' tests build must accept edits the way the app does: each edited value is
+/// written, the file is read back, and the read-back document matches the edited one (no stale copy of a
+/// changed value, no refused write). Needs no real saves; the same check runs over real saves in the bug hunt.
+#[test]
+fn every_synthetic_sample_accepts_its_edits() {
+    let mut bad = Vec::new();
+    for (bytes, file) in samples() {
+        let opts = Options::for_path(std::path::Path::new(file));
+        let mut report = Vec::new();
+        crate::bughunt::edit_test_capped(&bytes, &opts, &mut report, Some(25));
+        for l in report.iter().filter(|l| l.chars().next().is_some_and(|c| c.is_ascii_uppercase()) && !allowed_edit_problem(l)) {
+            bad.push(format!("{file}: {l}"));
+        }
+    }
+    assert!(bad.is_empty(), "edits that were refused or read back differently:\n{}", bad.join("\n"));
+}
+
+/// Problems that are by design: a batch of random picks that the editor rightly refuses.
+fn allowed_edit_problem(line: &str) -> bool {
+    line.contains("a Sim can't have the same trait twice")
 }
