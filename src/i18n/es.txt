@@ -38947,6 +38947,18 @@ Misc
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = Cuántos lleva el personaje de cada objeto. Un montón con estado u otros detalles (la mayoría de armas y armaduras) se muestra pero no se puede cambiar, y tampoco las llaves. Los objetos sin nombre se muestran con el número de objeto del juego.
 
+Add perks
+= Añadir ventajas
+
+perk name
+= nombre de la ventaja
+
+The rank of each perk the character has. A perk with several ranks can be raised to its top rank.
+= El rango de cada ventaja que tiene el personaje. Una ventaja con varios rangos se puede subir hasta su rango máximo.
+
+Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
+= Ventajas normales que el personaje aún no tiene. Elige «Add» y guarda; la ventaja se añade al personaje con rango 1. No se comprueban los requisitos de nivel ni de S.P.E.C.I.A.L. Aún no se ha probado en el juego, así que conserva la copia de seguridad que hace el editor.
+
 Command block output
 = Salida de bloques de comandos
 

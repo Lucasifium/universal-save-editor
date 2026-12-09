@@ -5,6 +5,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Nioh 2: every item and piece of gear is listed by name in groups (2,043 names); the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999), and weapons, armour, soul cores, tea sets and key items are shown. Checked on a public save, not yet tried in the game
+- Fallout 3 and Fallout: New Vegas: a Perks panel lists the character's perks by name with their ranks (a perk with several ranks can be raised), and an Add perks tab adds regular perks the character doesn't have yet (level and S.P.E.C.I.A.L. requirements aren't checked). Checked on 7 public saves, not yet tried in the game
+- Dragon's Dogma: Dark Arisen: every edit on a real save was refused as "didn't read back identically" because the player's data the save keeps twice (Manual and Base) showed the edit in only one copy; both copies now change together in the view. Kerbal Space Program: a node's own name line is shown but no longer editable (it is part of the row's key). Checked on public saves
 - Grand Theft Auto: San Andreas: the collectible counters and garage cars now show on the game screen (they were only in the Advanced tab)
 - The Sims 4: a save with many households picks them from a drop-down with a search box instead of rows of tabs above the page; any game screen with more than 12 choices does the same
 - Skyrim, Fallout 3 and New Vegas inventories are in A to Z order, and the last few Skyrim statistics have readable names

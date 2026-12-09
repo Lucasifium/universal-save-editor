@@ -38957,6 +38957,18 @@ Misc
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = Quanti ne porta il personaggio di ogni oggetto. Una pila con condizione o altri dettagli (la maggior parte di armi e armature) viene mostrata ma non si può cambiare, e nemmeno le chiavi. Gli oggetti senza nome sono mostrati con il numero dell'oggetto del gioco.
 
+Add perks
+= Aggiungi talenti
+
+perk name
+= nome del talento
+
+The rank of each perk the character has. A perk with several ranks can be raised to its top rank.
+= Il grado di ogni talento del personaggio. Un talento con più gradi può essere portato al grado massimo.
+
+Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
+= Talenti normali che il personaggio non ha ancora. Scegli «Add» e salva; il talento si aggiunge al personaggio al grado 1. I requisiti di livello e S.P.E.C.I.A.L. non vengono controllati. Non ancora provato nel gioco, quindi conserva la copia di riserva creata dall'editor.
+
 Command block output
 = Output dei blocchi comandi
 
