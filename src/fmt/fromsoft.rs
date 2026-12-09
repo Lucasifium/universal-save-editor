@@ -85,6 +85,8 @@ const SEKIRO_NG_BEFORE_HP: usize = 0x538;
 /// Dark Souls Remastered, decrypted (a length, the data, padding).
 const DS1_SLOT: usize = 0x6_0010;
 
+const ER_SCADUTREE_MAX: i128 = 20;
+const ER_REVERED_MAX: i128 = 10;
 const ER_ATTRS: [&str; 8] = ["Vigor", "Mind", "Endurance", "Strength", "Dexterity", "Intelligence", "Faith", "Arcane"];
 const ER_CLASSES: [&str; 10] = ["Vagabond", "Warrior", "Hero", "Bandit", "Astrologer", "Prophet", "Confessor", "Samurai", "Prisoner", "Wretch"];
 /// Dark Souls III: (name, offset from Vigor). Two unused values sit before Vitality.
@@ -481,6 +483,13 @@ fn parse_er(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.num("Character", "Runes", &[base + 0x30], 4, CURRENCY, "Runes");
     b.show("Character", "Rune memory", b.read(base + 0x34, 4));
+    // Shadow of the Erdtree blessing levels, one byte each (alfizari's Elden-Ring-Save-Editor, MIT):
+    // Scadutree up to 20, Revered Spirit Ash up to 10. Left out when the bytes hold something else.
+    for (key, off, max) in [("Scadutree Blessing", 0xC0, ER_SCADUTREE_MAX), ("Revered Spirit Ash Blessing", 0xC1, ER_REVERED_MAX)] {
+        if b.read(base + off, 1) <= max as u64 {
+            b.num("Character", key, &[base + off], 1, (0, max), "Blessing level");
+        }
+    }
     let attrs: Vec<usize> = ER_ATTRS.iter().enumerate().map(|(i, a)| b.num("Attributes", a, &[base + i * 4], 4, ATTR, "Attributes")).collect();
     pools(&mut b, &[("HP", base - 0x2C), ("FP", base - 0x20), ("Stamina", base - 0x10)]);
     b.inv = er_inv::build(d, base, b.fields.len(), &mut b.root, &mut b.editable).map(Inventory::EldenRing);

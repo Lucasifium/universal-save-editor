@@ -455,6 +455,7 @@ pub mod f1manager;
 pub mod yaml;
 pub mod bl4;
 pub mod bl4_serial;
+pub mod x4;
 
 use crate::tree::TreeDoc;
 
@@ -737,6 +738,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if kcd2::looks(d) {
         if let Ok(t) = kcd2::parse(d) {
+            return Some(t);
+        }
+    }
+    if lua::looks_dst_player(d) {
+        if let Ok(t) = lua::parse_dst_player(d) {
             return Some(t);
         }
     }
@@ -2009,7 +2015,16 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
                 return Some(doc);
             }
         }
-        return xml::parse(text).ok();
+        return match xml::parse(text) {
+            Ok(doc) => Some(doc),
+            // A late-game X4 save too big for the tree: its credits alone.
+            Err(e) if e == xml::TOO_BIG && x4::looks(text) => {
+                let doc = x4::parse(text).ok()?;
+                let _ = crate::progress::take_too_big();
+                Some(doc)
+            }
+            Err(_) => None,
+        };
     }
     if bl4::looks(t) {
         if let Ok(doc) = bl4::parse(text) {

@@ -32870,11 +32870,11 @@ Days into the season
 Days left in the season
 = Giorni rimasti nella stagione
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= Schermata del gioco (file di sessione del mondo): giorni passati e giorni trascorsi e rimasti nella stagione. Il testo Lua viene modificato sul posto. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Schermata del gioco (file di sessione del mondo): giorni passati e giorni trascorsi e rimasti nella stagione; il file di un giocatore: salute, fame, sanità mentale, temperatura, umidità e la quantità di ogni pila portata. Il testo Lua viene modificato sul posto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Il file numerato più recente in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves per lo shard delle caverne). I giorni passati e i giorni trascorsi e rimasti nella stagione del mondo. I file dei giocatori (salute, inventario) non vengono modificati, e il file .meta accanto al salvataggio mantiene il vecchio giorno per l'elenco dei server finché il gioco non salva di nuovo. Ferma prima il server (o il gioco).
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Il file numerato più recente in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves per lo shard delle caverne). I giorni passati e i giorni trascorsi e rimasti nella stagione del mondo. Il file di un giocatore (salute, inventario) si apre nella sua schermata, e il file .meta accanto al salvataggio mantiene il vecchio giorno per l'elenco dei server finché il gioco non salva di nuovo. Ferma prima il server (o il gioco).
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38271,6 +38271,212 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = Questo salvataggio non ha dati dei fasci del Centro Comunitario, quindi non c'è nulla da completare.
 
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= Pozze di evocazione
+
+Colosseums
+= Colossei
+
+Unlock base game summoning pools
+= Sblocca le pozze di evocazione del gioco base
+
+Unlock Land of Shadow summoning pools
+= Sblocca le pozze di evocazione della Terra delle Ombre
+
+Unlock every colosseum
+= Sblocca tutti i colossei
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= Una pozza di evocazione spuntata è attivata, così puoi evocare alleati lì. Le pozze portano il nome della loro zona; il gioco non dà loro un nome.
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= Un colosseo spuntato è sbloccato per gli scontri giocatore contro giocatore.
+
+Scadutree Blessing
+= Benedizione dell'Albero Scadu
+
+Revered Spirit Ash Blessing
+= Benedizione delle Ceneri Spirituali Venerate
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Livelli di benedizione di Shadow of the Erdtree: Albero Scadu fino a 20 e Ceneri Spirituali Venerate fino a 10. Contano solo se possiedi il DLC.
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect o STSDataWatcher dalla cartella delle preferenze del gioco (JSON semplice; i numeri sono salvati come testo). Ascensione più alta sbloccata, vittorie e sconfitte, serie di vittorie, piani saliti e tempo di gioco. Creato dalle chiavi documentate del gioco, non ancora provato nel gioco. Chiudi prima il gioco.
+
+Highest Ascension unlocked
+= Ascensione più alta sbloccata
+
+Ascension
+= Ascensione
+
+Last Ascension played
+= Ultima Ascensione giocata
+
+Highest floor
+= Piano più alto
+
+Floors climbed (total)
+= Piani saliti (totale)
+
+Bosses killed
+= Boss uccisi
+
+Highest score
+= Punteggio più alto
+
+Best Daily Climb score
+= Miglior punteggio della Scalata giornaliera
+
+Fastest victory (seconds)
+= Vittoria più rapida (secondi)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= STSUnlockProgress dalla cartella delle preferenze del gioco (JSON semplice; i numeri sono salvati come testo). Livello di sblocco di ogni personaggio, e progresso e costo fino al prossimo sblocco. Creato dalle chiavi documentate del gioco, non ancora provato nel gioco. Chiudi prima il gioco.
+
+Ironclad unlock level
+= Livello di sblocco di Ironclad
+
+The Silent unlock level
+= Livello di sblocco di The Silent
+
+Defect unlock level
+= Livello di sblocco di Defect
+
+Watcher unlock level
+= Livello di sblocco di Watcher
+
+Ironclad
+= Ironclad
+
+The Silent
+= The Silent
+
+Defect
+= Defect
+
+Unlock level
+= Livello di sblocco
+
+Cost of the next unlock
+= Costo del prossimo sblocco
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= profile.jkr dalla cartella del profilo del gioco (1, 2 o 3). Totali di carriera, migliori partite, e partite e vittorie di ogni mazzo a ogni puntata. Modifica i numeri già presenti nel file; una puntata che un mazzo non ha mai vinto non c'è. Il gioco ricalcola da sé i totali di progresso, e gli obiettivi Steam si ottengono giocando: qui non ne viene assegnato nessuno. Creato dalla descrizione del file dell'editor di Balatro open source, non ancora provato nel gioco. Chiudi prima il gioco.
+
+Rounds played
+= Round giocati
+
+Highest ante
+= Ante più alto
+
+Hands played
+= Mani giocate
+
+Cards played
+= Carte giocate
+
+Cards discarded
+= Carte scartate
+
+Dollars earned
+= Dollari guadagnati
+
+Dollars spent in shops
+= Dollari spesi nei negozi
+
+Jokers sold
+= Jolly venduti
+
+Vouchers bought
+= Voucher acquistati
+
+Best runs
+= Migliori partite
+
+Highest round
+= Round più alto
+
+Best hand score
+= Miglior punteggio di mano
+
+Most money
+= Più denaro
+
+Boss blind streak
+= Serie di Blind boss
+
+Decks
+= Mazzi
+
+White stake wins
+= Vittorie con puntata bianca
+
+Red stake wins
+= Vittorie con puntata rossa
+
+Green stake wins
+= Vittorie con puntata verde
+
+Black stake wins
+= Vittorie con puntata nera
+
+Blue stake wins
+= Vittorie con puntata blu
+
+Purple stake wins
+= Vittorie con puntata viola
+
+Orange stake wins
+= Vittorie con puntata arancione
+
+Gold stake wins
+= Vittorie con puntata oro
+
+Jokers used
+= Jolly usati
+
+Consumables used
+= Consumabili usati
+
+Times used
+= Volte usato
+
+Balatro collection
+= Collezione di Balatro
+
+Badge seen
+= Badge visto
+
+Unlock and discover everything
+= Sblocca e scopri tutto
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= Spunta ogni voce elencata nel file come sbloccata, scoperta e vista. Gli obiettivi Steam del gioco si ottengono giocando e questo non li assegna.
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= Una voce spuntata è sbloccata e può comparire nelle partite e nel negozio.
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= Una voce spuntata è scoperta e appare nella collezione invece di un punto interrogativo.
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= Una voce spuntata ha già visto il badge "nuovo", quindi il badge sparisce.
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= Le voci sono gli id del gioco stesso (j_ jolly, v_ voucher, b_ mazzi, c_ consumabili, tag_ tag). Sono elencate solo le voci già nel file; il resto lo aggiunge il gioco al salvataggio.
+
+# Lua table kind name
+
+Lua table
+= Tabella Lua
+
 Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
 = Il livello va da 1 a {0} (il limite dalla versione 1.10 del gioco); parti e valori dell'oggetto restano come sono, e un oggetto equipaggiato cambia in entrambi i punti in cui il salvataggio lo tiene. Copia mette il codice dell'oggetto (@Ug…) negli appunti; incolla un altro codice nella casella per mettere quell'oggetto nello slot. Un codice può contenere equipaggiamento che il gioco non creerebbe, quindi incolla solo codici di cui ti fidi.
 
@@ -38547,6 +38753,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= Frecce e dardi
+
+Potions and food
+= Pozioni e cibo
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= Si possono cambiare l'oro e la quantità di ogni oggetto trasportato. Abilità e talenti non si possono cambiare qui.
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= Quante unità di ogni oggetto porta il personaggio. Gli oggetti senza nome (armi, armature, libri, oggetti delle mod) sono mostrati con il numero di oggetto del gioco. Gli oggetti delle missioni sono mostrati ma non si possono cambiare.
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= Oggetti, oro e abilità non si possono leggere in questo salvataggio, quindi non si possono cambiare qui; la console del gioco può cambiarli.
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= Si possono modificare le statistiche e le variabili globali (tempo di gioco, contatori dei giorni…).
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= Il livello viene cambiato nel personaggio stesso (il gioco ricalcola l'esperienza necessaria).
+
 Game year
 = Anno di gioco
 
@@ -38595,3 +38824,58 @@ Skills learned ({0})
 
 The skills this character has learned, as the game names them. They are shown, not changed.
 = Le abilità che questo personaggio ha appreso, con il nome che usa il gioco. Sono mostrate, non modificate.
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= Auto nei garage
+
+Vehicle
+= Veicolo
+
+Primary colour
+= Colore primario
+
+Secondary colour
+= Colore secondario
+
+Horseshoes collected
+= Ferri di cavallo raccolti
+
+Horseshoes in the world
+= Ferri di cavallo nel mondo
+
+Oysters collected
+= Ostriche raccolte
+
+Oysters in the world
+= Ostriche nel mondo
+
+Snapshots taken
+= Foto scattate
+
+Snapshots in the world
+= Foto nel mondo
+
+Unique jumps found
+= Salti unici trovati
+
+Unique jumps in the world
+= Salti unici nel mondo
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Il file numerato più recente nella cartella di un giocatore in Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves quando il giocatore è nelle caverne). Salute, fame, sanità mentale, temperatura e umidità, e la quantità di ogni pila nelle tasche e in uno zaino indossato. Il testo viene cambiato sul posto e il campo di lunghezza del file viene riscritto. Ferma prima il server (o il gioco).
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= Questo giocatore di Terraria è stato salvato da una versione precedente alla 1.4 (versione del file {0}), quindi è mostrato in esadecimale. Carica il personaggio nel gioco attuale e lascia che il gioco lo salvi una volta; poi si aprirà nella schermata del gioco.
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= Questo mondo di Terraria è stato salvato da una versione precedente alla 1.4 (versione del file {0}), quindi è mostrato in esadecimale. Carica il mondo nel gioco attuale e lascia che il gioco lo salvi una volta; poi si aprirà nella schermata del gioco.
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= Questo salvataggio è troppo grande per essere aperto per intero con la memoria libera di questo computer, quindi vengono letti e modificati solo i crediti del giocatore; il resto del file resta esattamente com'è.
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= Livello della lama

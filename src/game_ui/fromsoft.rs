@@ -188,9 +188,12 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                 ui.weak(tr("Worked out by the game from your attributes when it loads."));
                 if matches!(g, Game::EldenRing | Game::DarkSouls3) && cx.get("/Character/Name").is_some() {
                     ui.add_space(8.0);
-                    let rows: Vec<(&str, &str)> = [("Name", "/Character/Name"), (tr("New Game+ cycle"), "/Character/New Game+ cycle")].into_iter().filter(|(_, p)| cx.get(p).is_some()).collect();
+                    let rows: Vec<(&str, &str)> = [("Name", "/Character/Name"), (tr("New Game+ cycle"), "/Character/New Game+ cycle"), (tr("Scadutree Blessing"), "/Character/Scadutree Blessing"), (tr("Revered Spirit Ash Blessing"), "/Character/Revered Spirit Ash Blessing")].into_iter().filter(|(_, p)| cx.get(p).is_some()).collect();
                     egui_grid(ui, cx, &rows);
                     ui.weak(tr("A new name shows in the game once you load and save the character; the character list can keep the old one until then. Up to 16 characters."));
+                    if cx.get("/Character/Scadutree Blessing").is_some() {
+                        ui.weak(tr("Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC."));
+                    }
                     if cx.get("/Character/New Game+ cycle").is_some() {
                         ui.weak(tr("The New Game+ cycle sets how strong enemies are the next time you load the game; 0 is the first playthrough. Your story progress isn't changed."));
                     }
@@ -465,11 +468,11 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
     });
 }
 
-/// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades and map fragments, as ticks;
+/// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums, as ticks;
 /// Dark Souls III: bonfires and bosses.
 fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     let lists: &[&str] = match g {
-        Game::EldenRing => &["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments"],
+        Game::EldenRing => &["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments", "Summoning pools", "Colosseums"],
         Game::DarkSouls3 => &["Bonfires", "Bosses defeated"],
         _ => return,
     };
@@ -491,6 +494,7 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                 }
             };
             let dlc_extra: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_extras().collect();
+            let dlc_pools: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_pools().collect();
             let ds3_dlc: std::collections::HashSet<&str> = crate::fmt::ds3_inv::dlc_flags().collect();
             if g == Game::DarkSouls3 {
                 if t == 0 {
@@ -531,6 +535,19 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                         tick(cx, &|_| true);
                     }
                 }
+                5 => {
+                    if super::quick_button(ui, tr("Unlock base game summoning pools"), "") {
+                        tick(cx, &|k| !dlc_pools.contains(k));
+                    }
+                    if super::quick_button(ui, tr("Unlock Land of Shadow summoning pools"), tr("Only useful if you own the DLC")) {
+                        tick(cx, &|k| dlc_pools.contains(k));
+                    }
+                }
+                6 => {
+                    if super::quick_button(ui, tr("Unlock every colosseum"), "") {
+                        tick(cx, &|_| true);
+                    }
+                }
                 _ => {
                     if super::quick_button(ui, tr("Reveal base game map"), "") {
                         tick(cx, &|k| !dlc_extra.contains(k));
@@ -559,8 +576,13 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             (_, 1) => tr("Only the boss flag is changed, so the encounter is gone and its rewards and story steps don't happen. Quests that wait for a boss can get stuck."),
             (_, 2) => tr("A ticked cookbook counts as read, so its recipes are known. The book itself isn't added to your items."),
             (_, 3) => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
+            (_, 5) => tr("A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names."),
+            (_, 6) => tr("A ticked colosseum is unlocked for player-versus-player battles."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
+        if g == Game::EldenRing && t >= 5 {
+            ui.weak(tr("Not yet tried in the game."));
+        }
     });
 }
 

@@ -816,6 +816,8 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
             ctx.hint = Some(tx("Checksums and encryption are handled for you. Use Value search to find a number you know (souls, a stat), edit it and save. Tools \u{203A} Open another file in this archive picks another slot.").into());
         } else if let Some(game) = fmt::pdx::binary_kind(b) {
             ctx.hint = Some(crate::i18n::trf("This is a binary (ironman) {0} save, but its data couldn't be read, so it is shown as hex. Value search still finds a number you know.", &[&game]));
+        } else if let Some(h) = fmt::terraria::old_version_hint(b) {
+            ctx.hint = Some(h);
         } else if matches!(layers.last(), Some(Layer::PngChunk { .. })) {
             ctx.hint = Some(tx("This is the emulator's memory snapshot. Use Value search to find a number you know, then load this state in mGBA.").into());
         }
@@ -4263,6 +4265,27 @@ mod tests {
         // Plain text that was never meant to be JSON gets no such note.
         assert!(decode_with(b"[Player]\ngold=100\n", &opts("save.ini")).hint.is_none());
         assert!(decode_with(b"{\"gold\": 12}", &opts("save.json")).hint.is_none());
+    }
+
+    #[test]
+    fn old_terraria_files_say_how_to_update_them() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
+        let file = |version: i32, kind: u8| {
+            let mut d = version.to_le_bytes().to_vec();
+            d.extend(b"relogic");
+            d.push(kind);
+            d.extend([0x5a; 120]);
+            d
+        };
+        let opts = Options::for_path(std::path::Path::new("Builder.wld"));
+        let world = decode_with(&file(192, 2), &opts);
+        assert!(matches!(world.content, Content::Binary(_)));
+        assert!(world.hint.is_some_and(|h| h.contains("world") && h.contains("192")));
+        assert!(fmt::terraria::old_version_hint(&file(194, 3)).is_some_and(|h| h.contains("player") && h.contains("194")));
+        assert!(fmt::terraria::old_version_hint(&file(279, 3)).is_none(), "1.4 files open on the screen");
+        assert!(fmt::terraria::old_version_hint(&file(230, 2)).is_none());
+        assert!(fmt::terraria::old_version_hint(&file(192, 7)).is_none());
     }
 }
 

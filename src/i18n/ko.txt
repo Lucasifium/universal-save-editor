@@ -32870,11 +32870,11 @@ Days into the season
 Days left in the season
 = 계절 남은 일수
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= 게임 화면(월드 세션 파일): 지난 일수와 계절의 경과 일수 및 남은 일수. Lua 텍스트를 그 자리에서 편집합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= 게임 화면(월드 세션 파일): 지난 일수와 계절의 경과 일수 및 남은 일수; 플레이어 자신의 파일: 체력, 허기, 정신력, 체온, 젖은 정도와 지닌 각 스택의 개수. Lua 텍스트를 그 자리에서 편집합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 가장 최신 번호 파일(동굴 샤드는 Caves). 월드의 지난 일수와 계절의 경과 일수 및 남은 일수. 플레이어 자신의 파일(체력, 인벤토리)은 편집하지 않으며, 세이브 옆의 .meta 파일은 게임이 다시 저장할 때까지 서버 목록용으로 이전 날짜를 유지합니다. 먼저 서버(또는 게임)를 멈추세요.
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 가장 최신 번호 파일(동굴 샤드는 Caves). 월드의 지난 일수와 계절의 경과 일수 및 남은 일수. 플레이어 자신의 파일(체력, 인벤토리)은 별도 화면에서 열리며, 세이브 옆의 .meta 파일은 게임이 다시 저장할 때까지 서버 목록용으로 이전 날짜를 유지합니다. 먼저 서버(또는 게임)를 멈추세요.
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38271,6 +38271,212 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = 이 세이브에는 커뮤니티 센터 꾸러미 데이터가 없어 완료할 것이 없습니다.
 
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= 소환 샘
+
+Colosseums
+= 콜로세움
+
+Unlock base game summoning pools
+= 기본 게임의 소환 샘 해금
+
+Unlock Land of Shadow summoning pools
+= 그림자 땅의 소환 샘 해금
+
+Unlock every colosseum
+= 모든 콜로세움 해금
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= 체크한 소환 샘은 활성화되어 그곳에서 협력자를 소환할 수 있습니다. 샘은 지역 이름으로 표시되며, 게임에는 따로 이름이 없습니다.
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= 체크한 콜로세움은 플레이어 간 대결용으로 해금됩니다.
+
+Scadutree Blessing
+= 그림자 나무의 축복
+
+Revered Spirit Ash Blessing
+= 경외 영혼재 축복
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Shadow of the Erdtree의 축복 레벨: 그림자 나무의 축복 최대 20, 경외 영혼재 축복 최대 10. DLC가 있을 때만 의미가 있습니다.
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= 게임의 preferences 폴더에 있는 STSDataVagabond(아이언클래드), STSDataTheSilent, STSDataDefect 또는 STSDataWatcher(일반 JSON, 숫자는 텍스트로 저장됨). 해금한 최고 승천 단계, 승패, 연승, 오른 층 수, 플레이 시간. 게임의 문서화된 키를 바탕으로 만들었으며 게임에서는 아직 시험하지 않았습니다. 먼저 게임을 닫으세요.
+
+Highest Ascension unlocked
+= 해금한 최고 승천 단계
+
+Ascension
+= 승천
+
+Last Ascension played
+= 마지막으로 플레이한 승천 단계
+
+Highest floor
+= 최고 층
+
+Floors climbed (total)
+= 오른 층 수(총합)
+
+Bosses killed
+= 처치한 보스
+
+Highest score
+= 최고 점수
+
+Best Daily Climb score
+= 일일 등반 최고 점수
+
+Fastest victory (seconds)
+= 최단 승리(초)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= 게임의 preferences 폴더에 있는 STSUnlockProgress(일반 JSON, 숫자는 텍스트로 저장됨). 각 캐릭터의 해금 레벨과 다음 해금까지의 진행도 및 비용. 게임의 문서화된 키를 바탕으로 만들었으며 게임에서는 아직 시험하지 않았습니다. 먼저 게임을 닫으세요.
+
+Ironclad unlock level
+= 아이언클래드 해금 레벨
+
+The Silent unlock level
+= 사일런트 해금 레벨
+
+Defect unlock level
+= 디펙트 해금 레벨
+
+Watcher unlock level
+= 워처 해금 레벨
+
+Ironclad
+= 아이언클래드
+
+The Silent
+= 사일런트
+
+Defect
+= 디펙트
+
+Unlock level
+= 해금 레벨
+
+Cost of the next unlock
+= 다음 해금 비용
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= 게임의 프로필 폴더(1, 2, 3)에 있는 profile.jkr. 통산 기록, 최고 기록, 각 덱의 스테이크별 플레이 횟수와 승리 횟수. 파일에 이미 있는 숫자만 수정하세요. 덱이 한 번도 이기지 못한 스테이크는 파일에 없습니다. 게임이 진행도 합계를 직접 다시 계산하며, Steam 업적은 플레이로 얻는 것이라 여기서는 부여되지 않습니다. 오픈 소스 Balatro 편집기의 파일 설명을 바탕으로 만들었으며 게임에서는 아직 시험하지 않았습니다. 먼저 게임을 닫으세요.
+
+Rounds played
+= 플레이한 라운드
+
+Highest ante
+= 최고 앤티
+
+Hands played
+= 플레이한 핸드
+
+Cards played
+= 플레이한 카드
+
+Cards discarded
+= 버린 카드
+
+Dollars earned
+= 번 달러
+
+Dollars spent in shops
+= 상점에서 쓴 달러
+
+Jokers sold
+= 판매한 조커
+
+Vouchers bought
+= 구매한 바우처
+
+Best runs
+= 최고 기록
+
+Highest round
+= 최고 라운드
+
+Best hand score
+= 최고 핸드 점수
+
+Most money
+= 최다 보유 금액
+
+Boss blind streak
+= 보스 블라인드 연속
+
+Decks
+= 덱
+
+White stake wins
+= 화이트 스테이크 승리
+
+Red stake wins
+= 레드 스테이크 승리
+
+Green stake wins
+= 그린 스테이크 승리
+
+Black stake wins
+= 블랙 스테이크 승리
+
+Blue stake wins
+= 블루 스테이크 승리
+
+Purple stake wins
+= 퍼플 스테이크 승리
+
+Orange stake wins
+= 오렌지 스테이크 승리
+
+Gold stake wins
+= 골드 스테이크 승리
+
+Jokers used
+= 사용한 조커
+
+Consumables used
+= 사용한 소모품
+
+Times used
+= 사용 횟수
+
+Balatro collection
+= Balatro 컬렉션
+
+Badge seen
+= 뱃지 확인함
+
+Unlock and discover everything
+= 모두 해금하고 발견
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= 파일에 나열된 모든 항목을 해금, 발견, 확인함으로 표시합니다. Steam 업적은 플레이로 얻는 것이라 이것으로는 부여되지 않습니다.
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= 체크한 항목은 해금되어 런과 상점에 나올 수 있습니다.
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= 체크한 항목은 발견되어 컬렉션에 물음표 대신 표시됩니다.
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= 체크한 항목은 "새로움" 뱃지를 확인한 것으로 처리되어 뱃지가 사라집니다.
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= 항목은 게임 자체의 ID입니다(j_ 조커, v_ 바우처, b_ 덱, c_ 소모품, tag_ 태그). 파일에 이미 있는 항목만 표시되며, 나머지는 게임이 저장할 때 추가합니다.
+
+# Lua table kind name
+
+Lua table
+= Lua 테이블
+
 Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
 = 레벨은 1부터 {0}까지입니다(게임 버전 1.10부터의 상한). 아이템의 파츠와 수치는 그대로 유지되며, 장착한 아이템은 세이브에 저장된 두 곳 모두 바뀝니다. 복사는 아이템 코드(@Ug…)를 클립보드에 넣습니다. 다른 코드를 칸에 붙여 넣으면 그 아이템으로 바뀝니다. 코드에는 게임이 만들지 않는 장비가 들어 있을 수 있으니 믿을 수 있는 코드만 붙여 넣으세요.
 
@@ -38547,6 +38753,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= 화살과 볼트
+
+Potions and food
+= 물약과 음식
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= 골드와 소지한 각 아이템의 개수를 변경할 수 있습니다. 스킬과 특전은 여기서 변경할 수 없습니다.
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= 캐릭터가 소지한 각 아이템의 개수입니다. 이름이 없는 아이템(무기, 방어구, 책, 모드 아이템)은 게임의 아이템 번호로 표시됩니다. 퀘스트 아이템은 표시되지만 변경할 수 없습니다.
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= 이 세이브에서는 아이템, 골드, 스킬을 읽을 수 없어 여기서 변경할 수 없습니다. 게임 콘솔로 변경할 수 있습니다.
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= 통계와 전역 변수(게임 시간, 날짜 카운터 등)를 편집할 수 있습니다.
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= 레벨은 캐릭터 자체에서 변경됩니다(필요 경험치는 게임이 다시 계산합니다).
+
 Game year
 = 게임 내 연도
 
@@ -38595,3 +38824,58 @@ Skills learned ({0})
 
 The skills this character has learned, as the game names them. They are shown, not changed.
 = 이 캐릭터가 배운 스킬을 게임 속 이름으로 보여 줍니다. 보여 주기만 하고 바꾸지 않습니다.
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= 차고 차량
+
+Vehicle
+= 차량
+
+Primary colour
+= 주 색상
+
+Secondary colour
+= 보조 색상
+
+Horseshoes collected
+= 수집한 말굽
+
+Horseshoes in the world
+= 월드의 말굽
+
+Oysters collected
+= 수집한 굴
+
+Oysters in the world
+= 월드의 굴
+
+Snapshots taken
+= 찍은 사진
+
+Snapshots in the world
+= 월드의 사진
+
+Unique jumps found
+= 찾은 유니크 점프
+
+Unique jumps in the world
+= 월드의 유니크 점프
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 안의 플레이어 폴더에서 가장 최신 번호 파일(동굴에 있으면 Caves). 체력, 허기, 정신력, 체온, 젖은 정도와 주머니 및 착용한 배낭의 각 스택 개수. 텍스트는 그 자리에서 바뀌고 파일의 길이 필드가 다시 기록됩니다. 먼저 서버(또는 게임)를 멈추세요.
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= 이 Terraria 플레이어는 1.4 이전 버전으로 저장되어(파일 버전 {0}) 16진수로 표시됩니다. 현재 게임에서 캐릭터를 불러와 게임이 한 번 저장하게 하면 게임 화면에서 열립니다.
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= 이 Terraria 월드는 1.4 이전 버전으로 저장되어(파일 버전 {0}) 16진수로 표시됩니다. 현재 게임에서 월드를 불러와 게임이 한 번 저장하게 하면 게임 화면에서 열립니다.
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= 이 세이브는 이 컴퓨터의 여유 메모리로 전체를 열기에는 너무 커서 플레이어의 크레딧만 읽고 편집합니다. 파일의 나머지는 그대로 유지됩니다.
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= 블레이드 레벨

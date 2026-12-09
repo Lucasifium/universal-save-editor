@@ -32868,11 +32868,11 @@ Days into the season
 Days left in the season
 = Mevsimde kalan günler
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler. Lua metni yerinde düzenlenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler; bir oyuncunun kendi dosyası: sağlık, açlık, akıl sağlığı, sıcaklık, ıslaklık ve taşınan her yığının adedi. Lua metni yerinde düzenlenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Oyuncuların kendi dosyaları (sağlık, envanter) düzenlenmez ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Bir oyuncunun kendi dosyası (sağlık, envanter) kendi ekranında açılır ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38269,6 +38269,212 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = Bu kayıtta Topluluk Merkezi paket verisi yok, bu yüzden tamamlanacak bir şey yok.
 
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= Çağırma havuzları
+
+Colosseums
+= Kolezyumlar
+
+Unlock base game summoning pools
+= Temel oyunun çağırma havuzlarının kilidini aç
+
+Unlock Land of Shadow summoning pools
+= Gölge Diyarı çağırma havuzlarının kilidini aç
+
+Unlock every colosseum
+= Tüm kolezyumların kilidini aç
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= İşaretli bir çağırma havuzu etkinleşir ve orada yardımcı çağırabilirsiniz. Havuzlar bölgelerinin adıyla anılır; oyun onlara ad vermez.
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= İşaretli bir kolezyum oyuncuya karşı oyuncu savaşları için açılır.
+
+Scadutree Blessing
+= Scadu Ağacı Kutsaması
+
+Revered Spirit Ash Blessing
+= Saygın Ruh Külü Kutsaması
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Shadow of the Erdtree kutsama seviyeleri: Scadu Ağacı en fazla 20, Saygın Ruh Külü en fazla 10. Yalnızca DLC'ye sahipseniz önemlidir.
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= Oyunun preferences klasöründeki STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect veya STSDataWatcher (düz JSON; sayılar metin olarak saklanır). Açılmış en yüksek Yükseliş, galibiyet ve yenilgiler, galibiyet serileri, çıkılan katlar ve oynama süresi. Oyunun belgelenmiş anahtarlarına göre hazırlandı, oyunda henüz denenmedi. Önce oyunu kapatın.
+
+Highest Ascension unlocked
+= Açılmış en yüksek Yükseliş
+
+Ascension
+= Yükseliş
+
+Last Ascension played
+= Son oynanan Yükseliş
+
+Highest floor
+= En yüksek kat
+
+Floors climbed (total)
+= Çıkılan katlar (toplam)
+
+Bosses killed
+= Öldürülen patronlar
+
+Highest score
+= En yüksek puan
+
+Best Daily Climb score
+= En iyi Günlük Tırmanış puanı
+
+Fastest victory (seconds)
+= En hızlı zafer (saniye)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= Oyunun preferences klasöründeki STSUnlockProgress (düz JSON; sayılar metin olarak saklanır). Her karakterin kilit açma seviyesi ile sonraki kilit açılışına kadar ilerleme ve maliyet. Oyunun belgelenmiş anahtarlarına göre hazırlandı, oyunda henüz denenmedi. Önce oyunu kapatın.
+
+Ironclad unlock level
+= Ironclad kilit seviyesi
+
+The Silent unlock level
+= The Silent kilit seviyesi
+
+Defect unlock level
+= Defect kilit seviyesi
+
+Watcher unlock level
+= Watcher kilit seviyesi
+
+Ironclad
+= Ironclad
+
+The Silent
+= The Silent
+
+Defect
+= Defect
+
+Unlock level
+= Kilit seviyesi
+
+Cost of the next unlock
+= Sonraki kilit açılışının maliyeti
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= Oyunun profil klasöründeki (1, 2 veya 3) profile.jkr. Kariyer toplamları, en iyi koşular ve her destenin her bahiste koşuları ile galibiyetleri. Dosyada zaten bulunan sayıları değiştirin; bir destenin hiç kazanmadığı bahis dosyada yoktur. Oyun ilerleme toplamlarını kendisi yeniden sayar ve Steam başarımları oynayarak kazanılır: burada hiçbiri verilmez. Açık kaynaklı Balatro düzenleyicisinin dosya açıklamasına göre hazırlandı, oyunda henüz denenmedi. Önce oyunu kapatın.
+
+Rounds played
+= Oynanan turlar
+
+Highest ante
+= En yüksek ante
+
+Hands played
+= Oynanan eller
+
+Cards played
+= Oynanan kartlar
+
+Cards discarded
+= Atılan kartlar
+
+Dollars earned
+= Kazanılan dolar
+
+Dollars spent in shops
+= Mağazalarda harcanan dolar
+
+Jokers sold
+= Satılan jokerler
+
+Vouchers bought
+= Satın alınan kuponlar
+
+Best runs
+= En iyi koşular
+
+Highest round
+= En yüksek tur
+
+Best hand score
+= En iyi el puanı
+
+Most money
+= En çok para
+
+Boss blind streak
+= Patron blind serisi
+
+Decks
+= Desteler
+
+White stake wins
+= Beyaz bahis galibiyetleri
+
+Red stake wins
+= Kırmızı bahis galibiyetleri
+
+Green stake wins
+= Yeşil bahis galibiyetleri
+
+Black stake wins
+= Siyah bahis galibiyetleri
+
+Blue stake wins
+= Mavi bahis galibiyetleri
+
+Purple stake wins
+= Mor bahis galibiyetleri
+
+Orange stake wins
+= Turuncu bahis galibiyetleri
+
+Gold stake wins
+= Altın bahis galibiyetleri
+
+Jokers used
+= Kullanılan jokerler
+
+Consumables used
+= Kullanılan sarf malzemeleri
+
+Times used
+= Kullanım sayısı
+
+Balatro collection
+= Balatro koleksiyonu
+
+Badge seen
+= Rozet görüldü
+
+Unlock and discover everything
+= Her şeyin kilidini aç ve keşfet
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= Dosyada listelenen her girişi kilidi açılmış, keşfedilmiş ve görülmüş olarak işaretler. Oyunun Steam başarımları oynayarak kazanılır ve bununla verilmez.
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= İşaretli bir giriş açılmıştır; koşularda ve mağazada çıkabilir.
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= İşaretli bir giriş keşfedilmiştir; koleksiyonda soru işareti yerine görünür.
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= İşaretli bir girişin "yeni" rozeti görülmüştür; rozet kaybolur.
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= Girişler oyunun kendi kimlikleridir (j_ jokerler, v_ kuponlar, b_ desteler, c_ sarf malzemeleri, tag_ etiketler). Yalnızca dosyada zaten bulunan girişler listelenir; kalanını oyun kaydederken ekler.
+
+# Lua table kind name
+
+Lua table
+= Lua tablosu
+
 Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
 = Seviye 1 ile {0} arasındadır (oyun sürümü 1.10'dan beri üst sınır); eşyanın parçaları ve değerleri olduğu gibi kalır, kuşanılmış bir eşya kaydın onu tuttuğu iki yerde de değişir. Kopyala, eşyanın kodunu (@Ug…) panoya koyar; yuvaya başka bir eşya koymak için kutuya o eşyanın kodunu yapıştırın. Bir kod oyunun yapmayacağı teçhizat içerebilir, bu yüzden yalnızca güvendiğiniz kodları yapıştırın.
 
@@ -38545,6 +38751,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= Oklar ve cıvatalar
+
+Potions and food
+= İksirler ve yiyecek
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= Altın ve taşınan her eşyanın adedi değiştirilebilir. Beceriler ve yetenekler burada değiştirilemez.
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= Karakterin her eşyadan kaç tane taşıdığı. Adı olmayan eşyalar (silahlar, zırhlar, kitaplar, mod eşyaları) oyunun eşya numarasıyla gösterilir. Görev eşyaları gösterilir ama değiştirilemez.
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= Bu kayıtta eşyalar, altın ve beceriler okunamıyor, bu yüzden burada değiştirilemez; oyunun konsolu bunları değiştirebilir.
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= İstatistikler ve genel değişkenler (oyun zamanı, gün sayaçları…) düzenlenebilir.
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= Seviye karakterin kendisinde değiştirilir (oyun gereken deneyimi yeniden hesaplar).
+
 Game year
 = Oyun yılı
 
@@ -38593,3 +38822,58 @@ Skills learned ({0})
 
 The skills this character has learned, as the game names them. They are shown, not changed.
 = Bu karakterin öğrendiği beceriler, oyunun verdiği adlarla. Gösterilir, değiştirilmez.
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= Garaj araçları
+
+Vehicle
+= Araç
+
+Primary colour
+= Ana renk
+
+Secondary colour
+= İkinci renk
+
+Horseshoes collected
+= Toplanan nal
+
+Horseshoes in the world
+= Dünyadaki nallar
+
+Oysters collected
+= Toplanan istiridye
+
+Oysters in the world
+= Dünyadaki istiridyeler
+
+Snapshots taken
+= Çekilen fotoğraflar
+
+Snapshots in the world
+= Dünyadaki fotoğraflar
+
+Unique jumps found
+= Bulunan özel atlayışlar
+
+Unique jumps in the world
+= Dünyadaki özel atlayışlar
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içinde bir oyuncunun klasöründeki en yeni numaralı dosya (oyuncu mağaralardaysa Caves). Sağlık, açlık, akıl sağlığı, sıcaklık ve ıslaklık ile ceplerdeki ve giyilen sırt çantasındaki her yığının adedi. Metin yerinde değiştirilir ve dosyanın uzunluk alanı yeniden yazılır. Önce sunucuyu (veya oyunu) durdurun.
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= Bu Terraria oyuncusu 1.4'ten eski bir sürümle kaydedilmiş (dosya sürümü {0}), bu yüzden onaltılık olarak gösteriliyor. Karakteri güncel oyunda yükleyin ve oyunun onu bir kez kaydetmesine izin verin; ardından oyun ekranında açılır.
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= Bu Terraria dünyası 1.4'ten eski bir sürümle kaydedilmiş (dosya sürümü {0}), bu yüzden onaltılık olarak gösteriliyor. Dünyayı güncel oyunda yükleyin ve oyunun onu bir kez kaydetmesine izin verin; ardından oyun ekranında açılır.
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= Bu kayıt, bu bilgisayardaki boş bellekle tamamen açılamayacak kadar büyük; bu yüzden yalnızca oyuncunun kredileri okunur ve düzenlenir, dosyanın geri kalanı olduğu gibi korunur.
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= Bıçak seviyesi
