@@ -39141,3 +39141,6 @@ Holotapes
 Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
 = 可以修改瓶盖和每种普通携带物品的数量；带改装、耐久或自定名称的物品、钥匙和全息磁带只显示。物品数量尚未在游戏中试过。SPECIAL 和特技无法在此修改。
 
+How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
+= 角色携带的每种物品的数量。没有名称的物品(护甲、服装、武器改装件、模组物品)以游戏内物品编号显示。带改装、耐久或自定名称的物品、钥匙和全息磁带会显示但无法修改。
+
