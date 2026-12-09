@@ -38777,3 +38777,41 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = bu programın onu okuma izni yok (dosya izinlerini denetleyin ya da onu kullanan oyunu veya programı kapatın)
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= Garaj araçları
+
+Vehicle
+= Araç
+
+Primary colour
+= Ana renk
+
+Secondary colour
+= İkinci renk
+
+Horseshoes collected
+= Toplanan nal
+
+Horseshoes in the world
+= Dünyadaki nallar
+
+Oysters collected
+= Toplanan istiridye
+
+Oysters in the world
+= Dünyadaki istiridyeler
+
+Snapshots taken
+= Çekilen fotoğraflar
+
+Snapshots in the world
+= Dünyadaki fotoğraflar
+
+Unique jumps found
+= Bulunan özel atlayışlar
+
+Unique jumps in the world
+= Dünyadaki özel atlayışlar

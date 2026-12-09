@@ -38779,3 +38779,41 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = ten program nie ma uprawnień do jego odczytu (sprawdź uprawnienia pliku albo zamknij grę lub program, który go używa)
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= Pojazdy w garażach
+
+Vehicle
+= Pojazd
+
+Primary colour
+= Kolor główny
+
+Secondary colour
+= Kolor dodatkowy
+
+Horseshoes collected
+= Zebrane podkowy
+
+Horseshoes in the world
+= Podkowy na świecie
+
+Oysters collected
+= Zebrane ostrygi
+
+Oysters in the world
+= Ostrygi na świecie
+
+Snapshots taken
+= Zrobione zdjęcia
+
+Snapshots in the world
+= Zdjęcia na świecie
+
+Unique jumps found
+= Znalezione skoki
+
+Unique jumps in the world
+= Skoki na świecie

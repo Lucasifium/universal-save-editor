@@ -38858,3 +38858,41 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = このプログラムには読み取る権限がありません（ファイルのアクセス権を確認するか、使用中のゲームやプログラムを閉じてください）
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= ガレージの車
+
+Vehicle
+= 車種
+
+Primary colour
+= メインカラー
+
+Secondary colour
+= サブカラー
+
+Horseshoes collected
+= 集めた蹄鉄
+
+Horseshoes in the world
+= 世界の蹄鉄の数
+
+Oysters collected
+= 集めた牡蠣
+
+Oysters in the world
+= 世界の牡蠣の数
+
+Snapshots taken
+= 撮影した写真
+
+Snapshots in the world
+= 世界の撮影ポイント数
+
+Unique jumps found
+= 見つけたユニークジャンプ
+
+Unique jumps in the world
+= 世界のユニークジャンプ数
