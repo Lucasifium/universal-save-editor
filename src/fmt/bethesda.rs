@@ -325,6 +325,8 @@ enum Field {
     Caps { at: usize, others: i32 },
     /// A whole number kept as a float in the player's change form (Fallout 4 S.P.E.C.I.A.L.).
     Special { at: usize },
+    /// A Fallout 4 magazine perk's rank byte (issues read), 1 to the magazine's issue count.
+    PerkRank { at: usize, max: u8 },
 }
 
 /// The player's reference change form, unpacked.
@@ -377,6 +379,13 @@ impl Backend for BethBackend {
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
                     continue;
                 }
+                Field::PerkRank { at, max } => {
+                    let n = crate::tree::int_in(v, 1, i128::from(max), "Issues read")? as u8;
+                    let p = self.player.as_ref().ok_or("no perk list")?;
+                    let data = player.get_or_insert_with(|| p.data.clone());
+                    data[at] = n;
+                    continue;
+                }
                 Field::I32(at) => (at, (crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value")? as i32).to_le_bytes()),
                 Field::F32(at) => (at, (v.as_f64().ok_or("expected a number")? as f32).to_le_bytes()),
                 Field::Level { body_at, header_at } => {
@@ -409,6 +418,7 @@ impl Backend for BethBackend {
             Field::Caps { others, .. } => crate::tree::int_in(v, i128::from(others), i32::MAX as i128, "Caps").map(|_| ()),
             Field::Count { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "The count").map(|_| ()),
             Field::Special { .. } => crate::tree::int_in(v, 1, 100, "This value").map(|_| ()),
+            Field::PerkRank { max, .. } => crate::tree::int_in(v, 1, i128::from(max), "Issues read").map(|_| ()),
             Field::I32(_) => crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value").map(|_| ()),
             Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| "expected a number".into()),
         }
@@ -661,6 +671,75 @@ fn fallout4_items() -> &'static HashMap<(&'static str, u32), (&'static str, &'st
     })
 }
 
+/// Fallout 4 base-game perks: form id to (name, rank, group). The rank is the rank this
+/// form gives for a perk of the S.P.E.C.I.A.L. chart, and the number of issues for a
+/// magazine whose issues all raise one perk. Facts from the Fallout wiki's perk tables.
+fn fallout4_perks() -> &'static HashMap<u32, (&'static str, u8, &'static str)> {
+    static T: std::sync::OnceLock<HashMap<u32, (&'static str, u8, &'static str)>> = std::sync::OnceLock::new();
+    T.get_or_init(|| {
+        include_str!("data/fallout4_perks.tsv")
+            .lines()
+            .filter_map(|l| {
+                let mut c = l.split('\t');
+                let id = u32::from_str_radix(c.next()?, 16).ok()?;
+                let (name, rank, group) = (c.next()?, c.next()?, c.next()?);
+                Some((id, (name, rank.parse().unwrap_or(0), group)))
+            })
+            .collect()
+    })
+}
+
+/// The player's Fallout 4 perks by group ("Perks", "Magazines", "Bobbleheads",
+/// "Companions"): name to rank. Only base-game perks are named; add-on and hidden ones are
+/// left out. `None` unless each ranked perk holds every rank up to its highest one and no
+/// magazine count is above its issues, the check that the list was read right. Magazines
+/// whose issues all raise one perk get an editable field.
+fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String, usize>, fields: &mut Vec<Field>) -> Option<Map<String, Value>> {
+    let table = fallout4_perks();
+    let named = |p: [u8; 3]| item_form(p, ids).and_then(|f| table.get(&f));
+    let list = achr::fallout4_perks(data, |p| named(p).is_some())?;
+    let mut ranks: HashMap<&str, Vec<u8>> = HashMap::new();
+    let mut groups: std::collections::BTreeMap<&str, Map<String, Value>> = Default::default();
+    let mut new_fields = Vec::new();
+    for e in &list {
+        let Some(&(name, rank, group)) = named(e.perk) else { continue };
+        if group == "Perks" {
+            if e.rank != 1 || rank == 0 {
+                return None;
+            }
+            ranks.entry(name).or_default().push(rank);
+            continue;
+        }
+        if rank > 0 && e.rank > rank {
+            return None;
+        }
+        let map = groups.entry(group).or_default();
+        if map.contains_key(name) {
+            continue;
+        }
+        if rank > 1 {
+            new_fields.push((format!("/Perks/{group}/{}", crate::tree::esc(name)), Field::PerkRank { at: e.rank_at, max: rank }));
+        }
+        map.insert(name.into(), Value::from(e.rank));
+    }
+    for (name, mut r) in ranks {
+        r.sort_unstable();
+        r.dedup();
+        if r.iter().copied().ne(1..=r.len() as u8) {
+            return None;
+        }
+        groups.entry("Perks").or_default().insert(name.into(), Value::from(r.len()));
+    }
+    if groups.is_empty() {
+        return None;
+    }
+    for (path, f) in new_fields {
+        editable.insert(path, fields.len());
+        fields.push(f);
+    }
+    Some(groups.into_iter().map(|(g, m)| (g.to_string(), Value::Object(m))).collect())
+}
+
 /// How many of a base-game item Skyrim's player character starts with. The save stores
 /// each count as the difference from this starting kit (so a new character who lost the
 /// kit in the opening shows them as negative numbers). Worked out from public saves: the
@@ -818,6 +897,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut player = player_form(&body, table);
     let mut fo4_list = false;
     let mut special_map: Option<Map<String, Value>> = None;
+    let mut perk_map: Option<Map<String, Value>> = None;
     match player.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false)) {
         Some(Ok(Some(stacks))) if c.game == Game::Skyrim && !enderal => {
             let ids = form_ids(&body, table);
@@ -913,7 +993,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     special_map = Some(map);
                 }
             }
-            if gold.is_some() || fo4_list || special_map.is_some() {
+            // Perks: named base-game ones, with the check that every rank is there.
+            perk_map = form.as_ref().and_then(|p| fallout4_perk_groups(&p.data, &ids, &mut editable, &mut fields));
+            if gold.is_some() || fo4_list || special_map.is_some() || perk_map.is_some() {
                 player = form;
             }
         }
@@ -929,6 +1011,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     if let Some(m) = special_map.clone() {
         root.insert("S.P.E.C.I.A.L.".into(), Value::Object(m));
+    }
+    if let Some(m) = perk_map.clone() {
+        root.insert("Perks".into(), Value::Object(m));
     }
     root.insert("Game time".into(), Value::Object(time));
     root.insert("Misc stats".into(), Value::Object(stats));
@@ -1237,6 +1322,17 @@ mod tests {
                 println!("   special {}", serde_json::to_string(&m).unwrap());
                 let mut edited = doc.clone();
                 edited.set("/S.P.E.C.I.A.L./Luck", Value::from(if m["Luck"] == 9 { 8 } else { 9 })).unwrap();
+                let again = parse(&edited.to_bytes().unwrap()).unwrap();
+                assert_eq!(again.view, edited.view, "{}", p.display());
+            }
+            if let Some(m) = doc.view.get("Perks").and_then(Value::as_object).cloned() {
+                let counts: Vec<String> = m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();
+                let paths: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Perks/")).cloned().collect();
+                println!("   perks: {} | {} editable", counts.join(", "), paths.len());
+                let mut edited = doc.clone();
+                for k in &paths {
+                    edited.set(k, Value::from(1)).unwrap();
+                }
                 let again = parse(&edited.to_bytes().unwrap()).unwrap();
                 assert_eq!(again.view, edited.view, "{}", p.display());
             }

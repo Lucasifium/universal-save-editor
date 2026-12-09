@@ -435,6 +435,52 @@ pub fn fallout4_special(d: &[u8]) -> Option<([usize; 7], f32)> {
     found
 }
 
+/// One entry of Fallout 4's perk list: the perk's reference id, its rank (1 for each rank
+/// of a ranked perk, which has a form of its own; the number of issues read for a magazine
+/// perk) and where that rank byte is in the form's data.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Perk4 {
+    pub perk: [u8; 3],
+    pub rank: u8,
+    pub rank_at: usize,
+}
+
+/// Fallout 4's perk list in the player's form, worked out from public saves: a counted run
+/// of (reference id, one rank byte), followed at once by a counted run of reference ids that
+/// names only perks of the first run. `known` says whether a reference id is a perk the
+/// caller knows; at least half the first run must be known ones. The one place in the form
+/// that reads this way is the list; none or more than one means nothing is offered.
+pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<Vec<Perk4>> {
+    let mut found = None;
+    for at in 0..d.len() {
+        let mut r = R { d, i: at };
+        let Ok(n) = r.vsval() else { continue };
+        if !(3..=2048).contains(&n) {
+            continue;
+        }
+        let start = r.i;
+        let Some(list) = d.get(start..start + n as usize * 4) else { continue };
+        if list.chunks(4).any(|e| e[0] >> 6 >= 2 || !(1..=10).contains(&e[3])) {
+            continue;
+        }
+        let ids: Vec<[u8; 3]> = list.chunks(4).map(|e| [e[0], e[1], e[2]]).collect();
+        if ids.iter().filter(|&&p| known(p)).count() * 2 < ids.len() {
+            continue;
+        }
+        let mut r = R { d, i: start + n as usize * 4 };
+        let Ok(m) = r.vsval() else { continue };
+        let Some(second) = d.get(r.i..r.i + m as usize * 3) else { continue };
+        if m == 0 || second.chunks(3).any(|e| !ids.contains(&[e[0], e[1], e[2]])) {
+            continue;
+        }
+        if found.is_some() {
+            return None;
+        }
+        found = Some(list.chunks(4).enumerate().map(|(k, e)| Perk4 { perk: [e[0], e[1], e[2]], rank: e[3], rank_at: start + k * 4 + 3 }).collect());
+    }
+    found
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -465,6 +511,28 @@ mod tests {
         let mut no_xp = d.clone();
         no_xp[6 + 7 * 7 + 2] = 0x50;
         assert!(fallout4_special(&no_xp).is_none());
+    }
+
+    #[test]
+    fn fallout4_perk_list_is_followed_by_its_own_ids() {
+        let known = |p: [u8; 3]| p[0] == 0x41;
+        // 3 perks (ranks 1, 1, 4), then 2 of them again, then other data.
+        let mut d = vec![9u8, 9];
+        d.extend_from_slice(&[3 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x00, 0, 7, 4]);
+        d.extend_from_slice(&[2 << 2, 0x41, 0, 1, 0x00, 0, 7, 0x55]);
+        let list = fallout4_perks(&d, known).unwrap();
+        assert_eq!(list.len(), 3);
+        assert_eq!((list[2].perk, list[2].rank, list[2].rank_at), ([0, 0, 7], 4, 14));
+        // The second run naming a perk that isn't in the first: not the list.
+        let mut other = d.clone();
+        other[19] = 9;
+        assert!(fallout4_perks(&other, known).is_none());
+        // Mostly unknown ids: not the list.
+        assert!(fallout4_perks(&d, |p| p == [0x41, 0, 1]).is_none());
+        // Two places that read as the list: nothing.
+        let mut twice = d.clone();
+        twice.extend_from_slice(&d);
+        assert!(fallout4_perks(&twice, known).is_none());
     }
 
     #[test]
