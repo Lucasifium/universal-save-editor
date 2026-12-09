@@ -41,7 +41,7 @@
 <ul>
 <li>Decrypted (the key comes from the Steam id in the save's folder, or Epic's) and encrypted again with its CRC and MD5</li>
 <li>Munny (with the earned and spent totals kept in step), level, EXP, the bonus stats, Sora, Donald and Goofy's HP and MP, every synthesis material with a <em>Max crafting materials</em> button, and the items already held</li>
-</ul><p>Checked against the reference editor's test vectors; not yet tried on a real save.</p></div>
+</ul><p>Checked against the reference editor's test vectors and on a public real save (opens, edits and writes back); not yet tried in the game.</p></div>
 <figure class="gshot"><a href="../shots/kingdom-hearts-iii-2000.webp"><img src="../shots/kingdom-hearts-iii-1200.webp" srcset="../shots/kingdom-hearts-iii-640.webp 640w, ../shots/kingdom-hearts-iii-1200.webp 1200w, ../shots/kingdom-hearts-iii-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="1647" alt="Kingdom Hearts III save editor screen with a save open: munny, level, exp, the bonus stats, sora, donald and goofy's hp" loading="lazy" decoding="async"></a><figcaption>The Kingdom Hearts III screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Kingdom Hearts III keeps its saves</h2>
 <div class="card"><p>Folder: <code>Documents\KINGDOM HEARTS III\Steam\&lt;Steam id&gt;\SaveGames\kh3sv2\data (Epic: …\Epic Games Store\1638\…)</code></p><p>Files: <code>KHIII_slot0.bin …</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Kingdom Hearts III, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -56,7 +56,7 @@
 <h3>Where is the Kingdom Hearts III save file?</h3>
 <p>Usually in <code>Documents\KINGDOM HEARTS III\Steam\&lt;Steam id&gt;\SaveGames\kh3sv2\data (Epic: …\Epic Games Store\1638\…)</code>, in files named <code>KHIII_slot0.bin …</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Kingdom Hearts III.</p>
 <h3>Will Kingdom Hearts III still load an edited save?</h3>
-<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
+<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Kingdom Hearts III saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Kingdom Hearts III save in the browser?</h3>

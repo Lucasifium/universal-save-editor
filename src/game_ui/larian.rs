@@ -80,6 +80,7 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     });
+    abilities_and_talents(ui, cx, &base, t);
     let piles = keys(cx, &at("Gold"));
     panel(ui, "Gold", |ui| {
         if piles.is_empty() {
@@ -111,6 +112,56 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
     add_items(ui, cx, tr("Every kind of item found in an inventory in this save can be added, as a copy of one the game made. Items go into the chosen character's bag when you save; where they already carry a stack of the same item, that stack grows instead. Keys, containers and story items aren't offered. Keep a backup: this hasn't been tried in the game yet."));
 }
 
+
+/// Original Sin 2's combat and civil abilities, talents and learned skills of one character
+/// (the first game's saves have none of these).
+fn abilities_and_talents(ui: &mut Ui, cx: &mut GameCtx, base: &str, t: usize) {
+    use crate::fmt::larian::{CIVIL_ABILITIES, COMBAT_ABILITIES, TALENTS};
+    let group = |g: &str| format!("{base}/{g}");
+    if cx.get(&group("Combat abilities")).is_some() || cx.get(&group("Civil abilities")).is_some() {
+        panel(ui, "Abilities", |ui| {
+            columns(ui, 300.0, 2, |ui, col| {
+                let (title, list): (&str, &[(usize, &str)]) = if col == 0 { ("Combat abilities", &COMBAT_ABILITIES) } else { ("Civil abilities", &CIVIL_ABILITIES) };
+                ui.label(RichText::new(if col == 0 { tr("Combat abilities") } else { tr("Civil abilities") }).strong());
+                super::row_grid(ui, ("dos2_abilities", t, col), [14.0, 6.0], 120.0).show(ui, |ui| {
+                    for (_, name) in list {
+                        cx.grid_row(ui, name, &format!("{}/{}", group(title), esc(name)), 80.0);
+                    }
+                });
+            });
+            ui.weak(tr("Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character."));
+        });
+    }
+    let talents: Vec<&str> = TALENTS.iter().map(|(_, n)| *n).filter(|n| cx.get(&format!("{}/{}", group("Talents"), esc(n))).is_some()).collect();
+    if !talents.is_empty() {
+        let on = talents.iter().filter(|n| cx.flag(&format!("{}/{}", group("Talents"), esc(n)))).count();
+        panel(ui, &trf("Talents ({0} of {1})", &[&on, &talents.len()]), |ui| {
+            super::row_columns(ui, 200.0, talents.len(), |ui, range, _| {
+                for n in &talents[range] {
+                    let p = format!("{}/{}", group("Talents"), esc(n));
+                    let mut v = cx.flag(&p);
+                    let mut text = RichText::new(*n);
+                    if cx.modified(&p) {
+                        text = text.color(theme_fg(ui, crate::theme::MODIFIED));
+                    }
+                    let r = crate::widgets::square(ui, |ui| ui.add_enabled(cx.can_edit(&p), egui::Checkbox::new(&mut v, text)));
+                    super::find_mark(ui, r.rect, n);
+                    if r.changed() {
+                        cx.set(&p, Value::from(i64::from(v)));
+                    }
+                }
+            });
+            ui.weak(tr("Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are."));
+        });
+    }
+    if let Some(Value::Array(skills)) = cx.get(&group("Skills")) {
+        let names: Vec<String> = skills.iter().filter_map(|v| v.as_str().map(str::to_string)).collect();
+        panel(ui, &trf("Skills learned ({0})", &[&names.len()]), |ui| {
+            ui.add(egui::Label::new(names.join("  \u{00B7}  ")).wrap());
+            ui.weak(tr("The skills this character has learned, as the game names them. They are shown, not changed."));
+        });
+    }
+}
 
 /// "Add items": who gets them, and an amount per item kind (see `fmt::larian_add` and
 /// `fmt::bg3_add`), with `hint` under the list.
