@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- X Rebirth: saves no longer open on the X4 screen (X4 saves are told apart by their game id)
 - Fixed saves that were refused as "didn't read back identically" after an edit: item stack counts in Star Wars: KOTOR and Neverwinter Nights saves, and the CHAPTER value in Planescape: Torment and Infinity Engine saves (a second copy shown beside the edited value went stale). Checked on public saves
 - Fallout 3 and Fallout: New Vegas: an Inventory panel lists everything the character carries by name (about 3,000 items named across both games and their add-ons, the rest by item number), in tabs; the count of plain stacks (ammo, Stimpaks, food, chems, junk) can be changed, while stacks with a condition and keys are shown only. Checked on 7 public saves, not yet tried in the game
 - Persona 5 Royal: new Confidants and social stats page (the five social stats, and the rank of every Confidant met so far; ranks the story raises are shown only) and Items page (the count of every item by name in nine lists, up to 99; outfits owned or not; key items shown only). Checked on public saves, not yet tried in the game
