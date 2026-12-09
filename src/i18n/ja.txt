@@ -39138,3 +39138,9 @@ World's game mode
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = 変更できるのは各スタックの個数だけで、空のスロットは空のままです。ほとんどのスタックは64個まで、一部(卵、雪玉、エンダーパール、看板)は16個、道具と防具は1個です。保存すると.mcworld内のワールドのデータベースが書き直されます。編集した.mcworldをゲームにインポートしてください。ゲーム内では未確認です。
 
+Holotapes
+= ホロテープ
+
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
+= キャップと、通常の所持アイテムそれぞれの数を変更できます。改造・状態・固有の名前があるアイテム、鍵、ホロテープは表示のみです。アイテム数の変更はまだゲーム内で試していません。SPECIALとパークはここでは変更できません。
+

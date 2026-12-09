@@ -39058,3 +39058,9 @@ World's game mode
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = Można zmienić tylko liczbę w każdym stosie; puste miejsca zostają puste. Większość stosów mieści do 64, niektóre (jajka, śnieżki, perły Kresu, tabliczki) 16, a narzędzia i zbroje 1. Przy zapisie baza danych świata jest zapisywana na nowo w pliku .mcworld; zaimportuj edytowany .mcworld do gry. Jeszcze nie sprawdzone w grze.
 
+Holotapes
+= Holotaśmy
+
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
+= Można zmienić kapsle i liczbę każdego zwykłego noszonego przedmiotu; przedmioty z modyfikacjami, stanem lub własną nazwą, klucze i holotaśmy są tylko wyświetlane. Liczby przedmiotów nie zostały jeszcze wypróbowane w grze. S.P.E.C.I.A.L. i perków nie można tu zmienić.
+

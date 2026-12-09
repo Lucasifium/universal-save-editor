@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fallout 4: an Items panel lists everything the character carries by name (about 1,350 items named across the game and its add-ons, the rest by item number), in tabs for junk, ammo, weapons, aid, misc, holotapes and keys; the count of plain stacks can be changed, while items with mods, condition or a name of their own, keys and holotapes are shown only. The list is only offered when it reads to its end and agrees with the caps. Checked on 8 public saves, not yet tried in the game
 - Minecraft Bedrock Edition: an exported world (`.mcworld`) opens on the local player, with level, health and hunger shown and the count of each existing stack in the inventory and ender chest editable. The player is read from and written to the world's database inside the file (all other entries and database keys are kept), and the new file is read back before it is saved; level.dat in the same file opens on the world screen. Checked on public worlds from Bedrock 1.16 to 1.20, not yet tried in the game
 - X Rebirth: saves no longer open on the X4 screen (X4 saves are told apart by their game id)
 - Fixed saves that were refused as "didn't read back identically" after an edit: item stack counts in Star Wars: KOTOR and Neverwinter Nights saves, and the CHAPTER value in Planescape: Torment and Infinity Engine saves (a second copy shown beside the edited value went stale). Checked on public saves
