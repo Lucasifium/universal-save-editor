@@ -32718,8 +32718,8 @@ Roster size
 = Birlik boyutu
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= Oyun ekranı: bilim puanları ile ılıman mevsimlerin, kuraklıkların ve kötü gelgitlerin uzunluğu. .timber zip dosyası açılır ve geri kalanı korunarak yeniden paketlenir. Yalnızca hazırlanmış dosyalarda denendi (herkese açık bir yerleşim kaydı bulunamadı), henüz oyunda denenmedi
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= Oyun ekranı: bilim puanları ile ılıman mevsimlerin, kuraklıkların ve kötü gelgitlerin uzunluğu. .timber zip dosyası açılır ve geri kalanı korunarak yeniden paketlenir. 2021'den iki herkese açık yerleşim kaydında açılıp geri yazıldı (oyunun güncel sürümüne ait kayıt bulunamadı), henüz oyunda denenmedi
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement> içinden <settlement>.timber (bir zip; world.json düzenlenir, geri kalanı korunur). Bilim puanları ve mevsim uzunlukları gün olarak. Depolar, kunduzlar ve harita Ağaç'ta kalır. Aslını saklayın: oyun güncellemesinden sonra kayıt yüklenmeyebilir. Önce oyunu kapatın.
