@@ -179,12 +179,18 @@ fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Vec<Stac
         extra(&mut c)?;
     }
     let n = c.count()?;
+    if n > 20_000 {
+        return None;
+    }
     let mut out = Vec::with_capacity(n.min(4096));
     for _ in 0..n {
         let form = resolve(c.take(3)?.try_into().ok()?, fids);
         let count_at = c.o;
         let count = i32::from_le_bytes(c.take(4)?.try_into().ok()?);
         let lists = c.count()?;
+        if !(-1_000_000..=10_000_000).contains(&count) || lists > 20_000 {
+            return None;
+        }
         for _ in 0..lists {
             for _ in 0..c.count()? {
                 extra(&mut c)?;
@@ -337,7 +343,21 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
     // a stack with condition or other data on it is shown only. The Pip-Boy and its glove
     // (count 0: the save holds the difference from what the character starts with) and
     // the caps above are left out.
-    if let Some(stacks) = inventory(d, player.at + from, player.at + player.len, &fids) {
+    // The list is only trusted when it agrees with the caps found above: the same place,
+    // or no caps in either.
+    let caps_at = match hits[..] {
+        [i] => Some(player.at + i + 4),
+        _ => None,
+    };
+    let agrees = |stacks: &Vec<Stack>| {
+        let mut caps = stacks.iter().filter(|s| s.form == CAPS);
+        match (caps.next(), caps.next()) {
+            (Some(c), None) => caps_at == Some(c.count_at),
+            (None, _) => hits.is_empty(),
+            _ => false,
+        }
+    };
+    if let Some(stacks) = inventory(d, player.at + from, player.at + player.len, &fids).filter(agrees) {
         let names = item_names(fnv);
         let mut used = std::collections::HashSet::new();
         for s in stacks.iter().filter(|s| s.count > 0 && s.form != CAPS) {
@@ -347,9 +367,13 @@ fn parse_inner(d: &[u8]) -> Option<TreeDoc> {
                 Some((n, t)) => (n.to_string(), t),
                 None => (format!("Item {:08X}", s.form), "Other"),
             };
-            if !used.insert((tab, name.clone())) {
-                name = format!("{name} ({:08X})", s.form);
-                used.insert((tab, name.clone()));
+            // Each row needs its own name: a second stack of an item adds the item number,
+            // any further one a running number.
+            let plain_name = name.clone();
+            let mut n = 1;
+            while !used.insert((tab, name.clone())) {
+                n += 1;
+                name = if n == 2 { format!("{plain_name} ({:08X})", s.form) } else { format!("{plain_name} ({:08X}, {n})", s.form) };
             }
             let path = ["Items", tab, &name];
             if s.plain && tab != "Keys" {
