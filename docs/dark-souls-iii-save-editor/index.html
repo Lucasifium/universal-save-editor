@@ -57,7 +57,7 @@
 <li>Elden Ring also edits the character name, New Game+ cycle and the Scadutree and Revered Spirit Ash blessing levels, and ticks Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums (base game and Shadow of the Erdtree; summoning pools are named by area because the game gives them no names)</li>
 <li>Dark Souls III edits the character name and New Game+ cycle, and ticks bonfire areas and bosses (base game and DLC)</li>
 <li>Dark Souls III saves from early 2017 patches open for Value search only</li>
-</ul><p>On an Elden Ring slot whose storage box count doesn't add up (seen in some late-patch saves) the graces, bosses and other ticks still work, but the storage grid is hidden and gear can't be added. Elden Ring checked on public saves that include Shadow of the Erdtree (save slot versions 131 to 250).</p></div>
+</ul><p>On an Elden Ring slot whose storage box count doesn't add up (seen in some late-patch saves) the graces, bosses and other ticks still work, but the storage grid is hidden and gear can't be added. Elden Ring checked on public saves that include Shadow of the Erdtree (save slot versions 131 to 250); the summoning pool and colosseum ticks follow another editor's flag list and were not confirmed on a save that has them; the blessing levels were read on one such save; not yet tried in the game.</p></div>
 <figure class="gshot"><a href="../shots/dark-souls-iii-2000.webp"><img src="../shots/dark-souls-iii-1200.webp" srcset="../shots/dark-souls-iii-640.webp 640w, ../shots/dark-souls-iii-1200.webp 1200w, ../shots/dark-souls-iii-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="1270" alt="Dark Souls III save editor screen with a save open: name, class and level, currency, attribute bars, hp / fp" loading="lazy" decoding="async"></a><figcaption>The Dark Souls III screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Dark Souls III keeps its saves</h2>
 <div class="card"><p>Folder: <code>%APPDATA%\DarkSoulsIII\&lt;Steam id&gt;</code></p><p>Files: <code>DS30000.sl2</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Dark Souls III, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -72,7 +72,7 @@
 <h3>Where is the Dark Souls III save file?</h3>
 <p>Usually in <code>%APPDATA%\DarkSoulsIII\&lt;Steam id&gt;</code>, in files named <code>DS30000.sl2</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Dark Souls III.</p>
 <h3>Will Dark Souls III still load an edited save?</h3>
-<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
+<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Dark Souls III saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Dark Souls III save in the browser?</h3>
