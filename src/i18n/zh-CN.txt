@@ -27590,8 +27590,8 @@ Game screen: each party member's experience, vitality, gold and item stack sizes
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save, not yet tried in the game
 = 游戏界面：每位队伍成员的等级、HP、MP、属性和经验，以及每个背包中的物品数量（不超过各物品的上限）。加密的存档会被打开，并保持其 CRC 正确。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: each player character's experience, vitality, attributes, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
-= 游戏界面：每个玩家角色的经验、体力、属性、未分配点数和金币，以及每件携带物品的堆叠数量，并可向角色背包中添加物品（存档中任一物品栏里出现过的种类均可）；保存时连同存档包校验和重新打包。尚未在游戏中测试
+Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
+= 游戏界面：每个玩家角色的经验、体力、属性、技能、天赋、已学技能、未分配点数和金币，以及每件携带物品的堆叠数量，并可向角色背包中添加物品（存档中任一物品栏里出现过的种类均可）；保存时连同存档包校验和重新打包。尚未在游戏中测试
 
 Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
 = 游戏界面：每位玩家的元素资源和剩余法力，以及战役的点数和天数。已在公开存档上检查，尚未在游戏中测试
@@ -33115,8 +33115,8 @@ Anomaly Research level
 Anomaly Research points
 = 傀异研究点数
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin（自动存档）或 data0NNSlot.bin，位于 Steam\userdata\<account>\2050650\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。比塞塔、尖晶石和手提箱中各物品的数量。不列出武器。请先关闭游戏，并为该游戏关闭 Steam 云。
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= Steam\userdata\<account>\2050650\remote\win64_save 中的 data000.bin（自动存档）或 data0NNSlot.bin（用你的 Steam 账户打开，保存时重新加密）。比塞塔、尖晶石以及手提箱中所有物品的数量，按名称显示：武器、弹药、草药、宝物、关键道具和挂饰。武器的改造等级不会更改。请先关闭游戏，并为该游戏关闭 Steam 云。
 
 Pesetas
 = 比塞塔
@@ -33139,8 +33139,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = 游戏界面：每位猎人的金钱（Zenny）、公会点数和猎人等级点数，以及每位猎人带物品名的物品箱。用你的 Steam 账户解密，保存时重新加密。已在一个公开的模板存档上核对，尚未在游戏中测试
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= 游戏界面：比塞塔、尖晶石和手提箱中各物品的数量。用你的 Steam 账户解密，保存时重新加密（已在一个公开测试文件上逐字节核对）。已在公开存档上核对，尚未在游戏中测试
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= 游戏界面：比塞塔、尖晶石以及手提箱中所有物品的数量，按名称显示（武器、弹药、草药、宝物、关键道具和挂饰）。用你的 Steam 账户解密，保存时重新加密（已用公开测试文件逐字节检查）。已用公开存档检查，尚未在游戏中测试
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
@@ -38848,6 +38848,28 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = 本程序无权读取它（请检查文件权限，或关闭正在使用它的游戏或程序）
 
+# src/game_ui/larian.rs (abilities and talents)
+Combat abilities
+= 战斗技能
+
+Civil abilities
+= 民事技能
+
+Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
+= 在每项技能上投入的点数（不含物品和天赋）：战斗技能最高 10，民事技能最高 5。尚未分配的技能点在“角色”中。
+
+Talents ({0} of {1})
+= 天赋（{0}/{1}）
+
+Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
+= 勾选天赋即可获得，取消勾选即移除；天赋点不会改变。种族、任务和 Gift Bag 天赋不会列出，并保持原样。
+
+Skills learned ({0})
+= 已学技能（{0}）
+
+The skills this character has learned, as the game names them. They are shown, not changed.
+= 此角色已学会的技能，使用游戏中的名称。仅显示，不会修改。
+
 # src/fmt/gtasa.rs
 
 Garage cars
@@ -38902,3 +38924,20 @@ This save is too big to open whole with the memory free on this computer, so onl
 
 Blade level
 = 刀刃等级
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= 服装
+
+Aid
+= 辅助品
+
+Weapon mods
+= 武器改装件
+
+Misc
+= 杂项
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= 角色携带的每种物品的数量。带有耐久或其他细节的一组物品（大多数武器和护甲）会显示但不能更改，钥匙也一样。没有名称的物品以游戏的物品编号显示。

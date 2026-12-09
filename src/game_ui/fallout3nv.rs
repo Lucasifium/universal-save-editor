@@ -1,9 +1,10 @@
 //! Fallout 3 and Fallout: New Vegas (`.fos`): the character's bottle caps, experience,
-//! karma, S.P.E.C.I.A.L. and the points added to each skill. Values the save doesn't have (some saves lack a readable
+//! karma, S.P.E.C.I.A.L., the points added to each skill and the carried items. Values the save doesn't have (some saves lack a readable
 //! inventory or base form) are left out.
 
 use crate::i18n::{tr, trf};
 use super::{columns, fact, hero, panel, GameCtx};
+use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, Ui};
 
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
@@ -58,6 +59,44 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             });
         }
     });
+    const TABS: [&str; 8] = ["Weapons", "Apparel", "Aid", "Ammo", "Weapon mods", "Keys", "Misc", "Other"];
+    let has = |t: &str| matches!(cx.get(&format!("/Items/{t}")), Some(serde_json::Value::Object(m)) if !m.is_empty());
+    let parts: Vec<&str> = TABS.into_iter().filter(|t| has(t)).collect();
+    if !parts.is_empty() {
+        panel(ui, "Inventory", |ui| {
+            let shown: Vec<String> = parts
+                .iter()
+                .map(|p| match *p {
+                    "Weapons" => tr("Weapons"),
+                    "Apparel" => tr("Apparel"),
+                    "Aid" => tr("Aid"),
+                    "Ammo" => tr("Ammo"),
+                    "Weapon mods" => tr("Weapon mods"),
+                    "Keys" => tr("Keys"),
+                    "Misc" => tr("Misc"),
+                    _ => tr("Other"),
+                })
+                .map(str::to_string)
+                .collect();
+            let t = super::tabs(ui, "fo_items", &shown);
+            let base = format!("/Items/{}", parts[t]);
+            let q = super::screens2::filter_box(ui, "fo_items_q", tr("item name"));
+            let names: Vec<String> = match cx.get(&base) {
+                Some(serde_json::Value::Object(m)) => m.keys().cloned().collect(),
+                _ => vec![],
+            };
+            let rows: Vec<(String, String)> = names
+                .into_iter()
+                .filter(|k| q.is_empty() || k.to_lowercase().contains(&q))
+                .map(|k| {
+                    let at = format!("{base}/{}", crate::json_view::pointer_escape(&k));
+                    (k, at)
+                })
+                .collect();
+            egui::ScrollArea::vertical().show_list(ui, ("fo_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("fo_it", t), &rows, 90.0, 84.0));
+            ui.weak(tr("How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number."));
+        });
+    }
     panel(ui, "About the numbers", |ui| {
         ui.weak(tr("Experience sets the level the game works out; the level shown is from the save's header and catches up when you next gain experience. Karma runs from \u{2212}1000 to 1000."));
     });

@@ -27527,8 +27527,8 @@ Game screen: each party member's experience, vitality, gold and item stack sizes
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save, not yet tried in the game
 = Schermata del gioco: livello, PV, PM, statistiche ed esperienza di ogni membro del gruppo, e il numero di oggetti in ogni borsa (fino al massimo di ciascun oggetto). Il salvataggio cifrato viene aperto e il suo CRC mantenuto corretto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: each player character's experience, vitality, attributes, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
-= Schermata del gioco: esperienza, vitalità, attributi, punti non spesi e oro di ogni personaggio giocatore e la dimensione della pila di ogni oggetto trasportato, e aggiunta di oggetti alla borsa di un personaggio (qualsiasi tipo presente in un inventario nel salvataggio); compresso di nuovo con il checksum del pacchetto al salvataggio. Non ancora provato nel gioco
+Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
+= Schermata del gioco: esperienza, vitalità, attributi, abilità, talenti, abilità apprese, punti non spesi e oro di ogni personaggio giocatore e la dimensione della pila di ogni oggetto trasportato, e aggiunta di oggetti alla borsa di un personaggio (qualsiasi tipo presente in un inventario nel salvataggio); compresso di nuovo con il checksum del pacchetto al salvataggio. Non ancora provato nel gioco
 
 Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
 = Schermata del gioco: risorse elementali e mana rimanente di ogni giocatore e i punti e il giorno della campagna. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -33067,8 +33067,8 @@ Anomaly Research level
 Anomaly Research points
 = Punti ricerca anomalie
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin (salvataggio automatico) o data0NNSlot.bin da Steam\userdata\<account>\2050650\remote\win64_save (aperto con il tuo account Steam e cifrato di nuovo al salvataggio). Pesetas, spinelli e la quantità di ogni oggetto nella valigetta. Le armi non sono elencate. Chiudi prima il gioco e disattiva Steam Cloud per il gioco.
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (salvataggio automatico) o data0NNSlot.bin da Steam\userdata\<account>\2050650\remote\win64_save (aperto con il tuo account Steam e cifrato di nuovo al salvataggio). Pesetas, spinelli e le quantità di tutto ciò che c'è nella valigetta, per nome: armi, munizioni, erbe, tesori, oggetti chiave e portafortuna. I livelli di potenziamento delle armi non vengono cambiati. Chiudi prima il gioco e disattiva Steam Cloud per il gioco.
 
 Pesetas
 = Pesetas
@@ -33091,8 +33091,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Schermata di gioco: zenny, Punti Gilda e punti grado cacciatore di ogni cacciatore, e la cassa oggetti di ogni cacciatore con i nomi. Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio. Verificata su un salvataggio modello pubblico, non ancora provata nel gioco
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= Schermata di gioco: pesetas, spinelli e la quantità di ogni oggetto nella valigetta. Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio (verificato byte per byte su un file di prova pubblico). Verificata su un salvataggio pubblico, non ancora provata nel gioco
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Schermata del gioco: pesetas, spinelli e le quantità di tutto ciò che c'è nella valigetta, per nome (armi, munizioni, erbe, tesori, oggetti chiave e portafortuna). Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio (verificato byte per byte su un file di prova pubblico). Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
@@ -38800,6 +38800,28 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = questo programma non ha il permesso di leggerlo (controlla i permessi del file o chiudi il gioco o il programma che lo usa)
 
+# src/game_ui/larian.rs (abilities and talents)
+Combat abilities
+= Abilità di combattimento
+
+Civil abilities
+= Abilità civili
+
+Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
+= Punti spesi in ogni abilità, prima di oggetti e talenti: le abilità di combattimento arrivano a 10, quelle civili a 5. I punti abilità non ancora spesi sono sotto Personaggio.
+
+Talents ({0} of {1})
+= Talenti ({0} di {1})
+
+Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
+= Spunta un talento per darlo, togli la spunta per toglierlo; i punti talento non cambiano. I talenti razziali, di missione e del Gift Bag non sono elencati e restano come sono.
+
+Skills learned ({0})
+= Abilità apprese ({0})
+
+The skills this character has learned, as the game names them. They are shown, not changed.
+= Le abilità che questo personaggio ha appreso, con il nome che usa il gioco. Sono mostrate, non modificate.
+
 # src/fmt/gtasa.rs
 
 Garage cars
@@ -38854,3 +38876,20 @@ This save is too big to open whole with the memory free on this computer, so onl
 
 Blade level
 = Livello della lama
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= Abbigliamento
+
+Aid
+= Aiuti
+
+Weapon mods
+= Mod per armi
+
+Misc
+= Varie
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= Quanti ne porta il personaggio di ogni oggetto. Una pila con condizione o altri dettagli (la maggior parte di armi e armature) viene mostrata ma non si può cambiare, e nemmeno le chiavi. Gli oggetti senza nome sono mostrati con il numero dell'oggetto del gioco.
