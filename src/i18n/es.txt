@@ -39097,3 +39097,12 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Cuántos objetos de cada tipo lleva el personaje. Los objetos sin nombre (armadura, ropa, modificaciones de armas, objetos de mods) se muestran con el número de objeto del juego. Los objetos con modificaciones, estado o nombre propio, las llaves y las holocintas se muestran pero no se pueden cambiar.
 
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= Pantalla del juego: ajustes, mods y cada civilización (humano o IA, de quién es el turno, oro); el oro está en el estado de partida comprimido, que se vuelve a comprimir cuando cambia (aún no probado en el juego); la fe y el mapa no están mapeados
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= Los ajustes de la partida y sus civilizaciones. Cada civilización puede pasar a un jugador humano o a la IA, se puede cambiar de quién es el turno (como en las partidas hotseat y de Play Your Damn Turn) y se puede fijar el oro de cada civilización (oro entero; el juego guarda fracciones). El estado comprimido de la partida solo se vuelve a comprimir si cambió el oro. El oro aún no se ha probado en el juego.
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= Pasa una civilización a un humano o a la IA, cambia de quién es el turno (en partidas hotseat o en la nube cuando alguien se va) o fija su oro. La fe, las ciudades y las unidades están en la parte comprimida de la partida, que aún no está mapeada.
+
