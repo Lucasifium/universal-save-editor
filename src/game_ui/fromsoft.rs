@@ -97,7 +97,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if !lk.level.is_empty() {
         if let Some(l) = cx.int(&format!("/Character/{}", lk.level)) {
-            sub.push(format!("{} {l}", lk.level));
+            sub.push(format!("{} {l}", crate::i18n::tr_any(lk.level)));
         }
     }
     let game_name = match g {

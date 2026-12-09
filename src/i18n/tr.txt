@@ -39111,3 +39111,11 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Bir uygarlığı bir insana ya da yapay zekâya verin, sıranın kimde olduğunu değiştirin (biri ayrıldığında hotseat ya da bulut oyunları için) veya altınını ayarlayın. İnanç, şehirler ve birlikler kaydın sıkıştırılmış kısmında, henüz çözülmedi.
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= Eşyalar, Anahtar eşyalar ve Depo eşyalarını (eşyalar, malzemeler, anahtarlar) listeler: bir eşyayı ya da miktarını (999'a kadar) değiştirin veya eklemek için sondaki boş yuvalardan birine bir eşya seçin. Silahlar, zırhlar, tılsımlar ve Savaş Külleri sayılır, düzenlenmez.
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Seviye niteliklerinizden, HP, FP ve dayanıklılık da oyun yüklenirken bunlardan hesaplanır. Yükleme ekranı, oyun içinde kaydedene kadar eski seviyeyi göstermeye devam eder. Kaydetmeden önce oyunu kapatın. Başka bir karakter yuvası seçmek için Araçlar › Bu arşivdeki başka bir dosyayı aç komutunu kullanın.
+
+Next / previous section of a game's screen
+= Oyun ekranının sonraki / önceki bölümü

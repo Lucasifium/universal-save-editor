@@ -431,7 +431,7 @@ right-click any value › *Paste here* for a single value. A paste is one Undo s
   **Raw JSON**: edit JSON text directly.
 - **Game screens**: each section of a screen (Character, Inventory, Materials…) is its own tab above
   the screen, marked with a dot when it holds a change; the *Advanced* tab at the end has the
-  Values, Tree and Raw views. Save-wide actions (Max crafting materials, Max upgrade materials, fill, unlock)
+  Values, Tree and Raw views (Ctrl+PageDown / Ctrl+PageUp step through the tabs). Save-wide actions (Max crafting materials, Max upgrade materials, fill, unlock)
   sit in one *Quick actions* strip at the top; Ctrl+F finds and highlights a label on the screen.
   The header card at the top names the character or game and, beside the title, when the file was
   last saved and the play time where the save holds it; games of one series (Final Fantasy, Yakuza,
