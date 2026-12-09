@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Kingdom Hearts III: changing munny on a real save was refused as "didn't read back identically" because the earned/spent totals shown beside it went stale; those two display rows are gone (they still move with munny). Checked on a public real save; not yet tried in the game
 - Lies of P: a Weapons table with the blade level of each weapon (the checked save has 10 on regular weapons and 5 on special ones; the game's own limits are not enforced); not yet tried in the game
 - Grand Theft Auto: San Andreas: new Collectibles section (horseshoe, oyster, snapshot and unique-jump counters, written to both copies of the statistics) and Garage cars section (vehicle model and the two colours of every stored car); checked on public 100% saves, not yet tried in the game
 - X4: Foundations: a save too big for the tree view (late-game saves pass 150 MB) now opens on the game screen with the player's credits instead of as hex, and only those numbers are rewritten. The screen also finds the faction account and statistic where real saves keep them (`universe/factions`, `stats`). Checked on public saves, not yet tried in the game
