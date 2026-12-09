@@ -412,12 +412,12 @@ fn location_table(body: &[u8], game: Game) -> Result<usize, String> {
 
 fn global_name(form: u32) -> Option<&'static str> {
     Some(match form {
-        0x35 => "Game year",
-        0x36 => "Game month",
-        0x37 => "Game day",
-        0x38 => "Game hour",
-        0x39 => "Days passed",
-        0x3A => "Time scale",
+        0x35 => crate::i18n::tx("Game year"),
+        0x36 => crate::i18n::tx("Game month"),
+        0x37 => crate::i18n::tx("Game day"),
+        0x38 => crate::i18n::tx("Game hour"),
+        0x39 => crate::i18n::tx("Days passed"),
+        0x3A => crate::i18n::tx("Time scale"),
         _ => return None,
     })
 }
