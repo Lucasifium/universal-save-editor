@@ -738,6 +738,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if lua::looks_dst_player(d) {
+        if let Ok(t) = lua::parse_dst_player(d) {
+            return Some(t);
+        }
+    }
     if bloodmoney::looks(d) {
         if let Ok(t) = bloodmoney::parse(d) {
             return Some(t);

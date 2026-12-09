@@ -32868,11 +32868,11 @@ Days into the season
 Days left in the season
 = Mevsimde kalan günler
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler. Lua metni yerinde düzenlenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Oyun ekranı (dünya oturum dosyası): geçen günler ile mevsimde geçen ve kalan günler; bir oyuncunun kendi dosyası: sağlık, açlık, akıl sağlığı, sıcaklık, ıslaklık ve taşınan her yığının adedi. Lua metni yerinde düzenlenir. Herkese açık kayıtlarla denetlendi, oyunda henüz denenmedi
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Oyuncuların kendi dosyaları (sağlık, envanter) düzenlenmez ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içindeki en yeni numaralı dosya (mağara parçası için Caves). Dünyanın geçen günleri ile mevsimde geçen ve kalan günler. Bir oyuncunun kendi dosyası (sağlık, envanter) kendi ekranında açılır ve kaydın yanındaki .meta dosyası, oyun yeniden kaydedene kadar sunucu listesi için eski günü tutar. Önce sunucuyu (veya oyunu) durdurun.
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38547,3 +38547,6 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = bu programın onu okuma izni yok (dosya izinlerini denetleyin ya da onu kullanan oyunu veya programı kapatın)
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içinde bir oyuncunun klasöründeki en yeni numaralı dosya (oyuncu mağaralardaysa Caves). Sağlık, açlık, akıl sağlığı, sıcaklık ve ıslaklık ile ceplerdeki ve giyilen sırt çantasındaki her yığının adedi. Metin yerinde değiştirilir ve dosyanın uzunluk alanı yeniden yazılır. Önce sunucuyu (veya oyunu) durdurun.
