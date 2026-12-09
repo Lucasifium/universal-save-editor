@@ -453,6 +453,7 @@ mod kcd2_items;
 pub mod f1manager;
 pub mod yaml;
 pub mod bl4;
+pub mod bl4_serial;
 
 use crate::tree::TreeDoc;
 

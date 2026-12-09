@@ -27,7 +27,7 @@ fn filtered(rows: Vec<(String, String)>, q: &str) -> Vec<(String, String)> {
 // ------------------------------------------------------------------ Phasmophobia
 
 pub fn is_phasmophobia(root: &Value) -> bool {
-    root.pointer("/PlayersMoney/value").is_some() && (root.pointer("/NewLevel/value").is_some() || root.pointer("/Experience/value").is_some())
+    root.pointer("/PlayersMoney/value").is_some() && (root.pointer("/NewLevel/value").is_some() || root.pointer("/Experience/value").is_some() || root.pointer("/myTotalExp/value").is_some())
 }
 
 pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {

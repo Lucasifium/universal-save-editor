@@ -2985,8 +2985,8 @@ SMG ammo
 Sniper ammo
 = Munición de francotirador
 
-A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= Un guardado de personaje (1.sav, 2.sav …) de Documents\My Games\Borderlands 4\Saved\SaveGames\<ID de Steam o ID de cuenta de Epic>. Ábrelo desde su propia carpeta para que se encuentre la cuenta que lo desbloquea. Dinero, Eridio, nivel, munición y puntos de habilidad; los objetos y el resto están en el Árbol.
+A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
+= Un guardado de personaje (1.sav, 2.sav …) de Documents\My Games\Borderlands 4\Saved\SaveGames\<ID de Steam o ID de cuenta de Epic>. Ábrelo desde su propia carpeta para que se encuentre la cuenta que lo desbloquea. Dinero, Eridio, nivel, munición y puntos de habilidad, y cada pieza de equipo con su tipo y nivel; el resto está en el Árbol.
 
 # game screens (translation audit)
 
@@ -27391,8 +27391,8 @@ Game screen: cash (in cents), data clusters, respect level and respect; the save
 Game screen: cash and the crib stash (in cents), respect level and respect, stunt jumps, barnstorms and difficulty; the save's checksum (CRC-32) is rewritten. Checked on public saves, not yet tried in the game
 = Pantalla del juego: efectivo y el alijo del piso (en centavos), nivel de respeto y respeto, saltos acrobáticos, barnstorms y dificultad; se reescribe la suma de verificación (CRC-32) de la partida. Comprobado con partidas públicas, aún no probado en el juego
 
-Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
-= Pantalla del juego: efectivo, Eridium, nivel y experiencia, especialización, puntos de habilidad por gastar, tiempo de juego y munición de cada partida de personaje. La partida se desbloquea con la cuenta de Steam que se encuentra en su carpeta y se vuelve a empaquetar al guardar. Comprobado con partidas de muestra públicas, aún no probado en el juego
+Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
+= Pantalla del juego: efectivo, Eridium, nivel y experiencia, especialización, puntos de habilidad por gastar, tiempo de juego y munición de cada partida de personaje. Además, cada pieza de equipo de la mochila, la máquina de botín perdido y el banco por tipo y nivel, con el nivel para cambiar (el equipo equipado en los dos sitios donde lo guarda la partida) y el código del objeto para copiar o sustituir. La partida se desbloquea con la cuenta de Steam que se encuentra en su carpeta y se vuelve a empaquetar al guardar. Comprobado con partidas de muestra públicas, aún no probado en el juego
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades. Checked on a public save, not yet tried in the game
 = Pantalla del juego: efectivo, la munición y el alcance de cada herramienta, y mejoras de daño y de tamaño. Comprobado con una partida pública, aún no probado en el juego
@@ -29354,8 +29354,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Un archivo de personaje. En una carpeta de partidas el juego carga al jugador desde el .sav: abre ese (player.bic se actualiza con él).
 
-A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= Una partida de personaje (1.sav, 2.sav …) de Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id>. Ábrela desde su propia carpeta para poder encontrar la cuenta de Steam que la desbloquea. Efectivo, Eridium, nivel, munición y puntos de habilidad; los objetos y el resto están en el Árbol.
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx tal como está guardada en el mapa actual. La descripción de la partida en el menú Cargar del juego (su salud, resina y munición) se escribe cuando el juego guarda, así que muestra los números antiguos hasta que vuelvas a guardar.
@@ -32712,8 +32710,8 @@ Roster size
 = Tamaño de la plantilla
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= Pantalla de juego: puntos de ciencia y duración de las estaciones templadas, las sequías y las mareas malas. El zip .timber se abre y se vuelve a empaquetar conservando el resto. Probado solo con archivos inventados (no se encontró ninguna partida pública de un asentamiento), aún no probado en el juego
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= Pantalla de juego: puntos de ciencia y duración de las estaciones templadas, las sequías y las mareas malas. El zip .timber se abre y se vuelve a empaquetar conservando el resto. Abierto y guardado de nuevo con dos asentamientos públicos de 2021 (no se encontró ninguna partida de la versión actual del juego), aún no probado en el juego
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = <settlement>.timber de Documents\Timberborn\Saves\<settlement> (un zip; se edita world.json y se conserva el resto). Puntos de ciencia y duración de las estaciones en días. Las reservas, los castores y el mapa están en el Árbol. Guarda el original: una partida puede no cargar tras una actualización del juego. Cierra antes el juego.
@@ -38262,6 +38260,12 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = Esta partida no tiene datos de paquetes del Centro Comunitario, así que no hay nada que completar.
+
+Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
+= El nivel va de 1 a {0} (el tope desde la versión 1.10 del juego); las piezas y tiradas del objeto se mantienen, y un objeto equipado cambia en los dos sitios donde lo guarda la partida. Copiar pone el código del objeto (@Ug…) en el portapapeles; pega otro código en la casilla para poner ese objeto en la ranura. Un código puede contener equipo que el juego no crearía, así que pega solo códigos de confianza.
+
+Lost loot
+= Botín perdido
 
 # src/formats.rs (notes about the opened file)
 
