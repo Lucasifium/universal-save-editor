@@ -196,7 +196,7 @@ Journey to the Savage Planet	sample	public fixture from the pygvas repository
 Jurassic World Evolution	sample	public careers from savegameworld.com (pc-jurassic-world-evolution-savegame variants)
 Kagero: Deception II	sample	public fixture from the game-tools-collection repository
 Kenshi	sample	public save from savegameworld.com (pc-kenshi-savegame)
-KenshiSquad	none	no public save found
+KenshiSquad	sample	public squads (.platoon) from savegameworld.com (pc-kenshi-savegame-2)
 Kerbal Space Program	sample	public persistent.sfs fixtures from open-source repositories (KSP 1.12)
 Kid Icarus: Uprising	none	no public save found
 King Arthur: Knight's Tale	none	no public save found
@@ -312,7 +312,7 @@ Risk of Rain 2	sample	public profile from savegameworld.com (pc-risk-of-rain-2-s
 Road Redemption	sample	public save from savegameworld.com (pc-road-redemption-savegame)
 Roboquest	sample	public fixture from the Roboquest-100-Save repository
 RollerCoaster Tycoon	none	no public save found
-RollerCoaster Tycoon 2	none	no public save found
+RollerCoaster Tycoon 2	sample	public .sv6 parks from the OpenRCT2 test data
 RpgMaker	sample	public fixture from the rpgmaker-save-editor repository
 Rune Factory 4 Special	none	no public save found
 S.T.A.L.K.E.R.	sample	public saves from savegameworld (Shadow of Chernobyl, Clear Sky, Call of Pripyat)
