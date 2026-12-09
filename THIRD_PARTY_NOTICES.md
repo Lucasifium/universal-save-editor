@@ -144,6 +144,8 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [palworld-save-tools (Palworld character records inside `Level.sav`)](https://github.com/cheahjs/palworld-save-tools) | Jun Siang Cheah | MIT; layout facts only, no code copied, credited |
 | [palworld-save-pal (Palworld Pal names, passive skill names, experience table and stat limits)](https://github.com/oMaN-Rod/palworld-save-pal) | oMaN-Rod and contributors | GPL-3.0 |
 | [LSLib (Larian LSPK package, LSF resource and Osiris story layouts, ported)](https://github.com/Norbyte/lslib) | Norbyte | MIT |
+| [Norbyte's Script Extender (Original Sin 2 ability and talent numbering, `AbilityType` and `TalentType`; facts only)](https://github.com/Norbyte/ositools) | Norbyte | MIT |
+| [DoS-2-Savegame-Editor (Original Sin 2 skill and talent display names and the bit order of talents in a save; facts only)](https://github.com/NovFR/DoS-2-Savegame-Editor) | NovFR | facts only (ids and names), credited |
 | [pLarianSaveTools (Divinity: Original Sin 2 save layout)](https://github.com/patimweb-labs/pLarianSaveTools) | patimweb-labs | facts only (file layouts, ids and names), credited |
 | [bg3-savefile-parser (Baldur's Gate 3 save layout)](https://github.com/DanFinchUK/bg3-savefile-parser) | DanFinchUK | facts only (file layouts, ids and names), credited |
 | [FFXVSaveCrypt (Final Fantasy XV save encryption)](https://github.com/Surihix/FFXVSaveCrypt) | Surihix | facts only (key, footer and block shuffle), credited |

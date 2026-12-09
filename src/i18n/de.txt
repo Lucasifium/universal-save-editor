@@ -27539,8 +27539,8 @@ Game screen: each party member's experience, vitality, gold and item stack sizes
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save, not yet tried in the game
 = Spielansicht: Level, HP, MP, Werte und Erfahrung jedes Gruppenmitglieds sowie die Gegenstandsanzahlen in jeder Tasche (bis zum Maximum des jeweiligen Gegenstands). Der verschlüsselte Spielstand wird geöffnet und seine CRC bleibt korrekt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: each player character's experience, vitality, attributes, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
-= Spielansicht: Erfahrung, Vitalität, Attribute, nicht vergebene Punkte und Gold jedes Spielercharakters sowie die Stapelgröße jedes getragenen Gegenstands, und das Hinzufügen von Gegenständen zur Tasche eines Charakters (jede Art, die in einem Inventar des Spielstands vorkommt); wird beim Speichern mit der Paketprüfsumme wieder gepackt. Noch nicht im Spiel getestet
+Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
+= Spielansicht: Erfahrung, Vitalität, Attribute, Fertigkeiten, Talente, gelernte Fertigkeiten, nicht vergebene Punkte und Gold jedes Spielercharakters sowie die Stapelgröße jedes getragenen Gegenstands, und das Hinzufügen von Gegenständen zur Tasche eines Charakters (jede Art, die in einem Inventar des Spielstands vorkommt); wird beim Speichern mit der Paketprüfsumme wieder gepackt. Noch nicht im Spiel getestet
 
 Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
 = Spielansicht: Elementarressourcen und verbleibendes Mana jedes Spielers sowie Punkte und Tag der Kampagne. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -38572,3 +38572,25 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = dieses Programm darf sie nicht lesen (prüfe die Dateirechte oder schließe das Spiel bzw. Programm, das sie benutzt)
+
+# src/game_ui/larian.rs (abilities and talents)
+Combat abilities
+= Kampffertigkeiten
+
+Civil abilities
+= Zivile Fertigkeiten
+
+Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
+= Punkte in jeder Fertigkeit, vor Gegenständen und Talenten: Kampffertigkeiten gehen bis 10, zivile Fertigkeiten bis 5. Noch nicht verteilte Fertigkeitspunkte stehen unter Charakter.
+
+Talents ({0} of {1})
+= Talente ({0} von {1})
+
+Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
+= Hake ein Talent an, um es zu geben, entferne den Haken, um es zu nehmen; Talentpunkte werden nicht geändert. Volks-, Quest- und Gift-Bag-Talente werden nicht aufgeführt und bleiben, wie sie sind.
+
+Skills learned ({0})
+= Gelernte Fertigkeiten ({0})
+
+The skills this character has learned, as the game names them. They are shown, not changed.
+= Die Fertigkeiten, die dieser Charakter gelernt hat, so wie das Spiel sie nennt. Sie werden angezeigt, nicht geändert.

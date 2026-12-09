@@ -27533,8 +27533,8 @@ Game screen: each party member's experience, vitality, gold and item stack sizes
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save, not yet tried in the game
 = 게임 화면: 각 파티원의 레벨, HP, MP, 능력치, 경험치와 모든 가방 속 아이템 개수(각 아이템의 최대치까지). 암호화된 세이브를 열고 CRC는 올바르게 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: each player character's experience, vitality, attributes, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
-= 게임 화면: 각 플레이어 캐릭터의 경험치, 활력, 속성, 미사용 포인트, 골드, 소지한 각 아이템의 스택 크기, 그리고 캐릭터의 가방에 아이템 추가(세이브의 인벤토리에서 발견되는 모든 종류). 저장할 때 패키지 체크섬과 함께 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
+Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
+= 게임 화면: 각 플레이어 캐릭터의 경험치, 활력, 속성, 능력, 재능, 배운 스킬, 미사용 포인트, 골드, 소지한 각 아이템의 스택 크기, 그리고 캐릭터의 가방에 아이템 추가(세이브의 인벤토리에서 발견되는 모든 종류). 저장할 때 패키지 체크섬과 함께 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
 
 Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
 = 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 캠페인의 포인트와 날짜. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -38573,3 +38573,25 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = 이 프로그램에 읽기 권한이 없습니다(파일 권한을 확인하거나, 파일을 사용 중인 게임이나 프로그램을 닫으세요)
+
+# src/game_ui/larian.rs (abilities and talents)
+Combat abilities
+= 전투 능력
+
+Civil abilities
+= 시민 능력
+
+Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
+= 각 능력에 쓴 포인트(아이템과 재능 제외): 전투 능력은 10까지, 시민 능력은 5까지입니다. 아직 쓰지 않은 능력 포인트는 캐릭터 아래에 있습니다.
+
+Talents ({0} of {1})
+= 재능 ({1}개 중 {0}개)
+
+Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
+= 재능에 체크하면 주고, 체크를 풀면 없앱니다. 재능 포인트는 바뀌지 않습니다. 종족, 퀘스트, Gift Bag 재능은 나오지 않으며 그대로 남습니다.
+
+Skills learned ({0})
+= 배운 스킬 ({0})
+
+The skills this character has learned, as the game names them. They are shown, not changed.
+= 이 캐릭터가 배운 스킬을 게임 속 이름으로 보여 줍니다. 보여 주기만 하고 바꾸지 않습니다.

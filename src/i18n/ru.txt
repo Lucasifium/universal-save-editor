@@ -27533,8 +27533,8 @@ Game screen: each party member's experience, vitality, gold and item stack sizes
 Game screen: each party member's level, HP, MP, stats and experience, and the item counts in every bag (up to each item's maximum). The encrypted save is opened and its CRC kept right. Checked on a public save, not yet tried in the game
 = Экран игры: уровень, HP, MP, характеристики и опыт каждого члена отряда, а также количество предметов в каждой сумке (до максимума для каждого предмета). Зашифрованное сохранение открывается, а CRC остаётся верным. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: each player character's experience, vitality, attributes, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
-= Экран игры: опыт, жизненная сила, атрибуты, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета. В игре ещё не пробовалось
+Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
+= Экран игры: опыт, жизненная сила, атрибуты, навыки, таланты, изученные умения, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета. В игре ещё не пробовалось
 
 Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
 = Экран игры: стихийные ресурсы и оставшаяся мана каждого игрока, а также очки и день кампании. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -38571,3 +38571,25 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = у программы нет прав на его чтение (проверьте права доступа к файлу или закройте игру или программу, которая его использует)
+
+# src/game_ui/larian.rs (abilities and talents)
+Combat abilities
+= Боевые навыки
+
+Civil abilities
+= Мирные навыки
+
+Points spent on each ability, before items and talents: combat abilities go to 10, civil abilities to 5. Ability points not yet spent are under Character.
+= Очки, вложенные в каждый навык, без предметов и талантов: боевые навыки до 10, мирные до 5. Ещё не вложенные очки навыков — в разделе «Персонаж».
+
+Talents ({0} of {1})
+= Таланты ({0} из {1})
+
+Tick a talent to give it, untick it to take it away; talent points aren't changed. Racial, quest and Gift Bag talents aren't listed and stay as they are.
+= Отметьте талант, чтобы дать его, снимите отметку, чтобы убрать; очки талантов не меняются. Расовые, квестовые таланты и таланты Gift Bag не показаны и остаются как есть.
+
+Skills learned ({0})
+= Изученные умения ({0})
+
+The skills this character has learned, as the game names them. They are shown, not changed.
+= Умения, которые изучил этот персонаж, под их названиями в игре. Они показаны, но не меняются.
