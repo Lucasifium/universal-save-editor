@@ -27,6 +27,66 @@ pub const DOS1: &str = "Divinity: Original Sin Enhanced Edition save";
 pub const BG3: &str = "Baldur's Gate 3 save";
 
 pub const ATTRIBUTES: [&str; 6] = ["Strength", "Finesse", "Intelligence", "Constitution", "Memory", "Wits"];
+/// Original Sin 2's abilities a player can raise, as (index in `PlayerUpgrade/Abilities`, name):
+/// combat abilities go to 10 points, civil ones to 5 (the game's own enumeration order; names
+/// as the game shows them).
+pub const COMBAT_ABILITIES: [(usize, &str); 17] = [
+    (0, "Warfare"),
+    (1, "Huntsman"),
+    (2, "Scoundrel"),
+    (3, "Single-Handed"),
+    (4, "Two-Handed"),
+    (5, "Retribution"),
+    (6, "Ranged"),
+    (13, "Pyrokinetic"),
+    (14, "Hydrosophist"),
+    (15, "Aerotheurge"),
+    (16, "Geomancer"),
+    (17, "Necromancer"),
+    (18, "Summoning"),
+    (19, "Polymorph"),
+    (32, "Leadership"),
+    (34, "Dual Wielding"),
+    (36, "Perseverance"),
+];
+pub const CIVIL_ABILITIES: [(usize, &str); 7] = [(20, "Telekinesis"), (22, "Sneaking"), (24, "Thievery"), (25, "Loremaster"), (27, "Bartering"), (31, "Persuasion"), (33, "Lucky Charm")];
+/// Talents a player can pick, as (bit in the four `PlayerUpgrade/Talents` words, name); the bit
+/// is the game's talent number less one. Racial, quest, undead and Gift Bag talents aren't
+/// offered, and nor are two that do nothing in Original Sin 2.
+pub const TALENTS: [(usize, &str); 32] = [
+    (3, "Opportunist"),
+    (20, "Comeback Kid"),
+    (41, "Pet Pal"),
+    (42, "Escapist"),
+    (44, "Guerrilla"),
+    (46, "Morning Person"),
+    (48, "Glass Cannon"),
+    (50, "What a Rush"),
+    (51, "Far Out Man"),
+    (52, "Leech"),
+    (53, "Elemental Affinity"),
+    (54, "Five-Star Diner"),
+    (56, "Elemental Ranger"),
+    (60, "Lone Wolf"),
+    (62, "Demon"),
+    (63, "Ice King"),
+    (66, "Walk It Off"),
+    (69, "Stench"),
+    (72, "Picture of Health"),
+    (74, "Arrow Recovery"),
+    (81, "Duck Duck Goose"),
+    (82, "Slingshot"),
+    (85, "Parry Master"),
+    (94, "Hothead"),
+    (95, "Executioner"),
+    (96, "Savage Sortilege"),
+    (97, "The Pawn"),
+    (102, "Mnemonic"),
+    (106, "Living Armour"),
+    (107, "Torturer"),
+    (108, "Ambidextrous"),
+    (109, "Unstable"),
+];
 const POINTS: [(&str, &str); 4] = [
     ("AttributePoints", "Attribute points"),
     ("CombatAbilityPoints", "Combat ability points"),
@@ -121,6 +181,23 @@ fn number(b: &mut Builder, l: &Lsf, path: &[&str], n: usize, name: &str, range: 
         Some((lo, hi)) => b.ranged(path, a.at, kind, lo, hi),
         None => b.field(path, a.at, kind),
     };
+}
+
+/// The name the game shows for skill `id` (`Target_Enrage`), or the id without its kind and with
+/// spaces between words when the list doesn't have it.
+pub fn skill_name(id: &str) -> String {
+    if let Ok(i) = super::dos2_names::SKILLS.binary_search_by(|(k, _)| (*k).cmp(id)) {
+        return super::dos2_names::SKILLS[i].1.to_string();
+    }
+    let bare = id.split_once('_').map_or(id, |(_, rest)| rest);
+    let mut out = String::new();
+    for (i, ch) in bare.chars().enumerate() {
+        if i > 0 && ch.is_uppercase() && !out.ends_with(' ') {
+            out.push(' ');
+        }
+        out.push(if ch == '_' { ' ' } else { ch });
+    }
+    out
 }
 
 /// Coin stacks: the stats names gold uses in the game (Tiny_Gold … Trader_Huge_Gold,
@@ -223,6 +300,8 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
             bags.entry(parent).or_default().push(item);
         }
     }
+    // The first game writes LSF version 2 (its package may be an older version too); Original Sin 2 writes 3 or later.
+    let dos1 = pkg.version == 10 || lsf::version(plain) == Some(2);
     let mut members = 0;
     for (key, c) in dos2_party(&l) {
         let Some(stats) = l.child(c, "Stats") else { continue };
@@ -248,6 +327,39 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
             }
             for (k, label) in POINTS {
                 number(&mut b, &l, &cat(&base, &["Points", label]), up, k, None);
+            }
+            if !dos1 {
+                let abilities: Vec<usize> = l.children_named(up, "Abilities").collect();
+                for (group, list, cap) in [("Combat abilities", &COMBAT_ABILITIES[..], 10), ("Civil abilities", &CIVIL_ABILITIES[..], 5)] {
+                    for &(i, name) in list {
+                        // A value already past the cap (raised by the game or another tool) is shown, not capped.
+                        let Some(&n) = abilities.get(i) else { continue };
+                        let now = l.int_of(n, "Object").unwrap_or(0);
+                        number(&mut b, &l, &cat(&base, &[group, name]), n, "Object", Some((0, cap.max(now))));
+                    }
+                }
+                let words: Vec<usize> = l.children_named(up, "Talents").collect();
+                for &(bit, name) in &TALENTS {
+                    let Some(a) = words.get(bit / 32).and_then(|&w| l.attr(w, "Object")).filter(|a| a.ty == 5) else { continue };
+                    b.bits(&cat(&base, &["Talents", name]), a.at, Kind::U32, (bit % 32) as u32, 1, 0, 0, 1);
+                }
+            }
+        }
+        if !dos1 {
+            // Skills the character has learned, by name (read only).
+            let learned: Vec<String> = l
+                .child(c, "SkillManager")
+                .into_iter()
+                .flat_map(|m| l.children_named(m, "Skills"))
+                .filter(|&s| l.int_of(s, "IsLearned") == Some(1))
+                .filter_map(|s| l.string_of(s, "MapKey"))
+                .map(|id| skill_name(&id))
+                .collect();
+            if !learned.is_empty() {
+                let mut learned = learned;
+                learned.sort();
+                learned.dedup();
+                b.info(&cat(&base, &["Skills"]), learned);
             }
         }
         let inv = l.int_of(c, "Inventory");
@@ -278,8 +390,6 @@ fn dos2(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
         return None;
     }
     add_items(&mut b, &l, plain);
-    // The first game writes LSF version 2 (its package may be an older version too); Original Sin 2 writes 3 or later.
-    let dos1 = pkg.version == 10 || lsf::version(plain) == Some(2);
     if dos1 {
         b.info(&["Save", "Game"], "Divinity: Original Sin Enhanced Edition");
     }
@@ -568,6 +678,20 @@ pub(crate) mod tests {
         for v in [11u32, 12, 10, 13, 10, 14] {
             nodes.push(("Attributes", 7, vec![("Object", 5, v.to_le_bytes().to_vec())]));
         }
+        // Abilities: Warfare 3 (0), Hydrosophist 2 (14), Lucky Charm 1 (33); the rest 0.
+        for i in 0..40 {
+            let v = match i { 0 => 3, 14 => 2, 33 => 1, _ => 0 };
+            nodes.push(("Abilities", 7, vec![("Object", 4, i32v(v))]));
+        }
+        // Talents: Lone Wolf (bit 60) and the elves' Ancestral Knowledge (bit 88).
+        for w in [0u32, 1 << 28, 1 << 24, 0] {
+            nodes.push(("Talents", 7, vec![("Object", 5, w.to_le_bytes().to_vec())]));
+        }
+        let skills = nodes.len() as i32;
+        nodes.push(("SkillManager", 3, vec![]));
+        nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Enrage")), ("IsLearned", 19, vec![1])]));
+        nodes.push(("Skills", skills, vec![("MapKey", 22, s("Shout_NotInTheList")), ("IsLearned", 19, vec![1])]));
+        nodes.push(("Skills", skills, vec![("MapKey", 22, s("Target_Forgotten")), ("IsLearned", 19, vec![0])]));
         let npc = nodes.len() as i32;
         nodes.push(("Character", 2, vec![("Vitality", 4, i32v(9))]));
         nodes.push(("Stats", npc, vec![("Experience", 4, i32v(0)), ("IsPlayer", 19, vec![0])]));
@@ -594,6 +718,46 @@ pub(crate) mod tests {
             assert_eq!(crate::game_ui::detect(&t.kind_name, &t.view), Some(crate::game_ui::Game::Dos2));
             assert_eq!(t.view.pointer("/Party/Testa/Experience"), Some(&json!(3350)));
         }
+    }
+
+    #[test]
+    fn dos2_abilities_talents_and_skills() {
+        use crate::formats::{decode, encode, Content};
+        let raw = dos2_save();
+        let mut d = decode(&raw);
+        let Content::Tree(t) = &mut d.content else { panic!("not read") };
+        let v = t.view.clone();
+        assert_eq!(v.pointer("/Party/Testa/Combat abilities/Warfare"), Some(&json!(3)));
+        assert_eq!(v.pointer("/Party/Testa/Combat abilities/Hydrosophist"), Some(&json!(2)));
+        assert_eq!(v.pointer("/Party/Testa/Civil abilities/Lucky Charm"), Some(&json!(1)));
+        assert_eq!(v.pointer("/Party/Testa/Talents/Lone Wolf"), Some(&json!(1)));
+        assert_eq!(v.pointer("/Party/Testa/Talents/Glass Cannon"), Some(&json!(0)));
+        assert!(v.pointer("/Party/Testa/Talents/Ancestral Knowledge").is_none(), "racial talents aren't offered");
+        assert_eq!(v.pointer("/Party/Testa/Skills"), Some(&json!(["Enrage", "Not In The List"])));
+        assert!(t.set("/Party/Testa/Combat abilities/Warfare", json!(11)).is_err());
+        assert!(t.set("/Party/Testa/Civil abilities/Lucky Charm", json!(6)).is_err());
+        t.set("/Party/Testa/Combat abilities/Warfare", json!(10)).unwrap();
+        t.set("/Party/Testa/Civil abilities/Lucky Charm", json!(5)).unwrap();
+        t.set("/Party/Testa/Talents/Glass Cannon", json!(1)).unwrap();
+        t.set("/Party/Testa/Talents/Lone Wolf", json!(0)).unwrap();
+        let out = encode(&d.layers, &d.content).unwrap();
+        let again = decode(&out);
+        let Content::Tree(t2) = &again.content else { panic!("re-read failed") };
+        let v = &t2.view;
+        assert_eq!(v.pointer("/Party/Testa/Combat abilities/Warfare"), Some(&json!(10)));
+        assert_eq!(v.pointer("/Party/Testa/Civil abilities/Lucky Charm"), Some(&json!(5)));
+        assert_eq!(v.pointer("/Party/Testa/Talents/Glass Cannon"), Some(&json!(1)));
+        assert_eq!(v.pointer("/Party/Testa/Talents/Lone Wolf"), Some(&json!(0)));
+        // The racial talent's bit in the same word is kept.
+        let (_, plain) = open(&out).unwrap();
+        let l = Lsf::read(&plain).unwrap();
+        let up = l.at_path(&["Characters", "CharacterFactory", "Characters", "Character", "PlayerUpgrade"])[0];
+        let words: Vec<i64> = l.children_named(up, "Talents").filter_map(|w| l.int_of(w, "Object")).collect();
+        assert_eq!(words, vec![0, 1 << 16, 1 << 24, 0]);
+        // The first game's saves get none of this.
+        let d1 = decode(&dos_save(2));
+        let Content::Tree(t1) = &d1.content else { panic!() };
+        assert!(t1.view.pointer("/Party/Testa/Talents").is_none());
     }
 
     #[test]
