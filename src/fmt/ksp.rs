@@ -135,7 +135,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     }
     let mut editable = HashMap::new();
     let mut map = Map::new();
-    fill(&root.items, "", &mut map, &mut editable, &leaves);
+    fill(&root.items, "", &mut map, &mut editable, &leaves, false);
     let backend = KspBackend { raw: text.as_bytes().to_vec(), leaves };
     Ok(TreeDoc::new(Value::Object(map), editable, KIND, Box::new(backend)))
 }
@@ -147,12 +147,16 @@ fn name_of(n: &Node, leaves: &[Leaf]) -> Option<String> {
     })
 }
 
-fn fill(items: &[Item], ptr: &str, map: &mut Map<String, Value>, editable: &mut HashMap<String, usize>, leaves: &[Leaf]) {
+/// `labelled`: the node's `name` line is part of its row key, so it is shown but not editable
+/// (editing it would rename the row, and the saved file would not read back as the edited one).
+fn fill(items: &[Item], ptr: &str, map: &mut Map<String, Value>, editable: &mut HashMap<String, usize>, leaves: &[Leaf], labelled: bool) {
     for it in items {
         match it {
             Item::Leaf(k, id) => {
                 let key = insert_unique(map, k, text_to_value(&leaves[*id].orig));
-                editable.insert(child(ptr, &key), *id);
+                if !(labelled && k == "name") {
+                    editable.insert(child(ptr, &key), *id);
+                }
             }
             Item::Node(n) => {
                 let label = match name_of(n, leaves) {
@@ -162,7 +166,7 @@ fn fill(items: &[Item], ptr: &str, map: &mut Map<String, Value>, editable: &mut 
                 let mut sub = Map::new();
                 let key = crate::tree::unique_key(map, &label);
                 let p = child(ptr, &key);
-                fill(&n.items, &p, &mut sub, editable, leaves);
+                fill(&n.items, &p, &mut sub, editable, leaves, label != n.head);
                 map.insert(key, Value::Object(sub));
             }
         }
