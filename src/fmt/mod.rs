@@ -451,6 +451,7 @@ pub mod kcd2;
 pub mod f1manager;
 pub mod yaml;
 pub mod bl4;
+pub mod bl4_serial;
 
 use crate::tree::TreeDoc;
 

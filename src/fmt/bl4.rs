@@ -9,6 +9,7 @@ use aes::cipher::{BlockDecrypt, BlockEncrypt, KeyInit};
 use aes::Aes256;
 use serde_json::{Map, Value};
 use std::collections::HashMap;
+use serde_json::json;
 use std::io::{Read, Write};
 
 const PUBLIC_KEY: [u8; 32] = [
@@ -148,26 +149,85 @@ struct Leaf {
 struct YamlBackend {
     raw: Vec<u8>,
     leaves: Vec<Leaf>,
+    /// Gear rows (the "Gear" list), with lookups by serial leaf and by level leaf.
+    rows: Vec<GearRow>,
+    by_serial: HashMap<usize, usize>,
+    by_level: HashMap<usize, usize>,
+}
+
+/// One piece of gear: its serial leaf, the other leaves holding the same item (its equipped
+/// copy, written with it), its row in "Gear" and every pointer showing its serial.
+#[derive(Clone, Debug)]
+struct GearRow {
+    copies: Vec<usize>,
+    row: String,
+    serial_ptrs: Vec<String>,
+}
+
+impl YamlBackend {
+    fn row_code(&self, view: &Value, r: &GearRow) -> Option<crate::fmt::bl4_serial::Gear> {
+        view.pointer(&format!("{}/Code", r.row)).and_then(Value::as_str).and_then(crate::fmt::bl4_serial::decode)
+    }
 }
 
 impl Backend for YamlBackend {
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         for (id, v) in changes {
-            let l = &self.leaves[*id];
-            let mut t = value_to_text(&l.orig, v);
-            if l.single {
-                t = t.replace('\'', "''");
+            if let Some(&r) = self.by_level.get(id) {
+                // A level is written through the item's code, which follows it.
+                if self.row_code(view, &self.rows[r]).map(|c| c.level as i64) != v.as_i64() {
+                    return Err("A gear level didn't reach its item code".into());
+                }
+                continue;
             }
-            p.add(l.start, l.end, t.into_bytes());
+            let copies = self.by_serial.get(id).map(|&r| self.rows[r].copies.as_slice()).unwrap_or_default();
+            for id in std::iter::once(id).chain(copies) {
+                let l = &self.leaves[*id];
+                let mut t = value_to_text(&l.orig, v);
+                if l.single {
+                    t = t.replace('\'', "''");
+                }
+                p.add(l.start, l.end, t.into_bytes());
+            }
         }
         p.apply(&self.raw)
     }
-    fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        if self.by_level.contains_key(&leaf) {
+            let max = crate::fmt::bl4_serial::MAX_LEVEL;
+            return match v.as_i64() {
+                Some(n) if (1..=max).contains(&n) => Ok(()),
+                _ => Err(format!("Must be between 1 and {max}")),
+            };
+        }
+        if self.by_serial.contains_key(&leaf) && !v.as_str().is_some_and(|s| crate::fmt::bl4_serial::decode(s).is_some()) {
+            return Err("Not a Borderlands 4 item code (@Ug…)".into());
+        }
         if v.as_str().is_some_and(|s| s.contains(['\n', '\r'])) {
             return Err("This value can't contain line breaks".into());
         }
         Ok(())
+    }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match v.as_str() {
+            Some(s) if self.by_serial.contains_key(&leaf) => Value::String(s.trim().to_string()),
+            _ => v,
+        }
+    }
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        if let Some(&r) = self.by_level.get(&leaf) {
+            let r = &self.rows[r];
+            let lv = view.pointer(&format!("{}/Level", r.row)).and_then(Value::as_u64).unwrap_or(0);
+            let Some(new) = self.row_code(view, r).and_then(|c| c.with_level(lv)) else { return vec![] };
+            let code = Value::String(new.serial());
+            return std::iter::once(format!("{}/Code", r.row)).chain(r.serial_ptrs.iter().cloned()).map(|p| (p, code.clone())).collect();
+        }
+        // A new code: the row's kind and level follow it.
+        let Some(&r) = self.by_serial.get(&leaf) else { return vec![] };
+        let r = &self.rows[r];
+        let Some(c) = self.row_code(view, r) else { return vec![] };
+        vec![(format!("{}/Level", r.row), Value::from(c.level)), (format!("{}/Kind", r.row), Value::String(c.kind_name()))]
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
@@ -305,8 +365,80 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
     if !root.is_object() || root.as_object().is_some_and(|m| m.is_empty()) {
         return Err("not a Borderlands 4 save".into());
     }
-    let backend = YamlBackend { raw: text.as_bytes().to_vec(), leaves: p.leaves };
-    Ok(TreeDoc::new(root, p.editable, "Borderlands 4 save", Box::new(backend)))
+    let mut root = root;
+    let mut backend = YamlBackend { raw: text.as_bytes().to_vec(), leaves: p.leaves, rows: vec![], by_serial: HashMap::new(), by_level: HashMap::new() };
+    let mut editable = p.editable;
+    let gear = gear_rows(&root, &mut editable, &mut backend);
+    if !gear.is_empty() {
+        if let Some(m) = root.as_object_mut() {
+            m.insert("Gear".into(), Value::Array(gear));
+        }
+    }
+    Ok(TreeDoc::new(root, editable, "Borderlands 4 save", Box::new(backend)))
+}
+
+/// Where gear is kept: the backpack, the bank (profile) and the lost loot machine. An equipped
+/// item is kept twice, in the backpack and under `equipped`; both copies change together.
+const GEAR_LISTS: &[(&str, &str)] = &[
+    ("/state/inventory/items/backpack", crate::i18n::tx("Backpack")),
+    ("/domains/local/shared/inventory/items/bank", crate::i18n::tx("Bank")),
+    ("/state/lostloot/items", crate::i18n::tx("Lost loot")),
+];
+const EQUIPPED: &str = "/state/inventory/equipped_inventory/equipped";
+
+fn entries(v: Option<&Value>) -> Vec<(String, &Value)> {
+    match v {
+        Some(Value::Object(m)) => m.iter().map(|(k, v)| (crate::tree::esc(k), v)).collect(),
+        Some(Value::Array(a)) => a.iter().enumerate().map(|(i, v)| (i.to_string(), v)).collect(),
+        _ => vec![],
+    }
+}
+
+/// The "Gear" list: every item serial the save holds, with its kind and level; the level and
+/// the code can be changed (a new level is written into the code).
+fn gear_rows(root: &Value, editable: &mut HashMap<String, usize>, b: &mut YamlBackend) -> Vec<Value> {
+    let mut out = vec![];
+    let mut equipped: Vec<(String, String)> = vec![];
+    for (k, slot) in entries(root.pointer(EQUIPPED)) {
+        for (i, e) in entries(Some(slot)) {
+            if let Some(s) = e.get("serial").and_then(Value::as_str) {
+                equipped.push((format!("{EQUIPPED}/{k}/{i}/serial"), s.to_string()));
+            }
+        }
+    }
+    for (base, place) in GEAR_LISTS {
+        for (k, e) in entries(root.pointer(base)) {
+            let ptr = format!("{base}/{k}/serial");
+            let (Some(serial), Some(&leaf)) = (e.get("serial").and_then(Value::as_str), editable.get(&ptr)) else { continue };
+            let Some(g) = crate::fmt::bl4_serial::decode(serial) else { continue };
+            let row = format!("/Gear/{}", out.len());
+            let mut r = GearRow { copies: vec![], row: row.clone(), serial_ptrs: vec![ptr.clone()] };
+            let mut is_equipped = false;
+            if *place == "Backpack" {
+                // The first backpack copy of an equipped serial takes it along.
+                while let Some(i) = equipped.iter().position(|(_, s)| s == serial) {
+                    let (ep, _) = equipped.remove(i);
+                    if let Some(el) = editable.insert(ep.clone(), leaf) {
+                        r.copies.push(el);
+                    }
+                    r.serial_ptrs.push(ep);
+                    is_equipped = true;
+                }
+            }
+            let level_leaf = b.leaves.len() + out.len();
+            editable.insert(format!("{row}/Level"), level_leaf);
+            editable.insert(format!("{row}/Code"), leaf);
+            b.by_serial.insert(leaf, b.rows.len());
+            b.by_level.insert(level_leaf, b.rows.len());
+            b.rows.push(r);
+            out.push(json!({"Kind": g.kind_name(), "Level": g.level, "Where": place, "Equipped": is_equipped, "Code": serial}));
+        }
+    }
+    // An equipped item with no backpack copy is read-only (where it lives is unclear).
+    for (ep, _) in equipped {
+        editable.remove(&ep);
+    }
+    out
 }
 
 #[cfg(test)]
@@ -352,6 +484,41 @@ mod tests {
         assert_eq!(typed_id("bad id!"), None);
     }
 
+    #[test]
+    fn gear_levels_and_codes() {
+        let a = "@UgdhV<FoXybw}L{W3bm+2J*ppS3@Q$47AhQSCjt";
+        let b = "@Ugr$Q9m/zGIhDHZ1>QL*W;USm+";
+        let y = format!(
+            "state: \n  char_guid: 1\n  inventory: \n    items: \n      backpack: \n        slot_0: \n          serial: '{a}'\n          state_flags: 1\n        slot_1: \n          serial: '{b}'\n    equipped_inventory: \n      equipped: \n        slot_4: \n        - serial: '{a}'\n          flags: 1\n  lostloot: \n    items: \n    - serial: '{b}'\n      in_machine: false\n"
+        );
+        let mut doc = parse(&y).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), y.as_bytes());
+        let gear = doc.view.pointer("/Gear").unwrap().as_array().unwrap().clone();
+        assert_eq!(gear.len(), 3);
+        assert_eq!(gear[0]["Kind"], "Daedalus Shotgun");
+        assert_eq!(gear[0]["Level"], 4);
+        assert_eq!(gear[0]["Equipped"], true);
+        assert_eq!(gear[1]["Equipped"], false);
+        assert_eq!(gear[2]["Where"], "Lost loot");
+        assert!(doc.set("/Gear/0/Level", Value::from(71)).is_err());
+        doc.set("/Gear/0/Level", Value::from(23)).unwrap();
+        let new = doc.view.pointer("/Gear/0/Code").unwrap().as_str().unwrap().to_string();
+        assert_eq!(crate::fmt::bl4_serial::decode(&new).unwrap().level, 23);
+        assert_eq!(doc.view.pointer("/state/inventory/equipped_inventory/equipped/slot_4/0/serial").unwrap(), new.as_str());
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(out, y.replace(a, &new), "both copies of the equipped item change, nothing else");
+        // Another item's code put in a slot: the row follows it.
+        doc.set("/Gear/1/Code", Value::from(format!(" {a} "))).unwrap();
+        assert_eq!(doc.view.pointer("/Gear/1/Kind").unwrap(), "Daedalus Shotgun");
+        assert_eq!(doc.view.pointer("/Gear/1/Level").unwrap(), 4);
+        assert!(doc.set("/Gear/2/Code", Value::from("BL3(AwAAAA)")).is_err());
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains(&format!("slot_1: \n          serial: '{a}'")));
+        assert!(out.ends_with(&format!("- serial: '{b}'\n      in_machine: false\n")));
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view.pointer("/Gear/0/Level").unwrap(), 23);
+    }
+
     /// The resigner project's own sample files, if BL4_SAMPLES holds that folder.
     #[test]
     #[ignore]
@@ -362,8 +529,17 @@ mod tests {
             let plain = std::fs::read(dir.join("decrypted").join(d)).unwrap();
             let got = decrypt(&enc, &steam_id(76561197960265729)).unwrap();
             assert_eq!(String::from_utf8_lossy(&got).replace("\r\n", "\n"), String::from_utf8_lossy(&plain).replace("\r\n", "\n"));
-            let doc = parse(&String::from_utf8_lossy(&got)).unwrap();
+            let mut doc = parse(&String::from_utf8_lossy(&got)).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), got);
+            let n = doc.view.pointer("/Gear").and_then(Value::as_array).map_or(0, Vec::len);
+            for i in 0..n {
+                doc.set(&format!("/Gear/{i}/Level"), Value::from(70)).unwrap();
+            }
+            let again = parse(&String::from_utf8(doc.to_bytes().unwrap()).unwrap()).unwrap();
+            for i in 0..n {
+                assert_eq!(again.view.pointer(&format!("/Gear/{i}/Level")).unwrap(), 70);
+            }
+            eprintln!("{e}: {n} pieces of gear");
         }
     }
 }
