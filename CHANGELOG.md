@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Kingdom Come: Deliverance II: everything Henry carries is listed by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more), and the counts of ammunition, herbs, food and potions and crafting materials can be changed
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10

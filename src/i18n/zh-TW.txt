@@ -37184,17 +37184,41 @@ Game screen: the items in your inventory and every storage container (counts up 
 = 遊戲畫面：物品欄和每個儲物箱中的物品（數量可設到堆疊上限，支援「製作材料拉滿」）、維度倉庫、已解鎖的里程碑、MAM 研究、替代配方和 AWESOME 商店購買，以及拾取的能量蛞蝓。支援 Update 6 到 1.2 的存檔；已用公開存檔檢查，尚未在遊戲中試過
 
 # Kingdom Come: Deliverance II
+Melee weapons
+= 近戰武器
+
+Ranged weapons
+= 遠程武器
+
+Clothing and armour
+= 服裝和護甲
+
+Horse gear
+= 馬具
+
+Herbs
+= 草藥
+
+Food and potions
+= 食物和藥水
+
+Dice and badges
+= 骰子和徽章
+
+Unknown items
+= 未知物品
+
 Groschen
 = 格羅申
 
 Henry
 = 亨利
 
-<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen; the save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
-= Saved Games\kingdomcome2\saves\playline<n> 中的 <name>.whs。亨利的格羅申；存檔會被解包、修改並重新打包，並重新計算其 MD5 校驗。請先關閉遊戲。
+<name>.whs from Saved Games\kingdomcome2\saves\playline<n>. Henry's groschen and everything he carries, by name and in groups; the counts of ammunition, herbs, food and potions and crafting materials can be changed. The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome2\saves\playline<n> 中的 <name>.whs。亨利的格羅申以及他攜帶的全部物品，依名稱分組顯示；彈藥、草藥、食物和藥水以及製作材料的數量可以修改。存檔會被解包、修改並重新打包，其 MD5 校驗也會重新計算。請先關閉遊戲。
 
-Game screen: Henry's groschen. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
-= 遊戲畫面：亨利的格羅申。存檔會被解包、原地修改並重新打包，並重新計算 MD5 校驗。已用公開存檔檢查，尚未在遊戲中試過
+Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
+= 遊戲畫面：亨利的格羅申以及他攜帶的全部物品（依名稱），彈藥、草藥、食物、藥水和製作材料的數量可編輯。存檔會被解包、就地修改並重新打包，並重新計算其 MD5 校驗。已用公開存檔檢查，尚未在遊戲中測試
 # src/game_ui/minecraft.rs
 
 Minecraft player
