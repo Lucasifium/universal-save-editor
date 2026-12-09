@@ -536,7 +536,7 @@ impl App {
                 if p.query.trim().is_empty() {
                     ui.weak(tr("Find a menu command, a game, a recent file or a value on the open save. Up and Down pick a row, Enter runs it, Esc closes."));
                 } else if hits.is_empty() {
-                    ui.weak(tr("Nothing found."));
+                    ui.weak(tr("Nothing found. Try fewer letters, or a short name such as bg3 or ff7."));
                 }
                 if hits.is_empty() {
                     return;
