@@ -10,13 +10,16 @@ use eframe::egui::{self, Color32, Ui};
 pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(120, 160, 90);
     let game = cx.text("/Character/Game").unwrap_or_else(|| "Fallout".into());
+    // Name and place in the code page the player picked (shown only, never written).
+    let header = super::dashboards::HeaderTexts::of(ui, cx);
+    let text = |k: &str| header.get(k).or_else(|| cx.text(&format!("/Character/{k}")));
     let mut sub = vec![game];
     for k in ["Place", "Play time"] {
-        if let Some(v) = cx.text(&format!("/Character/{k}")).filter(|v| !v.is_empty()) {
+        if let Some(v) = text(k).filter(|v| !v.is_empty()) {
             sub.push(if k == "Place" { v } else { trf("{0} played", &[&v]) });
         }
     }
-    let name = cx.text("/Character/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Character".into());
+    let name = text("Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Character".into());
     hero(ui, accent, &name, &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Bottle caps", "/Character/Bottle caps", accent);
         cx.tile(ui, "Experience", "/Character/Experience", accent);
@@ -25,6 +28,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             fact(ui, "Level", &l.to_string(), accent);
         }
     });
+    header.picker(ui);
     columns(ui, 340.0, 2, |ui, i| {
         if i == 0 {
             panel(ui, "S.P.E.C.I.A.L.", |ui| {

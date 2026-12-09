@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fallout 3 and New Vegas: a save from a Russian (or other non-Western) Windows shows the character's name, karma title and place in the right letters, with the same Text encoding choice as Skyrim and Fallout 4 for other languages (only how the text is shown; the save isn't changed). Checked on 7 public Russian saves
 - Fallout 3 and Fallout: New Vegas: a Perks panel lists the character's perks by name with their ranks (a perk with several ranks can be raised), and an Add perks tab adds regular perks the character doesn't have yet (level and S.P.E.C.I.A.L. requirements aren't checked). Checked on 7 public saves, not yet tried in the game
 - Dragon's Dogma: Dark Arisen: every edit on a real save was refused as "didn't read back identically" because the player's data the save keeps twice (Manual and Base) showed the edit in only one copy; both copies now change together in the view. Kerbal Space Program: a node's own name line is shown but no longer editable (it is part of the row's key). Checked on public saves
 - Grand Theft Auto: San Andreas: the collectible counters and garage cars now show on the game screen (they were only in the Advanced tab)
