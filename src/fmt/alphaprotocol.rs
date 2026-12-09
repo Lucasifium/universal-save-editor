@@ -14,7 +14,7 @@ pub const KIND: &str = "Alpha Protocol checkpoint";
 
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 4000
-        && d.starts_with(&[0, 0, 5, 0x93])
+        && d.starts_with(&[0, 0, 5]) && matches!(d[3], 0x90..=0x9f)
         && d.windows(17).any(|w| w == b"AdvancementPoints")
         && d.windows(11).any(|w| w == b"PlayerLevel")
 }
