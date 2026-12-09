@@ -8,6 +8,7 @@
 use crate::fmt;
 use crate::pickle;
 use crate::tree::TreeDoc;
+use crate::i18n::tx;
 use base64::{engine::general_purpose::STANDARD, Engine};
 // bufread decoders hand back the unread remainder, so we can detect trailing data.
 use flate2::{bufread::GzDecoder, bufread::ZlibDecoder, write::GzEncoder, write::ZlibEncoder, Compression};
@@ -810,35 +811,40 @@ pub fn decode_with(raw: &[u8], opts: &Options) -> Decoded {
         let battery = [512, 8192, 32768, 65536, 131072].iter().any(|&n| (n..=n + 48).contains(&b.len()))
             && matches!(opts.ext.as_str(), "sav" | "srm" | "sa1" | "sa2" | "fla" | "eep" | "dsv");
         if battery && layers.is_empty() {
-            ctx.hint = Some(
-                "This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), \
-                 then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically."
-                    .into(),
-            );
+            ctx.hint = Some(tx("This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.").into());
         } else if matches!(layers.last(), Some(Layer::Bnd4 { .. })) {
-            ctx.hint = Some(
-                "Checksums and encryption are handled for you. Use Value search to find a number you know (souls, a stat), \
-                 edit it and save. Tools \u{203A} Open another file in this archive picks another slot."
-                    .into(),
-            );
+            ctx.hint = Some(tx("Checksums and encryption are handled for you. Use Value search to find a number you know (souls, a stat), edit it and save. Tools \u{203A} Open another file in this archive picks another slot.").into());
         } else if let Some(game) = fmt::pdx::binary_kind(b) {
-            ctx.hint = Some(format!(
-                "This is a binary (ironman) {game} save, but its data couldn't be read, so it is shown as hex. \
-                 Value search still finds a number you know."
-            ));
+            ctx.hint = Some(crate::i18n::trf("This is a binary (ironman) {0} save, but its data couldn't be read, so it is shown as hex. Value search still finds a number you know.", &[&game]));
         } else if matches!(layers.last(), Some(Layer::PngChunk { .. })) {
-            ctx.hint = Some("This is the emulator's memory snapshot. Use Value search to find a number you know, then load this state in mGBA.".into());
+            ctx.hint = Some(tx("This is the emulator's memory snapshot. Use Value search to find a number you know, then load this state in mGBA.").into());
         }
     }
     if let (Content::Binary(_), None, Some(len)) = (&content, &ctx.hint, crate::progress::take_too_big()) {
         ctx.hint = Some(crate::i18n::trf("This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.", &[&(len >> 20).max(1)]));
     }
     if matches!(content, Content::Binary(ref b) if ctx.hint.is_none() && fmt::crypto::looks_encrypted(b)) {
-        ctx.hint = Some(
-            "This data looks encrypted. If you know the game's password, use Tools \u{203A} Decrypt with password.".into(),
-        );
+        ctx.hint = Some(tx("This data looks encrypted. If you know the game's password, use Tools \u{203A} Decrypt with password.").into());
+    }
+    if ctx.hint.is_none() {
+        ctx.hint = empty_or_broken(&content, opts);
     }
     Decoded { layers, content, zip_entries: ctx.zip_entries, hint: ctx.hint }
+}
+
+/// A note for a file with nothing in it, or a .json file that isn't JSON (cut short or damaged),
+/// which would otherwise just show as an empty hex view or plain text with no word why.
+fn empty_or_broken(content: &Content, opts: &Options) -> Option<String> {
+    match content {
+        Content::Binary(b) if b.is_empty() => {
+            Some(tx("This file is empty (0 bytes): there's nothing in it to edit. Games sometimes leave an empty file for a slot that was never used, or when saving was cut short; a backup may still be good.").into())
+        }
+        Content::Text(t) if opts.ext.eq_ignore_ascii_case("json") && !t.trim().is_empty() => {
+            let e = serde_json::from_str::<Value>(t.trim_start_matches('\u{feff}')).err()?;
+            Some(crate::i18n::trf("This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), so it is shown as plain text. It may be cut short or damaged; a backup may still be good.", &[&e.line(), &e.column()]))
+        }
+        _ => None,
+    }
 }
 
 pub fn encode(layers: &[Layer], content: &Content) -> Result<Vec<u8>, String> {
@@ -1883,7 +1889,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(card) = fmt::memcard::Ps2Card::open(data) {
         let files = card.files(data).unwrap_or_default();
         if files.is_empty() {
-            ctx.hint = Some("This PlayStation 2 memory card holds no saves the editor can read.".into());
+            ctx.hint = Some(tx("This PlayStation 2 memory card holds no saves the editor can read.").into());
             return None;
         }
         // Default to the first file that isn't the folder's icon or its description.
@@ -1900,7 +1906,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(offset) = fmt::memcard::ps1_offset(data) {
         let saves = fmt::memcard::ps1_saves(&data[offset..]);
         if saves.is_empty() {
-            ctx.hint = Some("This PlayStation memory card is empty.".into());
+            ctx.hint = Some(tx("This PlayStation memory card is empty.").into());
             return None;
         }
         let s = ctx.opts.zip_entry.as_ref().and_then(|n| saves.iter().find(|s| &s.name == n)).unwrap_or(&saves[0]).clone();
@@ -1967,7 +1973,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     }
     if fmt::autostrong::looks(data) {
         let Some(game) = fmt::autostrong::find_game(data) else {
-            ctx.hint = Some("This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.".into());
+            ctx.hint = Some(tx("This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.").into());
             return None;
         };
         let plain = fmt::autostrong::decrypt(data, game)?;
@@ -2072,7 +2078,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::Borderlands { original: Arc::new(data.to_vec()), plain: Arc::new(inner.clone()) }, inner));
     }
     if data.len() >= 64 && data.iter().all(|&b| b == 0) {
-        ctx.hint = Some("This file is all zero bytes: there's nothing in it to edit. If the game crashed while saving, its backup (a .bak file next to it) may still be good.".into());
+        ctx.hint = Some(tx("This file is all zero bytes: there's nothing in it to edit. If the game crashed while saving, its backup (a .bak file next to it) may still be good.").into());
         return None;
     }
     if let Some(r) = peel_me1le(data, ctx) {
@@ -2343,7 +2349,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
         return Some((Layer::GodotEnc(info), plain));
     }
     if data.starts_with(b"GDEC") {
-        ctx.hint = Some("This is an encrypted Godot save. Use Tools \u{203A} Decrypt with password if you know the game's password.".into());
+        ctx.hint = Some(tx("This is an encrypted Godot save. Use Tools \u{203A} Decrypt with password if you know the game's password.").into());
         return None;
     }
     if let Some(plain) = fmt::crypto::terraria_decrypt(data) {
@@ -4269,6 +4275,21 @@ mod tests {
     fn text_stays_text() {
         let d = decode(b"[Player]\ngold=100\n");
         assert!(matches!(d.content, Content::Text(_)));
+    }
+
+    #[test]
+    fn empty_and_damaged_files_say_why() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
+        let opts = |name: &str| Options::for_path(std::path::Path::new(name));
+        let empty = decode_with(&[], &opts("slot1.sav"));
+        assert!(empty.hint.is_some_and(|h| h.contains("0 bytes")));
+        let cut = decode_with(b"{\"gold\": 12,\n \"name\": \"x\"", &opts("save.json"));
+        assert!(matches!(cut.content, Content::Text(_)));
+        assert!(cut.hint.is_some_and(|h| h.contains("line 2")));
+        // Plain text that was never meant to be JSON gets no such note.
+        assert!(decode_with(b"[Player]\ngold=100\n", &opts("save.ini")).hint.is_none());
+        assert!(decode_with(b"{\"gold\": 12}", &opts("save.json")).hint.is_none());
     }
 }
 

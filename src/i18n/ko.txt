@@ -1340,7 +1340,7 @@ a folder next to the save, with files no game reads as saves
 = 세이브 옆에 있는, 어떤 게임도 세이브로 읽지 않는 파일들이 든 폴더
 
 ask for this game
-= 이 게임에 대해 묻기
+= 이 게임 요청하기
 
 key: {0}\npath: {1}
 = 키: {0}\n경로: {1}
@@ -38252,3 +38252,45 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 
 This save has no Community Center bundle data, so there is nothing to complete.
 = 이 세이브에는 커뮤니티 센터 꾸러미 데이터가 없어 완료할 것이 없습니다.
+
+# src/formats.rs (notes about the opened file)
+
+This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
+= 게임보이 / GBA 배터리 세이브로 보입니다. 값 검색으로 알고 있는 숫자(돈, 능력치)를 찾아 수정하세요. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal, Ruby/Sapphire/Emerald/FireRed/LeafGreen 세이브는 자동으로 전용 편집기가 열립니다.
+
+Checksums and encryption are handled for you. Use Value search to find a number you know (souls, a stat), edit it and save. Tools › Open another file in this archive picks another slot.
+= 체크섬과 암호화는 자동으로 처리됩니다. 값 검색으로 알고 있는 숫자(소울, 능력치)를 찾아 수정하고 저장하세요. 도구 › 이 아카이브의 다른 파일 열기로 다른 슬롯을 고를 수 있습니다.
+
+This is a binary (ironman) {0} save, but its data couldn't be read, so it is shown as hex. Value search still finds a number you know.
+= {0}의 바이너리(아이언맨) 세이브지만 데이터를 읽을 수 없어 16진수로 표시합니다. 값 검색으로 알고 있는 숫자는 여전히 찾을 수 있습니다.
+
+This is the emulator's memory snapshot. Use Value search to find a number you know, then load this state in mGBA.
+= 에뮬레이터의 메모리 스냅샷입니다. 값 검색으로 알고 있는 숫자를 찾은 다음 mGBA에서 이 상태를 불러오세요.
+
+This data looks encrypted. If you know the game's password, use Tools › Decrypt with password.
+= 이 데이터는 암호화된 것으로 보입니다. 게임의 비밀번호를 알면 도구 › 비밀번호로 복호화를 사용하세요.
+
+This file is all zero bytes: there's nothing in it to edit. If the game crashed while saving, its backup (a .bak file next to it) may still be good.
+= 이 파일은 모두 0 바이트입니다. 편집할 내용이 없습니다. 저장 중에 게임이 멈췄다면 옆에 있는 백업(.bak 파일)은 괜찮을 수 있습니다.
+
+This PlayStation 2 memory card holds no saves the editor can read.
+= 이 PlayStation 2 메모리 카드에는 편집기가 읽을 수 있는 세이브가 없습니다.
+
+This PlayStation memory card is empty.
+= 이 PlayStation 메모리 카드는 비어 있습니다.
+
+This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.
+= 편집기에 키가 없는 게임의 암호화된 Capcom(RE Engine) 세이브입니다.
+
+This is an encrypted Godot save. Use Tools › Decrypt with password if you know the game's password.
+= 암호화된 Godot 세이브입니다. 게임의 비밀번호를 알면 도구 › 비밀번호로 복호화를 사용하세요.
+
+This file is empty (0 bytes): there's nothing in it to edit. Games sometimes leave an empty file for a slot that was never used, or when saving was cut short; a backup may still be good.
+= 이 파일은 비어 있습니다(0바이트). 편집할 내용이 없습니다. 게임은 사용한 적 없는 슬롯이나 저장이 중단되었을 때 빈 파일을 남기기도 합니다. 백업은 괜찮을 수 있습니다.
+
+This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), so it is shown as plain text. It may be cut short or damaged; a backup may still be good.
+= 이 파일은 JSON이어야 하지만 JSON으로 읽을 수 없어(줄 {0}, 열 {1}) 일반 텍스트로 표시합니다. 잘렸거나 손상되었을 수 있습니다. 백업은 괜찮을 수 있습니다.
+
+Missing a game?
+= 찾는 게임이 없나요?
+
