@@ -2949,6 +2949,7 @@ Level (up to 300), free skill points and free mastery points. The rest of the ch
 
 Quantity of every weapon, costume, accessory, bullet and material in the inventory, found by scanning for the item codes. Weapon memory chips are not editable yet.
 = Envanterdeki her silahın, kostümün, aksesuarın, merminin ve malzemenin miktarı; eşya kodları taranarak bulunur. Silah hafıza yongaları henüz düzenlenemez.
+
 Experience points
 = Deneyim puanları
 
@@ -3468,6 +3469,7 @@ Ambarino ($)
 
 Amethyst
 = Ametist
+
 Crew
 = Mürettebat
 
@@ -5161,6 +5163,7 @@ Day of the loop
 
 Day time 0 is sunrise, 6000 noon, 13000 night.
 = Gün zamanı 0 gün doğumu, 6000 öğle, 13000 gecedir.
+
 # src/game_ui/simple/specs_more.rs
 
 Houses sold
@@ -10392,6 +10395,7 @@ Stack sizes of the party's backpack. Items are shown by their internal resource 
 
 Staebe
 = Staebe
+
 Day of the month
 = Ayın günü
 
@@ -11753,6 +11757,7 @@ Wildnisleben
 
 Will and the shop
 = Will ve dükkân
+
 Free points
 = Serbest puanlar
 
@@ -12563,6 +12568,7 @@ Slot 3: equipment
 
 Slot 3: inventory
 = Slot 3: envanter
+
 Destined One
 = Destined One
 
@@ -15434,6 +15440,7 @@ Will
 
 Window scale
 = Pencere ölçeği
+
 Exertion
 = Efor
 
@@ -15571,6 +15578,7 @@ Talus defeated
 
 game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
 = Wii U veya Switch oyunundan game_data.sav (herhangi bir sürüm). Rupi, kalp, dayanıklılık, Korok tohumları, boss sayaçları ve malzeme, yiyecek ve ok miktarları.
+
 Capacity
 = Kapasite
 
@@ -16314,6 +16322,7 @@ Slot 4: weapon and spirit skills
 
 Slot 4: party
 = Slot 4: takım
+
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. The checksums are written again.
 = Bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Seçenekler ve açılmış sonlar; dosyadaki her kayıt slotu için de zorluk, sağlık, kayıt ve devam sayıları, atış istatistikleri ve eşya ile miktarıyla tüm envanter. Sağlama toplamları yeniden yazılır.
 
@@ -16433,6 +16442,7 @@ Slot 11: general
 
 Slot 11: inventory
 = Slot 11: envanter
+
 # src/game_ui/simple/specs_more.rs
 
 roster.xml from Documents\\KillHouseGames\\DoorKickers. The squad's experience and each trooper's experience, kills and mission results. doctrine.xml and unlocked.xml have their own small screens.
@@ -22183,6 +22193,7 @@ events
 
 shine sprites
 = Shine Sprite'lar
+
 # src/game_ui/simple/specs_more.rs
 
 A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
@@ -22802,6 +22813,7 @@ Selected difficulty
 
 Battles entered
 = Girilen savaşlar
+
 A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options. The save's check bytes are written again.
 = ABD veya Avrupa sürümüne ait bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Elinizdeki Ark, kazanılan toplam Ark, bitirme sayısı, öldürülen düşmanlar, görülen sonlar, açılan her tuzak ve her birinin kaç kez kullanıldığı ile seçenekler. Kaydın denetim baytları yeniden yazılır.
 
@@ -23293,6 +23305,7 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\LocalLow altındaki oyunun kayıt klasöründe bulunan save_N.dat (kaydın her odaya ait kendi kopyasına dokunulmaz). Aletheia ve Thirty-Four'un seviyesi, tecrübesi, seviye puanları, sağlığı, enerjisi ve nitelikleri. Önce oyunu kapatın.
+
 survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
 = Documents\Klei\DoNotStarve\save içindeki survival_1 (2, 3) (base64 ve zlib kaldırılır ve geri konur; içindeki Lua metni adlarıyla düzenlenir). Sağlık, açlık, akıl sağlığı, sıcaklık ve gün sayısı. Önce oyunu kapatın.
 
@@ -23325,6 +23338,7 @@ Cheats activated
 
 save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
 = Oyunun remote\out\save klasöründeki save_N.sav (gzip sarmalayıcısı kaldırılır ve geri konur; yalnızca bu dört değer gösterilir, dosyanın geri kalanı korunur). Para, seviye ve sağlık. Önce oyunu kapatın.
+
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = ABD veya Japon sürümüne ait bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Altınınız, her karakterin HP'si, istatistikleri ve teçhizatı ile her envanter slotu: malzemeler, silahlar, zırhlar ve aksesuarlar ile sahip olduğunuz elementler. Oyunun paketlenmiş verisi ve kaydın sağlama toplamı yeniden yazılır.
 
@@ -23672,6 +23686,7 @@ Victories
 
 Warp places
 = Işınlanma noktaları
+
 Career_0.sav from %LOCALAPPDATA%\\Boston\\Saved\\SaveGames (Unreal GVAS). Play time, shifts, and each district's experience and duty stars. Close the game first.
 = %LOCALAPPDATA%\Boston\Saved\SaveGames içindeki Career_0.sav (Unreal GVAS). Oynama süresi, vardiyalar ve her bölgenin deneyimi ile görev yıldızları. Önce oyunu kapatın.
 
@@ -23698,6 +23713,7 @@ char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every 
 
 Last difficulty
 = Son zorluk
+
 Δ Server
 = Δ Server
 
@@ -25141,6 +25157,7 @@ Witch
 
 Xylophone
 = Ksilofon
+
 # src/game_ui/simple/hardpc_specs.rs (Bug Fables, Planetbase)
 save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, experience, TP, MP, the inventory and storage sizes and play time, and the HP, attack and defense of every party member. Only these values are rewritten; the rest of the save is kept as it was.
 = Oyunun klasöründeki save0.dat, save1.dat veya save2.dat (PC sürümü). Meyveler, rütbe, deneyim, TP, MP, envanter ve depo boyutları, oynama süresi ve her ekip üyesinin HP'si, saldırısı ve savunması. Yalnızca bu değerler yeniden yazılır; kaydın geri kalanı olduğu gibi korunur.
@@ -25826,6 +25843,7 @@ Slot 3: characters
 
 Slot 3: key items
 = Slot 3: anahtar eşyalar
+
 # src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
 data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
 = LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<account> içindeki data.owsave (düz JSON). Döngü sayaçları, yenen marshmallow'lar, Hornfels'in size fırlatma kodlarını verip vermediği ve Evrenin Gözü'ne atlama. Gemi günlüğü girdileri ve sinyaller Ağaç'tadır.
@@ -25874,6 +25892,7 @@ Puzzle letters
 
 Found
 = Bulundu
+
 # Banjo-Tooie screen
 
 Airborne Egg Aiming
@@ -26174,6 +26193,7 @@ Justice for All
 
 Trials and Tribulations
 = Trials and Tribulations
+
 # Donkey Kong 64 screen
 
 Ammo Belt
@@ -27764,8 +27784,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Oyun ekranı: sağlık, zırh, kıyafet gücü, türe göre cephane ve her silahın şarjörleri, yerinde değiştirilir. Oyunun sıfır olduğu için dışarıda bıraktığı değerler (zırh yok, boş şarjör) ayarlanamaz. Oyunda henüz denenmedi; 20. yıl dönümü sürümü denetlenmedi
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Oyun ekranı: sağlık, yiyecek, XP, oyun modu, dünya ayarları, envanter ve ender sandığı (her eşyanın büyüleri ve hasarıyla, level.dat veya dünyanın oyuncu dosyalarından); zaten taşınan külçeleri, ham cevherleri, mücevherleri, ipi, deriyi ve diğer malzemeleri 64'e dolduran, ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle. Düğme oyunda henüz denenmedi
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries), not yet tried in the game
+= Oyun ekranı: sağlık, yiyecek, XP, oyun modu, dünya ayarları, envanter ve ender sandığı (her eşyanın büyüleri ve hasarıyla, level.dat veya dünyanın oyuncu dosyalarından); zaten taşınan külçeleri, ham cevherleri, mücevherleri, ipi, deriyi ve diğer malzemeleri 64'e dolduran, ender incilerine, ender gözlerine ve diğer ilerleme eşyalarına dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle. Düğme oyunda henüz denenmedi. Bedrock Edition da açılır: bir dünyanın level.dat dosyası (oyun modu, zorluk, hileler, oyun kuralları) ve dışa aktarılmış bir .mcworld (oyuncunun taşıdığı her yığının sayısı), henüz oyunda denenmedi
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Oyun ekranı: sağlık, yiyecek, su, uyku, beş yetenek ve gün sayısı. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -29921,6 +29941,7 @@ Tracks inspected
 
 metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
 = AppData\LocalLow\Shiny Shoe\MonsterTrain2 içinden metagameSave.json (düz JSON). Oynadığınız Covenant seviyesi ve açtığınız en yüksek seviye ile hikâye ilerlemesi. Klan seviyeleri ve açılmış kartlar Ağaç'ta.
+
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read); checked on a public save, not yet tried in the game
 = Oyun ekranı: para, deneyim ve gün. Easy Save 3 verisi (oyunun bir değeri anahtarı olmadan yazma tuhaflığı okunur); herkese açık bir kayıtta denendi, henüz oyunda denenmedi
@@ -29930,6 +29951,7 @@ Operator
 
 Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files beside it are the game's own backups). Your money and experience and the day. Items, stashes and quests stay in the Tree. Close the game first.
 = AppData\LocalLow\TeamSoda\Duckov\Saves içinden Save_<n>.sav (yanındaki .bac dosyaları oyunun kendi yedekleridir). Paranız ve deneyiminiz ile gün. Eşyalar, depolar ve görevler Ağaç'ta kalır. Önce oyunu kapatın.
+
 # Into the Breach
 Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place; checked on a public profile, not yet tried in the game
 = Oyun ekranı: hangi mangaların açık olduğu ve oyunun tuttuğu toplamlar (oynanan oyunlar, öldürülen düşmanlar, güvence altına alınan adalar, kapsüller, toplam puan). Lua profili yerinde düzenlenir; herkese açık bir profilde denendi, henüz oyunda denenmedi
@@ -30090,6 +30112,7 @@ Stopped opening {0}.
 
 This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.
 = Bu kayıt ({0} MB), bu bilgisayarda boş olan bellekle ağaç olarak açılamayacak kadar büyük, bu yüzden onaltılık olarak gösteriliyor. Diğer programları kapatıp yeniden açın veya Değer arama'yı kullanın.
+
 # src/app/compare.rs
 
 Filter by name or value
@@ -30194,6 +30217,7 @@ DS medal
 
 Honor medal
 = Onur madalyası
+
 All types
 = Tüm türler
 
@@ -32622,6 +32646,7 @@ Least deaths
 
 Time this run
 = Bu oyundaki süre
+
 # Axiom Verge screen
 Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
 = Oyun ekranı: ölümler, keşfedilen ekranlar, yok edilen kırmızı sümük ve tuğlalar. Steam kaydının sabit anahtarlı şifrelemesi kaydederken çözülür ve yeniden uygulanır. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
@@ -32732,6 +32757,7 @@ Droughts (days)
 
 Badtides (days)
 = Kötü gelgitler (gün)
+
 # Geometry Dash screen
 Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
 = Oyun ekranı: yıldızlar, aylar, paralar, küreler, elmaslar, anahtarlar, parçalar ve oyun sayaçları. XOR, base64 ve gzip katmanları kaydederken açılır ve yeniden uygulanır. Düzenlemeler yalnızca çevrimdışı geçerlidir: çevrimiçi hesap kendi sayılarını tutar. Herkese açık bir kayıtla denetlendi, oyunda henüz denenmedi
@@ -33214,6 +33240,7 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames içindeki ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav ve NGPDataSaveSlot.sav ayrıdır). Parlaklık, kredi, üç öz, istihbarat ve sahip olduğunuz her reaktifin sayısı. Kaydederken iki sıkıştırma katmanı ve kaydın iki sağlama toplamı yeniden oluşturulur. Kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Önce oyunu kapatın.
+
 # Tears of the Kingdom
 progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
 = Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 - slot_05) progress.sav. Rupi, kalp, dayanıklılık, pil, midilli puanları ile malzeme ve ok miktarları. Silahlar, zırhlar, yiyecekler ve anahtar eşyalar düzenlenmez. Düzenlenmiş kayıtla çevrimiçi oynamak konsolun yasaklanmasına yol açabilir.
@@ -35612,6 +35639,7 @@ Level progress
 
 Points to spend
 = Harcanacak puanlar
+
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = Ana oyunun yemek kitaplarının kilidini aç
@@ -35968,6 +35996,7 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = Oyun ekranı: bir franchise dosyasındaki her oyuncunun reytingleri, yaşı, profesyonel yılı, forma numarası, boyu ve kilosu, pozisyon gruplarına göre (genel reyting yalnızca gösterilir, oyun hesaplar). Dosya oyunun yazdığı şekilde açılır ve yeniden paketlenir. Sözleşmeler, takımlar ve para okunmaz. Herkese açık franchise dosyalarıyla denendi, oyunda henüz denenmedi
+
 # Atelier Ryza
 Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
 = Önce oyunu kapatın. Paketlenmiş kayıt sizin için açılır ve yeniden paketlenir; eşya kaliteleri ve tarifler değiştirilmez.
@@ -36168,6 +36197,7 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = Güreşçiler
+
 # Super Mario RPG
 Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
 = Önce emülatörü kapatın. Oyunun sağlama toplamları kaydederken yeniden hesaplanır; bu ekranın göstermediği her şey olduğu gibi kalır.
@@ -36431,6 +36461,7 @@ Halos
 
 Bayonetta
 = Bayonetta
+
 # Grand Theft Auto IV
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi, ana istatistikler (ilerleme, görevler, günler, öldürmeler) gösterilir; kaydın sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -36574,6 +36605,7 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = Oyun ekranı (salt okunur): kaydın level-init.dat dosyasındaki oyun sürümü, senaryo ve modlar (Factorio 2.x). Hiçbir şey düzenlenmez. Herkese açık bir kayıtta denetlendi
+
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36617,6 +36649,7 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Ad veya konum yanlış harflerle görünüyorsa, kayıt yapıldığında Windows'un ayarlı olduğu dili seçin. Bu yalnızca metnin nasıl gösterildiğini değiştirir; kayıt değiştirilmez.
+
 # Bloodborne
 A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
 = Şifresi çözülmüş bir PS4 kaydı (önce şifresini çözün) veya shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 konumundan bir shadPS4 kaydı. Kan yankıları, içgörü, seviye, altı nitelik ve envanterde ile depoda tuttuğunuz sarf malzemeleri ve malzemelerin sayısı; sağlık ve dayanıklılık yalnızca gösterilir. Dosyada sağlama toplamı yoktur. Önce oyunu kapatın ve düzenlenmiş kaydı çevrimiçi oynadığınız bir PlayStation Network profiline koymayın.
@@ -36682,6 +36715,7 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST (saveslot00 klasöründe), konum: Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Dört zırh toplamı. Kayıt çözülüp yeniden şifrelenir ve sağlama toplamı sizin için yazılır; dosyanın geri kalanı olduğu gibi korunur. Önce oyunu kapatın.
+
 # Vintage Story
 Saturation
 = Tokluk
@@ -37154,6 +37188,7 @@ Henry
 
 Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Oyun ekranı: Henry'nin groschen'i ve taşıdığı her şey adına göre; cephane, şifalı ot, yiyecek, iksir ve üretim malzemesi sayıları düzenlenebilir. Kayıt açılır, yerinde değiştirilir ve yeniden paketlenir, MD5 denetimi yeniden hesaplanır. Herkese açık kayıtlarla denendi, oyunda henüz denenmedi
+
 # src/game_ui/minecraft.rs
 
 Minecraft player
@@ -38903,3 +38938,133 @@ The rank of each perk the character has. A perk with several ranks can be raised
 
 Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.
 = Karakterin henüz sahip olmadığı normal yetenekler. "Add" seçip kaydedin; yetenek karaktere 1. kademede eklenir. Seviye ve S.P.E.C.I.A.L. koşulları denetlenmez. Henüz oyunda denenmedi, bu yüzden düzenleyicinin aldığı yedeği saklayın.
+
+Command block output
+= Komut bloğu çıktısı
+
+Command blocks
+= Komut blokları
+
+Daylight cycle
+= Gün döngüsü
+
+Entity drops
+= Varlık düşürmeleri
+
+Fire spreads
+= Ateş yayılır
+
+Immediate respawn
+= Anında yeniden doğma
+
+Insomnia (phantoms)
+= Uykusuzluk (hayaletler)
+
+Limited crafting
+= Sınırlı üretim
+
+Mob loot
+= Yaratık ganimeti
+
+Mob spawning
+= Yaratık doğması
+
+Block drops
+= Blok düşürmeleri
+
+Weather cycle
+= Hava döngüsü
+
+Drowning damage
+= Boğulma hasarı
+
+Fall damage
+= Düşme hasarı
+
+Fire damage
+= Ateş hasarı
+
+Freeze damage
+= Donma hasarı
+
+Keep inventory
+= Envanteri koru
+
+Mob griefing
+= Yaratık tahribatı
+
+Natural regeneration
+= Doğal yenilenme
+
+Projectiles break blocks
+= Mermiler blok kırar
+
+Player vs player
+= Oyuncuya karşı oyuncu
+
+Recipes unlock
+= Tarif kilidi açma
+
+Respawn blocks explode
+= Yeniden doğma blokları patlar
+
+Command feedback
+= Komut geri bildirimi
+
+Show coordinates
+= Koordinatları göster
+
+Show days played
+= Oynanan günleri göster
+
+Death messages
+= Ölüm mesajları
+
+Show item tags
+= Eşya etiketlerini göster
+
+TNT explodes
+= TNT patlar
+
+Spawn X
+= Doğma X
+
+Spawn Y
+= Doğma Y
+
+Spawn Z
+= Doğma Z
+
+Random tick speed
+= Rastgele tik hızı
+
+Respawn radius
+= Yeniden doğma yarıçapı
+
+Players sleeping (%)
+= Uyuyan oyuncular (%)
+
+Minecraft world
+= Minecraft dünyası
+
+Bedrock Edition
+= Bedrock Edition
+
+Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
+= Zaman oyun tiklerini sayar: 24.000 tik bir gündür, 0 gün doğumudur. Hileleri açmak bu dünyada başarımları kalıcı olarak kapatır.
+
+A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game.
+= Bir Bedrock dünyası oyuncularını ve envanterlerini dünyanın veritabanında (db klasörü) tutar: oyuncunun yığınlarını değiştirmek için dünyayı .mcworld olarak dışa aktarın ve onu açın. Önce dünyayı oyunda kapatın. Henüz oyunda denenmedi.
+
+Minecraft (Bedrock)
+= Minecraft (Bedrock)
+
+World's game mode
+= Dünyanın oyun modu
+
+{0} (slot {1})
+= {0} (yuva {1})
+
+Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
+= Yalnızca her yığındaki sayı değiştirilebilir; boş yuvalar boş kalır. Çoğu yığın 64'e kadar, bazıları (yumurta, kartopu, ender incisi, tabela) 16'ya kadar, aletler ve zırhlar 1 alır. Kaydettiğinizde dünyanın veritabanı .mcworld içinde yeniden yazılır; düzenlenen .mcworld'ü oyuna içe aktarın. Henüz oyunda denenmedi.
+

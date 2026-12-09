@@ -201,7 +201,7 @@ Kenshi	sample	public save from savegameworld.com (pc-kenshi-savegame)
 KenshiSquad	sample	public squads (.platoon) from savegameworld.com (pc-kenshi-savegame-2)
 Kerbal Space Program	sample	public persistent.sfs fixtures from open-source repositories (KSP 1.12)
 Kid Icarus: Uprising	none	no public save found
-King Arthur: Knight's Tale	none	no public save found
+King Arthur: Knight's Tale	sample	public saves from a save-sharing site
 Kingdom Hearts	sample	public fixture from the game-tools-collection repository
 Kingdom Hearts II	sample	public fixture from the game-tools-collection repository
 Kingdom Hearts III	sample	public saves from the Game-Saves repository (two slots, Steam)
@@ -234,6 +234,7 @@ Mewgenics	none	no public save found
 Middle-earth: Shadow of War	sample	public save pack from a save-sharing site (two Steam saves)
 Mgsv	sample	public practice/speedrun save pack
 Minecraft	sample	public fixture from the hematite_nbt repository; player files of Java 1.21.1 (data version 3955) from a public world repository; the item component layouts of 1.20.5 to 1.21.5+ and enchantments are synthetic
+MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.20 (an R package's example data and a world converter's test fixtures); level.dat only
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
@@ -255,7 +256,7 @@ Nier	sample	public saves from savegameworld.com (pc-nier-automata-savegame)
 No Man's Sky	sample	public saves from savegame.pro (pc-no-mans-sky-savegame)
 Noita	sample	public player.xml from an open-source stats repository (2023 beta)
 Nuclear Throne	sample	public save from savegame.pro
-Nwn	none	no public save found
+Nwn	sample	public Neverwinter Nights (EE and NWN2) saves from a save-sharing site
 OMORI	sample	public fixture from the GAMES repository
 ONINAKI	sample	public saves from savegame.pro (pc-oninaki-savegame)
 Octopath	sample	public fixture from the Game-Saves repository
@@ -313,7 +314,7 @@ RimWorld	sample	public colony fixture from an open-source repository (game versi
 Risk of Rain 2	sample	public profile from savegameworld.com (pc-risk-of-rain-2-savegame)
 Road Redemption	sample	public save from savegameworld.com (pc-road-redemption-savegame)
 Roboquest	sample	public fixture from the Roboquest-100-Save repository
-RollerCoaster Tycoon	none	no public save found
+RollerCoaster Tycoon	sample	public park saves from a save-sharing site
 RollerCoaster Tycoon 2	sample	public .sv6 parks from the OpenRCT2 test data
 RpgMaker	sample	public fixture from the rpgmaker-save-editor repository
 Rune Factory 4 Special	none	no public save found
@@ -326,10 +327,10 @@ Samurai Warriors 4-II	sample	public 100% save from a save-sharing site
 Samurai Warriors 5	sample	public 100% save from a save-sharing site (its Steam account number was recovered by trying account numbers; the key check is the file's own fingerprint)
 Satellite Reign	sample	public save from a save-sharing site
 Satisfactory	sample	public test saves (Update 6 to 1.2) from the satisfactory-file-parser repository
-Schedule I: game	none	no public save found
-Schedule I: money	none	no public save found
-Schedule I: rank	none	no public save found
-Schedule I: time	none	no public save found
+Schedule I: game	sample	public save folders from two GitHub repositories (game version 0.3.x)
+Schedule I: money	sample	public save folders from two GitHub repositories (game version 0.3.x)
+Schedule I: rank	sample	public save folders from two GitHub repositories (game version 0.3.x)
+Schedule I: time	sample	public save folders from two GitHub repositories (game version 0.3.x)
 Sea of Stars	sample	public fixture from the Game-Saves repository
 Secret of Mana (SNES)	sample	public fixture from the game-tools-collection repository
 Sekiro	sample	public fixture from the savefiles repository
@@ -354,7 +355,7 @@ Sonic Mania	sample	public fixture from the sonic-mania-save-editor repository
 Sons of the Forest: game clock	sample	public fixture from the ZTest repository
 Sons of the Forest: inventory	sample	public fixture from the ZTest repository
 Sons of the Forest: player	sample	public fixture from the ZTest repository
-Sons of the Forest: weather	none	no public save found
+Sons of the Forest: weather	sample	public weather save files from two GitHub repositories
 Space Engineers	sample	public worlds from an LGPL-3.0 test-fixture repository (Sandbox.sbc of modern worlds)
 Space Haven	none	no public save found
 Split Fiction	sample	public saves from savegame.pro
@@ -453,8 +454,8 @@ World War Z (and Aftermath)	sample	public 100% save (user_progression.dat) from 
 WorldBox - God Simulator	sample	public 100% save from a save-sharing site
 WorldOfHorror	none	no public save found
 Wreckfest	sample	public career.cres of the older one-block form (header number 4) from savegame.pro
-X Rebirth	none	no public save found
-X-COM: UFO Defense and Terror from the Deep (original saves)	none	no public save found
+X Rebirth	sample	public save from a save-sharing site (early build)
+X-COM: UFO Defense and Terror from the Deep (original saves)	sample	public original-game save from a save-sharing site
 X4	sample	public late-game saves (147 and 166 MB XML) from savegame.pro; opened with the credits-only reader
 Xcom	sample	public saves from a save-sharing site (XCOM: Enemy Unknown)
 Xcom2	sample	public saves from a save-sharing site
@@ -539,5 +540,5 @@ Hitman: Blood Money	sample	public profile from savegameworld.com (pc-hitman-bloo
 Necesse	sample	public world with four player files from the necesse-saves repository on GitHub
 Vintage Story	sample	public world (.vcdbs) from the VintageStorySaves repository on GitHub
 Slay the Spire character record	none	no public preferences file found; synthetic only
-Slay the Spire unlock progress	none	no public preferences file found; synthetic only
+Slay the Spire unlock progress	sample	public preferences files from a GitHub repository
 Balatro profile	none	no public profile.jkr found; synthetic only
