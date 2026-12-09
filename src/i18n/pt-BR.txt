@@ -28066,9 +28066,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = Tela do jogo: sucata. O embaralhamento do save é desfeito e refeito e seu valor de verificação é mantido válido (as duas cópias do valor são gravadas); o resto do save é mantido. Verificado em um save público, ainda não testado no jogo. A Steam Cloud restaura saves antigos por cima dos editados, então desative-a para o jogo
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= Tela do jogo: configurações, mods e cada civilização (humana ou IA, de quem é o turno); ouro e o mapa estão na parte compactada e não são mapeados
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = Tela do jogo: nível do tubarão, tempo de jogo e progresso da história. Os dados extras do save depois das propriedades são mantidos. Verificado em um save público, ainda não testado no jogo. A Steam Cloud pode restaurar saves antigos por cima dos editados
 
@@ -39085,4 +39082,13 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Quantos de cada item o personagem carrega. Itens sem nome (armaduras, roupas, modificações de armas, itens de mods) aparecem pelo número do item no jogo. Itens com modificações, condição ou nome próprio, chaves e holofitas aparecem, mas não podem ser alterados.
+
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= Tela do jogo: configurações, mods e cada civilização (humano ou IA, de quem é a vez, ouro); o ouro fica no estado de jogo compactado, recompactado quando muda (ainda não testado no jogo); fé e mapa não são mapeados
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= As configurações da partida e suas civilizações. Cada civilização pode ser passada a um jogador humano ou à IA, é possível mudar de quem é a vez (como em partidas hotseat e Play Your Damn Turn) e definir o ouro de cada civilização (ouro inteiro; o jogo guarda frações). O estado compactado da partida só é recompactado quando o ouro muda. O ouro ainda não foi testado no jogo.
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= Passe uma civilização a um humano ou à IA, mude de quem é a vez (em partidas hotseat ou na nuvem quando alguém sai) ou defina o ouro dela. Fé, cidades e unidades ficam na parte compactada do save, ainda não mapeada.
 

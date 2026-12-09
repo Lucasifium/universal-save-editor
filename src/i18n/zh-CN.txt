@@ -28148,9 +28148,6 @@ Game screen: scrap, weapon parts and medpacks, the Ark's artifact points, popula
 Game screen: scrap. The save's scrambling is undone and redone and its check value is kept valid (both copies of the value are written); the rest of the save is kept. Checked on a public save, not yet tried in the game. Steam Cloud restores old saves over edited ones, so switch it off for the game
 = 游戏界面：scrap。存档的混淆会被还原并重新应用，其校验值会保持有效（该值的两份副本都会写入）；存档的其余部分保持不变。已在公开存档上检查，尚未在游戏中测试。Steam 云存档会用旧存档覆盖已编辑的存档，因此请为该游戏关闭它
 
-Game screen: settings, mods and each civilisation (human or AI, whose turn it is); gold and the map are in the packed part and aren't mapped
-= 游戏界面：设置、模组和每个文明（人类或 AI、轮到谁）；金币和地图位于打包部分，未映射
-
 Game screen: shark level, play time and story progress. The save's extra data after the properties is kept. Checked on a public save, not yet tried in the game. Steam Cloud can restore old saves over edited ones
 = 游戏界面：鲨鱼等级、游戏时间和剧情进度。存档中属性之后的额外数据会保留。已在公开存档上检查，尚未在游戏中测试。Steam 云存档可能会用旧存档覆盖已编辑的存档
 
@@ -39165,4 +39162,13 @@ Caps and the number of each plain carried item can be changed; items with mods, 
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = 角色携带的每种物品的数量。没有名称的物品(护甲、服装、武器改装件、模组物品)以游戏内物品编号显示。带改装、耐久或自定名称的物品、钥匙和全息磁带会显示但无法修改。
+
+Game screen: settings, mods and each civilisation (human or AI, whose turn it is, gold); gold is in the packed game state, which is packed again when it changes (not yet tried in the game); faith and the map aren't mapped
+= 游戏界面:设置、模组和每个文明(人类或 AI、轮到谁、金币);金币位于压缩的游戏状态中,修改后会重新压缩(尚未在游戏中试过);信仰和地图未解析
+
+The game's settings and its civilisations. Each civilisation can be handed to a human player or the AI, whose turn it is can be changed (as hotseat and Play Your Damn Turn games do), and each civilisation's gold can be set (whole gold; the game keeps fractions). The packed game state is packed again only when gold changed. Gold is not yet tried in the game.
+= 游戏设置及其文明。每个文明可以交给人类玩家或 AI,可以更改轮到谁(如热座和 Play Your Damn Turn 游戏),并可设置每个文明的金币(整数金币;游戏保留小数部分)。只有金币改变时才会重新压缩游戏状态。金币修改尚未在游戏中试过。
+
+Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
+= 可以把文明交给人类或 AI、更改轮到谁(热座或云游戏中有人退出时),或设置其金币。信仰、城市和单位位于存档的压缩部分,尚未解析。
 
