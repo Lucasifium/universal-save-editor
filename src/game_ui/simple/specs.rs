@@ -1563,6 +1563,13 @@ const LIES_OF_P: Spec = Spec {
         max: None,
     }],
     tables: &[Table {
+        title: "Weapons",
+        path: "/CharacterSaveData/CharacterItem/PlayerItems",
+        name: &["/FirstCodeName"],
+        only: &["WP_PC_HND_DragonGlaive", "WP_PC_HND_Bayonet", "WP_PC_HND_Saber", "WP_PC_HND_Rapier", "WP_PC_HND_CoilRod", "WP_PC_HND_Baton", "WP_PC_HND_Glaive", "WP_PC_HND_FlameDagger", "WP_PC_HND_FireAxe", "WP_PC_HND_ClockworkBlunt", "WP_PC_HND_Kukri", "WP_PC_HND_Shamshir", "WP_PC_HND_FirePickaxe", "WP_PC_HND_Dagger", "WP_PC_HND_ElectricCutter", "WP_PC_HND_SwordLance", "WP_PC_HND_CrystalSword", "WP_PC_HND_ChainScythe", "WP_PC_HND_Trident", "WP_PC_HND_GreatAxe", "WP_PC_HND_GreatSpear", "WP_PC_HND_Hwando", "WP_PC_HND_Cleaver", "WP_PC_HND_ElectricHammer", "WP_PC_HND_Shovel", "WP_PC_HND_Halberd", "WP_PC_HND_RockDrill", "WP_PC_HND_AcidGreatsword", "WP_PC_HND_CrystalAxe", "WP_PC_HND_GreatSaw", "WP_PC_HND_Charkram", "WP_PC_HND_SevenSword", "WP_PC_HND_UmbrellaSword", "WP_PC_HND_TransformGreatSword", "WP_PC_HND_KkabiClub", "WP_PC_HND_ScissorSword"],
+        cols: &[("Blade level", "/SecondReinforceLevel")],
+        names: &[("WP_PC_HND_DragonGlaive", "Dragon Glaive"), ("WP_PC_HND_Bayonet", "Bayonet"), ("WP_PC_HND_Saber", "Saber"), ("WP_PC_HND_Rapier", "Rapier"), ("WP_PC_HND_CoilRod", "Coil Rod"), ("WP_PC_HND_Baton", "Baton"), ("WP_PC_HND_Glaive", "Glaive"), ("WP_PC_HND_FlameDagger", "Flame Dagger"), ("WP_PC_HND_FireAxe", "Fire Axe"), ("WP_PC_HND_ClockworkBlunt", "Clockwork Blunt"), ("WP_PC_HND_Kukri", "Kukri"), ("WP_PC_HND_Shamshir", "Shamshir"), ("WP_PC_HND_FirePickaxe", "Fire Pickaxe"), ("WP_PC_HND_Dagger", "Dagger"), ("WP_PC_HND_ElectricCutter", "Electric Cutter"), ("WP_PC_HND_SwordLance", "Sword Lance"), ("WP_PC_HND_CrystalSword", "Crystal Sword"), ("WP_PC_HND_ChainScythe", "Chain Scythe"), ("WP_PC_HND_Trident", "Trident"), ("WP_PC_HND_GreatAxe", "Great Axe"), ("WP_PC_HND_GreatSpear", "Great Spear"), ("WP_PC_HND_Hwando", "Hwando"), ("WP_PC_HND_Cleaver", "Cleaver"), ("WP_PC_HND_ElectricHammer", "Electric Hammer"), ("WP_PC_HND_Shovel", "Shovel"), ("WP_PC_HND_Halberd", "Halberd"), ("WP_PC_HND_RockDrill", "Rock Drill"), ("WP_PC_HND_AcidGreatsword", "Acid Greatsword"), ("WP_PC_HND_CrystalAxe", "Crystal Axe"), ("WP_PC_HND_GreatSaw", "Great Saw"), ("WP_PC_HND_Charkram", "Charkram"), ("WP_PC_HND_SevenSword", "Seven Sword"), ("WP_PC_HND_UmbrellaSword", "Umbrella Sword"), ("WP_PC_HND_TransformGreatSword", "Transform Great Sword"), ("WP_PC_HND_KkabiClub", "Kkabi Club"), ("WP_PC_HND_ScissorSword", "Scissor Sword")],
+    }, Table {
         title: "Stats",
         path: "/CharacterSaveData/FirstStatSimpleList",
         name: &["/StatType"],

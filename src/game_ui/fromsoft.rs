@@ -580,6 +580,9 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             (_, 6) => tr("A ticked colosseum is unlocked for player-versus-player battles."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
+        if g == Game::EldenRing && t >= 5 {
+            ui.weak(tr("Not yet tried in the game."));
+        }
     });
 }
 

@@ -38852,3 +38852,8 @@ This Terraria world was saved by a version older than 1.4 (file version {0}), so
 
 This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
 = 이 세이브는 이 컴퓨터의 여유 메모리로 전체를 열기에는 너무 커서 플레이어의 크레딧만 읽고 편집합니다. 파일의 나머지는 그대로 유지됩니다.
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= 블레이드 레벨

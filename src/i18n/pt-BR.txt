@@ -38818,3 +38818,8 @@ This Terraria world was saved by a version older than 1.4 (file version {0}), so
 
 This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
 = Este save é grande demais para abrir inteiro com a memória livre deste computador, então só os créditos do jogador são lidos e editados; o resto do arquivo é mantido exatamente como está.
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= Nível da lâmina
