@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fixed saves that were refused as "didn't read back identically" after an edit: item stack counts in Star Wars: KOTOR and Neverwinter Nights saves, and the CHAPTER value in Planescape: Torment and Infinity Engine saves (a second copy shown beside the edited value went stale). Checked on public saves
 - Fallout 3 and Fallout: New Vegas: an Inventory panel lists everything the character carries by name (about 3,000 items named across both games and their add-ons, the rest by item number), in tabs; the count of plain stacks (ammo, Stimpaks, food, chems, junk) can be changed, while stacks with a condition and keys are shown only. Checked on 7 public saves, not yet tried in the game
 - Kingdom Hearts III: changing munny on a real save was refused as "didn't read back identically" because the earned/spent totals shown beside it went stale; those two display rows are gone (they still move with munny). Checked on a public real save; not yet tried in the game
 - Fallout 4: bottle caps can now be changed; checked on public saves, not yet tried in the game
