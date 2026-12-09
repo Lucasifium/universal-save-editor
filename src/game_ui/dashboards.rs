@@ -34,16 +34,58 @@ fn object_columns(ui: &mut Ui, cx: &mut GameCtx, id: &str, base: &str, label: im
     super::fit_rows(ui, cx, id, &rows, 80.0, 84.0);
 }
 
+/// A Bethesda save header's text (name, place) in the code page the player picked, for saves
+/// made on a Windows set to a language the automatic choice can't tell. Only how the text is
+/// shown: it is never written.
+pub(super) struct HeaderTexts {
+    texts: Option<std::sync::Arc<crate::fmt::bethesda::HeaderText>>,
+    id: egui::Id,
+    enc: usize,
+}
+
+impl HeaderTexts {
+    pub(super) fn of(ui: &Ui, cx: &GameCtx) -> Self {
+        let texts = cx.tree.and_then(|t| t.attachment()).and_then(|a| a.downcast::<crate::fmt::bethesda::HeaderText>().ok());
+        let id = egui::Id::new(("beth_text_encoding", texts.as_ref().map_or(0, |t| t.id())));
+        let enc = ui.data(|d| d.get_temp::<usize>(id)).unwrap_or(0);
+        Self { texts, id, enc }
+    }
+
+    /// The field stored under `key`, if the save handed its bytes to the screen.
+    pub(super) fn get(&self, key: &str) -> Option<String> {
+        self.texts.as_ref().and_then(|t| t.get(key, self.enc))
+    }
+
+    /// The "Text encoding" drop-down, shown only when some field could read differently.
+    pub(super) fn picker(&self, ui: &mut Ui) {
+        if !self.texts.as_ref().is_some_and(|t| t.needs_choice()) {
+            return;
+        }
+        let mut pick = self.enc;
+        ui.horizontal(|ui| {
+            ui.label(tr("Text encoding"));
+            let names = crate::fmt::bethesda::TEXT_ENCODINGS;
+            egui::ComboBox::from_id_salt("beth_text_encoding").selected_text(tr_any(names[self.enc.min(names.len() - 1)])).show_ui(ui, |ui| {
+                for (i, n) in names.iter().enumerate() {
+                    ui.selectable_value(&mut pick, i, tr_any(n));
+                }
+            })
+            .response
+            .on_hover_text(tr("If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed."));
+        });
+        if pick != self.enc {
+            ui.data_mut(|d| d.insert_temp(self.id, pick));
+        }
+    }
+}
+
 // ------------------------------------------------------------------ Skyrim / Fallout 4
 
 pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
     let fallout = cx.tree.is_some_and(|t| t.kind_name.starts_with("Fallout"));
     let accent = if fallout { Color32::from_rgb(90, 190, 110) } else { Color32::from_rgb(150, 170, 200) };
-    // The header text in the encoding the player picked (only how it's shown; never written).
-    let texts = cx.tree.and_then(|t| t.attachment()).and_then(|a| a.downcast::<crate::fmt::bethesda::HeaderText>().ok());
-    let enc_id = egui::Id::new(("beth_text_encoding", texts.as_ref().map_or(0, |t| t.id())));
-    let enc = ui.data(|d| d.get_temp::<usize>(enc_id)).unwrap_or(0);
-    let text = |p: &str| texts.as_ref().and_then(|t| t.get(p.trim_start_matches("/Save/"), enc)).or_else(|| cx.text(p));
+    let header = HeaderTexts::of(ui, cx);
+    let text = |p: &str| header.get(p.trim_start_matches("/Save/")).or_else(|| cx.text(p));
     let name = text("/Save/Player name").filter(|n| !n.is_empty()).unwrap_or_else(|| if fallout { "Sole Survivor".into() } else { "Dragonborn".into() });
     let sub: Vec<String> = ["/Save/Race", "/Save/Sex", "/Save/Location"]
         .iter()
@@ -70,23 +112,7 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
-    if texts.as_ref().is_some_and(|t| t.needs_choice()) {
-        let mut pick = enc;
-        ui.horizontal(|ui| {
-            ui.label(tr("Text encoding"));
-            let names = crate::fmt::bethesda::TEXT_ENCODINGS;
-            egui::ComboBox::from_id_salt("beth_text_encoding").selected_text(tr_any(names[enc.min(names.len() - 1)])).show_ui(ui, |ui| {
-                for (i, n) in names.iter().enumerate() {
-                    ui.selectable_value(&mut pick, i, tr_any(n));
-                }
-            })
-            .response
-            .on_hover_text(tr("If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed."));
-        });
-        if pick != enc {
-            ui.data_mut(|d| d.insert_temp(enc_id, pick));
-        }
-    }
+    header.picker(ui);
     ui.add_space(6.0);
     let mut parts = keys(cx, "/Items");
     // Tabs in a fixed order, the catch-all last.
