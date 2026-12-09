@@ -4,6 +4,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Borderlands 4: a Loot panel lists every piece of gear (backpack, equipped, lost loot machine, and the bank in `profile.sav`) by kind and level; change one item's level or bring all gear to the character's level (1 to 70), copy an item's code, or paste another code to swap the item. Not yet tried in the game
+- Salt and Sanctuary: characters above level 400 (the game goes up to 549) now open on the game screen
+- The Messenger: saves with Windows line endings now open on the game screen and keep their ending when written back
 - The note about an opened file (encrypted data, a battery or memory card save, an all-zero file and others) now shows in your language
 - An empty (0-byte) file, or a .json file that isn't valid JSON, now says so and why, with the line and column where the JSON breaks
 - The notes shown when a game's save opens (Sims, Kingdom Hearts III, Hogwarts Legacy, memory cards, Apollo console saves and about 55 more) are now in your language too
