@@ -62,6 +62,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         if let Some(t) = cx.text("/Save/Play time") {
             fact(ui, "Play time", &t.split_whitespace().next().unwrap_or("").split('.').take(3).collect::<Vec<_>>().join(" "), accent);
         }
+        if cx.get("/Gold").is_some() {
+            cx.tile(ui, "Gold", "/Gold", accent);
+        }
     });
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
     if texts.as_ref().is_some_and(|t| t.needs_choice()) {
@@ -82,6 +85,29 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         }
     }
     ui.add_space(6.0);
+    let parts = keys(cx, "/Items");
+    if !parts.is_empty() {
+        panel(ui, "Inventory", |ui| {
+            let shown: Vec<String> = parts
+                .iter()
+                .map(|p| match p.as_str() {
+                    "Materials" => tr("Materials"),
+                    "Ingredients" => tr("Ingredients"),
+                    "Potions and food" => tr("Potions and food"),
+                    "Arrows and bolts" => tr("Arrows and bolts"),
+                    "Quest items" => tr("Quest items"),
+                    _ => tr("Other"),
+                })
+                .map(str::to_string)
+                .collect();
+            let t = tabs(ui, "beth_items", &shown);
+            let base = join("/Items", &parts[t]);
+            let q = super::screens2::filter_box(ui, "beth_items_q", tr("item name"));
+            let rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+            egui::ScrollArea::vertical().show_list(ui, ("beth_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_it", t), &rows, 90.0, 84.0));
+            ui.weak(tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed."));
+        });
+    }
     if cx.get("/Game time").is_some() {
         panel(ui, "Game time", |ui| object_columns(ui, cx, "beth_time", "/Game time", |k| k.to_string()));
     }
@@ -702,6 +728,57 @@ pub fn hollow_knight(ui: &mut Ui, cx: &mut GameCtx) {
     });
     panel(ui, "Relics", |ui| {
         grid(ui, cx, "hk_relics", &[("Wanderer's Journals", join(p, "trinket1")), ("Hallownest Seals", join(p, "trinket2")), ("King's Idols", join(p, "trinket3")), ("Arcane Eggs", join(p, "trinket4"))]);
+    });
+}
+
+/// Balatro's `meta.jkr`: which jokers, vouchers, decks, tags and the rest are unlocked, discovered
+/// and have had their "new" badge seen. Only the entries the file already holds are listed.
+pub fn balatro_meta(ui: &mut Ui, cx: &mut GameCtx) {
+    let accent = Color32::from_rgb(230, 70, 90);
+    let kinds = [("Unlocked", "/unlocked"), ("Discovered", "/discovered"), ("Badge seen", "/alerted")];
+    let count = |cx: &GameCtx, p: &str| -> (usize, usize) {
+        cx.get(p).and_then(Value::as_object).map_or((0, 0), |m| (m.values().filter(|v| v.as_bool() == Some(true)).count(), m.len()))
+    };
+    hero(ui, accent, "Balatro collection", "", |ui| {
+        for (name, p) in &kinds[..2] {
+            let (on, all) = count(cx, p);
+            fact(ui, tr_any(name), &trf("{0} of {1}", &[&on, &all]), accent);
+        }
+    });
+    panel(ui, "Collection", |ui| {
+        let names: Vec<String> = kinds.iter().map(|(n, _)| n.to_string()).collect();
+        let t = tabs(ui, "bal_meta_tab", &names);
+        let base = kinds[t].1;
+        let Some(Value::Object(m)) = cx.get(base).cloned() else { return };
+        let (on, all) = count(cx, base);
+        ui.horizontal_wrapped(|ui| {
+            ui.label(trf("{0} of {1}", &[&on, &all]));
+            if super::quick_button(ui, tr("Unlock and discover everything"), tr("Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.")) {
+                for (_, p) in &kinds {
+                    if let Some(Value::Object(all)) = cx.get(p).cloned() {
+                        for k in all.keys() {
+                            cx.set(&format!("{p}/{}", pointer_escape(k)), Value::Bool(true));
+                        }
+                    }
+                }
+            }
+        });
+        egui::ScrollArea::vertical().show_list(ui, ("bal_meta", t), 320.0, |ui| {
+            for (k, v) in &m {
+                let p = format!("{base}/{}", pointer_escape(k));
+                let mut b = v.as_bool().unwrap_or(false);
+                let text = if cx.modified(&p) { RichText::new(k).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k) };
+                if widgets::checkbox(ui, &mut b, text).changed() {
+                    cx.set(&p, Value::Bool(b));
+                }
+            }
+        });
+        ui.weak(match t {
+            0 => tr("A ticked entry is unlocked, so it can show up in runs and in the shop."),
+            1 => tr("A ticked entry is discovered, so it shows in the collection instead of as a question mark."),
+            _ => tr("A ticked entry has had its \"new\" badge seen, so the badge is gone."),
+        });
+        ui.weak(tr("Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves."));
     });
 }
 

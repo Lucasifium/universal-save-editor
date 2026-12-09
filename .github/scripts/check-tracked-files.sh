@@ -40,8 +40,10 @@ if [ $# -ge 1 ]; then
   for c in $(git rev-list "$1..HEAD"); do
     hit=$(git log -1 --format=%B "$c" | grep -iE "$pat" | sed "s/^/$(git rev-parse --short "$c") /" || true)
     [ -n "$hit" ] && msgs+="$hit"$'\n'
+    who=$(git log -1 --format='%an <%ae> / %cn <%ce>' "$c" | grep -iE 'claude|anthropic' | sed "s/^/$(git rev-parse --short "$c") author or committer: /" || true)
+    [ -n "$who" ] && msgs+="$who"$'\n'
   done
-  [ -n "$msgs" ] && report "Commit messages with working-branch names or attribution lines:"$'\n'"$msgs"
+  [ -n "$msgs" ] && report "Commits with working-branch names, attribution lines or a tool as author or committer:"$'\n'"$msgs"
 fi
 
 [ $fail -eq 0 ] && echo "No stray working files, personal paths or attribution lines found."

@@ -32945,11 +32945,11 @@ Days into the season
 Days left in the season
 = 季節の残り日数
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。Lua テキストはその場で編集します。公開セーブで確認済み、ゲーム内では未確認
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= ゲーム画面(ワールドのセッションファイル): 経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル：体力、空腹、正気度、体温、濡れ具合、持っている各スタックの数。Lua テキストはその場で編集します。公開セーブで確認済み、ゲーム内では未確認
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は編集されません。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内の番号が最も新しいファイル(洞窟のシャードは Caves)。ワールドの経過日数と、季節の経過日数・残り日数。プレイヤー自身のファイル(体力、インベントリ)は専用の画面で開きます。セーブ横の .meta ファイルは、ゲームが再び保存するまでサーバー一覧用に古い日数を保持します。先にサーバー(またはゲーム)を止めてください。
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38350,6 +38350,212 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = このセーブにはコミュニティセンターのバンドルデータがないため、完了できるものがありません。
 
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= 召喚の泉
+
+Colosseums
+= 闘技場
+
+Unlock base game summoning pools
+= 本編の召喚の泉を解放
+
+Unlock Land of Shadow summoning pools
+= 影の地の召喚の泉を解放
+
+Unlock every colosseum
+= すべての闘技場を解放
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= チェックした召喚の泉は有効になり、そこで協力者を呼べます。泉はエリア名で表示されます(ゲーム内に名前はありません)。
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= チェックした闘技場は、プレイヤー同士の対戦用に解放されます。
+
+Scadutree Blessing
+= 黄金樹の影の祝福
+
+Revered Spirit Ash Blessing
+= 遺灰の祝福
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= Shadow of the Erdtree の祝福レベル:黄金樹の影の祝福は最大20、遺灰の祝福は最大10。DLCを所有している場合のみ意味があります。
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= ゲームの preferences フォルダにある STSDataVagabond(アイアンクラッド)、STSDataTheSilent、STSDataDefect、STSDataWatcher(プレーンなJSON。数値は文字列として保存されています)。解放済みの最高アセンション、勝敗、連勝、登った階数、プレイ時間。ゲームの公開されているキーをもとに作成。ゲーム内ではまだ試していません。先にゲームを閉じてください。
+
+Highest Ascension unlocked
+= 解放済みの最高アセンション
+
+Ascension
+= アセンション
+
+Last Ascension played
+= 最後に遊んだアセンション
+
+Highest floor
+= 最高階層
+
+Floors climbed (total)
+= 登った階数(合計)
+
+Bosses killed
+= 倒したボス
+
+Highest score
+= 最高スコア
+
+Best Daily Climb score
+= デイリークライムの最高スコア
+
+Fastest victory (seconds)
+= 最速勝利(秒)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= ゲームの preferences フォルダにある STSUnlockProgress(プレーンなJSON。数値は文字列として保存されています)。各キャラクターの解放レベルと、次の解放までの進行度とコスト。ゲームの公開されているキーをもとに作成。ゲーム内ではまだ試していません。先にゲームを閉じてください。
+
+Ironclad unlock level
+= アイアンクラッドの解放レベル
+
+The Silent unlock level
+= サイレントの解放レベル
+
+Defect unlock level
+= ディフェクトの解放レベル
+
+Watcher unlock level
+= ウォッチャーの解放レベル
+
+Ironclad
+= アイアンクラッド
+
+The Silent
+= サイレント
+
+Defect
+= ディフェクト
+
+Unlock level
+= 解放レベル
+
+Cost of the next unlock
+= 次の解放のコスト
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= ゲームのプロファイルフォルダ(1、2、3)にある profile.jkr。通算の成績、ベスト記録、各デッキのステークごとのプレイ回数と勝利数。ファイルにすでにある数値を編集してください。デッキが一度も勝っていないステークはファイルに含まれません。ゲームは進行度の合計を自分で数え直し、Steamの実績はプレイで獲得するもので、ここでは付与されません。オープンソースのBalatroエディタのファイル説明をもとに作成。ゲーム内ではまだ試していません。先にゲームを閉じてください。
+
+Rounds played
+= プレイしたラウンド
+
+Highest ante
+= 最高アンティ
+
+Hands played
+= プレイしたハンド
+
+Cards played
+= プレイしたカード
+
+Cards discarded
+= 捨てたカード
+
+Dollars earned
+= 獲得したドル
+
+Dollars spent in shops
+= ショップで使ったドル
+
+Jokers sold
+= 売ったジョーカー
+
+Vouchers bought
+= 買ったバウチャー
+
+Best runs
+= ベスト記録
+
+Highest round
+= 最高ラウンド
+
+Best hand score
+= 最高ハンドスコア
+
+Most money
+= 最大所持金
+
+Boss blind streak
+= ボスブラインド連続突破
+
+Decks
+= デッキ
+
+White stake wins
+= ホワイトステークの勝利
+
+Red stake wins
+= レッドステークの勝利
+
+Green stake wins
+= グリーンステークの勝利
+
+Black stake wins
+= ブラックステークの勝利
+
+Blue stake wins
+= ブルーステークの勝利
+
+Purple stake wins
+= パープルステークの勝利
+
+Orange stake wins
+= オレンジステークの勝利
+
+Gold stake wins
+= ゴールドステークの勝利
+
+Jokers used
+= 使ったジョーカー
+
+Consumables used
+= 使った消耗品
+
+Times used
+= 使用回数
+
+Balatro collection
+= Balatro コレクション
+
+Badge seen
+= バッジ確認済み
+
+Unlock and discover everything
+= すべて解放して発見済みにする
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= ファイルに載っているすべての項目を、解放済み・発見済み・確認済みにします。Steamの実績はプレイで獲得するもので、これでは付与されません。
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= チェックした項目は解放済みで、ランやショップに登場します。
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= チェックした項目は発見済みで、コレクションに「?」ではなく表示されます。
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= チェックした項目は「NEW」バッジを確認済みで、バッジは消えます。
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= 項目はゲーム自身のID(j_ ジョーカー、v_ バウチャー、b_ デッキ、c_ 消耗品、tag_ タグ)です。ファイルにすでにある項目だけが表示され、残りはゲームが保存時に追加します。
+
+# Lua table kind name
+
+Lua table
+= Lua テーブル
+
 Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
 = レベルは 1 から {0} まで（ゲームのバージョン 1.10 以降の上限）。アイテムのパーツとランダム値はそのまま残り、装備中のアイテムはセーブ内の 2 か所とも変更されます。「コピー」でアイテムのコード（@Ug…）をクリップボードに入れます。別のコードを欄に貼り付けると、そのアイテムに置き換わります。ゲームが作らない装備を含むコードもあるので、信頼できるコードだけを貼り付けてください。
 
@@ -38626,6 +38832,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= 矢とボルト
+
+Potions and food
+= 薬と食べ物
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= ゴールドと、所持している各アイテムの個数を変更できます。スキルとパークはここでは変更できません。
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= キャラクターが所持している各アイテムの個数です。名前のないアイテム（武器、防具、本、MODのアイテム）はゲームのアイテム番号で表示されます。クエストアイテムは表示されますが変更できません。
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= このセーブではアイテム、ゴールド、スキルを読み取れないため、ここでは変更できません。ゲームのコンソールで変更できます。
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= 統計とグローバル変数（ゲーム内時間、日数カウンターなど）を編集できます。
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= レベルはキャラクター自体で変更されます（必要な経験値はゲームが再計算します）。
+
 Game year
 = ゲーム内の年
 
@@ -38674,3 +38903,58 @@ Skills learned ({0})
 
 The skills this character has learned, as the game names them. They are shown, not changed.
 = このキャラクターが習得したスキル（ゲーム内の名前）。表示のみで、変更はしません。
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= ガレージの車
+
+Vehicle
+= 車種
+
+Primary colour
+= メインカラー
+
+Secondary colour
+= サブカラー
+
+Horseshoes collected
+= 集めた蹄鉄
+
+Horseshoes in the world
+= 世界の蹄鉄の数
+
+Oysters collected
+= 集めた牡蠣
+
+Oysters in the world
+= 世界の牡蠣の数
+
+Snapshots taken
+= 撮影した写真
+
+Snapshots in the world
+= 世界の撮影ポイント数
+
+Unique jumps found
+= 見つけたユニークジャンプ
+
+Unique jumps in the world
+= 世界のユニークジャンプ数
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 内のプレイヤーのフォルダーで番号が最も新しいファイル(洞窟にいるときは Caves)。体力、空腹、正気度、体温、濡れ具合と、ポケットと身に着けたバックパックの各スタックの数。テキストはその場で変更され、ファイルの長さの欄が書き直されます。先にサーバー(またはゲーム)を止めてください。
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= この Terraria のプレイヤーは 1.4 より前のバージョンで保存されています(ファイルバージョン {0})。そのため 16 進表示になります。現在のゲームでキャラクターを読み込み、一度ゲームに保存させると、ゲーム画面で開けるようになります。
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= この Terraria のワールドは 1.4 より前のバージョンで保存されています(ファイルバージョン {0})。そのため 16 進表示になります。現在のゲームでワールドを読み込み、一度ゲームに保存させると、ゲーム画面で開けるようになります。
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= このセーブはこのコンピューターの空きメモリでは全体を開けないほど大きいため、プレイヤーのクレジットだけを読み取って編集します。ファイルの残りはそのまま保たれます。
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= ブレードレベル

@@ -32919,11 +32919,11 @@ Days into the season
 Days left in the season
 = 本季剩餘天數
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= 遊戲畫面（世界工作階段檔案）：已過天數，以及本季已過和剩餘天數。Lua 文字就地編輯。已用公開存檔檢查，尚未在遊戲中測試
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= 遊戲畫面（世界工作階段檔案）：已過天數，以及本季已過和剩餘天數；玩家自己的檔案：生命值、飢餓、理智、體溫、潮濕度以及攜帶的每一堆的數量。Lua 文字就地編輯。已用公開存檔檢查，尚未在遊戲中測試
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中編號最新的檔案（洞穴分片為 Caves）。世界的已過天數，以及本季已過和剩餘天數。玩家自己的檔案（生命值、物品欄）不會被編輯，存檔旁的 .meta 檔案會在遊戲再次儲存前為伺服器清單保留舊的天數。請先停止伺服器（或遊戲）。
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中編號最新的檔案（洞穴分片為 Caves）。世界的已過天數，以及本季已過和剩餘天數。玩家自己的檔案（生命值、物品欄）會在單獨的畫面中開啟，存檔旁的 .meta 檔案會在遊戲再次儲存前為伺服器清單保留舊的天數。請先停止伺服器（或遊戲）。
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38320,6 +38320,212 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = 此存檔沒有社區中心捆綁包資料，因此沒有可完成的內容。
 
+# src/game_ui/fromsoft.rs (Elden Ring pools, colosseums, blessings)
+
+Summoning pools
+= 召喚池
+
+Colosseums
+= 鬥技場
+
+Unlock base game summoning pools
+= 解鎖本體遊戲的召喚池
+
+Unlock Land of Shadow summoning pools
+= 解鎖影之地的召喚池
+
+Unlock every colosseum
+= 解鎖所有鬥技場
+
+A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names.
+= 勾選的召喚池會被啟用,可在此召喚幫手。召喚池依所在區域命名,遊戲本身沒有為它們命名。
+
+A ticked colosseum is unlocked for player-versus-player battles.
+= 勾選的鬥技場會解鎖,可進行玩家對戰。
+
+Scadutree Blessing
+= 影樹祝福
+
+Revered Spirit Ash Blessing
+= 崇敬靈灰祝福
+
+Blessing levels from Shadow of the Erdtree: Scadutree Blessing up to 20 and Revered Spirit Ash Blessing up to 10. They only matter if you own the DLC.
+= 《Shadow of the Erdtree》的祝福等級:影樹祝福最高 20,崇敬靈灰祝福最高 10。僅在擁有 DLC 時有意義。
+
+# data/games/slay-the-spire-*.toml (preferences screens)
+
+STSDataVagabond (Ironclad), STSDataTheSilent, STSDataDefect or STSDataWatcher from the game's preferences folder (plain JSON; the numbers are stored as text). The highest Ascension unlocked, wins and losses, win streaks, floors climbed and play time. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= 遊戲 preferences 資料夾中的 STSDataVagabond(鐵甲戰士)、STSDataTheSilent、STSDataDefect 或 STSDataWatcher(純 JSON;數字以文字形式儲存)。已解鎖的最高進階、勝負場次、連勝、爬過的層數與遊戲時間。依據遊戲已有文件的鍵建置,尚未在遊戲中試過。請先關閉遊戲。
+
+Highest Ascension unlocked
+= 已解鎖的最高進階
+
+Ascension
+= 進階
+
+Last Ascension played
+= 上次遊玩的進階
+
+Highest floor
+= 最高層數
+
+Floors climbed (total)
+= 爬過的層數(總計)
+
+Bosses killed
+= 擊敗的首領
+
+Highest score
+= 最高分
+
+Best Daily Climb score
+= 每日攀登最高分
+
+Fastest victory (seconds)
+= 最快勝利(秒)
+
+STSUnlockProgress from the game's preferences folder (plain JSON; the numbers are stored as text). Each character's unlock level and the progress and cost towards the next unlock. Built from the game's documented keys, not yet tried in the game. Close the game first.
+= 遊戲 preferences 資料夾中的 STSUnlockProgress(純 JSON;數字以文字形式儲存)。每個角色的解鎖等級,以及距離下一次解鎖的進度與花費。依據遊戲已有文件的鍵建置,尚未在遊戲中試過。請先關閉遊戲。
+
+Ironclad unlock level
+= 鐵甲戰士解鎖等級
+
+The Silent unlock level
+= 靜默獵手解鎖等級
+
+Defect unlock level
+= 故障機器人解鎖等級
+
+Watcher unlock level
+= 觀者解鎖等級
+
+Ironclad
+= 鐵甲戰士
+
+The Silent
+= 靜默獵手
+
+Defect
+= 故障機器人
+
+Unlock level
+= 解鎖等級
+
+Cost of the next unlock
+= 下次解鎖的花費
+
+# src/game_ui/dashboards.rs + data/games/balatro-profile.toml (Balatro profile and collection)
+
+profile.jkr from the game's profile folder (1, 2 or 3). Career totals, best runs, and each deck's runs and wins at every stake. Edit the numbers that are already in the file; a stake a deck never won is not in it. The game recounts its own progress totals, and the Steam achievements are earned in play: nothing here awards them. Built from the open-source Balatro editor's file description, not yet tried in the game. Close the game first.
+= 遊戲設定檔資料夾(1、2 或 3)中的 profile.jkr。生涯總計、最佳戰績,以及每副牌組在每個賭注下的局數與勝場。請修改檔案中已有的數字;牌組從未贏過的賭注不在檔案裡。遊戲會自己重新統計進度總數,Steam 成就要在遊戲中取得,這裡不會授予任何成就。依據開源 Balatro 編輯器對檔案的說明建置,尚未在遊戲中試過。請先關閉遊戲。
+
+Rounds played
+= 遊玩回合數
+
+Highest ante
+= 最高底注
+
+Hands played
+= 打出的牌型數
+
+Cards played
+= 打出的牌數
+
+Cards discarded
+= 棄掉的牌數
+
+Dollars earned
+= 賺取的美元
+
+Dollars spent in shops
+= 商店花費的美元
+
+Jokers sold
+= 賣出的小丑牌
+
+Vouchers bought
+= 購買的優惠券
+
+Best runs
+= 最佳戰績
+
+Highest round
+= 最高回合
+
+Best hand score
+= 最高牌型得分
+
+Most money
+= 最多金錢
+
+Boss blind streak
+= 首領盲注連勝
+
+Decks
+= 牌組
+
+White stake wins
+= 白注勝場
+
+Red stake wins
+= 紅注勝場
+
+Green stake wins
+= 綠注勝場
+
+Black stake wins
+= 黑注勝場
+
+Blue stake wins
+= 藍注勝場
+
+Purple stake wins
+= 紫注勝場
+
+Orange stake wins
+= 橙注勝場
+
+Gold stake wins
+= 金注勝場
+
+Jokers used
+= 使用過的小丑牌
+
+Consumables used
+= 使用過的消耗牌
+
+Times used
+= 使用次數
+
+Balatro collection
+= Balatro 收藏
+
+Badge seen
+= 已看過提示
+
+Unlock and discover everything
+= 全部解鎖並發現
+
+Ticks every entry the file lists as unlocked, discovered and seen. The game's Steam achievements are earned in play and are not awarded by this.
+= 將檔案中列出的每個項目標為已解鎖、已發現和已看過。遊戲的 Steam 成就要在遊戲中取得,這樣做不會授予成就。
+
+A ticked entry is unlocked, so it can show up in runs and in the shop.
+= 勾選的項目已解鎖,可出現在對局和商店中。
+
+A ticked entry is discovered, so it shows in the collection instead of as a question mark.
+= 勾選的項目已發現,會在收藏中顯示,而不是顯示為問號。
+
+A ticked entry has had its "new" badge seen, so the badge is gone.
+= 勾選的項目已看過「新」提示,提示會消失。
+
+Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves.
+= 項目是遊戲自己的 ID(j_ 小丑牌、v_ 優惠券、b_ 牌組、c_ 消耗牌、tag_ 標籤)。只列出檔案中已有的項目;其餘的由遊戲在儲存時加入。
+
+# Lua table kind name
+
+Lua table
+= Lua 表
+
 Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
 = 等級為 1 到 {0}（遊戲 1.10 版起的上限）；物品的部件和隨機屬性保持不變，已裝備的物品在存檔保存它的兩處都會改變。「複製」把物品代碼（@Ug…）放到剪貼簿；在框中貼上另一個代碼即可把該物品放進此格。代碼可能包含遊戲不會產生的裝備，只貼上你信任的代碼。
 
@@ -38596,6 +38802,29 @@ Vasco
 Dragon Age II
 = Dragon Age II
 
+# src/fmt/bethesda.rs
+
+Arrows and bolts
+= 箭矢和弩箭
+
+Potions and food
+= 藥水和食物
+
+Gold and the number of each carried item can be changed. Skills and perks can't be changed here.
+= 可以變更金幣和攜帶的每種物品的數量。技能和天賦無法在此變更。
+
+How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.
+= 角色攜帶的每種物品的數量。沒有名稱的物品（武器、護甲、書籍、模組物品）以遊戲的物品編號顯示。任務物品會顯示，但無法變更。
+
+Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.
+= 此存檔中的物品、金幣和技能無法讀取，因此無法在此變更；可以用遊戲主控台變更。
+
+Misc stats and global variables (game time, day counters…) can be edited.
+= 可以編輯統計資料和全域變數（遊戲時間、天數計數器等）。
+
+The level is changed in the character itself (the game recalculates the experience needed).
+= 等級在角色本身中變更（遊戲會重新計算所需經驗）。
+
 Game year
 = 遊戲內年份
 
@@ -38644,3 +38873,58 @@ Skills learned ({0})
 
 The skills this character has learned, as the game names them. They are shown, not changed.
 = 此角色已學會的技能，使用遊戲中的名稱。僅顯示，不會修改。
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= 車庫車輛
+
+Vehicle
+= 車輛
+
+Primary colour
+= 主色
+
+Secondary colour
+= 副色
+
+Horseshoes collected
+= 已收集馬蹄鐵
+
+Horseshoes in the world
+= 世界中的馬蹄鐵
+
+Oysters collected
+= 已收集牡蠣
+
+Oysters in the world
+= 世界中的牡蠣
+
+Snapshots taken
+= 已拍攝照片
+
+Snapshots in the world
+= 世界中的照片
+
+Unique jumps found
+= 已找到特技跳躍
+
+Unique jumps in the world
+= 世界中的特技跳躍
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中某個玩家資料夾裡編號最新的檔案（玩家在洞穴時為 Caves）。生命值、飢餓、理智、體溫和潮濕度，以及口袋和所背背包中每一堆的數量。文字會原地修改，並重新寫入檔案的長度欄位。請先停止伺服器（或遊戲）。
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= 這個 Terraria 玩家由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該角色，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= 這個 Terraria 世界由 1.4 之前的版本儲存（檔案版本 {0}），因此以十六進位顯示。請在目前版本的遊戲中載入該世界，讓遊戲儲存一次；之後它就會在遊戲畫面中開啟。
+
+This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
+= 此存檔太大，無法用這台電腦的可用記憶體完整開啟，因此只讀取和編輯玩家的信用點；檔案的其餘部分保持原樣。
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= 刀刃等級
