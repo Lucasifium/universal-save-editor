@@ -25,7 +25,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let members = keys(cx, "/Party members");
     let leader = members.first().cloned().unwrap_or_else(|| "Party".into());
     let mut sub = vec!["Baldur's Gate / Icewind Dale (Enhanced Edition)".to_string()];
-    if let Some(c) = cx.int("/Party/Chapter") {
+    if let Some(c) = cx.int("/Global variables/CHAPTER") {
         sub.push(trf("Chapter {0}", &[&c]));
     }
     if let Some(a) = cx.text("/Party/Area").filter(|a| !a.is_empty()) {

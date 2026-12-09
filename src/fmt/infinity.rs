@@ -155,9 +155,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if b.pick(&["Party", "Reputation"], 0x54, Kind::U32, &reps).is_none() {
         b.ranged(&["Party", "Reputation (x10)"], 0x54, Kind::U32, 10, 200);
     }
-    if let Some((_, ch)) = global(d, "CHAPTER") {
-        b.info(&["Party", "Chapter"], ch);
-    }
+    // (The chapter is the CHAPTER global below: a second copy here would go stale when it is edited.)
     // Every global variable: the game's own story counters (quest stages, flags, who has joined).
     if let Some((off, n)) = table(d, 0x38, VAR_SIZE) {
         let mut seen: std::collections::HashMap<String, usize> = Default::default();
@@ -325,6 +323,15 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn an_edited_chapter_reads_back_as_edited() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Global variables/CHAPTER", 5.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view);
+    }
+
+    #[test]
     fn reads_and_edits_in_place() {
         let d = sample();
         assert!(looks(&d));
@@ -332,8 +339,7 @@ pub(crate) mod tests {
         let v = &doc.view;
         assert_eq!(v.pointer("/Party/Gold"), Some(&1234.into()));
         assert_eq!(v.pointer("/Party/Reputation"), Some(&"12".into()));
-        assert_eq!(v.pointer("/Party/Chapter"), Some(&3.into()));
-        assert_eq!(v.pointer("/Global variables/CHAPTER"), Some(&3.into()));
+                assert_eq!(v.pointer("/Global variables/CHAPTER"), Some(&3.into()));
         assert_eq!(v.pointer("/Party/Game hours"), Some(&10.into()));
         // Sorted by portrait slot: the protagonist first.
         let names: Vec<&String> = v["Party members"].as_object().unwrap().keys().collect();
