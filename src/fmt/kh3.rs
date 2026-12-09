@@ -174,8 +174,6 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     }
     let diff = ["Beginner", "Standard", "Proud", "Critical"];
     b.info(&["Save", "Difficulty"], diff.get(d[0x14] as usize).copied().unwrap_or("?"));
-    b.info(&["Save", "Munny earned"], u32::from_le_bytes(d[MUNNY_EARNED..MUNNY_EARNED + 4].try_into().unwrap()));
-    b.info(&["Save", "Munny spent"], u32::from_le_bytes(d[MUNNY_SPENT..MUNNY_SPENT + 4].try_into().unwrap()));
     for (i, name) in CHARS.iter().enumerate() {
         let base = CHAR_BASE + i * CHAR_SIZE;
         b.field(&["Characters", name, "HP"], base + 0x984, Kind::I32);
@@ -326,6 +324,8 @@ mod tests {
         let rd = |at: usize| u32::from_le_bytes(out[at..at + 4].try_into().unwrap());
         assert_eq!((rd(MUNNY), rd(MUNNY_EARNED), rd(MUNNY_SPENT)), (9000, 9600, 600));
         assert_eq!(u16::from_le_bytes([out[MATERIAL], out[MATERIAL + 1]]), 99);
+        // The saved file must read back as the edited view, or the save is refused as unverified.
+        assert_eq!(parse(&out).unwrap().view, doc.view);
     }
 
     #[test]
