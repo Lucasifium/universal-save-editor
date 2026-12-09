@@ -37553,11 +37553,11 @@ Young adult
 {0} (level {1})
 = {0} (poziom {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
-= Fundusze gospodarstwa, potrzeby i poziomy umiejętności są zapisywane z powrotem w danych gry, które są przechowywane w paczce bez kompresji (rośnie). Najpierw zamknij grę. Cechy i prace są pokazywane, ale nie zmieniane.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
+= Fundusze gospodarstwa, potrzeby i poziomy umiejętności są zapisywane z powrotem w danych gry, które są przechowywane w paczce bez kompresji (rośnie). Najpierw zamknij grę. Cechy osobowości nastolatka lub dorosłego można zamienić na inne (wybieraj tylko cechy z dodatków, które masz); prace są pokazywane, ale nie zmieniane.
 
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
-= Potrzeby mają zakres od -100 do 100. Umiejętności ustawia się poziomem: Sim dostaje punkty, od których ten poziom się zaczyna, bez nagród, które gra przyznaje po drodze. Umiejętności z dodatków, których najwyższy poziom nie jest znany, są wymienione, ale nie zmieniane, a cechy i prace są tylko pokazywane. Fundusze sięgają 99 999 999. Przy zapisie dane gry są przechowywane bez kompresji, więc plik rośnie. Najpierw zamknij grę. Jeszcze nie sprawdzone w grze.
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= Potrzeby mają zakres od -100 do 100. Umiejętności ustawia się poziomem: Sim dostaje punkty, od których ten poziom się zaczyna, bez nagród, które gra przyznaje po drodze. Umiejętności z dodatków, których najwyższy poziom nie jest znany, są wymienione, ale nie zmieniane, a prace są tylko pokazywane. Cechy osobowości nastolatka lub dorosłego można zamieniać na inne, jedną na jedną; wybieraj tylko cechy z dodatków, które masz. Fundusze sięgają 99 999 999. Przy zapisie dane gry są przechowywane bez kompresji, więc plik rośnie. Najpierw zamknij grę. Jeszcze nie sprawdzone w grze.
 
 Persona
 = Persona
