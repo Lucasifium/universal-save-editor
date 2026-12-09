@@ -320,6 +320,9 @@ enum Field {
     /// An item count in the player's own change form: its position in that form's data,
     /// and how many the character starts with (the save stores the difference from that).
     Count { at: usize, base: i32 },
+    /// Fallout 4 caps: the plain stack's count in the player's change form, and how many
+    /// caps the other stacks hold (the game shows the sum).
+    Caps { at: usize, others: i32 },
 }
 
 /// The player's reference change form, unpacked.
@@ -351,6 +354,13 @@ impl Backend for BethBackend {
         let mut player = None;
         for (leaf, v) in changes {
             let (at, bytes) = match self.fields[*leaf] {
+                Field::Caps { at, others } => {
+                    let n = crate::tree::int_in(v, i128::from(others), i32::MAX as i128, "Caps")? as i32 - others;
+                    let p = self.player.as_ref().ok_or("no item list")?;
+                    let data = player.get_or_insert_with(|| p.data.clone());
+                    data[at..at + 4].copy_from_slice(&n.to_le_bytes());
+                    continue;
+                }
                 Field::Count { at, base } => {
                     let n = crate::tree::int_in(v, 0, i32::MAX as i128, "The count")? as i32 - base;
                     let p = self.player.as_ref().ok_or("no item list")?;
@@ -387,6 +397,7 @@ impl Backend for BethBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.fields[leaf] {
             Field::Level { .. } => crate::tree::int_in(v, 1, 32767, "The level").map(|_| ()),
+            Field::Caps { others, .. } => crate::tree::int_in(v, i128::from(others), i32::MAX as i128, "Caps").map(|_| ()),
             Field::Count { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "The count").map(|_| ()),
             Field::I32(_) => crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value").map(|_| ()),
             Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| "expected a number".into()),
@@ -782,12 +793,28 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 map.insert(key, Value::from(count));
             }
         }
+        Some(_) if c.game == Game::Fallout4 => {
+            // The plain stack takes the change; the stacks with extra data stay as they are.
+            let caps = player.as_ref().and_then(|p| achr::fallout4_caps(&p.data)).and_then(|stacks| {
+                let total = stacks.iter().try_fold(0i32, |a, s| a.checked_add(s.1))?;
+                let plain = stacks.iter().find(|s| s.2)?;
+                Some((plain.0, total, total - plain.1))
+            });
+            match caps {
+                Some((at, total, others)) => {
+                    editable.insert("/Caps".into(), fields.len());
+                    fields.push(Field::Caps { at, others });
+                    gold = Some(total);
+                }
+                None => player = None,
+            }
+        }
         _ => player = None,
     }
     let mut root = Map::new();
     root.insert("Save".into(), Value::Object(c.header.clone()));
     if let Some(g) = gold {
-        root.insert("Gold".into(), Value::from(g));
+        root.insert(if c.game == Game::Fallout4 { "Caps" } else { "Gold" }.into(), Value::from(g));
     }
     if !items.is_empty() {
         root.insert("Items".into(), Value::Object(items));
@@ -808,7 +835,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if level_note {
         note.push(tx("The level is changed in the character itself (the game recalculates the experience needed)."));
     }
-    note.push(if has_items {
+    note.push(if has_items && c.game == Game::Fallout4 {
+        tx("Caps can be changed. Items, SPECIAL and perks can't be changed here.")
+    } else if has_items {
         tx("Gold and the number of each carried item can be changed. Skills and perks can't be changed here.")
     } else {
         tx("Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.")
@@ -1078,6 +1107,14 @@ mod tests {
             println!("{}: level {} | form {:?} | {brief}", p.file_name().unwrap().to_string_lossy(), c.header["Level"], pf.as_ref().map(|p| (p.form.flags, p.form.l1, p.form.l2, p.form.ty >> 6)));
             let mut doc = parse(&d).unwrap();
             assert_eq!(doc.to_bytes().unwrap(), d);
+            if doc.view.get("Caps").is_some() {
+                println!("   caps {}", doc.view["Caps"]);
+                let was = doc.view["Caps"].as_i64().unwrap();
+                doc.set("/Caps", Value::from(was + 5000)).unwrap();
+                let again = parse(&doc.to_bytes().unwrap()).unwrap();
+                assert_eq!(again.view, doc.view, "{}", p.display());
+                assert_eq!(again.view["Caps"], was + 5000);
+            }
             if doc.view.get("Gold").is_some() {
                 let sections: Vec<String> = doc.view["Items"].as_object().map(|m| m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect()).unwrap_or_default();
                 println!("   gold {} | most carried {} | {}", doc.view["Gold"], doc.view["Misc stats"]["Most Gold Carried"], sections.join(", "));

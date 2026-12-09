@@ -65,6 +65,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         if cx.get("/Gold").is_some() {
             cx.tile(ui, "Gold", "/Gold", accent);
         }
+        if cx.get("/Caps").is_some() {
+            cx.tile(ui, "Caps", "/Caps", accent);
+        }
     });
     ui.weak(tr("The character's name, level and location are shown as the game recorded them; the values below can be edited."));
     if texts.as_ref().is_some_and(|t| t.needs_choice()) {

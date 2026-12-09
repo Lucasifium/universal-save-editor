@@ -216,3 +216,101 @@ fn extra(r: &mut R) -> Result<(), String> {
     r.bytes(fixed)?;
     Ok(())
 }
+
+/// Fallout 4: the bottle cap stacks of the player's reference, as (place of the count in
+/// the form's data, count, has no extra data). The game keeps caps as one plain stack
+/// plus small stacks that carry extra data (who owned them, and so on); what the Pip-Boy
+/// shows is their sum.
+///
+/// Fallout 4's item list differs from Skyrim's and is only partly worked out (from public
+/// saves): an item is its reference id, a 32-bit stack count, then per stack an extra-data
+/// list, the 32-bit count and two zero bytes. Only the extra data seen on cap stacks is
+/// known, so the caps entry is found by its id and must read cleanly to its end, and be
+/// the only such place; otherwise nothing is offered.
+pub fn fallout4_caps(d: &[u8]) -> Option<Vec<(usize, i32, bool)>> {
+    let mut found = None;
+    let mut at = 0;
+    while let Some(k) = d.get(at..)?.windows(3).position(|w| w == [0x40, 0x00, 0x0F]) {
+        let start = at + k;
+        at = start + 1;
+        if let Some(stacks) = cap_stacks(d, start + 3) {
+            if found.is_some() {
+                return None;
+            }
+            found = Some(stacks);
+        }
+    }
+    found
+}
+
+fn cap_stacks(d: &[u8], at: usize) -> Option<Vec<(usize, i32, bool)>> {
+    let mut r = R { d, i: at };
+    let n = r.u32().ok()?;
+    if n == 0 || n > 4096 {
+        return None;
+    }
+    let mut out = Vec::new();
+    for _ in 0..n {
+        let extras = r.vsval().ok()?;
+        if extras > 8 {
+            return None;
+        }
+        for _ in 0..extras {
+            let size = match r.u8().ok()? {
+                0x1C => 6,
+                0x21 => 7,
+                0x2E | 0xA0 => 4,
+                0x48 => 3,
+                0x9F => 5,
+                _ => return None,
+            };
+            r.bytes(size).ok()?;
+        }
+        let count_at = r.i;
+        let count = r.u32().ok()? as i32;
+        if count < 0 || r.bytes(2).ok()? != [0, 0] {
+            return None;
+        }
+        out.push((count_at, count, extras == 0));
+    }
+    // What follows is the next item: a reference id and its own small stack count.
+    let id = r.bytes(3).ok()?;
+    if id[0] >> 6 == 3 {
+        return None;
+    }
+    let next = r.u32().ok()?;
+    (next >= 1 && next <= 4096).then_some(out)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn fallout4_caps_are_the_sum_of_their_stacks() {
+        let mut d = vec![9u8; 20];
+        d.extend_from_slice(&[0x40, 0x00, 0x0F]);
+        d.extend_from_slice(&3u32.to_le_bytes());
+        d.push(0); // plain stack
+        d.extend_from_slice(&500u32.to_le_bytes());
+        d.extend_from_slice(&[0, 0]);
+        d.extend_from_slice(&[1 << 2, 0x21, 1, 2, 3, 0, 0, 0, 0]); // one entry: owner
+        d.extend_from_slice(&7u32.to_le_bytes());
+        d.extend_from_slice(&[0, 0]);
+        d.extend_from_slice(&[2 << 2, 0x1C, 0, 0, 0, 1, 2, 3, 0x9F, 1, 0, 0x40, 0, 0x14]);
+        d.extend_from_slice(&1u32.to_le_bytes());
+        d.extend_from_slice(&[0, 0]);
+        let next = d.len();
+        d.extend_from_slice(&[0x41, 2, 3, 1, 0, 0, 0, 0, 5, 0, 0, 0, 0, 0]);
+        let stacks = fallout4_caps(&d).unwrap();
+        assert_eq!(stacks.iter().map(|s| (s.1, s.2)).collect::<Vec<_>>(), [(500, true), (7, false), (1, false)]);
+        assert_eq!(stacks[0].0, 28);
+        // Extra data of an unknown kind, or a second place that reads as caps: nothing is offered.
+        let mut odd = d.clone();
+        odd[35] = 0x77;
+        assert!(fallout4_caps(&odd).is_none());
+        let mut twice = d.clone();
+        twice.extend_from_slice(&d[20..next + 7]);
+        assert!(fallout4_caps(&twice).is_none());
+    }
+}
