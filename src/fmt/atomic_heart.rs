@@ -75,7 +75,7 @@ fn split_blocks(d: &[u8], first: usize, end: usize) -> Result<Vec<(&[u8], usize)
 fn zlib_unpack(b: &[u8], n: usize) -> Option<Vec<u8>> {
     use std::io::Read;
     let mut out = Vec::with_capacity(n);
-    flate2::read::ZlibDecoder::new(b).read_to_end(&mut out).ok()?;
+    flate2::read::ZlibDecoder::new(b).take(n as u64 + 1).read_to_end(&mut out).ok()?;
     (out.len() == n).then_some(out)
 }
 
