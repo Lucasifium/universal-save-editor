@@ -749,12 +749,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         _ => false,
     };
-    // The player's items: only when the whole list reads cleanly.
+    // Enderal runs on Skyrim and writes the same saves; its own master file is in the plugin list.
+    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| b.windows(8).any(|w| w == b"Enderal "));
+    // The player's items: only when the whole list reads cleanly. Enderal's character
+    // starts with a different kit, which isn't known, so its counts can't be worked out.
     let mut items = Map::new();
     let mut gold = None;
     let mut player = player_form(&body, table);
     match player.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false)) {
-        Some(Ok(Some(stacks))) if c.game == Game::Skyrim => {
+        Some(Ok(Some(stacks))) if c.game == Game::Skyrim && !enderal => {
             let ids = form_ids(&body, table);
             let plugins = plugins(&body, c.game);
             for s in stacks {
@@ -792,20 +795,25 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     root.insert("Game time".into(), Value::Object(time));
     root.insert("Misc stats".into(), Value::Object(stats));
     root.insert("Global variables".into(), Value::Object(globals));
-    // Enderal runs on Skyrim and writes the same saves; its own master file is in the plugin list.
-    let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| b.windows(8).any(|w| w == b"Enderal "));
     let name = match c.game {
         Game::Skyrim if enderal => "Enderal save",
         Game::Skyrim => "Skyrim save",
         Game::Fallout4 => "Fallout 4 save",
     };
+    let has_items = player.is_some();
     let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
-    let level = if level_note { " The level is changed in the character itself (the game recalculates the experience needed)." } else { "" };
-    Ok(doc.with_note(format!(
-        "Misc stats and global variables (game time, day counters\u{2026}) can be edited.{level} Items, gold and skills are stored in \
-         a part of the save whose format isn't documented well enough to change safely \u{2014} use the game's console for those."
-    )))
+    use crate::i18n::tx;
+    let mut note = vec![tx("Misc stats and global variables (game time, day counters\u{2026}) can be edited.")];
+    if level_note {
+        note.push(tx("The level is changed in the character itself (the game recalculates the experience needed)."));
+    }
+    note.push(if has_items {
+        tx("Gold and the number of each carried item can be changed. Skills and perks can't be changed here.")
+    } else {
+        tx("Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.")
+    });
+    Ok(doc.with_note(note.join(" ")))
 }
 
 #[cfg(test)]
@@ -884,6 +892,81 @@ mod tests {
         body.extend_from_slice(&[0; 8]);
         d.extend_from_slice(&body);
         d
+    }
+
+    /// A Skyrim save whose player reference holds 60 stored gold and 3 iron ingots (one worn
+    /// marker on them), with the change form stored as is or packed.
+    fn synthetic_save_with_items(packed: bool) -> Vec<u8> {
+        let mut d = synthetic_save(b"Player");
+        // Drop the plain save's closing 8 bytes; the pieces below end the file instead.
+        d.truncate(d.len() - 8);
+        let body_at = d.windows(5).position(|w| w == [74, 1, 0, 0, 0]).unwrap();
+        let table = body_at + 6;
+        let mut achr = vec![0u8; 8];
+        achr.push(2 << 2); // two stacks
+        achr.extend_from_slice(&[0x40, 0x00, 0x0F]);
+        achr.extend_from_slice(&60i32.to_le_bytes());
+        achr.push(0);
+        achr.extend_from_slice(&[0x45, 0xAC, 0xE4]);
+        achr.extend_from_slice(&3i32.to_le_bytes());
+        achr.extend_from_slice(&[1 << 2, 1 << 2, 22]); // one list of one entry: worn
+        achr.extend_from_slice(&[7; 40]); // the rest of the actor, never read
+        let stored = if packed {
+            let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::fast());
+            e.write_all(&achr).unwrap();
+            e.finish().unwrap()
+        } else {
+            achr.clone()
+        };
+        let form_at = (d.len() - body_at) as u32;
+        d.extend_from_slice(&[0x40, 0x00, 0x14]);
+        d.extend_from_slice(&(1u32 << 5).to_le_bytes());
+        d.extend_from_slice(&[1 | 1 << 6, 74]);
+        d.extend_from_slice(&(stored.len() as u16).to_le_bytes());
+        d.extend_from_slice(&(if packed { achr.len() as u16 } else { 0 }).to_le_bytes());
+        d.extend_from_slice(&stored);
+        let ids_at = (d.len() - body_at) as u32;
+        d.extend_from_slice(&0u32.to_le_bytes()); // no form ids
+        d.extend_from_slice(&[0xEE; 8]);
+        let first = u32::from_le_bytes(d[table + 8..table + 12].try_into().unwrap());
+        for (i, o) in [ids_at, ids_at + 4, first, form_at, form_at, ids_at].into_iter().enumerate() {
+            d[table + i * 4..table + i * 4 + 4].copy_from_slice(&o.to_le_bytes());
+        }
+        d[table + 36..table + 40].copy_from_slice(&1u32.to_le_bytes());
+        d
+    }
+
+    #[test]
+    fn gold_and_item_counts_are_read_and_written() {
+        for packed in [false, true] {
+            let d = synthetic_save_with_items(packed);
+            let mut doc = parse(&d).unwrap();
+            // Stored gold is the difference from the 140 the character starts with.
+            assert_eq!(doc.view["Gold"], 200, "packed {packed}");
+            assert_eq!(doc.view["Items"]["Materials"]["Iron Ingot"], 3);
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            doc.set("/Gold", Value::from(1_000_000)).unwrap();
+            doc.set("/Items/Materials/Iron Ingot", Value::from(50)).unwrap();
+            doc.set("/Misc stats/Locations Discovered", Value::from(9)).unwrap();
+            assert!(doc.set("/Gold", Value::from(-1)).is_err());
+            let out = doc.to_bytes().unwrap();
+            let again = parse(&out).unwrap();
+            assert_eq!(again.view, doc.view, "packed {packed}");
+            assert_eq!(again.view["Gold"], 1_000_000);
+            // What follows the change form is still found: the tail is untouched.
+            assert_eq!(out[out.len() - 12..], d[d.len() - 12..]);
+        }
+    }
+
+    #[test]
+    fn an_item_list_that_does_not_read_cleanly_is_not_offered() {
+        let mut d = synthetic_save_with_items(false);
+        // Turn the worn marker into an extra-data kind the reader doesn't know.
+        let at = d.windows(3).rposition(|w| w == [4, 4, 22]).unwrap() + 2;
+        d[at] = 250;
+        let doc = parse(&d).unwrap();
+        assert!(doc.view.get("Gold").is_none() && doc.view.get("Items").is_none());
+        assert_eq!(doc.to_bytes().unwrap(), d);
     }
 
     fn header_text(doc: &TreeDoc) -> std::sync::Arc<HeaderText> {

@@ -88,7 +88,19 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
     let parts = keys(cx, "/Items");
     if !parts.is_empty() {
         panel(ui, "Inventory", |ui| {
-            let t = tabs(ui, "beth_items", &parts);
+            let shown: Vec<String> = parts
+                .iter()
+                .map(|p| match p.as_str() {
+                    "Materials" => tr("Materials"),
+                    "Ingredients" => tr("Ingredients"),
+                    "Potions and food" => tr("Potions and food"),
+                    "Arrows and bolts" => tr("Arrows and bolts"),
+                    "Quest items" => tr("Quest items"),
+                    _ => tr("Other"),
+                })
+                .map(str::to_string)
+                .collect();
+            let t = tabs(ui, "beth_items", &shown);
             let base = join("/Items", &parts[t]);
             let q = super::screens2::filter_box(ui, "beth_items_q", tr("item name"));
             let rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
