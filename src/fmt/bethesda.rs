@@ -911,7 +911,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else {
         tx("Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.")
     });
-    Ok(doc.with_note(note.join(" ")))
+    // Joined here, so each part is put in the player's language first.
+    Ok(doc.with_note(note.into_iter().map(crate::i18n::tr_any).collect::<Vec<_>>().join(" ")))
 }
 
 #[cfg(test)]

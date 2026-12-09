@@ -4,6 +4,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Game screens: Ctrl+PageDown / Ctrl+PageUp step through a screen's tabs and Advanced; a long description under a game's title shows its first sentence with a More button, so the values stay in sight on small windows
+- Find my game's saves has the close button in its title bar like the other windows
+- Balatro collection: entries show a readable name ("Greedy Joker") beside the game's id
+- Elden Ring's file note, the level in FromSoft screen titles and the Skyrim / Fallout 4 file notes are now translated
 - Civilization VI: each civilisation's gold can be set on the game screen. The gold sits in the packed game state, which is unpacked on open and packed again (and read back) only when gold changed; the place of each player's gold is found the way the open-source civ6-cheat tool finds it, and must read the same way for every player or no gold is shown. Checked on 12 public saves from launch-era to Gathering Storm, not yet tried in the game
 - Fallout 4: an Items panel lists everything the character carries by name (about 1,450 items named across the game and its add-ons, the rest by item number), in tabs for junk, ammo, weapons, aid, misc, holotapes and keys; the count of plain stacks can be changed, while items with mods, condition or a name of their own, keys and holotapes are shown only. The list is only offered when it reads to its end and agrees with the caps. Checked on 8 public saves, not yet tried in the game
 - Fallout 3 and New Vegas: a save from a Russian (or other non-Western) Windows shows the character's name, karma title and place in the right letters, with the same Text encoding choice as Skyrim and Fallout 4 for other languages (only how the text is shown; the save isn't changed). Checked on 7 public Russian saves
