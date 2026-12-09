@@ -192,7 +192,20 @@ impl App {
             _ => {
                 let Some(Doc { content: Content::Binary(data), baseline: Content::Binary(base), .. }) = &self.doc else { return };
                 if data.is_empty() {
+                    // Nothing to search or edit: the ways on instead of the hex tools.
                     ui.weak(tr("(empty file)"));
+                    ui.add_space(6.0);
+                    let (mut open, mut manager) = (false, false);
+                    ui.horizontal_wrapped(|ui| {
+                        open = ui.button(tr("Open a file\u{2026}")).clicked();
+                        manager = !WEB && ui.button(tr("Save manager")).on_hover_text(tr("All backups of this save in one window: restore, compare, delete, name. Restoring backs up the current save first.")).clicked();
+                    });
+                    if open {
+                        self.ask(Ask::Open, None, None);
+                    }
+                    if manager {
+                        self.open_save_manager();
+                    }
                 } else {
                     hex_view::hex_grid(ui, data, base, &mut self.hex);
                 }

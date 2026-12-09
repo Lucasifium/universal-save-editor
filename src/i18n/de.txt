@@ -28955,9 +28955,6 @@ Narrow it down
 No differences. The saves hold the same values.
 = Keine Unterschiede. Die Spielstände enthalten dieselben Werte.
 
-No saves of the games in the list were found in their usual places. Use Open a file… to pick a save yourself.
-= Für die Spiele der Liste wurden an den üblichen Orten keine Spielstände gefunden. Wählen Sie über Datei öffnen… selbst einen Spielstand aus.
-
 Not saved: the Raw JSON text has an error. Fix it on the Raw JSON tab, then save.
 = Nicht gespeichert: Der Raw-JSON-Text enthält einen Fehler. Beheben Sie ihn im Tab Raw JSON und speichern Sie dann.
 
@@ -32366,9 +32363,6 @@ Values on this save
 
 Find a menu command, a game, a recent file or a value on the open save. Up and Down pick a row, Enter runs it, Esc closes.
 = Finde einen Menübefehl, ein Spiel, eine zuletzt geöffnete Datei oder einen Wert im offenen Spielstand. Mit Auf und Ab wählst du eine Zeile, Enter führt sie aus, Esc schließt.
-
-Nothing found.
-= Nichts gefunden.
 
 # changes button
 Changes ({0})
@@ -38292,4 +38286,196 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 
 Missing a game?
 = Fehlt ein Spiel?
+
+
+# src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
+
+No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
+= Auf diesem Computer wurden an den üblichen Orten keine Spielstände gefunden. Wenn dein Spiel sie woanders ablegt, nutze oben Datei öffnen…
+
+Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
+= Nichts gefunden. Versuche weniger Buchstaben oder einen Kurznamen wie bg3 oder ff7.
+
+{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.
+= Spielstand von {0} ({1}): Seine Prüfsummen werden beim Speichern neu geschrieben, mit den Codes aus seiner Apollo-Patchdatei.
+
+{0} ({1}) save: unpacked with the codes from its Apollo patch file, and packed again the same way when you save.
+= Spielstand von {0} ({1}): mit den Codes aus seiner Apollo-Patchdatei entpackt und beim Speichern auf dieselbe Weise wieder gepackt.
+
+{0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
+= Spielstand von {0} ({1}): mit den Codes aus seiner Apollo-Patchdatei entschlüsselt und beim Speichern auf dieselbe Weise wieder gepackt.
+
+The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
+= Spielstand von Die Sims 4: Haushalte, ihr Geld und die Bedürfnisse, Fähigkeiten, Merkmale und Jobs jedes Sims werden angezeigt; Geld, Bedürfnisse und Fähigkeitsstufen werden in die Spieldaten zurückgeschrieben, die unkomprimiert gespeichert werden (die Datei wird größer). Schließe zuerst das Spiel.
+
+The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
+= Spielstand von Die Sims 3: Haushalte, Geld, Sims, Lebenszeit-Belohnungspunkte und Fähigkeiten werden angezeigt; die Spieldaten werden beim Speichern unkomprimiert abgelegt (die Datei wird größer). Schließe zuerst das Spiel.
+
+The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
+= Nachbarschaft von Die Sims 2: Familien, Geld und Sims werden angezeigt; geänderte Teile werden beim Speichern unkomprimiert abgelegt. Schließe zuerst das Spiel.
+
+Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Pathfinder-Spielstand: Gruppe, Geld und Kopfdaten werden zusammen angezeigt; geänderte Teile werden mit ihren Prüfsummen zurückgeschrieben.
+
+Baldur's Gate 3 save: the party summary is shown read-only.
+= Baldur's-Gate-3-Spielstand: Die Gruppenübersicht wird nur zum Lesen angezeigt.
+
+Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
+= Larian-Spielstandpaket: Seine Spieldaten werden hier entpackt und beim Speichern mit der Paketprüfsumme wieder gepackt.
+
+Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
+= Civilization-VII-Spielstand: für dich entpackt und beim Speichern wieder gepackt. Wo der Spielstand Gold und Einfluss der Spieler an einer bekannten Stelle ablegt, stehen sie im Baum; jede andere Zahl findest du mit der Wertsuche.
+
+Unreal save with a length in front: unpacked for you and packed again on save.
+= Unreal-Spielstand mit vorangestellter Länge: für dich entpackt und beim Speichern wieder gepackt.
+
+Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
+= Astroneer-Spielstand: für dich entpackt und beim Speichern wieder gepackt. Suche mit der Wertsuche eine Zahl, die du kennst (zum Beispiel deine Bytes), und ändere sie.
+
+Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
+= Remnant-2-Spielstand: für dich entpackt; seine CRC-32 wird neu berechnet und er wird beim Speichern wieder gepackt. Suche mit der Wertsuche eine Zahl, die du kennst (zum Beispiel deinen Schrott), und ändere sie.
+
+Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.
+= Satisfactory-Spielstand: für dich entpackt und beim Speichern wieder gepackt. Suche mit der Wertsuche eine Zahl, die du kennst, und ändere sie.
+
+Stoneshard save: unpacked for you; its MD5 is worked out again and it is packed again on save.
+= Stoneshard-Spielstand: für dich entpackt; seine MD5 wird neu berechnet und er wird beim Speichern wieder gepackt.
+
+Stoneshard save: unpacked for you. Its checksum depends on the folder names (characters_v1\\character_N\\<save folder>\\data.sav) and didn't match here, so open the file from its own folder before saving.
+= Stoneshard-Spielstand: für dich entpackt. Seine Prüfsumme hängt von den Ordnernamen ab (characters_v1\character_N\<save folder>\data.sav) und hat hier nicht gepasst; öffne die Datei daher vor dem Speichern aus ihrem eigenen Ordner.
+
+No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.
+= No-Man's-Sky-Spielstand: für dich entpackt, mit Schlüsseln nach Namen, und beim Speichern wieder gepackt. Die mf_-Datei neben dem Spielstand wird passend gemacht. Schließe zuerst das Spiel.
+
+Minecraft Dungeons save: decrypted for you and encrypted again on save.
+= Minecraft-Dungeons-Spielstand: für dich entschlüsselt und beim Speichern wieder verschlüsselt.
+
+Final Fantasy Pixel Remaster save: decrypted for you (the character data kept as text inside it is opened too) and encrypted again on save.
+= Final-Fantasy-Pixel-Remaster-Spielstand: für dich entschlüsselt (die darin als Text abgelegten Charakterdaten werden ebenfalls geöffnet) und beim Speichern wieder verschlüsselt.
+
+The Long Dark save: its compressed levels are opened for you and packed again on save.
+= The-Long-Dark-Spielstand: Seine komprimierten Gebiete werden für dich geöffnet und beim Speichern wieder gepackt.
+
+Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.
+= Attack-on-Titan-3-Spielstand: für dich entschlüsselt und beim Speichern wieder verschlüsselt. Schließe zuerst das Spiel.
+
+LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.
+= LEGO-Batman-Spielstand: für dich entschlüsselt und beim Speichern wieder verschlüsselt. Neben jeder SaveSlot-Datei liegt eine BackupCopy-Datei; das Spiel prüft das Paar, also bearbeite beide.
+
+Dreamcast VMU save: the file's CRC shows as zeros and is written again on save. Use the value search to find a number you know, and test the edit in the emulator.
+= Dreamcast-VMU-Spielstand: Die CRC der Datei wird als Nullen angezeigt und beim Speichern neu geschrieben. Suche mit der Wertsuche eine Zahl, die du kennst, und teste die Änderung im Emulator.
+
+{0}: the save's data is open without its header, and its CRC is worked out again on save. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: Die Daten des Spielstands sind ohne Kopfteil geöffnet, und seine CRC wird beim Speichern neu berechnet. Jedes Spiel prüft seine Daten auf seine eigene Weise; nutze die Wertsuche und teste die Änderung im Emulator.
+
+{0}: the save's data is open without its header, with its block headers left out. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: Die Daten des Spielstands sind ohne Kopfteil geöffnet, ohne seine Blockköpfe. Jedes Spiel prüft seine Daten auf seine eigene Weise; nutze die Wertsuche und teste die Änderung im Emulator.
+
+{0}: the save's data is open without its header. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: Die Daten des Spielstands sind ohne Kopfteil geöffnet. Jedes Spiel prüft seine Daten auf seine eigene Weise; nutze die Wertsuche und teste die Änderung im Emulator.
+
+This {0} holds no saves.
+= Dieses {0} enthält keine Spielstände.
+
+{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}: Ein Spielstand ist geöffnet; Werkzeuge › Weitere Datei in diesem Archiv öffnen listet die anderen. Seine Bytes werden an ihren Platz zurückgeschrieben, die Größe bleibt also gleich. Jedes Spiel prüft seine Daten auf seine eigene Weise; nutze die Wertsuche und teste die Änderung im Emulator.
+
+{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.
+= {0}: Die eigene Datei des Spielstands ist geöffnet. Sie wird beim Speichern auf dieselbe Weise wieder gepackt; jedes Spiel prüft seine Daten auf seine eigene Weise, teste die Änderung also im Emulator.
+
+Tools › Open another file in this archive lists the rest.
+= Werkzeuge › Weitere Datei in diesem Archiv öffnen listet die übrigen.
+
+It is signed again for the PS3 when you save.
+= Beim Speichern wird sie für die PS3 neu signiert.
+
+PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
+= PlayStation-2-Speicherkarte: Werkzeuge › Weitere Datei in diesem Archiv öffnen listet jede Datei in jedem Spielstandordner. Die ECC der Karte wird beim Speichern neu geschrieben; jedes Spiel prüft seine Daten auf seine eigene Weise, teste die Änderung also im Emulator.
+
+PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= PlayStation-Speicherkarte: Der erste Spielstand ist geöffnet; Werkzeuge › Weitere Datei in diesem Archiv öffnen listet die anderen. Jedes Spiel prüft seine Daten auf seine eigene Weise; nutze die Wertsuche und teste die Änderung im Emulator.
+
+Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
+= Kingdom-Hearts-III-Spielstand: für dich entschlüsselt; CRC und MD5 werden neu berechnet und er wird beim Speichern wieder verschlüsselt.
+
+This looks like an encrypted Kingdom Hearts III save, but the Steam account that opens it wasn't found. Open it from its own folder (…\\KINGDOM HEARTS III\\Steam\\<Steam id>\\SaveGames), or type the 17-digit Steam id into Tools › Decrypt with password.
+= Das sieht nach einem verschlüsselten Kingdom-Hearts-III-Spielstand aus, aber das Steam-Konto, das ihn öffnet, wurde nicht gefunden. Öffne ihn aus seinem eigenen Ordner (…\KINGDOM HEARTS III\Steam\<Steam id>\SaveGames) oder gib die 17-stellige Steam-ID unter Werkzeuge › Mit Passwort entschlüsseln ein.
+
+FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
+= FANTASIAN-Neo-Dimension-Spielstand: Ein Speicherplatz ist entschlüsselt geöffnet (Werkzeuge › Weitere Datei in diesem Archiv öffnen listet die anderen). Er wird beim Speichern wieder verschlüsselt, die anderen Plätze bleiben, wie sie waren.
+
+Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
+= Dead-Cells-Spielstand: Prüfsumme und Komprimierung werden für dich erledigt. Die Werte darin sind hxbit-Binärdaten; suche Gold oder Zellen also mit der Wertsuche.
+
+DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
+= DOOM-Eternal-Spielstand: mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt. game.details trägt eine Prüfsumme, die der Editor nicht berechnet; ändere Werte daher in profile.bin. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.
+
+Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.
+= Shadow-of-War-Spielstand: mit der Benutzer-ID aus dem Dateinamen entschlüsselt und beim Speichern wieder verschlüsselt, mit neu geschriebener Prüfsumme. Schließe zuerst das Spiel und schalte Steam Cloud dafür aus.
+
+This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools › Decrypt with password (0 opens a GOG save).
+= Das sieht nach einem Shadow-of-War-Spielstand aus, aber keine Benutzer-ID öffnet ihn. Behalte den eigenen Namen der Datei (<8 hex digits>_ShadowOfWar.sav) oder gib ihre Benutzer-ID unter Werkzeuge › Mit Passwort entschlüsseln ein (0 öffnet einen GOG-Spielstand).
+
+Samurai Warriors 5 save: decrypted with your Steam account number and encrypted again on save.
+= Samurai-Warriors-5-Spielstand: mit deiner Steam-Kontonummer entschlüsselt und beim Speichern wieder verschlüsselt.
+
+This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools › Decrypt with password.
+= Das sieht nach einem Samurai-Warriors-5-Spielstand aus, aber keines der Steam-Konten auf diesem Computer öffnet ihn. Öffne ihn aus seinem eigenen Ordner (lass steam_autocloud.vdf daneben) oder gib deine Steam-ID unter Werkzeuge › Mit Passwort entschlüsseln ein.
+
+This looks like a Borderlands 4 save, but no account found from its folder opens it. Open it from its own folder (SaveGames\\<Steam id or Epic account id>) or enter your Steam ID or Epic account ID (32 characters) in Tools › Decrypt with password.
+= Das sieht nach einem Borderlands-4-Spielstand aus, aber kein Konto aus seinem Ordner öffnet ihn. Öffne ihn aus seinem eigenen Ordner (SaveGames\<Steam id or Epic account id>) oder gib deine Steam-ID oder Epic-Konto-ID (32 Zeichen) unter Werkzeuge › Mit Passwort entschlüsseln ein.
+
+This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Das ist ein verschlüsselter Monster-Hunter-Rise-Spielstand, aber keines der Steam-Konten auf diesem Computer öffnet ihn. Öffne ihn aus seinem eigenen Ordner (Steam\userdata\<account>\1446780\remote\win64_save), damit das Konto gefunden wird, oder gib deine Steam-ID (17 Ziffern) unter Werkzeuge › Mit Passwort entschlüsseln ein.
+
+This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
+= Dieser Truck-Simulator-Spielstand ist im Binärformat des Spiels. Setze in der config.cfg des Spiels g_save_format auf 2 (Text), lade und speichere einmal und öffne dann die neue Datei.
+
+Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
+= Red-Dead-Redemption-Spielstand: entschlüsselt und beim Speichern mit seiner CRC-32 wieder verschlüsselt.
+
+Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.
+= Red-Dead-Redemption-2-Spielstand: entschlüsselt; beim Speichern werden seine Prüfsummen neu geschrieben und er wird wieder verschlüsselt.
+
+{0} save: decrypted for you and encrypted again on save.
+= Spielstand von {0}: für dich entschlüsselt und beim Speichern wieder verschlüsselt.
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX (PC): ein Speicherplatz der Datei, derselbe Spielstand wie bei Final Mix auf der PlayStation 2. Schließe zuerst das Spiel; wähle einen anderen Platz aus der Liste des Archivs.
+
+This is a Grim Dawn character, but part of it is laid out in a way this editor doesn't know ({0}), so it can't be edited safely.
+= Das ist ein Grim-Dawn-Charakter, aber ein Teil davon ist auf eine Weise angelegt, die dieser Editor nicht kennt ({0}), daher kann er nicht sicher bearbeitet werden.
+
+This is a Torchlight II character from an older version of the game (format 0x40). Its layout is different and isn't supported.
+= Das ist ein Torchlight-II-Charakter aus einer älteren Spielversion (Format 0x40). Sein Aufbau ist anders und wird nicht unterstützt.
+
+Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
+= Hogwarts Legacy: Die Datenbank des Spiels ist hier geöffnet (Gold, Erfahrung, Talentpunkte, Inventar); sie wird so zurückgeschrieben, wie sie vorgefunden wurde, unkomprimiert.
+
+Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
+= Hogwarts Legacy legt Gold, Erfahrung und Inventar in einer komprimierten Datenbank ab.
+
+Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
+= Hogwarts Legacy: Die Datenbank des Spiels ist hier entpackt (Gold, Erfahrung, Talentpunkte, Inventar); sie wird beim Speichern wieder mit Oodle gepackt.
+
+Mass Effect (Legendary Edition) save: unpacked here so Value search can find a number you know (credits, experience); it's packed again and its checksum updated when you save.
+= Mass-Effect-Spielstand (Legendary Edition): hier entpackt, damit die Wertsuche eine Zahl findet, die du kennst (Credits, Erfahrung); beim Speichern wird er wieder gepackt und seine Prüfsumme aktualisiert.
+
+{0} save: the game data is unpacked here so Value search can find a number you know (money, a soldier's stat); it's packed again and its checksums updated when you save.
+= Spielstand von {0}: Die Spieldaten sind hier entpackt, damit die Wertsuche eine Zahl findet, die du kennst (Geld, ein Wert eines Soldaten); beim Speichern werden sie wieder gepackt und ihre Prüfsummen aktualisiert.
+
+The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards — the previous version is kept as a backup.
+= Die Spieldaten sind hier entpackt, damit die Wertsuche eine Zahl findet, die du kennst (Geld, ein Wert); beim Speichern werden sie wieder gepackt. Prüfe den Spielstand danach im Spiel — die vorherige Version wird als Sicherung behalten.
+
+{0}. The game data is unpacked here so Value search can find a number you know (gold, faith, a city's population); it's packed again when you save.
+= {0}. Die Spieldaten sind hier entpackt, damit die Wertsuche eine Zahl findet, die du kennst (Gold, Glaube, die Bevölkerung einer Stadt); beim Speichern werden sie wieder gepackt.
+
+This is an encrypted Resident Evil 4 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\2050650\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Das ist ein verschlüsselter Resident-Evil-4-Spielstand, aber keines der Steam-Konten auf diesem Computer öffnet ihn. Öffne ihn aus seinem eigenen Ordner (Steam\userdata\<account>\2050650\remote\win64_save), damit das Konto gefunden wird, oder gib deine Steam-ID (17 Ziffern) unter Werkzeuge › Mit Passwort entschlüsseln ein.
+
+This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\<game>\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= Das ist ein verschlüsselter Capcom-Spielstand (RE Engine), aber keines der Steam-Konten auf diesem Computer öffnet ihn. Öffne ihn aus seinem eigenen Ordner (Steam\userdata\<account>\<game>\remote\win64_save), damit das Konto gefunden wird, oder gib deine Steam-ID (17 Ziffern) unter Werkzeuge › Mit Passwort entschlüsseln ein.
+
+This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
+= Dieser Spielstand ist mit einer Komprimierungsbibliothek gepackt, die dieses Programm nicht mitbringt, und auf diesem Computer wurde keine gefunden. Sie wird automatisch gefunden, wenn ein Spiel installiert ist, das sie nutzt (zum Beispiel Sekiro oder Telltale-Spiele); oder öffne den Spielstand auf einem Computer, der sie hat.
 
