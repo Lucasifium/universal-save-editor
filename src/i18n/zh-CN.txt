@@ -38851,6 +38851,44 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = 本程序无权读取它（请检查文件权限，或关闭正在使用它的游戏或程序）
 
+# src/fmt/gtasa.rs
+
+Garage cars
+= 车库车辆
+
+Vehicle
+= 车辆
+
+Primary colour
+= 主色
+
+Secondary colour
+= 副色
+
+Horseshoes collected
+= 已收集马蹄铁
+
+Horseshoes in the world
+= 世界中的马蹄铁
+
+Oysters collected
+= 已收集牡蛎
+
+Oysters in the world
+= 世界中的牡蛎
+
+Snapshots taken
+= 已拍摄照片
+
+Snapshots in the world
+= 世界中的照片
+
+Unique jumps found
+= 已找到特技跳跃
+
+Unique jumps in the world
+= 世界中的特技跳跃
+
 The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> 中某个玩家文件夹里编号最新的文件（玩家在洞穴时为 Caves）。生命值、饥饿、理智、体温和潮湿度，以及口袋和所背背包中每一堆的数量。文本会原地修改，并重新写入文件的长度字段。请先停止服务器（或游戏）。
 

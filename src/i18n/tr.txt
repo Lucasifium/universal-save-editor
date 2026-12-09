@@ -38801,6 +38801,44 @@ there is no file there (it may have been moved, renamed or deleted)
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = bu programın onu okuma izni yok (dosya izinlerini denetleyin ya da onu kullanan oyunu veya programı kapatın)
 
+# src/fmt/gtasa.rs
+
+Garage cars
+= Garaj araçları
+
+Vehicle
+= Araç
+
+Primary colour
+= Ana renk
+
+Secondary colour
+= İkinci renk
+
+Horseshoes collected
+= Toplanan nal
+
+Horseshoes in the world
+= Dünyadaki nallar
+
+Oysters collected
+= Toplanan istiridye
+
+Oysters in the world
+= Dünyadaki istiridyeler
+
+Snapshots taken
+= Çekilen fotoğraflar
+
+Snapshots in the world
+= Dünyadaki fotoğraflar
+
+Unique jumps found
+= Bulunan özel atlayışlar
+
+Unique jumps in the world
+= Dünyadaki özel atlayışlar
+
 The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
 = Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> içinde bir oyuncunun klasöründeki en yeni numaralı dosya (oyuncu mağaralardaysa Caves). Sağlık, açlık, akıl sağlığı, sıcaklık ve ıslaklık ile ceplerdeki ve giyilen sırt çantasındaki her yığının adedi. Metin yerinde değiştirilir ve dosyanın uzunluk alanı yeniden yazılır. Önce sunucuyu (veya oyunu) durdurun.
 
