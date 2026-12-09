@@ -39058,3 +39058,9 @@ World's game mode
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = 각 묶음의 개수만 바꿀 수 있으며, 빈 슬롯은 그대로 비어 있습니다. 대부분의 묶음은 64개까지, 일부(달걀, 눈덩이, 엔더 진주, 표지판)는 16개, 도구와 갑옷은 1개입니다. 저장하면 .mcworld 안의 월드 데이터베이스가 다시 쓰입니다. 수정한 .mcworld를 게임으로 가져오세요. 아직 게임에서 확인하지 않았습니다.
 
+Holotapes
+= 홀로테이프
+
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
+= 캡과 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다. 아이템 개수 변경은 아직 게임에서 시험하지 않았습니다. S.P.E.C.I.A.L.과 퍽은 여기서 바꿀 수 없습니다.
+

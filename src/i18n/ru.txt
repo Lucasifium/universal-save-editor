@@ -39056,3 +39056,9 @@ World's game mode
 Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
 = Меняется только число предметов в стопке; пустые ячейки остаются пустыми. Большинство стопок вмещают до 64, некоторые (яйца, снежки, жемчуг Края, таблички) 16, инструменты и броня 1. При сохранении база данных мира перезаписывается внутри .mcworld; импортируйте изменённый .mcworld в игру. В игре ещё не проверено.
 
+Holotapes
+= Голозаписи
+
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
+= Можно изменить крышки и количество каждого обычного предмета в инвентаре; предметы с модификациями, состоянием или собственным именем, ключи и голозаписи только показываются. Количество предметов ещё не проверено в игре. S.P.E.C.I.A.L. и перки здесь изменить нельзя.
+
