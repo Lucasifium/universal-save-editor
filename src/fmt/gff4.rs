@@ -1,5 +1,7 @@
-//! BioWare GFF V4.0 (Eclipse engine: Dragon Age), little-endian PC files. A header (magic,
-//! version, platform, file type and version, template count, data offset), struct templates
+//! BioWare GFF V4.0 and V4.1 (Eclipse engine: Dragon Age), little-endian PC files. A header
+//! (magic, version, platform, file type and version, template count, data offset; V4.1,
+//! used by Dragon Age II, adds a string count and a string table offset, and its string
+//! fields hold an index into that table instead of an offset into the data), struct templates
 //! (label, field count, field-list offset, size) and field definitions (numeric label, type,
 //! flags, offset in the struct). Every struct is fixed size; strings, lists and referenced
 //! structs live elsewhere in the data section, reached by data-relative offsets.
@@ -43,6 +45,8 @@ pub struct Gff4<'a> {
     /// Absolute offset of the data section (all stored offsets are relative to it).
     pub data: usize,
     pub templates: Vec<Template>,
+    /// V4.1 string table: the (start, end) of every string, indexed by the stored value.
+    strings: Option<Vec<(usize, usize)>>,
 }
 
 fn u16_at(d: &[u8], at: usize) -> Option<u16> {
@@ -54,19 +58,37 @@ fn u32_at(d: &[u8], at: usize) -> Option<u32> {
 }
 
 impl<'a> Gff4<'a> {
-    /// A GFF V4.0 PC file of type `file_type` (e.g. `b"SAVE"`).
+    /// A GFF V4.0 or V4.1 PC file of type `file_type` (e.g. `b"SAVE"`).
     pub fn open(d: &'a [u8], file_type: &[u8; 4]) -> Result<Self, String> {
-        if d.len() < 0x1C || &d[0..8] != b"GFF V4.0" || &d[8..12] != b"PC  " || &d[12..16] != file_type {
-            return Err("not a GFF V4.0 PC file".into());
+        let v41 = d.len() >= 0x24 && &d[0..8] == b"GFF V4.1";
+        if d.len() < 0x1C || (&d[0..8] != b"GFF V4.0" && !v41) || &d[8..12] != b"PC  " || &d[12..16] != file_type {
+            return Err("not a GFF V4 PC file".into());
         }
         let count = u32_at(d, 0x14).ok_or("short header")? as usize;
-        let data = u32_at(d, 0x18).ok_or("short header")? as usize;
-        if count == 0 || count > 10_000 || data > d.len() || 0x1C + 16 * count > d.len() {
+        let (data, first, strings) = if v41 {
+            let n = u32_at(d, 0x18).ok_or("short header")? as usize;
+            let at = u32_at(d, 0x1C).ok_or("short header")? as usize;
+            let data = u32_at(d, 0x20).ok_or("short header")? as usize;
+            if at > data || data > d.len() || n > 1_000_000 {
+                return Err("bad GFF string table".into());
+            }
+            let mut v = Vec::with_capacity(n);
+            let mut s = at;
+            for _ in 0..n {
+                let Some(len) = d[s..data].iter().position(|&b| b == 0) else { break };
+                v.push((s, s + len));
+                s += len + 1;
+            }
+            (data, 0x24, Some(v))
+        } else {
+            (u32_at(d, 0x18).ok_or("short header")? as usize, 0x1C, None)
+        };
+        if count == 0 || count > 10_000 || data > d.len() || first + 16 * count > d.len() {
             return Err("bad GFF header".into());
         }
         let mut templates = Vec::with_capacity(count);
         for i in 0..count {
-            let t = 0x1C + 16 * i;
+            let t = first + 16 * i;
             let label: [u8; 4] = d[t..t + 4].try_into().unwrap();
             let (n, fo, size) = (u32_at(d, t + 4).unwrap() as usize, u32_at(d, t + 8).unwrap() as usize, u32_at(d, t + 12).unwrap() as usize);
             if n > 10_000 || fo.checked_add(12 * n).is_none_or(|e| e > d.len()) {
@@ -86,7 +108,7 @@ impl<'a> Gff4<'a> {
         if templates[0].size + data > d.len() {
             return Err("root struct outside the file".into());
         }
-        Ok(Self { d, data, templates })
+        Ok(Self { d, data, templates, strings })
     }
 
     pub fn root(&self) -> St {
@@ -181,11 +203,20 @@ impl<'a> Gff4<'a> {
         Some(String::from_utf16_lossy(&u))
     }
 
+    /// A string of the V4.1 table by its index (`NONE` and out-of-range mean no string).
+    fn table_string(&self, idx: u32) -> Option<String> {
+        let (a, b) = *self.strings.as_ref()?.get(idx as usize)?;
+        Some(String::from_utf8_lossy(&self.d[a..b]).into_owned())
+    }
+
     /// A string field (not a reference, not a list).
     pub fn string(&self, s: St, label: u32) -> Option<String> {
         let (f, at) = self.field(s, label)?;
         if f.ty != 14 || f.flags != 0 {
             return None;
+        }
+        if self.strings.is_some() {
+            return self.table_string(u32_at(self.d, at)?);
         }
         self.utf16(self.rel(u32_at(self.d, at)?)?)
     }
@@ -197,6 +228,9 @@ impl<'a> Gff4<'a> {
             return None;
         }
         let id = u32_at(self.d, at)?;
+        if self.strings.is_some() {
+            return Some((id, self.table_string(u32_at(self.d, at + 4)?)));
+        }
         // Offset 0 is the root struct, so it never holds text: it means "none".
         let text = u32_at(self.d, at + 4).filter(|&o| o != 0).and_then(|o| self.rel(o)).and_then(|a| self.utf16(a));
         Some((id, text))

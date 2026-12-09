@@ -441,7 +441,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         k if k.starts_with("Neverwinter Nights") => Game::Nwn,
         crate::fmt::infinity::KIND => Game::Infinity,
         crate::fmt::infinity::KIND_PST => Game::Torment,
-        crate::fmt::dragonage::KIND => Game::DragonAge,
+        crate::fmt::dragonage::KIND | crate::fmt::dragonage::KIND_2 => Game::DragonAge,
         crate::fmt::half_life::KIND_GOLDSRC => Game::HalfLife,
         crate::fmt::half_life::KIND_SOURCE => Game::HalfLife2,
         crate::fmt::half_life::KIND_ALYX => Game::HalfLife2,
@@ -1300,6 +1300,11 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     let tiles_have_time = ui.ctx().data(|d| d.get_temp::<bool>(egui::Id::new(HERO_TIME))).unwrap_or(false);
     let play_time = tr("Play time");
     let facts: Vec<_> = header_facts(ui).into_iter().filter(|(c, _, _)| !(tiles_have_time && c == play_time)).collect();
+    // The play time shown at the right isn't repeated in the subtitle ("5.9 hours played").
+    let subtitle = if facts.iter().any(|(c, _, _)| *c == play_time) { without_hours_played(subtitle) } else { subtitle.to_string() };
+    // A short subtitle (class, difficulty) is drawn in the screen's colour; a longer one is a
+    // description of the screen, easier to read in the normal text colour.
+    let long_subtitle = subtitle.chars().count() > 120;
     let fill = blend(ui.visuals().faint_bg_color, accent, 0.18);
     let resp = egui::Frame::none().fill(fill).rounding(10.0).inner_margin(egui::Margin::symmetric(18.0, 14.0)).show(ui, |ui| {
         ui.set_width(ui.available_width());
@@ -1317,7 +1322,8 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
             let r = ui.label(crate::theme::title(title).color(ui.visuals().strong_text_color()));
             find_mark(ui, r.rect, title);
             if !subtitle.is_empty() {
-                ui.label(RichText::new(subtitle).size(crate::theme::size::BODY).color(theme::fg(ui, accent)));
+                let color = if long_subtitle { ui.visuals().text_color() } else { theme::fg(ui, accent) };
+                ui.label(RichText::new(&subtitle).size(crate::theme::size::BODY).color(color));
             }
             if !side && !facts.is_empty() {
                 let line: Vec<String> = facts.iter().map(|(c, v, _)| format!("{c}: {v}")).collect();
@@ -1365,6 +1371,17 @@ pub fn hero(ui: &mut Ui, accent: Color32, title: &str, subtitle: &str, add: impl
     let r = resp.response.rect;
     ui.painter().rect_filled(egui::Rect::from_min_size(r.min, egui::vec2(5.0, r.height())), egui::Rounding { nw: 10.0, sw: 10.0, ne: 0.0, se: 0.0 }, accent);
     ui.add_space(10.0);
+}
+
+/// `subtitle` without its "N hours played" part (parts are joined with a middle dot).
+fn without_hours_played(subtitle: &str) -> String {
+    let pattern = tr("{0} hours played");
+    let Some((before, after)) = pattern.split_once("{0}") else { return subtitle.to_string() };
+    let hours = |p: &str| {
+        let p = p.trim();
+        p.strip_prefix(before).and_then(|r| r.strip_suffix(after)).is_some_and(|n| !n.is_empty() && n.chars().all(|c| c.is_ascii_digit() || matches!(c, '.' | ',')))
+    };
+    subtitle.split("  \u{00B7}  ").filter(|p| !hours(p)).collect::<Vec<_>>().join("  \u{00B7}  ")
 }
 
 /// A titled card. At the top of a game screen each one is a tab (see [`tab_body`]).
@@ -1895,6 +1912,7 @@ mod tests {
         assert_eq!(detect(crate::fmt::infinity::KIND, &json!({})), Some(Game::Infinity));
         assert_eq!(detect(crate::fmt::infinity::KIND_PST, &json!({})), Some(Game::Torment));
         assert_eq!(detect(crate::fmt::dragonage::KIND, &json!({})), Some(Game::DragonAge));
+        assert_eq!(detect(crate::fmt::dragonage::KIND_2, &json!({})), Some(Game::DragonAge));
         assert_eq!(detect(crate::fmt::half_life::KIND_GOLDSRC, &json!({})), Some(Game::HalfLife));
         assert_eq!(detect(crate::fmt::half_life::KIND_SOURCE, &json!({})), Some(Game::HalfLife2));
         assert_eq!(detect(crate::fmt::half_life::KIND_ALYX, &json!({})), Some(Game::HalfLife2));
@@ -2017,7 +2035,13 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
     let widest = rows.iter().map(|(l, _)| ui.fonts(|f| f.layout_no_wrap(tr_any(l).to_string(), font.clone(), color).size().x)).fold(0.0_f32, f32::max);
     let gap = ui.spacing().item_spacing.x;
     let label_w = widest.ceil() + 4.0;
-    let need = label_w + width + extra + gap * 2.0 + 16.0;
+    // The faint limit after a box ("/ 99") takes room too, or it runs into the next column's names.
+    let cap_w = rows
+        .iter()
+        .filter_map(|(_, p)| widgets::cap_shown(cx.tree, p))
+        .map(|(_, t)| ui.fonts(|f| f.layout_no_wrap(format!("/ {t}"), font.clone(), color).size().x) + gap + 8.0)
+        .fold(0.0_f32, f32::max);
+    let need = label_w + width + extra + cap_w + gap * 2.0 + 16.0;
     let avail = ui.available_width();
     let cols = ((avail / need).floor() as usize).clamp(1, rows.len().min(3));
     let per = rows.len().div_ceil(cols);
@@ -2031,6 +2055,20 @@ pub(super) fn fit_rows(ui: &mut Ui, cx: &mut GameCtx, id: impl std::hash::Hash +
             });
         }
     });
+}
+
+#[cfg(test)]
+mod hero_subtitle_tests {
+    #[test]
+    fn hours_played_leaves_when_a_tile_shows_play_time() {
+        let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        crate::i18n::set(Some("en"));
+        let dot = "  \u{00B7}  ";
+        assert_eq!(super::without_hours_played(&format!("Classic character{dot}5.9 hours played")), "Classic character");
+        assert_eq!(super::without_hours_played(&format!("Day 3{dot}12 hours played{dot}Hard")), format!("Day 3{dot}Hard"));
+        // Only a number of hours goes; other text that merely ends the same way stays.
+        assert_eq!(super::without_hours_played("Many hours played"), "Many hours played");
+    }
 }
 
 #[cfg(test)]

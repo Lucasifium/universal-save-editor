@@ -536,7 +536,7 @@ impl App {
                 if p.query.trim().is_empty() {
                     ui.weak(tr("Find a menu command, a game, a recent file or a value on the open save. Up and Down pick a row, Enter runs it, Esc closes."));
                 } else if hits.is_empty() {
-                    ui.weak(tr("Nothing found."));
+                    ui.weak(tr("Nothing found. Try fewer letters, or a short name such as bg3 or ff7."));
                 }
                 if hits.is_empty() {
                     return;
@@ -725,6 +725,27 @@ impl App {
             }
         }
         true
+    }
+
+    /// Testing aid, with SAVE_EDITOR_SHOT: SAVE_EDITOR_SHOT_CMD=<command> (its name in `Cmd`,
+    /// such as SaveManager or Preferences) runs that menu command once the window is up, and
+    /// SAVE_EDITOR_SHOT_PALETTE=<text> opens Search everything with that text typed, so a picture
+    /// can be taken of a dialog.
+    #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
+    pub(super) fn shot_command(&mut self, ctx: &egui::Context) {
+        use std::sync::atomic::{AtomicBool, Ordering};
+        static DONE: AtomicBool = AtomicBool::new(false);
+        if std::env::var_os("SAVE_EDITOR_SHOT").is_none() || ctx.input(|i| i.time) < 1.5 || DONE.swap(true, Ordering::SeqCst) {
+            return;
+        }
+        if let Ok(name) = std::env::var("SAVE_EDITOR_SHOT_CMD") {
+            if let Some(c) = COMMANDS.iter().find(|c| format!("{c:?}") == name) {
+                self.run_cmd(*c, ctx);
+            }
+        }
+        if let Ok(q) = std::env::var("SAVE_EDITOR_SHOT_PALETTE") {
+            self.palette = Some(Palette { query: q, ..Default::default() });
+        }
     }
 
     /// What the command's menu item does when clicked.

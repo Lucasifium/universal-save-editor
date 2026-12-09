@@ -149,7 +149,7 @@ pub const KR1: Spec = Spec {
     tab: "Kingdom",
     accent: (200, 150, 50),
     kind: Some("Lua table"),
-    markers: &["/gems", "/upgrades/rain", "/upgrades/engineers"],
+    markers: &["/upgrades/rain", "/upgrades/engineers"],
     subtitle: "slot_N.lua from %APPDATA%\\kingdom_rush (or kingdom_rush_frontiers). Gems, the difficulty, the upgrade ranks and each hero's experience. Close the game first.",
     tiles: &[("Gems", "/gems")],
     sections: &[

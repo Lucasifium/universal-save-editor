@@ -2985,8 +2985,8 @@ SMG ammo
 Sniper ammo
 = スナイパーの弾薬
 
-A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= キャラクターのセーブ（1.sav、2.sav …）。場所は Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID または Epic アカウント ID>。復号に使うアカウントを見つけるため、そのフォルダから開いてください。所持金、エリジウム、レベル、弾薬、スキルポイントを編集できます。アイテムなどはツリーにあります。
+A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
+= キャラクターのセーブ（1.sav、2.sav …）。場所は Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID または Epic アカウント ID>。復号に使うアカウントを見つけるため、そのフォルダから開いてください。所持金、エリジウム、レベル、弾薬、スキルポイント、そしてすべての装備（種類とレベル）を編集できます。その他はツリーにあります。
 
 # game screens (translation audit)
 
@@ -27476,8 +27476,8 @@ Game screen: cash (in cents), data clusters, respect level and respect; the save
 Game screen: cash and the crib stash (in cents), respect level and respect, stunt jumps, barnstorms and difficulty; the save's checksum (CRC-32) is rewritten. Checked on public saves, not yet tried in the game
 = ゲーム画面: 所持金とクリブの隠し財産 (セント単位)、リスペクトレベルとリスペクト、スタントジャンプ、バーンストーム、難易度。セーブのチェックサム (CRC-32) は書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
-= ゲーム画面: 各キャラクターセーブの所持金、Eridium、レベルと経験値、スペシャライゼーション、使用可能なスキルポイント、プレイ時間、弾薬。セーブはフォルダー内にある Steam アカウントでロックを解除し、保存時に再び圧縮します。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
+Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
+= ゲーム画面: 各キャラクターセーブの所持金、Eridium、レベルと経験値、スペシャライゼーション、使用可能なスキルポイント、プレイ時間、弾薬。さらに、バックパック、ロストルートマシン、バンクにあるすべての装備を種類とレベルで表示し、レベルを変更（装備中のものはセーブ内の 2 か所とも）、アイテムコードをコピーまたは置き換えできます。セーブはフォルダー内にある Steam アカウントでロックを解除し、保存時に再び圧縮します。公開サンプルのセーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades. Checked on a public save, not yet tried in the game
 = ゲーム画面: 所持金、すべてのツールの弾薬と射程、ダメージとサイズの強化。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -29039,9 +29039,6 @@ Narrow it down
 No differences. The saves hold the same values.
 = 違いはありません。両方のセーブデータは同じ値です。
 
-No saves of the games in the list were found in their usual places. Use Open a file… to pick a save yourself.
-= リストのゲームのセーブデータは、いつもの場所では見つかりませんでした。「ファイルを開く…」で自分で選んでください。
-
 Not saved: the Raw JSON text has an error. Fix it on the Raw JSON tab, then save.
 = 保存されていません：Raw JSON のテキストにエラーがあります。Raw JSON タブで修正してから保存してください。
 
@@ -29442,8 +29439,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = キャラクターファイルです。セーブフォルダーではゲームは .sav からプレイヤーを読み込むため、そちらを開いてください（player.bic も一緒に更新されます）。
 
-A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id> のキャラクターセーブ（1.sav、2.sav …）。解除に使う Steam アカウントを見つけられるよう、そのフォルダーから開いてください。現金、Eridium、レベル、弾薬、スキルポイント。アイテムなどはツリーにあります。
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 現在のマップに保存されている Alyx。ゲームのロードメニューに出るセーブの説明（体力、レジン、弾薬）はゲームが保存するときに書き込まれるため、再度保存するまで古い数値のままです。
@@ -32445,9 +32440,6 @@ Values on this save
 Find a menu command, a game, a recent file or a value on the open save. Up and Down pick a row, Enter runs it, Esc closes.
 = メニューのコマンド、ゲーム、最近使ったファイル、開いているセーブの値を探します。上下キーで行を選び、Enter で実行、Esc で閉じます。
 
-Nothing found.
-= 見つかりませんでした。
-
 # changes button
 Changes ({0})
 = 変更 ({0})
@@ -32803,8 +32795,8 @@ Roster size
 = 部隊の人数
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。作成したテスト用ファイルでのみ確認（公開された集落のセーブは見つからず）、ゲーム内ではまだ未確認
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= ゲーム画面：科学ポイントと、温暖な季節・干ばつ・バッドタイドの長さ。.timber の zip を開き、残りはそのまま保って再び圧縮します。2021年の公開された集落のセーブ2件で読み込みと書き戻しを確認（現行バージョンのセーブは見つからず）、ゲーム内ではまだ未確認
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement> の <settlement>.timber（zip ファイル。world.json を編集し、残りはそのまま保ちます）。科学ポイントと季節の長さ（日数）。備蓄、ビーバー、マップはツリーにあります。元のファイルは残しておいてください。ゲームの更新後にセーブが読み込めなくなることがあります。先にゲームを終了してください。
@@ -38539,3 +38531,306 @@ Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables
 
 Lua table
 = Lua テーブル
+
+Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
+= レベルは 1 から {0} まで（ゲームのバージョン 1.10 以降の上限）。アイテムのパーツとランダム値はそのまま残り、装備中のアイテムはセーブ内の 2 か所とも変更されます。「コピー」でアイテムのコード（@Ug…）をクリップボードに入れます。別のコードを欄に貼り付けると、そのアイテムに置き換わります。ゲームが作らない装備を含むコードもあるので、信頼できるコードだけを貼り付けてください。
+
+Lost loot
+= ロストルート
+
+# src/formats.rs (notes about the opened file)
+
+This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
+= ゲームボーイ / GBA のバッテリーセーブのようです。値の検索で分かっている数値（お金、ステータスなど）を探して編集してください。Pokémon Red/Blue/Yellow, Gold/Silver/Crystal, Ruby/Sapphire/Emerald/FireRed/LeafGreen のセーブは自動で専用エディターが開きます。
+
+Checksums and encryption are handled for you. Use Value search to find a number you know (souls, a stat), edit it and save. Tools › Open another file in this archive picks another slot.
+= チェックサムと暗号化は自動で処理されます。値の検索で分かっている数値（ソウル、ステータスなど）を探し、編集して保存してください。ツール › このアーカイブ内の別のファイルを開く で別のスロットを選べます。
+
+This is a binary (ironman) {0} save, but its data couldn't be read, so it is shown as hex. Value search still finds a number you know.
+= これは {0} のバイナリ（アイアンマン）セーブですが、データを読み取れなかったため 16 進数で表示しています。値の検索で分かっている数値を探すことはできます。
+
+This is the emulator's memory snapshot. Use Value search to find a number you know, then load this state in mGBA.
+= これはエミュレーターのメモリスナップショットです。値の検索で分かっている数値を探し、その後 mGBA でこのステートを読み込んでください。
+
+This data looks encrypted. If you know the game's password, use Tools › Decrypt with password.
+= このデータは暗号化されているようです。ゲームのパスワードが分かる場合は ツール › パスワードで復号 を使ってください。
+
+This file is all zero bytes: there's nothing in it to edit. If the game crashed while saving, its backup (a .bak file next to it) may still be good.
+= このファイルはすべてゼロのバイトです。編集できる内容がありません。保存中にゲームが落ちた場合は、横にあるバックアップ（.bak ファイル）が無事かもしれません。
+
+This PlayStation 2 memory card holds no saves the editor can read.
+= この PlayStation 2 メモリーカードには、エディターが読めるセーブがありません。
+
+This PlayStation memory card is empty.
+= この PlayStation メモリーカードは空です。
+
+This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.
+= これは、エディターが鍵を持っていないゲームの暗号化された Capcom（RE Engine）セーブです。
+
+This is an encrypted Godot save. Use Tools › Decrypt with password if you know the game's password.
+= これは暗号化された Godot のセーブです。ゲームのパスワードが分かる場合は ツール › パスワードで復号 を使ってください。
+
+This file is empty (0 bytes): there's nothing in it to edit. Games sometimes leave an empty file for a slot that was never used, or when saving was cut short; a backup may still be good.
+= このファイルは空です（0 バイト）。編集できる内容がありません。使われていないスロットや、保存が途中で止まったときに空のファイルが残ることがあります。バックアップが無事かもしれません。
+
+This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), so it is shown as plain text. It may be cut short or damaged; a backup may still be good.
+= このファイルは JSON のはずですが、JSON として読めなかったため（{0} 行目、{1} 列目）、プレーンテキストで表示しています。途中で切れているか壊れている可能性があります。バックアップが無事かもしれません。
+
+Missing a game?
+= ゲームが見つかりませんか？
+
+
+# src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
+
+No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
+= このコンピューターのいつもの場所にセーブが見つかりませんでした。ゲームが別の場所に保存している場合は、上の ファイルを開く… を使ってください。
+
+Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
+= 見つかりませんでした。文字を減らすか、bg3 や ff7 のような短い名前を試してください。
+
+{0} ({1}) save: its checksums are written again on save, with the codes from its Apollo patch file.
+= {0}（{1}）のセーブ：チェックサムは保存時に Apollo パッチファイルのコードで書き直されます。
+
+{0} ({1}) save: unpacked with the codes from its Apollo patch file, and packed again the same way when you save.
+= {0}（{1}）のセーブ：Apollo パッチファイルのコードで展開され、保存時に同じ方法で再パックされます。
+
+{0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
+= {0}（{1}）のセーブ：Apollo パッチファイルのコードで復号され、保存時に同じ方法で再パックされます。
+
+The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
+= ザ・シムズ4 のセーブ：世帯、資金、各シムの欲求・スキル・特性・仕事を表示します。資金・欲求・スキルレベルはゲームデータに書き戻され、圧縮せずに保存されます（ファイルが大きくなります）。先にゲームを閉じてください。
+
+The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
+= ザ・シムズ3 のセーブ：世帯、資金、シム、生涯報酬ポイント、スキルを表示します。保存時にゲームデータは圧縮せずに保存されます（ファイルが大きくなります）。先にゲームを閉じてください。
+
+The Sims 2 neighbourhood: families, funds and Sims are shown; changed parts are stored uncompressed when you save. Close the game first.
+= ザ・シムズ2 の近所：家族、資金、シムを表示します。変更した部分は保存時に圧縮せずに保存されます。先にゲームを閉じてください。
+
+Pathfinder save: its party, money and header are shown together; changed parts are written back with their checksums.
+= Pathfinder のセーブ：パーティー、所持金、ヘッダーをまとめて表示します。変更した部分はチェックサムとともに書き戻されます。
+
+Baldur's Gate 3 save: the party summary is shown read-only.
+= Baldur's Gate 3 のセーブ：パーティーの概要は読み取り専用で表示されます。
+
+Larian save package: its game data is unpacked here and packed again, with the package checksum, when you save.
+= Larian のセーブパッケージ：ゲームデータはここで展開され、保存時にパッケージのチェックサムとともに再パックされます。
+
+Civilization VII save: unpacked for you and packed again on save. Where the save keeps its players' gold and influence in a known place they are on the Tree; any other number can be found with Value search.
+= Civilization VII のセーブ：自動で展開され、保存時に再パックされます。プレイヤーのゴールドと影響力が既知の場所にある場合はツリーに表示されます。それ以外の数値は値の検索で探せます。
+
+Unreal save with a length in front: unpacked for you and packed again on save.
+= 先頭に長さがある Unreal のセーブ：自動で展開され、保存時に再パックされます。
+
+Astroneer save: unpacked for you and packed again on save. Use Value search to find a number you know (for example your Bytes), then change it.
+= Astroneer のセーブ：自動で展開され、保存時に再パックされます。値の検索で分かっている数値（Bytes など）を探して変更してください。
+
+Remnant 2 save: unpacked for you; its CRC-32 is worked out again and it is packed again on save. Use Value search to find a number you know (for example your Scrap), then change it.
+= Remnant 2 のセーブ：自動で展開されます。CRC-32 は再計算され、保存時に再パックされます。値の検索で分かっている数値（スクラップなど）を探して変更してください。
+
+Satisfactory save: unpacked for you and packed again on save. Use Value search to find a number you know, then change it.
+= Satisfactory のセーブ：自動で展開され、保存時に再パックされます。値の検索で分かっている数値を探して変更してください。
+
+Stoneshard save: unpacked for you; its MD5 is worked out again and it is packed again on save.
+= Stoneshard のセーブ：自動で展開されます。MD5 は再計算され、保存時に再パックされます。
+
+Stoneshard save: unpacked for you. Its checksum depends on the folder names (characters_v1\\character_N\\<save folder>\\data.sav) and didn't match here, so open the file from its own folder before saving.
+= Stoneshard のセーブ：自動で展開されました。チェックサムはフォルダー名（characters_v1\character_N\<save folder>\data.sav）に依存し、ここでは一致しませんでした。保存する前に、ファイルを本来のフォルダーから開いてください。
+
+No Man's Sky save: unpacked for you with its keys shown by name, and packed again on save. The mf_ file beside the save is made to agree with it. Close the game first.
+= No Man's Sky のセーブ：キーを名前で表示して自動で展開し、保存時に再パックします。セーブの横の mf_ ファイルも合わせて更新されます。先にゲームを閉じてください。
+
+Minecraft Dungeons save: decrypted for you and encrypted again on save.
+= Minecraft Dungeons のセーブ：自動で復号され、保存時に再び暗号化されます。
+
+Final Fantasy Pixel Remaster save: decrypted for you (the character data kept as text inside it is opened too) and encrypted again on save.
+= Final Fantasy ピクセルリマスターのセーブ：自動で復号され（中にテキストとして保存されたキャラクターデータも開きます）、保存時に再び暗号化されます。
+
+The Long Dark save: its compressed levels are opened for you and packed again on save.
+= The Long Dark のセーブ：圧縮されたエリアを自動で開き、保存時に再パックします。
+
+Attack on Titan 3 save: decrypted for you and encrypted again on save. Close the game first.
+= Attack on Titan 3 のセーブ：自動で復号され、保存時に再び暗号化されます。先にゲームを閉じてください。
+
+LEGO Batman save: decrypted for you and encrypted again on save. Each SaveSlot file has a BackupCopy file next to it; the game checks the pair, so edit both.
+= LEGO バットマンのセーブ：自動で復号され、保存時に再び暗号化されます。各 SaveSlot ファイルの横には BackupCopy ファイルがあり、ゲームはこの組を確認するので両方を編集してください。
+
+Dreamcast VMU save: the file's CRC shows as zeros and is written again on save. Use the value search to find a number you know, and test the edit in the emulator.
+= ドリームキャスト VMU のセーブ：ファイルの CRC はゼロで表示され、保存時に書き直されます。値の検索で分かっている数値を探し、エミュレーターで変更を確かめてください。
+
+{0}: the save's data is open without its header, and its CRC is worked out again on save. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：セーブのデータをヘッダーなしで開いています。CRC は保存時に再計算されます。ゲームごとにデータの確認方法が違うので、値の検索を使い、エミュレーターで変更を確かめてください。
+
+{0}: the save's data is open without its header, with its block headers left out. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：セーブのデータをヘッダーなしで、ブロックヘッダーを除いて開いています。ゲームごとにデータの確認方法が違うので、値の検索を使い、エミュレーターで変更を確かめてください。
+
+{0}: the save's data is open without its header. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：セーブのデータをヘッダーなしで開いています。ゲームごとにデータの確認方法が違うので、値の検索を使い、エミュレーターで変更を確かめてください。
+
+This {0} holds no saves.
+= この {0} にはセーブがありません。
+
+{0}: one save is open; Tools › Open another file in this archive lists the others. Its bytes are written back where they came from, so the save keeps its size. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= {0}：セーブを1つ開いています。ツール › このアーカイブ内の別のファイルを開く で他のセーブが一覧できます。バイトは元の場所に書き戻されるので、セーブのサイズは変わりません。ゲームごとにデータの確認方法が違うので、値の検索を使い、エミュレーターで変更を確かめてください。
+
+{0}: the save's own file is open. It is packed back the same way on save; each game checks its own data its own way, so test the edit in the emulator.
+= {0}：セーブ本体のファイルを開いています。保存時に同じ方法で再パックされます。ゲームごとにデータの確認方法が違うので、エミュレーターで変更を確かめてください。
+
+Tools › Open another file in this archive lists the rest.
+= ツール › このアーカイブ内の別のファイルを開く で残りが一覧できます。
+
+It is signed again for the PS3 when you save.
+= 保存時に PS3 用に再署名されます。
+
+PlayStation 2 memory card: Tools › Open another file in this archive lists every file in every save folder. The card's ECC is written again on save; each game checks its own data its own way, so test the edit in the emulator.
+= PlayStation 2 メモリーカード：ツール › このアーカイブ内の別のファイルを開く で、すべてのセーブフォルダーのすべてのファイルが一覧できます。カードの ECC は保存時に書き直されます。ゲームごとにデータの確認方法が違うので、エミュレーターで変更を確かめてください。
+
+PlayStation memory card: the first save is open; Tools › Open another file in this archive lists the others. Each game checks its own data its own way, so use the value search and test the edit in the emulator.
+= PlayStation メモリーカード：最初のセーブを開いています。ツール › このアーカイブ内の別のファイルを開く で他のセーブが一覧できます。ゲームごとにデータの確認方法が違うので、値の検索を使い、エミュレーターで変更を確かめてください。
+
+Kingdom Hearts III save: decrypted for you; its CRC and MD5 are worked out again and it is encrypted again on save.
+= キングダム ハーツIII のセーブ：自動で復号されます。CRC と MD5 は再計算され、保存時に再び暗号化されます。
+
+This looks like an encrypted Kingdom Hearts III save, but the Steam account that opens it wasn't found. Open it from its own folder (…\\KINGDOM HEARTS III\\Steam\\<Steam id>\\SaveGames), or type the 17-digit Steam id into Tools › Decrypt with password.
+= 暗号化されたキングダム ハーツIII のセーブのようですが、開ける Steam アカウントが見つかりませんでした。本来のフォルダー（…\KINGDOM HEARTS III\Steam\<Steam id>\SaveGames）から開くか、17桁の Steam ID を ツール › パスワードで復号 に入力してください。
+
+FANTASIAN Neo Dimension save: one save slot is open, decrypted (Tools › Open another file in this archive lists the others). It is encrypted again on save and the other slots are left as they were.
+= FANTASIAN Neo Dimension のセーブ：スロットを1つ復号して開いています（ツール › このアーカイブ内の別のファイルを開く で他のスロットが一覧できます）。保存時に再び暗号化され、他のスロットはそのまま残ります。
+
+Dead Cells save: its checksum and compression are handled for you. The values inside are hxbit binary data, so use the value search to find gold or cells.
+= Dead Cells のセーブ：チェックサムと圧縮は自動で処理されます。中の値は hxbit のバイナリデータなので、ゴールドやセルは値の検索で探してください。
+
+DOOM Eternal save: decrypted with your Steam account and encrypted again on save. game.details carries a checksum the editor doesn't work out, so change values in profile.bin. Close the game first and turn Steam Cloud off for it.
+= DOOM Eternal のセーブ：Steam アカウントで復号され、保存時に再び暗号化されます。game.details にはエディターが計算しないチェックサムがあるため、値は profile.bin で変更してください。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+Shadow of War save: decrypted with the user id in its file name and encrypted again on save, with its checksum written again. Close the game first and turn Steam Cloud off for it.
+= シャドウ・オブ・ウォーのセーブ：ファイル名のユーザー ID で復号され、保存時にチェックサムを書き直して再び暗号化されます。先にゲームを閉じ、このゲームの Steam クラウドをオフにしてください。
+
+This looks like a Shadow of War save, but no user id opens it. Keep the file's own name (<8 hex digits>_ShadowOfWar.sav) or enter its user id in Tools › Decrypt with password (0 opens a GOG save).
+= シャドウ・オブ・ウォーのセーブのようですが、どのユーザー ID でも開けません。ファイル本来の名前（<8 hex digits>_ShadowOfWar.sav）のままにするか、ユーザー ID を ツール › パスワードで復号 に入力してください（0 で GOG 版のセーブが開きます）。
+
+Samurai Warriors 5 save: decrypted with your Steam account number and encrypted again on save.
+= 戦国無双5 のセーブ：Steam アカウント番号で復号され、保存時に再び暗号化されます。
+
+This looks like a Samurai Warriors 5 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (keep steam_autocloud.vdf beside it) or enter your Steam ID in Tools › Decrypt with password.
+= 戦国無双5 のセーブのようですが、このコンピューターのどの Steam アカウントでも開けません。本来のフォルダーから開くか（steam_autocloud.vdf を横に置いたまま）、Steam ID を ツール › パスワードで復号 に入力してください。
+
+This looks like a Borderlands 4 save, but no account found from its folder opens it. Open it from its own folder (SaveGames\\<Steam id or Epic account id>) or enter your Steam ID or Epic account ID (32 characters) in Tools › Decrypt with password.
+= ボーダーランズ4 のセーブのようですが、フォルダーから見つかったどのアカウントでも開けません。本来のフォルダー（SaveGames\<Steam id or Epic account id>）から開くか、Steam ID または Epic アカウント ID（32文字）を ツール › パスワードで復号 に入力してください。
+
+This is an encrypted Monster Hunter Rise save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\1446780\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 暗号化されたモンスターハンターライズのセーブですが、このコンピューターのどの Steam アカウントでも開けません。アカウントが見つかるよう本来のフォルダー（Steam\userdata\<account>\1446780\remote\win64_save）から開くか、Steam ID（17桁）を ツール › パスワードで復号 に入力してください。
+
+This truck simulator save is in the game's binary format. In the game's config.cfg set g_save_format to 2 (text), load and save once, then open the new file.
+= このトラックシミュレーターのセーブはゲームのバイナリ形式です。ゲームの config.cfg で g_save_format を 2（テキスト）にし、一度ロードして保存してから、新しいファイルを開いてください。
+
+Red Dead Redemption save: decrypted, and encrypted again with its CRC-32 when you save.
+= レッド・デッド・リデンプションのセーブ：復号され、保存時に CRC-32 とともに再び暗号化されます。
+
+Red Dead Redemption 2 save: decrypted, and its checksums written again and encrypted when you save.
+= レッド・デッド・リデンプション2 のセーブ：復号され、保存時にチェックサムを書き直して再び暗号化されます。
+
+{0} save: decrypted for you and encrypted again on save.
+= {0} のセーブ：自動で復号され、保存時に再び暗号化されます。
+
+Kingdom Hearts HD 1.5+2.5 ReMIX (PC): one save slot of the file, the same save as the PlayStation 2 Final Mix. Close the game first; pick another slot from the archive's list.
+= Kingdom Hearts HD 1.5+2.5 ReMIX（PC）：ファイル内のセーブスロット1つで、PlayStation 2 のファイナル ミックスと同じセーブです。先にゲームを閉じてください。別のスロットはアーカイブの一覧から選びます。
+
+This is a Grim Dawn character, but part of it is laid out in a way this editor doesn't know ({0}), so it can't be edited safely.
+= Grim Dawn のキャラクターですが、一部がこのエディターの知らない構造になっているため（{0}）、安全に編集できません。
+
+This is a Torchlight II character from an older version of the game (format 0x40). Its layout is different and isn't supported.
+= 古いバージョン（形式 0x40）の Torchlight II のキャラクターです。構造が異なり、対応していません。
+
+Hogwarts Legacy: the game's database is opened here (gold, experience, talent points, inventory); it's written back as it was found, uncompressed.
+= ホグワーツ・レガシー：ゲームのデータベースをここで開いています（ゴールド、経験値、タレントポイント、インベントリ）。見つかったときのまま、非圧縮で書き戻されます。
+
+Hogwarts Legacy keeps gold, experience and the inventory in a compressed database.
+= ホグワーツ・レガシーはゴールド、経験値、インベントリを圧縮データベースに保存しています。
+
+Hogwarts Legacy: the game's database is unpacked here (gold, experience, talent points, inventory); it's packed again with Oodle when you save.
+= ホグワーツ・レガシー：ゲームのデータベースをここで展開しています（ゴールド、経験値、タレントポイント、インベントリ）。保存時に Oodle で再パックされます。
+
+Mass Effect (Legendary Edition) save: unpacked here so Value search can find a number you know (credits, experience); it's packed again and its checksum updated when you save.
+= Mass Effect（Legendary Edition）のセーブ：値の検索で分かっている数値（クレジット、経験値）を探せるようにここで展開しています。保存時に再パックされ、チェックサムが更新されます。
+
+{0} save: the game data is unpacked here so Value search can find a number you know (money, a soldier's stat); it's packed again and its checksums updated when you save.
+= {0} のセーブ：値の検索で分かっている数値（資金、兵士のステータス）を探せるよう、ゲームデータをここで展開しています。保存時に再パックされ、チェックサムが更新されます。
+
+The game data is unpacked here so Value search can find a number you know (money, a stat); it's packed again when you save. Check the save in the game afterwards — the previous version is kept as a backup.
+= 値の検索で分かっている数値（お金、ステータス）を探せるよう、ゲームデータをここで展開しています。保存時に再パックされます。その後ゲームでセーブを確かめてください — 以前のバージョンはバックアップとして残ります。
+
+{0}. The game data is unpacked here so Value search can find a number you know (gold, faith, a city's population); it's packed again when you save.
+= {0}。値の検索で分かっている数値（ゴールド、信仰、都市の人口）を探せるよう、ゲームデータをここで展開しています。保存時に再パックされます。
+
+This is an encrypted Resident Evil 4 save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\2050650\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 暗号化された バイオハザード RE:4 のセーブですが、このコンピューターのどの Steam アカウントでも開けません。アカウントが見つかるよう本来のフォルダー（Steam\userdata\<account>\2050650\remote\win64_save）から開くか、Steam ID（17桁）を ツール › パスワードで復号 に入力してください。
+
+This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on this computer opens it. Open it from its own folder (Steam\\userdata\\<account>\\<game>\\remote\\win64_save) so the account can be found, or enter your Steam ID (17 digits) in Tools › Decrypt with password.
+= 暗号化された Capcom（RE Engine）のセーブですが、このコンピューターのどの Steam アカウントでも開けません。アカウントが見つかるよう本来のフォルダー（Steam\userdata\<account>\<game>\remote\win64_save）から開くか、Steam ID（17桁）を ツール › パスワードで復号 に入力してください。
+
+This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
+= このセーブは、このプログラムに含まれていない圧縮ライブラリでパックされており、このコンピューターにも見つかりませんでした。それを使うゲーム（例：SEKIRO や Telltale のゲーム）がインストールされていれば自動で見つかります。または、ライブラリのあるコンピューターでセーブを開いてください。
+
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= ゲーム画面：主人公と各仲間のゴールド、経験値、属性レベル、スキルポイント、パーティと主人公の所持品のスタック数。セーブのgzipブロックは展開して再び圧縮され、ヘッダーとプレビューはそのまま残ります。公開されている終盤のセーブで確認済み、ゲーム内ではまだ試していません
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= ゲーム画面：ホークと各仲間の所持金、レベル、経験値、能力値、未使用の能力値ポイントとアビリティポイント、友好度とライバル度、バックパックのスタック数。1周分の公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Party inventory
+= パーティの所持品
+
+savegame.das (and <number>.das auto saves)
+= savegame.das（および<番号>.das のオートセーブ）
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= Documents\\GreedFall のセーブファイル（.fsav）。主人公と各仲間のゴールド、経験値、属性レベル、スキルポイント、パーティと主人公の所持品のスタック数。保存時にファイルの2つのgzipブロックとヘッダーが書き直されます。先にゲームを終了し、バックアップを残してください。ゲーム内ではまだ試していません。経験値を変えてもレベルアップで得られるポイントは付かない場合があります。
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
+
+Game year
+= ゲーム内の年
+
+Game month
+= ゲーム内の月
+
+Game day
+= ゲーム内の日
+
+Game hour
+= ゲーム内の時刻
+
+from
+= から
+
+value
+= 値
+
+Selected: 0x{0}
+= 選択中: 0x{0}
+
+there is no file there (it may have been moved, renamed or deleted)
+= そこにファイルがありません（移動・名前変更・削除された可能性があります）
+
+this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
+= このプログラムには読み取る権限がありません（ファイルのアクセス権を確認するか、使用中のゲームやプログラムを閉じてください）
