@@ -542,3 +542,4 @@ Vintage Story	sample	public world (.vcdbs) from the VintageStorySaves repository
 Slay the Spire character record	sample	public preferences files from a GitHub repository
 Slay the Spire unlock progress	sample	public preferences files from a GitHub repository
 Balatro profile	none	no public profile.jkr found; synthetic only
+Nioh 3	sample	public decrypted PC save from alfizari/Nioh-3-Save-Editor (PC/decr_SAVEDATA.BIN, data part after the 0x158 header)

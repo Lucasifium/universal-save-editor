@@ -39128,6 +39128,22 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Confiez une civilisation à un humain ou à l'IA, changez à qui c'est le tour (pour les parties en hotseat ou dans le cloud quand quelqu'un part) ou fixez son or. La foi, les villes et les unités sont dans la partie compressée de la sauvegarde, pas encore décodée.
 
+
+Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Écran du jeu : amrita, or, les sept attributs et chaque objet par son nom : les quantités de consommables et de matériaux sont modifiables, l'équipement est listé avec son niveau. La sauvegarde est déchiffrée, sa somme de contrôle refaite puis rechiffrée. Modifier hors ligne uniquement. Vérifié sur une sauvegarde publique, pas encore essayé en jeu
+
+Close the game first. Edit offline only: Nioh 3 has online play, and edited values may be flagged. The save is decrypted, its checksum made again and encrypted again for you.
+= Fermez d'abord le jeu. Modifiez hors ligne uniquement : Nioh 3 a un mode en ligne, et les valeurs modifiées peuvent être signalées. La sauvegarde est déchiffrée, sa somme de contrôle refaite puis rechiffrée pour vous.
+
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH3\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials you carry or keep in the storehouse can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level. Edit offline only, and close the game first.
+= SAVEDATA.BIN depuis Documents\KoeiTecmo\NIOH3\Savedata\<id>\SAVEDATA00. Amrita, or, les sept attributs et chaque objet par son nom : les quantités de consommables et de matériaux portés ou rangés dans l'entrepôt sont modifiables (1 à 9 999) ; armes, armures, noyaux d'âme et accessoires sont listés avec leur niveau. Modifiez hors ligne uniquement, et fermez d'abord le jeu.
+
+Storehouse
+= Entrepôt
+
+Other gear
+= Autre équipement
+
 Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
 = Objets, Objets clés et Stockage listent vos biens (objets, matériaux, clés) : changez un objet ou sa quantité (jusqu'à 999), ou choisissez un objet pour l'un des emplacements vides à la fin pour l'ajouter. Les armes, armures, talismans et cendres de guerre sont comptés, pas modifiés.
 

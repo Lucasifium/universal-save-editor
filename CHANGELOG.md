@@ -5,6 +5,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Fallout 4: a Perks panel shows the rank of each base-game perk the character has, with tabs for magazines, bobbleheads and companion perks (about 310 perks named). The issues read of a magazine whose issues all raise one perk can be changed. The list is only offered when every ranked perk holds all its lower ranks. Checked on 8 public saves, not yet tried in the game; perks from add-ons aren't listed and perks can't be added
+- Nioh 3 has a game screen: amrita, gold, the seven attributes, and every item by name (1,183 names). The counts of consumables and materials you carry or keep in the storehouse can be changed; weapons, armour, soul cores and accessories are listed with their level. The save's data checksum is made again on save.
 - Game screens: Ctrl+PageDown / Ctrl+PageUp step through a screen's tabs and Advanced; a long description under a game's title shows its first sentence with a More button, so the values stay in sight on small windows
 - Find my game's saves has the close button in its title bar like the other windows
 - Balatro collection: entries show a readable name ("Greedy Joker") beside the game's id
