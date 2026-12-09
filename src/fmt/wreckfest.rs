@@ -6,6 +6,9 @@
 //!
 //! The container and the career layout follow RSWreckGarage (RootSwitch, Unlicense).
 //!
+//! Older files start with the number 4 instead of 7: their stream is one LZ4 block after its
+//! compressed size, with no checksum. They are read and written back in that form.
+//!
 //! The opened data is the header followed by the decompressed stream.
 
 use super::fields::{Builder, Checksum, Kind};
@@ -81,10 +84,24 @@ fn u32at(d: &[u8], at: usize) -> Option<u32> {
 
 /// The header and the decompressed stream of a career file, checked block by block.
 pub fn open(data: &[u8]) -> Option<Vec<u8>> {
-    if data.len() < 12 || u32at(data, 0)? != 7 || data.get(4..8)? != CAREER_TAG {
+    if data.len() < 12 || !matches!(u32at(data, 0)?, 4 | 7) || data.get(4..8)? != CAREER_TAG {
         return None;
     }
     let mut out = data[..12].to_vec();
+    if u32at(data, 0)? == 4 {
+        // One block, no checksum: the whole rest of the file.
+        let csize = u32at(data, 12)? as usize;
+        if 16 + csize != data.len() {
+            return None;
+        }
+        let mut stream = Vec::new();
+        lz4_into(&mut stream, &data[16..])?;
+        if stream.len() > BLOCK {
+            return None;
+        }
+        out.extend_from_slice(&stream);
+        return Some(out);
+    }
     let mut stream = Vec::new();
     let mut p = 12;
     while p < data.len() {
@@ -105,6 +122,15 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
 pub fn pack(plain: &[u8]) -> Result<Vec<u8>, String> {
     let (head, stream) = plain.split_at(12.min(plain.len()));
     let mut out = head.to_vec();
+    if u32at(head, 0) == Some(4) {
+        if stream.len() > BLOCK {
+            return Err("the career data grew past what an older career file holds in its one block".into());
+        }
+        let comp = lz4_flex::block::compress(stream);
+        out.extend_from_slice(&(comp.len() as u32).to_le_bytes());
+        out.extend_from_slice(&comp);
+        return Ok(out);
+    }
     for chunk in stream.chunks(BLOCK) {
         let comp = lz4_flex::block::compress(chunk);
         out.extend_from_slice(&(comp.len() as u32).to_le_bytes());
@@ -115,7 +141,7 @@ pub fn pack(plain: &[u8]) -> Result<Vec<u8>, String> {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() > 20 && u32at(d, 0) == Some(7) && d.get(4..8) == Some(CAREER_TAG)
+    d.len() > 20 && matches!(u32at(d, 0), Some(4 | 7)) && d.get(4..8) == Some(CAREER_TAG)
 }
 
 fn fame_at(d: &[u8]) -> Option<usize> {
@@ -182,6 +208,26 @@ mod tests {
         let out = pack(&t.to_bytes().unwrap()).unwrap();
         let again = open(&out).unwrap();
         assert_eq!(u32at(&again, 16 + 6), Some(99_999_999));
+    }
+
+    #[test]
+    fn an_older_file_with_one_block_reads_and_writes_back_the_same_way() {
+        let file = career();
+        let mut plain = open(&file).unwrap();
+        plain[0] = 4;
+        let old = pack(&plain).unwrap();
+        assert_eq!(u32at(&old, 12).unwrap() as usize, old.len() - 16, "one block, no checksum");
+        assert_eq!(open(&old).unwrap(), plain);
+        let mut t = parse(&plain).unwrap();
+        t.set("/Driver/Credits", serde_json::Value::from(1_234_567)).unwrap();
+        let again = open(&pack(&t.to_bytes().unwrap()).unwrap()).unwrap();
+        assert_eq!(u32at(&again, 16 + 6), Some(1_234_567));
+        let mut cut = old.clone();
+        cut.pop();
+        assert!(open(&cut).is_none());
+        let mut big = plain.clone();
+        big.extend(vec![0; BLOCK]);
+        assert!(pack(&big).is_err());
     }
 
     #[test]
