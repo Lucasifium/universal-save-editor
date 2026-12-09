@@ -38262,3 +38262,79 @@ Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and
 
 Lost loot
 = Butin perdu
+# src/formats.rs (notes about the opened file)
+
+This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
+= Cela ressemble à une sauvegarde sur batterie Game Boy / GBA. Utilise la recherche de valeur pour trouver un nombre que tu connais (argent, une statistique), puis modifie-le. Les sauvegardes de Pokémon Red/Blue/Yellow, Gold/Silver/Crystal, Ruby/Sapphire/Emerald/FireRed/LeafGreen ont automatiquement un éditeur complet.
+
+Checksums and encryption are handled for you. Use Value search to find a number you know (souls, a stat), edit it and save. Tools › Open another file in this archive picks another slot.
+= Les sommes de contrôle et le chiffrement sont gérés pour toi. Utilise la recherche de valeur pour trouver un nombre que tu connais (âmes, une statistique), modifie-le et enregistre. Outils › Ouvrir un autre fichier de cette archive choisit un autre emplacement.
+
+This is a binary (ironman) {0} save, but its data couldn't be read, so it is shown as hex. Value search still finds a number you know.
+= C'est une sauvegarde binaire (ironman) de {0}, mais ses données n'ont pas pu être lues, elle est donc affichée en hexadécimal. La recherche de valeur trouve quand même un nombre que tu connais.
+
+This is the emulator's memory snapshot. Use Value search to find a number you know, then load this state in mGBA.
+= C'est l'instantané mémoire de l'émulateur. Utilise la recherche de valeur pour trouver un nombre que tu connais, puis charge cet état dans mGBA.
+
+This data looks encrypted. If you know the game's password, use Tools › Decrypt with password.
+= Ces données semblent chiffrées. Si tu connais le mot de passe du jeu, utilise Outils › Déchiffrer avec un mot de passe.
+
+This file is all zero bytes: there's nothing in it to edit. If the game crashed while saving, its backup (a .bak file next to it) may still be good.
+= Ce fichier ne contient que des octets à zéro : il n'y a rien à modifier. Si le jeu a planté pendant la sauvegarde, sa copie (un fichier .bak à côté) est peut-être encore bonne.
+
+This PlayStation 2 memory card holds no saves the editor can read.
+= Cette carte mémoire PlayStation 2 ne contient aucune sauvegarde que l'éditeur sait lire.
+
+This PlayStation memory card is empty.
+= Cette carte mémoire PlayStation est vide.
+
+This is an encrypted Capcom (RE Engine) save of a game the editor doesn't have the key for.
+= C'est une sauvegarde Capcom (RE Engine) chiffrée d'un jeu dont l'éditeur n'a pas la clé.
+
+This is an encrypted Godot save. Use Tools › Decrypt with password if you know the game's password.
+= C'est une sauvegarde Godot chiffrée. Utilise Outils › Déchiffrer avec un mot de passe si tu connais le mot de passe du jeu.
+
+This file is empty (0 bytes): there's nothing in it to edit. Games sometimes leave an empty file for a slot that was never used, or when saving was cut short; a backup may still be good.
+= Ce fichier est vide (0 octet) : il n'y a rien à modifier. Les jeux laissent parfois un fichier vide pour un emplacement jamais utilisé, ou quand la sauvegarde a été interrompue ; une copie de secours est peut-être encore bonne.
+
+This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), so it is shown as plain text. It may be cut short or damaged; a backup may still be good.
+= Ce fichier devrait contenir du JSON mais n'a pas pu être lu comme JSON (ligne {0}, colonne {1}), il est donc affiché en texte brut. Il est peut-être tronqué ou endommagé ; une copie de secours est peut-être encore bonne.
+
+Missing a game?
+= Un jeu manque ?
+
+Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
+= Écran de jeu : or, expérience, niveaux d'attributs et points de compétence du héros et de chaque compagnon, et tailles des piles des inventaires du groupe et du héros. Les blocs gzip de la sauvegarde sont décompressés puis recompressés, l'en-tête et l'aperçu étant conservés. Testé sur des sauvegardes publiques de fin de jeu, pas encore essayé dans le jeu
+
+Game screen: money, level, experience, attributes and unspent attribute and ability points of Hawke and each companion, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game
+= Écran de jeu : argent, niveau, expérience, attributs et points d'attributs et de capacités non dépensés de Hawke et de chaque compagnon, amitié et rivalité, et tailles des piles du sac à dos. Testé sur des sauvegardes publiques d'une même partie, pas encore essayé dans le jeu
+
+Party inventory
+= Inventaire du groupe
+
+savegame.das (and <number>.das auto saves)
+= savegame.das (et les sauvegardes automatiques <numéro>.das)
+
+Save files (.fsav) from Documents\\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.
+= Fichiers de sauvegarde (.fsav) de Documents\\GreedFall. Or, expérience, niveaux d'attributs et points de compétence du héros et de chaque compagnon, et tailles des piles des inventaires du groupe et du héros. Les deux blocs gzip et l'en-tête du fichier sont réécrits à l'enregistrement. Fermez d'abord le jeu et gardez la sauvegarde de secours. Pas encore essayé dans le jeu ; modifier l'expérience peut ne pas donner les points d'un gain de niveau.
+
+Aphra
+= Aphra
+
+Constantin
+= Constantin
+
+Kurt
+= Kurt
+
+Petrus
+= Petrus
+
+Siora
+= Siora
+
+Vasco
+= Vasco
+
+Dragon Age II
+= Dragon Age II
