@@ -33148,8 +33148,8 @@ Anomaly Research level
 Anomaly Research points
 = 傀異研究ポイント
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin（オートセーブ）または data0NNSlot.bin（場所：Steam\userdata\<account>\2050650\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ペセタ、スピネル、アタッシュケース内のアイテムの個数。武器は表示されません。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= Steam\userdata\<account>\2050650\remote\win64_save にある data000.bin（オートセーブ）または data0NNSlot.bin（Steam アカウントで開き、保存時に再び暗号化）。ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示します：武器、弾薬、ハーブ、財宝、キーアイテム、チャーム。武器の改造レベルは変更しません。先にゲームを終了し、このゲームの Steam クラウドをオフにしてください。
 
 Pesetas
 = ペセタ
@@ -33172,8 +33172,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイントと、アイテム名つきの各ハンターのアイテムボックス。Steamアカウントで復号し、保存時に再び暗号化します。公開されているひな形セーブで確認済み、ゲーム内では未確認
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= ゲーム画面：ペセタ、スピネル、アタッシュケース内のアイテムの個数。Steamアカウントで復号し、保存時に再び暗号化します（公開テストファイルで1バイト単位で確認済み）。公開セーブで確認済み、ゲーム内では未確認
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= ゲーム画面：ペセタ、スピネル、アタッシュケース内のすべての数を名前で表示（武器、弾薬、ハーブ、財宝、キーアイテム、チャーム）。Steam アカウントで復号し、保存時に再び暗号化します（公開テストファイルで 1 バイトずつ確認済み）。公開セーブで確認済み、ゲーム内では未確認
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

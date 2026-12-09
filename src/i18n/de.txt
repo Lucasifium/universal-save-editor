@@ -33072,8 +33072,8 @@ Anomaly Research level
 Anomaly Research points
 = Anomalieforschungspunkte
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin (automatischer Spielstand) oder data0NNSlot.bin aus Steam\userdata\<account>\2050650\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Peseten, Spinelle und die Anzahl der Gegenstände im Aktenkoffer. Waffen werden nicht aufgeführt. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (automatischer Spielstand) oder data0NNSlot.bin aus Steam\userdata\<account>\2050650\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Peseten, Spinelle und die Anzahl von allem im Aktenkoffer, mit Namen: Waffen, Munition, Kräuter, Schätze, Schlüsselgegenstände und Anhänger. Die Waffenverbesserungen werden nicht geändert. Schließe zuerst das Spiel und schalte die Steam Cloud für das Spiel aus.
 
 Pesetas
 = Peseten
@@ -33096,8 +33096,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Spielbildschirm: Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers sowie die Itemkiste jedes Jägers mit Gegenstandsnamen. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt. An einem öffentlichen Vorlagen-Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= Spielbildschirm: Peseten, Spinelle und die Anzahl der Gegenstände im Aktenkoffer. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (Byte für Byte an einer öffentlichen Testdatei geprüft). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Spielansicht: Peseten, Spinelle und die Anzahl von allem im Aktenkoffer, mit Namen (Waffen, Munition, Kräuter, Schätze, Schlüsselgegenstände und Anhänger). Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt (an einer öffentlichen Testdatei Byte für Byte geprüft). An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

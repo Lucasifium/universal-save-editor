@@ -33073,8 +33073,8 @@ Anomaly Research level
 Anomaly Research points
 = Punkty badań anomalii
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin (autozapis) lub data0NNSlot.bin z Steam\userdata\<account>\2050650\remote\win64_save (otwierany kontem Steam i ponownie szyfrowany przy zapisie). Pesety, spinele i liczba przedmiotów w walizce. Broń nie jest wyświetlana. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (autozapis) lub data0NNSlot.bin z Steam\userdata\<account>\2050650\remote\win64_save (otwierany Twoim kontem Steam i ponownie szyfrowany przy zapisie). Pesety, spinele i liczba wszystkiego w walizce, według nazwy: broń, amunicja, zioła, skarby, przedmioty kluczowe i amulety. Poziomy ulepszeń broni nie są zmieniane. Najpierw zamknij grę i wyłącz dla niej Steam Cloud.
 
 Pesetas
 = Pesety
@@ -33097,8 +33097,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Ekran gry: zenny, punkty gildii i punkty rangi łowcy każdego łowcy oraz skrzynia przedmiotów każdego łowcy z nazwami. Odszyfrowywany kontem Steam i ponownie szyfrowany przy zapisie. Sprawdzony na publicznym zapisie-szablonie, jeszcze nie testowany w grze
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= Ekran gry: pesety, spinele i liczba przedmiotów w walizce. Odszyfrowywany kontem Steam i ponownie szyfrowany przy zapisie (sprawdzone bajt po bajcie na publicznym pliku testowym). Sprawdzony na publicznym zapisie, jeszcze nie testowany w grze
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Ekran gry: pesety, spinele i liczba wszystkiego w walizce, według nazwy (broń, amunicja, zioła, skarby, przedmioty kluczowe i amulety). Odszyfrowywany Twoim kontem Steam i ponownie szyfrowany przy zapisie (sprawdzone bajt po bajcie na publicznym pliku testowym). Sprawdzone na publicznym zapisie, jeszcze nie w grze
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

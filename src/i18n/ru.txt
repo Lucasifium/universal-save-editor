@@ -33071,8 +33071,8 @@ Anomaly Research level
 Anomaly Research points
 = Очки исследования аномалий
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin (автосохранение) или data0NNSlot.bin из Steam\userdata\<account>\2050650\remote\win64_save (открывается вашей учётной записью Steam и снова шифруется при сохранении). Песеты, шпинели и количество предметов в кейсе. Оружие не показывается. Сначала закройте игру и отключите для неё Steam Cloud.
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= data000.bin (автосохранение) или data0NNSlot.bin из Steam\userdata\<account>\2050650\remote\win64_save (открывается с вашей учётной записью Steam и снова шифруется при сохранении). Песеты, шпинели и количество всего в кейсе, по названиям: оружие, патроны, травы, сокровища, ключевые предметы и брелоки. Уровни улучшения оружия не меняются. Сначала закройте игру и отключите для неё Steam Cloud.
 
 Pesetas
 = Песеты
@@ -33095,8 +33095,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Экран игры: зенни, очки гильдии и очки ранга охотника каждого охотника, а также ящик предметов каждого охотника с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении. Проверен на публичном сохранении-шаблоне, в игре ещё не проверялся
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= Экран игры: песеты, шпинели и количество предметов в кейсе. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении (проверено побайтно на публичном тестовом файле). Проверен на публичном сохранении, в игре ещё не проверялся
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= Экран игры: песеты, шпинели и количество всего в кейсе, по названиям (оружие, патроны, травы, сокровища, ключевые предметы и брелоки). Расшифровывается с вашей учётной записью Steam и снова шифруется при сохранении (проверено побайтово на общедоступном тестовом файле). Проверено на общедоступном сохранении, в игре ещё не опробовано
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

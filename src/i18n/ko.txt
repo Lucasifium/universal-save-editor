@@ -33073,8 +33073,8 @@ Anomaly Research level
 Anomaly Research points
 = 괴이 연구 포인트
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin(자동 저장) 또는 data0NNSlot.bin (위치: Steam\userdata\<account>\2050650\remote\win64_save). Steam 계정으로 열고 저장할 때 다시 암호화합니다. 페세타, 스피넬, 아타셰 케이스 속 아이템 개수. 무기는 표시되지 않습니다. 먼저 게임을 닫고 이 게임의 Steam 클라우드를 끄세요.
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= Steam\userdata\<account>\2050650\remote\win64_save의 data000.bin(자동 저장) 또는 data0NNSlot.bin(Steam 계정으로 열고 저장할 때 다시 암호화). 페세타, 스피넬, 서류 가방 안 모든 물건의 개수를 이름으로 보여 줍니다: 무기, 탄약, 허브, 보물, 중요 아이템, 참. 무기 개조 레벨은 바꾸지 않습니다. 먼저 게임을 종료하고 이 게임의 Steam 클라우드를 끄세요.
 
 Pesetas
 = 페세타
@@ -33097,8 +33097,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = 게임 화면: 각 헌터의 제니, 길드 포인트, 헌터 랭크 포인트와 아이템 이름이 있는 각 헌터의 아이템 상자. Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다. 공개된 템플릿 저장 파일로 확인했으며, 게임에서는 아직 테스트하지 않았습니다
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= 게임 화면: 페세타, 스피넬, 아타셰 케이스 속 아이템 개수. Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다(공개 테스트 파일로 바이트 단위 확인). 공개 저장 파일로 확인했으며, 게임에서는 아직 테스트하지 않았습니다
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= 게임 화면: 페세타, 스피넬, 서류 가방 안 모든 물건의 개수를 이름으로 표시(무기, 탄약, 허브, 보물, 중요 아이템, 참). Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다(공개 테스트 파일로 바이트 단위 확인). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)

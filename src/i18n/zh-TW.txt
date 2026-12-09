@@ -33122,8 +33122,8 @@ Anomaly Research level
 Anomaly Research points
 = 傀異研究點數
 
-data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of the items in the attaché case. Weapons are not listed. Close the game and turn Steam Cloud off for the game first.
-= data000.bin（自動存檔）或 data0NNSlot.bin，位於 Steam\userdata\<account>\2050650\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。比塞塔、尖晶石與手提箱中各道具的數量。不列出武器。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+data000.bin (autosave) or data0NNSlot.bin from Steam\\userdata\\<account>\\2050650\\remote\\win64_save (opened with your Steam account and encrypted again on save). Pesetas, spinels and the counts of everything in the attaché case, by name: weapons, ammo, herbs, treasures, key items and charms. Weapon upgrade levels are not changed. Close the game and turn Steam Cloud off for the game first.
+= Steam\userdata\<account>\2050650\remote\win64_save 中的 data000.bin（自動存檔）或 data0NNSlot.bin（用你的 Steam 帳號開啟，儲存時重新加密）。比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示：武器、彈藥、草藥、寶物、關鍵道具和吊飾。武器的改造等級不會變更。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
 
 Pesetas
 = 比塞塔
@@ -33146,8 +33146,8 @@ Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，以及每位獵人附道具名稱的道具箱。以你的 Steam 帳號解密，儲存時重新加密。已在一個公開的範本存檔上核對，尚未在遊戲中測試
 
-Game screen: pesetas, spinels and the item counts in the attaché case. Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
-= 遊戲畫面：比塞塔、尖晶石與手提箱中各道具的數量。以你的 Steam 帳號解密，儲存時重新加密（已在一個公開測試檔上逐位元組核對）。已在公開存檔上核對，尚未在遊戲中測試
+Game screen: pesetas, spinels and the counts of everything in the attaché case, by name (weapons, ammo, herbs, treasures, key items and charms). Decrypted with your Steam account and encrypted again on save (checked byte for byte on a public test file). Checked on a public save, not yet tried in the game
+= 遊戲畫面：比塞塔、尖晶石以及手提箱中所有物品的數量，依名稱顯示（武器、彈藥、草藥、寶物、關鍵道具和吊飾）。用你的 Steam 帳號解密，儲存時重新加密（已用公開測試檔逐位元組檢查）。已用公開存檔檢查，尚未在遊戲中測試
 
 # Xenonauts
 %USERPROFILE%\\Documents\\Xenonauts (the folder can be changed in the launcher)
