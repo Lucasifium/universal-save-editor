@@ -38,6 +38,8 @@ impl App {
         crate::widgets::set_busy(saving || self.loading.is_some() || self.save_review.is_some());
         #[cfg(not(target_os = "android"))]
         self_shot(ctx);
+        #[cfg(not(any(target_os = "android", target_arch = "wasm32")))]
+        self.shot_command(ctx);
         theme::fit_window_margin(ctx);
         window_size::remember(ctx, &mut self.settings);
         self.refresh_changes();
