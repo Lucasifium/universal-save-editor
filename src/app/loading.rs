@@ -102,7 +102,7 @@ impl App {
             let _guard = crate::progress::install(worker_job);
             let stamp = safety::stamp(&p);
             let r = crate::progress::read_file(&p)
-                .map_err(|e| trf("Couldn't open {0}: {1}", &[&p.display(), &e]))
+                .map_err(|e| trf("Couldn't open {0}: {1}", &[&p.display(), &io_reason(&e)]))
                 .map(|raw| {
                     let stamp = safety::stamp_with(stamp, &raw);
                     let decoded = formats::decode_with(&raw, &o);
@@ -212,7 +212,7 @@ impl App {
         let stamp = safety::stamp(path);
         let raw = match crate::vfs::read(path) {
             Ok(r) => r,
-            Err(e) => return self.fail(trf("Couldn't open {0}: {1}", &[&path.display(), &e])),
+            Err(e) => return self.fail(trf("Couldn't open {0}: {1}", &[&path.display(), &io_reason(&e)])),
         };
         let stamp = safety::stamp_with(stamp, &raw);
         let prepared = Prepared { stamp, ..prepare(path, formats::decode_with(&raw, &opts)) };
@@ -335,7 +335,7 @@ impl App {
             crate::vfs::write(&path, serde_json::to_string_pretty(&json!({ "labels": list })).unwrap())
         };
         if let Err(e) = result {
-            self.fail(trf("Couldn't save names to {0}: {1}", &[&path.display(), &e]));
+            self.fail(trf("Couldn't save names to {0}: {1}", &[&path.display(), &io_reason(&e)]));
         }
     }
 
@@ -407,5 +407,19 @@ impl App {
         if let Some(d) = self.doc.as_mut().filter(|d| d.path == path && d.handle.is_none()) {
             d.handle = handle;
         }
+    }
+}
+
+/// Why a file could not be read or written, in the language in use: the usual cases in plain
+/// words; anything else (and errors this program wrote itself) as the system gives it.
+pub(super) fn io_reason(e: &std::io::Error) -> String {
+    use std::io::ErrorKind;
+    if e.get_ref().is_some() {
+        return e.to_string();
+    }
+    match e.kind() {
+        ErrorKind::NotFound => crate::i18n::tr("there is no file there (it may have been moved, renamed or deleted)").to_string(),
+        ErrorKind::PermissionDenied => crate::i18n::tr("this program isn't allowed to read it (check the file's permissions, or close the game or program using it)").to_string(),
+        _ => e.to_string(),
     }
 }

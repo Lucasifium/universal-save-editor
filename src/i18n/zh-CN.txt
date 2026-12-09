@@ -2985,8 +2985,8 @@ SMG ammo
 Sniper ammo
 = 狙击枪弹药
 
-A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= 角色存档（1.sav、2.sav …），位于 Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID 或 Epic 账号 ID>。请从其所在文件夹打开，以便找到能解锁它的账号。可编辑现金、艾瑞迪姆、等级、弹药和技能点；物品等其余内容在树视图中。
+A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
+= 角色存档（1.sav、2.sav …），位于 Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam ID 或 Epic 账号 ID>。请从其所在文件夹打开，以便找到能解锁它的账号。可编辑现金、艾瑞迪姆、等级、弹药、技能点，以及每件装备的种类和等级；其余内容在树视图中。
 
 # game screens (translation audit)
 
@@ -27449,8 +27449,8 @@ Game screen: cash (in cents), data clusters, respect level and respect; the save
 Game screen: cash and the crib stash (in cents), respect level and respect, stunt jumps, barnstorms and difficulty; the save's checksum (CRC-32) is rewritten. Checked on public saves, not yet tried in the game
 = 游戏界面：现金和住所储藏（以分为单位）、尊重等级和尊重值、特技跳跃、barnstorm 和难度；存档的校验和（CRC-32）会重新写入。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
-= 游戏界面：每个角色存档的现金、Eridium、等级和经验、专精、可用技能点、游戏时间和弹药。存档会使用其文件夹中找到的 Steam 账户解锁，并在保存时重新打包。已在公开的样本存档上检查，尚未在游戏中测试
+Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
+= 游戏界面：每个角色存档的现金、Eridium、等级和经验、专精、可用技能点、游戏时间和弹药。另外列出背包、遗失战利品机和银行中的每件装备的种类和等级，可修改等级（已装备的物品在存档的两处同时修改），并可复制或替换物品代码。存档会使用其文件夹中找到的 Steam 账户解锁，并在保存时重新打包。已在公开的样本存档上检查，尚未在游戏中测试
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades. Checked on a public save, not yet tried in the game
 = 游戏界面：现金、每件工具的弹药、射程、伤害和尺寸升级。已在公开存档上检查，尚未在游戏中测试
@@ -29412,8 +29412,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 这是角色文件。在存档文件夹中，游戏会改为从 .sav 加载玩家：请打开那个文件（player.bic 会随之更新）。
 
-A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= 来自 Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id> 的角色存档（1.sav、2.sav …）。请从其所在文件夹打开，以便找到能解锁它的 Steam 账号。现金、Eridium、等级、弹药和技能点；物品及其余内容在“树状”中。
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx 在当前地图中的存档状态。游戏“读取”菜单中显示的存档描述（生命、树脂和弹药）是在游戏保存时写入的，因此再次保存前仍显示旧数字。
@@ -32770,8 +32768,8 @@ Roster size
 = 小队规模
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= 游戏界面：科技点数，以及温和季节、干旱和恶潮的持续天数。.timber 压缩包会被打开，其余内容保持不变并重新打包。仅用自制文件测试过（未找到公开的定居点存档），尚未在游戏中试过
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= 游戏界面：科技点数，以及温和季节、干旱和恶潮的持续天数。.timber 压缩包会被打开，其余内容保持不变并重新打包。已用两份 2021 年的公开聚落存档打开并写回（未找到当前游戏版本的存档），尚未在游戏中试过
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement> 中的 <settlement>.timber（zip 压缩包；编辑 world.json，其余内容保持不变）。科技点数和季节长度（天数）。库存、海狸和地图在“树”中。请保留原文件：游戏更新后存档可能无法加载。请先关闭游戏。
@@ -38297,6 +38295,12 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = 此存档没有社区中心捆绑包数据，因此无需完成。
 
+Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
+= 等级为 1 到 {0}（游戏 1.10 版起的上限）；物品的部件和随机属性保持不变，已装备的物品在存档保存它的两处都会改变。“复制”把物品代码（@Ug…）放到剪贴板；在框中粘贴另一个代码即可把该物品放进此格。代码可能包含游戏不会生成的装备，只粘贴你信任的代码。
+
+Lost loot
+= 遗失战利品
+
 # src/formats.rs (notes about the opened file)
 
 This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
@@ -38566,3 +38570,30 @@ Vasco
 
 Dragon Age II
 = Dragon Age II
+
+Game year
+= 游戏内年份
+
+Game month
+= 游戏内月份
+
+Game day
+= 游戏内日期
+
+Game hour
+= 游戏内小时
+
+from
+= 从
+
+value
+= 数值
+
+Selected: 0x{0}
+= 已选: 0x{0}
+
+there is no file there (it may have been moved, renamed or deleted)
+= 那里没有文件（可能已被移动、重命名或删除）
+
+this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
+= 本程序无权读取它（请检查文件权限，或关闭正在使用它的游戏或程序）

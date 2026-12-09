@@ -63,6 +63,13 @@ fn look(g: Game) -> Look {
 
 /// Dark Souls and Dark Souls III: souls needed to go from `level` to the next one (a table
 /// up to 12, then the game's formula, rounded down).
+/// A name such as "Runes" inside a sentence, in the language in use: lower case, except in
+/// German, where nouns keep their capital.
+fn in_sentence(name: &str) -> String {
+    let t = crate::i18n::tr_any(name);
+    if crate::i18n::current().code == "de" { t.to_string() } else { t.to_lowercase() }
+}
+
 fn ds_soul_cost(level: i64) -> i64 {
     const LOW: [i64; 11] = [673, 689, 706, 723, 740, 757, 775, 793, 811, 829, 847];
     match level {
@@ -139,7 +146,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                 cx.capped_attribute(ui, a, &format!("/Attributes/{a}"), 99.0, lk.accent);
             }
             ui.add_space(4.0);
-            ui.weak(trf("{0} follows these: each point is one level.", &[&(lk.level)]));
+            ui.weak(trf("{0} follows these: each point is one level.", &[&crate::i18n::tr_any(lk.level)]));
         });
     };
     let status = |ui: &mut Ui, cx: &mut GameCtx| {
@@ -201,7 +208,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
     progress(g, ui, cx);
     item_lists(g, ui, cx, lk.accent);
     if g != Game::Sekiro {
-        ui.label(RichText::new(trf("Raise attributes here and your {0} follows; change your {1} in the tile above.", &[&lk.level.to_lowercase(), &lk.currency.to_lowercase()])).weak());
+        ui.label(RichText::new(trf("Raise attributes here and your {0} follows; change your {1} in the tile above.", &[&in_sentence(lk.level), &in_sentence(lk.currency)])).weak());
     }
 }
 

@@ -2985,8 +2985,8 @@ SMG ammo
 Sniper ammo
 = 저격총 탄약
 
-A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id 또는 Epic 계정 id>의 캐릭터 세이브(1.sav, 2.sav …)입니다. 세이브를 복호화할 계정을 찾을 수 있도록 해당 폴더에서 직접 여세요. 현금, 에리듐, 레벨, 탄약, 스킬 포인트를 편집하며, 아이템과 나머지는 트리에 있습니다.
+A character save (1.sav, 2.sav …) from Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
+= Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id 또는 Epic 계정 id>의 캐릭터 세이브(1.sav, 2.sav …)입니다. 세이브를 복호화할 계정을 찾을 수 있도록 해당 폴더에서 직접 여세요. 현금, 에리듐, 레벨, 탄약, 스킬 포인트와 모든 장비(종류와 레벨)를 편집하며, 나머지는 트리에 있습니다.
 
 # game screens (translation audit)
 
@@ -27386,8 +27386,8 @@ Game screen: cash (in cents), data clusters, respect level and respect; the save
 Game screen: cash and the crib stash (in cents), respect level and respect, stunt jumps, barnstorms and difficulty; the save's checksum (CRC-32) is rewritten. Checked on public saves, not yet tried in the game
 = 게임 화면: 현금과 아지트 보관금(센트 단위), 존경 레벨과 존경, 스턴트 점프, barnstorm, 난이도. 세이브의 체크섬(CRC-32)은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
-= 게임 화면: 각 캐릭터 세이브의 현금, Eridium, 레벨과 경험치, 전문화, 사용할 스킬 포인트, 플레이 시간, 탄약. 세이브는 폴더에 있는 Steam 계정으로 잠금 해제하며 저장할 때 다시 압축합니다. 공개 샘플 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: cash, Eridium, level and experience, specialization, skill points to spend, play time and ammunition for each character save, and every piece of gear in the backpack, the lost loot machine and the bank by its kind and level, with the level to change (equipped gear in both places the save keeps it) and the item code to copy or replace. The save is unlocked with the Steam account found in its folder and packed again when you save. Checked on public sample saves, not yet tried in the game
+= 게임 화면: 각 캐릭터 세이브의 현금, Eridium, 레벨과 경험치, 전문화, 사용할 스킬 포인트, 플레이 시간, 탄약. 또한 배낭, 잃어버린 전리품 기계, 은행에 있는 모든 장비를 종류와 레벨로 보여 주며, 레벨을 바꾸고(장착한 장비는 세이브에 저장된 두 곳 모두) 아이템 코드를 복사하거나 바꿀 수 있습니다. 세이브는 폴더에 있는 Steam 계정으로 잠금 해제하며 저장할 때 다시 압축합니다. 공개 샘플 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: cash, every tool's ammunition and range, damage and size upgrades. Checked on a public save, not yet tried in the game
 = 게임 화면: 현금, 모든 도구의 탄약과 사거리, 피해 및 크기 강화. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -29355,8 +29355,8 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 캐릭터 파일입니다. 세이브 폴더에서는 게임이 .sav에서 플레이어를 불러오므로 그 파일을 여세요 (player.bic도 함께 갱신됩니다).
 
-A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points; items and the rest are in the Tree.
-= Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id 또는 Epic account id>의 캐릭터 세이브(1.sav, 2.sav …)입니다. 이를 잠금 해제하는 계정을 찾을 수 있도록 해당 폴더에서 여세요. 현금, 에리듐, 레벨, 탄약, 스킬 포인트를 편집하며, 아이템과 나머지는 트리에 있습니다.
+A character save (1.sav, 2.sav …) from Documents\\My Games\\Borderlands 4\\Saved\\SaveGames\\<Steam id or Epic account id>. Open it from its own folder so the account that unlocks it can be found. Cash, Eridium, level, ammunition and skill points, and every piece of gear with its kind and level; the rest is in the Tree.
+= Documents\My Games\Borderlands 4\Saved\SaveGames\<Steam id 또는 Epic account id>의 캐릭터 세이브(1.sav, 2.sav …)입니다. 이를 잠금 해제하는 계정을 찾을 수 있도록 해당 폴더에서 여세요. 현금, 에리듐, 레벨, 탄약, 스킬 포인트와 모든 장비(종류와 레벨)를 편집하며, 나머지는 트리에 있습니다.
 
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 현재 맵에 저장된 상태의 Alyx입니다. 게임 불러오기 메뉴에 표시되는 세이브 설명(체력, 수지, 탄약)은 게임이 저장할 때 기록되므로 다시 저장하기 전까지는 이전 숫자가 표시됩니다.
@@ -32720,8 +32720,8 @@ Roster size
 = 부대 규모
 
 # Timberborn screen
-Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Tested on made-up files only (no public settlement save was found), not yet tried in the game
-= 게임 화면: 과학 포인트와 온화한 계절, 가뭄, 배드타이드의 기간. .timber zip을 열고 나머지는 그대로 둔 채 다시 압축합니다. 직접 만든 파일로만 시험했으며(공개된 정착지 세이브를 찾지 못함) 게임에서는 아직 시험하지 않았습니다
+Game screen: science points and the length of the temperate seasons, droughts and badtides. The .timber zip is opened and packed again with the rest of it kept. Opened and written back on two public settlements from 2021 (no save from the current game version was found), not yet tried in the game
+= 게임 화면: 과학 포인트와 온화한 계절, 가뭄, 배드타이드의 기간. .timber zip을 열고 나머지는 그대로 둔 채 다시 압축합니다. 2021년의 공개된 정착지 세이브 두 개로 열고 다시 저장해 보았으며(현재 게임 버전의 세이브는 찾지 못함) 게임에서는 아직 시험하지 않았습니다
 
 <settlement>.timber from Documents\\Timberborn\\Saves\\<settlement> (a zip; world.json is edited and the rest is kept). Science points and season lengths in days. Stockpiles, beavers and the map stay in the Tree. Keep the original: a save may not load after a game update. Close the game first.
 = Documents\Timberborn\Saves\<settlement>의 <settlement>.timber입니다 (zip 파일이며 world.json을 편집하고 나머지는 그대로 둡니다). 과학 포인트와 계절 길이(일 단위)를 편집합니다. 비축물, 비버, 맵은 트리에 남아 있습니다. 원본을 보관하세요. 게임 업데이트 후 세이브가 불러와지지 않을 수 있습니다. 먼저 게임을 종료하세요.
@@ -38247,6 +38247,12 @@ No villager friendships in this save yet. A new farm lists a villager once you h
 This save has no Community Center bundle data, so there is nothing to complete.
 = 이 세이브에는 커뮤니티 센터 꾸러미 데이터가 없어 완료할 것이 없습니다.
 
+Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and rolls are kept as they are, and an equipped item changes in both places the save keeps it. Copy puts the item's code (@Ug…) on the clipboard; paste another code into the box to put that item in the slot instead. A code can hold gear the game wouldn't make, so only paste codes you trust.
+= 레벨은 1부터 {0}까지입니다(게임 버전 1.10부터의 상한). 아이템의 파츠와 수치는 그대로 유지되며, 장착한 아이템은 세이브에 저장된 두 곳 모두 바뀝니다. 복사는 아이템 코드(@Ug…)를 클립보드에 넣습니다. 다른 코드를 칸에 붙여 넣으면 그 아이템으로 바뀝니다. 코드에는 게임이 만들지 않는 장비가 들어 있을 수 있으니 믿을 수 있는 코드만 붙여 넣으세요.
+
+Lost loot
+= 잃어버린 전리품
+
 # src/formats.rs (notes about the opened file)
 
 This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
@@ -38516,3 +38522,30 @@ Vasco
 
 Dragon Age II
 = Dragon Age II
+
+Game year
+= 게임 내 연도
+
+Game month
+= 게임 내 월
+
+Game day
+= 게임 내 일
+
+Game hour
+= 게임 내 시각
+
+from
+= 부터
+
+value
+= 값
+
+Selected: 0x{0}
+= 선택됨: 0x{0}
+
+there is no file there (it may have been moved, renamed or deleted)
+= 그 위치에 파일이 없습니다(이동, 이름 변경 또는 삭제되었을 수 있습니다)
+
+this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
+= 이 프로그램에 읽기 권한이 없습니다(파일 권한을 확인하거나, 파일을 사용 중인 게임이나 프로그램을 닫으세요)

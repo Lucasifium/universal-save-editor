@@ -400,6 +400,43 @@ fn name_of(l: &List, id: &str) -> String {
     )
 }
 
+/// Compares names the way a person sorts them: letters without regard to case, and runs of
+/// digits by their value ("Slot 2" before "Slot 10").
+fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
+    let (mut x, mut y) = (a.chars().peekable(), b.chars().peekable());
+    loop {
+        match (x.peek().copied(), y.peek().copied()) {
+            (None, None) => return a.cmp(b),
+            (None, _) => return std::cmp::Ordering::Less,
+            (_, None) => return std::cmp::Ordering::Greater,
+            (Some(c), Some(d)) if c.is_ascii_digit() && d.is_ascii_digit() => {
+                let take = |it: &mut std::iter::Peekable<std::str::Chars>| {
+                    let mut n = String::new();
+                    while let Some(c) = it.peek().copied().filter(char::is_ascii_digit) {
+                        n.push(c);
+                        it.next();
+                    }
+                    n
+                };
+                let (m, n) = (take(&mut x), take(&mut y));
+                let (m, n) = (m.trim_start_matches('0'), n.trim_start_matches('0'));
+                let o = m.len().cmp(&n.len()).then_with(|| m.cmp(n));
+                if o != std::cmp::Ordering::Equal {
+                    return o;
+                }
+            }
+            (Some(c), Some(d)) => {
+                let o = c.to_lowercase().cmp(d.to_lowercase());
+                if o != std::cmp::Ordering::Equal {
+                    return o;
+                }
+                x.next();
+                y.next();
+            }
+        }
+    }
+}
+
 /// Sets a list entry's count, and its mirrored copies.
 fn set_count(cx: &mut GameCtx, l: &List, count_path: &str, v: Value) {
     if let Shape::Array { qty_keys, .. } = &l.shape {
@@ -529,9 +566,15 @@ pub fn apply_max(cx: &mut GameCtx, l: &List) -> usize {
     n
 }
 
-fn filter(ui: &mut Ui, id: &str) -> String {
+/// Lists this short are read at a glance; a filter box above them is clutter.
+const FILTER_FROM: usize = 9;
+
+fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     let sid = egui::Id::new(("simple_filter", id));
     let mut q = ui.data(|d| d.get_temp::<String>(sid)).unwrap_or_default();
+    if rows < FILTER_FROM && q.is_empty() {
+        return q;
+    }
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
         ui.add(egui::TextEdit::singleline(&mut q).desired_width(200.0));
@@ -674,7 +717,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     if lists_first && t.path == "/Blades" {
                         max_gear_upgrades(ui, cx);
                     }
-                    let q = filter(ui, &format!("t{i}/{ti}"));
+                    let q = filter(ui, &format!("t{i}/{ti}"), n);
                     // A table wider than the window scrolls sideways; a solid bar (only when it overflows) shows that more is there.
                     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
                     egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("simple_table_scroll", i, ti)).show_locked(ui, |ui| {
@@ -740,6 +783,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "No Man's Sky" {
                 super::nms::show(ui, cx);
             }
+            if s.name == "Borderlands 4" {
+                super::borderlands::gear4(ui, cx);
+            }
             for (li, l) in s.lists.iter().enumerate() {
                 let list = entries(cx, l);
                 if list.is_empty() {
@@ -761,8 +807,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                             apply_max(cx, l);
                         }
                     }
-                    let q = filter(ui, &format!("{i}/{li}"));
-                    let shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (name_of(l, id), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
+                    let q = filter(ui, &format!("{i}/{li}"), list.len());
+                    let mut shown: Vec<(String, &String)> = list.iter().map(|(id, p)| (name_of(l, id), p)).filter(|(name, _)| q.is_empty() || name.to_lowercase().contains(&q)).collect();
+                    // A to Z, as the other lists of names are; entries without a name of their
+                    // own ("Item 302") after the named ones. Each list keeps its rows in place
+                    // while it is edited, as names don't change.
+                    let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| !l.names.is_empty() && id.parse::<f64>().is_ok() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
+                    shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
                     // In columns where the window is wide, so a long list doesn't leave most of the panel empty.
                     super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                         // A long item name is held to the room left of its box and wraps (on a desktop too,
@@ -811,6 +862,13 @@ pub(crate) mod tests {
             }
             cur = o.entry(k.clone()).or_insert(json!({}));
         }
+    }
+
+    #[test]
+    fn names_sort_as_people_read_them() {
+        let mut v = vec!["Slot 10", "slot 2", "Axe", "Item 3", "bow"];
+        v.sort_by(|a, b| natural_cmp(a, b));
+        assert_eq!(v, ["Axe", "bow", "Item 3", "slot 2", "Slot 10"]);
     }
 
     /// A made-up save with every value of the spec in it.

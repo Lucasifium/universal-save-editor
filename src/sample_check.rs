@@ -228,3 +228,20 @@ fn reencode() {
     let d = decode_with(&raw, &Options::for_path(&path));
     std::fs::write(std::env::var("SAVE_EDITOR_OUT").expect("SAVE_EDITOR_OUT"), encode(&d.layers, &d.content).unwrap()).unwrap();
 }
+
+/// Research aid: prints the first part of the tree a save opens as (SAVE_EDITOR_OPEN, optional
+/// SAVE_EDITOR_CHARS, default 3000), to read what the values look like.
+#[test]
+#[ignore]
+fn dump_view() {
+    let path = std::path::PathBuf::from(std::env::var("SAVE_EDITOR_OPEN").expect("SAVE_EDITOR_OPEN"));
+    let n: usize = std::env::var("SAVE_EDITOR_CHARS").ok().and_then(|s| s.parse().ok()).unwrap_or(3000);
+    let raw = std::fs::read(&path).unwrap();
+    let d = decode_with(&raw, &Options::for_path(&path));
+    let text = match &d.content {
+        Content::Tree(t) => t.view.to_string(),
+        Content::Json { value, .. } => value.to_string(),
+        _ => "(not a tree)".to_string(),
+    };
+    println!("DUMP {}", text.chars().take(n).collect::<String>());
+}

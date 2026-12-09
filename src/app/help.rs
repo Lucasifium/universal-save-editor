@@ -227,6 +227,10 @@ impl App {
             .collapsible(false)
             .resizable(false)
             .max_width(fit(ctx, 480.0))
+            // In a short window the settings scroll, so the title bar and its close button
+            // stay on screen.
+            .max_height((ctx.screen_rect().height() - 60.0).max(200.0))
+            .vscroll(true)
             .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
             .show(ctx, |ui| {
                 ui.label(RichText::new(tr("Look")).strong());
