@@ -39136,3 +39136,12 @@ Level is worked out from your attributes, and HP, FP and Stamina from those when
 
 Next / previous section of a game's screen
 = Section suivante / précédente de l'écran du jeu
+The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
+= Les valeurs propres du personnage (livres et figurines incluses), de 1 à 100. Les valeurs dérivées comme la santé et la charge maximale suivent dans le jeu. Pas encore essayé en jeu.
+
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
+= Les capsules, le S.P.E.C.I.A.L. et le nombre de chaque objet simple transporté peuvent être modifiés ; les objets avec modifications, état ou nom propre, les clés et les holobandes sont seulement affichés. Les quantités d'objets et le S.P.E.C.I.A.L. n'ont pas encore été essayés en jeu. Les aptitudes ne peuvent pas être modifiées ici.
+
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
+= Les capsules et le S.P.E.C.I.A.L. peuvent être modifiés (S.P.E.C.I.A.L. pas encore essayé en jeu). Les objets et les aptitudes ne peuvent pas être modifiés ici.
+
