@@ -2033,6 +2033,86 @@ pub fn p5r(ui: &mut Ui, cx: &mut GameCtx) {
         cx.tile(ui, "HP", "/Joker/HP", accent);
         cx.tile(ui, "SP", "/Joker/SP", accent);
     });
+    let pages = ["Phantom Thieves".to_string(), "Confidants and social stats".into(), "Items".into()];
+    match super::pages(ui, "p5r_tab", &pages) {
+        0 => p5r_party(ui, cx),
+        1 => p5r_bonds(ui, cx),
+        _ => p5r_items(ui, cx),
+    }
+}
+
+fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
+    let social: Vec<(String, String)> = ["Knowledge", "Charm", "Proficiency", "Guts", "Kindness"]
+        .iter()
+        .filter(|k| cx.get(&join("/Social stats", k)).is_some())
+        .map(|k| (crate::i18n::tr_any(k).to_string(), join("/Social stats", k)))
+        .collect();
+    if !social.is_empty() {
+        panel(ui, "Social stats", |ui| {
+            value_rows(ui, cx, "p5r_social", &social);
+            ui.weak(tr("Points in each social stat; the game works out the rank from them (0 to 999)."));
+        });
+    }
+    let who = keys_of(cx, "/Confidants");
+    if !who.is_empty() {
+        panel(ui, "Confidants", |ui| {
+            egui::ScrollArea::vertical().show_list(ui, "p5r_conf_s", 360.0, |ui| {
+                egui::Grid::new("p5r_conf").striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
+                    ui.label("");
+                    ui.strong(tr("Rank"));
+                    ui.strong(tr("Points"));
+                    ui.end_row();
+                    for w in &who {
+                        let base = join("/Confidants", w);
+                        ui.label(w); // i18n-ok: a name from the game
+                        cx.compact(ui, &join(&base, "Rank"), 52.0);
+                        cx.compact(ui, &join(&base, "Points"), 60.0);
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock. Not yet tried in the game."));
+        });
+    }
+}
+
+fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
+    let parts: Vec<String> = keys_of(cx, "/Items")
+        .into_iter()
+        .filter(|k| cx.get(&join("/Items", k)).and_then(|v| v.as_object().map(|o| !o.is_empty())).unwrap_or(false))
+        .collect();
+    if parts.is_empty() {
+        return;
+    }
+    // Keep the game's order of the lists rather than A-Z.
+    const ORDER: [&str; 9] = ["Consumables", "Materials and treasures", "Skill cards", "Melee weapons", "Guns", "Armour", "Accessories", "Outfits", "Key items"];
+    let mut parts = parts;
+    parts.sort_by_key(|p| ORDER.iter().position(|o| o == p).unwrap_or(ORDER.len()));
+    panel(ui, "Items", |ui| {
+        let names: Vec<String> = parts.iter().map(|p| crate::i18n::tr_any(p).to_string()).collect();
+        let t = tabs(ui, "p5r_items", &names);
+        let base = join("/Items", &parts[t]);
+        let q = filter_box(ui, "p5r_items_q", tr("item name"));
+        let held_only = ui.data(|d| d.get_temp::<bool>(egui::Id::new("p5r_held"))).unwrap_or(false);
+        let mut h = held_only;
+        ui.checkbox(&mut h, tr("Only items you have"));
+        if h != held_only {
+            ui.data_mut(|d| d.insert_temp(egui::Id::new("p5r_held"), h));
+        }
+        let rows: Vec<(String, String)> = match cx.get(&base) {
+            Some(Value::Object(m)) => m
+                .iter()
+                .filter(|(k, v)| (q.is_empty() || k.to_lowercase().contains(&q)) && (!h || v.as_u64() != Some(0)))
+                .map(|(k, _)| (k.clone(), join(&base, k)))
+                .collect(),
+            _ => vec![],
+        };
+        egui::ScrollArea::vertical().show_list(ui, "p5r_items_s", 380.0, |ui| value_rows(ui, cx, &format!("p5r_it{t}"), &rows));
+        ui.weak(tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number. Not yet tried in the game."));
+    });
+}
+
+fn p5r_party(ui: &mut Ui, cx: &mut GameCtx) {
     const STATS: [&str; 7] = ["Level", "Experience", "Strength", "Magic", "Endurance", "Agility", "Luck"];
     let grid = |ui: &mut Ui, cx: &mut GameCtx, id: &str, rows: &[(String, String)], hp: bool| {
         egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt((id, "s")).show_locked(ui, |ui| {

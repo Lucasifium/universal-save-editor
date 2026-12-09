@@ -402,7 +402,7 @@ fn name_of(l: &List, id: &str) -> String {
 
 /// Compares names the way a person sorts them: letters without regard to case, and runs of
 /// digits by their value ("Slot 2" before "Slot 10").
-fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
+pub(super) fn natural_cmp(a: &str, b: &str) -> std::cmp::Ordering {
     let (mut x, mut y) = (a.chars().peekable(), b.chars().peekable());
     loop {
         match (x.peek().copied(), y.peek().copied()) {
@@ -720,12 +720,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     let q = filter(ui, &format!("t{i}/{ti}"), n);
                     // A table wider than the window scrolls sideways; a solid bar (only when it overflows) shows that more is there.
                     ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
+                    // A column no row has a value in (a Balatro stake no deck has won at) is left out
+                    // rather than shown as an empty heading that widens the table.
+                    let used: Vec<usize> = (0..t.cols.len()).filter(|&ci| rows.iter().any(|(_, key, _)| cx.get(&resolve(cx.root, &cell_path(t_path, key, t.cols[ci].1))).is_some())).collect();
                     egui::ScrollArea::horizontal().auto_shrink([false, true]).id_salt(("simple_table_scroll", i, ti)).show_locked(ui, |ui| {
-                        egui::Grid::new(("simple_table", i, ti)).num_columns(t.cols.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
+                        egui::Grid::new(("simple_table", i, ti)).num_columns(used.len() + 1).spacing([8.0, 4.0]).striped(true).show(ui, |ui| {
                             ui.label("");
                             // A long (often translated) heading wraps instead of widening its column, so a
                             // table that fits in English still fits in German or Russian.
-                            for (h, _) in t.cols {
+                            for (h, _) in used.iter().map(|&ci| &t.cols[ci]) {
                                 ui.scope(|ui| {
                                     ui.set_max_width(HEADING_W);
                                     ui.add(egui::Label::new(egui::RichText::new(tr_text(h)).strong()).wrap());
@@ -757,7 +760,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                         resp.on_hover_text(name);
                                     }
                                 }
-                                for (ci, (_, k)) in t.cols.iter().enumerate() {
+                                for (ci, (_, k)) in used.iter().map(|&ci| (ci, &t.cols[ci])) {
                                     let p = resolve(cx.root, &cell_path(t_path, key, k));
                                     if cx.get(&p).is_some() {
                                         // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
