@@ -357,7 +357,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Trials of Mana | `SDAT<nn>.sav` (Unreal GVAS; Lucre, level and total experience patched) | public samples |
 | Kingdom Hearts: Chain of Memories | `.sav` (GBA, four slots with a word-sum check; the checks are made again for each edited slot) | public sample |
 | Fire Emblem: The Blazing Blade | `.sav` (GBA, three slots with a 32-bit sum-and-xor check; the check is made again for each edited slot) | public sample |
-| Kingdom Come: Deliverance II | `.whs` (description XML, 32 KiB zlib pieces, an MD5 trailer; a tree of `[u16 id][u32 length]` records holding each soul and its inventory; the player's groschen patched in place) | public samples |
+| Kingdom Come: Deliverance II | `.whs` (description XML, 32 KiB zlib pieces, an MD5 trailer; a tree of `[u16 id][u32 length]` records holding each soul and its inventory; the player's groschen and the counts of his item stacks patched in place; item names from the community item-id list) | public samples |
 | Advance Wars | `.sav` (GBA flash, 0x1000-byte sectors; the sector with the highest save count is edited and its check made again) | public sample |
 | Castlevania: Aria of Sorrow | `.sav` (GBA, three slots; plain values, no checksum known; the Castlevania Collection's packed saves are not read) | public sample |
 | Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) | public sample |
