@@ -289,8 +289,13 @@ pub fn decode(serial: &str) -> Option<Gear> {
                 if bits[r.pos..].iter().any(|b| *b) {
                     return None;
                 }
-                let (kind, _) = *header.first()?;
-                let (level, level_at) = *header.get(3)?;
+                // Gear whose header starts with a VarBit (shields, grenades, kits) keeps its
+                // level in the last VarInt of the header; weapons in the fourth value.
+                let (kind, (_, _, varbit_first)) = *header.first()?;
+                let (level, level_at) = if varbit_first { *header.iter().rev().find(|h| !h.1 .2)? } else { *header.get(3)? };
+                if header.len() < 4 {
+                    return None;
+                }
                 return Some(Gear { kind, level, level_at, bits: bits[..r.pos].to_vec() });
             }
             continue;
