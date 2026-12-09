@@ -4,6 +4,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Grand Theft Auto: San Andreas: the collectible counters and garage cars now show on the game screen (they were only in the Advanced tab)
+- The Sims 4: a save with many households picks them from a drop-down with a search box instead of rows of tabs above the page; any game screen with more than 12 choices does the same
+- Skyrim, Fallout 3 and New Vegas inventories are in A to Z order, and the last few Skyrim statistics have readable names
+- Tables leave out columns no row has a value in (Balatro stakes no deck has won at), so the rest fit
 - Minecraft Bedrock Edition: an exported world (`.mcworld`) opens on the local player, with level, health and hunger shown and the count of each existing stack in the inventory and ender chest editable. The player is read from and written to the world's database inside the file (all other entries and database keys are kept), and the new file is read back before it is saved; level.dat in the same file opens on the world screen. Checked on public worlds from Bedrock 1.16 to 1.20, not yet tried in the game
 - X Rebirth: saves no longer open on the X4 screen (X4 saves are told apart by their game id)
 - Fixed saves that were refused as "didn't read back identically" after an edit: item stack counts in Star Wars: KOTOR and Neverwinter Nights saves, and the CHAPTER value in Planescape: Torment and Infinity Engine saves (a second copy shown beside the edited value went stale). Checked on public saves
