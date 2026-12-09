@@ -38256,6 +38256,7 @@ Level goes from 1 to {0} (the cap since game version 1.10); the item's parts and
 
 Lost loot
 = Потерянная добыча
+
 # src/formats.rs (notes about the opened file)
 
 This looks like a Game Boy / GBA battery save. Use Value search to find a number you know (money, a stat), then edit it. Pokémon Red/Blue/Yellow, Gold/Silver/Crystal and Ruby/Sapphire/Emerald/FireRed/LeafGreen saves get a full editor automatically.
