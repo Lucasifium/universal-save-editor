@@ -350,18 +350,31 @@ struct BethBackend {
     fields: Vec<Field>,
     texts: std::sync::Arc<HeaderText>,
     player: Option<PlayerForm>,
+    /// Skyrim skills: the "Skill Increases" statistic and the skills' sum as read, so the
+    /// statistic can follow skill edits on screen.
+    skill_base: Option<(i64, i64)>,
 }
 
+/// The statistic that moves with Skyrim's skill levels.
+const SKILL_INCREASES: &str = "/Misc stats/Skill Increases";
+
 impl Backend for BethBackend {
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let (Field::Skill { .. }, Some((stat, sum))) = (&self.fields[leaf], self.skill_base) else { return vec![] };
+        let Some(skills) = view.get("Skills").and_then(Value::as_object) else { return vec![] };
+        let now: i64 = skills.values().filter_map(Value::as_i64).sum();
+        vec![(SKILL_INCREASES.into(), Value::from(stat + now - sum))]
+    }
+
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         if changes.is_empty() {
             return Ok(self.raw.clone());
         }
         let mut body = self.body.clone();
         let mut raw = self.raw.clone();
         let mut player = None;
-        // Skill changes, as (stat position, levels added) to settle once all edits are in.
-        let mut skill_delta: Option<(usize, i64)> = None;
+        // Where the statistic that follows skill changes is, once a skill changes.
+        let mut skill_stat: Option<usize> = None;
         for (leaf, v) in changes {
             let (at, bytes) = match self.fields[*leaf] {
                 Field::Caps { at, others } => {
@@ -388,11 +401,9 @@ impl Backend for BethBackend {
                 Field::Skill { at, stat } => {
                     let n = crate::tree::int_in(v, 15, 100, "The skill")? as f32;
                     let p = self.player.as_ref().ok_or("no skill list")?;
-                    let was = f32::from_le_bytes(p.data.get(at..at + 4).ok_or("no skill list")?.try_into().unwrap());
                     let data = player.get_or_insert_with(|| p.data.clone());
                     data[at..at + 4].copy_from_slice(&n.to_le_bytes());
-                    let d = skill_delta.get_or_insert((stat, 0));
-                    d.1 += n as i64 - was as i64;
+                    skill_stat = Some(stat);
                     continue;
                 }
                 Field::PerkRank { at, max } => {
@@ -413,12 +424,11 @@ impl Backend for BethBackend {
             };
             body[at..at + 4].copy_from_slice(&bytes);
         }
-        // A change to the statistic itself in the same batch wins.
-        let stat_set = |stat: usize| changes.iter().any(|(l, _)| matches!(self.fields[*l], Field::I32(at) if at == stat));
-        if let Some((stat, delta)) = skill_delta.filter(|&(stat, _)| !stat_set(stat)) {
-            let was = i32::from_le_bytes(body.get(stat..stat + 4).ok_or("no statistics")?.try_into().unwrap());
-            let now = i32::try_from(i64::from(was) + delta).map_err(|_| "Skill Increases out of range")?;
-            body[stat..stat + 4].copy_from_slice(&now.to_le_bytes());
+        // The statistic as the screen shows it (it follows skill edits there).
+        if let Some(stat) = skill_stat {
+            let v = view.pointer(SKILL_INCREASES).ok_or("no statistics")?;
+            let now = crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "Skill Increases")? as i32;
+            body.get_mut(stat..stat + 4).ok_or("no statistics")?.copy_from_slice(&now.to_le_bytes());
         }
         if let (Some(data), Some(p)) = (player, &self.player) {
             body = replace_form(&body, p, &data)?;
@@ -1030,6 +1040,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // levels gained are the sum less 305. Legendary skills and console changes break this,
     // and then nothing is offered.
     let mut skill_map: Option<Map<String, Value>> = None;
+    let mut skill_base = None;
     if c.game == Game::Skyrim && !enderal {
         let had = player.is_some();
         let form = player.take().or_else(|| player_form(&body, table));
@@ -1073,6 +1084,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     fields.push(Field::Skill { at, stat });
                     map.insert(name.into(), Value::from(v as i64));
                 }
+                skill_base = Some((increases, increases + 305));
                 skill_map = Some(map);
             }
         }
@@ -1109,7 +1121,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let has_special = special_map.is_some();
     let has_skills = skill_map.is_some();
     let has_gold = root.contains_key("Gold") || root.contains_key("Items");
-    let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player };
+    let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player, skill_base };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
     use crate::i18n::tx;
     let mut note = vec![tx("Misc stats and global variables (game time, day counters\u{2026}) can be edited.")];
@@ -1432,9 +1444,14 @@ mod tests {
                 let to = if was == 100 { 90 } else { 100 };
                 edited.set("/Skills/Smithing", Value::from(to)).unwrap();
                 let again = parse(&edited.to_bytes().unwrap()).unwrap();
-                assert_eq!(again.view["Skills"], edited.view["Skills"], "{}", p.display());
+                // The whole document, as the app checks a save before writing it.
+                assert_eq!(again.view, edited.view, "{}", p.display());
                 let inc = |d: &TreeDoc| d.view["Misc stats"]["Skill Increases"].as_i64().unwrap();
                 assert_eq!(inc(&again), inc(&doc) + to - was);
+                // Then the statistic itself, after the skill, in the same save.
+                edited.set("/Misc stats/Skill Increases", Value::from(7)).unwrap();
+                let again = parse(&edited.to_bytes().unwrap()).unwrap();
+                assert_eq!(again.view["Misc stats"], edited.view["Misc stats"], "{}", p.display());
             }
             if doc.view.get("Gold").is_none() && doc.view.get("Items").is_some() {
                 let sections: Vec<String> = doc.view["Items"].as_object().unwrap().iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();
