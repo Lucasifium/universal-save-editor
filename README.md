@@ -236,7 +236,7 @@ searched and its CRC-32 is made again on save), Astroneer (`.savegame`, written 
 32 KiB zlib pieces; the MD5 in the trailer is made again on save) and
 Civilization VII (`.Civ7Save`, chunked zlib between a header and a footer; each player's gold and influence
 are on the Tree where the save keeps them in the known place). Craftopia's `.ocs` is gzip over JSON and opens
-by name. Avatar: Frontiers of Pandora, Final Fantasy VIII Remastered and Okami HD are listed with their save
+by name. Avatar: Frontiers of Pandora and Okami HD are listed with their save
 folders and open in the Hex view for Value search. The Civilization VII container was checked on public sample saves (unpack, repack and
 read back); none has been tried in its game yet.
 

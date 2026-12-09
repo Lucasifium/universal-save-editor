@@ -39180,3 +39180,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = 기술을 바꿀 수 있습니다(게임에서 아직 확인하지 않음). 이 세이브에서는 아이템, 골드, 퍽을 읽을 수 없습니다.
 
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
+= 게임 화면: 길, 스토리 진행도와 트리플 트라이어드 전적, 파티의 경험치·HP·능력치 보너스, 보유한 모든 마법, 가디언 포스, 가방, 트리플 트라이어드 카드(2000년 PC 버전의 저장 파일 포함). 저장 파일은 압축을 풀었다가 다시 압축하며 CRC도 다시 기록됩니다. 공개 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다

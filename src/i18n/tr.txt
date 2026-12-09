@@ -39178,3 +39178,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = Beceriler değiştirilebilir (oyunda henüz denenmedi). Bu kayıtta eşyalar, altın ve avantajlar okunamıyor.
 
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
+= Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
