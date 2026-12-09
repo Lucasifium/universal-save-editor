@@ -30,6 +30,241 @@ const SKILLS: [(&str, usize); 11] = [
     ("Machine pistol", 0x12c), ("SMG", 0x130), ("AK-47", 0x134), ("M4", 0x138), ("Gambling", 0x144),
 ];
 
+/// Vehicle model names for ids 400 to 611.
+const VEHICLES: [&str; 212] = [
+    "Landstalker",
+    "Bravura",
+    "Buffalo",
+    "Linerunner",
+    "Perennial",
+    "Sentinel",
+    "Dumper",
+    "Fire Truck",
+    "Trashmaster",
+    "Stretch",
+    "Manana",
+    "Infernus",
+    "Voodoo",
+    "Pony",
+    "Mule",
+    "Cheetah",
+    "Ambulance",
+    "Leviathan",
+    "Moonbeam",
+    "Esperanto",
+    "Taxi",
+    "Washington",
+    "Bobcat",
+    "Mr. Whoopee",
+    "BF Injection",
+    "Hunter",
+    "Premier",
+    "Enforcer",
+    "Securicar",
+    "Banshee",
+    "Predator",
+    "Bus",
+    "Rhino",
+    "Barracks",
+    "Hotknife",
+    "Trailer",
+    "Previon",
+    "Coach",
+    "Cabbie",
+    "Stallion",
+    "Rumpo",
+    "RC Bandit",
+    "Romero",
+    "Packer",
+    "Monster",
+    "Admiral",
+    "Squalo",
+    "Seasparrow",
+    "Pizzaboy",
+    "Tram",
+    "Trailer",
+    "Turismo",
+    "Speeder",
+    "Reefer",
+    "Tropic",
+    "Flatbed",
+    "Yankee",
+    "Caddy",
+    "Solair",
+    "Berkley's RC Van",
+    "Skimmer",
+    "PCJ-600",
+    "Faggio",
+    "Freeway",
+    "RC Baron",
+    "RC Raider",
+    "Glendale",
+    "Oceanic",
+    "Sanchez",
+    "Sparrow",
+    "Patriot",
+    "Quad",
+    "Coastguard",
+    "Dinghy",
+    "Hermes",
+    "Sabre",
+    "Rustler",
+    "ZR-350",
+    "Walton",
+    "Regina",
+    "Comet",
+    "BMX",
+    "Burrito",
+    "Camper",
+    "Marquis",
+    "Baggage",
+    "Dozer",
+    "Maverick",
+    "News Chopper",
+    "Rancher",
+    "FBI Rancher",
+    "Virgo",
+    "Greenwood",
+    "Jetmax",
+    "Hotring Racer",
+    "Sandking",
+    "Blista Compact",
+    "Police Maverick",
+    "Boxville",
+    "Benson",
+    "Mesa",
+    "RC Goblin",
+    "Hotring Racer",
+    "Hotring Racer",
+    "Bloodring Banger",
+    "Rancher",
+    "Super GT",
+    "Elegant",
+    "Journey",
+    "Bike",
+    "Mountain Bike",
+    "Beagle",
+    "Cropduster",
+    "Stuntplane",
+    "Tanker",
+    "Roadtrain",
+    "Nebula",
+    "Majestic",
+    "Buccaneer",
+    "Shamal",
+    "Hydra",
+    "FCR-900",
+    "NRG-500",
+    "HPV1000",
+    "Cement Truck",
+    "Tow Truck",
+    "Fortune",
+    "Cadrona",
+    "FBI Truck",
+    "Willard",
+    "Forklift",
+    "Tractor",
+    "Combine Harvester",
+    "Feltzer",
+    "Remington",
+    "Slamvan",
+    "Blade",
+    "Freight",
+    "Streak",
+    "Vortex",
+    "Vincent",
+    "Bullet",
+    "Clover",
+    "Sadler",
+    "Fire Truck Ladder",
+    "Hustler",
+    "Intruder",
+    "Primo",
+    "Cargobob",
+    "Tampa",
+    "Sunrise",
+    "Merit",
+    "Utility Van",
+    "Nevada",
+    "Yosemite",
+    "Windsor",
+    "Monster",
+    "Monster",
+    "Uranus",
+    "Jester",
+    "Sultan",
+    "Stratum",
+    "Elegy",
+    "Raindance",
+    "RC Tiger",
+    "Flash",
+    "Tahoma",
+    "Savanna",
+    "Bandito",
+    "Freight Flat",
+    "Streak Carriage",
+    "Kart",
+    "Mower",
+    "Dune",
+    "Sweeper",
+    "Broadway",
+    "Tornado",
+    "AT-400",
+    "DFT-30",
+    "Huntley",
+    "Stafford",
+    "BF-400",
+    "Newsvan",
+    "Tug",
+    "Petrol Trailer",
+    "Emperor",
+    "Wayfarer",
+    "Euros",
+    "Hotdog",
+    "Club",
+    "Freight Box",
+    "Trailer",
+    "Andromada",
+    "Dodo",
+    "RC Cam",
+    "Launch",
+    "Police LS",
+    "Police SF",
+    "Police LV",
+    "Police Ranger",
+    "Picador",
+    "S.W.A.T.",
+    "Alpha",
+    "Phoenix",
+    "Glendale Damaged",
+    "Sadler Damaged",
+    "Trailer",
+    "Trailer",
+    "Trailer",
+    "Boxville",
+    "Farm Trailer",
+    "Utility Trailer",
+];
+
+fn vehicle_options() -> Vec<(String, u64)> {
+    VEHICLES
+        .iter()
+        .enumerate()
+        .map(|(i, n)| {
+            let dup = VEHICLES.iter().filter(|m| *m == n).count() > 1;
+            (if dup { format!("{n} ({})", 400 + i) } else { (*n).to_string() }, 400 + i as u64)
+        })
+        .collect()
+}
+
+/// Collectible counters: (label, stat id of the count, stat id of the total, total).
+const COLLECTIBLES: [(&str, usize, &str, usize, i64); 4] = [
+    ("Horseshoes collected", 241, "Horseshoes in the world", 242, 50),
+    ("Oysters collected", 243, "Oysters in the world", 244, 50),
+    ("Snapshots taken", 231, "Snapshots in the world", 232, 50),
+    ("Unique jumps found", 144, "Unique jumps in the world", 145, 70),
+];
+
 fn blocks(d: &[u8]) -> Option<Vec<usize>> {
     if d.len() != SIZE || !d.starts_with(MARK) {
         return None;
@@ -117,6 +352,31 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = format!("Slot {}", slot + 1);
         b.pick(&["Weapons", &name, "Weapon"], b2 + 0x28 + 28 * slot, Kind::I32, &all);
         b.ranged(&["Weapons", &name, "Ammo"], b2 + 0x34 + 28 * slot, Kind::I32, 0, 99_999);
+    }
+    // Integer statistics sit in the statistics section from stat id 120 on.
+    for (label, id, world, total, mx) in COLLECTIBLES {
+        let path = ["Collectibles", label];
+        b.ranged(&path, b16 + 0x148 + (id - 120) * 4, Kind::I32, 0, mx);
+        b.mirror(&path, c16 + 0x148 + (id - 120) * 4);
+        let path = ["Collectibles", world];
+        b.ranged(&path, b16 + 0x148 + (total - 120) * 4, Kind::I32, 0, mx);
+        b.mirror(&path, c16 + 0x148 + (total - 120) * 4);
+    }
+    // Garage cars: 4 rows of 20 garages, 64 bytes each; an empty slot has model 0.
+    let models = vehicle_options();
+    for car in 0..4 {
+        for garage in 0..20 {
+            let at = bl[3] + 0x27 + (car * 20 + garage) * 0x40;
+            if d.get(at + 0x12..at + 0x14).is_none_or(|m| m == [0, 0]) {
+                continue;
+            }
+            let name = format!("Garage {:02} car {}", garage + 1, car + 1);
+            if b.pick(&["Garage cars", &name, "Vehicle"], at + 0x12, Kind::U16, &models).is_none() {
+                continue;
+            }
+            b.ranged(&["Garage cars", &name, "Primary colour"], at + 0x32, Kind::U8, 0, 126);
+            b.ranged(&["Garage cars", &name, "Secondary colour"], at + 0x33, Kind::U8, 0, 126);
+        }
     }
     Ok(b.finish(KIND, Checksum::Custom(fix_sum)).with_note(crate::i18n::tr("Close the game first. The save's checksum is rewritten, and the values the save keeps twice are written to both places. Health 569 is full health at the standard maximum.")))
 }

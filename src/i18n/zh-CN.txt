@@ -38827,3 +38827,41 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = 本程序无权读取它（请检查文件权限，或关闭正在使用它的游戏或程序）
+
+# src/fmt/gtasa.rs
+
+Garage cars
+= 车库车辆
+
+Vehicle
+= 车辆
+
+Primary colour
+= 主色
+
+Secondary colour
+= 副色
+
+Horseshoes collected
+= 已收集马蹄铁
+
+Horseshoes in the world
+= 世界中的马蹄铁
+
+Oysters collected
+= 已收集牡蛎
+
+Oysters in the world
+= 世界中的牡蛎
+
+Snapshots taken
+= 已拍摄照片
+
+Snapshots in the world
+= 世界中的照片
+
+Unique jumps found
+= 已找到特技跳跃
+
+Unique jumps in the world
+= 世界中的特技跳跃
