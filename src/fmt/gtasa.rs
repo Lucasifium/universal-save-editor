@@ -291,6 +291,13 @@ fn fix_sum(d: &mut Vec<u8>) {
     d[n..].copy_from_slice(&sum.to_le_bytes());
 }
 
+/// Labels of the sections added for this game, listed so the translation catalogs track them.
+#[allow(dead_code)]
+fn texts() -> [&'static str; 12] {
+    use crate::i18n::tr;
+    [tr("Garage cars"), tr("Vehicle"), tr("Primary colour"), tr("Secondary colour"), tr("Horseshoes collected"), tr("Horseshoes in the world"), tr("Oysters collected"), tr("Oysters in the world"), tr("Snapshots taken"), tr("Snapshots in the world"), tr("Unique jumps found"), tr("Unique jumps in the world")]
+}
+
 fn options(list: &[(&str, u64)]) -> Vec<(String, u64)> {
     list.iter().map(|&(n, v)| (n.to_string(), v)).collect()
 }
