@@ -56,6 +56,10 @@ fn verify(bytes: &[u8], opts: &Options, d: &Decoded, ptrs: &[String]) -> Result<
     if !same_layers(&again.layers, &d.layers) {
         return Err(format!("layers changed: {}", describe(&again.layers, &again.content)));
     }
+    // The check the app and the command line make before they write a save.
+    if !crate::formats::verified(&again.content, &d.content) {
+        return Err("WRITE REFUSED: the saved file doesn't read back as the edited document".into());
+    }
     let (Some(a), Some(b)) = (root(&d.content), root(&again.content)) else {
         return Err(format!("re-opened as {}", again.content.kind()));
     };
@@ -308,7 +312,7 @@ fn bug_hunt() {
             let msg = e.downcast_ref::<String>().cloned().or_else(|| e.downcast_ref::<&str>().map(|s| s.to_string())).unwrap_or_default();
             report.push(format!("PANIC during edit test: {msg}"));
         }
-        if raw.len() < 6 << 20 {
+        if raw.len() < 6 << 20 && std::env::var("SAVE_EDITOR_NO_FUZZ").is_err() {
             fuzz(&raw, &opts, &mut report);
         }
         let bad = report.iter().filter(|l| l.chars().next().is_some_and(|c| c.is_ascii_uppercase()) && !l.starts_with("ok")).count();

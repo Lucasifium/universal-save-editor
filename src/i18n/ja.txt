@@ -38983,3 +38983,20 @@ Only Confidants already met are listed. Ranks go to 10; ranks the story raises (
 
 Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's).
 = 所持金、パラメータ、コープのランク、アイテムの所持数、そして怪盗団の HP・SP・レベル・経験値・ペルソナのステータス（仲間のレベルはそのペルソナのレベルです）。
+
+# src/game_ui/fallout3nv.rs
+
+Apparel
+= 衣類
+
+Aid
+= 補助
+
+Weapon mods
+= 武器改造パーツ
+
+Misc
+= その他アイテム
+
+How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
+= キャラクターが持っている各アイテムの数です。状態などの詳細が付いたスタック（ほとんどの武器と防具）は表示されますが変更できません。鍵も同様です。名前のないアイテムはゲームのアイテム番号で表示されます。
