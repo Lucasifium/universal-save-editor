@@ -1721,6 +1721,7 @@ mod tests {
     const SCREEN_ALIASES: &[(&str, &[&str])] = &[
         ("Bethesda", &["Skyrim", "Fallout 3", "Fallout 4", "Fallout: New Vegas", "Oblivion", "Morrowind"]),
         ("Bg3", &["Baldur's Gate 3"]),
+        ("MinecraftBedrock", &["Minecraft"]),
         ("Attack on Titan 3 (Motivation)", &["Attack on Titan 3"]),
         ("Civ6", &["Civilization VI"]),
         ("DarkSouls1", &["Dark Souls Remastered", "Dark Souls: Prepare"]),

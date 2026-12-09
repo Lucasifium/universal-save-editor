@@ -2949,6 +2949,7 @@ Level (up to 300), free skill points and free mastery points. The rest of the ch
 
 Quantity of every weapon, costume, accessory, bullet and material in the inventory, found by scanning for the item codes. Weapon memory chips are not editable yet.
 = 物品欄中每件武器、服裝、飾品、子彈和素材的數量(透過掃描物品程式碼找到)。武器記憶晶片暫時無法編輯。
+
 Experience points
 = 經驗值
 
@@ -3466,6 +3467,7 @@ Ambarino ($)
 
 Amethyst
 = 紫水晶
+
 Crew
 = 團隊
 
@@ -6894,6 +6896,7 @@ Humanity level
 
 Hunter (Julianna) unlocked
 = 已解鎖獵人(Julianna)
+
 # src/game_ui/simple/specs_more.rs
 
 Houses sold
@@ -7462,6 +7465,7 @@ Liquid:
 
 Lit = you have the tool. The number is how many uses it has left (for tools that run out).
 = 亮起 = 已擁有該工具。數字為剩餘使用次數(僅限會用完的工具)。
+
 Continues
 = 續關次數
 
@@ -10445,6 +10449,7 @@ Stack sizes of the party's backpack. Items are shown by their internal resource 
 
 Staebe
 = Staebe
+
 Cooking
 = 烹飪
 
@@ -11816,6 +11821,7 @@ Wildnisleben
 
 Will and the shop
 = 意志與商店
+
 Free points
 = 可用點數
 
@@ -12629,6 +12635,7 @@ Slot 3: equipment
 
 Slot 3: inventory
 = 存檔位 3:背包
+
 Destined One
 = 天命人
 
@@ -15503,6 +15510,7 @@ Will
 
 Window scale
 = 視窗縮放
+
 Exertion
 = 消耗
 
@@ -15640,6 +15648,7 @@ Talus defeated
 
 game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
 = 來自 Wii U 或 Switch 版的 game_data.sav(任何版本)。盧比、心數、耐力、呼呼種子、首領計數以及材料、食物和箭的數量。
+
 Capacity
 = 容量
 
@@ -16371,6 +16380,7 @@ Slot 4: weapon and spirit skills
 
 Slot 4: party
 = 存檔位 4:隊伍
+
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. The checksums are written again.
 = PlayStation存檔(儲存卡、.mcs、.psx或.psv)。選項和已解鎖的結局,以及檔案中每個存檔位的難度、生命值、存檔和繼續次數、射擊統計,以及包含物品和數量的整個背包。總和檢查碼會重新寫入。
 
@@ -16490,6 +16500,7 @@ Slot 11: general
 
 Slot 11: inventory
 = 存檔位11:背包
+
 # src/game_ui/simple/specs_more.rs
 
 roster.xml from Documents\\KillHouseGames\\DoorKickers. The squad's experience and each trooper's experience, kills and mission results. doctrine.xml and unlocked.xml have their own small screens.
@@ -22237,6 +22248,7 @@ events
 
 shine sprites
 = 閃耀星星
+
 # src/game_ui/simple/specs_more.rs
 
 A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
@@ -22856,6 +22868,7 @@ Selected difficulty
 
 Battles entered
 = 進入戰鬥次數
+
 A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options. The save's check bytes are written again.
 = PlayStation存檔(儲存卡、.mcs、.psx或.psv),適用於美版或歐版。持有的方舟、累計獲得的方舟、通關次數、擊敗的敵人、看過的結局、每個已解鎖的陷阱及其使用次數,以及選項。存檔的校驗位元組會重新寫入。
 
@@ -23347,6 +23360,7 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\\LocalLow 下游戲存檔資料夾中的 save_N.dat(存檔中每個房間的副本保持不變)。阿勒忒亞和三十四的等級、經驗、等級點數、生命值、能量和屬性。請先關閉遊戲。
+
 survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
 = Documents\Klei\DoNotStarve\save 中的 survival_1(2、3)(去除並還原 base64 與 zlib,按名稱編輯其中的 Lua 文字)。生命值、飢餓、理智、溫度和天數。請先關閉遊戲。
 
@@ -23379,6 +23393,7 @@ Cheats activated
 
 save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
 = 遊戲 remote\out\save 資料夾中的 save_N.sav(去除並還原 gzip 外殼;只顯示這四個值,檔案其餘部分保持不變)。金錢、等級和生命值。請先關閉遊戲。
+
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = PlayStation存檔(記憶卡、.mcs、.psx 或 .psv),美版或日版。你的金幣、每名角色的HP、屬性和裝備,以及每個物品欄格子:素材、武器、防具和飾品,還有你持有的元素。遊戲的壓縮資料和存檔總和檢查碼會被重新寫入。
 
@@ -23726,6 +23741,7 @@ Victories
 
 Warp places
 = 傳送地點
+
 Career_0.sav from %LOCALAPPDATA%\\Boston\\Saved\\SaveGames (Unreal GVAS). Play time, shifts, and each district's experience and duty stars. Close the game first.
 = %LOCALAPPDATA%\Boston\Saved\SaveGames 中的 Career_0.sav(Unreal GVAS)。遊戲時間、班次,以及每個轄區的經驗和勤務星。請先關閉遊戲。
 
@@ -23752,6 +23768,7 @@ char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every 
 
 Last difficulty
 = 上次難度
+
 Δ Server
 = Δ Server
 
@@ -25195,6 +25212,7 @@ Witch
 
 Xylophone
 = 木琴
+
 # src/game_ui/simple/hardpc_specs.rs (Bug Fables, Planetbase)
 save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, experience, TP, MP, the inventory and storage sizes and play time, and the HP, attack and defense of every party member. Only these values are rewritten; the rest of the save is kept as it was.
 = 遊戲資料夾中的 save0.dat、save1.dat 或 save2.dat（PC 版）。漿果、等級、經驗、TP、MP、背包和倉庫格數、遊戲時間，以及每名隊員的 HP、攻擊和防禦。只重寫這些數值，存檔的其餘部分保持原樣。
@@ -25883,6 +25901,7 @@ Slot 3: characters
 
 Slot 3: key items
 = 存檔位 3：關鍵道具
+
 # src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
 data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
 = LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<帳戶> 中的 data.owsave（純 JSON）。迴圈計數、吃掉的棉花糖、Hornfels 是否已給你發射程式碼，以及前往宇宙之眼的躍遷。飛船日誌條目和訊號在樹狀檢視中。
@@ -25931,6 +25950,7 @@ Puzzle letters
 
 Found
 = 已找到
+
 # Banjo-Tooie screen
 
 Airborne Egg Aiming
@@ -26231,6 +26251,7 @@ Justice for All
 
 Trials and Tribulations
 = Trials and Tribulations
+
 # Donkey Kong 64 screen
 
 Ammo Belt
@@ -29969,6 +29990,7 @@ Tracks inspected
 
 metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
 = AppData\LocalLow\Shiny Shoe\MonsterTrain2 中的 metagameSave.json（純 JSON）。目前遊玩的契約等級、已解鎖的最高契約和劇情進度。氏族等級和已解鎖卡牌在「樹」中。
+
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read); checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢、經驗和天數。Easy Save 3 資料（可讀取該遊戲不寫鍵名直接寫值的特殊寫法）；已在公開存檔上驗證，尚未在遊戲中試過
@@ -29978,6 +30000,7 @@ Operator
 
 Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files beside it are the game's own backups). Your money and experience and the day. Items, stashes and quests stay in the Tree. Close the game first.
 = AppData\LocalLow\TeamSoda\Duckov\Saves 中的 Save_<n>.sav（旁邊的 .bac 是遊戲自帶的備份）。你的金錢、經驗和天數。物品、倉庫和任務在「樹」中。請先關閉遊戲。
+
 # Into the Breach
 Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place; checked on a public profile, not yet tried in the game
 = 遊戲畫面：已解鎖的小隊以及遊戲記錄的累計資料（遊戲局數、擊殺數、已守住的島嶼、容器、總分）。Lua 配置檔案就地編輯；已在公開配置檔案上驗證，尚未在遊戲中試過
@@ -30138,6 +30161,7 @@ Stopped opening {0}.
 
 This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.
 = 此存檔（{0} MB）太大，無法用這臺電腦的可用記憶體以樹形開啟，因此以十六進位顯示。請關閉其他程式後重新開啟，或使用數值搜尋。
+
 # src/app/compare.rs
 
 Filter by name or value
@@ -30242,6 +30266,7 @@ DS medal
 
 Honor medal
 = 榮譽勳章
+
 All types
 = 所有型別
 
@@ -32670,6 +32695,7 @@ Least deaths
 
 Time this run
 = 本次用時
+
 # Axiom Verge screen
 Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
 = 遊戲畫面：死亡次數、已探索的畫面數、摧毀的紅色黏液和磚塊。Steam 存檔的固定金鑰加密會在儲存時解除並重新加密。已在公開存檔上驗證，尚未在遊戲中試過
@@ -32780,6 +32806,7 @@ Droughts (days)
 
 Badtides (days)
 = 惡潮（天）
+
 # Geometry Dash screen
 Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
 = 遊戲畫面：星星、月亮、金幣、法球、鑽石、鑰匙、碎片和遊玩次數。儲存時會去掉並重新加上 XOR、base64 和 gzip 層。修改僅在離線時有效：線上帳號保留自己的數值。已用公開存檔檢查，尚未在遊戲中測試
@@ -33262,6 +33289,7 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名稱>.sav 和自動存檔（UserProfile.sav 和 NGPDataSaveSlot.sav 是另外的檔案）。光彩、信用點、三種精華、情報，以及你擁有的每種試劑的數量。儲存時會重新產生兩層壓縮和存檔的兩個校驗和。英雄等級、友誼和卡牌不會被編輯。請先關閉遊戲。
+
 # Tears of the Kingdom
 progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
 = 來自已解密的 Switch 轉儲或模擬器存檔資料夾(slot_00 至 slot_05)的 progress.sav。盧比、心數、耐力、電池、小馬點數以及材料和箭的數量。不會編輯武器、護甲、食物和關鍵道具。使用修改過的存檔進行線上遊戲可能導致主機被封鎖。
@@ -35660,6 +35688,7 @@ Level progress
 
 Points to spend
 = 可花費的點數
+
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = 解鎖本體食譜書
@@ -36016,6 +36045,7 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = 遊戲畫面：經營模式檔案中每名球員的能力值、年齡、職業年數、球衣號碼、身高和體重，按位置分組（總評只作顯示，由遊戲計算）。檔案按遊戲的寫法解壓並重新壓縮。不讀取合約、球隊和資金。已用公開的經營模式檔案核對，尚未在遊戲中試過
+
 # Atelier Ryza
 Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
 = 請先關閉遊戲。壓縮的存檔會自動解開並重新壓縮；物品品質和配方保持不變。
@@ -36216,6 +36246,7 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = 摔角手
+
 # Super Mario RPG
 Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
 = 請先關閉模擬器。遊戲的校驗和會在儲存時重新計算；此畫面未顯示的內容保持不變。
@@ -36479,6 +36510,7 @@ Halos
 
 Bayonetta
 = Bayonetta
+
 # Grand Theft Auto IV
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥，並顯示主要統計（進度、任務、天數、擊殺）；存檔的校驗和會重寫。已在公開存檔上核對，尚未在遊戲中試過
@@ -36622,6 +36654,7 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = 遊戲畫面（唯讀）：存檔 level-init.dat 中的遊戲版本、劇本和模組（Factorio 2.x）。不做任何編輯。已用公開存檔檢查
+
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36665,6 +36698,7 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 如果名稱或地點顯示為亂碼，請選擇存檔時 Windows 使用的語言。這只會改變文字的顯示方式，不會修改存檔。
+
 # Bloodborne
 A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
 = 已解密的PS4存檔(請先解密)或來自 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 的shadPS4存檔。可編輯血之回響、感悟、等級、六項屬性,以及背包和倉庫中消耗品與素材的數量;生命值和耐力僅顯示。檔案沒有檢查碼。請先關閉遊戲,並且不要把編輯過的存檔放到你用來連線遊玩的PlayStation Network帳號上。
@@ -36730,6 +36764,7 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST(位於saveslot00資料夾),路徑:Documents\My Games\EDF5\SAVE_DATA\<Steam id64>。四項護甲總值。存檔會被解密後重新加密,檢查碼也會為你寫好;檔案的其餘部分保持原樣。請先關閉遊戲。
+
 # Vintage Story
 Saturation
 = 飽食度
@@ -37202,6 +37237,7 @@ Henry
 
 Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：亨利的格羅申以及他攜帶的全部物品（依名稱），彈藥、草藥、食物、藥水和製作材料的數量可編輯。存檔會被解包、就地修改並重新打包，並重新計算其 MD5 校驗。已用公開存檔檢查，尚未在遊戲中測試
+
 # src/game_ui/minecraft.rs
 
 Minecraft player
@@ -38970,3 +39006,124 @@ Misc
 
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = 角色攜帶的每種物品的數量。帶有耐久或其他細節的一組物品（大多數武器和護甲）會顯示但不能更改，鑰匙也一樣。沒有名稱的物品以遊戲的物品編號顯示。
+
+Command block output
+= 指令方塊輸出
+
+Command blocks
+= 指令方塊
+
+Daylight cycle
+= 日夜循環
+
+Entity drops
+= 實體掉落
+
+Fire spreads
+= 火焰蔓延
+
+Immediate respawn
+= 立即重生
+
+Insomnia (phantoms)
+= 失眠（夜魅）
+
+Limited crafting
+= 限制合成
+
+Mob loot
+= 生物戰利品
+
+Mob spawning
+= 生物生成
+
+Block drops
+= 方塊掉落
+
+Weather cycle
+= 天氣循環
+
+Drowning damage
+= 溺水傷害
+
+Fall damage
+= 摔落傷害
+
+Fire damage
+= 火焰傷害
+
+Freeze damage
+= 冰凍傷害
+
+Keep inventory
+= 保留物品欄
+
+Mob griefing
+= 生物破壞
+
+Natural regeneration
+= 自然回復
+
+Projectiles break blocks
+= 投射物破壞方塊
+
+Player vs player
+= 玩家對戰
+
+Recipes unlock
+= 解鎖配方
+
+Respawn blocks explode
+= 重生方塊爆炸
+
+Command feedback
+= 指令回饋
+
+Show coordinates
+= 顯示座標
+
+Show days played
+= 顯示遊玩天數
+
+Death messages
+= 死亡訊息
+
+Show item tags
+= 顯示物品標籤
+
+TNT explodes
+= TNT 爆炸
+
+Spawn X
+= 重生點 X
+
+Spawn Y
+= 重生點 Y
+
+Spawn Z
+= 重生點 Z
+
+Random tick speed
+= 隨機刻速度
+
+Respawn radius
+= 重生半徑
+
+Players sleeping (%)
+= 睡覺玩家比例（%）
+
+Minecraft world
+= Minecraft 世界
+
+Bedrock Edition
+= 基岩版
+
+Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
+= 時間以遊戲刻計算：24,000 刻為一天，0 為日出。開啟作弊後，此世界將永久無法取得成就。
+
+A Bedrock world keeps its players and their inventories in the world's database (the db folder), which isn't opened here. Close the world in the game first. Not yet tried in the game.
+= 基岩版世界把玩家及其物品欄存放在世界資料庫（db 資料夾）中，此處不會開啟。請先在遊戲中關閉該世界。尚未在遊戲中試過。
+
+Minecraft (Bedrock)
+= Minecraft (Bedrock)
+
