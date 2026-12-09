@@ -13,6 +13,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - Start page: when no saves are found, the Your games card no longer repeats the Open a file… button; Search everything suggests short names when nothing is found
 - Find my game's saves: when no game matches, an "ask for this game" link opens a request with the name you typed
 - New game screens: Dragon Age II (money, level, experience, attributes, unspent points, friendship and rivalry, backpack stacks of Hawke and the companions) and GreedFall (gold, experience, attribute levels, skill points and inventory stacks); both checked on public saves, not yet tried in the game
+- Game screens: lists of items and materials are in A to Z order, short lists no longer show a filter box, the "/ 99" limit after a field no longer runs into the next column's names, play time isn't shown twice in a game's header, and long header notes are easier to read
+- In a small window the Find on this screen box moves to its own line instead of being cut off, and Preferences scrolls instead of running off the window
+- "Couldn't open …" now says in your language when the file isn't there or can't be read; Fallout 4 and Skyrim game-time labels, the hex view's "Selected" line and Elden Ring / Dark Souls notes are translated where some words were still English
+- Backup space no longer shows "0 bytes in all: 0 backups of 0 saves" when there are no backups
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10

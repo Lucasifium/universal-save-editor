@@ -38567,3 +38567,30 @@ Vasco
 
 Dragon Age II
 = Dragon Age II
+
+Game year
+= 遊戲內年份
+
+Game month
+= 遊戲內月份
+
+Game day
+= 遊戲內日期
+
+Game hour
+= 遊戲內小時
+
+from
+= 從
+
+value
+= 數值
+
+Selected: 0x{0}
+= 已選: 0x{0}
+
+there is no file there (it may have been moved, renamed or deleted)
+= 那裡沒有檔案（可能已被移動、重新命名或刪除）
+
+this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
+= 本程式無權讀取它（請檢查檔案權限，或關閉正在使用它的遊戲或程式）
