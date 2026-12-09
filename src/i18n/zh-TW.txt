@@ -38901,3 +38901,8 @@ This Terraria world was saved by a version older than 1.4 (file version {0}), so
 
 This save is too big to open whole with the memory free on this computer, so only the player's credits are read and edited; the rest of the file is kept exactly as it is.
 = 此存檔太大，無法用這台電腦的可用記憶體完整開啟，因此只讀取和編輯玩家的信用點；檔案的其餘部分保持原樣。
+
+# src/game_ui/simple/spec_texts.rs
+
+Blade level
+= 刀刃等級
