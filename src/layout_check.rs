@@ -74,7 +74,7 @@ const HEIGHT: f32 = 800.0;
 /// Every hand-written screen (the table-driven ones are `Game::Simple`).
 const HAND: &[Game] = &[
     Game::EldenRing, Game::DarkSouls3, Game::DarkSouls2, Game::DarkSouls1, Game::Sekiro, Game::Terraria, Game::TerrariaWorld, Game::Pokemon,
-    Game::InfiniteFusion, Game::Bethesda, Game::Hades, Game::Stardew, Game::Minecraft, Game::Balatro, Game::BalatroMeta, Game::HollowKnight, Game::SlayTheSpire,
+    Game::InfiniteFusion, Game::Bethesda, Game::Hades, Game::Stardew, Game::Minecraft, Game::MinecraftBedrock, Game::Balatro, Game::BalatroMeta, Game::HollowKnight, Game::SlayTheSpire,
     Game::RpgMaker, Game::Onimusha, Game::Paradox, Game::RimWorld, Game::Subnautica, Game::OxygenNotIncluded, Game::GreenHell, Game::ReSlot,
     Game::Hogwarts, Game::RenPy, Game::MassEffect, Game::Xcom, Game::Xcom2, Game::Civ6, Game::Diablo2, Game::Diablo2Stash, Game::Pathfinder, Game::Ff7,
     Game::Ff7Remake, Game::HogwartsDb, Game::Ff9, Game::DyingLight2, Game::DyingLight, Game::Witcher3, Game::Cyberpunk, Game::Kenshi,
@@ -95,7 +95,7 @@ fn listed(g: Game) -> bool {
     use Game::*;
     match g {
         EldenRing | DarkSouls3 | DarkSouls2 | DarkSouls1 | Sekiro | Terraria | TerrariaWorld | Pokemon | InfiniteFusion | Bethesda | Hades | Stardew
-        | Minecraft | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
+        | Minecraft | MinecraftBedrock | Balatro | BalatroMeta | HollowKnight | SlayTheSpire | RpgMaker | Onimusha | Paradox | RimWorld | Subnautica | OxygenNotIncluded | GreenHell
         | ReSlot | Hogwarts | RenPy | MassEffect | Xcom | Xcom2 | Civ6 | Diablo2 | Diablo2Stash | Pathfinder | Ff7 | Ff7Remake | HogwartsDb | Ff9 | DyingLight2
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
@@ -355,6 +355,10 @@ pub(crate) fn samples() -> Vec<(Vec<u8>, &'static str)> {
 /// Keys a screen looks for before it reads anything else (so a made-up save reaches its panels).
 fn seed(g: Game) -> Value {
     match g {
+        Game::MinecraftBedrock => json!({"LevelName": "My World", "StorageVersion": 10, "GameType": 0, "Difficulty": 2, "commandsEnabled": 0, "Time": 6000,
+            "SpawnX": 0, "SpawnY": 64, "SpawnZ": 0, "randomtickspeed": 1, "spawnradius": 5, "lastOpenedWithVersion": [1, 21, 50, 7, 0],
+            "dodaylightcycle": 1, "doweathercycle": 1, "keepinventory": 0, "mobgriefing": 1, "pvp": 1, "showcoordinates": 0, "falldamage": 1, "firedamage": 1,
+            "domobspawning": 1, "dofiretick": 1, "tntexplodes": 1, "naturalregeneration": 1, "showdeathmessages": 1, "doimmediaterespawn": 0}),
         Game::Ff7 => json!({"Slot 1": {"Location": "Midgar", "Party": {"Cloud": {}, "Barret": {}, "Tifa": {}}}}),
         Game::Ff9 => json!({"Slot 1": {"Gil": 900, "Party": {"Zidane": {}, "Vivi": {}, "Steiner": {}}}}),
         Game::DeathStranding1 => json!({"Facilities": {"Capital Knot City": {}, "Lake Knot City": {}, "Port Knot City": {}}}),

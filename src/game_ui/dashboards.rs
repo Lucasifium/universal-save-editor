@@ -106,7 +106,8 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let t = tabs(ui, "beth_items", &shown);
             let base = join("/Items", &parts[t]);
             let q = super::screens2::filter_box(ui, "beth_items_q", tr("item name"));
-            let rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+            let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+            super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_items_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_it", t), &rows, 90.0, 84.0));
             ui.weak(tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed."));
         });
@@ -115,7 +116,10 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "Game time", |ui| object_columns(ui, cx, "beth_time", "/Game time", |k| k.to_string()));
     }
     if cx.get("/Misc stats").is_some() {
-        panel(ui, "Statistics", |ui| object_columns(ui, cx, "beth_stats", "/Misc stats", |k| k.to_string()));
+        // The game names most statistics in words; a few added later ("NumVampirePerks") are spelled out.
+        panel(ui, "Statistics", |ui| {
+            object_columns(ui, cx, "beth_stats", "/Misc stats", |k| if k.contains(' ') { k.to_string() } else { words(k.strip_prefix("Num").filter(|r| r.starts_with(char::is_uppercase)).unwrap_or(k)) })
+        });
     }
 }
 

@@ -29,6 +29,12 @@ pub const GTASA: Spec = Spec {
         (tx("Minute"), "/Statistics/Minute"), (tx("Minute length (milliseconds)"), "/Statistics/Minute length (milliseconds)"),
         (tx("Times busted"), "/Statistics/Times busted"), (tx("Times wasted"), "/Statistics/Times wasted"), (tx("Times cheated"), "/Statistics/Times cheated"),
     ] },
+    Section { title: tx("Collectibles"), rows: &[
+        (tx("Horseshoes collected"), "/Collectibles/Horseshoes collected"), (tx("Horseshoes in the world"), "/Collectibles/Horseshoes in the world"),
+        (tx("Oysters collected"), "/Collectibles/Oysters collected"), (tx("Oysters in the world"), "/Collectibles/Oysters in the world"),
+        (tx("Snapshots taken"), "/Collectibles/Snapshots taken"), (tx("Snapshots in the world"), "/Collectibles/Snapshots in the world"),
+        (tx("Unique jumps found"), "/Collectibles/Unique jumps found"), (tx("Unique jumps in the world"), "/Collectibles/Unique jumps in the world"),
+    ] },
     Section { title: tx("Options"), rows: &[
         (tx("Infinite sprint"), "/Options/Infinite sprint"), (tx("Fast reload"), "/Options/Fast reload"), (tx("Fireproof"), "/Options/Fireproof"),
         (tx("Drive-by shooting"), "/Options/Drive-by shooting"), (tx("Free release once busted"), "/Options/Free release once busted"),
@@ -39,6 +45,7 @@ pub const GTASA: Spec = Spec {
     lists: &[],
     tables: &[
     Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Ammo"), "/Ammo")], only: &[], names: &[] },
+    Table { title: tx("Garage cars"), path: "/Garage cars", name: &[], cols: &[(tx("Vehicle"), "/Vehicle"), (tx("Primary colour"), "/Primary colour"), (tx("Secondary colour"), "/Secondary colour")], only: &[], names: &[] },
     ],
 };
 

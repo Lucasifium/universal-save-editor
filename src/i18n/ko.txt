@@ -2949,6 +2949,7 @@ Level (up to 300), free skill points and free mastery points. The rest of the ch
 
 Quantity of every weapon, costume, accessory, bullet and material in the inventory, found by scanning for the item codes. Weapon memory chips are not editable yet.
 = 인벤토리에 있는 모든 무기, 의상, 액세서리, 총알, 재료의 수량이며, 아이템 코드를 스캔하여 찾습니다. 무기 메모리 칩은 아직 편집할 수 없습니다.
+
 Experience points
 = 경험치
 
@@ -3468,6 +3469,7 @@ Ambarino ($)
 
 Amethyst
 = 자수정
+
 Crew
 = 승무원
 
@@ -5161,6 +5163,7 @@ Day of the loop
 
 Day time 0 is sunrise, 6000 noon, 13000 night.
 = 하루 시간 0은 일출, 6000은 정오, 13000은 밤입니다.
+
 # src/game_ui/simple/specs_more.rs
 
 Houses sold
@@ -10392,6 +10395,7 @@ Stack sizes of the party's backpack. Items are shown by their internal resource 
 
 Staebe
 = Staebe
+
 Day of the month
 = 일
 
@@ -11753,6 +11757,7 @@ Wildnisleben
 
 Will and the shop
 = Will과 상점
+
 Free points
 = 남은 포인트
 
@@ -12563,6 +12568,7 @@ Slot 3: equipment
 
 Slot 3: inventory
 = 슬롯 3: 인벤토리
+
 Destined One
 = Destined One
 
@@ -15434,6 +15440,7 @@ Will
 
 Window scale
 = 창 배율
+
 Exertion
 = 체력 소모
 
@@ -15571,6 +15578,7 @@ Talus defeated
 
 game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
 = Wii U 또는 Switch 게임의 game_data.sav(모든 버전). 루피, 하트, 스태미나, 코로그 씨앗, 보스 횟수, 재료·음식·화살의 수량.
+
 Capacity
 = 용량
 
@@ -16314,6 +16322,7 @@ Slot 4: weapon and spirit skills
 
 Slot 4: party
 = 슬롯 4: 파티
+
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. The checksums are written again.
 = PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 옵션과 해금된 엔딩, 그리고 파일 내 모든 세이브 슬롯의 난이도, 체력, 저장 및 이어하기 횟수, 사격 통계, 아이템과 수량을 포함한 전체 인벤토리를 편집합니다. 체크섬은 다시 기록됩니다.
 
@@ -16433,6 +16442,7 @@ Slot 11: general
 
 Slot 11: inventory
 = 슬롯 11: 인벤토리
+
 # src/game_ui/simple/specs_more.rs
 
 roster.xml from Documents\\KillHouseGames\\DoorKickers. The squad's experience and each trooper's experience, kills and mission results. doctrine.xml and unlocked.xml have their own small screens.
@@ -22183,6 +22193,7 @@ events
 
 shine sprites
 = 샤인 스프라이트
+
 # src/game_ui/simple/specs_more.rs
 
 A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
@@ -22802,6 +22813,7 @@ Selected difficulty
 
 Battles entered
 = 진입한 전투 수
+
 A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options. The save's check bytes are written again.
 = 미국판 또는 유럽판 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)입니다. 보유한 Ark, 누적 획득 Ark, 클리어 횟수, 처치한 적, 본 엔딩, 해금된 모든 함정과 각 사용 횟수, 옵션을 편집합니다. 세이브의 검사 바이트는 다시 기록됩니다.
 
@@ -23293,6 +23305,7 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = AppData\LocalLow 아래 게임 세이브 폴더의 save_N.dat입니다(세이브에 있는 각 방의 자체 사본은 그대로 둠). Aletheia와 Thirty-Four의 레벨, 경험치, 레벨 포인트, 체력, 에너지, 능력치를 편집합니다. 먼저 게임을 종료하세요.
+
 survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
 = Documents\Klei\DoNotStarve\save의 survival_1(2, 3)입니다(base64와 zlib을 제거했다가 다시 적용하며, 내부의 Lua 텍스트는 이름으로 편집함). 체력, 허기, 정신력, 온도, 일수를 편집합니다. 먼저 게임을 종료하세요.
 
@@ -23325,6 +23338,7 @@ Cheats activated
 
 save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
 = 게임의 remote\out\save 폴더의 save_N.sav입니다(gzip 래퍼를 제거했다가 다시 적용하며, 이 네 가지 값만 표시되고 파일의 나머지는 유지됨). 돈, 레벨, 체력을 편집합니다. 먼저 게임을 종료하세요.
+
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = 미국판 또는 일본판 PlayStation 세이브(메모리 카드, .mcs, .psx, .psv)입니다. 골드, 각 캐릭터의 HP, 능력치, 장비, 그리고 재료, 무기, 방어구, 액세서리, 보유한 원소 등 모든 인벤토리 슬롯을 편집합니다. 게임의 압축 데이터와 세이브 체크섬은 다시 기록됩니다.
 
@@ -23672,6 +23686,7 @@ Victories
 
 Warp places
 = 워프 장소
+
 Career_0.sav from %LOCALAPPDATA%\\Boston\\Saved\\SaveGames (Unreal GVAS). Play time, shifts, and each district's experience and duty stars. Close the game first.
 = %LOCALAPPDATA%\Boston\Saved\SaveGames의 Career_0.sav (Unreal GVAS)입니다. 플레이 시간, 근무 횟수, 각 구역의 경험치와 근무 별을 다룹니다. 먼저 게임을 종료하십시오.
 
@@ -23698,6 +23713,7 @@ char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every 
 
 Last difficulty
 = 마지막 난이도
+
 Δ Server
 = Δ 서버
 
@@ -25141,6 +25157,7 @@ Witch
 
 Xylophone
 = 실로폰
+
 # src/game_ui/simple/hardpc_specs.rs (Bug Fables, Planetbase)
 save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, experience, TP, MP, the inventory and storage sizes and play time, and the HP, attack and defense of every party member. Only these values are rewritten; the rest of the save is kept as it was.
 = 게임 폴더의 save0.dat, save1.dat 또는 save2.dat입니다(PC 버전). 베리, 랭크, 경험치, TP, MP, 인벤토리와 보관함 크기, 플레이 시간, 그리고 파티원 전원의 HP, 공격력, 방어력을 다룹니다. 이 값들만 다시 기록되며 세이브의 나머지는 그대로 유지됩니다.
@@ -25826,6 +25843,7 @@ Slot 3: characters
 
 Slot 3: key items
 = 슬롯 3: 핵심 아이템
+
 # src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
 data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
 = LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<account>의 data.owsave(일반 JSON)입니다. 루프 카운터, 먹은 마시멜로 수, 혼펠스가 발사 코드를 주었는지 여부, 우주의 눈으로의 워프를 다룹니다. 우주선 로그 항목과 신호는 트리에 있습니다.
@@ -25874,6 +25892,7 @@ Puzzle letters
 
 Found
 = 발견함
+
 # Banjo-Tooie screen
 
 Airborne Egg Aiming
@@ -26174,6 +26193,7 @@ Justice for All
 
 Trials and Tribulations
 = Trials and Tribulations
+
 # Donkey Kong 64 screen
 
 Ammo Belt
@@ -27764,8 +27784,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = 게임 화면: 체력, 방어구, 슈트 전력, 종류별 탄약, 각 무기의 탄창을 그 자리에서 변경합니다. 0이라서 게임이 생략한 값(방어구 없음, 빈 탄창)은 설정할 수 없습니다. 게임에서는 아직 시험하지 않았으며 20주년 빌드는 확인하지 않았습니다
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= 게임 화면: 체력, 허기, XP, 게임 모드, 월드 설정, 인벤토리, 엔더 상자(각 아이템의 마법 부여와 손상 포함, level.dat 또는 월드의 플레이어 파일에서). 제작 재료 최대로 버튼은 이미 소지한 주괴, 원석, 보석, 실, 가죽 및 기타 재료를 64개까지 채우며 엔더 진주, 엔더의 눈 및 기타 진행 아이템은 건드리지 않습니다. 이 버튼은 게임에서 아직 시험하지 않았습니다
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries), not yet tried in the game
+= 게임 화면: 체력, 허기, XP, 게임 모드, 월드 설정, 인벤토리, 엔더 상자(각 아이템의 마법 부여와 손상 포함, level.dat 또는 월드의 플레이어 파일에서). 제작 재료 최대로 버튼은 이미 소지한 주괴, 원석, 보석, 실, 가죽 및 기타 재료를 64개까지 채우며 엔더 진주, 엔더의 눈 및 기타 진행 아이템은 건드리지 않습니다. 이 버튼은 게임에서 아직 시험하지 않았습니다. 베드락 에디션도 열립니다: 월드의 level.dat(게임 모드, 난이도, 치트, 게임 규칙)와 내보낸 .mcworld(플레이어가 가진 각 묶음의 개수). 아직 게임에서 확인하지 않았습니다
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = 게임 화면: 체력, 음식, 물, 수면, 다섯 가지 스킬, 일수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -29923,6 +29943,7 @@ Tracks inspected
 
 metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
 = AppData\LocalLow\Shiny Shoe\MonsterTrain2의 metagameSave.json입니다 (일반 JSON). 플레이 중인 서약 레벨, 해제한 가장 높은 서약, 스토리 진행도를 편집합니다. 클랜 레벨과 해제된 카드는 트리에 있습니다.
+
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read); checked on a public save, not yet tried in the game
 = 게임 화면: 돈, 경험치, 날짜. Easy Save 3 데이터입니다 (키 없이 값을 쓰는 게임 고유의 특성도 읽어 들입니다). 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -29932,6 +29953,7 @@ Operator
 
 Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files beside it are the game's own backups). Your money and experience and the day. Items, stashes and quests stay in the Tree. Close the game first.
 = AppData\LocalLow\TeamSoda\Duckov\Saves의 Save_<n>.sav입니다 (옆의 .bac 파일은 게임 자체의 백업입니다). 돈, 경험치, 날짜를 편집합니다. 아이템, 보관함, 퀘스트는 트리에 남아 있습니다. 먼저 게임을 종료하세요.
+
 # Into the Breach
 Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place; checked on a public profile, not yet tried in the game
 = 게임 화면: 해제된 분대와 게임이 집계하는 합계(플레이한 게임, 처치한 적, 확보한 섬, 포드, 총점). Lua 프로필은 제자리에서 편집됩니다. 공개된 프로필로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -30092,6 +30114,7 @@ Stopped opening {0}.
 
 This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.
 = 이 세이브({0}MB)는 이 컴퓨터의 여유 메모리로는 트리로 열기에 너무 커서 헥스로 표시됩니다. 다른 프로그램을 닫고 다시 열거나 값 검색을 사용하세요.
+
 # src/app/compare.rs
 
 Filter by name or value
@@ -30196,6 +30219,7 @@ DS medal
 
 Honor medal
 = 명예 메달
+
 All types
 = 모든 종류
 
@@ -32624,6 +32648,7 @@ Least deaths
 
 Time this run
 = 이번 플레이 시간
+
 # Axiom Verge screen
 Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
 = 게임 화면: 사망 횟수, 탐색한 화면 수, 파괴한 붉은 점액과 벽돌. Steam 세이브의 고정 키 암호화는 저장할 때 풀었다가 다시 적용합니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -32734,6 +32759,7 @@ Droughts (days)
 
 Badtides (days)
 = 배드타이드(일)
+
 # Geometry Dash screen
 Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
 = 게임 화면: 스타, 문, 코인, 오브, 다이아몬드, 열쇠, 샤드, 플레이 횟수. XOR, base64, gzip 계층은 저장할 때 풀었다가 다시 씌웁니다. 편집은 오프라인에서만 유효하며 온라인 계정은 자체 수치를 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
@@ -33216,6 +33242,7 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames의 ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav와 NGPDataSaveSlot.sav는 별도). 글로스, 크레딧, 세 가지 에센스, 정보, 가진 모든 시약의 개수. 저장할 때 두 압축 층과 세이브의 두 체크섬을 다시 만듭니다. 영웅 레벨, 우정, 카드는 편집하지 않습니다. 먼저 게임을 종료하세요.
+
 # Tears of the Kingdom
 progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
 = 복호화된 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살의 수량. 무기, 방어구, 음식, 핵심 아이템은 편집하지 않습니다. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
@@ -35614,6 +35641,7 @@ Level progress
 
 Points to spend
 = 사용할 포인트
+
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = 본편 요리책 해금
@@ -35970,6 +35998,7 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = 게임 화면: 프랜차이즈 파일에 있는 모든 선수의 능력치, 나이, 프로 연차, 등번호, 키, 몸무게를 포지션 그룹별로 표시(종합은 표시만 되며 게임이 계산합니다). 파일은 게임이 쓰는 방식대로 풀고 다시 압축합니다. 계약, 팀, 자금은 읽지 않습니다. 공개된 프랜차이즈 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
 # Atelier Ryza
 Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
 = 먼저 게임을 종료하십시오. 압축된 세이브는 자동으로 풀고 다시 압축합니다. 아이템 품질과 레시피는 건드리지 않습니다.
@@ -36170,6 +36199,7 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = 레슬러
+
 # Super Mario RPG
 Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
 = 먼저 에뮬레이터를 닫으세요. 게임의 체크섬은 저장할 때 다시 계산되며, 이 화면에 표시되지 않는 부분은 그대로 유지됩니다.
@@ -36433,6 +36463,7 @@ Halos
 
 Bayonetta
 = Bayonetta
+
 # Grand Theft Auto IV
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
@@ -36576,6 +36607,7 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = 게임 화면(읽기 전용): 세이브의 level-init.dat에 있는 게임 버전, 시나리오, 모드(Factorio 2.x). 아무것도 편집하지 않습니다. 공개 세이브로 확인했습니다
+
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36619,6 +36651,7 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = 이름이나 위치의 글자가 깨져 보이면 저장할 때의 Windows 언어를 선택하세요. 표시만 바뀌며 세이브 파일은 변경되지 않습니다.
+
 # Bloodborne
 A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
 = 복호화된 PS4 세이브(먼저 복호화하세요) 또는 shadPS4\user\savedata\1\<CUSA id>\SPRJ0005 의 shadPS4 세이브. 혈의 유산, 통찰, 레벨, 여섯 가지 능력치, 소지품과 보관함에 있는 소모품과 재료의 수량을 편집합니다. 체력과 스태미나는 표시만 됩니다. 파일에 체크섬이 없습니다. 먼저 게임을 닫고, 온라인으로 플레이하는 PlayStation Network 프로필에 편집한 세이브를 넣지 마세요.
@@ -36684,6 +36717,7 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST(saveslot00 폴더) 위치: Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. 네 가지 방어력 합계. 세이브는 복호화한 뒤 다시 암호화되고 체크섬도 기록됩니다. 파일의 나머지는 그대로 유지됩니다. 먼저 게임을 닫으세요.
+
 # Vintage Story
 Saturation
 = 포만감
@@ -37156,6 +37190,7 @@ Henry
 
 Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = 게임 화면: 헨리의 그로셴과 지닌 모든 물건을 이름으로 보여 주며, 탄약, 약초, 음식, 물약, 제작 재료의 개수를 편집할 수 있습니다. 세이브는 풀어서 제자리에서 변경한 뒤 다시 묶고, MD5 검사 값도 다시 만듭니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
 # src/game_ui/minecraft.rs
 
 Minecraft player
@@ -38893,3 +38928,133 @@ Misc
 
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = 캐릭터가 가진 각 아이템의 수량입니다. 상태나 다른 세부 정보가 붙은 묶음(대부분의 무기와 방어구)은 표시되지만 바꿀 수 없으며, 열쇠도 마찬가지입니다. 이름이 없는 아이템은 게임의 아이템 번호로 표시됩니다.
+
+Command block output
+= 명령 블록 출력
+
+Command blocks
+= 명령 블록
+
+Daylight cycle
+= 낮과 밤 주기
+
+Entity drops
+= 개체 드롭
+
+Fire spreads
+= 불 번짐
+
+Immediate respawn
+= 즉시 리스폰
+
+Insomnia (phantoms)
+= 불면증(팬텀)
+
+Limited crafting
+= 제작 제한
+
+Mob loot
+= 몹 전리품
+
+Mob spawning
+= 몹 스폰
+
+Block drops
+= 블록 드롭
+
+Weather cycle
+= 날씨 주기
+
+Drowning damage
+= 익사 피해
+
+Fall damage
+= 낙하 피해
+
+Fire damage
+= 화염 피해
+
+Freeze damage
+= 동결 피해
+
+Keep inventory
+= 인벤토리 유지
+
+Mob griefing
+= 몹 그리핑
+
+Natural regeneration
+= 자연 회복
+
+Projectiles break blocks
+= 발사체가 블록 파괴
+
+Player vs player
+= 플레이어 간 전투
+
+Recipes unlock
+= 레시피 잠금 해제
+
+Respawn blocks explode
+= 리스폰 블록 폭발
+
+Command feedback
+= 명령 피드백
+
+Show coordinates
+= 좌표 표시
+
+Show days played
+= 플레이한 날 수 표시
+
+Death messages
+= 사망 메시지
+
+Show item tags
+= 아이템 태그 표시
+
+TNT explodes
+= TNT 폭발
+
+Spawn X
+= 스폰 X
+
+Spawn Y
+= 스폰 Y
+
+Spawn Z
+= 스폰 Z
+
+Random tick speed
+= 무작위 틱 속도
+
+Respawn radius
+= 리스폰 반경
+
+Players sleeping (%)
+= 잠자는 플레이어(%)
+
+Minecraft world
+= Minecraft 월드
+
+Bedrock Edition
+= 베드락 에디션
+
+Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
+= 시간은 게임 틱을 셉니다. 24,000틱이 하루이고 0은 해돋이입니다. 치트를 켜면 이 월드에서는 도전 과제를 영영 달성할 수 없습니다.
+
+A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game.
+= 베드락 월드는 플레이어와 인벤토리를 월드 데이터베이스(db 폴더)에 저장합니다. 플레이어의 아이템 묶음을 바꾸려면 월드를 .mcworld로 내보내고 그 파일을 여세요. 먼저 게임에서 월드를 닫으세요. 아직 게임에서 확인하지 않았습니다.
+
+Minecraft (Bedrock)
+= Minecraft (Bedrock)
+
+World's game mode
+= 월드의 게임 모드
+
+{0} (slot {1})
+= {0}(슬롯 {1})
+
+Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
+= 각 묶음의 개수만 바꿀 수 있으며, 빈 슬롯은 그대로 비어 있습니다. 대부분의 묶음은 64개까지, 일부(달걀, 눈덩이, 엔더 진주, 표지판)는 16개, 도구와 갑옷은 1개입니다. 저장하면 .mcworld 안의 월드 데이터베이스가 다시 쓰입니다. 수정한 .mcworld를 게임으로 가져오세요. 아직 게임에서 확인하지 않았습니다.
+

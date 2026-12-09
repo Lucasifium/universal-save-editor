@@ -377,3 +377,19 @@ fn balatro_profile_opens_edits_and_saves_back_as_a_jkr() {
     assert_eq!(super::super::detect(&kind, &root), Some(super::super::Game::BalatroMeta));
     assert_eq!(screen_name(&kind, &root), None, "not a table-driven screen");
 }
+
+/// Every part a reader adds to a save shows on its screen: a part only in the Advanced tab is easy
+/// to miss (the San Andreas collectibles were once read but not shown).
+#[test]
+fn san_andreas_screen_shows_every_part_of_the_save() {
+    let d = decode_with(&crate::fmt::gtasa::tests::sample(), &Options::for_path(Path::new("GTASAsf1.b")));
+    let Content::Tree(t) = d.content else { panic!("not read") };
+    let root = t.view;
+    let spec = &super::hardpc_specs::GTASA;
+    let shown: Vec<&str> = spec.sections.iter().flat_map(|s| s.rows.iter().map(|(_, p)| *p)).chain(spec.tables.iter().map(|t| t.path)).collect();
+    for key in root.as_object().expect("an object").keys() {
+        let at = format!("/{key}");
+        assert!(shown.iter().any(|p| *p == at || p.starts_with(&format!("{at}/"))), "{key} is not on the screen");
+    }
+    assert!(spec.tables.iter().any(|t| t.path == "/Garage cars"), "garage cars have their table");
+}

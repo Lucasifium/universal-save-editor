@@ -138,6 +138,7 @@ pub enum Game {
     Hades,
     Stardew,
     Minecraft,
+    MinecraftBedrock,
     Balatro,
     BalatroMeta,
     HollowKnight,
@@ -250,6 +251,7 @@ impl Game {
             Game::InfiniteFusion => "Pok\u{00E9}mon Infinite Fusion",
             Game::Stardew => "Stardew Valley",
             Game::Minecraft => "Minecraft",
+            Game::MinecraftBedrock => "Minecraft (Bedrock)",
             Game::Balatro | Game::BalatroMeta => "Balatro",
             Game::Silksong => "Hollow Knight: Silksong",
             Game::HollowKnight => "Hollow Knight",
@@ -382,6 +384,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/GameState/Resources") => Game::Hades,
         _ if has("/SaveGame/player/farmName") => Game::Stardew,
         _ if has("/Data/Player/Inventory") || minecraft::is_player_file(root) || minecraft::is_world_only(root) => Game::Minecraft,
+        _ if minecraft::is_bedrock_world(root) || minecraft::is_bedrock_player(root) => Game::MinecraftBedrock,
         _ if has("/GAME/dollars") && has("/cardAreas") => Game::Balatro,
         "Lua table" if has("/unlocked") && has("/discovered") && has("/alerted") => Game::BalatroMeta,
         _ if indie::is_silksong(root) => Game::Silksong,
@@ -804,6 +807,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::Hades => dashboards::hades(ui, cx),
         Game::Stardew => dashboards::stardew(ui, cx),
         Game::Minecraft => minecraft::show(ui, cx),
+        Game::MinecraftBedrock => minecraft::show_bedrock(ui, cx),
         Game::Balatro => dashboards::balatro(ui, cx),
         Game::BalatroMeta => dashboards::balatro_meta(ui, cx),
         Game::HollowKnight => dashboards::hollow_knight(ui, cx),
@@ -1778,9 +1782,49 @@ pub fn select(ui: &Ui, id: &str, i: Option<usize>) {
     });
 }
 
+/// More names than this go in a drop-down instead of a row of tabs.
+const MANY_TABS: usize = 12;
+
 /// A row of tabs; returns the chosen index (remembered under `id`).
 pub fn tabs(ui: &mut Ui, id: &str, names: &[String]) -> usize {
     let mut cur = selection(ui, id).unwrap_or(0).min(names.len().saturating_sub(1));
+    // Dozens of names (a Sims 4 save's households) would wrap into a wall of tabs that pushes
+    // the page out of sight: they become one drop-down with a search box instead.
+    if names.len() > MANY_TABS {
+        ui.horizontal(|ui| {
+            let q_id = egui::Id::new(("tabs_find", id));
+            let pop = ui.make_persistent_id(("tabs_pick", id));
+            // A plain ComboBox closes on any click, the search box's too: this pop-up stays open
+            // until a name is picked or the click lands outside it.
+            let head = ui.add(egui::Button::new(format!("{}  \u{23F7}", tr_any(&names[cur]))).min_size(egui::vec2(280.0, 0.0)));
+            if head.clicked() {
+                ui.memory_mut(|m| m.toggle_popup(pop));
+                ui.data_mut(|d| d.insert_temp(pop, true));
+            }
+            egui::popup_below_widget(ui, pop, &head, egui::PopupCloseBehavior::CloseOnClickOutside, |ui| {
+                ui.set_min_width(280.0);
+                let mut q: String = ui.data(|d| d.get_temp(q_id)).unwrap_or_default();
+                let find = ui.add(egui::TextEdit::singleline(&mut q).id(q_id).hint_text(tr("Find\u{2026}")).desired_width(260.0));
+                // Typing can start at once: the box takes focus as the list opens.
+                if ui.data_mut(|d| d.remove_temp::<bool>(pop)).unwrap_or(false) {
+                    find.request_focus();
+                }
+                let ql = q.to_lowercase();
+                egui::ScrollArea::vertical().max_height(360.0).auto_shrink([true, true]).show(ui, |ui| {
+                    for (i, n) in names.iter().enumerate().filter(|(_, n)| ql.is_empty() || tr_any(n).to_lowercase().contains(&ql)) {
+                        if ui.selectable_label(cur == i, tr_any(n)).clicked() {
+                            cur = i;
+                            ui.memory_mut(|m| m.close_popup());
+                        }
+                    }
+                });
+                ui.data_mut(|d| d.insert_temp(q_id, q));
+            });
+            ui.weak(trf("{0} of {1}", &[&(cur + 1), &names.len()]));
+        });
+        select(ui, id, Some(cur));
+        return cur;
+    }
     ui.horizontal_wrapped(|ui| {
         for (i, n) in names.iter().enumerate() {
             if ui.selectable_label(cur == i, tr_any(n)).clicked() {
@@ -1906,7 +1950,8 @@ mod tests {
         assert_eq!(detect(crate::fmt::sii::KIND, &json!({})), Some(Game::TruckSim));
         assert_eq!(detect(crate::fmt::mgsv::KIND, &json!({})), Some(Game::Mgsv));
         assert_eq!(detect(crate::fmt::totalwar::KIND, &json!({})), Some(Game::TotalWar));
-        assert_eq!(detect("XML", &json!({"savegame": {"info": {"player": {"@money": 1}, "game": {"@build": 1}}, "factions": {}}})), Some(Game::X4));
+        assert_eq!(detect("XML", &json!({"savegame": {"info": {"player": {"@money": 1}, "game": {"@build": 1, "@id": "X4"}}, "factions": {}}})), Some(Game::X4));
+        assert_ne!(detect("XML", &json!({"savegame": {"info": {"player": {"@money": 1}, "game": {"@build": 1}}, "factions": {}}})), Some(Game::X4));
         assert_eq!(detect("Fallout 2 save", &json!({"Save": {}})), Some(Game::Fallout12));
         assert_eq!(detect("Deus Ex map save", &json!({})), Some(Game::DeusEx));
         assert_eq!(detect(crate::fmt::infinity::KIND, &json!({})), Some(Game::Infinity));
@@ -1961,6 +2006,70 @@ mod tests {
         assert_eq!(shown.len(), 1, "the screen registered its action");
         assert!(run(&ctx, Some("Max gold")), "a click on the strip reaches the screen's button");
         assert!(!run(&ctx, None), "and is reported once");
+    }
+
+    #[test]
+    fn item_lists_read_a_to_z_with_numbered_items_last() {
+        let mut rows: Vec<(String, String)> = ["Void Salts", "0001F4A2", "bone Meal", "Arrow 10", "10mm pistol", "Arrow 9"].iter().map(|n| (n.to_string(), String::new())).collect();
+        sort_by_name(&mut rows);
+        let names: Vec<&str> = rows.iter().map(|(n, _)| n.as_str()).collect();
+        assert_eq!(names, ["10mm pistol", "Arrow 9", "Arrow 10", "bone Meal", "Void Salts", "0001F4A2"]);
+    }
+
+    /// Two hundred households must not wrap into a wall of tabs over the page (as a Sims 4 save's did).
+    #[test]
+    fn many_tabs_take_one_line() {
+        let ctx = egui::Context::default();
+        crate::theme::install_fonts(&ctx);
+        let names: Vec<String> = (0..200).map(|i| format!("Household {i}")).collect();
+        let mut h = 0.0;
+        let _ = ctx.run(egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(800.0, 600.0))), ..Default::default() }, |ctx| {
+            egui::CentralPanel::default().show(ctx, |ui| {
+                let top = ui.cursor().top();
+                tabs(ui, "many", &names);
+                h = ui.cursor().top() - top;
+            });
+        });
+        assert!(h < 40.0, "the tabs took {h} points of height");
+    }
+
+    /// The drop-down's search box must take a click and typing without the list closing, and
+    /// picking a found name must select it.
+    #[test]
+    fn many_tabs_search_keeps_the_list_open() {
+        let ctx = egui::Context::default();
+        crate::theme::install_fonts(&ctx);
+        let names: Vec<String> = (0..200).map(|i| format!("Household {i}")).collect();
+        let screen = Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(800.0, 600.0)));
+        let click = |p: egui::Pos2| {
+            vec![
+                egui::Event::PointerMoved(p),
+                egui::Event::PointerButton { pos: p, button: egui::PointerButton::Primary, pressed: true, modifiers: Default::default() },
+                egui::Event::PointerButton { pos: p, button: egui::PointerButton::Primary, pressed: false, modifiers: Default::default() },
+            ]
+        };
+        let mut picked = 0;
+        let mut frame = |events: Vec<egui::Event>| {
+            let mut found = None;
+            let _ = ctx.run(egui::RawInput { screen_rect: screen, events, ..Default::default() }, |ctx| {
+                egui::CentralPanel::default().show(ctx, |ui| picked = tabs(ui, "search", &names));
+                found = Some(ctx.memory(|m| m.any_popup_open()));
+            });
+            found.unwrap_or(false)
+        };
+        frame(vec![]);
+        let head = egui::pos2(60.0, 18.0);
+        frame(click(head));
+        assert!(frame(vec![]), "the list did not open");
+        let field = ctx.memory(|m| m.focused()).and_then(|f| ctx.read_response(f)).map(|r| r.rect.center());
+        let field = field.expect("the search box did not take focus");
+        assert!(frame(click(field)), "clicking the search box closed the list");
+        assert!(frame(vec![egui::Event::Text("ld 17".into())]), "typing closed the list");
+        // Only "Household 17" matches "ld 17" now, so it is the first row under the search box.
+        let row = egui::pos2(field.x, field.y + 26.0);
+        frame(click(row));
+        assert!(!frame(vec![]), "picking a name left the list open");
+        assert_eq!(picked, 17);
     }
 
     #[test]
@@ -2019,6 +2128,16 @@ fn attribute_label_width(ui: &Ui, group: egui::Id, name: &str, box_w: f32) -> f3
     // than pushing the box and its −/+ past the edge.
     let room = (ui.available_width() - box_w - 84.0 - 2.0 * ui.spacing().item_spacing.x).max(60.0);
     BASE.max(last).max(text_w).min(room)
+}
+
+/// Rows of an item list in A to Z order, as the other item lists are; items known only by their
+/// number (no name in the game's data) come last.
+pub(super) fn sort_by_name(rows: &mut [(String, String)]) {
+    // Unnamed items show as their bare number (hex form ids such as 0001F4A2); a name that only
+    // starts with a digit ("10mm pistol") sorts with the other names.
+    let numbered = |k: &str| k.starts_with(|c: char| c.is_ascii_digit()) && k.chars().all(|c| c.is_ascii_hexdigit());
+    // By the name as shown, which may be translated (Fallout's item names are).
+    rows.sort_by(|(a, _), (b, _)| numbered(a).cmp(&numbered(b)).then_with(|| simple::natural_cmp(tr_any(a), tr_any(b))));
 }
 
 /// Item rows (name, then its editor of `width`; `extra` is room for buttons beside it) in as many

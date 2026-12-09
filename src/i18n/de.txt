@@ -2949,6 +2949,7 @@ Level (up to 300), free skill points and free mastery points. The rest of the ch
 
 Quantity of every weapon, costume, accessory, bullet and material in the inventory, found by scanning for the item codes. Weapon memory chips are not editable yet.
 = Menge jeder Waffe, jedes Kostüms, Accessoires, Geschosses und Materials im Inventar, gefunden durch Suche nach den Gegenstandscodes. Waffen-Speicherchips sind noch nicht bearbeitbar.
+
 Experience points
 = Erfahrungspunkte
 
@@ -3468,6 +3469,7 @@ Ambarino ($)
 
 Amethyst
 = Amethyst
+
 Crew
 = Crew
 
@@ -5161,6 +5163,7 @@ Day of the loop
 
 Day time 0 is sunrise, 6000 noon, 13000 night.
 = Tageszeit 0 ist Sonnenaufgang, 6000 Mittag, 13000 Nacht.
+
 # src/game_ui/simple/specs_more.rs
 
 Houses sold
@@ -10395,6 +10398,7 @@ Stack sizes of the party's backpack. Items are shown by their internal resource 
 
 Staebe
 = Staebe
+
 Day of the month
 = Tag des Monats
 
@@ -11756,6 +11760,7 @@ Wildnisleben
 
 Will and the shop
 = Wille und der Laden
+
 Free points
 = Freie Punkte
 
@@ -12569,6 +12574,7 @@ Slot 3: equipment
 
 Slot 3: inventory
 = Spielstand 3: Inventar
+
 Destined One
 = Der Auserwählte
 
@@ -15440,6 +15446,7 @@ Will
 
 Window scale
 = Fensterskalierung
+
 Exertion
 = Anstrengung
 
@@ -15577,6 +15584,7 @@ Talus defeated
 
 game_data.sav from the Wii U or Switch game (any version). Rupees, hearts, stamina, Korok seeds, boss counters and the amounts of materials, food and arrows.
 = game_data.sav aus dem Wii-U- oder Switch-Spiel (jede Version). Rubine, Herzen, Ausdauer, Kolog-Samen, Bosszähler und die Mengen an Materialien, Essen und Pfeilen.
+
 Capacity
 = Kapazität
 
@@ -16320,6 +16328,7 @@ Slot 4: weapon and spirit skills
 
 Slot 4: party
 = Slot 4: Gruppe
+
 A PlayStation save (memory card, .mcs, .psx or .psv). The options and unlocked endings, and for every save slot in the file the difficulty, health, save and continue counts, shooting statistics and the whole inventory with item and quantity. The checksums are written again.
 = Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv). Die Optionen und freigeschalteten Enden sowie für jeden Speicherplatz der Datei Schwierigkeit, Gesundheit, Speicher- und Fortsetzungszähler, Schussstatistik und das ganze Inventar mit Gegenstand und Anzahl. Die Prüfsummen werden neu geschrieben.
 
@@ -16439,6 +16448,7 @@ Slot 11: general
 
 Slot 11: inventory
 = Spielstand 11: Inventar
+
 # src/game_ui/simple/specs_more.rs
 
 roster.xml from Documents\\KillHouseGames\\DoorKickers. The squad's experience and each trooper's experience, kills and mission results. doctrine.xml and unlocked.xml have their own small screens.
@@ -22189,6 +22199,7 @@ events
 
 shine sprites
 = Shine Sprites
+
 # src/game_ui/simple/specs_more.rs
 
 A .sav from Documents\\NeocoreGames\\KA_KT\\Users\\<Steam id>\\Save (the container is opened and packed again). Gold, relic dust, soul, spire shards and every hero's level, experience and skill points. Close the game before editing.
@@ -22808,6 +22819,7 @@ Selected difficulty
 
 Battles entered
 = Betretene Kämpfe
+
 A PlayStation save (memory card, .mcs, .psx or .psv) of the USA or European release. The Ark you hold, the total Ark earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options. The save's check bytes are written again.
 = Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv) der US- oder europäischen Version. Die Ark, die du besitzt, die insgesamt verdiente Ark, Anzahl der Durchspiele, besiegte Gegner, gesehene Enden, jede freigeschaltete Falle und wie oft sie benutzt wurde sowie die Optionen. Die Prüfbytes des Spielstands werden neu geschrieben.
 
@@ -23299,6 +23311,7 @@ Watcher
 
 save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first.
 = save_N.dat aus dem Speicherordner des Spiels unter AppData\\LocalLow (die eigene Kopie jedes Raums bleibt unverändert). Stufe, Erfahrung, Stufenpunkte, Gesundheit, Energie und die Attribute von Aletheia und Thirty-Four. Schließen Sie zuerst das Spiel.
+
 survival_1 (2, 3) from Documents\\Klei\\DoNotStarve\\save (base64 and zlib are removed and put back; the Lua text inside is edited by name). Health, hunger, sanity, temperature and the day count. Close the game first.
 = survival_1 (2, 3) aus Documents\Klei\DoNotStarve\save (Base64 und zlib werden entfernt und wieder angewendet; der Lua-Text darin wird nach Namen bearbeitet). Gesundheit, Hunger, Verstand, Temperatur und Tageszähler. Zuerst das Spiel schließen.
 
@@ -23331,6 +23344,7 @@ Cheats activated
 
 save_N.sav from the game's remote\\out\\save folder (the gzip wrapper is removed and put back; only these four values are shown and the rest of the file is kept). Money, level and health. Close the game first.
 = save_N.sav aus dem Ordner remote\out\save des Spiels (die gzip-Hülle wird entfernt und wieder angewendet; nur diese vier Werte werden gezeigt, der Rest der Datei bleibt erhalten). Geld, Level und Gesundheit. Zuerst das Spiel schließen.
+
 A PlayStation save (memory card, .mcs, .psx or .psv), USA or Japanese. Your gold, each character's HP and stats and equipment, and every inventory slot: materials, weapons, armor and accessories, and the elements you hold. The game's packed data and the save's checksum are written again.
 = Ein PlayStation-Spielstand (Memory Card, .mcs, .psx oder .psv), USA oder Japan. Dein Gold, HP, Werte und Ausrüstung jedes Charakters sowie jeder Inventarplatz: Materialien, Waffen, Rüstungen und Accessoires, dazu die Elemente, die du besitzt. Die gepackten Spieldaten und die Prüfsumme des Spielstands werden neu geschrieben.
 
@@ -23678,6 +23692,7 @@ Victories
 
 Warp places
 = Warp-Orte
+
 Career_0.sav from %LOCALAPPDATA%\\Boston\\Saved\\SaveGames (Unreal GVAS). Play time, shifts, and each district's experience and duty stars. Close the game first.
 = Career_0.sav aus %LOCALAPPDATA%\Boston\Saved\SaveGames (Unreal GVAS). Spielzeit, Schichten sowie Erfahrung und Dienststerne jedes Bezirks. Zuerst das Spiel schließen.
 
@@ -23704,6 +23719,7 @@ char.sav from %LOCALAPPDATA%\\Endeavor\\Saved\\SaveGames (the game writes every 
 
 Last difficulty
 = Zuletzt gespielter Schwierigkeitsgrad
+
 Δ Server
 = Δ Server
 
@@ -25147,6 +25163,7 @@ Witch
 
 Xylophone
 = Xylophon
+
 # src/game_ui/simple/hardpc_specs.rs (Bug Fables, Planetbase)
 save0.dat, save1.dat or save2.dat in the game's folder (the PC release). Berries, rank, experience, TP, MP, the inventory and storage sizes and play time, and the HP, attack and defense of every party member. Only these values are rewritten; the rest of the save is kept as it was.
 = save0.dat, save1.dat oder save2.dat im Spielordner (PC-Version). Beeren, Rang, Erfahrung, TP, MP, Inventar- und Lagergröße, Spielzeit sowie KP, Angriff und Verteidigung jedes Gruppenmitglieds. Nur diese Werte werden neu geschrieben; der Rest des Spielstands bleibt unverändert.
@@ -25832,6 +25849,7 @@ Slot 3: characters
 
 Slot 3: key items
 = Spielstand 3: Schlüsselgegenstände
+
 # src/game_ui/simple/hardpc_specs.rs (Outer Wilds, Hotline Miami)
 data.owsave in LocalLow\\Mobius Digital\\Outer Wilds\\SteamSaves\\<account> (plain JSON). The loop counters, marshmallows eaten, whether Hornfels has given you the launch codes, and the Eye of the Universe warp. Ship log entries and signals are in the Tree.
 = data.owsave in LocalLow\Mobius Digital\Outer Wilds\SteamSaves\<Konto> (reines JSON). Die Zeitschleifen-Zähler, gegessene Marshmallows, ob Hornfels dir die Startcodes gegeben hat, und der Warp zum Auge des Universums. Schiffslog-Einträge und Signale stehen im Baum.
@@ -25880,6 +25898,7 @@ Puzzle letters
 
 Found
 = Gefunden
+
 # Banjo-Tooie screen
 
 Airborne Egg Aiming
@@ -26180,6 +26199,7 @@ Justice for All
 
 Trials and Tribulations
 = Trials and Tribulations
+
 # Donkey Kong 64 screen
 
 Ammo Belt
@@ -27770,8 +27790,8 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. Not yet tried in the game; the 20th-anniversary build hasn't been checked
 = Spielansicht: Gesundheit, Rüstung, Anzugenergie, Munition nach Typ und die Magazine jeder Waffe, direkt geändert. Werte, die das Spiel weggelassen hat, weil sie null sind (keine Rüstung, ein leeres Magazin), lassen sich nicht setzen. Noch nicht im Spiel getestet; die 20-Jahre-Jubiläumsversion wurde nicht geprüft
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet
-= Spielansicht: Gesundheit, Nahrung, XP, Spielmodus, Welteinstellungen, Inventar und Endertruhe mit den Verzauberungen und dem Schaden jedes Gegenstands, aus level.dat oder den Spielerdateien einer Welt, mit einer Schaltfläche Max. Herstellungsmaterialien, die die bereits getragenen Barren, rohen Erze, Edelsteine, Fäden, Leder und anderen Materialien auf 64 füllt und Enderperlen, Endauges und andere Fortschrittsgegenstände unberührt lässt. Die Schaltfläche wurde noch nicht im Spiel getestet
+Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. The button hasn't been tried in the game yet. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries), not yet tried in the game
+= Spielansicht: Gesundheit, Nahrung, XP, Spielmodus, Welteinstellungen, Inventar und Endertruhe mit den Verzauberungen und dem Schaden jedes Gegenstands, aus level.dat oder den Spielerdateien einer Welt, mit einer Schaltfläche Max. Herstellungsmaterialien, die die bereits getragenen Barren, rohen Erze, Edelsteine, Fäden, Leder und anderen Materialien auf 64 füllt und Enderperlen, Endauges und andere Fortschrittsgegenstände unberührt lässt. Die Schaltfläche wurde noch nicht im Spiel getestet. Die Bedrock Edition lässt sich ebenfalls öffnen: die level.dat einer Welt (Spielmodus, Schwierigkeit, Cheats, Spielregeln) und eine exportierte .mcworld (die Anzahl jedes Stapels, den der Spieler trägt), noch nicht im Spiel ausprobiert
 
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save, not yet tried in the game
 = Spielansicht: Gesundheit, Nahrung, Wasser, Schlaf, die fünf Fertigkeiten und der Tageszähler. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -29929,6 +29949,7 @@ Tracks inspected
 
 metagameSave.json from AppData\\LocalLow\\Shiny Shoe\\MonsterTrain2 (plain JSON). The Covenant level you play at and the highest you have unlocked, and the story progress. Clan levels and unlocked cards are in the Tree.
 = metagameSave.json aus AppData\LocalLow\Shiny Shoe\MonsterTrain2 (reines JSON). Die gespielte Bund-Stufe, die höchste freigeschaltete und der Story-Fortschritt. Clanstufen und freigeschaltete Karten stehen im Baum.
+
 # Escape from Duckov
 Game screen: money, experience and the day. Easy Save 3 data (the game's own quirk of writing a value without its key is read); checked on a public save, not yet tried in the game
 = Spielbildschirm: Geld, Erfahrung und der Tag. Easy-Save-3-Daten (die Eigenheit des Spiels, einen Wert ohne Schlüssel zu schreiben, wird gelesen); an einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -29938,6 +29959,7 @@ Operator
 
 Save_<n>.sav from AppData\\LocalLow\\TeamSoda\\Duckov\\Saves (the .bac files beside it are the game's own backups). Your money and experience and the day. Items, stashes and quests stay in the Tree. Close the game first.
 = Save_<n>.sav aus AppData\LocalLow\TeamSoda\Duckov\Saves (die .bac-Dateien daneben sind die Sicherungen des Spiels). Dein Geld, Erfahrung und der Tag. Gegenstände, Lager und Aufträge stehen im Baum. Spiel vorher schließen.
+
 # Into the Breach
 Game screen: which squads are unlocked and the totals the game keeps (games played, enemies killed, islands secured, pods, total score). The Lua profile is edited in place; checked on a public profile, not yet tried in the game
 = Spielbildschirm: welche Trupps freigeschaltet sind und die vom Spiel geführten Summen (gespielte Spiele, besiegte Gegner, gesicherte Inseln, Kapseln, Gesamtpunktzahl). Das Lua-Profil wird an Ort und Stelle bearbeitet; an einem öffentlichen Profil geprüft, noch nicht im Spiel getestet
@@ -30098,6 +30120,7 @@ Stopped opening {0}.
 
 This save ({0} MB) is too big to open as a tree with the memory free on this computer, so it is shown as hex. Close other programs and open it again, or use Value search.
 = Dieser Spielstand ({0} MB) ist zu groß, um ihn mit dem freien Arbeitsspeicher dieses Computers als Baum zu öffnen, deshalb wird er als Hex angezeigt. Schließe andere Programme und öffne ihn erneut, oder nutze die Wertsuche.
+
 # src/app/compare.rs
 
 Filter by name or value
@@ -30202,6 +30225,7 @@ DS medal
 
 Honor medal
 = Ehrenmedaille
+
 All types
 = Alle Typen
 
@@ -32623,6 +32647,7 @@ Least deaths
 
 Time this run
 = Zeit in diesem Durchgang
+
 # Axiom Verge screen
 Game screen: deaths, screens explored, red goo and bricks destroyed. The Steam save's fixed-key encryption is undone and redone on save. Checked on a public save, not yet tried in the game
 = Spielbildschirm: Tode, erkundete Bildschirme, zerstörter roter Schleim und zerstörte Ziegel. Die Verschlüsselung des Steam-Spielstands mit festem Schlüssel wird beim Speichern aufgehoben und wiederhergestellt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -32733,6 +32758,7 @@ Droughts (days)
 
 Badtides (days)
 = Schlechtfluten (Tage)
+
 # Geometry Dash screen
 Game screen: stars, moons, coins, orbs, diamonds, keys, shards and play counts. The XOR, base64 and gzip layers are undone and redone on save. Edits are offline only: the online account keeps its own numbers. Checked on a public save, not yet tried in the game
 = Spielbildschirm: Sterne, Monde, Münzen, Orbs, Diamanten, Schlüssel, Splitter und Spielzähler. Die XOR-, Base64- und gzip-Schichten werden beim Speichern entfernt und wiederhergestellt. Änderungen gelten nur offline: Das Online-Konto behält seine eigenen Werte. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -33215,6 +33241,7 @@ Game screen: gloss, credits, attack, skill and heroic essence, intel and every r
 
 ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's Midnight Suns\\Saved_Steam_<Steam id>\\SaveGames (UserProfile.sav and NGPDataSaveSlot.sav are separate). Gloss, credits, the three essences, intel and the count of every reagent you have. Both compressed layers and the save's two checksums are made again when you save. Hero levels, friendship and cards are not edited. Close the game first.
 = ManualSave_<n>__<Name>.sav und die automatischen Spielstände aus Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav und NGPDataSaveSlot.sav sind getrennt). Glanz, Credits, die drei Essenzen, Informationen und die Anzahl jedes Reagenzes, das du hast. Beide komprimierten Schichten und die zwei Prüfsummen des Spielstands werden beim Speichern neu erstellt. Heldenstufen, Freundschaft und Karten werden nicht bearbeitet. Spiel vorher schließen.
+
 # Tears of the Kingdom
 progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
 = progress.sav aus einem entschlüsselten Switch-Dump oder dem Speicherordner eines Emulators (slot_00 bis slot_05). Rubine, Herzen, Ausdauer, Akku, Pony-Punkte und die Mengen an Materialien und Pfeilen. Waffen, Rüstungen, Essen und Schlüsselitems werden nicht bearbeitet. Online-Spiel mit einem bearbeiteten Spielstand kann zur Sperre der Konsole führen.
@@ -35613,6 +35640,7 @@ Level progress
 
 Points to spend
 = Zu verteilende Punkte
+
 # src/game_ui/fromsoft.rs (Elden Ring event flags)
 Unlock base game cookbooks
 = Kochbücher des Basisspiels freischalten
@@ -35969,6 +35997,7 @@ CAREER-<name> from Documents\\Madden NFL 26\\saves (or Madden NFL 25). Players' 
 
 Game screen: every player's ratings, age, years pro, jersey number, height and weight in a franchise file, by position group (overall is shown only, the game works it out). The file is unpacked and packed again the way the game writes it. Contracts, teams and money are not read. Checked on public franchise files, not yet tried in the game
 = Spielbildschirm: Ratings, Alter, Profijahre, Trikotnummer, Größe und Gewicht jedes Spielers in einer Franchise-Datei, nach Positionsgruppen (die Gesamtwertung wird nur angezeigt, das Spiel berechnet sie). Die Datei wird so entpackt und wieder gepackt, wie das Spiel sie schreibt. Verträge, Teams und Geld werden nicht gelesen. An öffentlichen Franchise-Dateien geprüft, noch nicht im Spiel getestet
+
 # Atelier Ryza
 Close the game first. The packed save is opened and packed again for you; item qualities and recipes are not touched.
 = Spiel zuerst schließen. Der gepackte Spielstand wird für dich entpackt und wieder gepackt; Gegenstandsqualitäten und Rezepte werden nicht verändert.
@@ -36169,6 +36198,7 @@ WWE2KBATTLEGROUNDS.sav from %LOCALAPPDATA%\\WWEPlaygrounds\\Saved\\SaveGames. Wh
 
 Wrestlers
 = Wrestler
+
 # Super Mario RPG
 Close the emulator first. Any sum or check the game keeps is made again when you save; whatever this screen does not show is left as it is.
 = Schließe zuerst den Emulator. Prüfsummen des Spiels werden beim Speichern neu berechnet; alles, was dieser Bildschirm nicht zeigt, bleibt unverändert.
@@ -36432,6 +36462,7 @@ Halos
 
 Bayonetta
 = Bayonetta
+
 # Grand Theft Auto IV
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe, dazu die wichtigsten Statistiken (Fortschritt, Missionen, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -36575,6 +36606,7 @@ Scenario
 
 Game screen (read only): the game version, scenario and mods from the save's level-init.dat (Factorio 2.x). Nothing is edited. Checked on a public save
 = Spielansicht (nur lesbar): Spielversion, Szenario und Mods aus der level-init.dat des Spielstands (Factorio 2.x). Nichts wird bearbeitet. An einem öffentlichen Spielstand geprüft
+
 # src/game_ui/dashboards.rs (Skyrim / Fallout 4 text encoding)
 
 Text encoding
@@ -36618,6 +36650,7 @@ Sole Survivor
 
 If the name or location shows wrong letters, pick the language Windows was set to when the save was made. This only changes how the text is shown; the save isn't changed.
 = Wenn Name oder Ort falsche Zeichen zeigen, wähle die Sprache, auf die Windows beim Speichern eingestellt war. Das ändert nur die Anzeige; der Spielstand wird nicht verändert.
+
 # Bloodborne
 A decrypted PS4 save (decrypt it first) or a shadPS4 save from shadPS4\\user\\savedata\\1\\<CUSA id>\\SPRJ0005. Blood echoes, insight, level, the six attributes, and the counts of the consumables and materials you carry and have in storage; health and stamina are shown only. The file has no checksum. Close the game first, and do not put an edited save on a PlayStation Network profile you play online with.
 = Ein entschlüsselter PS4-Spielstand (zuerst entschlüsseln) oder ein shadPS4-Spielstand aus shadPS4\user\savedata\1\<CUSA id>\SPRJ0005. Blutechos, Einsicht, Level, die sechs Attribute und die Anzahl der Verbrauchsgegenstände und Materialien im Inventar und im Lager; Gesundheit und Ausdauer werden nur angezeigt. Die Datei hat keine Prüfsumme. Spiel zuerst schließen und keinen bearbeiteten Spielstand auf ein PlayStation-Network-Profil legen, mit dem du online spielst.
@@ -36683,6 +36716,7 @@ Game screen: the four armor totals (Ranger, Wing Diver, Air Raider, Fencer) of M
 
 MAIN.GST (the saveslot00 folder) from Documents\\My Games\\EDF5\\SAVE_DATA\\<Steam id64>. The four armor totals. The save is decrypted and encrypted again and its checksum is written for you; the rest of the file is kept as it is. Close the game first.
 = MAIN.GST (im Ordner saveslot00) aus Documents\My Games\EDF5\SAVE_DATA\<Steam id64>. Die vier Rüstungssummen. Der Spielstand wird entschlüsselt und wieder verschlüsselt, seine Prüfsumme wird für dich geschrieben; der Rest der Datei bleibt unverändert. Spiel zuerst schließen.
+
 # Vintage Story
 Saturation
 = Sättigung
@@ -37155,6 +37189,7 @@ Henry
 
 Game screen: Henry's groschen and everything he carries by name, with editable counts of ammunition, herbs, food, potions and crafting materials. The save is unpacked, changed in place and packed again, with its MD5 check made again. Checked on public saves, not yet tried in the game
 = Spielansicht: Henrys Groschen und alles, was er bei sich trägt, mit Namen; die Anzahl von Munition, Kräutern, Essen, Tränken und Herstellungsmaterialien lässt sich ändern. Der Spielstand wird entpackt, direkt geändert und wieder gepackt, seine MD5-Prüfsumme wird neu berechnet. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
 # src/game_ui/minecraft.rs
 
 Minecraft player
@@ -38892,3 +38927,133 @@ Misc
 
 How many of each item the character carries. A stack with condition or other details on it (most weapons and armour) is shown but can't be changed, and neither can keys. Items without a name are shown by the game's item number.
 = Wie viele von jedem Gegenstand die Figur trägt. Ein Stapel mit Zustand oder anderen Details (die meisten Waffen und Rüstungen) wird angezeigt, lässt sich aber nicht ändern, ebenso wenig Schlüssel. Gegenstände ohne Namen werden mit der Gegenstandsnummer des Spiels angezeigt.
+
+Command block output
+= Befehlsblock-Ausgabe
+
+Command blocks
+= Befehlsblöcke
+
+Daylight cycle
+= Tageszyklus
+
+Entity drops
+= Objekt-Drops
+
+Fire spreads
+= Feuer breitet sich aus
+
+Immediate respawn
+= Sofortiges Wiederbeleben
+
+Insomnia (phantoms)
+= Schlaflosigkeit (Phantome)
+
+Limited crafting
+= Begrenztes Craften
+
+Mob loot
+= Kreaturen-Beute
+
+Mob spawning
+= Kreaturen-Spawnen
+
+Block drops
+= Block-Drops
+
+Weather cycle
+= Wetterzyklus
+
+Drowning damage
+= Ertrinkungsschaden
+
+Fall damage
+= Fallschaden
+
+Fire damage
+= Feuerschaden
+
+Freeze damage
+= Frostschaden
+
+Keep inventory
+= Inventar behalten
+
+Mob griefing
+= Kreaturen-Vandalismus
+
+Natural regeneration
+= Natürliche Regeneration
+
+Projectiles break blocks
+= Geschosse zerstören Blöcke
+
+Player vs player
+= Spieler gegen Spieler
+
+Recipes unlock
+= Rezepte freischalten
+
+Respawn blocks explode
+= Wiederbelebungsblöcke explodieren
+
+Command feedback
+= Befehlsrückmeldung
+
+Show coordinates
+= Koordinaten anzeigen
+
+Show days played
+= Gespielte Tage anzeigen
+
+Death messages
+= Todesnachrichten
+
+Show item tags
+= Gegenstand-Tags anzeigen
+
+TNT explodes
+= TNT explodiert
+
+Spawn X
+= Spawn X
+
+Spawn Y
+= Spawn Y
+
+Spawn Z
+= Spawn Z
+
+Random tick speed
+= Zufällige Tick-Rate
+
+Respawn radius
+= Wiederbelebungsradius
+
+Players sleeping (%)
+= Schlafende Spieler (%)
+
+Minecraft world
+= Minecraft-Welt
+
+Bedrock Edition
+= Bedrock Edition
+
+Time counts game ticks: 24,000 make one day, and 0 is sunrise. Turning cheats on stops achievements in this world for good.
+= Die Zeit zählt Spiel-Ticks: 24.000 ergeben einen Tag, 0 ist Sonnenaufgang. Wenn du Cheats einschaltest, gibt es in dieser Welt dauerhaft keine Erfolge mehr.
+
+A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game.
+= Eine Bedrock-Welt speichert ihre Spieler und deren Inventare in der Datenbank der Welt (Ordner db): Exportiere die Welt als .mcworld und öffne diese, um die Stapel des Spielers zu ändern. Schließe die Welt zuerst im Spiel. Noch nicht im Spiel ausprobiert.
+
+Minecraft (Bedrock)
+= Minecraft (Bedrock)
+
+World's game mode
+= Spielmodus der Welt
+
+{0} (slot {1})
+= {0} (Platz {1})
+
+Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game.
+= Nur die Anzahl in jedem Stapel lässt sich ändern; leere Plätze bleiben leer. Die meisten Stapel fassen bis zu 64, manche (Eier, Schneebälle, Enderperlen, Schilder) 16, Werkzeuge und Rüstung 1. Die Datenbank der Welt wird beim Speichern in der .mcworld neu geschrieben; importiere die bearbeitete .mcworld ins Spiel. Noch nicht im Spiel ausprobiert.
+
