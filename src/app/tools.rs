@@ -52,7 +52,7 @@ pub(super) enum NamesAction {
 }
 
 /// Where the game's issue tracker takes requests for new games.
-const REQUEST_GAME: &str = "https://github.com/Lucasifium/universal-save-editor/issues/new?title=Support%20for%20";
+pub(super) const REQUEST_GAME: &str = "https://github.com/Lucasifium/universal-save-editor/issues/new?title=Support%20for%20";
 
 impl App {
     // ------------------------------------------------------------ bulk edit

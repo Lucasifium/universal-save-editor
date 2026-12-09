@@ -92,7 +92,7 @@ impl App {
         let Some(d) = &self.doc else { return };
         let raw = match crate::vfs::read(&other) {
             Ok(r) => r,
-            Err(e) => return self.fail(trf("Couldn't open {0}: {1}", &[&other.display(), &e])),
+            Err(e) => return self.fail(trf("Couldn't open {0}: {1}", &[&other.display(), &super::loading::io_reason(&e)])),
         };
         let mut opts = formats::Options::for_path(&other);
         opts.password = d.opts.password.clone();

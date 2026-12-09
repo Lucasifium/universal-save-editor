@@ -99,6 +99,7 @@ pub mod titanquest;
 pub mod torchlight2;
 pub mod dragonage;
 pub mod gff4;
+pub mod greedfall;
 pub mod infinity;
 pub mod darkest;
 pub mod larian;
@@ -451,6 +452,7 @@ pub mod kcd2;
 pub mod f1manager;
 pub mod yaml;
 pub mod bl4;
+pub mod bl4_serial;
 
 use crate::tree::TreeDoc;
 
@@ -1690,6 +1692,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if dragonage::looks(d) {
         if let Ok(t) = dragonage::parse(d) {
+            return Some(t);
+        }
+    }
+    if greedfall::looks(d) {
+        if let Ok(t) = greedfall::parse(d) {
             return Some(t);
         }
     }

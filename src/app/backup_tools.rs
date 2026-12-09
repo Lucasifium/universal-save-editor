@@ -418,11 +418,14 @@ impl App {
         let t = &mut self.backup_tools;
         let Some(s) = t.survey.as_ref() else { return };
         egui::Window::new(tr("Backup space")).open(&mut open).collapsible(false).default_pos(super::modal::start_pos(ctx, fit(ctx, 600.0))).default_width(fit(ctx, 600.0)).max_width(fit(ctx, 900.0)).show(ctx, |ui| {
-            ui.label(RichText::new(trf("Backups take {0} in all: {1} backups of {2} saves.", &[&size(s.bytes), &s.files, &s.saves.len()])).strong());
+            // With nothing counted, "0 bytes in all: 0 backups of 0 saves" only repeats the line below.
+            if !s.saves.is_empty() {
+                ui.label(RichText::new(trf("Backups take {0} in all: {1} backups of {2} saves.", &[&size(s.bytes), &s.files, &s.saves.len()])).strong());
+            }
             ui.weak(tr("Counted: every backups folder this app has written to, the backups of recent files, and the editor's own backups folder."));
             ui.add_space(4.0);
             if s.saves.is_empty() {
-                ui.label(tr("No backups yet. One is made automatically each time you save."));
+                ui.label(RichText::new(tr("No backups yet. One is made automatically each time you save.")).strong());
             } else {
                 ScrollArea::vertical().show_list_fit(ui, "backup_space_list", 300.0, |ui| {
                     egui::Grid::new("backup_space_grid").num_columns(2).striped(true).spacing([16.0, 4.0]).show(ui, |ui| {
