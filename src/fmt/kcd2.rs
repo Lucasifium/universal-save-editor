@@ -12,11 +12,13 @@
 //!   (Windows byte order), then records; `0000` in them is the u32 count.
 //!
 //! Groschen are items of kind `5ef63059-322e-4e1b-abe8-926e100c770e` (the id the first game's
-//! console commands use for money). The count is changed in place, so nothing moves. Worked out
-//! on public saves; skills and stats are stored as experience whose scale isn't known, so they
-//! aren't shown.
+//! console commands use for money). Every other stack is listed by its kind's name (`kcd2_items`)
+//! under its group; counts of ammunition, herbs, food and potions and crafting materials can be
+//! changed. Counts are changed in place, so nothing moves. Worked out on public saves; skills and
+//! stats are stored as experience whose scale isn't known, so they aren't shown.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::kcd2_items::{GROUPS, ITEMS};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Kingdom Come: Deliverance II save";
@@ -24,6 +26,11 @@ pub const KIND: &str = "Kingdom Come: Deliverance II save";
 /// Groschen, as the GUID's bytes are stored.
 const MONEY: [u8; 16] = [0x59, 0x30, 0xf6, 0x5e, 0x2e, 0x32, 0x1b, 0x4e, 0xab, 0xe8, 0x92, 0x6e, 0x10, 0x0c, 0x77, 0x0e];
 const MAX_GROSCHEN: i64 = 9_999_999;
+/// The most one stack may be given here; the game itself states no stack size.
+const MAX_STACK: i64 = 9_999;
+/// Groups whose stacks can be changed: things used up a piece at a time. Gear, documents,
+/// keys and other single items keep their count.
+const COUNTED: [&str; 4] = ["Ammunition", "Herbs", "Food and potions", "Crafting materials"];
 
 fn u16_at(d: &[u8], at: usize) -> Option<u16> {
     Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
@@ -118,30 +125,58 @@ fn player(d: &[u8], game: (usize, usize)) -> Option<(usize, usize)> {
     found
 }
 
+/// An item kind's id as a number, from the GUID as it is stored (first three parts little-endian).
+fn kind_id(g: &[u8]) -> u128 {
+    let a = u32::from_le_bytes([g[0], g[1], g[2], g[3]]) as u128;
+    let b = u16::from_le_bytes([g[4], g[5]]) as u128;
+    let c = u16::from_le_bytes([g[6], g[7]]) as u128;
+    let rest = g[8..16].iter().fold(0u128, |v, x| v << 8 | *x as u128);
+    a << 96 | b << 80 | c << 64 | rest
+}
+
+/// The name and group of an item kind, if the list has it.
+pub fn item_name(id: u128) -> Option<(&'static str, &'static str)> {
+    let i = ITEMS.binary_search_by_key(&id, |e| e.0).ok()?;
+    Some((ITEMS[i].1, GROUPS[ITEMS[i].2 as usize]))
+}
+
+fn guid_text(id: u128) -> String {
+    let h = format!("{id:032x}");
+    format!("{}-{}-{}-{}-{}", &h[..8], &h[8..12], &h[12..16], &h[16..20], &h[20..])
+}
+
+/// One item stack other than groschen: its kind and where its count is (None: no count stored).
+struct Stack {
+    kind: u128,
+    count: Option<usize>,
+}
+
 struct Inventory {
     items: usize,
     /// Where each groschen count is.
     groschen: Vec<usize>,
+    others: Vec<Stack>,
 }
 
 fn inventory(d: &[u8], soul: (usize, usize)) -> Option<Inventory> {
     let (s, e) = only(d, soul.0, soul.1, 0x1301)?;
     let (_, a, b) = records(d, s, e)?.into_iter().find(|r| r.0 == 0)?;
     let (_, at) = text(d, a + 16, b)?;
-    let mut inv = Inventory { items: 0, groschen: vec![] };
+    let mut inv = Inventory { items: 0, groschen: vec![], others: vec![] };
     for (id, x, y) in records(d, at, b)? {
         if id != 1 {
             continue;
         }
         inv.items += 1;
-        if y < x + 36 || d[x + 20..x + 36] != MONEY {
+        if y < x + 36 {
             continue;
         }
-        let (_, c, end) = records(d, x + 36, y)?.into_iter().find(|r| r.0 == 0)?;
-        if end != c + 4 {
-            return None;
+        let count = records(d, x + 36, y).and_then(|r| r.into_iter().find(|r| r.0 == 0)).filter(|r| r.2 == r.1 + 4).map(|r| r.1);
+        if d[x + 20..x + 36] == MONEY {
+            inv.groschen.push(count?);
+        } else {
+            inv.others.push(Stack { kind: kind_id(&d[x + 20..x + 36]), count });
         }
-        inv.groschen.push(c);
     }
     Some(inv)
 }
@@ -170,6 +205,31 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     if stacks.is_empty() {
         b.info(&["Henry", "Groschen"], 0u64);
+    }
+    // Every other stack by name; the same name twice (two stacks, or two kinds the game names
+    // alike) gets a number. Sorted so the list reads the same each time.
+    let mut rows: Vec<(&str, String, &Stack)> = inv
+        .others
+        .iter()
+        .map(|st| match item_name(st.kind) {
+            Some((name, group)) => (group, name.to_string(), st),
+            None => ("Unknown items", format!("Item {}", guid_text(st.kind)), st),
+        })
+        .collect();
+    rows.sort_by(|a, b| (a.0, &a.1, a.2.kind).cmp(&(b.0, &b.1, b.2.kind)));
+    let mut seen: std::collections::HashMap<(&str, String), usize> = std::collections::HashMap::new();
+    for (group, name, st) in &rows {
+        let n = seen.entry((group, name.clone())).or_insert(0);
+        *n += 1;
+        let label = if *n == 1 { name.clone() } else { format!("{name} ({n})") };
+        let path = ["Inventory", group, label.as_str()];
+        match st.count {
+            Some(at) if COUNTED.contains(group) && (1..=MAX_STACK).contains(&(u32_at(d, at).unwrap_or(0) as i64)) => {
+                b.ranged(&path, at, Kind::U32, 1, MAX_STACK).ok_or_else(fail)?;
+            }
+            Some(at) => b.info(&path, u32_at(d, at).unwrap_or(0) as u64),
+            None => b.info(&path, 1u64),
+        }
     }
     Ok(b.finish(KIND, Checksum::None))
 }
@@ -249,6 +309,59 @@ mod tests {
         assert_eq!(out[at + 4..], d[at + 4..], "only the count changes");
     }
 
+    /// A kind id as the save stores it.
+    fn stored(id: u128) -> [u8; 16] {
+        let b = id.to_be_bytes();
+        let mut g = [0u8; 16];
+        g[..4].copy_from_slice(&[b[3], b[2], b[1], b[0]]);
+        g[4..6].copy_from_slice(&[b[5], b[4]]);
+        g[6..8].copy_from_slice(&[b[7], b[6]]);
+        g[8..].copy_from_slice(&b[8..]);
+        g
+    }
+
+    #[test]
+    fn the_money_id_reads_back() {
+        assert_eq!(guid_text(kind_id(&MONEY)), "5ef63059-322e-4e1b-abe8-926e100c770e");
+        assert_eq!(stored(kind_id(&MONEY)), MONEY);
+    }
+
+    #[test]
+    fn the_item_list_is_sorted_and_named() {
+        assert!(ITEMS.windows(2).all(|w| w[0].0 < w[1].0), "sorted, no id twice");
+        assert!(ITEMS.iter().all(|e| !e.1.trim().is_empty() && (e.2 as usize) < GROUPS.len()));
+        assert!(COUNTED.iter().all(|g| GROUPS.contains(g)));
+    }
+
+    #[test]
+    fn stacks_are_listed_by_name_and_counted_ones_edited() {
+        let herb = ITEMS.iter().find(|e| GROUPS[e.2 as usize] == "Herbs").unwrap();
+        let sword = ITEMS.iter().find(|e| GROUPS[e.2 as usize] == "Melee weapons").unwrap();
+        let unknown = 0x0123_4567_89ab_cdef_0123_4567_89ab_cdefu128;
+        let d = save(&[soul("Dude", 1, &[item(&stored(herb.0), 12), item(&stored(herb.0), 3), item(&stored(sword.0), 1), item(&stored(unknown), 2), item(&MONEY, 50)])]);
+        let mut t = parse(&d).unwrap();
+        let herbs = format!("/Inventory/Herbs/{}", herb.1.replace('~', "~0").replace('/', "~1"));
+        let second = format!("/Inventory/Herbs/{} (2)", herb.1.replace('~', "~0").replace('/', "~1"));
+        let blade = format!("/Inventory/Melee weapons/{}", sword.1.replace('~', "~0").replace('/', "~1"));
+        let mut got = [t.view.pointer(&herbs).unwrap().as_u64().unwrap(), t.view.pointer(&second).unwrap().as_u64().unwrap()];
+        got.sort();
+        assert_eq!(got, [3, 12]);
+        assert_eq!(t.view.pointer(&blade).unwrap(), 1);
+        assert!(!t.editable.contains_key(&blade), "gear keeps its count");
+        assert_eq!(t.view.pointer("/Inventory/Unknown items/Item 01234567-89ab-cdef-0123-456789abcdef").unwrap(), 2);
+        assert_eq!(t.view.pointer("/Henry/Items carried").unwrap(), 5);
+        assert!(t.set(&herbs, serde_json::json!(0)).is_err());
+        assert!(t.set(&herbs, serde_json::json!(MAX_STACK + 1)).is_err());
+        t.set(&herbs, serde_json::json!(99)).unwrap();
+        let out = t.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        let again = parse(&out).unwrap();
+        let mut got = [again.view.pointer(&herbs).unwrap().as_u64().unwrap(), again.view.pointer(&second).unwrap().as_u64().unwrap()];
+        got.sort();
+        assert!(got.contains(&99));
+        assert_eq!(again.view.pointer("/Henry/Groschen").unwrap(), 50);
+    }
+
     #[test]
     fn a_player_without_groschen_reads_zero() {
         let d = save(&[soul("Dude", 1, &[])]);
@@ -293,8 +406,21 @@ mod tests {
             let file = std::fs::read(&path).unwrap();
             let (p, inner) = super::super::kcd::open(&file).unwrap();
             let mut t = parse(&inner).unwrap_or_else(|e| panic!("{}: {e}", path.display()));
-            println!("{}: {}", path.display(), serde_json::to_string(&t.view).unwrap());
+            let inv = t.view.pointer("/Inventory").cloned().unwrap_or_default();
+            let groups: Vec<String> = inv.as_object().map(|m| m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect()).unwrap_or_default();
+            println!("{}: {} | {} | editable {}", path.display(), serde_json::to_string(&t.view["Henry"]).unwrap(), groups.join(", "), t.editable.len());
+            if std::env::var("KCD2_DUMP").is_ok() {
+                println!("{}", serde_json::to_string_pretty(&inv).unwrap());
+            }
             assert_eq!(t.to_bytes().unwrap(), inner);
+            // One item count edited, packed and read back.
+            if let Some(ptr) = t.editable.keys().find(|k| k.starts_with("/Inventory/")).cloned() {
+                let mut c = parse(&inner).unwrap();
+                c.set(&ptr, serde_json::json!(77)).unwrap();
+                let out = super::super::kcd::close(&p, &c.to_bytes().unwrap()).unwrap();
+                let (_, back) = super::super::kcd::open(&out).unwrap();
+                assert_eq!(parse(&back).unwrap().view.pointer(&ptr).unwrap(), 77, "{ptr}");
+            }
             if t.editable.contains_key("/Henry/Groschen") {
                 t.set("/Henry/Groschen", serde_json::json!(123_456)).unwrap();
                 let edited = t.to_bytes().unwrap();
