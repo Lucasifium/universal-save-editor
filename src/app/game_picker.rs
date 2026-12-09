@@ -95,7 +95,10 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
         let wide = screen.width() > 820.0;
         // A fixed size that always fits: the lists inside fill whatever they're given.
         let size = egui::vec2((screen.width() - 40.0).min(900.0), (screen.height() - 90.0).min(620.0));
+        // The title bar's x, like every other window (the Close button stays too).
+        let mut shown = true;
         egui::Window::new(tr("Find my game's saves"))
+            .open(&mut shown)
             .collapsible(false)
             .resizable(false)
             .fixed_size(size)
@@ -499,6 +502,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                     gp.only_found = Some(false);
                 }
             });
+        close |= !shown;
 
     (open, close)
 }

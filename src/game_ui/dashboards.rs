@@ -820,10 +820,15 @@ pub fn balatro_meta(ui: &mut Ui, cx: &mut GameCtx) {
             for (k, v) in &m {
                 let p = format!("{base}/{}", pointer_escape(k));
                 let mut b = v.as_bool().unwrap_or(false);
-                let text = if cx.modified(&p) { RichText::new(k).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(k) };
-                if widgets::checkbox(ui, &mut b, text).changed() {
-                    cx.set(&p, Value::Bool(b));
-                }
+                let name = balatro_name(k);
+                let text = if cx.modified(&p) { RichText::new(&name).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(&name) };
+                ui.horizontal(|ui| {
+                    if widgets::checkbox(ui, &mut b, text).changed() {
+                        cx.set(&p, Value::Bool(b));
+                    }
+                    // The id stays beside it: the note below explains the prefixes.
+                    ui.weak(k); // i18n-ok: the game's own id
+                });
             }
         });
         ui.weak(match t {
@@ -833,6 +838,19 @@ pub fn balatro_meta(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Entries are the game's own ids (j_ jokers, v_ vouchers, b_ decks, c_ consumables, tag_ tags). Only entries already in the file are listed; the game adds the rest when it saves."));
     });
+}
+
+/// A readable name for one of Balatro's ids: "j_greedy_joker" reads "Greedy Joker".
+fn balatro_name(id: &str) -> String {
+    let rest = ["tag_", "stake_", "j_", "v_", "b_", "c_", "e_", "m_", "p_", "bl_"].iter().find_map(|p| id.strip_prefix(p)).unwrap_or(id);
+    rest.split('_')
+        .filter(|w| !w.is_empty())
+        .map(|w| {
+            let mut c = w.chars();
+            c.next().map(|f| f.to_uppercase().chain(c).collect::<String>()).unwrap_or_default()
+        })
+        .collect::<Vec<_>>()
+        .join(" ")
 }
 
 // ------------------------------------------------------------------ Slay the Spire

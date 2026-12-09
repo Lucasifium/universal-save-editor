@@ -39138,6 +39138,14 @@ Storehouse
 Other gear
 = Andere Ausrüstung
 
+Items, Key items and Storage list your goods (items, materials, keys): change an item or its quantity (up to 999), or pick an item for one of the empty slots at the end to add it. Weapons, armor, talismans and Ashes of War are counted, not edited.
+= Gegenstände, Schlüsselgegenstände und Lager listen deine Waren (Gegenstände, Materialien, Schlüssel): Ändere einen Gegenstand oder seine Menge (bis 999) oder wähle einen Gegenstand für einen der leeren Plätze am Ende, um ihn hinzuzufügen. Waffen, Rüstung, Talismane und Kriegsaschen werden gezählt, nicht bearbeitet.
+
+Level is worked out from your attributes, and HP, FP and Stamina from those when the game loads. The load screen keeps showing the old level until you save in-game. Close the game before saving. Use Tools › Open another file in this archive to pick another character slot.
+= Die Stufe ergibt sich aus deinen Attributen, und TP, FP und Ausdauer ergeben sich beim Laden des Spiels daraus. Der Ladebildschirm zeigt die alte Stufe, bis du im Spiel speicherst. Schließe das Spiel vor dem Speichern. Mit Werkzeuge › Weitere Datei in diesem Archiv öffnen wählst du einen anderen Charakterplatz.
+
+Next / previous section of a game's screen
+= Nächster / vorheriger Bereich des Spielbildschirms
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Die eigenen Werte der Figur (Bücher und Wackelköpfe eingerechnet), 1 bis 100. Abgeleitete Werte wie Gesundheit und Tragkraft passt das Spiel an. Noch nicht im Spiel ausprobiert.
 
