@@ -121,6 +121,7 @@ pub fn pack(head: &[u8], data: &[u8]) -> Vec<u8> {
 // u32 at 0x35C0.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::p5r_items::ITEMS;
 use super::p5r_tables::{PERSONAS, SKILLS, TRAITS};
 use crate::tree::TreeDoc;
 
@@ -129,6 +130,71 @@ const TABLE: usize = 0x18;
 const COPY: usize = 0x18528;
 const REC: usize = 0x2B0;
 const MONEY: usize = 0x35C0;
+/// Item counts: one byte per item, by category (title, first byte, how many, the item
+/// number of the first, what can be changed). A second copy of each list sits 0x18510 bytes
+/// further on and is written too while it matches.
+const ITEM_LISTS: [(&str, usize, usize, u16, Items); 9] = [
+    ("Melee weapons", 0x1B30, 296, 0x1000, Items::Count),
+    ("Guns", 0x3430, 256, 0x7000, Items::Count),
+    ("Armour", 0x1F30, 301, 0x5000, Items::Count),
+    ("Accessories", 0x2330, 512, 0x3000, Items::Count),
+    ("Consumables", 0x2530, 696, 0x2000, Items::Count),
+    ("Skill cards", 0x2E30, 401, 0x4000, Items::Count),
+    ("Materials and treasures", 0x2A30, 256, 0x8000, Items::Count),
+    ("Outfits", 0x3230, 286, 0xA000, Items::Owned),
+    ("Key items", 0x2930, 256, 0x9000, Items::Shown),
+];
+const ITEM_COPY: usize = 0x18510;
+/// The most of one item the game lets you carry.
+const MAX_ITEM: i64 = 99;
+
+#[derive(Clone, Copy, PartialEq)]
+enum Items {
+    Count,
+    /// Owned or not (0 or 1).
+    Owned,
+    /// Story items: listed when held, not changed.
+    Shown,
+}
+
+/// The five social stats: points, u16 each.
+const SOCIAL: usize = 0x139E0;
+const SOCIAL_NAMES: [&str; 5] = ["Knowledge", "Charm", "Proficiency", "Guts", "Kindness"];
+/// Confidants: 23 slots of 16 bytes, the Confidant's number at +6, rank +8, points +10.
+const CONFIDANTS: usize = 0x136A0;
+/// Confidant numbers, their arcana and who they are; `false` = the story raises the rank
+/// (shown, not changed).
+const CONFIDANT_NAMES: [(u16, &str, bool); 24] = [
+    (1, "Fool (Igor)", false),
+    (2, "Magician (Morgana)", false),
+    (3, "Priestess (Makoto)", true),
+    (4, "Empress (Haru)", true),
+    (5, "Emperor (Yusuke)", true),
+    (6, "Hierophant (Sojiro)", true),
+    (7, "Lovers (Ann)", true),
+    (8, "Chariot (Ryuji)", true),
+    (9, "Justice (Akechi)", true),
+    (10, "Hermit (Futaba)", true),
+    (11, "Fortune (Chihaya)", true),
+    (12, "Strength (Caroline and Justine)", false),
+    (13, "Hanged Man (Iwai)", true),
+    (14, "Death (Takemi)", true),
+    (15, "Temperance (Kawakami)", true),
+    (16, "Devil (Ohya)", true),
+    (17, "Tower (Shinya)", true),
+    (18, "Star (Hifumi)", true),
+    (19, "Moon (Mishima)", false),
+    (20, "Sun (Yoshida)", false),
+    (21, "Judgement (Sae)", false),
+    (33, "Faith (Kasumi)", true),
+    (35, "Councillor (Maruki)", true),
+    (36, "Faith (Sumire)", true),
+];
+
+fn item_name(id: u16) -> Option<&'static str> {
+    ITEMS.binary_search_by_key(&id, |e| e.0).ok().map(|i| ITEMS[i].1)
+}
+
 const NAMES: [&str; 10] = ["Joker", "Ryuji", "Morgana", "Ann", "Yusuke", "Makoto", "Haru", "Futaba", "Akechi", "Kasumi"];
 
 /// The choices for a Persona, trait or skill field, sorted by name; the current value is
@@ -211,9 +277,67 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if u32_at(d, MONEY) <= 9_999_999 {
         b.ranged(&["Joker", "Money"], MONEY, Kind::U32, 0, 9_999_999);
     }
+    for (i, name) in SOCIAL_NAMES.into_iter().enumerate() {
+        let at = SOCIAL + 2 * i;
+        if u16_at(d, at) <= 999 {
+            b.ranged(&["Social stats", name], at, Kind::U16, 0, 999);
+        } else {
+            b.info(&["Social stats", name], u16_at(d, at) as u64);
+        }
+    }
+    let mut met = Vec::new();
+    for slot in 0..23 {
+        let at = CONFIDANTS + 16 * slot;
+        let who = u16_at(d, at + 6) as u16;
+        // A number seen twice (damaged data) keeps its first slot only.
+        if who == 0 || met.contains(&who) {
+            continue;
+        }
+        met.push(who);
+        let (name, editable) = match CONFIDANT_NAMES.iter().find(|c| c.0 == who) {
+            Some(&(_, n, e)) => (n.to_string(), e),
+            None => (format!("Confidant {who}"), false),
+        };
+        let rank = u16_at(d, at + 8);
+        if editable && rank <= 10 {
+            b.ranged(&["Confidants", &name, "Rank"], at + 8, Kind::U16, 0, 10);
+        } else {
+            b.info(&["Confidants", &name, "Rank"], rank as u64);
+        }
+        b.info(&["Confidants", &name, "Points"], u16_at(d, at + 10) as u64);
+    }
+    for (title, start, count, first, how) in ITEM_LISTS {
+        let mut seen: std::collections::HashMap<&str, usize> = std::collections::HashMap::new();
+        for k in 0..count {
+            let at = start + k;
+            let held = d[at];
+            let id = first + k as u16;
+            let Some(base) = item_name(id).map(str::to_string).or_else(|| (held != 0).then(|| format!("Item {id:04X}"))) else { continue };
+            if how == Items::Shown && held == 0 {
+                continue;
+            }
+            let label = match item_name(id) {
+                Some(name) => {
+                    let n = seen.entry(name).or_default();
+                    *n += 1;
+                    if *n > 1 { format!("{base} ({n})") } else { base }
+                }
+                None => base,
+            };
+            let path = ["Items", title, &label];
+            let cap = if how == Items::Owned { 1 } else { MAX_ITEM };
+            if how == Items::Shown || i64::from(held) > cap {
+                b.info(&path, held as u64);
+                continue;
+            }
+            b.ranged(&path, at, Kind::U8, 0, cap);
+            if d.get(at + ITEM_COPY) == Some(&held) {
+                b.mirror(&path, at + ITEM_COPY);
+            }
+        }
+    }
     Ok(b.finish("Persona 5 Royal save", Checksum::None).with_note(
-        crate::i18n::tx("Money, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is \
-         their Persona's)."),
+        crate::i18n::tx("Money, social stats, Confidant ranks, item counts, and HP, SP, levels, experience and Persona stats for the Phantom Thieves (a party member's level is their Persona's)."),
     ))
 }
 
@@ -282,6 +406,95 @@ mod tests {
             n.dedup();
             assert_eq!(n.len(), t.len());
         }
+    }
+
+    #[test]
+    fn items_confidants_and_social_stats() {
+        let mut d = vec![0u8; DATA_LEN];
+        for c in 0..10 {
+            d[TABLE + REC * c + 0x10] = c as u8 + 1;
+        }
+        let put = |d: &mut Vec<u8>, o: usize, v: u16| d[o..o + 2].copy_from_slice(&v.to_le_bytes());
+        put(&mut d, SOCIAL + 2, 52);
+        put(&mut d, SOCIAL + 8, 1200);
+        // Ryuji (rank 4) and Igor (story rank 5).
+        put(&mut d, CONFIDANTS + 6, 8);
+        put(&mut d, CONFIDANTS + 8, 4);
+        put(&mut d, CONFIDANTS + 10, 55);
+        put(&mut d, CONFIDANTS + 16 + 6, 1);
+        put(&mut d, CONFIDANTS + 16 + 8, 5);
+        // Consumable 0x2001 (named), 3 held, both copies; an unnamed key item held.
+        let medicine = 0x2530 + 1;
+        d[medicine] = 3;
+        d[medicine + ITEM_COPY] = 3;
+        d[0x2930 + 49] = 1;
+        let mut doc = parse(&d).unwrap();
+        let name = item_name(0x2001).unwrap();
+        let ptr = format!("/Items/Consumables/{name}");
+        assert_eq!(doc.view.pointer(&ptr).unwrap(), 3);
+        assert_eq!(doc.view.pointer("/Social stats/Charm").unwrap(), 52);
+        assert!(!doc.editable.contains_key("/Social stats/Kindness"), "out of range: shown only");
+        assert_eq!(doc.view.pointer("/Confidants/Chariot (Ryuji)/Rank").unwrap(), 4);
+        assert!(doc.editable.contains_key("/Confidants/Chariot (Ryuji)/Rank"));
+        assert!(!doc.editable.contains_key("/Confidants/Fool (Igor)/Rank"), "the story sets this one");
+        assert_eq!(doc.view.pointer("/Items/Key items/Item 9031").unwrap(), 1);
+        assert!(!doc.editable.contains_key("/Items/Key items/Item 9031"));
+        assert!(doc.view.pointer("/Items/Key items").unwrap().as_object().unwrap().len() == 1, "only held key items");
+        assert!(doc.set(&ptr, MAX_ITEM.into()).is_ok());
+        assert!(doc.set(&ptr, (MAX_ITEM + 1).into()).is_err());
+        doc.set("/Confidants/Chariot (Ryuji)/Rank", 10.into()).unwrap();
+        doc.set("/Social stats/Charm", 999.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[medicine], 99);
+        assert_eq!(out[medicine + ITEM_COPY], 99);
+        assert_eq!(u16_at(&out, CONFIDANTS + 8), 10);
+        assert_eq!(u16_at(&out, SOCIAL + 2), 999);
+        let changed = out.iter().zip(&d).filter(|(a, b)| a != b).count();
+        assert_eq!(changed, 5);
+        assert_eq!(parse(&out).unwrap().view.pointer(&ptr).unwrap(), 99);
+    }
+
+    #[test]
+    fn item_names_are_sorted() {
+        assert!(ITEMS.windows(2).all(|w| w[0].0 < w[1].0));
+    }
+
+    /// SAVE_EDITOR_P5R_DIR = a folder of DATAnn/DATA.DAT: every save opens, edits one item,
+    /// a Confidant and a social stat, packs and reads back.
+    #[test]
+    #[ignore]
+    fn real_folder() {
+        let dir = std::env::var("SAVE_EDITOR_P5R_DIR").unwrap();
+        let mut n = 0;
+        let mut paths: Vec<_> = std::fs::read_dir(dir).unwrap().map(|e| e.unwrap().path().join("DATA.DAT")).filter(|p| p.exists()).collect();
+        paths.sort();
+        for path in paths {
+            let file = std::fs::read(&path).unwrap();
+            let (h, data) = unpack(&file).unwrap();
+            let mut doc = parse(&data).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), data);
+            let held = |doc: &TreeDoc, g: &str| doc.view.pointer(&format!("/Items/{g}")).and_then(|v| v.as_object().map(|m| m.values().filter(|x| x.as_u64() != Some(0)).count())).unwrap_or(0);
+            let conf: Vec<String> = doc.view.pointer("/Confidants").and_then(|v| v.as_object()).map(|m| m.iter().map(|(k, v)| format!("{k} {}", v["Rank"])).collect()).unwrap_or_default();
+            println!("{}: social {} | {} | consumables held {} materials {} key {}", path.display(), doc.view["Social stats"], conf.join(", "), held(&doc, "Consumables"), held(&doc, "Materials and treasures"), held(&doc, "Key items"));
+            let mut edits = vec![("/Social stats/Guts".to_string(), 77)];
+            if let Some(k) = doc.editable.keys().find(|k| k.starts_with("/Items/Consumables/")) {
+                edits.push((k.clone(), 42));
+            }
+            if let Some(k) = doc.editable.keys().find(|k| k.starts_with("/Confidants/")) {
+                edits.push((k.clone(), 9));
+            }
+            for (k, v) in &edits {
+                doc.set(k, (*v).into()).unwrap();
+            }
+            let again = unpack(&pack(&h, &doc.to_bytes().unwrap())).unwrap().1;
+            let back = parse(&again).unwrap();
+            for (k, v) in &edits {
+                assert_eq!(back.view.pointer(k).unwrap(), *v, "{k}");
+            }
+            assert_eq!(back.view, doc.view);
+            n += 1;
+        }
+        assert!(n > 0);
     }
 
     /// Research aid: SAVE_EDITOR_P5R = a DATA.DAT; writes the data next to it as .plain.
