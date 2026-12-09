@@ -5,6 +5,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Kingdom Come: Deliverance II: everything Henry carries is listed by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more), and the counts of ammunition, herbs, food and potions and crafting materials can be changed
+- Borderlands 4: a Loot panel lists every piece of gear (backpack, equipped, lost loot machine, and the bank in `profile.sav`) by kind and level; change one item's level or bring all gear to the character's level (1 to 70), copy an item's code, or paste another code to swap the item. Not yet tried in the game
+- Salt and Sanctuary: characters above level 400 (the game goes up to 549) now open on the game screen
+- The Messenger: saves with Windows line endings now open on the game screen and keep their ending when written back
 - The note about an opened file (encrypted data, a battery or memory card save, an all-zero file and others) now shows in your language
 - An empty (0-byte) file, or a .json file that isn't valid JSON, now says so and why, with the line and column where the JSON breaks
 - The notes shown when a game's save opens (Sims, Kingdom Hearts III, Hogwarts Legacy, memory cards, Apollo console saves and about 55 more) are now in your language too
@@ -16,6 +19,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - In a small window the Find on this screen box moves to its own line instead of being cut off, and Preferences scrolls instead of running off the window
 - "Couldn't open …" now says in your language when the file isn't there or can't be read; Fallout 4 and Skyrim game-time labels, the hex view's "Selected" line and Elden Ring / Dark Souls notes are translated where some words were still English
 - Backup space no longer shows "0 bytes in all: 0 backups of 0 saves" when there are no backups
+- Kingdom Rush and Kingdom Rush Frontiers: a save without a gems entry (the Frontiers PC version) now opens on the game screen
+- Phasmophobia: an older save that keeps its experience as myTotalExp now opens on the game screen
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10
