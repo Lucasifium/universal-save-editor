@@ -4,6 +4,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Kingdom Rush and Kingdom Rush Frontiers: a save without a gems entry (the Frontiers PC version) now opens on the game screen
+- Phasmophobia: an older save that keeps its experience as myTotalExp now opens on the game screen
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
 
 ## 0.9.10
