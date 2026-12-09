@@ -39200,3 +39200,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Agenten (Rang, Abschüsse, Einsätze, Werte) lassen sich ändern. Ein Wert setzt aktuellen, maximalen und Basiswert zusammen. Werte, die das Spiel auf dem Standard gelassen hat, stehen nicht im Spielstand und können hier nicht geändert werden. Credits und Intel sind noch nicht gefunden.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Spielbildschirm: Henrys Fertigkeiten als Erfahrung mit der Stufe, die sie ergibt (Stufe 20, die höchste, sind 6.700), bis zu diesem Höchstwert änderbar, und seine Attribute als Erfahrung (nur angezeigt). Der Spielstand wird entpackt und wieder gepackt, und seine MD5-Prüfung wird neu berechnet. An öffentlichen Spielständen erarbeitet, noch nicht im Spiel ausprobiert
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= Fertigkeiten werden als Erfahrung gespeichert: Stufe 20, die höchste, sind 6.700, und eine Stufe n kostet 20 + 30 × n mehr. Wenn du die Erfahrung änderst, ändert sich die Stufe, die das Spiel daraus berechnet. Attribute werden nur als Erfahrung angezeigt.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <Name>.whs aus Saved Games\kingdomcome\saves\playline<n>. Henrys Fertigkeiten als Erfahrung mit der Stufe, die sie ergibt (Stufe 20 sind 6.700 Erfahrung), und seine Attribute als Erfahrung (nur angezeigt). Der Spielstand wird entpackt, geändert und wieder gepackt, und seine MD5-Prüfung wird neu berechnet. Spiel vorher schließen.

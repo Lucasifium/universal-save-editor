@@ -39199,3 +39199,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Ajanlar (rütbe, öldürme, görev, istatistik) değiştirilebilir. Bir istatistik geçerli, en yüksek ve temel değeri birlikte ayarlar. Oyunun varsayılan bıraktığı değerler kayda yazılmaz, bu yüzden burada değiştirilemez. Kredi ve istihbarat henüz bulunamadı.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Oyun ekranı: Henry'nin becerileri, her birinin verdiği seviyeyle birlikte deneyim olarak (en yüksek olan 20. seviye 6.700), bu en yüksek değere kadar düzenlenebilir; özellikleri de deneyim olarak (yalnızca gösterilir). Kayıt açılır ve yeniden paketlenir, MD5 denetimi yeniden hesaplanır. Herkese açık kayıtlardan çıkarıldı, oyunda henüz denenmedi
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= Beceriler deneyim olarak saklanır: en yüksek olan 20. seviye 6.700'dür ve n. seviye 20 + 30 × n daha fazlasını gerektirir. Deneyimi değiştirmek, oyunun ondan hesapladığı seviyeyi değiştirir. Özellikler yalnızca deneyim olarak gösterilir.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome\saves\playline<n> içindeki <ad>.whs. Henry'nin becerileri, her birinin verdiği seviyeyle birlikte deneyim olarak (20. seviye 6.700 deneyimdir) ve özellikleri deneyim olarak (yalnızca gösterilir). Kayıt açılır, değiştirilir ve yeniden paketlenir, MD5 denetimi yeniden hesaplanır. Önce oyunu kapatın.

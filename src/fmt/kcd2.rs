@@ -32,16 +32,16 @@ const MAX_STACK: i64 = 9_999;
 /// keys and other single items keep their count.
 const COUNTED: [&str; 4] = ["Ammunition", "Herbs", "Food and potions", "Crafting materials"];
 
-fn u16_at(d: &[u8], at: usize) -> Option<u16> {
+pub(super) fn u16_at(d: &[u8], at: usize) -> Option<u16> {
     Some(u16::from_le_bytes(d.get(at..at.checked_add(2)?)?.try_into().ok()?))
 }
 
-fn u32_at(d: &[u8], at: usize) -> Option<u32> {
+pub(super) fn u32_at(d: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?))
 }
 
 /// The records in `d[a..b]` as (id, payload start, payload end); None unless they fill it exactly.
-fn records(d: &[u8], a: usize, b: usize) -> Option<Vec<(u16, usize, usize)>> {
+pub(super) fn records(d: &[u8], a: usize, b: usize) -> Option<Vec<(u16, usize, usize)>> {
     let mut out = Vec::new();
     let mut p = a;
     while p < b {
@@ -55,7 +55,7 @@ fn records(d: &[u8], a: usize, b: usize) -> Option<Vec<(u16, usize, usize)>> {
 }
 
 /// The records after the version, up to the end record (`01FA`); the file may end with padding.
-fn top(d: &[u8]) -> Option<Vec<(u16, usize, usize)>> {
+pub(super) fn top(d: &[u8]) -> Option<Vec<(u16, usize, usize)>> {
     let mut out = Vec::new();
     let mut p = 4;
     loop {
@@ -71,7 +71,7 @@ fn top(d: &[u8]) -> Option<Vec<(u16, usize, usize)>> {
 }
 
 /// The one record `id` in `d[a..b]`.
-fn only(d: &[u8], a: usize, b: usize, id: u16) -> Option<(usize, usize)> {
+pub(super) fn only(d: &[u8], a: usize, b: usize, id: u16) -> Option<(usize, usize)> {
     let mut found = records(d, a, b)?.into_iter().filter(|r| r.0 == id);
     let (_, s, e) = found.next()?;
     found.next().is_none().then_some((s, e))

@@ -39201,3 +39201,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Agentów (ranga, zabójstwa, misje, statystyki) można zmieniać. Statystyka ustawia naraz wartość bieżącą, maksymalną i bazową. Wartości, które gra zostawiła domyślne, nie są zapisane w pliku, więc nie można ich tu zmienić. Kredyty i wywiad nie zostały jeszcze znalezione.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Ekran gry: umiejętności Henryka jako doświadczenie z poziomem, jaki każda daje (poziom 20, najwyższy, to 6700), do zmiany aż do tego maksimum, oraz jego atrybuty jako doświadczenie (tylko pokazane). Zapis jest rozpakowywany i pakowany ponownie, a jego suma MD5 liczona od nowa. Ustalone na publicznych zapisach, jeszcze nie sprawdzone w grze
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= Umiejętności są zapisane jako doświadczenie: poziom 20, najwyższy, to 6700, a poziom n kosztuje o 20 + 30 × n więcej. Zmiana doświadczenia zmienia poziom, który gra z niego wylicza. Atrybuty są pokazane tylko jako doświadczenie.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <nazwa>.whs z Saved Games\kingdomcome\saves\playline<n>. Umiejętności Henryka jako doświadczenie z poziomem, jaki każda daje (poziom 20 to 6700 doświadczenia), oraz jego atrybuty jako doświadczenie (tylko pokazane). Zapis jest rozpakowywany, zmieniany i pakowany ponownie, a jego suma MD5 liczona od nowa. Najpierw zamknij grę.

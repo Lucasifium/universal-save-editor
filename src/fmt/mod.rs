@@ -454,6 +454,7 @@ pub mod zomboid;
 pub mod vintagestory;
 pub mod necesse;
 pub mod bloodmoney;
+pub mod kcd1;
 pub mod kcd2;
 mod kcd2_items;
 #[cfg(not(target_arch = "wasm32"))]
@@ -739,6 +740,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     // Checksummed JSON: before the plain JSON reader gets it.
     if vampire::looks(d) {
         if let Ok(t) = vampire::parse(d) {
+            return Some(t);
+        }
+    }
+    if kcd1::looks(d) {
+        if let Ok(t) = kcd1::parse(d) {
             return Some(t);
         }
     }

@@ -39281,3 +39281,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = エージェント（階級、撃破数、ミッション数、能力値）を変更できます。能力値は現在値・最大値・基本値をまとめて設定します。ゲームが初期値のままにしている値はセーブに書かれていないため、ここでは変更できません。クレジットとインテルはまだ見つかっていません。
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= ゲーム画面: ヘンリーのスキルを経験値と、それぞれが与えるレベルで表示 (最高のレベル 20 は 6,700)。最高値まで編集でき、能力値は経験値として表示のみ。セーブは展開して再びまとめられ、MD5 チェックも作り直されます。公開セーブから解析、ゲーム内では未確認
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= スキルは経験値として保存されています: 最高のレベル 20 は 6,700 で、レベル n には 20 + 30 × n が追加で必要です。経験値を変えると、ゲームがそこから計算するレベルが変わります。能力値は経験値として表示のみです。
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome\saves\playline<n> にある <名前>.whs。ヘンリーのスキルを経験値と、それぞれが与えるレベルで表示 (レベル 20 は経験値 6,700)。能力値は経験値として表示のみ。セーブは展開・変更して再びまとめられ、MD5 チェックも作り直されます。先にゲームを閉じてください。

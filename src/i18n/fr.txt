@@ -39206,3 +39206,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Les agents (grade, éliminations, missions, statistiques) peuvent être modifiés. Une statistique fixe ensemble sa valeur actuelle, maximale et de base. Les valeurs laissées par défaut par le jeu ne sont pas écrites dans la sauvegarde et ne peuvent donc pas être modifiées ici. Les crédits et le renseignement ne sont pas encore trouvés.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Écran du jeu : les compétences d'Henry en expérience avec le niveau que chacune donne (le niveau 20, le maximum, vaut 6 700), modifiables jusqu'à ce maximum, et ses attributs en expérience (affichés seulement). La sauvegarde est décompressée puis recompressée, et son contrôle MD5 est refait. Établi sur des sauvegardes publiques, pas encore essayé en jeu
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= Les compétences sont gardées en expérience : le niveau 20, le maximum, vaut 6 700, et un niveau n coûte 20 + 30 × n de plus. Changer l'expérience change le niveau que le jeu en déduit. Les attributs ne sont affichés qu'en expérience.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <nom>.whs depuis Saved Games\kingdomcome\saves\playline<n>. Les compétences d'Henry en expérience, avec le niveau que chacune donne (le niveau 20 vaut 6 700 d'expérience), et ses attributs en expérience (affichés seulement). La sauvegarde est décompressée, modifiée puis recompressée, et son contrôle MD5 est refait. Fermez d'abord le jeu.

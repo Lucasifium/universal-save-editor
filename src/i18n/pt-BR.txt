@@ -39170,3 +39170,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Os agentes (patente, abates, missões, atributos) podem ser alterados. Um atributo define de uma vez o valor atual, o máximo e o base. Valores que o jogo deixou no padrão não são gravados no save e não podem ser alterados aqui. Créditos e inteligência ainda não foram encontrados.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Tela do jogo: as habilidades de Henry como experiência com o nível que cada uma dá (o nível 20, o máximo, são 6.700), editáveis até esse máximo, e seus atributos como experiência (só exibidos). O save é descompactado e compactado de novo, e sua verificação MD5 é refeita. Deduzido de saves públicos, ainda não testado no jogo
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= As habilidades são guardadas como experiência: o nível 20, o máximo, são 6.700, e um nível n custa 20 + 30 × n a mais. Mudar a experiência muda o nível que o jogo calcula a partir dela. Os atributos são exibidos só como experiência.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <nome>.whs de Saved Games\kingdomcome\saves\playline<n>. As habilidades de Henry como experiência, com o nível que cada uma dá (o nível 20 são 6.700 de experiência), e seus atributos como experiência (só exibidos). O save é descompactado, alterado e compactado de novo, e sua verificação MD5 é refeita. Feche o jogo antes.

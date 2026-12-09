@@ -39199,3 +39199,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Агентов (звание, убийства, задания, характеристики) можно менять. Характеристика задаёт сразу текущее, максимальное и базовое значение. Значения, оставленные игрой по умолчанию, в сохранении не записаны, поэтому их здесь нельзя менять. Кредиты и разведданные пока не найдены.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Экран игры: навыки Генри в виде опыта с уровнем, который даёт каждый (уровень 20, наивысший, — это 6 700), их можно менять до этого предела, и его характеристики в виде опыта (только показаны). Сохранение распаковывается и снова упаковывается, а его проверка MD5 пересчитывается. Выяснено по публичным сохранениям, в игре ещё не опробовано
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= Навыки хранятся как опыт: уровень 20, наивысший, — это 6 700, а уровень n стоит на 20 + 30 × n больше. Изменение опыта меняет уровень, который игра из него вычисляет. Характеристики показаны только как опыт.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <имя>.whs из Saved Games\kingdomcome\saves\playline<n>. Навыки Генри в виде опыта с уровнем, который даёт каждый (уровень 20 — это 6 700 опыта), и его характеристики в виде опыта (только показаны). Сохранение распаковывается, изменяется и снова упаковывается, а его проверка MD5 пересчитывается. Сначала закройте игру.

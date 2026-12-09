@@ -39201,3 +39201,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Gli agenti (grado, uccisioni, missioni, statistiche) si possono modificare. Una statistica imposta insieme valore attuale, massimo e di base. I valori lasciati al predefinito dal gioco non sono scritti nel salvataggio, quindi non si possono cambiare qui. Crediti e intel non sono ancora stati trovati.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Schermata del gioco: le abilità di Henry come esperienza con il livello che ciascuna dà (il livello 20, il massimo, è 6.700), modificabili fino a quel massimo, e i suoi attributi come esperienza (solo mostrati). Il salvataggio viene spacchettato e reimpacchettato, e il suo controllo MD5 viene rifatto. Ricavato da salvataggi pubblici, non ancora provato nel gioco
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= Le abilità sono salvate come esperienza: il livello 20, il massimo, è 6.700, e un livello n costa 20 + 30 × n in più. Cambiare l'esperienza cambia il livello che il gioco ne ricava. Gli attributi sono mostrati solo come esperienza.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <nome>.whs da Saved Games\kingdomcome\saves\playline<n>. Le abilità di Henry come esperienza, con il livello che ciascuna dà (il livello 20 è 6.700 di esperienza), e i suoi attributi come esperienza (solo mostrati). Il salvataggio viene spacchettato, modificato e reimpacchettato, e il suo controllo MD5 viene rifatto. Chiudi prima il gioco.

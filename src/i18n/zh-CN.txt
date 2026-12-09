@@ -39250,3 +39250,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = 可以修改特工（军衔、击杀、任务、属性）。属性会同时设置当前值、最大值和基础值。游戏保留默认值的数据不会写入存档，因此无法在此修改。尚未找到信用点和情报。
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= 游戏界面：以经验值显示亨利的技能及其对应等级（最高的 20 级为 6,700），可编辑到该上限；属性以经验值显示（仅显示）。存档会被解包后重新打包，并重新计算其 MD5 校验。根据公开存档推得，尚未在游戏中试过
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= 技能以经验值保存：最高的 20 级为 6,700，第 n 级需要再多 20 + 30 × n。修改经验值会改变游戏由此算出的等级。属性仅以经验值显示。
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= Saved Games\kingdomcome\saves\playline<n> 中的 <名称>.whs。以经验值显示亨利的技能及其对应等级（20 级为 6,700 经验），属性以经验值显示（仅显示）。存档会被解包、修改后重新打包，并重新计算其 MD5 校验。请先关闭游戏。

@@ -39191,3 +39191,12 @@ XCOM: Chimera Squad
 
 Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
 = Se pueden cambiar los agentes (rango, bajas, misiones, estadísticas). Una estadística fija a la vez su valor actual, máximo y base. Los valores que el juego dejó por defecto no se escriben en la partida, así que no se pueden cambiar aquí. Los créditos y la información aún no se han encontrado.
+
+Game screen: Henry's skills as experience with the level each gives (level 20, the top, is 6,700), editable up to that top, and his stats as experience (shown only). The save is unpacked and packed again, and its MD5 check is made again. Worked out on public saves, not yet tried in the game
+= Pantalla del juego: las habilidades de Henry como experiencia con el nivel que da cada una (el nivel 20, el máximo, son 6.700), editables hasta ese máximo, y sus atributos como experiencia (solo se muestran). La partida se desempaqueta y se vuelve a empaquetar, y se rehace su comprobación MD5. Deducido de partidas públicas, aún no probado en el juego
+
+Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.
+= Las habilidades se guardan como experiencia: el nivel 20, el máximo, son 6.700, y un nivel n cuesta 20 + 30 × n más. Al cambiar la experiencia cambia el nivel que el juego calcula a partir de ella. Los atributos solo se muestran como experiencia.
+
+<name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
+= <nombre>.whs de Saved Games\kingdomcome\saves\playline<n>. Las habilidades de Henry como experiencia, con el nivel que da cada una (el nivel 20 son 6.700 de experiencia), y sus atributos como experiencia (solo se muestran). La partida se desempaqueta, se cambia y se vuelve a empaquetar, y se rehace su comprobación MD5. Cierra antes el juego.
