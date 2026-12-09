@@ -32870,11 +32870,11 @@ Days into the season
 Days left in the season
 = Dni do końca pory roku
 
-Game screen (world session file): days passed and the days into and left in the season. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
-= Ekran gry (plik sesji świata): minione dni oraz dni za tobą i do końca pory roku. Tekst Lua jest edytowany w miejscu. Sprawdzono na publicznych zapisach, jeszcze nie w grze
+Game screen (world session file): days passed and the days into and left in the season; a player's own file: health, hunger, sanity, temperature, wetness and the count of each stack carried. The plain Lua text is edited in place. Checked on public saves, not yet tried in the game
+= Ekran gry (plik sesji świata): minione dni oraz dni za tobą i do końca pory roku; własny plik gracza: zdrowie, głód, poczytalność, temperatura, przemoczenie i liczba każdego noszonego stosu. Tekst Lua jest edytowany w miejscu. Sprawdzono na publicznych zapisach, jeszcze nie w grze
 
-The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. Players' own files (health, inventory) are not edited, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
-= Najnowszy numerowany plik w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves dla sharda jaskiń). Minione dni świata oraz dni za tobą i do końca pory roku. Własne pliki graczy (zdrowie, ekwipunek) nie są edytowane, a plik .meta obok zapisu zachowuje stary dzień na liście serwerów, dopóki gra znów nie zapisze. Najpierw zatrzymaj serwer (lub grę).
+The newest numbered file in Documents\\Klei\\DoNotStarveTogether\\<id>\\Cluster_N\\Master\\save\\session\\<session id> (Caves for the caves shard). The days passed and the days into and left in the season of the world. A player's own file (health, inventory) opens on its own screen, and the .meta file beside the save keeps the old day for the server list until the game saves again. Stop the server (or the game) first.
+= Najnowszy numerowany plik w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves dla sharda jaskiń). Minione dni świata oraz dni za tobą i do końca pory roku. Własny plik gracza (zdrowie, ekwipunek) otwiera się na osobnym ekranie, a plik .meta obok zapisu zachowuje stary dzień na liście serwerów, dopóki gra znów nie zapisze. Najpierw zatrzymaj serwer (lub grę).
 
 # Resident Evil 2 (2019)
 Counterattacks
@@ -38802,3 +38802,12 @@ there is no file there (it may have been moved, renamed or deleted)
 
 this program isn't allowed to read it (check the file's permissions, or close the game or program using it)
 = ten program nie ma uprawnień do jego odczytu (sprawdź uprawnienia pliku albo zamknij grę lub program, który go używa)
+
+The newest numbered file in a player's folder inside Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves when the player is in the caves). Health, hunger, sanity, temperature and wetness, and the count of every stack in the pockets and in a worn backpack. The text is changed in place and the file's length field is written again. Stop the server (or the game) first.
+= Najnowszy numerowany plik w folderze gracza w Documents\Klei\DoNotStarveTogether\<id>\Cluster_N\Master\save\session\<session id> (Caves, gdy gracz jest w jaskiniach). Zdrowie, głód, poczytalność, temperatura i przemoczenie oraz liczba każdego stosu w kieszeniach i w noszonym plecaku. Tekst jest zmieniany na miejscu, a pole długości pliku zapisywane ponownie. Najpierw zatrzymaj serwer (lub grę).
+
+This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.
+= Ten gracz Terrarii został zapisany przez wersję starszą niż 1.4 (wersja pliku {0}), dlatego jest pokazany jako hex. Wczytaj postać w obecnej wersji gry i pozwól grze raz ją zapisać; potem otworzy się na ekranie gry.
+
+This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.
+= Ten świat Terrarii został zapisany przez wersję starszą niż 1.4 (wersja pliku {0}), dlatego jest pokazany jako hex. Wczytaj świat w obecnej wersji gry i pozwól grze raz go zapisać; potem otworzy się na ekranie gry.

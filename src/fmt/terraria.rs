@@ -309,6 +309,21 @@ impl Backend for PlrBackend {
     }
 }
 
+/// For a Terraria player or world file saved before 1.4 (which these readers don't open): a
+/// note saying why it shows as hex and how to bring it up to date.
+pub fn old_version_hint(d: &[u8]) -> Option<String> {
+    if d.len() <= 24 || &d[4..11] != b"relogic" {
+        return None;
+    }
+    let v = i32::from_le_bytes(d[0..4].try_into().ok()?);
+    let (min, text) = match d[11] {
+        3 => (MIN_VERSION, crate::i18n::tx("This Terraria player was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the character in the current game and let the game save it once; it then opens on the game screen.")),
+        2 => (225, crate::i18n::tx("This Terraria world was saved by a version older than 1.4 (file version {0}), so it is shown as hex. Load the world in the current game and let the game save it once; it then opens on the game screen.")),
+        _ => return None,
+    };
+    (0..min).contains(&v).then(|| crate::i18n::trf(text, &[&v]))
+}
+
 pub fn looks(d: &[u8]) -> bool {
     d.len() > 24 && &d[4..11] == b"relogic" && d[11] == 3
 }

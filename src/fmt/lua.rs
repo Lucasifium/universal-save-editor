@@ -446,6 +446,111 @@ pub fn parse_dst_session(text: &str) -> Result<TreeDoc, String> {
     Ok(TreeDoc::new(Value::Object(root), p.editable, "Don't Starve Together session", Box::new(backend)))
 }
 
+/// The kind name of a Don't Starve Together player file.
+pub const DST_PLAYER: &str = "Don't Starve Together player";
+
+/// A Don't Starve Together player file (`session\<id>\<player id>\0000000NNN`): a 3-byte head
+/// (a 3, then the length of the Lua text in 15 bits: bits 1-7 in the second byte, bit 0 in the
+/// top bit of the third and bits 8-14 below it), the text `return { ... }`, then the game's own
+/// binary tail (the shard it was saved in and a packed block), kept as it is.
+fn dst_player_text(d: &[u8]) -> Option<(&str, &[u8])> {
+    let [3, b1, b2] = *d.get(..3)? else { return None };
+    if b1 & 0x80 != 0 {
+        return None;
+    }
+    let len = (usize::from(b2 & 0x7f) << 8) | (usize::from(b1) << 1) | usize::from(b2 >> 7);
+    let text = std::str::from_utf8(d.get(3..3 + len)?).ok()?;
+    let tail = &d[3 + len..];
+    (text.starts_with("return {") && tail.first() == Some(&1)).then_some((text, tail))
+}
+
+pub fn looks_dst_player(d: &[u8]) -> bool {
+    dst_player_text(d).is_some()
+}
+
+#[derive(Clone, Debug)]
+struct DstPlayerBackend {
+    lua: LuaBackend,
+    tail: Vec<u8>,
+    /// Leaves of the stack counts.
+    counts: Vec<usize>,
+}
+
+impl Backend for DstPlayerBackend {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        let text = self.lua.write(view, changes)?;
+        let n = text.len();
+        if n >= 0x8000 {
+            return Err("the player's text would be too long for the file's length field".into());
+        }
+        let mut out = vec![3, ((n >> 1) & 0x7f) as u8, (((n & 1) << 7) | (n >> 8)) as u8];
+        out.extend(text);
+        out.extend_from_slice(&self.tail);
+        Ok(out)
+    }
+
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        self.lua.check(leaf, v)?;
+        // Counts are whole numbers of at least one.
+        if v.is_number() && self.counts.contains(&leaf) && !v.as_i64().is_some_and(|n| (1..=65535).contains(&n)) {
+            return Err("a stack holds a whole number from 1".into());
+        }
+        Ok(())
+    }
+
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(self.clone())
+    }
+}
+
+/// Reads a player file. Besides the Lua table as it is, `/Inventory` lists every stack the
+/// player carries (pockets, then containers worn such as a backpack): the item's prefab name
+/// and its count, which is the same value as the stack in the table.
+pub fn parse_dst_player(d: &[u8]) -> Result<TreeDoc, String> {
+    let (text, tail) = dst_player_text(d).ok_or("not a Don't Starve Together player file")?;
+    let mut doc_parts = {
+        let s = text.as_bytes();
+        let mut p = P { s, i: 6, spans: vec![], editable: HashMap::new(), depth: 0 };
+        p.ws();
+        let root = p.table("")?;
+        p.ws();
+        if p.i != s.len() {
+            return Err("unexpected text after the table".into());
+        }
+        (root, p.editable, p.spans)
+    };
+    let (root, editable, spans) = (&mut doc_parts.0, &mut doc_parts.1, doc_parts.2);
+    let mut stacks = vec![];
+    let mut counts = vec![];
+    let mut from = |base: &str, root: &Value| {
+        if let Some(Value::Object(items)) = root.pointer(base) {
+            for (k, it) in items {
+                let ptr = format!("{base}/{}/data/stackable/stack", crate::json_view::pointer_escape(k));
+                let (Some(Value::String(name)), Some(&leaf)) = (it.get("prefab"), editable.get(&ptr)) else { continue };
+                stacks.push((name.clone(), ptr, leaf));
+            }
+        }
+    };
+    from("/data/inventory/items", root);
+    if let Some(Value::Object(equip)) = root.pointer("/data/inventory/equip") {
+        for slot in equip.keys() {
+            from(&format!("/data/inventory/equip/{}/data/container/items", crate::json_view::pointer_escape(slot)), root);
+        }
+    }
+    let mut list = vec![];
+    for (i, (name, ptr, leaf)) in stacks.into_iter().enumerate() {
+        let count = root.pointer(&ptr).cloned().unwrap_or(Value::Null);
+        list.push(serde_json::json!({ "Item": name, "Count": count }));
+        editable.insert(format!("/Inventory/{i}/Count"), leaf);
+        counts.push(leaf);
+    }
+    if let Value::Object(m) = root {
+        m.insert("Inventory".into(), Value::Array(list));
+    }
+    let backend = DstPlayerBackend { lua: LuaBackend { raw: text.to_string(), spans }, tail: tail.to_vec(), counts };
+    Ok(TreeDoc::new(doc_parts.0, doc_parts.1, DST_PLAYER, Box::new(backend)))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -462,6 +567,47 @@ mod tests {
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("clock={cycles=100,phase=\"night\"}") && out.contains("{{x=1.5,z=7},{x=3,z=4}}"));
         assert!(parse_dst_session(&t.replace("return savedata\n\0", "")).is_err());
+    }
+
+    fn dst_player(text: &str) -> Vec<u8> {
+        let n = text.len();
+        let mut d = vec![3, ((n >> 1) & 0x7f) as u8, (((n & 1) << 7) | (n >> 8)) as u8];
+        d.extend_from_slice(text.as_bytes());
+        d.extend_from_slice(b"\x01\x00\x10F7A487E014281AF5\x00\x00\x01\xb1\x78\x9c\x00");
+        d
+    }
+
+    #[test]
+    fn dst_player_file() {
+        let text = r#"return {x=1.5,z=2,data={inventory={items={{data={stackable={stack=7}},prefab="charcoal"},{data={finiteuses={uses=21}},prefab="pickaxe"},[5]={data={stackable={stack=4}},prefab="log"}},equip={body={data={container={items={{data={stackable={stack=9}},prefab="twigs"}}}},prefab="backpack"}}},health={health=50},hunger={hunger=99.5}},age=0,prefab="wilson"}"#;
+        let d = dst_player(text);
+        // The real header of a 981-byte text.
+        assert_eq!(dst_player(&"x".repeat(981))[..3], [3, 0x6a, 0x83]);
+        assert!(looks_dst_player(&d));
+        let mut doc = parse_dst_player(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        assert_eq!(doc.view.pointer("/Inventory/0/Item").unwrap(), "charcoal");
+        assert_eq!(doc.view.pointer("/Inventory/1/Item").unwrap(), "log");
+        assert_eq!(doc.view.pointer("/Inventory/2/Item").unwrap(), "twigs");
+        assert_eq!(doc.view.pointer("/Inventory").unwrap().as_array().unwrap().len(), 3, "tools have no stack");
+        doc.set("/Inventory/1/Count", Value::from(20)).unwrap();
+        assert_eq!(doc.view.pointer("/data/inventory/items/5/data/stackable/stack").unwrap(), 20);
+        assert!(doc.set("/Inventory/0/Count", Value::from(0)).is_err());
+        assert!(doc.set("/Inventory/0/Count", Value::from(2.5)).is_err());
+        doc.set("/data/health/health", Value::from(150)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[3 + text.len() + 2..], d[3 + text.len()..], "the tail is kept");
+        let back = parse_dst_player(&out).unwrap();
+        assert_eq!(back.view.pointer("/Inventory/1/Count").unwrap(), 20);
+        assert_eq!(back.view.pointer("/data/health/health").unwrap(), 150);
+        // Not a player file: other heads, a text that isn't a table, a cut file.
+        assert!(!looks_dst_player(&d[..d.len() / 2]));
+        let mut x = d.clone();
+        x[0] = 4;
+        assert!(!looks_dst_player(&x));
+        for n in 0..d.len() {
+            let _ = parse_dst_player(&d[..n]);
+        }
     }
 
     #[test]
