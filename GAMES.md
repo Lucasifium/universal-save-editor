@@ -108,7 +108,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>D</strong> (50)</summary>
+<summary><strong>D</strong> (51)</summary>
 
 | Game | Screen |
 |---|---|
@@ -147,6 +147,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Don't Starve | *Survivor*: health, hunger, sanity, temperature, time alive and the day count, from `survival_N` (the base64 and zlib wrapper is removed and put back and the Lua text inside edited by name; `profile` opens as JSON; checked on a public save, not yet tried in the game) |
 | Don't Starve Together | *World*: the days passed and the days into and left in the season, from the world's session file (`Cluster_N\Master\save\session\<id>\0000000NNN`, Caves too); the plain Lua text is edited in place. Players' own files are not edited (checked on public saves, not yet tried in the game) |
 | Door Kickers | *Squad*: the squad's experience, each trooper's experience, kills, injuries and mission results, plus the doctrine points and the stars used (checked on a public save, not yet tried in the game) |
+| Dragon Age II | Money; Hawke's and the companions' level, experience, attributes and unspent attribute and ability points, friendship and rivalry, and backpack stack sizes. Checked on public saves of one playthrough, not yet tried in the game |
 | Dragon Age: Origins, Awakening | Party money; the Warden's and followers' level, experience, attributes and unspent points, approval, and backpack stack sizes. Tried on saves from one playthrough; Awakening saves not yet tried |
 | Dragon Age: The Veilguard | *Rook*: level, experience and skill points, the companions' skill points (Bellara, Davrin, Emmrich, Harding, Lucanis, Neve, Taash) where the save holds them, the currencies and crafting materials, and the level shown in the save list, from `<save>.csav` (the packed save is opened, edited in place and its checksums written again; text and ids stay read-only; checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet; not yet tried in the game) |
 | Dragon Ball Xenoverse 2 | *Characters*: Zeni, TP medals, and each custom character's level, experience, attribute points and six attributes. The AES-encrypted `DBXV2.sav` is opened and written back with its header sums and MD5 (checked on a public save, not yet tried in the game; edit offline only) |
@@ -217,7 +218,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>G</strong> (18)</summary>
+<summary><strong>G</strong> (19)</summary>
 
 | Game | Screen |
 |---|---|
@@ -237,6 +238,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Grand Theft Auto: Vice City | *Player*: money (both copies the game keeps), hidden packages, and the statistics (progress, stunt jumps, days, times arrested and died, kills); the save's checksum is rewritten (checked on public saves, not yet tried in the game) |
 | Grandia HD Remaster | *Party*: gold pieces, each character's level, experience, HP, SP and attributes, magic and weapon levels, equipment, the items in each pack and every learned skill (checked on a real save, not yet tried in the game) |
 | Graveyard Keeper | *Keeper*: money (in silver; 100 = 1 gold) and health, with every other value of the save (technology points, inventory, world objects) in the Tree under the names the game uses. The typed value tree of the `.dat` is read and written again, keeping each value's type. Built from the published layout; not yet tried on a real save |
+| GreedFall | Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. Checked on public late-game saves, not yet tried in the game |
 | Green Hell | *Survivor*: health, energy, hydration, the three nutrients, dirtiness, sanity, every skill and the statistics |
 | Grim Dawn | *Character*: difficulty and highest difficulty unlocked, money, level, experience, unspent attribute, skill and devotion points, attributes, skill ranks, item stack sizes, and *Factions*: each faction's reputation (up to the 25000 cap) and whether it is unlocked. The save is decrypted, then encrypted again with fresh checksums. Not yet tried in the game |
 
