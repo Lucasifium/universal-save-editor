@@ -37596,11 +37596,11 @@ Young adult
 {0} (level {1})
 = {0}（等級 {1}）
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.
-= 家庭資金、需求和技能等級會寫回遊戲資料，資料以未壓縮形式存放在封包中（檔案會變大）。請先關閉遊戲。特徵和工作只會顯示，不會變更。
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
+= 家庭資金、需求和技能等級會寫回遊戲資料，資料以未壓縮形式存放在封包中（檔案會變大）。請先關閉遊戲。青少年及以上模擬市民的性格特徵可以換成其他特徵（只選你擁有的資料片中的特徵）；工作只會顯示，不會變更。
 
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and traits and jobs are shown only. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
-= 需求範圍為 -100 到 100。技能依等級設定：模擬市民會得到該等級起始的點數，但不會獲得遊戲途中發放的獎勵。最高等級未知的資料片技能只會列出、不會變更，特徵和工作僅顯示。資金最多 99,999,999。儲存時遊戲資料以未壓縮形式存放，因此檔案會變大。請先關閉遊戲。尚未在遊戲中試過。
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
+= 需求範圍為 -100 到 100。技能依等級設定：模擬市民會得到該等級起始的點數，但不會獲得遊戲途中發放的獎勵。最高等級未知的資料片技能只會列出、不會變更，工作僅顯示。青少年及以上模擬市民的性格特徵可以逐一換成其他特徵；只選你擁有的資料片中的特徵。資金最多 99,999,999。儲存時遊戲資料以未壓縮形式存放，因此檔案會變大。請先關閉遊戲。尚未在遊戲中試過。
 
 Persona
 = 人格面具

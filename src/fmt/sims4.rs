@@ -213,6 +213,106 @@ fn name2(list: &[(u64, &'static str)], id: u64) -> Option<&'static str> {
     list.iter().find(|x| x.0 == id).map(|x| x.1)
 }
 
+/// Pairs of traits the game never gives one Sim together.
+const TRAIT_CONFLICTS: &[(u64, u64)] = &[
+    (27915, 16836),  // Good, Evil
+    (16858, 16860),  // Neat, Slob
+    (9322, 9332),    // Cheerful, Gloomy
+    (27419, 9599),   // Active, Lazy
+    (29571, 9602),   // Outgoing, Loner
+    (16838, 16844),  // Family-Oriented, Hates Children
+    (27454, 132589), // Romantic, Unflirty
+];
+
+/// Teens, young adults, adults and elders: the ages whose personality traits can be swapped
+/// (children and younger have traits of their own).
+fn trait_age(age: u32) -> bool {
+    matches!(age, 8 | 16 | 32 | 64)
+}
+
+/// Why a Sim's new trait list can't be saved, if it can't: every changed trait must be a
+/// personality trait swapped for another, with no trait twice and no pair the game forbids.
+fn trait_problem(age: u32, was: &[u64], now: &[u64]) -> Option<&'static str> {
+    if was.len() != now.len() {
+        return Some("traits can't be added or removed");
+    }
+    if !trait_age(age) {
+        return Some("only a teen's or grown-up's traits can be changed");
+    }
+    let personal = |t: &u64| TRAITS.iter().any(|x| x.0 == *t);
+    if was.iter().zip(now).any(|(a, b)| a != b && !(personal(a) && personal(b))) {
+        return Some("only personality traits can be swapped");
+    }
+    if now.iter().enumerate().any(|(i, t)| now[..i].contains(t)) {
+        return Some("a Sim can't have the same trait twice");
+    }
+    let new = |t: &u64| now.contains(t) && !was.contains(t);
+    if TRAIT_CONFLICTS.iter().any(|(a, b)| now.contains(a) && now.contains(b) && (new(a) || new(b))) {
+        return Some("two of the traits rule each other out");
+    }
+    None
+}
+
+/// The save message with the trait list of each Sim in `changed` (its index among the Sims,
+/// its new trait ids) written again, and every length around it.
+fn put_traits(body: &[u8], changed: &HashMap<usize, Vec<u64>>) -> Option<Vec<u8>> {
+    let mut out = Vec::with_capacity(body.len() + 64);
+    let mut k = 0;
+    for f in &fields(body)? {
+        let sim = if f.num == 6 && f.wire == 2 { fields(f.bytes) } else { None };
+        let Some(sf) = sim else {
+            encode(f.num, f.wire, f.varint, f.bytes, &mut out);
+            continue;
+        };
+        let new = changed.get(&k);
+        k += 1;
+        let Some(new) = new else {
+            encode(f.num, f.wire, f.varint, f.bytes, &mut out);
+            continue;
+        };
+        let mut packed = vec![];
+        for &t in new {
+            put_varint(&mut packed, t);
+        }
+        let mut sim_out = vec![];
+        let mut done = false;
+        for x in &sf {
+            if !(x.num == 30 && x.wire == 2) {
+                encode(x.num, x.wire, x.varint, x.bytes, &mut sim_out);
+                continue;
+            }
+            let mut attrs = vec![];
+            for a in &fields(x.bytes)? {
+                if !(a.num == 10 && a.wire == 2) || done {
+                    encode(a.num, a.wire, a.varint, a.bytes, &mut attrs);
+                    continue;
+                }
+                let mut tracker = vec![];
+                let mut put = false;
+                for t in &fields(a.bytes)? {
+                    if t.num != 1 {
+                        encode(t.num, t.wire, t.varint, t.bytes, &mut tracker);
+                    } else if !put {
+                        encode(1, 2, 0, &packed, &mut tracker);
+                        put = true;
+                    }
+                }
+                if !put {
+                    return None;
+                }
+                encode(10, 2, 0, &tracker, &mut attrs);
+                done = true;
+            }
+            encode(30, 2, 0, &attrs, &mut sim_out);
+        }
+        if !done {
+            return None;
+        }
+        encode(6, 2, 0, &sim_out, &mut out);
+    }
+    Some(out)
+}
+
 /// The level a skill is at with `points` (1 to 10).
 pub fn level(points: f32) -> u8 {
     LEVELS.iter().filter(|&&t| points >= t).count().max(1) as u8
@@ -540,7 +640,8 @@ struct FlatSim {
     needs: Vec<(u64, usize)>,
     /// (id, offset of the f32 points, offset of the u8 level)
     skills: Vec<(u64, usize, usize)>,
-    traits: Vec<u64>,
+    /// (id, offset of the u64 id)
+    traits: Vec<(u64, usize)>,
     careers: Vec<(u64, u32)>,
 }
 
@@ -603,7 +704,8 @@ fn read_flat(d: &[u8]) -> Option<(Vec<FlatHouse>, Vec<FlatSim>)> {
             r.take(1)?;
         }
         for _ in 0..r.u16()? {
-            s.traits.push(r.u64()?);
+            let at = r.p;
+            s.traits.push((r.u64()?, at));
         }
         for _ in 0..r.u16()? {
             let c = r.u64()?;
@@ -652,6 +754,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     let mut used = HashSet::new();
+    let mut trait_options: Vec<(String, u64)> = TRAITS.iter().map(|&(id, n)| (n.to_string(), id)).collect();
+    trait_options.sort();
     for (i, h) in hs.iter().enumerate() {
         let label = unique(&mut used, if h.name.is_empty() { format!("Household {}", i + 1) } else { h.name.clone() }, i + 1);
         b.ranged(&["Households", &label, "Funds"], h.money_at, Kind::U32, 0, 99_999_999);
@@ -669,9 +773,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 8192 => b.info(&at(&base, "Gender"), tx("Female")),
                 _ => {}
             }
-            let traits: Vec<&str> = s.traits.iter().filter_map(|&t| name2(TRAITS, t)).collect();
-            if !traits.is_empty() {
-                b.info(&at(&base, "Traits"), traits.join(", "));
+            if trait_age(s.age) {
+                let mut n = 0;
+                for &(t, o) in &s.traits {
+                    if name2(TRAITS, t).is_some() {
+                        n += 1;
+                        let k = format!("Trait {n}");
+                        b.pick(&[&base[..], &["Traits", &k]].concat(), o, Kind::U64, &trait_options);
+                    }
+                }
+            } else {
+                let traits: Vec<&str> = s.traits.iter().filter_map(|&(t, _)| name2(TRAITS, t)).collect();
+                if !traits.is_empty() {
+                    b.info(&at(&base, "Traits"), traits.join(", "));
+                }
             }
             let jobs: Vec<String> = s.careers.iter().filter_map(|&(c, l)| name2(CAREERS, c).map(|n| format!("{n}|{l}"))).collect();
             if !jobs.is_empty() {
@@ -695,7 +810,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. Traits and jobs are shown but not changed.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.")))
 }
 
 /// Skill level of `max` for the skill `name` (an English name from `SKILLS`).
@@ -741,6 +856,21 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
             }
         }
     }
+    // Traits: the trait list of each Sim whose traits changed is written again.
+    let ids = |v: &[(u64, usize)]| -> Vec<u64> { v.iter().map(|t| t.0).collect() };
+    let mut changed = HashMap::new();
+    for (i, (a, b)) in os.iter().zip(&ns).enumerate() {
+        let (was, now) = (ids(&a.traits), ids(&b.traits));
+        if was != now {
+            if let Some(why) = trait_problem(a.age, &was, &now) {
+                return Err(format!("{} {}: {why}", b.first, b.last).trim_start().to_string());
+            }
+            changed.insert(i, now);
+        }
+    }
+    if !changed.is_empty() {
+        body = put_traits(&body, &changed).ok_or_else(damaged)?;
+    }
     // Funds: the household messages whose funds changed are written again.
     let money: Vec<(u32, u32)> = oh.iter().zip(&nh).map(|(a, b)| (u32_of(&old, a.money_at), u32_of(flat, b.money_at))).collect();
     if money.iter().any(|(a, b)| a != b) {
@@ -779,6 +909,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
             let want = if now == was { was } else { f32::from_bits(now).clamp(-100.0, 100.0).to_bits() };
             u32_of(&back, x.1) == want
         }) && a.skills.iter().zip(&b.skills).all(|(x, y)| back[x.2] == flat[y.2])
+            && ids(&a.traits) == ids(&b.traits)
     });
     if bh.len() != nh.len() || bs.len() != ns.len() || !same_money || !same_sims {
         return Err("the edited save didn't read back as expected; nothing was written".into());
@@ -915,7 +1046,8 @@ pub(crate) mod tests {
             assert_eq!(v(&doc, &format!("{BELLA}/Needs/Energy")), Some(Value::from(-20)));
             assert_eq!(v(&doc, &format!("{BELLA}/Skills/Painting")), Some(Value::from(4)));
             assert_eq!(v(&doc, &format!("{BELLA}/Other skills")), Some(Value::from("Knitting|5")));
-            assert_eq!(v(&doc, &format!("{BELLA}/Traits")), Some(Value::from("Cheerful, Genius")));
+            assert_eq!(v(&doc, &format!("{BELLA}/Traits/Trait 1")), Some(Value::from("Cheerful")));
+            assert_eq!(v(&doc, &format!("{BELLA}/Traits/Trait 2")), Some(Value::from("Genius")));
             assert_eq!(v(&doc, &format!("{BELLA}/Careers")), Some(Value::from("Culinary|3")));
             assert_eq!(rebuild(&d, &doc.to_bytes().unwrap()).unwrap(), d);
 
@@ -938,11 +1070,44 @@ pub(crate) mod tests {
             let again = parse(&flatten(&out).unwrap()).unwrap();
             assert_eq!(v(&again, "/Households/Goth/Funds"), Some(Value::from(99_999_999)));
             assert_eq!(v(&again, &format!("{BELLA}/Skills/Painting")), Some(Value::from(10)));
-            assert_eq!(v(&again, &format!("{BELLA}/Traits")), Some(Value::from("Cheerful, Genius")));
+            assert_eq!(v(&again, &format!("{BELLA}/Traits/Trait 2")), Some(Value::from("Genius")));
             // The other resource is copied unchanged.
             let (x, _, _) = index(&out).unwrap();
             assert_eq!(&out[x[1].offset..x[1].offset + x[1].size], b"another resource");
         }
+    }
+
+    #[test]
+    fn a_trait_is_swapped_for_another() {
+        let d = package();
+        let mut doc = parse(&flatten(&d).unwrap()).unwrap();
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
+        // Cheerful (two bytes) becomes Bookworm (three bytes): every length around it grows.
+        doc.set(&format!("{BELLA}/Traits/Trait 1"), Value::from("Bookworm")).unwrap();
+        doc.set("/Households/Goth/Funds", Value::from(30_000)).unwrap();
+        doc.set(&format!("{BELLA}/Skills/Painting"), Value::from(6)).unwrap();
+        let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+        let again = parse(&flatten(&out).unwrap()).unwrap();
+        assert_eq!(v(&again, &format!("{BELLA}/Traits/Trait 1")), Some(Value::from("Bookworm")));
+        assert_eq!(v(&again, &format!("{BELLA}/Traits/Trait 2")), Some(Value::from("Genius")));
+        assert_eq!(v(&again, "/Households/Goth/Funds"), Some(Value::from(30_000)));
+        assert_eq!(v(&again, &format!("{BELLA}/Skills/Painting")), Some(Value::from(6)));
+        assert_eq!(v(&again, &format!("{BELLA}/Careers")), Some(Value::from("Culinary|3")));
+        assert_eq!(v(&again, &format!("{BELLA}/Needs/Hunger")), Some(Value::from(54)));
+        // The hidden trait (id 1) stays where it was.
+        let sims = sims_at(&body_of(&out).unwrap()).unwrap();
+        assert_eq!(sims[0].traits, [27916, 27917, 1]);
+        assert_eq!(body_of(&out).unwrap().len(), body_of(&d).unwrap().len() + 1);
+
+        // Gloomy next to Cheerful, or the same trait twice, is refused.
+        for (k, t) in [("Trait 2", "Gloomy"), ("Trait 2", "Cheerful")] {
+            let mut doc = parse(&flatten(&d).unwrap()).unwrap();
+            doc.set(&format!("{BELLA}/Traits/{k}"), Value::from(t)).unwrap();
+            assert!(rebuild(&d, &doc.to_bytes().unwrap()).is_err(), "{t}");
+        }
+        assert_eq!(trait_problem(4, &[9322], &[27916]), Some("only a teen's or grown-up's traits can be changed"));
+        assert_eq!(trait_problem(16, &[1], &[27916]), Some("only personality traits can be swapped"));
+        assert_eq!(trait_problem(16, &[9322, 1], &[27916, 1]), None);
     }
 
     #[test]
@@ -1024,6 +1189,27 @@ pub(crate) mod tests {
                 }
             }
             println!("rewritten: {} -> {} bytes ({skill}, {need} in {sim})", d.len(), out.len());
+            // A teen's or grown-up's first trait swapped for one they don't have.
+            let mut doc = parse(&f).unwrap();
+            let mut swapped = 0;
+            for (h, hv) in &houses {
+                for (n, sv) in hv.get("Sims").and_then(|s| s.as_object()).into_iter().flat_map(|m| m.iter()) {
+                    let Some(ts) = sv.get("Traits").and_then(|t| t.as_object()) else { continue };
+                    let have: Vec<&str> = ts.values().filter_map(|t| t.as_str()).collect();
+                    let new = ["Bookworm", "Foodie", "Geek", "Music Lover"].into_iter().find(|t| !have.contains(t)).unwrap();
+                    let p = format!("/Households/{}/Sims/{}/Traits/Trait 1", esc(h), esc(n));
+                    if doc.set(&p, Value::from(new)).is_ok() && swapped < 50 {
+                        swapped += 1;
+                    } else {
+                        doc.set(&p, Value::from(have[0])).unwrap();
+                    }
+                }
+            }
+            let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+            let again = parse(&flatten(&out).unwrap()).unwrap();
+            assert_eq!(again.view, doc.view);
+            assert_eq!(rebuild(&out, &flatten(&out).unwrap()).unwrap(), out);
+            println!("{swapped} Sims got a new first trait: {} -> {} bytes", d.len(), out.len());
         }
     }
 }
