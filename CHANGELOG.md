@@ -7,6 +7,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - Kingdom Come: Deliverance II: everything Henry carries is listed by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more), and the counts of ammunition, herbs, food and potions and crafting materials can be changed
 - The note about an opened file (encrypted data, a battery or memory card save, an all-zero file and others) now shows in your language
 - An empty (0-byte) file, or a .json file that isn't valid JSON, now says so and why, with the line and column where the JSON breaks
+- The notes shown when a game's save opens (Sims, Kingdom Hearts III, Hogwarts Legacy, memory cards, Apollo console saves and about 55 more) are now in your language too
+- An empty (0-byte) file no longer shows the value search tools; it offers Open a file… and the Save manager instead
+- Start page: when no saves are found, the Your games card no longer repeats the Open a file… button; Search everything suggests short names when nothing is found
 - Find my game's saves: when no game matches, an "ask for this game" link opens a request with the name you typed
 - New game screens: Dragon Age II (money, level, experience, attributes, unspent points, friendship and rivalry, backpack stacks of Hawke and the companions) and GreedFall (gold, experience, attribute levels, skill points and inventory stacks); both checked on public saves, not yet tried in the game
 - Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
