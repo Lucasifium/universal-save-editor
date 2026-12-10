@@ -28,13 +28,13 @@ modules:
       - install -Dm644 io.github.Lucasifium.UniversalSaveEditor.png /app/share/icons/hicolor/256x256/apps/io.github.Lucasifium.UniversalSaveEditor.png
     sources:
       - type: archive
-        url: https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.10/UniversalSaveEditor-0.9.10-linux-x64.tar.gz
-        sha256: 47f803a02008727fb6f5f7616716bf61c9f899c030f866aee031ea0e1635285c
+        url: https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.11/UniversalSaveEditor-0.9.11-linux-x64.tar.gz
+        sha256: ffa888b0ba9d01616fe6568dab062e2ece2c2fc9213a71b55d387ca73af840cf
         only-arches: [x86_64]
         strip-components: 0
       - type: archive
-        url: https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.10/UniversalSaveEditor-0.9.10-linux-arm64.tar.gz
-        sha256: aea88a12ca77b11b3e5e8dc38663cb956fc8d73f936d6b8a00d0177862cabf61
+        url: https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.11/UniversalSaveEditor-0.9.11-linux-arm64.tar.gz
+        sha256: 3981036e7f66d709a7384bf879253601ec75da54b191f9c783fd0b13d9ebe09b
         only-arches: [aarch64]
         strip-components: 0
       - type: dir
