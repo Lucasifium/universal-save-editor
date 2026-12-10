@@ -2,6 +2,10 @@
 
 Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
 
+## Unreleased
+
+- Skyrim: while the Skills panel is shown, the Skill Increases statistic follows the skills and can't be changed on its own (a change of its own would make the save fail its read-back check)
+
 ## 0.9.11
 
 > Fallout 3, New Vegas, Fallout 4 and Skyrim get inventories, perks and skills; new Nioh 3 screen, Nioh 2 items, Persona 5 Royal Confidants, Minecraft Bedrock worlds, Civilization VI gold, and fixes for edits that were refused on save

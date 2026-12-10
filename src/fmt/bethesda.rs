@@ -424,7 +424,8 @@ impl Backend for BethBackend {
             };
             body[at..at + 4].copy_from_slice(&bytes);
         }
-        // The statistic as the screen shows it (it follows skill edits there).
+        // The statistic as the screen shows it (it follows skill edits there and can't be
+        // changed on its own while the skills are offered).
         if let Some(stat) = skill_stat {
             let v = view.pointer(SKILL_INCREASES).ok_or("no statistics")?;
             let now = crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "Skill Increases")? as i32;
@@ -1085,6 +1086,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                     map.insert(name.into(), Value::from(v as i64));
                 }
                 skill_base = Some((increases, increases + 305));
+                // It follows the skills now; a change of its own would no longer add up, and
+                // the skills would be gone when the save is opened again.
+                editable.remove(SKILL_INCREASES);
                 skill_map = Some(map);
             }
         }
@@ -1448,10 +1452,8 @@ mod tests {
                 assert_eq!(again.view, edited.view, "{}", p.display());
                 let inc = |d: &TreeDoc| d.view["Misc stats"]["Skill Increases"].as_i64().unwrap();
                 assert_eq!(inc(&again), inc(&doc) + to - was);
-                // Then the statistic itself, after the skill, in the same save.
-                edited.set("/Misc stats/Skill Increases", Value::from(7)).unwrap();
-                let again = parse(&edited.to_bytes().unwrap()).unwrap();
-                assert_eq!(again.view["Misc stats"], edited.view["Misc stats"], "{}", p.display());
+                // The statistic follows the skills only.
+                assert!(!edited.editable.contains_key("/Misc stats/Skill Increases"));
             }
             if doc.view.get("Gold").is_none() && doc.view.get("Items").is_some() {
                 let sections: Vec<String> = doc.view["Items"].as_object().unwrap().iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();
