@@ -96,6 +96,11 @@ fn crc(d: &[u8]) -> u16 {
     !c
 }
 
+/// Does the stored CRC-16 match the data (both copies)?
+pub fn crc_ok(d: &[u8]) -> bool {
+    d.len() == 0x2000 && d[0x180..0x182] == crc(&d[0x1d0..0x1520]).to_le_bytes() && d[0x1520..0x1522] == d[0x180..0x182]
+}
+
 fn fix(d: &mut Vec<u8>) {
     let c = crc(&d[0x1d0..0x1520]).to_le_bytes();
     d[0x180..0x182].copy_from_slice(&c);

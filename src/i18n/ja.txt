@@ -39260,3 +39260,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = スキルを変更できます（ゲーム内では未確認）。このセーブではアイテム、ゴールド、パークを読み取れません。
 
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
+= ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。公開セーブで確認済みで、ゲーム内ではまだ試していません

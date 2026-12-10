@@ -39179,3 +39179,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = Fertigkeiten können geändert werden (noch nicht im Spiel ausprobiert). Gegenstände, Gold und Talente lassen sich in diesem Spielstand nicht lesen.
 
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
+= Spielansicht: Gil, Story-Fortschritt und Triple-Triad-Bilanz, Erfahrung, HP und Statusboni der Gruppe, alle vorhandenen Magien, die Guardian Forces, die Tasche und die Triple-Triad-Karten (auch Spielstände der PC-Version von 2000). Der Spielstand wird entpackt und wieder gepackt, die Prüfsumme (CRC) wird neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet

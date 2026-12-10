@@ -39149,3 +39149,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = As habilidades podem ser mudadas (ainda não testado no jogo). Itens, ouro e vantagens não podem ser lidos neste save.
 
+
+Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
+= Tela do jogo: guis, progresso da história e histórico de Triple Triad, experiência, PV e bônus de atributos do grupo, toda a magia guardada, as Guardian Forces, a bolsa e as cartas de Triple Triad (também saves da versão de PC de 2000). O save é descompactado e compactado de novo, e o seu CRC é escrito outra vez. Verificado em saves públicos, ainda não testado no jogo

@@ -276,6 +276,7 @@ pub mod retro;
 pub mod ps1;
 pub mod sotn;
 pub mod ff8;
+pub mod ff8pc;
 pub mod fft;
 pub mod re1;
 pub mod thps;
