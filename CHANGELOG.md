@@ -4,6 +4,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+## 0.9.12
+
+> Kingdom Come: Deliverance skills screen, Final Fantasy VIII Remastered, XCOM: Chimera Squad agents, and a Skyrim skills read-back fix
+
 - Kingdom Come: Deliverance has a game screen: Henry's skills as experience with the level each gives, editable up to level 20, and his stats as experience.
 - XCOM: Chimera Squad has a game screen for its agents: rank, kills, missions and stats (Aim, HP, Will and the rest); credits and intel are not found yet; checked on public saves, not yet tried in the game
 - Skyrim: while the Skills panel is shown, the Skill Increases statistic follows the skills and can't be changed on its own (a change of its own would make the save fail its read-back check)
