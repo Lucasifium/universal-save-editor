@@ -39263,3 +39263,21 @@ Skills can be changed (not yet tried in the game). Items, gold and perks can't b
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+1 agent
+= エージェント1人
+
+Agents
+= エージェント
+
+Game screen: each agent's rank, kills, missions and stats (Aim, HP, Will and the rest). Credits and intel are not found yet; the other game data opens in Value search. Checked on public saves, not yet tried in the game
+= ゲーム画面：各エージェントの階級、撃破数、ミッション数、能力値（エイム、HP、意志など）。クレジットとインテルはまだ見つかっていません。その他のデータは値検索で開きます。公開セーブで確認済みで、ゲーム内ではまだ試していません
+
+XCOM: Chimera Squad
+= XCOM: Chimera Squad
+
+{0} agents
+= エージェント{0}人
+
+Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
+= エージェント（階級、撃破数、ミッション数、能力値）を変更できます。能力値は現在値・最大値・基本値をまとめて設定します。ゲームが初期値のままにしている値はセーブに書かれていないため、ここでは変更できません。クレジットとインテルはまだ見つかっていません。

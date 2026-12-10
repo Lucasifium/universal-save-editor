@@ -731,7 +731,16 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
         _ => vec![],
     };
     let n = soldiers.len();
-    hero(ui, accent, "XCOM 2", &if n == 1 { tr("1 soldier").to_string() } else { trf("{0} soldiers", &[&n]) }, |ui| {
+    let chimera = cx.get("/Edition").is_some();
+    let (title, count) = if chimera {
+        ("XCOM: Chimera Squad", if n == 1 { tr("1 agent").to_string() } else { trf("{0} agents", &[&n]) })
+    } else {
+        ("XCOM 2", if n == 1 { tr("1 soldier").to_string() } else { trf("{0} soldiers", &[&n]) })
+    };
+    hero(ui, accent, title, &count, |ui| {
+        if chimera {
+            return;
+        }
         for (_, label) in crate::fmt::xcom2::RESOURCES {
             cx.tile(ui, label, &join("/Resources", label), accent);
         }
@@ -739,11 +748,11 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
     if !soldiers.is_empty() {
         let stats = ["HP", "Aim", "Mobility", "Will", "Hacking", "Defense", "Dodge", "Psi", "Armor", "Shield", "Sight"];
         let shown: Vec<&str> = stats.iter().copied().filter(|s| soldiers.iter().any(|b| cx.get(&format!("{b}/Stats/{s}")).is_some())).collect();
-        panel(ui, "Soldiers", |ui| {
+        panel(ui, if chimera { "Agents" } else { "Soldiers" }, |ui| {
             let q = filter_box(ui, "xcom2_sold", tr("name or class"));
             let area = egui::ScrollArea::both().show_list(ui, "xcom2_s", 460.0, |ui| {
                 egui::Grid::new("xcom2_grid").num_columns(6 + shown.len()).striped(true).spacing([10.0, 4.0]).show(ui, |ui| {
-                    crate::widgets::header_row(ui, "xcom2_s", ["Soldier", "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| s.as_ref())));
+                    crate::widgets::header_row(ui, "xcom2_s", [if chimera { "Agent" } else { "Soldier" }, "Class", "Rank", "Kills", "Missions", "Ability points"].into_iter().chain(shown.iter().map(|s| s.as_ref())));
                     for b in &soldiers {
                         let first = cx.text(&format!("{b}/First name")).unwrap_or_default();
                         let last = cx.text(&format!("{b}/Last name")).unwrap_or_default();
@@ -758,7 +767,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
                         let rank = format!("{b}/Rank");
                         ui.horizontal(|ui| {
                             cx.compact(ui, &rank, 36.0);
-                            if let Some(r) = cx.int(&rank).and_then(|r| XCOM2_RANKS.get(r as usize)) {
+                            if let Some(r) = cx.int(&rank).filter(|_| !chimera).and_then(|r| XCOM2_RANKS.get(r as usize)) {
                                 ui.weak(crate::i18n::tr_any(r));
                             }
                         });

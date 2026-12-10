@@ -39233,3 +39233,21 @@ Skills can be changed (not yet tried in the game). Items, gold and perks can't b
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：金幣（Gil）、劇情進度與 Triple Triad 戰績、隊伍的經驗值、HP 與屬性加成、所有已儲備的魔法、守護神（GF）、背包與 Triple Triad 卡牌（也支援 2000 年 PC 版的存檔）。存檔會先解壓縮再重新壓縮，並重新寫入 CRC。已在公開存檔上檢查，尚未在遊戲中試過
+
+1 agent
+= 1 名特工
+
+Agents
+= 特工
+
+Game screen: each agent's rank, kills, missions and stats (Aim, HP, Will and the rest). Credits and intel are not found yet; the other game data opens in Value search. Checked on public saves, not yet tried in the game
+= 遊戲畫面：每名特工的軍階、擊殺、任務與屬性（瞄準、HP、意志等）。尚未找到信用點與情報。其他資料可在數值搜尋中開啟。已在公開存檔上檢查，尚未在遊戲中試過
+
+XCOM: Chimera Squad
+= XCOM: Chimera Squad
+
+{0} agents
+= {0} 名特工
+
+Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
+= 可以修改特工（軍階、擊殺、任務、屬性）。屬性會同時設定目前值、最大值與基礎值。遊戲保留預設值的資料不會寫入存檔，因此無法在此修改。尚未找到信用點與情報。

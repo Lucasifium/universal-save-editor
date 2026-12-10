@@ -226,7 +226,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let by_id: HashMap<i32, &Vec<Prop>> = objs.iter().map(|(id, p)| (*id, p)).collect();
     let template = |p: &[Prop]| get(p, "m_TemplateName").and_then(|t| t.name_value(d));
+    let chimera = find(d, b"XComGameState_Dio").is_some();
     let mut b = Builder::new(d);
+    if chimera {
+        b.info(&["Edition"], "XCOM: Chimera Squad");
+    }
     b.info(&["Objects read"], objs.len());
 
     // HQ: the object with an Inventory and HighestSoldierRank.
@@ -258,7 +262,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // Soldiers.
     let mut n = 0;
     for (id, p) in &objs {
-        if template(p).as_deref() != Some("Soldier") {
+        // XCOM 2 units are "Soldier"; Chimera Squad agents carry their own class templates.
+        if template(p).as_deref() != Some("Soldier") && !(chimera && get(p, "m_SoldierRank").is_some() && get(p, "CharacterStats").is_some()) {
             continue;
         }
         let text = |k: &str| get(p, k).and_then(|x| x.name_value(d)).unwrap_or_default();
@@ -313,6 +318,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     if n == 0 && hq.is_none() {
         return Err("no XCOM 2 HQ or soldiers found".into());
+    }
+    if chimera {
+        return Ok(b.finish("XCOM 2 game data", Checksum::None).with_note(
+            crate::i18n::tx("Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet."),
+        ));
     }
     Ok(b.finish("XCOM 2 game data", Checksum::None).with_note(
         crate::i18n::tx("HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \
@@ -462,5 +472,35 @@ pub(crate) mod tests {
         let doc = parse(&d).unwrap();
         println!("{:?}\n{}", t.elapsed(), serde_json::to_string_pretty(&doc.view).unwrap().chars().take(6000).collect::<String>());
         assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+}
+
+
+#[cfg(test)]
+mod chimera_tests {
+    /// `XCOM2_SAVE=<save> cargo test --lib chimera_tests -- --ignored --nocapture`: an agent's rank
+    /// and a stat are edited, saved and read back through the app's save check.
+    #[test]
+    #[ignore]
+    fn agent_edits_round_trip() {
+        use crate::formats::{decode_with, encode, verified, Content, Options};
+        let Ok(p) = std::env::var("XCOM2_SAVE") else { return };
+        let raw = std::fs::read(p).unwrap();
+        let opts = Options::default();
+        let d = decode_with(&raw, &opts);
+        let Content::Tree(mut doc) = d.content else { panic!("not a tree") };
+        assert_eq!(doc.view["Edition"], "XCOM: Chimera Squad");
+        let agents = doc.view["Soldiers"].as_object().unwrap().clone();
+        assert!(agents.len() >= 2, "agents found");
+        let (name, a) = agents.iter().next().unwrap();
+        println!("{name}: {a}");
+        let esc = crate::tree::esc(name);
+        doc.set(&format!("/Soldiers/{esc}/Kills"), serde_json::json!(77)).unwrap();
+        let content = Content::Tree(doc);
+        let bytes = encode(&d.layers, &content).unwrap();
+        let back = decode_with(&bytes, &opts).content;
+        assert!(verified(&back, &content));
+        let Content::Tree(t) = back else { panic!() };
+        assert_eq!(t.view["Soldiers"][name]["Kills"].as_f64(), Some(77.0));
     }
 }

@@ -39183,3 +39183,21 @@ Skills can be changed (not yet tried in the game). Items, gold and perks can't b
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = 게임 화면: 길, 스토리 진행도와 트리플 트라이어드 전적, 파티의 경험치·HP·능력치 보너스, 보유한 모든 마법, 가디언 포스, 가방, 트리플 트라이어드 카드(2000년 PC 버전의 저장 파일 포함). 저장 파일은 압축을 풀었다가 다시 압축하며 CRC도 다시 기록됩니다. 공개 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+1 agent
+= 요원 1명
+
+Agents
+= 요원
+
+Game screen: each agent's rank, kills, missions and stats (Aim, HP, Will and the rest). Credits and intel are not found yet; the other game data opens in Value search. Checked on public saves, not yet tried in the game
+= 게임 화면: 각 요원의 계급, 처치 수, 임무 수, 능력치(조준, HP, 의지 등). 크레딧과 인텔은 아직 찾지 못했습니다. 나머지 데이터는 값 검색에서 열립니다. 공개 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+XCOM: Chimera Squad
+= XCOM: Chimera Squad
+
+{0} agents
+= 요원 {0}명
+
+Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
+= 요원(계급, 처치 수, 임무 수, 능력치)을 변경할 수 있습니다. 능력치는 현재값, 최대값, 기본값을 함께 설정합니다. 게임이 기본값으로 둔 값은 저장 파일에 기록되지 않아 여기서 바꿀 수 없습니다. 크레딧과 인텔은 아직 찾지 못했습니다.

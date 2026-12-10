@@ -39188,3 +39188,21 @@ Skills can be changed (not yet tried in the game). Items, gold and perks can't b
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = Écran de jeu : gils, progression de l'histoire et bilan de Triple Triad, expérience, PV et bonus de statistiques du groupe, toute la magie stockée, les Guardian Forces, le sac et les cartes de Triple Triad (aussi les sauvegardes de la version PC de 2000). La sauvegarde est décompressée puis recompressée, et son CRC est réécrit. Testé sur des sauvegardes publiques, pas encore essayé dans le jeu
+
+1 agent
+= 1 agent
+
+Agents
+= Agents
+
+Game screen: each agent's rank, kills, missions and stats (Aim, HP, Will and the rest). Credits and intel are not found yet; the other game data opens in Value search. Checked on public saves, not yet tried in the game
+= Écran de jeu : grade, éliminations, missions et statistiques (visée, PV, volonté et le reste) de chaque agent. Les crédits et le renseignement ne sont pas encore trouvés ; les autres données s'ouvrent dans la recherche de valeurs. Testé sur des sauvegardes publiques, pas encore essayé dans le jeu
+
+XCOM: Chimera Squad
+= XCOM: Chimera Squad
+
+{0} agents
+= {0} agents
+
+Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
+= Les agents (grade, éliminations, missions, statistiques) peuvent être modifiés. Une statistique fixe ensemble sa valeur actuelle, maximale et de base. Les valeurs laissées par défaut par le jeu ne sont pas écrites dans la sauvegarde et ne peuvent donc pas être modifiées ici. Les crédits et le renseignement ne sont pas encore trouvés.

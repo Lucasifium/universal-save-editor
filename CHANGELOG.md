@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- XCOM: Chimera Squad has a game screen for its agents: rank, kills, missions and stats (Aim, HP, Will and the rest); credits and intel are not found yet; checked on public saves, not yet tried in the game
 - Skyrim: while the Skills panel is shown, the Skill Increases statistic follows the skills and can't be changed on its own (a change of its own would make the save fail its read-back check)
 - Final Fantasy VIII Remastered (and the 2000 PC release): a game screen for the .ff8 saves with gil, story progression, Triple Triad record, party experience, HP and stat bonuses, magic, Guardian Forces, bag and cards; the packed save is unpacked and packed again and its CRC rewritten; checked on public saves, not yet tried in the game
 

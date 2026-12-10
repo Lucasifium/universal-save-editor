@@ -39181,3 +39181,21 @@ Skills can be changed (not yet tried in the game). Items, gold and perks can't b
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
+
+1 agent
+= 1 ajan
+
+Agents
+= Ajanlar
+
+Game screen: each agent's rank, kills, missions and stats (Aim, HP, Will and the rest). Credits and intel are not found yet; the other game data opens in Value search. Checked on public saves, not yet tried in the game
+= Oyun ekranı: her ajanın rütbesi, öldürmeleri, görevleri ve istatistikleri (nişan, HP, irade ve diğerleri). Kredi ve istihbarat henüz bulunamadı; diğer veriler değer aramasında açılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
+
+XCOM: Chimera Squad
+= XCOM: Chimera Squad
+
+{0} agents
+= {0} ajan
+
+Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
+= Ajanlar (rütbe, öldürme, görev, istatistik) değiştirilebilir. Bir istatistik geçerli, en yüksek ve temel değeri birlikte ayarlar. Oyunun varsayılan bıraktığı değerler kayda yazılmaz, bu yüzden burada değiştirilemez. Kredi ve istihbarat henüz bulunamadı.

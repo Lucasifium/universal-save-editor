@@ -39173,3 +39173,21 @@ Skills can be changed (not yet tried in the game). Items, gold and perks can't b
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = Pantalla de juego: guiles, progreso de la historia y registro de Triple Triad, experiencia, PS y bonos de estadísticas del grupo, toda la magia almacenada, las Guardian Forces, la bolsa y las cartas de Triple Triad (también partidas de la versión de PC del 2000). La partida se desempaqueta y se vuelve a empaquetar, y su CRC se escribe de nuevo. Probado con partidas públicas, aún no probado en el juego
+
+1 agent
+= 1 agente
+
+Agents
+= Agentes
+
+Game screen: each agent's rank, kills, missions and stats (Aim, HP, Will and the rest). Credits and intel are not found yet; the other game data opens in Value search. Checked on public saves, not yet tried in the game
+= Pantalla de juego: rango, bajas, misiones y estadísticas (puntería, PV, voluntad y el resto) de cada agente. Los créditos y la información aún no se han encontrado; el resto de los datos se abre en la búsqueda de valores. Probado con partidas públicas, aún no probado en el juego
+
+XCOM: Chimera Squad
+= XCOM: Chimera Squad
+
+{0} agents
+= {0} agentes
+
+Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet.
+= Se pueden cambiar los agentes (rango, bajas, misiones, estadísticas). Una estadística fija a la vez su valor actual, máximo y base. Los valores que el juego dejó por defecto no se escriben en la partida, así que no se pueden cambiar aquí. Los créditos y la información aún no se han encontrado.
