@@ -36,8 +36,10 @@ pub fn open(data: &[u8]) -> Option<Vec<u8>> {
     if sum(stream) != word(data, 24) {
         return None;
     }
-    let mut out = Vec::with_capacity(raw);
-    flate2::read::ZlibDecoder::new(stream).read_to_end(&mut out).ok()?;
+    // The unpacked size isn't covered by the checksum: room is made for what zlib can give at
+    // most, and reading stops past the size given.
+    let mut out = Vec::with_capacity(raw.min(packed.saturating_mul(1032)));
+    flate2::read::ZlibDecoder::new(stream).take(raw as u64 + 1).read_to_end(&mut out).ok()?;
     (out.len() == raw && out.starts_with(b"<?xml")).then_some(out)
 }
 

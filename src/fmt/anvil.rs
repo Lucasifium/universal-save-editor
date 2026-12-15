@@ -239,6 +239,11 @@ fn unpack(ctype: u8, comp: &[u8], us: usize) -> Option<Vec<u8>> {
     if comp.len() == us {
         return Some(comp.to_vec());
     }
+    // LZO packs at most a few hundred bytes into one: a larger plain size in the header is
+    // damage, and making room for it could ask for gigabytes.
+    if us > comp.len().saturating_mul(1024).saturating_add(1 << 20) {
+        return None;
+    }
     match ctype {
         0 | 1 => std::panic::catch_unwind(|| lzokay_native::decompress_all(comp, Some(us))).ok()?.ok().filter(|v| v.len() == us),
         2 => lzo2a_decode(comp, us),
@@ -982,6 +987,17 @@ mod tests {
         xor(&mut body, 0x208, n, &KEY_BLACK_FLAG);
         d.extend(body);
         d
+    }
+
+    /// A block whose header claims a plain size no LZO data could reach is refused before any
+    /// room is made for it.
+    #[test]
+    fn an_impossible_plain_size_is_refused() {
+        let z = lzokay_native::compress(&[7u8; 1000]).unwrap();
+        for ctype in [1, 2] {
+            assert!(unpack(ctype, &z, u32::MAX as usize).is_none());
+        }
+        assert_eq!(unpack(1, &z, 1000).as_deref(), Some(&[7u8; 1000][..]));
     }
 
     #[test]

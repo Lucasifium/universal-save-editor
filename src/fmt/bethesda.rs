@@ -873,7 +873,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let kind = r.u32()?;
         let len = r.u32()? as usize;
         let start = r.i;
-        let data_end = start + len;
+        // A length running past the data is a damaged save: it doesn't open here.
+        let data_end = start.checked_add(len).filter(|&e| e <= body.len()).ok_or("unexpected end of save")?;
         match kind {
             0 => {
                 let mut s = R { d: &body[..data_end], i: start };
@@ -1292,6 +1293,19 @@ mod tests {
             assert_eq!(again.view["Gold"], 1_000_000);
             // What follows the change form is still found: the tail is untouched.
             assert_eq!(out[out.len() - 12..], d[d.len() - 12..]);
+        }
+    }
+
+    /// A damaged length or count anywhere in the save fails to open or opens, never panics.
+    #[test]
+    fn a_damaged_length_anywhere_never_panics() {
+        let d = synthetic_save_with_items(false);
+        for at in 0..d.len().saturating_sub(4) {
+            for v in [u32::MAX, 0x7FFF_FFFF, 0x0100_0000] {
+                let mut c = d.clone();
+                c[at..at + 4].copy_from_slice(&v.to_le_bytes());
+                let _ = parse(&c);
+            }
         }
     }
 

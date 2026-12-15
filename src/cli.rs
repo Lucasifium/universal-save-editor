@@ -22,6 +22,23 @@
 //! Tools › Decrypt with password.
 
 use crate::formats::{self, Content, Options};
+// Output that can't be written (a pipe closed early as in `list | head`, a full disk behind a
+// redirect) is dropped instead of panicking, which would report a failure after the save was
+// already written. Tests keep the standard macros, so their output stays captured.
+#[cfg(not(test))]
+macro_rules! println {
+    ($($t:tt)*) => {{
+        use std::io::Write as _;
+        let _ = writeln!(std::io::stdout(), $($t)*);
+    }};
+}
+#[cfg(not(test))]
+macro_rules! eprintln {
+    ($($t:tt)*) => {{
+        use std::io::Write as _;
+        let _ = writeln!(std::io::stderr(), $($t)*);
+    }};
+}
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};
 
