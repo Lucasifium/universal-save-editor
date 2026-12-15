@@ -2448,7 +2448,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(plain) = fmt::crypto::axiom_verge_decrypt(data) {
         return Some((Layer::AxiomVerge, plain));
     }
-    if let Some((password, iv, plain)) = fmt::crypto::es3_decrypt_any(data, ctx.opts.password.as_deref(), is_recognisable) {
+    if let Some((password, iv, plain)) = fmt::crypto::es3_decrypt_any(data, ctx.opts.password.as_deref(), is_recognisable_unpacked) {
         return Some((Layer::Es3 { password, iv }, plain));
     }
     if let Some((w, plain)) = fmt::keyed::open(data) {
@@ -3439,6 +3439,18 @@ fn is_recognisable(bytes: &[u8]) -> bool {
     }
 }
 
+/// Like `is_recognisable`, but a compressed result must also unpack completely: a file that
+/// was never encrypted can pass the padding check by chance and start like a zlib stream.
+fn is_recognisable_unpacked(bytes: &[u8]) -> bool {
+    if bytes.starts_with(&[0x1F, 0x8B]) {
+        return gunzip(bytes).is_ok();
+    }
+    if looks_zlib(bytes) {
+        return inflate(bytes).is_ok();
+    }
+    is_recognisable(bytes)
+}
+
 fn is_printable(s: &str) -> bool {
     !s.is_empty() && s.chars().all(|c| !c.is_control() || matches!(c, '\n' | '\r' | '\t'))
 }
@@ -4076,6 +4088,17 @@ mod tests {
             assert!(same_layers(&d.layers, &layers), "{layers:?} detected as {:?}", d.layers);
             assert!(same_data(&d.content, &content), "{layers:?}");
         }
+    }
+
+    #[test]
+    fn a_file_that_only_looks_like_easy_save_3_is_left_alone() {
+        // Decrypts with valid padding under the default password and starts like zlib, but
+        // is not a compressed stream.
+        let mut plain = vec![0x78, 0x9C];
+        plain.extend((0..30u8).map(|i| i.wrapping_mul(37)));
+        let bytes = fmt::crypto::es3_encrypt(&plain, "password", &[3; 16]).unwrap();
+        let d = decode(&bytes);
+        assert!(!d.layers.iter().any(|l| matches!(l, Layer::Es3 { .. })), "{:?}", d.layers);
     }
 
     #[test]
