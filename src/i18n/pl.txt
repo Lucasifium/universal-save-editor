@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP ma w grze limit 99 999 999. Zamknij grę i wyłącz dla niej Steam Cloud przed edycją.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Pieniądze są przechowywane w dwóch miejscach; suma kontrolna zapisu jest zapisywana na nowo.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Pieniądze są przechowywane w dwóch miejscach; można ustawić zdrowie, pancerz oraz posiadaną broń z amunicją; suma kontrolna zapisu jest zapisywana na nowo.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Pieniądze są przechowywane w dwóch miejscach; suma kontrolna zapisu jest zapisywana na nowo.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Pieniądze są przechowywane w dwóch miejscach; można ustawić zdrowie, pancerz oraz posiadaną broń z amunicją; suma kontrolna zapisu jest zapisywana na nowo.
 
 Gadgets (count)
 = Gadżety (liczba)
@@ -27877,11 +27877,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Ekran gry: pieniądze (obie kopie), zdrowie i pancerz, tłuszcz, wytrzymałość, mięśnie, szacunek, umiejętności jazdy, latania i broni, bronie i amunicja, linia fabularna, upłynięte dni i kilka opcji; suma kontrolna jest zapisywana ponownie. Wydanie PC z 2005; sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Ekran gry: pieniądze (obie kopie), ukryte paczki i główne statystyki (postęp, misje, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Ekran gry: pieniądze (obie kopie), zdrowie, pancerz, posiadana broń z amunicją, ukryte paczki i główne statystyki (postęp, misje, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Ekran gry: pieniądze (obie kopie), ukryte paczki i główne statystyki (postęp, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Ekran gry: pieniądze (obie kopie), zdrowie, pancerz, posiadana broń z amunicją, ukryte paczki i główne statystyki (postęp, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Ekran gry: pieniądze (w miedzi), pracownia wytwarzania, piętro tawerny i ulepszenia piwnicy oraz ekwipunek i pasek akcji według id przedmiotu z rozmiarami stosów. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze

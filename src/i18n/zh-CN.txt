@@ -6253,11 +6253,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP 在游戏中上限为 99,999,999。编辑前请关闭游戏,并为其关闭 Steam 云存档。
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b。金钱存储在两处;存档校验和会被重写。
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b。金钱存储在两处;可以设置生命值、护甲以及持有的武器和弹药;存档校验和会被重写。
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b。金钱存储在两处;存档校验和会被重写。
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b。金钱存储在两处;可以设置生命值、护甲以及持有的武器和弹药;存档校验和会被重写。
 
 Gadgets (count)
 = 小工具(数量)
@@ -27941,11 +27941,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = 游戏界面：金钱（两份副本）、生命值和护甲、脂肪、耐力、肌肉、尊重、驾驶、飞行和武器技能、武器和弹药、剧情线、已过天数和少量选项；校验和会重新写入。2005 年 PC 版；已在公开存档上检查，尚未在游戏中测试
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 游戏界面：金钱（两份副本）、隐藏包裹和主要统计数据（进度、任务、特技跳跃、天数、击杀数）；存档的校验和会重新写入。已在公开存档上检查，尚未在游戏中测试
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 游戏界面：金钱（两份副本）、生命值、护甲、持有的武器和弹药、隐藏包裹和主要统计数据（进度、任务、特技跳跃、天数、击杀数）；存档的校验和会重新写入。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 游戏界面：金钱（两份副本）、隐藏包裹和主要统计数据（进度、特技跳跃、天数、击杀数）；存档的校验和会重新写入。已在公开存档上检查，尚未在游戏中测试
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 游戏界面：金钱（两份副本）、生命值、护甲、持有的武器和弹药、隐藏包裹和主要统计数据（进度、特技跳跃、天数、击杀数）；存档的校验和会重新写入。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 游戏界面：金钱（以铜币计）、制作室、酒馆楼层和地窖的升级，以及按物品 ID 列出的物品栏和动作栏及其堆叠数量。已在公开存档上检查，尚未在游戏中测试

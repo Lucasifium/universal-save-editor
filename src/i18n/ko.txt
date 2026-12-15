@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP는 게임에서 99,999,999로 제한됩니다. 편집하기 전에 게임을 종료하고 해당 게임의 Steam Cloud를 끄세요.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. 돈은 두 곳에 보관되며, 세이브의 체크섬이 다시 기록됩니다.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있으며, 세이브의 체크섬이 다시 기록됩니다.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. 돈은 두 곳에 보관되며, 세이브의 체크섬이 다시 기록됩니다.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. 돈은 두 곳에 보관됩니다. 체력, 방어구, 소지한 무기와 탄약을 바꿀 수 있으며, 세이브의 체크섬이 다시 기록됩니다.
 
 Gadgets (count)
 = 가젯 (개수)
@@ -27877,11 +27877,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = 게임 화면: 돈(두 사본 모두), 체력과 방어구, 지방, 스태미나, 근육, 존경, 운전, 비행, 무기 스킬, 무기와 탄약, 스토리 진행, 경과 일수, 일부 옵션. 체크섬은 다시 기록됩니다. 2005년 PC 출시판이며 공개 세이브로 확인했고 게임에서는 아직 시험하지 않았습니다
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 게임 화면: 돈(두 사본 모두), 숨겨진 패키지, 주요 통계(진행도, 미션, 스턴트 점프, 일수, 처치 수). 세이브의 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 게임 화면: 돈(두 사본 모두), 체력, 방어구, 소지한 무기와 탄약, 숨겨진 패키지, 주요 통계(진행도, 미션, 스턴트 점프, 일수, 처치 수). 세이브의 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 게임 화면: 돈(두 사본 모두), 숨겨진 패키지, 주요 통계(진행도, 스턴트 점프, 일수, 처치 수). 세이브의 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 게임 화면: 돈(두 사본 모두), 체력, 방어구, 소지한 무기와 탄약, 숨겨진 패키지, 주요 통계(진행도, 스턴트 점프, 일수, 처치 수). 세이브의 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 게임 화면: 돈(구리 단위), 제작실, 선술집 층, 지하 저장고 업그레이드, 그리고 아이템 id별 인벤토리와 액션 바의 스택 크기. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다

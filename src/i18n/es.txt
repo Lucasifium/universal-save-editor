@@ -6263,11 +6263,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = El GMP está limitado a 99.999.999 en el juego. Cierre el juego y desactive Steam Cloud para él antes de editar.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. El dinero se guarda en dos lugares; la suma de comprobación de la partida se reescribe.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. El dinero se guarda en dos lugares; se pueden cambiar la salud, la armadura y las armas que llevas con su munición; la suma de comprobación de la partida se reescribe.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. El dinero se guarda en dos lugares; la suma de comprobación de la partida se reescribe.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. El dinero se guarda en dos lugares; se pueden cambiar la salud, la armadura y las armas que llevas con su munición; la suma de comprobación de la partida se reescribe.
 
 Gadgets (count)
 = Gadgets (cantidad)
@@ -27882,11 +27882,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Pantalla del juego: dinero (ambas copias), salud y armadura, grasa, resistencia, músculo, respeto, habilidades de conducción, de vuelo y de armas, armas y munición, línea argumental, días transcurridos y algunas opciones; se reescribe la suma de verificación. El lanzamiento de PC de 2005; comprobado con una partida pública, aún no probado en el juego
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Pantalla del juego: dinero (ambas copias), paquetes ocultos y las estadísticas principales (progreso, misiones, saltos acrobáticos, días, bajas); se reescribe la suma de verificación de la partida. Comprobado con partidas públicas, aún no probado en el juego
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Pantalla del juego: dinero (ambas copias), salud, armadura, las armas que llevas con su munición, paquetes ocultos y las estadísticas principales (progreso, misiones, saltos acrobáticos, días, bajas); se reescribe la suma de verificación de la partida. Comprobado con partidas públicas, aún no probado en el juego
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Pantalla del juego: dinero (ambas copias), paquetes ocultos y las estadísticas principales (progreso, saltos acrobáticos, días, bajas); se reescribe la suma de verificación de la partida. Comprobado con partidas públicas, aún no probado en el juego
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Pantalla del juego: dinero (ambas copias), salud, armadura, las armas que llevas con su munición, paquetes ocultos y las estadísticas principales (progreso, saltos acrobáticos, días, bajas); se reescribe la suma de verificación de la partida. Comprobado con partidas públicas, aún no probado en el juego
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Pantalla del juego: dinero (en cobre), las mejoras de la sala de fabricación, del piso de la taberna y de la bodega, y el inventario y la barra de acciones por id de objeto con sus tamaños de pila. Comprobado con una partida pública, aún no probado en el juego

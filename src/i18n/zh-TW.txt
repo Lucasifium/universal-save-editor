@@ -6253,11 +6253,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP 在遊戲中上限為 99,999,999。編輯前請關閉遊戲,併為其關閉 Steam 雲存檔。
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b。金錢儲存在兩處;存檔總和檢查碼會被重寫。
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b。金錢儲存在兩處;可設定生命值、護甲以及持有的武器和彈藥;存檔總和檢查碼會被重寫。
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b。金錢儲存在兩處;存檔總和檢查碼會被重寫。
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b。金錢儲存在兩處;可設定生命值、護甲以及持有的武器和彈藥;存檔總和檢查碼會被重寫。
 
 Gadgets (count)
 = 小工具(數量)
@@ -27935,11 +27935,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢（兩份副本）、生命值和護甲、脂肪、耐力、肌肉、尊重、駕駛、飛行和武器技能、武器和彈藥、劇情線、已過天數和少量選項；總和檢查碼會重新寫入。2005 年 PC 版；已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 遊戲畫面：金錢（兩份副本）、隱藏包裹和主要統計資料（進度、任務、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 遊戲畫面：金錢（兩份副本）、生命值、護甲、持有的武器和彈藥、隱藏包裹和主要統計資料（進度、任務、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 遊戲畫面：金錢（兩份副本）、隱藏包裹和主要統計資料（進度、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 遊戲畫面：金錢（兩份副本）、生命值、護甲、持有的武器和彈藥、隱藏包裹和主要統計資料（進度、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢（以銅幣計）、製作室、酒館樓層和地窖的升級，以及按物品 ID 列出的物品欄和動作欄及其堆疊數量。已在公開存檔上檢查，尚未在遊戲中測試
