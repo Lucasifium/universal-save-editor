@@ -1,7 +1,8 @@
-//! The optional "a new version is available" check. It is off until the player turns it on
-//! (Preferences), or asks for one check from the Help menu. The only thing sent is one HTTPS
-//! request for the public "latest release" page of the project on GitHub; nothing about the
-//! player, their saves or their games goes in it. Failures (no network) are silent.
+//! The optional "a new version is available" check. The first launch asks once whether to turn it
+//! on (Preferences changes the answer later); Help can also ask for a single check. The only
+//! thing sent is one HTTPS request for the public "latest release" page of the project on
+//! GitHub; nothing about the player, their saves or their games goes in it. Failures (no network)
+//! are silent.
 
 use std::sync::mpsc::{channel, Receiver};
 
