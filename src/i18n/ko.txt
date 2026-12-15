@@ -39340,3 +39340,57 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 회사
 
+
+# src/game_ui/pathfinder.rs
+
+All features
+= 모든 특성
+
+Caster level {0}
+= 시전자 레벨 {0}
+
+Feats
+= 재주
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= 재주와 특성은 표시만 하고 바꾸지 않습니다. 클래스 레벨과 레벨업마다 한 선택과 이어져 있기 때문입니다.
+
+Gear and other items
+= 장비와 기타 아이템
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= 파티가 가진 각 묶음의 개수(물약, 두루마리, 보석, 재료), 1부터 99,999까지. 아직 게임에서 시험하지 않았으니 편집기가 만드는 백업을 보관하세요.
+
+Level {0} ({1})
+= 레벨 {0} ({1})
+
+No known spells in this book.
+= 이 주문서에 아는 주문이 없습니다.
+
+Picked at level-up
+= 레벨업 때 고른 것
+
+Spellbook {0}
+= 주문서 {0}
+
+Stacks
+= 묶음
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= 각 주문서가 아는 주문을 주문 레벨별로 보여 줍니다. 바꾸지는 않습니다.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= 무기, 방어구, 단일 아이템, 마법이 걸린 것은 표시만 하고 바꾸지 않습니다.
+
+e.g. Weapon Focus
+= 예: 무기 집중
+
+e.g. scroll, potion
+= 예: 두루마리, 물약
+
+{0} (rank {1})
+= {0} (등급 {1})
+
+{0} more without a name in the editor's list.
+= 편집기 목록에 이름이 없는 것 {0}개 더.
+

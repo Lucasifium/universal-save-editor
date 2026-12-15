@@ -39340,3 +39340,57 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Azienda
 
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Tutti i privilegi
+
+Caster level {0}
+= Livello dell'incantatore {0}
+
+Feats
+= Talenti
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Talenti e privilegi sono mostrati, non modificati: dipendono dai livelli di classe e dalle scelte fatte a ogni salita di livello.
+
+Gear and other items
+= Equipaggiamento e altri oggetti
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Quanti ce ne sono in ogni pila che il gruppo porta (pozioni, pergamene, gemme, ingredienti), da 1 a 99.999. Non ancora provato nel gioco, quindi tieni il backup che crea l'editor.
+
+Level {0} ({1})
+= Livello {0} ({1})
+
+No known spells in this book.
+= Nessun incantesimo conosciuto in questo libro.
+
+Picked at level-up
+= Scelti alla salita di livello
+
+Spellbook {0}
+= Libro degli incantesimi {0}
+
+Stacks
+= Pile
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Gli incantesimi che conosce ogni libro, per livello di incantesimo. Sono mostrati, non modificati.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Armi, armature, oggetti singoli e tutto ciò che è incantato sono mostrati, non modificati.
+
+e.g. Weapon Focus
+= es. Arma focalizzata
+
+e.g. scroll, potion
+= es. pergamena, pozione
+
+{0} (rank {1})
+= {0} (grado {1})
+
+{0} more without a name in the editor's list.
+= Altri {0} senza nome nell'elenco dell'editor.
+

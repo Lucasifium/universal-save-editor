@@ -39309,3 +39309,57 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Empresa
 
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Todas as características
+
+Caster level {0}
+= Nível de conjurador {0}
+
+Feats
+= Talentos
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Talentos e características são mostrados, não alterados: dependem dos níveis de classe e das escolhas feitas a cada subida de nível.
+
+Gear and other items
+= Equipamento e outros itens
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Quantos há em cada pilha que o grupo carrega (poções, pergaminhos, gemas, ingredientes), de 1 a 99.999. Ainda não testado no jogo, então guarde o backup que o editor faz.
+
+Level {0} ({1})
+= Nível {0} ({1})
+
+No known spells in this book.
+= Nenhuma magia conhecida neste livro.
+
+Picked at level-up
+= Escolhidos ao subir de nível
+
+Spellbook {0}
+= Grimório {0}
+
+Stacks
+= Pilhas
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= As magias que cada grimório conhece, por nível de magia. São mostradas, não alteradas.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Armas, armaduras, itens únicos e tudo que é encantado são mostrados, não alterados.
+
+e.g. Weapon Focus
+= ex.: Foco em Arma
+
+e.g. scroll, potion
+= ex.: pergaminho, poção
+
+{0} (rank {1})
+= {0} (grau {1})
+
+{0} more without a name in the editor's list.
+= Mais {0} sem nome na lista do editor.
+

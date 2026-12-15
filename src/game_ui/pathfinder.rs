@@ -103,8 +103,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let save = cx.text("/header/Name").unwrap_or_default();
     let main = root.pointer("/player/m_MainCharacter").and_then(unit_id);
     let party: Vec<String> = root.pointer("/player/PartyCharacters").and_then(Value::as_array).map(|a| a.iter().filter_map(unit_id).collect()).unwrap_or_default();
-    // Party members: (label, pointer of the unit's Descriptor).
-    let mut members: Vec<(String, String)> = vec![];
+    // Party members: (label, pointer of the unit's Descriptor, pointer of the unit).
+    let mut members: Vec<(String, String, String)> = vec![];
     if let Some(units) = root.pointer("/party/m_EntityData").and_then(Value::as_array) {
         for (i, u) in units.iter().enumerate() {
             let Some(id) = u.get("UniqueId").and_then(Value::as_str) else { continue };
@@ -115,10 +115,11 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             let custom = root.pointer(&format!("{desc}/CustomName")).and_then(Value::as_str).filter(|s| !s.is_empty()).map(str::to_string);
             let bp = root.pointer(&format!("{desc}/Blueprint")).and_then(Value::as_str).and_then(|g| guid_name(g, wotr)).filter(|n| n != "Player" && n != "Custom");
             let name = custom.or(bp).unwrap_or_else(|| crate::i18n::trf("Companion {0}", &[&(members.len() + 1)]));
+            let unit = format!("/party/m_EntityData/{i}");
             if main.as_deref() == Some(id) {
-                members.insert(0, (name, desc));
+                members.insert(0, (name, desc, unit));
             } else {
-                members.push((name, desc));
+                members.push((name, desc, unit));
             }
         }
     }
@@ -136,6 +137,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let names: Vec<String> = members.iter().map(|m| m.0.clone()).collect();
     let t = tabs(ui, "pf_party", &names);
     let desc = members[t].1.clone();
+    let unit = members[t].2.clone();
     let stats = child(root, &desc, "Stats");
     let prog = child(root, &desc, "Progression");
     columns(ui, 360.0, 2, |ui, col| {
@@ -187,7 +189,231 @@ cx.open_attributes(ui, &rows);
             });
         }
     });
+    feats(ui, cx, &unit, &desc, t);
+    spells(ui, cx, &desc, t);
+    // The party carries one inventory, kept on the main character.
+    inventory(ui, cx, &members[0].1);
     story_flags(ui, cx, wotr);
+}
+
+/// A blueprint's name, or `None` when the editor has none for it.
+fn bp_name(g: &str) -> Option<&'static str> {
+    crate::fmt::owlcat::blueprint(g).map(|b| b.1)
+}
+
+/// The objects of the array at `arr` (each may be a `$ref`), as pointers.
+fn entries(root: &Value, arr: &str) -> Vec<String> {
+    let n = root.pointer(arr).and_then(Value::as_array).map_or(0, Vec::len);
+    (0..n).filter_map(|i| resolve(root, &format!("{arr}/{i}"))).collect()
+}
+
+/// The character's features (feats, class and race features): blueprint GUID and rank.
+/// Kingmaker keeps them under `Progression.Features`, Wrath in the unit's own `Facts`
+/// next to its buffs and abilities.
+fn feature_list(root: &Value, unit: &str, desc: &str) -> Vec<(String, i64)> {
+    let km = child(root, desc, "Progression").and_then(|p| resolve(root, &format!("{p}/Features")));
+    let (facts, only_features) = match km {
+        Some(f) => (f, false),
+        None => match resolve(root, &format!("{unit}/Facts")) {
+            Some(f) => (f, true),
+            None => return vec![],
+        },
+    };
+    entries(root, &format!("{facts}/m_Facts"))
+        .iter()
+        .filter_map(|p| root.pointer(p))
+        .filter(|f| !only_features || f.get("$type").and_then(Value::as_str).is_some_and(|t| t.starts_with("Kingmaker.UnitLogic.Feature,")))
+        .filter_map(|f| Some((f.pointer("/Blueprint")?.as_str()?.to_string(), f.get("Rank").and_then(Value::as_i64).unwrap_or(1))))
+        .collect()
+}
+
+/// The feats picked at level-up (`Progression.m_Selections`): level, what was picked, and
+/// where it was picked (the selection, such as a bonus feat).
+fn picked(root: &Value, desc: &str) -> Vec<(i64, String, String)> {
+    let Some(prog) = child(root, desc, "Progression") else { return vec![] };
+    let mut out = vec![];
+    for sel in root.pointer(&format!("{prog}/m_Selections")).and_then(Value::as_array).into_iter().flatten() {
+        let Some(key) = sel.get("Key").and_then(Value::as_str) else { continue };
+        let by_level = sel.get("Value").and_then(|v| v.get("m_SelectionsByLevel")).and_then(Value::as_array);
+        for lv in by_level.into_iter().flatten() {
+            let level = lv.get("Key").and_then(Value::as_i64).unwrap_or(0);
+            for g in lv.get("Value").and_then(Value::as_array).into_iter().flatten().filter_map(Value::as_str) {
+                out.push((level, g.to_string(), key.to_string()));
+            }
+        }
+    }
+    out
+}
+
+fn feats(ui: &mut Ui, cx: &mut GameCtx, unit: &str, desc: &str, member: usize) {
+    let all = feature_list(cx.root, unit, desc);
+    let chosen = picked(cx.root, desc);
+    if all.is_empty() && chosen.is_empty() {
+        return;
+    }
+    panel(ui, "Feats", |ui| {
+        let names = [tr("Picked at level-up").to_string(), tr("All features").to_string()];
+        let t = tabs(ui, "pf_feats", &names);
+        let q = super::screens2::filter_box(ui, "pf_feats_q", tr("e.g. Weapon Focus"));
+        let hit = |n: &str| q.is_empty() || n.to_lowercase().contains(&q);
+        let mut unnamed = 0;
+        if t == 0 {
+            let mut rows: Vec<(i64, &str, Option<&str>)> = vec![];
+            for (lv, g, sel) in &chosen {
+                match bp_name(g) {
+                    Some(n) if hit(n) => rows.push((*lv, n, bp_name(sel))),
+                    Some(_) => {}
+                    None => unnamed += 1,
+                }
+            }
+            rows.sort_by(|a, b| a.0.cmp(&b.0).then_with(|| super::simple::natural_cmp(a.1, b.1)));
+            egui::ScrollArea::vertical().show_list(ui, ("pf_feats_s", member, t), 320.0, |ui| {
+                egui::Grid::new(("pf_feats_g", member)).num_columns(3).striped(true).show(ui, |ui| {
+                    for (lv, n, sel) in &rows {
+                        ui.label(crate::i18n::trf("Level {0}", &[lv]));
+                        ui.label(*n); // i18n-ok: the game's own feat name
+                        ui.weak(sel.unwrap_or_default()); // i18n-ok: the game's own name for the pick
+                        ui.end_row();
+                    }
+                });
+            });
+        } else {
+            let mut rows: Vec<String> = vec![];
+            for (g, rank) in &all {
+                match bp_name(g) {
+                    Some(n) if hit(n) => rows.push(if *rank > 1 { crate::i18n::trf("{0} (rank {1})", &[&n, rank]) } else { n.to_string() }),
+                    Some(_) => {}
+                    None => unnamed += 1,
+                }
+            }
+            rows.sort_by(|a, b| super::simple::natural_cmp(a, b));
+            rows.dedup();
+            egui::ScrollArea::vertical().show_list(ui, ("pf_feats_s", member, t), 320.0, |ui| {
+                for n in &rows {
+                    ui.label(n); // i18n-ok: the game's own feature name
+                }
+            });
+        }
+        if unnamed > 0 {
+            ui.weak(crate::i18n::trf("{0} more without a name in the editor's list.", &[&unnamed]));
+        }
+        ui.weak(tr("Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up."));
+    });
+}
+
+fn spells(ui: &mut Ui, cx: &mut GameCtx, desc: &str, member: usize) {
+    let at = format!("{desc}/m_Spellbooks");
+    let books: Vec<(String, String)> = cx
+        .get(&at)
+        .and_then(Value::as_array)
+        .map(|a| (0..a.len()).filter_map(|i| Some((a[i].get("Key")?.as_str()?.to_string(), resolve(cx.root, &format!("{at}/{i}/Value"))?))).collect())
+        .unwrap_or_default();
+    if books.is_empty() {
+        return;
+    }
+    panel(ui, "Spells", |ui| {
+        let names: Vec<String> = books.iter().enumerate().map(|(i, (g, _))| bp_name(g).map(str::to_string).unwrap_or_else(|| crate::i18n::trf("Spellbook {0}", &[&(i + 1)]))).collect();
+        let t = tabs(ui, "pf_books", &names);
+        let book = books[t].1.clone();
+        if let Some(lv) = cx.int(&format!("{book}/m_BaseLevelInternal")) {
+            ui.label(crate::i18n::trf("Caster level {0}", &[&lv]));
+        }
+        let levels = cx.get(&format!("{book}/m_KnownSpells")).and_then(Value::as_array).map_or(0, Vec::len);
+        let mut unnamed = 0;
+        let mut any = false;
+        egui::ScrollArea::vertical().show_list(ui, ("pf_spells_s", member, t), 320.0, |ui| {
+            for l in 0..levels {
+                let mut list: Vec<&str> = vec![];
+                for p in entries(cx.root, &format!("{book}/m_KnownSpells/{l}")) {
+                    match cx.root.pointer(&format!("{p}/Blueprint")).and_then(Value::as_str).and_then(bp_name) {
+                        Some(n) => list.push(n),
+                        None => unnamed += 1,
+                    }
+                }
+                if list.is_empty() {
+                    continue;
+                }
+                any = true;
+                list.sort_by(|a, b| super::simple::natural_cmp(a, b));
+                ui.strong(crate::i18n::trf("Level {0} ({1})", &[&l, &list.len()]));
+                ui.add(egui::Label::new(list.join("  \u{00B7}  ")).wrap()); // i18n-ok: the game's own spell names
+                ui.add_space(4.0);
+            }
+            if !any {
+                ui.weak(tr("No known spells in this book."));
+            }
+        });
+        if unnamed > 0 {
+            ui.weak(crate::i18n::trf("{0} more without a name in the editor's list.", &[&unnamed]));
+        }
+        ui.weak(tr("The spells each spellbook knows, by spell level. They are shown, not changed."));
+    });
+}
+
+/// Item kinds whose count is a plain stack (potions, scrolls, gems, ingredients). Weapons,
+/// armour and shields carry their own enchantments and stay at their count.
+fn stackable(item: &Value) -> bool {
+    let kind = item.get("$type").and_then(Value::as_str).unwrap_or_default();
+    (kind.starts_with("Kingmaker.Items.ItemEntitySimple,") || kind.starts_with("Kingmaker.Items.ItemEntityUsable,")) && item.get("m_Count").and_then(Value::as_i64).is_some_and(|n| n >= 2)
+}
+
+/// Highest stack the editor writes; the game itself sets none.
+const STACK_MAX: i64 = 99_999;
+
+fn inventory(ui: &mut Ui, cx: &mut GameCtx, desc: &str) {
+    let Some(inv) = child(cx.root, desc, "m_Inventory") else { return };
+    let items = entries(cx.root, &format!("{inv}/m_Items"));
+    if items.is_empty() {
+        return;
+    }
+    let mut stacks: Vec<(String, String)> = vec![];
+    let mut other: Vec<(String, i64)> = vec![];
+    let mut unnamed = 0;
+    for p in &items {
+        let Some(it) = cx.root.pointer(p) else { continue };
+        let Some(name) = it.get("m_Blueprint").and_then(Value::as_str).and_then(bp_name) else {
+            unnamed += 1;
+            continue;
+        };
+        if stackable(it) {
+            stacks.push((name.to_string(), format!("{p}/m_Count")));
+        } else {
+            other.push((name.to_string(), it.get("m_Count").and_then(Value::as_i64).unwrap_or(1)));
+        }
+    }
+    panel(ui, "Inventory", |ui| {
+        let names = [tr("Stacks").to_string(), tr("Gear and other items").to_string()];
+        let t = tabs(ui, "pf_inv", &names);
+        let q = super::screens2::filter_box(ui, "pf_inv_q", tr("e.g. scroll, potion"));
+        if t == 0 {
+            let mut rows: Vec<(String, String)> = stacks.iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).cloned().collect();
+            super::sort_by_name(&mut rows);
+            let before = cx.edits.len();
+            egui::ScrollArea::vertical().show_list(ui, "pf_inv_s", 360.0, |ui| super::fit_rows(ui, cx, "pf_inv", &rows, 90.0, 84.0));
+            for e in &mut cx.edits[before..] {
+                if rows.iter().any(|r| r.1 == e.0) {
+                    e.1 = Value::from(e.1.as_i64().unwrap_or(1).clamp(1, STACK_MAX));
+                }
+            }
+            ui.weak(tr("How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes."));
+        } else {
+            let mut rows: Vec<&(String, i64)> = other.iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
+            rows.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));
+            egui::ScrollArea::vertical().show_list(ui, "pf_inv_o", 360.0, |ui| {
+                for (n, c) in rows {
+                    if *c > 1 {
+                        ui.label(format!("{n} \u{00D7}{c}")); // i18n-ok: the game's own item name and its count
+                    } else {
+                        ui.label(n); // i18n-ok: the game's own item name
+                    }
+                }
+            });
+            ui.weak(tr("Weapons, armour, single items and anything enchanted are shown, not changed."));
+        }
+        if unnamed > 0 {
+            ui.weak(crate::i18n::trf("{0} more without a name in the editor's list.", &[&unnamed]));
+        }
+    });
 }
 
 /// Kingmaker's story flags (`player.m_UnlockableFlags`): each a blueprint GUID and a number,
@@ -219,4 +445,80 @@ fn story_flags(ui: &mut Ui, cx: &mut GameCtx, wotr: bool) {
             ui.weak(tr("The game's own story and unlock flags: most are 0 or 1, some count up. Shows 400 at a time: use the filter."));
         });
     });
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    #[test]
+    fn features_picks_and_stacks() {
+        // Kingmaker: features under Progression.Features; Wrath: in the unit's Facts, by $ref.
+        let km = json!({"party": {"m_EntityData": [{"Descriptor": {"$id": "1", "Progression": {"$id": "2",
+            "Features": {"$id": "3", "m_Facts": [{"$id": "4", "Blueprint": "aa", "Rank": 2}]},
+            "m_Selections": [{"Key": "sel", "Value": {"m_SelectionsByLevel": [{"Key": 3, "Value": ["bb", "cc"]}]}}]}}}]}});
+        assert_eq!(feature_list(&km, "/party/m_EntityData/0", "/party/m_EntityData/0/Descriptor"), vec![("aa".to_string(), 2)]);
+        assert_eq!(picked(&km, "/party/m_EntityData/0/Descriptor").len(), 2);
+        let wotr = json!({"party": {"m_EntityData": [{"$id": "1", "Facts": {"$id": "2", "m_Facts": [
+            {"$ref": "9"},
+            {"$id": "5", "$type": "Kingmaker.UnitLogic.Buffs.Buff, Assembly-CSharp", "Blueprint": "buff"}]},
+            "Descriptor": {"$id": "6", "Progression": {"$id": "7"}},
+            "Other": {"$id": "9", "$type": "Kingmaker.UnitLogic.Feature, Assembly-CSharp", "Blueprint": "feat", "Rank": 1}}]}});
+        assert_eq!(feature_list(&wotr, "/party/m_EntityData/0", "/party/m_EntityData/0/Descriptor"), vec![("feat".to_string(), 1)]);
+        let scroll = json!({"$type": "Kingmaker.Items.ItemEntityUsable, Assembly-CSharp", "m_Count": 5});
+        let sword = json!({"$type": "Kingmaker.Items.ItemEntityWeapon, Assembly-CSharp", "m_Count": 5});
+        let cloak = json!({"$type": "Kingmaker.Items.ItemEntitySimple, Assembly-CSharp", "m_Count": 1});
+        assert!(stackable(&scroll) && !stackable(&sword) && !stackable(&cloak));
+    }
+
+    /// Public saves (`SAVE_EDITOR_PF_SAMPLES`, a folder of `.zks`): names are found, and a stack
+    /// edited and saved reads back with only that count changed.
+    #[test]
+    #[ignore]
+    fn public_samples() {
+        let Ok(dir) = std::env::var("SAVE_EDITOR_PF_SAMPLES") else { return };
+        let mut files = vec![];
+        let mut stack = vec![std::path::PathBuf::from(dir)];
+        while let Some(d) = stack.pop() {
+            for e in std::fs::read_dir(&d).unwrap().flatten() {
+                let p = e.path();
+                if p.is_dir() {
+                    stack.push(p);
+                } else if p.extension().is_some_and(|x| x == "zks") {
+                    files.push(p);
+                }
+            }
+        }
+        assert!(!files.is_empty());
+        for f in files {
+            let data = std::fs::read(&f).unwrap();
+            let root: Value = serde_json::from_slice(&crate::fmt::owlcat::open(&data).unwrap()).unwrap();
+            let main = root.pointer("/player/m_MainCharacter").and_then(unit_id).unwrap();
+            let units = root.pointer("/party/m_EntityData").and_then(Value::as_array).unwrap();
+            let i = units.iter().position(|u| u.get("UniqueId").and_then(Value::as_str) == Some(main.as_str())).unwrap();
+            let unit = format!("/party/m_EntityData/{i}");
+            let desc = child(&root, &unit, "Descriptor").unwrap();
+            let feats = feature_list(&root, &unit, &desc);
+            let named = feats.iter().filter(|(g, _)| bp_name(g).is_some()).count();
+            let picks = picked(&root, &desc);
+            let books = root.pointer(&format!("{desc}/m_Spellbooks")).and_then(Value::as_array).map_or(0, Vec::len);
+            let inv = child(&root, &desc, "m_Inventory").unwrap();
+            let items = entries(&root, &format!("{inv}/m_Items"));
+            let stacks: Vec<&String> = items.iter().filter(|p| stackable(root.pointer(p).unwrap())).collect();
+            let item_names = items.iter().filter(|p| root.pointer(&format!("{p}/m_Blueprint")).and_then(Value::as_str).and_then(bp_name).is_some()).count();
+            eprintln!("{}: features {named}/{} named, {} picks, {books} books, items {item_names}/{} named, {} stacks", f.display(), feats.len(), picks.len(), items.len(), stacks.len());
+            assert!(named > 0 && !picks.is_empty() && !stacks.is_empty());
+            // Unchanged: byte-identical. One stack changed: only that count differs on reopening.
+            let text = serde_json::to_vec(&root).unwrap();
+            assert_eq!(crate::fmt::owlcat::save(&data, &text).unwrap(), data);
+            let at = format!("{}/m_Count", stacks[0]);
+            let mut edited = root.clone();
+            *edited.pointer_mut(&at).unwrap() = Value::from(777);
+            let out = crate::fmt::owlcat::save(&data, &serde_json::to_vec(&edited).unwrap()).unwrap();
+            let back: Value = serde_json::from_slice(&crate::fmt::owlcat::open(&out).unwrap()).unwrap();
+            assert_eq!(back, edited);
+            assert_eq!(back.pointer(&at), Some(&Value::from(777)));
+        }
+    }
 }
