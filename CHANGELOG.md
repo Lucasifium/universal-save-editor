@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Valheim characters: unlock all recipes, materials and biomes, and trophies all at once or one by one; the character's lists and lengths are rewritten and the SHA-512 fixed. Checked on public characters, not yet tried in the game
 - Grand Theft Auto III and Vice City: edit health, armor and the weapons held (which weapon per slot, and its ammunition).
 - Cyberpunk 2077: the five skill levels (Solo, Shinobi, Engineer, Netrunner, Headhunter, 1 to 60) can be changed, with the game's float copy of each; the perk levels bought in each attribute's tree are shown. Patch 2.0 and later; checked on public 2.1 to 2.31 saves, not yet tried in the game
 - "Find my game's saves" also looks in the other folders these games are known to use (Barotrauma, Clicker Heroes, Hitman: Blood Money, Hyperdimension Neptunia Re;Birth1, LEGO Star Wars II, Need for Speed: Underground 2, Nioh 3, Pizza Tower, Road Redemption, Teardown, The Long Drive, Thymesia, Trials of Mana).

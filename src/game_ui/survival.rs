@@ -5,6 +5,7 @@
 use crate::i18n::{tr, trf};
 use super::{columns, fact, fmt_num, hero, panel, tabs, GameCtx};
 use crate::json_view::pointer_escape;
+use crate::widgets::ListBox;
 use eframe::egui::{self, Color32, RichText, Ui};
 use serde_json::Value;
 
@@ -227,6 +228,7 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Skill levels go from 0 to 100."));
         });
     }
+    valheim_unlocks(ui, cx);
     panel(ui, "Inventory", |ui| {
         if items.is_empty() {
             ui.weak(tr("The inventory is empty."));
@@ -261,6 +263,48 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
         ui.add_space(4.0);
         super::crafting::button(super::Game::Valheim, ui, cx);
         ui.weak(tr("Items are shown by their prefab name. Each item has its own top stack size and quality in the game; going past them may be undone when it loads."));
+    });
+}
+
+/// Recipes, materials, trophies and biomes: how many are known and what can still be unlocked.
+fn valheim_unlocks(ui: &mut Ui, cx: &mut GameCtx) {
+    let rows = [
+        (tr("Recipes"), "Recipes", "Known recipes"),
+        (tr("Materials"), "Materials", "Known materials"),
+        (tr("Trophies"), "Trophies", "Trophies"),
+        (tr("Biomes"), "Biomes", "Biomes found"),
+    ];
+    if rows.iter().all(|(_, k, _)| cx.get(&join(&join("/Unlock", k), "Missing")).is_none()) {
+        return;
+    }
+    panel(ui, "Unlocks", |ui| {
+        egui::Grid::new("vh_unlocks").num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
+            for (title, key, known) in &rows {
+                let base = join("/Unlock", key);
+                let Some(missing) = cx.int(&join(&base, "Missing")) else { continue };
+                ui.label(&**title); // i18n-ok: already translated
+                ui.label(trf("{0} known, {1} not yet", &[&cx.int(&join("/Progress", known)).unwrap_or(0), &missing]));
+                if missing > 0 {
+                    cx.editor(ui, &join(&base, "All"), 120.0);
+                }
+                ui.end_row();
+            }
+        });
+        let trophies: Vec<String> = keys(cx, "/Add trophies");
+        if !trophies.is_empty() {
+            ui.collapsing(tr("Add single trophies"), |ui| {
+                egui::ScrollArea::vertical().show_list(ui, "vh_trophies", 240.0, |ui| {
+                    egui::Grid::new("vh_trophy_grid").num_columns(2).spacing([14.0, 4.0]).show(ui, |ui| {
+                        for t in &trophies {
+                            ui.label(t.trim_start_matches("Trophy")); // i18n-ok: a name from the game
+                            cx.editor(ui, &join("/Add trophies", t), 90.0);
+                            ui.end_row();
+                        }
+                    });
+                });
+            });
+        }
+        ui.weak(tr("Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are."));
     });
 }
 

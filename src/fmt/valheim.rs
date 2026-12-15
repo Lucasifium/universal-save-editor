@@ -126,7 +126,24 @@ struct R<'a, 'b> {
     pos: usize,
     /// End of the block being read.
     end: usize,
+    /// Where the player data's length is stored.
+    len_at: usize,
+    /// The four lists that can be extended: recipes, materials, trophies, biomes.
+    lists: [Option<ListAt>; 4],
 }
+
+/// A list of text in the file: where its count is, where it ends, and what it holds.
+#[derive(Clone, Default)]
+struct ListAt {
+    count_at: usize,
+    end: usize,
+    have: Vec<String>,
+}
+
+const RECIPES: usize = 0;
+const MATERIALS: usize = 1;
+const TROPHIES: usize = 2;
+const BIOMES: usize = 3;
 
 impl R<'_, '_> {
     fn take(&mut self, n: usize) -> Result<usize, String> {
@@ -195,6 +212,14 @@ impl R<'_, '_> {
         let n = self.count()?;
         (0..n).map(|_| self.string()).collect()
     }
+    /// A list of text that can be extended later (see `unlock`).
+    fn list(&mut self, which: usize) -> Result<usize, String> {
+        let count_at = self.pos;
+        let have = self.strings()?;
+        let n = have.len();
+        self.lists[which] = Some(ListAt { count_at, end: self.pos, have });
+        Ok(n)
+    }
     fn pairs(&mut self) -> Result<(), String> {
         for _ in 0..self.count()? {
             self.string()?;
@@ -231,19 +256,126 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Ok(read_only(d, version, why));
     }
     let mut b = Builder::new(d);
-    let mut r = R { b: &mut b, pos: 8, end: 4 + n };
+    let mut r = R { b: &mut b, pos: 8, end: 4 + n, len_at: 0, lists: Default::default() };
     let note = match read_profile(&mut r, version) {
         Ok(note) => note,
         // A layout that doesn't read to its exact end is never edited on a guess.
         Err(e) => return Ok(read_only(d, version, format!("This character's layout wasn't recognised ({e}), so it's shown read-only."))),
     };
+    let lists = r.lists.clone();
     if let Some(why) = note {
         return Ok(read_only(d, version, why));
     }
     let ok = hash_ok(d);
     b.info(&["Character", "Profile version"], version);
     b.info(&["Character", "Checksum"], if ok { "SHA-512 matches (written again on save)" } else { "SHA-512 didn't match (written again on save)" });
-    Ok(b.finish("Valheim character", Checksum::Custom(rehash)))
+    offer_unlocks(&mut b, &lists);
+    Ok(b.finish_with("Valheim character", Checksum::Custom(rehash), Some(unlock)))
+}
+
+/// The game's biomes, as the character stores them.
+pub const BIOME_NAMES: [&str; 9] = ["Meadows", "BlackForest", "Swamp", "Mountain", "Plains", "Mistlands", "AshLands", "DeepNorth", "Ocean"];
+
+/// The game's recipe and material keys (`data/valheim_unlocks.txt`: `R` recipes, `M` materials).
+const UNLOCKS: &str = include_str!("data/valheim_unlocks.txt");
+
+fn unlock_keys(tag: char) -> impl Iterator<Item = &'static str> {
+    UNLOCKS.lines().filter_map(move |l| l.strip_prefix(tag).and_then(|k| k.strip_prefix(' ')))
+}
+
+/// Every name the game has for one of the lists.
+fn all_of(which: usize) -> Vec<&'static str> {
+    match which {
+        RECIPES => unlock_keys('R').collect(),
+        MATERIALS => unlock_keys('M').collect(),
+        TROPHIES => ITEM_NAMES.lines().map(str::trim).filter(|n| n.starts_with("Trophy")).collect(),
+        _ => BIOME_NAMES.to_vec(),
+    }
+}
+
+const LIST_TITLES: [&str; 4] = ["Recipes", "Materials", "Trophies", "Biomes"];
+
+/// "Keep / Unlock all" choices for the lists that are still missing some of the game's names, and
+/// one per trophy not yet owned.
+fn offer_unlocks(b: &mut Builder, lists: &[Option<ListAt>; 4]) {
+    for (which, list) in lists.iter().enumerate() {
+        let Some(list) = list else { continue };
+        let missing: Vec<&str> = all_of(which).into_iter().filter(|k| !list.have.iter().any(|h| h == k)).collect();
+        b.info(&["Unlock", LIST_TITLES[which], "Missing"], missing.len());
+        if missing.is_empty() {
+            continue;
+        }
+        b.option(&["Unlock", LIST_TITLES[which], "All"], vec!["Keep".into(), "Unlock all".into()], format!("U{which}"));
+        if which == TROPHIES {
+            for t in missing {
+                b.option(&["Add trophies", t], vec!["Keep".into(), "Add".into()], format!("T{t}"));
+            }
+        }
+    }
+}
+
+/// Appends the names chosen under "Unlock" to their lists, then fixes the lengths that hold them.
+fn unlock(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    let mut add: [Vec<String>; 4] = Default::default();
+    let mut all = [false; 4];
+    for (tag, name) in chosen {
+        if name == "Keep" {
+            continue;
+        }
+        if let Some(w) = tag.strip_prefix('U').and_then(|w| w.parse::<usize>().ok()).filter(|&w| w < 4) {
+            all[w] = true;
+        } else if let Some(t) = tag.strip_prefix('T') {
+            add[TROPHIES].push(t.to_string());
+        }
+    }
+    // Read the layout again from the bytes about to be changed.
+    let n = i32_at(out, 0).filter(|&n| n >= 8).ok_or("not a Valheim character")? as usize;
+    let version = i32_at(out, 4).unwrap_or(0);
+    let snapshot = out.clone();
+    let mut b = Builder::new(&snapshot);
+    let mut r = R { b: &mut b, pos: 8, end: 4 + n, len_at: 0, lists: Default::default() };
+    read_profile(&mut r, version).map_err(|e| format!("The character's layout changed while saving ({e})."))?;
+    let (len_at, lists) = (r.len_at, r.lists.clone());
+    let mut grown = 0usize;
+    // From the end backwards, so the positions still to be used stay where they were.
+    let mut order: Vec<usize> = (0..4).filter(|&w| lists[w].is_some()).collect();
+    order.sort_by_key(|&w| std::cmp::Reverse(lists[w].as_ref().map_or(0, |l| l.count_at)));
+    for w in order {
+        let list = lists[w].as_ref().unwrap();
+        let mut names = std::mem::take(&mut add[w]);
+        if all[w] {
+            names.extend(all_of(w).into_iter().map(String::from));
+        }
+        let mut seen: std::collections::HashSet<&str> = list.have.iter().map(String::as_str).collect();
+        let new: Vec<&String> = names.iter().filter(|n| seen.insert(n.as_str())).collect();
+        if new.is_empty() {
+            continue;
+        }
+        let mut blob = vec![];
+        for name in &new {
+            let mut len = name.len();
+            loop {
+                let low = (len & 0x7F) as u8;
+                len >>= 7;
+                blob.push(if len > 0 { low | 0x80 } else { low });
+                if len == 0 {
+                    break;
+                }
+            }
+            blob.extend(name.as_bytes());
+        }
+        grown += blob.len();
+        out.splice(list.end..list.end, blob);
+        let count = (list.have.len() + new.len()) as i32;
+        out[list.count_at..list.count_at + 4].copy_from_slice(&count.to_le_bytes());
+    }
+    if grown > 0 {
+        for at in [0, len_at] {
+            let v = i32_at(out, at).unwrap_or(0) + grown as i32;
+            out[at..at + 4].copy_from_slice(&v.to_le_bytes());
+        }
+    }
+    Ok(())
 }
 
 /// Reads the profile into the builder. `Ok(Some(reason))`: a part whose layout isn't known.
@@ -328,6 +460,7 @@ fn read_profile(r: &mut R, version: i32) -> Result<Option<String>, String> {
         return Ok(Some("This character has no player data yet (never entered a world), so there's nothing to edit.".into()));
     }
     let len = r.count()?;
+    r.len_at = r.pos - 4;
     let (start, outer_end) = (r.pos, r.end);
     r.end = start + len;
     let note = read_player(r)?;
@@ -374,28 +507,28 @@ fn read_player(r: &mut R) -> Result<Option<String>, String> {
             read_item(r, iv, &mut keys)?;
         }
     }
-    let recipes = r.strings()?.len();
+    let recipes = r.list(RECIPES)?;
     let stations = r.count()?;
     for _ in 0..stations {
         r.string()?;
         r.i32()?;
     }
-    let materials = r.strings()?.len();
+    let materials = r.list(MATERIALS)?;
     if pv < 19 || pv >= 21 {
         r.strings()?; // tutorials shown
     }
     r.strings()?; // uniques
-    let trophies = r.strings()?;
+    let trophies = r.list(TROPHIES)?;
     // Known biomes: names from 33 (and 31), ids before.
     let biomes = if pv >= 33 || pv == 31 {
-        r.strings()?.len()
+        r.list(BIOMES)?
     } else {
         let n = r.count()?;
         r.take(n * 4)?;
         n
     };
     r.pairs()?; // known texts
-    for (k, v) in [("Known recipes", recipes), ("Known materials", materials), ("Trophies", trophies.len()), ("Biomes found", biomes)] {
+    for (k, v) in [("Known recipes", recipes), ("Known materials", materials), ("Trophies", trophies), ("Biomes found", biomes)] {
         r.b.info(&["Progress", k], v);
     }
     r.string()?; // beard
@@ -774,6 +907,40 @@ pub mod tests {
         i(&mut out, 64);
         out.extend(Sha512::digest(&d));
         out
+    }
+
+    #[test]
+    fn unlocks_lists_and_keeps_the_lengths_right() {
+        for d in [synthetic(37), synthetic_packed()] {
+            let mut doc = parse(&d).unwrap();
+            let before = |doc: &TreeDoc, k: &str| doc.view.pointer(&format!("/Progress/{k}")).and_then(Value::as_i64).unwrap();
+            // Nothing chosen: the same bytes.
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            let known = before(&doc, "Known recipes");
+            doc.set("/Unlock/Recipes/All", Value::from("Unlock all")).unwrap();
+            // Before player data 33 the biomes are stored as numbers and are left alone.
+            let named_biomes = doc.view.pointer("/Unlock/Biomes/All").is_some();
+            if named_biomes {
+                doc.set("/Unlock/Biomes/All", Value::from("Unlock all")).unwrap();
+            }
+            doc.set("/Add trophies/TrophyBoar", Value::from("Add")).unwrap();
+            doc.set("/Inventory/Coins/Stack", Value::from(777)).ok();
+            let out = doc.to_bytes().unwrap();
+            assert!(looks(&out) && hash_ok(&out), "length and SHA-512 are written again");
+            let again = parse(&out).unwrap();
+            assert!(before(&again, "Known recipes") > known + 300);
+            assert_eq!(before(&again, "Trophies"), before(&parse(&d).unwrap(), "Trophies") + 1);
+            if named_biomes {
+                assert_eq!(before(&again, "Biomes found"), BIOME_NAMES.len() as i64);
+            }
+            // Everything else reads the same.
+            for k in ["/Character/Name", "/Vitals/Health", "/Skills/Run"] {
+                assert_eq!(again.view.pointer(k), parse(&d).unwrap().view.pointer(k), "{k}");
+            }
+            // A second unlock changes nothing more.
+            assert_eq!(again.view.pointer("/Unlock/Recipes/Missing"), Some(&Value::from(0)));
+            assert!(again.view.pointer("/Unlock/Recipes/All").is_none());
+        }
     }
 
     #[test]

@@ -39253,3 +39253,17 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Les matérias que vous portez et leurs PA ; 16 777 215 signifie maîtrisée. Choisissez un type sur un emplacement vide pour ajouter une matéria (elle commence maîtrisée ; baissez les PA si vous voulez).
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Biomes
+
+{0} known, {1} not yet
+= {0} connus, {1} pas encore
+
+Add single trophies
+= Ajouter des trophées un par un
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= Le déblocage écrit les noms du jeu dans les listes du personnage. Les recettes et les matériaux comptent alors comme découverts et le jeu ne les masque plus.
+

@@ -39298,3 +39298,17 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 你攜帶的魔晶石及其AP;16,777,215表示已精通。在空位選擇類型即可新增魔晶石(初始為已精通,可視需要降低AP)。
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= 生物群系
+
+{0} known, {1} not yet
+= 已知 {0},尚未 {1}
+
+Add single trophies
+= 單獨新增戰利品
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= 解鎖會把遊戲自己的名稱寫入角色的清單。之後配方和材料會算作已發現,遊戲不再隱藏它們。
+

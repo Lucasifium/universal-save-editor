@@ -39246,3 +39246,17 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Материя, которая у вас есть, и её AP; 16 777 215 означает освоенную. Выберите тип в пустой ячейке, чтобы добавить материю (она начинается освоенной; при желании уменьшите AP).
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Биомы
+
+{0} known, {1} not yet
+= Известно: {0}, ещё нет: {1}
+
+Add single trophies
+= Добавить отдельные трофеи
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= При разблокировке в списки персонажа записываются названия из самой игры. Рецепты и материалы считаются открытыми, и игра перестаёт их скрывать.
+

@@ -39246,3 +39246,17 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Taşıdığınız materyalar ve AP değerleri; 16.777.215 ustalaşılmış demektir. Materya eklemek için boş bir yerde tür seçin (ustalaşılmış başlar; isterseniz AP'yi düşürün).
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Biyomlar
+
+{0} known, {1} not yet
+= {0} biliniyor, {1} henüz değil
+
+Add single trophies
+= Tek tek kupa ekle
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= Kilidi açmak, oyunun kendi adlarını karakterin listelerine yazar. Tarifler ve malzemeler keşfedilmiş sayılır, oyun da onları gizlemeyi bırakır.
+
