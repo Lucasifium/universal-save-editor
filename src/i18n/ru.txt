@@ -27718,8 +27718,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Экран игры: золото, Bei, огоньки шефа, очки исследований и доверия, а также запас каждого ингредиента для суши. Шифрование XOR сохранения снимается и возвращается при сохранении. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= Экран игры: золото, Qi Gems, Golden Walnuts, здоровье, энергия, навыки и сведения о ферме, с кнопкой «Максимум материалов для крафта», которая доводит до 999 древесину, камень, волокно, глину, руды, слитки и добычу с монстров в рюкзаке, не затрагивая квестовые предметы, минералы и артефакты; также можно менять профессии, известные рецепты, пакеты Общинного центра и почтовые флаги (проверено на публичных сохранениях 1.5; в игре ещё не пробовалось) Сводка в меню загрузки (SaveGameInfo) обновляется вместе с сохранением.
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= Экран игры: золото, Qi Gems, Golden Walnuts, здоровье, энергия, навыки и сведения о ферме, с кнопкой «Максимум материалов для крафта», которая доводит до 999 древесину, камень, волокно, глину, руды, слитки и добычу с монстров в рюкзаке, не затрагивая квестовые предметы, минералы и артефакты; также можно менять профессии, известные рецепты, пакеты Общинного центра и почтовые флаги (проверено на публичных сохранениях 1.5; в игре ещё не пробовалось) Сводка в меню загрузки (SaveGameInfo) обновляется вместе с сохранением. Коллекции рыб, минералов и артефактов тоже можно редактировать.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Экран игры: золото, опыт, значения способностей, очки здоровья, мировоззрение, навыки и размеры стопок предметов игрока (.sav модуля с синхронизацией player.bic) или персонажа из хранилища (.bic). В игре ещё не пробовалось
@@ -36802,6 +36802,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 = Экран игры: деньги в каждом из четырёх слотов сохранения профиля (простой двоичный файл, правится на месте). Проверено на публичном профиле, в игре пока не проверялось
 
 # src/game_ui/stardew.rs
+
+Collections
+= Коллекции
+
+Minerals found
+= Найденные минералы
+
+Artifacts found
+= Найденные артефакты
+
+{0}: {1} of {2}
+= {0}: {1} из {2}
+
+Mark every collection complete
+= Завершить все коллекции
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Добавляет каждую рыбу, минерал и артефакт, которые персонаж ещё не поймал или не нашёл, по одному разу. Записи, уже имеющиеся в сохранении, сохраняют количество и размер.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Новая запись считается пойманной или найденной один раз, с наименьшим размером. Рыбы и артефакты также показывают лучший размер на странице коллекции в игре. Пожертвования в музей, отправленные предметы и достижения здесь не редактируются.
 
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Рецепт, убранный из списка, забывается; добавленный рецепт отображается в игре как известный, но ни разу не приготовленный. Рецепты, которым игра обучает позже за дружбу или события, тоже можно добавить здесь.

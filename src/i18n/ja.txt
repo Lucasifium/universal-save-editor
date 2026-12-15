@@ -27809,8 +27809,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません) ロードメニューの概要ファイル（SaveGameInfo）もセーブに合わせて更新されます。
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません) ロードメニューの概要ファイル（SaveGameInfo）もセーブに合わせて更新されます。 魚、鉱物、遺物のコレクションも編集できます。
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = ゲーム画面: プレイヤー (モジュールの .sav。player.bic も連動して更新) または保管庫キャラクター (.bic) のゴールド、経験値、能力値、ヒットポイント、属性、スキル、アイテムのスタック数。ゲームではまだ試していません
@@ -36712,6 +36712,27 @@ The New Game+ cycle sets how strong enemies are the next time you load the game;
 = ニューゲーム+の周回数は、次にゲームを読み込んだときの敵の強さを決めます。0は1周目です。ストーリーの進行状況は変わりません。
 
 # src/game_ui/stardew.rs
+
+Collections
+= コレクション
+
+Minerals found
+= 発見した鉱物
+
+Artifacts found
+= 発見した古代の遺物
+
+{0}: {1} of {2}
+= {0}：{1} / {2}
+
+Mark every collection complete
+= すべてのコレクションを完成
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= まだ釣っていない・見つけていない魚、鉱物、遺物をすべて1回ずつ追加します。セーブにある項目の数とサイズは変わりません。
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= 新しい項目は、1回釣った・見つけた扱いで、最小サイズになります。魚と遺物は、ゲームのコレクション画面に最高サイズも表示されます。博物館への寄贈、出荷済みアイテム、実績はここでは編集しません。
 
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = リストから外したレシピは忘れられます。追加したレシピは、ゲーム内では覚えているが一度も作っていない状態になります。友情やイベントで後から覚えるレシピもここで追加できます。

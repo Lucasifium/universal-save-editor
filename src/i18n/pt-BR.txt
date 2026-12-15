@@ -27700,8 +27700,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Tela do jogo: ouro, Bei, chef flames, pontos de pesquisa e de confiança, e o estoque de cada ingrediente de sushi. A criptografia XOR do save é removida e recolocada ao salvar. Verificado em saves públicos, ainda não testado no jogo
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos; também é possível alterar profissões, receitas conhecidas, pacotes do Centro Comunitário e marcas de correio (verificado em saves públicos da 1.5; ainda não testado no jogo) O resumo do menu de carregamento (SaveGameInfo) é mantido em sincronia com o save.
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos; também é possível alterar profissões, receitas conhecidas, pacotes do Centro Comunitário e marcas de correio (verificado em saves públicos da 1.5; ainda não testado no jogo) O resumo do menu de carregamento (SaveGameInfo) é mantido em sincronia com o save. As coleções de peixes, minerais e artefatos também podem ser editadas.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Tela do jogo: ouro, experiência, pontuações de atributos, pontos de vida, alinhamento, habilidades e tamanhos de pilha de itens do jogador (o .sav do módulo, com player.bic mantido em sincronia) ou de um personagem do cofre (.bic). Ainda não testado no jogo
@@ -36773,6 +36773,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 = Tela do jogo: o dinheiro guardado em cada um dos quatro slots de um perfil (um arquivo binário simples, alterado no lugar). Verificado em um perfil público, ainda não testado no jogo
 
 # src/game_ui/stardew.rs
+
+Collections
+= Coleções
+
+Minerals found
+= Minerais encontrados
+
+Artifacts found
+= Artefatos encontrados
+
+{0}: {1} of {2}
+= {0}: {1} de {2}
+
+Mark every collection complete
+= Completar todas as coleções
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Adiciona cada peixe, mineral e artefato que o personagem ainda não pescou ou encontrou, contado uma vez. As entradas que já estão no save mantêm quantidade e tamanho.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Uma nova entrada conta como pescada ou encontrada uma vez, com o menor tamanho. Peixes e artefatos também mostram o melhor tamanho na página de coleção do jogo. Doações ao museu, itens enviados e conquistas não são editados aqui.
 
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Uma receita retirada da lista é esquecida; uma adicionada aparece no jogo como conhecida, mas nunca feita. Receitas que o jogo ensina depois, por amizade ou eventos, também podem ser adicionadas aqui.
