@@ -27700,8 +27700,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = 게임 화면: 골드와 각 장수의 체력, 공격, 방어, 파워, 속도, 스킬 포인트. 스트림 암호와 워드 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= 게임 화면: 골드와 각 동료가 소지한 모든 중첩 아이템(포션, 화살, 두루마리)의 스택 크기(세이브의 압축된 엔티티 저장소에서), 파티 요약(출신, 클래스, 레벨, 경험치), 지역과 동료별 스토리 플래그(스토리 자체의 플래그 목록과 맞춰 유지), 그리고 파티 가방의 아이템 사본을 캐릭터의 가방에 추가하기. 패키지는 저장할 때 체크섬과 함께 다시 압축됩니다. 약 100개의 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= 게임 화면: 각 캐릭터의 능력치와 생명력(레벨과 경험치는 표시만), 골드와 각 동료가 소지한 모든 중첩 아이템(포션, 화살, 두루마리)의 스택 크기(세이브의 압축된 엔티티 저장소에서), 파티 요약(출신, 클래스, 레벨, 경험치), 지역과 동료별 스토리 플래그(스토리 자체의 플래그 목록과 맞춰 유지), 그리고 파티 가방의 아이템 사본을 캐릭터의 가방에 추가하기. 패키지는 저장할 때 체크섬과 함께 다시 압축됩니다. 약 100개의 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = 게임 화면: SaveData.txt의 소지 골드, 레벨, 체력, 마법력, 피로도, 여덟 가지 속성, 35개 스킬 전체, 저항, 평판, 각 지역 은행의 골드. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -39294,3 +39294,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = 열쇠와 퀘스트 아이템 (표시만)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= 캐릭터 시트에 표시되는 능력치입니다. 변경하면 캐릭터 생성 때 구매한 값도 같은 만큼 바뀝니다(그곳에서는 8~20). 종족, 레벨 업, 아이템이 더하는 값은 그 위에 그대로 남습니다. 아직 영입하지 않은 동료는 읽기 전용으로 표시됩니다. 백업을 해 두세요: 아직 게임에서 시험해 보지 않았습니다.
+
+A level-up is waiting in the game.
+= 게임에서 레벨 업이 기다리고 있습니다.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= 생명력은 1부터 최대값까지 설정할 수 있으며, 최대값은 클래스, 레벨, 건강에 따라 정해집니다. 레벨과 경험치는 표시만 됩니다: 레벨 업은 게임에서 하세요.

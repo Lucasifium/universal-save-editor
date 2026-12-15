@@ -27700,8 +27700,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Экран игры: золото, а также здоровье, атака, защита, сила, скорость и очки навыков каждого офицера; потоковый шифр и контрольная сумма слов переписываются. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Экран игры: золото и размер стопки каждого складываемого предмета у каждого спутника (зелья, стрелы, свитки) из упакованного хранилища сущностей сохранения, сводка отряда (происхождение, класс, уровень, опыт) и сюжетные флаги по областям и спутникам, синхронизированные с собственным списком флагов истории, а также добавление копий предметов из сумок отряда в сумку персонажа; пакет при сохранении упаковывается снова с контрольной суммой. Проверено примерно на сотне публичных сохранений, в игре ещё не пробовалось
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Экран игры: значения характеристик и очки здоровья каждого персонажа (уровень и опыт показаны), золото и размер стопки каждого складываемого предмета у каждого спутника (зелья, стрелы, свитки) из упакованного хранилища сущностей сохранения, сводка отряда (происхождение, класс, уровень, опыт) и сюжетные флаги по областям и спутникам, синхронизированные с собственным списком флагов истории, а также добавление копий предметов из сумок отряда в сумку персонажа; пакет при сохранении упаковывается снова с контрольной суммой. Проверено примерно на сотне публичных сохранений, в игре ещё не пробовалось
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Экран игры: носимое золото, уровень, здоровье, магика и усталость, восемь атрибутов, все 35 навыков, сопротивления, репутации и золото в банке каждого региона из SaveData.txt. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -39292,3 +39292,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Ключи и квестовые предметы (только просмотр)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Значения, которые показывает лист персонажа. Изменение сдвигает значение, купленное при создании персонажа, на ту же величину (там от 8 до 20), поэтому прибавки от расы, повышений уровня и предметов остаются сверху. У ещё не нанятых спутников значения только для чтения. Сделайте резервную копию: в игре это ещё не проверялось.
+
+A level-up is waiting in the game.
+= В игре ждёт повышение уровня.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Очки здоровья можно задать от 1 до максимума, который зависит от класса, уровня и Телосложения. Уровень и опыт только показываются: повышайте уровень в игре.

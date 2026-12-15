@@ -439,6 +439,7 @@ fn bg3(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
     }
     b.info(&["Party"], Value::Array(party));
     let carried = bg3_carried(&mut b, plain);
+    let sheet = bg3_sheet(&mut b, plain);
     bg3_add_items(&mut b, plain);
     let story = pkg.find("StorySave.bin").and_then(|e| pkg.file(archive, e)).and_then(|d| super::osiris::read(&d));
     let flags = match (&story, Lsf::read(plain)) {
@@ -448,9 +449,11 @@ fn bg3(plain: &[u8], archive: &[u8], pkg: &lspk::Package) -> Option<TreeDoc> {
     let note = if flags > 0 {
         "Baldur's Gate 3: gold and stack sizes of what each companion carries, and the story's flags by name. \
          A flag changed here is also changed in the story script's own list when the save is written."
+    } else if carried && sheet {
+        "Baldur's Gate 3: ability scores, hit points, gold and stack sizes of what each companion carries, from the save's entity store."
     } else if carried {
         "Baldur's Gate 3: gold and stack sizes of what each companion carries, from the save's entity store. \
-         Ability scores and hit points aren't mapped yet."
+         Ability scores and hit points aren't readable in this save."
     } else {
         "Baldur's Gate 3: the party summary is shown read-only."
     };
@@ -634,6 +637,97 @@ fn bg3_carried(b: &mut Builder, plain: &[u8]) -> bool {
         // Everyone recruited is listed, even with nothing stacked to edit.
         b.info(&["Characters", key.as_str(), "Gold total"], gold_total);
         any |= had;
+    }
+    any
+}
+
+/// The six abilities in the order the entity store keeps them.
+pub const BG3_ABILITIES: [&str; 6] = ["Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"];
+
+/// Ability scores, hit points, level and experience of each player character, from the entity
+/// store (see `lsmf.rs` and `bg3_add.rs`). Per character:
+///
+/// - `game.stats.v3.StatsComponent` (36 bytes): at 8 the six scores the character sheet shows,
+///   at 32 the proficiency bonus;
+/// - `game.character_creation.v1.CharacterCreationStatsComponent` (88 bytes): at 72 and 80 the
+///   range of the points bought at character creation, seven `i32` (0 first, then each ability's
+///   points above 8);
+/// - `game.stats.v0.HealthComponent` (32 bytes): hit points, then their maximum;
+/// - `game.stats.v0.LevelComponent`, `game.experience.v0.AvailableLevelComponent` (the level
+///   the experience allows: higher while a level-up waits) and
+///   `game.experience.v0.ExperienceComponent` (`{counted, total, …}`; party members only).
+///
+/// A score is edited where the character has bought points: the shown score and the bought
+/// points change by the same amount, so what items, race and level-ups add stays on top. Hit
+/// points can be set between 1 and the maximum. Level and experience are shown only: the
+/// experience table differs between game versions. Anything that doesn't read as above is
+/// left alone.
+fn bg3_sheet(b: &mut Builder, plain: &[u8]) -> bool {
+    const STATS: &str = "game.stats.v3.StatsComponent";
+    const CREATION: &str = "game.character_creation.v1.CharacterCreationStatsComponent";
+    const HEALTH: &str = "game.stats.v0.HealthComponent";
+    let Some(l) = Lsf::read(plain) else { return false };
+    let Some(blob_at) = super::bg3_add::store_attr(&l) else { return false };
+    let blob = &plain[blob_at.at..blob_at.at + blob_at.len];
+    let Some(store) = super::bg3_add::Store::read(blob) else { return false };
+    let entities = super::bg3_add::characters(&l);
+    let i32_at = |d: &[u8], at: usize| -> Option<i32> { Some(i32::from_le_bytes(d.get(at..at.checked_add(4)?)?.try_into().ok()?)) };
+    let u64_at = |d: &[u8], at: usize| -> Option<usize> { usize::try_from(u64::from_le_bytes(d.get(at..at.checked_add(8)?)?.try_into().ok()?)).ok() };
+    let mut any = false;
+    for (key, node, _) in bg3_party(&l, plain) {
+        let Some(e) = entities.iter().find(|c| c.0 == node).and_then(|c| store.entity(&c.1)) else { continue };
+        let base = ["Characters", key.as_str()];
+        let one = |name: &str| store.named_row(e, name).and_then(|(at, r)| Some((at, i32_at(r, 0)?)));
+        if let Some((_, lv)) = one("game.stats.v0.LevelComponent").filter(|v| (1..=30).contains(&v.1)) {
+            b.info(&cat(&base, &["Level"]), lv);
+            if let Some((_, al)) = one("game.experience.v0.AvailableLevelComponent").filter(|v| (lv..=30).contains(&v.1)) {
+                b.info(&cat(&base, &["Level-up waiting"]), al > lv);
+            }
+        }
+        if let Some((_, r)) = store.named_row(e, "game.experience.v0.ExperienceComponent").filter(|r| r.1.len() == 12) {
+            if let Some(xp) = i32_at(r, 4).filter(|x| *x >= 0) {
+                b.info(&cat(&base, &["Experience"]), xp);
+            }
+        }
+        if let Some((at, r)) = store.named_row(e, HEALTH).filter(|r| r.1.len() == 32) {
+            if let (Some(hp), Some(max)) = (i32_at(r, 0), i32_at(r, 4)) {
+                if max > 0 && (1..=max).contains(&hp) {
+                    b.ranged(&cat(&base, &["Hit points"]), blob_at.at + at, Kind::I32, 1, i64::from(max));
+                    b.info(&cat(&base, &["Max HP"]), max);
+                    any = true;
+                }
+            }
+        }
+        let Some((st_at, st)) = store.named_row(e, STATS).filter(|r| r.1.len() == 36) else { continue };
+        let shown: Vec<i32> = (0..6).filter_map(|i| i32_at(st, 8 + 4 * i)).collect();
+        if shown.len() != 6 || shown.iter().any(|v| !(1..=30).contains(v)) {
+            continue;
+        }
+        // The points bought at character creation: seven numbers, the first 0, each 0 to 12.
+        let bought = store.named_row(e, CREATION).filter(|r| r.1.len() == 88).and_then(|(_, r)| {
+            let (lo, hi) = (u64_at(r, 72)?.checked_add(48)?, u64_at(r, 80)?.checked_add(48)?);
+            let pts: Vec<i32> = (0..7).map(|i| i32_at(blob, lo + 4 * i)).collect::<Option<_>>()?;
+            (hi == lo + 28 && lo % 4 == 0 && pts[0] == 0 && pts[1..].iter().all(|p| (0..=12).contains(p))).then_some((lo, pts))
+        });
+        for (i, name) in BG3_ABILITIES.iter().enumerate() {
+            let path = cat(&base, &["Ability scores", name]);
+            let at = blob_at.at + st_at + 8 + 4 * i;
+            match &bought {
+                Some((lo, pts)) => {
+                    // What is added on top of the bought score (8 + points) stays the same.
+                    let extra = i64::from(shown[i]) - 8 - i64::from(pts[i + 1]);
+                    let (min, max) = ((8 + extra).max(1), (20 + extra).min(30));
+                    if min > max || !(min..=max).contains(&i64::from(shown[i])) {
+                        b.info(&path, shown[i]);
+                        continue;
+                    }
+                    b.ranged(&path, at, Kind::I32, min, max);
+                    b.mirror_less(&path, blob_at.at + lo + 4 * (i + 1), 8 + extra);
+                    any = true;
+                }
+                None => b.info(&path, shown[i]),
+            }
+        }
     }
     any
 }
@@ -888,6 +982,124 @@ pub(crate) mod tests {
         assert_eq!(t2.view.pointer("/Save/Leader"), Some(&json!("Hero")));
     }
 
+    /// An entity store with one character (entity 0, GUID `char`) and one item: the
+    /// character's stats, bought points, health, level and experience.
+    fn sheet_blob(char: [u8; 16], item: [u8; 16]) -> Vec<u8> {
+        let i = |v: &[i32]| -> Vec<u8> { v.iter().flat_map(|x| x.to_le_bytes()).collect() };
+        let names = ["core.v0.Level", "core.v0.EntityId", "game.stats.v3.StatsComponent", "game.character_creation.v1.CharacterCreationStatsComponent", "game.stats.v0.HealthComponent", "game.stats.v0.LevelComponent", "game.experience.v0.ExperienceComponent"];
+        // (row size, where the rows start)
+        let cols: [(usize, usize); 7] = [(32, 48), (16, 80), (36, 112), (88, 152), (32, 240), (4, 272), (12, 280)];
+        let (heap, lists, recs, names_off) = (296usize, 328usize, 352usize, 576usize);
+        let mut b = vec![0u8; names_off];
+        b[0..4].copy_from_slice(b"LSMF");
+        let put = |b: &mut Vec<u8>, at: usize, v: &[u8]| b[at..at + v.len()].copy_from_slice(v);
+        let r = |at: usize| ((at - 48) as u64).to_le_bytes();
+        put(&mut b, 48, &[r(80), r(112), r(recs), r(names_off)].concat());
+        put(&mut b, 80, &[char, item].concat());
+        put(&mut b, 112, &i(&[0x44da_ef06, 0, 10, 16, 14, 8, 12, 15, 2]));
+        put(&mut b, 152 + 72, &[r(heap), r(heap + 28)].concat());
+        put(&mut b, 240, &i(&[20, 25, 0, 0]));
+        put(&mut b, 272, &i(&[3]));
+        put(&mut b, 280, &i(&[2700, 2700, 0]));
+        put(&mut b, heap, &i(&[0, 2, 7, 6, 0, 4, 7]));
+        for c in 0..7 {
+            let rec = if c < 2 {
+                [u64::MAX.to_le_bytes(), u64::MAX.to_le_bytes(), u64::MAX.to_le_bytes(), 0u64.to_le_bytes()].concat()
+            } else {
+                let at = lists + 4 * (c - 2);
+                [r(at), r(at + 4), (c as u64).to_le_bytes(), 1u64.to_le_bytes()].concat()
+            };
+            put(&mut b, recs + 32 * c, &rec);
+        }
+        let mut no = vec![];
+        for n in names {
+            no.push(b.len() - names_off);
+            b.extend(n.as_bytes());
+        }
+        let names_size = b.len() - names_off;
+        while b.len() % 8 != 0 {
+            b.push(0);
+        }
+        let desc_rel = b.len() - names_off;
+        for (k, n) in names.iter().enumerate() {
+            let mut d = vec![0u8; 48];
+            d[0..8].copy_from_slice(&(no[k] as u64).to_le_bytes());
+            d[8..12].copy_from_slice(&(n.len() as u32).to_le_bytes());
+            d[24..28].copy_from_slice(&(cols[k].0 as u32).to_le_bytes());
+            d[32..40].copy_from_slice(&(if k == 1 { 2u64 } else { 1 }).to_le_bytes());
+            d[40..48].copy_from_slice(&r(cols[k].1));
+            b.extend(d);
+        }
+        put(&mut b, 16, &r(names_off));
+        put(&mut b, 24, &(names_size as u64).to_le_bytes());
+        put(&mut b, 32, &(desc_rel as u32).to_le_bytes());
+        put(&mut b, 36, &7u16.to_le_bytes());
+        assert!(super::super::lsmf::fix_checksum(&mut b));
+        b
+    }
+
+    #[test]
+    fn bg3_ability_scores_and_hit_points() {
+        let g = |n: u8| [n; 16];
+        let here: Vec<u8> = [1.5f32, 2.0, -3.25].iter().flat_map(|f| f.to_le_bytes()).collect();
+        let blob = sheet_blob(g(7), g(8));
+        assert!(super::super::bg3_add::Store::read(&blob).is_some());
+        let nodes: Vec<(&str, i32, Vec<(&str, u32, Vec<u8>)>)> = vec![
+            ("NewAge", -1, vec![("NewAge", 25, blob)]),
+            ("Characters", -1, vec![]),
+            ("CharacterFactory", 1, vec![]),
+            ("Characters", 2, vec![]),
+            ("Character", 3, vec![("Translate", 12, here.clone()), ("Level", 22, s("WLD_Main_A"))]),
+            ("PlayerData", 4, vec![]),
+            ("Creators", 2, vec![]),
+            ("Creator", 6, vec![("Entity", 31, g(7).to_vec())]),
+            ("Items", -1, vec![]),
+            ("ItemFactory", 8, vec![]),
+            ("Creators", 9, vec![]),
+            ("Creator", 10, vec![("Entity", 31, g(8).to_vec())]),
+            ("Items", 9, vec![]),
+            ("Item", 12, vec![("Translate", 12, here), ("Stats", 22, s("WPN_Dagger"))]),
+        ];
+        let globals = lsf_build(&nodes, true);
+        let meta = lsf_build(&[("MetaData", -1, vec![]), ("MetaData", 0, vec![("LeaderName", 23, s("Hero"))])], true);
+        let info = br#"{"Active Party":{"Characters":[]},"Save Name":"Test"}"#;
+        let raw = pkg_build(18, &[("meta.lsf", &meta), ("SaveInfo.json", info), ("Globals.lsf", &globals)], 0x23);
+        let mut d = crate::formats::decode(&raw);
+        let crate::formats::Content::Tree(t) = &mut d.content else { panic!("not read") };
+        let b = "/Characters/Your character";
+        assert_eq!(t.view.pointer(&format!("{b}/Ability scores/Dexterity")), Some(&json!(16)));
+        assert_eq!(t.view.pointer(&format!("{b}/Ability scores/Charisma")), Some(&json!(15)));
+        assert_eq!(t.view.pointer(&format!("{b}/Hit points")), Some(&json!(20)));
+        assert_eq!(t.view.pointer(&format!("{b}/Max HP")), Some(&json!(25)));
+        assert_eq!(t.view.pointer(&format!("{b}/Level")), Some(&json!(3)));
+        assert_eq!(t.view.pointer(&format!("{b}/Experience")), Some(&json!(2700)));
+        assert!(!t.editable.contains_key(&format!("{b}/Level")) && !t.editable.contains_key(&format!("{b}/Experience")));
+        assert_eq!(crate::formats::encode(&d.layers, &d.content).unwrap(), raw, "no edit keeps the file");
+        let crate::formats::Content::Tree(t) = &mut d.content else { unreachable!() };
+        // Dexterity: 15 bought + 1 from elsewhere, so 9 to 21; hit points 1 to 25.
+        assert!(t.set(&format!("{b}/Ability scores/Dexterity"), json!(22)).is_err());
+        assert!(t.set(&format!("{b}/Ability scores/Dexterity"), json!(8)).is_err());
+        assert!(t.set(&format!("{b}/Hit points"), json!(26)).is_err());
+        assert!(t.set(&format!("{b}/Hit points"), json!(0)).is_err());
+        t.set(&format!("{b}/Ability scores/Dexterity"), json!(21)).unwrap();
+        t.set(&format!("{b}/Ability scores/Strength"), json!(9)).unwrap();
+        t.set(&format!("{b}/Hit points"), json!(25)).unwrap();
+        let out = crate::formats::encode(&d.layers, &d.content).unwrap();
+        assert!(lspk::read(&out).unwrap().checksum_ok(&out));
+        let again = crate::formats::decode(&out);
+        let crate::formats::Content::Tree(t2) = &again.content else { panic!("re-read failed") };
+        assert_eq!(t2.view.pointer(&format!("{b}/Ability scores/Dexterity")), Some(&json!(21)));
+        assert_eq!(t2.view.pointer(&format!("{b}/Ability scores/Strength")), Some(&json!(9)));
+        assert_eq!(t2.view.pointer(&format!("{b}/Hit points")), Some(&json!(25)));
+        // The bought points moved with the scores, and the store's checksum was written again.
+        let (_, plain) = open(&out).unwrap();
+        let a = super::super::bg3_add::store_attr(&Lsf::read(&plain).unwrap()).unwrap();
+        let st = &plain[a.at..a.at + a.len];
+        let pts: Vec<i32> = (0..7).map(|k| i32::from_le_bytes(st[296 + 4 * k..300 + 4 * k].try_into().unwrap())).collect();
+        assert_eq!(pts, [0, 1, 12, 6, 0, 4, 7]);
+        assert_eq!(super::super::lsmf::checksum(st).map(u64::to_le_bytes).as_ref().map(|x| &x[..]), Some(&st[8..16]));
+    }
+
     #[test]
     fn bg3_summary_is_read_only() {
         let meta = lsf_build(&[("MetaData", -1, vec![]), ("MetaData", 0, vec![("LeaderName", 23, s("Hero")), ("Level", 22, s("TestLevel"))])], true);
@@ -910,6 +1122,62 @@ mod real {
     //! Research aid over sample saves: SAVE_EDITOR_LSV = one or more `.lsv` files separated by `|`.
     use super::*;
     use crate::formats::{decode, encode, Content};
+
+    /// BG3 ability scores and hit points on sample saves (SAVE_EDITOR_LSV): every editable
+    /// score moved by one and hit points set to 1, written, read back, and only those values
+    /// (with the bought points under each score) changed.
+    #[test]
+    #[ignore]
+    fn bg3_sheet_real_saves() {
+        let list = std::env::var("SAVE_EDITOR_LSV").unwrap();
+        let (mut saves, mut edited) = (0, 0);
+        for path in list.split('|').filter(|s| !s.is_empty()) {
+            let raw = std::fs::read(path).unwrap();
+            let mut d = decode(&raw);
+            assert_eq!(encode(&d.layers, &d.content).unwrap(), raw, "{path}: no edit keeps the file");
+            let Content::Tree(t) = &mut d.content else { continue };
+            if t.kind_name != BG3 {
+                continue;
+            }
+            saves += 1;
+            let mut ints = 0;
+            let paths: Vec<String> = t.editable.keys().filter(|p| p.contains("/Ability scores/") || p.ends_with("/Hit points")).cloned().collect();
+            for p in &paths {
+                let v = t.view.pointer(p).and_then(Value::as_i64).unwrap();
+                let nv = if p.ends_with("/Hit points") { 1 } else if t.set(p, json!(v + 1)).is_ok() { v + 1 } else { v - 1 };
+                if nv != v {
+                    t.set(p, json!(nv)).unwrap();
+                    ints += if p.ends_with("/Hit points") { 1 } else { 2 };
+                }
+            }
+            if ints == 0 {
+                println!("{path}: nothing to edit");
+                continue;
+            }
+            edited += 1;
+            let before = t.view.clone();
+            let out = encode(&d.layers, &d.content).unwrap();
+            let p2 = lspk::read(&out).unwrap();
+            assert!(p2.checksum_ok(&out), "{path}: package checksum after the edit");
+            let again = decode(&out);
+            let Content::Tree(t2) = &again.content else { panic!("{path}: re-read failed") };
+            assert_eq!(t2.view, before, "{path}: the edit reads back, the rest unchanged");
+            let (_, a) = open(&raw).unwrap();
+            let (_, b) = open(&out).unwrap();
+            assert_eq!(a.len(), b.len());
+            let blob = super::super::bg3_add::store_attr(&Lsf::read(&b).unwrap()).unwrap();
+            let changed: std::collections::BTreeSet<usize> = a.iter().zip(&b).enumerate().filter(|(i, (x, y))| x != y && !(blob.at + 8..blob.at + 16).contains(i)).map(|(i, _)| i / 4).collect();
+            assert!(changed.len() <= ints, "{path}: {} words changed for {ints} values", changed.len());
+            let st = &b[blob.at..blob.at + blob.len];
+            assert_eq!(super::super::lsmf::checksum(st).map(u64::to_le_bytes).as_ref().map(|x| &x[..]), Some(&st[8..16]), "{path}: entity store checksum");
+            // Each bought-points number stays 0 to 12 (re-reading would refuse the scores otherwise).
+            for p in paths.iter().filter(|p| p.contains("/Ability scores/")) {
+                assert!(t2.editable.contains_key(p), "{path}: {p} still editable");
+            }
+        }
+        println!("{saves} saves read, {edited} edited and read back");
+        assert!(edited > 0);
+    }
 
     #[test]
     #[ignore]

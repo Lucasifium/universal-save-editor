@@ -90,6 +90,8 @@ pub struct Leaf {
     pub also: Vec<usize>,
     /// Copies kept as another type (e.g. a float copy of a whole number), written too.
     pub also_as: Vec<(usize, Kind)>,
+    /// Copies kept as the value minus an amount (a base value under a bonus), written too.
+    pub also_less: Vec<(usize, i64)>,
     /// For a pick list: the raw value each name stands for (instead of 0, 1, 2…).
     pub values: Option<Arc<Vec<u64>>>,
     /// A choice with no bytes of its own (see `Builder::option`): its tag and chosen name are
@@ -305,9 +307,16 @@ impl Backend for FieldsBackend {
                 touched.push(at);
             }
             for &(at, kind) in &l.also_as {
-                let copy = Leaf { at, kind, also: vec![], also_as: vec![], bits: None, ..l.clone() };
+                let copy = Leaf { at, kind, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
                 let bytes = encode(&copy, v)?;
                 out[at..at + kind.size()].copy_from_slice(&bytes);
+                touched.push(at);
+            }
+            for &(at, less) in &l.also_less {
+                let n = v.as_i64().ok_or("This value must be a whole number")?.checked_sub(less).ok_or("This value is out of range")?;
+                let copy = Leaf { at, range: None, also: vec![], also_as: vec![], also_less: vec![], bits: None, ..l.clone() };
+                let bytes = encode(&copy, &Value::from(n))?;
+                out[at..at + l.kind.size()].copy_from_slice(&bytes);
                 touched.push(at);
             }
         }
@@ -418,7 +427,7 @@ impl<'a> Builder<'a> {
         let values: Arc<Vec<u64>> = Arc::new(options.iter().map(|(_, v)| *v).collect());
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], values: Some(values), tag: None, bits: None });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: Some(values), tag: None, bits: None });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         let shown = Value::String(options[i].0.clone());
@@ -433,7 +442,7 @@ impl<'a> Builder<'a> {
         let Some(first) = names.first().cloned() else { return };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(Arc::new(names)), also: vec![], also_as: vec![], values: None, tag: Some(tag.into()), bits: None });
+        self.leaves.push(Leaf { at: 0, kind: Kind::U8, big_endian: false, range: None, names: Some(Arc::new(names)), also: vec![], also_as: vec![], also_less: vec![], values: None, tag: Some(tag.into()), bits: None });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         if let Some(m) = self.slot(path) {
@@ -454,7 +463,7 @@ impl<'a> Builder<'a> {
         };
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range, names, also: vec![], also_as: vec![], values: None, tag: None, bits: None });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range, names, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: None });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown);
@@ -469,7 +478,7 @@ impl<'a> Builder<'a> {
         let shown = Value::from(((raw >> shift) & ((1u64 << width) - 1)) as i64 + bias);
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], values: None, tag: None, bits: Some((shift, width, bias)) });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: Some((lo, hi)), names: None, also: vec![], also_as: vec![], also_less: vec![], values: None, tag: None, bits: Some((shift, width, bias)) });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         self.slot(path)?.insert(last, shown.clone());
@@ -484,7 +493,7 @@ impl<'a> Builder<'a> {
         let values: Arc<Vec<u64>> = Arc::new(options.iter().map(|(_, v)| *v).collect());
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
         let id = self.leaves.len();
-        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], values: Some(values), tag: None, bits: Some((shift, width, 0)) });
+        self.leaves.push(Leaf { at, kind, big_endian: self.big_endian, range: None, names: Some(names), also: vec![], also_as: vec![], also_less: vec![], values: Some(values), tag: None, bits: Some((shift, width, 0)) });
         self.editable.insert(ptr, id);
         let last = path[path.len() - 1].to_string();
         let shown = Value::String(options[i].0.clone());
@@ -508,6 +517,17 @@ impl<'a> Builder<'a> {
         if let Some(&id) = self.editable.get(&ptr) {
             if at + kind.size() <= self.d.len() {
                 self.leaves[id].also_as.push((at, kind));
+            }
+        }
+    }
+
+    /// Writes the value last added at `path` to `at` as well, less `less` (a base value the
+    /// game keeps under a bonus), in the same type.
+    pub fn mirror_less(&mut self, path: &[&str], at: usize, less: i64) {
+        let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
+        if let Some(&id) = self.editable.get(&ptr) {
+            if at + self.leaves[id].kind.size() <= self.d.len() && self.leaves[id].bits.is_none() && self.leaves[id].names.is_none() {
+                self.leaves[id].also_less.push((at, less));
             }
         }
     }

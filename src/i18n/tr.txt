@@ -27700,8 +27700,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Oyun ekranı: altın ve her subayın sağlığı, saldırısı, savunması, gücü, hızı ve yetenek puanları; akış şifresi ve sözcük sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Oyun ekranı: altın ve her yoldaşın taşıdığı yığınlanabilir her eşyanın yığın boyutu (iksirler, oklar, parşömenler), kaydın paketli varlık deposundan, parti özeti (köken, sınıf, seviye, deneyim) ve alan ve yoldaş başına hikâye bayrakları, hikâyenin kendi bayrak listesiyle uyumlu tutulur, ve partinin çantalarından bir karakterin çantasına eşya kopyaları ekleme; paket kaydederken sağlama toplamıyla yeniden paketlenir. Yaklaşık yüz herkese açık kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Oyun ekranı: her karakterin yetenek puanları ve can puanı (seviye ve deneyim gösterilir), altın ve her yoldaşın taşıdığı yığınlanabilir her eşyanın yığın boyutu (iksirler, oklar, parşömenler), kaydın paketli varlık deposundan, parti özeti (köken, sınıf, seviye, deneyim) ve alan ve yoldaş başına hikâye bayrakları, hikâyenin kendi bayrak listesiyle uyumlu tutulur, ve partinin çantalarından bir karakterin çantasına eşya kopyaları ekleme; paket kaydederken sağlama toplamıyla yeniden paketlenir. Yaklaşık yüz herkese açık kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Oyun ekranı (SaveData.txt'den): taşınan altın, seviye, sağlık, magicka ve yorgunluk, sekiz nitelik, tüm 35 yetenek, dirençler, itibarlar ve her bölgenin bankasındaki altın. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
@@ -39292,3 +39292,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Anahtarlar ve görev eşyaları (yalnızca gösterilir)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Karakter sayfasında görünen değerler. Bir değişiklik, karakter oluşturmada satın alınan değeri de aynı miktarda kaydırır (orada 8 ile 20 arası); böylece ırkın, seviye atlamaların ve eşyaların eklediği üstte kalır. Henüz katılmamış yoldaşların değerleri yalnızca gösterilir. Yedek alın: bu henüz oyunda denenmedi.
+
+A level-up is waiting in the game.
+= Oyunda bekleyen bir seviye atlama var.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Can puanı 1 ile sınıf, seviye ve Dayanıklılıktan gelen en yüksek değer arasında ayarlanabilir. Seviye ve deneyim yalnızca gösterilir: seviyeyi oyunda atlayın.

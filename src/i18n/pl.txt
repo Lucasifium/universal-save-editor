@@ -27700,8 +27700,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Ekran gry: złoto oraz zdrowie, atak, obrona, siła, szybkość i punkty umiejętności każdego oficera; szyfr strumieniowy i suma kontrolna słów są zapisywane ponownie. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Ekran gry: złoto i rozmiar stosu każdego układanego w stosy przedmiotu noszonego przez każdego towarzysza (mikstury, strzały, zwoje), z spakowanego magazynu encji zapisu, podsumowanie drużyny (pochodzenie, klasa, poziom, doświadczenie) i flagi fabuły według obszaru i towarzysza, aktualizowane zgodnie z własną listą flag fabuły, oraz dodawanie kopii przedmiotów z toreb drużyny do torby postaci; pakiet jest pakowany ponownie z sumą kontrolną przy zapisie. Sprawdzono na około stu publicznych zapisach, jeszcze nie wypróbowano w grze
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Ekran gry: wartości cech i punkty wytrzymałości każdej postaci (poziom i doświadczenie pokazane), złoto i rozmiar stosu każdego układanego w stosy przedmiotu noszonego przez każdego towarzysza (mikstury, strzały, zwoje), z spakowanego magazynu encji zapisu, podsumowanie drużyny (pochodzenie, klasa, poziom, doświadczenie) i flagi fabuły według obszaru i towarzysza, aktualizowane zgodnie z własną listą flag fabuły, oraz dodawanie kopii przedmiotów z toreb drużyny do torby postaci; pakiet jest pakowany ponownie z sumą kontrolną przy zapisie. Sprawdzono na około stu publicznych zapisach, jeszcze nie wypróbowano w grze
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Ekran gry: noszone złoto, poziom, zdrowie, magicka i zmęczenie, osiem atrybutów, wszystkie 35 umiejętności, odporności, reputacje i złoto w banku każdego regionu, z SaveData.txt. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
@@ -39294,3 +39294,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Klucze i przedmioty zadań (tylko podgląd)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Wartości widoczne na karcie postaci. Zmiana przesuwa wartość kupioną przy tworzeniu postaci o tyle samo (tam od 8 do 20), więc to, co dodają rasa, awanse i przedmioty, zostaje na wierzchu. Jeszcze niezwerbowani towarzysze pokazują swoje tylko do odczytu. Zrób kopię zapasową: tego jeszcze nie sprawdzono w grze.
+
+A level-up is waiting in the game.
+= W grze czeka awans na wyższy poziom.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Punkty wytrzymałości można ustawić od 1 do maksimum, które wynika z klasy, poziomu i Kondycji. Poziom i doświadczenie są tylko pokazywane: awansuj w grze.

@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Baldur's Gate 3: ability scores and hit points of each character can be edited; level and experience are shown
 - Dark Souls: an attribute that would take the soul level below 1 (or above its top) is refused when set instead of when saving
 - Fallout 3 / New Vegas: bottle caps at the maximum no longer make the item list disappear
 - Kingdom Come: Deliverance and NieR:Automata: the level shown follows the skill or experience you set

@@ -27706,8 +27706,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht: Gold sowie Gesundheit, Angriff, Verteidigung, Stärke, Tempo und Skillpunkte jedes Offiziers; die Stromchiffre und die Wortprüfsumme werden neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Spielansicht: Gold und die Stapelgröße jedes gestapelten Gegenstands, den jeder Begleiter trägt (Tränke, Pfeile, Schriftrollen), aus dem gepackten Entity-Speicher des Spielstands, die Gruppenübersicht (Herkunft, Klasse, Level, Erfahrung) und Story-Flags nach Gebiet und Begleiter, synchron gehalten mit der eigenen Flag-Liste der Story, und das Hinzufügen von Kopien von Gegenständen aus den Taschen der Gruppe zur Tasche eines Charakters; das Paket wird beim Speichern mit seiner Prüfsumme wieder gepackt. An etwa hundert öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Spielansicht: Attributswerte und Trefferpunkte jeder Figur (Stufe und Erfahrung angezeigt), Gold und die Stapelgröße jedes gestapelten Gegenstands, den jeder Begleiter trägt (Tränke, Pfeile, Schriftrollen), aus dem gepackten Entity-Speicher des Spielstands, die Gruppenübersicht (Herkunft, Klasse, Level, Erfahrung) und Story-Flags nach Gebiet und Begleiter, synchron gehalten mit der eigenen Flag-Liste der Story, und das Hinzufügen von Kopien von Gegenständen aus den Taschen der Gruppe zur Tasche eines Charakters; das Paket wird beim Speichern mit seiner Prüfsumme wieder gepackt. An etwa hundert öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Spielansicht: getragenes Gold, Level, Gesundheit, Magicka und Ermüdung, die acht Attribute, alle 35 Fertigkeiten, Resistenzen, Rufe und das Gold in der Bank jeder Region, aus SaveData.txt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -39293,3 +39293,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Schlüssel und Questgegenstände (nur Anzeige)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Die Werte, die der Charakterbogen zeigt. Eine Änderung verschiebt den bei der Charaktererstellung gekauften Wert um denselben Betrag (dort 8 bis 20), sodass Volk, Stufenaufstiege und Gegenstände weiter oben draufkommen. Noch nicht angeworbene Gefährten zeigen ihre Werte nur an. Lege eine Sicherung an: Das wurde im Spiel noch nicht ausprobiert.
+
+A level-up is waiting in the game.
+= Im Spiel wartet ein Stufenaufstieg.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Trefferpunkte lassen sich von 1 bis zum Maximum setzen, das sich aus Klasse, Stufe und Konstitution ergibt. Stufe und Erfahrung werden nur angezeigt: Steige im Spiel auf.

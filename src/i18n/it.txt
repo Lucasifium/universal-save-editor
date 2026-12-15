@@ -27700,8 +27700,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Schermata del gioco: oro e salute, attacco, difesa, potenza, velocità e punti abilità di ogni ufficiale; il cifrario a flusso e il checksum delle parole vengono riscritti. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Schermata del gioco: oro e la dimensione della pila di ogni oggetto impilabile trasportato da ogni compagno (pozioni, frecce, pergamene), dall'archivio di entità compresso del salvataggio, il riepilogo del gruppo (origine, classe, livello, esperienza) e i flag della storia per area e compagno, mantenuti allineati con l'elenco dei flag della storia stessa, e aggiunta di copie di oggetti dalle borse del gruppo alla borsa di un personaggio; il pacchetto viene compresso di nuovo con il suo checksum al salvataggio. Verificato su un centinaio di salvataggi pubblici, non ancora provato nel gioco
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Schermata del gioco: punteggi di caratteristica e punti ferita di ogni personaggio (livello ed esperienza mostrati), oro e la dimensione della pila di ogni oggetto impilabile trasportato da ogni compagno (pozioni, frecce, pergamene), dall'archivio di entità compresso del salvataggio, il riepilogo del gruppo (origine, classe, livello, esperienza) e i flag della storia per area e compagno, mantenuti allineati con l'elenco dei flag della storia stessa, e aggiunta di copie di oggetti dalle borse del gruppo alla borsa di un personaggio; il pacchetto viene compresso di nuovo con il suo checksum al salvataggio. Verificato su un centinaio di salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Schermata del gioco: oro trasportato, livello, salute, magicka e fatica, gli otto attributi, tutte le 35 abilità, resistenze, reputazioni e l'oro nella banca di ogni regione, da SaveData.txt. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -39294,3 +39294,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Chiavi e oggetti delle missioni (solo visualizzati)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= I punteggi mostrati nella scheda del personaggio. Una modifica sposta il punteggio acquistato alla creazione del personaggio della stessa quantità (lì da 8 a 20), così ciò che aggiungono razza, livelli e oggetti resta in cima. I compagni non ancora reclutati mostrano i loro in sola lettura. Tieni un backup: non è ancora stato provato nel gioco.
+
+A level-up is waiting in the game.
+= Nel gioco c'è un aumento di livello in attesa.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= I punti ferita si possono impostare da 1 al massimo, che dipende da classe, livello e Costituzione. Livello ed esperienza sono solo mostrati: sali di livello nel gioco.

@@ -27758,8 +27758,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣以及每位武將的生命、攻擊、防禦、力量、速度和技能點；流密碼和字總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= 遊戲畫面：金幣，以及每位同伴所攜帶的每個堆疊物品（藥水、箭矢、卷軸）的堆疊數量（取自存檔中打包的實體儲存）、隊伍概覽（出身、職業、等級、經驗）以及按區域和同伴劃分的劇情標誌（與劇情自身的標誌清單保持同步），還可將隊伍背包中物品的副本新增到某個角色的背包；儲存時會連同總和檢查碼重新打包。已在約一百個公開存檔上檢查，尚未在遊戲中測試
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= 遊戲畫面：每個角色的屬性值和生命值（顯示等級和經驗值）、金幣，以及每位同伴所攜帶的每個堆疊物品（藥水、箭矢、卷軸）的堆疊數量（取自存檔中打包的實體儲存）、隊伍概覽（出身、職業、等級、經驗）以及按區域和同伴劃分的劇情標誌（與劇情自身的標誌清單保持同步），還可將隊伍背包中物品的副本新增到某個角色的背包；儲存時會連同總和檢查碼重新打包。已在約一百個公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = 遊戲畫面：來自 SaveData.txt 的攜帶金幣、等級、生命、魔法值和疲勞、八項屬性、全部 35 項技能、抗性、聲望以及各地區銀行中的金幣。已在公開存檔上檢查，尚未在遊戲中測試
@@ -39344,3 +39344,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = 鑰匙和任務物品（僅顯示）
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= 角色面板上顯示的屬性值。修改後，建立角色時購買的數值也會變動同樣的量（那裡為 8 到 20），因此種族、升級和物品帶來的加成仍疊加在上面。尚未招募的同伴只顯示其數值。請先備份：這還沒有在遊戲中試過。
+
+A level-up is waiting in the game.
+= 遊戲中有一次升級在等待。
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= 生命值可設為 1 到上限，上限由職業、等級和體質決定。等級和經驗值僅顯示：請在遊戲中升級。
