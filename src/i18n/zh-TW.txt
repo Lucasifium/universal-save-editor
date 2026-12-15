@@ -37807,9 +37807,6 @@ e.g. fire
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = 已經攜帶的道具、武器、防具和飾品，每種最多 99 個。
 
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= 每顆未裝備魔石的 AP；16,777,215 表示已精通。
-
 Materia
 = 魔石
 
@@ -39260,3 +39257,20 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> 中的 <名稱>.whs。以經驗值顯示亨利的技能及其對應等級（20 級為 6,700 經驗），屬性以經驗值顯示（僅顯示）。存檔會被解包、修改後重新打包，並重新計算其 MD5 校驗。請先關閉遊戲。
+
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= 空
+
+Weapon materia
+= 武器魔晶石
+
+Armor materia
+= 防具魔晶石
+
+Each character can hold only their own weapons.
+= 每個角色只能裝備自己的武器。
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= 你攜帶的魔晶石及其AP;16,777,215表示已精通。在空位選擇類型即可新增魔晶石(初始為已精通,可視需要降低AP)。
+

@@ -16,6 +16,48 @@ const INVENTORY: usize = 0x4FC;
 const MATERIA_AT: usize = 0x77C;
 const ROSTER: [&str; 11] = ["Cloud", "Barret", "Tifa", "Aerith", "Red XIII", "Yuffie", "Cait Sith", "Vincent", "Cid", "Young Cloud", "Sephiroth"];
 
+/// Empty places of the stored-materia list that are offered for adding materia.
+const FREE_PLACES: usize = 8;
+
+/// Who may hold which weapon (ids into the weapon list): the characters' own weapons in order.
+fn weapon_range(character: u8) -> (u8, u8) {
+    match character {
+        0 | 9 => (0, 15),
+        2 => (16, 31),
+        1 => (32, 47),
+        4 => (48, 61),
+        3 => (62, 72),
+        8 => (73, 86),
+        5 => (87, 100),
+        6 => (101, 113),
+        7 => (114, 126),
+        10 => (127, 127),
+        _ => (0, 127),
+    }
+}
+
+/// Weapon, armor or accessory choices (name, raw id) from the item list, where `first` is the
+/// item id of number 0; `none` adds "None" for 0xFF.
+fn equipment(ids: std::ops::RangeInclusive<u8>, first: u16, none: bool) -> Vec<(String, u64)> {
+    let mut v: Vec<(String, u64)> = ids
+        .filter_map(|n| {
+            let i = ITEMS.binary_search_by_key(&(first + u16::from(n)), |e| e.0).ok()?;
+            Some((ITEMS[i].1.to_string(), u64::from(n)))
+        })
+        .collect();
+    if none {
+        v.insert(0, (crate::i18n::tx("None").to_string(), 0xFF));
+    }
+    v
+}
+
+/// Materia kinds (name, id) plus "Empty" (0xFF).
+fn materia_options() -> Vec<(String, u64)> {
+    let mut v = vec![(crate::i18n::tx("Empty").to_string(), 0xFF)];
+    v.extend(MATERIA.iter().map(|(id, n)| (n.to_string(), u64::from(*id))));
+    v
+}
+
 fn crc(b: &[u8]) -> u16 {
     let mut r: u32 = 0xFFFF;
     for &t in b {
@@ -102,10 +144,23 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
             b.bits(&[sl, "Items", &label(0, ITEMS[i].1)], at, Kind::U16, 9, 7, 0, 1, 99);
         }
+        let types = materia_options();
+        let mut empty = 0;
         for k in 0..200 {
             let at = s + MATERIA_AT + 4 * k;
-            let Ok(i) = MATERIA.binary_search_by_key(&d[at], |e| e.0) else { continue };
-            b.bits(&[sl, "Materia AP", &label(1, MATERIA[i].1)], at, Kind::U32, 8, 24, 0, 0, 0xFF_FFFF);
+            let is_empty = d[at] == 0xFF;
+            if is_empty {
+                empty += 1;
+                // Room to add a few: the first free places of the list.
+                if empty > FREE_PLACES {
+                    continue;
+                }
+            }
+            let row = format!("{:03}", k + 1);
+            if b.pick(&[sl, "Materia", &row, "Type"], at, Kind::U8, &types).is_none() {
+                continue;
+            }
+            b.bits(&[sl, "Materia", &row, "AP"], at, Kind::U32, 8, 24, 0, 0, 0xFF_FFFF);
         }
         for c in 0..9 {
             let r = s + 0x54 + c * RECORD;
@@ -148,6 +203,30 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             f!("Max HP", 0x38, Kind::U16, 1, 9999);
             f!("Max MP", 0x3A, Kind::U16, 0, 999);
             f!("Experience", 0x3C, Kind::U32, 0, 99_999_999);
+            let q = |k: &str| [sl, "Party", who.as_str(), k].map(|x| x.to_string());
+            let (lo, hi) = weapon_range(id as u8);
+            let mut weapons = equipment(lo..=hi, 128, false);
+            if !weapons.iter().any(|(_, v)| *v == u64::from(d[r + 0x1C])) {
+                weapons = equipment(0..=127, 128, false);
+            }
+            let path = q("Weapon");
+            b.pick(&path.each_ref().map(String::as_str), r + 0x1C, Kind::U8, &weapons);
+            let path = q("Armor");
+            b.pick(&path.each_ref().map(String::as_str), r + 0x1D, Kind::U8, &equipment(0..=31, 256, true));
+            let path = q("Accessory");
+            b.pick(&path.each_ref().map(String::as_str), r + 0x1E, Kind::U8, &equipment(0..=31, 288, true));
+            // Materia already set in the weapon's and armor's slots (how many slots the equipment
+            // has is the game's table, so empty slots are left alone).
+            for (list, base) in [("Weapon materia", 0x40), ("Armor materia", 0x60)] {
+                for n in 0..8 {
+                    let at = r + base + 4 * n;
+                    let row = format!("Slot {}", n + 1);
+                    let path = [sl, "Party", who.as_str(), list, row.as_str(), "Type"];
+                    if d[at] != 0xFF && b.pick(&path, at, Kind::U8, &types).is_some() {
+                        b.bits(&[sl, "Party", who.as_str(), list, row.as_str(), "AP"], at, Kind::U32, 8, 24, 0, 0, 0xFF_FFFF);
+                    }
+                }
+            }
         }
     }
     Ok(b.finish("Final Fantasy VII save", Checksum::Custom(fix_checksums))
@@ -177,10 +256,11 @@ mod tests {
         fix_checksums(&mut d);
         let mut doc = parse(&d).unwrap();
         assert_eq!(doc.view.pointer("/Slot 1/Items").unwrap().as_object().unwrap().len(), 2);
-        assert_eq!(doc.view.pointer("/Slot 1/Materia AP/Fire").unwrap(), 100);
+        assert_eq!(doc.view.pointer("/Slot 1/Materia/001/Type").unwrap(), "Fire");
+        assert_eq!(doc.view.pointer("/Slot 1/Materia/001/AP").unwrap(), 100);
         assert!(doc.set("/Slot 1/Items/Hi-Potion", serde_json::Value::from(100)).is_err());
         doc.set("/Slot 1/Items/Hi-Potion", serde_json::Value::from(99)).unwrap();
-        doc.set("/Slot 1/Materia AP/Fire", serde_json::Value::from(35000)).unwrap();
+        doc.set("/Slot 1/Materia/001/AP", serde_json::Value::from(35000)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));
         assert_eq!(u16::from_le_bytes([out[s + INVENTORY + 4], out[s + INVENTORY + 5]]), 1 | 99 << 9);
@@ -189,14 +269,50 @@ mod tests {
         assert!(out[HEADER + SLOT..].iter().all(|&b| b == 0), "empty slots stay untouched");
     }
 
+    #[test]
+    fn equipment_and_equipped_materia_are_edited_in_place() {
+        let mut d = vec![0u8; HEADER + SLOTS * SLOT];
+        let s = HEADER;
+        let r = s + 0x54;
+        d[s + MATERIA_AT..s + MATERIA_AT + 800].fill(0xFF);
+        d[r + 0x40..r + 0x80].fill(0xFF);
+        d[r + 0x10] = 0xFF; // no name: Cloud
+        d[r + 0x1C] = 3; // Butterfly Edge
+        d[r + 0x1D] = 0xFF;
+        d[r + 0x1E] = 0xFF;
+        d[r + 0x40..r + 0x44].copy_from_slice(&[0x31, 5, 0, 0]);
+        fix_checksums(&mut d);
+        let mut doc = parse(&d).unwrap();
+        let who = "/Slot 1/Party/Cloud";
+        assert_eq!(doc.view.pointer(&format!("{who}/Weapon")).unwrap(), "Butterfly Edge");
+        assert_eq!(doc.view.pointer(&format!("{who}/Accessory")).unwrap(), "None");
+        assert_eq!(doc.view.pointer(&format!("{who}/Weapon materia/Slot 1/Type")).unwrap(), "Fire");
+        assert!(doc.view.pointer(&format!("{who}/Weapon materia/Slot 2")).is_none());
+        doc.set(&format!("{who}/Armor"), serde_json::Value::from("Mystile")).unwrap();
+        doc.set(&format!("{who}/Weapon materia/Slot 1/Type"), serde_json::Value::from("Ice")).unwrap();
+        assert!(doc.set(&format!("{who}/Weapon"), serde_json::Value::from("Gatling Gun")).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!((out[r + 0x1C], out[r + 0x1D], out[r + 0x1E]), (3, 28, 0xFF));
+        assert_eq!(out[r + 0x40..r + 0x44], [0x32, 5, 0, 0]);
+    }
+
     /// Research aid: SAVE_EDITOR_FF7 = a save00.ff7 to read.
     #[test]
     #[ignore]
     fn real_save() {
         let d = std::fs::read(std::env::var("SAVE_EDITOR_FF7").unwrap()).unwrap();
         let mut doc = parse(&d).unwrap();
-        println!("{}", serde_json::to_string_pretty(&doc.view).unwrap().chars().take(2500).collect::<String>());
+        println!("{}", serde_json::to_string_pretty(&doc.view.pointer("/Slot 1/Party/Cloud").unwrap()).unwrap());
+        println!("{}", serde_json::to_string_pretty(&doc.view.pointer("/Slot 1/Materia/001").unwrap()).unwrap());
         assert_eq!(doc.to_bytes().unwrap(), d);
+        let w = doc.view.pointer("/Slot 1/Party/Cloud/Weapon").unwrap().clone();
+        doc.set("/Slot 1/Party/Cloud/Weapon", serde_json::Value::from("Ultima Weapon")).unwrap();
+        assert!(doc.set("/Slot 1/Party/Cloud/Weapon", serde_json::Value::from("Leather Glove")).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert!(looks(&out));
+        assert_eq!(out[HEADER + 0x54 + 0x1C], 15, "{w}");
+        let mut doc = parse(&d).unwrap();
         doc.set("/Slot 1/Gil", serde_json::Value::from(5000)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert!(looks(&out));

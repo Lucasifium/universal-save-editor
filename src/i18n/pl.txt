@@ -37757,9 +37757,6 @@ e.g. fire
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = Przedmioty, broń, pancerze i akcesoria, które już masz, do 99 sztuk każdego.
 
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= AP każdej niezałożonej materii; 16 777 215 oznacza opanowaną.
-
 Materia
 = Materia
 
@@ -39210,3 +39207,20 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nazwa>.whs z Saved Games\kingdomcome\saves\playline<n>. Umiejętności Henryka jako doświadczenie z poziomem, jaki każda daje (poziom 20 to 6700 doświadczenia), oraz jego atrybuty jako doświadczenie (tylko pokazane). Zapis jest rozpakowywany, zmieniany i pakowany ponownie, a jego suma MD5 liczona od nowa. Najpierw zamknij grę.
+
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= Puste
+
+Weapon materia
+= Materia broni
+
+Armor materia
+= Materia pancerza
+
+Each character can hold only their own weapons.
+= Każda postać może nosić tylko własną broń.
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= Posiadane materie i ich AP; 16 777 215 oznacza opanowaną. Wybierz rodzaj na pustym miejscu, aby dodać materię (zaczyna jako opanowana; obniż AP, jeśli chcesz).
+

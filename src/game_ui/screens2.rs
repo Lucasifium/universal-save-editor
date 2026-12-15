@@ -1242,6 +1242,35 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             cx.capped_attribute(ui, k, &at(k), 255.0, accent);
         }
         ui.weak(tr("Stats go up to 255. The game works out max HP/MP again from the base max and equipment, so raise the base max to make a higher maximum stick."));
+        if cx.get(&at("Weapon")).is_some() {
+            ui.add_space(6.0);
+            ui.label(RichText::new(tr("Equipment")).strong());
+            super::row_grid(ui, ("ff7_equip", t, c), [14.0, 4.0], 100.0).show(ui, |ui| {
+                for k in ["Weapon", "Armor", "Accessory"] {
+                    cx.grid_row(ui, k, &at(k), 170.0);
+                }
+            });
+            ui.weak(tr("Each character can hold only their own weapons."));
+        }
+        for list in [crate::i18n::tx("Weapon materia"), crate::i18n::tx("Armor materia")] {
+            let slots: Vec<String> = match cx.get(&at(list)) {
+                Some(Value::Object(m)) => m.keys().cloned().collect(),
+                _ => vec![],
+            };
+            if slots.is_empty() {
+                continue;
+            }
+            ui.add_space(6.0);
+            ui.label(RichText::new(crate::i18n::tr_any(list)).strong());
+            super::fit_grid(ui, (list, t, c), 3, [14.0, 4.0]).show(ui, |ui| {
+                for n in &slots {
+                    ui.label(crate::i18n::tr_any(n));
+                    cx.cell(ui, &format!("{}/{n}/Type", at(list)), 150.0);
+                    cx.cell(ui, &format!("{}/{n}/AP", at(list)), 100.0);
+                    ui.end_row();
+                }
+            });
+        }
     });
     let rows = |cx: &GameCtx, path: &str| -> Vec<(String, String)> {
         match cx.get(path) {
@@ -1258,13 +1287,29 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Items, weapons, armor and accessories you already carry, up to 99 of each."));
         });
     }
-    let materia = rows(cx, &format!("{base}/Materia AP"));
-    if !materia.is_empty() {
+    let list = rows(cx, &format!("{base}/Materia"));
+    if !list.is_empty() {
         panel(ui, "Materia", |ui| {
             let q = filter_box(ui, "ff7_materia_q", tr("e.g. fire"));
-            let shown: Vec<(String, String)> = materia.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
-            egui::ScrollArea::vertical().show_list(ui, ("ff7_materia", t), 320.0, |ui| value_rows(ui, cx, "ff7_materia_grid", &shown));
-            ui.weak(tr("The AP of each materia that isn't equipped; 16,777,215 marks it as mastered."));
+            let shown: Vec<(String, String)> = list
+                .into_iter()
+                .filter(|(_, p)| q.is_empty() || cx.text(&format!("{p}/Type")).is_some_and(|n| n.to_lowercase().contains(&q)))
+                .collect();
+            egui::ScrollArea::vertical().show_list(ui, ("ff7_materia", t), 320.0, |ui| {
+                super::fit_grid(ui, ("ff7_materia_grid", t), 3, [14.0, 4.0]).show(ui, |ui| {
+                    super::grid_head(ui, "#");
+                    super::grid_head(ui, &tr("Materia"));
+                    super::grid_head(ui, &tr("AP"));
+                    ui.end_row();
+                    for (n, p) in &shown {
+                        ui.label(n.as_str());
+                        cx.cell(ui, &format!("{p}/Type"), 150.0);
+                        cx.cell(ui, &format!("{p}/AP"), 100.0);
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like)."));
         });
     }
 }

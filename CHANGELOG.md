@@ -4,6 +4,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Final Fantasy VII (PC): change each character's weapon (their own only), armor and accessory and the type and AP of the materia in their slots; the carried materia list now shows and changes each materia's type and can add new ones; checked on a public save, not yet tried in the game
+
 ## 0.9.12
 
 > Kingdom Come: Deliverance skills screen, Final Fantasy VIII Remastered, XCOM: Chimera Squad agents, and a Skyrim skills read-back fix
