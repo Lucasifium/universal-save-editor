@@ -4,6 +4,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Edits that were accepted and then refused on save: Undertale LV is kept to 1 to 20, Dishonored coins start at 100 (fewer would stop the save opening), The Forest amounts stop at 2,147,483,647
+- Farming Simulator 17: careerSavegame.xml opens on its own screen (money and loan) instead of the Farming Simulator 19, 22 and 25 one
+
 ## 0.9.12
 
 > Kingdom Come: Deliverance skills screen, Final Fantasy VIII Remastered, XCOM: Chimera Squad agents, and a Skyrim skills read-back fix
