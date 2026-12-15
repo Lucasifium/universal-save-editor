@@ -733,7 +733,7 @@ fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String,
     let table = fallout4_perks();
     let named = |p: [u8; 3]| item_form(p, ids).and_then(|f| table.get(&f));
     let list = achr::fallout4_perks(data, |p| named(p).is_some())?;
-    let mut ranks: HashMap<&str, Vec<u8>> = HashMap::new();
+    let mut ranks: std::collections::BTreeMap<&str, Vec<u8>> = Default::default();
     let mut groups: std::collections::BTreeMap<&str, Map<String, Value>> = Default::default();
     let mut new_fields = Vec::new();
     for e in &list {

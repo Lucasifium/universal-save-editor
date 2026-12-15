@@ -18,6 +18,8 @@
 //!    breaks, emoji, CJK). Each value must be refused when it is set, or read back exactly
 //!    from the saved file. (JSON numbers cannot hold NaN or infinity, so those can't be entered.)
 //!
+//! A file must also open as the same values every time (no map iterated in hash order).
+//!
 //! The files are only read; edits are made in memory. Settings: `SAVE_EDITOR_CORPUS_ONLY`
 //! (comma-separated folder names), `SAVE_EDITOR_CORPUS_PER_DIR` (files per folder, 10),
 //! `SAVE_EDITOR_CORPUS_MAX_MB` (larger files are skipped, 50), `SAVE_EDITOR_CORPUS_FIELDS`
@@ -523,6 +525,15 @@ fn field_checks(baseline: Option<&[u8]>, d: &Decoded, opts: &Options, p: &str, i
 }
 
 /// All checks on one file.
+/// The named values of an opened save, as text (for comparing two opens).
+fn view_text(c: &Content) -> Option<String> {
+    match c {
+        Content::Json { value, .. } => Some(value.to_string()),
+        Content::Tree(t) => Some(t.view.to_string()),
+        _ => None,
+    }
+}
+
 fn check_file(folder: &str, path: &Path, raw: &[u8], max_fields: usize, secs: u64, out: &mut Vec<Finding>) -> Opened {
     let file = path.to_string_lossy().to_string();
     let opts = Options::for_path(path);
@@ -535,6 +546,13 @@ fn check_file(folder: &str, path: &Path, raw: &[u8], max_fields: usize, secs: u6
             return Opened { folder: folder.into(), kind: "panic".into(), screen: None };
         }
     };
+    // The same bytes must open as the same values every time (a map iterated in hash order
+    // shuffles lists between runs, and between the desktop and browser builds).
+    if let Ok(again) = catch_unwind(AssertUnwindSafe(|| decode_with(raw, &opts))) {
+        if view_text(&again.content) != view_text(&d.content) {
+            cx.add("OPENS DIFFERENTLY EACH TIME", format!("{}: the values come out in another order or with other values on a second open", describe(&d.layers, &d.content)));
+        }
+    }
     // As the app does: later reads come from the zip entry that opened.
     let opts = opts.pinned(&d.layers);
     let kind = describe(&d.layers, &d.content);
