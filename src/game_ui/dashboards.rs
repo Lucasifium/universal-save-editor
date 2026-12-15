@@ -1559,6 +1559,63 @@ pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         ui.weak(tr("Levels run 0\u{2013}20 in the base game. A passion makes the colonist learn that skill faster."));
+        let traits = keys(cx, &format!("{base}/Traits"));
+        ui.add_space(6.0);
+        egui::CollapsingHeader::new(tr("Traits")).id_salt(("rw_traits", t)).default_open(true).show(ui, |ui| {
+            if traits.is_empty() {
+                ui.weak(tr("No traits."));
+                return;
+            }
+            for k in &traits {
+                cx.cell(ui, &join(&format!("{base}/Traits"), k), 260.0);
+            }
+            ui.weak(tr("Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet."));
+        });
+        let needs = keys(cx, &format!("{base}/Needs"));
+        egui::CollapsingHeader::new(tr("Needs")).id_salt(("rw_needs", t)).default_open(true).show(ui, |ui| {
+            if needs.is_empty() {
+                ui.weak(tr("No needs found."));
+                return;
+            }
+            egui::Grid::new(("rw_needs_g", t)).num_columns(2).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                ui.strong(tr("Need"));
+                ui.strong(tr("Level"));
+                ui.end_row();
+                for k in &needs {
+                    ui.label(words(k));
+                    cx.cell(ui, &join(&format!("{base}/Needs"), k), 100.0);
+                    ui.end_row();
+                }
+            });
+            ui.weak(tr("From 0 (empty) to 1 (full)."));
+        });
+        let health = keys(cx, &format!("{base}/Health"));
+        egui::CollapsingHeader::new(tr("Health conditions")).id_salt(("rw_health", t)).show(ui, |ui| {
+            if health.is_empty() {
+                ui.weak(tr("No health conditions."));
+                return;
+            }
+            egui::Grid::new(("rw_health_g", t)).num_columns(4).striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                ui.strong(tr("Condition"));
+                ui.strong(tr("Type"));
+                ui.strong(tr("Severity"));
+                ui.strong("");
+                ui.end_row();
+                for k in &health {
+                    let hp = join(&format!("{base}/Health"), k);
+                    ui.label(words(k));
+                    ui.label(cx.text(&format!("{hp}/Type")).unwrap_or_default()); // i18n-ok: a name or value from the save, or already translated
+                    if cx.get(&format!("{hp}/Severity")).is_some() {
+                        cx.cell(ui, &format!("{hp}/Severity"), 100.0);
+                    } else {
+                        ui.label("");
+                    }
+                    cx.cell(ui, &format!("{hp}/Remove"), 110.0);
+                    ui.end_row();
+                }
+            });
+            ui.weak(tr("Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery."));
+        });
     });
     let kinds = keys(cx, "/Resources");
     if !kinds.is_empty() {

@@ -39389,3 +39389,30 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 公司
 
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= 没有特质。
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= 可以把特质换成此存档已使用的其他特质，或将其移除。暂时无法添加新特质。
+
+No needs found.
+= 未找到需求。
+
+Need
+= 需求
+
+From 0 (empty) to 1 (full).
+= 从 0（空）到 1（满）。
+
+Health conditions
+= 健康状况
+
+No health conditions.
+= 没有健康状况。
+
+Severity
+= 严重程度
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= 选择“移除”可彻底治愈某个状况（伤口、疾病、成瘾或缺失部位）。较低的严重程度表示部分恢复。

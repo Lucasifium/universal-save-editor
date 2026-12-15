@@ -39330,3 +39330,30 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Empresa
 
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Sin rasgos.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Cambia un rasgo por otro que ya use esta partida, o quítalo. Aún no se pueden añadir rasgos nuevos.
+
+No needs found.
+= No se encontraron necesidades.
+
+Need
+= Necesidad
+
+From 0 (empty) to 1 (full).
+= De 0 (vacío) a 1 (lleno).
+
+Health conditions
+= Estados de salud
+
+No health conditions.
+= Sin estados de salud.
+
+Severity
+= Gravedad
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Elige Quitar para curar un estado por completo (una herida, una enfermedad, una adicción o una parte que falta). Una gravedad menor es una recuperación parcial.
