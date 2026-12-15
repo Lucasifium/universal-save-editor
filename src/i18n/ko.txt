@@ -39379,6 +39379,46 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = 각 잡은 잡 어빌리티 8개, 그다음 서포트 어빌리티 4개를 보여 줍니다. 체크하면 JP를 쓰지 않고 배웁니다. 어빌리티는 여행자가 그 잡일 때만 작동합니다.
 
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= 요원 상세
+
+Agent:
+= 요원:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 병과, 능력, 장비는 표시만 되고 변경되지 않습니다. 게임이 이를 목록으로 저장하며, 이 편집기는 세이브를 위험하게 하지 않고는 목록을 늘릴 수 없습니다.
+
+Learned
+= 습득함
+
+Soldier details
+= 병사 상세
+
+Soldier:
+= 병사:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= 체크된 능력은 습득한 것입니다. 위에서 병사에게 능력 점수를 준 다음 게임의 훈련 센터에서 더 구매하세요.
+
+Primary weapon
+= 주무기
+
+Secondary weapon
+= 보조무기
+
+Utility
+= 유틸리티
+
+Grenade pocket
+= 수류탄 주머니
+
+Ammo pocket
+= 탄약 주머니
+
+Combat sim
+= 전투 심
+
 # src/game_ui/pathfinder.rs
 
 All features

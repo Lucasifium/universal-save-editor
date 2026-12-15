@@ -6,6 +6,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 - Octopath Traveler and Octopath Traveler II: Equipment and Job skills tabs set each traveller's gear by name, the four equipped support skills, and the learned job and support skills of all twelve jobs (with a Learn all skills button); checked on public saves, not yet tried in the game
 - Octopath Traveler and Octopath Traveler II: the advanced jobs show their names instead of a number
+- XCOM 2: a Soldier details tab shows a soldier's class, equipment by slot and, in War of the Chosen, their ability tree with the learned abilities ticked (shown, not changed)
 - Mount & Blade: Warband: troops, wounded and prisoners of your party, and your inventory (how many of each item, by name for the Native module; new items go into free slots you can see) can be edited; checked on public saves, not yet tried in the game
 - Pathfinder: Kingmaker and Wrath of the Righteous: new Inventory tab edits how many are in each stack the party carries (potions, scrolls, gems, ingredients) and lists gear by name; Feats and Spells tabs list each character's picked feats, features and known spells by name. Checked on public saves, not yet tried in the game
 - Very large saves (a late-game X4 save of 150 MB): saving takes a second or two instead of about a minute, and searching the Values list uses all cores and is about three times faster

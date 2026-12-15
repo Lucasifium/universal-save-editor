@@ -39428,6 +39428,46 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = 每个职业先列出八个职业技能，再列出四个辅助技能。勾选即可学会，不消耗 JP；技能只在旅人担任该职业时有效。
 
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= 特工详情
+
+Agent:
+= 特工：
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 兵种、技能和装备只显示、不修改：游戏把它们存成列表，本编辑器无法在不危及存档的情况下加长这些列表。
+
+Learned
+= 已习得
+
+Soldier details
+= 士兵详情
+
+Soldier:
+= 士兵：
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= 打勾的技能已习得。先在上方给士兵技能点，再到游戏的训练中心购买更多技能。
+
+Primary weapon
+= 主武器
+
+Secondary weapon
+= 副武器
+
+Utility
+= 道具
+
+Grenade pocket
+= 手雷袋
+
+Ammo pocket
+= 弹药袋
+
+Combat sim
+= 战斗模拟芯片
+
 # src/game_ui/pathfinder.rs
 
 All features

@@ -39377,6 +39377,46 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = У каждой профессии сначала восемь навыков профессии, затем четыре навыка поддержки. Отметка выучивает навык без траты JP; навык работает, только пока у путника эта профессия.
 
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Сведения об агенте
+
+Agent:
+= Агент:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Класс, способности и снаряжение показаны, но не меняются: игра хранит их списками, которые этот редактор не может удлинить, не рискуя сохранением.
+
+Learned
+= Изучена
+
+Soldier details
+= Сведения о бойце
+
+Soldier:
+= Боец:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= Отмеченные способности изучены. Дайте бойцу очки способностей выше, затем купите новые в Учебном центре игры.
+
+Primary weapon
+= Основное оружие
+
+Secondary weapon
+= Дополнительное оружие
+
+Utility
+= Снаряжение
+
+Grenade pocket
+= Карман для гранат
+
+Ammo pocket
+= Карман для боеприпасов
+
+Combat sim
+= Боевой стимулятор
+
 # src/game_ui/pathfinder.rs
 
 All features

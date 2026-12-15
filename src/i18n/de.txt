@@ -39378,6 +39378,46 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = Jeder Job zeigt seine acht Jobfähigkeiten, dann seine vier Unterstützungsfähigkeiten. Ein Häkchen lernt die Fähigkeit ohne JP-Kosten; eine Fähigkeit wirkt nur, solange der Reisende diesen Job hat.
 
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Agentendetails
+
+Agent:
+= Agent:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Klasse, Fähigkeiten und Ausrüstung werden angezeigt, nicht geändert: Das Spiel speichert sie als Listen, die dieser Editor nicht verlängern kann, ohne den Spielstand zu gefährden.
+
+Learned
+= Erlernt
+
+Soldier details
+= Soldatendetails
+
+Soldier:
+= Soldat:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= Abgehakte Fähigkeiten sind erlernt. Gib dem Soldaten oben Fähigkeitspunkte und kaufe weitere im Trainingszentrum des Spiels.
+
+Primary weapon
+= Primärwaffe
+
+Secondary weapon
+= Sekundärwaffe
+
+Utility
+= Ausrüstungsplatz
+
+Grenade pocket
+= Granatentasche
+
+Ammo pocket
+= Munitionstasche
+
+Combat sim
+= Kampfsimulator
+
 # src/game_ui/pathfinder.rs
 
 All features
