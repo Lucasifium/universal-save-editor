@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Trails in the Sky the 3rd: character levels stop at 200 (higher stopped the save opening)
 - RollerCoaster Tycoon: the bank loan and maximum loan can't go below 0, and cash and loans stop at 99,999,999 (more stopped the save opening)
 - Grand Theft Auto: San Andreas: an edited save could now and then open as an Easy Save 3 file and be refused on save; Easy Save 3 is only taken when its packed data really unpacks
 - Zip archives holding several saves (Metro 2033 Redux): the save that was opened is the one read back, saved and reloaded; before, an edit that made it smaller than another save in the archive was refused on save

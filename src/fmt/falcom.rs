@@ -22,11 +22,15 @@ fn u32at(d: &[u8], at: usize) -> u32 {
     u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
 }
 
+/// Highest character level the screen takes; the file is recognised by Estelle's level being
+/// at most this, so a higher one would no longer open as this save.
+const SKY3_LEVEL_MAX: u16 = 200;
+
 pub fn looks_sky3(d: &[u8]) -> bool {
     d.len() == SKY3_SIZE
         && u32at(d, 0x26BCC) <= 99_999_999
         && (0..4).all(|i| matches!(u32at(d, 0x1F42C + 4 * i), 0..=18 | 255))
-        && u16at(d, 0x1F48C) <= 200
+        && u16at(d, 0x1F48C) <= SKY3_LEVEL_MAX
 }
 
 pub fn looks_cs1(d: &[u8]) -> bool {
@@ -62,7 +66,7 @@ pub fn parse_sky3(d: &[u8]) -> Result<TreeDoc, String> {
         if u16at(d, at) == 0 {
             continue;
         }
-        b.ranged(&["Characters", name, "Level"], at, Kind::U16, 1, 250);
+        b.ranged(&["Characters", name, "Level"], at, Kind::U16, 1, i64::from(SKY3_LEVEL_MAX));
     }
     let mut seen = HashSet::new();
     for i in 0..366 {
@@ -150,6 +154,16 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(u32at(&out, 0x26BCC), 5_000_000);
         assert!(doc.set("/Characters/Estelle/Level", 999.into()).is_err());
+    }
+
+    #[test]
+    fn sky3_highest_level_still_opens() {
+        let mut d = vec![0u8; SKY3_SIZE];
+        d[0x1F48C..0x1F48E].copy_from_slice(&90u16.to_le_bytes());
+        let mut doc = parse_sky3(&d).unwrap();
+        assert!(doc.set("/Characters/Estelle/Level", 201.into()).is_err());
+        doc.set("/Characters/Estelle/Level", 200.into()).unwrap();
+        assert!(looks_sky3(&doc.to_bytes().unwrap()));
     }
 
     #[test]
