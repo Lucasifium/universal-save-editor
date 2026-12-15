@@ -602,13 +602,25 @@ fn cap(game: Ac, name: &str, group: Group) -> i64 {
 #[derive(Clone, Debug)]
 struct Leaf {
     spots: Vec<Spot>,
+    min: i64,
     max: i64,
 }
 
-/// The live copy of an XP / ability point counter: the non-zero one of the first two.
-fn live(conts: &[Container], all: &[Spot]) -> Option<Spot> {
-    let read = |&(c, o): &Spot| u32_at(&conts[c].data, o).unwrap_or(0);
-    all.iter().take(2).find(|s| read(s) != 0).or(all.first()).copied()
+/// The live copy of an XP / ability point counter (the non-zero one of the first two) and the
+/// least it may be set to.
+fn live(conts: &[Container], all: &[Spot]) -> Option<(Spot, i64)> {
+    let values: Vec<u32> = all.iter().take(2).map(|&(c, o)| u32_at(&conts[c].data, o).unwrap_or(0)).collect();
+    let (i, min) = live_of(&values)?;
+    Some((all[i], min))
+}
+
+/// Which of the first two copies' values is live, and the least it may be set to: with the
+/// first one live and the second holding a value, 0 in the first would read back as the second.
+fn live_of(values: &[u32]) -> Option<(usize, i64)> {
+    let i = values.iter().take(2).position(|&v| v != 0).unwrap_or(0);
+    values.get(i)?;
+    let min = i64::from(i == 0 && values.get(1).is_some_and(|&v| v != 0));
+    Some((i, min))
 }
 
 // ------------------------------------------------------------------ the save
@@ -671,7 +683,7 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
     let mut add = |section: &str, name: &str, spots: Vec<Spot>, max: i64, map: &mut Map<String, Value>, leaves_out: &mut Vec<Leaf>| {
         let v = read(&conts, spots[0]);
         map.insert(name.into(), Value::from(v));
-        leaves_out.push(Leaf { spots, max: max.max(v) });
+        leaves_out.push(Leaf { spots, min: 0, max: max.max(v) });
         edit.insert(format!("/{section}/{}", name.replace('~', "~0").replace('/', "~1")), leaves_out.len() - 1);
     };
 
@@ -730,8 +742,11 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
         }
         for (key, name, max) in [(K_XP, "XP", XP_MAX), (K_POINTS, "Ability points", POINTS_MAX)] {
             let all: Vec<Spot> = conts.iter().enumerate().flat_map(|(ci, c)| leaves(&c.data, key, T_U32).into_iter().map(move |o| (ci, o))).collect();
-            if let Some(s) = live(&conts, &all) {
+            if let Some((s, min)) = live(&conts, &all) {
                 add("Progress", name, vec![s], max, &mut progress, &mut leaves_out);
+                if let Some(l) = leaves_out.last_mut() {
+                    l.min = min;
+                }
             }
         }
     } else {
@@ -852,7 +867,7 @@ impl Backend for B {
         let mut conts = s.conts.clone();
         for (leaf, v) in changes {
             let l = s.leaves.get(*leaf).ok_or("Not editable")?;
-            let n = v.as_i64().filter(|n| (0..=l.max).contains(n)).ok_or("Value out of range")?;
+            let n = v.as_i64().filter(|n| (l.min..=l.max).contains(n)).ok_or("Value out of range")?;
             for &(c, o) in &l.spots {
                 conts[c].data[o..o + 4].copy_from_slice(&(n as u32).to_le_bytes());
             }
@@ -890,10 +905,10 @@ impl Backend for B {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        let max = self.0.leaves.get(leaf).map_or(0, |l| l.max);
+        let (min, max) = self.0.leaves.get(leaf).map_or((0, 0), |l| (l.min, l.max));
         match v.as_i64() {
-            Some(n) if (0..=max).contains(&n) => Ok(()),
-            _ => Err(format!("Must be a whole number from 0 to {max}")),
+            Some(n) if (min..=max).contains(&n) => Ok(()),
+            _ => Err(format!("Must be a whole number from {min} to {max}")),
         }
     }
 
@@ -998,6 +1013,19 @@ mod tests {
             assert!(unpack(ctype, &z, u32::MAX as usize).is_none());
         }
         assert_eq!(unpack(1, &z, 1000).as_deref(), Some(&[7u8; 1000][..]));
+    }
+
+    #[test]
+    fn live_counter_copy_and_its_floor() {
+        // Origins: the first copy is live; 0 there would read back as the second copy.
+        assert_eq!(live_of(&[1662, 65]), Some((0, 1)));
+        assert_eq!(live_of(&[820_000, 340_140]), Some((0, 1)));
+        // The second copy is live, or only one is set: 0 reads back as 0.
+        assert_eq!(live_of(&[0, 66]), Some((1, 0)));
+        assert_eq!(live_of(&[5, 0]), Some((0, 0)));
+        assert_eq!(live_of(&[0, 0]), Some((0, 0)));
+        assert_eq!(live_of(&[7]), Some((0, 0)));
+        assert_eq!(live_of(&[]), None);
     }
 
     #[test]
@@ -1155,3 +1183,4 @@ mod tests {
         }
     }
 }
+

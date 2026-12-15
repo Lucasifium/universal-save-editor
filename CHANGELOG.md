@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Assassin's Creed Origins: XP and ability points can't be set to 0 when the save keeps a second copy that would then be read instead
 - Trails in the Sky the 3rd: character levels stop at 200 (higher stopped the save opening)
 - RollerCoaster Tycoon: the bank loan and maximum loan can't go below 0, and cash and loans stop at 99,999,999 (more stopped the save opening)
 - Grand Theft Auto: San Andreas: an edited save could now and then open as an Easy Save 3 file and be refused on save; Easy Save 3 is only taken when its packed data really unpacks
