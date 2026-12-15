@@ -535,6 +535,8 @@ fn check_file(folder: &str, path: &Path, raw: &[u8], max_fields: usize, secs: u6
             return Opened { folder: folder.into(), kind: "panic".into(), screen: None };
         }
     };
+    // As the app does: later reads come from the zip entry that opened.
+    let opts = opts.pinned(&d.layers);
     let kind = describe(&d.layers, &d.content);
     let screen = screen_of(&d);
     if t0.elapsed() > Duration::from_secs(5) {
