@@ -273,6 +273,7 @@ struct Field {
 #[derive(Clone, Debug)]
 struct LevelRule {
     level_ptr: String,
+    level_leaf: usize,
     attr_ptrs: Vec<String>,
     minus: u64,
 }
@@ -337,6 +338,27 @@ impl Backend for SlotBackend {
             return Err("your level follows your attributes \u{2014} change those instead".into());
         }
         int_in(v, f.min, f.max, f.what).map(|_| ())
+    }
+
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.check(leaf, v)?;
+        let (Some(rule), Some(n)) = (&self.level, v.as_i64()) else { return Ok(()) };
+        if !self.attr_leaves.contains(&leaf) {
+            return Ok(());
+        }
+        // The level follows the attributes: refuse a value that would push it out of its range.
+        let Some(level_field) = self.fields.get(rule.level_leaf) else { return Ok(()) };
+        let sum: i128 = rule
+            .attr_ptrs
+            .iter()
+            .zip(&self.attr_leaves)
+            .map(|(p, &l)| if l == leaf { n as i128 } else { view.pointer(p).and_then(Value::as_i64).unwrap_or(0) as i128 })
+            .sum();
+        let level = sum - rule.minus as i128;
+        if level < level_field.min || level > level_field.max {
+            return Err(format!("this would make your level {level}; it must stay between {} and {}", level_field.min, level_field.max));
+        }
+        Ok(())
     }
 
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
@@ -437,11 +459,12 @@ impl<'a> Builder<'a> {
     fn finish(mut self, game: Game, level: Option<(&str, &str, u64)>, attr_leaves: Vec<usize>, note: &str) -> TreeDoc {
         let level = level.map(|(sec, key, minus)| {
             let p = format!("/{sec}/{key}");
-            if let Some(&leaf) = self.editable.get(&p) {
-                self.fields[leaf].derived = true;
+            let level_leaf = self.editable.get(&p).copied().unwrap_or(usize::MAX);
+            if let Some(f) = self.fields.get_mut(level_leaf) {
+                f.derived = true;
             }
             let attr_ptrs = attr_leaves.iter().filter_map(|l| self.editable.iter().find(|(_, v)| *v == l).map(|(k, _)| k.clone())).collect();
-            LevelRule { level_ptr: p, attr_ptrs, minus }
+            LevelRule { level_ptr: p, level_leaf, attr_ptrs, minus }
         });
         let backend = SlotBackend { raw: self.d.to_vec(), fields: self.fields, level, attr_leaves, inv: self.inv };
         TreeDoc::new(Value::Object(self.root), self.editable, game.name(), Box::new(backend)).with_note(note)
@@ -991,6 +1014,11 @@ mod tests {
         assert_eq!(v(&doc, "/Items/Slot 66/Item"), "Titanite Shard");
         doc.set("/Attributes/Strength", Value::from(20)).unwrap();
         assert_eq!(v(&doc, "/Character/Soul level"), 14);
+        // Attributes that would take the level below 1 are refused when set, not at save.
+        assert!(doc.set("/Attributes/Vitality", Value::from(1)).is_ok(), "level 1 is the floor");
+        assert!(doc.set("/Attributes/Endurance", Value::from(1)).is_err());
+        assert_eq!(v(&doc, "/Attributes/Endurance"), 10);
+        doc.set("/Attributes/Vitality", Value::from(14)).unwrap();
         doc.set("/Items/Slot 66/Quantity", Value::from(99)).unwrap();
         doc.set("/Weapons/Slot 65/Level", Value::from(6)).unwrap();
         assert_eq!(v(&doc, "/Weapons/Slot 65/Level"), 5, "+5 at most here");

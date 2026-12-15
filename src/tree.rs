@@ -23,6 +23,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn check(&self, _leaf: usize, _v: &Value) -> Result<(), String> {
         Ok(())
     }
+    /// Like `check`, with the current view, for values whose limit depends on other values
+    /// (e.g. attributes that add up to a level).
+    fn check_with(&self, leaf: usize, v: &Value, _view: &Value) -> Result<(), String> {
+        self.check(leaf, v)
+    }
     /// Number of extra places kept in sync with a leaf (e.g. Ren'Py rollback history).
     fn linked(&self, _leaf: usize) -> usize {
         0
@@ -83,6 +88,12 @@ impl Backend for Limited {
             return Err(format!("Must be between {} and {}", self.lo, self.hi));
         }
         self.inner.check(leaf, v)
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if self.leaves.contains(&leaf) {
+            return self.check(leaf, v);
+        }
+        self.inner.check_with(leaf, v, view)
     }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
@@ -181,7 +192,7 @@ impl TreeDoc {
         let v = match leaf {
             Some(leaf) => {
                 let v = self.backend.normalize(leaf, v);
-                self.backend.check(leaf, &v)?;
+                self.backend.check_with(leaf, &v, &self.view)?;
                 v
             }
             None => v,
