@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Deus Ex: Mankind Divided: crafting parts can't be set below another stack of the same group, which would then be read as the crafting parts
 - Assassin's Creed Origins: XP and ability points can't be set to 0 when the save keeps a second copy that would then be read instead
 - Trails in the Sky the 3rd: character levels stop at 200 (higher stopped the save opening)
 - RollerCoaster Tycoon: the bank loan and maximum loan can't go below 0, and cash and loans stop at 99,999,999 (more stopped the save opening)
