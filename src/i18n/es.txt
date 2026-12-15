@@ -36771,6 +36771,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= Colecciones
+
+Minerals found
+= Minerales encontrados
+
+Artifacts found
+= Artefactos encontrados
+
+{0}: {1} of {2}
+= {0}: {1} de {2}
+
+Mark every collection complete
+= Completar todas las colecciones
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Añade cada pez, mineral y artefacto que el personaje aún no ha pescado o encontrado, contado una vez. Las entradas que ya están en la partida conservan su cantidad y tamaño.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Una entrada nueva cuenta como pescada o encontrada una vez, con el tamaño más pequeño. Los peces y artefactos también muestran el mejor tamaño en la página de colección del juego. Aquí no se editan las donaciones al museo, los objetos enviados ni los logros.
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Una receta quitada de la lista se olvida; una añadida aparece en el juego como conocida pero nunca preparada. Las recetas que el juego enseña más tarde, por amistad o eventos, también se pueden añadir aquí.
 

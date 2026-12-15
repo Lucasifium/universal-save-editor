@@ -49,8 +49,8 @@ My favourites so far:
   items and charms. It can add upgrade materials you don't have yet, and has a Max crafting materials
   button for them. An Appearances panel unlocks the base-game sword looks, outfits and haori coats.
 - **RimWorld save editor**
-- **Stardew Valley save editor**: skills, friendships, backpack, professions, known recipes, Community Center
-  bundles and mail flags.
+- **Stardew Valley save editor**: skills, friendships, backpack, professions, known recipes, fish, mineral and
+  artifact collections, Community Center bundles and mail flags.
 - **Oxygen Not Included save editor and map editor**: paint elements, temperature and mass on every
   asteroid and rocket interior, plus duplicants, rockets and world settings.
 - **Stellaris save editor and galaxy map editor**: a clickable, zoomable galaxy map with every empire's territory;

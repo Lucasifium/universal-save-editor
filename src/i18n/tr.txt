@@ -36779,6 +36779,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= Koleksiyonlar
+
+Minerals found
+= Bulunan mineraller
+
+Artifacts found
+= Bulunan eserler
+
+{0}: {1} of {2}
+= {0}: {1} / {2}
+
+Mark every collection complete
+= Tüm koleksiyonları tamamla
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Karakterin henüz yakalamadığı veya bulmadığı her balığı, mineral ve eseri birer kez sayılacak şekilde ekler. Kayıtta zaten bulunan girdiler sayılarını ve boyutlarını korur.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Yeni bir girdi bir kez yakalanmış veya bulunmuş sayılır ve en küçük boyutu alır. Balıklar ve eserler oyunun koleksiyon sayfasında en iyi boyutu da gösterir. Müze bağışları, gönderilen eşyalar ve başarımlar burada düzenlenmez.
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Listeden çıkarılan tarif unutulur; eklenen tarif oyunda bilinen ama hiç yapılmamış olarak görünür. Oyunun sonradan dostluk veya olaylarla öğrettiği tarifler de buraya eklenebilir.
 

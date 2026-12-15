@@ -36830,6 +36830,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= 收藏
+
+Minerals found
+= 已发现的矿物
+
+Artifacts found
+= 已发现的文物
+
+{0}: {1} of {2}
+= {0}：{1} / {2}
+
+Mark every collection complete
+= 完成所有收藏
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= 添加角色尚未钓到或发现的每种鱼、矿物和文物，各计一次。存档中已有的条目保留其数量和大小。
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= 新条目按钓到或发现一次计算，大小为最小值。鱼和文物也会在游戏的收藏页面显示最佳大小。博物馆捐赠、已出售物品和成就不在此处编辑。
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = 从列表中移除的食谱会被遗忘；添加的食谱在游戏中显示为已学会但从未制作。游戏之后通过友谊或事件教授的食谱也可以在这里添加。
 

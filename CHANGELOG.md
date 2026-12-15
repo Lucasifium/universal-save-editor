@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Stardew Valley: a Collections tab adds or removes fish caught, minerals found and artifacts found by name (new entries count once), with a button that completes all three; checked on public saves from 1.4 to 1.6, not yet tried in the game
 - "Find my game's saves" also looks in the other folders these games are known to use (Barotrauma, Clicker Heroes, Hitman: Blood Money, Hyperdimension Neptunia Re;Birth1, LEGO Star Wars II, Need for Speed: Underground 2, Nioh 3, Pizza Tower, Road Redemption, Teardown, The Long Drive, Thymesia, Trials of Mana).
 - Updated bundled libraries (JSON, ZIP, Zstandard, SQLite, URL parsing) to their latest fixed releases, and refreshed the third-party notices to list every library in the Windows build with its licence text.
 - Final Fantasy VII (PC): change each character's weapon (their own only), armor and accessory and the type and AP of the materia in their slots; the carried materia list now shows and changes each materia's type and can add new ones; checked on a public save, not yet tried in the game
