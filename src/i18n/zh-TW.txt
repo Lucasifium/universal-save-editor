@@ -39390,3 +39390,84 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 公司
 
+
+# src/game_ui/pathfinder.rs
+
+All features
+= 全部特性
+
+Caster level {0}
+= 施法者等級 {0}
+
+Feats
+= 專長
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= 專長和特性只顯示、不修改：它們與職業等級和每次升級時的選擇相關聯。
+
+Gear and other items
+= 裝備和其他物品
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= 隊伍攜帶的每一堆的數量（藥水、卷軸、寶石、材料），1 到 99,999。尚未在遊戲中試過，請保留編輯器建立的備份。
+
+Level {0} ({1})
+= {0} 環（{1}）
+
+No known spells in this book.
+= 此法術書中沒有已知法術。
+
+Picked at level-up
+= 升級時選擇
+
+Spellbook {0}
+= 法術書 {0}
+
+Stacks
+= 堆疊
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= 每本法術書已知的法術，按法術環級列出。只顯示、不修改。
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= 武器、護甲、單件物品和所有附魔物品只顯示、不修改。
+
+e.g. Weapon Focus
+= 例如：武器專攻
+
+e.g. scroll, potion
+= 例如：卷軸、藥水
+
+{0} (rank {1})
+= {0}（等級 {1}）
+
+{0} more without a name in the editor's list.
+= 還有 {0} 個在編輯器的清單中沒有名稱。
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= 沒有特質。
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= 可以把特質換成此存檔已使用的其他特質，或將其移除。目前無法新增特質。
+
+No needs found.
+= 找不到需求。
+
+Need
+= 需求
+
+From 0 (empty) to 1 (full).
+= 從 0（空）到 1（滿）。
+
+Health conditions
+= 健康狀況
+
+No health conditions.
+= 沒有健康狀況。
+
+Severity
+= 嚴重程度
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= 選擇「移除」可徹底治癒某個狀況（傷口、疾病、成癮或缺失部位）。較低的嚴重程度表示部分恢復。

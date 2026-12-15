@@ -39338,3 +39338,84 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Компания
 
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Все особенности
+
+Caster level {0}
+= Уровень заклинателя {0}
+
+Feats
+= Черты
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Черты и особенности показаны, но не меняются: они связаны с уровнями классов и выбором при каждом повышении уровня.
+
+Gear and other items
+= Снаряжение и другие предметы
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Сколько в каждой стопке, которую несёт отряд (зелья, свитки, самоцветы, ингредиенты), от 1 до 99 999. В игре ещё не проверено, поэтому сохраните резервную копию, которую делает редактор.
+
+Level {0} ({1})
+= Уровень {0} ({1})
+
+No known spells in this book.
+= В этой книге нет известных заклинаний.
+
+Picked at level-up
+= Выбраны при повышении уровня
+
+Spellbook {0}
+= Книга заклинаний {0}
+
+Stacks
+= Стопки
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Заклинания, известные каждой книге, по кругам. Они показаны, но не меняются.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Оружие, доспехи, одиночные предметы и всё зачарованное показаны, но не меняются.
+
+e.g. Weapon Focus
+= напр. Фокус на оружии
+
+e.g. scroll, potion
+= напр. свиток, зелье
+
+{0} (rank {1})
+= {0} (ранг {1})
+
+{0} more without a name in the editor's list.
+= Ещё {0} без названия в списке редактора.
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Нет черт.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Замените черту на другую, уже используемую в этом сохранении, или удалите её. Добавлять новые черты пока нельзя.
+
+No needs found.
+= Потребности не найдены.
+
+Need
+= Потребность
+
+From 0 (empty) to 1 (full).
+= От 0 (пусто) до 1 (полно).
+
+Health conditions
+= Состояния здоровья
+
+No health conditions.
+= Нет состояний здоровья.
+
+Severity
+= Тяжесть
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Выберите «Удалить», чтобы полностью вылечить состояние (травму, болезнь, зависимость или отсутствующую часть тела). Меньшая тяжесть означает частичное выздоровление.
