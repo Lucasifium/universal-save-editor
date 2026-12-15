@@ -5,6 +5,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Mount & Blade: Warband: troops, wounded and prisoners of your party, and your inventory (how many of each item, by name for the Native module; new items go into free slots you can see) can be edited; checked on public saves, not yet tried in the game
+- Pathfinder: Kingmaker and Wrath of the Righteous: new Inventory tab edits how many are in each stack the party carries (potions, scrolls, gems, ingredients) and lists gear by name; Feats and Spells tabs list each character's picked feats, features and known spells by name. Checked on public saves, not yet tried in the game
 - Barotrauma: single-player campaigns open on a game screen (money, levels passed, reputation, crew); before, only multiplayer saves did
 - Game Dev Tycoon: a save slot kept as a file of its own (the Steam Cloud copy) opens on a company screen with cash, fans, research points, staff limit and level
 - Stellaris: the empire name in the header is read as the game shows it instead of a raw text key, and "played by" is left out when the save has no player name

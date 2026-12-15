@@ -39351,6 +39351,60 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Firma
 
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Alle Merkmale
+
+Caster level {0}
+= Zauberstufe {0}
+
+Feats
+= Talente
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Talente und Merkmale werden angezeigt, nicht geändert: Sie hängen mit den Klassenstufen und den Entscheidungen bei jedem Stufenaufstieg zusammen.
+
+Gear and other items
+= Ausrüstung und andere Gegenstände
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Wie viele in jedem Stapel sind, den die Gruppe trägt (Tränke, Schriftrollen, Edelsteine, Zutaten), von 1 bis 99.999. Noch nicht im Spiel ausprobiert, also behalte die Sicherung, die der Editor anlegt.
+
+Level {0} ({1})
+= Stufe {0} ({1})
+
+No known spells in this book.
+= Keine bekannten Zauber in diesem Buch.
+
+Picked at level-up
+= Beim Stufenaufstieg gewählt
+
+Spellbook {0}
+= Zauberbuch {0}
+
+Stacks
+= Stapel
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Die Zauber, die jedes Zauberbuch kennt, nach Zaubergrad. Sie werden angezeigt, nicht geändert.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Waffen, Rüstungen, Einzelstücke und alles Verzauberte werden angezeigt, nicht geändert.
+
+e.g. Weapon Focus
+= z. B. Waffenfokus
+
+e.g. scroll, potion
+= z. B. Schriftrolle, Trank
+
+{0} (rank {1})
+= {0} (Rang {1})
+
+{0} more without a name in the editor's list.
+= {0} weitere ohne Namen in der Liste des Editors.
+
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
 No traits.
 = Keine Eigenschaften.
