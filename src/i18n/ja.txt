@@ -39474,3 +39474,30 @@ e.g. scroll, potion
 {0} more without a name in the editor's list.
 = エディターのリストに名前のないものがあと {0} 件。
 
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= 特性はありません。
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= 特性を、このセーブで既に使われている別の特性に変更するか、削除できます。新しい特性の追加はまだできません。
+
+No needs found.
+= 欲求が見つかりません。
+
+Need
+= 欲求
+
+From 0 (empty) to 1 (full).
+= 0（空）から1（満タン）まで。
+
+Health conditions
+= 健康状態
+
+No health conditions.
+= 健康状態はありません。
+
+Severity
+= 重症度
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= 「削除」を選ぶと、状態（怪我、病気、依存、欠損部位）を完全に治せます。重症度を下げると部分的な回復になります。

@@ -48,7 +48,8 @@ My favourites so far:
 - **Onimusha: Way of the Sword save editor**: its save fields are figured out, including slots, red souls,
   items and charms. It can add upgrade materials you don't have yet, and has a Max crafting materials
   button for them. An Appearances panel unlocks the base-game sword looks, outfits and haori coats.
-- **RimWorld save editor**
+- **RimWorld save editor**: colonists' skills and passions, traits, needs and health conditions, and every silver
+  and resource stack, edited in place even in very large saves.
 - **Stardew Valley save editor**: skills, friendships, backpack, professions, known recipes, fish, mineral and
   artifact collections, Community Center bundles and mail flags.
 - **Oxygen Not Included save editor and map editor**: paint elements, temperature and mass on every
