@@ -28012,8 +28012,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Oyun ekranı: külçeler, galibiyetler, ölümler ve oynanan oyunlar ile her ajan, eşya, özellik ve kat için kilidinin açık olup olmadığı ve maliyeti. Herkese açık bir kilit açma dosyasında denetlendi, henüz oyunda denenmedi
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= Oyun ekranı: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), özellikler ve meslekler. Düzenlemeler oyun verisine geri yazılır; veri sıkıştırılmadan saklandığı için dosya büyür. Oyunun 1.112-1.124 sürümlerinden herkese açık kayıtlarla denetlendi, henüz oyunda denenmedi
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Oyun ekranı: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), memnuniyet puanları, diğer Sim'lerle arkadaşlık ve romantizm, özellikler ve meslekler. Düzenlemeler oyun verisine geri yazılır; veri sıkıştırılmadan saklandığı için dosya büyür. Oyunun 1.112-1.124 sürümlerinden herkese açık kayıtlarla denetlendi, henüz oyunda denenmedi
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Oyun ekranı: genel skor, maskeler, açılan seviyeler ve silahlar, gizli bulmacanın harfleri ile her seviyenin derecesi ve en yüksek skoru; kaydın dosya paketi, değiştirdiğiniz değerler dışında olduğu gibi korunur. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
@@ -37262,6 +37262,24 @@ Ender chest
 
 # src/fmt/sims4.rs
 
+Satisfaction points
+= Memnuniyet puanları
+
+Sim
+= Sim
+
+Friendship
+= Arkadaşlık
+
+Romance
+= Romantizm
+
+Unknown Sim
+= Bilinmeyen Sim
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= Arkadaşlık ve romantizm -100 ile 100 arasındadır. İki Sim tek bir değeri paylaşır, bu yüzden bir değişiklik ikisinde de görünür; Eş gibi etiketler değişmez.
+
 Actor
 = Oyuncu
 
@@ -37628,8 +37646,8 @@ Young adult
 {0} (level {1})
 = {0} (seviye {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Bir genç veya yetişkinin kişilik özellikleri başkalarıyla değiştirilebilir (yalnızca sahip olduğunuz paketlerin özelliklerini seçin); meslekler gösterilir ama değiştirilmez.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Bir genç veya yetişkinin kişilik özellikleri başkalarıyla değiştirilebilir (yalnızca sahip olduğunuz paketlerin özelliklerini seçin); meslekler gösterilir ama değiştirilmez. Memnuniyet puanları ile her çiftin arkadaşlığı ve romantizmi de kaydedilir.
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = İhtiyaçlar -100 ile 100 arasındadır. Beceriler seviyeyle ayarlanır: Sim o seviyenin başladığı puanları alır, oyunun yol boyunca verdiği ödüller verilmez. En yüksek seviyesi bilinmeyen paket becerileri listelenir ama değiştirilmez; meslekler yalnızca gösterilir. Bir genç veya yetişkinin kişilik özellikleri birebir başkalarıyla değiştirilebilir; yalnızca sahip olduğunuz paketlerin özelliklerini seçin. Bütçe 99.999.999'a kadar çıkar. Kaydederken oyun verisi sıkıştırılmadan saklanır, bu yüzden dosya büyür. Önce oyunu kapatın. Henüz oyunda denenmedi.

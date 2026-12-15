@@ -28012,8 +28012,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Schermata del gioco: pepite, vittorie, morti e partite giocate, e ogni agente, oggetto, tratto e piano con indicazione se è sbloccato e il suo costo. Verificato su un file di sblocchi pubblico, non ancora provato nel gioco
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= Schermata di gioco: una scheda per famiglia con i suoi fondi e, per ogni Sim, bisogni e livelli delle abilità (Massimizza ogni abilità, Riempi ogni bisogno), tratti e lavori. Le modifiche vengono riscritte nei dati di gioco, salvati non compressi, quindi il file cresce. Verificato su salvataggi pubblici delle versioni 1.112-1.124 del gioco, non ancora provato nel gioco
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Schermata di gioco: una scheda per famiglia con i suoi fondi e, per ogni Sim, bisogni e livelli delle abilità (Massimizza ogni abilità, Riempi ogni bisogno), punti soddisfazione, amicizia e romanticismo con gli altri Sim, tratti e lavori. Le modifiche vengono riscritte nei dati di gioco, salvati non compressi, quindi il file cresce. Verificato su salvataggi pubblici delle versioni 1.112-1.124 del gioco, non ancora provato nel gioco
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Schermata del gioco: punteggio complessivo, maschere, livelli e armi sbloccati, le lettere dell'enigma nascosto e grado e punteggio massimo di ogni livello; il pacchetto di file del salvataggio viene conservato com'era, tranne i valori che modifichi. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -37264,6 +37264,24 @@ Ender chest
 
 # src/fmt/sims4.rs
 
+Satisfaction points
+= Punti soddisfazione
+
+Sim
+= Sim
+
+Friendship
+= Amicizia
+
+Romance
+= Romanticismo
+
+Unknown Sim
+= Sim sconosciuto
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= Amicizia e romanticismo vanno da -100 a 100. Due Sim condividono un solo valore, quindi una modifica si vede per entrambi; etichette come Coniuge non vengono cambiate.
+
 Actor
 = Attore
 
@@ -37630,8 +37648,8 @@ Young adult
 {0} (level {1})
 = {0} (livello {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= I fondi della famiglia, i bisogni e i livelli delle abilità vengono salvati nei dati di gioco, conservati non compressi nel pacchetto (diventa più grande). Chiudi prima il gioco. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri (scegli solo tratti di pacchetti che possiedi); i lavori sono mostrati ma non modificati.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= I fondi della famiglia, i bisogni e i livelli delle abilità vengono salvati nei dati di gioco, conservati non compressi nel pacchetto (diventa più grande). Chiudi prima il gioco. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri (scegli solo tratti di pacchetti che possiedi); i lavori sono mostrati ma non modificati. Anche i punti soddisfazione e l'amicizia e il romanticismo di ogni coppia vengono salvati.
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = I bisogni vanno da -100 a 100. Le abilità si impostano per livello: il Sim riceve i punti da cui parte quel livello, senza le ricompense che il gioco dà lungo la strada. Le abilità dei pacchetti di cui non si conosce il livello massimo sono elencate ma non modificate, e i lavori sono solo mostrati. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri, uno per uno; scegli solo tratti di pacchetti che possiedi. I fondi arrivano a 99.999.999. Al salvataggio i dati di gioco vengono memorizzati non compressi, quindi il file cresce. Chiudi prima il gioco. Non ancora provato nel gioco.

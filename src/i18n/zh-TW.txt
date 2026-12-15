@@ -28070,8 +28070,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 遊戲畫面：nuggets、勝場、死亡次數和遊戲局數，以及每個 agent、物品、特質和樓層的解鎖狀態及其花費。已在公開的解鎖檔案上檢查，尚未在遊戲中測試
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= 遊戲畫面：每個家庭一個分頁，顯示資金，以及每個模擬市民的需求和技能等級（所有技能最大化、補滿所有需求）、特徵和工作。修改會寫回遊戲資料，資料以未壓縮形式儲存，因此檔案會變大。已用遊戲版本 1.112 至 1.124 的公開存檔檢查，尚未在遊戲中試過
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= 遊戲畫面：每個家庭一個分頁，顯示資金，以及每個模擬市民的需求和技能等級（所有技能最大化、補滿所有需求）、滿足點數、與其他模擬市民的友誼和浪漫、特徵和工作。修改會寫回遊戲資料，資料以未壓縮形式儲存，因此檔案會變大。已用遊戲版本 1.112 至 1.124 的公開存檔檢查，尚未在遊戲中試過
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = 遊戲畫面：總分、已解鎖的面具、關卡和武器、隱藏謎題的字母，以及每個關卡的評級和最高分；除你修改的數值外，存檔的檔案包保持原樣。已在公開存檔上檢查，尚未在遊戲中測試
@@ -37314,6 +37314,24 @@ Ender chest
 
 # src/fmt/sims4.rs
 
+Satisfaction points
+= 滿足點數
+
+Sim
+= 模擬市民
+
+Friendship
+= 友誼
+
+Romance
+= 浪漫
+
+Unknown Sim
+= 未知的模擬市民
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= 友誼和浪漫的範圍是 -100 到 100。兩位模擬市民共用一個數值，所以修改會同時顯示在雙方；配偶等關係標籤不會改變。
+
 Actor
 = 演員
 
@@ -37680,8 +37698,8 @@ Young adult
 {0} (level {1})
 = {0}（等級 {1}）
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= 家庭資金、需求和技能等級會寫回遊戲資料，資料以未壓縮形式存放在封包中（檔案會變大）。請先關閉遊戲。青少年及以上模擬市民的性格特徵可以換成其他特徵（只選你擁有的資料片中的特徵）；工作只會顯示，不會變更。
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= 家庭資金、需求和技能等級會寫回遊戲資料，資料以未壓縮形式存放在封包中（檔案會變大）。請先關閉遊戲。青少年及以上模擬市民的性格特徵可以換成其他特徵（只選你擁有的資料片中的特徵）；工作只會顯示，不會變更。滿足點數以及每對模擬市民的友誼和浪漫也會寫回。
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 需求範圍為 -100 到 100。技能依等級設定：模擬市民會得到該等級起始的點數，但不會獲得遊戲途中發放的獎勵。最高等級未知的資料片技能只會列出、不會變更，工作僅顯示。青少年及以上模擬市民的性格特徵可以逐一換成其他特徵；只選你擁有的資料片中的特徵。資金最多 99,999,999。儲存時遊戲資料以未壓縮形式存放，因此檔案會變大。請先關閉遊戲。尚未在遊戲中試過。
