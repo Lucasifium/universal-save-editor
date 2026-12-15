@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = Il GMP ha un limite di 99.999.999 nel gioco. Chiudi il gioco e disattiva Steam Cloud per il gioco prima di modificare.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Il denaro è conservato in due posti; la checksum del salvataggio viene riscritta.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Il denaro è conservato in due posti; salute, armatura e le armi possedute con le munizioni si possono modificare; la checksum del salvataggio viene riscritta.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Il denaro è conservato in due posti; la checksum del salvataggio viene riscritta.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Il denaro è conservato in due posti; salute, armatura e le armi possedute con le munizioni si possono modificare; la checksum del salvataggio viene riscritta.
 
 Gadgets (count)
 = Gadget (numero)
@@ -27877,11 +27877,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro (entrambe le copie), salute e armatura, grasso, resistenza, muscoli, rispetto, abilità di guida, volo e armi, armi e munizioni, linea narrativa, giorni trascorsi e alcune opzioni; il checksum viene riscritto. La versione PC del 2005; verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Schermata del gioco: denaro (entrambe le copie), pacchetti nascosti e le statistiche principali (progresso, missioni, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Schermata del gioco: denaro (entrambe le copie), salute, armatura, le armi possedute con le munizioni, pacchetti nascosti e le statistiche principali (progresso, missioni, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Schermata del gioco: denaro (entrambe le copie), pacchetti nascosti e le statistiche principali (progresso, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Schermata del gioco: denaro (entrambe le copie), salute, armatura, le armi possedute con le munizioni, pacchetti nascosti e le statistiche principali (progresso, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro (in rame), la stanza di creazione, il piano della taverna e i potenziamenti della cantina, e l'inventario e la barra azioni per id oggetto con le dimensioni delle pile. Verificato su un salvataggio pubblico, non ancora provato nel gioco

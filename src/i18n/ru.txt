@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP ограничено 99 999 999 в игре. Закройте игру и отключите для неё Steam Cloud перед редактированием.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Деньги хранятся в двух местах; контрольная сумма сохранения перезаписывается.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами; контрольная сумма сохранения перезаписывается.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Деньги хранятся в двух местах; контрольная сумма сохранения перезаписывается.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами; контрольная сумма сохранения перезаписывается.
 
 Gadgets (count)
 = Гаджеты (кол-во)
@@ -27877,11 +27877,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Экран игры: деньги (обе копии), здоровье и броня, жир, выносливость, мышцы, уважение, навыки вождения, полёта и оружия, оружие и боеприпасы, сюжетная линия, прошедшие дни и несколько параметров; контрольная сумма переписывается. Версия для ПК 2005 года; проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Экран игры: деньги (обе копии), скрытые пакеты и основная статистика (прогресс, миссии, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Экран игры: деньги (обе копии), здоровье, броня, имеющееся оружие с патронами, скрытые пакеты и основная статистика (прогресс, миссии, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Экран игры: деньги (обе копии), скрытые пакеты и основная статистика (прогресс, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Экран игры: деньги (обе копии), здоровье, броня, имеющееся оружие с патронами, скрытые пакеты и основная статистика (прогресс, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Экран игры: деньги (в меди), улучшения мастерской, этажа таверны и погреба, а также инвентарь и панель действий по id предметов с размерами их стопок. Проверено на публичном сохранении, в игре ещё не пробовалось

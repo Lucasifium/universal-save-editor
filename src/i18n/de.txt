@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP ist im Spiel auf 99.999.999 begrenzt. Schließen Sie das Spiel und schalten Sie vor dem Bearbeiten die Steam Cloud dafür aus.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Geld wird an zwei Stellen gespeichert; die Prüfsumme des Spielstands wird neu geschrieben.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Geld wird an zwei Stellen gespeichert; Gesundheit, Rüstung und die getragenen Waffen mit Munition lassen sich ändern; die Prüfsumme des Spielstands wird neu geschrieben.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Geld wird an zwei Stellen gespeichert; die Prüfsumme des Spielstands wird neu geschrieben.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Geld wird an zwei Stellen gespeichert; Gesundheit, Rüstung und die getragenen Waffen mit Munition lassen sich ändern; die Prüfsumme des Spielstands wird neu geschrieben.
 
 Gadgets (count)
 = Gadgets (Anzahl)
@@ -27883,11 +27883,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Spielansicht: Geld (beide Kopien), Gesundheit und Rüstung, Fett, Ausdauer, Muskeln, Respekt, Fahr-, Flug- und Waffenfertigkeiten, Waffen und Munition, Handlungsstrang, vergangene Tage und einige Optionen; die Prüfsumme wird neu geschrieben. Die PC-Version von 2005; an einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Spielansicht: Geld (beide Kopien), versteckte Pakete und die wichtigsten Statistiken (Fortschritt, Missionen, Stunt Jumps, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Spielansicht: Geld (beide Kopien), Gesundheit, Rüstung, die getragenen Waffen mit Munition, versteckte Pakete und die wichtigsten Statistiken (Fortschritt, Missionen, Stunt Jumps, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Spielansicht: Geld (beide Kopien), versteckte Pakete und die wichtigsten Statistiken (Fortschritt, Stunt Jumps, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Spielansicht: Geld (beide Kopien), Gesundheit, Rüstung, die getragenen Waffen mit Munition, versteckte Pakete und die wichtigsten Statistiken (Fortschritt, Stunt Jumps, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld (in Kupfer), die Upgrades von Handwerksraum, Tavernenetage und Keller sowie Inventar und Aktionsleiste nach Gegenstands-ID mit ihren Stapelgrößen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
