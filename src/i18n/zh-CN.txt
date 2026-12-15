@@ -3735,8 +3735,8 @@ Ammo and SDUs
 Amount
 = 数量
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能和基础生命值。已在公开存档上检查，尚未在游戏中测试。
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Oblivion 的 .ess 存档：等级、金币、八项属性、全部 21 项技能、基础生命值以及按名称列出的随身物品。已在公开存档上检查，尚未在游戏中测试。
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = 游戏存档文件夹中的冒险存档(.run)。每位英雄各自持有金币。超过英雄上限的生命值会被游戏截回;生命池表示队伍还能复活的次数。
@@ -27287,8 +27287,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton 的游戏界面：credits、技能点、生物电能量、各身体部位的生命值、弹药、医疗包及其他物品数量、技能和增强等级（游戏中未记录的数值无法设置）。编辑尚未在游戏中测试
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= 以个人资料版本 33 至 47（包括当前游戏版本） 保存的角色的游戏界面：生命值、耐力、技能、物品堆叠（金币即 Coins）、品质和耐久度，会重新写入 SHA-512，并带有“制作材料拉满”按钮，可将你携带的木材、石头、矿石、金属、兽皮及其他普通材料补满至堆叠上限，Boss 掉落物、召唤物品和钥匙碎片则不受影响；结构无法识别的角色以只读方式打开。尚未在游戏中测试
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= 以个人资料版本 33 至 47（包括当前游戏版本） 保存的角色的游戏界面：生命值、耐力、技能、物品堆叠（金币即 Coins）、品质和耐久度，会重新写入 SHA-512，并带有“制作材料拉满”按钮，可将你携带的木材、石头、矿石、金属、兽皮及其他普通材料补满至堆叠上限，Boss 掉落物、召唤物品和钥匙碎片则不受影响；结构无法识别的角色以只读方式打开。尚未在游戏中测试“解锁”面板会把游戏中所有的配方、材料、战利品和生物群系加入角色的列表。
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao 花园文件的游戏界面：每只 Chao 的等级和各项属性（游泳、飞行、跑步、力量、体力、幸运、智力）的点数；花园的校验和会重新写入。主存档（rings、emblems）暂不支持编辑。已在公开存档上检查，尚未在游戏中测试
@@ -29701,8 +29701,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = 等级、经验、金钱、未分配点数、五项属性和技能等级（技能显示游戏的\n         内部记录名）。此文件没有校验和；数值就地更改。
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Oblivion .ess 存档的等级、金币、属性、技能和基础生命。已在公开存档上检查，尚未在游戏中试过。请先备份存档。
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Oblivion .ess 存档的等级、金币、属性、技能、基础生命和随身物品。已在公开存档上检查，尚未在游戏中试过。请先备份存档。
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Morrowind .ess 存档的等级、金币、属性、技能、生命、疲劳、魔法值和物品栏数量。已在公开存档上检查，尚未在游戏中试过。请先备份存档。
@@ -37141,11 +37141,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = 游戏界面：等级、金币、八项属性、全部 21 项技能和基础生命值；读取画面中的等级会保持一致。Unreal 文件中的经典存档会被解压再重新压缩（需要本机任意游戏附带的压缩库）。尚未在真实存档或游戏中检查
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered 存档的等级、金币、属性、技能和基础生命值。在游戏再次存档之前，存档列表仍显示旧等级。尚未在真实存档或游戏中检查。请先备份存档。
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered 存档的等级、金币、属性、技能、基础生命值和随身物品。在游戏再次存档之前，存档列表仍显示旧等级。尚未在真实存档或游戏中检查。请先备份存档。
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered 的 .sav 存档：其中经典存档的等级、金币、八项属性、全部 21 项技能和基础生命值。尚未在真实存档或游戏中检查。
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered 的 .sav 存档：其中经典存档的等级、金币、八项属性、全部 21 项技能、基础生命值和随身物品。尚未在真实存档或游戏中检查。
 
 # src/game_ui/satisfactory.rs
 
@@ -39297,6 +39297,20 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 你携带的魔晶石及其AP;16,777,215表示已精通。在空位选择类型即可添加魔晶石(初始为已精通,可按需降低AP)。
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= 生物群系
+
+{0} known, {1} not yet
+= 已知 {0},尚未 {1}
+
+Add single trophies
+= 单独添加战利品
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= 解锁会把游戏自己的名称写入角色的列表。之后配方和材料会算作已发现,游戏不再隐藏它们。
+
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
 Memorised spells
 = 已记住的法术
@@ -39316,3 +39330,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = 为你拥有的每个记忆栏选择一个你携带的法术；每块记忆石增加一个栏位。一个法术只能放在一个栏位里，已记住的法术仍留在你的物品中。
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= 护甲和服装
+
+Unlisted items (shown only)
+= 未收录的物品（仅显示）
+
+Potions and ingredients
+= 药水和材料
+
+Keys and quest items (shown only)
+= 钥匙和任务物品（仅显示）

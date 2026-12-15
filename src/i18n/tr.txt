@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Miktar
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Bir Oblivion .ess kaydı: seviye, altın, sekiz özellik, 21 yeteneğin tamamı ve temel sağlık. Herkese açık kayıtlarla denetlendi, henüz oyunda denenmedi.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Bir Oblivion .ess kaydı: seviye, altın, sekiz özellik, 21 yeteneğin tamamı, temel sağlık ve adlarıyla taşınan eşyalar. Herkese açık kayıtlarla denetlendi, henüz oyunda denenmedi.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Oyunun kayıt klasöründeki bir macera kaydı (.run). Her kahramanın kendi altını vardır. Kahramanın azami değerini aşan sağlık oyun tarafından kırpılır; can havuzu, grubun kaç kez daha diriltilebileceğidir.
@@ -27223,8 +27223,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton için oyun ekranı: krediler, yetenek puanları, biyoelektrik enerji, vücut bölümü başına sağlık, cephane, tıbbi kitler ve diğer eşya sayıları, yetenek ve geliştirme seviyeleri (oyunun dışarıda bıraktığı değerler ayarlanamaz). Düzenlemeler oyunda henüz denenmedi
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= 33 ile 47 arası (güncel oyun sürümleri dahil) profil sürümleriyle kaydedilen karakterler için oyun ekranı: sağlık, dayanıklılık, yetenekler, eşya yığınları (altın Coins'tir), kalite ve dayanıklılık, SHA-512 yeniden yazılarak, ve taşıdığınız odun, taş, cevher, maden, post ve diğer sıradan malzemeleri yığın boyutuna dolduran, patron ganimetlerine, çağırma eşyalarına ve anahtar parçalarına dokunmayan Üretim malzemelerini en üste çıkar düğmesi; yapısı tanınmayan bir karakter salt okunur açılır. Oyunda henüz denenmedi
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= 33 ile 47 arası (güncel oyun sürümleri dahil) profil sürümleriyle kaydedilen karakterler için oyun ekranı: sağlık, dayanıklılık, yetenekler, eşya yığınları (altın Coins'tir), kalite ve dayanıklılık, SHA-512 yeniden yazılarak, ve taşıdığınız odun, taş, cevher, maden, post ve diğer sıradan malzemeleri yığın boyutuna dolduran, patron ganimetlerine, çağırma eşyalarına ve anahtar parçalarına dokunmayan Üretim malzemelerini en üste çıkar düğmesi; yapısı tanınmayan bir karakter salt okunur açılır. Oyunda henüz denenmedi «Kilidi aç» paneli, oyundaki tüm tarifleri, malzemeleri, kupaları ve biyomları karakterin listelerine ekler.
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao bahçesi dosyası için oyun ekranı: her Chao'nun her istatistiğinin (yüzme, uçma, koşma, güç, dayanıklılık, şans, zekâ) seviyesi ve puanları; bahçenin sağlama toplamı yeniden yazılır. Ana kayıt (halkalar, amblemler) henüz düzenlenmiyor. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -29643,8 +29643,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Seviye, deneyim, para, harcanmamış puanlar, beş nitelik ve yetenek seviyeleri (yetenekler oyunun \n         dahili kayıt adlarını gösterir). Bu dosyanın sağlama toplamı yok; değerler yerinde değiştirilir.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Bir Oblivion .ess kaydının seviyesi, altını, nitelikleri, yetenekleri ve temel sağlığı. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi. Önce kaydı yedekleyin.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Bir Oblivion .ess kaydının seviyesi, altını, nitelikleri, yetenekleri, temel sağlığı ve taşınan eşyaları. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi. Önce kaydı yedekleyin.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Bir Morrowind .ess kaydının seviyesi, altını, nitelikleri, yetenekleri, sağlığı, yorgunluğu, magicka'sı ve envanter sayıları. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi. Önce kaydı yedekleyin.
@@ -37090,11 +37090,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Oyun ekranı: seviye, altın, sekiz nitelik, tüm 21 yetenek ve temel sağlık; seviye yükleme ekranında eşit tutulur. Unreal dosyasının içindeki klasik kayıt açılır ve yeniden paketlenir (bu bilgisayardaki herhangi bir oyunun sıkıştırma kitaplığı gerekir). Henüz gerçek bir kayıtta veya oyunda denetlenmedi
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Bir Oblivion Remastered kaydının seviyesi, altını, nitelikleri, yetenekleri ve temel sağlığı. Oyun yeniden kaydedene kadar kayıt listesi eski seviyeyi gösterir. Henüz gerçek bir kayıtta veya oyunda denetlenmedi. Önce kaydı yedekleyin.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Bir Oblivion Remastered kaydının seviyesi, altını, nitelikleri, yetenekleri, temel sağlığı ve taşınan eşyaları. Oyun yeniden kaydedene kadar kayıt listesi eski seviyeyi gösterir. Henüz gerçek bir kayıtta veya oyunda denetlenmedi. Önce kaydı yedekleyin.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Bir Oblivion Remastered .sav kaydı: içindeki klasik kaydın seviyesi, altını, sekiz niteliği, tüm 21 yeteneği ve temel sağlığı. Henüz gerçek bir kayıtta veya oyunda denetlenmedi.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Bir Oblivion Remastered .sav kaydı: içindeki klasik kaydın seviyesi, altını, sekiz niteliği, tüm 21 yeteneği, temel sağlığı ve taşınan eşyaları. Henüz gerçek bir kayıtta veya oyunda denetlenmedi.
 
 # src/game_ui/satisfactory.rs
 
@@ -39246,6 +39246,20 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Taşıdığınız materyalar ve AP değerleri; 16.777.215 ustalaşılmış demektir. Materya eklemek için boş bir yerde tür seçin (ustalaşılmış başlar; isterseniz AP'yi düşürün).
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Biyomlar
+
+{0} known, {1} not yet
+= {0} biliniyor, {1} henüz değil
+
+Add single trophies
+= Tek tek kupa ekle
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= Kilidi açmak, oyunun kendi adlarını karakterin listelerine yazar. Tarifler ve malzemeler keşfedilmiş sayılır, oyun da onları gizlemeyi bırakır.
+
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
 Memorised spells
 = Ezberlenen büyüler
@@ -39265,3 +39279,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Sahip olduğun her hafıza yuvası için taşıdığın bir büyüyü seç; her Hafıza Taşı bir yuva ekler. Bir büyü yalnızca bir yuvada olabilir ve ezberlenen büyü eşyalarında kalır.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Zırh ve giysiler
+
+Unlisted items (shown only)
+= Listede olmayan eşyalar (yalnızca gösterilir)
+
+Potions and ingredients
+= İksirler ve malzemeler
+
+Keys and quest items (shown only)
+= Anahtarlar ve görev eşyaları (yalnızca gösterilir)

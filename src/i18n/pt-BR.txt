@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Quantidade
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Um save .ess de Oblivion: nível, ouro, os oito atributos, todas as 21 habilidades e a vida base. Verificado em saves públicos, ainda não testado no jogo.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Um save .ess de Oblivion: nível, ouro, os oito atributos, todas as 21 habilidades, a vida base e os itens carregados, por nome. Verificado em saves públicos, ainda não testado no jogo.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Um save de aventura (.run) na pasta de saves do jogo. Cada herói tem seu próprio ouro. A vida acima do máximo do herói é reduzida pelo jogo; o pool de vida é quantas vezes o grupo ainda pode ser revivido.
@@ -27205,8 +27205,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Tela do jogo para JC Denton: créditos, pontos de habilidade, energia bioelétrica, saúde por parte do corpo, munição, medkits e contagens de outros itens, níveis de habilidades e aumentos (valores que o jogo omitiu não podem ser definidos). As edições ainda não foram testadas no jogo
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= Tela do jogo para personagens salvos com versões de perfil 33 a 47 (inclusive as versões atuais do jogo): saúde, stamina, habilidades, pilhas de itens (o ouro é Coins), qualidade e durabilidade, com o SHA-512 gravado de novo, e um botão Materiais de criação no máximo que enche até o tamanho da pilha a madeira, a pedra, os minérios, os metais, os couros e outros materiais comuns que você carrega, sem mexer em drops de chefes, itens de invocação e fragmentos de chave; um personagem com estrutura não reconhecida abre somente para leitura. Ainda não testado no jogo
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= Tela do jogo para personagens salvos com versões de perfil 33 a 47 (inclusive as versões atuais do jogo): saúde, stamina, habilidades, pilhas de itens (o ouro é Coins), qualidade e durabilidade, com o SHA-512 gravado de novo, e um botão Materiais de criação no máximo que enche até o tamanho da pilha a madeira, a pedra, os minérios, os metais, os couros e outros materiais comuns que você carrega, sem mexer em drops de chefes, itens de invocação e fragmentos de chave; um personagem com estrutura não reconhecida abre somente para leitura. Ainda não testado no jogo O painel «Desbloquear» adiciona às listas do personagem todas as receitas, materiais, troféus e biomas do jogo.
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Tela do jogo para o arquivo do jardim de Chao: o nível e os pontos de cada atributo (swim, fly, run, power, stamina, luck, intelligence) de cada Chao; o checksum do jardim é regravado. O save principal (rings, emblems) ainda não é editado. Verificado em um save público, ainda não testado no jogo
@@ -29621,8 +29621,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Nível, experiência, dinheiro, pontos não gastos, os cinco atributos e níveis de habilidade (as habilidades mostram os \n         nomes de registro internos do jogo). Este arquivo não tem checksum; os valores são alterados no lugar.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Nível, ouro, atributos, habilidades e saúde base de um save .ess do Oblivion. Verificado em saves públicos, ainda não testado no jogo. Faça um backup do save antes.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Nível, ouro, atributos, habilidades, saúde base e itens carregados de um save .ess do Oblivion. Verificado em saves públicos, ainda não testado no jogo. Faça um backup do save antes.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Nível, ouro, atributos, habilidades, saúde, fadiga, magicka e as contagens do inventário de um save .ess do Morrowind. Verificado em saves públicos, ainda não testado no jogo. Faça um backup do save antes.
@@ -37061,11 +37061,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Tela do jogo: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base; o nível é mantido igual na tela de carregamento. O save clássico dentro do arquivo Unreal é descompactado e compactado de novo (precisa da biblioteca de compressão de algum jogo neste PC). Ainda não verificado em um save real nem no jogo
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Nível, ouro, atributos, habilidades e saúde base de um save de Oblivion Remastered. A lista de saves continua mostrando o nível antigo até o jogo salvar de novo. Ainda não verificado em um save real nem no jogo. Faça backup do save primeiro.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Nível, ouro, atributos, habilidades, saúde base e itens carregados de um save de Oblivion Remastered. A lista de saves continua mostrando o nível antigo até o jogo salvar de novo. Ainda não verificado em um save real nem no jogo. Faça backup do save primeiro.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Um save .sav de Oblivion Remastered: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base do save clássico dentro dele. Ainda não verificado em um save real nem no jogo.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Um save .sav de Oblivion Remastered: nível, ouro, os oito atributos, todas as 21 habilidades, saúde base e os itens carregados do save clássico dentro dele. Ainda não verificado em um save real nem no jogo.
 
 # src/game_ui/satisfactory.rs
 
@@ -39217,6 +39217,20 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = As materias que você carrega e seus AP; 16.777.215 indica dominada. Escolha um tipo em um espaço vazio para adicionar uma materia (ela começa dominada; reduza os AP se quiser).
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Biomas
+
+{0} known, {1} not yet
+= {0} conhecidos, {1} ainda não
+
+Add single trophies
+= Adicionar troféus individuais
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= Desbloquear grava os nomes do próprio jogo nas listas do personagem. Receitas e materiais passam a contar como descobertos, e o jogo deixa de escondê-los.
+
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
 Memorised spells
 = Feitiços memorizados
@@ -39236,3 +39250,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Escolha um feitiço que você carrega para cada espaço de memória que tiver; cada Pedra da Memória adiciona um espaço. Um feitiço só pode ficar em um espaço, e um memorizado continua nos seus itens.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Armaduras e roupas
+
+Unlisted items (shown only)
+= Itens não catalogados (só exibidos)
+
+Potions and ingredients
+= Poções e ingredientes
+
+Keys and quest items (shown only)
+= Chaves e itens de missão (só exibidos)

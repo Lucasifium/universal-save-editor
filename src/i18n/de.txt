@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Menge
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Ein Oblivion-.ess-Spielstand: Level, Gold, die acht Attribute, alle 21 Fertigkeiten und Basisgesundheit. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Ein Oblivion-.ess-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten, Basisgesundheit und die getragenen Gegenstände mit Namen. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Ein Abenteuer-Spielstand (.run) im Spielstand-Ordner des Spiels. Jeder Held hat sein eigenes Gold. Lebenspunkte über dem Maximum des Helden werden vom Spiel gekappt; der Lebenspool gibt an, wie oft die Gruppe noch wiederbelebt werden kann.
@@ -27229,8 +27229,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Spielansicht für JC Denton: Credits, Skillpunkte, bioelektrische Energie, Gesundheit pro Körperteil, Munition, Medkits und andere Gegenstandsanzahlen, Skill- und Augmentierungsstufen (vom Spiel ausgelassene Werte lassen sich nicht setzen). Änderungen wurden noch nicht im Spiel getestet
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= Spielansicht für Charaktere, die mit Profilversion 33 bis 47 (auch die aktuellen Spielversionen) gespeichert wurden: Gesundheit, Ausdauer, Fertigkeiten, Gegenstandsstapel (Gold sind Coins), Qualität und Haltbarkeit, mit neu geschriebenem SHA-512, und eine Schaltfläche Max. Herstellungsmaterialien, die Holz, Stein, Erze, Metalle, Felle und andere einfache Materialien, die Sie tragen, auf ihre Stapelgröße füllt und Bossbeute, Beschwörungsgegenstände und Schlüsselfragmente unangetastet lässt; ein Charakter mit unbekanntem Aufbau öffnet sich schreibgeschützt. Noch nicht im Spiel getestet
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= Spielansicht für Charaktere, die mit Profilversion 33 bis 47 (auch die aktuellen Spielversionen) gespeichert wurden: Gesundheit, Ausdauer, Fertigkeiten, Gegenstandsstapel (Gold sind Coins), Qualität und Haltbarkeit, mit neu geschriebenem SHA-512, und eine Schaltfläche Max. Herstellungsmaterialien, die Holz, Stein, Erze, Metalle, Felle und andere einfache Materialien, die Sie tragen, auf ihre Stapelgröße füllt und Bossbeute, Beschwörungsgegenstände und Schlüsselfragmente unangetastet lässt; ein Charakter mit unbekanntem Aufbau öffnet sich schreibgeschützt. Noch nicht im Spiel getestet Das Panel „Freischalten“ trägt alle Rezepte, Materialien, Trophäen und Biome des Spiels in die Listen des Charakters ein.
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Spielansicht für die Chao-Garten-Datei: Level und Punkte jedes Werts (Schwimmen, Fliegen, Laufen, Kraft, Ausdauer, Glück, Intelligenz) jedes Chao; die Prüfsumme des Gartens wird neu geschrieben. Der Hauptspielstand (Ringe, Embleme) wird noch nicht bearbeitet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -29651,8 +29651,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Stufe, Erfahrung, Geld, unausgegebene Punkte, die fünf Attribute und Fertigkeitsstufen (Fertigkeiten zeigen die internen \n         Datensatznamen des Spiels). Diese Datei hat keine Prüfsumme; Werte werden an Ort und Stelle geändert.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Stufe, Gold, Attribute, Fertigkeiten und Basisgesundheit eines Oblivion-.ess-Spielstands. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet. Zuerst den Spielstand sichern.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Stufe, Gold, Attribute, Fertigkeiten, Basisgesundheit und getragene Gegenstände eines Oblivion-.ess-Spielstands. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet. Zuerst den Spielstand sichern.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Stufe, Gold, Attribute, Fertigkeiten, Gesundheit, Ausdauer, Magicka und die Inventarmengen eines Morrowind-.ess-Spielstands. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet. Zuerst den Spielstand sichern.
@@ -37091,11 +37091,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Spielansicht: Level, Gold, die acht Attribute, alle 21 Fertigkeiten und Grundgesundheit; das Level wird im Ladebildschirm gleich gehalten. Der klassische Spielstand in der Unreal-Datei wird entpackt und wieder gepackt (braucht die Komprimierungsbibliothek eines Spiels auf diesem PC). Noch nicht an einem echten Spielstand oder im Spiel geprüft
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Stufe, Gold, Attribute, Fertigkeiten und Basisgesundheit eines Oblivion-Remastered-Spielstands. Die Spielstandliste zeigt die alte Stufe, bis das Spiel erneut speichert. Noch nicht an einem echten Spielstand oder im Spiel geprüft. Zuerst den Spielstand sichern.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Stufe, Gold, Attribute, Fertigkeiten, Basisgesundheit und getragene Gegenstände eines Oblivion-Remastered-Spielstands. Die Spielstandliste zeigt die alte Stufe, bis das Spiel erneut speichert. Noch nicht an einem echten Spielstand oder im Spiel geprüft. Zuerst den Spielstand sichern.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Ein Oblivion-Remastered-.sav-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten und Basisgesundheit des klassischen Spielstands darin. Noch nicht an einem echten Spielstand oder im Spiel geprüft.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Ein Oblivion-Remastered-.sav-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten, Basisgesundheit und die getragenen Gegenstände des klassischen Spielstands darin. Noch nicht an einem echten Spielstand oder im Spiel geprüft.
 
 # src/game_ui/satisfactory.rs
 
@@ -39247,6 +39247,20 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Die Materia, die du trägst, und ihre AP; 16.777.215 bedeutet gemeistert. Wähle auf einem leeren Platz eine Art, um eine Materia hinzuzufügen (sie beginnt gemeistert; senke die AP, wenn du möchtest).
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Biome
+
+{0} known, {1} not yet
+= {0} bekannt, {1} noch nicht
+
+Add single trophies
+= Einzelne Trophäen hinzufügen
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= Beim Freischalten werden die spieleigenen Namen in die Listen der Figur geschrieben. Rezepte und Materialien gelten dann als entdeckt, das Spiel verbirgt sie also nicht mehr.
+
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
 Memorised spells
 = Eingeprägte Zauber
@@ -39266,3 +39280,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Wähle für jeden Gedächtnisplatz, den du hast, einen Zauber, den du besitzt; jeder Gedächtnisstein bringt einen Platz mehr. Ein Zauber kann nur in einem Platz sein, und ein eingeprägter bleibt in deinen Gegenständen.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Rüstung und Kleidung
+
+Unlisted items (shown only)
+= Nicht erfasste Gegenstände (nur Anzeige)
+
+Potions and ingredients
+= Tränke und Zutaten
+
+Keys and quest items (shown only)
+= Schlüssel und Questgegenstände (nur Anzeige)
