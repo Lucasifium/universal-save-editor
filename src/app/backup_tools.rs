@@ -5,6 +5,7 @@
 
 #![cfg_attr(target_arch = "wasm32", allow(dead_code))]
 
+use crate::widgets::ComboNamed as _;
 use super::*;
 use crate::backups::{self, folders, space, Version};
 use std::sync::mpsc::Receiver;
@@ -463,7 +464,7 @@ impl App {
             ui.weak(tr("Only automatic backups are deleted. Named backups, and the newest automatic backup of every save, are always kept."));
             ui.horizontal_wrapped(|ui| {
                 ui.label(tr("Delete automatic backups older than"));
-                egui::ComboBox::from_id_salt("clean_days").selected_text(age_text(t.clean_days)).show_ui(ui, |ui| {
+                egui::ComboBox::from_id_salt("clean_days").selected_text(age_text(t.clean_days)).show_named(ui, tr("Delete automatic backups older than"), |ui| {
                     for d in AGES {
                         if ui.selectable_label(t.clean_days == d, age_text(d)).clicked() {
                             t.clean_days = d;
@@ -478,7 +479,7 @@ impl App {
             ui.add_space(4.0);
             ui.horizontal_wrapped(|ui| {
                 ui.label(tr("Limit all backups to"));
-                egui::ComboBox::from_id_salt("backup_cap").selected_text(cap_text(cap_gb)).show_ui(ui, |ui| {
+                egui::ComboBox::from_id_salt("backup_cap").selected_text(cap_text(cap_gb)).show_named(ui, tr("Limit all backups to"), |ui| {
                     for gb in space::CAP_CHOICES_GB {
                         if ui.selectable_label(cap_gb == gb, cap_text(gb)).clicked() {
                             cap_changed = Some(gb);

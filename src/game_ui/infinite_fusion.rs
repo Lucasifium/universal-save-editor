@@ -272,7 +272,7 @@ fn mon_card(ui: &mut Ui, cx: &mut GameCtx, m: &str, id: &str) {
                 let c = if cx.modified(&f("@shiny")) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
                 ui.label(RichText::new(tr("Shiny")).color(c));
                 let mut v = on;
-                if crate::widgets::checkbox(ui, &mut v, "").changed() {
+                if crate::widgets::named(crate::widgets::checkbox(ui, &mut v, ""), egui::WidgetType::Checkbox, &tr("Shiny")).changed() {
                     cx.set(&f("@shiny"), Value::Bool(v));
                 }
                 ui.end_row();
@@ -319,7 +319,7 @@ fn nature_row(ui: &mut Ui, cx: &mut GameCtx, m: &str, id: &str) {
     ui.label(RichText::new(tr("Nature")).color(c));
     let mut pick = None;
     ui.add_enabled_ui(cx.can_edit(&p), |ui| {
-        egui::ComboBox::from_id_salt((id, "nature")).selected_text(nice(&cur)).width(150.0).show_ui(ui, |ui| {
+        let combo = egui::ComboBox::from_id_salt((id, "nature")).selected_text(nice(&cur)).width(150.0).show_ui(ui, |ui| {
             for n in NATURES {
                 let v = format!(":{n}");
                 if ui.selectable_label(v == cur, nature_label(n)).clicked() && v != cur {
@@ -327,6 +327,7 @@ fn nature_row(ui: &mut Ui, cx: &mut GameCtx, m: &str, id: &str) {
                 }
             }
         });
+        crate::widgets::named(combo.response, egui::WidgetType::ComboBox, &tr("Nature"));
     });
     ui.end_row();
     if let Some(v) = pick {

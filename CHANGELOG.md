@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Screen readers: every checkbox and drop-down on the game screens and in the app's dialogs now has a name (before, many were read out as unlabelled), and a test checks all screens for nameless controls. The browser version's page has a main landmark.
 - Oblivion: the carried items are listed by name in the game's own groups (weapons, armor and clothing, potions and ingredients, misc) and their counts can be changed (not below the items in a stack that are equipped, worn or enchanted); keys, quest items and items from mods are shown only. Checked on public saves, not yet tried in the game
 - Damaged saves: a RimWorld save with a skill tag cut off, a Skyrim or Fallout 4 save with a bad length in its global data, and a Subnautica 2 save with bad block sizes now fail to open instead of crashing; damaged size fields in Assassin's Creed, Dragon's Dogma: Dark Arisen and Oodle-packed saves no longer ask for gigabytes of memory. Undo no longer skips a state when a value was changed and typed back just before another edit of it, and the command line no longer reports an error after a save was written when its output can't be shown (for example `list | head`).
 - Valheim characters: unlock all recipes, materials and biomes, and trophies all at once or one by one; the character's lists and lengths are rewritten and the SHA-512 fixed. Checked on public characters, not yet tried in the game

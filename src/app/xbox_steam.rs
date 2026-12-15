@@ -1,6 +1,7 @@
 //! Tools › Copy to the Steam version: a Game Pass save copied into the folder the same game's
 //! Steam version uses (see `crate::xbox_steam`).
 
+use crate::widgets::ComboNamed as _;
 use super::{fit, modal, safe_choice, App};
 use crate::i18n::{tr, trf};
 use crate::theme;
@@ -65,7 +66,7 @@ impl App {
                 egui::Grid::new("xbox_steam").num_columns(2).spacing([12.0, 8.0]).show(ui, |ui| {
                     ui.label(tr("Folder"));
                     let shown = |p: &PathBuf| p.display().to_string();
-                    egui::ComboBox::from_id_salt("xs_dir").width(380.0).wrap_mode(egui::TextWrapMode::Truncate).selected_text(shown(&x.folders[x.dir])).show_ui(ui, |ui| {
+                    egui::ComboBox::from_id_salt("xs_dir").width(380.0).wrap_mode(egui::TextWrapMode::Truncate).selected_text(shown(&x.folders[x.dir])).show_named(ui, tr("Folder"), |ui| {
                         for (i, f) in x.folders.iter().enumerate() {
                             ui.selectable_value(&mut x.dir, i, shown(f)).on_hover_text(shown(f));
                         }
