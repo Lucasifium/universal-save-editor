@@ -35,6 +35,10 @@ pub fn maybe(d: &[u8]) -> bool {
     d.len() > 1_000 && d.len() < 4_000_000
 }
 
+/// Most cash or loan the screen takes, in whole units: the file is recognised by cash and loan
+/// (in tenths) staying under a billion, so more would no longer open as this save.
+const MONEY_MAX: i64 = 99_999_999;
+
 fn plausible(inner: &[u8]) -> bool {
     inner.len() == SIZE
         && matches!(i32_at(inner, CASH), Some(c) if c.abs() < 1_000_000_000)
@@ -75,12 +79,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not a RollerCoaster Tycoon save".into());
     }
     let mut b = Builder::new(d);
-    let money = |b: &mut Builder, name: &str, at: usize, hi: i64| {
-        b.ranged(&["Park", name], at, Kind::TenthsI32, -100_000, hi);
-    };
-    money(&mut b, "Cash", CASH, 200_000_000);
-    money(&mut b, "Bank loan", LOAN, 200_000_000);
-    money(&mut b, "Maximum loan", MAX_LOAN, 200_000_000);
+    b.ranged(&["Park", "Cash"], CASH, Kind::TenthsI32, -100_000, MONEY_MAX);
+    // A loan is never below zero (and the file would no longer be recognised).
+    b.ranged(&["Park", "Bank loan"], LOAN, Kind::TenthsI32, 0, MONEY_MAX);
+    b.ranged(&["Park", "Maximum loan"], MAX_LOAN, Kind::TenthsI32, 0, MONEY_MAX);
     b.ranged(&["Park", "Entrance fee (tenths of a unit)"], FEE, Kind::I16, 0, 3_000);
     let note = crate::i18n::tx("Close the game first. Cash, loan and fees are in whole currency units with one decimal (the game keeps tenths). A scenario you play for a score may not record it after its cash was changed.");
     Ok(b.finish(KIND, Checksum::None).with_note(note))
@@ -120,6 +122,23 @@ mod tests {
         let (_, again) = open(&out).unwrap();
         assert_eq!(i32_at(&again, CASH), Some(999_995));
         assert_eq!(i32_at(&again, LOAN), Some(150_000));
+    }
+
+    #[test]
+    fn money_ends_still_open_as_a_park() {
+        let f = file(&park());
+        let (p, inner) = open(&f).unwrap();
+        let mut doc = parse(&inner).unwrap();
+        for bad in [-1.0, -100_000.0, 200_000_000.0] {
+            assert!(doc.set("/Park/Bank loan", serde_json::json!(bad)).is_err(), "loan {bad}");
+        }
+        assert!(doc.set("/Park/Cash", serde_json::json!(200_000_000.0)).is_err());
+        for (field, v) in [("Bank loan", 0.0), ("Bank loan", 99_999_999.0), ("Cash", 99_999_999.0), ("Cash", -100_000.0)] {
+            let mut d = parse(&inner).unwrap();
+            d.set(&format!("/Park/{field}"), serde_json::json!(v)).unwrap();
+            let out = close(&p, &d.to_bytes().unwrap()).unwrap();
+            assert!(open(&out).is_some(), "{field} = {v} no longer opens");
+        }
     }
 
     #[test]
