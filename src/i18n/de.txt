@@ -39261,3 +39261,22 @@ Add single trophies
 Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
 = Beim Freischalten werden die spieleigenen Namen in die Listen der Figur geschrieben. Rezepte und Materialien gelten dann als entdeckt, das Spiel verbirgt sie also nicht mehr.
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Eingeprägte Zauber
+
+Gestures
+= Gesten
+
+Unlock base game gestures
+= Gesten des Hauptspiels freischalten
+
+Unlock Shadow of the Erdtree gestures
+= Gesten von Shadow of the Erdtree freischalten
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Eine angehakte Geste ist freigeschaltet, du kannst sie im Spiel auf dein Gestenrad legen. Gesten auf deinem Rad bleiben angehakt; Vorbesteller- und ungenutzte Gesten werden nicht aufgeführt.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Wähle für jeden Gedächtnisplatz, den du hast, einen Zauber, den du besitzt; jeder Gedächtnisstein bringt einen Platz mehr. Ein Zauber kann nur in einem Platz sein, und ein eingeprägter bleibt in deinen Gegenständen.
+

@@ -39267,3 +39267,22 @@ Add single trophies
 Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
 = Le déblocage écrit les noms du jeu dans les listes du personnage. Les recettes et les matériaux comptent alors comme découverts et le jeu ne les masque plus.
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Sorts mémorisés
+
+Gestures
+= Gestes
+
+Unlock base game gestures
+= Débloquer les gestes du jeu de base
+
+Unlock Shadow of the Erdtree gestures
+= Débloquer les gestes de Shadow of the Erdtree
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Un geste coché est débloqué : vous pouvez le placer sur votre roue des gestes dans le jeu. Les gestes de votre roue restent cochés ; les gestes de précommande et inutilisés ne sont pas listés.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Choisissez un sort que vous portez pour chaque emplacement de mémoire dont vous disposez ; chaque Pierre de mémoire ajoute un emplacement. Un sort ne peut être que dans un emplacement, et un sort mémorisé reste dans vos objets.
+

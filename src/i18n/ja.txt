@@ -39342,3 +39342,22 @@ Add single trophies
 Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
 = 解放すると、ゲーム自身の名前がキャラクターのリストに書き込まれます。レシピと素材は発見済みとして扱われ、ゲームが隠さなくなります。
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= 記憶した魔術・祈祷
+
+Gestures
+= ジェスチャー
+
+Unlock base game gestures
+= 本編のジェスチャーを解放
+
+Unlock Shadow of the Erdtree gestures
+= Shadow of the Erdtree のジェスチャーを解放
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= チェックしたジェスチャーは解放され、ゲーム内でジェスチャーホイールに置けます。ホイールにあるジェスチャーはチェックされたままです。予約特典と未使用のジェスチャーは表示されません。
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= 持っている記憶スロットごとに、所持している魔術・祈祷を選んでください。記憶の石1つごとにスロットが1つ増えます。同じ魔術・祈祷は1つのスロットにしか入れられず、記憶したものは所持品に残ります。
+

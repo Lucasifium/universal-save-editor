@@ -39260,3 +39260,22 @@ Add single trophies
 Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
 = При разблокировке в списки персонажа записываются названия из самой игры. Рецепты и материалы считаются открытыми, и игра перестаёт их скрывать.
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Запомненные заклинания
+
+Gestures
+= Жесты
+
+Unlock base game gestures
+= Открыть жесты основной игры
+
+Unlock Shadow of the Erdtree gestures
+= Открыть жесты Shadow of the Erdtree
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Отмеченный жест открыт, и его можно поставить на колесо жестов в игре. Жесты на вашем колесе остаются отмеченными; жесты за предзаказ и неиспользуемые не показаны.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Выберите заклинание, которое у вас есть, для каждой ячейки памяти; каждый Камень памяти добавляет ячейку. Заклинание может быть только в одной ячейке, а запомненное остаётся в ваших предметах.
+

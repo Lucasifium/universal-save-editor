@@ -39312,3 +39312,22 @@ Add single trophies
 Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
 = 解鎖會把遊戲自己的名稱寫入角色的清單。之後配方和材料會算作已發現,遊戲不再隱藏它們。
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= 已記住的法術
+
+Gestures
+= 手勢
+
+Unlock base game gestures
+= 解鎖本體手勢
+
+Unlock Shadow of the Erdtree gestures
+= 解鎖 Shadow of the Erdtree 手勢
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= 勾選的手勢即為已解鎖，可以在遊戲中放到手勢輪盤上。輪盤上的手勢保持勾選；預購和未使用的手勢不會列出。
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= 為你擁有的每個記憶欄選擇一個你攜帶的法術；每塊記憶石增加一個欄位。一個法術只能放在一個欄位裡，已記住的法術仍留在你的物品中。
+
