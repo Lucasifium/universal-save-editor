@@ -27886,17 +27886,14 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Экран игры: деньги (в меди), улучшения мастерской, этажа таверны и погреба, а также инвентарь и панель действий по id предметов с размерами их стопок. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= Экран игры: деньги (листья), уровень, опыт, JP и текущие HP/SP восьми путешественников, а также количество предметов по названиям; меняется на месте
-
 e.g. grape
 = напр. grape
 
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Показаны только предметы, которые уже есть у вас, до 99 каждого. Ценности и знания не меняются.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Экран игры: деньги (листья), уровень, опыт, JP и текущие HP/SP восьми путешественников, а также количество предметов по названиям; меняется на месте. Прочитано из образца сохранения; изменение этих значений в игре ещё не пробовалось
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= Экран игры: деньги (листья), уровень, EXP, JP и текущие HP/SP восьми путников, снаряжение, навыки поддержки, выученные навыки профессий и количество предметов по названию, меняются на месте. Прочитано из примеров сохранений; изменения ещё не проверены в игре
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Экран игры: деньги и очки обмена (версия Steam); сохранение расшифровывается, а контрольная сумма пересчитывается. Старое сохранение Games for Windows Live не поддерживается. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -33207,11 +33204,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module> (Native для основной игры)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= Экран игры: золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки вашего персонажа и героев в отряде, изменяются на месте (спутники названы по модулю Native). Сохранение читается целиком и должно заканчиваться там, где заканчиваются его записи. Проверено на общедоступных сохранениях, в игре ещё не опробовано
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Экран игры: золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки вашего персонажа и героев отряда, войска, раненые и пленники отряда и ваш инвентарь, меняются на месте (предметы, войска и спутники названы по модулю Native). Сохранение читается целиком и должно заканчиваться там, где заканчиваются его записи. Проверено на общедоступных сохранениях, в игре ещё не опробовано
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= sg00.sav — sg08.sav из Documents\Mount&Blade Warband Savegames\<module>. Ваше золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки, и то же для героев в отряде (спутники названы по модулю Native). Каждое число меняется на месте. Только одиночные сохранения. Сначала закройте игру.
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= sg00.sav – sg08.sav из Documents\Mount&Blade Warband Savegames\<module>. Ваше золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки, то же для героев отряда, войска, раненые и пленники отряда и ваш инвентарь (предметы и войска названы по модулю Native). Новые предметы обычного качества и кладутся в свободные видимые ячейки. Каждое число меняется на месте. Только одиночные сохранения. Сначала закройте игру.
+
+Free inventory slots
+= Свободные ячейки инвентаря
+
+Troops
+= Войска
+
+Wounded
+= Раненые
+
+Prisoners
+= Пленники
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
@@ -39338,6 +39347,75 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Компания
 
+
+# src/game_ui/octopath.rs
+
+Job skills
+= Навыки профессии
+
+Polearm
+= Древковое оружие
+
+Dagger
+= Кинжал
+
+Support skill {0}
+= Навык поддержки {0}
+
+The game keeps this piece equipped for the story.
+= Игра держит этот предмет надетым по сюжету.
+
+This save has no equipment for this traveller.
+= В этом сохранении нет снаряжения для этого путника.
+
+This save has no job skills for this traveller.
+= В этом сохранении нет навыков профессии для этого путника.
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= Выбранный здесь предмет добавляется; заменённый не возвращается в сумку. Каждый навык поддержки можно надеть один раз, из тех, что этот путник выучил.
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= У каждой профессии сначала восемь навыков профессии, затем четыре навыка поддержки. Отметка выучивает навык без траты JP; навык работает, только пока у путника эта профессия.
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Сведения об агенте
+
+Agent:
+= Агент:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Класс, способности и снаряжение показаны, но не меняются: игра хранит их списками, которые этот редактор не может удлинить, не рискуя сохранением.
+
+Learned
+= Изучена
+
+Soldier details
+= Сведения о бойце
+
+Soldier:
+= Боец:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= Отмеченные способности изучены. Дайте бойцу очки способностей выше, затем купите новые в Учебном центре игры.
+
+Primary weapon
+= Основное оружие
+
+Secondary weapon
+= Дополнительное оружие
+
+Utility
+= Снаряжение
+
+Grenade pocket
+= Карман для гранат
+
+Ammo pocket
+= Карман для боеприпасов
+
+Combat sim
+= Боевой стимулятор
 
 # src/game_ui/pathfinder.rs
 

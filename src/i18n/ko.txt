@@ -27886,17 +27886,14 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 게임 화면: 돈(구리 단위), 제작실, 선술집 층, 지하 저장고 업그레이드, 그리고 아이템 id별 인벤토리와 액션 바의 스택 크기. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 이름별 아이템 개수를 제자리에서 변경합니다
-
 e.g. grape
 = 예: grape
 
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = 이미 가지고 있는 아이템만 표시되며 각각 최대 99개입니다. 귀중품과 지식은 그대로 둡니다.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 이름별 아이템 개수를 제자리에서 변경합니다. 샘플 세이브에서 읽었으며 변경은 게임에서 아직 시험하지 않았습니다
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= 게임 화면: 돈(리프), 여덟 여행자의 레벨, EXP, JP, 현재 HP/SP, 장비, 서포트 어빌리티, 배운 잡 어빌리티, 이름별 아이템 개수를 그 자리에서 바꿉니다. 샘플 세이브에서 읽었으며, 변경은 아직 게임에서 시험하지 않았습니다
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = 게임 화면: 돈과 교환 포인트(Steam 에디션). 세이브는 복호화되며 체크섬은 다시 계산됩니다. 예전 Games for Windows Live 세이브는 지원하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -33209,11 +33206,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module> (기본 게임은 Native)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= 게임 화면: 캐릭터와 파티 내 영웅들의 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술을 그 자리에서 변경 (동료 이름은 Native 모듈 기준). 세이브 전체를 읽으며, 기록이 끝나는 곳에서 파일이 끝나야 합니다. 공개 세이브로 확인, 게임에서는 아직 시험하지 않음
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 게임 화면: 캐릭터와 파티 영웅의 골드, 경험치, 미사용 포인트, 능력치, 무기 숙련도, 스킬, 파티의 병력·부상자·포로, 인벤토리를 제자리에서 변경(아이템, 병력, 동료는 Native 모듈 이름). 세이브 전체를 읽으며 기록이 끝나는 곳에서 정확히 끝나야 합니다. 공개 세이브로 확인함, 게임에서는 아직 시험하지 않음
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= Documents\Mount&Blade Warband Savegames\<module>의 sg00.sav~sg08.sav. 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술, 그리고 파티 내 영웅들의 같은 값 (동료 이름은 Native 모듈 기준). 모든 숫자는 그 자리에서 바뀝니다. 싱글플레이 세이브만. 먼저 게임을 닫으세요.
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module>의 sg00.sav~sg08.sav. 골드, 경험치, 미사용 포인트, 능력치, 무기 숙련도, 스킬, 파티 영웅의 같은 값, 파티의 병력·부상자·포로, 인벤토리(아이템과 병력은 Native 모듈 이름). 새 아이템은 보통 품질이며 보이는 빈 칸에 들어갑니다. 모든 숫자는 제자리에서 변경됩니다. 싱글플레이 세이브만. 먼저 게임을 닫으세요.
+
+Free inventory slots
+= 인벤토리 빈 칸
+
+Troops
+= 병력
+
+Wounded
+= 부상자
+
+Prisoners
+= 포로
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
@@ -39340,6 +39349,75 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 회사
 
+
+# src/game_ui/octopath.rs
+
+Job skills
+= 잡 어빌리티
+
+Polearm
+= 창
+
+Dagger
+= 단검
+
+Support skill {0}
+= 서포트 어빌리티 {0}
+
+The game keeps this piece equipped for the story.
+= 게임이 스토리를 위해 이 장비를 고정해 둡니다.
+
+This save has no equipment for this traveller.
+= 이 세이브에는 이 여행자의 장비가 없습니다.
+
+This save has no job skills for this traveller.
+= 이 세이브에는 이 여행자의 잡 어빌리티가 없습니다.
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= 여기서 고른 장비는 추가되며, 교체된 장비는 가방으로 돌아가지 않습니다. 서포트 어빌리티는 이 여행자가 배운 것 중에서 각각 한 번씩 장착할 수 있습니다.
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= 각 잡은 잡 어빌리티 8개, 그다음 서포트 어빌리티 4개를 보여 줍니다. 체크하면 JP를 쓰지 않고 배웁니다. 어빌리티는 여행자가 그 잡일 때만 작동합니다.
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= 요원 상세
+
+Agent:
+= 요원:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 병과, 능력, 장비는 표시만 되고 변경되지 않습니다. 게임이 이를 목록으로 저장하며, 이 편집기는 세이브를 위험하게 하지 않고는 목록을 늘릴 수 없습니다.
+
+Learned
+= 습득함
+
+Soldier details
+= 병사 상세
+
+Soldier:
+= 병사:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= 체크된 능력은 습득한 것입니다. 위에서 병사에게 능력 점수를 준 다음 게임의 훈련 센터에서 더 구매하세요.
+
+Primary weapon
+= 주무기
+
+Secondary weapon
+= 보조무기
+
+Utility
+= 유틸리티
+
+Grenade pocket
+= 수류탄 주머니
+
+Ammo pocket
+= 탄약 주머니
+
+Combat sim
+= 전투 심
 
 # src/game_ui/pathfinder.rs
 

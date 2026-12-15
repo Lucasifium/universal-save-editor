@@ -27944,17 +27944,14 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢（以銅幣計）、製作室、酒館樓層和地窖的升級，以及按物品 ID 列出的物品欄和動作欄及其堆疊數量。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= 遊戲畫面：金錢（葉子）、八位旅人的等級、EXP、JP 和目前 HP/SP，以及依名稱列出的道具數量，原地修改
-
 e.g. grape
 = 例如 grape
 
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = 只列出已經攜帶的道具，每種最多 99 個。貴重品和知識保持不變。
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= 遊戲畫面：金錢（葉子）、八位旅人的等級、EXP、JP 和目前 HP/SP，以及依名稱列出的道具數量，原地修改。讀取自樣本存檔；修改後的效果尚未在遊戲中測試
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= 遊戲畫面：金錢（葉）、八名旅人的等級、EXP、JP 與目前 HP/SP、裝備、輔助技能、已學會的職業技能，以及依名稱的物品數量，直接修改。讀取自範例存檔；修改尚未在遊戲中試過
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢和兌換點數（Steam 版）；存檔會被解密，並重新生成總和檢查碼。不支援舊的 Games for Windows Live 存檔。已在公開存檔上檢查，尚未在遊戲中測試
@@ -33259,11 +33256,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module>(基礎遊戲為 Native)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= 遊戲畫面:你的角色與隊伍中英雄的金幣、經驗、未用點數、屬性、武器熟練度與技能，原地修改(同伴依 Native 模組命名)。會讀取整個存檔，檔案必須在紀錄結束處結束。已在公開存檔上檢查，尚未在遊戲中試過
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 遊戲畫面：你的角色和隊伍中英雄的金幣、經驗、未分配點數、屬性、武器熟練度和技能，隊伍的士兵、傷員和俘虜，以及你的物品欄，原地修改（物品、士兵和同伴按 Native 模組命名）。會讀取整個存檔，且存檔必須正好在記錄結束處結束。已用公開存檔檢查，尚未在遊戲中試過
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= 來自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金幣、經驗、未用點數、屬性、武器熟練度與技能，以及隊伍中英雄的相同數值(同伴依 Native 模組命名)。每個數字都原地修改。僅限單人存檔。請先關閉遊戲。
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module> 中的 sg00.sav 到 sg08.sav。你的金幣、經驗、未分配點數、屬性、武器熟練度和技能，隊伍中英雄的同樣數值，隊伍的士兵、傷員和俘虜，以及你的物品欄（物品和士兵按 Native 模組命名）。新物品為普通品質，放入可見的空格。每個數字都原地修改。僅限單人存檔。請先關閉遊戲。
+
+Free inventory slots
+= 物品欄空格
+
+Troops
+= 士兵
+
+Wounded
+= 傷員
+
+Prisoners
+= 俘虜
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
@@ -39390,6 +39399,75 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 公司
 
+
+# src/game_ui/octopath.rs
+
+Job skills
+= 職業技能
+
+Polearm
+= 長槍
+
+Dagger
+= 短劍
+
+Support skill {0}
+= 輔助技能 {0}
+
+The game keeps this piece equipped for the story.
+= 遊戲因劇情需要固定裝備著這件裝備。
+
+This save has no equipment for this traveller.
+= 此存檔沒有這名旅人的裝備。
+
+This save has no job skills for this traveller.
+= 此存檔沒有這名旅人的職業技能。
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= 在此選擇的裝備會被加入；被替換的裝備不會放回背包。輔助技能可從這名旅人已學會的技能中選擇，每個只能裝備一次。
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= 每個職業先列出八個職業技能，再列出四個輔助技能。勾選即可學會，不消耗 JP；技能只在旅人擔任該職業時有效。
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= 特務詳情
+
+Agent:
+= 特務：
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 兵種、技能和裝備只顯示、不修改：遊戲把它們存成清單，本編輯器無法在不危及存檔的情況下加長這些清單。
+
+Learned
+= 已習得
+
+Soldier details
+= 士兵詳情
+
+Soldier:
+= 士兵：
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= 打勾的技能已習得。先在上方給士兵技能點，再到遊戲的訓練中心購買更多技能。
+
+Primary weapon
+= 主武器
+
+Secondary weapon
+= 副武器
+
+Utility
+= 道具
+
+Grenade pocket
+= 手榴彈袋
+
+Ammo pocket
+= 彈藥袋
+
+Combat sim
+= 戰鬥模擬晶片
 
 # src/game_ui/pathfinder.rs
 

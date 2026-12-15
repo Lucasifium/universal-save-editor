@@ -19,8 +19,9 @@ pub const OT2: &str = "Octopath Traveler II save";
 /// The eight travellers by character id 1–8.
 pub const OT1_CHARACTERS: [&str; 8] = ["Olberic", "Tressa", "Cyrus", "Primrose", "H'aanit", "Therion", "Ophilia", "Alfyn"];
 pub const OT2_CHARACTERS: [&str; 8] = ["Hikari", "Ochette", "Castti", "Partitio", "Temenos", "Osvald", "Thron\u{00E9}", "Agnea"];
-/// The base jobs 0–7 (the same in both games).
-pub const JOBS: [&str; 8] = ["Merchant", "Thief", "Warrior", "Hunter", "Cleric", "Dancer", "Scholar", "Apothecary"];
+/// The jobs 0–11: the eight base jobs (the same in both games), then each game's four advanced jobs.
+pub const OT1_JOBS: [&str; 12] = ["Merchant", "Thief", "Warrior", "Hunter", "Cleric", "Dancer", "Scholar", "Apothecary", "Warmaster", "Sorcerer", "Starseer", "Runelord"];
+pub const OT2_JOBS: [&str; 12] = ["Merchant", "Thief", "Warrior", "Hunter", "Cleric", "Dancer", "Scholar", "Apothecary", "Armsmaster", "Arcanist", "Conjurer", "Inventor"];
 
 pub fn looks(d: &[u8]) -> bool {
     d.starts_with(b"GVAS") && d.windows(12).take(4096).any(|w| w == b"KSSaveGameBP")
@@ -140,13 +141,112 @@ pub fn ints(root: &Value, base: &str, name: &str) -> Vec<i64> {
         .collect()
 }
 
+/// The equipment slots: (property, label, item kind the slot takes). An empty slot holds -1.
+pub const SLOTS: [(&str, &str, u8); 11] = {
+    use crate::i18n::tx;
+    [
+        ("Sword", tx("Sword"), 1),
+        ("Lance", tx("Polearm"), 2),
+        ("Dagger", tx("Dagger"), 3),
+        ("Axe", tx("Axe"), 4),
+        ("Bow", tx("Bow"), 5),
+        ("Rod", tx("Staff"), 6),
+        ("Shield", tx("Shield"), 7),
+        ("Head", tx("Head"), 8),
+        ("Body", tx("Body"), 9),
+        ("Accessory_00", tx("Accessory 1"), 10),
+        ("Accessory_01", tx("Accessory 2"), 10),
+    ]
+};
+
+/// One equipment slot of a traveller.
+pub struct Slot {
+    pub label: &'static str,
+    pub kind: u8,
+    /// Pointer of the item id.
+    pub item: String,
+    /// The game holds this piece in place for the story (`<slot>Fixed`, second game only).
+    pub fixed: bool,
+}
+
+/// The equipment slots of the member at `member`, in the game's order.
+pub fn slots(root: &Value, member: &str) -> Vec<Slot> {
+    let Some(eq) = ptr(root, member, "Equipment") else { return vec![] };
+    SLOTS
+        .iter()
+        .filter_map(|&(name, label, kind)| {
+            let item = ptr(root, &eq, name)?;
+            root.pointer(&item)?.as_i64()?;
+            // `SwordFixed`, but `Accessory_00_Fixed`.
+            let fixed = [format!("{name}Fixed"), format!("{name}_Fixed")].iter().any(|f| ptr(root, &eq, f).and_then(|q| root.pointer(&q)?.as_bool()).unwrap_or(false));
+            Some(Slot { label, kind, item, fixed })
+        })
+        .collect()
+}
+
+/// Every item of one kind: (id, name), in id order.
+pub fn gear(kind_name: &str, kind: u8) -> Vec<(i64, &'static str)> {
+    let table: &[(i32, u8, &str)] = if kind_name == OT1 { &super::octopath_items::OT1_ITEMS } else { &super::octopath_items::OT2_ITEMS };
+    table.iter().filter(|e| e.1 == kind).map(|e| (i64::from(e.0), e.2)).collect()
+}
+
+/// The name of an item id, if it is in the game's table.
+pub fn item_name(kind_name: &str, id: i64) -> Option<(u8, &'static str)> {
+    let table: &[(i32, u8, &str)] = if kind_name == OT1 { &super::octopath_items::OT1_ITEMS } else { &super::octopath_items::OT2_ITEMS };
+    let at = table.binary_search_by_key(&id, |e| i64::from(e.0)).ok()?;
+    Some((table[at].1, table[at].2))
+}
+
+/// The twelve job names and, per job, its twelve skill names (eight job skills, four support).
+pub fn skill_names(kind_name: &str) -> (&'static [&'static str; 12], &'static [[&'static str; 12]; 12]) {
+    use super::octopath_skills as s;
+    if kind_name == OT1 { (&OT1_JOBS, &s::OT1_JOB_SKILLS) } else { (&OT2_JOBS, &s::OT2_JOB_SKILLS) }
+}
+
+/// Pointers of the twelve learned flags of each of the twelve jobs of the member at `member`
+/// (`None` where the save has no such flag).
+pub fn learned(root: &Value, member: &str) -> Vec<Vec<Option<String>>> {
+    let list = ptr(root, member, "AcquisitionAbilityList");
+    (0..12)
+        .map(|j| {
+            let flags = list.as_ref().and_then(|l| ptr(root, &format!("{l}/{j}"), "AcquisitionFlag"));
+            (0..12)
+                .map(|i| {
+                    let q = format!("{}/{i}", flags.as_ref()?);
+                    root.pointer(&q)?.as_bool().map(|_| q)
+                })
+                .collect()
+        })
+        .collect()
+}
+
+/// The id `EquipSupportSkill` stores for support skill `i` (0–3) of job `job`.
+pub fn support_id(kind_name: &str, job: usize, i: usize) -> Option<i64> {
+    let name = skill_names(kind_name).1.get(job)?.get(8 + i)?;
+    let table: &[(i64, &str)] = if kind_name == OT1 { &super::octopath_skills::OT1_SUPPORT } else { &super::octopath_skills::OT2_SUPPORT };
+    table.iter().find(|e| e.1 == *name).map(|e| e.0)
+}
+
+/// The name of a support skill id.
+pub fn support_name(kind_name: &str, id: i64) -> Option<&'static str> {
+    let table: &[(i64, &str)] = if kind_name == OT1 { &super::octopath_skills::OT1_SUPPORT } else { &super::octopath_skills::OT2_SUPPORT };
+    table.iter().find(|e| e.0 == id).map(|e| e.1)
+}
+
+/// Pointers of the four equipped support skill slots of the member at `member`.
+pub fn support_slots(root: &Value, member: &str) -> Vec<String> {
+    let Some(p) = ptr(root, member, "EquipSupportSkill") else { return vec![] };
+    (0..root.pointer(&p).and_then(Value::as_array).map_or(0, Vec::len)).map(|i| format!("{p}/{i}")).filter(|q| root.pointer(q).is_some_and(Value::is_i64)).collect()
+}
+
 pub fn character(kind: &str, id: i64) -> Option<&'static str> {
     let names = if kind == OT1 { &OT1_CHARACTERS } else { &OT2_CHARACTERS };
     usize::try_from(id - 1).ok().and_then(|i| names.get(i)).copied()
 }
 
-pub fn job(id: i64) -> String {
-    match usize::try_from(id).ok().and_then(|i| JOBS.get(i)) {
+pub fn job(kind: &str, id: i64) -> String {
+    let jobs = if kind == OT1 { &OT1_JOBS } else { &OT2_JOBS };
+    match usize::try_from(id).ok().and_then(|i| jobs.get(i)) {
         Some(j) => j.to_string(),
         None if id < 0 => "None".into(),
         None => format!("Job {id}"),
@@ -183,6 +283,30 @@ mod tests {
         o.extend([0u8; 16]);
         o.push(0);
         o.extend(body);
+        o
+    }
+
+    fn boolean(name: &str, v: bool) -> Vec<u8> {
+        let mut o = fs(name);
+        o.extend(fs("BoolProperty"));
+        o.extend(0i32.to_le_bytes());
+        o.extend(0i32.to_le_bytes());
+        o.push(u8::from(v));
+        o.push(0);
+        o
+    }
+
+    /// An array property of plain values (`IntProperty` or `BoolProperty`).
+    fn plain_array(name: &str, ty: &str, count: usize, elems: Vec<u8>) -> Vec<u8> {
+        let mut arr = (count as i32).to_le_bytes().to_vec();
+        arr.extend(elems);
+        let mut o = fs(name);
+        o.extend(fs("ArrayProperty"));
+        o.extend((arr.len() as i32).to_le_bytes());
+        o.extend(0i32.to_le_bytes());
+        o.extend(fs(ty));
+        o.push(0);
+        o.extend(arr);
         o
     }
 
@@ -253,6 +377,21 @@ mod tests {
             m.extend(int(&n("Exp", 63), 500 + i));
             m.extend(int(&n("FirstJobID", 90), [2, 3, 7][i as usize]));
             m.extend(int(&n("JobPoint", 119), 40));
+            // Gear: a sword (an Accessory slot empty); the second game marks the sword held
+            // for the story on the first traveller.
+            let sword = if first_game { 1001 } else { 1984 };
+            let mut eq = int(&n("Sword", 40), sword);
+            if !first_game {
+                eq.extend(boolean("SwordFixed", i == 0));
+            }
+            eq.extend(int(&n("Accessory_00", 23), -1));
+            m.extend(strukt(&n("Equipment", 83), "KSEquipment", eq));
+            // Support skills: the first job's first support skill in slot 1.
+            let sup = if first_game { [226, 0, 0, 0] } else { [1, 0, 0, 0] };
+            m.extend(plain_array(&n("EquipSupportSkill", 105), "IntProperty", 4, sup.iter().flat_map(|v: &i32| v.to_le_bytes()).collect()));
+            // Learned flags of 12 jobs: the first job's first job skill and first support skill.
+            let jobs = (0..12).map(|j| plain_array(&n("AcquisitionFlag", 2), "BoolProperty", 12, (0..12).map(|k| u8::from(j == 0 && (k == 0 || k == 8))).collect())).collect();
+            m.extend(structs(&n("AcquisitionAbilityList", 108), "KSAcquisitionAbility", jobs));
             m
         });
         v.extend(structs("PlayerMember", "KSPlayerMember", members.collect()));
@@ -303,11 +442,77 @@ mod tests {
         assert_eq!(bare("Level_7_2387E0754078BE22EED8E689263C5693"), "Level");
         assert_eq!(bare("PlayerMember (12)"), "PlayerMember");
         assert_eq!(bare("Main_Story"), "Main_Story");
-        assert_eq!(job(7), "Apothecary");
+        assert_eq!(job(OT2, 7), "Apothecary");
+        assert_eq!(job(OT1, 11), "Runelord");
+        assert_eq!(job(OT2, 11), "Inventor");
+    }
+
+    #[test]
+    fn equipment_and_skills_in_both_games() {
+        for first in [false, true] {
+            let d = sample(first);
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            let kind = doc.kind_name.clone();
+            let ms = members(&doc.view);
+            let s = slots(&doc.view, &ms[0].0);
+            assert_eq!(s.iter().map(|s| (s.label, s.kind)).collect::<Vec<_>>(), vec![("Sword", 1), ("Accessory 1", 10)]);
+            assert_eq!(s[0].fixed, !first);
+            assert!(!slots(&doc.view, &ms[1].0)[0].fixed);
+            let sword = doc.view.pointer(&s[0].item).and_then(Value::as_i64).unwrap();
+            assert_eq!(item_name(&kind, sword).map(|i| i.0), Some(1));
+            assert!(gear(&kind, 1).iter().all(|g| item_name(&kind, g.0) == Some((1, g.1))));
+            // Learned: the first job's first job skill and first support skill, which is the one equipped.
+            let l = learned(&doc.view, &ms[0].0);
+            assert_eq!(l.len(), 12);
+            let on: Vec<(usize, usize)> = l.iter().enumerate().flat_map(|(j, f)| f.iter().enumerate().filter(|(_, q)| doc.view.pointer(q.as_ref().unwrap()) == Some(&Value::Bool(true))).map(move |(i, _)| (j, i))).collect();
+            assert_eq!(on, vec![(0, 0), (0, 8)]);
+            let sup = support_slots(&doc.view, &ms[0].0);
+            assert_eq!(sup.len(), 4);
+            assert_eq!(doc.view.pointer(&sup[0]).and_then(Value::as_i64), support_id(&kind, 0, 0));
+            assert_eq!(support_name(&kind, support_id(&kind, 0, 0).unwrap()), Some(skill_names(&kind).1[0][8]));
+            // Edits: a new sword, a learned skill, an equipped support skill; same size, re-read.
+            let other = gear(&kind, 1)[3].0;
+            let flag = l[5][3].clone().unwrap();
+            let sid = support_id(&kind, 0, 0).unwrap();
+            doc.set(&s[0].item, Value::from(other)).unwrap();
+            doc.set(&flag, Value::Bool(true)).unwrap();
+            doc.set(&sup[1], Value::from(sid)).unwrap();
+            doc.set(&sup[0], Value::from(0)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(out.len(), d.len());
+            let again = parse(&out).unwrap().view;
+            assert_eq!(again.pointer(&s[0].item), Some(&Value::from(other)));
+            assert_eq!(again.pointer(&flag), Some(&Value::Bool(true)));
+            assert_eq!(again.pointer(&sup[1]), Some(&Value::from(sid)));
+            assert_eq!(again.pointer(&sup[0]), Some(&Value::from(0)));
+        }
+    }
+
+    #[test]
+    fn skill_tables_line_up() {
+        for kind in [OT1, OT2] {
+            let (jobs, names) = skill_names(kind);
+            assert_eq!(jobs.len(), 12);
+            let mut ids = vec![];
+            for j in 0..12 {
+                for i in 0..4 {
+                    let id = support_id(kind, j, i).unwrap_or_else(|| panic!("{kind}: {}", names[j][8 + i]));
+                    assert_eq!(support_name(kind, id), Some(names[j][8 + i]));
+                    ids.push(id);
+                }
+            }
+            ids.sort_unstable();
+            ids.dedup();
+            assert_eq!(ids.len(), 48);
+            for (_, _, k) in SLOTS {
+                assert!(gear(kind, k).len() > 10, "{kind} kind {k}");
+            }
+        }
     }
 
     /// Research aid: SAVE_EDITOR_OCTOPATH = saves separated by `|`; each parses, writes back
-    /// unchanged, and takes a money and a level edit with nothing else changing.
+    /// unchanged, and takes money, level, gear and skill edits with nothing else changing.
     #[test]
     #[ignore]
     fn real_saves() {
@@ -323,7 +528,7 @@ mod tests {
             println!("{path}: {} money {m}", doc.kind_name);
             for (p, id) in ms.iter().filter(|m| (1..=8).contains(&m.1)) {
                 let g = |n: &str| ptr(&before, p, n).and_then(|q| before.pointer(&q).cloned()).unwrap_or(Value::Null);
-                println!("   {:<10} lv {} exp {} jp {} job {}", character(&doc.kind_name, *id).unwrap(), g("Level"), g("Exp"), g("JobPoint"), job(g("FirstJobID").as_i64().unwrap_or(-1)));
+                println!("   {:<10} lv {} exp {} jp {} job {}", character(&doc.kind_name, *id).unwrap(), g("Level"), g("Exp"), g("JobPoint"), job(&doc.kind_name, g("FirstJobID").as_i64().unwrap_or(-1)));
             }
             doc.set(&money, Value::from(m + 1)).unwrap();
             doc.set(&level, Value::from(l + 1)).unwrap();
@@ -334,6 +539,41 @@ mod tests {
             assert_eq!(again.pointer(&level), Some(&Value::from(l + 1)));
             *again.pointer_mut(&money).unwrap() = Value::from(m);
             *again.pointer_mut(&level).unwrap() = Value::from(l);
+            assert_eq!(again, before);
+            // Gear and skills: every equipped piece is a known item of its slot's kind, every
+            // equipped support skill is one the traveller has learned; a gear swap, a learned
+            // skill and a support skill change write back with nothing else changing.
+            let kind = doc.kind_name.clone();
+            for (p, id) in ms.iter().filter(|m| (1..=8).contains(&m.1)) {
+                for s in slots(&before, p) {
+                    let v = before.pointer(&s.item).unwrap().as_i64().unwrap();
+                    assert!(v == -1 || item_name(&kind, v).map(|i| i.0) == Some(s.kind), "{path}: {id} {} = {v}", s.label);
+                }
+                let l = learned(&before, p);
+                let have: Vec<i64> = (0..12).flat_map(|j| (0..4).map(move |i| (j, i))).filter(|&(j, i)| l[j][8 + i].as_ref().is_some_and(|q| before.pointer(q) == Some(&Value::Bool(true)))).filter_map(|(j, i)| support_id(&kind, j, i)).collect();
+                for q in support_slots(&before, p) {
+                    let v = before.pointer(&q).unwrap().as_i64().unwrap();
+                    assert!(v == 0 || have.contains(&v), "{path}: {id} support {v} not learned");
+                }
+            }
+            let mut doc = parse(&d).unwrap();
+            let p = &ms[0].0;
+            let body = slots(&before, p).into_iter().find(|s| s.kind == 9).unwrap();
+            let new_body = gear(&kind, 9)[0].0;
+            let flag = learned(&before, p)[11][7].clone().unwrap();
+            let sup = support_slots(&before, p)[3].clone();
+            doc.set(&body.item, Value::from(new_body)).unwrap();
+            doc.set(&flag, Value::Bool(true)).unwrap();
+            doc.set(&sup, Value::from(0)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert_eq!(out.len(), d.len());
+            let mut again = parse(&out).unwrap().view;
+            assert_eq!(again.pointer(&body.item), Some(&Value::from(new_body)));
+            assert_eq!(again.pointer(&flag), Some(&Value::Bool(true)));
+            assert_eq!(again.pointer(&sup), Some(&Value::from(0)));
+            for q in [&body.item, &flag, &sup] {
+                *again.pointer_mut(q).unwrap() = before.pointer(q).unwrap().clone();
+            }
             assert_eq!(again, before);
         }
     }

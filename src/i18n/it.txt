@@ -27886,17 +27886,14 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro (in rame), la stanza di creazione, il piano della taverna e i potenziamenti della cantina, e l'inventario e la barra azioni per id oggetto con le dimensioni delle pile. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= Schermata del gioco: denaro (foglie), livello, EXP, JP e HP/SP attuali degli otto viaggiatori e quantità di oggetti per nome, modificati sul posto
-
 e.g. grape
 = es. grape
 
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Sono elencati solo gli oggetti che hai già con te, fino a 99 ciascuno. Preziosi e conoscenze restano invariati.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Schermata del gioco: denaro (foglie), livello, EXP, JP e HP/SP attuali degli otto viaggiatori e quantità di oggetti per nome, modificati sul posto. Letto da un salvataggio di esempio; la loro modifica non è ancora stata provata nel gioco
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= Schermata del gioco: denaro (foglie), livello, EXP, JP e PS/PA attuali degli otto viaggiatori, equipaggiamento, abilità di supporto, abilità del mestiere imparate e quantità di oggetti per nome, modificati sul posto. Letto da salvataggi di esempio; le modifiche non sono ancora state provate nel gioco
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro e punti di scambio (edizione Steam); il salvataggio viene decifrato e il suo checksum rifatto. Il vecchio salvataggio Games for Windows Live non è supportato. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -33209,11 +33206,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module> (Native per il gioco base)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= Schermata del gioco: oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità del tuo personaggio e degli eroi del tuo gruppo, modificati sul posto (compagni chiamati come nel modulo Native). Viene letto l'intero salvataggio, che deve finire dove finiscono i suoi record. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Schermata di gioco: oro, esperienza, punti non assegnati, attributi, competenze nelle armi e abilità del tuo personaggio e degli eroi del tuo gruppo, le truppe, i feriti e i prigionieri del tuo gruppo e il tuo inventario, modificati sul posto (oggetti, truppe e compagni con i nomi del modulo Native). Viene letto tutto il salvataggio, che deve finire dove finiscono i suoi record. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità, e lo stesso per gli eroi del tuo gruppo (i compagni hanno i nomi del modulo Native). Ogni numero viene modificato sul posto. Solo salvataggi in singolo. Chiudi prima il gioco.
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non assegnati, attributi, competenze nelle armi e abilità, lo stesso per gli eroi del tuo gruppo, le truppe, i feriti e i prigionieri del tuo gruppo e il tuo inventario (oggetti e truppe con i nomi del modulo Native). I nuovi oggetti sono di qualità normale e vanno negli spazi liberi visibili. Ogni numero viene modificato sul posto. Solo salvataggi in giocatore singolo. Chiudi prima il gioco.
+
+Free inventory slots
+= Spazi liberi nell'inventario
+
+Troops
+= Truppe
+
+Wounded
+= Feriti
+
+Prisoners
+= Prigionieri
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
@@ -39340,6 +39349,75 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Azienda
 
+
+# src/game_ui/octopath.rs
+
+Job skills
+= Abilità del mestiere
+
+Polearm
+= Arma ad asta
+
+Dagger
+= Pugnale
+
+Support skill {0}
+= Abilità di supporto {0}
+
+The game keeps this piece equipped for the story.
+= Il gioco tiene equipaggiato questo pezzo per la storia.
+
+This save has no equipment for this traveller.
+= Questo salvataggio non ha equipaggiamento per questo viaggiatore.
+
+This save has no job skills for this traveller.
+= Questo salvataggio non ha abilità del mestiere per questo viaggiatore.
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= Il pezzo scelto qui viene aggiunto; quello che sostituisce non torna nella borsa. Ogni abilità di supporto si equipaggia una volta sola, tra quelle che questo viaggiatore ha imparato.
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= Ogni mestiere elenca le sue otto abilità, poi le sue quattro abilità di supporto. Spuntare un'abilità la impara senza spendere JP; un'abilità funziona solo finché il viaggiatore ha quel mestiere.
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Dettagli agente
+
+Agent:
+= Agente:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Classe, abilità ed equipaggiamento sono mostrati, non modificati: il gioco li salva come elenchi che questo editor non può allungare senza rischiare il salvataggio.
+
+Learned
+= Appresa
+
+Soldier details
+= Dettagli soldato
+
+Soldier:
+= Soldato:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= Le abilità spuntate sono apprese. Dai al soldato punti abilità qui sopra, poi comprane altre nel Centro di addestramento del gioco.
+
+Primary weapon
+= Arma primaria
+
+Secondary weapon
+= Arma secondaria
+
+Utility
+= Accessorio
+
+Grenade pocket
+= Tasca granate
+
+Ammo pocket
+= Tasca munizioni
+
+Combat sim
+= Sim da combattimento
 
 # src/game_ui/pathfinder.rs
 
