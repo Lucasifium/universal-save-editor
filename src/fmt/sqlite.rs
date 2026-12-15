@@ -157,7 +157,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             format!("SELECT rowid, * FROM {} ORDER BY rowid LIMIT {}", quote(&table), MAX_ROWS + 1)
         };
         let mut st = conn.prepare(&query).map_err(err)?;
-        let names: Vec<String> = st.column_names().iter().map(|s| s.to_string()).collect();
+        let names: Vec<String> = st.column_names().map(|s| s.to_string()).collect();
         let first_col = if without_rowid { 0 } else { 1 };
         let mut rows_out = Vec::new();
         let mut rows = st.query([]).map_err(err)?;
