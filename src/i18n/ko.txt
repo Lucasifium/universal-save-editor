@@ -33206,11 +33206,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module> (기본 게임은 Native)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= 게임 화면: 캐릭터와 파티 내 영웅들의 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술을 그 자리에서 변경 (동료 이름은 Native 모듈 기준). 세이브 전체를 읽으며, 기록이 끝나는 곳에서 파일이 끝나야 합니다. 공개 세이브로 확인, 게임에서는 아직 시험하지 않음
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 게임 화면: 캐릭터와 파티 영웅의 골드, 경험치, 미사용 포인트, 능력치, 무기 숙련도, 스킬, 파티의 병력·부상자·포로, 인벤토리를 제자리에서 변경(아이템, 병력, 동료는 Native 모듈 이름). 세이브 전체를 읽으며 기록이 끝나는 곳에서 정확히 끝나야 합니다. 공개 세이브로 확인함, 게임에서는 아직 시험하지 않음
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= Documents\Mount&Blade Warband Savegames\<module>의 sg00.sav~sg08.sav. 골드, 경험치, 남은 포인트, 능력치, 무기 숙련도, 기술, 그리고 파티 내 영웅들의 같은 값 (동료 이름은 Native 모듈 기준). 모든 숫자는 그 자리에서 바뀝니다. 싱글플레이 세이브만. 먼저 게임을 닫으세요.
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module>의 sg00.sav~sg08.sav. 골드, 경험치, 미사용 포인트, 능력치, 무기 숙련도, 스킬, 파티 영웅의 같은 값, 파티의 병력·부상자·포로, 인벤토리(아이템과 병력은 Native 모듈 이름). 새 아이템은 보통 품질이며 보이는 빈 칸에 들어갑니다. 모든 숫자는 제자리에서 변경됩니다. 싱글플레이 세이브만. 먼저 게임을 닫으세요.
+
+Free inventory slots
+= 인벤토리 빈 칸
+
+Troops
+= 병력
+
+Wounded
+= 부상자
+
+Prisoners
+= 포로
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)

@@ -33175,11 +33175,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module> (Native para o jogo base)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= Tela do jogo: ouro, experiência, pontos não gastos, atributos, proficiências com armas e perícias do seu personagem e dos heróis do seu grupo, alterados no lugar (companheiros com os nomes do módulo Native). O save inteiro é lido e precisa terminar onde terminam seus registros. Verificado em saves públicos, ainda não testado no jogo
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Tela do jogo: ouro, experiência, pontos não gastos, atributos, proficiências com armas e habilidades do seu personagem e dos heróis do seu grupo, as tropas, feridos e prisioneiros do seu grupo e o seu inventário, alterados no lugar (itens, tropas e companheiros com os nomes do módulo Native). O save inteiro é lido e precisa terminar onde terminam seus registros. Verificado em saves públicos, ainda não testado no jogo
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= sg00.sav a sg08.sav de Documents\Mount&Blade Warband Savegames\<module>. Seu ouro, experiência, pontos não gastos, atributos, proficiências com armas e perícias, e o mesmo para os heróis do seu grupo (os companheiros têm os nomes do módulo Native). Cada número é alterado no lugar. Só saves de um jogador. Feche o jogo antes.
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= sg00.sav a sg08.sav em Documents\Mount&Blade Warband Savegames\<module>. Seu ouro, experiência, pontos não gastos, atributos, proficiências com armas e habilidades, o mesmo para os heróis do seu grupo, as tropas, feridos e prisioneiros do seu grupo e o seu inventário (itens e tropas com os nomes do módulo Native). Itens novos têm qualidade normal e vão para espaços livres visíveis. Cada número é alterado no lugar. Só saves de um jogador. Feche o jogo antes.
+
+Free inventory slots
+= Espaços livres no inventário
+
+Troops
+= Tropas
+
+Wounded
+= Feridos
+
+Prisoners
+= Prisioneiros
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)

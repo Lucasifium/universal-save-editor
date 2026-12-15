@@ -33255,11 +33255,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module>(基础游戏为 Native)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= 游戏界面:你的角色和队伍中英雄的金币、经验、未用点数、属性、武器熟练度和技能,原地修改(同伴按 Native 模组命名)。会读取整个存档,文件必须在记录结束处结束。已在公开存档上检查,尚未在游戏中试过
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= 游戏界面：你的角色和队伍中英雄的金币、经验、未分配点数、属性、武器熟练度和技能，队伍的士兵、伤员和俘虏，以及你的物品栏，原地修改（物品、士兵和同伴按 Native 模组命名）。会读取整个存档，且存档必须正好在记录结束处结束。已用公开存档检查，尚未在游戏中试过
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= 来自 Documents\Mount&Blade Warband Savegames\<module> 的 sg00.sav 至 sg08.sav。你的金币、经验、未用点数、属性、武器熟练度和技能,以及队伍中英雄的同样数值(同伴按 Native 模组命名)。每个数字都原地修改。仅限单人存档。请先关闭游戏。
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= Documents\Mount&Blade Warband Savegames\<module> 中的 sg00.sav 到 sg08.sav。你的金币、经验、未分配点数、属性、武器熟练度和技能，队伍中英雄的同样数值，队伍的士兵、伤员和俘虏，以及你的物品栏（物品和士兵按 Native 模组命名）。新物品为普通品质，放入可见的空格。每个数字都原地修改。仅限单人存档。请先关闭游戏。
+
+Free inventory slots
+= 物品栏空格
+
+Troops
+= 士兵
+
+Wounded
+= 伤员
+
+Prisoners
+= 俘虏
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)

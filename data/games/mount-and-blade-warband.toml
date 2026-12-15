@@ -3,10 +3,11 @@ tab = "Character"
 accent = [170, 120, 60]
 kind = "Mount & Blade: Warband save"
 markers = ["/Player/Gold", "/Player/Skills", "/Companions"]
-subtitle = '''sg00.sav to sg08.sav from Documents\Mount&Blade Warband Savegames\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.'''
+subtitle = '''sg00.sav to sg08.sav from Documents\Mount&Blade Warband Savegames\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.'''
 tiles = [
     ["Gold", "/Player/Gold"],
     ["Level", "/Player/Level"],
+    ["Free inventory slots", "/Free inventory slots"],
 ]
 
 [[sections]]
@@ -83,3 +84,26 @@ cols = [
     ["Intelligence", "/Intelligence"],
     ["Charisma", "/Charisma"],
 ]
+
+[[tables]]
+title = "Troops"
+path = "/Troops"
+name = ["/Name"]
+cols = [
+    ["Troops", "/Troops"],
+    ["Wounded", "/Wounded"],
+]
+
+[[tables]]
+title = "Prisoners"
+path = "/Prisoners"
+name = ["/Name"]
+cols = [
+    ["Troops", "/Troops"],
+    ["Wounded", "/Wounded"],
+]
+
+[[lists]]
+title = "Inventory"
+path = "/Inventory"
+shape = "map"
