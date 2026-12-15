@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Elden Ring: a Gestures tab in Progress ticks gestures as unlocked (base game and Shadow of the Erdtree, one click each; pre-order and unused gestures aren't offered, and gestures on the wheel stay unlocked), and a Memorised spells panel picks the spell in each memory slot from the sorceries and incantations the character carries (one slot per Memory Stone, plus two). Checked on seven characters in two public saves, not yet tried in the game
 - Cyberpunk 2077: the five skill levels (Solo, Shinobi, Engineer, Netrunner, Headhunter, 1 to 60) can be changed, with the game's float copy of each; the perk levels bought in each attribute's tree are shown. Patch 2.0 and later; checked on public 2.1 to 2.31 saves, not yet tried in the game
 - "Find my game's saves" also looks in the other folders these games are known to use (Barotrauma, Clicker Heroes, Hitman: Blood Money, Hyperdimension Neptunia Re;Birth1, LEGO Star Wars II, Need for Speed: Underground 2, Nioh 3, Pizza Tower, Road Redemption, Teardown, The Long Drive, Thymesia, Trials of Mana).
 - Updated bundled libraries (JSON, ZIP, Zstandard, SQLite, URL parsing) to their latest fixed releases, and refreshed the third-party notices to list every library in the Windows build with its licence text.

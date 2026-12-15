@@ -24,7 +24,7 @@
 
 use super::er_equip::{ARMOR, ASHES, TALISMANS, WEAPONS};
 use super::er_flags::{BASE_COOKBOOKS, BASE_GRACES, BASE_MAPS, BASE_POOLS, BOSSES, COLOSSEUMS, COOKBOOKS, GRACES, MAPS, SUMMONING_POOLS, WHETBLADES};
-use super::er_items::GOODS;
+use super::er_items::{GESTURES, GOODS};
 use super::sekiro_inv::EMPTY;
 use crate::tree::int_in;
 use serde_json::{Map, Value};
@@ -46,6 +46,17 @@ const WORN_LEN: usize = 0x58 + 0x74 + 0x58;
 const SPELLS_LEN: usize = 0x74;
 const EQUIP_ITEMS_LEN: usize = 0x8C;
 const GESTURES_LEN: usize = 0x18;
+/// Memorised spells: 14 slots of (spell id, -1), an empty one (-1, 0), then the active slot.
+const SPELL_SLOTS: usize = 14;
+/// Memory slots every character has; each Memory Stone adds one, up to eight of them.
+const BASE_MEMORY: usize = 2;
+const MAX_STONES: usize = 8;
+const MEMORY_STONE: u32 = 10_030;
+/// The gesture list after the storage boxes: one entry per gesture, in order, then this.
+const GESTURE_LIST: usize = 0x40;
+const GESTURE_PAD: u32 = 0xFFFF_FFFE;
+/// The DLC's gestures (by unlocked id).
+const DLC_GESTURES: [u32; 4] = [223, 225, 229, 231];
 /// After the ammunition: equipped items again, physick, a value and the face data.
 const EQUIPPED_LEN: usize = 0x9C;
 const AFTER_EQUIPPED: usize = 8 + 4 + 0x12F;
@@ -242,12 +253,22 @@ struct Table {
     spare: usize,
 }
 
-/// One grace or boss: its pointer in the view, the byte in the slot and the bit.
+/// One grace, boss or gesture: its pointer in the view, the byte in the slot and the bit.
 #[derive(Clone, Debug)]
 struct Flag {
     ptr: String,
     at: usize,
     bit: u8,
+    /// A gesture on the gesture wheel, which stays unlocked.
+    on_wheel: bool,
+}
+
+/// One memorised spell slot.
+#[derive(Clone, Debug)]
+struct Spell {
+    ptr: String,
+    at: usize,
+    orig: String,
 }
 
 #[derive(Clone, Debug)]
@@ -258,6 +279,10 @@ pub struct Inventory {
     table: Option<Table>,
     /// Leaves after the rows' (four per row).
     flags: Vec<Flag>,
+    /// Leaves after the flags'.
+    spells: Vec<Spell>,
+    /// Spells the character carries, by name, sorted, "(empty)" first.
+    known_spells: Arc<Vec<String>>,
 }
 
 /// Unused entries reserved for each kind at the end of each list (carried, key, storage),
@@ -285,6 +310,11 @@ struct Located {
     used_end: Option<usize>,
     /// Start of the event flags.
     flags_at: Option<usize>,
+    spells_at: usize,
+    /// The gesture wheel (six gestures, each stored one less than its id).
+    wheel_at: usize,
+    /// The gesture list, when the storage boxes and the sections after them were found.
+    gestures_at: Option<usize>,
 }
 
 /// Where the lists are, from the offset of Vigor; `None` unless the counts match.
@@ -325,6 +355,7 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
     let st_next = st_key + 4 + STORAGE_KEY_CAP * ENTRY;
     let mut used_end = None;
     let mut flags_at = None;
+    let mut gestures_at = None;
     if n_ammo < 0x1000 && st_next + 8 <= d.len() {
         let storage = used(d, st + 4, STORAGE_CAP);
         let storage_key = used(d, st_key + 4, STORAGE_KEY_CAP);
@@ -338,12 +369,55 @@ fn locate(d: &[u8], vigor: usize) -> Option<Located> {
             }
             if let Some((f, e)) = walk(d, st_next + 8) {
                 flags_at = Some(f);
+                gestures_at = Some(st_next + 8);
                 // Adding gear shifts the data after the storage boxes, so it needs them listed.
                 used_end = counted.then_some(e);
             }
         }
     }
-    Some(Located { lists, equipped, used_end, flags_at })
+    // Memorised spells count as equipped, so they can't be swapped away in the item lists.
+    for (id, _) in spell_slots(d, end).into_iter().flatten().flatten() {
+        equipped.insert(GOOD | id);
+    }
+    Some(Located { lists, equipped, used_end, flags_at, spells_at: end, wheel_at: equip_items + EQUIP_ITEMS_LEN, gestures_at })
+}
+
+fn is_spell(id: u32) -> bool {
+    (4000..8000).contains(&id) || (2_004_000..2_008_000).contains(&id)
+}
+
+/// The memorised spell slots (id and the second value, `None` when empty), or `None` if one
+/// doesn't look like a spell slot.
+fn spell_slots(d: &[u8], at: usize) -> Option<Vec<Option<(u32, u32)>>> {
+    (0..SPELL_SLOTS)
+        .map(|i| match (u32_at(d, at + i * 8), u32_at(d, at + i * 8 + 4)) {
+            (u32::MAX, 0) => Some(None),
+            (id, u32::MAX) if is_spell(id) => Some(Some((id, u32::MAX))),
+            _ => None,
+        })
+        .collect()
+}
+
+/// The gesture list as (offset of the entry, unlocked id, unlocked), or `None` unless every
+/// entry is a known gesture, in order, followed only by padding.
+fn gesture_list(d: &[u8], at: usize) -> Option<Vec<(usize, u32, bool)>> {
+    let mut out: Vec<(usize, u32, bool)> = vec![];
+    let mut padding = false;
+    for i in 0..GESTURE_LIST {
+        let o = at + i * 4;
+        let v = u32_at(d, o);
+        // 0 is padding too on some slots, except as the first entry (Bow, still locked).
+        if v == GESTURE_PAD || (v == 0 && i > 0) {
+            padding = true;
+            continue;
+        }
+        let id = v | 1;
+        if padding || !GESTURES.iter().any(|g| g.0 == id) || out.last().is_some_and(|l| l.1 >= id) {
+            return None;
+        }
+        out.push((o, id, v & 1 == 1));
+    }
+    (!out.is_empty()).then_some(out)
 }
 
 /// From the end of storage to the end of the last known section, checking the one marker
@@ -422,6 +496,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
             _ => None,
         },
         flags: vec![],
+        spells: vec![],
+        known_spells: Arc::new(vec![]),
     };
     let ga = table.map(|t| t.0).unwrap_or_default();
     let mut loc = loc;
@@ -517,12 +593,57 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
                 let ptr = format!("/{section}/{}", name.replace('~', "~0").replace('/', "~1"));
                 m.insert(name.to_string(), Value::Bool(b & (1 << bit) != 0));
                 editable.insert(ptr.clone(), leaf0 + inv.flags.len());
-                inv.flags.push(Flag { ptr, at: o, bit });
+                inv.flags.push(Flag { ptr, at: o, bit, on_wheel: false });
             }
             root.insert(section.into(), Value::Object(m));
         }
     }
+    let leaf0 = first_leaf + inv.rows.len() * 4;
+    if let Some(list) = loc.gestures_at.and_then(|at| gesture_list(d, at)) {
+        // The wheel holds each gesture as one less than its id; an empty place holds -2.
+        let wheel: BTreeSet<u32> = (0..6).map(|i| u32_at(d, loc.wheel_at + i * 4).wrapping_add(1)).collect();
+        let mut m = Map::new();
+        for (o, id, on) in list {
+            let Some(&(_, name, can)) = GESTURES.iter().find(|g| g.0 == id) else { continue };
+            if !can {
+                continue;
+            }
+            let ptr = format!("/Gestures/{}", name.replace('~', "~0").replace('/', "~1"));
+            m.insert(name.to_string(), Value::Bool(on));
+            editable.insert(ptr.clone(), leaf0 + inv.flags.len());
+            inv.flags.push(Flag { ptr, at: o, bit: 0, on_wheel: on && wheel.contains(&id) });
+        }
+        root.insert("Gestures".into(), Value::Object(m));
+    }
+    if let Some(slots) = spell_slots(d, loc.spells_at) {
+        let carried: Vec<u32> = inv.lists.iter().take(2).flat_map(|l| (0..l.cap).map(move |i| u32_at(d, l.start + i * ENTRY))).filter(|h| h >> 28 == 0xB).map(|h| h & 0x0FFF_FFFF).collect();
+        let stones = inv.lists.get(1).and_then(|l| (0..l.cap).find(|i| u32_at(d, l.start + i * ENTRY) == GOOD | MEMORY_STONE).map(|i| u32_at(d, l.start + i * ENTRY + 4) as usize)).unwrap_or(0);
+        let goods = names(Kind::Good);
+        let mut known: Vec<String> = carried.iter().filter(|&&id| is_spell(id)).map(|&id| goods.name(id, "Spell")).collect::<BTreeSet<_>>().into_iter().collect();
+        known.sort_by_key(|s| s.to_lowercase());
+        known.insert(0, EMPTY.into());
+        inv.known_spells = Arc::new(known);
+        // The slots the character has memory for, and any beyond that already hold a spell.
+        let last = slots.iter().rposition(Option::is_some).map_or(0, |i| i + 1);
+        let shown = (BASE_MEMORY + stones.min(MAX_STONES)).max(last);
+        let mut m = Map::new();
+        let leaf0 = leaf0 + inv.flags.len();
+        for (i, s) in slots.iter().enumerate().take(shown) {
+            let name = s.map_or(EMPTY.to_string(), |(id, _)| goods.name(id, "Spell"));
+            let key = format!("Slot {}", i + 1);
+            let ptr = format!("/Memorised spells/{key}");
+            m.insert(key, Value::from(name.clone()));
+            editable.insert(ptr.clone(), leaf0 + inv.spells.len());
+            inv.spells.push(Spell { ptr, at: loc.spells_at + i * 8, orig: name });
+        }
+        root.insert("Memorised spells".into(), Value::Object(m));
+    }
     Some(inv)
+}
+
+/// The Shadow of the Erdtree gestures, by name.
+pub fn dlc_gestures() -> impl Iterator<Item = &'static str> {
+    GESTURES.iter().filter(|g| DLC_GESTURES.contains(&g.0)).map(|g| g.1)
 }
 
 /// The Shadow of the Erdtree graces, by name (the rest are the base game's).
@@ -552,8 +673,18 @@ impl Inventory {
         self.flags.get(i)
     }
 
+    fn spell(&self, leaf: usize) -> Option<&Spell> {
+        let i = leaf.checked_sub(self.first_leaf + self.rows.len() * 4 + self.flags.len())?;
+        self.spells.get(i)
+    }
+
     pub fn owns(&self, leaf: usize) -> bool {
-        self.row(leaf).is_some() || self.flag(leaf).is_some()
+        self.row(leaf).is_some() || self.flag(leaf).is_some() || self.spell(leaf).is_some()
+    }
+
+    /// Spells in the other memory slots, as the view has them.
+    fn other_spells<'a>(&'a self, s: &Spell, view: &'a Value) -> BTreeSet<&'a str> {
+        self.spells.iter().filter(|o| o.ptr != s.ptr).filter_map(|o| view.pointer(&o.ptr).and_then(Value::as_str)).filter(|n| *n != EMPTY).collect()
     }
 
     fn get<'a>(row: &Row, view: &'a Value, f: usize) -> Option<&'a Value> {
@@ -565,8 +696,19 @@ impl Inventory {
     }
 
     pub fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        if self.flag(leaf).is_some() {
-            return v.as_bool().map(|_| ()).ok_or_else(|| "tick or untick it".to_string());
+        if let Some(f) = self.flag(leaf) {
+            let on = v.as_bool().ok_or_else(|| "tick or untick it".to_string())?;
+            if f.on_wheel && !on {
+                return Err("this gesture is on your gesture wheel \u{2014} take it off in the game first".into());
+            }
+            return Ok(());
+        }
+        if let Some(s) = self.spell(leaf) {
+            let name = v.as_str().ok_or("pick a spell from the list")?;
+            if name != s.orig && !self.known_spells.iter().any(|k| k == name) {
+                return Err(format!("you don't carry \u{201C}{name}\u{201D} \u{2014} only spells you have can be memorised"));
+            }
+            return Ok(());
         }
         let (row, f) = self.row(leaf).ok_or("unknown value")?;
         match f {
@@ -642,6 +784,14 @@ impl Inventory {
     }
 
     pub fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        if let Some(s) = self.spell(leaf) {
+            let taken = self.other_spells(s, view);
+            let mut all: Vec<String> = self.known_spells.iter().filter(|n| !taken.contains(n.as_str())).cloned().collect();
+            if s.orig != EMPTY && !all.contains(&s.orig) {
+                all.insert(1, s.orig.clone());
+            }
+            return Some(Arc::new(all));
+        }
         let (row, f) = self.row(leaf)?;
         match f {
             0 => {}
@@ -685,6 +835,20 @@ impl Inventory {
                 } else {
                     out[f.at] &= !(1 << f.bit);
                 }
+            }
+            if let Some(s) = self.spell(*leaf) {
+                let name = view.pointer(&s.ptr).and_then(Value::as_str).unwrap_or(EMPTY);
+                if name != EMPTY && self.other_spells(s, view).contains(name) {
+                    return Err(format!("\u{201C}{name}\u{201D} is already memorised \u{2014} pick another spell"));
+                }
+                let (id, second) = if name == EMPTY {
+                    (u32::MAX, 0)
+                } else {
+                    let id = Self::id_of(Kind::Good, name).filter(|&id| is_spell(id)).ok_or_else(|| format!("\u{201C}{name}\u{201D} isn't an Elden Ring spell"))?;
+                    (id, u32::MAX)
+                };
+                put(out, s.at, id);
+                put(out, s.at + 4, second);
             }
         }
         let touched: BTreeSet<usize> = changes.iter().filter_map(|(l, _)| l.checked_sub(self.first_leaf).map(|i| i / 4)).filter(|&r| r < self.rows.len()).collect();
@@ -893,6 +1057,12 @@ pub mod tests {
     /// Wears the item with this handle (first right-hand weapon slot).
     pub fn wear(d: &mut [u8], vigor: usize, handle: u32) {
         put(d, vigor + WORN_FROM_VIGOR + 4, handle);
+    }
+
+    /// Where the memorised spells, the gesture wheel and the gesture list start.
+    pub fn spells_wheel_gestures(d: &[u8], vigor: usize) -> (usize, usize, Option<usize>) {
+        let l = locate(d, vigor).unwrap();
+        (l.spells_at, l.wheel_at, l.gestures_at)
     }
 
     pub fn storage_at(d: &[u8], vigor: usize) -> Option<usize> {

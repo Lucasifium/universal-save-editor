@@ -39246,3 +39246,22 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Taşıdığınız materyalar ve AP değerleri; 16.777.215 ustalaşılmış demektir. Materya eklemek için boş bir yerde tür seçin (ustalaşılmış başlar; isterseniz AP'yi düşürün).
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Ezberlenen büyüler
+
+Gestures
+= Jestler
+
+Unlock base game gestures
+= Ana oyunun jestlerinin kilidini aç
+
+Unlock Shadow of the Erdtree gestures
+= Shadow of the Erdtree jestlerinin kilidini aç
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= İşaretli bir jestin kilidi açıktır, oyunda jest çarkına koyabilirsin. Çarkındaki jestler işaretli kalır; ön sipariş ve kullanılmayan jestler listelenmez.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Sahip olduğun her hafıza yuvası için taşıdığın bir büyüyü seç; her Hafıza Taşı bir yuva ekler. Bir büyü yalnızca bir yuvada olabilir ve ezberlenen büyü eşyalarında kalır.
+

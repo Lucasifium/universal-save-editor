@@ -773,6 +773,59 @@ mod tests {
     }
 
     #[test]
+    fn elden_ring_gestures_and_spells() {
+        use crate::fmt::er_inv::tests::{add, blank, mark_end, spells_wheel_gestures, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        let base = with_table(&mut d, &[]);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        blank(&mut d, base, 0);
+        add(&mut d, base, 0, 0, 4000, 1); // Glintstone Pebble
+        add(&mut d, base, 0, 1, 4070, 1); // Glintstone Arc
+        add(&mut d, base, 0, 2, 6000, 1); // Catch Flame
+        add(&mut d, base, 1, 0, 10030, 1); // one Memory Stone: three slots
+        mark_end(&mut d, base);
+        let (spells, wheel, gestures) = spells_wheel_gestures(&d, base);
+        let gestures = gestures.unwrap();
+        // Slot 1 holds Glintstone Pebble; the rest are empty, as the game writes them.
+        for i in 0..14 {
+            let (id, second) = if i == 0 { (4000, u32::MAX) } else { (u32::MAX, 0) };
+            put32(&mut d, spells + i * 8, id);
+            put32(&mut d, spells + i * 8 + 4, second);
+        }
+        // Bow and Wave unlocked, Polite Bow locked, an unused gesture, then padding; Wave on the wheel.
+        for (i, v) in [1u32, 2, 15, 220].into_iter().chain(std::iter::repeat(0xFFFF_FFFE).take(60)).enumerate() {
+            put32(&mut d, gestures + i * 4, v);
+        }
+        for i in 0..6 {
+            put32(&mut d, wheel + i * 4, if i == 0 { 14 } else { 0xFFFF_FFFE });
+        }
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d, "unchanged, it saves byte for byte");
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        assert_eq!(v(&doc, "/Gestures"), serde_json::json!({"Bow": true, "Polite Bow": false, "Wave": true}), "unused gestures aren't listed");
+        assert_eq!(v(&doc, "/Memorised spells"), serde_json::json!({"Slot 1": "[Sorcery] Glintstone Pebble", "Slot 2": "(empty)", "Slot 3": "(empty)"}));
+        assert!(doc.set("/Gestures/Wave", Value::Bool(false)).is_err(), "on the gesture wheel");
+        doc.set("/Gestures/Bow", Value::Bool(false)).unwrap();
+        doc.set("/Gestures/Polite Bow", Value::Bool(true)).unwrap();
+        assert!(doc.set("/Memorised spells/Slot 2", Value::from("[Sorcery] Comet")).is_err(), "not carried");
+        assert!(!doc.choices("/Memorised spells/Slot 2").unwrap().contains(&"[Sorcery] Glintstone Pebble".to_string()), "already memorised");
+        doc.set("/Memorised spells/Slot 2", Value::from("[Incantation] Catch Flame")).unwrap();
+        doc.set("/Memorised spells/Slot 1", Value::from("(empty)")).unwrap();
+        assert!(doc.set("/Items/Slot 3/Item", Value::from("(empty)")).is_err(), "a memorised spell stays in the items");
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view, "saving reads back exactly what's on screen");
+        assert_eq!([u32_at(&out, gestures), u32_at(&out, gestures + 4), u32_at(&out, gestures + 8)], [0, 3, 15]);
+        assert_eq!([u32_at(&out, spells), u32_at(&out, spells + 4)], [u32::MAX, 0]);
+        assert_eq!([u32_at(&out, spells + 8), u32_at(&out, spells + 12)], [6000, u32::MAX]);
+        let changed = (0..d.len()).filter(|&i| d[i] != out[i]).count();
+        assert_eq!(changed, 2 + 16, "only the gesture and spell bytes change");
+    }
+
+    #[test]
     fn elden_ring_weapons_and_armor() {
         use crate::fmt::er_equip::{ARMOR, TALISMANS, WEAPONS};
         use crate::fmt::er_inv::tests::{add_handle, blank, mark_end, wear, with_table};
@@ -1222,3 +1275,4 @@ mod tests {
         }
     }
 }
+

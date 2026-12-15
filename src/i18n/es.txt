@@ -39238,3 +39238,22 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Las materias que llevas y sus AP; 16.777.215 indica que está dominada. Elige un tipo en un hueco vacío para añadir una materia (empieza dominada; baja los AP si quieres).
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Hechizos memorizados
+
+Gestures
+= Gestos
+
+Unlock base game gestures
+= Desbloquear gestos del juego base
+
+Unlock Shadow of the Erdtree gestures
+= Desbloquear gestos de Shadow of the Erdtree
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Un gesto marcado está desbloqueado, así que puedes ponerlo en tu rueda de gestos en el juego. Los gestos de tu rueda siguen marcados; no se muestran los gestos de reserva ni los no usados.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Elige un hechizo que lleves para cada espacio de memoria que tengas; cada Piedra de memoria añade un espacio. Un hechizo solo puede estar en un espacio, y uno memorizado se queda en tus objetos.
+

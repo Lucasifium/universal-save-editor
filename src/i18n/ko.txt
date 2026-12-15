@@ -39248,3 +39248,22 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 보유한 마테리아와 AP입니다. 16,777,215는 마스터를 뜻합니다. 빈 칸에서 종류를 고르면 마테리아가 추가됩니다(마스터 상태로 시작하며, 원하면 AP를 낮추세요).
 
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= 기억한 마술·기도
+
+Gestures
+= 제스처
+
+Unlock base game gestures
+= 본편 제스처 해금
+
+Unlock Shadow of the Erdtree gestures
+= Shadow of the Erdtree 제스처 해금
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= 체크한 제스처는 해금되어 게임에서 제스처 휠에 놓을 수 있습니다. 휠에 있는 제스처는 체크된 채로 유지되며, 예약 특전 및 미사용 제스처는 표시되지 않습니다.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= 가진 기억 슬롯마다 소지한 마술·기도를 고르세요. 기억의 돌 하나마다 슬롯이 하나 늘어납니다. 같은 마술·기도는 한 슬롯에만 넣을 수 있고, 기억한 것은 아이템에 그대로 남습니다.
+
