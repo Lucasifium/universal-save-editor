@@ -27682,8 +27682,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Tela do jogo: ouro e a saúde, ataque, defesa, poder, velocidade e pontos de habilidade de cada oficial; a cifra de fluxo e o checksum de palavras são regravados. Verificado em um save público, ainda não testado no jogo
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Tela do jogo: ouro e o tamanho da pilha de cada item empilhado que cada companheiro carrega (poções, flechas, pergaminhos), a partir do armazenamento de entidades compactado do save, o resumo do grupo (origem, classe, nível, experiência) e as flags da história por área e companheiro, mantidas em sincronia com a lista de flags da própria história, e adição de cópias de itens das bolsas do grupo à bolsa de um personagem; o pacote é compactado de novo com seu checksum ao salvar. Verificado em cerca de cem saves públicos, ainda não testado no jogo
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Tela do jogo: valores de atributo e pontos de vida de cada personagem (nível e experiência exibidos), ouro e o tamanho da pilha de cada item empilhado que cada companheiro carrega (poções, flechas, pergaminhos), a partir do armazenamento de entidades compactado do save, o resumo do grupo (origem, classe, nível, experiência) e as flags da história por área e companheiro, mantidas em sincronia com a lista de flags da própria história, e adição de cópias de itens das bolsas do grupo à bolsa de um personagem; o pacote é compactado de novo com seu checksum ao salvar. Verificado em cerca de cem saves públicos, ainda não testado no jogo
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Tela do jogo: ouro carregado, nível, saúde, magicka e fadiga, os oito atributos, todas as 35 habilidades, resistências, reputações e o ouro no banco de cada região, a partir de SaveData.txt. Verificado em um save público, ainda não testado no jogo
@@ -27700,8 +27700,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Tela do jogo: ouro, Bei, chef flames, pontos de pesquisa e de confiança, e o estoque de cada ingrediente de sushi. A criptografia XOR do save é removida e recolocada ao salvar. Verificado em saves públicos, ainda não testado no jogo
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos; também é possível alterar profissões, receitas conhecidas, pacotes do Centro Comunitário e marcas de correio (verificado em saves públicos da 1.5; ainda não testado no jogo) O resumo do menu de carregamento (SaveGameInfo) é mantido em sincronia com o save.
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= Tela do jogo: ouro, Qi Gems, Golden Walnuts, saúde, energia, habilidades e detalhes da fazenda, com um botão Materiais de criação no máximo que enche até 999 a madeira, a pedra, a fibra, a argila, os minérios, as barras e os drops de monstros na mochila, sem mexer em itens de missão, minerais e artefatos; também é possível alterar profissões, receitas conhecidas, pacotes do Centro Comunitário e marcas de correio (verificado em saves públicos da 1.5; ainda não testado no jogo) O resumo do menu de carregamento (SaveGameInfo) é mantido em sincronia com o save. As coleções de peixes, minerais e artefatos também podem ser editadas.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Tela do jogo: ouro, experiência, pontuações de atributos, pontos de vida, alinhamento, habilidades e tamanhos de pilha de itens do jogador (o .sav do módulo, com player.bic mantido em sincronia) ou de um personagem do cofre (.bic). Ainda não testado no jogo
@@ -36774,6 +36774,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= Coleções
+
+Minerals found
+= Minerais encontrados
+
+Artifacts found
+= Artefatos encontrados
+
+{0}: {1} of {2}
+= {0}: {1} de {2}
+
+Mark every collection complete
+= Completar todas as coleções
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Adiciona cada peixe, mineral e artefato que o personagem ainda não pescou ou encontrou, contado uma vez. As entradas que já estão no save mantêm quantidade e tamanho.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Uma nova entrada conta como pescada ou encontrada uma vez, com o menor tamanho. Peixes e artefatos também mostram o melhor tamanho na página de coleção do jogo. Doações ao museu, itens enviados e conquistas não são editados aqui.
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Uma receita retirada da lista é esquecida; uma adicionada aparece no jogo como conhecida, mas nunca feita. Receitas que o jogo ensina depois, por amizade ou eventos, também podem ser adicionadas aqui.
 
@@ -39263,3 +39284,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Chaves e itens de missão (só exibidos)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Os valores que a ficha do personagem mostra. Uma mudança move o valor comprado na criação do personagem na mesma quantidade (lá de 8 a 20), então o que raça, subidas de nível e itens somam continua por cima. Companheiros ainda não recrutados mostram os seus apenas para leitura. Faça um backup: isso ainda não foi testado no jogo.
+
+A level-up is waiting in the game.
+= Há uma subida de nível esperando no jogo.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Os pontos de vida podem ir de 1 ao máximo, que depende de classe, nível e Constituição. Nível e experiência são apenas exibidos: suba de nível no jogo.

@@ -27700,8 +27700,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Экран игры: золото, а также здоровье, атака, защита, сила, скорость и очки навыков каждого офицера; потоковый шифр и контрольная сумма слов переписываются. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Экран игры: золото и размер стопки каждого складываемого предмета у каждого спутника (зелья, стрелы, свитки) из упакованного хранилища сущностей сохранения, сводка отряда (происхождение, класс, уровень, опыт) и сюжетные флаги по областям и спутникам, синхронизированные с собственным списком флагов истории, а также добавление копий предметов из сумок отряда в сумку персонажа; пакет при сохранении упаковывается снова с контрольной суммой. Проверено примерно на сотне публичных сохранений, в игре ещё не пробовалось
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Экран игры: значения характеристик и очки здоровья каждого персонажа (уровень и опыт показаны), золото и размер стопки каждого складываемого предмета у каждого спутника (зелья, стрелы, свитки) из упакованного хранилища сущностей сохранения, сводка отряда (происхождение, класс, уровень, опыт) и сюжетные флаги по областям и спутникам, синхронизированные с собственным списком флагов истории, а также добавление копий предметов из сумок отряда в сумку персонажа; пакет при сохранении упаковывается снова с контрольной суммой. Проверено примерно на сотне публичных сохранений, в игре ещё не пробовалось
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Экран игры: носимое золото, уровень, здоровье, магика и усталость, восемь атрибутов, все 35 навыков, сопротивления, репутации и золото в банке каждого региона из SaveData.txt. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -27718,8 +27718,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Экран игры: золото, Bei, огоньки шефа, очки исследований и доверия, а также запас каждого ингредиента для суши. Шифрование XOR сохранения снимается и возвращается при сохранении. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= Экран игры: золото, Qi Gems, Golden Walnuts, здоровье, энергия, навыки и сведения о ферме, с кнопкой «Максимум материалов для крафта», которая доводит до 999 древесину, камень, волокно, глину, руды, слитки и добычу с монстров в рюкзаке, не затрагивая квестовые предметы, минералы и артефакты; также можно менять профессии, известные рецепты, пакеты Общинного центра и почтовые флаги (проверено на публичных сохранениях 1.5; в игре ещё не пробовалось) Сводка в меню загрузки (SaveGameInfo) обновляется вместе с сохранением.
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= Экран игры: золото, Qi Gems, Golden Walnuts, здоровье, энергия, навыки и сведения о ферме, с кнопкой «Максимум материалов для крафта», которая доводит до 999 древесину, камень, волокно, глину, руды, слитки и добычу с монстров в рюкзаке, не затрагивая квестовые предметы, минералы и артефакты; также можно менять профессии, известные рецепты, пакеты Общинного центра и почтовые флаги (проверено на публичных сохранениях 1.5; в игре ещё не пробовалось) Сводка в меню загрузки (SaveGameInfo) обновляется вместе с сохранением. Коллекции рыб, минералов и артефактов тоже можно редактировать.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Экран игры: золото, опыт, значения способностей, очки здоровья, мировоззрение, навыки и размеры стопок предметов игрока (.sav модуля с синхронизацией player.bic) или персонажа из хранилища (.bic). В игре ещё не пробовалось
@@ -36803,6 +36803,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= Коллекции
+
+Minerals found
+= Найденные минералы
+
+Artifacts found
+= Найденные артефакты
+
+{0}: {1} of {2}
+= {0}: {1} из {2}
+
+Mark every collection complete
+= Завершить все коллекции
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Добавляет каждую рыбу, минерал и артефакт, которые персонаж ещё не поймал или не нашёл, по одному разу. Записи, уже имеющиеся в сохранении, сохраняют количество и размер.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Новая запись считается пойманной или найденной один раз, с наименьшим размером. Рыбы и артефакты также показывают лучший размер на странице коллекции в игре. Пожертвования в музей, отправленные предметы и достижения здесь не редактируются.
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Рецепт, убранный из списка, забывается; добавленный рецепт отображается в игре как известный, но ни разу не приготовленный. Рецепты, которым игра обучает позже за дружбу или события, тоже можно добавить здесь.
 
@@ -39292,3 +39313,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Ключи и квестовые предметы (только просмотр)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Значения, которые показывает лист персонажа. Изменение сдвигает значение, купленное при создании персонажа, на ту же величину (там от 8 до 20), поэтому прибавки от расы, повышений уровня и предметов остаются сверху. У ещё не нанятых спутников значения только для чтения. Сделайте резервную копию: в игре это ещё не проверялось.
+
+A level-up is waiting in the game.
+= В игре ждёт повышение уровня.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Очки здоровья можно задать от 1 до максимума, который зависит от класса, уровня и Телосложения. Уровень и опыт только показываются: повышайте уровень в игре.

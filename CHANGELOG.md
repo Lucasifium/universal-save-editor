@@ -6,6 +6,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 - Browser version: opening many kinds of save (Unreal Engine, Witcher 3, Trails, Half-Life, Xenoblade 3, Resident Evil Engine and more) stopped the editor in the tab; they open now. The browser program is rebuilt from the current code, so it has every game added since the last rebuild
 - Fallout 4: the perk list no longer comes out in a different order each time the save is opened
+- Baldur's Gate 3: ability scores and hit points of each character can be edited; level and experience are shown
+- Stardew Valley: a Collections tab adds or removes fish caught, minerals found and artifacts found by name (new entries count once), with a button that completes all three; checked on public saves from 1.4 to 1.6, not yet tried in the game
 - Dark Souls: an attribute that would take the soul level below 1 (or above its top) is refused when set instead of when saving
 - Fallout 3 / New Vegas: bottle caps at the maximum no longer make the item list disappear
 - Kingdom Come: Deliverance and NieR:Automata: the level shown follows the skill or experience you set

@@ -27700,8 +27700,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Oyun ekranı: altın ve her subayın sağlığı, saldırısı, savunması, gücü, hızı ve yetenek puanları; akış şifresi ve sözcük sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Oyun ekranı: altın ve her yoldaşın taşıdığı yığınlanabilir her eşyanın yığın boyutu (iksirler, oklar, parşömenler), kaydın paketli varlık deposundan, parti özeti (köken, sınıf, seviye, deneyim) ve alan ve yoldaş başına hikâye bayrakları, hikâyenin kendi bayrak listesiyle uyumlu tutulur, ve partinin çantalarından bir karakterin çantasına eşya kopyaları ekleme; paket kaydederken sağlama toplamıyla yeniden paketlenir. Yaklaşık yüz herkese açık kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Oyun ekranı: her karakterin yetenek puanları ve can puanı (seviye ve deneyim gösterilir), altın ve her yoldaşın taşıdığı yığınlanabilir her eşyanın yığın boyutu (iksirler, oklar, parşömenler), kaydın paketli varlık deposundan, parti özeti (köken, sınıf, seviye, deneyim) ve alan ve yoldaş başına hikâye bayrakları, hikâyenin kendi bayrak listesiyle uyumlu tutulur, ve partinin çantalarından bir karakterin çantasına eşya kopyaları ekleme; paket kaydederken sağlama toplamıyla yeniden paketlenir. Yaklaşık yüz herkese açık kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Oyun ekranı (SaveData.txt'den): taşınan altın, seviye, sağlık, magicka ve yorgunluk, sekiz nitelik, tüm 35 yetenek, dirençler, itibarlar ve her bölgenin bankasındaki altın. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
@@ -27718,8 +27718,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Oyun ekranı: altın, Bei, şef alevleri, araştırma ve güven puanları ile her suşi malzemesinin stoku. Kaydın XOR şifrelemesi kaldırılır ve kaydederken geri konur. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= Oyun ekranı: altın, Qi Gem'ler, Golden Walnut'lar, sağlık, enerji, yetenekler ve çiftlik ayrıntıları; sırt çantasındaki odun, taş, lif, kil, cevherler, külçeler ve canavar ganimetini 999'a dolduran, görev eşyalarına, minerallere ve artefaktlara dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle; meslekler, bilinen tarifler, Topluluk Merkezi paketleri ve posta bayrakları da değiştirilebilir (herkese açık 1.5 kayıtlarında denetlendi; oyunda henüz denenmedi) Yükleme menüsündeki özet dosyası (SaveGameInfo) kayıtla birlikte güncel tutulur.
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= Oyun ekranı: altın, Qi Gem'ler, Golden Walnut'lar, sağlık, enerji, yetenekler ve çiftlik ayrıntıları; sırt çantasındaki odun, taş, lif, kil, cevherler, külçeler ve canavar ganimetini 999'a dolduran, görev eşyalarına, minerallere ve artefaktlara dokunmayan bir Üretim malzemelerini en üste çıkar düğmesiyle; meslekler, bilinen tarifler, Topluluk Merkezi paketleri ve posta bayrakları da değiştirilebilir (herkese açık 1.5 kayıtlarında denetlendi; oyunda henüz denenmedi) Yükleme menüsündeki özet dosyası (SaveGameInfo) kayıtla birlikte güncel tutulur. Balık, mineral ve eser koleksiyonları da düzenlenebilir.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Oyun ekranı: oyuncunun (modül .sav'ı, player.bic uyumlu tutulur) veya bir kasa karakterinin (.bic) altını, deneyimi, yetenek skorları, can puanları, hizalaması, yetenekleri ve eşya yığın boyutları. Oyunda henüz denenmedi
@@ -36803,6 +36803,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= Koleksiyonlar
+
+Minerals found
+= Bulunan mineraller
+
+Artifacts found
+= Bulunan eserler
+
+{0}: {1} of {2}
+= {0}: {1} / {2}
+
+Mark every collection complete
+= Tüm koleksiyonları tamamla
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Karakterin henüz yakalamadığı veya bulmadığı her balığı, mineral ve eseri birer kez sayılacak şekilde ekler. Kayıtta zaten bulunan girdiler sayılarını ve boyutlarını korur.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Yeni bir girdi bir kez yakalanmış veya bulunmuş sayılır ve en küçük boyutu alır. Balıklar ve eserler oyunun koleksiyon sayfasında en iyi boyutu da gösterir. Müze bağışları, gönderilen eşyalar ve başarımlar burada düzenlenmez.
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Listeden çıkarılan tarif unutulur; eklenen tarif oyunda bilinen ama hiç yapılmamış olarak görünür. Oyunun sonradan dostluk veya olaylarla öğrettiği tarifler de buraya eklenebilir.
 
@@ -39292,3 +39313,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = Anahtarlar ve görev eşyaları (yalnızca gösterilir)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Karakter sayfasında görünen değerler. Bir değişiklik, karakter oluşturmada satın alınan değeri de aynı miktarda kaydırır (orada 8 ile 20 arası); böylece ırkın, seviye atlamaların ve eşyaların eklediği üstte kalır. Henüz katılmamış yoldaşların değerleri yalnızca gösterilir. Yedek alın: bu henüz oyunda denenmedi.
+
+A level-up is waiting in the game.
+= Oyunda bekleyen bir seviye atlama var.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Can puanı 1 ile sınıf, seviye ve Dayanıklılıktan gelen en yüksek değer arasında ayarlanabilir. Seviye ve deneyim yalnızca gösterilir: seviyeyi oyunda atlayın.

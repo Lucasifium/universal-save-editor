@@ -16,6 +16,17 @@ pub(super) enum Kind {
     Text,
     /// `<item><key><string>name</string></key><value><int>0</int></value></item>`
     Recipe,
+    /// `<item><key><string>or <int>id</key><value>one (or a pair of) int(s)</value></item>`
+    Entry(Val),
+}
+
+/// What a new `Kind::Entry` carries as its value.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub(super) enum Val {
+    /// `<int>1</int>`: seen once.
+    One,
+    /// `<ArrayOfInt><int>1</int><int>1</int></ArrayOfInt>`: caught or found once, with a size.
+    Pair,
 }
 
 /// One list: where it lives, what its entries look like and the entries worth offering.
@@ -25,6 +36,8 @@ pub(super) struct Spec {
     /// Element names from the root.
     pub path: &'static [&'static str],
     pub kind: Kind,
+    /// Ids are written with the `(O)` prefix of newer saves where the file's keys are text.
+    pub qualified: bool,
 }
 
 /// A list element in the file and the entries it holds.
@@ -37,6 +50,8 @@ pub(super) struct Container {
     /// Where new entries go: after the last one, or at the start of the content.
     pub insert_at: usize,
     pub kind: Kind,
+    /// Tag of the key of an `Entry` or `Recipe` (`string` or `int`).
+    pub key_tag: &'static str,
     pub indent: String,
     pub unit: String,
     pub nl: &'static str,
@@ -50,11 +65,19 @@ impl Container {
         match self.kind {
             Kind::Int => format!("<int>{key}</int>"),
             Kind::Text => format!("<string>{}</string>", esc(key)),
-            Kind::Recipe => format!(
-                "<item>{nl}{depth}{u}<key>{nl}{depth}{u}{u}<string>{}</string>{nl}{depth}{u}</key>{nl}{depth}{u}<value>{nl}{depth}{u}{u}<int>0</int>{nl}{depth}{u}</value>{nl}{depth}</item>",
-                esc(key)
-            ),
+            Kind::Recipe => self.item(key, depth, "<int>0</int>".to_string()),
+            Kind::Entry(Val::One) => self.item(key, depth, "<int>1</int>".to_string()),
+            Kind::Entry(Val::Pair) => {
+                let (d3, d4) = (format!("{depth}{u}{u}"), format!("{depth}{u}{u}{u}"));
+                self.item(key, depth, format!("<ArrayOfInt>{nl}{d4}<int>1</int>{nl}{d4}<int>1</int>{nl}{d3}</ArrayOfInt>"))
+            }
         }
+    }
+
+    /// An `<item>` with a key and the given value element.
+    fn item(&self, key: &str, depth: &str, value: String) -> String {
+        let (nl, u, kt) = (self.nl, self.unit.as_str(), self.key_tag);
+        format!("<item>{nl}{depth}{u}<key>{nl}{depth}{u}{u}<{kt}>{}</{kt}>{nl}{depth}{u}</key>{nl}{depth}{u}<value>{nl}{depth}{u}{u}{value}{nl}{depth}{u}</value>{nl}{depth}</item>", super::escape(key, None))
     }
 
     /// The text to put in place of the element for each entry added, and the span to cut out for each removed.
@@ -109,6 +132,7 @@ fn key_of(kind: Kind, e: &Elem) -> Option<String> {
         Kind::Int if e.name == "int" => text_of(e),
         Kind::Text if e.name == "string" => text_of(e),
         Kind::Recipe if e.name == "item" => e.children.iter().find(|c| c.name == "key")?.children.iter().find(|c| c.name == "string").and_then(text_of),
+        Kind::Entry(_) if e.name == "item" => e.children.iter().find(|c| c.name == "key")?.children.iter().find(|c| c.name == "string" || c.name == "int").and_then(text_of),
         _ => None,
     }
 }
@@ -123,10 +147,13 @@ fn line_indent(raw: &[u8], at: usize) -> Option<String> {
 }
 
 const SPECS: &[Spec] = &[
-    Spec { view: "professions", path: &["player", "professions"], kind: Kind::Int },
-    Spec { view: "cooking", path: &["player", "cookingRecipes"], kind: Kind::Recipe },
-    Spec { view: "crafting", path: &["player", "craftingRecipes"], kind: Kind::Recipe },
-    Spec { view: "mail", path: &["player", "mailReceived"], kind: Kind::Text },
+    Spec { view: "professions", path: &["player", "professions"], kind: Kind::Int, qualified: false },
+    Spec { view: "cooking", path: &["player", "cookingRecipes"], kind: Kind::Recipe, qualified: false },
+    Spec { view: "crafting", path: &["player", "craftingRecipes"], kind: Kind::Recipe, qualified: false },
+    Spec { view: "mail", path: &["player", "mailReceived"], kind: Kind::Text, qualified: false },
+    Spec { view: "fish", path: &["player", "fishCaught"], kind: Kind::Entry(Val::Pair), qualified: true },
+    Spec { view: "minerals", path: &["player", "mineralsFound"], kind: Kind::Entry(Val::One), qualified: false },
+    Spec { view: "artifacts", path: &["player", "archaeologyFound"], kind: Kind::Entry(Val::Pair), qualified: false },
 ];
 
 /// Adds the `Unlocks` lists of a Stardew Valley save. `offered` gives, per list name, the entries
@@ -151,8 +178,17 @@ pub(super) fn add(b: &mut Builder, root: &Elem, raw: &[u8], offered: &dyn Fn(&st
         let pretty = line_indent(raw, e.tag_start);
         let ci = containers.len();
         let insert_at = e.children.last().map_or(e.content_start, |c| c.tag_end);
+        // Newer saves (1.6) key these lists by text, older ones by number; follow what the list already uses.
+        let key_tag = match e.children.iter().find_map(|i| i.children.iter().find(|c| c.name == "key")).and_then(|k| k.children.first()) {
+            Some(k) if k.name == "int" => "int",
+            Some(_) => "string",
+            None if find(root, &["gameVersion"]).and_then(text_of).is_some_and(|v| v.starts_with("1.6")) => "string",
+            None if matches!(spec.kind, Kind::Recipe) => "string",
+            None => "int",
+        };
         let mut c = Container {
             name: e.name.clone(),
+            key_tag,
             self_closing: e.self_closing,
             tag: (e.tag_start, e.tag_end),
             insert_at,
@@ -172,6 +208,7 @@ pub(super) fn add(b: &mut Builder, root: &Elem, raw: &[u8], offered: &dyn Fn(&st
             }
         }
         for k in offered(spec.view) {
+            let k = if spec.qualified && key_tag == "string" { format!("(O){k}") } else { k };
             if !keys.iter().any(|(n, _)| *n == k) {
                 keys.push((k, vec![]));
             }
@@ -278,14 +315,54 @@ mod tests {
         set(&mut doc, "/Unlocks/professions/0", true);
         set(&mut doc, "/Unlocks/cooking/Pizza", true);
         set(&mut doc, "/Unlocks/mail/ccVault", true);
+        for list in ["fish", "minerals", "artifacts"] {
+            if let Some(Value::Object(m)) = doc.view.pointer(&format!("/Unlocks/{list}")).cloned() {
+                for (k, v) in m {
+                    if v == Value::Bool(false) {
+                        set(&mut doc, &format!("/Unlocks/{list}/{k}"), true);
+                    }
+                }
+            }
+        }
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         let again = parse(&out).unwrap();
+        assert!(doc.agrees_with(&again));
         assert_eq!(again.view.pointer("/Unlocks/professions/0"), Some(&Value::Bool(true)));
         assert_eq!(again.view.pointer("/Unlocks/cooking/Pizza"), Some(&Value::Bool(true)));
         assert_eq!(again.view.pointer("/Unlocks/mail/ccVault"), Some(&Value::Bool(true)));
         assert_eq!(again.to_bytes().unwrap(), out.as_bytes());
         // Only the three insertions differ.
-        assert!(out.len() > text.len() && out.len() < text.len() + 600);
+        assert!(out.len() > text.len() && out.len() < text.len() + 60_000);
+    }
+
+    #[test]
+    fn collections_new_style_and_old_style_keys() {
+        // 1.6: text keys, fish qualified with (O), values on their own lines.
+        let new = "<SaveGame>\n  <gameVersion>1.6.8</gameVersion>\n  <player>\n    <fishCaught>\n      <item>\n        <key>\n          <string>(O)131</string>\n        </key>\n        <value>\n          <ArrayOfInt>\n            <int>2</int>\n            <int>9</int>\n          </ArrayOfInt>\n        </value>\n      </item>\n    </fishCaught>\n    <mineralsFound />\n    <archaeologyFound />\n    <farmName>F</farmName>\n  </player>\n</SaveGame>\n";
+        let mut doc = parse(new).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), new.as_bytes());
+        assert_eq!(doc.view.pointer("/Unlocks/fish/(O)131"), Some(&Value::Bool(true)));
+        assert_eq!(doc.view.pointer("/Unlocks/fish/(O)128"), Some(&Value::Bool(false)));
+        assert_eq!(doc.view.pointer("/Unlocks/minerals/80"), Some(&Value::Bool(false)));
+        set(&mut doc, "/Unlocks/fish/(O)128", true);
+        set(&mut doc, "/Unlocks/minerals/80", true);
+        set(&mut doc, "/Unlocks/artifacts/102", true);
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("<string>(O)128</string>") && out.contains("<string>80</string>") && out.contains("<string>102</string>"), "{out}");
+        let again = parse(&out).unwrap();
+        for p in ["fish/(O)131", "fish/(O)128", "minerals/80", "artifacts/102"] {
+            assert_eq!(again.view.pointer(&format!("/Unlocks/{p}")), Some(&Value::Bool(true)), "{p}");
+        }
+        assert_eq!(again.to_bytes().unwrap(), out.as_bytes());
+        assert!(doc.reshaped() && doc.agrees_with(&again));
+        // Older compact save: number keys, plain ids.
+        let old = "<SaveGame><player><fishCaught /><mineralsFound><item><key><int>86</int></key><value><int>3</int></value></item></mineralsFound><farmName>F</farmName></player></SaveGame>";
+        let mut doc = parse(old).unwrap();
+        assert_eq!(doc.view.pointer("/Unlocks/minerals/86"), Some(&Value::Bool(true)));
+        set(&mut doc, "/Unlocks/fish/128", true);
+        set(&mut doc, "/Unlocks/minerals/86", false);
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(out, "<SaveGame><player><fishCaught><item><key><int>128</int></key><value><ArrayOfInt><int>1</int><int>1</int></ArrayOfInt></value></item></fishCaught><mineralsFound></mineralsFound><farmName>F</farmName></player></SaveGame>");
     }
 
     /// The save is checked by reading the file back; list changes must pass that check.

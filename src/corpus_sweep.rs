@@ -524,7 +524,6 @@ fn field_checks(baseline: Option<&[u8]>, d: &Decoded, opts: &Options, p: &str, i
     }
 }
 
-/// All checks on one file.
 /// The named values of an opened save, as text (for comparing two opens).
 fn view_text(c: &Content) -> Option<String> {
     match c {
@@ -534,6 +533,7 @@ fn view_text(c: &Content) -> Option<String> {
     }
 }
 
+/// All checks on one file.
 fn check_file(folder: &str, path: &Path, raw: &[u8], max_fields: usize, secs: u64, out: &mut Vec<Finding>) -> Opened {
     let file = path.to_string_lossy().to_string();
     let opts = Options::for_path(path);

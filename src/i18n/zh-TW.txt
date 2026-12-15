@@ -27758,8 +27758,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣以及每位武將的生命、攻擊、防禦、力量、速度和技能點；流密碼和字總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= 遊戲畫面：金幣，以及每位同伴所攜帶的每個堆疊物品（藥水、箭矢、卷軸）的堆疊數量（取自存檔中打包的實體儲存）、隊伍概覽（出身、職業、等級、經驗）以及按區域和同伴劃分的劇情標誌（與劇情自身的標誌清單保持同步），還可將隊伍背包中物品的副本新增到某個角色的背包；儲存時會連同總和檢查碼重新打包。已在約一百個公開存檔上檢查，尚未在遊戲中測試
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= 遊戲畫面：每個角色的屬性值和生命值（顯示等級和經驗值）、金幣，以及每位同伴所攜帶的每個堆疊物品（藥水、箭矢、卷軸）的堆疊數量（取自存檔中打包的實體儲存）、隊伍概覽（出身、職業、等級、經驗）以及按區域和同伴劃分的劇情標誌（與劇情自身的標誌清單保持同步），還可將隊伍背包中物品的副本新增到某個角色的背包；儲存時會連同總和檢查碼重新打包。已在約一百個公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = 遊戲畫面：來自 SaveData.txt 的攜帶金幣、等級、生命、魔法值和疲勞、八項屬性、全部 35 項技能、抗性、聲望以及各地區銀行中的金幣。已在公開存檔上檢查，尚未在遊戲中測試
@@ -27776,8 +27776,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = 遊戲畫面：金幣、Bei、廚師火焰、研究點數和信任點數，以及每種壽司食材的庫存。存檔的 XOR 加密會被去除，並在儲存時重新加上。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= 遊戲畫面：金幣、Qi Gems、Golden Walnuts、生命值、體力、技能和農場詳情，並帶有「製作材料拉滿」按鈕，可將背包中的木材、石頭、纖維、黏土、礦石、金屬錠和怪物戰利品補滿至 999，任務物品、礦物和古物不受影響；還可以修改職業、已學會的食譜、社區中心包裹和郵件標記（已在公開的 1.5 版存檔上檢查；尚未在遊戲中測試） 載入選單的摘要檔案（SaveGameInfo）會與存檔保持同步。
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= 遊戲畫面：金幣、Qi Gems、Golden Walnuts、生命值、體力、技能和農場詳情，並帶有「製作材料拉滿」按鈕，可將背包中的木材、石頭、纖維、黏土、礦石、金屬錠和怪物戰利品補滿至 999，任務物品、礦物和古物不受影響；還可以修改職業、已學會的食譜、社區中心包裹和郵件標記（已在公開的 1.5 版存檔上檢查；尚未在遊戲中測試） 載入選單的摘要檔案（SaveGameInfo）會與存檔保持同步。 魚、礦物和文物收藏也可以編輯。
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = 遊戲畫面：玩家（模組 .sav，player.bic 會同步更新）或 vault 角色（.bic）的金幣、經驗、屬性值、生命值、陣營、技能和物品堆疊數量。尚未在遊戲中測試
@@ -36855,6 +36855,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= 收藏
+
+Minerals found
+= 已發現的礦物
+
+Artifacts found
+= 已發現的文物
+
+{0}: {1} of {2}
+= {0}：{1} / {2}
+
+Mark every collection complete
+= 完成所有收藏
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= 新增角色尚未釣到或發現的每種魚、礦物和文物，各計一次。存檔中已有的項目保留其數量和大小。
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= 新項目按釣到或發現一次計算，大小為最小值。魚和文物也會在遊戲的收藏頁面顯示最佳大小。博物館捐贈、已出貨物品和成就不在此處編輯。
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = 從清單移除的食譜會被遺忘；新增的食譜在遊戲中顯示為已學會但從未製作。遊戲之後透過友誼或事件教授的食譜也可以在這裡新增。
 
@@ -39344,3 +39365,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = 鑰匙和任務物品（僅顯示）
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= 角色面板上顯示的屬性值。修改後，建立角色時購買的數值也會變動同樣的量（那裡為 8 到 20），因此種族、升級和物品帶來的加成仍疊加在上面。尚未招募的同伴只顯示其數值。請先備份：這還沒有在遊戲中試過。
+
+A level-up is waiting in the game.
+= 遊戲中有一次升級在等待。
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= 生命值可設為 1 到上限，上限由職業、等級和體質決定。等級和經驗值僅顯示：請在遊戲中升級。

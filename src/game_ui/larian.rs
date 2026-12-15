@@ -1,5 +1,5 @@
 //! Larian saves: Divinity: Original Sin 2 (the party, editable) and Baldur's Gate 3 (the
-//! save's party summary, gold and stack sizes of what each companion carries, and the story's
+//! save's party summary, ability scores, hit points, gold and stack sizes of what each companion carries, and the story's
 //! global flags with the risky ones marked). See `fmt/larian.rs` and `fmt/bg3_flags.rs`.
 
 use crate::i18n::{tr, trf};
@@ -254,6 +254,7 @@ fn bg3_carried(ui: &mut Ui, cx: &mut GameCtx, gold: Color32) {
     }
     let t = tabs(ui, "bg3_who", &people);
     let base = format!("/Characters/{}", esc(&people[t]));
+    bg3_sheet(ui, cx, &base, t);
     let piles = keys(cx, &format!("{base}/Gold"));
     let sum: i64 = piles.iter().filter_map(|k| cx.int(&format!("{base}/Gold/{}", esc(k)))).sum();
     panel(ui, "Gold", |ui| {
@@ -283,6 +284,33 @@ fn bg3_carried(ui: &mut Ui, cx: &mut GameCtx, gold: Color32) {
             ui.weak(
                 tr("Stack sizes of what this character carries, by the game's item name. Items can't be removed here; Add items adds new ones. A stack the game split just before saving shows as read-only."),
             );
+        });
+    }
+}
+
+/// One character's ability scores, hit points and level (see `fmt::larian::bg3_sheet`).
+fn bg3_sheet(ui: &mut Ui, cx: &mut GameCtx, base: &str, t: usize) {
+    use crate::fmt::larian::BG3_ABILITIES;
+    let at = |k: &str| format!("{base}/{k}");
+    let scores: Vec<(&str, String)> = BG3_ABILITIES.iter().map(|a| (*a, format!("{base}/Ability scores/{a}"))).collect();
+    if scores.iter().any(|(_, p)| cx.num(p).is_some()) {
+        panel(ui, "Ability scores", |ui| {
+            cx.open_attributes(ui, &scores);
+            ui.weak(tr("The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet."));
+        });
+    }
+    if ["Hit points", "Level", "Experience"].iter().any(|k| cx.get(&at(k)).is_some()) {
+        panel(ui, "Character", |ui| {
+            super::row_grid(ui, ("bg3_char", t), [14.0, 6.0], 120.0).show(ui, |ui| {
+                cx.grid_row(ui, "Hit points", &at("Hit points"), 100.0);
+                cx.grid_row(ui, "Max HP", &at("Max HP"), 100.0);
+                cx.grid_row(ui, "Level", &at("Level"), 80.0);
+                cx.grid_row(ui, "Experience", &at("Experience"), 120.0);
+            });
+            if cx.get(&at("Level-up waiting")) == Some(&Value::Bool(true)) {
+                ui.label(RichText::new(tr("A level-up is waiting in the game.")).strong());
+            }
+            ui.weak(tr("Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game."));
         });
     }
 }

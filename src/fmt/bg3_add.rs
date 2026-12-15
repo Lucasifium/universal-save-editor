@@ -219,7 +219,7 @@ impl<'a> Store<'a> {
         &self.b[at..at + self.comps[c].elem]
     }
 
-    fn named_row(&self, e: usize, name: &str) -> Option<(usize, &[u8])> {
+    pub(crate) fn named_row(&self, e: usize, name: &str) -> Option<(usize, &[u8])> {
         let c = self.comp(name)?;
         let p = self.has(e, name)?;
         Some((self.row_at(c, p), self.row(c, p)))
@@ -825,7 +825,7 @@ fn plain_item(l: &Lsf, i: usize) -> bool {
 }
 
 /// Character nodes with their entity GUIDs (`Characters` and its `Creators` are in step).
-fn characters(l: &Lsf) -> Vec<(usize, [u8; 16])> {
+pub(crate) fn characters(l: &Lsf) -> Vec<(usize, [u8; 16])> {
     let chars = l.at_path(&["Characters", "CharacterFactory", "Characters", "Character"]);
     let creators = l.at_path(&["Characters", "CharacterFactory", "Creators", "Creator"]);
     if chars.len() != creators.len() {

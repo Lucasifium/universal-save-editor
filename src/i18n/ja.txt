@@ -27791,8 +27791,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = ゲーム画面: ゴールドと各武将の体力、攻撃、防御、パワー、速度、スキルポイント。ストリーム暗号とワードチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= ゲーム画面: ゴールドと、各仲間が持っているすべてのスタック可能アイテム (ポーション、矢、巻物) のスタック数 (セーブのパックされたエンティティストアから取得)、パーティの概要 (出自、クラス、レベル、経験値)、エリアと仲間ごとのストーリーフラグ (ストーリー自身のフラグ一覧と連動して更新)、およびパーティのバッグからキャラクターのバッグへのアイテムのコピー追加。保存時にパッケージはチェックサムとともに再び圧縮されます。約 100 件の公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= ゲーム画面: 各キャラクターの能力値とヒットポイント（レベルと経験値は表示のみ）、ゴールドと、各仲間が持っているすべてのスタック可能アイテム (ポーション、矢、巻物) のスタック数 (セーブのパックされたエンティティストアから取得)、パーティの概要 (出自、クラス、レベル、経験値)、エリアと仲間ごとのストーリーフラグ (ストーリー自身のフラグ一覧と連動して更新)、およびパーティのバッグからキャラクターのバッグへのアイテムのコピー追加。保存時にパッケージはチェックサムとともに再び圧縮されます。約 100 件の公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = ゲーム画面: 所持ゴールド、レベル、体力、マジカ、疲労度、8 つの能力値、35 個すべてのスキル、耐性、評判、各地域の銀行にあるゴールド (SaveData.txt から)。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -27809,8 +27809,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = ゲーム画面: ゴールド、Bei、シェフの炎、研究ポイントと信頼ポイント、すべての寿司食材のストック。セーブの XOR 暗号化は取り除かれ、保存時に元に戻されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません) ロードメニューの概要ファイル（SaveGameInfo）もセーブに合わせて更新されます。
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= ゲーム画面: ゴールド、Qi Gems、Golden Walnuts、体力、エネルギー、スキル、農場の詳細。バックパック内の木材、石、繊維、粘土、鉱石、インゴット、モンスターのドロップ品を 999 まで増やす「クラフト素材を最大に」ボタン付きで、クエストアイテム、鉱物、遺物は変更しません。職業、習得済みレシピ、コミュニティセンターのバンドル、メールフラグも変更できます (公開された 1.5 のセーブで確認済み。ゲームではまだ試していません) ロードメニューの概要ファイル（SaveGameInfo）もセーブに合わせて更新されます。 魚、鉱物、遺物のコレクションも編集できます。
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = ゲーム画面: プレイヤー (モジュールの .sav。player.bic も連動して更新) または保管庫キャラクター (.bic) のゴールド、経験値、能力値、ヒットポイント、属性、スキル、アイテムのスタック数。ゲームではまだ試していません
@@ -36713,6 +36713,27 @@ The New Game+ cycle sets how strong enemies are the next time you load the game;
 
 # src/game_ui/stardew.rs
 
+Collections
+= コレクション
+
+Minerals found
+= 発見した鉱物
+
+Artifacts found
+= 発見した古代の遺物
+
+{0}: {1} of {2}
+= {0}：{1} / {2}
+
+Mark every collection complete
+= すべてのコレクションを完成
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= まだ釣っていない・見つけていない魚、鉱物、遺物をすべて1回ずつ追加します。セーブにある項目の数とサイズは変わりません。
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= 新しい項目は、1回釣った・見つけた扱いで、最小サイズになります。魚と遺物は、ゲームのコレクション画面に最高サイズも表示されます。博物館への寄贈、出荷済みアイテム、実績はここでは編集しません。
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = リストから外したレシピは忘れられます。追加したレシピは、ゲーム内では覚えているが一度も作っていない状態になります。友情やイベントで後から覚えるレシピもここで追加できます。
 
@@ -39374,3 +39395,13 @@ Potions and ingredients
 
 Keys and quest items (shown only)
 = 鍵とクエストアイテム（表示のみ）
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= キャラクターシートに表示される能力値です。変更すると、キャラクター作成時に購入した値も同じだけ動きます（そこでは8〜20）。種族、レベルアップ、アイテムによる加算はその上に残ります。まだ仲間にしていないコンパニオンの値は表示のみです。バックアップを取ってください：まだゲーム内で試していません。
+
+A level-up is waiting in the game.
+= ゲーム内でレベルアップが待っています。
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= ヒットポイントは1から最大値まで設定できます。最大値はクラス、レベル、耐久力で決まります。レベルと経験値は表示のみです：レベルアップはゲーム内で行ってください。

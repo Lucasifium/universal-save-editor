@@ -31,6 +31,19 @@ fn recipe_names(list: &str) -> Vec<&'static str> {
     include_str!("stardew_names.tsv").lines().filter_map(|l| l.split_once('\t')).filter(|(k, _)| *k == list).map(|(_, n)| n).collect()
 }
 
+/// (id, name) of the items a collection list knows; `kind` is `fish`, `mineral` or `artifact`.
+fn item_names(kind: &str) -> Vec<(&'static str, &'static str)> {
+    include_str!("stardew_items.tsv").lines().filter_map(|l| l.split_once('\t')).filter(|(k, _)| *k == kind).filter_map(|(_, r)| r.split_once('\t')).collect()
+}
+
+fn collection_kind(list: &str) -> &'static str {
+    match list {
+        "fish" => "fish",
+        "minerals" => "mineral",
+        _ => "artifact",
+    }
+}
+
 /// (room as `bundleData` names it, its mail flag).
 const ROOMS: [(&str, &str); 6] = [
     ("Pantry", "ccPantry"),
@@ -46,6 +59,7 @@ pub fn offered(list: &str) -> Vec<String> {
     match list {
         "professions" => PROFESSIONS.iter().flat_map(|t| t.2.iter().flat_map(|p| std::iter::once(p.0).chain(p.2.iter().map(|s| s.0)))).map(|n| n.to_string()).collect(),
         "cooking" | "crafting" => recipe_names(list).into_iter().map(String::from).collect(),
+        "fish" | "minerals" | "artifacts" => item_names(collection_kind(list)).into_iter().map(|(id, _)| id.to_string()).collect(),
         "mail" => ROOMS.iter().map(|r| r.1.to_string()).chain(["ccIsComplete".to_string()]).collect(),
         _ => vec![],
     }
@@ -147,6 +161,52 @@ pub fn recipes(ui: &mut Ui, cx: &mut GameCtx) {
             ui.add_space(6.0);
         }
         ui.weak(tr("A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too."));
+    });
+}
+
+/// Fish caught, minerals found and artifacts found: the collections tab's lists.
+pub fn collections(ui: &mut Ui, cx: &mut GameCtx) {
+    let lists = [("fish", "Fish caught"), ("minerals", "Minerals found"), ("artifacts", "Artifacts found")];
+    if lists.iter().all(|l| cx.get(&format!("/Unlocks/{}", l.0)).is_none()) {
+        return;
+    }
+    if super::quick_button(ui, tr("Mark every collection complete"), tr("Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.")) {
+        for (list, _) in lists {
+            let Some(Value::Object(m)) = cx.get(&format!("/Unlocks/{list}")) else { continue };
+            let off: Vec<String> = m.iter().filter(|(_, v)| **v == Value::Bool(false)).map(|(k, _)| k.clone()).collect();
+            for k in off {
+                cx.set(&join(&format!("/Unlocks/{list}"), &k), Value::Bool(true));
+            }
+        }
+    }
+    panel(ui, "Collections", |ui| {
+        for (list, title) in lists {
+            let base = format!("/Unlocks/{list}");
+            let Some(Value::Object(m)) = cx.get(&base) else { continue };
+            let mut names = item_names(collection_kind(list));
+            names.extend(item_names("other"));
+            let label = |k: &str| {
+                let id = k.trim_start_matches("(O)");
+                names.iter().find(|n| n.0 == id).map_or_else(|| format!("Item {id}"), |n| n.1.to_string()) // i18n-ok: an item name
+            };
+            let mut keys: Vec<(String, String)> = m.keys().map(|k| (label(k), k.clone())).collect();
+            keys.sort_by_key(|(n, _)| n.to_lowercase());
+            // Junk catches (algae and the like) are listed but are not part of the collection's count.
+            let junk = item_names("other");
+            let in_count = |k: &str| !junk.iter().any(|j| j.0 == k.trim_start_matches("(O)"));
+            let have = keys.iter().filter(|(_, k)| in_count(k) && cx.flag(&join(&base, k))).count();
+            let total = keys.iter().filter(|(_, k)| in_count(k)).count();
+            ui.strong(trf("{0}: {1} of {2}", &[&tr(title), &have, &total]));
+            egui::ScrollArea::vertical().show_list(ui, ("sdv_collect", list), 160.0, |ui| {
+                ui.horizontal_wrapped(|ui| {
+                    for (n, k) in &keys {
+                        cx.chip(ui, n, &join(&base, k), ACCENT);
+                    }
+                });
+            });
+            ui.add_space(6.0);
+        }
+        ui.weak(tr("A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here."));
     });
 }
 
@@ -339,7 +399,7 @@ pub mod tests {
     /// A small save with the lists this module edits (two bundles, one in the Pantry and one in the Vault).
     pub fn sample() -> Vec<u8> {
         let xml = format!(
-            "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<SaveGame xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n  <player>\n    <name>Test</name>\n    <farmName>Sample</farmName>\n    <money>500</money>\n    <farmingLevel>10</farmingLevel>\n    <fishingLevel>2</fishingLevel>\n    <professions>\n      <int>0</int>\n      <int>2</int>\n    </professions>\n    <cookingRecipes />\n    <craftingRecipes>\n      <item><key><string>Wood Fence</string></key><value><int>3</int></value></item>\n    </craftingRecipes>\n    <mailReceived>\n      <string>Pierre_Introduction</string>\n    </mailReceived>\n  </player>\n  <currentSeason>spring</currentSeason>\n  <dayOfMonth>4</dayOfMonth>\n  <year>1</year>\n  <locations>\n    <GameLocation xsi:type=\"Farm\"><name>Farm</name></GameLocation>\n    <GameLocation xsi:type=\"CommunityCenter\">\n      <areasComplete>{}</areasComplete>\n      <bundles>\n        <item><key><int>0</int></key><value><ArrayOfBoolean>{}</ArrayOfBoolean></value></item>\n        <item><key><int>23</int></key><value><ArrayOfBoolean>{}</ArrayOfBoolean></value></item>\n      </bundles>\n    </GameLocation>\n  </locations>\n  <bundleData>\n    <item><key><string>Pantry/0</string></key><value><string>Spring Crops/O 465 20/24 1 0 188 1 0 190 1 0 192 1 0/0///Spring Crops</string></value></item>\n    <item><key><string>Vault/23</string></key><value><string>2,500g/O 220 3/-1 2500 0 -1 5000 0 -1 7500 0/4/2//2,500g</string></value></item>\n  </bundleData>\n</SaveGame>\n",
+            "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<SaveGame xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\n  <player>\n    <name>Test</name>\n    <farmName>Sample</farmName>\n    <money>500</money>\n    <farmingLevel>10</farmingLevel>\n    <fishingLevel>2</fishingLevel>\n    <professions>\n      <int>0</int>\n      <int>2</int>\n    </professions>\n    <cookingRecipes />\n    <fishCaught />\n    <mineralsFound />\n    <archaeologyFound />\n    <craftingRecipes>\n      <item><key><string>Wood Fence</string></key><value><int>3</int></value></item>\n    </craftingRecipes>\n    <mailReceived>\n      <string>Pierre_Introduction</string>\n    </mailReceived>\n  </player>\n  <currentSeason>spring</currentSeason>\n  <dayOfMonth>4</dayOfMonth>\n  <year>1</year>\n  <locations>\n    <GameLocation xsi:type=\"Farm\"><name>Farm</name></GameLocation>\n    <GameLocation xsi:type=\"CommunityCenter\">\n      <areasComplete>{}</areasComplete>\n      <bundles>\n        <item><key><int>0</int></key><value><ArrayOfBoolean>{}</ArrayOfBoolean></value></item>\n        <item><key><int>23</int></key><value><ArrayOfBoolean>{}</ArrayOfBoolean></value></item>\n      </bundles>\n    </GameLocation>\n  </locations>\n  <bundleData>\n    <item><key><string>Pantry/0</string></key><value><string>Spring Crops/O 465 20/24 1 0 188 1 0 190 1 0 192 1 0/0///Spring Crops</string></value></item>\n    <item><key><string>Vault/23</string></key><value><string>2,500g/O 220 3/-1 2500 0 -1 5000 0 -1 7500 0/4/2//2,500g</string></value></item>\n  </bundleData>\n</SaveGame>\n",
             bools(6, false),
             bools(4, false),
             bools(3, false)
@@ -384,6 +444,35 @@ pub mod tests {
         let rooms = bundle_rooms(&cx);
         assert_eq!(rooms[1].progress(&cx), (1, 1));
         assert_eq!(rooms[0].progress(&cx), (0, 1));
+    }
+
+    #[test]
+    fn item_tables_are_unique_and_offered() {
+        for kind in ["fish", "mineral", "artifact"] {
+            let names = item_names(kind);
+            assert!(names.len() > 30);
+            let mut ids: Vec<&str> = names.iter().map(|n| n.0).collect();
+            ids.sort();
+            ids.dedup();
+            assert_eq!(ids.len(), names.len(), "{kind} ids repeat");
+        }
+        assert_eq!(offered("minerals").len(), item_names("mineral").len());
+    }
+
+    /// With SDV_SAMPLE set, nearly every collection entry of a real save has a name (old saves also
+    /// list junk catches such as algae and trash, which show as "Item N").
+    #[test]
+    fn real_save_entries_are_named() {
+        let Ok(text) = std::fs::read_to_string(std::env::var("SDV_SAMPLE").unwrap_or_default()) else { return };
+        let doc = crate::fmt::xml::parse(text.trim_start_matches('\u{feff}')).unwrap();
+        for (list, kind) in [("fish", "fish"), ("minerals", "mineral"), ("artifacts", "artifact")] {
+            let Some(Value::Object(m)) = doc.view.pointer(&format!("/Unlocks/{list}")) else { continue };
+            let mut names = item_names(kind);
+            names.extend(item_names("other"));
+            let have: Vec<&String> = m.iter().filter(|(_, v)| **v == Value::Bool(true)).map(|(k, _)| k).collect();
+            let unnamed = have.iter().filter(|k| !names.iter().any(|n| n.0 == k.trim_start_matches("(O)"))).count();
+            assert!(unnamed * 6 <= have.len(), "{list}: {unnamed} of {} unnamed", have.len());
+        }
     }
 
     #[test]

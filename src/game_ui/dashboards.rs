@@ -607,6 +607,7 @@ pub fn stardew(ui: &mut Ui, cx: &mut GameCtx) {
         });
     }
     super::stardew::recipes(ui, cx);
+    super::stardew::collections(ui, cx);
     super::stardew::community_center(ui, cx);
     super::stardew::mail(ui, cx);
 }
