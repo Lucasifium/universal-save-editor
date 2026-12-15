@@ -304,7 +304,8 @@ pub fn is_type_range(lo: &Value, hi: &Value) -> bool {
         for bits in [8u32, 16, 32, 64] {
             let umax = (1i128 << bits) - 1;
             let smax = (1i128 << (bits - 1)) - 1;
-            if (l == 0 && h == umax) || (l == -smax - 1 && h == smax) || (l == 0 && h == smax) {
+            // A count with a floor (items that must stay) up to the signed maximum has no real cap either.
+            if (l == 0 && h == umax) || (l == -smax - 1 && h == smax) || (l == 0 && h == smax) || (l > 0 && h == smax && bits >= 32) {
                 return true;
             }
         }
@@ -604,6 +605,8 @@ mod tests {
         assert!(r(json!(i64::MIN), json!(i64::MAX)));
         assert!(r(json!(0), json!(u64::MAX)));
         assert!(r(json!(0), json!(i32::MAX)));
+        assert!(r(json!(1), json!(i32::MAX)));
+        assert!(!r(json!(1), json!(127)));
         assert!(r(json!(-(f32::MAX as f64)), json!(f32::MAX as f64)));
         assert!(!r(json!(1), json!(99)));
         assert!(!r(json!(0), json!(999)));

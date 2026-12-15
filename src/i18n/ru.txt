@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Количество
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Сохранение Oblivion .ess: уровень, золото, восемь атрибутов, все 21 навыка и базовое здоровье. Проверено на общедоступных сохранениях, в игре пока не испытано.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Сохранение Oblivion .ess: уровень, золото, восемь атрибутов, все 21 навык, базовое здоровье и носимые предметы по названиям. Проверено на общедоступных сохранениях, в игре пока не испытано.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Сохранение приключения (.run) в папке сохранений игры. У каждого героя своё золото. Здоровье выше максимума героя игра обрезает; запас жизней — это сколько раз отряд ещё может быть воскрешён.
@@ -29643,8 +29643,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Уровень, опыт, деньги, неизрасходованные очки, пять атрибутов и уровни навыков (навыки показаны под внутренними названиями записей игры). \n         У этого файла нет контрольной суммы; значения меняются на месте.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Уровень, золото, атрибуты, навыки и базовое здоровье в сохранении Oblivion .ess. Проверено на публичных сохранениях, в игре ещё не опробовано. Сначала сделайте резервную копию сохранения.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Уровень, золото, атрибуты, навыки, базовое здоровье и носимые предметы в сохранении Oblivion .ess. Проверено на публичных сохранениях, в игре ещё не опробовано. Сначала сделайте резервную копию сохранения.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Уровень, золото, атрибуты, навыки, здоровье, усталость, магика и количество предметов в инвентаре в сохранении Morrowind .ess. Проверено на публичных сохранениях, в игре ещё не опробовано. Сначала сделайте резервную копию сохранения.
@@ -37090,11 +37090,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Экран игры: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье; уровень на экране загрузки остаётся равным. Классическое сохранение внутри файла Unreal распаковывается и упаковывается заново (нужна библиотека сжатия любой игры на этом ПК). Ещё не проверено на настоящем сохранении и в игре
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Уровень, золото, атрибуты, навыки и базовое здоровье сохранения Oblivion Remastered. Список сохранений показывает старый уровень, пока игра не сохранится снова. Ещё не проверено на настоящем сохранении и в игре. Сначала сделайте копию сохранения.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Уровень, золото, атрибуты, навыки, базовое здоровье и носимые предметы сохранения Oblivion Remastered. Список сохранений показывает старый уровень, пока игра не сохранится снова. Ещё не проверено на настоящем сохранении и в игре. Сначала сделайте копию сохранения.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Сохранение .sav Oblivion Remastered: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье классического сохранения внутри. Ещё не проверено на настоящем сохранении и в игре.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Сохранение .sav Oblivion Remastered: уровень, золото, восемь атрибутов, все 21 навык, базовое здоровье и носимые предметы классического сохранения внутри. Ещё не проверено на настоящем сохранении и в игре.
 
 # src/game_ui/satisfactory.rs
 
@@ -39279,3 +39279,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Выберите заклинание, которое у вас есть, для каждой ячейки памяти; каждый Камень памяти добавляет ячейку. Заклинание может быть только в одной ячейке, а запомненное остаётся в ваших предметах.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Доспехи и одежда
+
+Unlisted items (shown only)
+= Предметы не из списка (только просмотр)
+
+Potions and ingredients
+= Зелья и ингредиенты
+
+Keys and quest items (shown only)
+= Ключи и квестовые предметы (только просмотр)

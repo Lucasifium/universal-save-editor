@@ -3735,8 +3735,8 @@ Ammo and SDUs
 Amount
 = 數量
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能和基礎生命值。已在公開存檔上檢查，尚未在遊戲中測試。
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能、基礎生命值以及按名稱列出的隨身物品。已在公開存檔上檢查，尚未在遊戲中測試。
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = 遊戲存檔資料夾中的冒險存檔(.run)。每位英雄各自持有金幣。超過英雄上限的生命值會被遊戲截回;生命池表示隊伍還能復活的次數。
@@ -29695,8 +29695,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = 等級、經驗、金錢、未分配點數、五項屬性和技能等級（技能顯示遊戲的\n         內部記錄名）。此檔案沒有總和檢查碼；數值就地更改。
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Oblivion .ess 存檔的等級、金幣、屬性、技能和基礎生命。已在公開存檔上檢查，尚未在遊戲中試過。請先備份存檔。
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Oblivion .ess 存檔的等級、金幣、屬性、技能、基礎生命和隨身物品。已在公開存檔上檢查，尚未在遊戲中試過。請先備份存檔。
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Morrowind .ess 存檔的等級、金幣、屬性、技能、生命、疲勞、魔法值和物品欄數量。已在公開存檔上檢查，尚未在遊戲中試過。請先備份存檔。
@@ -37142,11 +37142,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = 遊戲畫面：等級、金幣、八項屬性、全部 21 項技能和基礎生命值；讀取畫面中的等級會保持一致。Unreal 檔案中的經典存檔會被解壓再重新壓縮（需要本機任一遊戲附帶的壓縮函式庫）。尚未在真實存檔或遊戲中檢查
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered 存檔的等級、金幣、屬性、技能和基礎生命值。在遊戲再次存檔之前，存檔列表仍顯示舊等級。尚未在真實存檔或遊戲中檢查。請先備份存檔。
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered 存檔的等級、金幣、屬性、技能、基礎生命值和隨身物品。在遊戲再次存檔之前，存檔列表仍顯示舊等級。尚未在真實存檔或遊戲中檢查。請先備份存檔。
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered 的 .sav 存檔：其中經典存檔的等級、金幣、八項屬性、全部 21 項技能和基礎生命值。尚未在真實存檔或遊戲中檢查。
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered 的 .sav 存檔：其中經典存檔的等級、金幣、八項屬性、全部 21 項技能、基礎生命值和隨身物品。尚未在真實存檔或遊戲中檢查。
 
 # src/game_ui/satisfactory.rs
 
@@ -39331,3 +39331,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = 為你擁有的每個記憶欄選擇一個你攜帶的法術；每塊記憶石增加一個欄位。一個法術只能放在一個欄位裡，已記住的法術仍留在你的物品中。
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= 護甲和服裝
+
+Unlisted items (shown only)
+= 未收錄的物品（僅顯示）
+
+Potions and ingredients
+= 藥水和材料
+
+Keys and quest items (shown only)
+= 鑰匙和任務物品（僅顯示）

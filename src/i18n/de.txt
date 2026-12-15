@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Menge
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Ein Oblivion-.ess-Spielstand: Level, Gold, die acht Attribute, alle 21 Fertigkeiten und Basisgesundheit. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Ein Oblivion-.ess-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten, Basisgesundheit und die getragenen Gegenstände mit Namen. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Ein Abenteuer-Spielstand (.run) im Spielstand-Ordner des Spiels. Jeder Held hat sein eigenes Gold. Lebenspunkte über dem Maximum des Helden werden vom Spiel gekappt; der Lebenspool gibt an, wie oft die Gruppe noch wiederbelebt werden kann.
@@ -29651,8 +29651,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Stufe, Erfahrung, Geld, unausgegebene Punkte, die fünf Attribute und Fertigkeitsstufen (Fertigkeiten zeigen die internen \n         Datensatznamen des Spiels). Diese Datei hat keine Prüfsumme; Werte werden an Ort und Stelle geändert.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Stufe, Gold, Attribute, Fertigkeiten und Basisgesundheit eines Oblivion-.ess-Spielstands. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet. Zuerst den Spielstand sichern.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Stufe, Gold, Attribute, Fertigkeiten, Basisgesundheit und getragene Gegenstände eines Oblivion-.ess-Spielstands. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet. Zuerst den Spielstand sichern.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Stufe, Gold, Attribute, Fertigkeiten, Gesundheit, Ausdauer, Magicka und die Inventarmengen eines Morrowind-.ess-Spielstands. An öffentlichen Spielständen geprüft, im Spiel noch nicht getestet. Zuerst den Spielstand sichern.
@@ -37091,11 +37091,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Spielansicht: Level, Gold, die acht Attribute, alle 21 Fertigkeiten und Grundgesundheit; das Level wird im Ladebildschirm gleich gehalten. Der klassische Spielstand in der Unreal-Datei wird entpackt und wieder gepackt (braucht die Komprimierungsbibliothek eines Spiels auf diesem PC). Noch nicht an einem echten Spielstand oder im Spiel geprüft
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Stufe, Gold, Attribute, Fertigkeiten und Basisgesundheit eines Oblivion-Remastered-Spielstands. Die Spielstandliste zeigt die alte Stufe, bis das Spiel erneut speichert. Noch nicht an einem echten Spielstand oder im Spiel geprüft. Zuerst den Spielstand sichern.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Stufe, Gold, Attribute, Fertigkeiten, Basisgesundheit und getragene Gegenstände eines Oblivion-Remastered-Spielstands. Die Spielstandliste zeigt die alte Stufe, bis das Spiel erneut speichert. Noch nicht an einem echten Spielstand oder im Spiel geprüft. Zuerst den Spielstand sichern.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Ein Oblivion-Remastered-.sav-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten und Basisgesundheit des klassischen Spielstands darin. Noch nicht an einem echten Spielstand oder im Spiel geprüft.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Ein Oblivion-Remastered-.sav-Spielstand: Stufe, Gold, die acht Attribute, alle 21 Fertigkeiten, Basisgesundheit und die getragenen Gegenstände des klassischen Spielstands darin. Noch nicht an einem echten Spielstand oder im Spiel geprüft.
 
 # src/game_ui/satisfactory.rs
 
@@ -39280,3 +39280,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Wähle für jeden Gedächtnisplatz, den du hast, einen Zauber, den du besitzt; jeder Gedächtnisstein bringt einen Platz mehr. Ein Zauber kann nur in einem Platz sein, und ein eingeprägter bleibt in deinen Gegenständen.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Rüstung und Kleidung
+
+Unlisted items (shown only)
+= Nicht erfasste Gegenstände (nur Anzeige)
+
+Potions and ingredients
+= Tränke und Zutaten
+
+Keys and quest items (shown only)
+= Schlüssel und Questgegenstände (nur Anzeige)

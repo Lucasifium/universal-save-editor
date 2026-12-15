@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Quantité
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Une sauvegarde .ess d'Oblivion : niveau, or, les huit attributs, les 21 compétences et la santé de base. Vérifié sur des sauvegardes publiques, pas encore testé dans le jeu.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Une sauvegarde .ess d'Oblivion : niveau, or, les huit attributs, les 21 compétences, la santé de base et les objets portés, par nom. Vérifié sur des sauvegardes publiques, pas encore testé dans le jeu.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Une sauvegarde d'aventure (.run) dans le dossier de sauvegarde du jeu. Chaque héros a son propre or. La santé au-dessus du maximum du héros est ramenée à ce maximum par le jeu ; la réserve de vie est le nombre de fois où le groupe peut encore être ressuscité.
@@ -29657,8 +29657,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Niveau, expérience, argent, points non dépensés, les cinq attributs et niveaux de compétence (les compétences affichent les noms \n         d'enregistrement internes du jeu). Ce fichier n'a pas de somme de contrôle ; les valeurs sont modifiées sur place.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Niveau, or, attributs, compétences et santé de base d'une sauvegarde Oblivion .ess. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu. Faites d'abord une copie de secours de la sauvegarde.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Niveau, or, attributs, compétences, santé de base et objets portés d'une sauvegarde Oblivion .ess. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu. Faites d'abord une copie de secours de la sauvegarde.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Niveau, or, attributs, compétences, santé, fatigue, magie et quantités d'inventaire d'une sauvegarde Morrowind .ess. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu. Faites d'abord une copie de secours de la sauvegarde.
@@ -37097,11 +37097,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Écran de jeu : niveau, or, les huit attributs, les 21 compétences et la santé de base ; le niveau est maintenu égal dans l'écran de chargement. La sauvegarde classique dans le fichier Unreal est décompressée puis recompressée (il faut la bibliothèque de compression d'un jeu installé sur ce PC). Pas encore vérifié sur une vraie sauvegarde ni dans le jeu
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Niveau, or, attributs, compétences et santé de base d'une sauvegarde d'Oblivion Remastered. La liste des sauvegardes affiche l'ancien niveau jusqu'à la prochaine sauvegarde du jeu. Pas encore vérifié sur une vraie sauvegarde ni dans le jeu. Sauvegardez d'abord le fichier.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Niveau, or, attributs, compétences, santé de base et objets portés d'une sauvegarde d'Oblivion Remastered. La liste des sauvegardes affiche l'ancien niveau jusqu'à la prochaine sauvegarde du jeu. Pas encore vérifié sur une vraie sauvegarde ni dans le jeu. Sauvegardez d'abord le fichier.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Une sauvegarde .sav d'Oblivion Remastered : niveau, or, les huit attributs, les 21 compétences et la santé de base de la sauvegarde classique qu'elle contient. Pas encore vérifié sur une vraie sauvegarde ni dans le jeu.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Une sauvegarde .sav d'Oblivion Remastered : niveau, or, les huit attributs, les 21 compétences, la santé de base et les objets portés de la sauvegarde classique qu'elle contient. Pas encore vérifié sur une vraie sauvegarde ni dans le jeu.
 
 # src/game_ui/satisfactory.rs
 
@@ -39286,3 +39286,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Choisissez un sort que vous portez pour chaque emplacement de mémoire dont vous disposez ; chaque Pierre de mémoire ajoute un emplacement. Un sort ne peut être que dans un emplacement, et un sort mémorisé reste dans vos objets.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Armures et vêtements
+
+Unlisted items (shown only)
+= Objets non répertoriés (affichage seul)
+
+Potions and ingredients
+= Potions et ingrédients
+
+Keys and quest items (shown only)
+= Clés et objets de quête (affichage seul)
