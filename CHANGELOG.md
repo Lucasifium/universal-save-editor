@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Grand Theft Auto: San Andreas: an edited save could now and then open as an Easy Save 3 file and be refused on save; Easy Save 3 is only taken when its packed data really unpacks
 - Zip archives holding several saves (Metro 2033 Redux): the save that was opened is the one read back, saved and reloaded; before, an edit that made it smaller than another save in the archive was refused on save
 - Edits that were accepted and then refused on save: Undertale LV is kept to 1 to 20, Dishonored coins start at 100 (fewer would stop the save opening), The Forest amounts stop at 2,147,483,647
 - Farming Simulator 17: careerSavegame.xml opens on its own screen (money and loan) instead of the Farming Simulator 19, 22 and 25 one

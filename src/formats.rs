@@ -2459,7 +2459,7 @@ fn peel(data: &[u8], ctx: &mut Ctx, json: &JsonOnce) -> Option<(Layer, Vec<u8>)>
     if let Some(plain) = fmt::crypto::axiom_verge_decrypt(data) {
         return Some((Layer::AxiomVerge, plain));
     }
-    if let Some((password, iv, plain)) = fmt::crypto::es3_decrypt_any(data, ctx.opts.password.as_deref(), is_recognisable) {
+    if let Some((password, iv, plain)) = fmt::crypto::es3_decrypt_any(data, ctx.opts.password.as_deref(), es3_plain) {
         return Some((Layer::Es3 { password, iv }, plain));
     }
     if let Some((w, plain)) = fmt::keyed::open(data) {
@@ -3450,6 +3450,20 @@ fn is_recognisable(bytes: &[u8]) -> bool {
     }
 }
 
+/// Is this what an Easy Save 3 file decrypts to? As `is_recognisable`, but compressed data must
+/// also unpack, its checksum included: with any binary file whose size fits the cipher, one of
+/// the known passwords now and then gives bytes that only start like a gzip or zlib stream,
+/// and the file (a GTA San Andreas save, say) would open as Easy Save 3.
+fn es3_plain(bytes: &[u8]) -> bool {
+    if bytes.starts_with(&[0x1F, 0x8B]) {
+        return std::io::copy(&mut GzDecoder::new(bytes), &mut std::io::sink()).is_ok();
+    }
+    if looks_zlib(bytes) {
+        return std::io::copy(&mut ZlibDecoder::new(bytes), &mut std::io::sink()).is_ok();
+    }
+    is_recognisable(bytes)
+}
+
 fn is_printable(s: &str) -> bool {
     !s.is_empty() && s.chars().all(|c| !c.is_control() || matches!(c, '\n' | '\r' | '\t'))
 }
@@ -4062,6 +4076,22 @@ mod tests {
         let mut bad = raw.clone();
         bad[12] ^= 1;
         assert!(!matches!(peel(&bad, &mut ctx, &JsonOnce::new(&bad)), Some((Layer::Evas, _))));
+    }
+
+    #[test]
+    fn binary_that_decrypts_to_a_fake_stream_is_not_easy_save_3() {
+        // Bytes that decrypt with the default password to something that only starts like a
+        // zlib or gzip stream: an ordinary binary save that happens to fit the cipher.
+        for head in [&[0x78u8, 0x9C][..], &[0x1F, 0x8B, 8, 0][..]] {
+            let mut plain = head.to_vec();
+            plain.extend((0..2000u32).map(|i| (i.wrapping_mul(2_654_435_761) >> 13) as u8));
+            assert!(!es3_plain(&plain));
+            let file = fmt::crypto::es3_encrypt(&plain, fmt::crypto::ES3_DEFAULT_PASSWORD, &[7; 16]).unwrap();
+            assert!(!decode(&file).layers.iter().any(|l| matches!(l, Layer::Es3 { .. })), "{head:?}");
+        }
+        // A real compressed Easy Save 3 file still opens.
+        let gz = encode(&[Layer::Gzip], &Content::Json { value: serde_json::json!({"gold": 5}), pretty: false }).unwrap();
+        assert!(es3_plain(&gz));
     }
 
     #[test]
