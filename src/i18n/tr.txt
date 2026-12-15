@@ -39379,3 +39379,30 @@ Ammo pocket
 Combat sim
 = Savaş simi
 
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Özellik yok.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Bir özelliği bu kayıtta zaten kullanılan başka bir özellikle değiştir ya da kaldır. Yeni özellik eklemek henüz mümkün değil.
+
+No needs found.
+= İhtiyaç bulunamadı.
+
+Need
+= İhtiyaç
+
+From 0 (empty) to 1 (full).
+= 0 (boş) ile 1 (dolu) arası.
+
+Health conditions
+= Sağlık durumları
+
+No health conditions.
+= Sağlık durumu yok.
+
+Severity
+= Şiddet
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Bir durumu (yaralanma, hastalık, bağımlılık veya eksik uzuv) tamamen iyileştirmek için Kaldır'ı seç. Daha düşük şiddet kısmi iyileşmedir.

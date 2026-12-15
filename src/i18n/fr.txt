@@ -39386,3 +39386,30 @@ Ammo pocket
 Combat sim
 = Sim de combat
 
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Aucun trait.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Remplace un trait par un autre déjà utilisé dans cette sauvegarde, ou retire-le. Ajouter un nouveau trait n'est pas encore possible.
+
+No needs found.
+= Aucun besoin trouvé.
+
+Need
+= Besoin
+
+From 0 (empty) to 1 (full).
+= De 0 (vide) à 1 (plein).
+
+Health conditions
+= États de santé
+
+No health conditions.
+= Aucun état de santé.
+
+Severity
+= Gravité
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Choisis Retirer pour guérir complètement un état (blessure, maladie, dépendance ou membre manquant). Une gravité plus faible correspond à une guérison partielle.
