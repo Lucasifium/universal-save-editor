@@ -858,6 +858,12 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
             format!("{first} {last} \u{00B7} {class}")
         })
         .collect();
+    // Two soldiers with the same name and class get their number, so each can be picked.
+    let names: Vec<String> = names
+        .iter()
+        .zip(soldiers)
+        .map(|(n, b)| if names.iter().filter(|m| *m == n).count() > 1 { format!("{n}  #{}", b.rsplit('/').next().unwrap_or_default().split(' ').next().unwrap_or_default()) } else { n.clone() })
+        .collect();
     let sid = egui::Id::new("xcom2_detail_pick");
     // Start on the first soldier with an ability tree (rookies have none yet).
     let first = soldiers.iter().position(|b| cx.get(&format!("{b}/Abilities")).is_some()).unwrap_or(0);
@@ -865,7 +871,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
     panel(ui, if chimera { "Agent details" } else { "Soldier details" }, |ui| {
         ui.horizontal_wrapped(|ui| {
             ui.label(if chimera { tr("Agent:") } else { tr("Soldier:") });
-            if let Some(Value::String(n)) = crate::widgets::choice_editor(ui, "xcom2_detail", &names[pick], &names, 260.0) {
+            if let Some(Value::String(n)) = crate::widgets::choice_editor_named(ui, "xcom2_detail", &names[pick], &names, 260.0, if chimera { tr("Agent") } else { tr("Soldier") }) {
                 if let Some(i) = names.iter().position(|s| *s == n) {
                     pick = i;
                 }
@@ -875,7 +881,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
         if let Some(Value::Array(tree)) = cx.get(&format!("{b}/Abilities")).cloned() {
             ui.add_space(4.0);
             ui.strong(tr("Abilities"));
-            egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("xcom2_tree_s").show(ui, |ui| egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for (r, rank) in tree.iter().enumerate() {
                     // Tree row 0 is what a Squaddie learns.
                     ui.weak(XCOM2_RANKS.get(r + 1).map(|n| crate::i18n::tr_any(n)).unwrap_or_default());
@@ -886,19 +892,19 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
                     }
                     ui.end_row();
                 }
-            });
+            }));
             ui.weak(tr("Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center."));
         }
         if let Some(Value::Array(gear)) = cx.get(&format!("{b}/Equipment")).cloned() {
             ui.add_space(4.0);
             ui.strong(tr("Equipment"));
-            egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+            egui::ScrollArea::horizontal().id_salt("xcom2_gear_s").show(ui, |ui| egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for g in &gear {
                     ui.weak(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
                     ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save
                     ui.end_row();
                 }
-            });
+            }));
         }
         ui.weak(tr("Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save."));
     });
