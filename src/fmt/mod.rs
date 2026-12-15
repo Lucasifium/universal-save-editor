@@ -164,6 +164,7 @@ mod oni;
 pub mod oni_map;
 pub mod owlcat;
 pub(crate) mod ree;
+pub mod mhrise_names;
 mod ree_names;
 mod ree_names_more;
 pub(crate) mod er_items;

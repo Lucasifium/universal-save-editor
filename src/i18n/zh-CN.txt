@@ -33109,8 +33109,8 @@ Guild Points
 Hunter Rank points
 = 猎人等级点数
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin（每个文件一位猎人），位于 Steam\userdata\<account>\1446780\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及物品箱。高于任务进度已解锁上限的等级，会在游戏读取时被游戏降回。请先关闭游戏，并为该游戏关闭 Steam 云。
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（每个文件一位猎人），位于 Steam\userdata\<account>\1446780\remote\win64_save（用你的 Steam 账户打开，保存时重新加密）。金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及物品箱、装饰品箱和装备箱中的护石。高于任务进度已解锁上限的等级，会在游戏读取时被游戏降回。请先关闭游戏，并为该游戏关闭 Steam 云。
 
 Kamura Points
 = 炎火点数
@@ -33151,8 +33151,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = 游戏界面：金币和裂隙水晶。用你的 Steam 账户解密（普通和压缩存档），保存时重新加密。根据游戏的字段名制作；尚无公开存档可供核对，尚未在游戏中测试
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= 游戏界面：金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及带物品名的物品箱。用你的 Steam 账户解密，保存时重新加密；2023 年更新之前未加密的存档也能打开。已在公开存档上核对，尚未在游戏中测试
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= 游戏界面：金钱（Zenny）、炎火点数、猎人等级、大师等级和傀异研究等级及其点数，以及带物品名的物品箱、装饰品箱（按名称的数量，添加新装饰品）和装备箱中的护石（两个技能及等级、镶嵌槽）。用你的 Steam 账户解密，保存时重新加密；2023 年更新之前未加密的存档也能打开。已在公开存档上核对，尚未在游戏中测试
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = 游戏界面：每位猎人的金钱（Zenny）、公会点数和猎人等级点数，以及每位猎人带物品名的物品箱。用你的 Steam 账户解密，保存时重新加密。已在一个公开的模板存档上核对，尚未在游戏中测试
@@ -39548,3 +39548,45 @@ Severity
 
 Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
 = 选择“移除”可彻底治愈某个状况（伤口、疾病、成瘾或缺失部位）。较低的严重程度表示部分恢复。
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= 技能等级从 1 到该技能的最高等级。镶嵌槽按从大到小显示（3-2-1 表示 3 级、2 级、1 级槽各一个），只有护石上没有镶嵌装饰品时才能更改。尚未在游戏中试过。
+
+Add decoration
+= 添加装饰品
+
+Decoration to add
+= 要添加的装饰品
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= 把一个此装饰品放进箱子；之后在列表中设置数量。
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= 设置箱子里每种装饰品的数量，或添加箱子里还没有的装饰品。列表中也有曙光的装饰品：只在有扩展内容的存档中使用。尚未在游戏中试过。
+
+This save has no charms.
+= 此存档没有护石。
+
+e.g. attack
+= 例如 攻击
+
+e.g. weakness
+= 例如 弱点
+
+Charms ({0})
+= 护石 ({0})
+
+Decoration box ({0})
+= 装饰品箱 ({0})
+
+Decoration {0}
+= 装饰品 {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= 装备箱：武器 {0} 件，防具 {1} 件，护石 {2} 个，空位 {3} 个。
+
+Skill {0} level
+= 技能 {0} 等级
+

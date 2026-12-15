@@ -841,6 +841,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     }
+    if s.name == "Monster Hunter Rise" {
+        super::mhrise::show(ui, cx);
+    }
 }
 
 /// The widest a table's column heading gets before it wraps.

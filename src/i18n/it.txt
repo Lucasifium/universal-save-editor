@@ -33060,8 +33060,8 @@ Guild Points
 Hunter Rank points
 = Punti grado cacciatore
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (un cacciatore ciascuno) da Steam\userdata\<account>\1446780\remote\win64_save (aperti con il tuo account Steam e cifrati di nuovo al salvataggio). Zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, e la cassa oggetti. Un grado oltre quanto sbloccato dai tuoi progressi nelle missioni viene riabbassato dal gioco al caricamento. Chiudi prima il gioco e disattiva Steam Cloud per il gioco.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (un cacciatore ciascuno) da Steam\userdata\<account>\1446780\remote\win64_save (aperti con il tuo account Steam e cifrati di nuovo al salvataggio). Zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, la cassa oggetti, la cassa decorazioni e i talismani nella cassa equipaggiamento. Un grado oltre quanto sbloccato dai tuoi progressi nelle missioni viene riabbassato dal gioco al caricamento. Chiudi prima il gioco e disattiva Steam Cloud per il gioco.
 
 Kamura Points
 = Punti Kamura
@@ -33102,8 +33102,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = Schermata di gioco: oro e cristalli del varco. Decifrato con il tuo account Steam (salvataggi normali e compressi) e cifrato di nuovo al salvataggio. Costruita dai nomi dei campi del gioco; ancora nessun salvataggio pubblico per verificarla, non ancora provata nel gioco
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= Schermata di gioco: zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, e la cassa oggetti con i nomi. Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio; si aprono anche i salvataggi precedenti all'aggiornamento del 2023, che non sono cifrati. Verificata su un salvataggio pubblico, non ancora provata nel gioco
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Schermata di gioco: zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, la cassa oggetti con i nomi, la cassa decorazioni (quantità per nome, aggiunta di nuove decorazioni) e i talismani nella cassa equipaggiamento (entrambe le abilità con i livelli, slot). Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio; si aprono anche i salvataggi precedenti all'aggiornamento del 2023, che non sono cifrati. Verificata su un salvataggio pubblico, non ancora provata nel gioco
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Schermata di gioco: zenny, Punti Gilda e punti grado cacciatore di ogni cacciatore, e la cassa oggetti di ogni cacciatore con i nomi. Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio. Verificata su un salvataggio modello pubblico, non ancora provata nel gioco
@@ -39499,3 +39499,45 @@ Severity
 
 Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
 = Scegli Rimuovi per curare del tutto una condizione (ferita, malattia, dipendenza o parte mancante). Una gravità minore è un recupero parziale.
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= Il livello di un'abilità va da 1 al suo livello massimo. Gli slot si leggono dal più grande al più piccolo (3-2-1 è uno slot di livello 3, uno di livello 2 e uno di livello 1) e si possono cambiare solo se nel talismano non è incastonata nessuna decorazione. Non ancora provato nel gioco.
+
+Add decoration
+= Aggiungi decorazione
+
+Decoration to add
+= Decorazione da aggiungere
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= Mette una di questa decorazione nella cassa; imposta poi la quantità nella lista.
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= Imposta quante decorazioni di ogni tipo contiene la cassa, o aggiungine una che non ha ancora. Sono elencate anche le decorazioni di Sunbreak: usale solo in un salvataggio con l'espansione. Non ancora provato nel gioco.
+
+This save has no charms.
+= Questo salvataggio non ha talismani.
+
+e.g. attack
+= es. attacco
+
+e.g. weakness
+= es. punto debole
+
+Charms ({0})
+= Talismani ({0})
+
+Decoration box ({0})
+= Cassa decorazioni ({0})
+
+Decoration {0}
+= Decorazione {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= Cassa equipaggiamento: {0} armi, {1} pezzi d'armatura, {2} talismani, {3} posti liberi.
+
+Skill {0} level
+= Livello dell'abilità {0}
+

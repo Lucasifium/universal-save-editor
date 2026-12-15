@@ -33065,8 +33065,8 @@ Guild Points
 Hunter Rank points
 = Points de rang de chasseur
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (un chasseur chacun) dans Steam\userdata\<account>\1446780\remote\win64_save (ouverts avec ton compte Steam et chiffrés à nouveau à l'enregistrement). Zennys, points Kamura, rang de chasseur, rang maître et niveau de recherche d'anomalies avec leurs points, et le coffre d'objets. Un rang au-delà de ce que ta progression de quêtes a débloqué est rabaissé par le jeu au chargement. Ferme le jeu et désactive Steam Cloud pour ce jeu avant.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (un chasseur chacun) dans Steam\userdata\<account>\1446780\remote\win64_save (ouverts avec ton compte Steam et chiffrés à nouveau à l'enregistrement). Zennys, points Kamura, rang de chasseur, rang maître et niveau de recherche d'anomalies avec leurs points, le coffre d'objets, la boîte à joyaux et les talismans de la boîte d'équipement. Un rang au-delà de ce que ta progression de quêtes a débloqué est rabaissé par le jeu au chargement. Ferme le jeu et désactive Steam Cloud pour ce jeu avant.
 
 Kamura Points
 = Points Kamura
@@ -33107,8 +33107,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = Écran du jeu : or et cristaux de faille. Déchiffré avec ton compte Steam (sauvegardes normales et compressées) et chiffré à nouveau à l'enregistrement. Construit à partir des noms de champs du jeu ; pas encore de sauvegarde publique pour le vérifier, pas encore essayé dans le jeu
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= Écran du jeu : zennys, points Kamura, rang de chasseur, rang maître et niveau de recherche d'anomalies avec leurs points, et le coffre d'objets avec les noms. Déchiffré avec ton compte Steam et chiffré à nouveau à l'enregistrement ; les sauvegardes d'avant la mise à jour de 2023, non chiffrées, s'ouvrent aussi. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Écran du jeu : zennys, points Kamura, rang de chasseur, rang maître et niveau de recherche d'anomalies avec leurs points, le coffre d'objets avec les noms, la boîte à joyaux (quantités par nom, ajout de nouveaux joyaux) et les talismans de la boîte d'équipement (les deux talents et leurs niveaux, emplacements). Déchiffré avec ton compte Steam et chiffré à nouveau à l'enregistrement ; les sauvegardes d'avant la mise à jour de 2023, non chiffrées, s'ouvrent aussi. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Écran du jeu : les zennys, les points de guilde et les points de rang de chasseur de chaque chasseur, et le coffre d'objets de chaque chasseur avec les noms. Déchiffré avec ton compte Steam et chiffré à nouveau à l'enregistrement. Vérifié sur une sauvegarde modèle publique, pas encore essayé dans le jeu
@@ -39504,3 +39504,45 @@ Severity
 
 Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
 = Choisis Retirer pour guérir complètement un état (blessure, maladie, dépendance ou membre manquant). Une gravité plus faible correspond à une guérison partielle.
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= Le niveau d'un talent va de 1 à son niveau maximum. Les emplacements se lisent du plus grand au plus petit (3-2-1 = un emplacement de niveau 3, un de niveau 2 et un de niveau 1) et ne peuvent changer que si aucun joyau n'est serti dans le talisman. Pas encore essayé en jeu.
+
+Add decoration
+= Ajouter un joyau
+
+Decoration to add
+= Joyau à ajouter
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= Met un exemplaire de ce joyau dans la boîte ; réglez ensuite la quantité dans la liste.
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= Réglez combien de chaque joyau la boîte contient, ou ajoutez-en un qu'elle n'a pas encore. Les joyaux de Sunbreak sont aussi listés : utilisez-les seulement dans une sauvegarde avec l'extension. Pas encore essayé en jeu.
+
+This save has no charms.
+= Cette sauvegarde n'a aucun talisman.
+
+e.g. attack
+= ex. attaque
+
+e.g. weakness
+= ex. point faible
+
+Charms ({0})
+= Talismans ({0})
+
+Decoration box ({0})
+= Boîte à joyaux ({0})
+
+Decoration {0}
+= Joyau {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= Boîte d'équipement : {0} armes, {1} pièces d'armure, {2} talismans, {3} places libres.
+
+Skill {0} level
+= Niveau du talent {0}
+
