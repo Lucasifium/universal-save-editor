@@ -39390,3 +39390,44 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 公司
 
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= 特務詳情
+
+Agent:
+= 特務：
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 兵種、技能和裝備只顯示、不修改：遊戲把它們存成清單，本編輯器無法在不危及存檔的情況下加長這些清單。
+
+Learned
+= 已習得
+
+Soldier details
+= 士兵詳情
+
+Soldier:
+= 士兵：
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= 打勾的技能已習得。先在上方給士兵技能點，再到遊戲的訓練中心購買更多技能。
+
+Primary weapon
+= 主武器
+
+Secondary weapon
+= 副武器
+
+Utility
+= 道具
+
+Grenade pocket
+= 手榴彈袋
+
+Ammo pocket
+= 彈藥袋
+
+Combat sim
+= 戰鬥模擬晶片
+

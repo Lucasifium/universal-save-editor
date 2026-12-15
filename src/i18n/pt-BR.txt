@@ -39309,3 +39309,44 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Empresa
 
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Detalhes do agente
+
+Agent:
+= Agente:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Classe, habilidades e equipamento são mostrados, não alterados: o jogo os guarda como listas que este editor não consegue aumentar sem arriscar o save.
+
+Learned
+= Aprendida
+
+Soldier details
+= Detalhes do soldado
+
+Soldier:
+= Soldado:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= Habilidades marcadas estão aprendidas. Dê pontos de habilidade ao soldado acima e compre mais no Centro de Treinamento do jogo.
+
+Primary weapon
+= Arma principal
+
+Secondary weapon
+= Arma secundária
+
+Utility
+= Utilitário
+
+Grenade pocket
+= Bolso de granadas
+
+Ammo pocket
+= Bolso de munição
+
+Combat sim
+= Sim de combate
+

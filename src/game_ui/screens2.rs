@@ -794,6 +794,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             crate::widgets::sticky_headers(ui, "xcom2_s", area.inner_rect);
             ui.weak(tr("Rank 0 is Rookie \u{2026} 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default."));
         });
+        xcom2_details(ui, cx, &soldiers, chimera);
     }
     let rows: Vec<(String, String)> = match cx.get("/Storage") {
         Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (words(k), join("/Storage", k))).collect(),
@@ -805,6 +806,111 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Items HQ holds, by the game's template name."));
         });
     }
+}
+
+/// A game template name spaced out with its capitals kept: "SniperRifle_BM" is "Sniper Rifle BM",
+/// "EpicPCSConditioning" is "Epic PCS Conditioning".
+fn template_words(name: &str) -> String {
+    let c: Vec<char> = name.chars().collect();
+    let mut out = String::new();
+    for (i, &ch) in c.iter().enumerate() {
+        if ch == '_' {
+            out.push(' ');
+            continue;
+        }
+        if i > 0 && ch.is_uppercase() {
+            let prev = c[i - 1];
+            let next_lower = c.get(i + 1).is_some_and(|n| n.is_lowercase());
+            if prev.is_lowercase() || prev.is_ascii_digit() || (prev.is_uppercase() && next_lower) {
+                out.push(' ');
+            }
+        }
+        out.push(ch);
+    }
+    out
+}
+
+/// An inventory slot (`eInvSlot_` name) as the armory calls it.
+fn xcom2_slot(slot: &str) -> String {
+    let label = match slot {
+        "PrimaryWeapon" => crate::i18n::tx("Primary weapon"),
+        "SecondaryWeapon" => crate::i18n::tx("Secondary weapon"),
+        "HeavyWeapon" => crate::i18n::tx("Heavy weapon"),
+        "Armor" => crate::i18n::tx("Armor"),
+        "Utility" => crate::i18n::tx("Utility"),
+        "GrenadePocket" => crate::i18n::tx("Grenade pocket"),
+        "AmmoPocket" => crate::i18n::tx("Ammo pocket"),
+        "CombatSim" => crate::i18n::tx("Combat sim"),
+        "Backpack" => crate::i18n::tx("Backpack"),
+        other => return template_words(other),
+    };
+    crate::i18n::tr_any(label).to_string()
+}
+
+/// One soldier's ability tree (learned ones ticked) and what they carry. Both are read-only.
+fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bool) {
+    let names: Vec<String> = soldiers
+        .iter()
+        .map(|b| {
+            let first = cx.text(&format!("{b}/First name")).unwrap_or_default();
+            let last = cx.text(&format!("{b}/Last name")).unwrap_or_default();
+            let class = cx.text(&format!("{b}/Class")).map(|c| words(&c)).unwrap_or_default();
+            format!("{first} {last} \u{00B7} {class}")
+        })
+        .collect();
+    let sid = egui::Id::new("xcom2_detail_pick");
+    // Start on the first soldier with an ability tree (rookies have none yet).
+    let first = soldiers.iter().position(|b| cx.get(&format!("{b}/Abilities")).is_some()).unwrap_or(0);
+    let mut pick = ui.data(|d| d.get_temp::<usize>(sid)).unwrap_or(first).min(soldiers.len() - 1);
+    panel(ui, if chimera { "Agent details" } else { "Soldier details" }, |ui| {
+        ui.horizontal_wrapped(|ui| {
+            ui.label(if chimera { tr("Agent:") } else { tr("Soldier:") });
+            if let Some(Value::String(n)) = crate::widgets::choice_editor(ui, "xcom2_detail", &names[pick], &names, 260.0) {
+                if let Some(i) = names.iter().position(|s| *s == n) {
+                    pick = i;
+                }
+            }
+        });
+        let b = &soldiers[pick];
+        if let Some(Value::Array(tree)) = cx.get(&format!("{b}/Abilities")).cloned() {
+            ui.add_space(4.0);
+            ui.strong(tr("Abilities"));
+            egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                for (r, rank) in tree.iter().enumerate() {
+                    // Tree row 0 is what a Squaddie learns.
+                    ui.weak(XCOM2_RANKS.get(r + 1).map(|n| crate::i18n::tr_any(n)).unwrap_or_default());
+                    for a in rank.as_array().map(Vec::as_slice).unwrap_or_default() {
+                        let mut learned = a["Learned"] == true;
+                        // A ticked box that can't be clicked: shown, not changed.
+                        ui.add_enabled(false, egui::Checkbox::new(&mut learned, template_words(a["Ability"].as_str().unwrap_or_default())));
+                    }
+                    ui.end_row();
+                }
+            });
+            ui.weak(tr("Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center."));
+        }
+        if let Some(Value::Array(gear)) = cx.get(&format!("{b}/Equipment")).cloned() {
+            ui.add_space(4.0);
+            ui.strong(tr("Equipment"));
+            egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                for g in &gear {
+                    ui.weak(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
+                    ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save
+                    ui.end_row();
+                }
+            });
+        }
+        ui.weak(tr("Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save."));
+    });
+    ui.data_mut(|d| d.insert_temp(sid, pick));
+}
+
+#[test]
+fn template_words_keep_capitals() {
+    assert_eq!(template_words("SniperRifle_BM"), "Sniper Rifle BM");
+    assert_eq!(template_words("EpicPCSConditioning"), "Epic PCS Conditioning");
+    assert_eq!(template_words("XPad"), "X Pad");
+    assert_eq!(template_words("DeadEye"), "Dead Eye");
 }
 
 // ------------------------------------------------------------------ Civilization VI

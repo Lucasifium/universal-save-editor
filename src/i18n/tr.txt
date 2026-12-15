@@ -39338,3 +39338,44 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Şirket
 
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Ajan ayrıntıları
+
+Agent:
+= Ajan:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Sınıf, yetenekler ve teçhizat gösterilir ama değiştirilmez: oyun bunları, bu düzenleyicinin kaydı riske atmadan uzatamayacağı listeler olarak saklar.
+
+Learned
+= Öğrenildi
+
+Soldier details
+= Asker ayrıntıları
+
+Soldier:
+= Asker:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= İşaretli yetenekler öğrenilmiştir. Askere yukarıda yetenek puanı verin, sonra oyunun Eğitim Merkezi'nden daha fazlasını satın alın.
+
+Primary weapon
+= Birincil silah
+
+Secondary weapon
+= İkincil silah
+
+Utility
+= Yardımcı
+
+Grenade pocket
+= Bomba cebi
+
+Ammo pocket
+= Mühimmat cebi
+
+Combat sim
+= Savaş simi
+

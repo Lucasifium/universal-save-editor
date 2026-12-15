@@ -39420,3 +39420,44 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 会社
 
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= エージェントの詳細
+
+Agent:
+= エージェント:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 兵科・アビリティ・装備は表示のみで変更できません。ゲームはこれらをリストとして保存しており、このエディターはセーブを危険にさらさずにリストを伸ばせません。
+
+Learned
+= 習得済み
+
+Soldier details
+= 兵士の詳細
+
+Soldier:
+= 兵士:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= チェックの付いたアビリティは習得済みです。上でアビリティポイントを与え、ゲームのトレーニングセンターで追加のアビリティを購入してください。
+
+Primary weapon
+= メインウェポン
+
+Secondary weapon
+= サイドアーム
+
+Utility
+= ユーティリティ
+
+Grenade pocket
+= グレネードポケット
+
+Ammo pocket
+= 弾薬ポケット
+
+Combat sim
+= 戦闘シム
+
