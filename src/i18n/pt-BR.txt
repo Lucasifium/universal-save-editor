@@ -27868,17 +27868,14 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Tela do jogo: dinheiro (em cobre), as melhorias da sala de criação, do salão da taverna e da adega, e o inventário e a barra de ação por id de item com seus tamanhos de pilha. Verificado em um save público, ainda não testado no jogo
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= Tela do jogo: dinheiro (folhas), nível, EXP, JP e HP/SP atuais dos oito viajantes e quantidades de itens por nome, alterados no próprio arquivo
-
 e.g. grape
 = ex.: grape
 
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Só aparecem os itens que você já carrega, até 99 de cada. Itens de valor e conhecimentos não são alterados.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Tela do jogo: dinheiro (folhas), nível, EXP, JP e HP/SP atuais dos oito viajantes e quantidades de itens por nome, alterados no próprio arquivo. Lido de um save de exemplo; alterá-los ainda não foi testado no jogo
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= Tela do jogo: dinheiro (folhas), nível, EXP, JP e PV/PH atuais dos oito viajantes, equipamento, habilidades de suporte, habilidades de ofício aprendidas e quantidades de itens por nome, alterados no lugar. Lido de saves de exemplo; as alterações ainda não foram testadas no jogo
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Tela do jogo: dinheiro e pontos de troca (edição Steam); o save é descriptografado e seu checksum refeito. O antigo save do Games for Windows Live não é suportado. Verificado em um save público, ainda não testado no jogo
@@ -39309,3 +39306,32 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Empresa
 
+
+# src/game_ui/octopath.rs
+
+Job skills
+= Habilidades de ofício
+
+Polearm
+= Arma de haste
+
+Dagger
+= Adaga
+
+Support skill {0}
+= Habilidade de suporte {0}
+
+The game keeps this piece equipped for the story.
+= O jogo mantém esta peça equipada por causa da história.
+
+This save has no equipment for this traveller.
+= Este save não tem equipamento para este viajante.
+
+This save has no job skills for this traveller.
+= Este save não tem habilidades de ofício para este viajante.
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= A peça escolhida aqui é adicionada; a que ela substitui não volta para a bolsa. Cada habilidade de suporte pode ser equipada uma vez, entre as que este viajante aprendeu.
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= Cada ofício lista suas oito habilidades de ofício e depois suas quatro habilidades de suporte. Marcar uma habilidade a aprende sem gastar JP; uma habilidade só funciona enquanto o viajante tiver esse ofício.

@@ -4,6 +4,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Octopath Traveler and Octopath Traveler II: Equipment and Job skills tabs set each traveller's gear by name, the four equipped support skills, and the learned job and support skills of all twelve jobs (with a Learn all skills button); checked on public saves, not yet tried in the game
+- Octopath Traveler and Octopath Traveler II: the advanced jobs show their names instead of a number
 - Barotrauma: single-player campaigns open on a game screen (money, levels passed, reputation, crew); before, only multiplayer saves did
 - Game Dev Tycoon: a save slot kept as a file of its own (the Steam Cloud copy) opens on a company screen with cash, fans, research points, staff limit and level
 - Stellaris: the empire name in the header is read as the game shows it instead of a raw text key, and "played by" is left out when the save has no player name

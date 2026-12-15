@@ -177,6 +177,7 @@ pub mod nwn;
 pub mod half_life;
 pub mod octopath;
 pub mod octopath_items;
+pub mod octopath_skills;
 pub mod godot;
 pub mod goldensun;
 pub mod c2ar;

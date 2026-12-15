@@ -27892,17 +27892,14 @@ Game screen: money (both copies), health, armor, the weapons held with their amm
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld (in Kupfer), die Upgrades von Handwerksraum, Tavernenetage und Keller sowie Inventar und Aktionsleiste nach Gegenstands-ID mit ihren Stapelgrößen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen, direkt geändert
-
 e.g. grape
 = z. B. grape
 
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Nur Gegenstände, die du schon bei dir hast, werden aufgeführt, bis zu 99 je Sorte. Wertsachen und Wissen bleiben unberührt.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden sowie Gegenstandsmengen nach Namen, direkt geändert. Aus einem Beispielspielstand gelesen; das Ändern wurde noch nicht im Spiel getestet
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= Spielansicht: Geld (Blätter), Level, EXP, JP und aktuelle HP/SP der acht Reisenden, Ausrüstung, Unterstützungsfähigkeiten, gelernte Jobfähigkeiten sowie Gegenstandsmengen nach Namen, direkt geändert. Aus Beispielspielständen gelesen; das Ändern wurde noch nicht im Spiel getestet
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld und Tauschpunkte (Steam-Version); der Spielstand wird entschlüsselt und seine Prüfsumme neu berechnet. Der alte Games-for-Windows-Live-Spielstand wird nicht unterstützt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -39339,3 +39336,32 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Firma
 
+
+# src/game_ui/octopath.rs
+
+Job skills
+= Jobfähigkeiten
+
+Polearm
+= Stangenwaffe
+
+Dagger
+= Dolch
+
+Support skill {0}
+= Unterstützungsfähigkeit {0}
+
+The game keeps this piece equipped for the story.
+= Das Spiel hält dieses Teil für die Geschichte ausgerüstet.
+
+This save has no equipment for this traveller.
+= Dieser Spielstand hat keine Ausrüstung für diesen Reisenden.
+
+This save has no job skills for this traveller.
+= Dieser Spielstand hat keine Jobfähigkeiten für diesen Reisenden.
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= Ein hier gewähltes Teil wird hinzugefügt; das ersetzte kommt nicht zurück in die Tasche. Unterstützungsfähigkeiten lassen sich je einmal ausrüsten, aus denen, die dieser Reisende gelernt hat.
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= Jeder Job zeigt seine acht Jobfähigkeiten, dann seine vier Unterstützungsfähigkeiten. Ein Häkchen lernt die Fähigkeit ohne JP-Kosten; eine Fähigkeit wirkt nur, solange der Reisende diesen Job hat.
