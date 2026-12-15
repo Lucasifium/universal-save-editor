@@ -1712,7 +1712,7 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 // ------------------------------------------------------------------ Cyberpunk 2077
 
 pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
-    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, OTHER, QUEST};
+    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, OTHER, PERKS, QUEST, SKILLS};
     let accent = Color32::from_rgb(230, 210, 40);
     let ch = join("", CHARACTER);
     let level = cx.int(&join(&ch, "Level")).map(|l| trf("Level {0}", &[&l])).unwrap_or_else(|| "V".to_string());
@@ -1742,6 +1742,28 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
             if read_only_points {
                 ui.weak(tr("A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first."));
             }
+        });
+    }
+    let sk = join("", SKILLS);
+    if let Some(Value::Object(m)) = cx.get(&sk) {
+        let order = ["Solo", "Shinobi", "Engineer", "Netrunner", "Headhunter"];
+        let rows: Vec<(String, String)> = order.iter().filter(|k| m.contains_key(**k)).map(|k| (k.to_string(), join(&sk, k))).collect();
+        let read_only = rows.iter().any(|(_, p)| !cx.can_edit(p));
+        panel(ui, "Skills", |ui| {
+            value_rows(ui, cx, "cp_skills", &rows);
+            ui.weak(tr("Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back."));
+            if read_only {
+                ui.weak(tr("A skill whose copy in the save doesn't match is shown only."));
+            }
+        });
+    }
+    let pk = join("", PERKS);
+    if let Some(Value::Object(m)) = cx.get(&pk) {
+        let order = ["Body", "Reflexes", "Technical Ability", "Intelligence", "Cool", "Relic"];
+        let rows: Vec<(String, String)> = order.iter().filter(|k| m.contains_key(**k)).map(|k| (k.to_string(), join(&pk, k))).collect();
+        panel(ui, "Perks", |ui| {
+            value_rows(ui, cx, "cp_perks", &rows);
+            ui.weak(tr("Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend."));
         });
     }
     let groups = [COMPONENTS, AMMO, CONSUMABLES, OTHER, QUEST];

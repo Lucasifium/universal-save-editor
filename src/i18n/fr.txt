@@ -35514,6 +35514,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = Écran de jeu : pour chaque emplacement les vies, morceaux d'étoile, pièces, morts, les Lumas affamés, les portes d'Étoiles de puissance, et chaque Étoile de puissance et médaille comète par monde. Ouvre un GameData.bin déchiffré de la Wii ; avec une nouvelle Étoile de puissance la carte du monde est marquée comme débloquée et le contrôle du fichier est recalculé. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= Les compétences vont de 1 à 60. Le jeu donne les récompenses d'une compétence (points d'atout et bonus) à chaque niveau gagné ; changer le niveau ici ne le fait pas, et le baisser ne les retire pas.
+
+A skill whose copy in the save doesn't match is shown only.
+= Une compétence dont la copie dans la sauvegarde ne correspond pas est seulement affichée.
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= Niveaux d'atouts achetés dans l'arbre de chaque attribut. Affichés seulement : achetez les atouts dans le jeu, qui applique aussi leurs effets ; augmentez plus haut les points d'atout non dépensés pour en avoir plus à dépenser.
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= Relique
+
 Crafting components
 = Composants de fabrication
 
@@ -35544,8 +35568,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = La quantité de chaque objet. Seuls les objets que V possède déjà sont listés ; les plans de fabrication et les objets sans nom connu sont omis.
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Le niveau, la réputation, les attributs et les points non dépensés de V, les eurodollars et chaque objet qui s'empile (composants de fabrication, munitions, consommables et le reste) dans l'inventaire de V et la réserve. Autres valeurs : utilisez la recherche de valeur avec un nombre que vous connaissez.
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Niveau, Street Cred, attributs, niveaux de compétence et points non dépensés de V, niveaux d'atouts achetés (affichés seulement), eurodollars et chaque objet empilable (composants de fabrication, munitions, consommables et le reste) de l'inventaire de V et de la planque. Autres valeurs : utilisez la recherche de valeur avec un nombre connu.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.

@@ -35507,6 +35507,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Wii'nin çözülmüş GameData.bin dosyasını açar; yeni bir Güç Yıldızıyla dünya haritası açık işaretlenir ve dosyanın sağlaması yeniden hesaplanır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= Beceriler 1 ile 60 arasındadır. Oyun bir becerinin ödüllerini (yetenek puanları ve bonuslar) seviye atladıkça verir; seviyeyi burada değiştirmek bunları vermez, düşürmek de geri almaz.
+
+A skill whose copy in the save doesn't match is shown only.
+= Kayıttaki kopyası eşleşmeyen bir beceri yalnızca gösterilir.
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= Her niteliğin ağacında satın alınan yetenek seviyeleri. Yalnızca gösterilir: yetenekleri oyunda satın alın, oyun etkilerini de uygular; harcayacak daha çok puan için yukarıdaki harcanmamış yetenek puanlarını artırın.
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= Kalıntı
+
 Crafting components
 = Üretim bileşenleri
 
@@ -35537,8 +35561,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = Her eşyanın adedi. Yalnızca V'nin zaten sahip olduğu eşyalar listelenir; üretim şemaları ve adı bilinmeyen eşyalar dışarıda bırakılır.
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= V'nin seviyesi, sokak itibarı, özellikleri ve harcanmamış puanları, eurodolarları ve V'nin envanterindeki ve zuladaki yığılabilen her eşya (üretim bileşenleri, cephane, sarf malzemeleri ve diğerleri). Diğer değerler: bildiğiniz bir sayıyla Değer arama'yı kullanın.
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V'nin seviyesi, Street Cred'i, nitelikleri, beceri seviyeleri ve harcanmamış puanları, satın alınan yetenek seviyeleri (yalnızca gösterilir), eurodolarlar ve V'nin envanterindeki ve zuladaki yığılabilen her eşya (üretim bileşenleri, cephane, sarf malzemeleri ve diğerleri). Diğer değerler: bildiğiniz bir sayıyla Değer aramayı kullanın.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
