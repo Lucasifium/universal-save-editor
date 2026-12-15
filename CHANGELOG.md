@@ -4,6 +4,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Dark Souls: an attribute that would take the soul level below 1 (or above its top) is refused when set instead of when saving
+- Fallout 3 / New Vegas: bottle caps at the maximum no longer make the item list disappear
+- Kingdom Come: Deliverance and NieR:Automata: the level shown follows the skill or experience you set
+- Borderlands 4: edited text that would read back as another value (empty, true, a number) is written in quotes
 - Deus Ex: Mankind Divided: crafting parts can't be set below another stack of the same group, which would then be read as the crafting parts
 - Assassin's Creed Origins: XP and ability points can't be set to 0 when the save keeps a second copy that would then be read instead
 - Trails in the Sky the 3rd: character levels stop at 200 (higher stopped the save opening)
