@@ -384,14 +384,14 @@ impl Inventory {
                     slots[k] = EMPTY_SLOT;
                 }
             } else if n > held.len() {
-                let template = if self.native {
-                    let hp = usize::try_from(kind).ok().and_then(|i| ITEMS.get(i)).filter(|it| it.2).ok_or("this item can't be added")?.1;
+                let new = usize::try_from(kind).ok().and_then(|i| ITEMS.get(i)).filter(|it| self.native && it.2);
+                let template = if let Some(&(_, hp, _)) = new {
                     let mut t = [0u8; 8];
                     t[..4].copy_from_slice(&kind.to_le_bytes());
                     t[4..6].copy_from_slice(&hp.to_le_bytes());
                     t
                 } else {
-                    // Another module's items are only copied from one the player has.
+                    // Another module's items, and Native items not offered new, are only copied from one the player has.
                     *held.first().map(|&k| &slots[k]).ok_or("this item can't be added")?
                 };
                 add.extend(std::iter::repeat_n(template, n - held.len()));
@@ -870,6 +870,9 @@ pub(crate) mod tests {
         assert_eq!(slots[1], [150, 0, 0, 0, 165, 0, 0, 0], "a new horse has its full hit points");
         assert_eq!(slots[2], [121, 0, 0, 0, 0, 0, 0, 0], "new bread is plain and whole");
         assert!(inv.apply(&raw, &[(0, 1)]).is_err(), "the invalid item can't be added");
+        let mut owned = raw.clone();
+        owned[8..16].copy_from_slice(&[1, 0, 0, 0, 0, 0, 0, 3]);
+        assert_eq!(inv.apply(&owned, &[(1, 2)]).unwrap()[2], [1, 0, 0, 0, 0, 0, 0, 3], "an owned item not offered new is copied");
         assert!(inv.apply(&raw, &[(150, 40)]).is_err(), "only 39 free visible slots");
     }
 
