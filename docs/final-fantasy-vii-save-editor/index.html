@@ -49,8 +49,10 @@
 <ul>
 <li>Each slot's gil and play time</li>
 <li>Every character's level, experience, kills, limit level and gauge, HP / MP with the base maximum the game builds them from, and the six stats</li>
-<li>The count of every item, weapon, armor and accessory carried, and the AP of the materia not equipped</li>
-</ul><p>Slot checksums are updated.</p></div>
+<li>Each character's weapon (their own weapons only), armor and accessory and the materia set in their slots (type and AP)</li>
+<li>The count of every item, weapon, armor and accessory carried</li>
+<li>And the materia you carry (type and AP, with free places to add one)</li>
+</ul><p>Slot checksums are updated; checked on a public save, not yet tried in the game.</p></div>
 <figure class="gshot"><a href="../shots/final-fantasy-vii-2000.webp"><img src="../shots/final-fantasy-vii-1200.webp" srcset="../shots/final-fantasy-vii-640.webp 640w, ../shots/final-fantasy-vii-1200.webp 1200w, ../shots/final-fantasy-vii-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="1087" alt="Final Fantasy VII (2013 Steam) save editor screen with a save open: each slot's gil and play time, every character's level" loading="lazy" decoding="async"></a><figcaption>The Final Fantasy VII (2013 Steam) screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Final Fantasy VII (2013 Steam) keeps its saves</h2>
 <div class="card"><p>Folder: <code>Documents\Square Enix\FINAL FANTASY VII Steam\user_&lt;id&gt;</code></p><p>Files: <code>save00.ff7 …</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Final Fantasy VII (2013 Steam), and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -65,7 +67,7 @@
 <h3>Where is the Final Fantasy VII (2013 Steam) save file?</h3>
 <p>Usually in <code>Documents\Square Enix\FINAL FANTASY VII Steam\user_&lt;id&gt;</code>, in files named <code>save00.ff7 …</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Final Fantasy VII (2013 Steam).</p>
 <h3>Will Final Fantasy VII (2013 Steam) still load an edited save?</h3>
-<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
+<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Final Fantasy VII (2013 Steam) saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Final Fantasy VII (2013 Steam) save in the browser?</h3>
