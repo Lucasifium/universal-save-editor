@@ -4,6 +4,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Cyberpunk 2077: the five skill levels (Solo, Shinobi, Engineer, Netrunner, Headhunter, 1 to 60) can be changed, with the game's float copy of each; the perk levels bought in each attribute's tree are shown. Patch 2.0 and later; checked on public 2.1 to 2.31 saves, not yet tried in the game
+
 ## 0.9.12
 
 > Kingdom Come: Deliverance skills screen, Final Fantasy VIII Remastered, XCOM: Chimera Squad agents, and a Skyrim skills read-back fix
