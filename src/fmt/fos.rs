@@ -193,7 +193,8 @@ fn inventory(d: &[u8], from: usize, end: usize, fids: &[u32]) -> Option<Vec<Stac
         let count_at = c.o;
         let count = i32::from_le_bytes(c.take(4)?.try_into().ok()?);
         let lists = c.count()?;
-        if !(-1_000_000..=10_000_000).contains(&count) || lists > 20_000 {
+        let top = if form == CAPS { i32::MAX } else { 10_000_000 };
+        if !(-1_000_000..=top).contains(&count) || lists > 20_000 {
             return None;
         }
         for _ in 0..lists {
@@ -798,6 +799,15 @@ pub(crate) mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), d.len());
         assert!(out.windows(name.len()).any(|w| w == name) && out.windows(place.len()).any(|w| w == place));
+    }
+
+    #[test]
+    fn the_most_bottle_caps_still_reads_back() {
+        let d = synthetic();
+        let mut doc = parse(&d).unwrap();
+        doc.set("/Character/Bottle caps", Value::from(i32::MAX)).unwrap();
+        let again = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view, doc.view, "the item list is still read after the caps are maxed");
     }
 
     #[test]
