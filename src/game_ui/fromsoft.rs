@@ -606,11 +606,9 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(serde_json::Value::Object(m)) = cx.get("/Memorised spells").cloned() else { return };
     panel(ui, "Memorised spells", |ui| {
         let labels: Vec<(String, String)> = m.keys().enumerate().map(|(i, k)| (trf("Slot {0}", &[&(i + 1).to_string()]), format!("/Memorised spells/{}", pointer_escape(k)))).collect();
-        // Wide enough for the longest spell name.
-        let width = (ui.available_width() - 140.0).clamp(160.0, 340.0);
-        egui::Grid::new("er_spells").num_columns(2).spacing([16.0, 6.0]).show(ui, |ui| {
+        egui::Grid::new("er_spells").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
             for (l, p) in &labels {
-                cx.grid_row(ui, l, p, width);
+                cx.grid_row(ui, l, p, 260.0);
             }
         });
         ui.weak(tr("Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items."));
