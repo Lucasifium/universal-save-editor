@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP oyunda 99.999.999 ile sınırlıdır. Düzenlemeden önce oyunu kapatın ve oyun için Steam Bulut'u kapatın.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Para iki yerde tutulur; kaydın sağlama toplamı yeniden yazılır.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Para iki yerde tutulur; sağlık, zırh ve taşınan silahlar ile cephaneleri ayarlanabilir; kaydın sağlama toplamı yeniden yazılır.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Para iki yerde tutulur; kaydın sağlama toplamı yeniden yazılır.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Para iki yerde tutulur; sağlık, zırh ve taşınan silahlar ile cephaneleri ayarlanabilir; kaydın sağlama toplamı yeniden yazılır.
 
 Gadgets (count)
 = Aletler (sayı)
@@ -27877,11 +27877,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Oyun ekranı: para (her iki kopya), sağlık ve zırh, yağ, dayanıklılık, kas, saygı, sürüş, uçuş ve silah yetenekleri, silahlar ve cephane, hikâye hattı, geçen günler ve birkaç seçenek; sağlama toplamı yeniden yazılır. 2005 PC sürümü; herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Oyun ekranı: para (her iki kopya), gizli paketler ve ana istatistikler (ilerleme, görevler, akrobasi atlayışları, günler, öldürmeler); kaydın sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Oyun ekranı: para (her iki kopya), sağlık, zırh, taşınan silahlar ve cephaneleri, gizli paketler ve ana istatistikler (ilerleme, görevler, akrobasi atlayışları, günler, öldürmeler); kaydın sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Oyun ekranı: para (her iki kopya), gizli paketler ve ana istatistikler (ilerleme, akrobasi atlayışları, günler, öldürmeler); kaydın sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Oyun ekranı: para (her iki kopya), sağlık, zırh, taşınan silahlar ve cephaneleri, gizli paketler ve ana istatistikler (ilerleme, akrobasi atlayışları, günler, öldürmeler); kaydın sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para (bakır olarak), üretim odası, han katı ve mahzen yükseltmeleri ile eşya kimliğine göre envanter ve aksiyon çubuğu, yığın boyutlarıyla. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -35507,6 +35507,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = Oyun ekranı: her yuva için canlar, Yıldız Parçaları, madeni paralar, ölümler, Aç Lumalar, Güç Yıldızı kapıları ve dünya başına her Güç Yıldızı ile Kuyruklu Yıldız Madalyası. Wii'nin çözülmüş GameData.bin dosyasını açar; yeni bir Güç Yıldızıyla dünya haritası açık işaretlenir ve dosyanın sağlaması yeniden hesaplanır. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= Beceriler 1 ile 60 arasındadır. Oyun bir becerinin ödüllerini (yetenek puanları ve bonuslar) seviye atladıkça verir; seviyeyi burada değiştirmek bunları vermez, düşürmek de geri almaz.
+
+A skill whose copy in the save doesn't match is shown only.
+= Kayıttaki kopyası eşleşmeyen bir beceri yalnızca gösterilir.
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= Her niteliğin ağacında satın alınan yetenek seviyeleri. Yalnızca gösterilir: yetenekleri oyunda satın alın, oyun etkilerini de uygular; harcayacak daha çok puan için yukarıdaki harcanmamış yetenek puanlarını artırın.
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= Kalıntı
+
 Crafting components
 = Üretim bileşenleri
 
@@ -35537,8 +35561,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = Her eşyanın adedi. Yalnızca V'nin zaten sahip olduğu eşyalar listelenir; üretim şemaları ve adı bilinmeyen eşyalar dışarıda bırakılır.
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= V'nin seviyesi, sokak itibarı, özellikleri ve harcanmamış puanları, eurodolarları ve V'nin envanterindeki ve zuladaki yığılabilen her eşya (üretim bileşenleri, cephane, sarf malzemeleri ve diğerleri). Diğer değerler: bildiğiniz bir sayıyla Değer arama'yı kullanın.
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V'nin seviyesi, Street Cred'i, nitelikleri, beceri seviyeleri ve harcanmamış puanları, satın alınan yetenek seviyeleri (yalnızca gösterilir), eurodolarlar ve V'nin envanterindeki ve zuladaki yığılabilen her eşya (üretim bileşenleri, cephane, sarf malzemeleri ve diğerleri). Diğer değerler: bildiğiniz bir sayıyla Değer aramayı kullanın.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -37755,9 +37779,6 @@ e.g. fire
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = Hâlihazırda taşıdığınız eşyalar, silahlar, zırhlar ve aksesuarlar; her birinden en çok 99.
 
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= Takılı olmayan her materia'nın AP değeri; 16.777.215 ustalaşılmış sayılır.
-
 Materia
 = Materia
 
@@ -39208,3 +39229,39 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> içindeki <ad>.whs. Henry'nin becerileri, her birinin verdiği seviyeyle birlikte deneyim olarak (20. seviye 6.700 deneyimdir) ve özellikleri deneyim olarak (yalnızca gösterilir). Kayıt açılır, değiştirilir ve yeniden paketlenir, MD5 denetimi yeniden hesaplanır. Önce oyunu kapatın.
+
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= Boş
+
+Weapon materia
+= Silah materyası
+
+Armor materia
+= Zırh materyası
+
+Each character can hold only their own weapons.
+= Her karakter yalnızca kendi silahlarını taşıyabilir.
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= Taşıdığınız materyalar ve AP değerleri; 16.777.215 ustalaşılmış demektir. Materya eklemek için boş bir yerde tür seçin (ustalaşılmış başlar; isterseniz AP'yi düşürün).
+
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Ezberlenen büyüler
+
+Gestures
+= Jestler
+
+Unlock base game gestures
+= Ana oyunun jestlerinin kilidini aç
+
+Unlock Shadow of the Erdtree gestures
+= Shadow of the Erdtree jestlerinin kilidini aç
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= İşaretli bir jestin kilidi açıktır, oyunda jest çarkına koyabilirsin. Çarkındaki jestler işaretli kalır; ön sipariş ve kullanılmayan jestler listelenmez.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Sahip olduğun her hafıza yuvası için taşıdığın bir büyüyü seç; her Hafıza Taşı bir yuva ekler. Bir büyü yalnızca bir yuvada olabilir ve ezberlenen büyü eşyalarında kalır.
+

@@ -1261,13 +1261,13 @@ const GTA3: Spec = Spec {
     accent: (210, 120, 60),
     kind: Some(crate::fmt::gta3::KIND),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.",
+    subtitle: "GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {
             title: "Player",
             rows: &[
-                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"),
+                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"), ("Health", "/Player/Health"), ("Armor", "/Player/Armor"),
                 ("Hidden packages collected", "/Player/Hidden packages collected"), ("Hidden packages in the game", "/Player/Hidden packages in the game"),
             ],
         },
@@ -1284,7 +1284,7 @@ const GTA3: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Weapons", path: "/Weapons", name: &[], cols: &[("Weapon", "/Weapon"), ("Ammo", "/Ammo")], only: &[], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Grand Theft Auto: Vice City
@@ -1295,13 +1295,13 @@ const GTAVC: Spec = Spec {
     accent: (240, 110, 170),
     kind: Some(crate::fmt::gta3::KIND_VC),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.",
+    subtitle: "GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {
             title: "Player",
             rows: &[
-                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"),
+                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"), ("Health", "/Player/Health"), ("Armor", "/Player/Armor"),
                 ("Hidden packages collected", "/Player/Hidden packages collected"), ("Hidden packages in the game", "/Player/Hidden packages in the game"),
             ],
         },
@@ -1319,7 +1319,7 @@ const GTAVC: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Weapons", path: "/Weapons", name: &[], cols: &[("Weapon", "/Weapon"), ("Ammo", "/Ammo")], only: &[], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Bitburner

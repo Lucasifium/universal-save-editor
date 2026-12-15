@@ -170,6 +170,33 @@ const ATTRIBUTES: [(&str, &str); 5] = [
     ("Cool", crate::i18n::tx("Cool")),
 ];
 
+/// Group name of V's skill levels (patch 2.0 and later).
+pub const SKILLS: &str = crate::i18n::tx("Skills");
+
+/// Group name of the perk levels bought in each attribute's tree.
+pub const PERKS: &str = crate::i18n::tx("Perks");
+
+/// The skills of patch 2.0 and later, by proficiency type, with the name the game shows. Older
+/// saves keep the twelve skills of patch 1.x, which 2.0 no longer uses; those aren't read.
+const SKILL_TYPES: [(&str, &str); 5] = [
+    ("CoolSkill", crate::i18n::tx("Headhunter")),
+    ("IntelligenceSkill", crate::i18n::tx("Netrunner")),
+    ("ReflexesSkill", crate::i18n::tx("Shinobi")),
+    ("StrengthSkill", crate::i18n::tx("Solo")),
+    ("TechnicalAbilitySkill", crate::i18n::tx("Engineer")),
+];
+
+/// The perk trees, by attribute data type (`""`: the type's first value, which the save leaves
+/// out), with the attribute the game shows.
+const PERK_TREES: [(&str, &str); 6] = [
+    ("", crate::i18n::tx("Body")),
+    ("ReflexesAttributeData", crate::i18n::tx("Reflexes")),
+    ("TechnicalAbilityAttributeData", crate::i18n::tx("Technical Ability")),
+    ("IntelligenceAttributeData", crate::i18n::tx("Intelligence")),
+    ("CoolAttributeData", crate::i18n::tx("Cool")),
+    ("EspionageAttributeData", crate::i18n::tx("Relic")),
+];
+
 /// Unspent point pools, by development point type (`""`: the type's first value, which the
 /// save leaves out).
 const POINTS: [(&str, &str); 3] = [
@@ -226,8 +253,7 @@ fn character(b: &mut Builder, data: &[u8], head: usize, secs: &[Section]) {
     let Some(pdd) = chunks.iter().find(|c| owner(c) == Some(1)).or(if chunks.len() == 1 && owner(&&chunks[0]).is_none() { chunks.first() } else { None }) else { return };
     let copies = stat_copies(data, head, secs);
     let level_copy = node(data, head, secs, "LevelAssignmentSystem_Ver1").filter(|(_, b)| b.len() == 9).map(|(o, _)| o + 4);
-    let ch = CHARACTER;
-    let put = |b: &mut Builder, label: &str, at: Option<usize>, lo: i64, hi: i64, stat: Option<&str>, extra: Option<usize>| {
+    let put = |b: &mut Builder, ch: &str, label: &str, at: Option<usize>, lo: i64, hi: i64, stat: Option<&str>, extra: Option<usize>| {
         let Some(at) = at.map(|a| base + a) else { return };
         let Some(now) = super::fields::read(data, at, Kind::I32, false).and_then(|v| v.as_i64()) else { return };
         let same = |c: &usize| super::fields::read(data, *c, Kind::F32, false).and_then(|v| v.as_f64()) == Some(now as f64);
@@ -251,17 +277,36 @@ fn character(b: &mut Builder, data: &[u8], head: usize, secs: &[Section]) {
         }
     };
     let prof = |ty: &str| pdd.get("proficiencies")?.items().iter().find(|p| p.get("type").and_then(|t| t.enum_name()) == Some(ty))?.get("currentLevel")?.i32_at();
-    put(b, crate::i18n::tx("Level"), prof("Level"), 1, 60, Some("Level"), level_copy);
-    put(b, crate::i18n::tx("Street Cred"), prof("StreetCred"), 1, 50, Some("StreetCred"), None);
+    let ch = CHARACTER;
+    put(b, ch, crate::i18n::tx("Level"), prof("Level"), 1, 60, Some("Level"), level_copy);
+    put(b, ch, crate::i18n::tx("Street Cred"), prof("StreetCred"), 1, 50, Some("StreetCred"), None);
     for (stat, label) in ATTRIBUTES {
         let at = pdd.get("attributes").and_then(|a| a.items().iter().find(|x| x.get("attributeName").and_then(|n| n.enum_name()) == Some(stat))).and_then(|x| x.get("value")?.i32_at());
-        put(b, label, at, 3, 20, Some(stat), None);
+        put(b, ch, label, at, 3, 20, Some(stat), None);
+    }
+    // Skill levels (1 to 60) are kept like the level: the proficiency and one float copy in
+    // StatsSystem, which must match. A skill the save doesn't list (patch 1.x) is left out.
+    for (ty, label) in SKILL_TYPES {
+        put(b, SKILLS, label, prof(ty), 1, 60, Some(ty), None);
+    }
+    // Perk levels bought per tree: a perk the tree has opened but V hasn't bought is listed
+    // with no level (0). Shown only: buying a perk in the game also applies its effects.
+    if let Some(trees) = pdd.get("attributesData").map(|a| a.items()).filter(|t| !t.is_empty()) {
+        for (ty, label) in PERK_TREES {
+            let Some(tree) = trees.iter().find(|t| t.get("type").and_then(|t| t.enum_name()).unwrap_or("") == ty) else { continue };
+            let mut bought = 0i64;
+            for perk in tree.get("unlockedPerks").map(|u| u.items()).unwrap_or_default() {
+                let level = perk.get("currLevel").and_then(|l| l.i32_at()).and_then(|at| super::fields::read(pkg, at, Kind::I32, false)).and_then(|v| v.as_i64());
+                bought += level.unwrap_or(0).clamp(0, 99);
+            }
+            b.info(&[PERKS, label], bought);
+        }
     }
     let pools = pdd.get("devPoints").map(|d| d.items()).unwrap_or_default();
     for (ty, label) in POINTS {
         let Some(pool) = pools.iter().find(|p| p.get("type").and_then(|t| t.enum_name()).unwrap_or("") == ty) else { continue };
         match pool.get("unspent").and_then(|u| u.i32_at()) {
-            Some(at) => put(b, label, Some(at), 0, i32::MAX as i64, None, None),
+            Some(at) => put(b, ch, label, Some(at), 0, i32::MAX as i64, None, None),
             None => b.info(&[ch, label], 0),
         }
     }
@@ -319,7 +364,7 @@ pub fn parse(data: &[u8], head: usize, tail: &[u8], version: Option<u32>) -> Opt
         return None;
     }
     #[rustfmt::skip]
-    let note = crate::i18n::tx("V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.");
+    let note = crate::i18n::tx("V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.");
     Some(b.finish("Cyberpunk 2077 game data", Checksum::None).with_note(note))
 }
 
@@ -527,6 +572,29 @@ pub mod tests {
                     assert!(copies[&super::fnv1a64("Strength")].iter().all(|&at| f(at) == 17.0), "{}: body copy", p.display());
                 }
                 println!("{}: level {level} -> {new} written with its copies", p.display());
+            }
+            // Skill levels: an edit lands in the proficiency and its float copy, nothing else.
+            let solo = format!("/{}/Solo", super::SKILLS);
+            if let Some(was) = t.view.pointer(&solo).and_then(|v| v.as_i64()).filter(|_| t.editable.contains_key(&solo)) {
+                let mut t = t.clone();
+                let new = if was >= 60 { 59 } else { was + 1 };
+                t.set(&solo, new.into()).unwrap();
+                assert!(t.set(&solo, 61.into()).is_err(), "{}: skill above 60", p.display());
+                let out = encode(&d.layers, &Content::Tree(Box::new(t.clone()))).unwrap();
+                let again = decode_with(&out, &Options::default());
+                let Content::Tree(t2) = &again.content else { panic!("re-read") };
+                assert_eq!(t2.view, t.view, "{}: skill edit", p.display());
+                let (_, before, _) = crate::formats::cdpr_plain(&raw).unwrap();
+                let (head, plain, tail) = crate::formats::cdpr_plain(&out).unwrap();
+                let secs = super::sections(&tail).unwrap();
+                let copies = super::stat_copies(&plain, head, &secs);
+                let f = |at: usize| f32::from_le_bytes(plain[at..at + 4].try_into().unwrap());
+                assert!(copies[&super::fnv1a64("StrengthSkill")].iter().all(|&at| f(at) == new as f32), "{}: skill copy", p.display());
+                // Only the level (i32) and its copy (f32) differ: at most 8 bytes.
+                assert_eq!(before.len(), plain.len());
+                let diff = before.iter().zip(&plain).filter(|(a, b)| a != b).count();
+                assert!(diff <= 8, "{}: {diff} bytes changed", p.display());
+                println!("{}: Solo {was} -> {new}, {diff} bytes changed; perks {:?}", p.display(), t.view.get(super::PERKS));
             }
             let Some(first) = comps.keys().next().cloned() else { continue };
             let ptr = format!("/{owner}/{}/{}", super::COMPONENTS, crate::tree::esc(&first));

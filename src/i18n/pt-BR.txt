@@ -6255,11 +6255,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = O GMP é limitado a 99.999.999 no jogo. Feche o jogo e desative o Steam Cloud para ele antes de editar.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. O dinheiro é guardado em dois lugares; o checksum do save é regravado.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas; o checksum do save é regravado.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. O dinheiro é guardado em dois lugares; o checksum do save é regravado.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. O dinheiro é guardado em dois lugares; saúde, armadura e as armas carregadas com a munição podem ser definidas; o checksum do save é regravado.
 
 Gadgets (count)
 = Gadgets (quantidade)
@@ -27859,11 +27859,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Tela do jogo: dinheiro (as duas cópias), saúde e colete, gordura, stamina, músculo, respeito, habilidades de direção, voo e armas, armas e munição, linha da história, dias passados e algumas opções; o checksum é regravado. O lançamento de 2005 para PC; verificado em um save público, ainda não testado no jogo
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Tela do jogo: dinheiro (as duas cópias), pacotes escondidos e as principais estatísticas (progresso, missões, saltos acrobáticos, dias, abates); o checksum do save é regravado. Verificado em saves públicos, ainda não testado no jogo
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Tela do jogo: dinheiro (as duas cópias), saúde, armadura, as armas carregadas com a munição, pacotes escondidos e as principais estatísticas (progresso, missões, saltos acrobáticos, dias, abates); o checksum do save é regravado. Verificado em saves públicos, ainda não testado no jogo
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Tela do jogo: dinheiro (as duas cópias), pacotes escondidos e as principais estatísticas (progresso, saltos acrobáticos, dias, abates); o checksum do save é regravado. Verificado em saves públicos, ainda não testado no jogo
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Tela do jogo: dinheiro (as duas cópias), saúde, armadura, as armas carregadas com a munição, pacotes escondidos e as principais estatísticas (progresso, saltos acrobáticos, dias, abates); o checksum do save é regravado. Verificado em saves públicos, ainda não testado no jogo
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Tela do jogo: dinheiro (em cobre), as melhorias da sala de criação, do salão da taverna e da adega, e o inventário e a barra de ação por id de item com seus tamanhos de pilha. Verificado em um save público, ainda não testado no jogo
@@ -35478,6 +35478,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = Tela do jogo: para cada slot as vidas, fragmentos de estrela, moedas, mortes, as Lumas famintas, os portões das Power Stars, e cada Power Star e medalha cometa por mundo. Abre um GameData.bin descriptografado do Wii; com uma nova Power Star o mapa-múndi é marcado como desbloqueado e a verificação do arquivo é recalculada. Verificado em um save público, ainda não testado no jogo
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= As habilidades vão de 1 a 60. O jogo dá as recompensas de uma habilidade (pontos de vantagem e bônus) ao subir de nível; mudar o nível aqui não dá, e baixá-lo não as retira.
+
+A skill whose copy in the save doesn't match is shown only.
+= Uma habilidade cuja cópia no save não confere é só exibida.
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= Níveis de vantagens comprados na árvore de cada atributo. Só exibidos: compre vantagens no jogo, que também aplica seus efeitos; aumente acima os pontos de vantagem não gastos para ter mais para gastar.
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= Relíquia
+
 Crafting components
 = Componentes de criação
 
@@ -35508,8 +35532,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = A quantidade de cada item. Só aparecem os itens que V já tem; especificações de criação e itens sem nome conhecido ficam de fora.
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= O nível, a credibilidade de rua, os atributos e os pontos não gastos de V, os eurodólares e todo item que se empilha (componentes de criação, munição, consumíveis e o resto) no inventário de V e no depósito. Outros valores: use a busca de valores com um número que você conhece.
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Nível, Street Cred, atributos, níveis de habilidade e pontos não gastos de V, níveis de vantagens comprados (só exibidos), eurodólares e cada item empilhável (componentes de criação, munição, consumíveis e o resto) no inventário de V e no estoque. Outros valores: use a busca de valores com um número que você conheça.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -37726,9 +37750,6 @@ e.g. fire
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = Itens, armas, armaduras e acessórios que você já carrega, até 99 de cada.
 
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= O AP de cada matéria não equipada; 16.777.215 a marca como dominada.
-
 Materia
 = Matéria
 
@@ -39179,3 +39200,39 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nome>.whs de Saved Games\kingdomcome\saves\playline<n>. As habilidades de Henry como experiência, com o nível que cada uma dá (o nível 20 são 6.700 de experiência), e seus atributos como experiência (só exibidos). O save é descompactado, alterado e compactado de novo, e sua verificação MD5 é refeita. Feche o jogo antes.
+
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= Vazio
+
+Weapon materia
+= Materia da arma
+
+Armor materia
+= Materia da armadura
+
+Each character can hold only their own weapons.
+= Cada personagem só pode usar as próprias armas.
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= As materias que você carrega e seus AP; 16.777.215 indica dominada. Escolha um tipo em um espaço vazio para adicionar uma materia (ela começa dominada; reduza os AP se quiser).
+
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Feitiços memorizados
+
+Gestures
+= Gestos
+
+Unlock base game gestures
+= Desbloquear gestos do jogo base
+
+Unlock Shadow of the Erdtree gestures
+= Desbloquear gestos de Shadow of the Erdtree
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Um gesto marcado está desbloqueado, então você pode colocá-lo na sua roda de gestos no jogo. Gestos na sua roda continuam marcados; gestos de pré-venda e não usados não são listados.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Escolha um feitiço que você carrega para cada espaço de memória que tiver; cada Pedra da Memória adiciona um espaço. Um feitiço só pode ficar em um espaço, e um memorizado continua nos seus itens.
+

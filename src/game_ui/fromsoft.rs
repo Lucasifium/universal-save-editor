@@ -209,6 +209,7 @@ pub fn show(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
         status(ui, cx);
     }
     progress(g, ui, cx);
+    spells(ui, cx);
     item_lists(g, ui, cx, lk.accent);
     if g != Game::Sekiro {
         ui.label(RichText::new(trf("Raise attributes here and your {0} follows; change your {1} in the tile above.", &[&in_sentence(lk.level), &in_sentence(lk.currency)])).weak());
@@ -471,11 +472,15 @@ fn item_lists(g: Game, ui: &mut Ui, cx: &mut GameCtx, accent: Color32) {
 /// Elden Ring: Sites of Grace, bosses, cookbooks, whetblades, map fragments, summoning pools and colosseums, as ticks;
 /// Dark Souls III: bonfires and bosses.
 fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
-    let lists: &[&str] = match g {
-        Game::EldenRing => &["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments", "Summoning pools", "Colosseums"],
-        Game::DarkSouls3 => &["Bonfires", "Bosses defeated"],
+    let mut lists: Vec<&str> = match g {
+        Game::EldenRing => vec!["Sites of Grace", "Bosses defeated", "Cookbooks", "Whetblades", "Map fragments", "Summoning pools", "Colosseums"],
+        Game::DarkSouls3 => vec!["Bonfires", "Bosses defeated"],
         _ => return,
     };
+    // Last, so the other tabs keep their places when a save has no gesture list.
+    if g == Game::EldenRing && cx.get("/Gestures").is_some() {
+        lists.push("Gestures");
+    }
     if cx.get(lists[0]).is_none() && cx.get(&format!("/{}", lists[0])).is_none() {
         return;
     }
@@ -495,6 +500,7 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             };
             let dlc_extra: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_extras().collect();
             let dlc_pools: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_pools().collect();
+            let dlc_gestures: std::collections::HashSet<&str> = crate::fmt::er_inv::dlc_gestures().collect();
             let ds3_dlc: std::collections::HashSet<&str> = crate::fmt::ds3_inv::dlc_flags().collect();
             if g == Game::DarkSouls3 {
                 if t == 0 {
@@ -548,6 +554,14 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
                         tick(cx, &|_| true);
                     }
                 }
+                7 => {
+                    if super::quick_button(ui, tr("Unlock base game gestures"), "") {
+                        tick(cx, &|k| !dlc_gestures.contains(k));
+                    }
+                    if m.keys().any(|k| dlc_gestures.contains(k.as_str())) && super::quick_button(ui, tr("Unlock Shadow of the Erdtree gestures"), tr("Only useful if you own the DLC")) {
+                        tick(cx, &|k| dlc_gestures.contains(k));
+                    }
+                }
                 _ => {
                     if super::quick_button(ui, tr("Reveal base game map"), "") {
                         tick(cx, &|k| !dlc_extra.contains(k));
@@ -578,11 +592,27 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             (_, 3) => tr("A ticked whetblade can be chosen at a Site of Grace once you carry the Whetstone Knife."),
             (_, 5) => tr("A ticked summoning pool is activated, so you can summon helpers there. Pools are named by their area; the game gives them no names."),
             (_, 6) => tr("A ticked colosseum is unlocked for player-versus-player battles."),
+            (_, 7) => tr("A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed."),
             _ => tr("Ticked map pieces are shown on your map."),
         });
         if g == Game::EldenRing && t >= 5 {
             ui.weak(tr("Not yet tried in the game."));
         }
+    });
+}
+
+/// Elden Ring: the spells in each memory slot.
+fn spells(ui: &mut Ui, cx: &mut GameCtx) {
+    let Some(serde_json::Value::Object(m)) = cx.get("/Memorised spells").cloned() else { return };
+    panel(ui, "Memorised spells", |ui| {
+        let labels: Vec<(String, String)> = m.keys().enumerate().map(|(i, k)| (trf("Slot {0}", &[&(i + 1).to_string()]), format!("/Memorised spells/{}", pointer_escape(k)))).collect();
+        egui::Grid::new("er_spells").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
+            for (l, p) in &labels {
+                cx.grid_row(ui, l, p, 260.0);
+            }
+        });
+        ui.weak(tr("Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items."));
+        ui.weak(tr("Not yet tried in the game."));
     });
 }
 
