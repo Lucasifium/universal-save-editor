@@ -39386,6 +39386,59 @@ Ammo pocket
 Combat sim
 = Sim de combat
 
+# src/game_ui/pathfinder.rs
+
+All features
+= Toutes les aptitudes
+
+Caster level {0}
+= Niveau de lanceur {0}
+
+Feats
+= Dons
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Les dons et aptitudes sont affichés, pas modifiés : ils dépendent des niveaux de classe et des choix faits à chaque montée de niveau.
+
+Gear and other items
+= Équipement et autres objets
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Combien il y en a dans chaque pile que porte le groupe (potions, parchemins, gemmes, ingrédients), de 1 à 99 999. Pas encore essayé en jeu : gardez la sauvegarde que fait l'éditeur.
+
+Level {0} ({1})
+= Niveau {0} ({1})
+
+No known spells in this book.
+= Aucun sort connu dans ce livre.
+
+Picked at level-up
+= Choisis à la montée de niveau
+
+Spellbook {0}
+= Grimoire {0}
+
+Stacks
+= Piles
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Les sorts que connaît chaque grimoire, par niveau de sort. Ils sont affichés, pas modifiés.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Les armes, armures, objets uniques et tout ce qui est enchanté sont affichés, pas modifiés.
+
+e.g. Weapon Focus
+= ex. Arme de prédilection
+
+e.g. scroll, potion
+= ex. parchemin, potion
+
+{0} (rank {1})
+= {0} (rang {1})
+
+{0} more without a name in the editor's list.
+= {0} de plus sans nom dans la liste de l'éditeur.
+
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
 No traits.
 = Aucun trait.

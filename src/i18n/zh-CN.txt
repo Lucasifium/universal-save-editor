@@ -39430,6 +39430,59 @@ Ammo pocket
 Combat sim
 = 战斗模拟芯片
 
+# src/game_ui/pathfinder.rs
+
+All features
+= 全部特性
+
+Caster level {0}
+= 施法者等级 {0}
+
+Feats
+= 专长
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= 专长和特性只显示、不修改：它们与职业等级和每次升级时的选择相关联。
+
+Gear and other items
+= 装备和其他物品
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= 队伍携带的每一堆的数量（药水、卷轴、宝石、材料），1 到 99,999。尚未在游戏中试过，请保留编辑器创建的备份。
+
+Level {0} ({1})
+= {0} 环（{1}）
+
+No known spells in this book.
+= 此法术书中没有已知法术。
+
+Picked at level-up
+= 升级时选择
+
+Spellbook {0}
+= 法术书 {0}
+
+Stacks
+= 堆叠
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= 每本法术书已知的法术，按法术环级列出。只显示、不修改。
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= 武器、护甲、单件物品和所有附魔物品只显示、不修改。
+
+e.g. Weapon Focus
+= 例如：武器专攻
+
+e.g. scroll, potion
+= 例如：卷轴、药水
+
+{0} (rank {1})
+= {0}（等级 {1}）
+
+{0} more without a name in the editor's list.
+= 还有 {0} 个在编辑器的列表中没有名称。
+
 # src/game_ui/dashboards.rs (RimWorld traits, needs, health)
 No traits.
 = 没有特质。
