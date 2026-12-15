@@ -380,7 +380,56 @@ impl TreeDoc {
 
     /// Has an edit that changes the file's layout been made?
     pub fn reshaped(&self) -> bool {
-        self.editable.iter().any(|(ptr, &leaf)| self.backend.reshapes(leaf) && self.view.pointer(ptr) != self.original.pointer(ptr))
+        match self.changed_pointers() {
+            Some(changed) => changed.iter().any(|ptr| self.editable.get(ptr).is_some_and(|&leaf| self.backend.reshapes(leaf))),
+            None => self.editable.iter().any(|(ptr, &leaf)| self.backend.reshapes(leaf) && self.view.pointer(ptr) != self.original.pointer(ptr)),
+        }
+    }
+
+    /// Every pointer that exists in both the view and the original with a different value,
+    /// found by walking the two trees together (equal subtrees are skipped in one comparison)
+    /// instead of looking each editable pointer up from the root, which cost minutes on a
+    /// file with millions of values. None when the two trees differ in kind at some node
+    /// (an object where the other has a list), which the caller handles by the slow way.
+    fn changed_pointers(&self) -> Option<Vec<String>> {
+        fn walk(cur: &Value, orig: &Value, ptr: &mut String, out: &mut Vec<String>) -> bool {
+            if cur == orig {
+                return true;
+            }
+            out.push(ptr.clone());
+            let at = ptr.len();
+            match (cur, orig) {
+                (Value::Object(a), Value::Object(b)) => {
+                    for (k, v) in a {
+                        let Some(o) = b.get(k) else { continue };
+                        ptr.push('/');
+                        ptr.push_str(&esc(k));
+                        let ok = walk(v, o, ptr, out);
+                        ptr.truncate(at);
+                        if !ok {
+                            return false;
+                        }
+                    }
+                    true
+                }
+                (Value::Array(a), Value::Array(b)) => {
+                    for (i, (v, o)) in a.iter().zip(b).enumerate() {
+                        ptr.push('/');
+                        ptr.push_str(&i.to_string());
+                        let ok = walk(v, o, ptr, out);
+                        ptr.truncate(at);
+                        if !ok {
+                            return false;
+                        }
+                    }
+                    true
+                }
+                (Value::Object(_), Value::Array(_)) | (Value::Array(_), Value::Object(_)) => false,
+                _ => true,
+            }
+        }
+        let mut out = Vec::new();
+        walk(&self.view, &self.original, &mut String::new(), &mut out).then_some(out)
     }
 
     /// After a layout-changing save: every ordinary value that `other` (the file read back)
@@ -395,10 +444,24 @@ impl TreeDoc {
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
         let mut seen = HashSet::new();
         let mut changes: Vec<(usize, Value)> = Vec::new();
-        for (ptr, &leaf) in &self.editable {
-            let (Some(cur), Some(orig)) = (self.view.pointer(ptr), self.original.pointer(ptr)) else { continue };
-            if cur != orig && seen.insert(leaf) {
-                changes.push((leaf, cur.clone()));
+        match self.changed_pointers() {
+            Some(changed) => {
+                for ptr in &changed {
+                    let Some(&leaf) = self.editable.get(ptr) else { continue };
+                    if let Some(cur) = self.view.pointer(ptr) {
+                        if seen.insert(leaf) {
+                            changes.push((leaf, cur.clone()));
+                        }
+                    }
+                }
+            }
+            None => {
+                for (ptr, &leaf) in &self.editable {
+                    let (Some(cur), Some(orig)) = (self.view.pointer(ptr), self.original.pointer(ptr)) else { continue };
+                    if cur != orig && seen.insert(leaf) {
+                        changes.push((leaf, cur.clone()));
+                    }
+                }
             }
         }
         changes.sort_by_key(|(l, _)| *l);
@@ -627,6 +690,31 @@ impl Patches {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn changed_pointers_are_what_a_lookup_of_every_pointer_finds() {
+        use serde_json::json;
+        let a = json!({"A": {"x": 1, "y/z": [1, 2, {"q": "a"}]}, "B": [10, 20], "C": "k"});
+        let mut b = a.clone();
+        b["A"]["y/z"][2]["q"] = json!("b");
+        b["B"][1] = json!(21);
+        b["C"] = json!("k");
+        let mut doc = crate::fmt::xml::parse("<a><b>1</b></a>").unwrap();
+        doc.view = b.clone();
+        doc.original = a.clone();
+        let mut got = doc.changed_pointers().expect("same shapes");
+        got.sort();
+        let mut want = vec!["", "/A", "/A/y~1z", "/A/y~1z/2", "/A/y~1z/2/q", "/B", "/B/1"];
+        want.sort();
+        assert_eq!(got, want);
+        for p in &got {
+            assert_ne!(doc.view.pointer(p), doc.original.pointer(p), "{p}");
+        }
+        // A list where the original had a group: the caller falls back to looking each pointer up.
+        doc.view = json!({"A": [1]});
+        doc.original = json!({"A": {"0": 1}});
+        assert!(doc.changed_pointers().is_none());
+    }
 
     #[test]
     fn a_name_repeated_many_times_gets_numbered_quickly() {
