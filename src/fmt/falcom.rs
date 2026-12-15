@@ -62,7 +62,8 @@ pub fn parse_sky3(d: &[u8]) -> Result<TreeDoc, String> {
         if u16at(d, at) == 0 {
             continue;
         }
-        b.ranged(&["Characters", name, "Level"], at, Kind::U16, 1, 250);
+        // The save is only recognised while this level is at most 200 (see `looks_sky3`).
+        b.ranged(&["Characters", name, "Level"], at, Kind::U16, 1, 200);
     }
     let mut seen = HashSet::new();
     for i in 0..366 {
@@ -150,6 +151,9 @@ mod tests {
         let out = doc.to_bytes().unwrap();
         assert_eq!(u32at(&out, 0x26BCC), 5_000_000);
         assert!(doc.set("/Characters/Estelle/Level", 999.into()).is_err());
+        assert!(doc.set("/Characters/Estelle/Level", 201.into()).is_err());
+        doc.set("/Characters/Estelle/Level", 200.into()).unwrap();
+        assert!(looks_sky3(&doc.to_bytes().unwrap()));
     }
 
     #[test]
