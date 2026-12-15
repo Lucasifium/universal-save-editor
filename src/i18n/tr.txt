@@ -30093,7 +30093,7 @@ Reading the file
 = Dosya okunuyor
 
 Unpacking
-= Açılıyor
+= Paket açılıyor
 
 Reading the values
 = Değerler okunuyor

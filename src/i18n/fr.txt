@@ -589,7 +589,7 @@ Keep these changes to make them again on another save or slot
 = Mémorise ces modifications pour les refaire sur une autre sauvegarde ou un autre emplacement
 
 Revert all
-= Tout annuler
+= Tout restaurer
 
 Put every value back as it was when the file was opened or last saved
 = Remet chaque valeur comme à l'ouverture ou au dernier enregistrement du fichier
@@ -598,7 +598,7 @@ No changes yet.
 = Aucune modification pour l'instant.
 
 Revert
-= Annuler
+= Restaurer
 
 No changes yet. Edited values are highlighted in orange.
 = Aucune modification pour l'instant. Les valeurs modifiées sont surlignées en orange.
@@ -28810,7 +28810,7 @@ Automatic backups (made each time you save; newest {0} kept)
 = Copies automatiques (créées à chaque enregistrement ; les {0} plus récentes sont gardées)
 
 Back up
-= Copier
+= Faire une copie
 
 Backs up the save as it is on disk now, without unsaved changes. The backup is kept until you delete it.
 = Copie la sauvegarde telle qu'elle est sur le disque maintenant, sans les modifications non enregistrées. La copie est conservée jusqu'à ce que vous la supprimiez.
@@ -31842,7 +31842,7 @@ Pinned {0}. It stays at the top of the list for every save of this game.
 = {0} épinglé. Il reste en haut de la liste pour chaque sauvegarde de ce jeu.
 
 Put them back
-= Les annuler
+= Les restaurer
 
 Read this file another way, for when the editor guessed wrong
 = Lire ce fichier autrement, si l'éditeur s'est trompé
