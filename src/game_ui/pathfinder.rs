@@ -375,7 +375,8 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, desc: &str) {
             unnamed += 1;
             continue;
         };
-        if stackable(it) {
+        // A stack lowered to 1 here stays in the list (judged by the count as opened).
+        if stackable(it) || cx.baseline.pointer(p).is_some_and(stackable) {
             stacks.push((name.to_string(), format!("{p}/m_Count")));
         } else {
             other.push((name.to_string(), it.get("m_Count").and_then(Value::as_i64).unwrap_or(1)));
