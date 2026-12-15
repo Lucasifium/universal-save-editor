@@ -7,6 +7,8 @@ mod alloc_count;
 #[cfg(test)]
 mod bughunt;
 #[cfg(test)]
+mod corpus_sweep;
+#[cfg(test)]
 mod decode_fuzz;
 #[cfg(test)]
 mod layout_check;
