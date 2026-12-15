@@ -816,6 +816,11 @@ mod tests {
         doc.set("/Memorised spells/Slot 2", Value::from("[Incantation] Catch Flame")).unwrap();
         doc.set("/Memorised spells/Slot 1", Value::from("(empty)")).unwrap();
         assert!(doc.set("/Items/Slot 3/Item", Value::from("(empty)")).is_err(), "a memorised spell stays in the items");
+        // Memorised in this session, then swapped away in the items: refused on save.
+        let mut swap = parse(&d).unwrap();
+        swap.set("/Memorised spells/Slot 2", Value::from("[Sorcery] Glintstone Arc")).unwrap();
+        swap.set("/Items/Slot 2/Item", Value::from("Smithing Stone [1]")).unwrap();
+        assert!(swap.to_bytes().is_err(), "the memorised spell would no longer be carried");
         let out = doc.to_bytes().unwrap();
         assert_eq!(parse(&out).unwrap().view, doc.view, "saving reads back exactly what's on screen");
         assert_eq!([u32_at(&out, gestures), u32_at(&out, gestures + 4), u32_at(&out, gestures + 8)], [0, 3, 15]);

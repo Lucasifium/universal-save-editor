@@ -619,7 +619,8 @@ pub fn build(d: &[u8], vigor: usize, first_leaf: usize, root: &mut Map<String, V
         let carried: Vec<u32> = inv.lists.iter().take(2).flat_map(|l| (0..l.cap).map(move |i| u32_at(d, l.start + i * ENTRY))).filter(|h| h >> 28 == 0xB).map(|h| h & 0x0FFF_FFFF).collect();
         let stones = inv.lists.get(1).and_then(|l| (0..l.cap).find(|i| u32_at(d, l.start + i * ENTRY) == GOOD | MEMORY_STONE).map(|i| u32_at(d, l.start + i * ENTRY + 4) as usize)).unwrap_or(0);
         let goods = names(Kind::Good);
-        let mut known: Vec<String> = carried.iter().filter(|&&id| is_spell(id)).map(|&id| goods.name(id, "Spell")).collect::<BTreeSet<_>>().into_iter().collect();
+        // Only spells the editor knows by name, so a pick can always be written.
+        let mut known: Vec<String> = carried.iter().filter(|&&id| is_spell(id)).filter_map(|id| goods.by_id.get(id).cloned()).collect::<BTreeSet<_>>().into_iter().collect();
         known.sort_by_key(|s| s.to_lowercase());
         known.insert(0, EMPTY.into());
         inv.known_spells = Arc::new(known);
@@ -970,6 +971,15 @@ impl Inventory {
             let (eq, acq) = next[&l.next_at];
             put(out, l.next_at, eq);
             put(out, l.next_at + 4, acq);
+        }
+        // A memorised spell has to stay among the items (checked before the table moves them).
+        for s in &self.spells {
+            let name = view.pointer(&s.ptr).and_then(Value::as_str).unwrap_or(EMPTY);
+            let Some(id) = Self::id_of(Kind::Good, name).filter(|_| self.known_spells.iter().any(|k| k == name)) else { continue };
+            let carried = self.lists.iter().take(2).any(|l| (0..l.cap).any(|k| u32_at(out, l.start + k * ENTRY) == GOOD | id));
+            if !carried {
+                return Err(format!("\u{201C}{name}\u{201D} is memorised \u{2014} take it out of its memory slot before removing it"));
+            }
         }
         if !table_ops.is_empty() {
             let len = out.len();
