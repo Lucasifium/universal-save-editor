@@ -148,7 +148,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&["Weapons", name], at + 4, Kind::U32, 1, 4);
         }
     }
-    Ok(b.finish(KIND, Checksum::None))
+    let mut doc = b.finish(KIND, Checksum::None);
+    doc.follow("/Player/Experience", "/Player/Level", |xp| level_for(xp) as i64);
+    Ok(doc)
 }
 
 #[cfg(test)]
@@ -192,6 +194,10 @@ pub(crate) mod tests {
         assert_eq!(v(&doc, "/Save/Name"), Some(Value::from("2B")));
         assert_eq!(v(&doc, "/Save/Play time"), Some(Value::from("1:02:05")));
         assert_eq!(v(&doc, "/Player/Level"), Some(Value::from(5)));
+        doc.set("/Player/Experience", Value::from(0)).unwrap();
+        assert_eq!(v(&doc, "/Player/Level"), Some(Value::from(1)), "the level shown follows the experience");
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view);
+        doc.set("/Player/Experience", Value::from(600)).unwrap();
         assert_eq!(v(&doc, "/Items/Small Recovery"), Some(Value::from(5)));
         assert_eq!(v(&doc, "/Materials/Copper Ore"), Some(Value::from(12)));
         // Machine Core is a material; Children's Cores (692) would not be.
