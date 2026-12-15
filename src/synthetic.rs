@@ -188,7 +188,7 @@ pub fn build(s: &Spec) -> Option<Value> {
 }
 
 /// The text formats a made-up save can be written in: (kind, file name to open it under).
-fn file_name(s: &Spec) -> Option<&'static str> {
+pub(crate) fn file_name(s: &Spec) -> Option<&'static str> {
     match s.kind {
         None => Some("Save01.json"),
         Some("XML") => Some("Save01.xml"),
