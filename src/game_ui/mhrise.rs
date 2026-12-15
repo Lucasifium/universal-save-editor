@@ -180,7 +180,10 @@ fn skill_cells(ui: &mut Ui, cx: &mut GameCtx, p: &str, k: usize, names: &[String
         super::note_edited(ui);
     }
     let label = trf("Skill {0}", &[&(k + 1)]);
-    if let Some(Value::String(pick)) = choice_editor_named(ui, &format!("{p}sk{k}"), &current, names, 200.0, &label) {
+    // The charm's other skill can't be picked twice.
+    let other = cx.int(&format!("{p}/_TalismanSkillIdList/{}", 1 - k)).and_then(skill).map(|s| s.1);
+    let names: Vec<String> = names.iter().filter(|n| Some(n.as_str()) != other).cloned().collect();
+    if let Some(Value::String(pick)) = choice_editor_named(ui, &format!("{p}sk{k}"), &current, &names, 200.0, &label) {
         match SKILLS.iter().find(|s| s.1 == pick) {
             Some(s) if i64::from(s.0) != id => {
                 cx.set(&id_p, Value::from(s.0));
