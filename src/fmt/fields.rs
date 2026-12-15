@@ -501,6 +501,24 @@ impl<'a> Builder<'a> {
         Some(shown)
     }
 
+    /// Shows the editable value at `from` at `to` as well: one value in two places, so a change
+    /// in either shows in both.
+    pub fn alias(&mut self, from: &[&str], to: &[&str]) {
+        let ptr = |p: &[&str]| -> String { p.iter().map(|k| format!("/{}", esc(k))).collect() };
+        let Some(&id) = self.editable.get(&ptr(from)) else { return };
+        let (last, up) = from.split_last().expect("a path");
+        let mut m = &self.view;
+        for k in up {
+            let Some(Value::Object(o)) = m.get(*k) else { return };
+            m = o;
+        }
+        let Some(v) = m.get(*last).cloned() else { return };
+        if let Some(slot) = self.slot(to) {
+            slot.insert(to[to.len() - 1].to_string(), v);
+            self.editable.insert(ptr(to), id);
+        }
+    }
+
     /// Writes the value last added at `path` to `at` as well (a copy the game keeps).
     pub fn mirror(&mut self, path: &[&str], at: usize) {
         let ptr: String = path.iter().map(|k| format!("/{}", esc(k))).collect();
