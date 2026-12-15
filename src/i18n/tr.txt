@@ -37755,9 +37755,6 @@ e.g. fire
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = Hâlihazırda taşıdığınız eşyalar, silahlar, zırhlar ve aksesuarlar; her birinden en çok 99.
 
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= Takılı olmayan her materia'nın AP değeri; 16.777.215 ustalaşılmış sayılır.
-
 Materia
 = Materia
 
@@ -39208,3 +39205,20 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> içindeki <ad>.whs. Henry'nin becerileri, her birinin verdiği seviyeyle birlikte deneyim olarak (20. seviye 6.700 deneyimdir) ve özellikleri deneyim olarak (yalnızca gösterilir). Kayıt açılır, değiştirilir ve yeniden paketlenir, MD5 denetimi yeniden hesaplanır. Önce oyunu kapatın.
+
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= Boş
+
+Weapon materia
+= Silah materyası
+
+Armor materia
+= Zırh materyası
+
+Each character can hold only their own weapons.
+= Her karakter yalnızca kendi silahlarını taşıyabilir.
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= Taşıdığınız materyalar ve AP değerleri; 16.777.215 ustalaşılmış demektir. Materya eklemek için boş bir yerde tür seçin (ustalaşılmış başlar; isterseniz AP'yi düşürün).
+

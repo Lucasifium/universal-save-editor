@@ -37755,9 +37755,6 @@ e.g. fire
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = Предметы, оружие, броня и аксессуары, которые уже есть у вас, до 99 каждого.
 
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= AP каждой неэкипированной материи; 16 777 215 означает, что она освоена.
-
 Materia
 = Материя
 
@@ -39208,3 +39205,20 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <имя>.whs из Saved Games\kingdomcome\saves\playline<n>. Навыки Генри в виде опыта с уровнем, который даёт каждый (уровень 20 — это 6 700 опыта), и его характеристики в виде опыта (только показаны). Сохранение распаковывается, изменяется и снова упаковывается, а его проверка MD5 пересчитывается. Сначала закройте игру.
+
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= Пусто
+
+Weapon materia
+= Материя оружия
+
+Armor materia
+= Материя брони
+
+Each character can hold only their own weapons.
+= Каждый персонаж может носить только своё оружие.
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= Материя, которая у вас есть, и её AP; 16 777 215 означает освоенную. Выберите тип в пустой ячейке, чтобы добавить материю (она начинается освоенной; при желании уменьшите AP).
+
