@@ -207,6 +207,7 @@ pub mod ttyd;
 pub mod smrpg;
 mod console_b_samples;
 pub mod warband;
+mod warband_names;
 pub mod ac8;
 pub mod morrowind;
 pub mod oblivion;

@@ -11,11 +11,22 @@
 //! file then ends exactly and the troops' own hero flags agree.
 //!
 //! The screen edits fixed-size numbers in place: the player's and the party heroes' gold,
-//! experience, unspent points, attributes, weapon proficiencies and skills (4 bits each).
+//! experience, unspent points, attributes, weapon proficiencies and skills (4 bits each), the
+//! troops, wounded and prisoners of the player's party, and the player's inventory.
+//!
+//! The inventory is 96 slots of 8 bytes (item number, hit points, a reserved byte, quality),
+//! then the 10 equipped slots, which are left alone. An empty slot has item -1. The screen
+//! shows how many slots hold each item; raising a count fills free slots with plain new ones,
+//! lowering it empties slots from the end. Only slots the player can see are filled: 36 plus
+//! 6 per Inventory Management point (a public save at 10 points uses all 96). Item and troop
+//! names, and new items, need the Native module's lists (`warband_names`); in other modules
+//! the screen names them by number and only items already owned can be copied.
 
 use crate::tree::{int_in, round_f32, Backend, Patches, TreeDoc};
 use serde_json::{json, Map, Value};
 use std::collections::HashMap;
+
+use super::warband_names::{ITEMS, TROOPS};
 
 pub const KIND: &str = "Mount & Blade: Warband save";
 
@@ -55,6 +66,11 @@ const COMPANIONS: [&str; 16] = [
     "Borcha", "Marnid", "Ymira", "Rolf", "Baheshtur", "Firentis", "Deshavi", "Matheld", "Alayen", "Bunduk", "Katrina", "Lezalit", "Artimenner", "Jeremus", "Nizar", "Klethi",
 ];
 const FIRST_COMPANION: usize = 194;
+const INV_SLOTS: usize = 96;
+/// Party stack flag: the stack is prisoners.
+const PMF_PRISONER: i32 = 1;
+/// Largest troop count the screen sets in one stack.
+const MAX_STACK: i64 = 999;
 
 struct Cur<'a> {
     d: &'a [u8],
@@ -116,13 +132,24 @@ struct Troop {
     name: Option<String>,
 }
 
+/// One stack of the player's party: offsets of its troop count and wounded count, its flags,
+/// and where its extra data keeps how many troops can be upgraded (regular troops only).
+struct Stack {
+    id: i32,
+    count: usize,
+    flags: i32,
+    upgradeable: Option<usize>,
+}
+
 struct Save {
     version: i32,
     name: String,
     player: String,
     /// Troop ids of the player party's stacks.
     party: Vec<i32>,
+    stacks: Vec<Stack>,
     troops: Vec<Troop>,
+    items: usize,
 }
 
 fn header(c: &mut Cur) -> Option<(i32, String, String)> {
@@ -211,9 +238,13 @@ fn walk(d: &[u8], heroes: usize) -> Option<Save> {
         c.skip(8 + 8 * 4 + 7 * 4)?;
         let stacks = c.count(16)?;
         let mut ids = Vec::with_capacity(stacks);
+        let mut st = Vec::with_capacity(stacks);
         for _ in 0..stacks {
-            ids.push(c.i32()?);
-            c.skip(12)?;
+            let id = c.i32()?;
+            ids.push(id);
+            let count = c.p;
+            c.skip(8)?;
+            st.push(Stack { id, count, flags: c.i32()?, upgradeable: None });
         }
         c.skip(4 + 1)?;
         c.skip_text()?;
@@ -237,14 +268,15 @@ fn walk(d: &[u8], heroes: usize) -> Option<Save> {
         c.notes()?;
         c.slots()?;
         if i == 0 {
-            party = Some(ids);
+            party = Some((ids, st));
         }
     }
-    let party = party?;
+    let (party, mut stacks) = party?;
     if heroes > party.len() {
         return None;
     }
-    for i in heroes..party.len() {
+    for (i, st) in stacks.iter_mut().enumerate().skip(heroes) {
+        st.upgradeable = Some(c.p + 4);
         c.skip(8 + if i < 32 { 128 } else { 0 })?;
     }
     let events = c.count(4)?;
@@ -281,11 +313,12 @@ fn walk(d: &[u8], heroes: usize) -> Option<Save> {
         troops.push(t);
     }
     c.skip(42 * 4)?;
-    for _ in 0..c.count(4)? {
+    let items = c.count(4)?;
+    for _ in 0..items {
         c.slots()?; // item kinds
     }
     c.skip(16 + 16)?;
-    (c.p == d.len()).then_some(Save { version, name, player, party, troops })
+    (c.p == d.len()).then_some(Save { version, name, player, party, stacks, troops, items })
 }
 
 fn read(d: &[u8]) -> Option<Save> {
@@ -304,12 +337,88 @@ enum Field {
     Float { at: usize, max: f64 },
     /// A 4-bit skill: byte offset, upper half?
     Nibble { at: usize, high: bool },
+    /// A party stack's troop count (`at`), and where its upgradeable count is kept.
+    Troops { at: usize, upgradeable: Option<usize> },
+    /// A party stack's wounded count; `at` is the stack's troop count, the wounded follow it.
+    Wounded { at: usize },
+    /// How many of the player's inventory slots hold this item.
+    Items { kind: i32 },
+}
+
+/// The player's inventory: where its 96 slots start, how many of them the player can see,
+/// and whether the items are the Native module's (so new ones can be made).
+#[derive(Clone, Debug)]
+struct Inventory {
+    at: usize,
+    usable: usize,
+    native: bool,
 }
 
 #[derive(Clone, Debug)]
 struct WbBackend {
     raw: Vec<u8>,
     fields: Vec<Field>,
+    inventory: Option<Inventory>,
+}
+
+fn slot(raw: &[u8], at: usize, k: usize) -> [u8; 8] {
+    raw.get(at + 8 * k..at + 8 * k + 8).and_then(|b| b.try_into().ok()).unwrap_or([0xff; 8])
+}
+
+fn slot_item(s: &[u8; 8]) -> i32 {
+    i32::from_le_bytes([s[0], s[1], s[2], s[3]])
+}
+
+const EMPTY_SLOT: [u8; 8] = [0xff, 0xff, 0xff, 0xff, 0, 0, 0, 0];
+
+impl Inventory {
+    /// The slots after setting each listed item to its new number of slots: fewer empties
+    /// that item's slots from the end, more fills the first free visible slots.
+    fn apply(&self, raw: &[u8], want: &[(i32, usize)]) -> Result<Vec<[u8; 8]>, String> {
+        let mut slots: Vec<[u8; 8]> = (0..INV_SLOTS).map(|k| slot(raw, self.at, k)).collect();
+        let mut add = vec![];
+        for &(kind, n) in want {
+            let held: Vec<usize> = (0..INV_SLOTS).filter(|&k| slot_item(&slots[k]) == kind).collect();
+            if n < held.len() {
+                for &k in held.iter().rev().take(held.len() - n) {
+                    slots[k] = EMPTY_SLOT;
+                }
+            } else if n > held.len() {
+                let template = if self.native {
+                    let hp = usize::try_from(kind).ok().and_then(|i| ITEMS.get(i)).filter(|it| it.2).ok_or("this item can't be added")?.1;
+                    let mut t = [0u8; 8];
+                    t[..4].copy_from_slice(&kind.to_le_bytes());
+                    t[4..6].copy_from_slice(&hp.to_le_bytes());
+                    t
+                } else {
+                    // Another module's items are only copied from one the player has.
+                    *held.first().map(|&k| &slots[k]).ok_or("this item can't be added")?
+                };
+                add.extend(std::iter::repeat_n(template, n - held.len()));
+            }
+        }
+        let free: Vec<usize> = (0..self.usable.min(INV_SLOTS)).filter(|&k| slot_item(&slots[k]) < 0).collect();
+        if add.len() > free.len() {
+            return Err(format!("the inventory has room for {} more items, not {}", free.len(), add.len()));
+        }
+        for (k, t) in free.into_iter().zip(add) {
+            slots[k] = t;
+        }
+        Ok(slots)
+    }
+}
+
+/// A troop count of a stack. The game sets no limit; the screen keeps to whole numbers up to
+/// `MAX_STACK`, worded so that the screen doesn't show it as the game's cap.
+fn troops(v: &Value, min: i32) -> Result<i32, String> {
+    let n = v.as_i64().ok_or("must be a whole number")?;
+    if n < i64::from(min) {
+        return Err(if min > 0 { "a stack needs at least one troop".into() } else { "can't be negative".into() });
+    }
+    if n > MAX_STACK {
+        return Err(format!("the editor sets at most {MAX_STACK} troops in one stack"));
+    }
+    Ok(n as i32)
 }
 
 impl WbBackend {
@@ -328,6 +437,15 @@ impl WbBackend {
             Field::Nibble { .. } => {
                 int_in(v, 0, 10, "a skill")?;
             }
+            Field::Troops { .. } => {
+                troops(v, 1)?;
+            }
+            Field::Wounded { .. } => {
+                troops(v, 0)?;
+            }
+            Field::Items { .. } => {
+                int_in(v, 0, INV_SLOTS as i128, "the number of items")?;
+            }
         }
         Ok(f)
     }
@@ -337,8 +455,24 @@ impl Backend for WbBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         let mut p = Patches::default();
         let mut nibbles: HashMap<usize, u8> = HashMap::new();
+        // Stacks by their count's offset: new troops, new wounded, upgradeable offset.
+        let mut stacks: HashMap<usize, (Option<i32>, Option<i32>, Option<usize>)> = HashMap::new();
+        let mut items: Vec<(i32, usize)> = vec![];
         for (id, v) in changes {
             match self.checked(*id, v)? {
+                Field::Troops { at, upgradeable } => {
+                    let e = stacks.entry(at).or_default();
+                    e.0 = Some(troops(v, 1)?);
+                    e.2 = upgradeable;
+                }
+                Field::Wounded { at } => {
+                    stacks.entry(at).or_default().1 = Some(troops(v, 0)?);
+                }
+                Field::Items { kind } => {
+                    let n = int_in(v, 0, INV_SLOTS as i128, "the number of items")? as usize;
+                    items.retain(|(k, _)| *k != kind);
+                    items.push((kind, n));
+                }
                 Field::Int { at, .. } => p.add(at, at + 4, (int_in(v, 0, u32::MAX.into(), "this value")? as u32).to_le_bytes().to_vec()),
                 Field::Float { at, .. } => p.add(at, at + 4, (v.as_f64().unwrap_or(0.0) as f32).to_le_bytes().to_vec()),
                 Field::Nibble { at, high } => {
@@ -350,6 +484,27 @@ impl Backend for WbBackend {
         }
         for (at, b) in nibbles {
             p.add(at, at + 1, vec![b]);
+        }
+        for (at, (troops, wounded, upgradeable)) in stacks {
+            let n = troops.unwrap_or_else(|| i32_at(&self.raw, at));
+            let w = wounded.unwrap_or_else(|| i32_at(&self.raw, at + 4));
+            if w > n {
+                return Err(format!("a stack of {n} troops can't have {w} wounded"));
+            }
+            p.add(at, at + 8, [n.to_le_bytes(), w.to_le_bytes()].concat());
+            // Fewer troops than could be upgraded: only those left can be.
+            if let Some(u) = upgradeable.filter(|&u| i32_at(&self.raw, u) > n) {
+                p.add(u, u + 4, n.to_le_bytes().to_vec());
+            }
+        }
+        if !items.is_empty() {
+            let inv = self.inventory.as_ref().ok_or("this save has no inventory")?;
+            let slots = inv.apply(&self.raw, &items)?;
+            for (k, s) in slots.iter().enumerate() {
+                if *s != slot(&self.raw, inv.at, k) {
+                    p.add(inv.at + 8 * k, inv.at + 8 * k + 8, s.to_vec());
+                }
+            }
         }
         p.apply(&self.raw)
     }
@@ -451,6 +606,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     view.insert("Game version".into(), json!(s.version));
     let player = b.troop(player_troop, "/Player", &s.player);
     view.insert("Player".into(), player);
+    // Native's lists: game versions up to 1.168 (603 items, 930 troops) and later ones.
+    let native = matches!((s.items, s.troops.len()), (603, 930) | (620, 1072));
     let named = native_companions(&s.troops);
     let mut heroes = vec![];
     for &id in s.party.iter().skip(1) {
@@ -467,7 +624,55 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         heroes.push(row);
     }
     view.insert("Companions".into(), Value::Array(heroes));
-    let backend = WbBackend { raw: d.to_vec(), fields: b.fields };
+    let troop_name = |id: i32| match usize::try_from(id).ok().filter(|_| native).and_then(|i| TROOPS.get(i)) {
+        Some(n) => (*n).to_string(),
+        None => format!("Troop {id}"),
+    };
+    let (mut troops, mut prisoners) = (vec![], vec![]);
+    for st in &s.stacks {
+        let Some(upgradeable) = st.upgradeable else { continue };
+        let prisoner = st.flags & PMF_PRISONER != 0;
+        let (list, base) = if prisoner { (&mut prisoners, "Prisoners") } else { (&mut troops, "Troops") };
+        let base = format!("/{base}/{}", list.len());
+        b.add(format!("{base}/Troops"), Field::Troops { at: st.count, upgradeable: Some(upgradeable) });
+        b.add(format!("{base}/Wounded"), Field::Wounded { at: st.count });
+        list.push(json!({ "Name": troop_name(st.id), "Troops": i32_at(d, st.count), "Wounded": i32_at(d, st.count + 4) }));
+    }
+    view.insert("Troops".into(), Value::Array(troops));
+    view.insert("Prisoners".into(), Value::Array(prisoners));
+    let inventory = player_troop.gold.map(|g| {
+        // Inventory Management is skill slot 12, the low half of the skills' seventh byte.
+        let im = usize::from(d[player_troop.attrs + 44 + 6] & 0x0f);
+        Inventory { at: g + 16, usable: (36 + 6 * im).min(INV_SLOTS), native }
+    });
+    if let Some(inv) = &inventory {
+        let held: Vec<i32> = (0..INV_SLOTS).map(|k| slot_item(&slot(d, inv.at, k))).collect();
+        let mut kinds: Vec<i32> = held.iter().copied().filter(|&k| k >= 0).collect();
+        if native {
+            kinds.extend((0..ITEMS.len()).filter(|&i| ITEMS[i].2).map(|i| i as i32));
+        }
+        kinds.sort_unstable();
+        kinds.dedup();
+        let label = |k: i32| match usize::try_from(k).ok().filter(|_| native).and_then(|i| ITEMS.get(i)) {
+            Some(it) => it.0.to_string(),
+            None => format!("Item {k}"),
+        };
+        let mut seen: HashMap<String, usize> = HashMap::new();
+        for &k in &kinds {
+            *seen.entry(label(k)).or_default() += 1;
+        }
+        let mut list = Map::new();
+        for &k in &kinds {
+            let name = label(k);
+            // Native has several items of one name; the number tells them apart.
+            let key = if seen[&name] > 1 { format!("{name} (#{k})") } else { name };
+            b.add(format!("/Inventory/{}", crate::json_view::pointer_escape(&key)), Field::Items { kind: k });
+            list.insert(key, json!(held.iter().filter(|&&h| h == k).count()));
+        }
+        view.insert("Inventory".into(), Value::Object(list));
+        view.insert("Free inventory slots".into(), json!((0..inv.usable).filter(|&k| held[k] < 0).count()));
+    }
+    let backend = WbBackend { raw: d.to_vec(), fields: b.fields, inventory };
     Ok(TreeDoc::new(Value::Object(view), b.editable, KIND, Box::new(backend)))
 }
 
@@ -523,14 +728,15 @@ pub(crate) mod tests {
         w.i(1).z(12).slots(0);
         // Parties: the player's, then an empty entry.
         w.i(2).i(2).i(1).z(8).s("p_main_party").s("Player").z(8 + 32 + 28);
-        w.i(3);
-        for id in [0, 194, 7] {
-            w.i(id).i(1).i(0).i(0);
+        // The player, a companion, 12 troops of 7 (3 wounded, 5 upgradeable), 2 prisoners of 8.
+        w.i(4);
+        for (id, n, hurt, flags) in [(0, 1, 0, 0), (194, 1, 0, 0), (7, 12, 3, 0), (8, 2, 0, 1)] {
+            w.i(id).i(n).i(hurt).i(flags);
         }
         w.z(5).s("").z(32).z(4).z(12).z(20).z(4).z(4).z(1).i(0).i(0).notes().slots(1);
         w.i(0);
-        // Extra data for the one regular stack (index 2 < 32: with 32 face codes).
-        w.z(8 + 128);
+        // Extra data for the two regular stacks (index < 32: with 32 face codes).
+        w.z(4).i(5).z(128).z(8 + 128);
         w.i(1).i(1).i(1).i(0).s("battle").z(48);
         w.i(210);
         for t in 0..210usize {
@@ -552,7 +758,16 @@ pub(crate) mod tests {
             w.0.extend_from_slice(&flags.to_le_bytes());
             w.z(4).i(2).i(3).i(4).i(if t == 0 { 12 } else { 5 });
             if hero {
-                w.i(if t == 0 { 2500 } else { 0 }).i(9000).z(8).z(96 * 8 + 80 + 32).z(1);
+                w.i(if t == 0 { 2500 } else { 0 }).i(9000).z(8);
+                // Inventory: the player has item 5 in slot 0 and item 9 in slot 3.
+                for k in 0..96 {
+                    match (t, k) {
+                        (0, 0) => w.i(5).z(4),
+                        (0, 3) => w.i(9).i(0x2a_0000),
+                        _ => w.i(-1).z(4),
+                    };
+                }
+                w.z(80 + 32).z(1);
             }
             w.z(4);
         }
@@ -594,6 +809,71 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn troops_and_items_are_counted_and_changed_in_place() {
+        let raw = sample();
+        let mut doc = parse(&raw).unwrap();
+        let v = &doc.view;
+        assert_eq!(v.pointer("/Troops/0/Name"), Some(&json!("Troop 7")), "not Native's lists: named by number");
+        assert_eq!(v.pointer("/Troops/0/Troops"), Some(&json!(12)));
+        assert_eq!(v.pointer("/Troops/0/Wounded"), Some(&json!(3)));
+        assert_eq!(v.pointer("/Prisoners/0/Troops"), Some(&json!(2)));
+        assert_eq!(v.pointer("/Inventory/Item 5"), Some(&json!(1)));
+        assert_eq!(v.pointer("/Inventory/Item 9"), Some(&json!(1)));
+        // No Inventory Management: 36 visible slots, two used.
+        assert_eq!(v.pointer("/Free inventory slots"), Some(&json!(34)));
+        assert!(doc.set("/Troops/0/Troops", json!(0)).is_err());
+        assert!(doc.set("/Troops/0/Troops", json!(1000)).is_err());
+        doc.set("/Troops/0/Troops", json!(4)).unwrap();
+        doc.set("/Prisoners/0/Wounded", json!(1)).unwrap();
+        doc.set("/Inventory/Item 9", json!(3)).unwrap();
+        doc.set("/Inventory/Item 5", json!(0)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), raw.len());
+        let again = parse(&out).unwrap();
+        let v = &again.view;
+        assert_eq!(v.pointer("/Troops/0/Troops"), Some(&json!(4)));
+        assert_eq!(v.pointer("/Troops/0/Wounded"), Some(&json!(3)));
+        assert_eq!(v.pointer("/Prisoners/0/Wounded"), Some(&json!(1)));
+        assert_eq!(v.pointer("/Inventory/Item 9"), Some(&json!(3)));
+        assert_eq!(v.pointer("/Inventory/Item 5"), None);
+        assert_eq!(v.pointer("/Free inventory slots"), Some(&json!(33)));
+        // The copies are exact (another module: no list to make new ones from) and fill the first free slots.
+        let s = read(&out).unwrap();
+        let inv = s.troops[0].gold.unwrap() + 16;
+        assert_eq!(slot(&out, inv, 0), [9, 0, 0, 0, 0, 0, 0x2a, 0]);
+        assert_eq!(slot(&out, inv, 1), slot(&out, inv, 3));
+        // Fewer troops than could be upgraded: the upgradeable count follows.
+        assert_eq!(i32_at(&out, s.stacks[2].upgradeable.unwrap()), 4);
+
+        let mut doc = parse(&raw).unwrap();
+        doc.set("/Troops/0/Wounded", json!(13)).unwrap();
+        assert!(doc.to_bytes().is_err(), "more wounded than troops");
+        let mut doc = parse(&raw).unwrap();
+        doc.set("/Inventory/Item 9", json!(40)).unwrap();
+        assert!(doc.to_bytes().is_err(), "more items than free visible slots");
+    }
+
+    #[test]
+    fn native_lists_name_items_and_offer_new_ones() {
+        assert_eq!(ITEMS[121].0, "Bread");
+        assert_eq!(ITEMS[150], ("Charger", 165, true));
+        assert!(!ITEMS[0].2 && !ITEMS[1].2 && !ITEMS[602].2 && !ITEMS[610].2);
+        assert_eq!(TROOPS[0], "Player");
+        assert_eq!(TROOPS[FIRST_COMPANION], COMPANIONS[0]);
+        let inv = Inventory { at: 0, usable: 40, native: true };
+        let mut raw = vec![];
+        for k in 0..96 {
+            raw.extend_from_slice(if k == 0 { &[121, 0, 0, 0, 37, 0, 0, 0] } else { &EMPTY_SLOT });
+        }
+        let slots = inv.apply(&raw, &[(150, 1), (121, 2)]).unwrap();
+        assert_eq!(slots[0], [121, 0, 0, 0, 37, 0, 0, 0], "the bread already there is kept");
+        assert_eq!(slots[1], [150, 0, 0, 0, 165, 0, 0, 0], "a new horse has its full hit points");
+        assert_eq!(slots[2], [121, 0, 0, 0, 0, 0, 0, 0], "new bread is plain and whole");
+        assert!(inv.apply(&raw, &[(0, 1)]).is_err(), "the invalid item can't be added");
+        assert!(inv.apply(&raw, &[(150, 40)]).is_err(), "only 39 free visible slots");
+    }
+
+    #[test]
     fn a_save_that_does_not_end_where_its_records_do_is_refused() {
         let mut raw = sample();
         raw.push(0);
@@ -628,7 +908,14 @@ pub(crate) mod tests {
         let mut doc = parse(&raw).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), raw);
         let before = doc.view.clone();
-        let edits = [("/Player/Gold", json!(500000)), ("/Player/Skills/Riding", json!(7)), ("/Player/Weapon proficiencies/Archery", json!(300))];
+        let mut edits = vec![("/Player/Gold".to_string(), json!(500000)), ("/Player/Skills/Riding".into(), json!(7)), ("/Player/Weapon proficiencies/Archery".into(), json!(300))];
+        if doc.view.pointer("/Troops/0").is_some() {
+            edits.push(("/Troops/0/Troops".into(), json!(77)));
+            edits.push(("/Troops/0/Wounded".into(), json!(0)));
+        }
+        if doc.view.pointer("/Free inventory slots").and_then(Value::as_i64) > Some(1) {
+            edits.push(("/Inventory/Charger".into(), json!(1 + doc.view.pointer("/Inventory/Charger").and_then(Value::as_i64).unwrap())));
+        }
         for (p, v) in &edits {
             doc.set(p, v.clone()).unwrap();
         }
@@ -639,6 +926,6 @@ pub(crate) mod tests {
         }
         let changed = raw.iter().zip(&out).filter(|(a, b)| a != b).count();
         println!("{} -> {}; {changed} bytes changed", before.pointer("/Player/Gold").unwrap(), again.view.pointer("/Player/Gold").unwrap());
-        assert!(changed <= 16 && out.len() == raw.len());
+        assert!(changed <= 40 && out.len() == raw.len());
     }
 }
