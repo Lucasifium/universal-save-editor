@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Oblivion: the carried items are listed by name in the game's own groups (weapons, armor and clothing, potions and ingredients, misc) and their counts can be changed (not below the items in a stack that are equipped, worn or enchanted); keys, quest items and items from mods are shown only. Checked on public saves, not yet tried in the game
 - Valheim characters: unlock all recipes, materials and biomes, and trophies all at once or one by one; the character's lists and lengths are rewritten and the SHA-512 fixed. Checked on public characters, not yet tried in the game
 - Elden Ring: a Gestures tab in Progress ticks gestures as unlocked (base game and Shadow of the Erdtree, one click each; pre-order and unused gestures aren't offered, and gestures on the wheel stay unlocked), and a Memorised spells panel picks the spell in each memory slot from the sorceries and incantations the character carries (one slot per Memory Stone, plus two). Checked on seven characters in two public saves, not yet tried in the game
 - Grand Theft Auto III and Vice City: edit health, armor and the weapons held (which weapon per slot, and its ammunition).

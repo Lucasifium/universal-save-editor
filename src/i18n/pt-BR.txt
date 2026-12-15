@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Quantidade
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Um save .ess de Oblivion: nível, ouro, os oito atributos, todas as 21 habilidades e a vida base. Verificado em saves públicos, ainda não testado no jogo.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Um save .ess de Oblivion: nível, ouro, os oito atributos, todas as 21 habilidades, a vida base e os itens carregados, por nome. Verificado em saves públicos, ainda não testado no jogo.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Um save de aventura (.run) na pasta de saves do jogo. Cada herói tem seu próprio ouro. A vida acima do máximo do herói é reduzida pelo jogo; o pool de vida é quantas vezes o grupo ainda pode ser revivido.
@@ -29621,8 +29621,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Nível, experiência, dinheiro, pontos não gastos, os cinco atributos e níveis de habilidade (as habilidades mostram os \n         nomes de registro internos do jogo). Este arquivo não tem checksum; os valores são alterados no lugar.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Nível, ouro, atributos, habilidades e saúde base de um save .ess do Oblivion. Verificado em saves públicos, ainda não testado no jogo. Faça um backup do save antes.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Nível, ouro, atributos, habilidades, saúde base e itens carregados de um save .ess do Oblivion. Verificado em saves públicos, ainda não testado no jogo. Faça um backup do save antes.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Nível, ouro, atributos, habilidades, saúde, fadiga, magicka e as contagens do inventário de um save .ess do Morrowind. Verificado em saves públicos, ainda não testado no jogo. Faça um backup do save antes.
@@ -37061,11 +37061,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Tela do jogo: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base; o nível é mantido igual na tela de carregamento. O save clássico dentro do arquivo Unreal é descompactado e compactado de novo (precisa da biblioteca de compressão de algum jogo neste PC). Ainda não verificado em um save real nem no jogo
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Nível, ouro, atributos, habilidades e saúde base de um save de Oblivion Remastered. A lista de saves continua mostrando o nível antigo até o jogo salvar de novo. Ainda não verificado em um save real nem no jogo. Faça backup do save primeiro.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Nível, ouro, atributos, habilidades, saúde base e itens carregados de um save de Oblivion Remastered. A lista de saves continua mostrando o nível antigo até o jogo salvar de novo. Ainda não verificado em um save real nem no jogo. Faça backup do save primeiro.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Um save .sav de Oblivion Remastered: nível, ouro, os oito atributos, todas as 21 habilidades e saúde base do save clássico dentro dele. Ainda não verificado em um save real nem no jogo.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Um save .sav de Oblivion Remastered: nível, ouro, os oito atributos, todas as 21 habilidades, saúde base e os itens carregados do save clássico dentro dele. Ainda não verificado em um save real nem no jogo.
 
 # src/game_ui/satisfactory.rs
 
@@ -39250,3 +39250,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Escolha um feitiço que você carrega para cada espaço de memória que tiver; cada Pedra da Memória adiciona um espaço. Um feitiço só pode ficar em um espaço, e um memorizado continua nos seus itens.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Armaduras e roupas
+
+Unlisted items (shown only)
+= Itens não catalogados (só exibidos)
+
+Potions and ingredients
+= Poções e ingredientes
+
+Keys and quest items (shown only)
+= Chaves e itens de missão (só exibidos)

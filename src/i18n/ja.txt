@@ -3735,8 +3735,8 @@ Ammo and SDUs
 Amount
 = 数量
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Oblivionの.essセーブ：レベル、ゴールド、8つの能力値、全21スキル、基本体力。公開セーブで確認済みですが、ゲームではまだ検証していません。
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Oblivionの.essセーブ：レベル、ゴールド、8つの能力値、全21スキル、基本体力、所持品（名前付き）。公開セーブで確認済みですが、ゲームではまだ検証していません。
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = ゲームのセーブフォルダにある冒険のセーブ(.run)。ゴールドは英雄ごとに持ちます。英雄の最大値を超える体力はゲームが切り詰めます。ライフプールはパーティをあと何回蘇生できるかを表します。
@@ -29728,8 +29728,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = レベル、経験値、お金、未使用ポイント、5つの属性、スキルレベル（スキルはゲームの\n内部レコード名で表示されます）。このファイルにチェックサムはなく、値はその場で変更されます。
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Oblivion .ess セーブのレベル、ゴールド、属性、スキル、基本体力。公開されたセーブで確認済みですが、ゲームではまだ試していません。先にセーブのバックアップを取ってください。
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Oblivion .ess セーブのレベル、ゴールド、属性、スキル、基本体力、所持品。公開されたセーブで確認済みですが、ゲームではまだ試していません。先にセーブのバックアップを取ってください。
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Morrowind .ess セーブのレベル、ゴールド、属性、スキル、体力、疲労、マジカ、インベントリ数。公開されたセーブで確認済みですが、ゲームではまだ試していません。先にセーブのバックアップを取ってください。
@@ -37172,11 +37172,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = ゲーム画面: レベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。ロード画面のレベルは同じ値に保たれます。Unreal ファイル内のクラシックなセーブを展開して再び圧縮します (この PC のいずれかのゲームの圧縮ライブラリが必要です)。実際のセーブやゲームではまだ確認していません
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered のセーブのレベル、ゴールド、能力値、スキル、基本体力。ゲームが再びセーブするまで、セーブ一覧には古いレベルが表示されます。実際のセーブやゲームではまだ確認していません。先にセーブをバックアップしてください。
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered のセーブのレベル、ゴールド、能力値、スキル、基本体力、所持品。ゲームが再びセーブするまで、セーブ一覧には古いレベルが表示されます。実際のセーブやゲームではまだ確認していません。先にセーブをバックアップしてください。
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。実際のセーブやゲームではまだ確認していません。
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力、所持品。実際のセーブやゲームではまだ確認していません。
 
 # src/game_ui/satisfactory.rs
 
@@ -39361,3 +39361,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = 持っている記憶スロットごとに、所持している魔術・祈祷を選んでください。記憶の石1つごとにスロットが1つ増えます。同じ魔術・祈祷は1つのスロットにしか入れられず、記憶したものは所持品に残ります。
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= 防具と衣服
+
+Unlisted items (shown only)
+= 一覧にないアイテム（表示のみ）
+
+Potions and ingredients
+= ポーションと材料
+
+Keys and quest items (shown only)
+= 鍵とクエストアイテム（表示のみ）

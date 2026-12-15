@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Cantidad
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Una partida .ess de Oblivion: nivel, oro, los ocho atributos, las 21 habilidades y la salud base. Comprobado con partidas públicas, aún no probado en el juego.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Una partida .ess de Oblivion: nivel, oro, los ocho atributos, las 21 habilidades, la salud base y los objetos que llevas, por nombre. Comprobado con partidas públicas, aún no probado en el juego.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Una partida de aventura (.run) en la carpeta de partidas del juego. Cada héroe tiene su propio oro. El juego recorta la salud que supere el máximo del héroe; la reserva de vida es el número de veces que aún se puede revivir al grupo.
@@ -29642,8 +29642,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Nivel, experiencia, dinero, puntos sin gastar, los cinco atributos y niveles de habilidad (las habilidades muestran los \n         nombres internos de registro del juego). Este archivo no tiene suma de comprobación; los valores se cambian en el sitio.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Nivel, oro, atributos, habilidades y salud base de una partida .ess de Oblivion. Comprobado con partidas públicas, aún no probado en el juego. Haz antes una copia de la partida.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Nivel, oro, atributos, habilidades, salud base y objetos que llevas de una partida .ess de Oblivion. Comprobado con partidas públicas, aún no probado en el juego. Haz antes una copia de la partida.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Nivel, oro, atributos, habilidades, salud, fatiga, magicka y cantidades del inventario de una partida .ess de Morrowind. Comprobado con partidas públicas, aún no probado en el juego. Haz antes una copia de la partida.
@@ -37082,11 +37082,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Pantalla del juego: nivel, oro, los ocho atributos, las 21 habilidades y la salud base; el nivel se mantiene igual en la pantalla de carga. La partida clásica dentro del archivo de Unreal se descomprime y se vuelve a comprimir (necesita la biblioteca de compresión de algún juego de este PC). Aún no comprobado con una partida real ni en el juego
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Nivel, oro, atributos, habilidades y salud base de una partida de Oblivion Remastered. La lista de partidas sigue mostrando el nivel anterior hasta que el juego vuelva a guardar. Aún no comprobado con una partida real ni en el juego. Haz primero una copia de la partida.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Nivel, oro, atributos, habilidades, salud base y objetos que llevas de una partida de Oblivion Remastered. La lista de partidas sigue mostrando el nivel anterior hasta que el juego vuelva a guardar. Aún no comprobado con una partida real ni en el juego. Haz primero una copia de la partida.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Una partida .sav de Oblivion Remastered: nivel, oro, los ocho atributos, las 21 habilidades y la salud base de la partida clásica que contiene. Aún no comprobado con una partida real ni en el juego.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Una partida .sav de Oblivion Remastered: nivel, oro, los ocho atributos, las 21 habilidades, la salud base y los objetos que llevas de la partida clásica que contiene. Aún no comprobado con una partida real ni en el juego.
 
 # src/game_ui/satisfactory.rs
 
@@ -39271,3 +39271,16 @@ A ticked gesture is unlocked, so you can put it on your gesture wheel in the gam
 Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
 = Elige un hechizo que lleves para cada espacio de memoria que tengas; cada Piedra de memoria añade un espacio. Un hechizo solo puede estar en un espacio, y uno memorizado se queda en tus objetos.
 
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Armadura y ropa
+
+Unlisted items (shown only)
+= Objetos sin catalogar (solo se muestran)
+
+Potions and ingredients
+= Pociones e ingredientes
+
+Keys and quest items (shown only)
+= Llaves y objetos de misión (solo se muestran)
