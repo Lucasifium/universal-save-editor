@@ -39405,3 +39405,18 @@ A level-up is waiting in the game.
 
 Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
 = ヒットポイントは1から最大値まで設定できます。最大値はクラス、レベル、耐久力で決まります。レベルと経験値は表示のみです：レベルアップはゲーム内で行ってください。
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= Documents\Barotrauma\Saves（シングルプレイ）の <name>.save。キャンペーンの資金、クリアしたレベル、各勢力との評判、そしてクルーの経験値、給与、才能ポイント、スキルを編集できます。ファイルには潜水艦も含まれますが、そのまま保持されます。先にゲームを終了してください。
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= Game Dev Tycoon の単独のセーブスロット（Steam クラウドが保持するコピー）。会社の資金、ファン、研究ポイント、スタッフ上限、レベル。先にゲームを終了してください。
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= 会社
+

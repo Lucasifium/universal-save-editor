@@ -4,6 +4,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Barotrauma: single-player campaigns open on a game screen (money, levels passed, reputation, crew); before, only multiplayer saves did
+- Game Dev Tycoon: a save slot kept as a file of its own (the Steam Cloud copy) opens on a company screen with cash, fans, research points, staff limit and level
+- Stellaris: the empire name in the header is read as the game shows it instead of a raw text key, and "played by" is left out when the save has no player name
+- RimWorld: skill levels stop at 20, the base game's top level (before, any number up to a million was accepted)
 - Browser version: opening many kinds of save (Unreal Engine, Witcher 3, Trails, Half-Life, Xenoblade 3, Resident Evil Engine and more) stopped the editor in the tab; they open now. The browser program is rebuilt from the current code, so it has every game added since the last rebuild
 - Fallout 4: the perk list no longer comes out in a different order each time the save is opened
 - Baldur's Gate 3: ability scores and hit points of each character can be edited; level and experience are shown

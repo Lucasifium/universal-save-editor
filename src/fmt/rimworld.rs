@@ -14,8 +14,8 @@ use std::collections::HashMap;
 use std::sync::Arc;
 
 pub const PASSIONS: [&str; 3] = ["None", "Minor", "Major"];
-/// Vanilla stops at 20; some mods go far past it.
-const MAX_LEVEL: i128 = 1_000_000;
+/// The base game's top skill level.
+const MAX_LEVEL: i128 = 20;
 
 fn find(d: &[u8], pat: &[u8], from: usize) -> Option<usize> {
     let first = pat[0];
@@ -391,6 +391,7 @@ mod tests {
         doc.set("/Colonists/Annie/Skills/Shooting/Passion", Value::from("None")).unwrap();
         doc.set("/Silver/Stack at (10, 0, 4)", Value::from(500)).unwrap();
         assert!(doc.set("/Colonists/Annie/Skills/Shooting/Level", Value::from(-1)).is_err());
+        assert!(doc.set("/Colonists/Annie/Skills/Shooting/Level", Value::from(21)).is_err(), "the base game stops at 20");
         assert!(doc.set("/Colonists/Annie/Skills/Shooting/Passion", Value::from("Burning")).is_err());
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("<li><def>Cooking</def><level>15</level><passion>Minor</passion></li>"));

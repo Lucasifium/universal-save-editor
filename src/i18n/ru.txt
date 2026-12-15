@@ -39323,3 +39323,18 @@ A level-up is waiting in the game.
 
 Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
 = Очки здоровья можно задать от 1 до максимума, который зависит от класса, уровня и Телосложения. Уровень и опыт только показываются: повышайте уровень в игре.
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= <name>.save из Documents\Barotrauma\Saves (одиночная игра). Деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, жалованье, очки талантов и навыки вашей команды. В файле есть и подводная лодка; она остаётся как есть. Сначала закройте игру.
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= Один слот сохранения Game Dev Tycoon в виде отдельного файла (копия, которую хранит Steam Cloud). Наличные, фанаты, очки исследований, лимит персонала и уровень компании. Сначала закройте игру.
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= Компания
+

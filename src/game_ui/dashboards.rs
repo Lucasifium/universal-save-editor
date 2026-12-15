@@ -1417,9 +1417,12 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
         let id = cx.get("/player/0/country").and_then(Value::as_i64).unwrap_or(0);
         let c = format!("/country/{id}");
         let res = format!("{c}/modules/standard_economy_module/resources");
-        let name = cx.text("/name").unwrap_or_else(|| "Stellaris empire".into());
+        // The empire's name as the game shows it (a text key like EMPIRE_DESIGN_… is looked up),
+        // then the save's own name line.
+        let name = Some(super::stellaris::shown(cx, &c)).filter(|n| !n.trim().is_empty()).or_else(|| cx.text("/name").filter(|n| !n.trim().is_empty())).unwrap_or_else(|| "Stellaris empire".into());
         let ruler = cx.text("/player/0/name").unwrap_or_default();
-        hero(ui, accent, &name, &trf("{0}  \u{00B7}  played by {1}  \u{00B7}  Stellaris", &[&date, &ruler]), |ui| {
+        let sub = if ruler.trim().is_empty() { trf("{0}  \u{00B7}  Stellaris", &[&date]) } else { trf("{0}  \u{00B7}  played by {1}  \u{00B7}  Stellaris", &[&date, &ruler]) };
+        hero(ui, accent, &name, &sub, |ui| {
             for (label, k) in [("Energy", "energy"), ("Minerals", "minerals"), ("Food", "food"), ("Alloys", "alloys"), ("Consumer goods", "consumer_goods"), ("Influence", "influence"), ("Unity", "unity")] {
                 if cx.get(&join(&res, k)).is_some() {
                     cx.tile(ui, label, &join(&res, k), accent);

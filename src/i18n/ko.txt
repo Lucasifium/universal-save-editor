@@ -39325,3 +39325,18 @@ A level-up is waiting in the game.
 
 Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
 = 생명력은 1부터 최대값까지 설정할 수 있으며, 최대값은 클래스, 레벨, 건강에 따라 정해집니다. 레벨과 경험치는 표시만 됩니다: 레벨 업은 게임에서 하세요.
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= Documents\Barotrauma\Saves(싱글 플레이)의 <name>.save. 캠페인 자금, 통과한 레벨, 각 진영과의 평판, 그리고 승무원의 경험치, 급여, 재능 포인트, 기술을 편집합니다. 파일에는 잠수함도 들어 있으며 그대로 유지됩니다. 먼저 게임을 종료하세요.
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= Game Dev Tycoon의 저장 슬롯 하나를 별도 파일로 둔 것(Steam 클라우드가 보관하는 사본). 회사의 자금, 팬, 연구 포인트, 직원 한도, 레벨. 먼저 게임을 종료하세요.
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= 회사
+

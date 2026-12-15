@@ -39374,3 +39374,18 @@ A level-up is waiting in the game.
 
 Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
 = 生命值可设为 1 到上限，上限由职业、等级和体质决定。等级和经验值仅显示：请在游戏中升级。
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= 位于“文档\Barotrauma\Saves”（单人）的 <name>.save。可编辑战役资金、已通过的关卡、对各阵营的声望，以及船员的经验、薪水、天赋点和技能。文件中也包含潜艇，保持原样。请先关闭游戏。
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= 作为单独文件保存的 Game Dev Tycoon 单个存档槽（Steam 云端保存的副本）。公司的现金、粉丝、研究点数、员工上限和等级。请先关闭游戏。
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= 公司
+

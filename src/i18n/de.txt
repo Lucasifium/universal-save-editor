@@ -39324,3 +39324,18 @@ A level-up is waiting in the game.
 
 Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
 = Trefferpunkte lassen sich von 1 bis zum Maximum setzen, das sich aus Klasse, Stufe und Konstitution ergibt. Stufe und Erfahrung werden nur angezeigt: Steige im Spiel auf.
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= <name>.save aus Dokumente\Barotrauma\Saves (Einzelspieler). Geld der Kampagne, bestandene Level, Ruf bei jeder Fraktion sowie Erfahrung, Gehalt, Talentpunkte und Fertigkeiten deiner Crew. Die Datei enthält auch das U-Boot; es bleibt unverändert. Schließe zuerst das Spiel.
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= Ein einzelner Spielstand von Game Dev Tycoon als eigene Datei (die Kopie, die Steam Cloud hält). Bargeld, Fans, Forschungspunkte, Personallimit und Stufe der Firma. Schließe zuerst das Spiel.
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= Firma
+

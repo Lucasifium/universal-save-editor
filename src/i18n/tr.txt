@@ -39323,3 +39323,18 @@ A level-up is waiting in the game.
 
 Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
 = Can puanı 1 ile sınıf, seviye ve Dayanıklılıktan gelen en yüksek değer arasında ayarlanabilir. Seviye ve deneyim yalnızca gösterilir: seviyeyi oyunda atlayın.
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= <name>.save, Belgelerim\Barotrauma\Saves içinden (tek oyunculu). Kampanyanın parası, geçilen seviyeler, her grupla itibar ve mürettebatının deneyimi, maaşı, yetenek puanları ve becerileri. Dosyada denizaltı da var; olduğu gibi korunur. Önce oyunu kapat.
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= Game Dev Tycoon'un tek bir kayıt yuvası, kendi başına bir dosya olarak (Steam Cloud'un tuttuğu kopya). Şirketin nakdi, hayranları, araştırma puanları, personel sınırı ve seviyesi. Önce oyunu kapat.
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= Şirket
+
