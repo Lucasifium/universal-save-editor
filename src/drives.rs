@@ -29,6 +29,15 @@ impl Lookup {
     }
 
     pub fn get(&self, compute: impl FnOnce() -> Vec<PathBuf>) -> Vec<PathBuf> {
+        // The browser has no clock for `Instant` (it panics) and no disk to look at twice.
+        #[cfg(target_arch = "wasm32")]
+        return compute();
+        #[cfg(not(target_arch = "wasm32"))]
+        self.get_cached(compute)
+    }
+
+    #[cfg_attr(target_arch = "wasm32", allow(dead_code))]
+    fn get_cached(&self, compute: impl FnOnce() -> Vec<PathBuf>) -> Vec<PathBuf> {
         let mut slot = self.0.lock().unwrap_or_else(|e| e.into_inner());
         if let Some((at, v)) = slot.as_ref() {
             if at.elapsed().as_secs() < LOOKUP_SECS {
