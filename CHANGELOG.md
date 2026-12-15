@@ -6,9 +6,11 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 - Octopath Traveler and Octopath Traveler II: Equipment and Job skills tabs set each traveller's gear by name, the four equipped support skills, and the learned job and support skills of all twelve jobs (with a Learn all skills button); checked on public saves, not yet tried in the game
 - Octopath Traveler and Octopath Traveler II: the advanced jobs show their names instead of a number
+- Pathfinder: Kingmaker and Wrath of the Righteous: new Inventory tab edits how many are in each stack the party carries (potions, scrolls, gems, ingredients) and lists gear by name; Feats and Spells tabs list each character's picked feats, features and known spells by name. Checked on public saves, not yet tried in the game
 - Barotrauma: single-player campaigns open on a game screen (money, levels passed, reputation, crew); before, only multiplayer saves did
 - Game Dev Tycoon: a save slot kept as a file of its own (the Steam Cloud copy) opens on a company screen with cash, fans, research points, staff limit and level
 - Stellaris: the empire name in the header is read as the game shows it instead of a raw text key, and "played by" is left out when the save has no player name
+- RimWorld: each colonist's traits (swap for one the save already uses, or remove), needs (0 to 1) and health conditions (severity, or heal completely) are editable in place; not yet tried in the game
 - RimWorld: skill levels stop at 20, the base game's top level (before, any number up to a million was accepted)
 - Browser version: opening many kinds of save (Unreal Engine, Witcher 3, Trails, Half-Life, Xenoblade 3, Resident Evil Engine and more) stopped the editor in the tab; they open now. The browser program is rebuilt from the current code, so it has every game added since the last rebuild
 - Fallout 4: the perk list no longer comes out in a different order each time the save is opened

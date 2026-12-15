@@ -39366,3 +39366,84 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = 각 잡은 잡 어빌리티 8개, 그다음 서포트 어빌리티 4개를 보여 줍니다. 체크하면 JP를 쓰지 않고 배웁니다. 어빌리티는 여행자가 그 잡일 때만 작동합니다.
+
+# src/game_ui/pathfinder.rs
+
+All features
+= 모든 특성
+
+Caster level {0}
+= 시전자 레벨 {0}
+
+Feats
+= 재주
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= 재주와 특성은 표시만 하고 바꾸지 않습니다. 클래스 레벨과 레벨업마다 한 선택과 이어져 있기 때문입니다.
+
+Gear and other items
+= 장비와 기타 아이템
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= 파티가 가진 각 묶음의 개수(물약, 두루마리, 보석, 재료), 1부터 99,999까지. 아직 게임에서 시험하지 않았으니 편집기가 만드는 백업을 보관하세요.
+
+Level {0} ({1})
+= 레벨 {0} ({1})
+
+No known spells in this book.
+= 이 주문서에 아는 주문이 없습니다.
+
+Picked at level-up
+= 레벨업 때 고른 것
+
+Spellbook {0}
+= 주문서 {0}
+
+Stacks
+= 묶음
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= 각 주문서가 아는 주문을 주문 레벨별로 보여 줍니다. 바꾸지는 않습니다.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= 무기, 방어구, 단일 아이템, 마법이 걸린 것은 표시만 하고 바꾸지 않습니다.
+
+e.g. Weapon Focus
+= 예: 무기 집중
+
+e.g. scroll, potion
+= 예: 두루마리, 물약
+
+{0} (rank {1})
+= {0} (등급 {1})
+
+{0} more without a name in the editor's list.
+= 편집기 목록에 이름이 없는 것 {0}개 더.
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= 특성이 없습니다.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= 특성을 이 저장 파일에서 이미 쓰는 다른 특성으로 바꾸거나 제거할 수 있습니다. 새 특성 추가는 아직 안 됩니다.
+
+No needs found.
+= 욕구를 찾지 못했습니다.
+
+Need
+= 욕구
+
+From 0 (empty) to 1 (full).
+= 0(비어 있음)에서 1(가득)까지.
+
+Health conditions
+= 건강 상태
+
+No health conditions.
+= 건강 상태가 없습니다.
+
+Severity
+= 심각도
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= '제거'를 고르면 상태(부상, 질병, 중독, 결손 부위)를 완전히 치료합니다. 심각도를 낮추면 부분 회복입니다.

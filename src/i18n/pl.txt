@@ -39366,3 +39366,84 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = Każda profesja pokazuje osiem umiejętności profesji, a potem cztery umiejętności wspierające. Zaznaczenie uczy umiejętności bez wydawania JP; umiejętność działa tylko, gdy podróżnik ma tę profesję.
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Wszystkie cechy
+
+Caster level {0}
+= Poziom rzucającego {0}
+
+Feats
+= Atuty
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Atuty i cechy są pokazane, nie zmieniane: wiążą się z poziomami klas i wyborami przy każdym awansie.
+
+Gear and other items
+= Ekwipunek i inne przedmioty
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Ile jest w każdym stosie, który niesie drużyna (mikstury, zwoje, klejnoty, składniki), od 1 do 99 999. Jeszcze niesprawdzone w grze, więc zachowaj kopię zapasową, którą robi edytor.
+
+Level {0} ({1})
+= Poziom {0} ({1})
+
+No known spells in this book.
+= Brak znanych czarów w tej księdze.
+
+Picked at level-up
+= Wybrane przy awansie
+
+Spellbook {0}
+= Księga czarów {0}
+
+Stacks
+= Stosy
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Czary, które zna każda księga, według poziomu czaru. Są pokazane, nie zmieniane.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Broń, pancerze, pojedyncze przedmioty i wszystko zaczarowane są pokazane, nie zmieniane.
+
+e.g. Weapon Focus
+= np. Biegłość w broni
+
+e.g. scroll, potion
+= np. zwój, mikstura
+
+{0} (rank {1})
+= {0} (ranga {1})
+
+{0} more without a name in the editor's list.
+= Jeszcze {0} bez nazwy na liście edytora.
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Brak cech.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Zamień cechę na inną, której używa ten zapis, albo ją usuń. Dodawanie nowych cech nie jest jeszcze możliwe.
+
+No needs found.
+= Nie znaleziono potrzeb.
+
+Need
+= Potrzeba
+
+From 0 (empty) to 1 (full).
+= Od 0 (puste) do 1 (pełne).
+
+Health conditions
+= Stany zdrowia
+
+No health conditions.
+= Brak stanów zdrowia.
+
+Severity
+= Nasilenie
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Wybierz Usuń, aby całkowicie wyleczyć stan (ranę, chorobę, uzależnienie lub brakującą część ciała). Niższe nasilenie to częściowe wyzdrowienie.

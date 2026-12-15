@@ -39365,3 +39365,84 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = Jeder Job zeigt seine acht Jobfähigkeiten, dann seine vier Unterstützungsfähigkeiten. Ein Häkchen lernt die Fähigkeit ohne JP-Kosten; eine Fähigkeit wirkt nur, solange der Reisende diesen Job hat.
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Alle Merkmale
+
+Caster level {0}
+= Zauberstufe {0}
+
+Feats
+= Talente
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Talente und Merkmale werden angezeigt, nicht geändert: Sie hängen mit den Klassenstufen und den Entscheidungen bei jedem Stufenaufstieg zusammen.
+
+Gear and other items
+= Ausrüstung und andere Gegenstände
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Wie viele in jedem Stapel sind, den die Gruppe trägt (Tränke, Schriftrollen, Edelsteine, Zutaten), von 1 bis 99.999. Noch nicht im Spiel ausprobiert, also behalte die Sicherung, die der Editor anlegt.
+
+Level {0} ({1})
+= Stufe {0} ({1})
+
+No known spells in this book.
+= Keine bekannten Zauber in diesem Buch.
+
+Picked at level-up
+= Beim Stufenaufstieg gewählt
+
+Spellbook {0}
+= Zauberbuch {0}
+
+Stacks
+= Stapel
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Die Zauber, die jedes Zauberbuch kennt, nach Zaubergrad. Sie werden angezeigt, nicht geändert.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Waffen, Rüstungen, Einzelstücke und alles Verzauberte werden angezeigt, nicht geändert.
+
+e.g. Weapon Focus
+= z. B. Waffenfokus
+
+e.g. scroll, potion
+= z. B. Schriftrolle, Trank
+
+{0} (rank {1})
+= {0} (Rang {1})
+
+{0} more without a name in the editor's list.
+= {0} weitere ohne Namen in der Liste des Editors.
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Keine Eigenschaften.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Tausche eine Eigenschaft gegen eine, die dieser Spielstand schon verwendet, oder entferne sie. Neue Eigenschaften hinzuzufügen geht noch nicht.
+
+No needs found.
+= Keine Bedürfnisse gefunden.
+
+Need
+= Bedürfnis
+
+From 0 (empty) to 1 (full).
+= Von 0 (leer) bis 1 (voll).
+
+Health conditions
+= Gesundheitszustände
+
+No health conditions.
+= Keine Gesundheitszustände.
+
+Severity
+= Schweregrad
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Wähle Entfernen, um einen Zustand vollständig zu heilen (Verletzung, Krankheit, Sucht oder fehlendes Körperteil). Ein niedrigerer Schweregrad ist eine teilweise Erholung.

@@ -39446,3 +39446,84 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = 各ジョブに8つのジョブアビリティ、続いて4つのサポートアビリティが並びます。チェックするとJPを使わずに習得します。アビリティはそのジョブに就いている間だけ使えます。
+
+# src/game_ui/pathfinder.rs
+
+All features
+= すべての特徴
+
+Caster level {0}
+= 術者レベル {0}
+
+Feats
+= 特技
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= 特技と特徴は表示のみで、変更しません。クラスレベルと各レベルアップでの選択に結びついているためです。
+
+Gear and other items
+= 装備とその他のアイテム
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= パーティーが持つ各スタックの数（ポーション、スクロール、宝石、素材）。1〜99,999。ゲーム内ではまだ試していないので、エディターが作るバックアップを残しておいてください。
+
+Level {0} ({1})
+= レベル {0}（{1}）
+
+No known spells in this book.
+= この呪文書に既知の呪文はありません。
+
+Picked at level-up
+= レベルアップで選択
+
+Spellbook {0}
+= 呪文書 {0}
+
+Stacks
+= スタック
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= 各呪文書が知っている呪文を呪文レベル別に表示します。変更はしません。
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= 武器、防具、単品のアイテム、魔法が付与されたものは表示のみで、変更しません。
+
+e.g. Weapon Focus
+= 例: 武器熟練
+
+e.g. scroll, potion
+= 例: スクロール、ポーション
+
+{0} (rank {1})
+= {0}（ランク {1}）
+
+{0} more without a name in the editor's list.
+= エディターのリストに名前のないものがあと {0} 件。
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= 特性はありません。
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= 特性を、このセーブで既に使われている別の特性に変更するか、削除できます。新しい特性の追加はまだできません。
+
+No needs found.
+= 欲求が見つかりません。
+
+Need
+= 欲求
+
+From 0 (empty) to 1 (full).
+= 0（空）から1（満タン）まで。
+
+Health conditions
+= 健康状態
+
+No health conditions.
+= 健康状態はありません。
+
+Severity
+= 重症度
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= 「削除」を選ぶと、状態（怪我、病気、依存、欠損部位）を完全に治せます。重症度を下げると部分的な回復になります。

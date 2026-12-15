@@ -39364,3 +39364,84 @@ A piece picked here is added; the one it replaces is not put back in the bag. Su
 
 Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
 = Her meslek sekiz meslek yeteneğini, ardından dört destek yeteneğini listeler. İşaretlemek yeteneği JP harcamadan öğretir; bir yetenek yalnızca gezgin o meslekteyken işe yarar.
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Tüm özellikler
+
+Caster level {0}
+= Büyücü seviyesi {0}
+
+Feats
+= Yetenekler
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Yetenekler ve özellikler gösterilir, değiştirilmez: sınıf seviyelerine ve her seviye atlamada yapılan seçimlere bağlıdırlar.
+
+Gear and other items
+= Teçhizat ve diğer eşyalar
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Grubun taşıdığı her yığında kaç tane olduğu (iksirler, parşömenler, mücevherler, malzemeler), 1 ile 99.999 arası. Henüz oyunda denenmedi, bu yüzden düzenleyicinin aldığı yedeği saklayın.
+
+Level {0} ({1})
+= Seviye {0} ({1})
+
+No known spells in this book.
+= Bu kitapta bilinen büyü yok.
+
+Picked at level-up
+= Seviye atlarken seçilenler
+
+Spellbook {0}
+= Büyü kitabı {0}
+
+Stacks
+= Yığınlar
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Her büyü kitabının bildiği büyüler, büyü seviyesine göre. Gösterilir, değiştirilmez.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Silahlar, zırhlar, tekil eşyalar ve büyülü her şey gösterilir, değiştirilmez.
+
+e.g. Weapon Focus
+= örn. Silah Odağı
+
+e.g. scroll, potion
+= örn. parşömen, iksir
+
+{0} (rank {1})
+= {0} (derece {1})
+
+{0} more without a name in the editor's list.
+= Düzenleyicinin listesinde adı olmayan {0} tane daha.
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Özellik yok.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Bir özelliği bu kayıtta zaten kullanılan başka bir özellikle değiştir ya da kaldır. Yeni özellik eklemek henüz mümkün değil.
+
+No needs found.
+= İhtiyaç bulunamadı.
+
+Need
+= İhtiyaç
+
+From 0 (empty) to 1 (full).
+= 0 (boş) ile 1 (dolu) arası.
+
+Health conditions
+= Sağlık durumları
+
+No health conditions.
+= Sağlık durumu yok.
+
+Severity
+= Şiddet
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Bir durumu (yaralanma, hastalık, bağımlılık veya eksik uzuv) tamamen iyileştirmek için Kaldır'ı seç. Daha düşük şiddet kısmi iyileşmedir.
