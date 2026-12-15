@@ -67,6 +67,17 @@ impl Options {
         let sum = None;
         Self { ext, path: Some(path.to_path_buf()), sum, ..Default::default() }
     }
+
+    /// These options with the zip entry that was opened named, so the file reads back from
+    /// the same entry. Without it the entry is picked again by size, and an edit that makes
+    /// the opened entry smaller than another one would read back as that other one.
+    pub fn pinned(&self, layers: &[Layer]) -> Self {
+        let mut o = self.clone();
+        if o.zip_entry.is_none() {
+            o.zip_entry = layers.iter().find_map(|l| if let Layer::ZipEntry { name, .. } = l { Some(name.clone()) } else { None });
+        }
+        o
+    }
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -4218,6 +4229,30 @@ mod tests {
         let mut png = Vec::new();
         z.by_name("thumb.png").unwrap().read_to_end(&mut png).unwrap();
         assert_eq!(png[..4], [0x89, b'P', b'N', b'G'], "other entries kept");
+    }
+
+    #[test]
+    fn generic_zip_reads_back_from_the_opened_entry() {
+        use zip::write::SimpleFileOptions;
+        let mut w = zip::ZipWriter::new(Cursor::new(Vec::new()));
+        w.start_file("a.json", SimpleFileOptions::default()).unwrap();
+        w.write_all(br#"{"gold":123456789,"name":"long enough"}"#).unwrap();
+        w.start_file("b.json", SimpleFileOptions::default()).unwrap();
+        w.write_all(br#"{"gold":5,"name":"short"}"#).unwrap();
+        let raw = w.finish().unwrap().into_inner();
+        let opts = Options::default();
+        let mut d = decode_with(&raw, &opts);
+        assert!(matches!(&d.layers[0], Layer::ZipEntry { name, .. } if name == "a.json"), "the bigger entry opens");
+        if let Content::Json { value, .. } = &mut d.content {
+            value["gold"] = Value::from(1);
+            value["name"] = Value::from("");
+        }
+        let out = encode(&d.layers, &d.content).unwrap();
+        // a.json is now the smaller entry: picked again by size, b.json would open.
+        assert!(matches!(&decode_with(&out, &opts).layers[0], Layer::ZipEntry { name, .. } if name == "b.json"));
+        let again = decode_with(&out, &opts.pinned(&d.layers));
+        assert!(matches!(&again.layers[0], Layer::ZipEntry { name, .. } if name == "a.json"));
+        assert!(verified(&again.content, &d.content));
     }
 
     fn gz(data: &[u8]) -> Vec<u8> {
