@@ -1,6 +1,7 @@
 //! Preferences, the Help menu and its windows (keyboard shortcuts, licences, About), and
 //! "Report a problem", which opens a pre-filled GitHub issue form.
 
+use crate::widgets::ComboNamed as _;
 use crate::i18n::{tr, tr_any, trf, tx};
 use super::{fit, friendly_kind, Ask, App, WEB};
 use crate::{platform, theme, widgets};
@@ -242,7 +243,7 @@ impl App {
                         None => auto.to_string(),
                         Some(c) => crate::i18n::LANGS.iter().find(|l| &l.code == c).map_or(c.clone(), |l| l.name.to_string()),
                     };
-                    egui::ComboBox::from_id_salt("language").selected_text(shown).show_ui(ui, |ui| {
+                    egui::ComboBox::from_id_salt("language").selected_text(shown).show_named(ui, tr("Language"), |ui| {
                         let mut pick: Option<Option<String>> = None;
                         if ui.selectable_label(self.settings.language.is_none(), auto).clicked() {
                             pick = Some(None);
@@ -350,7 +351,7 @@ impl App {
                     ui.horizontal_wrapped(|ui| {
                         ui.label(tr("Limit all backups to"));
                         let shown = |gb: u64| if gb == 0 { tr("No limit").to_string() } else { trf("{0} GB", &[&gb]) };
-                        egui::ComboBox::from_id_salt("prefs_backup_cap").selected_text(shown(self.settings.backup_cap_gb)).show_ui(ui, |ui| {
+                        egui::ComboBox::from_id_salt("prefs_backup_cap").selected_text(shown(self.settings.backup_cap_gb)).show_named(ui, tr("Limit all backups to"), |ui| {
                             for gb in crate::backups::space::CAP_CHOICES_GB {
                                 if ui.selectable_label(self.settings.backup_cap_gb == gb, shown(gb)).clicked() {
                                     self.settings.backup_cap_gb = gb;

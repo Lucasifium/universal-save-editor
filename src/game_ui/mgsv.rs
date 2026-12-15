@@ -197,12 +197,13 @@ fn research(ui: &mut Ui, cx: &mut GameCtx) {
         ui.horizontal(|ui| {
             ui.label(tr("Show"));
             let current = if filter.is_empty() { tr("All types") } else { kind_label(&filter) };
-            eframe::egui::ComboBox::from_id_salt("mgsv_research_filter").selected_text(current).show_ui(ui, |ui| {
+            let combo = eframe::egui::ComboBox::from_id_salt("mgsv_research_filter").selected_text(current).show_ui(ui, |ui| {
                 ui.selectable_value(&mut filter, String::new(), tr("All types"));
                 for k in &kinds {
                     ui.selectable_value(&mut filter, k.to_string(), kind_label(k));
                 }
             });
+            crate::widgets::named(combo.response, eframe::egui::WidgetType::ComboBox, &tr("Show"));
         });
         ui.memory_mut(|m| m.data.insert_temp(filter_id, filter.clone()));
         let shown: Vec<usize> = shown_rows.iter().copied().filter(|&i| filter.is_empty() || rows[i].kind == filter).collect();
@@ -324,11 +325,12 @@ fn staff(ui: &mut Ui, cx: &mut GameCtx) {
         let mut filter: String = ui.memory_mut(|m| m.data.get_temp::<String>(filter_id)).unwrap_or_else(|| "All sections".into());
         ui.horizontal(|ui| {
             ui.label(tr("Show"));
-            eframe::egui::ComboBox::from_id_salt("mgsv_sec_filter").selected_text(crate::i18n::tr_any(&filter)).show_ui(ui, |ui| {
+            let combo = eframe::egui::ComboBox::from_id_salt("mgsv_sec_filter").selected_text(crate::i18n::tr_any(&filter)).show_ui(ui, |ui| {
                 for s in ["All sections", "Combat", "R&D", "Base Development", "Support", "Intel", "Medical", "Security", "Sickbay", "Brig", "Unassigned"] {
                     ui.selectable_value(&mut filter, s.to_string(), crate::i18n::tr_any(s));
                 }
             });
+            crate::widgets::named(combo.response, eframe::egui::WidgetType::ComboBox, &tr("Show"));
         });
         ui.memory_mut(|m| m.data.insert_temp(filter_id, filter.clone()));
         let shown: Vec<&String> = all.iter().filter(|n| filter == "All sections" || cx.text(&format!("/Staff/{}/Section", esc(n))).as_deref() == Some(filter.as_str())).collect();

@@ -10,6 +10,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - RollerCoaster Tycoon: the bank loan and maximum loan can't go below 0, and cash and loans stop at 99,999,999 (more stopped the save opening)
 - Grand Theft Auto: San Andreas: an edited save could now and then open as an Easy Save 3 file and be refused on save; Easy Save 3 is only taken when its packed data really unpacks
 - Zip archives holding several saves (Metro 2033 Redux): the save that was opened is the one read back, saved and reloaded; before, an edit that made it smaller than another save in the archive was refused on save
+- Screen readers: every checkbox and drop-down on the game screens and in the app's dialogs now has a name (before, many were read out as unlabelled), and a test checks all screens for nameless controls. The browser version's page has a main landmark.
 - Edits that were accepted and then refused on save: Undertale LV is kept to 1 to 20, Dishonored coins start at 100 (fewer would stop the save opening), The Forest amounts stop at 2,147,483,647
 - Farming Simulator 17: careerSavegame.xml opens on its own screen (money and loan) instead of the Farming Simulator 19, 22 and 25 one
 - Oblivion: the carried items are listed by name in the game's own groups (weapons, armor and clothing, potions and ingredients, misc) and their counts can be changed (not below the items in a stack that are equipped, worn or enchanted); keys, quest items and items from mods are shown only. Checked on public saves, not yet tried in the game

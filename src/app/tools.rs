@@ -4,6 +4,7 @@
 
 #![cfg_attr(target_arch = "wasm32", allow(dead_code))]
 
+use crate::widgets::ComboNamed as _;
 use crate::widgets::ListBox;
 use crate::i18n::{tr, trf};
 use super::*;
@@ -93,7 +94,7 @@ impl App {
                     b.ticked.clear();
                 }
                 ui.separator();
-                egui::ComboBox::from_id_salt("bulk_op").selected_text(b.op.name()).width(100.0).show_ui(ui, |ui| {
+                egui::ComboBox::from_id_salt("bulk_op").selected_text(b.op.name()).width(100.0).show_named(ui, b.op.name(), |ui| {
                     for op in BulkOp::ALL {
                         ui.selectable_value(&mut b.op, op, op.name());
                     }

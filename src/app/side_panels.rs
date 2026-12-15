@@ -1,5 +1,6 @@
 //! The Changes panel and the hex side panel.
 
+use crate::widgets::ComboNamed as _;
 use super::*;
 
 /// How many changes the Changes panel lists; a bulk edit can make tens of thousands, and
@@ -27,7 +28,7 @@ pub(super) fn byte_ranges(a: &[u8], b: &[u8]) -> Vec<(usize, usize)> {
 }
 
 pub(super) fn type_combo(ui: &mut egui::Ui, id: &str, ty: &mut NumType) {
-    egui::ComboBox::from_id_salt(id).selected_text(ty.name()).width(120.0).show_ui(ui, |ui| {
+    egui::ComboBox::from_id_salt(id).selected_text(ty.name()).width(120.0).show_named(ui, tr("Type"), |ui| {
         for t in NumType::ALL {
             ui.selectable_value(ty, t, t.name());
         }
@@ -390,7 +391,7 @@ impl App {
                         type_combo(ui, "search_type", &mut h.search_type);
                         let mode = if scanning { &mut h.next_mode } else { &mut h.first_mode };
                         let modes: &[hex_view::ScanMode] = if scanning { &hex_view::ScanMode::NEXT } else { &hex_view::ScanMode::FIRST };
-                        egui::ComboBox::from_id_salt("scan_mode").selected_text(mode.name()).width(140.0).show_ui(ui, |ui| {
+                        egui::ComboBox::from_id_salt("scan_mode").selected_text(mode.name()).width(140.0).show_named(ui, mode.name(), |ui| {
                             for &m in modes {
                                 ui.selectable_value(mode, m, m.name());
                             }

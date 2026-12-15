@@ -39,6 +39,19 @@ pub fn named(resp: Response, typ: egui::WidgetType, name: &str) -> Response {
     resp
 }
 
+/// A drop-down that tells a screen reader what it is for (egui's names it nothing).
+pub trait ComboNamed {
+    fn show_named<R>(self, ui: &mut Ui, name: impl AsRef<str>, add: impl FnOnce(&mut Ui) -> R) -> egui::InnerResponse<Option<R>>;
+}
+
+impl ComboNamed for egui::ComboBox {
+    fn show_named<R>(self, ui: &mut Ui, name: impl AsRef<str>, add: impl FnOnce(&mut Ui) -> R) -> egui::InnerResponse<Option<R>> {
+        let r = self.show_ui(ui, add);
+        named(r.response.clone(), egui::WidgetType::ComboBox, name.as_ref());
+        r
+    }
+}
+
 /// A small frameless button that shows only an icon (or `fallback` text without the icon font):
 /// `name` is what a screen reader says for it, and `tip` shows on hover.
 pub fn icon_button(ui: &mut Ui, glyph: RichText, name: &str, tip: &str) -> Response {
@@ -211,10 +224,15 @@ pub fn type_name(v: &Value) -> &'static str {
 /// A drop-down for fields with a fixed list of values (Pokémon, items, moves…),
 /// with a filter box so long lists stay usable.
 pub fn choice_editor(ui: &mut Ui, id_src: &str, current: &str, list: &[String], width: f32) -> Option<Value> {
+    choice_editor_named(ui, id_src, current, list, width, "")
+}
+
+/// `choice_editor` whose drop-down is named `name` for a screen reader (the field it sets).
+pub fn choice_editor_named(ui: &mut Ui, id_src: &str, current: &str, list: &[String], width: f32, name: &str) -> Option<Value> {
     let mut out = None;
     let id = ui.make_persistent_id(("choice", id_src));
     let fid = id.with("filter");
-    egui::ComboBox::from_id_salt(id).selected_text(current).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
+    let combo = egui::ComboBox::from_id_salt(id).selected_text(current).width(width.min(260.0)).height(CHOICE_POPUP_HEIGHT).show_ui(ui, |ui| {
         let before = ui.data(|d| d.get_temp::<String>(fid)).unwrap_or_default();
         let mut filter = before.clone();
         let r = ui.add(TextEdit::singleline(&mut filter).hint_text(tr("Type to filter…")).desired_width(f32::INFINITY));
@@ -245,6 +263,9 @@ pub fn choice_editor(ui: &mut Ui, id_src: &str, current: &str, list: &[String], 
         }
         ui.data_mut(|d| d.insert_temp(fid, filter));
     });
+    if !name.is_empty() {
+        named(combo.response, egui::WidgetType::ComboBox, &if current.is_empty() { name.to_string() } else { format!("{name}: {current}") });
+    }
     out
 }
 
@@ -347,6 +368,8 @@ pub struct EditOpts<'a> {
     pub tree: Option<&'a crate::tree::TreeDoc>,
     pub baseline: Option<&'a Value>,
     pub name: Option<&'a str>,
+    /// What a screen reader says for the controls when there's no `name` to copy.
+    pub spoken: Option<&'a str>,
     /// The kind of save ("Elden Ring character"), to pick risk notes.
     pub kind: Option<&'a str>,
     /// Offer "Show in Tree" in the right-click menu.
@@ -553,7 +576,7 @@ pub fn value_editor_ex(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, wid
 
 /// A value's typing box, named after the value for screen readers (its name is a separate label).
 fn name_box(resp: Response, opts: &EditOpts) -> Response {
-    match opts.name {
+    match opts.name.or(opts.spoken) {
         Some(n) if !n.is_empty() => named(resp, egui::WidgetType::TextEdit, n),
         _ => resp,
     }
@@ -568,7 +591,7 @@ fn editor_body(ui: &mut Ui, id_src: &str, v: &Value, editable: bool, width: f32,
     match v {
         Value::Bool(b) => {
             let mut on = *b;
-            let mut r = toggle_named(ui, &mut on, opts.name.unwrap_or_default());
+            let mut r = toggle_named(ui, &mut on, opts.name.or(opts.spoken).unwrap_or_default());
             if let Some(t) = r.hovered().then(|| hover_extra(opts, id_src, v)).flatten() {
                 r = r.on_hover_text(t);
             }

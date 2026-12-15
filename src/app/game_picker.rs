@@ -1,5 +1,6 @@
 //! The "Find my game's saves" window and the background search behind it.
 
+use crate::widgets::ComboNamed as _;
 use super::*;
 
 /// The "Find my game's saves" dialog: the game list, which game is picked, and the saves found for
@@ -134,7 +135,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         .wrap_mode(egui::TextWrapMode::Truncate)
                         .width(need.min(ui.available_size_before_wrap().x))
                         .selected_text(level_text)
-                        .show_ui(ui, |ui| {
+                        .show_named(ui, level_text.clone(), |ui| {
                             ui.selectable_value(&mut gp.level, None, tr("Any support"));
                             for l in crate::games::Level::ALL {
                                 ui.selectable_value(&mut gp.level, Some(l), l.label()).on_hover_text(l.hint());
@@ -151,7 +152,7 @@ pub(super) fn game_picker_window(ctx: &egui::Context, gp: &mut GamePicker) -> (O
                         .wrap_mode(egui::TextWrapMode::Truncate)
                         .width(need.min(ui.available_size_before_wrap().x))
                         .selected_text(genre_text)
-                        .show_ui(ui, |ui| {
+                        .show_named(ui, genre_text.clone(), |ui| {
                             ui.selectable_value(&mut gp.genre, None, tr("Any genre"));
                             for g in picker_extra::GENRES {
                                 ui.selectable_value(&mut gp.genre, Some(*g), picker_extra::genre_label(g));

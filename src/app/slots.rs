@@ -1,6 +1,7 @@
 //! Tools › Copy a slot to another slot: for saves that keep several self-contained slots in one
 //! file (Elden Ring characters, Final Fantasy VII, Super Mario 64 and other console games).
 
+use crate::widgets::ComboNamed as _;
 use super::{fit, modal, safe_choice, write_in_place, App, WEB};
 use crate::fmt::slot_copy::{self, Slot};
 use crate::i18n::{tr, trf};
@@ -75,14 +76,14 @@ impl App {
             ui.weak(c.game);
             egui::Grid::new("copy_slots").num_columns(2).spacing([12.0, 8.0]).show(ui, |ui| {
                 ui.label(tr("Copy"));
-                egui::ComboBox::from_id_salt("copy_from").width(320.0).wrap_mode(egui::TextWrapMode::Truncate).selected_text(label(c.from, &c.slots[c.from])).show_ui(ui, |ui| {
+                egui::ComboBox::from_id_salt("copy_from").width(320.0).wrap_mode(egui::TextWrapMode::Truncate).selected_text(label(c.from, &c.slots[c.from])).show_named(ui, tr("Copy"), |ui| {
                     for (i, s) in c.slots.iter().enumerate().filter(|(_, s)| s.used) {
                         ui.selectable_value(&mut c.from, i, label(i, s));
                     }
                 });
                 ui.end_row();
                 ui.label(tr("Into"));
-                egui::ComboBox::from_id_salt("copy_to").width(320.0).wrap_mode(egui::TextWrapMode::Truncate).selected_text(label(c.to, &c.slots[c.to])).show_ui(ui, |ui| {
+                egui::ComboBox::from_id_salt("copy_to").width(320.0).wrap_mode(egui::TextWrapMode::Truncate).selected_text(label(c.to, &c.slots[c.to])).show_named(ui, tr("Into"), |ui| {
                     for (i, s) in c.slots.iter().enumerate() {
                         ui.selectable_value(&mut c.to, i, label(i, s));
                     }

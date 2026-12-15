@@ -674,9 +674,9 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
         // Value column, leaving room for the revert and pin buttons.
         let w = (ui.available_width() - 120.0).clamp(120.0, 420.0);
         let choices = if r.editable { ctx.tree.and_then(|t| t.choices(&r.ptr)) } else { None };
-        let opts = widgets::EditOpts { tree: ctx.tree, baseline: Some(ctx.baseline), name: Some(r.name()), kind: ctx.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: false };
+        let opts = widgets::EditOpts { tree: ctx.tree, baseline: Some(ctx.baseline), name: Some(r.name()), spoken: None, kind: ctx.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: false };
         let edit = match (choices, v) {
-            (Some(list), Value::String(cur)) => widgets::choice_editor(ui, &r.ptr, cur, &list, w),
+            (Some(list), Value::String(cur)) => widgets::choice_editor_named(ui, &r.ptr, cur, &list, w, r.name()),
             _ => {
                 let o = widgets::value_editor_ex(ui, &r.ptr, v, r.editable, w, &opts);
                 if o.go_to_tree {
