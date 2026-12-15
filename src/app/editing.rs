@@ -76,6 +76,7 @@ impl App {
             return Ok(false);
         }
         let merge = matches!(&self.last_edit, Some((p, t)) if *p == ptr && now - t < 1.5);
+        let mut dropped = false;
         match (merge, self.undo.last_mut()) {
             (true, Some(Change::Value { ptr: p, before: b, after, extra })) if *p == ptr => {
                 *after = v;
@@ -89,6 +90,7 @@ impl App {
                 // Typed back to where it started: drop the no-op undo step.
                 if b == after && extra.is_empty() {
                     self.undo.pop();
+                    dropped = true;
                 }
             }
             _ => self.undo.push(Change::Value { ptr: ptr.clone(), before, after: v, extra: derived.clone() }),
@@ -98,7 +100,9 @@ impl App {
             self.after_change(dp);
         }
         self.after_change(&ptr);
-        self.last_edit = Some((ptr, now));
+        // With its step gone, the next edit of this value starts a step of its own: merged into
+        // the step before (an earlier edit, or one from before a mass edit), undo would skip a state.
+        self.last_edit = if dropped { None } else { Some((ptr, now)) };
         if !derived.is_empty() {
             let names: Vec<String> = derived.iter().map(|(p, _, _)| p.rsplit('/').next().unwrap_or("").replace("~1", "/").replace("~0", "~")).collect();
             self.info(trf("Also updated: {0}.", &[&names.join(", ")]));

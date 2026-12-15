@@ -575,6 +575,20 @@ fn status() -> BTreeSet<String> {
         .collect()
 }
 
+/// Every made-up save that opens on its own screen: (screen, file name, bytes).
+pub(crate) fn all_saves() -> Vec<(&'static str, &'static str, Vec<u8>)> {
+    simple::all()
+        .iter()
+        .filter(|s| jsonish(s))
+        .filter_map(|s| {
+            let bytes = render(s, &build(s)?)?;
+            let file = file_name(s)?;
+            let d = decode_with(&bytes, &Options::for_path(std::path::Path::new(file)));
+            (crate::sample_check::screen_of(&d).as_deref() == Some(s.name)).then_some((s.name, file, bytes))
+        })
+        .collect()
+}
+
 /// Every JSON screen without a real sample: the synthetic save must open on that very screen,
 /// hold editable values and write back the same data.
 #[test]

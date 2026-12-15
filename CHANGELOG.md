@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Damaged saves: a RimWorld save with a skill tag cut off, a Skyrim or Fallout 4 save with a bad length in its global data, and a Subnautica 2 save with bad block sizes now fail to open instead of crashing; damaged size fields in Assassin's Creed, Dragon's Dogma: Dark Arisen and Oodle-packed saves no longer ask for gigabytes of memory. Undo no longer skips a state when a value was changed and typed back just before another edit of it, and the command line no longer reports an error after a save was written when its output can't be shown (for example `list | head`).
 - Valheim characters: unlock all recipes, materials and biomes, and trophies all at once or one by one; the character's lists and lengths are rewritten and the SHA-512 fixed. Checked on public characters, not yet tried in the game
 - Elden Ring: a Gestures tab in Progress ticks gestures as unlocked (base game and Shadow of the Erdtree, one click each; pre-order and unused gestures aren't offered, and gestures on the wheel stay unlocked), and a Memorised spells panel picks the spell in each memory slot from the sorceries and incantations the character carries (one slot per Memory Stone, plus two). Checked on seven characters in two public saves, not yet tried in the game
 - Grand Theft Auto III and Vice City: edit health, armor and the weapons held (which weapon per slot, and its ammunition).

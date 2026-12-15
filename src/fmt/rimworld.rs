@@ -267,9 +267,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let after_def = def_end + "</def>".len();
             let sp = format!("{base}/Skills/{}", esc(&def));
             let mut sk = Map::new();
-            let (lv, lspan) = match find(&d[..le], b"<level>", li) {
+            // A tag that isn't closed inside the entry: a damaged save, the skill is left out.
+            let level = find(&d[..le], b"<level>", li);
+            let level_close = level.map(|ls| find(&d[..le], b"</level>", ls));
+            let passion = find(&d[..le], b"<passion>", li);
+            let passion_close = passion.map(|ps| find(&d[..le], b"</passion>", ps));
+            if matches!(level_close, Some(None)) || matches!(passion_close, Some(None)) {
+                continue;
+            }
+            let (lv, lspan) = match level {
                 Some(ls) => {
-                    let lend = find(&d[..le], b"</level>", ls).unwrap_or(ls) + "</level>".len();
+                    let lend = level_close.flatten().unwrap_or(ls) + "</level>".len();
                     let n: i64 = String::from_utf8_lossy(&d[ls + 7..lend - 8]).trim().parse().unwrap_or(0);
                     (n, (ls, lend))
                 }
@@ -277,9 +285,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             };
             sk.insert("Level".into(), Value::from(lv));
             leaf(format!("{sp}/Level"), Leaf::Level { start: lspan.0, end: lspan.1 }, &mut leaves);
-            let (pv, pspan) = match find(&d[..le], b"<passion>", li) {
+            let (pv, pspan) = match passion {
                 Some(ps) => {
-                    let pend = find(&d[..le], b"</passion>", ps).unwrap_or(ps) + "</passion>".len();
+                    let pend = passion_close.flatten().unwrap_or(ps) + "</passion>".len();
                     (String::from_utf8_lossy(&d[ps + 9..pend - 10]).into_owned(), (ps, pend))
                 }
                 // A new passion goes after the level (or the def).
@@ -389,6 +397,18 @@ mod tests {
         assert!(out.contains("<li><def>Shooting</def><level>8</level></li>"));
         assert!(out.contains("<stackCount>500</stackCount>"));
         assert_eq!(parse(out.as_bytes()).unwrap().view, doc.view);
+    }
+
+    /// A skill whose level or passion tag isn't closed is left out, not a crash.
+    #[test]
+    fn unclosed_skill_tags_are_skipped() {
+        for (from, to) in [("<level>8</level>", "<level>8</levxl>"), ("<passion>Major</passion>", "<passion>Major</pasxion>")] {
+            let d = SAMPLE.replacen(from, to, 1);
+            let doc = parse(d.as_bytes()).unwrap();
+            let skills = &doc.view["Colonists"]["Annie"]["Skills"];
+            assert!(skills.get("Shooting").is_none() && skills.get("Cooking").is_some(), "{skills}");
+            assert_eq!(doc.to_bytes().unwrap(), d.as_bytes());
+        }
     }
 
     /// Research aid: parses RW_SAVE and lists the colonists.

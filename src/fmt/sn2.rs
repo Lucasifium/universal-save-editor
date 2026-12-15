@@ -371,23 +371,23 @@ fn decode(d: &[u8], start: usize, end: usize) -> Result<Vec<u8>, String> {
         if chunk <= 0 || usum < 0 {
             return Err("bad block header".into());
         }
-        let n = ((usum + chunk - 1) / chunk) as usize;
+        let n = (usum / chunk + i64::from(usum % chunk != 0)) as usize;
         let mut sizes = vec![];
+        let size = |v: i64| usize::try_from(v).map_err(|_| "bad block header".to_string());
         for _ in 0..n {
-            sizes.push((rd(p)? as usize, rd(p + 8)? as usize));
+            sizes.push((size(rd(p)?)?, size(rd(p + 8)?)?));
             p += 16;
         }
         for (c, u) in sizes {
-            jobs.push((d.get(p..p + c).ok_or("the save is cut off")?, u, comp == 2));
-            p += c;
+            let end = p.checked_add(c).ok_or("the save is cut off")?;
+            jobs.push((d.get(p..end).ok_or("the save is cut off")?, u, comp == 2));
+            p = end;
         }
     }
     let out = crate::par::map(&jobs, |(src, u, packed)| if *packed { crate::oodle::decompress(src, *u) } else { Some(src.to_vec()) });
-    let mut all = Vec::with_capacity(jobs.iter().map(|j| j.1).sum());
-    for o in out {
-        all.extend(o.ok_or(crate::oodle::MISSING)?);
-    }
-    Ok(all)
+    // The plain sizes in the headers are the file's word only: the blocks themselves say how
+    // much there is.
+    Ok(out.into_iter().collect::<Option<Vec<Vec<u8>>>>().ok_or(crate::oodle::MISSING)?.concat())
 }
 
 fn encode(stream: &[u8]) -> Result<Vec<u8>, String> {
@@ -591,6 +591,34 @@ mod tests {
         let f2 = scan(&out).unwrap();
         assert_eq!(i32::from_le_bytes(out[f2.items[0].at..f2.items[0].at + 4].try_into().unwrap()), 500);
         assert_eq!(f32::from_le_bytes(out[f2.attrs[1].cur..f2.attrs[1].cur + 4].try_into().unwrap()), 99.0);
+    }
+
+    /// A damaged header may name any plain size: opening must fail or give the block's own
+    /// bytes, never ask for that much memory or overflow.
+    #[test]
+    fn damaged_block_sizes_do_not_crash() {
+        let body = b"plain data".to_vec();
+        for (usum, plain) in [(i64::MAX, (1u64 << 63) - 1), (i64::MAX - 1, 1 << 62), (10, 1 << 40)] {
+            let mut d = TAG.to_vec();
+            d.extend(i64::MAX.to_le_bytes()); // chunk size
+            d.push(0); // stored, not packed
+            d.extend([0u8; 8]);
+            d.extend(usum.to_le_bytes());
+            d.extend((body.len() as u64).to_le_bytes());
+            d.extend(plain.to_le_bytes());
+            d.extend(&body);
+            assert_eq!(decode(&d, 0, d.len()).as_deref(), Ok(&body[..]));
+        }
+        // Negative sizes (any value over i64::MAX) are a damaged header.
+        let mut d = TAG.to_vec();
+        d.extend(10i64.to_le_bytes());
+        d.push(0);
+        d.extend([0u8; 8]);
+        d.extend(10i64.to_le_bytes());
+        d.extend((-1i64).to_le_bytes());
+        d.extend(10i64.to_le_bytes());
+        d.extend(&body);
+        assert!(decode(&d, 0, d.len()).is_err());
     }
 
     #[test]
