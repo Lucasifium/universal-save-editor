@@ -3735,8 +3735,8 @@ Ammo and SDUs
 Amount
 = 數量
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能和基礎生命值。已在公開存檔上檢查，尚未在遊戲中測試。
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Oblivion 的 .ess 存檔：等級、金幣、八項屬性、全部 21 項技能、基礎生命值以及按名稱列出的隨身物品。已在公開存檔上檢查，尚未在遊戲中測試。
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = 遊戲存檔資料夾中的冒險存檔(.run)。每位英雄各自持有金幣。超過英雄上限的生命值會被遊戲截回;生命池表示隊伍還能復活的次數。
@@ -6253,11 +6253,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP 在遊戲中上限為 99,999,999。編輯前請關閉遊戲,併為其關閉 Steam 雲存檔。
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b。金錢儲存在兩處;存檔總和檢查碼會被重寫。
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b。金錢儲存在兩處;可設定生命值、護甲以及持有的武器和彈藥;存檔總和檢查碼會被重寫。
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b。金錢儲存在兩處;存檔總和檢查碼會被重寫。
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b。金錢儲存在兩處;可設定生命值、護甲以及持有的武器和彈藥;存檔總和檢查碼會被重寫。
 
 Gadgets (count)
 = 小工具(數量)
@@ -27281,8 +27281,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = JC Denton 的遊戲畫面：credits、技能點、生物電能量、各身體部位的生命值、彈藥、醫療包及其他物品數量、技能和增強等級（遊戲中未記錄的數值無法設定）。編輯尚未在遊戲中測試
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= 以個人資料版本 33 至 47（包含目前遊戲版本） 儲存的角色的遊戲畫面：生命值、耐力、技能、物品堆疊（金幣即 Coins）、品質和耐久度，會重新寫入 SHA-512，並帶有「製作材料拉滿」按鈕，可將你攜帶的木材、石頭、礦石、金屬、獸皮及其他普通材料補滿至堆疊上限，Boss 掉落物、召喚物品和鑰匙碎片則不受影響；結構無法辨識的角色以只讀方式開啟。尚未在遊戲中測試
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= 以個人資料版本 33 至 47（包含目前遊戲版本） 儲存的角色的遊戲畫面：生命值、耐力、技能、物品堆疊（金幣即 Coins）、品質和耐久度，會重新寫入 SHA-512，並帶有「製作材料拉滿」按鈕，可將你攜帶的木材、石頭、礦石、金屬、獸皮及其他普通材料補滿至堆疊上限，Boss 掉落物、召喚物品和鑰匙碎片則不受影響；結構無法辨識的角色以只讀方式開啟。尚未在遊戲中測試「解鎖」面板會把遊戲中所有的配方、材料、戰利品和生物群系加入角色的清單。
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Chao 花園檔案的遊戲畫面：每隻 Chao 的等級和各項屬性（游泳、飛行、跑步、力量、體力、幸運、智力）的點數；花園的總和檢查碼會重新寫入。主存檔（rings、emblems）暫不支援編輯。已在公開存檔上檢查，尚未在遊戲中測試
@@ -27935,11 +27935,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢（兩份副本）、生命值和護甲、脂肪、耐力、肌肉、尊重、駕駛、飛行和武器技能、武器和彈藥、劇情線、已過天數和少量選項；總和檢查碼會重新寫入。2005 年 PC 版；已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 遊戲畫面：金錢（兩份副本）、隱藏包裹和主要統計資料（進度、任務、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 遊戲畫面：金錢（兩份副本）、生命值、護甲、持有的武器和彈藥、隱藏包裹和主要統計資料（進度、任務、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= 遊戲畫面：金錢（兩份副本）、隱藏包裹和主要統計資料（進度、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= 遊戲畫面：金錢（兩份副本）、生命值、護甲、持有的武器和彈藥、隱藏包裹和主要統計資料（進度、特技跳躍、天數、擊殺數）；存檔的總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢（以銅幣計）、製作室、酒館樓層和地窖的升級，以及按物品 ID 列出的物品欄和動作欄及其堆疊數量。已在公開存檔上檢查，尚未在遊戲中測試
@@ -29695,8 +29695,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = 等級、經驗、金錢、未分配點數、五項屬性和技能等級（技能顯示遊戲的\n         內部記錄名）。此檔案沒有總和檢查碼；數值就地更改。
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Oblivion .ess 存檔的等級、金幣、屬性、技能和基礎生命。已在公開存檔上檢查，尚未在遊戲中試過。請先備份存檔。
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Oblivion .ess 存檔的等級、金幣、屬性、技能、基礎生命和隨身物品。已在公開存檔上檢查，尚未在遊戲中試過。請先備份存檔。
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Morrowind .ess 存檔的等級、金幣、屬性、技能、生命、疲勞、魔法值和物品欄數量。已在公開存檔上檢查，尚未在遊戲中試過。請先備份存檔。
@@ -35559,6 +35559,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = 遊戲畫面：每個存檔位的生命、星星碎片、金幣、死亡次數、飢餓的星之精靈、能量星之門,以及按世界劃分的每顆能量星和彗星獎章。可開啟 Wii 上已解密的 GameData.bin;獲得新能量星時世界地圖會標記為已解鎖,並重新計算檔案的校驗值。已在公開存檔上檢查，尚未在遊戲中試過
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= 技能等級為 1 到 60。技能的獎勵（特長點和加成）由遊戲在升級時給予；在這裡更改等級不會給予，降低等級也不會收回。
+
+A skill whose copy in the save doesn't match is shown only.
+= 存檔中副本不一致的技能僅顯示。
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= 每個屬性樹中已購買的特長等級。僅顯示：請在遊戲中購買特長，遊戲也會套用其效果；提高上方的未使用特長點即可有更多點數可用。
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= 遺物
+
 Crafting components
 = 製作組件
 
@@ -35589,8 +35613,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = 每件物品的數量。只列出 V 已擁有的物品；製作配方和名稱未知的物品不列出。
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= V 的等級、街頭聲望、屬性和未使用點數、歐元，以及 V 的物品欄和儲物箱中所有可堆疊的物品（製作組件、彈藥、消耗品等）。其他數值：用你知道的數字進行數值搜尋。
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= V 的等級、街頭聲望、屬性、技能等級和未使用點數，已購買的特長等級（僅顯示），歐元，以及 V 的物品欄和儲物箱中每種可堆疊物品（製作組件、彈藥、消耗品等）。其他數值：用已知的數字進行數值搜尋。
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -37139,11 +37163,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = 遊戲畫面：等級、金幣、八項屬性、全部 21 項技能和基礎生命值；讀取畫面中的等級會保持一致。Unreal 檔案中的經典存檔會被解壓再重新壓縮（需要本機任一遊戲附帶的壓縮函式庫）。尚未在真實存檔或遊戲中檢查
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered 存檔的等級、金幣、屬性、技能和基礎生命值。在遊戲再次存檔之前，存檔列表仍顯示舊等級。尚未在真實存檔或遊戲中檢查。請先備份存檔。
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered 存檔的等級、金幣、屬性、技能、基礎生命值和隨身物品。在遊戲再次存檔之前，存檔列表仍顯示舊等級。尚未在真實存檔或遊戲中檢查。請先備份存檔。
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered 的 .sav 存檔：其中經典存檔的等級、金幣、八項屬性、全部 21 項技能和基礎生命值。尚未在真實存檔或遊戲中檢查。
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered 的 .sav 存檔：其中經典存檔的等級、金幣、八項屬性、全部 21 項技能、基礎生命值和隨身物品。尚未在真實存檔或遊戲中檢查。
 
 # src/game_ui/satisfactory.rs
 
@@ -39295,3 +39319,49 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 你攜帶的魔晶石及其AP;16,777,215表示已精通。在空位選擇類型即可新增魔晶石(初始為已精通,可視需要降低AP)。
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= 生物群系
+
+{0} known, {1} not yet
+= 已知 {0},尚未 {1}
+
+Add single trophies
+= 單獨新增戰利品
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= 解鎖會把遊戲自己的名稱寫入角色的清單。之後配方和材料會算作已發現,遊戲不再隱藏它們。
+
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= 已記住的法術
+
+Gestures
+= 手勢
+
+Unlock base game gestures
+= 解鎖本體手勢
+
+Unlock Shadow of the Erdtree gestures
+= 解鎖 Shadow of the Erdtree 手勢
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= 勾選的手勢即為已解鎖，可以在遊戲中放到手勢輪盤上。輪盤上的手勢保持勾選；預購和未使用的手勢不會列出。
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= 為你擁有的每個記憶欄選擇一個你攜帶的法術；每塊記憶石增加一個欄位。一個法術只能放在一個欄位裡，已記住的法術仍留在你的物品中。
+
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= 護甲和服裝
+
+Unlisted items (shown only)
+= 未收錄的物品（僅顯示）
+
+Potions and ingredients
+= 藥水和材料
+
+Keys and quest items (shown only)
+= 鑰匙和任務物品（僅顯示）

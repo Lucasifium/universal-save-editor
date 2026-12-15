@@ -23,6 +23,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn check(&self, _leaf: usize, _v: &Value) -> Result<(), String> {
         Ok(())
     }
+    /// Like `check`, with the current view, for values whose limit depends on other values
+    /// (e.g. attributes that add up to a level).
+    fn check_with(&self, leaf: usize, v: &Value, _view: &Value) -> Result<(), String> {
+        self.check(leaf, v)
+    }
     /// Number of extra places kept in sync with a leaf (e.g. Ren'Py rollback history).
     fn linked(&self, _leaf: usize) -> usize {
         0
@@ -84,6 +89,12 @@ impl Backend for Limited {
         }
         self.inner.check(leaf, v)
     }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if self.leaves.contains(&leaf) {
+            return self.check(leaf, v);
+        }
+        self.inner.check_with(leaf, v, view)
+    }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
     }
@@ -104,6 +115,58 @@ impl Backend for Limited {
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(Limited { inner: self.inner.clone(), leaves: self.leaves.clone(), lo: self.lo, hi: self.hi, extra: self.extra.clone() })
+    }
+}
+
+/// A format's own backend, plus one shown value that is worked out from an edited one.
+#[derive(Debug)]
+struct Follows {
+    inner: Box<dyn Backend>,
+    leaf: usize,
+    source: String,
+    target: String,
+    rule: fn(i64) -> i64,
+}
+
+impl Backend for Follows {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        self.inner.write(view, changes)
+    }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        self.inner.normalize(leaf, v)
+    }
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        self.inner.check(leaf, v)
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.inner.check_with(leaf, v, view)
+    }
+    fn linked(&self, leaf: usize) -> usize {
+        self.inner.linked(leaf)
+    }
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let mut out = self.inner.derived(leaf, view);
+        if leaf == self.leaf {
+            if let Some(n) = view.pointer(&self.source).and_then(Value::as_i64) {
+                out.push((self.target.clone(), Value::from((self.rule)(n))));
+            }
+        }
+        out
+    }
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.inner.choices(leaf, view)
+    }
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.inner.reshapes(leaf)
+    }
+    fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
+        self.inner.attachment()
+    }
+    fn read_only_reason(&self, view: &Value, ptr: &str) -> Option<String> {
+        self.inner.read_only_reason(view, ptr)
+    }
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(Follows { inner: self.inner.clone(), leaf: self.leaf, source: self.source.clone(), target: self.target.clone(), rule: self.rule })
     }
 }
 
@@ -181,7 +244,7 @@ impl TreeDoc {
         let v = match leaf {
             Some(leaf) => {
                 let v = self.backend.normalize(leaf, v);
-                self.backend.check(leaf, &v)?;
+                self.backend.check_with(leaf, &v, &self.view)?;
                 v
             }
             None => v,
@@ -247,6 +310,13 @@ impl TreeDoc {
         let leaves = pointers.iter().filter_map(|p| self.editable.get(p).copied()).collect();
         self.backend = Box::new(Limited { inner: self.backend.clone(), leaves, lo, hi, extra: None });
         self.ranges = Default::default();
+    }
+
+    /// Makes the shown whole number at `target` follow the editable number at `source`
+    /// through `rule`, so the screen matches what the saved file will read back as.
+    pub fn follow(&mut self, source: &str, target: &str, rule: fn(i64) -> i64) {
+        let Some(&leaf) = self.editable.get(source) else { return };
+        self.backend = Box::new(Follows { inner: self.backend.clone(), leaf, source: source.into(), target: target.into(), rule });
     }
 
     /// Hands `extra` to the game screen as `attachment()` (data it draws from that isn't in

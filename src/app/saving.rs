@@ -62,7 +62,7 @@ pub(super) fn companion_failed(e: &crate::backups::CompanionError) -> String {
 pub(super) fn build_save(layers: &[Layer], content: &Content, opts: &formats::Options) -> Result<(Vec<u8>, formats::Decoded), String> {
     let bytes = formats::encode(layers, content).map_err(|e| trf("Couldn't save: the new file couldn't be built ({0}). The save on disk wasn't changed.", &[&e]))?;
     // Verify before touching the disk: the new file must decode to exactly what's on screen.
-    let check = formats::decode_with(&bytes, opts);
+    let check = formats::decode_with(&bytes, &opts.pinned(layers));
     if !formats::same_layers(&check.layers, layers) || !formats::verified(&check.content, content) {
         return Err(tr("Couldn't save: the new file didn't read back exactly as edited, so nothing was written. The save on disk wasn't changed. Please report this with Help \u{203A} Report a problem.").into());
     }

@@ -3735,8 +3735,8 @@ Ammo and SDUs
 Amount
 = 数量
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Oblivionの.essセーブ：レベル、ゴールド、8つの能力値、全21スキル、基本体力。公開セーブで確認済みですが、ゲームではまだ検証していません。
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Oblivionの.essセーブ：レベル、ゴールド、8つの能力値、全21スキル、基本体力、所持品（名前付き）。公開セーブで確認済みですが、ゲームではまだ検証していません。
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = ゲームのセーブフォルダにある冒険のセーブ(.run)。ゴールドは英雄ごとに持ちます。英雄の最大値を超える体力はゲームが切り詰めます。ライフプールはパーティをあと何回蘇生できるかを表します。
@@ -6296,11 +6296,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMPはゲーム内で99,999,999が上限です。編集前にゲームを終了し、そのゲームのSteamクラウドをオフにしてください。
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b。お金は2か所に保持され、セーブのチェックサムは書き直されます。
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更でき、セーブのチェックサムは書き直されます。
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b。お金は2か所に保持され、セーブのチェックサムは書き直されます。
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b。お金は2か所に保持されます。体力、アーマー、所持している武器と弾薬を変更でき、セーブのチェックサムは書き直されます。
 
 Gadgets (count)
 = ガジェット(数)
@@ -27314,8 +27314,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Écran de jeu pour JC Denton : crédits, points de compétence, énergie bioélectrique, santé par partie du corps, munitions, nombre de trousses de soin et d'autres objets, niveaux de compétences et d'augmentations (les valeurs que le jeu a omises ne peuvent pas être définies). Les modifications n'ont pas encore été essayées dans le jeu
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= プロフィールバージョン 33～47（現行のゲームバージョンを含む）で保存されたキャラクター用のゲーム画面。体力、スタミナ、スキル、アイテムのスタック（ゴールドは Coins）、品質と耐久度を編集でき、SHA-512 は書き直されます。「クラフト素材を最大に」ボタンは、所持している木材、石、鉱石、金属、毛皮などの通常素材をスタック上限まで増やし、ボスのドロップ、召喚アイテム、鍵の欠片はそのままにします。構造を認識できないキャラクターは読み取り専用で開きます。ゲーム内ではまだ試していません
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= プロフィールバージョン 33～47（現行のゲームバージョンを含む）で保存されたキャラクター用のゲーム画面。体力、スタミナ、スキル、アイテムのスタック（ゴールドは Coins）、品質と耐久度を編集でき、SHA-512 は書き直されます。「クラフト素材を最大に」ボタンは、所持している木材、石、鉱石、金属、毛皮などの通常素材をスタック上限まで増やし、ボスのドロップ、召喚アイテム、鍵の欠片はそのままにします。構造を認識できないキャラクターは読み取り専用で開きます。ゲーム内ではまだ試していません「解放」パネルは、ゲームにあるすべてのレシピ、素材、トロフィー、バイオームをキャラクターのリストに追加します。
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Écran de jeu pour le fichier du jardin des Chao : le niveau et les points de chaque stat (nage, vol, course, force, endurance, chance, intelligence) de chaque Chao ; la somme de contrôle du jardin est réécrite. La sauvegarde principale (anneaux, emblèmes) n'est pas encore modifiable. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -27968,11 +27968,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = ゲーム画面: 所持金 (2 つのコピー)、体力とアーマー、脂肪、スタミナ、筋肉、リスペクト、運転、飛行、武器のスキル、武器と弾薬、ストーリー進行、経過日数、いくつかのオプション。チェックサムは書き直されます。2005 年の PC 版です。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= ゲーム画面: 所持金 (2 つのコピー)、隠しパッケージ、主な統計 (進行度、ミッション、スタントジャンプ、日数、撃破数)。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= ゲーム画面: 所持金 (2 つのコピー)、体力、アーマー、所持している武器と弾薬、隠しパッケージ、主な統計 (進行度、ミッション、スタントジャンプ、日数、撃破数)。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= ゲーム画面: 所持金 (2 つのコピー)、隠しパッケージ、主な統計 (進行度、スタントジャンプ、日数、撃破数)。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= ゲーム画面: 所持金 (2 つのコピー)、体力、アーマー、所持している武器と弾薬、隠しパッケージ、主な統計 (進行度、スタントジャンプ、日数、撃破数)。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = ゲーム画面: 所持金 (銅貨単位)、クラフト部屋、酒場のフロアと地下室のアップグレード、アイテム ID 別のインベントリとアクションバー (スタック数付き)。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -29728,8 +29728,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = レベル、経験値、お金、未使用ポイント、5つの属性、スキルレベル（スキルはゲームの\n内部レコード名で表示されます）。このファイルにチェックサムはなく、値はその場で変更されます。
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Oblivion .ess セーブのレベル、ゴールド、属性、スキル、基本体力。公開されたセーブで確認済みですが、ゲームではまだ試していません。先にセーブのバックアップを取ってください。
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Oblivion .ess セーブのレベル、ゴールド、属性、スキル、基本体力、所持品。公開されたセーブで確認済みですが、ゲームではまだ試していません。先にセーブのバックアップを取ってください。
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Morrowind .ess セーブのレベル、ゴールド、属性、スキル、体力、疲労、マジカ、インベントリ数。公開されたセーブで確認済みですが、ゲームではまだ試していません。先にセーブのバックアップを取ってください。
@@ -35585,6 +35585,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = ゲーム画面：スロットごとの残機、スターピース、コイン、死亡回数、はらぺこチコ、パワースターゲート、ワールドごとのパワースターとコメットメダル。Wiiの復号済みGameData.binを開きます。パワースターを増やすとワールドマップが解放済みになり、ファイルのチェック値も再計算されます。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= スキルは1から60までです。スキルの報酬（パークポイントやボーナス）はゲーム内でレベルが上がったときに与えられます。ここでレベルを変えても与えられず、下げても取り消されません。
+
+A skill whose copy in the save doesn't match is shown only.
+= セーブ内のコピーが一致しないスキルは表示のみです。
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= 各能力値のツリーで購入したパークのレベル。表示のみ：パークはゲーム内で購入してください（その効果も適用されます）。使えるポイントを増やすには、上の未使用パークポイントを上げてください。
+
+Headhunter
+= ヘッドハンター
+
+Netrunner
+= ネットランナー
+
+Shinobi
+= シノビ
+
+Solo
+= ソロ
+
+Relic
+= レリック
+
 Crafting components
 = クラフト用部品
 
@@ -35615,8 +35639,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = 各アイテムの個数です。Vがすでに持っているアイテムのみ表示されます。クラフト設計図と名前が不明なアイテムは除外されます。
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Vのレベル、ストリートクレド、能力値、未使用ポイント、ユーロドル、そしてVのインベントリと保管庫にあるスタックできるすべてのアイテム(クラフト素材、弾薬、消耗品など)。その他の値: 分かっている数値で値の検索を使ってください。
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Vのレベル、ストリートクレッド、能力値、スキルレベル、未使用ポイント、購入したパークのレベル（表示のみ）、エディー、Vのインベントリと保管庫にあるスタック可能なすべてのアイテム（クラフト素材、弾薬、消耗品など）。その他の値：分かっている数値で値検索を使ってください。
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -37169,11 +37193,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = ゲーム画面: レベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。ロード画面のレベルは同じ値に保たれます。Unreal ファイル内のクラシックなセーブを展開して再び圧縮します (この PC のいずれかのゲームの圧縮ライブラリが必要です)。実際のセーブやゲームではまだ確認していません
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered のセーブのレベル、ゴールド、能力値、スキル、基本体力。ゲームが再びセーブするまで、セーブ一覧には古いレベルが表示されます。実際のセーブやゲームではまだ確認していません。先にセーブをバックアップしてください。
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Oblivion Remastered のセーブのレベル、ゴールド、能力値、スキル、基本体力、所持品。ゲームが再びセーブするまで、セーブ一覧には古いレベルが表示されます。実際のセーブやゲームではまだ確認していません。先にセーブをバックアップしてください。
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。実際のセーブやゲームではまだ確認していません。
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力、所持品。実際のセーブやゲームではまだ確認していません。
 
 # src/game_ui/satisfactory.rs
 
@@ -39325,3 +39349,49 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 所持しているマテリアとそのAP。16,777,215はマスター済みを示します。空きの欄で種類を選ぶとマテリアを追加できます(マスター済みで始まります。必要ならAPを下げてください)。
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= バイオーム
+
+{0} known, {1} not yet
+= {0} 件習得済み、未習得 {1} 件
+
+Add single trophies
+= トロフィーを個別に追加
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= 解放すると、ゲーム自身の名前がキャラクターのリストに書き込まれます。レシピと素材は発見済みとして扱われ、ゲームが隠さなくなります。
+
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= 記憶した魔術・祈祷
+
+Gestures
+= ジェスチャー
+
+Unlock base game gestures
+= 本編のジェスチャーを解放
+
+Unlock Shadow of the Erdtree gestures
+= Shadow of the Erdtree のジェスチャーを解放
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= チェックしたジェスチャーは解放され、ゲーム内でジェスチャーホイールに置けます。ホイールにあるジェスチャーはチェックされたままです。予約特典と未使用のジェスチャーは表示されません。
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= 持っている記憶スロットごとに、所持している魔術・祈祷を選んでください。記憶の石1つごとにスロットが1つ増えます。同じ魔術・祈祷は1つのスロットにしか入れられず、記憶したものは所持品に残ります。
+
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= 防具と衣服
+
+Unlisted items (shown only)
+= 一覧にないアイテム（表示のみ）
+
+Potions and ingredients
+= ポーションと材料
+
+Keys and quest items (shown only)
+= 鍵とクエストアイテム（表示のみ）

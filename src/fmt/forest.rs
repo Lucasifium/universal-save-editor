@@ -135,8 +135,8 @@ impl Backend for ForestBackend {
     }
     fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
         match v.as_i64() {
-            Some(n) if n >= 0 => Ok(()),
-            _ => Err("An amount is a whole number from 0".into()),
+            Some(n) if (0..=i64::from(i32::MAX)).contains(&n) => Ok(()),
+            _ => Err(format!("An amount is a whole number between 0 and {}", i32::MAX)),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -249,6 +249,7 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), f);
         assert_eq!(doc.view.pointer("/Inventory/Rock/Amount"), Some(&Value::from(5)));
         assert_eq!(doc.view.pointer("/Inventory/Cloth/Max amount"), Some(&Value::from(-1)));
+        assert!(doc.set("/Inventory/Stick/Amount", Value::from(1i64 << 31)).is_err(), "refused when set, not when saved");
         doc.set("/Inventory/Stick/Amount", Value::from(99)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(out.len(), f.len());

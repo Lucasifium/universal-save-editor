@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Ilość
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Zapis .ess z Oblivion: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności i podstawowe zdrowie. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Zapis .ess z Oblivion: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności, podstawowe zdrowie i noszone przedmioty z nazwami. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Zapis przygody (.run) w folderze zapisów gry. Każdy bohater ma własne złoto. Zdrowie ponad maksimum bohatera jest przez grę obcinane; pula żyć to liczba razy, ile drużynę można jeszcze wskrzesić.
@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP ma w grze limit 99 999 999. Zamknij grę i wyłącz dla niej Steam Cloud przed edycją.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Pieniądze są przechowywane w dwóch miejscach; suma kontrolna zapisu jest zapisywana na nowo.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Pieniądze są przechowywane w dwóch miejscach; można ustawić zdrowie, pancerz oraz posiadaną broń z amunicją; suma kontrolna zapisu jest zapisywana na nowo.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Pieniądze są przechowywane w dwóch miejscach; suma kontrolna zapisu jest zapisywana na nowo.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Pieniądze są przechowywane w dwóch miejscach; można ustawić zdrowie, pancerz oraz posiadaną broń z amunicją; suma kontrolna zapisu jest zapisywana na nowo.
 
 Gadgets (count)
 = Gadżety (liczba)
@@ -27223,8 +27223,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Ekran gry dla JC Dentona: kredyty, punkty umiejętności, energia bioelektryczna, zdrowie poszczególnych części ciała, amunicja, apteczki i ilości innych przedmiotów, poziomy umiejętności i augmentacji (wartości pominięte przez grę nie mogą być ustawione). Edycje nie były jeszcze wypróbowane w grze
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= Ekran gry dla postaci zapisanych w wersjach profilu od 33 do 47 (także obecne wersje gry): zdrowie, wytrzymałość, umiejętności, stosy przedmiotów (złoto to Coins), jakość i wytrzymałość, z ponownie zapisanym SHA-512, oraz przycisk Maksymalna liczba materiałów do wytwarzania, który uzupełnia drewno, kamień, rudy, metale, skóry i inne zwykłe materiały, które nosisz, do rozmiaru stosu, pomijając łupy z bossów, przedmioty przywołujące i fragmenty kluczy; postać o nierozpoznanej strukturze otwiera się tylko do odczytu. Jeszcze nie wypróbowano w grze
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= Ekran gry dla postaci zapisanych w wersjach profilu od 33 do 47 (także obecne wersje gry): zdrowie, wytrzymałość, umiejętności, stosy przedmiotów (złoto to Coins), jakość i wytrzymałość, z ponownie zapisanym SHA-512, oraz przycisk Maksymalna liczba materiałów do wytwarzania, który uzupełnia drewno, kamień, rudy, metale, skóry i inne zwykłe materiały, które nosisz, do rozmiaru stosu, pomijając łupy z bossów, przedmioty przywołujące i fragmenty kluczy; postać o nierozpoznanej strukturze otwiera się tylko do odczytu. Jeszcze nie wypróbowano w grze Panel „Odblokuj” dodaje do list postaci wszystkie przepisy, materiały, trofea i biomy z gry.
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Ekran gry dla pliku ogrodu Chao: poziom i punkty każdej statystyki (pływanie, latanie, bieg, siła, wytrzymałość, szczęście, inteligencja) każdego Chao; suma kontrolna ogrodu jest zapisywana ponownie. Główny zapis (pierścienie, emblematy) nie jest jeszcze edytowany. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
@@ -27877,11 +27877,11 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Ekran gry: pieniądze (obie kopie), zdrowie i pancerz, tłuszcz, wytrzymałość, mięśnie, szacunek, umiejętności jazdy, latania i broni, bronie i amunicja, linia fabularna, upłynięte dni i kilka opcji; suma kontrolna jest zapisywana ponownie. Wydanie PC z 2005; sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Ekran gry: pieniądze (obie kopie), ukryte paczki i główne statystyki (postęp, misje, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Ekran gry: pieniądze (obie kopie), zdrowie, pancerz, posiadana broń z amunicją, ukryte paczki i główne statystyki (postęp, misje, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Ekran gry: pieniądze (obie kopie), ukryte paczki i główne statystyki (postęp, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Ekran gry: pieniądze (obie kopie), zdrowie, pancerz, posiadana broń z amunicją, ukryte paczki i główne statystyki (postęp, skoki kaskaderskie, dni, zabójstwa); suma kontrolna zapisu jest zapisywana ponownie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Ekran gry: pieniądze (w miedzi), pracownia wytwarzania, piętro tawerny i ulepszenia piwnicy oraz ekwipunek i pasek akcji według id przedmiotu z rozmiarami stosów. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
@@ -29645,8 +29645,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Poziom, doświadczenie, pieniądze, niewydane punkty, pięć atrybutów i poziomy umiejętności (umiejętności pokazują \n         wewnętrzne nazwy rekordów gry). Ten plik nie ma sumy kontrolnej; wartości są zmieniane w miejscu.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Poziom, złoto, atrybuty, umiejętności i bazowe zdrowie z zapisu .ess Oblivion. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze. Najpierw wykonaj kopię zapasową zapisu.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Poziom, złoto, atrybuty, umiejętności, bazowe zdrowie i noszone przedmioty z zapisu .ess Oblivion. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze. Najpierw wykonaj kopię zapasową zapisu.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Poziom, złoto, atrybuty, umiejętności, zdrowie, zmęczenie, magicka i ilości w ekwipunku z zapisu .ess Morrowind. Sprawdzone na publicznych zapisach, jeszcze nie wypróbowane w grze. Najpierw wykonaj kopię zapasową zapisu.
@@ -35509,6 +35509,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = Ekran gry: dla każdego slotu życia, gwiezdne okruchy, monety, liczba śmierci, Głodne Lumy, bramy Gwiazd Mocy oraz każda Gwiazda Mocy i medal komety według świata. Otwiera odszyfrowany GameData.bin z Wii; z nową Gwiazdą Mocy mapa świata jest oznaczana jako odblokowana, a suma kontrolna pliku jest liczona od nowa. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= Umiejętności mają poziom od 1 do 60. Gra daje nagrody umiejętności (punkty atutów i premie) przy awansie; zmiana poziomu tutaj ich nie daje, a obniżenie ich nie odbiera.
+
+A skill whose copy in the save doesn't match is shown only.
+= Umiejętność, której kopia w zapisie się nie zgadza, jest tylko wyświetlana.
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= Kupione poziomy atutów w drzewku każdego atrybutu. Tylko wyświetlane: kupuj atuty w grze, która też nakłada ich efekty; podnieś wyżej niewydane punkty atutów, aby mieć więcej do wydania.
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= Relikt
+
 Crafting components
 = Komponenty rzemieślnicze
 
@@ -35539,8 +35563,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = Liczba każdego przedmiotu. Wymienione są tylko przedmioty, które V już ma; schematy wytwarzania i przedmioty bez znanej nazwy są pominięte.
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Poziom, Street Cred, atrybuty i niewydane punkty V, eurodolary oraz każdy przedmiot, który się sumuje (komponenty do wytwarzania, amunicja, przedmioty użytkowe i reszta) w ekwipunku V i w schowku. Inne wartości: użyj wyszukiwania wartości z liczbą, którą znasz.
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Poziom V, Street Cred, atrybuty, poziomy umiejętności i niewydane punkty, kupione poziomy atutów (tylko wyświetlane), eurodolary oraz każdy przedmiot w stosie (komponenty rzemieślnicze, amunicja, przedmioty użytkowe i reszta) w ekwipunku V i w schowku. Inne wartości: użyj wyszukiwania wartości ze znaną liczbą.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -37089,11 +37113,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Ekran gry: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności i podstawowe zdrowie; poziom jest utrzymywany jednakowy na ekranie wczytywania. Klasyczny zapis wewnątrz pliku Unreal jest rozpakowywany i pakowany ponownie (potrzebna biblioteka kompresji dowolnej gry na tym PC). Jeszcze nie sprawdzono na prawdziwym zapisie ani w grze
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Poziom, złoto, atrybuty, umiejętności i podstawowe zdrowie zapisu Oblivion Remastered. Lista zapisów pokazuje stary poziom, dopóki gra nie zapisze ponownie. Jeszcze nie sprawdzono na prawdziwym zapisie ani w grze. Najpierw zrób kopię zapisu.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Poziom, złoto, atrybuty, umiejętności, podstawowe zdrowie i noszone przedmioty zapisu Oblivion Remastered. Lista zapisów pokazuje stary poziom, dopóki gra nie zapisze ponownie. Jeszcze nie sprawdzono na prawdziwym zapisie ani w grze. Najpierw zrób kopię zapisu.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Zapis .sav Oblivion Remastered: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności i podstawowe zdrowie klasycznego zapisu w środku. Jeszcze nie sprawdzono na prawdziwym zapisie ani w grze.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Zapis .sav Oblivion Remastered: poziom, złoto, osiem atrybutów, wszystkie 21 umiejętności, podstawowe zdrowie i noszone przedmioty klasycznego zapisu w środku. Jeszcze nie sprawdzono na prawdziwym zapisie ani w grze.
 
 # src/game_ui/satisfactory.rs
 
@@ -39245,3 +39269,49 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Posiadane materie i ich AP; 16 777 215 oznacza opanowaną. Wybierz rodzaj na pustym miejscu, aby dodać materię (zaczyna jako opanowana; obniż AP, jeśli chcesz).
 
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Biomy
+
+{0} known, {1} not yet
+= {0} znanych, {1} jeszcze nie
+
+Add single trophies
+= Dodaj pojedyncze trofea
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= Odblokowanie zapisuje nazwy z samej gry na listach postaci. Przepisy i materiały liczą się wtedy jako odkryte, więc gra przestaje je ukrywać.
+
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Zapamiętane zaklęcia
+
+Gestures
+= Gesty
+
+Unlock base game gestures
+= Odblokuj gesty z gry podstawowej
+
+Unlock Shadow of the Erdtree gestures
+= Odblokuj gesty z Shadow of the Erdtree
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Zaznaczony gest jest odblokowany, więc możesz umieścić go na kole gestów w grze. Gesty na twoim kole pozostają zaznaczone; gesty z przedsprzedaży i nieużywane nie są wymienione.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Wybierz zaklęcie, które masz przy sobie, dla każdego posiadanego miejsca pamięci; każdy Kamień pamięci dodaje miejsce. Zaklęcie może być tylko w jednym miejscu, a zapamiętane zostaje w twoich przedmiotach.
+
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Pancerz i ubrania
+
+Unlisted items (shown only)
+= Przedmioty spoza listy (tylko podgląd)
+
+Potions and ingredients
+= Mikstury i składniki
+
+Keys and quest items (shown only)
+= Klucze i przedmioty zadań (tylko podgląd)

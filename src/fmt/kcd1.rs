@@ -121,6 +121,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let stats = pairs(d, soul, 0x1385).unwrap_or_default();
     let mut b = Builder::new(d);
     let top_xp = needed(TOP_LEVEL);
+    let mut edited = vec![];
     for (id, at) in skills {
         let raw = u32_at(d, at).ok_or_else(fail)?;
         let xp = raw >> SCALE_SHIFT;
@@ -128,6 +129,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             Some((_, name)) if xp <= top_xp => {
                 b.bits(&["Skills", name], at, Kind::U32, SCALE_SHIFT, 32 - SCALE_SHIFT, 0, 0, i64::from(top_xp)).ok_or_else(fail)?;
                 b.info(&["Skill levels", name], level_of(xp));
+                edited.push(*name);
             }
             Some((_, name)) => b.info(&["Skills", name], xp),
             None => b.info(&["Skills", &format!("Skill {id}")], xp),
@@ -138,7 +140,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let name = STATS.iter().find(|s| s.0 == id).map_or_else(|| format!("Stat {id}"), |s| s.1.to_string());
         b.info(&["Stats", &name], xp);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.")))
+    let mut doc = b.finish(KIND, Checksum::None);
+    for name in edited {
+        doc.follow(&format!("/Skills/{name}"), &format!("/Skill levels/{name}"), |xp| level_of(xp as u32) as i64);
+    }
+    Ok(doc.with_note(crate::i18n::tx("Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 20 + 30 × n more. Changing the experience changes the level the game works out from it. Stats are shown as experience only.")))
 }
 
 #[cfg(test)]
@@ -208,11 +214,14 @@ mod tests {
         assert_eq!(doc.view["Stats"]["Strength"], 1000);
         assert!(doc.set("/Skills/Warfare", serde_json::Value::from(6_701)).is_err());
         doc.set("/Skills/Warfare", serde_json::Value::from(1_850)).unwrap();
+        assert_eq!(doc.view["Skill levels"]["Warfare"], 10, "the level shown follows the experience");
         let out = doc.to_bytes().unwrap();
         let back = parse(&out).unwrap();
         assert_eq!(back.view["Skills"]["Warfare"], 1_850);
         assert_eq!(back.view["Skill levels"]["Warfare"], 10);
         assert_eq!(out.iter().zip(&d).filter(|(a, b)| a != b).count(), 2);
+        doc.set("/Skills/Sword", serde_json::Value::from(0)).unwrap();
+        assert_eq!(parse(&doc.to_bytes().unwrap()).unwrap().view, doc.view, "a skill at 0 reads back as shown");
     }
 
     #[test]

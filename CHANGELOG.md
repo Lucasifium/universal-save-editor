@@ -5,6 +5,25 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Stardew Valley: a Collections tab adds or removes fish caught, minerals found and artifacts found by name (new entries count once), with a button that completes all three; checked on public saves from 1.4 to 1.6, not yet tried in the game
+- Dark Souls: an attribute that would take the soul level below 1 (or above its top) is refused when set instead of when saving
+- Fallout 3 / New Vegas: bottle caps at the maximum no longer make the item list disappear
+- Kingdom Come: Deliverance and NieR:Automata: the level shown follows the skill or experience you set
+- Borderlands 4: edited text that would read back as another value (empty, true, a number) is written in quotes
+- Deus Ex: Mankind Divided: crafting parts can't be set below another stack of the same group, which would then be read as the crafting parts
+- Assassin's Creed Origins: XP and ability points can't be set to 0 when the save keeps a second copy that would then be read instead
+- Trails in the Sky the 3rd: character levels stop at 200 (higher stopped the save opening)
+- RollerCoaster Tycoon: the bank loan and maximum loan can't go below 0, and cash and loans stop at 99,999,999 (more stopped the save opening)
+- Grand Theft Auto: San Andreas: an edited save could now and then open as an Easy Save 3 file and be refused on save; Easy Save 3 is only taken when its packed data really unpacks
+- Zip archives holding several saves (Metro 2033 Redux): the save that was opened is the one read back, saved and reloaded; before, an edit that made it smaller than another save in the archive was refused on save
+- Screen readers: every checkbox and drop-down on the game screens and in the app's dialogs now has a name (before, many were read out as unlabelled), and a test checks all screens for nameless controls. The browser version's page has a main landmark.
+- Edits that were accepted and then refused on save: Undertale LV is kept to 1 to 20, Dishonored coins start at 100 (fewer would stop the save opening), The Forest amounts stop at 2,147,483,647
+- Farming Simulator 17: careerSavegame.xml opens on its own screen (money and loan) instead of the Farming Simulator 19, 22 and 25 one
+- Oblivion: the carried items are listed by name in the game's own groups (weapons, armor and clothing, potions and ingredients, misc) and their counts can be changed (not below the items in a stack that are equipped, worn or enchanted); keys, quest items and items from mods are shown only. Checked on public saves, not yet tried in the game
+- Damaged saves: a RimWorld save with a skill tag cut off, a Skyrim or Fallout 4 save with a bad length in its global data, and a Subnautica 2 save with bad block sizes now fail to open instead of crashing; damaged size fields in Assassin's Creed, Dragon's Dogma: Dark Arisen and Oodle-packed saves no longer ask for gigabytes of memory. Undo no longer skips a state when a value was changed and typed back just before another edit of it, and the command line no longer reports an error after a save was written when its output can't be shown (for example `list | head`).
+- Valheim characters: unlock all recipes, materials and biomes, and trophies all at once or one by one; the character's lists and lengths are rewritten and the SHA-512 fixed. Checked on public characters, not yet tried in the game
+- Elden Ring: a Gestures tab in Progress ticks gestures as unlocked (base game and Shadow of the Erdtree, one click each; pre-order and unused gestures aren't offered, and gestures on the wheel stay unlocked), and a Memorised spells panel picks the spell in each memory slot from the sorceries and incantations the character carries (one slot per Memory Stone, plus two). Checked on seven characters in two public saves, not yet tried in the game
+- Grand Theft Auto III and Vice City: edit health, armor and the weapons held (which weapon per slot, and its ammunition).
+- Cyberpunk 2077: the five skill levels (Solo, Shinobi, Engineer, Netrunner, Headhunter, 1 to 60) can be changed, with the game's float copy of each; the perk levels bought in each attribute's tree are shown. Patch 2.0 and later; checked on public 2.1 to 2.31 saves, not yet tried in the game
 - "Find my game's saves" also looks in the other folders these games are known to use (Barotrauma, Clicker Heroes, Hitman: Blood Money, Hyperdimension Neptunia Re;Birth1, LEGO Star Wars II, Need for Speed: Underground 2, Nioh 3, Pizza Tower, Road Redemption, Teardown, The Long Drive, Thymesia, Trials of Mana).
 - Updated bundled libraries (JSON, ZIP, Zstandard, SQLite, URL parsing) to their latest fixed releases, and refreshed the third-party notices to list every library in the Windows build with its licence text.
 - Final Fantasy VII (PC): change each character's weapon (their own only), armor and accessory and the type and AP of the materia in their slots; the carried materia list now shows and changes each materia's type and can add new ones; checked on a public save, not yet tried in the game
