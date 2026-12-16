@@ -11021,6 +11021,7 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 이름은 게임 자체의 변수입니다. 섹션의 플래그에 마우스를 올려 기능을 추측하거나, 나머지는 건드리지 마세요.
 
+
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 이 숫자는 게임 데이터베이스에 있는 항목의 id입니다 (편집기의 목록 순서이며 1부터 시작). 대부분의 게임은 스택을 99로 제한합니다.
 
@@ -27359,12 +27360,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = 게임 화면: Silver Eagles, 소금, 자물쇠 따개, Health, Shield, Salts 주입 레벨. 압축 해제 후 세이브의 MD5와 함께 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= 게임 화면: Tar, 각 껍데기의 껍데기 포인트, 최대 체력, 사망 횟수, New Game+ 레벨, Storm Mode 런의 Tar와 Glimpses(인벤토리 아이템 이름은 게임 텍스트라 표시되지 않음). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= 게임 화면: Tears of Atonement, 체력과 열정, 담즙 플라스크, 모든 영구 능력치 강화, 완료율, 플레이 시간. 세이브의 base64 래핑은 자동으로 열고 닫습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
-
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 게임 화면: Terra 토큰, 각 행성의 지구화 레벨, 산소, 갈증, 체력, 게임 설정, 배낭 속 원자재(모든 아이템이 슬롯 하나를 차지하므로 빈 슬롯을 채우는 제작 재료 최대로 버튼 포함). 후반부 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
@@ -29726,6 +29721,7 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: 저장하면 파일이 다시 쓰이므로 주석과 사용자 지정 서식은 유지되지 않습니다.
+
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 엔, 레벨, 경험치, 사회 능력치, 사용 중인 페르소나 슬롯, 모든 아이템 수량입니다. 짝이 되는 .BINslot 파일의 체크섬은 저장할 때 갱신됩니다. 핵심 아이템은 제외됩니다 (게임에는 플래그도 필요합니다).
@@ -37868,6 +37864,7 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = 게임 화면: 돈, 명성, 인벤토리 탭별 모든 아이템의 보유 수를 이름으로 표시(탭마다 «모두 최대로» 버튼이 있으며 핵심 아이템에는 쓰지 않음), 그리고 용기·지식·통솔 동기 포인트. 저장 파일의 암호화는 풀렸다가 다시 적용됩니다. 명성은 계급과 스킬 용량만 바꾸며 진짜 계급 상승의 보상은 주어지지 않습니다. 게임에서는 아직 시험하지 않았습니다
 
+
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38139,6 +38136,7 @@ Add this body to the system
 {0} deposits
 = 매장지 {0}개
 
+
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38162,10 +38160,12 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 새 이름을 입력하세요. 입력란을 벗어나면 적용됩니다.
 
+
 # src/game_ui/stellaris.rs
 
 Body:
 = 천체:
+
 
 # src/game_ui/stellaris.rs
 
@@ -38186,6 +38186,7 @@ Cut when you save
 
 Keep this hyperlane
 = 이 하이퍼레인 유지
+
 
 # src/game_ui/stellaris.rs
 
@@ -38218,6 +38219,7 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 자원 매장지는 궤도에서 채굴되고, 행성 특성은 천체를 식민화하면 효과가 납니다.
+
 
 # src/game_ui/stellaris.rs
 
@@ -38253,6 +38255,7 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 새 성계
+
 
 # src/game_ui/stellaris.rs
 
@@ -38352,6 +38355,7 @@ Weapon skins
 
 Weapon trinkets
 = 무기 장신구
+
 
 # src/game_ui/stellaris.rs
 
@@ -38620,6 +38624,7 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = 찾는 게임이 없나요?
 
+
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38810,6 +38815,7 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = 이 세이브는 이 프로그램에 없는 압축 라이브러리로 압축되어 있으며, 이 컴퓨터에서도 찾지 못했습니다. 이 라이브러리를 쓰는 게임(예: SEKIRO나 Telltale 게임)이 설치되어 있으면 자동으로 찾습니다. 또는 라이브러리가 있는 컴퓨터에서 세이브를 여세요.
+
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = 게임 화면: 주인공과 각 동료의 골드, 경험치, 능력치 레벨, 스킬 포인트, 파티와 주인공 인벤토리의 스택 크기. 저장 파일의 gzip 블록은 풀었다가 다시 압축하며 헤더와 미리보기는 그대로 유지합니다. 공개된 후반부 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -39194,6 +39200,7 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 문명을 사람이나 AI에게 맡기거나, 누구 차례인지 바꾸거나(핫시트나 클라우드 게임에서 누가 빠졌을 때), 금을 정할 수 있습니다. 신앙, 도시, 유닛은 세이브의 압축된 부분에 있으며 아직 해석되지 않았습니다.
 
+
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = 게임 화면: 아므리타, 골드, 일곱 가지 능력치, 모든 아이템을 이름으로 표시합니다. 소모품과 재료의 개수를 바꿀 수 있고 장비는 레벨과 함께 표시됩니다. 세이브를 복호화하고 체크섬을 다시 만든 뒤 다시 암호화합니다. 오프라인에서만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
@@ -39249,6 +39256,7 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = 기술을 바꿀 수 있습니다(게임에서 아직 확인하지 않음). 이 세이브에서는 아이템, 골드, 퍽을 읽을 수 없습니다.
+
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = 게임 화면: 길, 스토리 진행도와 트리플 트라이어드 전적, 파티의 경험치·HP·능력치 보너스, 보유한 모든 마법, 가디언 포스, 가방, 트리플 트라이어드 카드(2000년 PC 버전의 저장 파일 포함). 저장 파일은 압축을 풀었다가 다시 압축하며 CRC도 다시 기록됩니다. 공개 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -39337,6 +39345,7 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 보유한 마테리아와 AP입니다. 16,777,215는 마스터를 뜻합니다. 빈 칸에서 종류를 고르면 마테리아가 추가됩니다(마스터 상태로 시작하며, 원하면 AP를 낮추세요).
 
+
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = 바이옴
@@ -39410,6 +39419,7 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 회사
 
+
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39478,6 +39488,7 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 쓰러뜨린 보스, 해금한 상점 아이템, 만난 조력자에 대해 게임이 직접 쓰는 표시입니다. 체크된 플래그는 세이브에 들어 있습니다. 해제하면 게임은 아직 도달하지 않은 것으로 취급하고, 게임이 나중에 직접 설정할 플래그를 체크하면 장면을 건너뛸 수 있으니 플래그의 역할을 알 때만 바꾸세요.
+
 
 Weapons owned
 = 보유한 무기
@@ -40079,3 +40090,4 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}(계정 {1})
+

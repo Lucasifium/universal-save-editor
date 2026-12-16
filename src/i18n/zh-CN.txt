@@ -11094,6 +11094,7 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名称是游戏自身的变量；将鼠标悬停在某一部分的标志上可推测其作用，其余请勿改动。
 
+
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 该数字是条目在游戏数据库中的 ID（即编辑器中列表的顺序，从 1 开始）。大多数游戏将堆叠上限设为 99。
 
@@ -27423,12 +27424,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = 游戏界面：Silver Eagles、salts、撬锁器，以及 Health、Shield 和 Salts 的灌注等级；会解包，并连同存档的 MD5 重新打包。尚未在游戏中测试
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= 游戏界面：Tar、每个 shell 的 shell 点数、最大生命值、死亡次数、New Game+ 等级，以及 Storm Mode 游玩的 Tar 和 Glimpses（物品栏物品名称属于游戏文本，不予显示）。已在公开存档上检查，尚未在游戏中测试
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= 游戏界面：Tears of Atonement、生命值和 fervour、bile flasks、每项永久属性升级、完成度和游戏时间。存档的 base64 外层会为你解开并重新封装。已在公开存档上检查，尚未在游戏中测试
-
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 游戏界面：Terra 代币、每颗星球的地球化改造等级、你的氧气、口渴度和生命值、游戏设置，以及背包中的原材料（带有“制作材料拉满”按钮，会填满空闲栏位，因为每件物品占一个栏位）。已在真实的游戏后期存档上检查，尚未在游戏中测试
 
@@ -29425,6 +29420,7 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 这是角色文件。在存档文件夹中，游戏会改为从 .sav 加载玩家：请打开那个文件（player.bic 会随之更新）。
 
+
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx 在当前地图中的存档状态。游戏“读取”菜单中显示的存档描述（生命、树脂和弹药）是在游戏保存时写入的，因此再次保存前仍显示旧数字。
 
@@ -29781,6 +29777,7 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存会重写文件，因此注释和自定义格式不会保留。
+
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 日元、等级、经验、社交属性、使用中的 Persona 栏位和每个物品的数量。保存时会更新对应 .BINslot 文件的校验和。关键物品不包含在内（游戏还需要一个标记）。
@@ -37916,6 +37913,7 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = 游戏界面：金钱、声望，以及背包各标签页中每件物品按名称显示的数量（每个标签页有“全部最大化”按钮，绝不用于关键物品），还有勇气、知识和统率的动机点数。存档的加密会解除并重新加上。声望只改变军衔和技能容量，不发放真正晋升的奖励。尚未在游戏中试过
 
+
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38187,6 +38185,7 @@ Add this body to the system
 {0} deposits
 = {0} 个资源
 
+
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38210,10 +38209,12 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 输入新名称；离开输入框时生效。
 
+
 # src/game_ui/stellaris.rs
 
 Body:
 = 天体：
+
 
 # src/game_ui/stellaris.rs
 
@@ -38234,6 +38235,7 @@ Cut when you save
 
 Keep this hyperlane
 = 保留这条超空间航道
+
 
 # src/game_ui/stellaris.rs
 
@@ -38266,6 +38268,7 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 资源从轨道上开采；行星特征在天体被殖民后生效。
+
 
 # src/game_ui/stellaris.rs
 
@@ -38301,6 +38304,7 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 新星系
+
 
 # src/game_ui/stellaris.rs
 
@@ -38400,6 +38404,7 @@ Weapon skins
 
 Weapon trinkets
 = 武器挂饰
+
 
 # src/game_ui/stellaris.rs
 
@@ -38668,6 +38673,7 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = 找不到游戏？
 
+
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38858,6 +38864,7 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = 此存档用本程序不包含的压缩库打包，这台电脑上也没有找到。安装了使用它的游戏（例如只狼或 Telltale 游戏）时会自动找到；或者在有该库的电脑上打开存档。
+
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = 游戏界面：主角和每位同伴的金币、经验、属性等级和技能点，以及队伍和主角背包的堆叠数量。存档中的 gzip 块会被解压后重新压缩，文件头和预览图保持不变。已在公开的后期存档上检查，尚未在游戏中试过
@@ -39242,6 +39249,7 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 可以把文明交给人类或 AI、更改轮到谁(热座或云游戏中有人退出时),或设置其金币。信仰、城市和单位位于存档的压缩部分，尚未解析。
 
+
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = 游戏界面：阿姆利塔、金钱、七项属性，以及按名称列出的每件物品：消耗品和材料的数量可以修改，装备会连同等级列出。存档会被解密、重新计算校验和后再次加密。请只在离线时编辑。已在公开存档上检查，尚未在游戏中试过
 
@@ -39297,6 +39305,7 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = 可以修改技能（尚未在游戏中试过）。无法读取此存档中的物品、金币和特长。
+
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = 游戏界面：金币（Gil）、剧情进度和 Triple Triad 战绩、队伍的经验、HP 和属性加成、所有已储备的魔法、守护神（GF）、背包和 Triple Triad 卡牌（也支持 2000 年 PC 版的存档）。存档会先解压再重新压缩，并重新写入 CRC。已在公开存档上检查，尚未在游戏中试过
@@ -39385,6 +39394,7 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 你携带的魔晶石及其AP;16,777,215表示已精通。在空位选择类型即可添加魔晶石(初始为已精通，可按需降低AP)。
 
+
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = 生物群系
@@ -39458,6 +39468,7 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 公司
 
+
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39526,6 +39537,7 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 游戏自己用来记录已击败的 Boss、已解锁的商店物品和已遇到的帮手的标记。勾选的标记已在存档中。取消勾选会让游戏当作尚未达成，而勾选游戏本应稍后才会自己设置的标记可能会跳过一段剧情，所以只有在清楚标记作用时才修改。
+
 
 Weapons owned
 = 拥有的武器
@@ -40125,3 +40137,4 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}（账号 {1}）
+

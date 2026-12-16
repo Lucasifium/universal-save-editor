@@ -11021,6 +11021,7 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Названия — это собственные переменные игры; наведите курсор на флаг раздела, чтобы угадать, что он делает, или не трогайте остальное.
 
+
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Число — это id записи в базе данных игры (порядок списка в редакторе, начиная с 1). В большинстве игр стопка ограничена 99.
 
@@ -27359,12 +27360,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Экран игры: Silver Eagles, соли, отмычки и уровни настоя Health, Shield и Salts; распаковывается и снова упаковывается с MD5 сохранения. В игре ещё не пробовалось
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= Экран игры: Tar, очки раковины каждой раковины, максимум здоровья, смерти, уровень New Game+, а также Tar и Glimpses забега Storm Mode (названия предметов инвентаря — текст игры и не показываются). Проверено на публичных сохранениях, в игре ещё не пробовалось
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры. Обёртка base64 сохранения открывается и закрывается за вас. Проверено на публичном сохранении, в игре ещё не пробовалось
-
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Экран игры: жетоны Terra, уровни терраформирования каждой планеты, ваш кислород, жажда и здоровье, настройки игры и сырьё в вашем рюкзаке (с кнопкой «Максимум материалов для крафта», которая заполняет свободные слоты, поскольку каждый предмет занимает один слот). Проверено на настоящем сохранении поздней стадии игры, в игре ещё не пробовалось
 
@@ -29367,6 +29362,7 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Файл персонажа. В папке сохранений игра загружает игрока из .sav: откройте его (player.bic обновится вместе с ним).
 
+
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Аликс в том виде, в каком она сохранена на текущей карте. Описание сохранения в меню загрузки игры (здоровье, смола и патроны) записывается при сохранении в игре, поэтому до следующего сохранения там будут старые числа.
 
@@ -29723,6 +29719,7 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: при сохранении файл переписывается, поэтому комментарии и пользовательское форматирование не сохраняются.
+
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Иены, уровень, опыт, социальные характеристики, используемые слоты Персон и количество каждого предмета. Контрольная сумма соответствующего файла .BINslot обновляется при сохранении. Ключевые предметы не включены (игре нужен ещё и флаг).
@@ -37865,6 +37862,7 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Экран игры: деньги, известность и количество каждого предмета по названию на вкладках инвентаря (с кнопкой «Максимум для всех» на каждой вкладке, никогда для ключевых предметов), а также очки мотивации Храбрости, Знаний и Лидерства. Шифрование сохранения снимается и возвращается. Известность меняет только ранг и вместимость навыков, но не награды настоящего повышения. Ещё не проверено в игре
 
+
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38136,6 +38134,7 @@ Add this body to the system
 {0} deposits
 = Месторождений: {0}
 
+
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38159,10 +38158,12 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Введите новое название; оно сохранится, когда вы покинете поле.
 
+
 # src/game_ui/stellaris.rs
 
 Body:
 = Тело:
+
 
 # src/game_ui/stellaris.rs
 
@@ -38183,6 +38184,7 @@ Cut when you save
 
 Keep this hyperlane
 = Оставить этот гиперпуть
+
 
 # src/game_ui/stellaris.rs
 
@@ -38215,6 +38217,7 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Месторождения ресурсов добываются с орбиты; особенности планеты действуют, когда тело колонизировано.
+
 
 # src/game_ui/stellaris.rs
 
@@ -38250,6 +38253,7 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Новые системы
+
 
 # src/game_ui/stellaris.rs
 
@@ -38349,6 +38353,7 @@ Weapon skins
 
 Weapon trinkets
 = Брелоки оружия
+
 
 # src/game_ui/stellaris.rs
 
@@ -38617,6 +38622,7 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Нет нужной игры?
 
+
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38807,6 +38813,7 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Это сохранение упаковано библиотекой сжатия, которой нет в этой программе, и на этом компьютере она не найдена. Она находится сама, если установлена игра, которая её использует (например, Sekiro или игры Telltale); или откройте сохранение на компьютере, где она есть.
+
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = Экран игры: золото, опыт, уровни атрибутов и очки навыков героя и каждого спутника, а также размеры стопок в инвентаре отряда и героя. Блоки gzip сохранения распаковываются и упаковываются снова, заголовок и превью сохраняются. Проверено на публичных сохранениях из поздней части игры, в самой игре ещё не проверялось
@@ -39191,6 +39198,7 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Передайте цивилизацию человеку или ИИ, смените, чей ход (в играх hotseat или в облаке, когда кто-то выбыл), или задайте её золото. Вера, города и юниты находятся в сжатой части сохранения, которая ещё не разобрана.
 
+
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Экран игры: амрита, золото, семь характеристик и каждый предмет по названию: количество расходников и материалов можно изменить, снаряжение показано с уровнем. Сохранение расшифровывается, его контрольная сумма пересчитывается, и оно снова шифруется. Редактируйте только офлайн. Проверено на публичном сохранении, в игре ещё не опробовано
 
@@ -39246,6 +39254,7 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = Можно изменить навыки (в игре ещё не проверено). Предметы, золото и перки в этом сохранении прочитать нельзя.
+
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = Экран игры: гил, прогресс сюжета и счёт Triple Triad, опыт, HP и бонусы к характеристикам группы, вся имеющаяся магия, Guardian Forces, сумка и карты Triple Triad (также сохранения PC-версии 2000 года). Сохранение распаковывается и запаковывается заново, а его CRC записывается снова. Проверено на публичных сохранениях, в игре ещё не проверялось
@@ -39334,6 +39343,7 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Материя, которая у вас есть, и её AP; 16 777 215 означает освоенную. Выберите тип в пустой ячейке, чтобы добавить материю (она начинается освоенной; при желании уменьшите AP).
 
+
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = Биомы
@@ -39407,6 +39417,7 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Компания
 
+
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39475,6 +39486,7 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = Собственные метки игры: побеждённые боссы, открытые предметы магазина и встреченные помощники. Отмеченный флаг есть в сохранении. Если снять его, игра сочтёт событие ещё не наступившим, а отметка флага, который игра поставила бы только позже, может пропустить сцену, так что меняйте их, только зная, что делает флаг.
+
 
 Weapons owned
 = Имеющееся оружие
@@ -40074,3 +40086,4 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (аккаунт {1})
+

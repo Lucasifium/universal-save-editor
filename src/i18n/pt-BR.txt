@@ -11084,6 +11084,7 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Os nomes são as variáveis do próprio jogo; passe o mouse sobre o flag de uma seção para adivinhar o que faz, ou deixe o resto em paz.
 
+
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = O número é o id da entrada no banco de dados do jogo (a ordem da lista no editor, começando em 1). A maioria dos jogos limita uma pilha a 99.
 
@@ -27341,12 +27342,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Tela do jogo: Silver Eagles, salts, lockpicks e os níveis de infusão de Health, Shield e Salts; descompactado e compactado de novo com o MD5 do save. Ainda não testado no jogo
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= Tela do jogo: Tar, os pontos de shell de cada shell, saúde máxima, mortes, nível do New Game+ e o Tar e os Glimpses da partida do Storm Mode (os nomes dos itens do inventário são texto do jogo e não são mostrados). Verificado em saves públicos, ainda não testado no jogo
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= Tela do jogo: Tears of Atonement, saúde e fervor, frascos de bile, todas as melhorias permanentes de atributos, conclusão e tempo de jogo. O invólucro base64 do save é aberto e fechado para você. Verificado em um save público, ainda não testado no jogo
-
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Tela do jogo: Terra tokens, os níveis de terraformação de cada planeta, seu oxigênio, sede e saúde, as configurações do jogo, e as matérias-primas na sua mochila (com um botão Materiais de criação no máximo que preenche os slots livres, já que cada item ocupa um slot). Verificado em um save real do fim do jogo, ainda não testado no jogo
 
@@ -29702,6 +29697,7 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: salvar reescreve o arquivo, então comentários e formatação personalizada não são mantidos.
+
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Ienes, nível, experiência, atributos sociais, os slots de Persona em uso e a contagem de cada item. O checksum do arquivo .BINslot correspondente é atualizado ao salvar. Os itens-chave ficam de fora (o jogo precisa também de uma flag).
@@ -37837,6 +37833,7 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Tela do jogo: dinheiro, renome e a quantidade de cada item por nome nas abas do inventário (com um botão «Maximizar tudo» por aba, nunca para itens-chave) e os pontos de motivação de Bravura, Conhecimento e Liderança. A criptografia do save é removida e recolocada. O renome só muda o posto e a capacidade de habilidades, não as recompensas de uma promoção de verdade. Ainda não testado no jogo
 
+
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38108,6 +38105,7 @@ Add this body to the system
 {0} deposits
 = {0} depósitos
 
+
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38131,10 +38129,12 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Digite um novo nome; ele é mantido quando você sai do campo.
 
+
 # src/game_ui/stellaris.rs
 
 Body:
 = Corpo:
+
 
 # src/game_ui/stellaris.rs
 
@@ -38155,6 +38155,7 @@ Cut when you save
 
 Keep this hyperlane
 = Manter esta hiper-rota
+
 
 # src/game_ui/stellaris.rs
 
@@ -38187,6 +38188,7 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Depósitos de recursos são extraídos da órbita; características planetárias funcionam quando o corpo é colonizado.
+
 
 # src/game_ui/stellaris.rs
 
@@ -38222,6 +38224,7 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Novos sistemas
+
 
 # src/game_ui/stellaris.rs
 
@@ -38321,6 +38324,7 @@ Weapon skins
 
 Weapon trinkets
 = Berloques de arma
+
 
 # src/game_ui/stellaris.rs
 
@@ -38589,6 +38593,7 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Falta algum jogo?
 
+
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38779,6 +38784,7 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Este save é compactado com uma biblioteca de compressão que este programa não inclui, e nenhuma foi encontrada neste computador. Ela é encontrada sozinha quando um jogo que a usa está instalado (por exemplo Sekiro ou jogos da Telltale); ou abra o save em um computador que a tenha.
+
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = Tela do jogo: ouro, experiência, níveis de atributos e pontos de habilidade do herói e de cada companheiro, e os tamanhos das pilhas dos inventários do grupo e do herói. Os blocos gzip do jogo salvo são descompactados e compactados de novo, mantendo o cabeçalho e a prévia. Verificado em saves públicos de fim de jogo, ainda não testado no jogo
@@ -39163,6 +39169,7 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Passe uma civilização a um humano ou à IA, mude de quem é a vez (em partidas hotseat ou na nuvem quando alguém sai) ou defina o ouro dela. Fé, cidades e unidades ficam na parte compactada do save, ainda não mapeada.
 
+
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Tela do jogo: amrita, ouro, os sete atributos e cada item pelo nome: as quantidades de consumíveis e materiais podem ser alteradas, o equipamento aparece com seu nível. O save é descriptografado, sua soma de verificação refeita e criptografado de novo. Edite apenas offline. Verificado em um save público, ainda não testado no jogo
 
@@ -39218,6 +39225,7 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = As habilidades podem ser mudadas (ainda não testado no jogo). Itens, ouro e vantagens não podem ser lidos neste save.
+
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = Tela do jogo: guis, progresso da história e histórico de Triple Triad, experiência, PV e bônus de atributos do grupo, toda a magia guardada, as Guardian Forces, a bolsa e as cartas de Triple Triad (também saves da versão de PC de 2000). O save é descompactado e compactado de novo, e o seu CRC é escrito outra vez. Verificado em saves públicos, ainda não testado no jogo
@@ -39306,6 +39314,7 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = As materias que você carrega e seus AP; 16.777.215 indica dominada. Escolha um tipo em um espaço vazio para adicionar uma materia (ela começa dominada; reduza os AP se quiser).
 
+
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = Biomas
@@ -39379,6 +39388,7 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Empresa
 
+
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39447,6 +39457,7 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = Os marcadores do próprio jogo para chefes derrotados, itens da loja desbloqueados e ajudantes encontrados. Uma marca ativada está no salvamento. Desmarcar uma faz o jogo tratá-la como ainda não alcançada, e marcar uma que o jogo só definiria depois pode pular uma cena; mude-as só se souber o que cada uma faz.
+
 
 Weapons owned
 = Armas que tem
@@ -40046,3 +40057,4 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (conta {1})
+
