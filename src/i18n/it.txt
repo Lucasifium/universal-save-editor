@@ -3188,9 +3188,6 @@ A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armaged
 A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
 = Un salvataggio .prison. Sono mostrati solo il saldo bancario e le impostazioni di primo livello; il resto del file resta byte per byte com'era.
 
-A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
-= Un file 1CHARACTERSLOT dalla cartella Saves di Last Epoch (personaggi offline; l'intestazione EPOCH viene mantenuta). Livello, esperienza, morti e riassegnazioni. Oggetti, passive e monolite sono nell'Albero.
-
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Un profilo del 2005 (PC o PlayStation 2); l'MD5 del file viene ricalcolato al salvataggio
 
@@ -4689,9 +4686,6 @@ Clash mode unlocked
 
 Class (1 cow puncher, 2 beanslinger, 3 snake oiler)
 = Classe (1 cow puncher, 2 beanslinger, 3 snake oiler)
-
-Class id
-= ID classe
 
 Classes
 = Classi
@@ -9628,9 +9622,6 @@ Selling price
 Sepith
 = Sepith
 
-Sequence number
-= Numero di sequenza
-
 Serenade of Water
 = Serenade of Water
 
@@ -10120,8 +10111,8 @@ Slot 8
 Slot points
 = Punti slot
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (una riga di versione, poi JSON con XOR applicato con la chiave del gioco; entrambi vengono gestiti automaticamente). Statistiche di ogni Gungeoneer, inclusi i crediti Hegemony. Armi, oggetti e flag sbloccati si trovano nell'Albero.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (una riga di versione, poi JSON con XOR usando la chiave del gioco; entrambe le cose sono gestite per te). Le statistiche di ogni Gungeoneer, compresi i crediti Egemonia. I flag di sblocco sono caselle nelle loro schede; le armi e gli oggetti trovati sono nell'Albero.
 
 Slots destroyed
 = Slot distrutti
@@ -12196,8 +12187,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat da Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Oro, tomi di strategia e i cinque bonus alle statistiche di ogni ufficiale.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> in Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (modalità storia, PC). Il salvataggio viene decifrato, i suoi checksum vengono riscritti e viene cifrato di nuovo quando si salva. Le pile della bisaccia si possono modificare e si possono aggiungere le provviste che la bisaccia non ha (Aggiungi alla bisaccia: un passaggio sperimentale che ingrandisce il salvataggio; tenere un backup). Le armi conservano le proprie munizioni caricate, che non vengono toccate. I livelli delle sfide e le spunte del compendio cambiano solo il registro: non assegnano ricompense. Le voci del compendio il cui nome non è ancora noto sono mostrate con il loro numero. Onore e fondi dell'accampamento aggiornano anche la statistica salvata corrispondente. Disattivare prima i salvataggi cloud Steam/Rockstar per il gioco, altrimenti il vecchio salvataggio potrebbe tornare.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> in Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (modalità storia, PC). Il salvataggio viene decifrato, i suoi checksum vengono riscritti e viene cifrato di nuovo quando si salva. Le pile della bisaccia si possono modificare e si possono aggiungere le provviste che la bisaccia non ha (Aggiungi alla bisaccia: un passaggio sperimentale che ingrandisce il salvataggio; tenere un backup). Le armi conservano le proprie munizioni caricate, che non vengono toccate. I livelli delle sfide e le spunte del compendio cambiano solo il registro: non assegnano ricompense. Le voci del compendio il cui nome non è ancora noto sono mostrate con il loro numero. Onore e fondi dell'accampamento aggiornano anche la statistica salvata corrispondente. Disattivare prima i salvataggi cloud Steam/Rockstar per il gioco, altrimenti il vecchio salvataggio potrebbe tornare. I cavalli mostrano i PE di legame (2.450 portano al livello di legame 4 con qualsiasi cavallo), lo sporco e la fame, e ogni arma da fuoco l'usura, la ruggine, la fuliggine e lo sporco (0 come nuova, 1 consumata); i lingotti d'oro si possono modificare o aggiungere. Non ancora provato nel gioco.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV o Auto*.sav da Saved Games\FALCOM\ED_SORA3. Mira, sepith, livelli dei personaggi e quantità degli oggetti.
@@ -27202,8 +27193,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Schermata del gioco (condivisa con Fallen Order): punti abilità (non spesi e totali), stim, potenziamenti di salute e Forza, segreti e progresso della mappa, morti. I record degli attori compressi con zlib vengono aperti e compressi di nuovo al salvataggio. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Schermata del gioco (modalità storia, PC): contanti, onore, i nuclei di salute, resistenza e Dead Eye e XP, peso, salute salvata, fondi dell'accampamento, munizioni della bisaccia, consumabili, erbe e provviste, sporco e fame dei cavalli, 17 statistiche e l'orologio; le taglie vengono mostrate. Le provviste mancanti possono essere aggiunte alla bisaccia (sperimentale). Gradi delle sfide per le nove sfide della storia, e spunte del compendio studiato, scoperto e posseduto. Decifrato, con ogni checksum riscritto, e cifrato al salvataggio. Verificato su salvataggi reali, non ancora provato nel gioco
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Schermata del gioco (modalità storia, PC): contanti, onore, i nuclei di salute, resistenza e Dead Eye e XP, peso, salute salvata, fondi dell'accampamento, munizioni della bisaccia, consumabili, erbe e provviste (anche lingotti d'oro), PE di legame, sporco e fame dei cavalli, usura, ruggine, fuliggine e sporco di ogni arma da fuoco, 17 statistiche e l'orologio; le taglie vengono mostrate. Le provviste mancanti possono essere aggiunte alla bisaccia (sperimentale). Gradi delle sfide per le nove sfide della storia, e spunte del compendio studiato, scoperto e posseduto. Decifrato, con ogni checksum riscritto, e cifrato al salvataggio. Verificato su salvataggi reali, non ancora provato nel gioco
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Schermata del gioco (versione originale del 2008): i Punti Crescita condivisi e Vita, Musou, Attacco, Difesa e Velocità di ogni ufficiale; il checksum viene riscritto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -27556,9 +27547,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Schermata del gioco: tempo di gioco, morti e conteggio New Game Plus di ogni slot di salvataggio. Il testo rimescolato viene ricomposto e rimescolato di nuovo per te; verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Schermata del gioco: crediti Hegemony, partite, morti, uccisioni, denaro, tempo di gioco e piani completati di ogni Gungeoneer. La cifratura XOR del salvataggio è gestita per te. Verificato su un salvataggio pubblico, non ancora provato nel gioco
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Schermata del gioco: ogni slot di Mania Mode ed Encore Mode (stato, personaggio, zona, vite, punteggio, Chaos Emerald, continue, prossimo special stage), modificato sul posto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
@@ -27823,8 +27811,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Schermata del gioco: livello, esperienza, punti abilità, celle di vita ed energia, keystone, mapstone, morti e ogni potenziamento di abilità e dell'albero delle abilità da attivare o disattivare; la copia di vita ed energia nel menu di caricamento viene mantenuta allineata. Definitive Edition e originale. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on a public save, not yet tried in the game
-= Schermata del gioco: livello, esperienza, morti, respec e i flag hardcore e masochist di un personaggio offline. L'intestazione EPOCH del salvataggio viene mantenuta. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
+= Schermata del gioco: l'albero passivo e gli alberi delle abilità specializzate punto per punto (entro le regole degli alberi), i tiri impliciti, di affisso e unici e il potenziale di forgiatura di ogni oggetto con pulsanti per massimizzare i tiri, oltre a livello, esperienza, morti, respec e i segnalini hardcore e masochista di un personaggio offline. L'intestazione EPOCH del salvataggio è mantenuta. Controllato su salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = Schermata del gioco: livello, esperienza, fama, oro, punti non spesi, le quattro statistiche, salute, mana e pile di oggetti; rimescolato di nuovo con il suo checksum. I salvataggi nel vecchio formato 0x40 non sono supportati. Non ancora provato nel gioco
@@ -39286,6 +39274,50 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nome>.whs da Saved Games\kingdomcome\saves\playline<n>. Le abilità di Henry come esperienza, con il livello che ciascuna dà (il livello 20 è 6.700 di esperienza), e i suoi attributi come esperienza (solo mostrati). Il salvataggio viene spacchettato, modificato e reimpacchettato, e il suo controllo MD5 viene rifatto. Chiudi prima il gioco.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Un cuphead_player_data_v1_slot_<n>.sav (JSON in chiaro). Monete, morti, desideri e sblocchi, le armi, i super e i ciondoli che ogni giocatore possiede ed equipaggia, e il voto di ogni livello e la difficoltà più alta superata (0 è D-, 11 è A+, 12 è S, 13 è P; 0 Semplice, 1 Normale, 2 Esperto).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Un oggetto spuntato è nell'inventario del negozio. Nel gioco comprare un oggetto costa anche il suo prezzo in monete; spuntarlo qui non costa nulla.
+
+Achievement marks
+= Segni di obiettivi
+
+Charms owned
+= Ciondoli posseduti
+
+Completed
+= Completato
+
+Completed as Chalice, player 1
+= Completato come Miss Calice, giocatore 1
+
+Completed as Chalice, player 2
+= Completato come Miss Calice, giocatore 2
+
+Difficulty beaten
+= Difficoltà superata
+
+Equipped, player {0}
+= Equipaggiato, giocatore {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Schermata di gioco: crediti Egemonia, partite, morti, uccisioni, denaro, tempo di gioco e piani completati di ogni Gungeoneer, e i flag di sblocco (boss sconfitti, sblocchi del negozio, progressi degli aiutanti) come caselle. La cifratura XOR del salvataggio è gestita per te. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Helper and quest progress
+= Progressi di aiutanti e missioni
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Si possono equipaggiare solo oggetti posseduti dal giocatore, così il gioco non carica mai un equipaggiamento che non ha.
+
+Other flags
+= Altri flag
+
+Primary weapon
+= Arma principale
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Vuoto
@@ -39431,6 +39463,31 @@ Primary weapon
 Secondary weapon
 = Arma secondaria
 
+Shop unlocks
+= Sblocchi del negozio
+
+Super
+= Super
+
+Supers owned
+= Super posseduti
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= I segnalini del gioco per boss sconfitti, oggetti del negozio sbloccati e aiutanti incontrati. Un flag spuntato è nel salvataggio. Togliendolo il gioco lo tratta come non ancora raggiunto, e spuntarne uno che il gioco imposterebbe solo più tardi può saltare una scena; cambiali solo se sai cosa fa un flag.
+
+
+Weapons owned
+= Armi possedute
+
+Weapons, supers and charms, player {0}
+= Armi, super e ciondoli, giocatore {0}
+
+e.g. blueprint, boss
+= es. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} di {2})
+
 Utility
 = Accessorio
 
@@ -39561,6 +39618,109 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Livello dell'abilità {0}
+
+# src/game_ui/last_epoch.rs
+
+A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need. Changing trees hasn't been tried in the game yet.
+= Un nodo si può alzare quando uno dei nodi a cui è collegato ha i suoi punti (e la sua parte dell'albero ne ha abbastanza); non può scendere sotto ciò che serve ai nodi presi dopo. La modifica degli alberi non è ancora stata provata nel gioco.
+
+A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63. Changing items hasn't been tried in the game yet.
+= Un tiro va da 0 a 255 sull'intervallo che il suo affisso ha al suo grado: 255 è il massimo. Il potenziale di forgiatura arriva a 63. La modifica degli oggetti non è ancora stata provata nel gioco.
+
+A specialised skill gets one point a skill level, up to level 20 without gear.
+= Un'abilità specializzata riceve un punto per livello di abilità, fino al livello 20 senza equipaggiamento.
+
+Affix {0}
+= Affisso {0}
+
+Blessing
+= Benedizione
+
+Body armour
+= Armatura
+
+Exalted
+= Esaltato
+
+Forging potential
+= Potenziale di forgiatura
+
+Idols
+= Idoli
+
+Implicit {0}
+= Implicito {0}
+
+Last Epoch
+= Last Epoch
+
+Mastery
+= Maestria
+
+Max all rolls
+= Massimizza tutti i tiri
+
+Max rolls
+= Massimizza i tiri
+
+Node
+= Nodo
+
+Nothing to change on this item.
+= Niente da cambiare in questo oggetto.
+
+Off-hand
+= Mano secondaria
+
+Passives
+= Passive
+
+Sets every implicit, affix and unique roll of the items listed here to the top of its range (the tiers stay as they are).
+= Porta ogni tiro implicito, di affisso e di unico degli oggetti elencati qui al massimo del suo intervallo (i gradi restano come sono).
+
+The game gives one point a level from level 2 and up to 15 more for quests: at most {0} at this level.
+= Il gioco dà un punto per livello dal livello 2 e fino a 15 in più con le missioni: al massimo {0} a questo livello.
+
+This save keeps the order its passive points were spent in, which an edit here would not match, so the tree is shown as it is.
+= Questo salvataggio tiene l'ordine in cui sono stati spesi i punti passivi, che una modifica qui non rispetterebbe, quindi l'albero è mostrato così com'è.
+
+This tree has nodes this editor doesn't know (a newer or older game version), so it is shown as it is.
+= Questo albero ha nodi che questo editor non conosce (una versione del gioco più nuova o più vecchia), quindi è mostrato così com'è.
+
+This tree lists a node twice, so it is shown as it is.
+= Questo albero elenca un nodo due volte, quindi è mostrato così com'è.
+
+Unique roll {0}
+= Tiro unico {0}
+
+Weaver tree
+= Albero del Tessitore
+
+{0} points in this part
+= {0} punti in questa parte
+
+{0} points spent, {1} unspent.
+= {0} punti spesi, {1} non spesi.
+Horses
+= Cavalli
+
+Bonding XP
+= PE di legame
+
+Dirt
+= Sporco
+
+Weapon condition (0 like new, 1 worn out)
+= Stato delle armi (0 come nuova, 1 consumata)
+
+Wear
+= Usura
+
+Rust
+= Ruggine
+
+Gold bars
+= Lingotti d'oro
 
 # src/game_ui/nightreign.rs
 
@@ -39762,3 +39922,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav da %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la quantità di ogni oggetto trasportato (consumabili, monete e carte, semi; con i codici oggetto del gioco) e livello ed esperienza totale di ogni membro del gruppo. Il menu ad anello contiene fino a 9 unità di un oggetto: tieni quel numero pari o inferiore alla quantità. Le altre statistiche non vengono ricalcolate dal livello. Chiudi prima il gioco.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Questo è SaveInfo.dxs, l'etichetta del salvataggio. JC Denton è in {0}, nella stessa cartella Save: apri quel file per cambiare crediti, abilità e inventario.
+
+Mastery points: {0}
+= Punti maestria: {0}
+
+{0} rooms
+= {0} stanze
+
+{0}: level
+= {0}: livello
+
+{0}:{1} played
+= {0}:{1} di gioco
+
+{0} in this save
+= {0} in questo salvataggio
+
+1 item
+= 1 oggetto
+
+{0} items
+= {0} oggetti
+
+at {0}
+= a {0}
+
+{0} (bench)
+= {0} (panchina)
+
+{0} (equipped)
+= {0} (equipaggiato)
+
+Changes to a {0} save:
+= Modifiche a un salvataggio di {0}:
+
+Line {0}, column {1}: {2}
+= Riga {0}, colonna {1}: {2}
+
+{0} (account {1})
+= {0} (account {1})
+
