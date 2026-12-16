@@ -5,6 +5,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Nioh 2: a Gear panel lists every weapon, armour piece, soul core and accessory with its level, familiarity and effects by name (1,912 effect names), with a filter by name or effect; shown, not changed. Checked on a public save
+- Dialogs: Tab and Shift+Tab now stay inside every dialog (they used to reach the controls behind some of them), and a dialog opens with keyboard focus on its first control
 - Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor
 - Monster Hunter Rise: the decoration box (how many of each decoration by name, and new decorations added in the game's order) and the charms in the equipment box (both skills by name with their levels, and the slots of a charm with no decoration set) can be edited; checked on a public save, not yet tried in the game
 - Dragon's Dogma: Dark Arisen: the main pawn's level, experience, health, stamina, base stats and vocation ranks, and the item counts in the Arisen's and the main pawn's inventories and in storage (by name, 1 to 999 per stack) can be edited; not yet tried in the game
