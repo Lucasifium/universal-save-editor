@@ -35692,14 +35692,14 @@ Taash
 = 塔什
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 遊戲介面：每個角色的暗痕和印記，以及每個遺物的效果和詛咒（只改成遊戲會產生的組合）。加密的存檔會被開啟並重寫校驗和。修改過的存檔在連線時可能導致帳號被封禁（Easy Anti-Cheat）：只為離線遊玩而修改。已在公開存檔上檢查，尚未在遊戲中試過
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 遊戲介面：每個角色的暗痕和印記，以及每個遺物的效果和詛咒（只改成遊戲會產生的組合）。可在每位英雄的器皿中放入或取出遺物（只放進合適的槽位）。加密的存檔會被開啟並重寫校驗和。修改過的存檔在連線時可能導致帳號被封禁（Easy Anti-Cheat）：只為離線遊玩而修改。已在公開存檔上檢查，尚未在遊戲中試過
 
 Murks
 = 暗痕
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。每個角色的暗痕和印記，以及每個遺物的效果和詛咒（只改成遊戲自身會產生的組合）。如果連線遊玩，修改過的數值或物品可能導致帳號被封禁（Easy Anti-Cheat）：只修改離線遊玩的存檔，並在之後繼續離線遊玩。器皿和存檔的其餘部分保持不變。請先關閉遊戲。
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。每個角色的暗痕和印記，以及每個遺物的效果和詛咒（只改成遊戲自身會產生的組合）。如果連線遊玩，修改過的數值或物品可能導致帳號被封禁（Easy Anti-Cheat）：只修改離線遊玩的存檔，並在之後繼續離線遊玩。可在每位英雄的器皿中放入或取出遺物，只能放進合適的槽位。存檔的其餘部分保持不變。請先關閉遊戲。
 
 Sigs
 = 印記
@@ -36562,8 +36562,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= 遊戲畫面：金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥，並顯示主要統計（進度、任務、天數、擊殺）；存檔的校驗和會重寫。已在公開存檔上核對，尚未在遊戲中試過
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥，並顯示主要統計（進度、任務、天數、擊殺、被捕次數、特技跳躍）；存檔的校驗和會重寫。已在公開存檔上核對，尚未在遊戲中試過
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> 中的 SGTA4nn（舊版本：savegames 資料夾）。金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥；統計（進度、任務、天數、擊殺、被捕次數、特技跳躍）可編輯。存檔的校驗和會重寫。如果 Rockstar Games Launcher 保留雲端存檔，它可能會放回自己的副本。
@@ -39920,6 +39920,51 @@ Curse 3
 White
 = 白色
 
+Vessel
+= 器皿
+
+Any
+= 任意
+
+Any colour
+= 任意顏色
+
+Click a vessel to change the relics in it.
+= 點擊器皿即可更改其中的遺物。
+
+Relic slot 1
+= 遺物槽1
+
+Relic slot 2
+= 遺物槽2
+
+Relic slot 3
+= 遺物槽3
+
+Deep slot 1
+= 深層槽1
+
+Deep slot 2
+= 深層槽2
+
+Deep slot 3
+= 深層槽3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= 每個清單只提供此角色適合該槽的遺物：顏色相符（圓環表示任意顏色），深層遺物只能放入深層槽，同一列中同一遺物不能放兩次。更改英雄正在裝備的器皿後，它將不再沿用原本儲存的遺物預設。
+
+No relics
+= 沒有遺物
+
+Not yet tried in the game; edit only saves you play offline.
+= 尚未在遊戲中測試；只編輯離線遊玩的存檔。
+
+Slot colours
+= 槽位顏色
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= 此器皿中有本編輯器無法辨識名稱的遺物，因此只顯示。
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40150,4 +40195,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}（帳號 {1}）
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= 戰鬥等級
+
+Battle Rank experience
+= 戰鬥等級經驗
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= 請先關閉遊戲。存檔的 SHA-1 校驗值會為你重新寫入。
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= 遊戲畫面（PC 原版）：金幣和累計獲得的金幣、戰鬥等級及其經驗、遊戲時間、擊敗的怪物數和迪格斯先生的嘗試次數；存檔的 SHA-1 校驗值會重寫。已在公開存檔上核對，尚未在遊戲中試過
+
+Most attempts allowed
+= 允許的最多嘗試次數
+
+Mr. Diggs
+= 迪格斯先生
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant 中的 savegame00 及之後（PC 原版）。金幣、戰鬥等級及其經驗、遊戲時間、擊敗的怪物數和迪格斯先生的嘗試次數；存檔的 SHA-1 校驗值會重寫。聯盟、物品和裝備暫不可編輯。
 

@@ -35642,14 +35642,14 @@ Taash
 = 타쉬
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 게임 화면: 모든 캐릭터의 머크와 시그, 각 유물의 효과와 저주(게임이 만드는 조합으로만 변경). 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 게임 화면: 모든 캐릭터의 머크와 시그, 각 유물의 효과와 저주(게임이 만드는 조합으로만 변경). 각 영웅의 그릇에 유물 넣고 빼기(맞는 슬롯에만). 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Murks
 = 머크
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID>의 NR0000.sl2입니다. 모든 캐릭터의 머크와 시그, 그리고 각 유물의 효과와 저주를 편집하며, 게임이 직접 만드는 조합으로만 바꿉니다. 수정한 능력치나 아이템으로 온라인에서 플레이하면 계정이 정지될 수 있습니다(Easy Anti-Cheat). 오프라인으로 플레이하는 세이브만 편집하고 이후에도 오프라인으로 플레이하세요. 그릇 등 세이브의 나머지는 그대로 유지됩니다. 먼저 게임을 종료하세요.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID>의 NR0000.sl2입니다. 모든 캐릭터의 머크와 시그, 그리고 각 유물의 효과와 저주를 편집하며, 게임이 직접 만드는 조합으로만 바꿉니다. 수정한 능력치나 아이템으로 온라인에서 플레이하면 계정이 정지될 수 있습니다(Easy Anti-Cheat). 오프라인으로 플레이하는 세이브만 편집하고 이후에도 오프라인으로 플레이하세요. 각 영웅의 그릇에 유물을 넣고 뺄 수 있으며, 맞는 슬롯에만 넣을 수 있습니다. 세이브의 나머지는 그대로 유지됩니다. 먼저 게임을 종료하세요.
 
 Sigs
 = 시그
@@ -36512,8 +36512,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수, 체포 횟수, 스턴트 점프) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id>의 SGTA4nn(이전 버전: savegames 폴더). 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약. 통계(진행도, 미션, 일수, 처치 수, 체포 횟수, 스턴트 점프)는 편집할 수 있습니다. 세이브의 체크섬을 다시 씁니다. Rockstar Games Launcher가 클라우드 세이브를 보관하면 자체 복사본으로 되돌릴 수 있습니다.
@@ -39872,6 +39872,51 @@ Curse 3
 White
 = 흰색
 
+Vessel
+= 그릇
+
+Any
+= 아무
+
+Any colour
+= 아무 색
+
+Click a vessel to change the relics in it.
+= 그릇을 클릭하면 안의 유물을 바꿀 수 있습니다.
+
+Relic slot 1
+= 유물 슬롯 1
+
+Relic slot 2
+= 유물 슬롯 2
+
+Relic slot 3
+= 유물 슬롯 3
+
+Deep slot 1
+= 심층 슬롯 1
+
+Deep slot 2
+= 심층 슬롯 2
+
+Deep slot 3
+= 심층 슬롯 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= 각 목록에는 슬롯에 맞는 이 캐릭터의 유물만 나옵니다. 색이 맞아야 하고(고리는 아무 색), 심층 유물은 심층 슬롯에만, 한 줄에 같은 유물은 두 번 넣을 수 없습니다. 영웅이 장착한 그릇을 바꾸면 저장된 유물 프리셋과의 연결이 풀립니다.
+
+No relics
+= 유물 없음
+
+Not yet tried in the game; edit only saves you play offline.
+= 아직 게임에서 시험하지 않았습니다. 오프라인으로 하는 세이브만 편집하세요.
+
+Slot colours
+= 슬롯 색
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= 이 그릇에는 이 편집기가 이름을 알 수 없는 유물이 있어 표시만 됩니다.
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40102,4 +40147,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}(계정 {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= 배틀 랭크
+
+Battle Rank experience
+= 배틀 랭크 경험치
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= 먼저 게임을 닫으세요. 세이브의 SHA-1 확인 값은 자동으로 다시 기록됩니다.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면(PC 오리지널판): 골드와 누적 획득 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Most attempts allowed
+= 허용되는 최대 도전 횟수
+
+Mr. Diggs
+= 디그스 씨
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 유니언, 아이템, 장비는 아직 편집할 수 없습니다.
 

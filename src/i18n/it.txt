@@ -35642,14 +35642,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Schermata del gioco: Murks e Sigs di ogni personaggio, ed effetti e maledizioni di ogni reliquia, cambiati solo in combinazioni che il gioco crea. Il salvataggio cifrato viene aperto e i suoi checksum riscritti. I salvataggi modificati possono far bannare un account online (Easy Anti-Cheat): modifica solo per giocare offline. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Schermata del gioco: Murks e Sigs di ogni personaggio, ed effetti e maledizioni di ogni reliquia, cambiati solo in combinazioni che il gioco crea. Le reliquie si mettono e tolgono dai ricettacoli di ogni eroe, solo negli slot adatti. Il salvataggio cifrato viene aperto e i suoi checksum riscritti. I salvataggi modificati possono far bannare un account online (Easy Anti-Cheat): modifica solo per giocare offline. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 da %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs di ogni personaggio, ed effetti e maledizioni di ogni reliquia, cambiati solo in combinazioni che il gioco stesso crea. Statistiche o oggetti modificati possono far bannare l'account se giochi online (Easy Anti-Cheat): modifica solo salvataggi che giochi offline, e gioca offline anche dopo. Ricettacoli e il resto del salvataggio restano come sono. Chiudi prima il gioco.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= NR0000.sl2 da %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs di ogni personaggio, ed effetti e maledizioni di ogni reliquia, cambiati solo in combinazioni che il gioco stesso crea. Statistiche o oggetti modificati possono far bannare l'account se giochi online (Easy Anti-Cheat): modifica solo salvataggi che giochi offline, e gioca offline anche dopo. Le reliquie si possono mettere e togliere dai ricettacoli di ogni eroe, solo negli slot adatti. Il resto del salvataggio resta com'è. Chiudi prima il gioco.
 
 Sigs
 = Sigs
@@ -36512,8 +36512,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Schermata di gioco: denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta, con le statistiche principali mostrate (progressi, missioni, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Schermata di gioco: denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta, con le statistiche principali mostrate (progressi, missioni, giorni, uccisioni, arresti, salti acrobatici); il checksum del salvataggio viene riscritto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versioni precedenti: la cartella savegames). Denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta; le statistiche (progresso, missioni, giorni, uccisioni, arresti, salti acrobatici) si possono modificare. Il checksum del salvataggio viene riscritto. Se il Rockstar Games Launcher conserva salvataggi nel cloud, può rimettere la propria copia.
@@ -39873,6 +39873,51 @@ Curse 3
 White
 = Bianco
 
+Vessel
+= Ricettacolo
+
+Any
+= Qualsiasi
+
+Any colour
+= Qualsiasi colore
+
+Click a vessel to change the relics in it.
+= Fai clic su un ricettacolo per cambiarne le reliquie.
+
+Relic slot 1
+= Slot reliquia 1
+
+Relic slot 2
+= Slot reliquia 2
+
+Relic slot 3
+= Slot reliquia 3
+
+Deep slot 1
+= Slot profondo 1
+
+Deep slot 2
+= Slot profondo 2
+
+Deep slot 3
+= Slot profondo 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= Ogni elenco offre solo le reliquie di questo personaggio adatte allo slot: il suo colore (un anello accetta qualsiasi), reliquie profonde solo negli slot profondi e nessuna reliquia due volte nella stessa fila. Cambiare il ricettacolo che un eroe ha addosso abbandona il preset di reliquie salvato da cui veniva.
+
+No relics
+= Nessuna reliquia
+
+Not yet tried in the game; edit only saves you play offline.
+= Non ancora provato nel gioco; modifica solo salvataggi che giochi offline.
+
+Slot colours
+= Colori degli slot
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= Questo ricettacolo contiene una reliquia che questo editor non sa nominare, quindi viene solo mostrato.
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40103,4 +40148,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (account {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Grado di battaglia
+
+Battle Rank experience
+= Esperienza del grado di battaglia
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Chiudi prima il gioco. Il valore di controllo SHA-1 del salvataggio viene riscritto per te.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Schermata di gioco (versione originale per PC): oro e oro guadagnato in totale, grado di battaglia e la sua esperienza, tempo di gioco, mostri sconfitti e i tentativi con Mr. Diggs; il valore di controllo SHA-1 viene riscritto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Most attempts allowed
+= Massimo di tentativi consentiti
+
+Mr. Diggs
+= Mr. Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 e successivi in Documents\\My Games\\The Last Remnant (la versione originale per PC). Oro, grado di battaglia e la sua esperienza, tempo di gioco, mostri sconfitti e i tentativi con Mr. Diggs; il valore di controllo SHA-1 viene riscritto. Unioni, oggetti ed equipaggiamento non sono ancora modificabili.
 

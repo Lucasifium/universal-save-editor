@@ -35718,14 +35718,14 @@ Taash
 = ターシュ
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= ゲーム画面: 各キャラクターのマークスとシグス、各遺物の効果と呪い（ゲームが作る組み合わせにのみ変更）。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターのマークスとシグス、各遺物の効果と呪い（ゲームが作る組み合わせにのみ変更）。各英雄の器への遺物の出し入れ（合うスロットのみ）。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
 
 Murks
 = マークス
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID> の NR0000.sl2。各キャラクターのマークスとシグス、そして各遺物の効果と呪い（ゲーム自身が作る組み合わせにのみ変更）。編集した数値やアイテムでオンラインプレイするとアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶセーブだけを編集し、その後もオフラインで遊んでください。器などセーブの残りはそのままです。先にゲームを終了してください。
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> の NR0000.sl2。各キャラクターのマークスとシグス、そして各遺物の効果と呪い（ゲーム自身が作る組み合わせにのみ変更）。編集した数値やアイテムでオンラインプレイするとアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶセーブだけを編集し、その後もオフラインで遊んでください。各英雄の器に遺物を出し入れでき、合うスロットにだけ入れられます。セーブの残りはそのままです。先にゲームを終了してください。
 
 Sigs
 = シグス
@@ -36635,8 +36635,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= ゲーム画面: 所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。主な統計 (進行度、ミッション、日数、殺害数) も表示します。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= ゲーム画面: 所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。主な統計 (進行度、ミッション、日数、殺害数、逮捕回数、スタントジャンプ) も表示します。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> の SGTA4nn (旧バージョン: savegames フォルダー)。所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。統計 (進行度、ミッション、日数、殺害数、逮捕回数、スタントジャンプ) は編集できます。セーブのチェックサムは書き直されます。Rockstar Games Launcher がクラウドセーブを保持している場合、自身のコピーで上書きすることがあります。
@@ -39952,6 +39952,51 @@ Curse 3
 White
 = 白
 
+Vessel
+= 器
+
+Any
+= 任意
+
+Any colour
+= 任意の色
+
+Click a vessel to change the relics in it.
+= 器をクリックすると中の遺物を変更できます。
+
+Relic slot 1
+= 遺物スロット1
+
+Relic slot 2
+= 遺物スロット2
+
+Relic slot 3
+= 遺物スロット3
+
+Deep slot 1
+= 深層スロット1
+
+Deep slot 2
+= 深層スロット2
+
+Deep slot 3
+= 深層スロット3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= 各リストには、このキャラクターの遺物のうちスロットに合うものだけが表示されます。色が合うこと（輪は任意の色）、深層の遺物は深層スロットのみ、同じ列に同じ遺物は2つ置けません。英雄が装備中の器を変更すると、元の保存済み遺物プリセットからは外れます。
+
+No relics
+= 遺物なし
+
+Not yet tried in the game; edit only saves you play offline.
+= ゲーム内ではまだ試していません。オフラインで遊ぶセーブだけを編集してください。
+
+Slot colours
+= スロットの色
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= この器にはこのエディターが名前を特定できない遺物が入っているため、表示のみです。
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40182,4 +40227,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (アカウント {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= バトルランク
+
+Battle Rank experience
+= バトルランクの経験値
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= 先にゲームを閉じてください。セーブの SHA-1 チェック値は自動で書き直されます。
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= ゲーム画面 (PC 版オリジナル): 所持金と通算獲得金、バトルランクとその経験値、プレイ時間、倒したモンスター数、Mr. ディグスの挑戦回数。セーブの SHA-1 チェック値は書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
+
+Most attempts allowed
+= 挑戦できる最大回数
+
+Mr. Diggs
+= Mr. ディグス
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant の savegame00 以降 (PC 版オリジナル)。所持金、バトルランクとその経験値、プレイ時間、倒したモンスター数、Mr. ディグスの挑戦回数。セーブの SHA-1 チェック値は書き直されます。ユニオン、アイテム、装備はまだ編集できません。
 
