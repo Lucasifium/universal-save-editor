@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- ASTLIBRA Revision: saves of older game versions (29,532-byte SAVE_<n>.DAT files without checksums) keep the level, gold, experience and force pools in SAVE_SYSTEM_<n>.DAT; that file now opens on its own screen, three saves per file, and anything that doesn't match the layout is refused; checked on public saves of an older version, not yet tried in the game
 - Dead Rising 2 and Dead Rising 2: Off the Record: saves of the second known file arrangement (Off the Record files with four or five checksummed sections) now open on the game screen; checked on public saves, not yet tried in the game
 - Kid Icarus: Uprising: a file of the save's size is only opened on the game screen when its hearts, play times and weapon list fit the game
 - The Last Remnant (original PC release): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts can be edited, with the save's SHA-1 check value written again; checked on a public save, not yet tried in the game

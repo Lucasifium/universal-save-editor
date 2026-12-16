@@ -29918,8 +29918,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = 游戏界面：点数、射击次数、发现的动物、已检查的足迹和游戏时间。已在公开存档上验证，尚未在游戏中试过
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= 游戏界面：金币、等级、距下一级的经验以及六种力量（火、地、水、暗、风、圣）；存档的两个校验和会重新写入。已在公开存档上验证，尚未在游戏中试过
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= 游戏界面：金币、等级、距下一级的经验以及六种力量（火、地、水、暗、风、圣）；存档的两个校验和会重新写入。旧版本游戏把这些数值存放在 SAVE_SYSTEM_<n>.DAT 中（没有校验和），该文件在单独的界面中打开。已在旧版本的公开存档上验证，尚未在游戏中试过
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = 游戏界面：金钱、公会等级以及游戏记录的累计数据（累计赚取金钱、击败敌人数、通关地下城数、最长连击、游戏时间）。已在公开存档上验证，尚未在游戏中试过
@@ -40118,6 +40118,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、携带的每种物品数量（消耗品、硬币和卡片、种子；按游戏的物品代码列出）以及每名队员的等级和总经验值。环形菜单中每种物品最多放 9 个：请让这个数字不超过持有数量。其他属性不会根据等级重新计算。请先关闭游戏。
 
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= AppData\Local\ASTLIBRA\SAVE 中的 SAVE_SYSTEM_<n>.DAT，由旧版本游戏写入（其 SAVE_<n>.DAT 文件为 29,532 字节，没有校验和）。三个存档的等级、金币、距下一级的经验和六种力量：槽位 1 到 3 对应 SAVE_<n>00 到 SAVE_<n>02。该文件没有校验和。
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= 请先关闭游戏。这个旧版本游戏的文件没有校验和；槽位 1 到 3 属于存档 SAVE_<n>00 到 SAVE_<n>02。等级只改变游戏显示的数字，不会加上升级所得的属性点。
+
 # Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
 GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
 = Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 中的 GPData_<slot>.sav。Tar 以 BoneShards 保存；Storm 模式的一局有自己的副本。物品按游戏的物品代码列出每种消耗品的数量（食物、tar、雕像、代币、经文等）；每种物品在存档中保存自己的上限，Intuition 和大多数 tar 物品为 99，其余为 999。关键物品和武器不列出。
@@ -40224,4 +40230,3 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = Documents\\My Games\\The Last Remnant 中的 savegame00 及之后（PC 原版）。金币、战斗等级及其经验、游戏时间、击败的怪物数和迪格斯先生的尝试次数；存档的 SHA-1 校验值会重写。联盟、物品和装备暂不可编辑。
-

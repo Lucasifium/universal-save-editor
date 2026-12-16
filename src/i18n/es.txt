@@ -29859,8 +29859,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = Pantalla de juego: créditos, disparos, animales avistados, rastros inspeccionados y tiempo de juego. Comprobado con una partida pública, aún no probado en el juego
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= Pantalla de juego: oro, nivel, experiencia para el siguiente nivel y las seis reservas de fuerza (fuego, tierra, agua, oscuridad, viento, sagrado); se reescriben las dos sumas de comprobación. Comprobado con partidas públicas, aún no probado en el juego
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= Pantalla de juego: oro, nivel, experiencia para el siguiente nivel y las seis reservas de fuerza (fuego, tierra, agua, oscuridad, viento, sagrado); se reescriben las dos sumas de comprobación. Las versiones antiguas del juego guardan estos valores en SAVE_SYSTEM_<n>.DAT (sin sumas de comprobación), que se abre en su propia pantalla. Comprobado con partidas públicas de una versión antigua, aún no probado en el juego
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = Pantalla de juego: dinero, rango de gremio y los totales que guarda el juego (dinero ganado, enemigos derrotados, mazmorras completadas, combo más largo, tiempo de juego). Comprobado con una partida pública, aún no probado en el juego
@@ -40059,6 +40059,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la cantidad de cada objeto que llevas (consumibles, monedas y cartas, semillas; por los códigos de objeto del juego) y el nivel y la experiencia total de cada miembro del grupo. El menú de anillo guarda hasta 9 de un objeto: mantén ese número igual o por debajo de la cantidad. Las demás estadísticas no se recalculan a partir del nivel. Cierra el juego antes.
 
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= SAVE_SYSTEM_<n>.DAT de AppData\Local\ASTLIBRA\SAVE, escrito por versiones antiguas del juego (sus archivos SAVE_<n>.DAT ocupan 29.532 bytes y no tienen sumas de comprobación). Nivel, oro, experiencia para el siguiente nivel y las seis reservas de fuerza de tres partidas: las ranuras 1 a 3 son SAVE_<n>00 a SAVE_<n>02. El archivo no tiene suma de comprobación.
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= Cierra antes el juego. Este archivo de una versión antigua del juego no tiene suma de comprobación; las ranuras 1 a 3 corresponden a las partidas SAVE_<n>00 a SAVE_<n>02. El nivel solo cambia el número que muestra el juego; no se añaden los puntos de atributo que da un nivel.
+
 # Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
 GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
 = GPData_<slot>.sav en Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. El Tar se guarda como BoneShards; la partida del modo Storm tiene su propia copia. Objetos muestra la cantidad de cada consumible por el código de objeto del juego (comida, tar, efigies, fichas, escrituras y similares); cada objeto guarda su propio límite, 99 para Intuición y la mayoría de objetos de tar y 999 para el resto. Se omiten los objetos clave y las armas.
@@ -40165,4 +40171,3 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = savegame00 y siguientes en Documents\\My Games\\The Last Remnant (la versión original de PC). Oro, rango de batalla y su experiencia, tiempo de juego, monstruos derrotados y los intentos con el Sr. Diggs; el valor de comprobación SHA-1 se reescribe. Las uniones, los objetos y el equipo aún no se editan.
-
