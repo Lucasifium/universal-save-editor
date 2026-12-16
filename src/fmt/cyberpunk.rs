@@ -176,6 +176,26 @@ pub const SKILLS: &str = crate::i18n::tx("Skills");
 /// Group name of the perk levels bought in each attribute's tree.
 pub const PERKS: &str = crate::i18n::tx("Perks");
 
+/// Group name of the named milestone perks the save holds (level 0: opened, not bought).
+pub const MILESTONES: &str = crate::i18n::tx("Milestone perks");
+
+/// The milestone perks of patch 2.0 and later whose in-game name is known, by perk type.
+/// Other perks keep internal names only and are counted in their tree's total.
+pub const MILESTONE_NAMES: [(&str, &str); 12] = [
+    ("Body_Central_Milestone_1", "Painkiller"),
+    ("Body_Right_Milestone_1", "Fury Road"),
+    ("Reflexes_Central_Milestone_1", "Slippery"),
+    ("Reflexes_Left_Milestone_1", "Stuntjock"),
+    ("Tech_Left_Milestone_1", "Glutton for War"),
+    ("Tech_Right_Milestone_1", "Gearhead"),
+    ("Intelligence_Left_Milestone_1", "Eye in the Sky"),
+    ("Intelligence_Central_Milestone_1", "Optimization"),
+    ("Intelligence_Right_Milestone_1", "Carhacker"),
+    ("Cool_Central_Milestone_1", "Feline Footwork"),
+    ("Cool_Right_Milestone_1", "Killer Instinct"),
+    ("Cool_Left_Milestone_1", "Road Warrior"),
+];
+
 /// The skills of patch 2.0 and later, by proficiency type, with the name the game shows. Older
 /// saves keep the twelve skills of patch 1.x, which 2.0 no longer uses; those aren't read.
 const SKILL_TYPES: [(&str, &str); 5] = [
@@ -298,6 +318,12 @@ fn character(b: &mut Builder, data: &[u8], head: usize, secs: &[Section]) {
             for perk in tree.get("unlockedPerks").map(|u| u.items()).unwrap_or_default() {
                 let level = perk.get("currLevel").and_then(|l| l.i32_at()).and_then(|at| super::fields::read(pkg, at, Kind::I32, false)).and_then(|v| v.as_i64());
                 bought += level.unwrap_or(0).clamp(0, 99);
+                // The perk type's first value (Painkiller) is left out of the save, like the
+                // tree type's: the Body tree's untyped perk is the one its central perks hang off.
+                let perk_ty = perk.get("type").and_then(|t| t.enum_name()).unwrap_or(if ty.is_empty() { "Body_Central_Milestone_1" } else { "" });
+                if let Some((_, name)) = MILESTONE_NAMES.iter().find(|(id, _)| *id == perk_ty) {
+                    b.info(&[MILESTONES, name], level.unwrap_or(0).clamp(0, 99));
+                }
             }
             b.info(&[PERKS, label], bought);
         }
@@ -594,7 +620,7 @@ pub mod tests {
                 assert_eq!(before.len(), plain.len());
                 let diff = before.iter().zip(&plain).filter(|(a, b)| a != b).count();
                 assert!(diff <= 8, "{}: {diff} bytes changed", p.display());
-                println!("{}: Solo {was} -> {new}, {diff} bytes changed; perks {:?}", p.display(), t.view.get(super::PERKS));
+                println!("{}: Solo {was} -> {new}, {diff} bytes changed; perks {:?} {:?}", p.display(), t.view.get(super::PERKS), t.view.get(super::MILESTONES));
             }
             let Some(first) = comps.keys().next().cloned() else { continue };
             let ptr = format!("/{owner}/{}/{}", super::COMPONENTS, crate::tree::esc(&first));

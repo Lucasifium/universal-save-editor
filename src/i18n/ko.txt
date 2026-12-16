@@ -38900,8 +38900,20 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = 레벨은 캐릭터 자체에서 변경됩니다(필요 경험치는 게임이 다시 계산합니다).
 
-Caps can be changed. Items, SPECIAL and perks can't be changed here.
-= 병뚜껑을 변경할 수 있습니다. 아이템, SPECIAL, 특전은 여기서 변경할 수 없습니다.
+Caps can be changed. Items and SPECIAL can't be changed here.
+= 병뚜껑을 변경할 수 있습니다. 아이템과 SPECIAL은 여기서 변경할 수 없습니다.
+
+The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points.
+= 레벨은 캐릭터 자체에서 변경되고 경험치가 함께 맞춰집니다(게임에서 아직 확인하지 않음). 새 레벨에서는 퍽 포인트를 받지 않습니다.
+
+Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here.
+= 퍽 랭크를 추가할 수 있습니다(게임에서 아직 확인하지 않음). 퍽 포인트를 쓰지 않으며 여기서 되돌릴 수 없습니다.
+
+Perks can't be changed here.
+= 퍽은 여기서 바꿀 수 없습니다.
+
+Items the character doesn't carry can be added under "Add items" (not yet tried in the game).
+= 캐릭터가 갖고 있지 않은 아이템은 "아이템 추가"에서 추가할 수 있습니다(게임에서 아직 확인하지 않음).
 
 Game year
 = 게임 내 연도
@@ -39209,8 +39221,8 @@ Tea sets
 Holotapes
 = 홀로테이프
 
-Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
-= 캡과 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다. 아이템 개수 변경은 아직 게임에서 시험하지 않았습니다. S.P.E.C.I.A.L.과 퍽은 여기서 바꿀 수 없습니다.
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.
+= 캡과 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다. 아이템 개수 변경은 아직 게임에서 시험하지 않았습니다. SPECIAL은 여기서 바꿀 수 없습니다.
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = 캐릭터가 각 아이템을 몇 개 가지고 있는지입니다. 이름이 없는 아이템(방어구, 의류, 무기 개조 부품, 모드 아이템)은 게임의 아이템 번호로 표시됩니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시되지만 바꿀 수 없습니다.
@@ -39251,11 +39263,11 @@ Next / previous section of a game's screen
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = 캐릭터 자신의 수치(책과 버블헤드 포함), 1~100. 체력과 소지 무게 같은 파생 수치는 게임에서 따라갑니다. 아직 게임에서 시험하지 않았습니다.
 
-Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
-= 캡, S.P.E.C.I.A.L., 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다. 아이템 개수와 S.P.E.C.I.A.L. 변경은 아직 게임에서 시험하지 않았습니다. 퍽은 여기서 바꿀 수 없습니다.
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.
+= 캡, S.P.E.C.I.A.L., 일반 소지 아이템 각각의 개수를 바꿀 수 있습니다. 개조, 상태, 고유 이름이 있는 아이템, 열쇠, 홀로테이프는 표시만 됩니다. 아이템 개수와 S.P.E.C.I.A.L. 변경은 아직 게임에서 시험하지 않았습니다.
 
-Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
-= 캡과 S.P.E.C.I.A.L.을 바꿀 수 있습니다(S.P.E.C.I.A.L.은 아직 게임에서 시험하지 않음). 아이템과 퍽은 여기서 바꿀 수 없습니다.
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.
+= 캡과 S.P.E.C.I.A.L.을 바꿀 수 있습니다(S.P.E.C.I.A.L.은 아직 게임에서 시험하지 않음). 아이템은 여기서 바꿀 수 없습니다.
 
 Magazines
 = 잡지
@@ -39263,8 +39275,11 @@ Magazines
 Bobbleheads
 = 버블헤드
 
-The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
-= 캐릭터가 가진 본편 퍽의 랭크입니다. 잡지는 읽은 호수입니다. 모든 호가 같은 퍽을 올리는 잡지의 호수만 바꿀 수 있습니다(게임에서 아직 확인하지 않음). 애드온 퍽은 표시되지 않으며, 여기서 퍽을 추가할 수는 없습니다.
+The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed.
+= 본편 퍽의 랭크입니다. 잡지는 읽은 호수입니다. S.P.E.C.I.A.L. 차트의 퍽은 최고 랭크까지 올릴 수 있으며(퍽 포인트를 쓰지 않고, 랭크를 내릴 수는 없음), 모든 호가 같은 퍽을 올리는 잡지의 읽은 호수도 마찬가지입니다. 레벨과 S.P.E.C.I.A.L. 조건은 확인하지 않습니다. 게임에서 아직 확인하지 않았습니다. 애드온 퍽은 표시되지 않습니다.
+
+Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes.
+= 캐릭터가 갖고 있지 않은 본편 아이템입니다. 개수를 정하고 저장하면 인벤토리에 들어갑니다. 게임에서 아직 확인하지 않았으니 편집기가 만든 백업을 보관하세요.
 
 Smithing
 = 제련
@@ -40361,3 +40376,9 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = Documents\\My Games\\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 유니언, 아이템, 장비는 아직 편집할 수 없습니다.
+
+Milestone perks
+= 마일스톤 퍽
+
+Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
+= 세이브에 있는 마일스톤 퍽의 구매한 레벨입니다. 0은 열렸지만 구매하지 않은 퍽입니다. 위의 합계처럼 표시만 됩니다.

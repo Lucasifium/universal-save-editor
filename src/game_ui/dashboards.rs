@@ -94,7 +94,9 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
         .filter(|s| !s.is_empty())
         .collect();
     hero(ui, accent, &name, &sub.join("  \u{00B7}  "), |ui| {
-        if let Some(l) = cx.int("/Save/Level") {
+        if cx.can_edit("/Save/Level") {
+            cx.tile(ui, "Level", "/Save/Level", accent);
+        } else if let Some(l) = cx.int("/Save/Level") {
             fact(ui, "Level", &l.to_string(), accent);
         }
         if let (Some(x), Some(n)) = (cx.num("/Save/Experience"), cx.num("/Save/Experience for next level")) {
@@ -146,7 +148,7 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_perks_s", t), 300.0, |ui| super::fit_rows(ui, cx, ("beth_pk", t), &rows, 90.0, 84.0));
-            ui.weak(tr("The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here."));
+            ui.weak(tr("The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed."));
         });
     }
     let mut parts = keys(cx, "/Items");
@@ -185,6 +187,20 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             } else {
                 tr("How many of each item the character carries. Items without a name (weapons, armour, books, items from mods) are shown by the game's item number. Quest items are shown but can't be changed.")
             });
+        });
+    }
+    let mut adds = keys(cx, "/Add items");
+    adds.sort_by_key(|p| ORDER.iter().position(|o| o == p).unwrap_or(ORDER.len()));
+    if !adds.is_empty() {
+        panel(ui, "Add items", |ui| {
+            let shown: Vec<String> = adds.iter().map(|p| crate::i18n::tr_any(p).to_string()).collect();
+            let t = tabs(ui, "beth_add", &shown);
+            let base = join("/Add items", &adds[t]);
+            let q = super::screens2::filter_box(ui, "beth_add_q", tr("item name"));
+            let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
+            super::sort_by_name(&mut rows);
+            egui::ScrollArea::vertical().show_list(ui, ("beth_add_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_ad", t), &rows, 90.0, 84.0));
+            ui.weak(tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes."));
         });
     }
     if cx.get("/Game time").is_some() {

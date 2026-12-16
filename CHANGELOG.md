@@ -4,10 +4,12 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Cyberpunk 2077: the twelve milestone perks (Painkiller, Fury Road, Slippery, Stuntjock, Glutton for War, Gearhead, Eye in the Sky, Optimization, Carhacker, Feline Footwork, Killer Instinct, Road Warrior) are listed by name with the level bought (shown only)
+- Fallout 4: the character's level can be changed (the experience follows it; no perk points are given), and every perk of the S.P.E.C.I.A.L. chart is listed and can be raised to its top rank. Skyrim: base-game potions, food, ingredients, materials, arrows and bolts the character doesn't carry can be added by name, and the level is now offered on more saves. Checked on public saves, not yet tried in the game
+
 ## 0.9.13
 
 > Many deeper game screens: Last Epoch, Noita, Tears of the Kingdom, RimWorld, Final Fantasy Pixel Remaster, Nioh 2, Elden Ring Nightreign, Baldur's Gate and Icewind Dale, Fallout and Skyrim, and dozens of new games
-
 - Car Mechanic Simulator 2021: the unspent skill points can be edited; checked on a public save, not yet tried in the game
 - Prison Architect: the progress of every bureaucracy research item can be edited, with a Finish all research button; checked on two public saves, not yet tried in the game
 - Slay the Spire 2: the cards, relics, potions and events the compendium shows as discovered are listed by name and can be ticked on or off; checked on public saves, not yet tried in the game

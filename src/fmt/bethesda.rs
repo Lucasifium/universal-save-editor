@@ -203,6 +203,9 @@ struct Container {
     header: Map<String, Value>,
     /// Where the header keeps the level (a copy of the player's real level).
     level_at: usize,
+    /// Where the header keeps the experience towards the next level (a float; the
+    /// experience that level asks for follows it).
+    xp_at: usize,
     texts: HeaderText,
 }
 
@@ -234,6 +237,7 @@ fn container(d: &[u8]) -> Result<Container, String> {
     text(&mut r, &mut h, if game == Game::Skyrim { "In-game date" } else { "Play time" })?;
     text(&mut r, &mut h, "Race")?;
     h.insert("Sex".into(), Value::from(if r.u16()? == 1 { "Female" } else { "Male" }));
+    let xp_at = r.i;
     h.insert("Experience".into(), crate::tree::f32_value(r.f32()?));
     h.insert("Experience for next level".into(), crate::tree::f32_value(r.f32()?));
     h.insert("Save number".into(), Value::from(save_number));
@@ -259,7 +263,7 @@ fn container(d: &[u8]) -> Result<Container, String> {
     if prefix > d.len() {
         return Err("truncated save".into());
     }
-    Ok(Container { game, prefix, compression, header: h, level_at, texts })
+    Ok(Container { game, prefix, compression, header: h, level_at, xp_at, texts })
 }
 
 fn decompress(d: &[u8], c: &Container) -> Result<Vec<u8>, String> {
@@ -315,8 +319,14 @@ fn recompress(d: &[u8], c: &Container, body: &[u8]) -> Result<Vec<u8>, String> {
 enum Field {
     I32(usize),
     F32(usize),
-    /// The player's level: in the player's base record (`body`, 16-bit) and the header (`raw`).
-    Level { body_at: usize, header_at: usize },
+    /// The player's level: in the player's base record (its change form's data at `npc_at`,
+    /// 16-bit) and the header (`raw`). In Fallout 4 the experience follows it.
+    Level { npc_at: usize, header_at: usize, xp: Option<Fo4Xp> },
+    /// A Fallout 4 perk of the S.P.E.C.I.A.L. chart: the reference id of each of its ranks
+    /// (a form each, rank 1 first) and how many the character has. Ranks can be added.
+    PerkChart { ranks: Vec<[u8; 3]>, have: u8 },
+    /// A Skyrim item the character doesn't carry yet (reference id), to add with a count.
+    AddItem { item: [u8; 3] },
     /// An item count in the player's own change form: its position in that form's data,
     /// and how many the character starts with (the save stores the difference from that).
     Count { at: usize, base: i32 },
@@ -331,6 +341,34 @@ enum Field {
     /// "Skill Increases" statistic is in the game data: it moves by the same amount, so it
     /// keeps agreeing with the skills (the check the skills are offered on).
     Skill { at: usize, stat: usize },
+}
+
+/// Fallout 4's experience, which follows a level change: the total in the player's actor
+/// values (`av_at` in the player's change form), and in the header the progress towards
+/// the next level (`progress_at`, then what that level asks for) and its value as read.
+#[derive(Clone, Copy, Debug)]
+struct Fo4Xp {
+    av_at: usize,
+    progress_at: usize,
+    progress: f32,
+}
+
+/// Fallout 4: the experience the step from level `l` to the next asks for, and the total
+/// it takes to reach level `l` (200 for the first step, 75 more for each one after).
+fn fallout4_xp(l: u16) -> (f64, f64) {
+    let l = f64::from(l) - 1.0;
+    (200.0 + 75.0 * l, 200.0 * l + 75.0 * l * (l - 1.0) / 2.0)
+}
+
+impl Fo4Xp {
+    /// The header's progress at level `l`: kept unless it is more than the level asks for.
+    fn progress_at_level(&self, l: u16) -> f32 {
+        if f64::from(self.progress) < fallout4_xp(l).0 {
+            self.progress
+        } else {
+            0.0
+        }
+    }
 }
 
 /// The player's reference change form, unpacked.
@@ -350,6 +388,12 @@ struct BethBackend {
     fields: Vec<Field>,
     texts: std::sync::Arc<HeaderText>,
     player: Option<PlayerForm>,
+    /// The player's base record (NPC_ 0x000007) change form, unpacked, when the level is offered.
+    npc: Option<PlayerForm>,
+    /// Fallout 4: where the perk runs are in the player's form (perks can be added).
+    perk_span: Option<std::ops::Range<usize>>,
+    /// Skyrim: where the item list is in the player's form (its count, its end).
+    inv_span: Option<(usize, usize)>,
     /// Skyrim skills: the "Skill Increases" statistic and the skills' sum as read, so the
     /// statistic can follow skill edits on screen.
     skill_base: Option<(i64, i64)>,
@@ -360,6 +404,13 @@ const SKILL_INCREASES: &str = "/Misc stats/Skill Increases";
 
 impl Backend for BethBackend {
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        if let Field::Level { xp: Some(xp), .. } = &self.fields[leaf] {
+            let Some(l) = view.pointer("/Save/Level").and_then(Value::as_u64).and_then(|l| u16::try_from(l).ok()).filter(|&l| l >= 1) else { return vec![] };
+            return vec![
+                ("/Save/Experience".into(), crate::tree::f32_value(xp.progress_at_level(l))),
+                ("/Save/Experience for next level".into(), crate::tree::f32_value(fallout4_xp(l).0 as f32)),
+            ];
+        }
         let (Field::Skill { .. }, Some((stat, sum))) = (&self.fields[leaf], self.skill_base) else { return vec![] };
         let Some(skills) = view.get("Skills").and_then(Value::as_object) else { return vec![] };
         let now: i64 = skills.values().filter_map(Value::as_i64).sum();
@@ -373,6 +424,9 @@ impl Backend for BethBackend {
         let mut body = self.body.clone();
         let mut raw = self.raw.clone();
         let mut player = None;
+        let mut npc: Option<Vec<u8>> = None;
+        let mut perks_added: Vec<[u8; 3]> = Vec::new();
+        let mut items_added: Vec<([u8; 3], i32)> = Vec::new();
         // Where the statistic that follows skill changes is, once a skill changes.
         let mut skill_stat: Option<usize> = None;
         for (leaf, v) in changes {
@@ -415,10 +469,32 @@ impl Backend for BethBackend {
                 }
                 Field::I32(at) => (at, (crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value")? as i32).to_le_bytes()),
                 Field::F32(at) => (at, (v.as_f64().ok_or("expected a number")? as f32).to_le_bytes()),
-                Field::Level { body_at, header_at } => {
+                Field::Level { npc_at, header_at, xp } => {
                     let n = crate::tree::int_in(v, 1, 32767, "The level")? as u16;
-                    body[body_at..body_at + 2].copy_from_slice(&n.to_le_bytes());
+                    let p = self.npc.as_ref().ok_or("no level")?;
+                    npc.get_or_insert_with(|| p.data.clone())[npc_at..npc_at + 2].copy_from_slice(&n.to_le_bytes());
                     raw[header_at..header_at + 4].copy_from_slice(&u32::from(n).to_le_bytes());
+                    if let Some(xp) = xp {
+                        let progress = xp.progress_at_level(n);
+                        let (next, total) = fallout4_xp(n);
+                        raw[xp.progress_at..xp.progress_at + 4].copy_from_slice(&progress.to_le_bytes());
+                        raw[xp.progress_at + 4..xp.progress_at + 8].copy_from_slice(&(next as f32).to_le_bytes());
+                        let p = self.player.as_ref().ok_or("no experience")?;
+                        let data = player.get_or_insert_with(|| p.data.clone());
+                        data[xp.av_at..xp.av_at + 4].copy_from_slice(&((total + f64::from(progress)) as f32).to_le_bytes());
+                    }
+                    continue;
+                }
+                Field::PerkChart { ref ranks, have } => {
+                    let n = crate::tree::int_in(v, i128::from(have), ranks.len() as i128, "The rank")? as usize;
+                    perks_added.extend_from_slice(&ranks[usize::from(have)..n]);
+                    continue;
+                }
+                Field::AddItem { item } => {
+                    let n = crate::tree::int_in(v, 0, ADD_MAX, "The count")? as i32;
+                    if n > 0 {
+                        items_added.push((item, n));
+                    }
                     continue;
                 }
             };
@@ -431,8 +507,36 @@ impl Backend for BethBackend {
             let now = crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "Skill Increases")? as i32;
             body.get_mut(stat..stat + 4).ok_or("no statistics")?.copy_from_slice(&now.to_le_bytes());
         }
+        if !perks_added.is_empty() || !items_added.is_empty() {
+            let p = self.player.as_ref().ok_or("no player")?;
+            let mut data = player.take().unwrap_or_else(|| p.data.clone());
+            // The later place first, so the earlier one hasn't moved.
+            let perks = |data: Vec<u8>| -> Result<Vec<u8>, String> {
+                if perks_added.is_empty() {
+                    return Ok(data);
+                }
+                let span = self.perk_span.clone().ok_or("no perk list")?;
+                achr::fallout4_perks_with(&data, span, &perks_added).ok_or_else(|| "the perk list could not be changed".to_string())
+            };
+            let items = |data: Vec<u8>| -> Result<Vec<u8>, String> {
+                if items_added.is_empty() {
+                    return Ok(data);
+                }
+                let (count_at, end) = self.inv_span.ok_or("no item list")?;
+                skyrim_items_with(&data, count_at, end, &items_added).ok_or_else(|| "the item list could not be changed".to_string())
+            };
+            let perks_first = self.perk_span.as_ref().map_or(0, |s| s.start) > self.inv_span.map_or(0, |s| s.0);
+            data = if perks_first { items(perks(data)?)? } else { perks(items(data)?)? };
+            player = Some(data);
+        }
         if let (Some(data), Some(p)) = (player, &self.player) {
             body = replace_form(&body, p, &data)?;
+        }
+        if let (Some(data), Some(p)) = (npc, &self.npc) {
+            // Found again: the player's form may have moved it.
+            let table = p.table;
+            let now = unpack_form(&body, table, 0x40_0007, 9).filter(|f| f.data == p.data).ok_or("the character's record moved")?;
+            body = replace_form(&body, &now, &data)?;
         }
         let c = container(&raw)?;
         recompress(&raw, &c, &body)
@@ -453,10 +557,16 @@ impl Backend for BethBackend {
             Field::Count { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "The count").map(|_| ()),
             Field::Special { .. } => crate::tree::int_in(v, 1, 100, "This value").map(|_| ()),
             Field::PerkRank { max, .. } => crate::tree::int_in(v, 1, i128::from(max), "Issues read").map(|_| ()),
+            Field::PerkChart { ref ranks, have } => crate::tree::int_in(v, i128::from(have), ranks.len() as i128, "The rank").map(|_| ()),
+            Field::AddItem { .. } => crate::tree::int_in(v, 0, ADD_MAX, "The count").map(|_| ()),
             Field::Skill { .. } => crate::tree::int_in(v, 15, 100, "The skill").map(|_| ()),
             Field::I32(_) => crate::tree::int_in(v, i32::MIN as i128, i32::MAX as i128, "This value").map(|_| ()),
             Field::F32(_) => v.as_f64().filter(|f| f.is_finite() && f.abs() < 3e38).map(|_| ()).ok_or_else(|| "expected a number".into()),
         }
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.fields[leaf], Field::AddItem { .. })
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -466,6 +576,26 @@ impl Backend for BethBackend {
     fn attachment(&self) -> Option<std::sync::Arc<dyn std::any::Any + Send + Sync>> {
         Some(self.texts.clone())
     }
+}
+
+/// The most of one item "Add items" puts in.
+const ADD_MAX: i128 = 999_999;
+
+/// Skyrim's item list (its count at `count_at`, its last stack ending at `end`) with new
+/// stacks of `added` at its end: reference id, count, no extra data.
+fn skyrim_items_with(d: &[u8], count_at: usize, end: usize, added: &[([u8; 3], i32)]) -> Option<Vec<u8>> {
+    let mut r = R { d, i: count_at };
+    let n = r.vsval().ok()?;
+    let mut out = d[..count_at].to_vec();
+    achr::put_vsval(&mut out, n.checked_add(u32::try_from(added.len()).ok()?)?)?;
+    out.extend_from_slice(d.get(r.i..end)?);
+    for (item, count) in added {
+        out.extend_from_slice(item);
+        out.extend_from_slice(&count.to_le_bytes());
+        out.push(0);
+    }
+    out.extend_from_slice(&d[end..]);
+    Some(out)
 }
 
 /// Position of the file location table in the game data, by trying the possible
@@ -564,22 +694,29 @@ fn find_form(body: &[u8], table: usize, id: u32, ty: u8) -> Option<Form> {
     None
 }
 
-/// Where the player's level is in the game data: the base record NPC_ 0x000007's change
-/// form, when it holds actor base data (ACBS, level at +8) and isn't compressed. Order of
-/// a change form's data follows UESP's table (form flags first, then ACBS).
-fn player_level(body: &[u8], table: usize) -> Option<usize> {
-    let f = find_form(body, table, 0x40_0007, 9)?;
-    // ACBS present, data stored as is.
-    if f.flags & 0x2 == 0 || f.l2 != 0 {
+/// Where the player's level is: the base record NPC_ 0x000007's change form (unpacked),
+/// when it holds actor base data (ACBS), and the level's place in that data (Skyrim +8,
+/// Fallout 4 +6 into ACBS). Order of a change form's data follows UESP's table (form flags
+/// first, then ACBS). Only offered when it agrees with the header's level.
+fn player_level(body: &[u8], table: usize, game: Game, header_level: u32) -> Option<(PlayerForm, usize)> {
+    let f = unpack_form(body, table, 0x40_0007, 9)?;
+    if f.form.flags & 0x2 == 0 {
         return None;
     }
-    let acbs = f.at + f.head + if f.flags & 0x1 != 0 { 6 } else { 0 };
-    (acbs + 24 <= f.at + f.head + f.l1).then_some(acbs + 8)
+    let acbs = if f.form.flags & 0x1 != 0 { 6 } else { 0 };
+    let at = acbs + if game == Game::Skyrim { 8 } else { 6 };
+    let level = f.data.get(at..at + 2)?;
+    (acbs + 24 <= f.data.len() && u32::from(u16::from_le_bytes([level[0], level[1]])) == header_level).then_some((f, at))
 }
 
 /// The player's own reference (0x000014) with its data unpacked.
 fn player_form(body: &[u8], table: usize) -> Option<PlayerForm> {
-    let form = find_form(body, table, 0x40_0014, 1)?;
+    unpack_form(body, table, 0x40_0014, 1)
+}
+
+/// A change form with its data unpacked.
+fn unpack_form(body: &[u8], table: usize, id: u32, ty: u8) -> Option<PlayerForm> {
+    let form = find_form(body, table, id, ty)?;
     let stored = &body[form.at + form.head..form.at + form.head + form.l1];
     let data = if form.l2 > 0 {
         let mut out = Vec::new();
@@ -599,35 +736,47 @@ fn player_form(body: &[u8], table: usize) -> Option<PlayerForm> {
 /// file location table move by the difference.
 fn replace_form(body: &[u8], p: &PlayerForm, data: &[u8]) -> Result<Vec<u8>, String> {
     let f = p.form;
-    if data.len() != p.data.len() {
-        return Err("the item list changed size".into());
-    }
     let start = f.at + f.head;
-    if f.l2 == 0 {
+    if f.l2 == 0 && data.len() == f.l1 {
         let mut out = body.to_vec();
         out[start..start + f.l1].copy_from_slice(data);
         return Ok(out);
     }
-    let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
-    e.write_all(data).map_err(|e| e.to_string())?;
-    let packed = e.finish().map_err(|e| e.to_string())?;
+    let packed = if f.l2 == 0 {
+        data.to_vec()
+    } else {
+        let mut e = flate2::write::ZlibEncoder::new(Vec::new(), flate2::Compression::default());
+        e.write_all(data).map_err(|e| e.to_string())?;
+        e.finish().map_err(|e| e.to_string())?
+    };
     // The size fields keep their width.
     let limit = match f.ty >> 6 {
         0 => 0xFF,
         1 => 0xFFFF,
         _ => u32::MAX as usize,
     };
-    if packed.len() > limit {
-        return Err("the changed item list doesn't fit its place in the save".into());
+    if packed.len() > limit || (f.l2 > 0 && data.len() > limit) {
+        return Err("the changed data doesn't fit its place in the save".into());
     }
     let mut out = Vec::with_capacity(body.len() + packed.len());
     out.extend_from_slice(&body[..start]);
     out.extend_from_slice(&packed);
     out.extend_from_slice(&body[start + f.l1..]);
+    // Stored size, then (for packed data) the unpacked size.
+    let unpacked = if f.l2 > 0 { data.len() } else { 0 };
     match f.ty >> 6 {
-        0 => out[f.at + 9] = packed.len() as u8,
-        1 => out[f.at + 9..f.at + 11].copy_from_slice(&(packed.len() as u16).to_le_bytes()),
-        _ => out[f.at + 9..f.at + 13].copy_from_slice(&(packed.len() as u32).to_le_bytes()),
+        0 => {
+            out[f.at + 9] = packed.len() as u8;
+            out[f.at + 10] = unpacked as u8;
+        }
+        1 => {
+            out[f.at + 9..f.at + 11].copy_from_slice(&(packed.len() as u16).to_le_bytes());
+            out[f.at + 11..f.at + 13].copy_from_slice(&(unpacked as u16).to_le_bytes());
+        }
+        _ => {
+            out[f.at + 9..f.at + 13].copy_from_slice(&(packed.len() as u32).to_le_bytes());
+            out[f.at + 13..f.at + 17].copy_from_slice(&(unpacked as u32).to_le_bytes());
+        }
     }
     // Offsets in the table count from the start of the file; this form's own, the same way.
     let u = |o: usize| u32::from_le_bytes(body[o..o + 4].try_into().unwrap());
@@ -725,14 +874,15 @@ fn fallout4_perks() -> &'static HashMap<u32, (&'static str, u8, &'static str)> {
 }
 
 /// The player's Fallout 4 perks by group ("Perks", "Magazines", "Bobbleheads",
-/// "Companions"): name to rank. Only base-game perks are named; add-on and hidden ones are
-/// left out. `None` unless each ranked perk holds every rank up to its highest one and no
-/// magazine count is above its issues, the check that the list was read right. Magazines
-/// whose issues all raise one perk get an editable field.
-fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String, usize>, fields: &mut Vec<Field>) -> Option<Map<String, Value>> {
+/// "Companions"): name to rank, and where the perk runs are. Only base-game perks are
+/// named; add-on and hidden ones are left out. `None` unless each ranked perk holds every
+/// rank up to its highest one and no magazine count is above its issues, the check that the
+/// list was read right. Every perk of the S.P.E.C.I.A.L. chart is listed (0 when not taken)
+/// and can be raised; magazines whose issues all raise one perk get an editable field.
+fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String, usize>, fields: &mut Vec<Field>) -> Option<(Map<String, Value>, std::ops::Range<usize>)> {
     let table = fallout4_perks();
     let named = |p: [u8; 3]| item_form(p, ids).and_then(|f| table.get(&f));
-    let list = achr::fallout4_perks(data, |p| named(p).is_some())?;
+    let (list, span) = achr::fallout4_perks(data, |p| named(p).is_some())?;
     let mut ranks: std::collections::BTreeMap<&str, Vec<u8>> = Default::default();
     let mut groups: std::collections::BTreeMap<&str, Map<String, Value>> = Default::default();
     let mut new_fields = Vec::new();
@@ -757,22 +907,62 @@ fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String,
         }
         map.insert(name.into(), Value::from(e.rank));
     }
-    for (name, mut r) in ranks {
+    for r in ranks.values_mut() {
         r.sort_unstable();
         r.dedup();
         if r.iter().copied().ne(1..=r.len() as u8) {
             return None;
         }
-        groups.entry("Perks").or_default().insert(name.into(), Value::from(r.len()));
     }
-    if groups.is_empty() {
-        return None;
+    // Every chart perk: the base-game forms of its ranks, rank 1 first.
+    let mut chart: std::collections::BTreeMap<&str, Vec<(u8, u32)>> = Default::default();
+    for (&id, &(name, rank, group)) in table {
+        if group == "Perks" && rank > 0 && id < 0x40_0000 {
+            chart.entry(name).or_default().push((rank, id));
+        }
+    }
+    let map = groups.entry("Perks").or_default();
+    for (name, mut forms) in chart {
+        forms.sort_unstable();
+        let have = ranks.get(name).map_or(0, Vec::len);
+        // Every rank known, one form each, or the perk is shown only.
+        let whole = forms.iter().map(|f| f.0).eq(1..=forms.len() as u8);
+        if whole && forms.len() > have {
+            let refs = forms.iter().map(|&(_, id)| [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8]).collect();
+            new_fields.push((format!("/Perks/Perks/{}", crate::tree::esc(name)), Field::PerkChart { ranks: refs, have: have as u8 }));
+        }
+        if have > 0 || whole {
+            map.insert(name.into(), Value::from(have));
+        }
     }
     for (path, f) in new_fields {
         editable.insert(path, fields.len());
         fields.push(f);
     }
-    Some(groups.into_iter().map(|(g, m)| (g.to_string(), Value::Object(m))).collect())
+    Some((groups.into_iter().filter(|(_, m)| !m.is_empty()).map(|(g, m)| (g.to_string(), Value::Object(m))).collect(), span))
+}
+
+/// Skyrim items the character doesn't carry and can be given, by section and name, each
+/// at 0: base-game items of the name table that the character doesn't start with, and not
+/// quest items, gold, lockpicks or Azura's Star and the Black Star (quest rewards a quest
+/// still looks for).
+fn skyrim_addable(carried: &std::collections::HashSet<u32>, editable: &mut HashMap<String, usize>, fields: &mut Vec<Field>) -> Map<String, Value> {
+    let mut out = Map::new();
+    let mut list: Vec<(&str, &str, u32)> = skyrim_items()
+        .iter()
+        .filter(|((plugin, id), (_, kind))| plugin.is_empty() && *id < 0x40_0000 && !matches!(*kind, "quest" | "currency" | "tool") && skyrim_start_count(*id) == 0 && !carried.contains(id) && !matches!(*id, 0x063B27 | 0x063B29))
+        .map(|((_, id), (name, kind))| (*kind, *name, *id))
+        .collect();
+    list.sort_unstable();
+    for (_, name, id) in list {
+        let (section, ..) = item_label(Game::Skyrim, [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8], &[], &[]);
+        let Value::Object(map) = out.entry(section).or_insert_with(|| Value::Object(Map::new())) else { continue };
+        let key = crate::tree::unique_key(map, name);
+        editable.insert(format!("/Add items/{section}/{}", crate::tree::esc(&key)), fields.len());
+        fields.push(Field::AddItem { item: [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8] });
+        map.insert(key, Value::from(0));
+    }
+    out
 }
 
 /// How many of a base-game item Skyrim's player character starts with. The save stores
@@ -916,14 +1106,15 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         }
         r.i = data_end;
     }
-    let level_note = match (c.game, player_level(&body, table)) {
-        (Game::Skyrim, Some(at)) => {
-            editable.insert("/Save/Level".into(), fields.len());
-            fields.push(Field::Level { body_at: at, header_at: c.level_at });
-            true
-        }
-        _ => false,
-    };
+    let header_level = c.header.get("Level").and_then(Value::as_u64).and_then(|l| u32::try_from(l).ok()).unwrap_or(0);
+    let mut npc = player_level(&body, table, c.game, header_level);
+    // Skyrim: the level alone. Fallout 4 below, once the experience is found.
+    let mut level_note = false;
+    if let (Game::Skyrim, Some((_, at))) = (c.game, &npc) {
+        editable.insert("/Save/Level".into(), fields.len());
+        fields.push(Field::Level { npc_at: *at, header_at: c.level_at, xp: None });
+        level_note = true;
+    }
     // Enderal runs on Skyrim and writes the same saves; its own master file is in the plugin list.
     let enderal = c.game == Game::Skyrim && body.get(..body.len().min(64 * 1024)).is_some_and(|b| b.windows(8).any(|w| w == b"Enderal "));
     // The player's items: only when the whole list reads cleanly. Enderal's character
@@ -934,11 +1125,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut fo4_list = false;
     let mut special_map: Option<Map<String, Value>> = None;
     let mut perk_map: Option<Map<String, Value>> = None;
-    match player.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false)) {
-        Some(Ok(Some(stacks))) if c.game == Game::Skyrim && !enderal => {
+    let mut perk_span = None;
+    let mut inv_span = None;
+    let mut add_items = Map::new();
+    match player.as_ref().map(|p| achr::inventory_list(&p.data, p.form.flags, false)) {
+        Some(Ok(Some(list))) if c.game == Game::Skyrim && !enderal => {
             let ids = form_ids(&body, table);
             let plugins = plugins(&body, c.game);
-            for s in stacks {
+            let carried: std::collections::HashSet<u32> = list.stacks.iter().filter_map(|s| item_form(s.item, &ids)).collect();
+            inv_span = Some((list.count_at, list.end));
+            add_items = skyrim_addable(&carried, &mut editable, &mut fields);
+            for s in list.stacks {
                 let (section, name, can_edit, base) = item_label(c.game, s.item, &ids, &plugins);
                 let Some(count) = s.count.checked_add(base) else { continue };
                 if name == "Gold" && gold.is_none() && count >= 0 {
@@ -1008,7 +1205,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let level = c.header.get("Level").and_then(Value::as_f64);
             let progress = c.header.get("Experience").and_then(Value::as_f64);
             let form = player.take().or_else(|| player_form(&body, table));
-            let special = form.as_ref().and_then(|p| achr::fallout4_special(&p.data)).filter(|(_, xp)| match (level, progress) {
+            let special = form.as_ref().and_then(|p| achr::fallout4_special(&p.data)).filter(|(_, _, xp)| match (level, progress) {
                 (Some(l), Some(x)) if l >= 1.0 => {
                     let l = l - 1.0;
                     let total = 200.0 * l + 75.0 * l * (l - 1.0) / 2.0 + x;
@@ -1016,7 +1213,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
                 _ => false,
             });
-            if let (Some((places, _)), Some(data)) = (special, form.as_ref().map(|p| &p.data)) {
+            // The level, with the experience following it (both are checked above).
+            if let (Some((_, av_at, _)), Some((_, at)), Some(progress)) = (special, &npc, progress) {
+                editable.insert("/Save/Level".into(), fields.len());
+                fields.push(Field::Level { npc_at: *at, header_at: c.level_at, xp: Some(Fo4Xp { av_at, progress_at: c.xp_at, progress: progress as f32 }) });
+                level_note = true;
+            }
+            if let (Some((places, _, _)), Some(data)) = (special, form.as_ref().map(|p| &p.data)) {
                 let values = places.map(|at| f32::from_le_bytes([data[at], data[at + 1], data[at + 2], data[at + 3]]));
                 // Whole numbers the game can hold; anything else is left alone.
                 if values.iter().all(|v| v.fract() == 0.0 && (1.0..=100.0).contains(v)) {
@@ -1030,8 +1233,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
             // Perks: named base-game ones, with the check that every rank is there.
-            perk_map = form.as_ref().and_then(|p| fallout4_perk_groups(&p.data, &ids, &mut editable, &mut fields));
-            if gold.is_some() || fo4_list || special_map.is_some() || perk_map.is_some() {
+            if let Some((map, span)) = form.as_ref().and_then(|p| fallout4_perk_groups(&p.data, &ids, &mut editable, &mut fields)) {
+                perk_map = Some(map);
+                perk_span = Some(span);
+            }
+            if gold.is_some() || fo4_list || special_map.is_some() || perk_map.is_some() || level_note {
                 player = form;
             }
         }
@@ -1105,6 +1311,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !items.is_empty() {
         root.insert("Items".into(), Value::Object(items));
     }
+    if !add_items.is_empty() {
+        root.insert("Add items".into(), Value::Object(add_items));
+    }
     if let Some(m) = special_map.clone() {
         root.insert("S.P.E.C.I.A.L.".into(), Value::Object(m));
     }
@@ -1126,21 +1335,30 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let has_special = special_map.is_some();
     let has_skills = skill_map.is_some();
     let has_gold = root.contains_key("Gold") || root.contains_key("Items");
-    let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player, skill_base };
+    // The level's record is kept only when the level is offered.
+    if !level_note {
+        npc = None;
+    }
+    let has_add = root.contains_key("Add items");
+    let fo4 = c.game == Game::Fallout4;
+    let fo4_perks = perk_span.is_some();
+    let backend = BethBackend { raw: d.to_vec(), body, fields, texts, player, npc: npc.map(|(f, _)| f), perk_span, inv_span, skill_base };
     let doc = TreeDoc::new(Value::Object(root), editable, name, Box::new(backend)).with_advanced(vec!["Global variables".into()]);
     use crate::i18n::tx;
     let mut note = vec![tx("Misc stats and global variables (game time, day counters\u{2026}) can be edited.")];
-    if level_note {
+    if level_note && fo4 {
+        note.push(tx("The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points."));
+    } else if level_note {
         note.push(tx("The level is changed in the character itself (the game recalculates the experience needed)."));
     }
     note.push(if fo4_list && has_special {
-        tx("Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.")
+        tx("Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.")
     } else if has_special {
-        tx("Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.")
+        tx("Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.")
     } else if fo4_list {
-        tx("Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.")
-    } else if has_items && c.game == Game::Fallout4 {
-        tx("Caps can be changed. Items, SPECIAL and perks can't be changed here.")
+        tx("Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.")
+    } else if has_items && fo4 {
+        tx("Caps can be changed. Items and SPECIAL can't be changed here.")
     } else if has_skills && has_gold {
         tx("Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.")
     } else if has_skills {
@@ -1150,6 +1368,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     } else {
         tx("Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.")
     });
+    if fo4 && fo4_perks {
+        note.push(tx("Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here."));
+    } else if fo4 {
+        note.push(tx("Perks can't be changed here."));
+    }
+    if has_add {
+        note.push(tx("Items the character doesn't carry can be added under \"Add items\" (not yet tried in the game)."));
+    }
     // Joined here, so each part is put in the player's language first.
     Ok(doc.with_note(note.into_iter().map(crate::i18n::tr_any).collect::<Vec<_>>().join(" ")))
 }
@@ -1419,7 +1645,7 @@ mod tests {
             let body = decompress(&d, &c).unwrap();
             let table = location_table(&body, c.game).unwrap();
             let pf = player_form(&body, table);
-            let inv = pf.as_ref().map(|p| achr::inventory(&p.data, p.form.flags, false));
+            let inv = pf.as_ref().map(|p| achr::inventory_list(&p.data, p.form.flags, false).map(|l| l.map(|l| l.stacks)));
             let brief = match &inv {
                 Some(Ok(Some(s))) => format!("{} stacks, gold {:?}", s.len(), s.iter().find(|s| s.item == [0x40, 0, 0xF]).map(|s| s.count)),
                 Some(Ok(None)) => "no list".into(),
@@ -1446,7 +1672,7 @@ mod tests {
             }
             if let Some(m) = doc.view.get("Perks").and_then(Value::as_object).cloned() {
                 let counts: Vec<String> = m.iter().map(|(k, v)| format!("{k} {}", v.as_object().map_or(0, |o| o.len()))).collect();
-                let paths: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Perks/")).cloned().collect();
+                let paths: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Perks/") && !k.starts_with("/Perks/Perks/")).cloned().collect();
                 println!("   perks: {} | {} editable", counts.join(", "), paths.len());
                 let mut edited = doc.clone();
                 for k in &paths {
@@ -1454,6 +1680,55 @@ mod tests {
                 }
                 let again = parse(&edited.to_bytes().unwrap()).unwrap();
                 assert_eq!(again.view, edited.view, "{}", p.display());
+            }
+            if doc.editable.contains_key("/Save/Level") {
+                let was = doc.view["Save"]["Level"].as_u64().unwrap();
+                for to in [was + 3, 1.max(was / 2)] {
+                    let mut edited = doc.clone();
+                    edited.set("/Save/Level", Value::from(to)).unwrap();
+                    let out = edited.to_bytes().unwrap();
+                    let again = parse(&out).unwrap();
+                    assert_eq!(again.view, edited.view, "{} level {to}", p.display());
+                    assert_eq!(again.view["Save"]["Level"], to);
+                    // Offered again: the record and (Fallout 4) the experience agree.
+                    assert!(again.editable.contains_key("/Save/Level"), "{}", p.display());
+                    if doc.view.get("S.P.E.C.I.A.L.").is_some() {
+                        assert_eq!(again.view["S.P.E.C.I.A.L."], doc.view["S.P.E.C.I.A.L."]);
+                    }
+                    println!("   level {was} -> {to}: xp {} / {}", again.view["Save"]["Experience"], again.view["Save"]["Experience for next level"]);
+                }
+            }
+            let charts: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Perks/Perks/")).cloned().collect();
+            if !charts.is_empty() {
+                let mut edited = doc.clone();
+                let mut raised = 0;
+                for k in &charts {
+                    let have = doc.view.pointer(k).unwrap().as_i64().unwrap();
+                    // Up by one, and one perk not taken to its top.
+                    let to = if have == 0 && raised == 0 { 3 } else { have + 1 };
+                    if edited.set(k, Value::from(to)).is_ok() {
+                        raised += 1;
+                    }
+                }
+                let again = parse(&edited.to_bytes().unwrap()).unwrap();
+                assert_eq!(again.view, edited.view, "{} perks", p.display());
+                println!("   perks: {} chart perks, {raised} raised", charts.len());
+            }
+            let adds: Vec<String> = doc.editable.keys().filter(|k| k.starts_with("/Add items/")).cloned().collect();
+            if !adds.is_empty() {
+                let mut edited = doc.clone();
+                let picked: Vec<&String> = adds.iter().step_by(37).collect();
+                for (n, k) in picked.iter().enumerate() {
+                    edited.set(k, Value::from(n as i64 + 1)).unwrap();
+                }
+                let again = parse(&edited.to_bytes().unwrap()).unwrap();
+                assert!(edited.agrees_with(&again), "{}", p.display());
+                for (n, k) in picked.iter().enumerate() {
+                    let item = k.replacen("/Add items/", "/Items/", 1);
+                    assert_eq!(again.view.pointer(&item), Some(&Value::from(n as i64 + 1)), "{item}");
+                    assert!(again.view.pointer(k).is_none());
+                }
+                println!("   add items: {} offered, {} added", adds.len(), picked.len());
             }
             if let Some(m) = doc.view.get("Skills").and_then(Value::as_object).cloned() {
                 println!("   skills {}", serde_json::to_string(&m).unwrap());

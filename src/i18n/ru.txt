@@ -38898,8 +38898,20 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = Уровень изменяется в самом персонаже (игра пересчитывает необходимый опыт).
 
-Caps can be changed. Items, SPECIAL and perks can't be changed here.
-= Можно изменить крышки. Предметы, SPECIAL и способности здесь изменить нельзя.
+Caps can be changed. Items and SPECIAL can't be changed here.
+= Можно изменить крышки. Предметы и SPECIAL здесь изменить нельзя.
+
+The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points.
+= Уровень изменяется в самом персонаже, и опыт следует за ним (в игре ещё не проверено); новые уровни не дают очков перков.
+
+Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here.
+= Можно добавить ранги перков (в игре ещё не проверено); они не тратят очки перков, и убрать их здесь нельзя.
+
+Perks can't be changed here.
+= Перки здесь изменить нельзя.
+
+Items the character doesn't carry can be added under "Add items" (not yet tried in the game).
+= Предметы, которых нет у персонажа, можно добавить в разделе «Добавить предметы» (в игре ещё не проверено).
 
 Game year
 = Год в игре
@@ -39207,8 +39219,8 @@ Tea sets
 Holotapes
 = Голозаписи
 
-Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
-= Можно изменить крышки и количество каждого обычного предмета в инвентаре; предметы с модификациями, состоянием или собственным именем, ключи и голозаписи только показываются. Количество предметов ещё не проверено в игре. S.P.E.C.I.A.L. и перки здесь изменить нельзя.
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.
+= Можно изменить крышки и количество каждого обычного предмета в инвентаре; предметы с модификациями, состоянием или собственным именем, ключи и голозаписи только показываются. Количество предметов ещё не проверено в игре. SPECIAL здесь изменить нельзя.
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Сколько каждого предмета несёт персонаж. Предметы без названия (броня, одежда, модификации оружия, предметы из модов) показаны по номеру предмета в игре. Предметы с модификациями, состоянием или собственным именем, ключи и голозаписи показываются, но изменить их нельзя.
@@ -39249,11 +39261,11 @@ Next / previous section of a game's screen
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Собственные значения персонажа (с учётом книг и пупсов), от 1 до 100. Производные значения, такие как здоровье и переносимый вес, игра пересчитает. Ещё не проверено в игре.
 
-Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
-= Можно изменить крышки, S.P.E.C.I.A.L. и количество каждого обычного предмета в инвентаре; предметы с модификациями, состоянием или собственным именем, ключи и голозаписи только показываются. Количество предметов и S.P.E.C.I.A.L. ещё не проверены в игре. Перки здесь изменить нельзя.
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.
+= Можно изменить крышки, S.P.E.C.I.A.L. и количество каждого обычного предмета в инвентаре; предметы с модификациями, состоянием или собственным именем, ключи и голозаписи только показываются. Количество предметов и S.P.E.C.I.A.L. ещё не проверены в игре.
 
-Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
-= Можно изменить крышки и S.P.E.C.I.A.L. (S.P.E.C.I.A.L. ещё не проверено в игре). Предметы и перки здесь изменить нельзя.
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.
+= Можно изменить крышки и S.P.E.C.I.A.L. (S.P.E.C.I.A.L. ещё не проверено в игре). Предметы здесь изменить нельзя.
 
 Magazines
 = Журналы
@@ -39261,8 +39273,11 @@ Magazines
 Bobbleheads
 = Пупсы
 
-The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
-= Ранг каждого перка основной игры, который есть у персонажа; для журнала — число прочитанных выпусков. Изменить можно только число выпусков журнала, все выпуски которого повышают один перк (в игре ещё не проверено). Перки из дополнений не показаны, и добавить перки здесь нельзя.
+The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed.
+= Ранг каждого перка основной игры; для журнала — число прочитанных выпусков. Перк из таблицы S.P.E.C.I.A.L. можно поднять до высшего ранга (очки перков не тратятся, а ранги нельзя убрать), как и число прочитанных выпусков журнала, все выпуски которого повышают один перк. Требования к уровню и S.P.E.C.I.A.L. не проверяются. В игре ещё не проверено. Перки из дополнений не показаны.
+
+Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes.
+= Предметы основной игры, которых нет у персонажа. Укажите количество и сохраните; предметы появятся в инвентаре. В игре ещё не проверено, поэтому сохраните резервную копию, которую делает редактор.
 
 Smithing
 = Кузнечное дело
@@ -40357,3 +40372,9 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = savegame00 и далее в Documents\\My Games\\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Союзы, предметы и снаряжение пока не редактируются.
+
+Milestone perks
+= Ключевые перки
+
+Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
+= Купленные уровни ключевых перков из сохранения; 0 значит, что перк открыт, но не куплен. Только для просмотра, как и суммы выше.

@@ -38899,8 +38899,20 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = Die Stufe wird in der Figur selbst geändert (das Spiel berechnet die benötigte Erfahrung neu).
 
-Caps can be changed. Items, SPECIAL and perks can't be changed here.
-= Kronkorken können geändert werden. Gegenstände, SPECIAL und Vorteile lassen sich hier nicht ändern.
+Caps can be changed. Items and SPECIAL can't be changed here.
+= Kronkorken können geändert werden. Gegenstände und SPECIAL lassen sich hier nicht ändern.
+
+The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points.
+= Die Stufe wird in der Figur selbst geändert, und die Erfahrung folgt ihr (noch nicht im Spiel ausprobiert); die neuen Stufen geben keine Talentpunkte.
+
+Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here.
+= Talentränge können hinzugefügt werden (noch nicht im Spiel ausprobiert); sie verbrauchen keine Talentpunkte und lassen sich hier nicht wieder entfernen.
+
+Perks can't be changed here.
+= Talente lassen sich hier nicht ändern.
+
+Items the character doesn't carry can be added under "Add items" (not yet tried in the game).
+= Gegenstände, die die Figur nicht trägt, können unter „Gegenstände hinzufügen“ hinzugefügt werden (noch nicht im Spiel ausprobiert).
 
 Game year
 = Spieljahr
@@ -39208,8 +39220,8 @@ Tea sets
 Holotapes
 = Holobänder
 
-Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
-= Kronkorken und die Anzahl jedes einfachen getragenen Gegenstands können geändert werden; Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden nur angezeigt. Gegenstandsanzahlen sind noch nicht im Spiel ausprobiert. SPECIAL und Vorteile lassen sich hier nicht ändern.
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.
+= Kronkorken und die Anzahl jedes einfachen getragenen Gegenstands können geändert werden; Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden nur angezeigt. Gegenstandsanzahlen sind noch nicht im Spiel ausprobiert. SPECIAL lässt sich hier nicht ändern.
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Wie viele von jedem Gegenstand die Figur trägt. Gegenstände ohne Namen (Rüstung, Kleidung, Waffenmodifikationen, Gegenstände aus Mods) werden mit der Gegenstandsnummer des Spiels gezeigt. Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden angezeigt, lassen sich aber nicht ändern.
@@ -39250,11 +39262,11 @@ Next / previous section of a game's screen
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Die eigenen Werte der Figur (Bücher und Wackelköpfe eingerechnet), 1 bis 100. Abgeleitete Werte wie Gesundheit und Tragkraft passt das Spiel an. Noch nicht im Spiel ausprobiert.
 
-Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
-= Kronkorken, S.P.E.C.I.A.L. und die Anzahl jedes einfachen getragenen Gegenstands können geändert werden; Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden nur angezeigt. Gegenstandsanzahlen und S.P.E.C.I.A.L. sind noch nicht im Spiel ausprobiert. Vorteile lassen sich hier nicht ändern.
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.
+= Kronkorken, S.P.E.C.I.A.L. und die Anzahl jedes einfachen getragenen Gegenstands können geändert werden; Gegenstände mit Modifikationen, Zustand oder eigenem Namen, Schlüssel und Holobänder werden nur angezeigt. Gegenstandsanzahlen und S.P.E.C.I.A.L. sind noch nicht im Spiel ausprobiert.
 
-Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
-= Kronkorken und S.P.E.C.I.A.L. können geändert werden (S.P.E.C.I.A.L. noch nicht im Spiel ausprobiert). Gegenstände und Vorteile lassen sich hier nicht ändern.
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.
+= Kronkorken und S.P.E.C.I.A.L. können geändert werden (S.P.E.C.I.A.L. noch nicht im Spiel ausprobiert). Gegenstände lassen sich hier nicht ändern.
 
 Magazines
 = Magazine
@@ -39262,8 +39274,11 @@ Magazines
 Bobbleheads
 = Wackelköpfe
 
-The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
-= Der Rang jedes Talents aus dem Hauptspiel, den die Figur hat; bei einem Magazin die gelesenen Ausgaben. Nur die Ausgaben eines Magazins, dessen Ausgaben alle dasselbe Talent steigern, lassen sich ändern (noch nicht im Spiel ausprobiert). Talente aus Add-ons werden nicht aufgeführt, und Talente können hier nicht hinzugefügt werden.
+The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed.
+= Der Rang jedes Talents aus dem Hauptspiel; bei einem Magazin die gelesenen Ausgaben. Ein Talent der S.P.E.C.I.A.L.-Tafel lässt sich bis zu seinem höchsten Rang erhöhen (es verbraucht keine Talentpunkte, und Ränge lassen sich nicht wieder entfernen), ebenso die gelesenen Ausgaben eines Magazins, dessen Ausgaben alle dasselbe Talent steigern. Stufen- und S.P.E.C.I.A.L.-Voraussetzungen werden nicht geprüft. Noch nicht im Spiel ausprobiert. Talente aus Add-ons werden nicht aufgeführt.
+
+Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes.
+= Gegenstände aus dem Hauptspiel, die die Figur nicht trägt. Anzahl eingeben und speichern; die Gegenstände kommen ins Inventar. Noch nicht im Spiel ausprobiert, also die Sicherung behalten, die der Editor anlegt.
 
 Smithing
 = Schmiedekunst
@@ -40358,3 +40373,9 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = savegame00 und höher in Documents\\My Games\\The Last Remnant (die Originalversion für PC). Gold, Kampfrang und seine Erfahrung, Spielzeit, besiegte Monster und die Versuche bei Mr. Diggs; der SHA-1-Prüfwert des Spielstands wird neu geschrieben. Einheiten, Gegenstände und Ausrüstung sind noch nicht bearbeitbar.
+
+Milestone perks
+= Meilenstein-Perks
+
+Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
+= Gekaufte Stufen der Meilenstein-Perks im Spielstand; 0 heißt, der Perk ist freigeschaltet, aber nicht gekauft. Nur angezeigt, wie die Summen oben.
