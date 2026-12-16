@@ -29742,6 +29742,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: gracz w takiej postaci, w jakiej trzyma go ten zapis automatyczny (gra wczytuje gracza stąd).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= Slot przedmiotu {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = Podnosi deski, liście palmowe, złom, plastik, linę, gwoździe, kamień, piasek, glinę, szkło, rudy, sztabki, śruby, zawiasy, płytki drukowane, winną maź, pióra, ziemię, wełnę i skórę, które już leżą w Twoich skrzyniach, do rozmiaru stosu w grze, czyli 20. Narzędzia, jedzenie, plany, rośliny i wszystko inne pozostają bez zmian.
 

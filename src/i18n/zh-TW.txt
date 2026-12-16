@@ -29792,6 +29792,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo：此自動存檔儲存的玩家（遊戲從這裡載入玩家）。
 
 # src/game_ui/raft.rs
+Item slot {0}
+= 物品欄 {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = 把儲物箱裡已有的木板、棕櫚葉、廢料、塑膠、繩子、釘子、石頭、沙子、黏土、玻璃、礦石、錠、螺栓、鉸鏈、電路板、藤蔓黏液、羽毛、泥土、羊毛和皮革提高到遊戲的堆疊上限 20。工具、食物、藍圖、植物和其他物品不受影響。
 

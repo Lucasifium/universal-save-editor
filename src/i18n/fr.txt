@@ -29754,6 +29754,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo : le joueur tel que le garde cet enregistrement automatique (le jeu charge le joueur depuis ici).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= Emplacement d'objet {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = Porte à 20, la taille de pile du jeu, les planches, feuilles de palmier, ferraille, plastique, cordes, clous, pierres, sable, argile, verre, minerais, lingots, boulons, charnières, circuits imprimés, gelée de liane, plumes, terre, laine et cuir déjà présents dans vos coffres. Outils, nourriture, plans, plantes et tout le reste sont laissés tels quels.
 
