@@ -10120,8 +10120,8 @@ Slot 8
 Slot points
 = Очки слота
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (строка версии, затем JSON, зашифрованный XOR собственным ключом игры; оба формата обрабатываются автоматически). Статистика каждого Gungeoneer, включая кредиты Hegemony. Открытое оружие, предметы и флаги находятся в дереве.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (строка версии, затем JSON с XOR по собственному ключу игры; оба обрабатываются за вас). Статистика каждого Ганджонера, включая кредиты Гегемонии. Флаги открытого — галочки на отдельных вкладках; найденные оружие и предметы — в Дереве.
 
 Slots destroyed
 = Слотов уничтожено
@@ -12196,8 +12196,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat из Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Золото, тактические трактаты и пять бонусов к характеристикам каждого офицера.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> в Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (сюжетный режим, ПК). Сохранение расшифровывается, его контрольные суммы записываются заново, и при сохранении оно снова шифруется. Стопки в сумке можно менять, а недостающие в сумке припасы можно добавить (Add to satchel: экспериментальный шаг, увеличивающий сохранение; сделайте резервную копию). У оружия свои заряженные боеприпасы, которые не затрагиваются. Ранги испытаний и отметки в компендиуме меняют только запись: награды они не выдают. Записи компендиума, название которых пока не известно, показаны по номеру. Честь и средства лагеря также обновляют соответствующую сохранённую статистику. Сначала отключите для игры облачные сохранения Steam/Rockstar, иначе старое сохранение может вернуться.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> в Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (сюжетный режим, ПК). Сохранение расшифровывается, его контрольные суммы записываются заново, и при сохранении оно снова шифруется. Стопки в сумке можно менять, а недостающие в сумке припасы можно добавить (Add to satchel: экспериментальный шаг, увеличивающий сохранение; сделайте резервную копию). У оружия свои заряженные боеприпасы, которые не затрагиваются. Ранги испытаний и отметки в компендиуме меняют только запись: награды они не выдают. Записи компендиума, название которых пока не известно, показаны по номеру. Честь и средства лагеря также обновляют соответствующую сохранённую статистику. Сначала отключите для игры облачные сохранения Steam/Rockstar, иначе старое сохранение может вернуться. Для лошадей показаны опыт связи (2450 дают 4-й уровень связи любой лошади), грязь и голод, для каждого огнестрельного оружия — износ, ржавчина, копоть и грязь (0 как новое, 1 изношено); золотые слитки можно изменить или добавить. В игре ещё не проверено.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV или Auto*.sav из Saved Games\FALCOM\ED_SORA3. Мира, сепит, уровни персонажей и количество предметов.
@@ -27202,8 +27202,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Экран игры (общий с Fallen Order): очки навыков (неиспользованные и всего), стимуляторы, улучшения здоровья и Силы, секреты и прогресс по карте, смерти. Сжатые zlib записи акторов открываются и снова упаковываются при сохранении. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Экран игры (сюжетный режим, ПК): наличные, честь, ядра здоровья, выносливости и Dead Eye с опытом, вес, сохранённое здоровье, средства лагеря, патроны в седельной сумке, расходные материалы, травы и провизия, грязь и голод лошадей, 17 статистических показателей и часы; награды за поимку показываются. Недостающие припасы можно добавить в седельную сумку (экспериментально). Ранги девяти сюжетных испытаний и отметки «изучено», «обнаружено» и «имеется» в компендиуме. Расшифровывается, все контрольные суммы записываются заново, при сохранении шифруется. Проверено на настоящих сохранениях, в игре ещё не пробовалось
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Экран игры (сюжетный режим, ПК): наличные, честь, ядра здоровья, выносливости и Dead Eye с опытом, вес, сохранённое здоровье, средства лагеря, патроны в седельной сумке, расходные материалы, травы и провизия (и золотые слитки), опыт связи, грязь и голод лошадей, износ, ржавчина, копоть и грязь каждого огнестрельного оружия, 17 статистических показателей и часы; награды за поимку показываются. Недостающие припасы можно добавить в седельную сумку (экспериментально). Ранги девяти сюжетных испытаний и отметки «изучено», «обнаружено» и «имеется» в компендиуме. Расшифровывается, все контрольные суммы записываются заново, при сохранении шифруется. Проверено на настоящих сохранениях, в игре ещё не пробовалось
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Экран игры (оригинальный выпуск 2008 года): общие Growth Points и Life, Musou, Attack, Defense и Speed каждого офицера; контрольная сумма переписывается. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -27555,9 +27555,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Экран игры: время игры, смерти и число New Game Plus каждого слота сохранения. Перемешанный текст восстанавливается и снова перемешивается за вас; проверено на публичном сохранении, в игре ещё не пробовалось
-
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Экран игры: кредиты Hegemony, забеги, смерти, убийства, деньги, время игры и пройденные этажи каждого Gungeoneer. Шифрование XOR сохранения обрабатывается за вас. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Экран игры: каждый слот Mania Mode и Encore Mode (состояние, персонаж, зона, жизни, счёт, Изумруды Хаоса, продолжения, следующий специальный этап), правится на месте. Проверено на публичных сохранениях, в игре ещё не пробовалось
@@ -36499,8 +36496,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства); контрольная сумма сохранения перезаписывается. Проверено на публичном сохранении, в игре ещё не проверялось
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистика показывается, но не редактируется. Контрольная сумма сохранения перезаписывается. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Контрольная сумма сохранения перезаписывается. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Сначала закройте игру. Контрольная сумма сохранения перезаписывается. Деньги хранятся дважды (сумма и число на экране); меняются обе.
@@ -39284,6 +39281,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <имя>.whs из Saved Games\kingdomcome\saves\playline<n>. Навыки Генри в виде опыта с уровнем, который даёт каждый (уровень 20 — это 6 700 опыта), и его характеристики в виде опыта (только показаны). Сохранение распаковывается, изменяется и снова упаковывается, а его проверка MD5 пересчитывается. Сначала закройте игру.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav (обычный JSON). Монеты, смерти, желания и открытое, оружие, супер-атаки и амулеты, которые есть у каждого игрока и надеты на нём, а также оценка каждого уровня и высшая пройденная сложность (0 — D-, 11 — A+, 12 — S, 13 — P; 0 Простая, 1 Обычная, 2 Эксперт).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Отмеченный предмет есть в инвентаре магазина. Покупка в игре стоит ещё и монет; отметка здесь ничего не стоит.
+
+Achievement marks
+= Отметки достижений
+
+Charms owned
+= Имеющиеся амулеты
+
+Completed
+= Пройден
+
+Completed as Chalice, player 1
+= Пройден за мисс Чалис, игрок 1
+
+Completed as Chalice, player 2
+= Пройден за мисс Чалис, игрок 2
+
+Difficulty beaten
+= Пройденная сложность
+
+Equipped, player {0}
+= Экипировка, игрок {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Экран игры: кредиты Гегемонии, забеги, смерти, убийства, деньги, время игры и пройденные этажи каждого Ганджонера, а также флаги открытого (побеждённые боссы, открытое в магазине, прогресс помощников) в виде галочек. XOR-шифрование сохранения обрабатывается за вас. Проверено на публичном сохранении, в игре ещё не опробовано
+
+Helper and quest progress
+= Прогресс помощников и заданий
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Экипировать можно только предметы, которые есть у игрока, поэтому игра никогда не загрузит несуществующую экипировку.
+
+Other flags
+= Прочие флаги
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Пусто
@@ -39429,6 +39467,31 @@ Primary weapon
 Secondary weapon
 = Дополнительное оружие
 
+Shop unlocks
+= Открытое в магазине
+
+Super
+= Супер-атака
+
+Supers owned
+= Имеющиеся супер-атаки
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Собственные метки игры: побеждённые боссы, открытые предметы магазина и встреченные помощники. Отмеченный флаг есть в сохранении. Если снять его, игра сочтёт событие ещё не наступившим, а отметка флага, который игра поставила бы только позже, может пропустить сцену, так что меняйте их, только зная, что делает флаг.
+
+
+Weapons owned
+= Имеющееся оружие
+
+Weapons, supers and charms, player {0}
+= Оружие, супер-атаки и амулеты, игрок {0}
+
+e.g. blueprint, boss
+= напр. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} из {2})
+
 Utility
 = Снаряжение
 
@@ -39559,6 +39622,27 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Уровень навыка {0}
+
+Horses
+= Лошади
+
+Bonding XP
+= Опыт связи
+
+Dirt
+= Грязь
+
+Weapon condition (0 like new, 1 worn out)
+= Состояние оружия (0 как новое, 1 изношено)
+
+Wear
+= Износ
+
+Rust
+= Ржавчина
+
+Gold bars
+= Золотые слитки
 
 # src/game_ui/nightreign.rs
 
@@ -39805,3 +39889,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Это SaveInfo.dxs, метка сохранения. JC Denton находится в {0} в той же папке Save: откройте этот файл, чтобы изменить его кредиты, навыки и инвентарь.
+
+Mastery points: {0}
+= Очки мастерства: {0}
+
+{0} rooms
+= Комнат: {0}
+
+{0}: level
+= {0}: уровень
+
+{0}:{1} played
+= Время игры {0}:{1}
+
+{0} in this save
+= {0} в этом сохранении
+
+1 item
+= 1 предмет
+
+{0} items
+= Предметов: {0}
+
+at {0}
+= в {0}
+
+{0} (bench)
+= {0} (запас)
+
+{0} (equipped)
+= {0} (экипировано)
+
+Changes to a {0} save:
+= Изменения в сохранении {0}:
+
+Line {0}, column {1}: {2}
+= Строка {0}, столбец {1}: {2}
+
+{0} (account {1})
+= {0} (аккаунт {1})
+
