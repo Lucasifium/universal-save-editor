@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= Oyunun profil klasöründeki progress.save (düz JSON). Her karakterin en yüksek Yükselişi, galibiyetleri, mağlubiyetleri, galibiyet serileri ve oynama süresi, profilin puanı ile ansiklopedinin keşfedilmiş gösterdiği kartlar, kalıntılar, iksirler ve olaylar (eklemek veya çıkarmak için işaretleyin).
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: progress.save'den her karakterin en yüksek ve tercih edilen Ascension'ı, galibiyetleri, yenilgileri, galibiyet serileri ve oynama süresi, profilin skoru ile ansiklopedide keşfedilmiş olarak işaretli kartlar, kalıntılar, iksirler ve olaylar (eklemek veya çıkarmak için işaretleyin). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+Discovered cards
+= Keşfedilen kartlar
+
+Discovered relics
+= Keşfedilen kalıntılar
+
+Discovered potions
+= Keşfedilen iksirler
+
+Discovered events
+= Keşfedilen olaylar
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save (base64 ile sarılmış JSON, sizin için açılır ve kapatılır). Tears of Atonement, mevcut sağlık ve coşku, her istatistiğin yükseltme seviyeleri, şişe sayısı ve suçluluk ile sahip olduklarınız adlarıyla: tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir; dualar, kalıntılar, kemikler ve görev eşyaları yalnızca gösterilir, çünkü bunlara erken sahip olmak hikâyeyi bozabilir.
 
@@ -12074,9 +12092,6 @@ pg
 
 pg (money)
 = pg (para)
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= Oyunun profil klasöründeki progress.save (düz JSON). Her karakterin en yüksek Yükselişi, galibiyetleri, mağlubiyetleri, galibiyet serileri ve oynama süresi ile profilin puanı. Keşfedilen kartlar, kalıntılar ve geri kalanı Ağaç'taki listelerdir.
 
 quality
 = kalite
@@ -27524,9 +27539,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her karakterin sağlığı, saldırısı, savunması, özel çubukları ve yetenek slotları. Şifreli kayıt açılır ve sağlama toplamı doğru tutulur. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= Oyun ekranı: progress.save'den her karakterin en yüksek ve tercih edilen Ascension'ı, galibiyetleri, yenilgileri, galibiyet serileri ve oynama süresi ile profilin skoru. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = Oyun ekranı: her karakterin adı, ruh seviyesi, ruhları, insanlığı ve sekiz niteliği, HP ve dayanıklılık gösterilerek (bu sürümün eşya listesi henüz okunmuyor). Kaydın MD5 sağlama toplamları yeniden yazılır. Herkese açık bir kayıtta denetlendi (karakter istatistikleri makul değerler olarak okundu ve değiştirilmiş bir kayıt sağlama toplamlarını korur), oyunda henüz denenmedi

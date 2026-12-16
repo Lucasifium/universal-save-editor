@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= 游戏配置文件夹中的 progress.save（纯 JSON）。每个角色的最高进阶、胜场、败场、连胜和游戏时间，配置文件的分数，以及图鉴中显示为已发现的卡牌、遗物、药水和事件（勾选即可添加或移除）。
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= 游戏界面：来自 progress.save 的每位角色的最高和偏好 Ascension、胜场、负场、连胜次数和游戏时间，个人资料的得分，以及图鉴中标记为已发现的卡牌、遗物、药水和事件（勾选即可添加或移除）。已在公开存档上检查，尚未在游戏中测试
+
+Discovered cards
+= 已发现的卡牌
+
+Discovered relics
+= 已发现的遗物
+
+Discovered potions
+= 已发现的药水
+
+Discovered events
+= 已发现的事件
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save（base64 封装的 JSON，会自动打开和关闭）。赎罪之泪、当前生命值和狂热值、各属性的升级等级、药瓶数量和罪孽，以及按名称列出的所持物品：念珠和剑之心可以添加或移除；祈祷、遗物、骸骨和任务物品仅作显示，因为过早拥有它们可能破坏剧情。
 
@@ -12144,9 +12162,6 @@ pg
 
 pg (money)
 = pg（金钱）
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= 游戏配置文件夹中的 progress.save（纯 JSON）。每个角色的最高进阶、胜场、败场、连胜和游戏时间，以及配置文件的分数。已发现的卡牌、遗物等是树视图中的列表。
 
 quality
 = 品质
@@ -27588,9 +27603,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = 游戏界面：每位角色的生命值、攻击、防御、特殊条和技能槽。加密的存档会被打开，并保持其校验和正确。已在公开存档上检查，尚未在游戏中测试
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= 游戏界面：来自 progress.save 的每位角色的最高和偏好 Ascension、胜场、负场、连胜次数和游戏时间，以及个人资料的得分。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = 游戏界面：每位角色的名称、灵魂等级、souls、humanity 和八项属性，并显示 HP 和耐力（此版本的物品列表暂未读取）。存档的 MD5 校验和会重新写入。已在公开存档上检查（角色属性读取为合理数值，且修改后的存档保持校验和有效），尚未在游戏中测试

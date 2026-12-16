@@ -7,7 +7,7 @@ use super::ps2_specs::*;
 use super::new_specs::*;
 use super::retro_specs::*;
 use super::n64_specs::*;
-use super::{List, Max, Section, Shape, Spec, Table};
+use super::{sts2_ids, List, Max, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
 pub static SPECS: &[Spec] = &[OPENXCOM, XCOM_DOS, RCT2, COTL, FALLOUT_SHELTER, DRG, S1_MONEY, S1_RANK, S1_TIME, S1_GAME, SOTF_STATE, SOTF_GAME, SOTF_WEATHER, SOTF_ITEMS, DMD, CUPHEAD, ANTIMATTER, PVZ, CELESTE, DRGS, KH3, RF4S, SKY1ST, KSP, FFPR, MCD, STONESHARD, ROGUE_TRADER, BIOSHOCK_INFINITE, SPACE_HAVEN, SNOWRUNNER, GRAVEYARD_KEEPER, NFSMW, NFSU2, TOS, GTA3, GTAVC, BITBURNER, TERRA_INVICTA, PRISON, FF13, SONIC_MANIA, CAVE_STORY_PLUS, CAVE_STORY, LIES_OF_P, TXR, DAVE, MSC, ULTRAKILL, RPGXP, RE5, ANNO1800, FTK, LEGO_TSS, LEGO_CLASSIC, MYZ, CMS21, MEDIEVAL_DYNASTY, MECHANICUS, ORI, OMORI, ENDER_LILIES, SW2, ES2, MOONLIGHTER, WASTELAND2, ATOM, MORTAL_SHELL, MORTAL_SHELL_2, COTW, BEAMNG, FOREST, YAKUZA3, YAKUZA4, YAKUZA5, ISHIN, SALT, DRAKENSANG, ALPHA, TYRANNY, JEDI_FO, SR3, SR4, WD2, FABLE, WANDERING_SWORD, STELLAR_BLADE, PRAGMATA, SLIME_RANCHER, SUBNAUTICA2, HZD, HFW, SLEEPING_DOGS, DXMD, ATOMIC_HEART, DISHONORED2, GHOST_OF_TSUSHIMA, DEATHLOOP, AC_BROTHERHOOD, AC_REVELATIONS, AC3R, AC_LIBERATION, AC_BLACK_FLAG, AC_ROGUE, AC_UNITY, AC_SYNDICATE, AC_ORIGINS, AC_ODYSSEY, DISHONORED1, RDR1, RDR2, WORLDBOX, COREKEEPER, HOLOCURE, POTION_CRAFT, WWZ, ROBOQUEST, CMS18, LONGDRIVE, LONGDRIVE_PROP, XC3, MLDT, SMASH, MK7, SKC, UTY, DAGGERFALL_UNITY, DMC1, MEWGENICS, MORROWIND, OBLIVION, OBLIVION_REMASTERED, WOL, SOD_PROFILE, SOD_STATS, TRAVELLERS_REST, YOUTUBERS_LIFE, LUCK_LANDLORD, LUNA_NIGHTS, EVERSPACE1, STREETS_OF_ROGUE, DELTATRAVELER, PIZZA_TOWER, TEARDOWN, WOLCEN, BLASPHEMOUS, NOITA, GUNGEON, DISCO, CLICKER_HEROES, ISAAC, ROR2, STS2, HEROES3, MOO2, YSF, BD2, SKY3, CS1, WO4, SW4II, NIER_REPLICANT, GENZERO,
@@ -5069,7 +5069,7 @@ const STS2: Spec = Spec {
     accent: (200, 150, 70),
     kind: None,
     markers: &["/architect_damage", "/current_score", "/character_stats"],
-    subtitle: "progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.",
+    subtitle: "progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).",
     tiles: &[("Score", "/current_score"), ("Architect damage", "/architect_damage")],
     sections: &[
         Section {
@@ -5080,7 +5080,12 @@ const STS2: Spec = Spec {
             ],
         },
     ],
-    lists: &[],
+    lists: &[
+        List { title: "Discovered cards", path: "/discovered_cards", shape: Shape::Ids { free: sts2_ids::CARDS_IDS, keep: &[] }, names: sts2_ids::CARDS, max: None },
+        List { title: "Discovered relics", path: "/discovered_relics", shape: Shape::Ids { free: sts2_ids::RELICS_IDS, keep: &[] }, names: sts2_ids::RELICS, max: None },
+        List { title: "Discovered potions", path: "/discovered_potions", shape: Shape::Ids { free: sts2_ids::POTIONS_IDS, keep: &[] }, names: sts2_ids::POTIONS, max: None },
+        List { title: "Discovered events", path: "/discovered_events", shape: Shape::Ids { free: sts2_ids::EVENTS_IDS, keep: &[] }, names: sts2_ids::EVENTS, max: None },
+    ],
     tables: &[
         Table { title: "Characters", path: "/character_stats", name: &["/id"], only: &[], cols: &[("Highest Ascension", "/max_ascension"), ("Preferred Ascension", "/preferred_ascension"), ("Wins", "/total_wins"), ("Losses", "/total_losses"), ("Win streak", "/current_streak"), ("Best win streak", "/best_win_streak"), ("Play time (s)", "/playtime")], names: &[("CHARACTER.IRONCLAD", "Ironclad"), ("CHARACTER.SILENT", "Silent"), ("CHARACTER.DEFECT", "Defect"), ("CHARACTER.NECROBINDER", "Necrobinder"), ("CHARACTER.REGENT", "Regent")] },
     ],

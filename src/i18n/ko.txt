@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= 게임 프로필 폴더의 progress.save입니다(일반 JSON). 각 캐릭터의 최고 승천 단계, 승리, 패배, 연승, 플레이 시간과 프로필 점수, 그리고 도감에 발견됨으로 표시되는 카드, 유물, 물약, 이벤트가 들어 있습니다(체크해서 추가하거나 뺄 수 있음).
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= 게임 화면: progress.save의 각 캐릭터의 최고 및 선호 Ascension, 승리, 패배, 연승, 플레이 시간, 프로필 점수, 그리고 도감에서 발견됨으로 표시된 카드, 유물, 물약, 이벤트(체크해서 추가하거나 뺄 수 있음). 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Discovered cards
+= 발견한 카드
+
+Discovered relics
+= 발견한 유물
+
+Discovered potions
+= 발견한 물약
+
+Discovered events
+= 발견한 이벤트
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save입니다(base64로 감싼 JSON이며 자동으로 열고 닫힙니다). 속죄의 눈물, 현재 체력과 열정, 각 능력치의 강화 레벨, 플라스크 수, 죄책감, 그리고 보유한 것을 이름으로 보여 줍니다. 묵주 구슬과 검의 심장은 추가하거나 뺄 수 있고, 기도, 유물, 뼈, 퀘스트 아이템은 일찍 가지면 스토리가 깨질 수 있어 표시만 합니다.
 
@@ -12074,9 +12092,6 @@ pg
 
 pg (money)
 = pg (돈)
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= 게임 프로필 폴더의 progress.save입니다(일반 JSON). 각 캐릭터의 최고 승천 단계, 승리, 패배, 연승, 플레이 시간과 프로필 점수가 들어 있습니다. 발견한 카드, 유물 등은 트리의 목록에 있습니다.
 
 quality
 = 품질
@@ -27524,9 +27539,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = 게임 화면: 각 캐릭터의 체력, 공격, 방어, 특수 게이지, 스킬 슬롯. 암호화된 세이브를 열고 체크섬은 올바르게 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= 게임 화면: progress.save의 각 캐릭터의 최고 및 선호 Ascension, 승리, 패배, 연승, 플레이 시간, 그리고 프로필 점수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = 게임 화면: 각 캐릭터의 이름, 소울 레벨, 소울, 인간성, 여덟 가지 속성과 표시되는 HP 및 스태미나(이 에디션의 아이템 목록은 아직 읽지 않음). 세이브의 MD5 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며(캐릭터 능력치가 그럴듯한 값으로 읽히고 변경한 세이브도 체크섬이 유지됨) 게임에서는 아직 시험하지 않았습니다

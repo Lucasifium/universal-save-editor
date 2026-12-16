@@ -6,6 +6,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 - Car Mechanic Simulator 2021: the unspent skill points can be edited; checked on a public save, not yet tried in the game
 - Prison Architect: the progress of every bureaucracy research item can be edited, with a Finish all research button; checked on two public saves, not yet tried in the game
+- Slay the Spire 2: the cards, relics, potions and events the compendium shows as discovered are listed by name and can be ticked on or off; checked on public saves, not yet tried in the game
 - Final Fantasy Pixel Remaster (I-VI): Equipment and Magic and abilities panels set each character's gear by name per slot and show their learned magic and abilities by name, with how much of each spell is learned in FF VI (Learn all magic button) and spell levels in FF II; characters are listed by name; checked on public saves of all six games, not yet tried in the game
 - Nioh 2: a Gear panel lists every weapon, armour piece, soul core and accessory with its level, familiarity and effects by name (1,912 effect names), with a filter by name or effect; shown, not changed. Checked on a public save
 - Trimps: a game screen for the exported save text: the resource stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level; checked on 13 public saves, not yet tried in the game

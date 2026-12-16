@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= ゲームのプロフィールフォルダにある progress.save（プレーンな JSON）。各キャラクターの最高アセンション、勝利数、敗北数、連勝数、プレイ時間、プロフィールのスコア、そして図鑑で発見済みと表示されるカード、レリック、ポーション、イベント（チェックで追加・削除）。
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= ゲーム画面: progress.save の各キャラクターの最高アセンションと選択中のアセンション、勝利数、敗北数、連勝数、プレイ時間、プロフィールのスコア、図鑑で発見済みのカード、レリック、ポーション、イベント（チェックで追加・削除）。公開セーブで確認済みですが、ゲームではまだ試していません
+
+Discovered cards
+= 発見済みのカード
+
+Discovered relics
+= 発見済みのレリック
+
+Discovered potions
+= 発見済みのポーション
+
+Discovered events
+= 発見済みのイベント
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save（base64 でラップされた JSON。開閉は自動で行われます）。贖罪の涙、現在の体力と熱情、各ステータスの強化レベル、フラスコ数、罪、そして所持品を名前で表示します。ロザリオのビーズと剣の心臓は追加・削除でき、祈り、聖遺物、骨、クエストアイテムは表示のみです（早く手に入れるとストーリーが壊れることがあるため）。
 
@@ -12173,9 +12191,6 @@ pg
 
 pg (money)
 = pg（お金）
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= ゲームのプロフィールフォルダにある progress.save（プレーンな JSON）。各キャラクターの最高アセンション、勝利数、敗北数、連勝数、プレイ時間、およびプロフィールのスコア。発見済みのカードやレリックなどはツリー内のリストです。
 
 quality
 = 品質
@@ -27615,9 +27630,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = ゲーム画面: 各キャラクターの体力、攻撃、防御、スペシャルゲージ、スキルスロット。暗号化されたセーブを開き、チェックサムを正しく保ちます。公開セーブで確認済みですが、ゲームではまだ試していません
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= ゲーム画面: progress.save の各キャラクターの最高アセンションと選択中のアセンション、勝利数、敗北数、連勝数、プレイ時間、およびプロフィールのスコア。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = ゲーム画面: 各キャラクターの名前、ソウルレベル、ソウル、人間性、8 つの能力値 (HP とスタミナも表示。このエディションのアイテム一覧はまだ読み取れません)。セーブの MD5 チェックサムは書き直されます。公開セーブで確認済みです (キャラクターのステータスはもっともらしい値で読み取れ、変更したセーブでもチェックサムは保たれます)。ゲームではまだ試していません
