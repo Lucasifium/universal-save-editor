@@ -4,6 +4,10 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+## 0.9.14
+
+> Fallout 4 level and perks, Skyrim item adding, Cyberpunk 2077 milestone perks, PAYDAY 2 perk points, OMORI's other bag and Plants vs. Zombies trophies
+
 - OMORI: the snacks and toys of the other world's bag (Headspace while in Faraway Town, and the other way round) are listed by name and can be edited; checked on a public save, not yet tried in the game
 - Plants vs. Zombies: the mini-game and puzzle trophies are on the game screen as ticks, with Win all mini-games and Win all puzzles buttons; not yet tried in the game
 - PAYDAY 2: the unspent perk points can be edited; the perk point total moves with them, so the game doesn't reset the perk decks on load. Checked on a public save, not yet tried in the game
