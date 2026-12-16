@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Etherlords: a Heroes table per player (level, experience, skill upgrades) and resources for all four players, wherever the save keeps them; checked on public saves, not yet tried in the game
 - Enter the Gungeon: the unlock flags of the save as ticks in groups (bosses defeated, shop unlocks, helper and quest progress, achievement marks), with a filter and tick all / untick all for the shown ones; flags the list doesn't know are shown by their raw name; checked on a public save, not yet tried in the game
 - Cuphead: the weapons, supers and charms each player owns as ticks, the equipped primary and secondary weapon, super and charm as drop-downs limited to what is owned, and a Levels table with each level's completion, grade and hardest difficulty beaten; checked on public saves, not yet tried in the game
 - Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save, not yet tried in the game

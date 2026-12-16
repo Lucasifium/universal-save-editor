@@ -16596,8 +16596,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = 遊戲時間(秒)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= 遊戲 Save 資料夾中的 .savc 檔案。每位玩家的元素資源和剩餘法力，以及戰役的點數和天數。英雄和地圖在樹狀檢視中。
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= 遊戲 Save 資料夾中的 .savc 檔案。每位玩家的元素資源和剩餘法力，每位英雄的等級、經驗和技能升級，以及戰役的點數和天數。地圖和法術牌組在樹狀檢視中。
 
 Campaign points
 = 戰役點數
@@ -27605,8 +27605,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = 遊戲畫面：每個玩家角色的經驗、體力、屬性、技能、天賦、已學技能、未分配點數和金幣，以及每件攜帶物品的堆疊數量，並可向角色背包中新增物品（存檔中任一物品欄裡出現過的種類均可）；儲存時連同存檔包總和檢查碼重新打包。尚未在遊戲中測試
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= 遊戲畫面：每位玩家的元素資源和剩餘法力，以及戰役的點數和天數。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= 遊戲介面：每位玩家的元素資源和剩餘法力，每位英雄的等級、經驗和技能升級，以及戰役的點數和天數。已在公開存檔上檢查，尚未在遊戲中試過
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = 遊戲畫面：每位遊俠的等級、經驗、生命值、屬性點、技能點和特質點、擊殺數以及七項屬性；技能和物品在樹狀檢視中。請開啟 <save name>.xml。已在公開存檔上檢查，尚未在遊戲中測試
@@ -39875,3 +39875,27 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= 玩家 3 的資源
+
+Resources of player 4
+= 玩家 4 的資源
+
+Heroes of player 1
+= 玩家 1 的英雄
+
+Heroes of player 2
+= 玩家 2 的英雄
+
+Heroes of player 3
+= 玩家 3 的英雄
+
+Heroes of player 4
+= 玩家 4 的英雄
+
+Skill upgrades
+= 技能升級
+

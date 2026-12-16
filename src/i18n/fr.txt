@@ -16552,8 +16552,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Temps de jeu (secondes)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Un fichier .savc du dossier Save du jeu. Les ressources élémentaires et le mana restant de chaque joueur, ainsi que les points et le jour de la campagne. Les héros et la carte sont dans l'Arbre.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Un fichier .savc du dossier Save du jeu. Les ressources élémentaires et le mana restant de chaque joueur, le niveau, l'expérience et les améliorations de compétences de chaque héros, ainsi que les points et le jour de la campagne. La carte et les decks de sorts sont dans l'Arbre.
 
 Campaign points
 = Points de campagne
@@ -27561,8 +27561,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Écran de jeu : expérience, vitalité, attributs, compétences, talents, sorts appris, points non dépensés et or de chaque personnage joueur, taille de pile de chaque objet porté, et ajout d'objets au sac d'un personnage (tout type présent dans un inventaire de la sauvegarde) ; recompressée avec la somme de contrôle du paquet à l'enregistrement. Pas encore essayé dans le jeu
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Écran de jeu : ressources élémentaires et mana restant de chaque joueur, et points et jour de la campagne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Écran de jeu : ressources élémentaires et mana restant de chaque joueur, niveau, expérience et améliorations de compétences de chaque héros, points et jour de la campagne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Écran de jeu : niveau, expérience, santé, points d'attribut, de compétence et de trait, victimes et sept attributs de chaque ranger ; les compétences et objets sont dans l'Arbre. Ouvrez <save name>.xml. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -39830,3 +39830,27 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav dans %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la quantité de chaque objet porté (consommables, pièces et cartes, graines ; par les codes d'objet du jeu), et le niveau et l'expérience totale de chaque membre du groupe. Le menu en anneau contient jusqu'à 9 exemplaires d'un objet : gardez ce nombre inférieur ou égal à la quantité. Les autres statistiques ne sont pas recalculées à partir du niveau. Fermez d'abord le jeu.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Ressources du joueur 3
+
+Resources of player 4
+= Ressources du joueur 4
+
+Heroes of player 1
+= Héros du joueur 1
+
+Heroes of player 2
+= Héros du joueur 2
+
+Heroes of player 3
+= Héros du joueur 3
+
+Heroes of player 4
+= Héros du joueur 4
+
+Skill upgrades
+= Améliorations de compétences
+
