@@ -33242,8 +33242,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<имя>.sav и автосохранения из Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav и NGPDataSaveSlot.sav — отдельные файлы). Глянец, кредиты, три эссенции, разведданные и количество каждого вашего реагента. Оба слоя сжатия и две контрольные суммы сохранения создаются заново при сохранении. Уровни героев, дружба и карты не редактируются. Сначала закройте игру.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (slot_00–slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Прочность и бонусы оружия, луков и щитов можно менять; броню, еду и ключевые предметы нельзя. Онлайн-игра с изменённым сохранением может привести к бану консоли.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (slot_00–slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Прочность и бонусы оружия, луков и щитов можно менять, а броню — красить; еду и ключевые предметы нельзя. Прочность можно задать до наибольшего числа, которое вмещает сохранение; держите её близко к максимуму самого предмета. Онлайн-игра с изменённым сохранением может привести к бану консоли.
 
 Battery size
 = Размер батареи
@@ -33254,14 +33254,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Повышает все материалы, которые у вас уже есть (фрукты, грибы, растения, рыбу, насекомых, части монстров, руду и самоцветы), до предела игры: 999, а для зонита 999999. Еда, стрелы, оружие, броня и ключевые предметы не затрагиваются.
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= Сначала закройте игру или эмулятор. Броня, еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= Сначала закройте игру или эмулятор. Еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (по одному в папке каждого слота, вместе с caption.sav и скриншотом)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям, а также прочность и бонусы оружия, луков и щитов. Расшифрованные сохранения Switch любой версии игры. Броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не проверялось
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям, а также прочность и бонусы оружия, луков и щитов и цвет краски брони. Расшифрованные сохранения Switch любой версии игры. Еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не проверялось
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -40028,3 +40028,66 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (аккаунт {1})
 
+# src/fmt/totk.rs
+Dye colour
+= Цвет краски
+
+Default colour
+= Исходный цвет
+
+Black
+= Чёрный
+
+Light blue
+= Голубой
+
+Navy
+= Тёмно-синий
+
+Orange
+= Оранжевый
+
+Crimson
+= Малиновый
+
+Light yellow
+= Светло-жёлтый
+
+Brown
+= Коричневый
+
+Grey
+= Серый
+
+No bonus
+= Без бонуса
+
+Durability up
+= Прочность +
+
+Durability up plus
+= Прочность ++
+
+Attack up
+= Атака +
+
+Attack up plus
+= Атака ++
+
+Critical hit up
+= Критический удар +
+
+Throw distance up
+= Дальность броска +
+
+Quick shot
+= Быстрый выстрел
+
+Five arrows
+= Пять стрел
+
+Block up
+= Блок +
+
+Block up plus
+= Блок ++

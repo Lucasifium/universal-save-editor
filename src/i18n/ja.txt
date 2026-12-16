@@ -33320,8 +33320,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames にある ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav と NGPDataSaveSlot.sav は別ファイル）。グロス、クレジット、3種類のエッセンス、インテル、所持している各試薬の数。保存時に2層の圧縮とセーブの2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。先にゲームを閉じてください。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= 復号したSwitchのダンプ、またはエミュレーターのセーブフォルダ(slot_00〜slot_05)にあるprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数。武器・弓・盾の耐久度とボーナスを編集できます。防具、料理、大事なものは編集できません。編集したセーブでオンライン対戦をすると本体がBANされることがあります。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= 復号したSwitchのダンプ、またはエミュレーターのセーブフォルダ(slot_00〜slot_05)にあるprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数。武器・弓・盾の耐久度とボーナスを編集でき、防具は染色できます。料理と大事なものは編集できません。耐久度はセーブが保持できる最大の数まで設定できますが、そのアイテム本来の最大値に近い値にしてください。編集したセーブでオンライン対戦をすると本体がBANされることがあります。
 
 Battery size
 = バッテリーの大きさ
@@ -33332,14 +33332,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = すでに持っている素材(果物、キノコ、植物、魚、虫、モンスターの素材、鉱石、宝石)をゲームの上限(ゾナニウムは999999、それ以外は999)にします。料理、矢、武器、防具、キーアイテムはそのままです。
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= 先にゲームまたはエミュレーターを終了してください。防具、料理、大事なもの、マップは編集されません。アイテム名は英語で表示されます。
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= 先にゲームまたはエミュレーターを終了してください。料理、大事なもの、マップは編集されません。アイテム名は英語で表示されます。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= ゲーム画面:ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「素材を最大に」ボタン付き)と矢の数(名前付き)、そして武器・弓・盾の耐久度とボーナス。どのバージョンの復号済みSwitchセーブにも対応。防具、料理、大事なものには触れません。公開セーブで確認済み、ゲーム内ではまだ試していません
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面:ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「素材を最大に」ボタン付き)と矢の数(名前付き)、そして武器・弓・盾の耐久度とボーナス、防具の染色。どのバージョンの復号済みSwitchセーブにも対応。料理と大事なものには触れません。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -40112,3 +40112,66 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (アカウント {1})
 
+# src/fmt/totk.rs
+Dye colour
+= 染色
+
+Default colour
+= 元の色
+
+Black
+= 黒
+
+Light blue
+= 水色
+
+Navy
+= 紺
+
+Orange
+= 橙
+
+Crimson
+= 深紅
+
+Light yellow
+= 薄黄
+
+Brown
+= 茶
+
+Grey
+= 灰
+
+No bonus
+= ボーナスなし
+
+Durability up
+= 耐久力アップ
+
+Durability up plus
+= 耐久力アップ+
+
+Attack up
+= 攻撃力アップ
+
+Attack up plus
+= 攻撃力アップ+
+
+Critical hit up
+= 会心の一撃アップ
+
+Throw distance up
+= 投擲飛距離アップ
+
+Quick shot
+= 速射
+
+Five arrows
+= 5連射
+
+Block up
+= ガード性能アップ
+
+Block up plus
+= ガード性能アップ+

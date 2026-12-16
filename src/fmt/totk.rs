@@ -8,7 +8,9 @@
 //! marcrobledo/savegame-editors (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
+use super::totk_armour;
 use super::totk_names::name as item_label;
+use crate::i18n::tx;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -39,11 +41,11 @@ struct Gear {
     bonuses: &'static [(&'static str, u32)],
 }
 
-const NO_BONUS: (&str, u32) = ("No bonus", 0xb6ee_de09);
-const DURABILITY_UP: (&str, u32) = ("Durability up", 0xd5ca_d39b);
-const DURABILITY_UP_PLUS: (&str, u32) = ("Durability up plus", 0xb2c9_43ee);
-const ATTACK_UP: (&str, u32) = ("Attack up", 0xa938_4c6c);
-const ATTACK_UP_PLUS: (&str, u32) = ("Attack up plus", 0xdad1_0617);
+const NO_BONUS: (&str, u32) = (tx("No bonus"), 0xb6ee_de09);
+const DURABILITY_UP: (&str, u32) = (tx("Durability up"), 0xd5ca_d39b);
+const DURABILITY_UP_PLUS: (&str, u32) = (tx("Durability up plus"), 0xb2c9_43ee);
+const ATTACK_UP: (&str, u32) = (tx("Attack up"), 0xa938_4c6c);
+const ATTACK_UP_PLUS: (&str, u32) = (tx("Attack up plus"), 0xdad1_0617);
 
 const GEAR: [Gear; 3] = [
     Gear {
@@ -53,7 +55,7 @@ const GEAR: [Gear; 3] = [
         kind: 0xdd84_6288,
         value: 0xfda1_d214,
         fused: Some(0x8070_7cad),
-        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ATTACK_UP, ATTACK_UP_PLUS, ("Critical hit up", 0xd0ef_ac53), ("Throw distance up", 0x9659_c804)],
+        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ATTACK_UP, ATTACK_UP_PLUS, (tx("Critical hit up"), 0xd0ef_ac53), (tx("Throw distance up"), 0x9659_c804)],
     },
     Gear {
         group: "Bows",
@@ -62,7 +64,7 @@ const GEAR: [Gear; 3] = [
         kind: 0xd59a_eed5,
         value: 0xdfd2_16f2,
         fused: None,
-        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ATTACK_UP, ATTACK_UP_PLUS, ("Quick shot", 0x7d50_5bc4), ("Five arrows", 0x9340_69cd)],
+        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ATTACK_UP, ATTACK_UP_PLUS, (tx("Quick shot"), 0x7d50_5bc4), (tx("Five arrows"), 0x9340_69cd)],
     },
     Gear {
         group: "Shields",
@@ -71,7 +73,7 @@ const GEAR: [Gear; 3] = [
         kind: 0x464b_410c,
         value: 0xa6a3_8304,
         fused: Some(0xc958_33d9),
-        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ("Block up", 0x37ea_e30f), ("Block up plus", 0x0b3c_94e5)],
+        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, (tx("Block up"), 0x37ea_e30f), (tx("Block up plus"), 0x0b3c_94e5)],
     },
 ];
 
@@ -145,15 +147,54 @@ fn gear(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, g: &Gear) {
         let row = format!("{:02}", i + 1);
         let shown = item_label(&id).unwrap_or(&id).to_string();
         b.info(&[g.group, &row, "Item"], shown);
-        if let Some((f_at, f)) = fused.filter(|(_, f)| i < *f) {
-            let _ = f;
+        if let Some((f_at, _)) = fused.filter(|(_, f)| i < *f) {
             let text = item_name(d, f_at + i * 0x40).map(|f| item_label(&f).map(str::to_string).unwrap_or(f)).unwrap_or_default();
             b.info(&[g.group, &row, "Fused with"], text);
         }
-        b.ranged(&[g.group, &row, "Durability"], l_at + i * 4, Kind::I32, 1, 9999);
+        b.ranged(&[g.group, &row, "Durability"], l_at + i * 4, Kind::I32, 1, i64::from(i32::MAX));
         let options: Vec<(String, u64)> = g.bonuses.iter().map(|(label, h)| (label.to_string(), *h as u64)).collect();
         b.pick(&[g.group, &row, "Bonus"], k_at + i * 4, Kind::U32, &options);
         b.ranged(&[g.group, &row, "Bonus value"], v_at + i * 4, Kind::I32, -1, 2_100_000_000);
+    }
+}
+
+const ARMOUR_NAMES: u32 = 0x754e_8549;
+const ARMOUR_DYE: u32 = 0x183e_2a32;
+const DYES: [(&str, u32); 16] = [
+    (tx("Default colour"), 0xb6ee_de09),
+    (tx("Blue"), 0xe291_1aba),
+    (tx("Red"), 0x6e1a_9181),
+    (tx("Yellow"), 0xc03f_6678),
+    (tx("White"), 0x4402_060c),
+    (tx("Black"), 0x6cbc_3cb4),
+    (tx("Purple"), 0x7f0a_e256),
+    (tx("Green"), 0x7c9b_6ddb),
+    (tx("Light blue"), 0x0166_6931),
+    (tx("Navy"), 0x0adf_d3a1),
+    (tx("Orange"), 0x619e_c353),
+    (tx("Pink"), 0xeaf2_6a09),
+    (tx("Crimson"), 0xf8bd_f528),
+    (tx("Light yellow"), 0xdf26_c6da),
+    (tx("Brown"), 0xb364_bb2c),
+    (tx("Grey"), 0x7622_66bf),
+];
+
+/// The armour pouch, one row per piece owned. Pieces that can be dyed get their colour as a
+/// drop-down; the piece itself and its upgrade level are shown as they are.
+fn armour(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>) {
+    let (Some((n_at, n)), Some((c_at, c))) = (array(d, map, ARMOUR_NAMES), array(d, map, ARMOUR_DYE)) else { return };
+    let options: Vec<(String, u64)> = DYES.iter().map(|(label, h)| (label.to_string(), u64::from(*h))).collect();
+    for i in 0..n.min(c) {
+        let Some(id) = item_name(d, n_at + i * 0x40) else { continue };
+        let row = format!("{:03}", i + 1);
+        let mut shown = totk_armour::name(&id).unwrap_or(&id).to_string();
+        if let Some(level) = totk_armour::level(&id).filter(|l| *l > 0) {
+            shown = format!("{shown} +{level}");
+        }
+        b.info(&["Armour", &row, "Item"], shown);
+        if totk_armour::dyeable(&id) {
+            b.pick(&["Armour", &row, "Dye colour"], c_at + i * 4, Kind::U32, &options);
+        }
     }
 }
 
@@ -181,7 +222,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     for g in &GEAR {
         gear(&mut b, d, &map, g);
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.")))
+    armour(&mut b, d, &map);
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.")))
 }
 
 #[cfg(test)]
@@ -251,13 +293,13 @@ mod tests {
         let v = &doc.view;
         assert_eq!(v.pointer("/Weapons/01/Item").unwrap(), "Master Sword");
         assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item_Enemy_226");
-        assert_eq!(v.pointer("/Weapons/01/Bonus").unwrap(), "No bonus");
+        assert_eq!(v.pointer("/Weapons/01/Bonus").unwrap(), tx("No bonus"));
         assert!(v.pointer("/Weapons/02").is_none(), "an empty slot has no row");
         doc.set("/Weapons/01/Durability", 99.into()).unwrap();
-        doc.set("/Weapons/01/Bonus", "Attack up plus".into()).unwrap();
+        doc.set("/Weapons/01/Bonus", tx("Attack up plus").into()).unwrap();
         doc.set("/Weapons/01/Bonus value", 10.into()).unwrap();
         assert!(doc.set("/Weapons/01/Durability", 0.into()).is_err());
-        assert!(doc.set("/Weapons/01/Bonus", "Block up".into()).is_err());
+        assert!(doc.set("/Weapons/01/Bonus", tx("Block up").into()).is_err());
         assert!(!doc.read_only_reason("/Weapons/01/Fused with").is_empty());
         assert!(doc.read_only_reason("/Weapons/01/Durability").is_empty());
         let out = doc.to_bytes().unwrap();
@@ -281,8 +323,12 @@ mod tests {
             assert!(rows > 0);
         }
         println!("{}", doc.view.pointer("/Weapons/01").unwrap());
+        let armour = doc.view.get("Armour").and_then(|v| v.as_object()).expect("armour rows");
+        let dyed = armour.values().filter(|r| r.get("Dye colour").is_some()).count();
+        println!("Armour: {} rows, {dyed} dyeable; first {}", armour.len(), armour.values().next().unwrap());
+        assert!(!armour.is_empty());
         doc.set("/Weapons/03/Durability", 77.into()).unwrap();
-        doc.set("/Bows/01/Bonus", "Quick shot".into()).unwrap();
+        doc.set("/Bows/01/Bonus", tx("Quick shot").into()).unwrap();
         doc.set("/Shields/02/Bonus value", 3.into()).unwrap();
         let out = doc.to_bytes().unwrap();
         let diff = d.iter().zip(&out).filter(|(a, b)| a != b).count();
@@ -290,9 +336,25 @@ mod tests {
         assert!(diff <= 12);
         let again = parse(&out).unwrap();
         assert_eq!(again.view.pointer("/Weapons/03/Durability").unwrap(), 77);
-        assert_eq!(again.view.pointer("/Bows/01/Bonus").unwrap(), "Quick shot");
+        assert_eq!(again.view.pointer("/Bows/01/Bonus").unwrap(), tx("Quick shot"));
         assert_eq!(again.view.pointer("/Shields/02/Bonus value").unwrap(), 3);
         assert_eq!(again.to_bytes().unwrap(), out);
+    }
+
+    #[test]
+    fn armour_names_levels_and_dye() {
+        use super::totk_armour as a;
+        assert!(a::NAMES.windows(2).all(|w| w[0].0 < w[1].0));
+        assert_eq!(a::level("Armor_003_Head"), Some(2));
+        assert_eq!(a::level("Armor_001_Head"), Some(0));
+        assert!(a::dyeable("Armor_003_Head"), "an upgraded Hylian Hood still dyes like its base");
+        assert!(!a::dyeable("Armor_1043_Upper") || a::DYEABLE.contains(&"1043"));
+        assert!(!a::dyeable("Armor_999_Head"));
+        // the colour hashes are the editor's names hashed: no two alike
+        let mut h: Vec<u32> = DYES.iter().map(|d| d.1).collect();
+        h.sort();
+        h.dedup();
+        assert_eq!(h.len(), DYES.len());
     }
 
     #[test]
