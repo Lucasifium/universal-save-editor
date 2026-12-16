@@ -27463,8 +27463,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = ゲーム画面: Terra トークン、各惑星のテラフォーミングレベル、酸素、渇き、体力、ゲーム設定、バックパック内の原材料 (すべてのアイテムが 1 スロットを使うため、空きスロットを埋める クラフト素材を最大に ボタン付き)。終盤の実際のセーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= ゲーム画面: Will のゴールド、経過日数、銀行家への投資額、バックパックと装備中のアイテム (名前付き。数と付呪レベルはツリー内)。JSON として開き、同じ形式で書き戻します。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= ゲーム画面: Will のゴールド、経過日数、銀行家への投資額、バックパックと装備中のアイテム (名前付き。数と付呪レベル付き)。JSON として開き、同じ形式で書き戻します。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = ゲーム画面: Yagami の所持金と HP。ゲームのキーで復号し、チェックサムを正しく保ちます。その他の値はすべてツリーに表示されます。公開セーブ 40 件で確認済みですが、ゲームではまだ試していません
@@ -33349,8 +33349,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames にある ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav と NGPDataSaveSlot.sav は別ファイル）。グロス、クレジット、3種類のエッセンス、インテル、所持している各試薬の数。保存時に2層の圧縮とセーブの2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。先にゲームを閉じてください。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= 復号したSwitchのダンプ、またはエミュレーターのセーブフォルダ(slot_00〜slot_05)にあるprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数。武器・弓・盾の耐久度とボーナスを編集できます。防具、料理、大事なものは編集できません。編集したセーブでオンライン対戦をすると本体がBANされることがあります。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= 復号したSwitchのダンプ、またはエミュレーターのセーブフォルダ(slot_00〜slot_05)にあるprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数。武器・弓・盾の耐久度とボーナスを編集でき、防具は染色できます。料理と大事なものは編集できません。耐久度はセーブが保持できる最大の数まで設定できますが、そのアイテム本来の最大値に近い値にしてください。編集したセーブでオンライン対戦をすると本体がBANされることがあります。
 
 Battery size
 = バッテリーの大きさ
@@ -33361,14 +33361,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = すでに持っている素材(果物、キノコ、植物、魚、虫、モンスターの素材、鉱石、宝石)をゲームの上限(ゾナニウムは999999、それ以外は999)にします。料理、矢、武器、防具、キーアイテムはそのままです。
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= 先にゲームまたはエミュレーターを終了してください。防具、料理、大事なもの、マップは編集されません。アイテム名は英語で表示されます。
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= 先にゲームまたはエミュレーターを終了してください。料理、大事なもの、マップは編集されません。アイテム名は英語で表示されます。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= ゲーム画面:ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「素材を最大に」ボタン付き)と矢の数(名前付き)、そして武器・弓・盾の耐久度とボーナス。どのバージョンの復号済みSwitchセーブにも対応。防具、料理、大事なものには触れません。公開セーブで確認済み、ゲーム内ではまだ試していません
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面:ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「素材を最大に」ボタン付き)と矢の数(名前付き)、そして武器・弓・盾の耐久度とボーナス、防具の染色。どのバージョンの復号済みSwitchセーブにも対応。料理と大事なものには触れません。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -35718,8 +35718,8 @@ Taash
 = ターシュ
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= ゲーム画面: 各キャラクターのマークスとシグス、各遺物の効果と呪い（ゲームが作る組み合わせにのみ変更）。各英雄の器への遺物の出し入れ（合うスロットのみ）。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターのマークスとシグス、各遺物の効果と呪い（ゲームが作る組み合わせにのみ変更）。各英雄の器への遺物の出し入れ（合うスロットのみ）と、同じ遺物の別の色への変更。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
 
 Murks
 = マークス
@@ -39942,8 +39942,8 @@ No relic matches.
 Click a relic to change its effects.
 = 遺物をクリックすると効果を変更できます。
 
-Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
-= 各リストには、この遺物に他の効果と一緒にゲームが付ける効果だけが並びます。両立しない効果や、呪いのない深層効果は出てきません。保存時に、効果は呪いと一緒にゲームの並び順になります。
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.
+= 各リストには、この遺物に他の効果と一緒にゲームが付ける効果だけが並びます。両立しない効果や、呪いのない深層効果は出てきません。保存時に、効果は呪いと一緒にゲームの並び順になります。遺物は同じ効果のまま、同じ遺物の別の色にできます。器に入っている遺物は、そのスロットが受け付ける色だけです。
 
 This relic isn't in the game's tables this editor has, so it is shown only.
 = この遺物はこのエディターが持つゲームの表にないため、表示のみです。
@@ -39974,6 +39974,9 @@ White
 
 Vessel
 = 器
+
+Relic vessels
+= 遺物の器
 
 Any
 = 任意
@@ -40254,7 +40257,105 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (アカウント {1})
 
+# src/fmt/totk.rs
+Dye colour
+= 染色
 
+
+Enchantment level
+= エンチャントレベル
+
+
+Default colour
+= 元の色
+
+Black
+= 黒
+
+Light blue
+= 水色
+
+Navy
+= 紺
+
+Orange
+= 橙
+
+Crimson
+= 深紅
+
+Light yellow
+= 薄黄
+
+Brown
+= 茶
+
+Grey
+= 灰
+
+No bonus
+= ボーナスなし
+
+Durability up
+= 耐久力アップ
+
+Durability up plus
+= 耐久力アップ+
+
+Attack up
+= 攻撃力アップ
+
+Attack up plus
+= 攻撃力アップ+
+
+Critical hit up
+= 会心の一撃アップ
+
+Throw distance up
+= 投擲飛距離アップ
+
+Quick shot
+= 速射
+
+Five arrows
+= 5連射
+
+Block up
+= ガード性能アップ
+
+Block up plus
+= ガード性能アップ+
+
+
+Fragments
+= フラグメント
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= ゲーム画面：食料、木材、金属、科学、宝石、フラグメント、ヘリウム、ラドン、骨、ヌリフィウム、各職業に就くトリンプの数、各パークのレベル。ゲームの設定の「エクスポート」のテキストを開きます（LZString圧縮を解いて再び圧縮します）。公開されているエクスポートで確認済み、ゲーム内では未確認
+
+Helium
+= ヘリウム
+
+Jobs
+= 職業
+
+Metal
+= 金属
+
+Nullifium
+= ヌリフィウム
+
+Radon
+= ラドン
+
+Stockpiles
+= 備蓄
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= ゲームの設定の「エクスポート」のテキスト（ファイルに出力またはコピー）。備蓄、ヘリウム、ラドン、骨、ヌリフィウム、各職業に就くトリンプの数、各パークのレベル。
+
+wherever you saved the export (Settings > Export)
+= エクスポートを保存した場所（設定 > エクスポート）
 # src/fmt/lastremnant.rs
 
 Battle Rank

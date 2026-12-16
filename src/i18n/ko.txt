@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 게임 화면: Terra 토큰, 각 행성의 지구화 레벨, 산소, 갈증, 체력, 게임 설정, 배낭 속 원자재(모든 아이템이 슬롯 하나를 차지하므로 빈 슬롯을 채우는 제작 재료 최대로 버튼 포함). 후반부 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= 게임 화면: Will의 골드, 경과 일수, 은행가가 투자한 돈, 그리고 배낭과 장착한 아이템의 이름별 개수와 트리의 마법 부여 레벨. JSON으로 열리며 같은 방식으로 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= 게임 화면: Will의 골드, 경과 일수, 은행가가 투자한 돈, 그리고 배낭과 장착한 아이템의 이름별 개수와 마법 부여 레벨. JSON으로 열리며 같은 방식으로 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 게임 화면: Yagami의 돈과 HP. 게임의 키로 복호화하고 체크섬은 올바르게 유지되며 나머지 값은 모두 트리에 있습니다. 공개 세이브 40개로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -33273,8 +33273,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames의 ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav와 NGPDataSaveSlot.sav는 별도). 글로스, 크레딧, 세 가지 에센스, 정보, 가진 모든 시약의 개수. 저장할 때 두 압축 층과 세이브의 두 체크섬을 다시 만듭니다. 영웅 레벨, 우정, 카드는 편집하지 않습니다. 먼저 게임을 종료하세요.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= 복호화한 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살 수량. 무기·활·방패의 내구도와 보너스를 편집할 수 있으며 방어구, 음식, 핵심 아이템은 편집할 수 없습니다. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= 복호화한 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살 수량. 무기·활·방패의 내구도와 보너스를 편집하고 방어구를 염색할 수 있으며 음식과 핵심 아이템은 편집할 수 없습니다. 내구도는 저장 파일이 담을 수 있는 가장 큰 수까지 설정할 수 있으니 아이템 본래 최대치에 가깝게 유지하세요. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
 
 Battery size
 = 배터리 크기
@@ -33285,14 +33285,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = 이미 가지고 있는 모든 재료(과일, 버섯, 식물, 물고기, 곤충, 몬스터 부위, 광석, 보석)를 게임의 한도(조나이트는 999999, 그 외는 999)까지 올립니다. 음식, 화살, 무기, 방어구, 핵심 아이템은 그대로 둡니다.
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= 먼저 게임 또는 에뮬레이터를 종료하세요. 방어구, 음식, 핵심 아이템, 지도는 편집되지 않습니다. 아이템 이름은 영어로 표시됩니다.
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= 먼저 게임 또는 에뮬레이터를 종료하세요. 음식, 핵심 아이템, 지도는 편집되지 않습니다. 아이템 이름은 영어로 표시됩니다.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (슬롯 폴더당 하나, caption.sav와 스크린샷 포함)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 재료(게임 한도까지 올리는 '제작 재료 최대' 버튼 포함)와 화살 수량(이름 표시), 그리고 무기·활·방패의 내구도와 보너스. 모든 게임 버전의 복호화된 Switch 저장 파일을 지원합니다. 방어구, 음식, 핵심 아이템은 건드리지 않습니다. 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 재료(게임 한도까지 올리는 '제작 재료 최대' 버튼 포함)와 화살 수량(이름 표시), 그리고 무기·활·방패의 내구도와 보너스, 방어구 염색. 모든 게임 버전의 복호화된 Switch 저장 파일을 지원합니다. 음식과 핵심 아이템은 건드리지 않습니다. 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -35642,8 +35642,8 @@ Taash
 = 타쉬
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 게임 화면: 모든 캐릭터의 머크와 시그, 각 유물의 효과와 저주(게임이 만드는 조합으로만 변경). 각 영웅의 그릇에 유물 넣고 빼기(맞는 슬롯에만). 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 게임 화면: 모든 캐릭터의 머크와 시그, 각 유물의 효과와 저주(게임이 만드는 조합으로만 변경). 각 영웅의 그릇에 유물 넣고 빼기(맞는 슬롯에만), 같은 유물의 다른 색으로 바꾸기. 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Murks
 = 머크
@@ -39862,8 +39862,8 @@ No relic matches.
 Click a relic to change its effects.
 = 유물을 클릭하면 효과를 바꿀 수 있습니다.
 
-Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
-= 각 목록에는 이 유물에 다른 효과와 함께 게임이 붙이는 효과만 나옵니다. 서로 충돌하는 효과나 저주 없는 심층 효과는 나오지 않습니다. 저장할 때 효과는 저주와 함께 게임의 순서로 정렬됩니다.
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.
+= 각 목록에는 이 유물에 다른 효과와 함께 게임이 붙이는 효과만 나옵니다. 서로 충돌하는 효과나 저주 없는 심층 효과는 나오지 않습니다. 저장할 때 효과는 저주와 함께 게임의 순서로 정렬됩니다. 유물은 같은 효과를 유지한 채 같은 유물의 다른 색으로 바꿀 수 있습니다. 그릇에 든 유물은 그 슬롯이 받는 색으로만 바꿀 수 있습니다.
 
 This relic isn't in the game's tables this editor has, so it is shown only.
 = 이 유물은 이 편집기가 가진 게임 표에 없어 표시만 됩니다.
@@ -39894,6 +39894,9 @@ White
 
 Vessel
 = 그릇
+
+Relic vessels
+= 유물 그릇
 
 Any
 = 아무
@@ -40174,7 +40177,105 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}(계정 {1})
 
+# src/fmt/totk.rs
+Dye colour
+= 염색 색상
 
+
+Enchantment level
+= 마법 부여 레벨
+
+
+Default colour
+= 기본 색상
+
+Black
+= 검정
+
+Light blue
+= 하늘색
+
+Navy
+= 남색
+
+Orange
+= 주황
+
+Crimson
+= 진홍
+
+Light yellow
+= 연노랑
+
+Brown
+= 갈색
+
+Grey
+= 회색
+
+No bonus
+= 보너스 없음
+
+Durability up
+= 내구도 증가
+
+Durability up plus
+= 내구도 증가 +
+
+Attack up
+= 공격력 증가
+
+Attack up plus
+= 공격력 증가 +
+
+Critical hit up
+= 치명타 증가
+
+Throw distance up
+= 투척 거리 증가
+
+Quick shot
+= 속사
+
+Five arrows
+= 화살 5발
+
+Block up
+= 방어 증가
+
+Block up plus
+= 방어 증가 +
+
+
+Fragments
+= 파편
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= 게임 화면: 식량, 목재, 금속, 과학, 보석, 파편, 헬륨, 라돈, 뼈, 널리피움, 각 직업에 종사하는 트림프 수, 각 퍽의 레벨. 게임 설정의 '내보내기' 텍스트를 엽니다(LZString 압축을 풀었다가 다시 압축합니다). 공개된 내보내기 세이브로 확인했으며 게임에서는 아직 시험해 보지 않았습니다
+
+Helium
+= 헬륨
+
+Jobs
+= 직업
+
+Metal
+= 금속
+
+Nullifium
+= 널리피움
+
+Radon
+= 라돈
+
+Stockpiles
+= 비축량
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= 게임 설정의 '내보내기' 텍스트(파일로 내보내기 또는 복사). 비축량, 헬륨, 라돈, 뼈, 널리피움, 각 직업에 종사하는 트림프 수, 각 퍽의 레벨.
+
+wherever you saved the export (Settings > Export)
+= 내보내기를 저장한 곳 (설정 > 내보내기)
 # src/fmt/lastremnant.rs
 
 Battle Rank

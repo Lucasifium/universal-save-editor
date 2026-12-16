@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Oyun ekranı: Terra jetonları, her gezegenin terraformasyon seviyeleri, oksijeniniz, susuzluğunuz ve sağlığınız, oyun ayarları ve sırt çantanızdaki ham maddeler (her eşya bir slot kapladığı için boş slotları dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle). Gerçek bir oyun sonu kaydında denetlendi, oyunda henüz denenmedi
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle Ağaç'ta. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Oyun ekranı: Yagami'nin parası ve HP'si; oyunun anahtarıyla şifresi çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta. 40 herkese açık kayıtta denetlendi, oyunda henüz denenmedi
@@ -33271,8 +33271,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames içindeki ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav ve NGPDataSaveSlot.sav ayrıdır). Parlaklık, kredi, üç öz, istihbarat ve sahip olduğunuz her reaktifin sayısı. Kaydederken iki sıkıştırma katmanı ve kaydın iki sağlama toplamı yeniden oluşturulur. Kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Önce oyunu kapatın.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 – slot_05) progress.sav. Rupi, kalpler, dayanıklılık, pil, midilli puanı ile malzeme ve ok miktarları. Silah, yay ve kalkanların dayanıklılığı ve bonusu düzenlenir; zırh, yemek ve anahtar eşyalar düzenlenmez. Düzenlenmiş kayıtla çevrim içi oynamak konsolun yasaklanmasına yol açabilir.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 – slot_05) progress.sav. Rupi, kalpler, dayanıklılık, pil, midilli puanı ile malzeme ve ok miktarları. Silah, yay ve kalkanların dayanıklılığı ve bonusu düzenlenir, zırhlar boyanabilir; yemek ve anahtar eşyalar düzenlenmez. Dayanıklılık, kaydın tutabildiği en büyük sayıya kadar ayarlanabilir; öğenin kendi maksimumuna yakın tutun. Düzenlenmiş kayıtla çevrim içi oynamak konsolun yasaklanmasına yol açabilir.
 
 Battery size
 = Pil boyutu
@@ -33283,14 +33283,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Sahip olduğunuz her malzemeyi (meyve, mantar, bitki, balık, böcek, canavar parçaları, cevher ve mücevher) oyunun sınırına çıkarır: 999, Zonait için 999999. Yiyecekler, oklar, silahlar, zırhlar ve anahtar eşyalara dokunulmaz.
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= Önce oyunu veya emülatörü kapatın. Zırhlar, yemekler, anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce gösterilir.
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= Önce oyunu veya emülatörü kapatın. Yemekler, anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce gösterilir.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (yuva klasörü başına bir tane, caption.sav ve ekran görüntüsüyle)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Oyun ekranı: rupi, maksimum kalp, dayanıklılık ve pil, midilli puanı, malzeme (oyunun sınırlarına kadar «Maks. üretim malzemesi» düğmesiyle) ve ok miktarları adlarıyla, ayrıca silah, yay ve kalkanların dayanıklılığı ve bonusu. Her oyun sürümünden şifresi çözülmüş Switch kayıtları. Zırh, yemek ve anahtar eşyalara dokunulmaz. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= Oyun ekranı: rupi, maksimum kalp, dayanıklılık ve pil, midilli puanı, malzeme (oyunun sınırlarına kadar «Maks. üretim malzemesi» düğmesiyle) ve ok miktarları adlarıyla, ayrıca silah, yay ve kalkanların dayanıklılığı ve bonusu ile zırhların boya rengi. Her oyun sürümünden şifresi çözülmüş Switch kayıtları. Yemek ve anahtar eşyalara dokunulmaz. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -35640,8 +35640,8 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Oyun ekranı: her karakterin Murk ve Sig miktarı ile her kalıntının etkileri ve lanetleri, yalnızca oyunun oluşturduğu birleşimlere değiştirilir. Kalıntılar her kahramanın kaplarına konup çıkarılır, yalnızca uydukları yuvalara. Şifreli kayıt açılır ve sağlama toplamları yeniden yazılır. Düzenlenmiş kayıtlar çevrim içi hesabın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oyun için düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her karakterin Murk ve Sig miktarı ile her kalıntının etkileri ve lanetleri, yalnızca oyunun oluşturduğu birleşimlere değiştirilir. Kalıntılar her kahramanın kaplarına konup çıkarılır, yalnızca uydukları yuvalara, ve aynı kalıntının başka bir rengini alabilir. Şifreli kayıt açılır ve sağlama toplamları yeniden yazılır. Düzenlenmiş kayıtlar çevrim içi hesabın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oyun için düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
 Murks
 = Murk
@@ -39858,8 +39858,8 @@ No relic matches.
 Click a relic to change its effects.
 = Etkilerini değiştirmek için bir kalıntıya tıklayın.
 
-Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
-= Her liste yalnızca oyunun bu kalıntıya diğer etkileriyle birlikte verdiği etkileri sunar; çakışan etkiler veya laneti olmayan derin bir etki sunulmaz. Kaydederken etkiler, her biri kendi lanetiyle, oyunun sırasına geçer.
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.
+= Her liste yalnızca oyunun bu kalıntıya diğer etkileriyle birlikte verdiği etkileri sunar; çakışan etkiler veya laneti olmayan derin bir etki sunulmaz. Kaydederken etkiler, her biri kendi lanetiyle, oyunun sırasına geçer. Bir kalıntı, aynı etkilerle aynı kalıntının başka bir rengini alabilir; bir kaptaki kalıntı yalnızca yuvalarının kabul ettiği bir rengi alabilir.
 
 This relic isn't in the game's tables this editor has, so it is shown only.
 = Bu kalıntı, bu düzenleyicideki oyun tablolarında yok; bu yüzden yalnızca gösterilir.
@@ -39890,6 +39890,9 @@ White
 
 Vessel
 = Kap
+
+Relic vessels
+= Kalıntı kapları
 
 Any
 = Herhangi
@@ -40170,7 +40173,105 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (hesap {1})
 
+# src/fmt/totk.rs
+Dye colour
+= Boya rengi
 
+
+Enchantment level
+= Büyü seviyesi
+
+
+Default colour
+= Varsayılan renk
+
+Black
+= Siyah
+
+Light blue
+= Açık mavi
+
+Navy
+= Lacivert
+
+Orange
+= Turuncu
+
+Crimson
+= Koyu kırmızı
+
+Light yellow
+= Açık sarı
+
+Brown
+= Kahverengi
+
+Grey
+= Gri
+
+No bonus
+= Bonus yok
+
+Durability up
+= Dayanıklılık +
+
+Durability up plus
+= Dayanıklılık ++
+
+Attack up
+= Saldırı +
+
+Attack up plus
+= Saldırı ++
+
+Critical hit up
+= Kritik vuruş +
+
+Throw distance up
+= Fırlatma menzili +
+
+Quick shot
+= Hızlı atış
+
+Five arrows
+= Beş ok
+
+Block up
+= Blok +
+
+Block up plus
+= Blok ++
+
+
+Fragments
+= Parçalar
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= Oyun ekranı: yiyecek, odun, metal, bilim, mücevherler ve parçalar, helyum, radon, kemikler ve nullifium, her meslekte kaç trimp çalıştığı ve her yeteneğin seviyesi. Oyunun ayarlarındaki «Dışa aktar» metnini açar (LZString paketleme açılır ve yeniden yapılır). Herkese açık dışa aktarılmış kayıtlarda denendi, oyunda henüz denenmedi
+
+Helium
+= Helyum
+
+Jobs
+= Meslekler
+
+Metal
+= Metal
+
+Nullifium
+= Nullifium
+
+Radon
+= Radon
+
+Stockpiles
+= Stoklar
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= Oyunun ayarlarındaki «Dışa aktar» metni (dosyaya aktar veya kopyala). Stoklar, helyum, radon, kemikler ve nullifium, her meslekte kaç trimp çalıştığı ve her yeteneğin seviyesi.
+
+wherever you saved the export (Settings > Export)
+= dışa aktarımı kaydettiğiniz yer (Ayarlar > Dışa aktar)
 # src/fmt/lastremnant.rs
 
 Battle Rank

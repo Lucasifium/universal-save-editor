@@ -476,6 +476,7 @@ pub const GAME_GENRES: &[(&str, &str)] = &[
     ("Tavern Master", "simulation"),
     ("Teardown", "survival"),
     ("Terra Invicta", "strategy"),
+    ("Trimps", "strategy"),
     ("Terraria (characters)", "survival"),
     ("Terraria (worlds)", "survival"),
     ("The Banner Saga 3", "strategy"),
