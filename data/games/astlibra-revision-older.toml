@@ -1,0 +1,48 @@
+name = "ASTLIBRA Revision (older version)"
+tab = "Slots"
+accent = [90, 150, 220]
+kind = "ASTLIBRA Revision SAVE_SYSTEM file (older version)"
+markers = ["/Slots"]
+subtitle = '''SAVE_SYSTEM_<n>.DAT from AppData\Local\ASTLIBRA\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.'''
+
+[[sections]]
+title = "Slot 1"
+rows = [
+    ["Level", "/Slots/Slot 1/Level"],
+    ["Gold", "/Slots/Slot 1/Gold"],
+    ["Experience towards next level", "/Slots/Slot 1/Experience towards next level"],
+    ["Fire", "/Slots/Slot 1/Fire"],
+    ["Earth", "/Slots/Slot 1/Earth"],
+    ["Water", "/Slots/Slot 1/Water"],
+    ["Darkness", "/Slots/Slot 1/Darkness"],
+    ["Wind", "/Slots/Slot 1/Wind"],
+    ["Holy", "/Slots/Slot 1/Holy"],
+]
+
+[[sections]]
+title = "Slot 2"
+rows = [
+    ["Level", "/Slots/Slot 2/Level"],
+    ["Gold", "/Slots/Slot 2/Gold"],
+    ["Experience towards next level", "/Slots/Slot 2/Experience towards next level"],
+    ["Fire", "/Slots/Slot 2/Fire"],
+    ["Earth", "/Slots/Slot 2/Earth"],
+    ["Water", "/Slots/Slot 2/Water"],
+    ["Darkness", "/Slots/Slot 2/Darkness"],
+    ["Wind", "/Slots/Slot 2/Wind"],
+    ["Holy", "/Slots/Slot 2/Holy"],
+]
+
+[[sections]]
+title = "Slot 3"
+rows = [
+    ["Level", "/Slots/Slot 3/Level"],
+    ["Gold", "/Slots/Slot 3/Gold"],
+    ["Experience towards next level", "/Slots/Slot 3/Experience towards next level"],
+    ["Fire", "/Slots/Slot 3/Fire"],
+    ["Earth", "/Slots/Slot 3/Earth"],
+    ["Water", "/Slots/Slot 3/Water"],
+    ["Darkness", "/Slots/Slot 3/Darkness"],
+    ["Wind", "/Slots/Slot 3/Wind"],
+    ["Holy", "/Slots/Slot 3/Holy"],
+]

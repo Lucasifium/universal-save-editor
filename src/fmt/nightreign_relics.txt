@@ -3,6 +3,8 @@
 # R relic colour deep pool1 pool2 pool3 curse-pool1 curse-pool2 curse-pool3 name
 # E effect compatibility sort needs-curse name
 # S set effects (a list several pools share); P pool effects that can roll in it (weight above 0), or Sn for set n
+# H hero-number name (the game's numbers 1-10)
+# V vessel hero(11: any) goods slot1 slot2 slot3 deep-slot1 deep-slot2 deep-slot3 name (slot colours as for relics, 4 any)
 R	1	0	0	501100000	-1	-1	-1	-1	-1	Antique
 R	2	0	0	501100000	501200000	-1	-1	-1	-1	Antique
 R	3	0	0	501100000	501200000	501300000	-1	-1	-1	Antique
@@ -3994,3 +3996,87 @@ P	707370400	7370400
 P	707370600	7370600
 P	707370900	7370900
 P	707371500	7371500
+H	1	Wylder
+H	2	Guardian
+H	3	Ironeye
+H	4	Duchess
+H	5	Raider
+H	6	Revenant
+H	7	Recluse
+H	8	Executor
+H	9	Scholar
+H	10	Undertaker
+V	1000	1	9600	0	0	1	0	0	1	Wylder's Urn
+V	1001	1	9601	2	3	3	2	3	3	Wylder's Goblet
+V	1002	1	9602	0	2	4	0	1	3	Wylder's Chalice
+V	1003	1	9700	1	1	2	1	1	2	Soot-Covered Wylder's Urn
+V	1004	1	9800	1	0	0	3	2	2	Sealed Wylder's Urn
+V	1005	1	9920	1	3	2	1	3	2	Decrepit Wylder's Goblet
+V	1006	1	9921	3	3	2	0	3	4	Forgotten Wylder's Goblet
+V	2000	2	9603	0	2	2	0	2	2	Guardian's Urn
+V	2001	2	9604	1	1	3	1	1	3	Guardian's Goblet
+V	2002	2	9605	1	2	4	0	1	2	Guardian's Chalice
+V	2003	2	9703	0	3	3	0	3	3	Soot-Covered Guardian's Urn
+V	2004	2	9803	2	2	0	3	3	1	Sealed Guardian's Urn
+V	2005	2	9925	2	3	3	2	3	3	Decrepit Guardian's Goblet
+V	2006	2	9926	3	1	1	0	1	4	Forgotten Guardian's Goblet
+V	3000	3	9606	2	3	3	2	3	3	Ironeye's Urn
+V	3001	3	9607	0	1	2	0	1	2	Ironeye's Goblet
+V	3002	3	9608	0	3	4	0	0	3	Ironeye's Chalice
+V	3003	3	9706	1	2	2	1	2	2	Soot-Covered Ironeye's Urn
+V	3004	3	9806	3	3	2	1	1	0	Sealed Ironeye's Urn
+V	3005	3	9930	1	1	3	1	1	3	Decrepit Ironeye's Goblet
+V	3006	3	9931	2	1	0	2	3	4	Forgotten Ironeye's Goblet
+V	4000	4	9609	0	1	1	0	1	1	Duchess' Urn
+V	4001	4	9610	2	2	3	2	2	3	Duchess' Goblet
+V	4002	4	9611	1	2	4	0	1	2	Duchess' Chalice
+V	4003	4	9709	0	0	3	0	0	3	Soot-Covered Duchess' Urn
+V	4004	4	9809	1	1	0	3	3	2	Sealed Duchess' Urn
+V	4005	4	9935	1	3	3	1	3	3	Decrepit Duchess' Goblet
+V	4006	4	9936	3	2	2	0	3	4	Forgotten Duchess' Goblet
+V	5000	5	9612	0	3	3	0	3	3	Raider's Urn
+V	5001	5	9613	0	1	2	0	1	2	Raider's Goblet
+V	5002	5	9614	0	0	4	0	2	2	Raider's Chalice
+V	5003	5	9712	1	1	3	1	1	3	Soot-Covered Raider's Urn
+V	5004	5	9812	3	3	0	2	1	1	Sealed Raider's Urn
+V	5005	5	9940	2	2	3	2	2	3	Decrepit Raider's Goblet
+V	5006	5	9941	2	1	0	0	3	4	Forgotten Raider's Goblet
+V	6000	6	9615	1	1	2	1	1	2	Revenant's Urn
+V	6001	6	9616	0	0	3	0	0	3	Revenant's Goblet
+V	6002	6	9617	1	3	4	1	2	3	Revenant's Chalice
+V	6003	6	9715	0	2	2	0	2	2	Soot-Covered Revenant's Urn
+V	6004	6	9815	2	1	1	3	3	0	Sealed Revenant's Urn
+V	6005	6	9945	0	0	2	0	0	2	Decrepit Revenant's Goblet
+V	6006	6	9946	3	0	0	2	3	4	Forgotten Revenant's Goblet
+V	7000	7	9618	1	1	3	1	1	3	Recluse's Urn
+V	7001	7	9619	0	1	2	0	1	2	Recluse's Goblet
+V	7002	7	9620	2	3	4	1	3	3	Recluse's Chalice
+V	7003	7	9718	0	0	2	0	0	2	Soot-Covered Recluse's Urn
+V	7004	7	9818	3	1	1	2	2	0	Sealed Recluse's Urn
+V	7005	7	9950	0	0	1	0	0	1	Decrepit Recluse's Goblet
+V	7006	7	9951	2	1	0	1	3	4	Forgotten Recluse's Goblet
+V	8000	8	9621	0	2	2	0	2	2	Executor's Urn
+V	8001	8	9622	0	1	3	0	1	3	Executor's Goblet
+V	8002	8	9623	1	2	4	2	2	3	Executor's Chalice
+V	8003	8	9721	0	0	1	0	0	1	Soot-Covered Executor's Urn
+V	8004	8	9821	2	2	0	3	3	1	Sealed Executor's Urn
+V	8005	8	9955	0	0	2	0	0	2	Decrepit Executor's Goblet
+V	8006	8	9956	3	1	0	2	3	4	Forgotten Executor's Goblet
+V	9000	9	9900	0	0	2	0	0	2	Scholar's Urn
+V	9001	9	9901	1	3	2	1	3	2	Scholar's Goblet
+V	9002	9	9902	0	1	4	0	2	2	Scholar's Chalice
+V	9003	9	9903	1	3	3	1	3	3	Soot-Covered Scholar's Urn
+V	9004	9	9904	2	0	0	3	1	1	Sealed Scholar's Urn
+V	9005	9	9905	1	1	3	1	1	3	Decrepit Scholar's Goblet
+V	9006	9	9906	2	3	1	0	3	4	Forgotten Scholar's Goblet
+V	10000	10	9910	1	3	3	1	3	3	Undertaker's Urn
+V	10001	10	9911	0	2	2	0	2	2	Undertaker's Goblet
+V	10002	10	9912	3	2	4	1	3	2	Undertaker's Chalice
+V	10003	10	9913	0	0	1	0	0	1	Soot-Covered Undertaker's Urn
+V	10004	10	9914	3	3	1	2	0	0	Sealed Undertaker's Urn
+V	10005	10	9915	0	1	1	0	1	1	Decrepit Undertaker's Goblet
+V	10006	10	9916	2	2	0	1	2	4	Forgotten Undertaker's Goblet
+V	19000	11	9650	2	2	2	2	2	2	Sacred Erdtree Grail
+V	19001	11	9651	3	3	3	3	3	3	Spirit Shelter Grail
+V	19002	11	9652	1	1	1	1	1	1	Giant's Cradle Grail
+V	19010	11	9660	0	0	0	0	0	0	Scadutree Grail
