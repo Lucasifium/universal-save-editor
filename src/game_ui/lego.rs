@@ -14,13 +14,13 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let mut studs = find_all(cx.root, "StudsCollected");
     studs.extend(find_all(cx.root, "Saved_Total"));
     let secs = find_all(cx.root, "TotalPlaytime").first().and_then(|p| cx.int(p)).map(|t| t / 10_000_000);
-    let sub = secs.map_or_else(String::new, |s| format!("{}:{:02} played", s / 3600, s / 60 % 60));
+    let sub = secs.map_or_else(String::new, |s| trf("{0}:{1} played", &[&(s / 3600), &format!("{:02}", s / 60 % 60)]));
     hero(ui, ACCENT, "LEGO Batman: Legacy of the Dark Knight", &sub, |ui| {
         if let Some(p) = studs.first() {
             cx.tile(ui, "Studs", p, ACCENT);
         }
         let n = find_all(cx.root, "StudsCollected").len();
-        fact(ui, "Wallet fields", &format!("{} in this save", studs.len().max(n)), ACCENT);
+        fact(ui, "Wallet fields", &trf("{0} in this save", &[&studs.len().max(n)]), ACCENT);
     });
     panel(ui, "Studs", |ui| {
         let total = studs.first().and_then(|p| cx.int(p)).unwrap_or(0);
