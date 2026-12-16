@@ -2,7 +2,7 @@
 //! item box of the screen in `data/games/monster-hunter-rise.toml`.
 
 use super::screens2::{filter_box, value_rows};
-use super::{panel, quick_button, GameCtx};
+use super::{panel, GameCtx};
 use crate::fmt::mhrise_names::{DECORATIONS, SKILLS};
 use crate::i18n::{tr, trf};
 use crate::widgets::{choice_editor_named, ListBox};
@@ -66,7 +66,7 @@ fn decorations(ui: &mut Ui, cx: &mut GameCtx) {
                     pick = v;
                 }
                 ui.data_mut(|d| d.insert_temp(id, pick.clone()));
-                if quick_button(ui, tr("Add decoration"), tr("Puts one of this decoration in the box; set the count in the list afterwards.")) {
+                if ui.button(tr("Add")).on_hover_text(tr("Puts one of this decoration in the box; set the count in the list afterwards.")).clicked() {
                     if let Some(d) = DECORATIONS.iter().find(|d| d.1 == pick) {
                         add_decoration(cx, &slots, p, i64::from(d.0));
                     }

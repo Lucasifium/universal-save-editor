@@ -39522,9 +39522,6 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
 = Die Stufe einer Fertigkeit reicht von 1 bis zu ihrer höchsten Stufe. Slots stehen vom größten zum kleinsten (3-2-1 heißt ein Slot der Stufe 3, einer der Stufe 2 und einer der Stufe 1) und lassen sich nur ändern, solange kein Schmuck im Talisman steckt. Noch nicht im Spiel getestet.
 
-Add decoration
-= Schmuck hinzufügen
-
 Decoration to add
 = Hinzuzufügender Schmuck
 

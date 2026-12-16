@@ -39521,9 +39521,6 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
 = Bir yeteneğin seviyesi 1'den o yeteneğin en yüksek seviyesine kadar gider. Yuvalar büyükten küçüğe okunur (3-2-1, birer tane 3., 2. ve 1. seviye yuva demektir) ve yalnızca tılsımda hiç süs takılı değilken değiştirilebilir. Henüz oyunda denenmedi.
 
-Add decoration
-= Süs ekle
-
 Decoration to add
 = Eklenecek süs
 

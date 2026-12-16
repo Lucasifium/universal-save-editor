@@ -39573,9 +39573,6 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
 = 技能等級從 1 到該技能的最高等級。鑲嵌槽依大到小顯示（3-2-1 表示 3 級、2 級、1 級槽各一個），只有護石上沒有鑲嵌裝飾品時才能變更。尚未在遊戲中試過。
 
-Add decoration
-= 新增裝飾品
-
 Decoration to add
 = 要新增的裝飾品
 

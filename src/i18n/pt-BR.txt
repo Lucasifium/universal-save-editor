@@ -39492,9 +39492,6 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
 = O nível de uma habilidade vai de 1 ao nível máximo dela. Os slots são lidos do maior para o menor (3-2-1 é um slot de nível 3, um de nível 2 e um de nível 1) e só podem ser mudados enquanto nenhuma joia estiver no amuleto. Ainda não testado no jogo.
 
-Add decoration
-= Adicionar joia
-
 Decoration to add
 = Joia a adicionar
 

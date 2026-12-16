@@ -39528,9 +39528,6 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
 = Le niveau d'un talent va de 1 à son niveau maximum. Les emplacements se lisent du plus grand au plus petit (3-2-1 = un emplacement de niveau 3, un de niveau 2 et un de niveau 1) et ne peuvent changer que si aucun joyau n'est serti dans le talisman. Pas encore essayé en jeu.
 
-Add decoration
-= Ajouter un joyau
-
 Decoration to add
 = Joyau à ajouter
 

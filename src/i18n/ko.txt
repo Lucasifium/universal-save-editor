@@ -39523,9 +39523,6 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
 = 스킬 레벨은 1부터 그 스킬의 최대 레벨까지입니다. 슬롯은 큰 것부터 표시합니다(3-2-1은 레벨 3, 레벨 2, 레벨 1 슬롯이 하나씩). 호석에 장식주가 장착되지 않은 동안에만 바꿀 수 있습니다. 아직 게임에서 확인하지 않았습니다.
 
-Add decoration
-= 장식주 추가
-
 Decoration to add
 = 추가할 장식주
 

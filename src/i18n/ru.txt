@@ -39521,9 +39521,6 @@ Choose Remove to heal a condition completely (an injury, a disease, an addiction
 A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
 = Уровень навыка — от 1 до его наивысшего уровня. Ячейки читаются от большей к меньшей (3-2-1 — по одной ячейке уровней 3, 2 и 1); их можно менять, только пока в талисман не вставлено ни одно украшение. В игре ещё не проверено.
 
-Add decoration
-= Добавить украшение
-
 Decoration to add
 = Украшение для добавления
 
