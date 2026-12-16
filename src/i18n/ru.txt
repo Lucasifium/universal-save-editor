@@ -12169,9 +12169,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = Персонажи каждого отряда (атрибуты, навыки, здоровье) находятся в папке platoon сохранения: откройте файл с названием вашей фракции, например platoon\Nameless_0.platoon, чтобы увидеть экран отряда.
 
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= GPData_<slot>.sav в Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Tar хранится как BoneShards; забег в режиме Storm Mode хранит собственную копию. Названия предметов инвентаря хранятся как текст игры и не отображаются.
-
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = HK GameSlot 1 ... или HK Autosave Slot в папке данных игры (Steam: steamapps\common\SleepingDogsDefinitiveEdition\data). Сохранение расшифровывается и снова шифруется вместе с контрольной суммой при сохранении. Каждая шкала опыта достигает максимум 50 000.
 
@@ -16535,8 +16532,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Игровое время (секунды)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Файл .savc из папки сохранений игры. Стихийные ресурсы и оставшаяся мана каждого игрока, а также очки и день кампании. Герои и карта находятся в дереве.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Файл .savc из папки Save игры. Ресурсы стихий и оставшаяся мана каждого игрока, уровень, опыт и улучшения навыков каждого героя, очки и день кампании. Карта и колоды заклинаний — в Дереве.
 
 Campaign points
 = Очки кампании
@@ -23420,9 +23417,6 @@ Impossible
 Magic attack
 = Магическая атака
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= TLSaveData0_NN в удалённой папке Steam. Gald (также в списке сохранений), а также уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей.
-
 Fly
 = Полёт
 
@@ -27340,9 +27334,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Экран игры: Silver Eagles, соли, отмычки и уровни настоя Health, Shield и Salts; распаковывается и снова упаковывается с MD5 сохранения. В игре ещё не пробовалось
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= Экран игры: Tar, очки раковины каждой раковины, максимум здоровья, смерти, уровень New Game+, а также Tar и Glimpses забега Storm Mode (названия предметов инвентаря — текст игры и не показываются). Проверено на публичных сохранениях, в игре ещё не пробовалось
-
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
 = Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры. Обёртка base64 сохранения открывается и закрывается за вас. Проверено на публичном сохранении, в игре ещё не пробовалось
 
@@ -27544,8 +27535,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Экран игры: опыт, жизненная сила, атрибуты, навыки, таланты, изученные умения, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета. В игре ещё не пробовалось
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Экран игры: стихийные ресурсы и оставшаяся мана каждого игрока, а также очки и день кампании. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Экран игры: ресурсы стихий и оставшаяся мана каждого игрока, уровень, опыт и улучшения навыков каждого героя, очки и день кампании. Проверено на публичном сохранении, в игре ещё не опробовано
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Экран игры: уровень, опыт, здоровье, очки атрибутов, навыков и черт, убийства и семь атрибутов каждого рейнджера; навыки и предметы в дереве. Откройте <save name>.xml. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -27660,9 +27651,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = Экран игры: средства, прошедшие месяцы и дни, сложность, учёные и инженеры, ранг, миссии, убийства и характеристики каждого солдата, а также запасы первых трёх баз из сохранения OpenXcom или OpenXcom Extended (также воспроизводит The X-Com Files и X-Piratez). Часть файла с данными переписывается при сохранении. Проверено на публичном сохранении, в игре ещё не пробовалось
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= Экран игры: gald (также в списке сохранений), а также уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = Экран игры: gald, очки оценки, рекорды, все девять персонажей (уровень, опыт, HP, TP и характеристики) и каждый предмет. Gald записывается в оба места, где его хранит игра. Проверено на настоящем сохранении, в игре ещё не пробовалось
@@ -29651,9 +29639,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = Деньги, уровень, опыт, неизрасходованные очки, атрибуты, ранги навыков и стопки предметов. Навыки и предметы показаны под внутренними \n         названиями записей игры (настоящие названия есть в собственной базе данных игры). Сохранение шифруется заново, \n         а его контрольные суммы обновляются при сохранении.
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Манни, уровень и опыт, HP, MP и усиления каждого персонажа, материалы синтеза и предметы, уже лежащие в инвентаре. Заработанные манни перемещаются вместе с манни, чтобы обе суммы по-прежнему совпадали.
 
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Числа и галочки каждого сохранённого объекта можно редактировать (характеристики солдат, деньги…); названия и прочий текст показаны как есть.
@@ -33251,8 +33236,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<имя>.sav и автосохранения из Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav и NGPDataSaveSlot.sav — отдельные файлы). Глянец, кредиты, три эссенции, разведданные и количество каждого вашего реагента. Оба слоя сжатия и две контрольные суммы сохранения создаются заново при сохранении. Уровни героев, дружба и карты не редактируются. Сначала закройте игру.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (от slot_00 до slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Оружие, броня, еда и ключевые предметы не редактируются. Онлайн-игра с изменённым сохранением может привести к бану консоли.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (slot_00–slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Прочность и бонусы оружия, луков и щитов можно менять; броню, еду и ключевые предметы нельзя. Онлайн-игра с изменённым сохранением может привести к бану консоли.
 
 Battery size
 = Размер батареи
@@ -33263,14 +33248,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Повышает все материалы, которые у вас уже есть (фрукты, грибы, растения, рыбу, насекомых, части монстров, руду и самоцветы), до предела игры: 999, а для зонита 999999. Еда, стрелы, оружие, броня и ключевые предметы не затрагиваются.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Сначала закройте игру или эмулятор. Оружие, броня, еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Сначала закройте игру или эмулятор. Броня, еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (по одному в папке каждого слота, вместе с caption.sav и скриншотом)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, а также количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям. Расшифрованные сохранения Switch любой версии игры. Оружие, броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не опробовано
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям, а также прочность и бонусы оружия, луков и щитов. Расшифрованные сохранения Switch любой версии игры. Броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не проверялось
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39350,6 +39335,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = При разблокировке в списки персонажа записываются названия из самой игры. Рецепты и материалы считаются открытыми, и игра перестаёт их скрывать.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Ячейка памяти {0}
+
 Memorised spells
 = Запомненные заклинания
 
@@ -39619,6 +39607,16 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Уровень навыка {0}
+
+# src/fmt/totk.rs
+Shields
+= Щиты
+
+Bonus value
+= Значение бонуса
+
+Fused with
+= Совмещено с
 
 # src/game_ui/simple/specs.rs (Noita wands)
 
@@ -39982,6 +39980,45 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
+
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= GPData_<slot>.sav в Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Tar хранится как BoneShards; забег в режиме Storm хранит свою копию. В «Предметах» указано количество каждого расходника по коду предмета игры (еда, tar, чучела, жетоны, писания и т. п.); каждый предмет хранит в сохранении свой предел: 99 для Intuition и большинства предметов tar, 999 для остальных. Ключевые предметы и оружие не показаны.
+
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= Экран игры: Tar, очки каждой оболочки, максимум здоровья, смерти, уровень «Новой игры+», Tar и Glimpses забега в режиме Storm и количество каждого расходника по коду предмета игры. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= Экран игры: гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также количество каждого используемого предмета, еды и материала для синтеза по названию. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Манни, уровень и опыт, HP, MP и бонусы каждого персонажа, материалы для синтеза, предметы, уже лежащие в инвентаре, и расходники (их можно добавить). Заработанные манни сдвигаются вместе с манни, чтобы обе суммы сходились.
+
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= TLSaveData0_NN в папке remote Steam. Гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также сколько у отряда каждого используемого предмета, еды и материала для синтеза (от 0 до 99; предмет, заданный с 0, добавляется). Без бонуса «Макс. 99 предметов» из магазина Grade игра хранит только 15 штук используемого предмета или еды.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Ресурсы игрока 3
+
+Resources of player 4
+= Ресурсы игрока 4
+
+Heroes of player 1
+= Герои игрока 1
+
+Heroes of player 2
+= Герои игрока 2
+
+Heroes of player 3
+= Герои игрока 3
+
+Heroes of player 4
+= Герои игрока 4
+
+Skill upgrades
+= Улучшения навыков
 
 # src/game_ui and src/app (texts built with format!)
 

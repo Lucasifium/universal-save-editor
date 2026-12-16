@@ -458,3 +458,13 @@ fn noita_sample_round_trip_and_wands() {
     let wands = t.view.pointer("/Entity/Entity/2/Entity").and_then(|v| v.as_array()).unwrap();
     assert!(wands.iter().filter(|w| w.pointer("/AbilityComponent/gun_config/@deck_capacity").and_then(|v| v.as_i64()).unwrap_or(0) > 0).count() >= 4);
 }
+
+/// Noita: a single carried item or a one-spell wand still opens as a list, so the wand and spell tables keep their pointers.
+#[test]
+fn noita_lone_entities_stay_lists() {
+    let xml = r#"<Entity name="DEBUG_NAME:player"><Entity name="arm_r"></Entity><Entity name="cape"></Entity><Entity name="inventory_quick"><Entity name="" tags="wand,item"><AbilityComponent mana="9" mana_max="9" ui_name="Solo wand"><gun_config deck_capacity="3"></gun_config></AbilityComponent><Entity tags="card_action"><ItemActionComponent action_id="DAMAGE"></ItemActionComponent><ItemComponent uses_remaining="-1"></ItemComponent></Entity></Entity></Entity><WalletComponent money="10" money_spent="0"></WalletComponent><DamageModelComponent hp="4" max_hp="4" max_hp_cap="4"></DamageModelComponent><InventoryGuiComponent wallet_money_target="10"></InventoryGuiComponent></Entity>"#;
+    let (kind, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining", json!(5));
+    assert_eq!(screen_name(&kind, &root), Some("Noita"));
+    assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/Entity/0/ItemComponent/@uses_remaining"), Some(&json!(5)));
+    assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(3)));
+}
