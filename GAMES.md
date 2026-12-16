@@ -327,7 +327,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 
 | Game | Screen |
 |---|---|
-| Last Epoch | *Character*: level, experience, deaths, respecs, class id and the hardcore and masochist flags of an offline character (the `EPOCH` header is kept); items, passives and the monolith are in the Tree. checked on a public save, not yet tried in the game |
+| Last Epoch | *Character*: the passive tree (base class and mastery) and each specialised skill's tree, node by node with names, kept within the trees' own rules (a node needs its links and the points in its part of the tree first); the implicit, affix and unique rolls (0 to 255 across each affix's range) and the forging potential of every item, by name, with *Max rolls* for one item or all; level, experience, deaths, respecs, class, mastery and the hardcore and masochist flags of an offline character (the `EPOCH` header is kept). Checked on public saves, not yet tried in the game |
 | Legend of Grimrock | *Party*: each member's health and energy (current and maximum), strength, dexterity, vitality and willpower, unused skill points and every skill's level, with the class, level and experience shown; the `GRIM` header and zlib data are unpacked and packed again (checked on public saves, not yet tried in the game) |
 | Legend of Mana | *Party*: your Lucre from `data_000_NNNN.bin`; the save's sum is written again (checked on a public save, not yet tried in the game) |
 | Legends of Kingdom Rush | *Heroes*: each hero's experience and unlocked flag, and the gems, stars, food, loot, fame and guild experience of a run in progress (checked on a public save, not yet tried in the game) |

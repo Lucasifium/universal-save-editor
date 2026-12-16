@@ -3188,9 +3188,6 @@ A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armaged
 A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
 = Una partida .prison. Solo se muestran el saldo bancario y los ajustes de nivel superior; el resto del archivo se deja byte por byte como estaba.
 
-A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
-= Un archivo 1CHARACTERSLOT de la carpeta Saves de Last Epoch (personajes sin conexión; se conserva la cabecera EPOCH). Nivel, experiencia, muertes y reasignaciones. Los objetos, las pasivas y el monolito están en el Árbol.
-
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Un perfil de 2005 (PC o PlayStation 2); el MD5 del archivo se vuelve a generar al guardar
 
@@ -4697,9 +4694,6 @@ Clash mode unlocked
 
 Class (1 cow puncher, 2 beanslinger, 3 snake oiler)
 = Clase (1 Cow Puncher, 2 Beanslinger, 3 Snake Oiler)
-
-Class id
-= ID de clase
 
 Classes
 = Clases
@@ -9614,9 +9608,6 @@ Selling price
 
 Sepith
 = Sepith
-
-Sequence number
-= Número de secuencia
 
 Serenade of Water
 = Serenade of Water
@@ -27831,8 +27822,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Pantalla del juego: nivel, experiencia, puntos de habilidad, celdas de vida y de energía, piedras clave, piedras de mapa, muertes, y cada mejora de habilidad y del árbol de habilidades para activar o desactivar; la copia de vida y energía del menú de carga se mantiene sincronizada. Definitive Edition y el original. Comprobado con una partida pública, aún no probado en el juego
 
-Game screen: level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on a public save, not yet tried in the game
-= Pantalla del juego: nivel, experiencia, muertes, redistribuciones y los indicadores hardcore y masoquista de un personaje sin conexión. Se conserva la cabecera EPOCH de la partida. Comprobado con una partida pública, aún no probado en el juego
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el árbol pasivo y los árboles de habilidades especializadas punto a punto (dentro de las reglas de los árboles), las tiradas implícitas, de afijo y de único y el potencial de forja de cada objeto con botones para maximizar tiradas, y el nivel, la experiencia, las muertes, los reinicios y las marcas de extremo y masoquista de un personaje sin conexión. Se conserva la cabecera EPOCH de la partida. Comprobado con partidas públicas, aún no probado en el juego
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = Pantalla del juego: nivel, experiencia, fama, oro, puntos sin gastar, las cuatro estadísticas, salud, maná y pilas de objetos; se codifica de nuevo con su suma de verificación. No se admiten partidas del formato 0x40 más antiguo. Aún no probado en el juego
@@ -39564,3 +39555,85 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Nivel de la habilidad {0}
 
+# src/game_ui/last_epoch.rs
+
+A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need. Changing trees hasn't been tried in the game yet.
+= Un nodo se puede subir cuando uno de los nodos a los que se enlaza tiene sus puntos (y su parte del árbol tiene suficientes); no puede bajar de lo que necesitan los nodos tomados después. Cambiar los árboles aún no se ha probado en el juego.
+
+A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63. Changing items hasn't been tried in the game yet.
+= Una tirada va de 0 a 255 a lo largo del rango que tiene su afijo en su nivel: 255 es el máximo. El potencial de forja llega hasta 63. Cambiar objetos aún no se ha probado en el juego.
+
+A specialised skill gets one point a skill level, up to level 20 without gear.
+= Una habilidad especializada gana un punto por nivel de habilidad, hasta el nivel 20 sin equipo.
+
+Affix {0}
+= Afijo {0}
+
+Blessing
+= Bendición
+
+Body armour
+= Armadura de torso
+
+Exalted
+= Exaltado
+
+Forging potential
+= Potencial de forja
+
+Idols
+= Ídolos
+
+Implicit {0}
+= Implícito {0}
+
+Last Epoch
+= Last Epoch
+
+Mastery
+= Maestría
+
+Max all rolls
+= Maximizar todas las tiradas
+
+Max rolls
+= Maximizar tiradas
+
+Node
+= Nodo
+
+Nothing to change on this item.
+= No hay nada que cambiar en este objeto.
+
+Off-hand
+= Mano secundaria
+
+Passives
+= Pasivas
+
+Sets every implicit, affix and unique roll of the items listed here to the top of its range (the tiers stay as they are).
+= Pone cada tirada implícita, de afijo y de único de los objetos de esta lista en el máximo de su rango (los niveles se quedan como están).
+
+The game gives one point a level from level 2 and up to 15 more for quests: at most {0} at this level.
+= El juego da un punto por nivel desde el nivel 2 y hasta 15 más por misiones: como mucho {0} en este nivel.
+
+This save keeps the order its passive points were spent in, which an edit here would not match, so the tree is shown as it is.
+= Esta partida guarda el orden en que se gastaron sus puntos pasivos, que un cambio aquí no respetaría, así que el árbol se muestra tal cual.
+
+This tree has nodes this editor doesn't know (a newer or older game version), so it is shown as it is.
+= Este árbol tiene nodos que este editor no conoce (una versión del juego más nueva o más antigua), así que se muestra tal cual.
+
+This tree lists a node twice, so it is shown as it is.
+= Este árbol incluye un nodo dos veces, así que se muestra tal cual.
+
+Unique roll {0}
+= Tirada de único {0}
+
+Weaver tree
+= Árbol del Tejedor
+
+{0} points in this part
+= {0} puntos en esta parte
+
+{0} points spent, {1} unspent.
+= {0} puntos gastados, {1} sin gastar.

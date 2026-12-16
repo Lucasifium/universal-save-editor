@@ -176,6 +176,7 @@ pub mod gff;
 pub mod kotor;
 pub mod nwn;
 pub mod half_life;
+pub mod last_epoch;
 pub mod octopath;
 pub mod octopath_items;
 pub mod octopath_skills;
