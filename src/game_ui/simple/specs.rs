@@ -19,7 +19,7 @@ pub static SPECS: &[Spec] = &[OPENXCOM, XCOM_DOS, RCT2, COTL, FALLOUT_SHELTER, D
     // PlayStation 1 and 2 (ps_specs.rs)
     SOTN, FF8, FFT, RE1, KH2, MK64, GOLDENEYE, BANJO_KAZOOIE, OOT, SMASH64, TORCHLIGHT3, WRECKFEST, EVIL_WITHIN, BORDERLANDS1,
     // PlayStation 1 and 2 (ps_specs.rs), continued
-    CRASH, KH1, GT1, BL4, WUKONG, BOTW, RAYMAN, CTR, THPS, PAYDAY2, FS_FARM, FS17, FS_CAREER, FS15, GAS_STATION_SIM, THIEF_SIM, HOUSE_FLIPPER, TAVERN_MASTER, ROAD_REDEMPTION, SILENT_HILL, SOPHIE, FIRIS, DREDGE, PC_BUILDING_SIM, OUTWARD, SUPRALAND, WARM_SNOW, READY_OR_NOT, SUNSHINE, LUIGI, WINDWAKER, TEKKEN1, TEKKEN2, TEKKEN3, DMC_PS2, WIZARD_OF_LEGEND, MAGICRAFT, KAGERO, AOT1, AOT2, DW7XL, WO3U, SW5, WO1, SAMURAI2, DW4H, GTASA, GTA4, SPT, ARKHAM_CITY, GRANDIA2, DONT_STARVE, MON_BAZOU, DEAD_ISLAND, CHRONO_CROSS, TOV, SA2_CHAO, KIDICARUS, TKC, DQ8, POLICE_SIM, ALIENS_FE, DOT_HACK,
+    CRASH, KH1, GT1, BL4, WUKONG, BOTW, RAYMAN, CTR, THPS, PAYDAY2, FS_FARM, FS17, FS_CAREER, FS15, GAS_STATION_SIM, THIEF_SIM, HOUSE_FLIPPER, TAVERN_MASTER, ROAD_REDEMPTION, SILENT_HILL, SOPHIE, FIRIS, DREDGE, PC_BUILDING_SIM, OUTWARD, SUPRALAND, WARM_SNOW, READY_OR_NOT, SUNSHINE, LUIGI, WINDWAKER, TEKKEN1, TEKKEN2, TEKKEN3, DMC_PS2, WIZARD_OF_LEGEND, MAGICRAFT, KAGERO, AOT1, AOT2, DW7XL, WO3U, SW5, WO1, SAMURAI2, DW4H, GTASA, GTA4, LAST_REMNANT, SPT, ARKHAM_CITY, GRANDIA2, DONT_STARVE, MON_BAZOU, DEAD_ISLAND, CHRONO_CROSS, TOV, SA2_CHAO, KIDICARUS, TKC, DQ8, POLICE_SIM, ALIENS_FE, DOT_HACK,
     MAD_MAX,
     RAFT, RAFT_PLAYER,
     MANEATER,
@@ -4651,7 +4651,7 @@ const BLASPHEMOUS: Spec = Spec {
     accent: (150, 20, 30),
     kind: None,
     markers: &["/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER"],
-    subtitle: "savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.",
+    subtitle: "savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.",
     tiles: &[("Tears of Atonement", "/commonElements/ID_STATS/currentValues/Purge"), ("Health", "/commonElements/ID_STATS/currentValues/Life"), ("Fervour", "/commonElements/ID_STATS/currentValues/Fervour")],
     sections: &[
         Section {
@@ -4689,7 +4689,51 @@ const BLASPHEMOUS: Spec = Spec {
             ],
         },
     ],
-    lists: &[],
+    lists: &[
+        List {
+            title: "Rosary beads",
+            path: "/commonElements/ID_INVENTORY/ownBeads",
+            shape: Shape::Ids { free: &["RB01", "RB02", "RB03", "RB04", "RB05", "RB06", "RB07", "RB08", "RB09", "RB10", "RB11", "RB12", "RB13", "RB14", "RB15", "RB16", "RB28", "RB30", "RB31", "RB32", "RB33", "RB34", "RB35", "RB36", "RB37", "RB101", "RB102", "RB103", "RB104", "RB106", "RB107", "RB108", "RB201", "RB202", "RB204", "RB301"], keep: &["/commonElements/ID_INVENTORY/wearBeads"] },
+            names: &[("RB01", "Dove Skull"), ("RB02", "Ember of the Holy Cremation"), ("RB03", "Silver Grape"), ("RB04", "Uvula of Proclamation"), ("RB05", "Hollow Pearl"), ("RB06", "Knot of Hair"), ("RB07", "Painted Wood Bead"), ("RB08", "Piece of a Golden Mask"), ("RB09", "Moss Preserved in Glass"), ("RB10", "Frozen Olive"), ("RB11", "Quirce's Scorched Bead"), ("RB12", "Wicker Knot"), ("RB13", "Perpetva's Protection"), ("RB14", "Thorned Symbol"), ("RB15", "Piece of a Tombstone"), ("RB16", "Sphere of the Sacred Smoke"), ("RB20", "Little Toe made of Limestone"), ("RB21", "Big Toe made of Limestone"), ("RB22", "Fourth Toe made of Limestone"), ("RB28", "Pelican Effigy"), ("RB30", "Drop of Coagulated Ink"), ("RB31", "Amber Eye"), ("RB32", "Muted Bell"), ("RB33", "Consecrated Amethyst"), ("RB34", "Embers of a Broken Star"), ("RB35", "Scaly Coin"), ("RB36", "Seashell of the Inverted Spiral"), ("RB37", "Calcified Eye of Erudition"), ("RB41", "Weight of True Guilt"), ("RB101", "Reliquary of the Fervent Heart"), ("RB102", "Reliquary of the Suffering Heart"), ("RB103", "Reliquary of the Sorrowful Heart"), ("RB104", "Token of Appreciation"), ("RB105", "Cloistered Ruby"), ("RB106", "Bead of Gold Thread"), ("RB107", "Cloistered Sapphire"), ("RB108", "Fire Enclosed in Enamel"), ("RB201", "Light of the Lady of the Lamp"), ("RB202", "Scale of Burnished Alabaster"), ("RB203", "The Young Mason's Wheel"), ("RB204", "Crown of Gnawed Iron"), ("RB301", "Crimson Heart of a Miura")],
+            max: None,
+        },
+        List {
+            title: "Prayers",
+            path: "/commonElements/ID_INVENTORY/ownPrayers",
+            shape: Shape::Ids { free: &[], keep: &["/commonElements/ID_INVENTORY/wearPrayers"] },
+            names: &[("PR01", "Seguiriya to your Eyes like Stars"), ("PR03", "Debla of the Lights"), ("PR04", "Saeta Dolorosa"), ("PR05", "Campanillero to the Sons of the Aurora"), ("PR07", "Lorquiana"), ("PR08", "Zarabanda of the Safe Haven"), ("PR09", "Taranto to my Sister"), ("PR10", "Solea of Excommunication"), ("PR11", "Tiento to your Thorned Hairs"), ("PR12", "Cante Jondo of the Three Sisters"), ("PR14", "Verdiales of the Forsaken Hamlet"), ("PR15", "Romance to the Crimson Mist"), ("PR16", "Zambra to the Resplendent Crown"), ("PR101", "Aubade of the Nameless Guardian"), ("PR201", "Cantina of the Blue Rose"), ("PR202", "Mirabras of the Return to Port"), ("PR203", "Tirana of the Celestial Bastion")],
+            max: None,
+        },
+        List {
+            title: "Relics",
+            path: "/commonElements/ID_INVENTORY/ownRellics",
+            shape: Shape::Ids { free: &[], keep: &["/commonElements/ID_INVENTORY/wearRellics"] },
+            names: &[("RE01", "Blood Perpetuated in Sand"), ("RE02", "Incorrupt Hand of the Fraternal Master"), ("RE03", "Nail Uprooted from Dirt"), ("RE04", "Shroud of Dreamt Sins"), ("RE05", "Linen of Golden Thread"), ("RE07", "Silvered Lung of Dolphos"), ("RE10", "Three Gnarled Tongues"), ("RE401", "Boots of Pleading"), ("RE402", "Purified Hand of the Nun")],
+            max: None,
+        },
+        List {
+            title: "Sword hearts",
+            path: "/commonElements/ID_INVENTORY/ownSwords",
+            shape: Shape::Ids { free: &["HE01", "HE02", "HE03", "HE04", "HE05", "HE06", "HE07", "HE10", "HE11"], keep: &["/commonElements/ID_INVENTORY/wearSwords"] },
+            names: &[("HE01", "Smoking Heart of Incense"), ("HE02", "Heart of the Virtuous Pain"), ("HE03", "Heart of Saltpeter Blood"), ("HE04", "Heart of Oils"), ("HE05", "Heart of Cerulean Incense"), ("HE06", "Heart of the Holy Purge"), ("HE07", "Molten Heart of Boiling Blood"), ("HE10", "Heart of the Single Tone"), ("HE11", "Heart of the Unnamed Minstrel"), ("HE101", "Brilliant Heart of Dawn"), ("HE201", "Apodictic Heart of Mea Culpa")],
+            max: None,
+        },
+        List {
+            title: "Bones of the Ossuary",
+            path: "/commonElements/ID_INVENTORY/ownCollectibleItems",
+            shape: Shape::Ids { free: &[], keep: &[] },
+            names: &[("CO01", "Parietal bone of Lasser, the Inquisitor"), ("CO02", "Jaw of Ashgan, the Inquisitor"), ("CO03", "Cervical vertebra of Zicher, the Brewmaster"), ("CO04", "Clavicle of Dalhuisen, the Schoolchild"), ("CO05", "Sternum of Vitas, the Performer"), ("CO06", "Ribs of Sabnock, the Guardian"), ("CO07", "Vertebra of John, the Gambler"), ("CO08", "Scapula of Carlos, the Executioner"), ("CO09", "Humerus of McMittens, the Nurse"), ("CO10", "Ulna of Koke, the Troubadour"), ("CO11", "Radius of Helzer, the Poet"), ("CO12", "Frontal of Martinus, the Ropemaker"), ("CO13", "Metacarpus of Hodges, the Blacksmith"), ("CO14", "Phalanx of Arthur, the Sailor"), ("CO15", "Phalanx of Miriam, the Counsellor"), ("CO16", "Phalanx of Brannon, the Gravedigger"), ("CO17", "Coxal of June, the Prostitute"), ("CO18", "Sacrum of the Dark Warlock"), ("CO19", "Coccyx of Daniel, the Possessed"), ("CO20", "Femur of Karpow, the Bounty Hunter"), ("CO21", "Kneecap of Sebastien, the Puppeteer"), ("CO22", "Tibia of Alsahli, the Mystic"), ("CO23", "Fibula of Rysp, the Ranger"), ("CO24", "Temporal of Joel, the Thief"), ("CO25", "Metatarsus of Rikusyo, the Traveller"), ("CO26", "Phalanx of Zeth, the Prisoner"), ("CO27", "Phalanx of William, the Sceptic"), ("CO28", "Phalanx of Aralcarim, the Archivist"), ("CO29", "Occipital of Tequila, the Metalsmith"), ("CO30", "Maxilla of Tarradax, the Cleric"), ("CO31", "Nasal bone of Charles, the Artist"), ("CO32", "Hyoid bone of Senex, the Beggar"), ("CO33", "Vertebra of Lindquist, the Forger"), ("CO34", "Trapezium of Jeremiah, the Hangman"), ("CO35", "Trapezoid of Yeager, the Jeweller"), ("CO36", "Capitate of Barock, the Herald"), ("CO37", "Hamate of Vukelich, the Copyist"), ("CO38", "Pisiform of Hernandez, the Explorer"), ("CO39", "Triquetral of Luca, the Tailor"), ("CO40", "Lunate of Keiya, the Butcher"), ("CO41", "Scaphoid of Fierce, the Leper"), ("CO42", "Anklebone of Weston, the Pilgrim"), ("CO43", "Calcaneum of Persian, the Bandit"), ("CO44", "Navicular of Kahnnyhoo, the Murderer")],
+            max: None,
+        },
+        List {
+            title: "Quest items",
+            path: "/commonElements/ID_INVENTORY/ownQuestItems",
+            shape: Shape::Ids { free: &[], keep: &[] },
+            names: &[("QI01", "Cord of the True Burying"), ("QI02", "Mark of the First Refuge"), ("QI03", "Mark of the Second Refuge"), ("QI04", "Mark of the Third Refuge"), ("QI06", "Tentudia's Carnal Remains"), ("QI07", "Remains of Tentudia's Hair"), ("QI08", "Tentudia's Skeletal Remains"), ("QI10", "Melted Golden Coins"), ("QI11", "Torn Bridal Ribbon"), ("QI12", "Black Grieving Veil"), ("QI13", "Egg of Deformity"), ("QI14", "Hatched Egg of Deformity"), ("QI19", "Bouquet of Rosemary"), ("QI20", "Incense Garlic"), ("QI37", "Olive Seeds"), ("QI38", "Holy Wound of Attrition"), ("QI39", "Holy Wound of Contrition"), ("QI40", "Holy Wound of Compunction"), ("QI57", "Golden Thimble Filled with Burning Oil"), ("QI58", "Key to the Chamber of the Eldest Brother"), ("QI59", "Empty Golden Thimble"), ("QI60", "Deformed Mask of Orestes"), ("QI61", "Mirrored Mask of Dolphos"), ("QI62", "Embossed Mask of Crescente"), ("QI63", "Dried Clove"), ("QI64", "Sooty Garlic"), ("QI65", "Bouquet of Thyme"), ("QI66", "Linen Cloth"), ("QI67", "Severed Hand"), ("QI68", "Dried Flowers bathed in Tears"), ("QI69", "Key of the Secular"), ("QI70", "Key of the Scribe"), ("QI71", "Key of the Inquisitor"), ("QI72", "Key of the High Peaks"), ("QI75", "Chalice of Inverted Verses"), ("QI106", "Petrified Bell"), ("QI201", "Severed Right Eye of the Traitor"), ("QI202", "Broken Left Eye of the Traitor"), ("QI203", "Incomplete Scapular"), ("QI204", "Key Grown from Twisted Wood"), ("QI301", "Holy Wound of Abnegation")],
+            max: None,
+        },
+
+    ],
     tables: &[],
 };
 

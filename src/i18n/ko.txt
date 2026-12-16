@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 드라이브 다시 검색
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save입니다(base64로 감싼 JSON이며 자동으로 열고 닫힙니다). 속죄의 눈물, 현재 체력과 열정, 각 능력치의 강화 레벨, 플라스크 수, 죄책감, 그리고 보유한 것을 이름으로 보여 줍니다. 묵주 구슬과 검의 심장은 추가하거나 뺄 수 있고, 기도, 유물, 뼈, 퀘스트 아이템은 일찍 가지면 스토리가 깨질 수 있어 표시만 합니다.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= 게임 화면: Tears of Atonement, 체력과 열정, 담즙 플라스크, 모든 영구 능력치 강화, 완료율, 플레이 시간, 보유 아이템 이름 표시(묵주 구슬과 검의 심장은 추가하거나 뺄 수 있음). 세이브의 base64 래핑은 자동으로 열고 닫습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Rosary beads
+= 묵주 구슬
+
+Prayers
+= 기도
+
+Sword hearts
+= 검의 심장
+
+Bones of the Ossuary
+= 납골당의 뼈
+
+Add all missing
+= 빠진 것 모두 추가
+
+Adds the ones you don't have yet; story and quest items are left out.
+= 아직 없는 것을 추가합니다. 스토리와 퀘스트 아이템은 빠집니다.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= 체크된 항목은 보유 중입니다. 체크하면 방금 찾은 것처럼 추가되고, 해제하면 세이브에서 빠집니다.
+
+This save can't add or remove entries here.
+= 이 세이브는 여기서 항목을 추가하거나 뺄 수 없습니다.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= 스토리 또는 퀘스트 아이템: 추가하거나 빼면 게임이 깨질 수 있어 표시만 합니다.
+
+Worn or equipped: take it off in the game first.
+= 착용 또는 장착 중: 먼저 게임에서 벗으세요.
+
 # src/app/help.rs
 
 Help
@@ -12067,9 +12105,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam 원격 폴더의 savegameN.sav입니다. 이 세이브에는 체크섬이 없으므로 먼저 게임을 종료하세요.
 
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save입니다(base64로 감싼 JSON이며 자동으로 열고 닫힙니다). 속죄의 눈물, 현재 체력과 열정, 각 능력치의 강화 레벨, 플라스크 수, 죄책감이 들어 있습니다. 보유한 묵주 구슬, 기도, 유물, 검의 심장은 트리의 ID 목록입니다.
-
 sells for
 = 판매가
 
@@ -12738,6 +12773,15 @@ Baldur Shell
 
 Baldur's Gate / Icewind Dale (Enhanced Edition)
 = Baldur's Gate / Icewind Dale (Enhanced Edition)
+
+Baldur's Gate (original edition)
+= Baldur's Gate (오리지널 버전)
+
+Baldur's Gate II (original edition)
+= Baldur's Gate II (오리지널 버전)
+
+Icewind Dale (original edition)
+= Icewind Dale (오리지널 버전)
 
 Banish
 = 추방
@@ -27265,8 +27309,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = 게임 화면: Frank의 레벨, PP, 최대 체력, 스킬(모든 스킬 배우기 및 레벨 50 달성 버튼 포함). 세이브의 블록 체크섬은 다시 기록됩니다. 공개 스피드런 연습 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= 게임 화면: Frank의 레벨, PP, 돈, 공격, 속도, 체력, 아이템 슬롯, 투척 강화(최대로 올리는 버튼 포함). 불러오기 화면의 사본도 함께 맞추며 파일의 CRC-32 다섯 개는 다시 기록됩니다. 공개 스피드런 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= 게임 화면: Frank의 레벨, PP, 돈, 공격, 속도, 체력, 아이템 슬롯, 투척 강화(최대로 올리는 버튼 포함). 불러오기 화면의 사본도 함께 맞추며 파일의 CRC-32는 모두 다시 기록됩니다. 공개 스피드런 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 게임 화면: GMP(및 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 대원(계급, 스킬, 부서, 사기, 숙련도, 능력치 보너스, 전원 S++ 승급 및 사기 최대 버튼 포함), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부서를 여는 버튼, Mother Base와 누적 통계 카운터. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다. Ground Zeroes 세이브(Steam\userdata\<account>\311340\remote의 mgsv_gz_save_data_gl_en0/1)는 16진수 보기용으로 복호화되며 기록할 때 체크섬을 다시 계산합니다. 실제 세이브로 시험했습니다
@@ -27324,9 +27368,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = 게임 화면: Silver Eagles, 소금, 자물쇠 따개, Health, Shield, Salts 주입 레벨. 압축 해제 후 세이브의 MD5와 함께 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= 게임 화면: Tears of Atonement, 체력과 열정, 담즙 플라스크, 모든 영구 능력치 강화, 완료율, 플레이 시간. 세이브의 base64 래핑은 자동으로 열고 닫습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 게임 화면: Terra 토큰, 각 행성의 지구화 레벨, 산소, 갈증, 체력, 게임 설정, 배낭 속 원자재(모든 아이템이 슬롯 하나를 차지하므로 빈 슬롯을 채우는 제작 재료 최대로 버튼 포함). 후반부 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -29701,6 +29742,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: 이 자동 저장이 보관하는 플레이어입니다 (게임은 여기서 플레이어를 불러옵니다).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= 아이템 슬롯 {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = 보관함에 이미 있는 판자, 야자잎, 고철, 플라스틱, 밧줄, 못, 돌, 모래, 점토, 유리, 광석, 주괴, 볼트, 경첩, 회로 기판, 덩굴 점액, 깃털, 흙, 양모, 가죽을 게임의 더미 크기인 20으로 올립니다. 도구, 음식, 설계도, 식물 등 나머지는 그대로 둡니다.
 
@@ -35598,14 +35642,14 @@ Taash
 = 타쉬
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 게임 화면: 모든 캐릭터의 머크와 시그, 각 유물의 효과와 저주(게임이 만드는 조합으로만 변경). 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 게임 화면: 모든 캐릭터의 머크와 시그, 각 유물의 효과와 저주(게임이 만드는 조합으로만 변경). 각 영웅의 그릇에 유물 넣고 빼기(맞는 슬롯에만). 암호화된 세이브를 열고 체크섬을 다시 씁니다. 수정한 세이브는 온라인에서 계정 정지를 당할 수 있습니다(Easy Anti-Cheat). 오프라인 플레이용으로만 편집하세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Murks
 = 머크
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID>의 NR0000.sl2입니다. 모든 캐릭터의 머크와 시그, 그리고 각 유물의 효과와 저주를 편집하며, 게임이 직접 만드는 조합으로만 바꿉니다. 수정한 능력치나 아이템으로 온라인에서 플레이하면 계정이 정지될 수 있습니다(Easy Anti-Cheat). 오프라인으로 플레이하는 세이브만 편집하고 이후에도 오프라인으로 플레이하세요. 그릇 등 세이브의 나머지는 그대로 유지됩니다. 먼저 게임을 종료하세요.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID>의 NR0000.sl2입니다. 모든 캐릭터의 머크와 시그, 그리고 각 유물의 효과와 저주를 편집하며, 게임이 직접 만드는 조합으로만 바꿉니다. 수정한 능력치나 아이템으로 온라인에서 플레이하면 계정이 정지될 수 있습니다(Easy Anti-Cheat). 오프라인으로 플레이하는 세이브만 편집하고 이후에도 오프라인으로 플레이하세요. 각 영웅의 그릇에 유물을 넣고 뺄 수 있으며, 맞는 슬롯에만 넣을 수 있습니다. 세이브의 나머지는 그대로 유지됩니다. 먼저 게임을 종료하세요.
 
 Sigs
 = 시그
@@ -36468,8 +36512,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수, 체포 횟수, 스턴트 점프) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id>의 SGTA4nn(이전 버전: savegames 폴더). 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약. 통계(진행도, 미션, 일수, 처치 수, 체포 횟수, 스턴트 점프)는 편집할 수 있습니다. 세이브의 체크섬을 다시 씁니다. Rockstar Games Launcher가 클라우드 세이브를 보관하면 자체 복사본으로 되돌릴 수 있습니다.
@@ -39842,6 +39886,51 @@ Curse 3
 White
 = 흰색
 
+Vessel
+= 그릇
+
+Any
+= 아무
+
+Any colour
+= 아무 색
+
+Click a vessel to change the relics in it.
+= 그릇을 클릭하면 안의 유물을 바꿀 수 있습니다.
+
+Relic slot 1
+= 유물 슬롯 1
+
+Relic slot 2
+= 유물 슬롯 2
+
+Relic slot 3
+= 유물 슬롯 3
+
+Deep slot 1
+= 심층 슬롯 1
+
+Deep slot 2
+= 심층 슬롯 2
+
+Deep slot 3
+= 심층 슬롯 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= 각 목록에는 슬롯에 맞는 이 캐릭터의 유물만 나옵니다. 색이 맞아야 하고(고리는 아무 색), 심층 유물은 심층 슬롯에만, 한 줄에 같은 유물은 두 번 넣을 수 없습니다. 영웅이 장착한 그릇을 바꾸면 저장된 유물 프리셋과의 연결이 풀립니다.
+
+No relics
+= 유물 없음
+
+Not yet tried in the game; edit only saves you play offline.
+= 아직 게임에서 시험하지 않았습니다. 오프라인으로 하는 세이브만 편집하세요.
+
+Slot colours
+= 슬롯 색
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= 이 그릇에는 이 편집기가 이름을 알 수 없는 유물이 있어 표시만 됩니다.
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40072,4 +40161,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}(계정 {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= 배틀 랭크
+
+Battle Rank experience
+= 배틀 랭크 경험치
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= 먼저 게임을 닫으세요. 세이브의 SHA-1 확인 값은 자동으로 다시 기록됩니다.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면(PC 오리지널판): 골드와 누적 획득 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Most attempts allowed
+= 허용되는 최대 도전 횟수
+
+Mr. Diggs
+= 디그스 씨
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 유니언, 아이템, 장비는 아직 편집할 수 없습니다.
 
