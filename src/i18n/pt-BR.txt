@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Procurar de novo nos discos
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save (JSON encapsulado em base64, aberto e fechado para você). Lágrimas de Expiação, vida e fervor atuais, os níveis de melhoria de cada atributo, quantidade de frascos e culpa, e o que você possui por nome: contas de rosário e corações de espada podem ser adicionados ou removidos; orações, relíquias, ossos e itens de missão são apenas mostrados, pois tê-los cedo demais pode quebrar a história.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= Tela do jogo: Tears of Atonement, saúde e fervor, frascos de bile, todas as melhorias permanentes de atributos, conclusão e tempo de jogo, e os itens possuídos por nome (contas de rosário e corações de espada podem ser adicionados ou removidos). O invólucro base64 do save é aberto e fechado para você. Verificado em saves públicos, ainda não testado no jogo
+
+Rosary beads
+= Contas de rosário
+
+Prayers
+= Orações
+
+Sword hearts
+= Corações de espada
+
+Bones of the Ossuary
+= Ossos do Ossuário
+
+Add all missing
+= Adicionar todos os que faltam
+
+Adds the ones you don't have yet; story and quest items are left out.
+= Adiciona os que você ainda não tem; itens de história e de missão ficam de fora.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= Uma entrada marcada é possuída. Marcar a adiciona como se tivesse acabado de ser encontrada; desmarcar a remove do save.
+
+This save can't add or remove entries here.
+= Este save não pode adicionar nem remover entradas aqui.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= Um item de história ou de missão: apenas mostrado, pois adicioná-lo ou removê-lo pode quebrar o jogo.
+
+Worn or equipped: take it off in the game first.
+= Usado ou equipado: tire-o primeiro no jogo.
+
 # src/app/help.rs
 
 Help
@@ -12063,9 +12101,6 @@ pg
 pg (money)
 = pg (dinheiro)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml da pasta save00 (feche o jogo antes). Ouro e vida; o jogo mostra a vida como 25 vezes o valor guardado. Varinhas, feitiços e perks são entidades dentro do arquivo, na Árvore.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save da pasta de perfil do jogo (JSON simples). Maior Ascensão, vitórias, derrotas, sequências de vitórias e tempo de jogo de cada personagem, além da pontuação do perfil. Cartas descobertas, relíquias e o resto são listas na Árvore.
 
@@ -12095,9 +12130,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav na pasta remote da Steam. O save não tem checksum; feche o jogo antes.
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save (JSON encapsulado em base64, aberto e fechado para você). Lágrimas de Expiação, vida e fervor atuais, os níveis de melhoria de cada atributo, quantidade de frascos e culpa. Contas de rosário, orações, relíquias e corações de espada possuídos são listas de ids na Árvore.
 
 sells for
 = vende por
@@ -12197,9 +12229,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = Os personagens de cada esquadrão (atributos, habilidades, saúde) estão na pasta platoon do save: abra o arquivo com o nome da sua facção, como platoon\Nameless_0.platoon, para ver a tela de esquadrão.
-
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= GPData_<slot>.sav em Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. O Tar é armazenado como BoneShards; a jornada no Storm Mode mantém sua própria cópia. Os nomes dos itens do inventário são armazenados como texto do jogo e não são exibidos.
 
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = HK GameSlot 1 ... ou HK Autosave Slot na pasta de dados do jogo (Steam: steamapps\common\SleepingDogsDefinitiveEdition\data). O save é desembaralhado e embaralhado de novo, com seu checksum, ao salvar. Cada trilha de XP chega no máximo a 50.000.
@@ -12768,6 +12797,15 @@ Baldur Shell
 
 Baldur's Gate / Icewind Dale (Enhanced Edition)
 = Baldur's Gate / Icewind Dale (Enhanced Edition)
+
+Baldur's Gate (original edition)
+= Baldur's Gate (edição original)
+
+Baldur's Gate II (original edition)
+= Baldur's Gate II (edição original)
+
+Icewind Dale (original edition)
+= Icewind Dale (edição original)
 
 Banish
 = Banir
@@ -16508,8 +16546,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Tempo de jogo (segundos)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Um arquivo .savc da pasta Save do jogo. Os recursos elementais e o mana restante de cada jogador, e os pontos e o dia da campanha. Heróis e o mapa estão na Árvore.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Um arquivo .savc da pasta Save do jogo. Os recursos elementais e o mana restante de cada jogador, o nível, a experiência e as melhorias de habilidade de cada herói, e os pontos e o dia da campanha. O mapa e os baralhos de feitiços estão na Árvore.
 
 Campaign points
 = Pontos da campanha
@@ -23393,9 +23431,6 @@ Impossible
 Magic attack
 = Ataque mágico
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= TLSaveData0_NN na pasta «remote» da Steam. Gald (também na lista de saves) e nível, experiência, PV, PT e atributos base dos nove personagens.
-
 Fly
 = Voo
 
@@ -27256,8 +27291,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = Tela do jogo: nível, PP, saúde máxima e habilidades de Frank (com botões para aprender todas as habilidades ou chegar ao nível 50); os checksums dos blocos do save são regravados. Verificado em saves públicos de treino de speedrun; ainda não testado no jogo
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= Tela do jogo: nível, PP, dinheiro de Frank e as melhorias de ataque, velocidade, saúde, slots de item e arremesso (com um botão para maximizá-las), com a cópia da tela de carregamento mantida em sincronia; os cinco CRC-32 do arquivo são regravados. Verificado em saves públicos de speedrun; ainda não testado no jogo
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= Tela do jogo: nível, PP, dinheiro de Frank e as melhorias de ataque, velocidade, saúde, slots de item e arremesso (com um botão para maximizá-las), com a cópia da tela de carregamento mantida em sincronia; todos os CRC-32 do arquivo são regravados. Verificado em saves públicos de speedrun; ainda não testado no jogo
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Tela do jogo: GMP (e a carteira da FOB), pontos de heroísmo e de demônio, cada membro da equipe da Mother Base (rank, habilidade, seção, moral, proficiência, bônus de atributos; botões para promover todos a S++ e maximizar a moral), estoques de recursos com um botão Materiais de criação no máximo, um botão para abrir todas as seções da Mother Base, e os contadores da Mother Base e de estatísticas gerais; todas as outras variáveis do save estão na Árvore com os nomes de variáveis do próprio jogo. A criptografia e o checksum do save são refeitos ao gravar. Testado em um save real. Os saves de Ground Zeroes (mgsv_gz_save_data_gl_en0/1 em Steam\userdata\<account>\311340\remote) são descriptografados para a visualização hexadecimal, com a soma de verificação refeita ao gravar.
@@ -27315,12 +27350,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Tela do jogo: Silver Eagles, salts, lockpicks e os níveis de infusão de Health, Shield e Salts; descompactado e compactado de novo com o MD5 do save. Ainda não testado no jogo
-
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= Tela do jogo: Tar, os pontos de shell de cada shell, saúde máxima, mortes, nível do New Game+ e o Tar e os Glimpses da partida do Storm Mode (os nomes dos itens do inventário são texto do jogo e não são mostrados). Verificado em saves públicos, ainda não testado no jogo
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= Tela do jogo: Tears of Atonement, saúde e fervor, frascos de bile, todas as melhorias permanentes de atributos, conclusão e tempo de jogo. O invólucro base64 do save é aberto e fechado para você. Verificado em um save público, ainda não testado no jogo
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Tela do jogo: Terra tokens, os níveis de terraformação de cada planeta, seu oxigênio, sede e saúde, as configurações do jogo, e as matérias-primas na sua mochila (com um botão Materiais de criação no máximo que preenche os slots livres, já que cada item ocupa um slot). Verificado em um save real do fim do jogo, ainda não testado no jogo
@@ -27520,8 +27549,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Tela do jogo: experiência, vitalidade, atributos, habilidades, talentos, habilidades aprendidas, pontos não gastos e ouro de cada personagem jogador e o tamanho da pilha de cada item carregado, e adição de itens à bolsa de um personagem (qualquer tipo encontrado em um inventário do save); compactado de novo com o checksum do pacote ao salvar. Ainda não testado no jogo
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Tela do jogo: os recursos elementais e o mana restante de cada jogador e os pontos e o dia da campanha. Verificado em um save público, ainda não testado no jogo
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Tela do jogo: recursos elementais e mana restante de cada jogador, nível, experiência e melhorias de habilidade de cada herói, e pontos e dia da campanha. Verificado em um salvamento público, ainda não testado no jogo
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Tela do jogo: nível, experiência, saúde, pontos de atributo, de habilidade e de traço, abates e os sete atributos de cada ranger; habilidades e itens estão na Árvore. Abra <save name>.xml. Verificado em um save público, ainda não testado no jogo
@@ -27637,9 +27666,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = Tela do jogo: fundos, meses e dias passados, dificuldade, cientistas e engenheiros, o rank, missões, abates e atributos de cada soldado, e os estoques das três primeiras bases, de um save do OpenXcom ou OpenXcom Extended (também roda The X-Com Files e X-Piratez). A parte de dados do arquivo é regravada ao salvar. Verificado em um save público, ainda não testado no jogo
 
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= Tela do jogo: gald (também na lista de saves) e o nível, experiência, HP, TP e atributos básicos dos nove personagens. Verificado em saves públicos, ainda não testado no jogo
-
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = Tela do jogo: gald, grade points, os recordes, os nove personagens (nível, experiência, HP, TP e atributos) e cada item. O gald é gravado nos dois lugares em que o jogo o guarda. Verificado em um save real, ainda não testado no jogo
 
@@ -27694,8 +27720,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Tela do jogo: ouro, gemas, materiais de instalações e de armas, e as estrelas de ataque, defesa, saúde e compatibilidade de arma de cada oficial. O save criptografado é aberto e os dois checksums mantidos corretos. Verificado em um save público, ainda não testado no jogo
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Tela do jogo: ouro, ouro gasto e saúde de player.xml. Verificado em um save público, ainda não testado no jogo
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Tela do jogo: ouro, saúde, estatísticas de cada varinha (mana, capacidade, recarga, atraso de lançamento, dispersão) e usos restantes de seus feitiços de player.xml. Verificado em um save público, ainda não testado no jogo
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Tela do jogo: ouro, ferro, aço, sangue, jotunjarn, os minérios e a bloodstone, segredos encontrados e partidas concluídas. JSON simples; verificado em um save público, ainda não testado no jogo
@@ -29624,9 +29650,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = Dinheiro, nível, experiência, pontos não gastos, atributos, ranks de habilidade e pilhas de itens. Habilidades e itens mostram os \n         nomes de registro internos do jogo (os nomes reais estão no banco de dados do próprio jogo). O save é criptografado de novo \n         e seus checksums atualizados ao salvar.
 
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Munny, nível e experiência, HP, MP e boosts de cada personagem, materiais de síntese e os itens que já estão no inventário. O munny ganho é movido junto com o munny para que os dois totais continuem coincidindo.
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Números e ticks de cada objeto salvo podem ser editados (atributos de soldados, dinheiro…); nomes e outros textos são mostrados como estão.
 
@@ -29695,6 +29718,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: o jogador como este auto save o mantém (o jogo carrega o jogador daqui).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= Espaço de item {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = Eleva para 20, o tamanho de pilha do jogo, as tábuas, folhas de palmeira, sucata, plástico, cordas, pregos, pedra, areia, argila, vidro, minérios, lingotes, parafusos, dobradiças, placas de circuito, gosma de cipó, penas, terra, lã e couro que já estão nas suas caixas de armazenamento. Ferramentas, comida, projetos, plantas e todo o resto ficam como estão.
 
@@ -33216,8 +33242,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nome>.sav e os salvamentos automáticos de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav e NGPDataSaveSlot.sav são separados). Brilho, créditos, as três essências, informações e a quantidade de cada reagente que você tem. As duas camadas comprimidas e as duas somas de verificação do save são refeitas ao salvar. Níveis dos heróis, amizade e cartas não são editados. Feche o jogo antes.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav de um dump de Switch descriptografado ou da pasta de saves de um emulador (slot_00 a slot_05). Rupias, corações, vigor, bateria, pontos de pônei e as quantidades de materiais e flechas. Armas, armaduras, comida e itens-chave não são editados. Jogar online com um save editado pode fazer o console ser banido.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav de um dump descriptografado do Switch ou da pasta de saves de um emulador (slot_00 a slot_05). Rupees, corações, estamina, bateria, pontos de pônei e quantidades de materiais e flechas. A durabilidade e o bônus de armas, arcos e escudos são editados; armaduras, comida e itens-chave não. Jogar online com um save editado pode banir o console.
 
 Battery size
 = Tamanho da bateria
@@ -33228,14 +33254,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Aumenta cada material que você já tem (frutas, cogumelos, plantas, peixes, insetos, partes de monstros, minérios e gemas) até o limite do jogo: 999, ou 999999 para zonaíta. Comida, flechas, armas, armaduras e itens-chave não são alterados.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Feche o jogo ou o emulador primeiro. Armas, armaduras, comida, itens-chave e o mapa não são editados. Os nomes dos itens aparecem em inglês.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Feche primeiro o jogo ou o emulador. Armaduras, comida, itens-chave e o mapa não são editados. Os nomes dos itens aparecem em inglês.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (um por pasta de slot, com caption.sav e a captura de tela)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Tela do jogo: rupias, corações máximos, vigor e bateria, pontos de pônei e as quantidades de materiais (com um botão "Materiais de criação no máximo" até os limites do jogo) e flechas, por nome. Saves descriptografados do Switch de qualquer versão do jogo. Armas, armaduras, comida e itens-chave não são alterados. Verificado em um save público, ainda não testado no jogo
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Tela do jogo: rupees, corações máximos, estamina e bateria, pontos de pônei e as quantidades de materiais (com um botão «Máx. materiais de criação» nos limites do jogo) e flechas por nome, além da durabilidade e do bônus de armas, arcos e escudos. Saves de Switch descriptografados de qualquer versão do jogo. Armaduras, comida e itens-chave não são tocados. Verificado em um save público, ainda não testado no jogo
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -35585,14 +35611,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Tela do jogo: Murks e Sigs de cada personagem, e os efeitos e maldições de cada relíquia, alterados só para combinações que o jogo cria. O save criptografado é aberto e suas somas de verificação reescritas. Saves editados podem fazer a conta ser banida online (Easy Anti-Cheat): edite só para jogar offline. Verificado em um save público, ainda não testado no jogo
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Tela do jogo: Murks e Sigs de cada personagem, e os efeitos e maldições de cada relíquia, alterados só para combinações que o jogo cria. Relíquias são colocadas e tiradas dos recipientes de cada herói, só em espaços onde cabem. O save criptografado é aberto e suas somas de verificação reescritas. Saves editados podem fazer a conta ser banida online (Easy Anti-Cheat): edite só para jogar offline. Verificado em um save público, ainda não testado no jogo
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 de %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs de cada personagem, e os efeitos e maldições de cada relíquia, alterados só para combinações que o próprio jogo cria. Atributos ou itens editados podem fazer sua conta ser banida se você jogar online (Easy Anti-Cheat): edite só saves que você joga offline, e jogue offline depois. Recipientes e o resto do save ficam como estão. Feche o jogo antes.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= NR0000.sl2 de %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs de cada personagem, e os efeitos e maldições de cada relíquia, alterados só para combinações que o próprio jogo cria. Atributos ou itens editados podem fazer sua conta ser banida se você jogar online (Easy Anti-Cheat): edite só saves que você joga offline, e jogue offline depois. Relíquias podem ser colocadas e tiradas dos recipientes de cada herói, só em espaços onde cabem. O resto do save fica como está. Feche o jogo antes.
 
 Sigs
 = Sigs
@@ -36455,8 +36481,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Tela do jogo: dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega, com as principais estatísticas exibidas (progresso, missões, dias, mortes); o checksum do save é reescrito. Verificado em um save público, ainda não testado no jogo
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Tela do jogo: dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega, com as principais estatísticas exibidas (progresso, missões, dias, mortes, prisões, saltos acrobáticos); o checksum do save é reescrito. Verificado em um save público, ainda não testado no jogo
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn em Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versões antigas: a pasta savegames). Dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega; as estatísticas (progresso, missões, dias, mortes, prisões, saltos acrobáticos) podem ser editadas. O checksum do save é reescrito. Se o Rockstar Games Launcher mantiver saves na nuvem, ele pode colocar a própria cópia de volta.
@@ -39315,6 +39341,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Desbloquear grava os nomes do próprio jogo nas listas do personagem. Receitas e materiais passam a contar como descobertos, e o jogo deixa de escondê-los.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Espaço de memória {0}
+
 Memorised spells
 = Feitiços memorizados
 
@@ -39585,6 +39614,75 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Nível da habilidade {0}
 
+# src/fmt/totk.rs
+Shields
+= Escudos
+
+Bonus value
+= Valor do bônus
+
+Fused with
+= Fundido com
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Varinhas
+
+Mana max
+= Mana máx.
+
+Mana charge speed
+= Velocidade de recarga de mana
+
+Capacity (spell slots)
+= Capacidade (espaços de feitiço)
+
+Spells per cast
+= Feitiços por lançamento
+
+Recharge time (frames)
+= Tempo de recarga (quadros)
+
+Cast delay (frames)
+= Atraso de lançamento (quadros)
+
+Spread (degrees)
+= Dispersão (graus)
+
+Shuffle
+= Embaralhar
+
+Uses left (-1: unlimited)
+= Usos restantes (-1: ilimitado)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml da pasta save00 (feche o jogo antes). Ouro e saúde (o jogo mostra 25 vezes o valor salvo), as estatísticas de cada varinha e os usos restantes de cada feitiço. Os feitiços de uma varinha (pelo espaço dela entre os itens carregados; espaços com frascos ficam vazios) não podem ser adicionados nem removidos aqui, e a capacidade dela deve continuar pelo menos igual ao número de feitiços. Vantagens são entidades dentro do arquivo, na Árvore.
+
+Slot 1 spells
+= Feitiços do espaço 1
+
+Slot 2 spells
+= Feitiços do espaço 2
+
+Slot 3 spells
+= Feitiços do espaço 3
+
+Slot 4 spells
+= Feitiços do espaço 4
+
+Slot 5 spells
+= Feitiços do espaço 5
+
+Slot 6 spells
+= Feitiços do espaço 6
+
+Slot 7 spells
+= Feitiços do espaço 7
+
+Slot 8 spells
+= Feitiços do espaço 8
+
 # src/game_ui/last_epoch.rs
 
 A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need. Changing trees hasn't been tried in the game yet.
@@ -39741,6 +39839,51 @@ Curse 3
 White
 = Branco
 
+Vessel
+= Recipiente
+
+Any
+= Qualquer
+
+Any colour
+= Qualquer cor
+
+Click a vessel to change the relics in it.
+= Clique num recipiente para mudar as relíquias nele.
+
+Relic slot 1
+= Espaço de relíquia 1
+
+Relic slot 2
+= Espaço de relíquia 2
+
+Relic slot 3
+= Espaço de relíquia 3
+
+Deep slot 1
+= Espaço profundo 1
+
+Deep slot 2
+= Espaço profundo 2
+
+Deep slot 3
+= Espaço profundo 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= Cada lista oferece só as relíquias deste personagem que cabem no espaço: a cor dele (um anel aceita qualquer uma), relíquias profundas só em espaços profundos e nenhuma relíquia duas vezes na mesma fileira. Mudar o recipiente que um herói está usando desfaz o vínculo com a predefinição de relíquias salva de onde ele veio.
+
+No relics
+= Sem relíquias
+
+Not yet tried in the game; edit only saves you play offline.
+= Ainda não testado no jogo; edite só saves que você joga offline.
+
+Slot colours
+= Cores dos espaços
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= Este recipiente tem uma relíquia que este editor não sabe nomear, então só é mostrado.
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -39889,6 +40032,45 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav em %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, a quantidade de cada item carregado (consumíveis, moedas e cartas, sementes; pelos códigos de item do jogo) e o nível e a experiência total de cada membro do grupo. O menu em anel guarda até 9 de um item: mantenha esse número igual ou abaixo da quantidade. Os outros atributos não são recalculados a partir do nível. Feche o jogo antes.
 
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= GPData_<slot>.sav em Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. O Tar é salvo como BoneShards; a partida do modo Storm guarda sua própria cópia. Itens lista a quantidade de cada consumível pelo código de item do jogo (comida, tar, efígies, fichas, escrituras e afins); cada item guarda seu próprio limite no save, 99 para Intuição e a maioria dos itens de tar e 999 para o resto. Itens-chave e armas ficam de fora.
+
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= Tela do jogo: Tar, os pontos de cada casca, vida máxima, mortes, nível de Novo Jogo+, o Tar e os Glimpses da partida do modo Storm e a quantidade de cada consumível pelo código de item do jogo. Verificado em saves públicos, ainda não testado no jogo
+
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= Tela do jogo: gald (também na lista de saves), nível, experiência, PV, PT e atributos base dos nove personagens, e a quantidade de cada item usável, comida e material de síntese por nome. Verificado em saves públicos, ainda não testado no jogo
+
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Munny, nível e experiência, PV, PM e bônus de cada personagem, materiais de síntese, os itens que já estão no inventário e os consumíveis (que podem ser adicionados). O munny ganho acompanha o munny para que os dois totais continuem batendo.
+
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= TLSaveData0_NN na pasta remote do Steam. Gald (também na lista de saves), nível, experiência, PV, PT e atributos base dos nove personagens, e quantos itens usáveis, comidas e materiais de síntese o grupo carrega (0 a 99; um item definido a partir de 0 é adicionado). Sem o bônus “Máx. 99 itens” da loja de Grade, o jogo guarda só 15 de um item usável ou comida.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Recursos do jogador 3
+
+Resources of player 4
+= Recursos do jogador 4
+
+Heroes of player 1
+= Heróis do jogador 1
+
+Heroes of player 2
+= Heróis do jogador 2
+
+Heroes of player 3
+= Heróis do jogador 3
+
+Heroes of player 4
+= Heróis do jogador 4
+
+Skill upgrades
+= Melhorias de habilidade
+
 # src/game_ui and src/app (texts built with format!)
 
 This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
@@ -39963,3 +40145,26 @@ The text from Export in the game's Settings (Export to file or copy). The stockp
 
 wherever you saved the export (Settings > Export)
 = onde você salvou a exportação (Configurações > Exportar)
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Rank de batalha
+
+Battle Rank experience
+= Experiência do rank de batalha
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Feche o jogo primeiro. O valor de verificação SHA-1 do save é reescrito para você.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Tela do jogo (versão original para PC): ouro e o ouro ganho no total, rank de batalha e sua experiência, tempo de jogo, monstros derrotados e as tentativas com o Sr. Diggs; o valor de verificação SHA-1 do save é reescrito. Verificado em um save público, ainda não testado no jogo
+
+Most attempts allowed
+= Máximo de tentativas permitidas
+
+Mr. Diggs
+= Sr. Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 em diante em Documents\\My Games\\The Last Remnant (a versão original para PC). Ouro, rank de batalha e sua experiência, tempo de jogo, monstros derrotados e as tentativas com o Sr. Diggs; o valor de verificação SHA-1 do save é reescrito. Uniões, itens e equipamentos ainda não são editados.
+

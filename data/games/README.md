@@ -31,12 +31,15 @@ rows = [
 [[lists]]                           # an item list with names (repeat for more lists)
 title = "Stash"
 path = "/Stash"                     # pointer of the array or object holding the items
-shape = "array"                     # array | map | records
+shape = "array"                     # array | map | records | ids
 id_key = "ItemId"                   # array: the key naming each item
 qty_keys = ["Count"]                # array: the count's key, then keys of copies kept equal to it
 # empty = ["0"]                     # array: ids that mark an unused slot (fixed-size boxes); not shown
 # records: qty_key = "Count"        # an object of records keyed by id
 # map: nothing more (an object of name: count)
+# ids: an array of text ids, one per thing owned, shown as ticks by name (no max):
+#   free = ["RB01"]                 #   the ids the screen may add or take out (never story items)
+#   keep = ["/Worn"]                #   pointers of arrays (what is worn) whose ids stay owned
 names = [                           # [id, name]; ids without a name show as "Item <id>"
     ["Base_Carbon", "Carbon"],
 ]
