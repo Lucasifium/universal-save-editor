@@ -1287,6 +1287,29 @@ pub(crate) mod tests {
 }
 
 #[cfg(test)]
+mod trials_of_mana_tests {
+    /// TOM_SAMPLE: a real SDAT save opens on its screen, unchanged it writes back byte for byte,
+    /// and an item count and its ring menu number change and read back.
+    #[test]
+    #[ignore]
+    fn item_counts_sample() {
+        let Ok(f) = std::env::var("TOM_SAMPLE") else { return };
+        let raw = std::fs::read(f).unwrap();
+        let crate::formats::Content::Tree(mut t) = crate::formats::decode(&raw).content else { panic!("not a tree") };
+        assert_eq!(super::game_name(super::detect(&t.kind_name, &t.view).expect("screen")), "Trials of Mana");
+        assert_eq!(t.to_bytes().unwrap(), raw);
+        let at = t.view["InventoryListInfo"]["InventoryList"].as_array().unwrap().iter().position(|e| e["ItemType"] == "EItemType::ITEM_ID_WALNUT").unwrap();
+        t.set(&format!("/InventoryListInfo/InventoryList/{at}/Num"), 42.into()).unwrap();
+        t.set(&format!("/InventoryListInfo/InventoryList/{at}/InRingCommandNum"), 7.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        let crate::formats::Content::Tree(back) = crate::formats::decode(&out).content else { panic!() };
+        let e = &back.view["InventoryListInfo"]["InventoryList"][at];
+        assert_eq!((e["Num"].as_i64(), e["InRingCommandNum"].as_i64()), (Some(42), Some(7)));
+        assert_eq!(out.len(), raw.len());
+    }
+}
+
+#[cfg(test)]
 mod uty_tests {
     #[test]
     #[ignore]

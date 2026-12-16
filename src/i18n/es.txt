@@ -12104,9 +12104,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = save_auto.bin y las demás partidas .bin en la carpeta de partidas del juego (cada una es un zip; el texto interior se abre por usted). Las armas y mejoras están en la pestaña Árbol, bajo PlayerTemplate.
 
-savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features (costumes, filters, infinite ammo, figures).
-= savedata.bin de la edición de Steam. El dinero compra y mejora armas; los puntos de canje compran las Bonus Features (trajes, filtros, munición infinita, figuras).
-
 savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
 = savegame.dsa en una carpeta savegame_N (una base de datos SQLite; la captura y el .nfo junto a ella no hacen falta). Los héroes con ranura de grupo de 0 o más están en su grupo; las demás filas son los personajes de las cinemáticas y otros lugares. Los puntos de aventura por gastar están en «Spendable AP». Los objetos y el dinero están en el Árbol.
 
@@ -27900,9 +27897,6 @@ Only items you already carry are listed, up to 99 of each. Valuables and knowled
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
 = Pantalla del juego: dinero (hojas), nivel, EXP, JP y PV/PH actuales de los ocho viajeros, equipo, habilidades de apoyo, habilidades de oficio aprendidas y cantidades de objetos por nombre, cambiados en su sitio. Leído de partidas de ejemplo; los cambios aún no se han probado en el juego
 
-Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
-= Pantalla del juego: dinero y puntos de intercambio (edición de Steam); la partida se descifra y se rehace su suma de verificación. La antigua partida de Games for Windows Live no se admite. Comprobado con una partida pública, aún no probado en el juego
-
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save. Checked on public saves and a real save, not yet tried in the game
 = Pantalla del juego: dinero y XP de cara, de policía y de triada. La partida se decodifica y se vuelve a codificar, con su suma de verificación, al guardar. Comprobado con partidas públicas y una partida real, aún no probado en el juego
 
@@ -36109,9 +36103,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 = dataNNNN.sav de Documents\Neptunia ReBirth1, con el dataNNNN.savslot al lado. Los créditos y el nivel, la experiencia, los PV y PM de cada miembro del grupo. El MD5 del archivo .savslot se vuelve a escribir por ti. Cierra el juego primero.
 
 # Trials of Mana
-Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
-= Pantalla del juego: los Lucre y el nivel y la experiencia total de cada miembro del grupo. Comprobado con partidas públicas, aún no probado en el juego
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Cierra primero el juego. Desactiva la sincronización de Steam Cloud para el juego, o la copia de la nube puede reemplazar una partida editada.
@@ -36157,9 +36148,6 @@ Lucre
 
 SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 = SDAT00.sav … SDAT11.sav (ADAT.sav y DAT.sav son el autoguardado y los ajustes)
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Los Lucre y el nivel y la experiencia total de cada miembro del grupo. Las demás características no se recalculan a partir del nivel. Cierra el juego primero.
 
 # Spiritfarer
 Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
@@ -39616,3 +39604,151 @@ Curse 3
 
 White
 = Blanco
+
+# Resident Evil 5 bonus features, Trials of Mana items
+AK-74
+= AK-74
+
+Albert Wesker
+= Albert Wesker
+
+BSAA
+= BSAA
+
+Chris Redfield
+= Chris Redfield
+
+Chris: BSAA
+= Chris: BSAA
+
+Chris: S.T.A.R.S.
+= Chris: S.T.A.R.S.
+
+Chris: Safari
+= Chris: Safari
+
+Chris: Warrior
+= Chris: Warrior
+
+Dragunov SVD
+= Dragunov SVD
+
+Excella Gionne
+= Excella Gionne
+
+H&K MP5
+= H&K MP5
+
+H&K P8
+= H&K P8
+
+H&K PSG-1
+= H&K PSG-1
+
+History of Resident Evil
+= History of Resident Evil
+
+Hydra
+= Hydra
+
+Ithaca M37
+= Ithaca M37
+
+Jail Breaker
+= Jail Breaker
+
+Jill Valentine
+= Jill Valentine
+
+L. Hawk
+= L. Hawk
+
+M3
+= M3
+
+M92F
+= M92F
+
+M93R
+= M93R
+
+Majini
+= Majini
+
+Ndipaya Tribe
+= Ndipaya Tribe
+
+Ricardo Irving
+= Ricardo Irving
+
+S&W M29
+= S&W M29
+
+S&W M500
+= S&W M500
+
+S75
+= S75
+
+SIG 556
+= SIG 556
+
+SIG P226
+= SIG P226
+
+Sheva Alomar
+= Sheva Alomar
+
+Sheva: BSAA
+= Sheva: BSAA
+
+Sheva: Business
+= Sheva: Business
+
+Sheva: Clubbin'
+= Sheva: Clubbin'
+
+Sheva: Tribal
+= Sheva: Tribal
+
+Tricell
+= Tricell
+
+U-8
+= U-8
+
+VZ61
+= VZ61
+
+Default
+= Predeterminado
+
+Retro
+= Retro
+
+Noise
+= Ruido
+
+Infinite ammo
+= Munición infinita
+
+Library files
+= Archivos de la biblioteca
+
+Screen filters
+= Filtros de pantalla
+
+In the ring menu
+= En el menú de anillo
+
+savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
+= savedata.bin de la edición de Steam. El dinero compra y mejora armas; los puntos de canje compran los extras. Los trajes, filtros de pantalla, munición infinita y archivos de la biblioteca comprados se pueden marcar aquí (las figuras no).
+
+Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
+= Pantalla del juego: dinero, puntos de canje y los extras comprados (trajes, filtros de pantalla, munición infinita, archivos de la biblioteca) (edición de Steam); la partida se descifra y su suma de control se rehace. La antigua partida de Games for Windows Live no es compatible. Comprobado con una partida pública, aún no probado en el juego
+
+Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Pantalla del juego: Lucre, cantidades de objetos (por los códigos de objeto del juego) y el nivel y la experiencia total de cada miembro del grupo. Comprobado con partidas públicas, aún no probado en el juego
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la cantidad de cada objeto que llevas (consumibles, monedas y cartas, semillas; por los códigos de objeto del juego) y el nivel y la experiencia total de cada miembro del grupo. El menú de anillo guarda hasta 9 de un objeto: mantén ese número igual o por debajo de la cantidad. Las demás estadísticas no se recalculan a partir del nivel. Cierra el juego antes.

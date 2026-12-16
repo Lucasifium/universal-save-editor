@@ -12137,9 +12137,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = 遊戲存檔資料夾中的 save_auto.bin 及其他 .bin 存檔（均為 zip，其中的文字會自動開啟）。武器和升級位於「樹」選項卡的 PlayerTemplate 下。
 
-savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features (costumes, filters, infinite ammo, figures).
-= Steam 版的 savedata.bin。金錢用於購買和升級武器；兌換點數用於購買獎勵功能（服裝、濾鏡、無限彈藥、手辦）。
-
 savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
 = savegame_N 資料夾中的 savegame.dsa（SQLite 資料庫；旁邊的截圖和 .nfo 不需要）。隊伍位為 0 或更大的英雄在您的隊伍中；其餘行是過場動畫及其他地點的角色。可花費的冒險點數在「Spendable AP」中。物品和金錢位於樹狀檢視中。
 
@@ -27953,9 +27950,6 @@ Only items you already carry are listed, up to 99 of each. Valuables and knowled
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
 = 遊戲畫面：金錢（葉）、八名旅人的等級、EXP、JP 與目前 HP/SP、裝備、輔助技能、已學會的職業技能，以及依名稱的物品數量，直接修改。讀取自範例存檔；修改尚未在遊戲中試過
 
-Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
-= 遊戲畫面：金錢和兌換點數（Steam 版）；存檔會被解密，並重新生成總和檢查碼。不支援舊的 Games for Windows Live 存檔。已在公開存檔上檢查，尚未在遊戲中測試
-
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save. Checked on public saves and a real save, not yet tried in the game
 = 遊戲畫面：金錢以及 face、cop 和 triad 的 XP。存檔會被解除混淆，並在儲存時連同總和檢查碼重新混淆。已在公開存檔和真實存檔上檢查，尚未在遊戲中測試
 
@@ -36169,9 +36163,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 = 位於 Documents\Neptunia ReBirth1 的 dataNNNN.sav 及其旁邊的 dataNNNN.savslot。點數（credits）以及每位隊員的等級、經驗、HP 和 SP。.savslot 檔案中的 MD5 會自動重新寫入。請先關閉遊戲。
 
 # Trials of Mana
-Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
-= 遊戲畫面：Lucre 以及每位隊員的等級和總經驗。已在公開存檔上檢查，尚未在遊戲中測試
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 請先關閉遊戲。請關閉該遊戲的 Steam 雲端同步，否則雲端副本可能會覆蓋已編輯的存檔。
@@ -36217,9 +36208,6 @@ Lucre
 
 SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 = SDAT00.sav … SDAT11.sav（ADAT.sav 和 DAT.sav 是自動存檔和設定）
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= 位於 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位隊員的等級和總經驗。其他屬性不會依等級重新計算。請先關閉遊戲。
 
 # Spiritfarer
 Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
@@ -39676,3 +39664,151 @@ Curse 3
 
 White
 = 白色
+
+# Resident Evil 5 bonus features, Trials of Mana items
+AK-74
+= AK-74
+
+Albert Wesker
+= Albert Wesker
+
+BSAA
+= BSAA
+
+Chris Redfield
+= Chris Redfield
+
+Chris: BSAA
+= Chris: BSAA
+
+Chris: S.T.A.R.S.
+= Chris: S.T.A.R.S.
+
+Chris: Safari
+= Chris: Safari
+
+Chris: Warrior
+= Chris: Warrior
+
+Dragunov SVD
+= Dragunov SVD
+
+Excella Gionne
+= Excella Gionne
+
+H&K MP5
+= H&K MP5
+
+H&K P8
+= H&K P8
+
+H&K PSG-1
+= H&K PSG-1
+
+History of Resident Evil
+= History of Resident Evil
+
+Hydra
+= Hydra
+
+Ithaca M37
+= Ithaca M37
+
+Jail Breaker
+= Jail Breaker
+
+Jill Valentine
+= Jill Valentine
+
+L. Hawk
+= L. Hawk
+
+M3
+= M3
+
+M92F
+= M92F
+
+M93R
+= M93R
+
+Majini
+= Majini
+
+Ndipaya Tribe
+= Ndipaya Tribe
+
+Ricardo Irving
+= Ricardo Irving
+
+S&W M29
+= S&W M29
+
+S&W M500
+= S&W M500
+
+S75
+= S75
+
+SIG 556
+= SIG 556
+
+SIG P226
+= SIG P226
+
+Sheva Alomar
+= Sheva Alomar
+
+Sheva: BSAA
+= Sheva: BSAA
+
+Sheva: Business
+= Sheva: Business
+
+Sheva: Clubbin'
+= Sheva: Clubbin'
+
+Sheva: Tribal
+= Sheva: Tribal
+
+Tricell
+= Tricell
+
+U-8
+= U-8
+
+VZ61
+= VZ61
+
+Default
+= 預設
+
+Retro
+= 復古
+
+Noise
+= 雜訊
+
+Infinite ammo
+= 無限彈藥
+
+Library files
+= 資料庫檔案
+
+Screen filters
+= 畫面濾鏡
+
+In the ring menu
+= 環形選單中
+
+savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
+= Steam 版的 savedata.bin。金錢用於購買和強化武器，交換點數用於購買特典。已購買的服裝、畫面濾鏡、無限彈藥和資料庫檔案可在此勾選（人偶除外）。
+
+Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金錢、交換點數和已購買的特典（服裝、畫面濾鏡、無限彈藥、資料庫檔案）（Steam 版）；存檔會被解密並重新計算校驗和。不支援舊的 Games for Windows Live 存檔。已在公開存檔上檢查，尚未在遊戲中試過
+
+Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Lucre、物品數量（依遊戲的物品代碼）以及每名隊員的等級和總經驗值。已在公開存檔上檢查，尚未在遊戲中試過
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
