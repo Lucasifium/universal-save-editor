@@ -283,6 +283,8 @@ struct Builder {
     editable: HashMap<String, usize>,
     /// Element names that are always shown as a list, even when there is only one.
     lists: &'static [&'static str],
+    /// The named dialect's whole-number values: leaf → the lowest and highest value its type holds.
+    ranges: HashMap<usize, (i64, i64)>,
 }
 
 impl Builder {
@@ -370,7 +372,12 @@ impl Builder {
         if e.children.is_empty() && e.name != "class" {
             if let Some((_, vs, ve, q, val)) = attr("value").or_else(|| attr("val")) {
                 return match val {
-                    Some(t) => self.leaf(ptr, Leaf::Attr { start: *vs, end: *ve, quote: *q, orig: t.clone() }, text_to_value(t), true),
+                    Some(t) => {
+                        if let Some(r) = int_range(&e.name, attr("name").and_then(|a| a.4.as_deref())) {
+                            self.ranges.insert(self.leaves.len(), r);
+                        }
+                        self.leaf(ptr, Leaf::Attr { start: *vs, end: *ve, quote: *q, orig: t.clone() }, text_to_value(t), true)
+                    }
                     None => Value::String(String::new()),
                 };
             }
@@ -400,6 +407,8 @@ struct XmlBackend {
     mirrors: HashMap<usize, (String, String)>,
     /// The lists whose entries can be added and removed.
     containers: Vec<sets::Container>,
+    /// Whole numbers that must stay within their type's range (see `Builder::ranges`).
+    ranges: HashMap<usize, (i64, i64)>,
 }
 
 impl Backend for XmlBackend {
@@ -472,6 +481,13 @@ impl Backend for XmlBackend {
         if matches!(self.leaves[leaf], Leaf::Member { .. }) && !v.is_boolean() {
             return Err("this is on or off".into());
         }
+        if let Some(&(lo, hi)) = self.ranges.get(&leaf) {
+            // Only a whole number as such: 5.0 would be written as "5.0".
+            match v.as_i64().or_else(|| v.as_u64().and_then(|u| i64::try_from(u).ok())) {
+                Some(n) if (lo..=hi).contains(&n) => {}
+                _ => return Err(format!("Must be a whole number between {lo} and {hi}")),
+            }
+        }
         if let (Leaf::Text { cdata: true, .. }, Some(s)) = (&self.leaves[leaf], v.as_str()) {
             if s.contains("]]>") {
                 return Err("CDATA text can't contain \"]]>\"".into());
@@ -494,7 +510,7 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
 /// elements to show as lists even when they occur once.
 pub fn parse_with(text: &str, raw: &[u8], lists: &'static [&'static str]) -> Result<TreeDoc, String> {
     let root = parse_root(text)?;
-    let mut b = Builder { leaves: vec![], editable: HashMap::new(), lists };
+    let mut b = Builder { leaves: vec![], editable: HashMap::new(), lists, ranges: HashMap::new() };
     let mut map = Map::new();
     let ptr = child("", &root.name);
     let v = b.view(&root, &ptr);
@@ -503,26 +519,57 @@ pub fn parse_with(text: &str, raw: &[u8], lists: &'static [&'static str]) -> Res
     let stardew = lists.is_empty() && root.name == "SaveGame" && root.children.iter().any(|c| c.name == "player") && raw == text.as_bytes();
     let containers = if stardew { sets::add(&mut b, &root, raw, &crate::game_ui::stardew::offered, &mut map) } else { vec![] };
     let has_sets = !containers.is_empty();
-    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new(), mirrors: HashMap::new(), containers };
+    let backend = XmlBackend { raw: raw.to_vec(), leaves: b.leaves, twins: HashMap::new(), mirrors: HashMap::new(), containers, ranges: HashMap::new() };
     let doc = TreeDoc::new(Value::Object(map), b.editable, "XML", Box::new(backend));
     Ok(if has_sets { doc.with_advanced(vec!["Unlocks".into()]) } else { doc })
 }
 
+/// The values a whole-number element of the named dialect may take: its type's range, and for an
+/// item stack (`data.mNum`) 1 to 999, the most one stack holds, so a count is never set to an
+/// empty stack (the slot would keep its item) or past what the game can show.
+fn int_range(tag: &str, name: Option<&str>) -> Option<(i64, i64)> {
+    if name == Some("data.mNum") {
+        return Some((1, 999));
+    }
+    Some(match tag {
+        "s8" => (i8::MIN.into(), i8::MAX.into()),
+        "u8" => (0, u8::MAX.into()),
+        "s16" => (i16::MIN.into(), i16::MAX.into()),
+        "u16" => (0, u16::MAX.into()),
+        "s32" => (i32::MIN.into(), i32::MAX.into()),
+        "u32" => (0, u32::MAX.into()),
+        _ => return None,
+    })
+}
+
 /// Dragon's Dogma: Dark Arisen XML (see `view_named`). The save holds the player's data twice,
-/// under `mPlayerDataManual` and `mPlayerDataBase`; a value edited in one is written to both.
+/// under `mPlayerDataManual` and `mPlayerDataBase`; a value edited in one is written to both
+/// (an item count only where both copies hold that item in that slot).
 pub fn parse_named(text: &str, kind: &str) -> Result<TreeDoc, String> {
     let root = parse_root(text)?;
-    let mut b = Builder { leaves: vec![], editable: HashMap::new(), lists: &[] };
+    let mut b = Builder { leaves: vec![], editable: HashMap::new(), lists: &[], ranges: HashMap::new() };
     let name = root.attrs.iter().find(|a| a.0 == "name").and_then(|a| a.4.clone()).unwrap_or_else(|| root.name.clone());
     let ptr = child("", &name);
     let v = b.view_named(&root, &ptr);
     let mut map = Map::new();
     map.insert(name.clone(), v);
+    let view = Value::Object(map);
     let (a, z) = (format!("{ptr}/mPlayerDataManual/"), format!("{ptr}/mPlayerDataBase/"));
-    let twins: HashMap<usize, usize> = b.editable.iter().filter_map(|(p, id)| p.strip_prefix(&a).and_then(|rest| b.editable.get(&format!("{z}{rest}"))).map(|t| (*id, *t))).collect();
+    // An item slot is written to both copies only while both hold the same item: the copies are
+    // saved at different times, so a slot of one can hold another item (or none) in the other.
+    let item_of = |p: &str| p.rsplit_once('/').and_then(|(parent, _)| view.pointer(&format!("{parent}/data.mItemNo")));
+    let same_item = |own: &str, twin: &str| item_of(own).is_none() || item_of(own) == item_of(twin);
+    let twins: HashMap<usize, usize> = b
+        .editable
+        .iter()
+        .filter_map(|(p, id)| {
+            let twin = format!("{z}{}", p.strip_prefix(&a)?);
+            b.editable.get(&twin).filter(|_| same_item(p, &twin)).map(|t| (*id, *t))
+        })
+        .collect();
     let mirrors: HashMap<usize, (String, String)> = b.editable.iter().filter_map(|(p, id)| p.strip_prefix(&a).map(|rest| (*id, (p.clone(), format!("{z}{rest}"))))).filter(|(id, _)| twins.contains_key(id)).collect();
-    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins, mirrors, containers: vec![] };
-    Ok(TreeDoc::new(Value::Object(map), b.editable, kind, Box::new(backend)))
+    let backend = XmlBackend { raw: text.as_bytes().to_vec(), leaves: b.leaves, twins, mirrors, containers: vec![], ranges: b.ranges };
+    Ok(TreeDoc::new(view, b.editable, kind, Box::new(backend)))
 }
 
 #[cfg(test)]
@@ -619,6 +666,34 @@ mod tests {
         doc.set("/root/mPlayerDataBase/mGold", Value::from(6)).unwrap();
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("value=\"5\"") && out.contains("value=\"6\""), "{out}");
+    }
+
+    #[test]
+    fn named_dialect_item_counts_follow_the_twin_only_for_the_same_item() {
+        let slot = |n: i32, id: i32| format!("<class type=\"sItemManager::cITEM_PARAM_DATA\">\n<s16 name=\"data.mNum\" value=\"{n}\"/>\n<s16 name=\"data.mItemNo\" value=\"{id}\"/>\n</class>\n");
+        let copy = |name: &str, slots: &[(i32, i32)]| format!("<class name=\"{name}\" type=\"a\">\n<array name=\"mItem\" type=\"class\" count=\"{}\">\n{}</array>\n<u8 name=\"mLevel\" value=\"5\"/>\n</class>\n", slots.len(), slots.iter().map(|&(n, id)| slot(n, id)).collect::<String>());
+        let xml = format!(
+            "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<class name=\"root\" type=\"t\">\n{}{}</class>\n",
+            copy("mPlayerDataManual", &[(2, 64), (3, 66)]),
+            copy("mPlayerDataBase", &[(2, 64), (1, 1463)])
+        );
+        let mut doc = parse_named(&xml, "Test save").unwrap();
+        doc.set("/root/mPlayerDataManual/mItem/0/data.mNum", Value::from(9)).unwrap();
+        doc.set("/root/mPlayerDataManual/mItem/1/data.mNum", Value::from(7)).unwrap();
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        let again = parse_named(&out, "Test save").unwrap();
+        // The same item in both copies: both change. Another item in the base copy: left alone.
+        assert_eq!(again.view.pointer("/root/mPlayerDataBase/mItem/0/data.mNum").unwrap(), 9);
+        assert_eq!(again.view.pointer("/root/mPlayerDataManual/mItem/1/data.mNum").unwrap(), 7);
+        assert_eq!(again.view.pointer("/root/mPlayerDataBase/mItem/1/data.mNum").unwrap(), 1);
+        // A stack holds 1 to 999, and a whole-number value stays within its type.
+        let mut doc = parse_named(&xml, "Test save").unwrap();
+        assert!(doc.set("/root/mPlayerDataManual/mItem/0/data.mNum", Value::from(0)).is_err());
+        assert!(doc.set("/root/mPlayerDataManual/mItem/0/data.mNum", Value::from(1000)).is_err());
+        assert!(doc.set("/root/mPlayerDataManual/mItem/0/data.mNum", Value::from(2.5)).is_err());
+        assert!(doc.set("/root/mPlayerDataManual/mLevel", Value::from(256)).is_err());
+        assert!(doc.set("/root/mPlayerDataManual/mLevel", Value::from(255)).is_ok());
+        assert!(doc.set("/root/mPlayerDataManual/mItem/0/data.mNum", Value::from(999)).is_ok());
     }
 
     #[test]

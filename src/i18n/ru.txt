@@ -28012,8 +28012,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Экран игры: самородки, победы, смерти и сыгранные игры, а также каждый агент, предмет, особенность и этаж с отметкой о разблокировке и стоимостью. Проверено на публичном файле разблокировок, в игре пока не проверялось
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= Экран игры: по вкладке на семью с её средствами и, для каждого сима, потребностями и уровнями навыков (Все навыки на максимум, Заполнить все потребности), чертами и работой. Изменения записываются обратно в данные игры, которые хранятся без сжатия, поэтому файл растёт. Проверено на публичных сохранениях версий игры 1.112–1.124, в игре ещё не проверено
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Экран игры: по вкладке на семью с её средствами и, для каждого сима, потребностями и уровнями навыков (Все навыки на максимум, Заполнить все потребности), очками удовлетворения, дружбой и романтикой с другими симами, чертами и работой. Изменения записываются обратно в данные игры, которые хранятся без сжатия, поэтому файл растёт. Проверено на публичных сохранениях версий игры 1.112–1.124, в игре ещё не проверено
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Экран игры: общий счёт, маски, открытые уровни и оружие, буквы скрытой головоломки, а также ранг и рекорд каждого уровня; набор файлов сохранения остаётся прежним, кроме изменённых вами значений. Проверено на публичном сохранении, в игре пока не проверялось
@@ -30373,14 +30373,32 @@ Scrap collected
 Crew hired
 = Нанято членов экипажа
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= DDDA.sav из Steam\userdata\<account>\367500\remote (файл размером 512 КБ, в котором всё сохранение хранится в виде XML). Золото, кристаллы разломов, уровень, опыт, здоровье и выносливость, а также ранг и опыт каждого призвания. Игра хранит данные Воскресшего в сохранении дважды; записываются обе копии. Сначала закройте игру и отключите облачные сохранения.
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= DDDA.sav из Steam\userdata\<account>\367500\remote (файл размером 512 КБ, в котором всё сохранение хранится в виде XML). Золото, кристаллы разломов, уровень, опыт, здоровье и выносливость, ранг и опыт каждого призвания Воскресшего и главной пешки, а также количество предметов в обоих инвентарях и в хранилище. Игра хранит данные Воскресшего в сохранении дважды; записываются обе копии (количество предмета — только там, где этот предмет есть в обеих копиях). Сначала закройте игру и отключите облачные сохранения.
+
+Main pawn
+= Главная пешка
+
+Main pawn base stats
+= Базовые характеристики главной пешки
+
+Main pawn vocation rank
+= Ранг призвания главной пешки
+
+Main pawn vocation experience
+= Опыт призвания главной пешки
+
+Arisen's inventory
+= Инвентарь Воскресшего
+
+Main pawn's inventory
+= Инвентарь главной пешки
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = continue.sav из Documents\My Games\FasterThanLight (текущее прохождение). Металлолом, топливо, ракеты, детали дронов и корпус вашего корабля, сложность прохождения, сектор и счётчики, а также здоровье и записи каждого члена экипажа. Сначала закройте игру.
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= Игровой экран: золото, кристаллы разломов, уровень, опыт, здоровье, выносливость и базовые характеристики, а также ранг и опыт каждого призвания. Упаковка сохранения (заголовок, размер и контрольная сумма) распаковывается и записывается заново, а данные Воскресшего, которые хранятся в сохранении дважды, записываются в обе копии. Проверено на публичных сохранениях, в игре пока не испытано
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= Игровой экран: золото, кристаллы разломов, уровень, опыт, здоровье, выносливость и базовые характеристики, а также ранг и опыт каждого призвания Воскресшего и главной пешки, а также количество предметов в обоих инвентарях и в хранилище. Упаковка сохранения (заголовок, размер и контрольная сумма) распаковывается и записывается заново, а данные Воскресшего, которые хранятся в сохранении дважды, записываются в обе копии. Проверено на публичных сохранениях, в игре пока не испытано
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = Игровой экран: металлолом, топливо, ракеты, детали дронов и корпус, сложность прохождения, сектор и счётчики, а также здоровье и записи каждого члена экипажа, из continue.sav (формат файла 11, текущая версия). Проверено на публичном сохранении, в игре пока не испытано
@@ -37262,6 +37280,24 @@ Ender chest
 
 # src/fmt/sims4.rs
 
+Satisfaction points
+= Очки удовлетворения
+
+Sim
+= Сим
+
+Friendship
+= Дружба
+
+Romance
+= Романтика
+
+Unknown Sim
+= Неизвестный сим
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= Дружба и романтика — от -100 до 100. У двух симов одно общее значение, поэтому изменение видно у обоих; отметки вроде «Супруг» не меняются.
+
 Actor
 = Актёр
 
@@ -37628,8 +37664,8 @@ Young adult
 {0} (level {1})
 = {0} (уровень {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= Средства семьи, потребности и уровни навыков записываются обратно в данные игры, которые хранятся в пакете без сжатия (он увеличивается). Сначала закройте игру. Черты характера подростка или взрослого можно заменить другими (выбирайте только черты из дополнений, которые у вас есть); работа показывается, но не меняется.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= Средства семьи, потребности и уровни навыков записываются обратно в данные игры, которые хранятся в пакете без сжатия (он увеличивается). Сначала закройте игру. Черты характера подростка или взрослого можно заменить другими (выбирайте только черты из дополнений, которые у вас есть); работа показывается, но не меняется. Очки удовлетворения, а также дружба и романтика каждой пары тоже сохраняются.
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = Потребности — от -100 до 100. Навыки задаются уровнем: симу даются очки, с которых начинается этот уровень, без наград, которые игра выдаёт по пути. Навыки из дополнений, чей максимальный уровень неизвестен, показываются, но не меняются; работа только отображается. Черты характера подростка или взрослого можно заменять другими, одну на одну; выбирайте только черты из дополнений, которые у вас есть. Средства — до 99 999 999. При сохранении данные игры записываются без сжатия, поэтому файл растёт. Сначала закройте игру. В игре ещё не проверено.

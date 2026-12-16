@@ -28076,8 +28076,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = 游戏界面：nuggets、胜场、死亡次数和游戏局数，以及每个 agent、物品、特质和楼层的解锁状态及其花费。已在公开的解锁文件上检查，尚未在游戏中测试
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= 游戏界面：每个家庭一个标签页，显示资金，以及每个模拟市民的需求和技能等级（所有技能最大化、填满所有需求）、特征和工作。修改会写回游戏数据，数据以未压缩形式保存，因此文件会变大。已用游戏版本 1.112 至 1.124 的公开存档检查，尚未在游戏中试过
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= 游戏界面：每个家庭一个标签页，显示资金，以及每个模拟市民的需求和技能等级（所有技能最大化、填满所有需求）、满意度点数、与其他模拟市民的友谊和浪漫、特征和工作。修改会写回游戏数据，数据以未压缩形式保存，因此文件会变大。已用游戏版本 1.112 至 1.124 的公开存档检查，尚未在游戏中试过
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = 游戏界面：总分、已解锁的面具、关卡和武器、隐藏谜题的字母，以及每个关卡的评级和最高分；除你修改的数值外，存档的文件包保持原样。已在公开存档上检查，尚未在游戏中测试
@@ -30431,14 +30431,32 @@ Scrap collected
 Crew hired
 = 招募的船员
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= Steam\userdata\<账号>\367500\remote 中的 DDDA.sav(一个 512 KB 的文件，以 XML 形式保存整个存档)。金币、裂隙水晶、等级、经验、生命与耐力，以及每个职业的等级与经验。游戏在存档中把觉醒者的数据保存了两份，两份都会写入。请先关闭游戏并关闭云存档。
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= Steam\userdata\<账号>\367500\remote 中的 DDDA.sav(一个 512 KB 的文件，以 XML 形式保存整个存档)。觉醒者和主随从的金币、裂隙水晶、等级、经验、生命与耐力，每个职业的等级与经验，以及两个物品栏和仓库中的物品数量。游戏在存档中把觉醒者的数据保存了两份，两份都会写入(物品数量仅在两份中该物品相同时写入)。请先关闭游戏并关闭云存档。
+
+Main pawn
+= 主随从
+
+Main pawn base stats
+= 主随从基础属性
+
+Main pawn vocation rank
+= 主随从职业等级
+
+Main pawn vocation experience
+= 主随从职业经验
+
+Arisen's inventory
+= 觉醒者物品栏
+
+Main pawn's inventory
+= 主随从物品栏
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = 文档\My Games\FasterThanLight 中的 continue.sav(进行中的一局)。你飞船的废料、燃料、导弹、无人机零件和船体，本局的难度、星区和计数，以及每名船员的生命与记录。请先关闭游戏。
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= 游戏界面:金币、裂隙水晶、等级、经验、生命、耐力和基础属性，以及每个职业的等级与经验。存档的封装(文件头、大小和校验和)会被打开并重新写入，存档中保存两份的觉醒者数据会写入两份。已在公开存档上检查，尚未在游戏中试过
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= 游戏界面:金币、裂隙水晶、等级、经验、生命、耐力和基础属性，以及觉醒者和主随从每个职业的等级与经验，以及两个物品栏和仓库中的物品数量。存档的封装(文件头、大小和校验和)会被打开并重新写入，存档中保存两份的觉醒者数据会写入两份。已在公开存档上检查，尚未在游戏中试过
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = 游戏界面:废料、燃料、导弹、无人机零件和船体，本局的难度、星区和计数，以及每名船员的生命与记录，来自 continue.sav(文件格式 11,当前版本)。已在一个公开存档上检查，尚未在游戏中试过
@@ -37313,6 +37331,24 @@ Ender chest
 
 # src/fmt/sims4.rs
 
+Satisfaction points
+= 满意度点数
+
+Sim
+= 模拟市民
+
+Friendship
+= 友谊
+
+Romance
+= 浪漫
+
+Unknown Sim
+= 未知模拟市民
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= 友谊和浪漫的范围是 -100 到 100。两位模拟市民共用一个数值，所以修改会同时显示在双方；配偶等关系标签不会改变。
+
 Actor
 = 演员
 
@@ -37679,8 +37715,8 @@ Young adult
 {0} (level {1})
 = {0}（等级 {1}）
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= 家庭资金、需求和技能等级会写回游戏数据，数据以未压缩形式存放在包中（文件会变大）。请先关闭游戏。青少年及以上模拟市民的性格特征可以换成其他特征（只选你拥有的资料片中的特征）；工作只显示，不会更改。
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= 家庭资金、需求和技能等级会写回游戏数据，数据以未压缩形式存放在包中（文件会变大）。请先关闭游戏。青少年及以上模拟市民的性格特征可以换成其他特征（只选你拥有的资料片中的特征）；工作只显示，不会更改。满意度点数以及每对模拟市民的友谊和浪漫也会写回。
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 需求范围为 -100 到 100。技能按等级设置：模拟市民会得到该等级起始的点数，但不会获得游戏途中发放的奖励。最高等级未知的资料片技能只列出、不更改，工作仅显示。青少年及以上模拟市民的性格特征可以逐个换成其他特征；只选你拥有的资料片中的特征。资金最多 99,999,999。保存时游戏数据以未压缩形式存储，因此文件会变大。请先关闭游戏。尚未在游戏中试过。

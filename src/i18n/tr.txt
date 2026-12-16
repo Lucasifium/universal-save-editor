@@ -28012,8 +28012,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Oyun ekranı: külçeler, galibiyetler, ölümler ve oynanan oyunlar ile her ajan, eşya, özellik ve kat için kilidinin açık olup olmadığı ve maliyeti. Herkese açık bir kilit açma dosyasında denetlendi, henüz oyunda denenmedi
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= Oyun ekranı: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), özellikler ve meslekler. Düzenlemeler oyun verisine geri yazılır; veri sıkıştırılmadan saklandığı için dosya büyür. Oyunun 1.112-1.124 sürümlerinden herkese açık kayıtlarla denetlendi, henüz oyunda denenmedi
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Oyun ekranı: her hane için bir sekme; bütçesi ve her Sim için ihtiyaçlar ve beceri seviyeleri (Tüm becerileri en üste çıkar, Tüm ihtiyaçları doldur), memnuniyet puanları, diğer Sim'lerle arkadaşlık ve romantizm, özellikler ve meslekler. Düzenlemeler oyun verisine geri yazılır; veri sıkıştırılmadan saklandığı için dosya büyür. Oyunun 1.112-1.124 sürümlerinden herkese açık kayıtlarla denetlendi, henüz oyunda denenmedi
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Oyun ekranı: genel skor, maskeler, açılan seviyeler ve silahlar, gizli bulmacanın harfleri ile her seviyenin derecesi ve en yüksek skoru; kaydın dosya paketi, değiştirdiğiniz değerler dışında olduğu gibi korunur. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
@@ -30373,14 +30373,32 @@ Scrap collected
 Crew hired
 = İşe alınan mürettebat
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= Steam\userdata\<account>\367500\remote konumundaki DDDA.sav (tüm kaydı XML olarak tutan 512 KB'lık bir dosya). Altın, Rift Kristalleri, seviye, deneyim, sağlık ve dayanıklılık ile her mesleğin derecesi ve deneyimi. Oyun Arisen'in verilerini kayıtta iki kez tutar; her iki kopya da yazılır. Önce oyunu kapatın ve bulut kayıtlarını devre dışı bırakın.
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= Steam\userdata\<account>\367500\remote konumundaki DDDA.sav (tüm kaydı XML olarak tutan 512 KB'lık bir dosya). Arisen ve ana piyonun altını, Rift Kristalleri, seviyesi, deneyimi, sağlığı ve dayanıklılığı, her mesleğin derecesi ve deneyimi ile iki envanterdeki ve depodaki eşya sayıları. Oyun Arisen'in verilerini kayıtta iki kez tutar; her iki kopya da yazılır (eşya sayısı yalnızca iki kopyada da o eşya varsa). Önce oyunu kapatın ve bulut kayıtlarını devre dışı bırakın.
+
+Main pawn
+= Ana piyon
+
+Main pawn base stats
+= Ana piyonun temel istatistikleri
+
+Main pawn vocation rank
+= Ana piyonun meslek derecesi
+
+Main pawn vocation experience
+= Ana piyonun meslek deneyimi
+
+Arisen's inventory
+= Arisen'in envanteri
+
+Main pawn's inventory
+= Ana piyonun envanteri
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = Documents\My Games\FasterThanLight konumundaki continue.sav (devam eden oyun). Geminizin hurdası, yakıtı, füzeleri, drone parçaları ve gövdesi, oyunun zorluğu, sektörü ve sayaçları ile her mürettebat üyesinin sağlığı ve kayıtları. Önce oyunu kapatın.
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= Oyun ekranı: altın, Rift Kristalleri, seviye, deneyim, sağlık, dayanıklılık ve temel özellikler ile her mesleğin derecesi ve deneyimi. Kaydın paketlemesi (başlık, boyut ve sağlama toplamı) açılır ve yeniden yazılır; kaydın iki kez tuttuğu Arisen verileri her iki kopyaya da yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= Oyun ekranı: altın, Rift Kristalleri, seviye, deneyim, sağlık, dayanıklılık ve temel özellikler ile Arisen ve ana piyon için her mesleğin derecesi ve deneyimi ile iki envanterdeki ve depodaki eşya sayıları. Kaydın paketlemesi (başlık, boyut ve sağlama toplamı) açılır ve yeniden yazılır; kaydın iki kez tuttuğu Arisen verileri her iki kopyaya da yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = Oyun ekranı: continue.sav'dan hurda, yakıt, füzeler, drone parçaları ve gövde, oyunun zorluğu, sektörü ve sayaçları ile her mürettebat üyesinin sağlığı ve kayıtları (dosya biçimi 11, güncel sürüm). Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
@@ -37262,6 +37280,24 @@ Ender chest
 
 # src/fmt/sims4.rs
 
+Satisfaction points
+= Memnuniyet puanları
+
+Sim
+= Sim
+
+Friendship
+= Arkadaşlık
+
+Romance
+= Romantizm
+
+Unknown Sim
+= Bilinmeyen Sim
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= Arkadaşlık ve romantizm -100 ile 100 arasındadır. İki Sim tek bir değeri paylaşır, bu yüzden bir değişiklik ikisinde de görünür; Eş gibi etiketler değişmez.
+
 Actor
 = Oyuncu
 
@@ -37628,8 +37664,8 @@ Young adult
 {0} (level {1})
 = {0} (seviye {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Bir genç veya yetişkinin kişilik özellikleri başkalarıyla değiştirilebilir (yalnızca sahip olduğunuz paketlerin özelliklerini seçin); meslekler gösterilir ama değiştirilmez.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= Hane bütçesi, ihtiyaçlar ve beceri seviyeleri oyun verisine geri kaydedilir; veri pakette sıkıştırılmadan tutulur (dosya büyür). Önce oyunu kapatın. Bir genç veya yetişkinin kişilik özellikleri başkalarıyla değiştirilebilir (yalnızca sahip olduğunuz paketlerin özelliklerini seçin); meslekler gösterilir ama değiştirilmez. Memnuniyet puanları ile her çiftin arkadaşlığı ve romantizmi de kaydedilir.
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = İhtiyaçlar -100 ile 100 arasındadır. Beceriler seviyeyle ayarlanır: Sim o seviyenin başladığı puanları alır, oyunun yol boyunca verdiği ödüller verilmez. En yüksek seviyesi bilinmeyen paket becerileri listelenir ama değiştirilmez; meslekler yalnızca gösterilir. Bir genç veya yetişkinin kişilik özellikleri birebir başkalarıyla değiştirilebilir; yalnızca sahip olduğunuz paketlerin özelliklerini seçin. Bütçe 99.999.999'a kadar çıkar. Kaydederken oyun verisi sıkıştırılmadan saklanır, bu yüzden dosya büyür. Önce oyunu kapatın. Henüz oyunda denenmedi.

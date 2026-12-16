@@ -28103,8 +28103,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = ゲーム画面: ナゲット、勝利数、死亡回数、プレイしたゲーム数、およびすべてのエージェント、アイテム、特性、フロアのアンロック状況とコスト。公開されているアンロックファイルで確認済みですが、ゲームではまだ試していません
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= ゲーム画面: 世帯ごとのタブに資金と、各シムの欲求とスキルレベル(全スキルを最大に、全欲求を満たす)、特質、仕事を表示。変更はゲームデータに書き戻され、データは非圧縮で保存されるためファイルが大きくなります。ゲームバージョン1.112～1.124の公開セーブで確認済み、ゲーム内では未確認
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= ゲーム画面: 世帯ごとのタブに資金と、各シムの欲求とスキルレベル(全スキルを最大に、全欲求を満たす)、満足ポイント、ほかのシムとの友情と恋愛、特質、仕事を表示。変更はゲームデータに書き戻され、データは非圧縮で保存されるためファイルが大きくなります。ゲームバージョン1.112～1.124の公開セーブで確認済み、ゲーム内では未確認
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = ゲーム画面: 総合スコア、マスク、アンロック済みのレベルと武器、隠しパズルの文字、各レベルのランクとハイスコア。セーブのファイルバンドルは、変更した値以外は元のまま保たれます。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -30458,14 +30458,32 @@ Scrap collected
 Crew hired
 = 雇った乗員
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= Steam\userdata\<アカウント>\367500\remote の DDDA.sav(セーブ全体を XML として収めた 512 KB のファイル)。所持金、リフトクリスタル、レベル、経験値、体力とスタミナ、各ジョブのランクと経験値。ゲームは覚者のデータをセーブ内に二重に持つため、両方のコピーを書き込みます。先にゲームを終了し、クラウドセーブをオフにしてください。
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= Steam\userdata\<アカウント>\367500\remote の DDDA.sav(セーブ全体を XML として収めた 512 KB のファイル)。覚者とメインポーンの所持金、リフトクリスタル、レベル、経験値、体力とスタミナ、各ジョブのランクと経験値、両方の所持品と保管庫のアイテム数。ゲームは覚者のデータをセーブ内に二重に持つため、両方のコピーを書き込みます(アイテム数は両方のコピーに同じアイテムがある場合のみ)。先にゲームを終了し、クラウドセーブをオフにしてください。
+
+Main pawn
+= メインポーン
+
+Main pawn base stats
+= メインポーンの基本ステータス
+
+Main pawn vocation rank
+= メインポーンのジョブランク
+
+Main pawn vocation experience
+= メインポーンのジョブ経験値
+
+Arisen's inventory
+= 覚者の所持品
+
+Main pawn's inventory
+= メインポーンの所持品
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = ドキュメント\My Games\FasterThanLight の continue.sav(進行中のラン)。船のスクラップ、燃料、ミサイル、ドローン部品、船体、ランの難易度、セクター、カウンター、各乗員の体力と記録。先にゲームを終了してください。
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= ゲーム画面:所持金、リフトクリスタル、レベル、経験値、体力、スタミナ、基本能力、各ジョブのランクと経験値。セーブの梱包(ヘッダー、サイズ、チェックサム)を開いて書き直し、セーブ内に二重にある覚者のデータは両方のコピーに書き込みます。公開セーブで確認済み、ゲーム内ではまだ試していません
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= ゲーム画面:所持金、リフトクリスタル、レベル、経験値、体力、スタミナ、基本能力、覚者とメインポーンの各ジョブのランクと経験値、両方の所持品と保管庫のアイテム数。セーブの梱包(ヘッダー、サイズ、チェックサム)を開いて書き直し、セーブ内に二重にある覚者のデータは両方のコピーに書き込みます。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = ゲーム画面:スクラップ、燃料、ミサイル、ドローン部品、船体、ランの難易度、セクター、カウンター、各乗員の体力と記録(continue.sav、ファイル形式 11、現行バージョン)。公開セーブで確認済み、ゲーム内ではまだ試していません
@@ -37344,6 +37362,24 @@ Ender chest
 
 # src/fmt/sims4.rs
 
+Satisfaction points
+= 満足ポイント
+
+Sim
+= シム
+
+Friendship
+= 友情
+
+Romance
+= 恋愛
+
+Unknown Sim
+= 不明なシム
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= 友情と恋愛は -100 から 100 です。2 人のシムは 1 つの値を共有するため、変更は両方に表示されます。配偶者などの関係名は変更されません。
+
 Actor
 = 俳優
 
@@ -37710,8 +37746,8 @@ Young adult
 {0} (level {1})
 = {0}（レベル{1}）
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= 世帯の資金、欲求、スキルレベルはゲームデータに書き戻され、データはパッケージ内に非圧縮で保存されます(サイズが大きくなります)。先にゲームを終了してください。ティーン以上のシムの性格の特質は別の特質と入れ替えられます(持っているパックの特質だけを選んでください)。仕事は表示のみで変更されません。
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= 世帯の資金、欲求、スキルレベルはゲームデータに書き戻され、データはパッケージ内に非圧縮で保存されます(サイズが大きくなります)。先にゲームを終了してください。ティーン以上のシムの性格の特質は別の特質と入れ替えられます(持っているパックの特質だけを選んでください)。仕事は表示のみで変更されません。満足ポイントと各ペアの友情・恋愛も保存されます。
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = 欲求は-100から100までです。スキルはレベルで設定します。シムはそのレベルの開始ポイントを得ますが、途中でゲームが与える報酬は得られません。最高レベルが分からないパックのスキルは一覧に表示されますが変更されず、仕事は表示のみです。ティーン以上のシムの性格の特質は1つずつ別の特質と入れ替えられます。持っているパックの特質だけを選んでください。資金は99,999,999まで。保存時にゲームデータは非圧縮で格納されるため、ファイルが大きくなります。先にゲームを終了してください。ゲーム内では未確認です。
