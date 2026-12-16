@@ -245,7 +245,7 @@ mod tests {
         const SHOWN: &[&str] = &[
             "ui.label(", "ui.weak(", "ui.strong(", "ui.heading(", "ui.small(", "ui.monospace(", "ui.button(", "ui.small_button(", "small_button(ui, ", "ui.checkbox(",
             "ui.colored_label(", "ui.selectable_value(", "RichText::new(", "Label::new(", "Button::new(", "CollapsingHeader::new(", "on_hover_text(",
-            "on_disabled_hover_text(", "hint_text(", "sub.push(", "line.push(", "facts.push(", "parts.push(",
+            "on_disabled_hover_text(", "hint_text(", "sub.push(", "line.push(", "facts.push(", "parts.push(", "notice(ui, ",
         ];
         let mut bad = vec![];
         let mut stack = vec![std::path::PathBuf::from(concat!(env!("CARGO_MANIFEST_DIR"), "/src/game_ui"))];
@@ -289,6 +289,68 @@ mod tests {
             }
         }
         assert!(bad.is_empty(), "{} game-screen line(s) print English without tr()/trf():\n{}", bad.len(), bad.join("\n"));
+    }
+
+    /// A text put together with `format!` must not hold English words either: a
+    /// `format!("{n} rooms")` shows in English whatever the language. Build it with
+    /// `trf("{0} rooms", ..)`. Pointer paths, ids and file names (words joined by `_`, `/` or
+    /// `#`) are left alone, and a line that really is not text can carry `// i18n-ok`.
+    #[test]
+    fn built_texts_hold_no_english_words() {
+        let mut bad = vec![];
+        for dir in ["game_ui", "app"] {
+            let mut stack = vec![std::path::PathBuf::from(concat!(env!("CARGO_MANIFEST_DIR"), "/src")).join(dir)];
+            while let Some(d) = stack.pop() {
+                for e in std::fs::read_dir(&d).unwrap().flatten() {
+                    let p = e.path();
+                    if p.is_dir() {
+                        stack.push(p);
+                        continue;
+                    }
+                    let name = p.file_name().unwrap().to_string_lossy().to_string();
+                    if !name.ends_with(".rs") || name.contains("tests") {
+                        continue;
+                    }
+                    let text = std::fs::read_to_string(&p).unwrap();
+                    let text = text.split("#[cfg(test)]").next().unwrap_or("");
+                    for (n, line) in text.lines().enumerate() {
+                        if line.trim_start().starts_with("//") || line.contains("i18n-ok") || line.contains("tr(") || line.contains("trf(") || line.contains("tx(") || line.contains("tr_any(") || line.contains("Err") {
+                            continue;
+                        }
+                        let mut from = 0;
+                        while let Some(i) = line[from..].find("format!(\"") {
+                            let at = from + i + 9;
+                            from = at;
+                            let mut body = String::new();
+                            let mut depth = 0;
+                            let mut esc = false;
+                            for c in line[at..].chars() {
+                                if esc {
+                                    esc = false;
+                                    continue;
+                                }
+                                match c {
+                                    '\\' => esc = true,
+                                    '"' => break,
+                                    '{' => depth += 1,
+                                    '}' => depth = (depth - 1).max(0),
+                                    c if depth == 0 => body.push(c),
+                                    _ => {}
+                                }
+                            }
+                            if body.contains(['_', '/', '#']) {
+                                continue;
+                            }
+                            let word = body.split(|c: char| !c.is_ascii_alphabetic()).any(|w| w.len() >= 3 && w.chars().all(|c| c.is_ascii_lowercase()));
+                            if word {
+                                bad.push(format!("{}:{}: {}", name, n + 1, line.trim()));
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        assert!(bad.is_empty(), "{} line(s) build English text with format!(); use trf(..) or add `// i18n-ok`:\n{}", bad.len(), bad.join("\n"));
     }
 
     /// A game screen must not print a bare variable either (`ui.label(k)` in a loop over a list

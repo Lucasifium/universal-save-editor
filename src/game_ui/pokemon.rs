@@ -69,7 +69,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("No Pokémon in the party."));
         }
         columns(ui, 330.0, party.len(), |ui, i| {
-            mon_card(ui, cx, &join("/Party", &party[i]), &format!("party{i}"));
+            mon_card(ui, cx, &join("/Party", &party[i]), &format!("party{i}")); // i18n-ok: id
         });
     });
 

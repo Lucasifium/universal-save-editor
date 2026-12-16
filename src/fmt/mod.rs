@@ -176,6 +176,7 @@ pub mod gff;
 pub mod kotor;
 pub mod nwn;
 pub mod half_life;
+pub mod last_epoch;
 pub mod octopath;
 pub mod octopath_items;
 pub mod octopath_skills;
@@ -1189,6 +1190,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if heroes3::looks(d) {
         if let Ok(t) = heroes3::parse(d) {
+            return Some(t);
+        }
+    }
+    if gk::looks(d) {
+        if let Ok(t) = gk::parse(d) {
             return Some(t);
         }
     }
