@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save (JSON в обёртке base64, открывается и закрывается за вас). Слёзы Покаяния, текущие здоровье и рвение, уровни улучшения каждой характеристики, число фляг и вина, а также то, чем вы владеете, по названиям: чётки и сердца мечей можно добавлять и убирать; молитвы, реликвии, кости и предметы заданий только показаны, так как раннее владение ими может сломать сюжет.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры, а также имеющиеся предметы по названиям (чётки и сердца мечей можно добавлять и убирать). Обёртка base64 сохранения открывается и закрывается за вас. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Rosary beads
+= Чётки
+
+Prayers
+= Молитвы
+
+Sword hearts
+= Сердца мечей
+
+Bones of the Ossuary
+= Кости Оссуария
+
+Add all missing
+= Добавить все недостающие
+
+Adds the ones you don't have yet; story and quest items are left out.
+= Добавляет то, чего у вас ещё нет; сюжетные предметы и предметы заданий не добавляются.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= Отмеченная запись есть у вас. Отметка добавляет её, будто только что найденную; снятие отметки убирает её из сохранения.
+
+This save can't add or remove entries here.
+= В этом сохранении здесь нельзя добавлять или убирать записи.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= Сюжетный предмет или предмет задания: только показан, так как добавление или удаление может сломать игру.
+
+Worn or equipped: take it off in the game first.
+= Надето или экипировано: сначала снимите в игре.
+
 # src/app/help.rs
 
 Help
@@ -10983,7 +11021,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = Названия — это собственные переменные игры; наведите курсор на флаг раздела, чтобы угадать, что он делает, или не трогайте остальное.
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Число — это id записи в базе данных игры (порядок списка в редакторе, начиная с 1). В большинстве игр стопка ограничена 99.
 
@@ -12165,9 +12202,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = Персонажи каждого отряда (атрибуты, навыки, здоровье) находятся в папке platoon сохранения: откройте файл с названием вашей фракции, например platoon\Nameless_0.platoon, чтобы увидеть экран отряда.
-
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= GPData_<slot>.sav в Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Tar хранится как BoneShards; забег в режиме Storm Mode хранит собственную копию. Названия предметов инвентаря хранятся как текст игры и не отображаются.
 
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = HK GameSlot 1 ... или HK Autosave Slot в папке данных игры (Steam: steamapps\common\SleepingDogsDefinitiveEdition\data). Сохранение расшифровывается и снова шифруется вместе с контрольной суммой при сохранении. Каждая шкала опыта достигает максимум 50 000.
@@ -23408,9 +23442,6 @@ Impossible
 Magic attack
 = Магическая атака
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= TLSaveData0_NN в удалённой папке Steam. Gald (также в списке сохранений), а также уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей.
-
 Fly
 = Полёт
 
@@ -27331,6 +27362,9 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
 = Экран игры: Tar, очки раковины каждой раковины, максимум здоровья, смерти, уровень New Game+, а также Tar и Glimpses забега Storm Mode (названия предметов инвентаря — текст игры и не показываются). Проверено на публичных сохранениях, в игре ещё не пробовалось
 
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
+= Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры. Обёртка base64 сохранения открывается и закрывается за вас. Проверено на публичном сохранении, в игре ещё не пробовалось
+
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Экран игры: жетоны Terra, уровни терраформирования каждой планеты, ваш кислород, жажда и здоровье, настройки игры и сырьё в вашем рюкзаке (с кнопкой «Максимум материалов для крафта», которая заполняет свободные слоты, поскольку каждый предмет занимает один слот). Проверено на настоящем сохранении поздней стадии игры, в игре ещё не пробовалось
 
@@ -27645,9 +27679,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = Экран игры: средства, прошедшие месяцы и дни, сложность, учёные и инженеры, ранг, миссии, убийства и характеристики каждого солдата, а также запасы первых трёх баз из сохранения OpenXcom или OpenXcom Extended (также воспроизводит The X-Com Files и X-Piratez). Часть файла с данными переписывается при сохранении. Проверено на публичном сохранении, в игре ещё не пробовалось
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= Экран игры: gald (также в списке сохранений), а также уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = Экран игры: gald, очки оценки, рекорды, все девять персонажей (уровень, опыт, HP, TP и характеристики) и каждый предмет. Gald записывается в оба места, где его хранит игра. Проверено на настоящем сохранении, в игре ещё не пробовалось
@@ -29336,7 +29367,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Файл персонажа. В папке сохранений игра загружает игрока из .sav: откройте его (player.bic обновится вместе с ним).
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Аликс в том виде, в каком она сохранена на текущей карте. Описание сохранения в меню загрузки игры (здоровье, смола и патроны) записывается при сохранении в игре, поэтому до следующего сохранения там будут старые числа.
 
@@ -29637,9 +29667,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = Деньги, уровень, опыт, неизрасходованные очки, атрибуты, ранги навыков и стопки предметов. Навыки и предметы показаны под внутренними \n         названиями записей игры (настоящие названия есть в собственной базе данных игры). Сохранение шифруется заново, \n         а его контрольные суммы обновляются при сохранении.
 
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Манни, уровень и опыт, HP, MP и усиления каждого персонажа, материалы синтеза и предметы, уже лежащие в инвентаре. Заработанные манни перемещаются вместе с манни, чтобы обе суммы по-прежнему совпадали.
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Числа и галочки каждого сохранённого объекта можно редактировать (характеристики солдат, деньги…); названия и прочий текст показаны как есть.
 
@@ -29696,7 +29723,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: при сохранении файл переписывается, поэтому комментарии и пользовательское форматирование не сохраняются.
-
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Иены, уровень, опыт, социальные характеристики, используемые слоты Персон и количество каждого предмета. Контрольная сумма соответствующего файла .BINslot обновляется при сохранении. Ключевые предметы не включены (игре нужен ещё и флаг).
@@ -37839,7 +37865,6 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Экран игры: деньги, известность и количество каждого предмета по названию на вкладках инвентаря (с кнопкой «Максимум для всех» на каждой вкладке, никогда для ключевых предметов), а также очки мотивации Храбрости, Знаний и Лидерства. Шифрование сохранения снимается и возвращается. Известность меняет только ранг и вместимость навыков, но не награды настоящего повышения. Ещё не проверено в игре
 
-
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38111,7 +38136,6 @@ Add this body to the system
 {0} deposits
 = Месторождений: {0}
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38135,12 +38159,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Введите новое название; оно сохранится, когда вы покинете поле.
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = Тело:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38161,7 +38183,6 @@ Cut when you save
 
 Keep this hyperlane
 = Оставить этот гиперпуть
-
 
 # src/game_ui/stellaris.rs
 
@@ -38194,7 +38215,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Месторождения ресурсов добываются с орбиты; особенности планеты действуют, когда тело колонизировано.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38230,7 +38250,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Новые системы
-
 
 # src/game_ui/stellaris.rs
 
@@ -38330,7 +38349,6 @@ Weapon skins
 
 Weapon trinkets
 = Брелоки оружия
-
 
 # src/game_ui/stellaris.rs
 
@@ -38599,7 +38617,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Нет нужной игры?
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38790,7 +38807,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Это сохранение упаковано библиотекой сжатия, которой нет в этой программе, и на этом компьютере она не найдена. Она находится сама, если установлена игра, которая её использует (например, Sekiro или игры Telltale); или откройте сохранение на компьютере, где она есть.
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = Экран игры: золото, опыт, уровни атрибутов и очки навыков героя и каждого спутника, а также размеры стопок в инвентаре отряда и героя. Блоки gzip сохранения распаковываются и упаковываются снова, заголовок и превью сохраняются. Проверено на публичных сохранениях из поздней части игры, в самой игре ещё не проверялось
@@ -39175,7 +39191,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Передайте цивилизацию человеку или ИИ, смените, чей ход (в играх hotseat или в облаке, когда кто-то выбыл), или задайте её золото. Вера, города и юниты находятся в сжатой части сохранения, которая ещё не разобрана.
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Экран игры: амрита, золото, семь характеристик и каждый предмет по названию: количество расходников и материалов можно изменить, снаряжение показано с уровнем. Сохранение расшифровывается, его контрольная сумма пересчитывается, и оно снова шифруется. Редактируйте только офлайн. Проверено на публичном сохранении, в игре ещё не опробовано
 
@@ -39231,7 +39246,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = Можно изменить навыки (в игре ещё не проверено). Предметы, золото и перки в этом сохранении прочитать нельзя.
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = Экран игры: гил, прогресс сюжета и счёт Triple Triad, опыт, HP и бонусы к характеристикам группы, вся имеющаяся магия, Guardian Forces, сумка и карты Triple Triad (также сохранения PC-версии 2000 года). Сохранение распаковывается и запаковывается заново, а его CRC записывается снова. Проверено на публичных сохранениях, в игре ещё не проверялось
@@ -39320,7 +39334,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Материя, которая у вас есть, и её AP; 16 777 215 означает освоенную. Выберите тип в пустой ячейке, чтобы добавить материю (она начинается освоенной; при желании уменьшите AP).
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = Биомы
@@ -39394,7 +39407,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Компания
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39463,7 +39475,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = Собственные метки игры: побеждённые боссы, открытые предметы магазина и встреченные помощники. Отмеченный флаг есть в сохранении. Если снять его, игра сочтёт событие ещё не наступившим, а отметка флага, который игра поставила бы только позже, может пропустить сцену, так что меняйте их, только зная, что делает флаг.
-
 
 Weapons owned
 = Имеющееся оружие
@@ -39981,43 +39992,21 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
 
-# src/game_ui/simple/owned.rs
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= GPData_<slot>.sav в Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Tar хранится как BoneShards; забег в режиме Storm хранит свою копию. В «Предметах» указано количество каждого расходника по коду предмета игры (еда, tar, чучела, жетоны, писания и т. п.); каждый предмет хранит в сохранении свой предел: 99 для Intuition и большинства предметов tar, 999 для остальных. Ключевые предметы и оружие не показаны.
 
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save (JSON в обёртке base64, открывается и закрывается за вас). Слёзы Покаяния, текущие здоровье и рвение, уровни улучшения каждой характеристики, число фляг и вина, а также то, чем вы владеете, по названиям: чётки и сердца мечей можно добавлять и убирать; молитвы, реликвии, кости и предметы заданий только показаны, так как раннее владение ими может сломать сюжет.
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= Экран игры: Tar, очки каждой оболочки, максимум здоровья, смерти, уровень «Новой игры+», Tar и Glimpses забега в режиме Storm и количество каждого расходника по коду предмета игры. Проверено на публичных сохранениях, в игре ещё не опробовано
 
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
-= Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры, а также имеющиеся предметы по названиям (чётки и сердца мечей можно добавлять и убирать). Обёртка base64 сохранения открывается и закрывается за вас. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= Экран игры: гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также количество каждого используемого предмета, еды и материала для синтеза по названию. Проверено на публичных сохранениях, в игре ещё не опробовано
 
-Rosary beads
-= Чётки
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Манни, уровень и опыт, HP, MP и бонусы каждого персонажа, материалы для синтеза, предметы, уже лежащие в инвентаре, и расходники (их можно добавить). Заработанные манни сдвигаются вместе с манни, чтобы обе суммы сходились.
 
-Prayers
-= Молитвы
-
-Sword hearts
-= Сердца мечей
-
-Bones of the Ossuary
-= Кости Оссуария
-
-Add all missing
-= Добавить все недостающие
-
-Adds the ones you don't have yet; story and quest items are left out.
-= Добавляет то, чего у вас ещё нет; сюжетные предметы и предметы заданий не добавляются.
-
-A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
-= Отмеченная запись есть у вас. Отметка добавляет её, будто только что найденную; снятие отметки убирает её из сохранения.
-
-This save can't add or remove entries here.
-= В этом сохранении здесь нельзя добавлять или убирать записи.
-
-A story or quest item: shown only, as adding or removing it can break the game.
-= Сюжетный предмет или предмет задания: только показан, так как добавление или удаление может сломать игру.
-
-Worn or equipped: take it off in the game first.
-= Надето или экипировано: сначала снимите в игре.
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= TLSaveData0_NN в папке remote Steam. Гальды (также в списке сохранений), уровень, опыт, HP, TP и базовые характеристики всех девяти персонажей, а также сколько у отряда каждого используемого предмета, еды и материала для синтеза (от 0 до 99; предмет, заданный с 0, добавляется). Без бонуса «Макс. 99 предметов» из магазина Grade игра хранит только 15 штук используемого предмета или еды.
 
 # src/game_ui/simple/specs_more.rs (Etherlords)
 
@@ -40085,4 +40074,3 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (аккаунт {1})
-

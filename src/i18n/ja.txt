@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save（base64 でラップされた JSON。開閉は自動で行われます）。贖罪の涙、現在の体力と熱情、各ステータスの強化レベル、フラスコ数、罪、そして所持品を名前で表示します。ロザリオのビーズと剣の心臓は追加・削除でき、祈り、聖遺物、骨、クエストアイテムは表示のみです（早く手に入れるとストーリーが壊れることがあるため）。
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= ゲーム画面: Tears of Atonement、体力と熱情、胆汁のフラスコ、すべての恒久ステータス強化、達成度、プレイ時間、所持アイテムの名前表示（ロザリオのビーズと剣の心臓は追加・削除可能）。セーブの base64 ラップは自動で開閉されます。公開セーブで確認済みですが、ゲームではまだ試していません
+
+Rosary beads
+= ロザリオのビーズ
+
+Prayers
+= 祈り
+
+Sword hearts
+= 剣の心臓
+
+Bones of the Ossuary
+= 納骨堂の骨
+
+Add all missing
+= 足りないものをすべて追加
+
+Adds the ones you don't have yet; story and quest items are left out.
+= まだ持っていないものを追加します。ストーリーやクエストのアイテムは除きます。
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= チェックされた項目は所持しています。チェックすると拾ったばかりのように追加され、外すとセーブから取り除かれます。
+
+This save can't add or remove entries here.
+= このセーブではここで項目を追加・削除できません。
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= ストーリーまたはクエストのアイテム: 追加や削除でゲームが壊れることがあるため、表示のみです。
+
+Worn or equipped: take it off in the game first.
+= 装備中: 先にゲーム内で外してください。
+
 # src/app/help.rs
 
 Help
@@ -11077,7 +11115,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名前はゲーム独自の変数です。各セクションのフラグにカーソルを合わせて役割を推測するか、それ以外は触らないでください。
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = この数字はゲームのデータベースにおけるエントリのIDです(エディタ内のリスト順で、1から始まります)。ほとんどのゲームでスタックの上限は99です。
 
@@ -12264,9 +12301,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = 各分隊のキャラクター（能力値、スキル、体力）はセーブの platoon フォルダーにあります。分隊画面を表示するには、platoon\Nameless_0.platoon のように勢力名のファイルを開いてください。
-
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 内の GPData_<slot>.sav。TarはBoneShardsとして保存され、Storm Modeのプレイは別のコピーを持ちます。所持品の名前はゲーム内テキストとして保存されており、表示されません。
 
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = ゲームのデータフォルダ内の HK GameSlot 1 ... または HK Autosave Slot(Steam: steamapps\common\SleepingDogsDefinitiveEdition\data)。セーブは復号され、保存時にチェックサムとともに再度スクランブルされます。各XPトラックの上限は50,000です。
@@ -23496,9 +23530,6 @@ Impossible
 Magic attack
 = 魔法攻撃力
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= SteamのremoteフォルダにあるTLSaveData0_NN。ガルド(セーブ一覧にも表示)と、9人全員のレベル、経験値、HP、TP、基本ステータス。
-
 Fly
 = 飛行
 
@@ -27422,6 +27453,9 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
 = ゲーム画面: Tar、各シェルのシェルポイント、最大体力、死亡回数、New Game+ レベル、Storm Mode のラン用の Tar と Glimpses (インベントリのアイテム名はゲーム内テキストのため表示されません)。公開セーブで確認済みですが、ゲームではまだ試していません
 
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
+= ゲーム画面: Tears of Atonement、体力と熱情、胆汁のフラスコ、すべての恒久ステータス強化、達成度、プレイ時間。セーブの base64 ラップは自動で開閉されます。公開セーブで確認済みですが、ゲームではまだ試していません
+
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = ゲーム画面: Terra トークン、各惑星のテラフォーミングレベル、酸素、渇き、体力、ゲーム設定、バックパック内の原材料 (すべてのアイテムが 1 スロットを使うため、空きスロットを埋める クラフト素材を最大に ボタン付き)。終盤の実際のセーブで確認済みですが、ゲームではまだ試していません
 
@@ -27736,9 +27770,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = ゲーム画面: 資金、経過した月数と日数、難易度、科学者とエンジニア、すべての兵士のランク、ミッション数、撃破数、ステータス、最初の 3 つの基地の備蓄。OpenXcom または OpenXcom Extended のセーブが対象です (The X-Com Files と X-Piratez でも使えます)。ファイルのデータ部分は保存時に書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= ゲーム画面: ガルド (セーブ一覧にも表示)、および全 9 人のキャラクターのレベル、経験値、HP、TP、基本ステータス。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = ゲーム画面: ガルド、グレードポイント、記録、全 9 人のキャラクター (レベル、経験値、HP、TP、ステータス)、すべてのアイテム。ガルドはゲームが保持している 2 か所の両方に書き込まれます。実際のセーブで確認済みですが、ゲームではまだ試していません
@@ -29421,7 +29452,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = キャラクターファイルです。セーブフォルダーではゲームは .sav からプレイヤーを読み込むため、そちらを開いてください（player.bic も一緒に更新されます）。
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = 現在のマップに保存されている Alyx。ゲームのロードメニューに出るセーブの説明（体力、レジン、弾薬）はゲームが保存するときに書き込まれるため、再度保存するまで古い数値のままです。
 
@@ -29722,9 +29752,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = お金、レベル、経験値、未使用ポイント、属性、スキルランク、アイテムスタック。スキルとアイテムは\nゲームの内部レコード名で表示されます（実際の名前はゲーム自身のデータベースにあります）。保存時にセーブは再び暗号化され、\nチェックサムが更新されます。
 
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= マニー、レベル、経験値、各キャラクターの HP、MP、ブースト、合成素材、すでにインベントリにあるアイテム。獲得マニーは所持マニーと一緒に動くため、2つの合計は一致したままです。
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = 保存されたすべてのオブジェクトの数値とティックを編集できます（兵士のステータス、お金など）。名前とその他のテキストはそのまま表示されます。
 
@@ -29781,7 +29808,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：保存するとファイルが書き直されるため、コメントや独自の書式は保持されません。
-
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 円、レベル、経験値、社会ステータス、使用中のペルソナスロット、すべてのアイテム数。対応する .BINslot ファイルのチェックサムは保存時に更新されます。キーアイテムは除外されています（ゲームにはフラグも必要です）。
@@ -37055,7 +37081,6 @@ Profile.pro in the profile's folder in the game's install folder (Profiles\<name
 Game screen: the money kept in each of the four save slots of a profile (a plain binary file, changed in place). Checked on a public profile, not yet tried in the game
 = ゲーム画面：プロフィールの4つのセーブスロットそれぞれの所持金（単純なバイナリファイル、その場で変更）。公開プロフィールで確認済み、ゲーム内ではまだ試していません
 
-
 This farm took the Joja route (it has a JojaMart membership), so the Community Center bundles are not in play. Completing them here would mix the two routes, so it is turned off.
 = この牧場はJojaルートを選んでいます(JojaMartの会員です)。そのため公民館のバンドルは使われません。ここで完成させると2つのルートが混ざるため、無効になっています。
 
@@ -37921,7 +37946,6 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = ゲーム画面：お金、名声、インベントリの各タブのアイテム所持数を名前で表示（タブごとの「すべて最大に」ボタン付き、重要アイテムには使いません）、および勇気・知識・統率の動機づけポイント。セーブの暗号化は解除され、元に戻されます。名声は階級とスキル容量だけを変え、本当の階級アップの報酬は付与されません。ゲームではまだ試していません
 
-
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38193,7 +38217,6 @@ Add this body to the system
 {0} deposits
 = 資源 {0} 件
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38217,12 +38240,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 新しい名前を入力してください。欄を離れると反映されます。
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = 天体:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38243,7 +38264,6 @@ Cut when you save
 
 Keep this hyperlane
 = このハイパーレーンを残す
-
 
 # src/game_ui/stellaris.rs
 
@@ -38276,7 +38296,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 資源は軌道上から採掘されます。惑星の特徴は天体に植民すると効果を発揮します。
-
 
 # src/game_ui/stellaris.rs
 
@@ -38312,7 +38331,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 新しい星系
-
 
 # src/game_ui/stellaris.rs
 
@@ -38412,7 +38430,6 @@ Weapon skins
 
 Weapon trinkets
 = 武器トリンケット
-
 
 # src/game_ui/stellaris.rs
 
@@ -38681,7 +38698,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = ゲームが見つかりませんか？
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38872,7 +38888,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = このセーブは、このプログラムに含まれていない圧縮ライブラリでパックされており、このコンピューターにも見つかりませんでした。それを使うゲーム（例：SEKIRO や Telltale のゲーム）がインストールされていれば自動で見つかります。または、ライブラリのあるコンピューターでセーブを開いてください。
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = ゲーム画面：主人公と各仲間のゴールド、経験値、属性レベル、スキルポイント、パーティと主人公の所持品のスタック数。セーブのgzipブロックは展開して再び圧縮され、ヘッダーとプレビューはそのまま残ります。公開されている終盤のセーブで確認済み、ゲーム内ではまだ試していません
@@ -39257,7 +39272,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 文明を人間か AI に任せる、手番を変える(ホットシートやクラウド対戦で誰かが抜けたとき)、またはゴールドを設定できます。信仰・都市・ユニットはセーブの圧縮部分にあり、まだ解析されていません。
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = ゲーム画面: アムリタ、金、7つの能力値、すべてのアイテムを名前で表示。消費アイテムと素材の数を変更でき、装備はレベル付きで一覧表示されます。セーブは復号され、チェックサムを作り直して再び暗号化されます。オフラインでのみ編集してください。公開セーブで確認済み、ゲーム内では未確認
 
@@ -39313,7 +39327,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = スキルを変更できます（ゲーム内では未確認）。このセーブではアイテム、ゴールド、パークを読み取れません。
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = ゲーム画面：ギル、ストーリーの進行とトリプルトライアドの戦績、パーティの経験値・HP・能力ボーナス、所持している全ての魔法、ガーディアンフォース、バッグ、トリプルトライアドのカード（2000年のPC版のセーブにも対応）。セーブは展開して再びパックされ、CRCも書き直されます。公開セーブで確認済みで、ゲーム内ではまだ試していません
@@ -39402,7 +39415,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 所持しているマテリアとそのAP。16,777,215はマスター済みを示します。空きの欄で種類を選ぶとマテリアを追加できます(マスター済みで始まります。必要ならAPを下げてください)。
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = バイオーム
@@ -39476,7 +39488,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 会社
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39545,7 +39556,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 倒したボス、アンロックしたショップのアイテム、出会った協力者についてゲーム自身が使う目印です。チェックの入ったフラグはセーブに入っています。外すとゲームは未到達として扱い、本来はあとでゲームが立てるフラグを入れると場面が飛ぶことがあるので、フラグの働きが分かる場合だけ変更してください。
-
 
 Weapons owned
 = 所持ウェポン
@@ -40065,43 +40075,21 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
 
-# src/game_ui/simple/owned.rs
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 内の GPData_<slot>.sav。TarはBoneShardsとして保存され、Storm Modeのプレイは別のコピーを持ちます。アイテムには各消費アイテムの数がゲームのアイテムコードで並びます（食べ物、Tar、エフィジー、トークン、聖典など）。各アイテムは自分の上限をセーブに持っていて、Intuitionと大半のTarアイテムは99、残りは999です。大事なものと武器は除外しています。
 
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save（base64 でラップされた JSON。開閉は自動で行われます）。贖罪の涙、現在の体力と熱情、各ステータスの強化レベル、フラスコ数、罪、そして所持品を名前で表示します。ロザリオのビーズと剣の心臓は追加・削除でき、祈り、聖遺物、骨、クエストアイテムは表示のみです（早く手に入れるとストーリーが壊れることがあるため）。
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= ゲーム画面：Tar、各シェルのシェルポイント、最大体力、死亡回数、強くてニューゲームのレベル、Storm ModeのTarとGlimpses、そして各消費アイテムの数（ゲームのアイテムコード表記）。公開セーブで確認済み、ゲーム内では未確認
 
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
-= ゲーム画面: Tears of Atonement、体力と熱情、胆汁のフラスコ、すべての恒久ステータス強化、達成度、プレイ時間、所持アイテムの名前表示（ロザリオのビーズと剣の心臓は追加・削除可能）。セーブの base64 ラップは自動で開閉されます。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= ゲーム画面：ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そして各使用アイテム・食材・合成素材の数（名前表示）。公開セーブで確認済み、ゲーム内では未確認
 
-Rosary beads
-= ロザリオのビーズ
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= マニー、レベルと経験値、各キャラクターのHP・MP・ブースト、合成素材、すでにインベントリにあるアイテム、そして消費アイテム（追加もできます）。2つの合計が合うよう、獲得マニーはマニーと一緒に動かします。
 
-Prayers
-= 祈り
-
-Sword hearts
-= 剣の心臓
-
-Bones of the Ossuary
-= 納骨堂の骨
-
-Add all missing
-= 足りないものをすべて追加
-
-Adds the ones you don't have yet; story and quest items are left out.
-= まだ持っていないものを追加します。ストーリーやクエストのアイテムは除きます。
-
-A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
-= チェックされた項目は所持しています。チェックすると拾ったばかりのように追加され、外すとセーブから取り除かれます。
-
-This save can't add or remove entries here.
-= このセーブではここで項目を追加・削除できません。
-
-A story or quest item: shown only, as adding or removing it can break the game.
-= ストーリーまたはクエストのアイテム: 追加や削除でゲームが壊れることがあるため、表示のみです。
-
-Worn or equipped: take it off in the game first.
-= 装備中: 先にゲーム内で外してください。
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= Steamのremoteフォルダー内の TLSaveData0_NN。ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そしてパーティーが持っている使用アイテム・食材・合成素材の数（0〜99。0から設定したアイテムは追加されます）。 グレードショップの「アイテム最大99個」特典がないと、使用アイテムや食材は15個までしか持てません。
 
 # src/game_ui/simple/specs_more.rs (Etherlords)
 
@@ -40169,4 +40157,3 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (アカウント {1})
-

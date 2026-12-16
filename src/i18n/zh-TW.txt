@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save（base64 封裝的 JSON，會自動開啟和關閉）。贖罪之淚、目前生命值和狂熱值、各屬性的升級等級、藥瓶數量和罪孽，以及依名稱列出的持有物品：念珠和劍之心可以加入或移除；祈禱、遺物、骸骨和任務物品僅供顯示，因為太早擁有它們可能破壞劇情。
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Tears of Atonement、生命值和 fervour、bile flasks、每項永久屬性升級、完成度和遊戲時間，以及依名稱列出的持有物品（念珠和劍之心可以加入或移除）。存檔的 base64 外層會為你解開並重新封裝。已在公開存檔上檢查，尚未在遊戲中測試
+
+Rosary beads
+= 念珠
+
+Prayers
+= 祈禱
+
+Sword hearts
+= 劍之心
+
+Bones of the Ossuary
+= 藏骨堂的骸骨
+
+Add all missing
+= 加入所有缺少的
+
+Adds the ones you don't have yet; story and quest items are left out.
+= 加入你還沒有的；劇情和任務物品不會加入。
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= 勾選的項目表示已擁有。勾選會像剛撿到一樣加入它；取消勾選會把它從存檔中移除。
+
+This save can't add or remove entries here.
+= 此存檔無法在這裡加入或移除項目。
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= 劇情或任務物品：僅供顯示，因為加入或移除它可能破壞遊戲。
+
+Worn or equipped: take it off in the game first.
+= 已穿戴或裝備：請先在遊戲中卸下。
+
 # src/app/help.rs
 
 Help
@@ -11053,7 +11091,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = 名稱是遊戲自身的變數；將滑鼠懸停在某一部分的標誌上可推測其作用，其餘請勿改動。
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = 該數字是條目在遊戲資料庫中的 ID（即編輯器中清單的順序，從 1 開始）。大多數遊戲將堆疊上限設為 99。
 
@@ -12232,9 +12269,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = 各小隊的角色(屬性、技能、生命值)位於存檔的 platoon 資料夾:開啟以您的陣營命名的檔案(如 platoon\Nameless_0.platoon)即可檢視其小隊介面。
-
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= 位於 Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 的 GPData_<slot>.sav。Tar 以 BoneShards 形式儲存;Storm Mode 流程保留自己的副本。物品欄中的道具名稱以遊戲文字形式儲存，不會顯示。
 
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = 遊戲資料資料夾中的 HK GameSlot 1 ... 或 HK Autosave Slot(Steam:steamapps\common\SleepingDogsDefinitiveEdition\data)。存檔會被解擾，並在儲存時連同總和檢查碼重新加擾。每條經驗軌道上限為 50,000。
@@ -23463,9 +23497,6 @@ Impossible
 Magic attack
 = 魔法攻擊
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= Steam remote 資料夾中的 TLSaveData0_NN。加爾德(存檔清單中也會顯示),以及全部九名角色的等級、經驗值、HP、TP 和基礎屬性。
-
 Fly
 = 飛行
 
@@ -27389,6 +27420,9 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
 = 遊戲畫面：Tar、每個 shell 的 shell 點數、最大生命值、死亡次數、New Game+ 等級，以及 Storm Mode 遊玩的 Tar 和 Glimpses（物品欄物品名稱屬於遊戲文字，不予顯示）。已在公開存檔上檢查，尚未在遊戲中測試
 
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
+= 遊戲畫面：Tears of Atonement、生命值和 fervour、bile flasks、每項永久屬性升級、完成度和遊戲時間。存檔的 base64 外層會為你解開並重新封裝。已在公開存檔上檢查，尚未在遊戲中測試
+
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 遊戲畫面：Terra 代幣、每顆星球的地球化改造等級、你的氧氣、口渴度和生命值、遊戲設定，以及背包中的原材料（帶有「製作材料拉滿」按鈕，會填滿空閒欄位，因為每件物品佔一個欄位）。已在真實的遊戲後期存檔上檢查，尚未在遊戲中測試
 
@@ -27703,9 +27737,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = 遊戲畫面：來自 OpenXcom 或 OpenXcom Extended 存檔的資金、已過月數和天數、難度、科學家和工程師、每名士兵的軍銜、任務數、擊殺數和屬性，以及前三個基地的庫存（同樣適用於 The X-Com Files 和 X-Piratez）。儲存時會重寫檔案的資料部分。已在公開存檔上檢查，尚未在遊戲中測試
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= 遊戲畫面：gald（在存檔清單中同樣顯示）以及全部九位角色的等級、經驗、HP、TP 和基礎屬性。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = 遊戲畫面：gald、grade points、記錄、全部九位角色（等級、經驗、HP、TP 和屬性）以及每件物品。Gald 會寫入遊戲儲存它的兩處位置。已在真實存檔上檢查，尚未在遊戲中測試
@@ -29388,7 +29419,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = 這是角色檔案。在存檔資料夾中，遊戲會改為從 .sav 載入玩家：請開啟那個檔案（player.bic 會隨之更新）。
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx 在目前地圖中的存檔狀態。遊戲「讀取」選單中顯示的存檔描述（生命、樹脂和彈藥）是在遊戲儲存時寫入的，因此再次儲存前仍顯示舊數字。
 
@@ -29689,9 +29719,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = 金錢、等級、經驗、未分配點數、屬性、技能等級和物品堆。技能和物品顯示遊戲的\n         內部記錄名（真實名稱在遊戲自己的資料庫中）。儲存時存檔會再次加密，\n         並更新其總和檢查碼。
 
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Munny、等級和經驗、每個角色的 HP、MP 和強化、合成材料以及物品欄中已有的物品。獲得的 Munny 與 munny 一同移動，因此兩個總數仍然一致。
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = 每個已儲存物件的數字和刻度都可以編輯（士兵屬性、金錢…）；名稱和其他文字按原樣顯示。
 
@@ -29748,7 +29775,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML：儲存會重寫檔案，因此註釋和自定義格式不會保留。
-
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = 日元、等級、經驗、社交屬性、使用中的 Persona 欄位和每個物品的數量。儲存時會更新對應 .BINslot 檔案的總和檢查碼。關鍵物品不包含在內（遊戲還需要一個標記）。
@@ -37891,7 +37917,6 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = 遊戲畫面：金錢、聲望，以及背包各分頁中每件物品依名稱顯示的數量（每個分頁有「全部最大化」按鈕，絕不用於關鍵物品），還有勇氣、知識和統率的動機點數。存檔的加密會解除並重新加上。聲望只改變軍階和技能容量，不發放真正晉升的獎勵。尚未在遊戲中試過
 
-
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38163,7 +38188,6 @@ Add this body to the system
 {0} deposits
 = {0} 個礦藏
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38187,12 +38211,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = 輸入新名稱；離開輸入框時生效。
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = 天體：
-
 
 # src/game_ui/stellaris.rs
 
@@ -38213,7 +38235,6 @@ Cut when you save
 
 Keep this hyperlane
 = 保留這條超空間航道
-
 
 # src/game_ui/stellaris.rs
 
@@ -38246,7 +38267,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = 礦藏從軌道上開採；行星特徵在天體被殖民後生效。
-
 
 # src/game_ui/stellaris.rs
 
@@ -38282,7 +38302,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = 新星系
-
 
 # src/game_ui/stellaris.rs
 
@@ -38382,7 +38401,6 @@ Weapon skins
 
 Weapon trinkets
 = 武器掛飾
-
 
 # src/game_ui/stellaris.rs
 
@@ -38651,7 +38669,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = 找不到遊戲？
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38842,7 +38859,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = 此存檔用本程式不包含的壓縮庫打包，這臺電腦上也沒有找到。安裝了使用它的遊戲（例如只狼或 Telltale 遊戲）時會自動找到；或者在有該庫的電腦上開啟存檔。
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = 遊戲畫面：主角與每位同伴的金幣、經驗、屬性等級與技能點，以及隊伍與主角背包的堆疊數量。存檔中的 gzip 區塊會先解壓縮再重新壓縮，檔頭與預覽圖維持不變。已在公開的後期存檔上檢查，尚未在遊戲中試過
@@ -39227,7 +39243,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = 可以把文明交給人類或 AI、更改輪到誰(熱座或雲端遊戲中有人退出時),或設定其金幣。信仰、城市和單位位於存檔的壓縮部分，尚未解析。
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = 遊戲畫面：阿姆利塔、金錢、七項屬性，以及依名稱列出的每件物品：消耗品和材料的數量可以修改，裝備會連同等級列出。存檔會被解密、重新計算校驗和後再次加密。請只在離線時編輯。已在公開存檔上檢查，尚未在遊戲中試過
 
@@ -39283,7 +39298,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = 可以修改技能（尚未在遊戲中試過）。無法讀取此存檔中的物品、金幣和特長。
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = 遊戲畫面：金幣（Gil）、劇情進度與 Triple Triad 戰績、隊伍的經驗值、HP 與屬性加成、所有已儲備的魔法、守護神（GF）、背包與 Triple Triad 卡牌（也支援 2000 年 PC 版的存檔）。存檔會先解壓縮再重新壓縮，並重新寫入 CRC。已在公開存檔上檢查，尚未在遊戲中試過
@@ -39372,7 +39386,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = 你攜帶的魔晶石及其AP;16,777,215表示已精通。在空位選擇類型即可新增魔晶石(初始為已精通，可視需要降低AP)。
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = 生物群系
@@ -39446,7 +39459,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = 公司
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39515,7 +39527,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = 遊戲自己用來記錄已擊敗的 Boss、已解鎖的商店物品和已遇到的幫手的標記。勾選的標記已在存檔中。取消勾選會讓遊戲當作尚未達成，而勾選遊戲本應稍後才會自己設定的標記可能會跳過一段劇情，所以只有在清楚標記作用時才修改。
-
 
 Weapons owned
 = 擁有的武器
@@ -40033,43 +40044,21 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
 
-# src/game_ui/simple/owned.rs
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 中的 GPData_<slot>.sav。Tar 以 BoneShards 儲存；Storm 模式的一局有自己的副本。物品依遊戲的物品代碼列出每種消耗品的數量（食物、tar、雕像、代幣、經文等）；每種物品在存檔中保存自己的上限，Intuition 和大多數 tar 物品為 99，其餘為 999。關鍵物品和武器不列出。
 
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save（base64 封裝的 JSON，會自動開啟和關閉）。贖罪之淚、目前生命值和狂熱值、各屬性的升級等級、藥瓶數量和罪孽，以及依名稱列出的持有物品：念珠和劍之心可以加入或移除；祈禱、遺物、骸骨和任務物品僅供顯示，因為太早擁有它們可能破壞劇情。
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Tar、每個軀殼的軀殼點數、最大生命、死亡次數、新遊戲+等級、Storm 模式的 Tar 和 Glimpses，以及每種消耗品的數量（依遊戲的物品代碼）。已在公開存檔上檢查，尚未在遊戲中試過
 
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
-= 遊戲畫面：Tears of Atonement、生命值和 fervour、bile flasks、每項永久屬性升級、完成度和遊戲時間，以及依名稱列出的持有物品（念珠和劍之心可以加入或移除）。存檔的 base64 外層會為你解開並重新封裝。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= 遊戲畫面：加爾德（也顯示在存檔列表中）、九名角色的等級、經驗值、HP、TP 和基礎屬性，以及每種可用物品、食材和合成素材的數量（依名稱）。已在公開存檔上檢查，尚未在遊戲中試過
 
-Rosary beads
-= 念珠
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Munny、等級和經驗值、每個角色的 HP、MP 和強化、合成素材、已在物品欄中的物品，以及消耗品（可以新增）。獲得的 Munny 會隨 Munny 一起調整，使兩個總數仍然一致。
 
-Prayers
-= 祈禱
-
-Sword hearts
-= 劍之心
-
-Bones of the Ossuary
-= 藏骨堂的骸骨
-
-Add all missing
-= 加入所有缺少的
-
-Adds the ones you don't have yet; story and quest items are left out.
-= 加入你還沒有的；劇情和任務物品不會加入。
-
-A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
-= 勾選的項目表示已擁有。勾選會像剛撿到一樣加入它；取消勾選會把它從存檔中移除。
-
-This save can't add or remove entries here.
-= 此存檔無法在這裡加入或移除項目。
-
-A story or quest item: shown only, as adding or removing it can break the game.
-= 劇情或任務物品：僅供顯示，因為加入或移除它可能破壞遊戲。
-
-Worn or equipped: take it off in the game first.
-= 已穿戴或裝備：請先在遊戲中卸下。
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= Steam remote 資料夾中的 TLSaveData0_NN。加爾德（也顯示在存檔列表中）、九名角色的等級、經驗值、HP、TP 和基礎屬性，以及隊伍攜帶的每種可用物品、食材和合成素材的數量（0 到 99；從 0 設定的物品會被加入）。 沒有等級商店的「物品上限 99」特典時，遊戲中每種可用物品或食材最多只能持有 15 個。
 
 # src/game_ui/simple/specs_more.rs (Etherlords)
 
@@ -40137,4 +40126,3 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}（帳號 {1}）
-

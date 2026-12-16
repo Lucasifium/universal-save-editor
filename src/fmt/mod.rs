@@ -419,6 +419,7 @@ pub mod doometernal;
 pub mod kcd;
 pub mod justcause2;
 pub mod tov;
+pub mod tov_items;
 pub mod sa2chao;
 pub mod jedi;
 pub mod sr3;

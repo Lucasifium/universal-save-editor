@@ -1352,6 +1352,28 @@ mod trials_of_mana_tests {
 }
 
 #[cfg(test)]
+mod mortal_shell_tests {
+    /// MORTAL_SHELL_SAMPLE: a real GPData save opens on its screen, unchanged it writes back byte
+    /// for byte, and an item count changes and reads back.
+    #[test]
+    #[ignore]
+    fn item_counts_sample() {
+        let Ok(f) = std::env::var("MORTAL_SHELL_SAMPLE") else { return };
+        let raw = std::fs::read(f).unwrap();
+        let crate::formats::Content::Tree(mut t) = crate::formats::decode(&raw).content else { panic!("not a tree") };
+        assert_eq!(super::game_name(super::detect(&t.kind_name, &t.view).expect("screen")), "Mortal Shell");
+        assert_eq!(t.to_bytes().unwrap(), raw);
+        let list = "/SaveGameFile/InventoryItems_3_A146AD914BF14E66B6512E99EACB9BB1";
+        let at = t.view.pointer(list).unwrap().as_array().unwrap().iter().position(|e| e["ID_35_21A6C172469948671FD3CB8A1BBED0DB"] == "Mushroom_Red").unwrap();
+        let p = format!("{list}/{at}/Amount_104_5BD0F40343BC83E7582405A59DEF24E8");
+        t.set(&p, 77.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        let crate::formats::Content::Tree(back) = crate::formats::decode(&out).content else { panic!() };
+        assert_eq!(back.view.pointer(&p).and_then(|v| v.as_i64()), Some(77));
+    }
+}
+
+#[cfg(test)]
 mod uty_tests {
     #[test]
     #[ignore]

@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save (base64 ile sarılmış JSON, sizin için açılır ve kapatılır). Tears of Atonement, mevcut sağlık ve coşku, her istatistiğin yükseltme seviyeleri, şişe sayısı ve suçluluk ile sahip olduklarınız adlarıyla: tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir; dualar, kalıntılar, kemikler ve görev eşyaları yalnızca gösterilir, çünkü bunlara erken sahip olmak hikâyeyi bozabilir.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi ile sahip olunan eşyalar adlarıyla (tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir). Kaydın base64 sarmalı sizin için açılır ve kapatılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+Rosary beads
+= Tespih taneleri
+
+Prayers
+= Dualar
+
+Sword hearts
+= Kılıç kalpleri
+
+Bones of the Ossuary
+= Kemikhane kemikleri
+
+Add all missing
+= Eksiklerin tümünü ekle
+
+Adds the ones you don't have yet; story and quest items are left out.
+= Henüz sahip olmadıklarınızı ekler; hikâye ve görev eşyaları dışarıda bırakılır.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= İşaretli bir giriş sizindir. İşaretlemek onu yeni bulunmuş gibi ekler; işareti kaldırmak onu kayıttan çıkarır.
+
+This save can't add or remove entries here.
+= Bu kayıt burada giriş ekleyemez veya çıkaramaz.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= Bir hikâye veya görev eşyası: yalnızca gösterilir, çünkü eklemek veya çıkarmak oyunu bozabilir.
+
+Worn or equipped: take it off in the game first.
+= Giyili veya kuşanılmış: önce oyunda çıkarın.
+
 # src/app/help.rs
 
 Help
@@ -10983,7 +11021,6 @@ The maximum before items and bonuses; the game adds those on top
 The names are the game's own variables; hover over a section's flag to guess what it does, or leave the rest alone.
 = İsimler oyunun kendi değişkenleridir; ne işe yaradığını tahmin etmek için bir bölümün bayrağının üzerine gelin ya da gerisine dokunmayın.
 
-
 The number is the entry's id in the game's database (the order of the list in the editor, starting at 1). Most games cap a stack at 99.
 = Sayı, girdinin oyunun veri tabanındaki kimliğidir (düzenleyicideki listenin sırası, 1'den başlar). Çoğu oyun bir yığını 99 ile sınırlar.
 
@@ -12165,9 +12202,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = Her mangın karakterleri (özellikler, yetenekler, sağlık) kaydın platoon klasöründedir: Manga ekranı için gruplaşmanızın adını taşıyan dosyayı açın, örneğin platoon\Nameless_0.platoon.
-
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames içindeki GPData_<slot>.sav. Katran BoneShards olarak saklanır; Fırtına Modu oyunu kendi kopyasını tutar. Envanter eşya adları oyun metni olarak saklanır ve gösterilmez.
 
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = Oyunun veri klasöründeki HK GameSlot 1 ... veya HK Autosave Slot (Steam: steamapps\common\SleepingDogsDefinitiveEdition\data). Kayıt çözülür ve kaydederken sağlama toplamıyla yeniden karıştırılır. Her XP yolu 50.000'de son bulur.
@@ -23408,9 +23442,6 @@ Impossible
 Magic attack
 = Büyü saldırısı
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= Steam remote klasöründeki TLSaveData0_NN. Gald (kayıt listesinde de bulunur) ve dokuz karakterin tamamının seviyesi, tecrübesi, HP, TP ve temel istatistikleri.
-
 Fly
 = Uçma
 
@@ -27331,6 +27362,9 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
 = Oyun ekranı: Tar, her kabuğun kabuk puanları, azami sağlık, ölümler, New Game+ seviyesi ile Storm Mode turunun Tar ve Glimpses değerleri (envanter eşya adları oyun metnidir ve gösterilmez). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
+= Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi. Kaydın base64 sarmalı sizin için açılır ve kapatılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Oyun ekranı: Terra jetonları, her gezegenin terraformasyon seviyeleri, oksijeniniz, susuzluğunuz ve sağlığınız, oyun ayarları ve sırt çantanızdaki ham maddeler (her eşya bir slot kapladığı için boş slotları dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle). Gerçek bir oyun sonu kaydında denetlendi, oyunda henüz denenmedi
 
@@ -27645,9 +27679,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para, geçen aylar ve günler, zorluk, bilim insanları ve mühendisler, her askerin rütbesi, görevleri, öldürmeleri ve istatistikleri ile ilk üç üssün stokları; bir OpenXcom veya OpenXcom Extended kaydından (The X-Com Files ve X-Piratez'i de oynatır). Dosyanın veri kısmı kaydederken yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= Oyun ekranı: gald (kayıt listesinde de) ile dokuz karakterin tümünün seviyesi, deneyimi, HP'si, TP'si ve temel istatistikleri. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = Oyun ekranı: gald, derece puanları, rekorlar, dokuz karakterin tümü (seviye, deneyim, HP, TP ve istatistikler) ve her eşya. Gald, oyunun tuttuğu her iki yere de yazılır. Gerçek bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -29336,7 +29367,6 @@ YoRHa
 A character file. In a save folder the game loads the player from the .sav instead: open that (player.bic is updated with it).
 = Bir karakter dosyası. Bir kayıt klasöründe oyun oyuncuyu .sav dosyasından yükler: onu açın (player.bic onunla birlikte güncellenir).
 
-
 Alyx as saved in the current map. The save's description in the game's Load menu (its health, resin and ammo) is written when the game saves, so it shows the old numbers until you save again.
 = Alyx, geçerli haritada kaydedildiği haliyle. Kaydın oyunun Yükle menüsündeki açıklaması (sağlığı, reçinesi ve mühimmatı) oyun kaydettiğinde yazılır, bu yüzden yeniden kaydedene kadar eski sayıları gösterir.
 
@@ -29637,9 +29667,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = Para, seviye, deneyim, harcanmamış puanlar, nitelikler, yetenek rütbeleri ve eşya yığınları. Yetenekler ve eşyalar oyunun \n         dahili kayıt adlarını gösterir (gerçek adlar oyunun kendi veritabanındadır). Kayıt kaydettiğinizde yeniden şifrelenir \n         ve sağlama toplamları güncellenir.
 
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Munny, seviye ve deneyim, her karakterin HP'si, MP'si ve güçlendirmeleri, sentez malzemeleri ve envanterde zaten bulunan eşyalar. Kazanılan munny, munny ile birlikte taşınır, böylece iki toplam yine tutarlı kalır.
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Kaydedilmiş her nesnenin sayıları ve işaretleri düzenlenebilir (asker istatistikleri, para…); adlar ve diğer metin olduğu gibi gösterilir.
 
@@ -29696,7 +29723,6 @@ XP for Kratos, Atreus and Freya, hacksilver and the other currencies, resources,
 
 YAML: saving rewrites the file, so comments and custom formatting are not kept.
 = YAML: kaydetme dosyayı yeniden yazar, bu yüzden yorumlar ve özel biçimlendirme korunmaz.
-
 
 Yen, level, experience, social stats, the Persona slots in use and every item count. The matching .BINslot file's checksum is updated when you save. Key items are left out (the game needs a flag as well).
 = Yen, seviye, deneyim, sosyal istatistikler, kullanılan Persona slotları ve her eşya sayısı. Eşleşen .BINslot dosyasının sağlama toplamı kaydettiğinizde güncellenir. Anahtar eşyalar dışarıda bırakılır (oyunun ayrıca bir bayrağa ihtiyacı var).
@@ -37839,7 +37865,6 @@ Training manuals
 Game screen: money, renown and the count of every item by name in the inventory's tabs (with a Max all button per tab, never for key items), and the Bravery, Knowledge and Leadership motivation points. The save's encryption is undone and redone for you. Renown changes only the rank and skill capacity, not the rewards of a real rank-up. Not yet tried in the game
 = Oyun ekranı: para, ün ve envanter sekmelerinde her eşyanın adıyla sayısı (her sekme için bir «Hepsini en yükseğe» düğmesiyle, anahtar eşyalar için asla) ve Cesaret, Bilgi ve Liderlik motivasyon puanları. Kayıt şifrelemesi çözülür ve geri konur. Ün yalnızca rütbeyi ve beceri kapasitesini değiştirir, gerçek bir rütbe atlamasının ödüllerini değil. Oyunda henüz denenmedi
 
-
 # src/game_ui/stellaris.rs
 
 A colony's class can only move between the habitable classes; stars, habitats, ring worlds and other built or special bodies keep theirs. The game works out habitability, districts and jobs again itself. Changing a deposit swaps it for another kind the galaxy already has. A hyperlane is added or cut at both ends; a new one is as long as the distance between the two systems.
@@ -38111,7 +38136,6 @@ Add this body to the system
 {0} deposits
 = {0} yatak
 
-
 # src/game_ui/stellaris.rs
 
 Add a deposit
@@ -38135,12 +38159,10 @@ New: {0}
 Type a new name; it is kept when you leave the field.
 = Yeni bir ad yazın; alandan çıkınca kaydedilir.
 
-
 # src/game_ui/stellaris.rs
 
 Body:
 = Gök cismi:
-
 
 # src/game_ui/stellaris.rs
 
@@ -38161,7 +38183,6 @@ Cut when you save
 
 Keep this hyperlane
 = Bu hiper şeridi koru
-
 
 # src/game_ui/stellaris.rs
 
@@ -38194,7 +38215,6 @@ A colony is offered planet features only: resource deposits are mined from orbit
 
 Resource deposits are mined from orbit; planet features work once the body is colonised.
 = Kaynak yatakları yörüngeden çıkarılır; gezegen özellikleri cisim kolonileştirilince işe yarar.
-
 
 # src/game_ui/stellaris.rs
 
@@ -38230,7 +38250,6 @@ A new system is written with its star when you save; open the save again to add 
 
 New systems
 = Yeni sistemler
-
 
 # src/game_ui/stellaris.rs
 
@@ -38330,7 +38349,6 @@ Weapon skins
 
 Weapon trinkets
 = Silah süs eşyaları
-
 
 # src/game_ui/stellaris.rs
 
@@ -38599,7 +38617,6 @@ This file should hold JSON but couldn't be read as JSON (line {0}, column {1}), 
 Missing a game?
 = Bir oyun mu eksik?
 
-
 # src/formats.rs (notes about games' saves), src/app/home.rs, src/app/palette.rs
 
 No saves were found in the usual places on this computer. If your game keeps them somewhere else, use Open a file… above.
@@ -38790,7 +38807,6 @@ This is an encrypted Capcom (RE Engine) save, but none of the Steam accounts on 
 
 This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.
 = Bu kayıt, bu programın içermediği bir sıkıştırma kitaplığıyla paketlenmiş ve bu bilgisayarda hiçbiri bulunamadı. Onu kullanan bir oyun yüklüyse kendiliğinden bulunur (örneğin Sekiro veya Telltale oyunları); ya da kaydı bu kitaplığın olduğu bir bilgisayarda açın.
-
 
 Game screen: gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The save's gzip blocks are unpacked and packed again with the header and preview kept. Checked on public late-game saves, not yet tried in the game
 = Oyun ekranı: kahramanın ve her yoldaşın altını, deneyimi, nitelik seviyeleri ve beceri puanları ile grup ve kahraman envanterlerindeki yığın boyutları. Kayıttaki gzip blokları açılıp yeniden paketlenir, başlık ve önizleme korunur. Oyunun geç aşamasından herkese açık kayıtlarla denendi, henüz oyunda denenmedi
@@ -39175,7 +39191,6 @@ The game's settings and its civilisations. Each civilisation can be handed to a 
 Hand a civilisation to a human or the AI, change whose turn it is (for hotseat or play-by-cloud games when someone drops out), or set its gold. Faith, cities and units are in the packed part of the save, which isn't mapped yet.
 = Bir uygarlığı bir insana ya da yapay zekâya verin, sıranın kimde olduğunu değiştirin (biri ayrıldığında hotseat ya da bulut oyunları için) veya altınını ayarlayın. İnanç, şehirler ve birlikler kaydın sıkıştırılmış kısmında, henüz çözülmedi.
 
-
 Game screen: amrita, gold, the seven attributes, and every item by name: the counts of consumables and materials can be changed, gear is listed with its level. The save is decrypted, its checksum made again and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Oyun ekranı: amrita, altın, yedi özellik ve her eşya adıyla: tüketilebilir eşyaların ve malzemelerin sayısı değiştirilebilir, ekipman seviyesiyle listelenir. Kayıt çözülür, sağlama toplamı yeniden hesaplanır ve tekrar şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
@@ -39231,7 +39246,6 @@ Gold, skills and the number of each carried item can be changed (skills are not 
 
 Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.
 = Beceriler değiştirilebilir (oyunda henüz denenmedi). Bu kayıtta eşyalar, altın ve avantajlar okunamıyor.
-
 
 Game screen: gil, story progression and Triple Triad record, the party's experience, HP and stat bonuses, every stocked magic, the Guardian Forces, the bag and the Triple Triad cards (also the 2000 PC release's saves). The save is unpacked and packed again, and its CRC is written again. Checked on public saves, not yet tried in the game
 = Oyun ekranı: gil, hikâye ilerlemesi ve Triple Triad kaydı, grubun deneyimi, HP'si ve istatistik bonusları, depolanmış tüm büyüler, Guardian Force'lar, çanta ve Triple Triad kartları (2000 PC sürümünün kayıtları da). Kayıt açılıp yeniden paketlenir ve CRC değeri yeniden yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
@@ -39320,7 +39334,6 @@ Each character can hold only their own weapons.
 The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
 = Taşıdığınız materyalar ve AP değerleri; 16.777.215 ustalaşılmış demektir. Materya eklemek için boş bir yerde tür seçin (ustalaşılmış başlar; isterseniz AP'yi düşürün).
 
-
 # src/game_ui/survival.rs (Valheim unlocks)
 Biomes
 = Biyomlar
@@ -39394,7 +39407,6 @@ A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam 
 Company
 = Şirket
 
-
 # src/game_ui/octopath.rs
 
 Job skills
@@ -39463,7 +39475,6 @@ Supers owned
 
 The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
 = Oyunun yenilen patronlar, açılan mağaza eşyaları ve tanışılan yardımcılar için kullandığı kendi işaretleri. İşaretli bir bayrak kayıtta bulunur. İşaretini kaldırmak oyunun onu henüz ulaşılmamış saymasına yol açar; oyunun ancak sonra kendisinin koyacağı bir bayrağı işaretlemek bir sahneyi atlatabilir, bu yüzden bayrakları yalnızca ne yaptığını biliyorsanız değiştirin.
-
 
 Weapons owned
 = Sahip olunan silahlar
@@ -39981,43 +39992,21 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, taşınan her eşyanın sayısı (tüketilebilirler, paralar ve kartlar, tohumlar; oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi. Halka menüsü bir eşyadan en çok 9 tane tutar: bu sayıyı eşya sayısına eşit ya da altında tutun. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
 
-# src/game_ui/simple/owned.rs
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames içindeki GPData_<slot>.sav. Tar, BoneShards olarak saklanır; Storm Mode koşusu kendi kopyasını tutar. Eşyalar, her tüketilebilir eşyanın sayısını oyunun eşya koduyla listeler (yiyecek, tar, heykelcikler, jetonlar, yazıtlar ve benzerleri); her eşya kayıtta kendi sınırını tutar: Intuition ve çoğu tar eşyası için 99, kalanlar için 999. Anahtar eşyalar ve silahlar dışarıda bırakılır.
 
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save (base64 ile sarılmış JSON, sizin için açılır ve kapatılır). Tears of Atonement, mevcut sağlık ve coşku, her istatistiğin yükseltme seviyeleri, şişe sayısı ve suçluluk ile sahip olduklarınız adlarıyla: tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir; dualar, kalıntılar, kemikler ve görev eşyaları yalnızca gösterilir, çünkü bunlara erken sahip olmak hikâyeyi bozabilir.
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Tar, her kabuğun kabuk puanları, azami can, ölümler, Yeni Oyun+ seviyesi, Storm Mode koşusunun Tar ve Glimpses değerleri ve her tüketilebilir eşyanın sayısı (oyunun eşya koduyla). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
-= Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi ile sahip olunan eşyalar adlarıyla (tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir). Kaydın base64 sarmalı sizin için açılır ve kapatılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= Oyun ekranı: gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (adıyla). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
-Rosary beads
-= Tespih taneleri
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Munny, seviye ve deneyim, her karakterin HP, MP ve güçlendirmeleri, sentez malzemeleri, envanterde zaten olan eşyalar ve tüketilebilir eşyalar (eklenebilir). İki toplam tutsun diye kazanılan munny, munny ile birlikte kaydırılır.
 
-Prayers
-= Dualar
-
-Sword hearts
-= Kılıç kalpleri
-
-Bones of the Ossuary
-= Kemikhane kemikleri
-
-Add all missing
-= Eksiklerin tümünü ekle
-
-Adds the ones you don't have yet; story and quest items are left out.
-= Henüz sahip olmadıklarınızı ekler; hikâye ve görev eşyaları dışarıda bırakılır.
-
-A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
-= İşaretli bir giriş sizindir. İşaretlemek onu yeni bulunmuş gibi ekler; işareti kaldırmak onu kayıttan çıkarır.
-
-This save can't add or remove entries here.
-= Bu kayıt burada giriş ekleyemez veya çıkaramaz.
-
-A story or quest item: shown only, as adding or removing it can break the game.
-= Bir hikâye veya görev eşyası: yalnızca gösterilir, çünkü eklemek veya çıkarmak oyunu bozabilir.
-
-Worn or equipped: take it off in the game first.
-= Giyili veya kuşanılmış: önce oyunda çıkarın.
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= Steam remote klasöründeki TLSaveData0_NN. Gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile partinin taşıdığı her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (0-99; 0'dan ayarlanan eşya eklenir). Grade Shop'taki Max 99 Items bonusu olmadan oyun bir kullanılabilir eşya ya da yiyecekten yalnızca 15 tane tutar.
 
 # src/game_ui/simple/specs_more.rs (Etherlords)
 
@@ -40085,4 +40074,3 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (hesap {1})
-
