@@ -29895,8 +29895,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = 遊戲畫面：點數、射擊次數、發現的動物、已檢查的足跡和遊戲時間。已在公開存檔上驗證，尚未在遊戲中試過
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= 遊戲畫面：金幣、等級、距下一級的經驗以及六種力量（火、地、水、暗、風、聖）；存檔的兩個總和檢查碼會重新寫入。已在公開存檔上驗證，尚未在遊戲中試過
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= 遊戲畫面：金幣、等級、距下一級的經驗以及六種力量（火、地、水、暗、風、聖）；存檔的兩個總和檢查碼會重新寫入。舊版本遊戲把這些數值存放在 SAVE_SYSTEM_<n>.DAT 中（沒有總和檢查碼），該檔案在單獨的畫面中開啟。已在舊版本的公開存檔上驗證，尚未在遊戲中試過
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢、公會等級以及遊戲記錄的累計資料（累計賺取金錢、擊敗敵人數、通關地下城數、最長連擊、遊戲時間）。已在公開存檔上驗證，尚未在遊戲中試過
@@ -39875,3 +39875,18 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
+
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= AppData\Local\ASTLIBRA\SAVE 中的 SAVE_SYSTEM_<n>.DAT，由舊版本遊戲寫入（其 SAVE_<n>.DAT 檔案為 29,532 位元組，沒有總和檢查碼）。三個存檔的等級、金幣、距下一級的經驗和六種力量：欄位 1 到 3 對應 SAVE_<n>00 到 SAVE_<n>02。該檔案沒有總和檢查碼。
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= 請先關閉遊戲。這個舊版本遊戲的檔案沒有總和檢查碼；欄位 1 到 3 屬於存檔 SAVE_<n>00 到 SAVE_<n>02。等級只改變遊戲顯示的數字，不會加上升級所得的屬性點。
+
+Slot 1
+= 欄位1
+
+Slot 2
+= 欄位2
+
+Slot 3
+= 欄位3

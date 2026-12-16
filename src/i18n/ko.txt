@@ -29845,8 +29845,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = 게임 화면: 크레딧, 발사한 탄 수, 발견한 동물, 확인한 흔적, 플레이 시간. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= 게임 화면: 골드, 레벨, 다음 레벨까지의 경험치, 여섯 가지 힘의 풀(불, 대지, 물, 어둠, 바람, 신성). 세이브의 두 체크섬은 다시 기록됩니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= 게임 화면: 골드, 레벨, 다음 레벨까지의 경험치, 여섯 가지 힘의 풀(불, 대지, 물, 어둠, 바람, 신성). 세이브의 두 체크섬은 다시 기록됩니다. 이전 버전의 게임은 이 값들을 SAVE_SYSTEM_<n>.DAT(체크섬 없음)에 저장하며, 이 파일은 별도의 화면에서 열립니다. 이전 버전의 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = 게임 화면: 돈, 길드 등급, 게임이 집계하는 합계(번 돈, 처치한 적, 클리어한 던전, 최장 콤보, 플레이 시간). 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -39827,3 +39827,18 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames의 SDAT<nn>.sav. Lucre, 가지고 있는 각 아이템의 개수(소모품, 코인과 카드, 씨앗. 게임의 아이템 코드로 표시), 각 파티원의 레벨과 총 경험치. 링 메뉴에는 한 아이템을 최대 9개까지 넣을 수 있습니다. 그 수는 소지 개수 이하로 유지하세요. 다른 능력치는 레벨에서 다시 계산되지 않습니다. 먼저 게임을 종료하세요.
+
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= AppData\Local\ASTLIBRA\SAVE의 SAVE_SYSTEM_<n>.DAT입니다. 이전 버전의 게임이 기록하는 파일입니다(그 SAVE_<n>.DAT 파일은 29,532바이트이며 체크섬이 없습니다). 세 세이브의 레벨, 골드, 다음 레벨까지의 경험치, 여섯 가지 힘의 풀: 슬롯 1~3은 SAVE_<n>00~SAVE_<n>02입니다. 이 파일에는 체크섬이 없습니다.
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= 먼저 게임을 종료하세요. 이전 게임 버전의 이 파일에는 체크섬이 없습니다. 슬롯 1~3은 세이브 SAVE_<n>00~SAVE_<n>02의 것입니다. 레벨은 게임에 표시되는 숫자만 바꾸며, 레벨이 주는 능력치 포인트는 추가되지 않습니다.
+
+Slot 1
+= 슬롯 1
+
+Slot 2
+= 슬롯 2
+
+Slot 3
+= 슬롯 3

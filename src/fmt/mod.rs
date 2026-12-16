@@ -1457,6 +1457,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if astlibra::looks_older(d) {
+        if let Ok(t) = astlibra::parse_older(d) {
+            return Some(t);
+        }
+    }
     if cave_story::looks(d) {
         if let Ok(t) = cave_story::parse(d) {
             return Some(t);

@@ -29843,8 +29843,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = Экран игры: кредиты, сделанные выстрелы, замеченные животные, осмотренные следы и время игры. Проверено на публичном сохранении, в игре ещё не опробовано
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= Экран игры: золото, уровень, опыт до следующего уровня и шесть пулов силы (огонь, земля, вода, тьма, ветер, свет); две контрольные суммы сохранения записываются заново. Проверено на публичных сохранениях, в игре ещё не опробовано
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= Экран игры: золото, уровень, опыт до следующего уровня и шесть пулов силы (огонь, земля, вода, тьма, ветер, свет); две контрольные суммы сохранения записываются заново. Старые версии игры хранят эти значения в SAVE_SYSTEM_<n>.DAT (без контрольных сумм), который открывается на отдельном экране. Проверено на публичных сохранениях старой версии, в игре ещё не опробовано
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = Экран игры: деньги, ранг гильдии и итоги, которые ведёт игра (заработанные деньги, побеждённые враги, пройденные подземелья, самое длинное комбо, время игры). Проверено на публичном сохранении, в игре ещё не опробовано
@@ -39823,3 +39823,18 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
+
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= SAVE_SYSTEM_<n>.DAT из AppData\Local\ASTLIBRA\SAVE, который пишут старые версии игры (их файлы SAVE_<n>.DAT занимают 29 532 байта и не имеют контрольных сумм). Уровень, золото, опыт до следующего уровня и шесть пулов силы трёх сохранений: слоты 1–3 — это SAVE_<n>00–SAVE_<n>02. У файла нет контрольной суммы.
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= Сначала закройте игру. У этого файла старой версии игры нет контрольной суммы; слоты 1–3 относятся к сохранениям SAVE_<n>00–SAVE_<n>02. Уровень меняет только число, которое показывает игра; очки характеристик за уровень не добавляются.
+
+Slot 1
+= Слот 1
+
+Slot 2
+= Слот 2
+
+Slot 3
+= Слот 3

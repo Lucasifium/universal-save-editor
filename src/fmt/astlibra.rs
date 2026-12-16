@@ -5,6 +5,14 @@
 //! Offsets as published by qazmlpok's astlibra-save-editor (MIT): level 0x7370, experience
 //! towards the next level 0x7390, gold 0x7394, the six force pools from 0x73B4 (fire, earth,
 //! water, darkness, wind, holy). See THIRD_PARTY_NOTICES.md.
+//!
+//! Older game versions write `SAVE_<n>.DAT` as 0x735C bytes with no checksums and no 400-byte
+//! block at the end: that block (the record holding level, gold, experience and force, laid out
+//! the same way, so the offsets above are 0x735C plus the record offsets below) lives in
+//! `SAVE_SYSTEM_<m>.DAT` instead, 1200 bytes holding the records of `SAVE_<m>00` to
+//! `SAVE_<m>02` one after another, also without a checksum. Worked out from public saves of
+//! such a version: their `SAVE_<n>.DAT` files hold none of these values. Those files are read
+//! by `looks_older` / `parse_older` only when every record is either empty or plausible.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -13,6 +21,21 @@ pub const KIND: &str = "ASTLIBRA Revision save";
 const MAGIC: &[u8] = b"ALBR_SAV";
 const MIN: usize = 0x73D0;
 const TAIL: usize = 400;
+
+/// Where the 400-byte record starts in a current save, and the values' places inside a record.
+const RECORD_AT: usize = 0x735C;
+const LEVEL: usize = 0x14;
+const EXP: usize = 0x34;
+const GOLD: usize = 0x38;
+const FORCE_AT: usize = 0x58;
+const MAX_GOLD: i64 = 99_999_999;
+const MAX_FORCE: i64 = 99_999;
+
+/// The file of older game versions that holds the records of three saves.
+pub const KIND_OLDER: &str = "ASTLIBRA Revision SAVE_SYSTEM file (older version)";
+const OLDER_LEN: usize = 3 * TAIL;
+/// Bytes of a record that were zero in every public save; a file with data there is refused.
+const RECORD_USED: usize = 0x100;
 
 const FORCE: [(&str, usize); 6] = [("Fire", 0), ("Earth", 1), ("Water", 2), ("Darkness", 3), ("Wind", 4), ("Holy", 5)];
 
@@ -49,15 +72,74 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("not an ASTLIBRA Revision save".into());
     }
     let mut b = Builder::new(d);
-    b.ranged(&["Hero", "Level"], 0x7370, Kind::I32, 1, 999);
-    b.ranged(&["Hero", "Experience towards next level"], 0x7390, Kind::I32, 0, 99_999_999);
-    b.ranged(&["Hero", "Gold"], 0x7394, Kind::I32, 0, 99_999_999);
+    b.ranged(&["Hero", "Level"], RECORD_AT + LEVEL, Kind::I32, 1, 999);
+    b.ranged(&["Hero", "Experience towards next level"], RECORD_AT + EXP, Kind::I32, 0, MAX_GOLD);
+    b.ranged(&["Hero", "Gold"], RECORD_AT + GOLD, Kind::I32, 0, MAX_GOLD);
     for (name, i) in FORCE {
-        b.ranged(&["Force", name], 0x73B4 + 4 * i, Kind::I32, 0, 99_999);
+        b.ranged(&["Force", name], RECORD_AT + FORCE_AT + 4 * i, Kind::I32, 0, MAX_FORCE);
     }
     Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx(
         "Close the game first. The save's two checksums are written again when you save. Level only changes the number the game shows; the stat points a level gives are not added.",
     )))
+}
+
+fn i32_at(d: &[u8], at: usize) -> i64 {
+    i32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]]) as i64
+}
+
+/// `Some(true)` for a record in use, `Some(false)` for an empty (all-zero) one, `None` for one
+/// that does not look like the game's: the first word 1, play time set, every value inside the
+/// ranges the screen allows, and nothing past the part the public saves use.
+fn older_record(r: &[u8]) -> Option<bool> {
+    if r.iter().all(|&b| b == 0) {
+        return Some(false);
+    }
+    let ok = i32_at(r, 0) == 1
+        && i32_at(r, 4) > 0
+        && (1..=999).contains(&i32_at(r, LEVEL))
+        && (0..=MAX_GOLD).contains(&i32_at(r, EXP))
+        && (0..=MAX_GOLD).contains(&i32_at(r, GOLD))
+        && (0..6).all(|i| (0..=MAX_FORCE).contains(&i32_at(r, FORCE_AT + 4 * i)))
+        && r[RECORD_USED..].iter().all(|&b| b == 0);
+    ok.then_some(true)
+}
+
+/// An older version's `SAVE_SYSTEM_<n>.DAT`: exactly 1200 bytes, every record empty or
+/// plausible, at least one in use. It has no magic or checksum, so anything else is refused.
+pub fn looks_older(d: &[u8]) -> bool {
+    if d.len() != OLDER_LEN {
+        return false;
+    }
+    let mut used = false;
+    for r in d.chunks(TAIL) {
+        match older_record(r) {
+            Some(u) => used |= u,
+            None => return false,
+        }
+    }
+    used
+}
+
+pub fn parse_older(d: &[u8]) -> Result<TreeDoc, String> {
+    if !looks_older(d) {
+        return Err("not an older ASTLIBRA Revision SAVE_SYSTEM file".into());
+    }
+    let mut b = Builder::new(d);
+    for (k, r) in d.chunks(TAIL).enumerate() {
+        if older_record(r) != Some(true) {
+            continue;
+        }
+        let slot = format!("Slot {}", k + 1);
+        let at = k * TAIL;
+        b.ranged(&["Slots", &slot, "Level"], at + LEVEL, Kind::I32, 1, 999);
+        b.ranged(&["Slots", &slot, "Gold"], at + GOLD, Kind::I32, 0, MAX_GOLD);
+        b.ranged(&["Slots", &slot, "Experience towards next level"], at + EXP, Kind::I32, 0, MAX_GOLD);
+        for (name, i) in FORCE {
+            b.ranged(&["Slots", &slot, name], at + FORCE_AT + 4 * i, Kind::I32, 0, MAX_FORCE);
+        }
+    }
+    let note = crate::i18n::tx("Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.");
+    Ok(b.finish(KIND_OLDER, Checksum::None).with_note(note))
 }
 
 #[cfg(test)]
@@ -109,5 +191,99 @@ mod tests {
         let mut d = save();
         d[0x100] ^= 1;
         assert!(!looks(&d));
+    }
+
+    /// A made-up older-version SAVE_SYSTEM file (synthetic values; real files are checked by
+    /// `older_real_files_round_trip`): slot 2 empty.
+    fn older() -> Vec<u8> {
+        let mut d = vec![0u8; OLDER_LEN];
+        for k in [0usize, 2] {
+            let at = k * TAIL;
+            let put = |d: &mut Vec<u8>, o: usize, v: i32| d[at + o..at + o + 4].copy_from_slice(&v.to_le_bytes());
+            put(&mut d, 0, 1);
+            put(&mut d, 4, 5000 + k as i32);
+            put(&mut d, LEVEL, 12 + k as i32);
+            put(&mut d, EXP, 300);
+            put(&mut d, GOLD, 4321 + k as i32);
+            put(&mut d, FORCE_AT + 8, 77);
+        }
+        d
+    }
+
+    #[test]
+    fn older_system_file_reads_and_edits_one_value() {
+        let d = older();
+        assert!(looks_older(&d) && !looks(&d));
+        let mut doc = parse_older(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Slots/Slot 1/Gold"), Some(&Value::from(4321)));
+        assert_eq!(doc.view.pointer("/Slots/Slot 3/Level"), Some(&Value::from(14)));
+        assert_eq!(doc.view.pointer("/Slots/Slot 3/Water"), Some(&Value::from(77)));
+        assert!(doc.view.pointer("/Slots/Slot 2").is_none(), "an empty record is left out");
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Slots/Slot 3/Gold", Value::from(99_999)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let mut want = d.clone();
+        want[2 * TAIL + GOLD..2 * TAIL + GOLD + 4].copy_from_slice(&99_999i32.to_le_bytes());
+        assert_eq!(out, want, "only that value changes");
+        assert!(doc.set("/Slots/Slot 1/Level", Value::from(5000)).is_err());
+    }
+
+    #[test]
+    fn older_system_file_is_refused_when_anything_is_off() {
+        let d = older();
+        assert!(!looks_older(&d[..OLDER_LEN - 1]));
+        assert!(!looks_older(&vec![0u8; OLDER_LEN]), "no record in use");
+        let mut bad = d.clone();
+        bad[0] = 2;
+        assert!(!looks_older(&bad), "first word not 1");
+        let mut bad = d.clone();
+        bad[LEVEL..LEVEL + 4].copy_from_slice(&0i32.to_le_bytes());
+        assert!(!looks_older(&bad), "level 0");
+        let mut bad = d.clone();
+        bad[TAIL + RECORD_USED] = 1;
+        assert!(!looks_older(&bad), "a half-filled record");
+        let mut bad = d.clone();
+        bad[2 * TAIL + FORCE_AT..2 * TAIL + FORCE_AT + 4].copy_from_slice(&(-1i32).to_le_bytes());
+        assert!(!looks_older(&bad), "a negative force");
+        assert!(parse_older(&bad).is_err());
+    }
+
+    /// `ASTLIBRA_DIR=<SAVE folder of an older version> cargo test --lib astlibra -- --ignored --nocapture`:
+    /// every SAVE_SYSTEM file opens, writes back unchanged, and an edit of each value changes
+    /// only its four bytes; the 0x735C-byte SAVE_<n>.DAT files are not taken for current saves.
+    #[test]
+    #[ignore]
+    fn older_real_files_round_trip() {
+        let Ok(dir) = std::env::var("ASTLIBRA_DIR") else { return };
+        let mut opened = 0;
+        for e in std::fs::read_dir(dir).unwrap().flatten() {
+            let name = e.file_name().to_string_lossy().to_string();
+            let d = std::fs::read(e.path()).unwrap();
+            if name.starts_with("SAVE_0") {
+                assert_eq!(d.len(), RECORD_AT, "{name}");
+                assert!(!looks(&d) && !looks_older(&d), "{name}");
+                continue;
+            }
+            if !name.starts_with("SAVE_SYSTEM_") || d.iter().all(|&b| b == 0) {
+                continue;
+            }
+            assert!(looks_older(&d), "{name}");
+            let doc = parse_older(&d).unwrap();
+            println!("{name}: {}", doc.view);
+            assert_eq!(doc.to_bytes().unwrap(), d, "{name} unchanged");
+            for (slot, vals) in doc.view["Slots"].as_object().unwrap() {
+                for (field, v) in vals.as_object().unwrap() {
+                    let mut doc = parse_older(&d).unwrap();
+                    let new = if v.as_i64() == Some(1) { 2 } else { 1 };
+                    doc.set(&format!("/Slots/{slot}/{field}"), Value::from(new)).unwrap();
+                    let out = doc.to_bytes().unwrap();
+                    let diff: Vec<usize> = (0..d.len()).filter(|&i| out[i] != d[i]).collect();
+                    assert!(!diff.is_empty() && diff.len() <= 4 && diff[diff.len() - 1] - diff[0] < 4, "{name} {slot}/{field}: {diff:?}");
+                    assert_eq!(parse_older(&out).unwrap().view["Slots"][slot.as_str()][field.as_str()], Value::from(new));
+                }
+            }
+            opened += 1;
+        }
+        assert!(opened > 0);
     }
 }

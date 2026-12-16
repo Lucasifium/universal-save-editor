@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- ASTLIBRA Revision: saves of older game versions (29,532-byte SAVE_<n>.DAT files without checksums) keep the level, gold, experience and force pools in SAVE_SYSTEM_<n>.DAT; that file now opens on its own screen, three saves per file, and anything that doesn't match the layout is refused; checked on public saves of an older version, not yet tried in the game
 - Enter the Gungeon: the unlock flags of the save as ticks in groups (bosses defeated, shop unlocks, helper and quest progress, achievement marks), with a filter and tick all / untick all for the shown ones; flags the list doesn't know are shown by their raw name; checked on a public save, not yet tried in the game
 - Cuphead: the weapons, supers and charms each player owns as ticks, the equipped primary and secondary weapon, super and charm as drop-downs limited to what is owned, and a Levels table with each level's completion, grade and hardest difficulty beaten; checked on public saves, not yet tried in the game
 - Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save, not yet tried in the game
