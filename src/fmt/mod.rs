@@ -31,6 +31,7 @@ pub mod prison;
 pub mod dq11;
 pub mod koei;
 pub mod chronicon;
+pub mod lastremnant;
 pub mod dqb2;
 pub mod gothic;
 pub mod saofb;
@@ -176,6 +177,7 @@ pub mod gff;
 pub mod kotor;
 pub mod nwn;
 pub mod half_life;
+pub mod last_epoch;
 pub mod octopath;
 pub mod octopath_items;
 pub mod octopath_skills;
@@ -308,6 +310,7 @@ pub mod kh2;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
+pub mod totk_names;
 pub mod minishcap;
 pub mod mldt;
 pub mod nintendo;
@@ -417,6 +420,7 @@ pub mod doometernal;
 pub mod kcd;
 pub mod justcause2;
 pub mod tov;
+pub mod tov_items;
 pub mod sa2chao;
 pub mod jedi;
 pub mod sr3;
@@ -1192,6 +1196,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if gk::looks(d) {
+        if let Ok(t) = gk::parse(d) {
+            return Some(t);
+        }
+    }
     if moo2::looks(d) {
         if let Ok(t) = moo2::parse(d) {
             return Some(t);
@@ -1397,6 +1406,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if lastremnant::looks(d) {
+        if let Ok(t) = lastremnant::parse(d) {
+            return Some(t);
+        }
+    }
     if chronicon::looks(d) {
         if let Ok(t) = chronicon::parse(d) {
             return Some(t);
@@ -1449,6 +1463,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if astlibra::looks(d) {
         if let Ok(t) = astlibra::parse(d) {
+            return Some(t);
+        }
+    }
+    if astlibra::looks_older(d) {
+        if let Ok(t) = astlibra::parse_older(d) {
             return Some(t);
         }
     }
@@ -2020,6 +2039,12 @@ pub fn parse_text(text: &str, ext: &str) -> Option<TreeDoc> {
     }
     if t.starts_with("<?xml") && t.get(..400).is_some_and(|h| h.contains("type=\"sSave::saveDataAllDA\"")) {
         return xml::parse_named(text, "Dragon's Dogma: Dark Arisen save").ok();
+    }
+    // Noita's player.xml: every nested `Entity` is a list even when it holds one (a lone quick-slot item or a one-spell wand), so the screen's pointers stay the same.
+    if t.starts_with("<Entity") && t.get(..400).is_some_and(|h| h.contains("name=\"DEBUG_NAME:player\"")) {
+        if let Ok(doc) = xml::parse_with(text, text.as_bytes(), &["Entity"]) {
+            return Some(doc);
+        }
     }
     if t.starts_with("<SaveGame>") && t.get(..300).is_some_and(|h| h.contains("type=\"cLuxSaveGame_SaveData\"")) {
         return xml::parse_named(text, "Amnesia save").ok();

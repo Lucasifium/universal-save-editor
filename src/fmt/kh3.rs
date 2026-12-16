@@ -147,6 +147,11 @@ const CHARS: [&str; 15] = ["Sora", "Donald", "Goofy", "Hercules", "Woody", "Buzz
 const CHAR_BASE: usize = 0x1880;
 const CHAR_SIZE: usize = 0x9C0;
 const INVENTORY: usize = 0x8F4;
+/// Consumable inventory ids that may be added from nothing (kh3-save-editor's Items table).
+const ADDABLE: [u16; 16] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 17, 18, 19, 20, 21];
+/// An item's flags when the game has just given it (obtained + new), and the obtained bit.
+const ITEM_FRESH: u8 = 0x03;
+const ITEM_OBTAINED: u8 = 0x01;
 const MATERIAL: usize = 0x165E;
 /// The game's own cap is unstated; 99 is what its menus show for a full stack.
 pub const MATERIAL_CAP: i64 = 99;
@@ -187,18 +192,20 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
     for (i, name) in super::kh3_tables::MATERIALS.iter().enumerate() {
         b.ranged(&["Synthesis materials", name], MATERIAL + i * 2, Kind::U16, 0, 999);
     }
-    // Items the save already holds (their "obtained" flag is set), by name.
+    // Items the save already holds (their "obtained" flag is set), by name, and the consumables
+    // (potions, ethers, elixirs, refocusers, Panacea, Tent, the four boosts) even when none are
+    // held: setting one above 0 marks it obtained, as kh3-save-editor does.
     let mut seen = std::collections::HashSet::new();
     for &(id, name) in super::kh3_tables::ITEMS {
         let at = INVENTORY + id as usize * 2;
-        if d[at + 1] & 1 == 0 {
+        if d[at + 1] & 1 == 0 && !ADDABLE.contains(&id) {
             continue;
         }
         let key = if seen.insert(name) { name.to_string() } else { format!("{name} ({id})") };
         b.ranged(&["Items", &key], at, Kind::U8, 0, 99);
     }
     Ok(b.finish(KIND, Checksum::Touched(keep_ledger)).with_note(
-        crate::i18n::tx("Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree."),
+        crate::i18n::tx("Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree."),
     ))
 }
 
@@ -207,6 +214,18 @@ pub fn parse(d: &[u8]) -> Result<crate::tree::TreeDoc, String> {
 fn keep_ledger(d: &mut Vec<u8>, touched: &[usize]) {
     if touched.contains(&MUNNY) {
         ledger(d);
+    }
+    // An added consumable gets the flags of a newly found item; one set to 0 loses them, so the
+    // menu doesn't list it at x0.
+    for &id in &ADDABLE {
+        let at = INVENTORY + id as usize * 2;
+        if touched.contains(&at) {
+            if d[at] == 0 {
+                d[at + 1] = 0;
+            } else if d[at + 1] & ITEM_OBTAINED == 0 {
+                d[at + 1] = ITEM_FRESH;
+            }
+        }
     }
     let _ = reseal(d);
 }
@@ -317,13 +336,19 @@ mod tests {
         reseal(&mut p).unwrap();
         let mut doc = parse(&p).unwrap();
         assert_eq!(doc.view.pointer("/Items/Potion"), Some(&serde_json::Value::from(5)));
-        assert!(doc.view.pointer("/Items/Ether").is_none());
+        assert!(doc.view.pointer("/Items/Kingdom Key").is_none());
+        assert_eq!(doc.view.pointer("/Items/Ether"), Some(&serde_json::Value::from(0)));
         doc.set("/Sora/Munny", serde_json::Value::from(9000)).unwrap();
+        doc.set("/Items/Ether", serde_json::Value::from(7)).unwrap();
+        doc.set("/Items/Potion", serde_json::Value::from(0)).unwrap();
         doc.set("/Synthesis materials/Blazing Shard", serde_json::Value::from(99)).unwrap();
         let out = doc.to_bytes().unwrap();
         let rd = |at: usize| u32::from_le_bytes(out[at..at + 4].try_into().unwrap());
         assert_eq!((rd(MUNNY), rd(MUNNY_EARNED), rd(MUNNY_SPENT)), (9000, 9600, 600));
         assert_eq!(u16::from_le_bytes([out[MATERIAL], out[MATERIAL + 1]]), 99);
+        // The added Ether is obtained and new, the emptied Potion has no flags left.
+        assert_eq!((out[INVENTORY + 8], out[INVENTORY + 9]), (7, ITEM_FRESH));
+        assert_eq!((out[INVENTORY + 2], out[INVENTORY + 3]), (0, 0));
         // The saved file must read back as the edited view, or the save is refused as unverified.
         assert_eq!(parse(&out).unwrap().view, doc.view);
     }
@@ -340,5 +365,33 @@ mod tests {
         assert_eq!(t.view.pointer("/Sora/Munny"), Some(&serde_json::Value::from(583)));
         assert_eq!(t.view.pointer("/Items/Potion"), Some(&serde_json::Value::from(5)));
         assert_eq!(crate::formats::encode(&d.layers, &d.content).unwrap(), blob);
+    }
+
+    /// KH3_SAMPLE: a real Steam save (in its Steam/<id>/SaveGames folder) shows its consumables;
+    /// one emptied and given again reads as newly found, and the save closes and opens again.
+    #[test]
+    #[ignore]
+    fn public_sample_adds_a_consumable() {
+        let Ok(path) = std::env::var("KH3_SAMPLE") else { return };
+        let blob = std::fs::read(&path).unwrap();
+        let (acc, plain) = open(&blob, &candidates(&path, &[])).unwrap();
+        for &id in &ADDABLE {
+            let at = INVENTORY + id as usize * 2;
+            println!("{id}: x{} flags {:#04x}", plain[at], plain[at + 1]);
+        }
+        let mut doc = parse(&plain).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), plain);
+        // Emptied, the Potion loses its flags; given again, it reads as newly found.
+        doc.set("/Items/Potion", serde_json::Value::from(0)).unwrap();
+        let empty = doc.to_bytes().unwrap();
+        assert_eq!((empty[INVENTORY + 2], empty[INVENTORY + 3]), (0, 0));
+        let mut doc = parse(&empty).unwrap();
+        assert_eq!(doc.view.pointer("/Items/Potion"), Some(&serde_json::Value::from(0)));
+        doc.set("/Items/Potion", serde_json::Value::from(4)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!((out[INVENTORY + 2], out[INVENTORY + 3]), (4, ITEM_FRESH));
+        assert!(looks(&out));
+        let back = close(&acc, &out).unwrap();
+        assert_eq!(open(&back, &candidates(&path, &[])).unwrap().1, out);
     }
 }

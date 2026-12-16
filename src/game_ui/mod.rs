@@ -7,6 +7,8 @@
 
 mod arpg;
 mod borderlands;
+mod cuphead;
+mod gungeon;
 mod cairn;
 mod coop;
 pub mod crafting;
@@ -25,6 +27,7 @@ mod indie;
 mod infinity;
 mod kotor;
 mod larian;
+mod last_epoch;
 mod nwn;
 mod lego;
 mod octopath;
@@ -43,6 +46,7 @@ mod ffr;
 mod fallout3nv;
 mod ff16;
 mod nier;
+mod nightreign;
 mod sims;
 mod screens2;
 pub mod stellaris;
@@ -221,6 +225,7 @@ pub enum Game {
     DarkestDungeon,
     DarkestDungeon2,
     Octopath,
+    LastEpoch,
     Dos2,
     Bg3,
     Wasteland3,
@@ -256,6 +261,7 @@ impl Game {
     pub fn name(self) -> Option<&'static str> {
         Some(match self {
             Game::Hades => "Hades",
+            Game::LastEpoch => "Last Epoch",
             Game::InfiniteFusion => "Pok\u{00E9}mon Infinite Fusion",
             Game::Stardew => "Stardew Valley",
             Game::Minecraft => "Minecraft",
@@ -345,6 +351,7 @@ impl Game {
             Game::DarkestDungeon => crate::i18n::tx("Hamlet"),
             Game::DarkestDungeon2 => crate::i18n::tx("Expedition"),
             Game::Octopath => crate::i18n::tx("Travellers"),
+            Game::LastEpoch => crate::i18n::tx("Character"),
             Game::Dos2 | Game::Bg3 => crate::i18n::tx("Party"),
             Game::Wasteland3 => crate::i18n::tx("Rangers"),
             Game::Valheim => crate::i18n::tx("Viking"),
@@ -450,7 +457,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Torchlight II character" => Game::Torchlight2,
         k if k.starts_with("Star Wars: KOTOR") => Game::Kotor,
         k if k.starts_with("Neverwinter Nights") => Game::Nwn,
-        crate::fmt::infinity::KIND => Game::Infinity,
+        crate::fmt::infinity::KIND | crate::fmt::infinity::KIND_V21 | crate::fmt::infinity::KIND_V11 | crate::fmt::infinity::KIND_IWD => Game::Infinity,
         crate::fmt::infinity::KIND_PST => Game::Torment,
         crate::fmt::dragonage::KIND | crate::fmt::dragonage::KIND_2 => Game::DragonAge,
         crate::fmt::half_life::KIND_GOLDSRC => Game::HalfLife,
@@ -494,6 +501,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/gameMode") && has("/changeSet") && has("/session") => Game::Subnautica,
         "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Paradox save" => Game::Paradox,
         k if k.ends_with(" save (binary)") && crate::fmt::pdxbin::is_kind(k) => Game::Paradox,
+        "JSON" if crate::fmt::last_epoch::is_character(root) => Game::LastEpoch,
         _ => return simple::detect(kind, root).map(Game::Simple),
     })
 }
@@ -694,6 +702,24 @@ fn active_section(ctx: &egui::Context) -> Option<String> {
     ctx.data(|d| d.get_temp(egui::Id::new(SEC_ACTIVE)))
 }
 
+/// Whether the open tab of the game screen is none of the panels titled `titles` (in English, or
+/// as drawn; a count at the end of a title doesn't matter). Something drawn outside the panels,
+/// such as a character picker that several panels share, is then left off the tabs it isn't
+/// for. Outside a game screen (a dialog, a test) every panel shows, so this is always true there.
+pub fn open_tab_is_none_of(ui: &Ui, titles: &[&str]) -> bool {
+    open_tab(ui).map_or(true, |open| !titles.iter().any(|t| same_tab(&open, t) || same_tab(&open, tr_any(t))))
+}
+
+/// The title (as drawn) of the game screen's open tab, as [`tab_body`] picks it; `None` outside
+/// a game screen, where every panel shows.
+fn open_tab(ui: &Ui) -> Option<String> {
+    let ctx = ui.ctx();
+    let shown = sections(ctx);
+    let on_screen = ctx.data(|d| d.get_temp::<usize>(egui::Id::new(SEC_EDITS))).is_some() && section_depth(ctx) == 0;
+    let active = active_section(ctx).filter(|_| on_screen && !shown.is_empty() && page_tabs(ctx).is_none())?;
+    Some(shown.iter().find(|s| s.title == active).or_else(|| shown.iter().find(|s| same_tab(&s.title, &active))).unwrap_or(&shown[0]).title.clone())
+}
+
 /// Panels inside a panel are not tabs of their own.
 fn section_depth(ctx: &egui::Context) -> usize {
     ctx.data(|d| d.get_temp::<usize>(egui::Id::new(SEC_DEPTH))).unwrap_or(0)
@@ -875,6 +901,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DarkestDungeon => darkest::show_dd1(ui, cx),
         Game::DarkestDungeon2 => darkest::show_dd2(ui, cx),
         Game::Octopath => octopath::show(ui, cx),
+        Game::LastEpoch => last_epoch::show(ui, cx),
         Game::Dos2 => larian::dos2(ui, cx),
         Game::Bg3 => larian::bg3(ui, cx),
         Game::Wasteland3 => survival::wasteland3(ui, cx),
@@ -988,6 +1015,20 @@ impl GameCtx<'_> {
     /// when the value isn't in this save.
     pub fn editor(&mut self, ui: &mut Ui, p: &str, width: f32) {
         self.editor_as(ui, p, width, &spoken_name(p), false);
+    }
+
+    /// The width that fits the widest current choice among the drop-downs at `paths`, so a
+    /// column of them lines up; `None` when none of them is a drop-down.
+    pub fn choice_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> Option<f32> {
+        let font = egui::TextStyle::Button.resolve(ui.style());
+        let widest = paths
+            .into_iter()
+            .filter(|p| self.can_edit(p) && self.tree.and_then(|t| t.choices(p)).is_some())
+            .filter_map(|p| self.text(p))
+            .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
+            .reduce(f32::max)?;
+        let sp = ui.spacing();
+        Some((widest + sp.icon_width + sp.icon_spacing + 2.0 * sp.button_padding.x + 4.0).ceil())
     }
 
     /// `editor`, whose controls are named `name` for a screen reader.
@@ -1992,6 +2033,9 @@ mod tests {
         assert_eq!(detect("Fallout 2 save", &json!({"Save": {}})), Some(Game::Fallout12));
         assert_eq!(detect("Deus Ex map save", &json!({})), Some(Game::DeusEx));
         assert_eq!(detect(crate::fmt::infinity::KIND, &json!({})), Some(Game::Infinity));
+        for k in [crate::fmt::infinity::KIND_V21, crate::fmt::infinity::KIND_V11, crate::fmt::infinity::KIND_IWD] {
+            assert_eq!(detect(k, &json!({})), Some(Game::Infinity));
+        }
         assert_eq!(detect(crate::fmt::infinity::KIND_PST, &json!({})), Some(Game::Torment));
         assert_eq!(detect(crate::fmt::dragonage::KIND, &json!({})), Some(Game::DragonAge));
         assert_eq!(detect(crate::fmt::dragonage::KIND_2, &json!({})), Some(Game::DragonAge));

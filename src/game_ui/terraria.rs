@@ -72,7 +72,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         slots(ui, cx, "terraria_inv", "/Inventory", &inv, 10);
         ui.add_space(6.0);
         ui.label(RichText::new(tr("Coins and ammo")).strong());
-        let ca: Vec<String> = (1..=4).map(|i| format!("Coin slot {i}")).chain((1..=4).map(|i| format!("Ammo slot {i}"))).collect();
+        let ca: Vec<String> = (1..=4).map(|i| format!("Coin slot {i}")).chain((1..=4).map(|i| format!("Ammo slot {i}"))).collect(); // i18n-ok: names of the save's own slots
         slots(ui, cx, "terraria_coins", "/Coins and ammo", &ca, 8);
         ui.add_space(6.0);
         super::crafting::button(super::Game::Terraria, ui, cx);
@@ -144,7 +144,7 @@ fn slot_label(k: &str) -> String {
             "Accessory" => return trf("Accessory {0}", &[&n]),
             "Coin slot" => return trf("Coin slot {0}", &[&n]),
             "Ammo slot" => return trf("Ammo slot {0}", &[&n]),
-            "Slot" => return trf("Slot {0}", &[&n]),
+            "Slot" => return trf("Item slot {0}", &[&n]),
             _ => {}
         }
     }

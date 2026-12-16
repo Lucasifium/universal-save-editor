@@ -660,6 +660,14 @@ fn pretty(n: &str) -> String {
     s + used
 }
 
+/// The satchel's gold bars (sold to fences).
+const GOLD_BAR: &str = "PROVISION_GOLDBAR_LARGE";
+
+/// The name an item is shown under.
+fn label_2(name: &str) -> String {
+    if name == GOLD_BAR { "Gold Bar".to_string() } else { pretty(name) }
+}
+
 // ------------------------------------------------------------------ RDR2: adding satchel items
 
 /// Where a new satchel record goes: the existing records it is modelled on and the blocks
@@ -956,9 +964,15 @@ fn add_items(p: &[u8], req: &[(u32, i64)]) -> Result<Vec<u8>, String> {
     Ok(out)
 }
 
-/// The supplies the screen offers to add, with their amounts.
-fn add_choices(ammo: bool) -> Vec<String> {
-    let v: &[&str] = if ammo { &["Don't add", "Add 10", "Add 100", "Add 999"] } else { &["Don't add", "Add 1", "Add 10", "Add 99"] };
+/// The amounts the screen offers to add of one supply.
+fn add_choices(name: &str) -> Vec<String> {
+    let v: &[&str] = if name.starts_with("AMMO_") {
+        &["Don't add", "Add 10", "Add 100", "Add 999"]
+    } else if name == GOLD_BAR {
+        &["Don't add", "Add 1", "Add 10", "Add 30"]
+    } else {
+        &["Don't add", "Add 1", "Add 10", "Add 99"]
+    };
     v.iter().map(|s| s.to_string()).collect()
 }
 
@@ -980,6 +994,9 @@ fn post_2(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result
 /// Most of one item the screen lets you set: the stack size items reach with the Legend of
 /// the East satchel.
 pub const RDR2_STACK_MAX: i64 = 99;
+/// Most bonding XP the screen lets a horse have. A horse with the highest stats reaches
+/// bonding level 4 at 2,450 (others sooner); real saves keep counting a little past that.
+pub const RDR2_BONDING_MAX: i64 = 9_999;
 /// Most ammunition of one type the screen lets you set.
 pub const RDR2_AMMO_MAX: i64 = 999;
 
@@ -1128,7 +1145,7 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if q.0 != 0 || i64::from(q.1) < 1 || i64::from(q.1) > max {
                 continue;
             }
-            let mut label = pretty(name);
+            let mut label = label_2(name);
             let k = seen.entry(format!("{group}/{label}")).or_insert(0);
             *k += 1;
             if *k > 1 {
@@ -1136,16 +1153,75 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             }
             b.ranged(&[group, &label], m[2], Kind::U64, 1, max);
             any = true;
-        } else if *h == horse {
+        }
+    }
+
+    // Horses: each saved horse's bonding XP, dirt and hunger, under the name it was given.
+    {
+        let mut n = 0;
+        let mut labels = std::collections::HashSet::new();
+        for (fi, h, rec, _) in &items {
+            if *h != horse {
+                continue;
+            }
             let f = &s.frames[*fi];
-            let label = pretty(name);
-            for (field, title) in [("Dirty", "Dirt"), ("Hungry", "Hunger")] {
+            n += 1;
+            // A fixed-size text field: the reference word holds its length.
+            let given = member(f, horse, "Name", 11, 0)
+                .map(|(o, r)| (o, (r >> 16) as usize))
+                .filter(|&(o, len)| (1..=256).contains(&len) && o + len <= f.structs[&horse].0)
+                .and_then(|(o, len)| {
+                    let raw = &p[rec + o..rec + o + len];
+                    let end = raw.iter().position(|&c| c == 0)?;
+                    let t = std::str::from_utf8(&raw[..end]).ok()?.trim();
+                    (!t.is_empty() && t.chars().all(|c| !c.is_control())).then(|| t.to_string())
+                });
+            let mut label = given.unwrap_or_else(|| format!("Horse {n}"));
+            if !labels.insert(label.clone()) {
+                label = format!("{label} ({n})");
+                labels.insert(label.clone());
+            }
+            for (field, title, hi) in [("BondingXp", "Bonding XP", RDR2_BONDING_MAX), ("Dirty", "Dirt", 100), ("Hungry", "Hunger", 100)] {
                 if let Some((o, _)) = member(f, horse, field, 5, 0) {
-                    if be32(p, rec + o).is_some_and(|v| v <= 100) {
-                        b.ranged(&["Horses", &label, title], rec + o, Kind::I32, 0, 100);
+                    if be32(p, rec + o).is_some_and(|v| i64::from(v) <= hi) {
+                        b.ranged(&["Horses", &label, title], rec + o, Kind::I32, 0, hi);
+                        any = true;
                     }
                 }
             }
+        }
+    }
+
+    // Weapon condition: wear, rust, soot and dirt of each gun (0 like new, 1 worn out).
+    {
+        let weapon = ph("CPedInventorySaveStructure__WeaponItem");
+        let guns: HashMap<u32, &str> = super::rdr2_compendium::GUNS.iter().map(|g| (name_hash(g), *g)).collect();
+        let mut seen: HashMap<String, usize> = HashMap::new();
+        for (fi, h, rec, m) in &items {
+            if *h != weapon {
+                continue;
+            }
+            let Some(name) = guns.get(&be32(p, m[1])?) else { continue };
+            let f = &s.frames[*fi];
+            let fields: Option<Vec<(usize, &str)>> = [("Degradation", "Wear"), ("Rust", "Rust"), ("Soot", "Soot"), ("Dirt", "Dirt")]
+                .iter()
+                .map(|(field, title)| member(f, weapon, field, 7, 0).map(|(o, _)| (rec + o, *title)))
+                .collect();
+            let Some(fields) = fields else { continue };
+            let ok = fields.iter().all(|&(at, _)| p.get(at..at + 4).and_then(|b| b.try_into().ok()).map(f32::from_be_bytes).is_some_and(|v| (0.0..=1.0).contains(&v)));
+            if !ok {
+                continue;
+            }
+            let mut label = pretty(name.strip_prefix("WEAPON_").unwrap_or(name));
+            let k = seen.entry(label.clone()).or_insert(0);
+            *k += 1;
+            if *k > 1 {
+                label = format!("{label} ({k})");
+            }
+            for (at, title) in fields {
+                b.ranged(&["Weapons", &label, title], at, Kind::F32, 0, 1);
+            }
+            any = true;
         }
     }
 
@@ -1244,8 +1320,8 @@ pub fn parse_2(p: &[u8]) -> Option<TreeDoc> {
             if plan.owned.contains(&h) {
                 continue;
             }
-            let label = pretty(name);
-            b.option(&["Add to satchel", &label, "Add"], add_choices(name.starts_with("AMMO_")), format!("{h:08X}"));
+            let label = label_2(name);
+            b.option(&["Add to satchel", &label, "Add"], add_choices(name), format!("{h:08X}"));
             b.info(&["Add to satchel", &label, "Group"], *group);
         }
     }
@@ -1342,6 +1418,38 @@ mod tests {
         assert_eq!(name_hash("CURRENCY_CASH"), name_hash("currency_cash"));
     }
 
+    /// Horse bonding, gun condition and gold bars change only their own bytes.
+    fn rdr2_in_place(name: &str, plain: &[u8]) {
+        use serde_json::{json, Value};
+        let mut doc = parse_2(plain).unwrap();
+        let view = doc.view.clone();
+        let mut want = Vec::new();
+        if let Some(h) = view.pointer("/Horses").and_then(Value::as_object).and_then(|o| o.iter().find(|(k, v)| v.get("Bonding XP").is_some() && !k.contains(['/', '~']))).map(|(k, _)| k.clone()) {
+            want.push((format!("/Horses/{h}/Bonding XP"), json!(2450)));
+            assert!(doc.set(&format!("/Horses/{h}/Bonding XP"), json!(RDR2_BONDING_MAX + 1)).is_err());
+        }
+        if let Some(w) = view.pointer("/Weapons").and_then(Value::as_object).and_then(|o| o.iter().find(|(k, v)| v["Wear"].as_f64() > Some(0.0) && !k.contains(['/', '~']))).map(|(k, _)| k.clone()) {
+            want.push((format!("/Weapons/{w}/Wear"), json!(0)));
+            want.push((format!("/Weapons/{w}/Rust"), json!(0)));
+            assert!(doc.set(&format!("/Weapons/{w}/Soot"), json!(2)).is_err());
+        }
+        if view.pointer("/Provisions/Gold Bar").is_some() {
+            want.push(("/Provisions/Gold Bar".to_string(), json!(20)));
+        }
+        for (k, v) in &want {
+            doc.set(k, v.clone()).unwrap();
+        }
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), plain.len(), "{name}: same size");
+        let changed = out.iter().zip(plain).filter(|(a, b)| a != b).count();
+        assert!(changed <= want.len() * 8, "{name}: {changed} bytes changed for {} values", want.len());
+        let again = parse_2(&unpack_2(&pack_2(&out).unwrap()).unwrap()).unwrap();
+        for (k, v) in &want {
+            assert_eq!(again.view.pointer(k).and_then(Value::as_f64), v.as_f64(), "{name} {k}");
+        }
+        eprintln!("{name}: in place {:?}, {changed} bytes", want.iter().map(|w| &w.0).collect::<Vec<_>>());
+    }
+
     /// Challenge ranks, compendium ticks and new satchel stacks survive saving.
     fn rdr2_extras(name: &str, plain: &[u8]) {
         use serde_json::{json, Value};
@@ -1357,9 +1465,13 @@ mod tests {
             doc.set(&format!("/Compendium/Animals/{a}/Studied"), json!(true)).unwrap();
         }
         let adds: Vec<String> = view.pointer("/Add to satchel").and_then(Value::as_object).map(|o| o.keys().cloned().collect()).unwrap_or_default();
-        let pick: Vec<&String> = adds.iter().filter(|k| ["Herb Yarrow", "Arrow Fire", "Medicine", "Coffee"].contains(&k.as_str())).collect();
+        let pick: Vec<&String> = adds.iter().filter(|k| ["Herb Yarrow", "Arrow Fire", "Medicine", "Coffee", "Gold Bar"].contains(&k.as_str())).collect();
         for k in &pick {
-            let amount = if k.starts_with("Arrow") { "Add 100" } else { "Add 10" };
+            let amount = match k.as_str() {
+                "Gold Bar" => "Add 30",
+                k if k.starts_with("Arrow") => "Add 100",
+                _ => "Add 10",
+            };
             doc.set(&format!("/Add to satchel/{k}/Add"), json!(amount)).unwrap();
         }
         let out = doc.to_bytes().unwrap();
@@ -1374,12 +1486,16 @@ mod tests {
             assert_eq!(again.view.pointer(&format!("/Compendium/Animals/{a}/Studied")), Some(&json!(true)), "{name}");
         }
         for k in &pick {
-            let (group, q) = if k.starts_with("Arrow") { ("Ammunition", 100) } else { ("Consumables", 10) };
+            let (group, q) = match k.as_str() {
+                "Gold Bar" => ("Provisions", 30),
+                k if k.starts_with("Arrow") => ("Ammunition", 100),
+                _ => ("Consumables", 10),
+            };
             assert_eq!(again.view.pointer(&format!("/{group}/{k}")), Some(&json!(q)), "{name}: added {k}");
             assert!(again.view.pointer(&format!("/Add to satchel/{k}")).is_none(), "{name}: {k} no longer offered");
         }
         // Everything else reads the same.
-        for p in ["/Arthur", "/Camp", "/Statistics", "/World", "/Horses", "/Compendium/Plants", "/Bounties"] {
+        for p in ["/Arthur", "/Camp", "/Statistics", "/World", "/Horses", "/Weapons", "/Compendium/Plants", "/Bounties"] {
             assert_eq!(again.view.pointer(p), view.pointer(p), "{name} {p}");
         }
         eprintln!("{name}: challenge {rank:?}, animal {animal:?}, added {pick:?}, {} -> {} bytes", plain.len(), back.len());
@@ -1441,6 +1557,7 @@ mod tests {
             assert!(back.is_some_and(|b| b[8..] == out[8..] || looks_2(&b)), "{name}: edited save decrypts with valid checksums");
             if looks_2(&plain) {
                 rdr2_extras(&name, &plain);
+                rdr2_in_place(&name, &plain);
             }
             if let Some(o) = std::env::var_os("RDR_OUT") {
                 std::fs::write(std::path::Path::new(&o).join(&name), &enc).unwrap();

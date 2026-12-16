@@ -122,8 +122,40 @@ const KI_STATS: [(usize, &str, bool); 20] = [
     (20, "Centurions summoned", false),
 ];
 
+/// The weapon list: 32-byte entries from 0x670, ended by one whose type (u16 at +5) is 0. The
+/// type holds the weapon class (bits 2-5, nine classes) and the weapon within it (bits 7-10,
+/// twelve per class), as KIUEdit reads them (facts only).
+const KI_WEAPONS: usize = 0x670;
+const KI_WEAPON_SIZE: usize = 0x20;
+/// The hearts and the offerings stop at 9,999,999 in the game.
+const KI_HEART_CAP: u32 = 9_999_999;
+
+fn ki_u32(d: &[u8], at: usize) -> u32 {
+    u32::from_le_bytes([d[at], d[at + 1], d[at + 2], d[at + 3]])
+}
+
+/// A decrypted Kid Icarus: Uprising save: the size alone is shared by any file, so the hearts
+/// must be within the game's cap, the solo play time within the total play time, and every
+/// weapon in the list a weapon the game has.
 pub fn ki_looks(d: &[u8]) -> bool {
-    d.len() == KI_SIZE && d[0x1e8..0x1ec] != [0xff; 4]
+    if d.len() != KI_SIZE || [0x1e8, 0x1ec, 0x1f0].iter().any(|&at| ki_u32(d, at) > KI_HEART_CAP) {
+        return false;
+    }
+    if ki_u32(d, 0x101b8 + 2 * 4) > ki_u32(d, 0x101b8 + 4) {
+        return false;
+    }
+    // KIUEdit reads at most 999 entries; a list that long is taken as full.
+    for i in 0..999 {
+        let at = KI_WEAPONS + i * KI_WEAPON_SIZE;
+        let kind = u16::from_le_bytes([d[at + 5], d[at + 6]]);
+        if kind == 0 {
+            break;
+        }
+        if (kind >> 2) & 0xf > 8 || (kind >> 7) & 0xf > 11 {
+            return false;
+        }
+    }
+    true
 }
 
 pub fn parse_ki(d: &[u8]) -> Result<TreeDoc, String> {
@@ -200,5 +232,57 @@ mod tests {
         let mut doc = parse_skc(&d).unwrap();
         doc.set("/Resources/Red shards", 9999.into()).unwrap();
         assert_eq!(u16::from_le_bytes([doc.to_bytes().unwrap()[0x3f20], doc.to_bytes().unwrap()[0x3f21]]), 9999);
+    }
+
+    /// A blank save with two weapons (a First Blade and an Arm, the last class), hearts and
+    /// play times like a real save's.
+    fn ki_save() -> Vec<u8> {
+        let mut d = vec![0u8; KI_SIZE];
+        d[0x1e8..0x1ec].copy_from_slice(&9_852_023u32.to_le_bytes());
+        d[0x1ec..0x1f0].copy_from_slice(&KI_HEART_CAP.to_le_bytes());
+        d[0x101bc..0x101c0].copy_from_slice(&28_691_542u32.to_le_bytes());
+        d[0x101c0..0x101c4].copy_from_slice(&2_510_210u32.to_le_bytes());
+        d[KI_WEAPONS + 5..KI_WEAPONS + 7].copy_from_slice(&0x0800u16.to_le_bytes());
+        d[KI_WEAPONS + 0x25..KI_WEAPONS + 0x27].copy_from_slice(&(8u16 << 2 | 11 << 7).to_le_bytes());
+        d
+    }
+
+    #[test]
+    fn kid_icarus_needs_more_than_the_size() {
+        let d = ki_save();
+        assert!(ki_looks(&d));
+        let doc = parse_ki(&d).unwrap();
+        assert_eq!(doc.view.pointer("/Hearts/Hearts"), Some(&serde_json::Value::from(9_852_023)));
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        // Over the hearts cap, solo time above the total, or a weapon class the game lacks.
+        let mut bad = d.clone();
+        bad[0x1f0..0x1f4].copy_from_slice(&10_000_000u32.to_le_bytes());
+        assert!(!ki_looks(&bad));
+        let mut bad = d.clone();
+        bad[0x101c0..0x101c4].copy_from_slice(&30_000_000u32.to_le_bytes());
+        assert!(!ki_looks(&bad));
+        let mut bad = d.clone();
+        bad[KI_WEAPONS + 0x25..KI_WEAPONS + 0x27].copy_from_slice(&(9u16 << 2).to_le_bytes());
+        assert!(!ki_looks(&bad));
+        let mut bad = d;
+        bad[KI_WEAPONS + 0x25..KI_WEAPONS + 0x27].copy_from_slice(&(12u16 << 7).to_le_bytes());
+        assert!(!ki_looks(&bad));
+    }
+
+    #[test]
+    fn kid_icarus_does_not_claim_random_files_of_its_size() {
+        let mut x = 0x2545_F491_4F6C_DD1Du64;
+        for _ in 0..200 {
+            let d: Vec<u8> = (0..KI_SIZE)
+                .map(|_| {
+                    x ^= x << 13;
+                    x ^= x >> 7;
+                    x ^= x << 17;
+                    (x >> 24) as u8
+                })
+                .collect();
+            assert!(!ki_looks(&d));
+            assert!(parse_ki(&d).is_err());
+        }
     }
 }

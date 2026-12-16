@@ -83,7 +83,7 @@ const HAND: &[Game] = &[
     Game::Borderlands, Game::Borderlands3, Game::Wonderlands, Game::TruckSim, Game::X4, Game::Mgsv, Game::TotalWar, Game::GrimDawn,
     Game::TitanQuest, Game::Torchlight2, Game::Fallout12, Game::DeusEx, Game::Kotor, Game::Nwn, Game::Infinity, Game::DragonAge,
     Game::HalfLife, Game::HalfLife2, Game::Silksong, Game::Undertale, Game::Deltarune, Game::VampireSurvivors, Game::DarkestDungeon,
-    Game::DarkestDungeon2, Game::Octopath, Game::Dos2, Game::Bg3, Game::Wasteland3, Game::Valheim, Game::GoldenSun, Game::Torment,
+    Game::DarkestDungeon2, Game::Octopath, Game::LastEpoch, Game::Dos2, Game::Bg3, Game::Wasteland3, Game::Valheim, Game::GoldenSun, Game::Torment,
     Game::Starbound, Game::Expedition33, Game::Phasmophobia, Game::LethalCompany, Game::Repo, Game::Fallout3Nv, Game::Nier,
     Game::WorldOfHorror, Game::Sims1, Game::Sims2, Game::Sims4, Game::Sims3, Game::DeadRising, Game::DeadRising2, Game::LegoBatman,
     Game::PlanetCrafter, Game::FfResonance, Game::Ff16, Game::Satisfactory,
@@ -100,7 +100,7 @@ fn listed(g: Game) -> bool {
         | DyingLight | Witcher3 | Cyberpunk | Kenshi | KenshiSquad | Palworld | PalworldWorld | P3r | P4g | Ffx2 | P5r | Ffx | Metro | Yakuza0 | YakuzaDe | Kiwami
         | Ffxv | DeathStranding2 | DeathStranding1 | Andromeda | Gow2018 | GowRagnarok | Cairn | Borderlands | Borderlands3 | Wonderlands
         | TruckSim | X4 | Mgsv | TotalWar | GrimDawn | TitanQuest | Torchlight2 | Fallout12 | DeusEx | Kotor | Nwn | Infinity | DragonAge
-        | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | DarkestDungeon | DarkestDungeon2 | Octopath | Dos2 | Bg3
+        | HalfLife | HalfLife2 | Silksong | Undertale | Deltarune | VampireSurvivors | DarkestDungeon | DarkestDungeon2 | Octopath | LastEpoch | Dos2 | Bg3
         | Wasteland3 | Valheim | GoldenSun | Torment | Starbound | Expedition33 | Phasmophobia | LethalCompany | Repo | Fallout3Nv | Nier
         | WorldOfHorror | Sims1 | Sims2 | Sims4 | Sims3 | DeadRising | DeadRising2 | LegoBatman | PlanetCrafter | FfResonance | Ff16 | Satisfactory => true,
         Simple(_) => false,
@@ -623,6 +623,54 @@ fn unnamed_controls(d: &Drawn) -> Vec<String> {
         }
     }
     bad
+}
+
+static CLICKABLE: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
+
+/// Controls a mouse can press but Tab cannot reach: nodes that take a click yet no focus.
+fn unreachable_controls(d: &Drawn) -> Vec<String> {
+    let Some(tree) = &d.out.platform_output.accesskit_update else { return vec![] };
+    let mut bad = vec![];
+    for (_, node) in &tree.nodes {
+        if node.default_action_verb().is_some() {
+            CLICKABLE.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
+        }
+        if node.default_action_verb().is_some() && !node.supports_action(egui::accesskit::Action::Focus) && !node.is_hidden() && !matches!(node.role(), egui::accesskit::Role::Label) {
+            let at = node.bounds().map(|b| format!("{:.0},{:.0}", b.x0, b.y0)).unwrap_or_default();
+            bad.push(format!("{:?} {:?} at {at}", node.role(), node.name().unwrap_or_default()));
+        }
+    }
+    bad
+}
+
+/// Every control a click presses can be reached with Tab, on every game screen.
+#[test]
+fn every_clickable_control_on_every_screen_takes_focus() {
+    let _lock = crate::i18n::LANG_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+    crate::i18n::set(Some("en"));
+    let ctx = new_ctx();
+    let mut all = fixtures(&ctx);
+    if let Ok(o) = std::env::var("LAYOUT_ONLY") {
+        all.retain(|f| f.name.contains(&o));
+    }
+    ctx.enable_accesskit();
+    let mut report = vec![];
+    for f in &all {
+        ctx.memory_mut(|m| m.data = Default::default());
+        let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+            draw(&ctx, f, WIDE, Some(""));
+            draw(&ctx, f, WIDE, None);
+            unreachable_controls(&draw(&ctx, f, WIDE, None))
+        }));
+        let mut bad = r.unwrap_or_default();
+        bad.sort();
+        bad.dedup();
+        for b in bad {
+            report.push(format!("{}: {b}", f.name));
+        }
+    }
+    assert!(CLICKABLE.load(std::sync::atomic::Ordering::Relaxed) > 100, "the accessibility tree held no clickable controls to check");
+    assert!(report.is_empty(), "{} controls Tab cannot reach:\n{}", report.len(), report.iter().take(200).cloned().collect::<Vec<_>>().join("\n"));
 }
 
 /// Every game screen's controls have a name for a screen reader (checked at the desktop width,

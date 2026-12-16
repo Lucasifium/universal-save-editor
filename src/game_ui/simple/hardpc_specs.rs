@@ -1,6 +1,6 @@
 //! Screens for PC games with packed or checksummed formats (see `crate::fmt`).
 
-use super::{Section, Spec, Table};
+use super::{List, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
 pub const GTASA: Spec = Spec {
@@ -57,7 +57,7 @@ pub const GTA4: Spec = Spec {
     accent: (200, 160, 70),
     kind: Some(crate::fmt::gta4::KIND),
     markers: &["/Player/Money", "/Player/Health"],
-    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
+    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Progress"), "/Statistics/Progress"), (tx("Days passed"), "/Statistics/Days passed")],
     sections: &[
     Section { title: tx("Player"), rows: &[
@@ -73,6 +73,29 @@ pub const GTA4: Spec = Spec {
     tables: &[
     Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Ammo"), "/Ammo")], only: &[], names: &[] },
     ],
+};
+
+// ------------------------------------------------------------------ The Last Remnant
+
+pub const LAST_REMNANT: Spec = Spec {
+    name: "The Last Remnant",
+    tab: "Player",
+    accent: (150, 170, 210),
+    kind: Some(crate::fmt::lastremnant::KIND),
+    markers: &["/Player/Gold", "/Player/Battle Rank"],
+    subtitle: tx("savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet."),
+    tiles: &[(tx("Gold"), "/Player/Gold"), (tx("Battle Rank"), "/Player/Battle Rank"), (tx("Monsters defeated"), "/Player/Monsters defeated")],
+    sections: &[
+    Section { title: tx("Player"), rows: &[
+        (tx("Gold"), "/Player/Gold"), (tx("Gold earned in total"), "/Player/Gold earned in total"), (tx("Battle Rank"), "/Player/Battle Rank"),
+        (tx("Battle Rank experience"), "/Player/Battle Rank experience"), (tx("Play time (seconds)"), "/Player/Play time (seconds)"), (tx("Monsters defeated"), "/Player/Monsters defeated"),
+    ] },
+    Section { title: tx("Mr. Diggs"), rows: &[
+        (tx("Attempts"), "/Mr. Diggs/Attempts"), (tx("Most attempts allowed"), "/Mr. Diggs/Most attempts allowed"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[],
 };
 
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
@@ -145,12 +168,16 @@ pub const TOV: Spec = Spec {
     accent: (90, 150, 220),
     kind: Some(crate::fmt::tov::KIND),
     markers: &["/Party/Gald", "/Characters/Yuri/Level"],
-    subtitle: tx("TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters."),
+    subtitle: tx("TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food."),
     tiles: &[(tx("Gald"), "/Party/Gald")],
     sections: &[
     Section { title: tx("Party"), rows: &[(tx("Gald"), "/Party/Gald"), (tx("Play time (hours)"), "/Party/Play time (hours)")] },
     ],
-    lists: &[],
+    lists: &[
+        List { title: tx("Items"), path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Food"), path: "/Food", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Synthesis materials"), path: "/Synthesis materials", shape: Shape::Map, names: &[], max: None },
+    ],
     tables: &[
     Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[
         (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("TP"), "/TP"), (tx("Max TP"), "/Max TP"),

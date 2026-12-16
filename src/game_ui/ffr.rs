@@ -148,7 +148,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                         let keys: Vec<String> = m.keys().cloned().collect();
                         for k in keys {
                             let who = k.parse().map_or(k.clone(), unit_name);
-                            cx.grid_row(ui, &format!("Mastery points: {who}"), &format!("{base}/synchroPoints/{k}"), 90.0);
+                            cx.grid_row(ui, &trf("Mastery points: {0}", &[&who]), &format!("{base}/synchroPoints/{k}"), 90.0);
                         }
                     }
                 });
