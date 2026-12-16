@@ -1377,7 +1377,8 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             ui.label(RichText::new(crate::i18n::tr_any(list)).strong());
             super::fit_grid(ui, (list, t, c), 3, [14.0, 4.0]).show(ui, |ui| {
                 for n in &slots {
-                    ui.label(crate::i18n::tr_any(n));
+                    // The slot's number only: "Slot 1" is a save slot in some languages.
+                    ui.label(n.strip_prefix("Slot ").unwrap_or(n));
                     cx.cell(ui, &format!("{}/{n}/Type", at(list)), 150.0);
                     cx.cell(ui, &format!("{}/{n}/AP", at(list)), 100.0);
                     ui.end_row();
