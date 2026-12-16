@@ -33234,8 +33234,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nombre>.sav y los guardados automáticos de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav y NGPDataSaveSlot.sav son aparte). Brillo, créditos, las tres esencias, información y la cantidad de cada reactivo que tienes. Las dos capas comprimidas y las dos sumas de comprobación de la partida se rehacen al guardar. Los niveles de los héroes, la amistad y las cartas no se editan. Cierra el juego antes.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav de un volcado de Switch descifrado o de la carpeta de partidas de un emulador (slot_00 a slot_05). Rupias, corazones, aguante, batería, puntos de poni y las cantidades de materiales y flechas. Las armas, armaduras, comida y objetos clave no se editan. Jugar en línea con una partida editada puede hacer que bloqueen la consola.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav de un volcado descifrado de Switch o de la carpeta de partidas de un emulador (slot_00 a slot_05). Rupias, corazones, aguante, batería, puntos de poni y las cantidades de materiales y flechas. Se editan la durabilidad y la bonificación de armas, arcos y escudos; la armadura, la comida y los objetos clave no. Jugar online con una partida editada puede hacer que bloqueen la consola.
 
 Battery size
 = Tamaño de la batería
@@ -33246,14 +33246,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Sube cada material que ya tienes (fruta, setas, plantas, peces, insectos, partes de monstruo, minerales y gemas) al límite del juego: 999, o 999999 para la zonnanita. La comida, las flechas, las armas, las armaduras y los objetos clave no se tocan.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Cierra primero el juego o el emulador. Las armas, armaduras, la comida, los objetos clave y el mapa no se editan. Los nombres de los objetos aparecen en inglés.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Cierra primero el juego o el emulador. La armadura, la comida, los objetos clave y el mapa no se editan. Los nombres de los objetos aparecen en inglés.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (uno por carpeta de ranura, con caption.sav y la captura de pantalla)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Pantalla del juego: rupias, corazones máximos, aguante y batería, puntos de poni y las cantidades de materiales (con un botón «Materiales de fabricación al máximo» hasta los límites del juego) y flechas, por nombre. Partidas descifradas de Switch de cualquier versión del juego. Las armas, armaduras, la comida y los objetos clave no se tocan. Comprobado con una partida guardada pública, aún no probado en el juego
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Pantalla del juego: rupias, corazones máximos, aguante y batería, puntos de poni, y las cantidades de materiales (con un botón «Máx. materiales de fabricación» hasta los límites del juego) y flechas por nombre, además de la durabilidad y la bonificación de armas, arcos y escudos. Partidas de Switch descifradas de cualquier versión del juego. La armadura, la comida y los objetos clave no se tocan. Comprobado con una partida pública, aún no probado en el juego
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39602,6 +39602,16 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Nivel de la habilidad {0}
+
+# src/fmt/totk.rs
+Shields
+= Escudos
+
+Bonus value
+= Valor de la bonificación
+
+Fused with
+= Fusionado con
 
 # src/game_ui/simple/specs.rs (Noita wands)
 

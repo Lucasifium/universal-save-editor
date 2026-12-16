@@ -33242,8 +33242,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames içindeki ManualSave_<n>__<ad>.sav ve otomatik kayıtlar (UserProfile.sav ve NGPDataSaveSlot.sav ayrıdır). Parlaklık, kredi, üç öz, istihbarat ve sahip olduğunuz her reaktifin sayısı. Kaydederken iki sıkıştırma katmanı ve kaydın iki sağlama toplamı yeniden oluşturulur. Kahraman seviyeleri, dostluk ve kartlar düzenlenmez. Önce oyunu kapatın.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 - slot_05) progress.sav. Rupi, kalp, dayanıklılık, pil, midilli puanları ile malzeme ve ok miktarları. Silahlar, zırhlar, yiyecekler ve anahtar eşyalar düzenlenmez. Düzenlenmiş kayıtla çevrimiçi oynamak konsolun yasaklanmasına yol açabilir.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= Şifresi çözülmüş bir Switch dökümünden veya bir emülatörün kayıt klasöründen (slot_00 – slot_05) progress.sav. Rupi, kalpler, dayanıklılık, pil, midilli puanı ile malzeme ve ok miktarları. Silah, yay ve kalkanların dayanıklılığı ve bonusu düzenlenir; zırh, yemek ve anahtar eşyalar düzenlenmez. Düzenlenmiş kayıtla çevrim içi oynamak konsolun yasaklanmasına yol açabilir.
 
 Battery size
 = Pil boyutu
@@ -33254,14 +33254,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Sahip olduğunuz her malzemeyi (meyve, mantar, bitki, balık, böcek, canavar parçaları, cevher ve mücevher) oyunun sınırına çıkarır: 999, Zonait için 999999. Yiyecekler, oklar, silahlar, zırhlar ve anahtar eşyalara dokunulmaz.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Önce oyunu veya emülatörü kapatın. Silahlar, zırhlar, yiyecekler, anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce gösterilir.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Önce oyunu veya emülatörü kapatın. Zırhlar, yemekler, anahtar eşyalar ve harita düzenlenmez. Eşya adları İngilizce gösterilir.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (yuva klasörü başına bir tane, caption.sav ve ekran görüntüsüyle)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Oyun ekranı: rupi, azami kalp, dayanıklılık ve pil, midilli puanları ile malzeme (oyunun sınırlarına kadar "Üretim malzemelerini en üste çıkar" düğmesiyle) ve ok miktarları, adlarıyla. Her oyun sürümünün şifresi çözülmüş Switch kayıtları. Silahlar, zırhlar, yiyecekler ve anahtar eşyalara dokunulmaz. Herkese açık bir kayıtla denendi, oyunda henüz denenmedi
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Oyun ekranı: rupi, maksimum kalp, dayanıklılık ve pil, midilli puanı, malzeme (oyunun sınırlarına kadar «Maks. üretim malzemesi» düğmesiyle) ve ok miktarları adlarıyla, ayrıca silah, yay ve kalkanların dayanıklılığı ve bonusu. Her oyun sürümünden şifresi çözülmüş Switch kayıtları. Zırh, yemek ve anahtar eşyalara dokunulmaz. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39610,6 +39610,16 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Yetenek {0} seviyesi
+
+# src/fmt/totk.rs
+Shields
+= Kalkanlar
+
+Bonus value
+= Bonus değeri
+
+Fused with
+= Birleşik
 
 # src/game_ui/simple/specs.rs (Noita wands)
 
