@@ -16590,8 +16590,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = 游戏时间(秒)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= 游戏 Save 文件夹中的 .savc 文件。每位玩家的元素资源和剩余法力，以及战役的点数和天数。英雄和地图在树视图中。
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= 游戏 Save 文件夹中的 .savc 文件。每位玩家的元素资源和剩余法力，每位英雄的等级、经验和技能升级，以及战役的点数和天数。地图和法术牌组在树状视图中。
 
 Campaign points
 = 战役点数
@@ -27599,8 +27599,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = 游戏界面：每个玩家角色的经验、体力、属性、技能、天赋、已学技能、未分配点数和金币，以及每件携带物品的堆叠数量，并可向角色背包中添加物品（存档中任一物品栏里出现过的种类均可）；保存时连同存档包校验和重新打包。尚未在游戏中测试
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= 游戏界面：每位玩家的元素资源和剩余法力，以及战役的点数和天数。已在公开存档上检查，尚未在游戏中测试
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= 游戏界面：每位玩家的元素资源和剩余法力，每位英雄的等级、经验和技能升级，以及战役的点数和天数。已在公开存档上检查，尚未在游戏中试过
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = 游戏界面：每位游侠的等级、经验、生命值、属性点、技能点和特质点、击杀数以及七项属性；技能和物品在树状视图中。请打开 <save name>.xml。已在公开存档上检查，尚未在游戏中测试
@@ -33293,8 +33293,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名称>.sav 和自动存档（UserProfile.sav 和 NGPDataSaveSlot.sav 是单独的文件）。光彩、信用点、三种精华、情报，以及你拥有的每种试剂的数量。保存时会重新生成两层压缩和存档的两个校验和。英雄等级、友谊和卡牌不会被编辑。请先关闭游戏。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心数、耐力、电池、小马积分以及材料和箭的数量。不会编辑武器、护甲、食物和关键道具。使用修改过的存档进行在线游戏可能导致主机被封禁。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心、体力、电池、小马点数,以及材料和箭的数量。可编辑武器、弓和盾的耐久度与加成;防具、食物和关键道具不可编辑。使用已编辑的存档进行在线游戏可能导致主机被封禁。
 
 Battery size
 = 电池容量
@@ -33305,14 +33305,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = 将你已有的每种材料(水果、蘑菇、植物、鱼、昆虫、怪物零件、矿石和宝石)提高到游戏上限:999,佐纳矿为 999999。食物、箭、武器、护甲和关键道具保持不变。
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= 请先关闭游戏或模拟器。不会编辑武器、护甲、食物、关键道具和地图。道具名称以英文显示。
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= 请先关闭游戏或模拟器。防具、食物、关键道具和地图不会被编辑。物品名称以英文显示。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav（每个存档位文件夹一个，附带 caption.sav 和截图）
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= 游戏界面：卢比、最大心数、耐力和电池、小马积分，以及按名称列出的材料(带有提高到游戏上限的“制作材料拉满”按钮)和箭的数量。支持任何游戏版本的已解密 Switch 存档。武器、护甲、食物和关键道具保持不变。已在公开存档上检查，尚未在游戏中试过
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= 游戏界面:卢比、最大心数、体力和电池、小马点数,以及材料数量(带有按游戏上限设置的“最大制作材料”按钮)和按名称显示的箭的数量,另有武器、弓和盾的耐久度与加成。支持任何游戏版本的已解密 Switch 存档。防具、食物和关键道具保持不变。已在公开存档上检查,尚未在游戏中试过
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39392,6 +39392,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = 解锁会把游戏自己的名称写入角色的列表。之后配方和材料会算作已发现，游戏不再隐藏它们。
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= 记忆栏位 {0}
+
 Memorised spells
 = 已记住的法术
 
@@ -39661,6 +39664,16 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = 技能 {0} 等级
+
+# src/fmt/totk.rs
+Shields
+= 盾牌
+
+Bonus value
+= 加成值
+
+Fused with
+= 已融合
 
 # src/game_ui/simple/specs.rs (Noita wands)
 
@@ -40024,6 +40037,29 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、携带的每种物品数量（消耗品、硬币和卡片、种子；按游戏的物品代码列出）以及每名队员的等级和总经验值。环形菜单中每种物品最多放 9 个：请让这个数字不超过持有数量。其他属性不会根据等级重新计算。请先关闭游戏。
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= 玩家 3 的资源
+
+Resources of player 4
+= 玩家 4 的资源
+
+Heroes of player 1
+= 玩家 1 的英雄
+
+Heroes of player 2
+= 玩家 2 的英雄
+
+Heroes of player 3
+= 玩家 3 的英雄
+
+Heroes of player 4
+= 玩家 4 的英雄
+
+Skill upgrades
+= 技能升级
 
 # src/game_ui and src/app (texts built with format!)
 

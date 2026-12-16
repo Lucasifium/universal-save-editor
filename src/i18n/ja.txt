@@ -16617,8 +16617,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = ゲーム内時間(秒)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= ゲームの Save フォルダーにある .savc ファイル。各プレイヤーの元素リソースと残りマナ、キャンペーンのポイントと日数。ヒーローとマップはツリーにあります。
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= ゲームのSaveフォルダにある.savcファイル。各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数。マップと呪文デッキはツリーにあります。
 
 Campaign points
 = キャンペーンポイント
@@ -27626,8 +27626,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = ゲーム画面: 各プレイヤーキャラクターの経験値、バイタリティ、能力値、アビリティ、タレント、習得済みスキル、未使用のポイント、ゴールド、所持している各アイテムのスタック数、およびキャラクターのバッグへのアイテム追加 (セーブ内のインベントリにある任意の種類)。保存時にパッケージのチェックサムとともに再び圧縮します。ゲームではまだ試していません
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= ゲーム画面: 各プレイヤーの元素資源と残りマナ、キャンペーンのポイントと日数。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= ゲーム画面：各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = ゲーム画面: 各レンジャーのレベル、経験値、体力、能力値・スキル・特性のポイント、撃破数、7 つの能力値。スキルとアイテムはツリーにあります。<save name>.xml を開いてください。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -33320,8 +33320,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames にある ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav と NGPDataSaveSlot.sav は別ファイル）。グロス、クレジット、3種類のエッセンス、インテル、所持している各試薬の数。保存時に2層の圧縮とセーブの2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。先にゲームを閉じてください。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= 復号済みのSwitchダンプ、またはエミュレーターのセーブフォルダー(slot_00～slot_05)のprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数量。武器、防具、料理、キーアイテムは編集しません。編集したセーブでオンラインプレイをすると、本体がBANされる可能性があります。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= 復号したSwitchのダンプ、またはエミュレーターのセーブフォルダ(slot_00〜slot_05)にあるprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数。武器・弓・盾の耐久度とボーナスを編集できます。防具、料理、大事なものは編集できません。編集したセーブでオンライン対戦をすると本体がBANされることがあります。
 
 Battery size
 = バッテリーの大きさ
@@ -33332,14 +33332,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = すでに持っている素材(果物、キノコ、植物、魚、虫、モンスターの素材、鉱石、宝石)をゲームの上限(ゾナニウムは999999、それ以外は999)にします。料理、矢、武器、防具、キーアイテムはそのままです。
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= 先にゲームまたはエミュレーターを閉じてください。武器、防具、料理、キーアイテム、マップは編集しません。アイテム名は英語で表示されます。
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= 先にゲームまたはエミュレーターを終了してください。防具、料理、大事なもの、マップは編集されません。アイテム名は英語で表示されます。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= ゲーム画面：ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「クラフト素材を最大に」ボタン付き)と矢の数量を名前付きで表示。どのバージョンの復号済みSwitchセーブにも対応。武器、防具、料理、キーアイテムはそのままです。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面:ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「素材を最大に」ボタン付き)と矢の数(名前付き)、そして武器・弓・盾の耐久度とボーナス。どのバージョンの復号済みSwitchセーブにも対応。防具、料理、大事なものには触れません。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39423,6 +39423,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = 解放すると、ゲーム自身の名前がキャラクターのリストに書き込まれます。レシピと素材は発見済みとして扱われ、ゲームが隠さなくなります。
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= 記憶スロット{0}
+
 Memorised spells
 = 記憶した魔術・祈祷
 
@@ -39694,6 +39697,16 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = スキル{0}のレベル
+
+# src/fmt/totk.rs
+Shields
+= 盾
+
+Bonus value
+= ボーナス値
+
+Fused with
+= 合体中
 
 # src/game_ui/simple/specs.rs (Noita wands)
 
@@ -40057,6 +40070,29 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= プレイヤー3の資源
+
+Resources of player 4
+= プレイヤー4の資源
+
+Heroes of player 1
+= プレイヤー1のヒーロー
+
+Heroes of player 2
+= プレイヤー2のヒーロー
+
+Heroes of player 3
+= プレイヤー3のヒーロー
+
+Heroes of player 4
+= プレイヤー4のヒーロー
+
+Skill upgrades
+= スキル強化
 
 # src/game_ui and src/app (texts built with format!)
 

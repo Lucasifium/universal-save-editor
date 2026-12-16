@@ -586,7 +586,8 @@ fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     }
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).desired_width(200.0));
+        // As wide as the other screens' filter boxes, with the hint the drop-downs' filters use.
+        ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
     });
     ui.data_mut(|d| d.insert_temp(sid, q.clone()));
     q.to_lowercase()
@@ -752,6 +753,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                     nums.iter().any(|&b| b) && nums.iter().any(|&b| !b)
                                 })
                                 .collect();
+                            // A column of drop-downs is as wide as its widest choice, so the column lines up.
+                            let widths: Vec<f32> = t
+                                .cols
+                                .iter()
+                                .map(|(_, k)| {
+                                    let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
+                                    cx.choice_width(ui, paths.iter().map(String::as_str)).map_or(64.0, |w| w.max(64.0))
+                                })
+                                .collect();
                             for (r, key, key_name) in rows.iter() {
                                 let (r, raw) = (*r, row_name(cx, key, key_name));
                                 let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
@@ -774,9 +784,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                     if cx.get(&p).is_some() {
                                         // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
                                         if mixed[ci] {
-                                            cx.compact(ui, &p, 64.0);
+                                            cx.compact(ui, &p, widths[ci]);
                                         } else {
-                                            cx.cell(ui, &p, 64.0);
+                                            cx.cell(ui, &p, widths[ci]);
                                         }
                                     } else {
                                         ui.label("");

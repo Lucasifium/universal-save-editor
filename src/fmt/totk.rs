@@ -8,6 +8,7 @@
 //! marcrobledo/savegame-editors (MIT; see THIRD_PARTY_NOTICES.md).
 
 use super::fields::{Builder, Checksum, Kind};
+use super::totk_names::name as item_label;
 use crate::tree::TreeDoc;
 use std::collections::HashMap;
 
@@ -25,6 +26,54 @@ const MATERIAL_NAMES: u32 = 0xd96e_bf12;
 const MATERIAL_STOCK: u32 = 0xde2d_8500;
 const ARROW_NAMES: u32 = 0x24dd_3262;
 const ARROW_STOCK: u32 = 0x53b2_7d94;
+
+// Equipment pouches: the arrays of names, durabilities, bonus kinds (the hash of the kind's
+// name), bonus values and, for weapons and shields, the fused item's name.
+struct Gear {
+    group: &'static str,
+    name: u32,
+    life: u32,
+    kind: u32,
+    value: u32,
+    fused: Option<u32>,
+    bonuses: &'static [(&'static str, u32)],
+}
+
+const NO_BONUS: (&str, u32) = ("No bonus", 0xb6ee_de09);
+const DURABILITY_UP: (&str, u32) = ("Durability up", 0xd5ca_d39b);
+const DURABILITY_UP_PLUS: (&str, u32) = ("Durability up plus", 0xb2c9_43ee);
+const ATTACK_UP: (&str, u32) = ("Attack up", 0xa938_4c6c);
+const ATTACK_UP_PLUS: (&str, u32) = ("Attack up plus", 0xdad1_0617);
+
+const GEAR: [Gear; 3] = [
+    Gear {
+        group: "Weapons",
+        name: 0x65ef_d0be,
+        life: 0x8b12_d062,
+        kind: 0xdd84_6288,
+        value: 0xfda1_d214,
+        fused: Some(0x8070_7cad),
+        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ATTACK_UP, ATTACK_UP_PLUS, ("Critical hit up", 0xd0ef_ac53), ("Throw distance up", 0x9659_c804)],
+    },
+    Gear {
+        group: "Bows",
+        name: 0x791c_4a0b,
+        life: 0x6058_9200,
+        kind: 0xd59a_eed5,
+        value: 0xdfd2_16f2,
+        fused: None,
+        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ATTACK_UP, ATTACK_UP_PLUS, ("Quick shot", 0x7d50_5bc4), ("Five arrows", 0x9340_69cd)],
+    },
+    Gear {
+        group: "Shields",
+        name: 0x2731_90f4,
+        life: 0xc341_6d19,
+        kind: 0x464b_410c,
+        value: 0xa6a3_8304,
+        fused: Some(0xc958_33d9),
+        bonuses: &[NO_BONUS, DURABILITY_UP, DURABILITY_UP_PLUS, ("Block up", 0x37ea_e30f), ("Block up plus", 0x0b3c_94e5)],
+    },
+];
 
 fn u32_at(d: &[u8], at: usize) -> Option<u32> {
     Some(u32::from_le_bytes(d.get(at..at + 4)?.try_into().ok()?))
@@ -86,6 +135,28 @@ fn pouch(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, group: &str, name
     }
 }
 
+/// The equipment pouches, one row per slot with an item. The durability and the bonus can be
+/// changed; the item and what is fused to it are shown as they are.
+fn gear(b: &mut Builder, d: &[u8], map: &HashMap<u32, usize>, g: &Gear) {
+    let (Some((n_at, n)), Some((l_at, l)), Some((k_at, k)), Some((v_at, v))) = (array(d, map, g.name), array(d, map, g.life), array(d, map, g.kind), array(d, map, g.value)) else { return };
+    let fused = g.fused.and_then(|h| array(d, map, h));
+    for i in 0..n.min(l).min(k).min(v) {
+        let Some(id) = item_name(d, n_at + i * 0x40) else { continue };
+        let row = format!("{:02}", i + 1);
+        let shown = item_label(&id).unwrap_or(&id).to_string();
+        b.info(&[g.group, &row, "Item"], shown);
+        if let Some((f_at, f)) = fused.filter(|(_, f)| i < *f) {
+            let _ = f;
+            let text = item_name(d, f_at + i * 0x40).map(|f| item_label(&f).map(str::to_string).unwrap_or(f)).unwrap_or_default();
+            b.info(&[g.group, &row, "Fused with"], text);
+        }
+        b.ranged(&[g.group, &row, "Durability"], l_at + i * 4, Kind::I32, 1, 9999);
+        let options: Vec<(String, u64)> = g.bonuses.iter().map(|(label, h)| (label.to_string(), *h as u64)).collect();
+        b.pick(&[g.group, &row, "Bonus"], k_at + i * 4, Kind::U32, &options);
+        b.ranged(&[g.group, &row, "Bonus value"], v_at + i * 4, Kind::I32, -1, 2_100_000_000);
+    }
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let map = table(d).ok_or("not a Tears of the Kingdom save")?;
     let mut b = Builder::new(d);
@@ -107,7 +178,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     pouch(&mut b, d, &map, "Materials", MATERIAL_NAMES, MATERIAL_STOCK);
     pouch(&mut b, d, &map, "Arrows", ARROW_NAMES, ARROW_STOCK);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.")))
+    for g in &GEAR {
+        gear(&mut b, d, &map, g);
+    }
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.")))
 }
 
 #[cfg(test)]
@@ -148,6 +222,83 @@ mod tests {
         assert_eq!(u32_at(&out, 0x50004), Some(5000));
         assert_eq!(f32::from_bits(u32_at(&out, TABLE + 20).unwrap()), 3000.0);
         assert_eq!(out.len(), d.len());
+    }
+
+    /// One weapon slot: a Master Sword fused with a material, and one empty slot.
+    fn with_weapon() -> Vec<u8> {
+        let mut d = sample();
+        let pairs = [(MAX_LIFE, 40u32), (RUPEES, 500), (MAX_STAMINA, 1000f32.to_bits()), (MAX_ENERGY, 3000f32.to_bits()), (GEAR[0].name, 0x60000), (GEAR[0].life, 0x61000), (GEAR[0].kind, 0x62000), (GEAR[0].value, 0x63000), (GEAR[0].fused.unwrap(), 0x64000), (MATERIAL_NAMES, 0x40000), (MATERIAL_STOCK, 0x50000), (TABLE_END_HASH, 0)];
+        for (k, (h, v)) in pairs.iter().enumerate() {
+            d[TABLE + k * 8..TABLE + k * 8 + 4].copy_from_slice(&h.to_le_bytes());
+            d[TABLE + k * 8 + 4..TABLE + k * 8 + 8].copy_from_slice(&v.to_le_bytes());
+        }
+        for at in [0x60000, 0x61000, 0x62000, 0x63000, 0x64000] {
+            d[at..at + 4].copy_from_slice(&2u32.to_le_bytes());
+        }
+        d[0x60004..0x60004 + 16].copy_from_slice(b"Weapon_Sword_070");
+        d[0x64004..0x64004 + 14].copy_from_slice(b"Item_Enemy_226");
+        d[0x61004..0x61008].copy_from_slice(&40u32.to_le_bytes());
+        d[0x62004..0x62008].copy_from_slice(&GEAR[0].bonuses[0].1.to_le_bytes());
+        d[0x63004..0x63008].copy_from_slice(&u32::MAX.to_le_bytes());
+        d
+    }
+
+    #[test]
+    fn weapons_edit_durability_and_bonus() {
+        let d = with_weapon();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        let v = &doc.view;
+        assert_eq!(v.pointer("/Weapons/01/Item").unwrap(), "Master Sword");
+        assert_eq!(v.pointer("/Weapons/01/Fused with").unwrap(), "Item_Enemy_226");
+        assert_eq!(v.pointer("/Weapons/01/Bonus").unwrap(), "No bonus");
+        assert!(v.pointer("/Weapons/02").is_none(), "an empty slot has no row");
+        doc.set("/Weapons/01/Durability", 99.into()).unwrap();
+        doc.set("/Weapons/01/Bonus", "Attack up plus".into()).unwrap();
+        doc.set("/Weapons/01/Bonus value", 10.into()).unwrap();
+        assert!(doc.set("/Weapons/01/Durability", 0.into()).is_err());
+        assert!(doc.set("/Weapons/01/Bonus", "Block up".into()).is_err());
+        assert!(!doc.read_only_reason("/Weapons/01/Fused with").is_empty());
+        assert!(doc.read_only_reason("/Weapons/01/Durability").is_empty());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(u32_at(&out, 0x61004), Some(99));
+        assert_eq!(u32_at(&out, 0x62004), Some(GEAR[0].bonuses[4].1));
+        assert_eq!(u32_at(&out, 0x63004), Some(10));
+        let diff = d.iter().zip(&out).filter(|(a, b)| a != b).count();
+        assert!(diff <= 9, "only the three values change, not {diff} bytes");
+    }
+
+    /// Research aid: a real save (TOTK_SAMPLE=path) reads, round-trips and keeps every other byte.
+    #[test]
+    #[ignore]
+    fn real_save_edits_equipment() {
+        let d = std::fs::read(std::env::var("TOTK_SAMPLE").expect("TOTK_SAMPLE")).unwrap();
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        for group in ["Weapons", "Bows", "Shields"] {
+            let rows = doc.view.get(group).and_then(|v| v.as_object()).map(|o| o.len()).unwrap_or(0);
+            println!("{group}: {rows} rows");
+            assert!(rows > 0);
+        }
+        println!("{}", doc.view.pointer("/Weapons/01").unwrap());
+        doc.set("/Weapons/03/Durability", 77.into()).unwrap();
+        doc.set("/Bows/01/Bonus", "Quick shot".into()).unwrap();
+        doc.set("/Shields/02/Bonus value", 3.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let diff = d.iter().zip(&out).filter(|(a, b)| a != b).count();
+        println!("{diff} bytes changed");
+        assert!(diff <= 12);
+        let again = parse(&out).unwrap();
+        assert_eq!(again.view.pointer("/Weapons/03/Durability").unwrap(), 77);
+        assert_eq!(again.view.pointer("/Bows/01/Bonus").unwrap(), "Quick shot");
+        assert_eq!(again.view.pointer("/Shields/02/Bonus value").unwrap(), 3);
+        assert_eq!(again.to_bytes().unwrap(), out);
+    }
+
+    #[test]
+    fn names_are_sorted() {
+        assert!(super::super::totk_names::NAMES.windows(2).all(|w| w[0].0 < w[1].0));
+        assert_eq!(item_label("Weapon_Sword_070"), Some("Master Sword"));
     }
 
     #[test]

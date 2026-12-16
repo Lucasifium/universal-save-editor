@@ -16540,8 +16540,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Temps de jeu (secondes)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Un fichier .savc du dossier Save du jeu. Les ressources élémentaires et le mana restant de chaque joueur, ainsi que les points et le jour de la campagne. Les héros et la carte sont dans l'Arbre.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Un fichier .savc du dossier Save du jeu. Les ressources élémentaires et le mana restant de chaque joueur, le niveau, l'expérience et les améliorations de compétences de chaque héros, ainsi que les points et le jour de la campagne. La carte et les decks de sorts sont dans l'Arbre.
 
 Campaign points
 = Points de campagne
@@ -27549,8 +27549,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Écran de jeu : expérience, vitalité, attributs, compétences, talents, sorts appris, points non dépensés et or de chaque personnage joueur, taille de pile de chaque objet porté, et ajout d'objets au sac d'un personnage (tout type présent dans un inventaire de la sauvegarde) ; recompressée avec la somme de contrôle du paquet à l'enregistrement. Pas encore essayé dans le jeu
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Écran de jeu : ressources élémentaires et mana restant de chaque joueur, et points et jour de la campagne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Écran de jeu : ressources élémentaires et mana restant de chaque joueur, niveau, expérience et améliorations de compétences de chaque héros, points et jour de la campagne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Écran de jeu : niveau, expérience, santé, points d'attribut, de compétence et de trait, victimes et sept attributs de chaque ranger ; les compétences et objets sont dans l'Arbre. Ouvrez <save name>.xml. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -33249,8 +33249,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nom>.sav et les sauvegardes automatiques de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav et NGPDataSaveSlot.sav sont à part). Le lustre, les crédits, les trois essences, les renseignements et la quantité de chaque réactif que vous avez. Les deux couches compressées et les deux sommes de contrôle de la sauvegarde sont refaites à l'enregistrement. Les niveaux des héros, l'amitié et les cartes ne sont pas modifiés. Fermez le jeu avant.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav d'un dump Switch déchiffré ou du dossier de sauvegarde d'un émulateur (slot_00 à slot_05). Rubis, cœurs, endurance, batterie, points poney et quantités de matériaux et de flèches. Les armes, armures, la nourriture et les objets clés ne sont pas modifiés. Jouer en ligne avec une sauvegarde modifiée peut entraîner le bannissement de la console.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav d'un dump Switch déchiffré ou du dossier de sauvegarde d'un émulateur (slot_00 à slot_05). Rubis, cœurs, endurance, batterie, points de poney et quantités de matériaux et de flèches. La durabilité et le bonus des armes, arcs et boucliers sont modifiables ; les armures, la nourriture et les objets clés ne le sont pas. Jouer en ligne avec une sauvegarde modifiée peut faire bannir la console.
 
 Battery size
 = Taille de la batterie
@@ -33261,14 +33261,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Porte chaque matériau déjà possédé (fruits, champignons, plantes, poissons, insectes, pièces de monstre, minerais et gemmes) à la limite du jeu : 999, ou 999999 pour la zonaïte. La nourriture, les flèches, les armes, les armures et les objets clés ne sont pas modifiés.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Fermez d'abord le jeu ou l'émulateur. Les armes, armures, la nourriture, les objets clés et la carte ne sont pas modifiés. Les noms d'objets s'affichent en anglais.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Ferme d'abord le jeu ou l'émulateur. Les armures, la nourriture, les objets clés et la carte ne sont pas modifiés. Les noms des objets s'affichent en anglais.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (un par dossier d'emplacement, avec caption.sav et la capture d'écran)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Écran de jeu : rubis, cœurs maximum, endurance et batterie, points poney, et quantités de matériaux (avec un bouton « Matériaux d'artisanat au maximum » jusqu'aux limites du jeu) et de flèches, par nom. Sauvegardes Switch déchiffrées de toute version du jeu. Les armes, armures, la nourriture et les objets clés ne sont pas modifiés. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Écran de jeu : rubis, cœurs max, endurance et batterie, points de poney, quantités de matériaux (avec un bouton « Max matériaux d'artisanat » aux limites du jeu) et de flèches par nom, ainsi que la durabilité et le bonus des armes, arcs et boucliers. Sauvegardes Switch déchiffrées de toute version du jeu. Les armures, la nourriture et les objets clés restent intacts. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39348,6 +39348,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Le déblocage écrit les noms du jeu dans les listes du personnage. Les recettes et les matériaux comptent alors comme découverts et le jeu ne les masque plus.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Emplacement de mémoire {0}
+
 Memorised spells
 = Sorts mémorisés
 
@@ -39617,6 +39620,16 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Niveau du talent {0}
+
+# src/fmt/totk.rs
+Shields
+= Boucliers
+
+Bonus value
+= Valeur du bonus
+
+Fused with
+= Fusionné avec
 
 # src/game_ui/simple/specs.rs (Noita wands)
 
@@ -39980,6 +39993,29 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav dans %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la quantité de chaque objet porté (consommables, pièces et cartes, graines ; par les codes d'objet du jeu), et le niveau et l'expérience totale de chaque membre du groupe. Le menu en anneau contient jusqu'à 9 exemplaires d'un objet : gardez ce nombre inférieur ou égal à la quantité. Les autres statistiques ne sont pas recalculées à partir du niveau. Fermez d'abord le jeu.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Ressources du joueur 3
+
+Resources of player 4
+= Ressources du joueur 4
+
+Heroes of player 1
+= Héros du joueur 1
+
+Heroes of player 2
+= Héros du joueur 2
+
+Heroes of player 3
+= Héros du joueur 3
+
+Heroes of player 4
+= Héros du joueur 4
+
+Skill upgrades
+= Améliorations de compétences
 
 # src/game_ui and src/app (texts built with format!)
 
