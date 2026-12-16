@@ -121,6 +121,7 @@ mod totalwar;
 mod trucks;
 mod x4;
 mod mgsv;
+mod mhrise;
 mod woh;
 
 use crate::i18n::{tr, tr_any, trf};

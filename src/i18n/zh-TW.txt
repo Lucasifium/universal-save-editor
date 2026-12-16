@@ -33128,8 +33128,8 @@ Guild Points
 Hunter Rank points
 = 獵人等級點數
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin（每個檔案一位獵人），位於 Steam\userdata\<account>\1446780\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及道具箱。高於任務進度已解鎖上限的等級，會在遊戲讀取時被遊戲降回。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（每個檔案一位獵人），位於 Steam\userdata\<account>\1446780\remote\win64_save（以你的 Steam 帳號開啟，儲存時重新加密）。金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及道具箱、裝飾品箱和裝備箱中的護石。高於任務進度已解鎖上限的等級，會在遊戲讀取時被遊戲降回。請先關閉遊戲，並為該遊戲關閉 Steam 雲端。
 
 Kamura Points
 = 炎火點數
@@ -33170,8 +33170,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = 遊戲畫面：金幣與裂隙水晶。以你的 Steam 帳號解密（一般與壓縮存檔），儲存時重新加密。依遊戲的欄位名稱製作；尚無公開存檔可供核對，尚未在遊戲中測試
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= 遊戲畫面：金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及附道具名稱的道具箱。以你的 Steam 帳號解密，儲存時重新加密；2023 年更新之前未加密的存檔也能開啟。已在公開存檔上核對，尚未在遊戲中測試
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金錢（Zenny）、炎火點數、獵人等級、大師等級與傀異研究等級及其點數，以及附道具名稱的道具箱、裝飾品箱（依名稱的數量，新增裝飾品）和裝備箱中的護石（兩個技能及等級、鑲嵌槽）。以你的 Steam 帳號解密，儲存時重新加密；2023 年更新之前未加密的存檔也能開啟。已在公開存檔上核對，尚未在遊戲中測試
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = 遊戲畫面：每位獵人的金錢（Zenny）、公會點數與獵人等級點數，以及每位獵人附道具名稱的道具箱。以你的 Steam 帳號解密，儲存時重新加密。已在一個公開的範本存檔上核對，尚未在遊戲中測試
@@ -39585,3 +39585,42 @@ Severity
 
 Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
 = 選擇「移除」可徹底治癒某個狀況（傷口、疾病、成癮或缺失部位）。較低的嚴重程度表示部分恢復。
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= 技能等級從 1 到該技能的最高等級。鑲嵌槽依大到小顯示（3-2-1 表示 3 級、2 級、1 級槽各一個），只有護石上沒有鑲嵌裝飾品時才能變更。尚未在遊戲中試過。
+
+Decoration to add
+= 要新增的裝飾品
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= 把一個此裝飾品放進箱子；之後在清單中設定數量。
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= 設定箱子裡每種裝飾品的數量，或新增箱子裡還沒有的裝飾品。清單中也有破曉的裝飾品：只在有擴充內容的存檔中使用。尚未在遊戲中試過。
+
+This save has no charms.
+= 此存檔沒有護石。
+
+e.g. attack
+= 例如 攻擊
+
+e.g. weakness
+= 例如 弱點
+
+Charms ({0})
+= 護石 ({0})
+
+Decoration box ({0})
+= 裝飾品箱 ({0})
+
+Decoration {0}
+= 裝飾品 {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= 裝備箱：武器 {0} 件，防具 {1} 件，護石 {2} 個，空位 {3} 個。
+
+Skill {0} level
+= 技能 {0} 等級
+

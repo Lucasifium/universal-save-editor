@@ -33154,8 +33154,8 @@ Guild Points
 Hunter Rank points
 = ハンターランクポイント
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin（1ファイルにハンター1人。場所：Steam\userdata\<account>\1446780\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテムボックス。クエストの進行で解放された上限を超えるランクは、読み込み時にゲームが下げ直します。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin（1ファイルにハンター1人。場所：Steam\userdata\<account>\1446780\remote\win64_save）。Steamアカウントで開き、保存時に再び暗号化します。ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテムボックス、装飾品ボックス、装備ボックスの護石。クエストの進行で解放された上限を超えるランクは、読み込み時にゲームが下げ直します。先にゲームを閉じ、このゲームのSteamクラウドをオフにしてください。
 
 Kamura Points
 = カムラポイント
@@ -33196,8 +33196,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = ゲーム画面：ゴールドとリムクリスタル。Steamアカウントで復号し（通常と圧縮のセーブ）、保存時に再び暗号化します。ゲームのフィールド名から作成。確認できる公開セーブはまだなく、ゲーム内では未確認
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= ゲーム画面：ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテム名つきのアイテムボックス。Steamアカウントで復号し、保存時に再び暗号化します。暗号化されていない2023年のアップデート以前のセーブも開けます。公開セーブで確認済み、ゲーム内では未確認
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= ゲーム画面：ゼニー、カムラポイント、ハンターランク、マスターランク、傀異研究レベルとそれぞれのポイント、アイテム名つきのアイテムボックス、装飾品ボックス（名前ごとの個数、新しい装飾品の追加）、装備ボックスの護石（2つのスキルとレベル、スロット）。Steamアカウントで復号し、保存時に再び暗号化します。暗号化されていない2023年のアップデート以前のセーブも開けます。公開セーブで確認済み、ゲーム内では未確認
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = ゲーム画面：各ハンターのゼニー、ギルドポイント、ハンターランクポイントと、アイテム名つきの各ハンターのアイテムボックス。Steamアカウントで復号し、保存時に再び暗号化します。公開されているひな形セーブで確認済み、ゲーム内では未確認
@@ -39615,3 +39615,42 @@ Severity
 
 Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
 = 「削除」を選ぶと、状態（怪我、病気、依存、欠損部位）を完全に治せます。重症度を下げると部分的な回復になります。
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= スキルのレベルは1からそのスキルの最大レベルまで。スロットは大きい順に表示します（3-2-1 はLv3、Lv2、Lv1のスロットが1つずつ）。護石に装飾品が付いていない間だけ変更できます。ゲーム内では未確認です。
+
+Decoration to add
+= 追加する装飾品
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= この装飾品を1つボックスに入れます。個数はあとで一覧で設定してください。
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= ボックスにある各装飾品の個数を設定するか、まだない装飾品を追加します。サンブレイクの装飾品も一覧にあります。拡張のあるセーブでのみ使ってください。ゲーム内では未確認です。
+
+This save has no charms.
+= このセーブには護石がありません。
+
+e.g. attack
+= 例: 攻撃
+
+e.g. weakness
+= 例: 弱点
+
+Charms ({0})
+= 護石 ({0})
+
+Decoration box ({0})
+= 装飾品ボックス ({0})
+
+Decoration {0}
+= 装飾品 {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= 装備ボックス: 武器 {0}、防具 {1}、護石 {2}、空き {3}。
+
+Skill {0} level
+= スキル{0}のレベル
+

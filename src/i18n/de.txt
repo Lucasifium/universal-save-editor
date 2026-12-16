@@ -33077,8 +33077,8 @@ Guild Points
 Hunter Rank points
 = Jägerrang-Punkte
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (je ein Jäger) aus Steam\userdata\<account>\1446780\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste. Ein Rang über dem, was dein Questfortschritt freigeschaltet hat, wird vom Spiel beim Laden wieder gesenkt. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (je ein Jäger) aus Steam\userdata\<account>\1446780\remote\win64_save (mit deinem Steam-Konto geöffnet und beim Speichern wieder verschlüsselt). Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste, die Schmuckkiste und die Talismane in der Ausrüstungskiste. Ein Rang über dem, was dein Questfortschritt freigeschaltet hat, wird vom Spiel beim Laden wieder gesenkt. Schließe vorher das Spiel und schalte Steam Cloud für das Spiel aus.
 
 Kamura Points
 = Kamura-Punkte
@@ -33119,8 +33119,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = Spielbildschirm: Gold und Riftkristalle. Mit deinem Steam-Konto entschlüsselt (normale und komprimierte Spielstände) und beim Speichern wieder verschlüsselt. Aus den Feldnamen des Spiels gebaut; noch kein öffentlicher Spielstand zum Prüfen, noch nicht im Spiel getestet
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= Spielbildschirm: Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste mit Gegenstandsnamen. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt; unverschlüsselte Spielstände von vor dem Update 2023 öffnen sich ebenfalls. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Zenny, Kamura-Punkte, Jägerrang, Meisterrang und Anomalieforschungsstufe mit ihren Punkten sowie die Itemkiste mit Gegenstandsnamen, die Schmuckkiste (Anzahl nach Name, neuen Schmuck hinzufügen) und die Talismane in der Ausrüstungskiste (beide Fertigkeiten mit Stufen, Slots). Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt; unverschlüsselte Spielstände von vor dem Update 2023 öffnen sich ebenfalls. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Spielbildschirm: Zenny, Gildenpunkte und Jägerrang-Punkte jedes Jägers sowie die Itemkiste jedes Jägers mit Gegenstandsnamen. Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt. An einem öffentlichen Vorlagen-Spielstand geprüft, noch nicht im Spiel getestet
@@ -39534,3 +39534,42 @@ Severity
 
 Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
 = Wähle Entfernen, um einen Zustand vollständig zu heilen (Verletzung, Krankheit, Sucht oder fehlendes Körperteil). Ein niedrigerer Schweregrad ist eine teilweise Erholung.
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= Die Stufe einer Fertigkeit reicht von 1 bis zu ihrer höchsten Stufe. Slots stehen vom größten zum kleinsten (3-2-1 heißt ein Slot der Stufe 3, einer der Stufe 2 und einer der Stufe 1) und lassen sich nur ändern, solange kein Schmuck im Talisman steckt. Noch nicht im Spiel getestet.
+
+Decoration to add
+= Hinzuzufügender Schmuck
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= Legt einen dieses Schmucks in die Kiste; die Anzahl danach in der Liste einstellen.
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= Stellt ein, wie viel von jedem Schmuck die Kiste enthält, oder fügt einen hinzu, den sie noch nicht hat. Schmuck aus Sunbreak steht auch in der Liste: nur in einem Spielstand mit der Erweiterung verwenden. Noch nicht im Spiel getestet.
+
+This save has no charms.
+= Dieser Spielstand hat keine Talismane.
+
+e.g. attack
+= z. B. Angriff
+
+e.g. weakness
+= z. B. Schwachstelle
+
+Charms ({0})
+= Talismane ({0})
+
+Decoration box ({0})
+= Schmuckkiste ({0})
+
+Decoration {0}
+= Schmuck {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= Ausrüstungskiste: {0} Waffen, {1} Rüstungsteile, {2} Talismane, {3} freie Plätze.
+
+Skill {0} level
+= Stufe von Fertigkeit {0}
+

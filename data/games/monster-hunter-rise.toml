@@ -3,7 +3,7 @@ tab = "Hunter"
 accent = [90, 160, 200]
 kind = "RE Engine save"
 markers = ["/**/_HandMoney/_Value", "/**/_VillagePointData/_Point", "/**/_ItemBox/_InventoryList"]
-subtitle = '''data001Slot.bin to data003Slot.bin (one hunter each) from Steam\userdata\<account>\1446780\remote\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.'''
+subtitle = '''data001Slot.bin to data003Slot.bin (one hunter each) from Steam\userdata\<account>\1446780\remote\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.'''
 tiles = [
     ["Zenny", "/**/_HandMoney/_Value"],
     ["Kamura Points", "/**/_VillagePointData/_Point"],

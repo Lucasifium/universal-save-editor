@@ -33076,8 +33076,8 @@ Guild Points
 Hunter Rank points
 = Очки ранга охотника
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (по одному охотнику) из Steam\userdata\<account>\1446780\remote\win64_save (открываются вашей учётной записью Steam и снова шифруются при сохранении). Зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов. Ранг выше открытого прогрессом заданий игра при загрузке снова понижает. Сначала закройте игру и отключите для неё Steam Cloud.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (по одному охотнику) из Steam\userdata\<account>\1446780\remote\win64_save (открываются вашей учётной записью Steam и снова шифруются при сохранении). Зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов, ящик украшений и талисманы в ящике снаряжения. Ранг выше открытого прогрессом заданий игра при загрузке снова понижает. Сначала закройте игру и отключите для неё Steam Cloud.
 
 Kamura Points
 = Очки Камуры
@@ -33118,8 +33118,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = Экран игры: золото и кристаллы разлома. Расшифровывается вашей учётной записью Steam (обычные и сжатые сохранения) и снова шифруется при сохранении. Построен по именам полей игры; публичного сохранения для проверки пока нет, в игре ещё не проверялся
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= Экран игры: зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении; открываются и незашифрованные сохранения до обновления 2023 года. Проверен на публичном сохранении, в игре ещё не проверялся
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Экран игры: зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов с названиями, ящик украшений (количество по названию, добавление новых украшений) и талисманы в ящике снаряжения (оба навыка с уровнями, ячейки). Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении; открываются и незашифрованные сохранения до обновления 2023 года. Проверен на публичном сохранении, в игре ещё не проверялся
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Экран игры: зенни, очки гильдии и очки ранга охотника каждого охотника, а также ящик предметов каждого охотника с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении. Проверен на публичном сохранении-шаблоне, в игре ещё не проверялся
@@ -39533,3 +39533,42 @@ Severity
 
 Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
 = Выберите «Удалить», чтобы полностью вылечить состояние (травму, болезнь, зависимость или отсутствующую часть тела). Меньшая тяжесть означает частичное выздоровление.
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= Уровень навыка — от 1 до его наивысшего уровня. Ячейки читаются от большей к меньшей (3-2-1 — по одной ячейке уровней 3, 2 и 1); их можно менять, только пока в талисман не вставлено ни одно украшение. В игре ещё не проверено.
+
+Decoration to add
+= Украшение для добавления
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= Кладёт одно такое украшение в ящик; количество задайте потом в списке.
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= Задайте, сколько каждого украшения лежит в ящике, или добавьте то, которого ещё нет. Украшения из Sunbreak тоже в списке: используйте их только в сохранении с дополнением. В игре ещё не проверено.
+
+This save has no charms.
+= В этом сохранении нет талисманов.
+
+e.g. attack
+= напр. атака
+
+e.g. weakness
+= напр. слабое место
+
+Charms ({0})
+= Талисманы ({0})
+
+Decoration box ({0})
+= Ящик украшений ({0})
+
+Decoration {0}
+= Украшение {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= Ящик снаряжения: оружие — {0}, доспехи — {1}, талисманы — {2}, свободно — {3}.
+
+Skill {0} level
+= Уровень навыка {0}
+
