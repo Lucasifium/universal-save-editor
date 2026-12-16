@@ -312,6 +312,21 @@ impl Row {
     }
 }
 
+/// A section with at least this many rows is searched on several threads.
+const PARALLEL_ROWS: usize = 40_000;
+
+/// Does the text a value shows (see `widgets::display`) contain `needle` (lower-cased)? Text
+/// that is plain ASCII is compared without making lower-case copies of it.
+fn value_contains(v: &Value, needle: &str) -> bool {
+    if let Value::String(s) = v {
+        if s.is_ascii() && needle.is_ascii() {
+            let (h, n) = (s.as_bytes(), needle.as_bytes());
+            return n.is_empty() || (h.len() >= n.len() && h.windows(n.len()).any(|w| w.eq_ignore_ascii_case(n)));
+        }
+    }
+    widgets::display(v).to_lowercase().contains(needle)
+}
+
 /// Rows to display after search / section collapse / advanced filtering.
 pub fn filter(model: &Model, root: &Value, needle: &str, advanced: bool, collapsed: &HashSet<usize>) -> Vec<Disp> {
     filter_with(model, root, needle, advanced, collapsed, &[], false)
@@ -346,15 +361,21 @@ pub fn filter_with(model: &Model, root: &Value, needle: &str, advanced: bool, co
         let end = model.rows[start..].iter().position(|r| r.section != sec).map_or(model.rows.len(), |p| start + p);
         let section = &model.sections[sec];
         if advanced || !section.advanced {
-            let hits: Vec<usize> = (start..end)
-                .filter(|&i| {
-                    let r = &model.rows[i];
-                    (advanced || r.editable)
-                        && (needle.is_empty()
-                            || r.text_matches(section, &needle)
-                            || root.pointer(&r.ptr).is_some_and(|v| widgets::display(v).to_lowercase().contains(&needle)))
+            let wanted = |i: usize| {
+                let r = &model.rows[i];
+                (advanced || r.editable) && (needle.is_empty() || r.text_matches(section, &needle) || root.pointer(&r.ptr).is_some_and(|v| value_contains(v, &needle)))
+            };
+            let hits: Vec<usize> = if needle.is_empty() || end - start < PARALLEL_ROWS {
+                (start..end).filter(|&i| wanted(i)).collect()
+            } else {
+                // Searching the values of millions of rows: split the rows over the cores.
+                let threads = std::thread::available_parallelism().map_or(1, |n| n.get()).max(1);
+                let per = (end - start).div_ceil(threads);
+                std::thread::scope(|sc| {
+                    let handles: Vec<_> = (start..end).step_by(per).map(|a| sc.spawn(move || (a..(a + per).min(end)).filter(|&i| wanted(i)).collect::<Vec<usize>>())).collect();
+                    handles.into_iter().flat_map(|h| h.join().expect("search worker panicked")).collect()
                 })
-                .collect();
+            };
             if !hits.is_empty() {
                 out.push(Disp::Header(sec, hits.len()));
                 if !collapsed.contains(&sec) || !needle.is_empty() {
@@ -674,9 +695,9 @@ fn value_row(ui: &mut Ui, model: &Model, i: usize, full_w: f32, name_w: f32, ext
         // Value column, leaving room for the revert and pin buttons.
         let w = (ui.available_width() - 120.0).clamp(120.0, 420.0);
         let choices = if r.editable { ctx.tree.and_then(|t| t.choices(&r.ptr)) } else { None };
-        let opts = widgets::EditOpts { tree: ctx.tree, baseline: Some(ctx.baseline), name: Some(r.name()), kind: ctx.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: false };
+        let opts = widgets::EditOpts { tree: ctx.tree, baseline: Some(ctx.baseline), name: Some(r.name()), spoken: None, kind: ctx.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: false };
         let edit = match (choices, v) {
-            (Some(list), Value::String(cur)) => widgets::choice_editor(ui, &r.ptr, cur, &list, w),
+            (Some(list), Value::String(cur)) => widgets::choice_editor_named(ui, &r.ptr, cur, &list, w, r.name()),
             _ => {
                 let o = widgets::value_editor_ex(ui, &r.ptr, v, r.editable, w, &opts);
                 if o.go_to_tree {
@@ -746,6 +767,32 @@ mod tests {
 
     use super::*;
     use serde_json::json;
+
+    #[test]
+    fn value_search_matches_the_displayed_text_ignoring_case() {
+        for (v, needle, want) in [
+            (json!("Iron Sword"), "sword", true),
+            (json!("Iron Sword"), "axe", false),
+            (json!("Caf\u{e9} Noir"), "caf\u{e9}", true),
+            (json!(1500), "50", true),
+        ] {
+            assert_eq!(value_contains(&v, needle), widgets::display(&v).to_lowercase().contains(needle), "{v} / {needle}");
+            assert_eq!(value_contains(&v, needle), want, "{v} / {needle}");
+        }
+    }
+
+    #[test]
+    fn searching_in_parallel_gives_the_serial_answer() {
+        let names = Names::default();
+        let rows: Vec<Value> = (0..(PARALLEL_ROWS + 5_000)).map(|i| json!({"id": i, "tag": format!("Item {}", i % 97)})).collect();
+        let root = json!({"List": rows});
+        let model = build(&root, &names, None);
+        let hits = filter(&model, &root, "item 42", true, &HashSet::new());
+        let direct = (0..PARALLEL_ROWS + 5_000).filter(|i| i % 97 == 42).count();
+        assert!(matches!(hits.first(), Some(Disp::Header(_, n)) if *n == direct), "{} rows expected", direct);
+        let items: Vec<usize> = hits.iter().filter_map(|d| if let Disp::Item(i) = d { Some(*i) } else { None }).collect();
+        assert!(items.windows(2).all(|w| w[0] < w[1]), "rows stay in order");
+    }
 
     /// A large nested document with keys that repeat across many rows.
     fn big_doc() -> Value {

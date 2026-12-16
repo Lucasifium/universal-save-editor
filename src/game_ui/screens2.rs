@@ -794,6 +794,7 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             crate::widgets::sticky_headers(ui, "xcom2_s", area.inner_rect);
             ui.weak(tr("Rank 0 is Rookie \u{2026} 7 is Colonel (8 Brigadier with some classes). A stat sets the soldier's current, maximum and base value together, so a wounded soldier is healed to it. A blank cell is a value the game left at its default."));
         });
+        xcom2_details(ui, cx, &soldiers, chimera);
     }
     let rows: Vec<(String, String)> = match cx.get("/Storage") {
         Some(Value::Object(m)) => m.iter().filter(|(_, v)| v.as_i64().is_some_and(|n| n > 0)).map(|(k, _)| (words(k), join("/Storage", k))).collect(),
@@ -805,6 +806,117 @@ pub fn xcom2(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Items HQ holds, by the game's template name."));
         });
     }
+}
+
+/// A game template name spaced out with its capitals kept: "SniperRifle_BM" is "Sniper Rifle BM",
+/// "EpicPCSConditioning" is "Epic PCS Conditioning".
+fn template_words(name: &str) -> String {
+    let c: Vec<char> = name.chars().collect();
+    let mut out = String::new();
+    for (i, &ch) in c.iter().enumerate() {
+        if ch == '_' {
+            out.push(' ');
+            continue;
+        }
+        if i > 0 && ch.is_uppercase() {
+            let prev = c[i - 1];
+            let next_lower = c.get(i + 1).is_some_and(|n| n.is_lowercase());
+            if prev.is_lowercase() || prev.is_ascii_digit() || (prev.is_uppercase() && next_lower) {
+                out.push(' ');
+            }
+        }
+        out.push(ch);
+    }
+    out
+}
+
+/// An inventory slot (`eInvSlot_` name) as the armory calls it.
+fn xcom2_slot(slot: &str) -> String {
+    let label = match slot {
+        "PrimaryWeapon" => crate::i18n::tx("Primary weapon"),
+        "SecondaryWeapon" => crate::i18n::tx("Secondary weapon"),
+        "HeavyWeapon" => crate::i18n::tx("Heavy weapon"),
+        "Armor" => crate::i18n::tx("Armor"),
+        "Utility" => crate::i18n::tx("Utility"),
+        "GrenadePocket" => crate::i18n::tx("Grenade pocket"),
+        "AmmoPocket" => crate::i18n::tx("Ammo pocket"),
+        "CombatSim" => crate::i18n::tx("Combat sim"),
+        "Backpack" => crate::i18n::tx("Backpack"),
+        other => return template_words(other),
+    };
+    crate::i18n::tr_any(label).to_string()
+}
+
+/// One soldier's ability tree (learned ones ticked) and what they carry. Both are read-only.
+fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bool) {
+    let names: Vec<String> = soldiers
+        .iter()
+        .map(|b| {
+            let first = cx.text(&format!("{b}/First name")).unwrap_or_default();
+            let last = cx.text(&format!("{b}/Last name")).unwrap_or_default();
+            let class = cx.text(&format!("{b}/Class")).map(|c| words(&c)).unwrap_or_default();
+            format!("{first} {last} \u{00B7} {class}")
+        })
+        .collect();
+    // Two soldiers with the same name and class get their number, so each can be picked.
+    let names: Vec<String> = names
+        .iter()
+        .zip(soldiers)
+        .map(|(n, b)| if names.iter().filter(|m| *m == n).count() > 1 { format!("{n}  #{}", b.rsplit('/').next().unwrap_or_default().split(' ').next().unwrap_or_default()) } else { n.clone() })
+        .collect();
+    let sid = egui::Id::new("xcom2_detail_pick");
+    // Start on the first soldier with an ability tree (rookies have none yet).
+    let first = soldiers.iter().position(|b| cx.get(&format!("{b}/Abilities")).is_some()).unwrap_or(0);
+    let mut pick = ui.data(|d| d.get_temp::<usize>(sid)).unwrap_or(first).min(soldiers.len() - 1);
+    panel(ui, if chimera { "Agent details" } else { "Soldier details" }, |ui| {
+        ui.horizontal_wrapped(|ui| {
+            ui.label(if chimera { tr("Agent:") } else { tr("Soldier:") });
+            if let Some(Value::String(n)) = crate::widgets::choice_editor_named(ui, "xcom2_detail", &names[pick], &names, 260.0, if chimera { tr("Agent") } else { tr("Soldier") }) {
+                if let Some(i) = names.iter().position(|s| *s == n) {
+                    pick = i;
+                }
+            }
+        });
+        let b = &soldiers[pick];
+        if let Some(Value::Array(tree)) = cx.get(&format!("{b}/Abilities")).cloned() {
+            ui.add_space(4.0);
+            ui.strong(tr("Abilities"));
+            egui::ScrollArea::horizontal().id_salt("xcom2_tree_s").show(ui, |ui| egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                for (r, rank) in tree.iter().enumerate() {
+                    // Tree row 0 is what a Squaddie learns.
+                    ui.weak(XCOM2_RANKS.get(r + 1).map(|n| crate::i18n::tr_any(n)).unwrap_or_default());
+                    for a in rank.as_array().map(Vec::as_slice).unwrap_or_default() {
+                        let mut learned = a["Learned"] == true;
+                        // A ticked box that can't be clicked: shown, not changed.
+                        ui.add_enabled(false, egui::Checkbox::new(&mut learned, template_words(a["Ability"].as_str().unwrap_or_default())));
+                    }
+                    ui.end_row();
+                }
+            }));
+            ui.weak(tr("Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center."));
+        }
+        if let Some(Value::Array(gear)) = cx.get(&format!("{b}/Equipment")).cloned() {
+            ui.add_space(4.0);
+            ui.strong(tr("Equipment"));
+            egui::ScrollArea::horizontal().id_salt("xcom2_gear_s").show(ui, |ui| egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
+                for g in &gear {
+                    ui.weak(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
+                    ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save
+                    ui.end_row();
+                }
+            }));
+        }
+        ui.weak(tr("Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save."));
+    });
+    ui.data_mut(|d| d.insert_temp(sid, pick));
+}
+
+#[test]
+fn template_words_keep_capitals() {
+    assert_eq!(template_words("SniperRifle_BM"), "Sniper Rifle BM");
+    assert_eq!(template_words("EpicPCSConditioning"), "Epic PCS Conditioning");
+    assert_eq!(template_words("XPad"), "X Pad");
+    assert_eq!(template_words("DeadEye"), "Dead Eye");
 }
 
 // ------------------------------------------------------------------ Civilization VI
@@ -1242,6 +1354,35 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             cx.capped_attribute(ui, k, &at(k), 255.0, accent);
         }
         ui.weak(tr("Stats go up to 255. The game works out max HP/MP again from the base max and equipment, so raise the base max to make a higher maximum stick."));
+        if cx.get(&at("Weapon")).is_some() {
+            ui.add_space(6.0);
+            ui.label(RichText::new(tr("Equipment")).strong());
+            super::row_grid(ui, ("ff7_equip", t, c), [14.0, 4.0], 100.0).show(ui, |ui| {
+                for k in ["Weapon", "Armor", "Accessory"] {
+                    cx.grid_row(ui, k, &at(k), 170.0);
+                }
+            });
+            ui.weak(tr("Each character can hold only their own weapons."));
+        }
+        for list in [crate::i18n::tx("Weapon materia"), crate::i18n::tx("Armor materia")] {
+            let slots: Vec<String> = match cx.get(&at(list)) {
+                Some(Value::Object(m)) => m.keys().cloned().collect(),
+                _ => vec![],
+            };
+            if slots.is_empty() {
+                continue;
+            }
+            ui.add_space(6.0);
+            ui.label(RichText::new(crate::i18n::tr_any(list)).strong());
+            super::fit_grid(ui, (list, t, c), 3, [14.0, 4.0]).show(ui, |ui| {
+                for n in &slots {
+                    ui.label(crate::i18n::tr_any(n));
+                    cx.cell(ui, &format!("{}/{n}/Type", at(list)), 150.0);
+                    cx.cell(ui, &format!("{}/{n}/AP", at(list)), 100.0);
+                    ui.end_row();
+                }
+            });
+        }
     });
     let rows = |cx: &GameCtx, path: &str| -> Vec<(String, String)> {
         match cx.get(path) {
@@ -1258,13 +1399,29 @@ pub fn ff7(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Items, weapons, armor and accessories you already carry, up to 99 of each."));
         });
     }
-    let materia = rows(cx, &format!("{base}/Materia AP"));
-    if !materia.is_empty() {
+    let list = rows(cx, &format!("{base}/Materia"));
+    if !list.is_empty() {
         panel(ui, "Materia", |ui| {
             let q = filter_box(ui, "ff7_materia_q", tr("e.g. fire"));
-            let shown: Vec<(String, String)> = materia.into_iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
-            egui::ScrollArea::vertical().show_list(ui, ("ff7_materia", t), 320.0, |ui| value_rows(ui, cx, "ff7_materia_grid", &shown));
-            ui.weak(tr("The AP of each materia that isn't equipped; 16,777,215 marks it as mastered."));
+            let shown: Vec<(String, String)> = list
+                .into_iter()
+                .filter(|(_, p)| q.is_empty() || cx.text(&format!("{p}/Type")).is_some_and(|n| n.to_lowercase().contains(&q)))
+                .collect();
+            egui::ScrollArea::vertical().show_list(ui, ("ff7_materia", t), 320.0, |ui| {
+                super::fit_grid(ui, ("ff7_materia_grid", t), 3, [14.0, 4.0]).show(ui, |ui| {
+                    super::grid_head(ui, "#");
+                    super::grid_head(ui, &tr("Materia"));
+                    super::grid_head(ui, &tr("AP"));
+                    ui.end_row();
+                    for (n, p) in &shown {
+                        ui.label(n.as_str());
+                        cx.cell(ui, &format!("{p}/Type"), 150.0);
+                        cx.cell(ui, &format!("{p}/AP"), 100.0);
+                        ui.end_row();
+                    }
+                });
+            });
+            ui.weak(tr("The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like)."));
         });
     }
 }
@@ -1667,7 +1824,7 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 // ------------------------------------------------------------------ Cyberpunk 2077
 
 pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
-    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, OTHER, QUEST};
+    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, OTHER, PERKS, QUEST, SKILLS};
     let accent = Color32::from_rgb(230, 210, 40);
     let ch = join("", CHARACTER);
     let level = cx.int(&join(&ch, "Level")).map(|l| trf("Level {0}", &[&l])).unwrap_or_else(|| "V".to_string());
@@ -1697,6 +1854,28 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
             if read_only_points {
                 ui.weak(tr("A pool with no points left isn't stored in the save, so it can't be raised here: earn one point in the game first."));
             }
+        });
+    }
+    let sk = join("", SKILLS);
+    if let Some(Value::Object(m)) = cx.get(&sk) {
+        let order = ["Solo", "Shinobi", "Engineer", "Netrunner", "Headhunter"];
+        let rows: Vec<(String, String)> = order.iter().filter(|k| m.contains_key(**k)).map(|k| (k.to_string(), join(&sk, k))).collect();
+        let read_only = rows.iter().any(|(_, p)| !cx.can_edit(p));
+        panel(ui, "Skills", |ui| {
+            value_rows(ui, cx, "cp_skills", &rows);
+            ui.weak(tr("Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back."));
+            if read_only {
+                ui.weak(tr("A skill whose copy in the save doesn't match is shown only."));
+            }
+        });
+    }
+    let pk = join("", PERKS);
+    if let Some(Value::Object(m)) = cx.get(&pk) {
+        let order = ["Body", "Reflexes", "Technical Ability", "Intelligence", "Cool", "Relic"];
+        let rows: Vec<(String, String)> = order.iter().filter(|k| m.contains_key(**k)).map(|k| (k.to_string(), join(&pk, k))).collect();
+        panel(ui, "Perks", |ui| {
+            value_rows(ui, cx, "cp_perks", &rows);
+            ui.weak(tr("Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend."));
         });
     }
     let groups = [COMPONENTS, AMMO, CONSUMABLES, OTHER, QUEST];

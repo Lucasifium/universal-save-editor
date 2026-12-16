@@ -116,7 +116,7 @@ pub struct Spec {
 }
 
 impl Spec {
-    fn matches(&self, kind: &str, root: &Value) -> bool {
+    pub(crate) fn matches(&self, kind: &str, root: &Value) -> bool {
         let kind_ok = match self.kind {
             Some(k) => kind == k,
             None => kind == "JSON",
@@ -849,6 +849,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     if s.name == "Enter the Gungeon" {
         super::gungeon::show(ui, cx);
     }
+    if s.name == "Monster Hunter Rise" {
+        super::mhrise::show(ui, cx);
+    }
 }
 
 /// The widest a table's column heading gets before it wraps.
@@ -873,6 +876,15 @@ pub(crate) mod tests {
             }
             cur = o.entry(k.clone()).or_insert(json!({}));
         }
+    }
+
+    #[test]
+    fn farming_simulator_17_is_not_taken_by_the_later_games() {
+        // A 2017 careerSavegame.xml also has a map id and play time, as the 2019+ ones do.
+        let fs17 = json!({"careerSavegame": {"settings": {"mapId": "Map01"}, "statistics": {"money": 1, "loan": 2, "playTime": 3}}});
+        assert_eq!(detect("XML", &fs17).map(game_name), Some("Farming Simulator 17"));
+        let fs19 = json!({"careerSavegame": {"settings": {"mapId": "MapUS"}, "statistics": {"money": 1, "playTime": 3}}});
+        assert_eq!(detect("XML", &fs19).map(game_name), Some("Farming Simulator 19, 22 and 25: savegame"));
     }
 
     #[test]

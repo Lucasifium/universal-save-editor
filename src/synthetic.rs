@@ -188,7 +188,7 @@ pub fn build(s: &Spec) -> Option<Value> {
 }
 
 /// The text formats a made-up save can be written in: (kind, file name to open it under).
-fn file_name(s: &Spec) -> Option<&'static str> {
+pub(crate) fn file_name(s: &Spec) -> Option<&'static str> {
     match s.kind {
         None => Some("Save01.json"),
         Some("XML") => Some("Save01.xml"),
@@ -571,6 +571,20 @@ fn status() -> BTreeSet<String> {
             let mut f = l.split('\t');
             let (n, st) = (f.next()?, f.next()?);
             (st == "none").then(|| n.to_string())
+        })
+        .collect()
+}
+
+/// Every made-up save that opens on its own screen: (screen, file name, bytes).
+pub(crate) fn all_saves() -> Vec<(&'static str, &'static str, Vec<u8>)> {
+    simple::all()
+        .iter()
+        .filter(|s| jsonish(s))
+        .filter_map(|s| {
+            let bytes = render(s, &build(s)?)?;
+            let file = file_name(s)?;
+            let d = decode_with(&bytes, &Options::for_path(std::path::Path::new(file)));
+            (crate::sample_check::screen_of(&d).as_deref() == Some(s.name)).then_some((s.name, file, bytes))
         })
         .collect()
 }

@@ -5,7 +5,8 @@ use crate::i18n::{tr, trf};
 use super::screens2::value_rows;
 use super::{fact, hero, panel, tabs, GameCtx};
 use crate::json_view::pointer_escape;
-use eframe::egui::{Color32, Ui};
+use crate::widgets::ListBox;
+use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
 fn keys(cx: &GameCtx, base: &str) -> Vec<String> {
@@ -125,6 +126,7 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
                 about.push(levels(c));
             }
             ui.weak(about.join("  \u{00B7}  ")); // i18n-ok: a name or value from the save, or already translated
+            cx.tile(ui, "Satisfaction points", &format!("{s}/Satisfaction points"), accent);
             if let Some(tr_list) = cx.text(&format!("{s}/Traits")) {
                 ui.label(trf("Traits: {0}", &[&levels(tr_list)]));
             } else {
@@ -151,9 +153,43 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
                 ui.add_space(4.0);
                 ui.weak(trf("Other skills: {0}", &[&levels(o)]));
             }
+            relationships(ui, cx, &s, &format!("sims4_{t}_{n}_rel"));
         });
     }
     ui.weak(tr("Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game."));
+}
+
+/// A Sims 4 Sim's friendship and romance with each other Sim, A to Z, in a box of its own.
+fn relationships(ui: &mut Ui, cx: &mut GameCtx, sim: &str, id: &str) {
+    let base = format!("{sim}/Relationships");
+    let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|k| (k.clone(), format!("{base}/{}", pointer_escape(&k)))).collect();
+    if rows.is_empty() {
+        return;
+    }
+    super::sort_by_name(&mut rows);
+    ui.add_space(4.0);
+    ui.strong(tr("Relationships"));
+    egui::ScrollArea::vertical().show_list(ui, (id, "list"), 260.0, |ui| {
+        super::fit_grid(ui, (id, "grid"), 3, [10.0, 3.0]).striped(true).show(ui, |ui| {
+            super::grid_head(ui, &tr("Sim"));
+            super::grid_head(ui, &tr("Friendship"));
+            super::grid_head(ui, &tr("Romance"));
+            ui.end_row();
+            for (who, p) in &rows {
+                ui.label(who); // i18n-ok: a name from the save
+                for track in ["Friendship", "Romance"] {
+                    let tp = format!("{p}/{track}");
+                    if cx.get(&tp).is_some() {
+                        cx.compact(ui, &tp, 56.0);
+                    } else {
+                        ui.weak("\u{2013}"); // i18n-ok: a dash for a track the pair doesn't have
+                    }
+                }
+                ui.end_row();
+            }
+        });
+    });
+    ui.weak(tr("Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed."));
 }
 
 /// The Sims 3: one tab per household (the most-played first) with its funds and, for each

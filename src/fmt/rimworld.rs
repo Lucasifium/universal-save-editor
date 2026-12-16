@@ -6,6 +6,8 @@
 //! - its colonists: every `<li Class="Pawn">` of that faction with skills — name, and
 //!   for each skill its `<level>` and `<passion>` (both left out of the file when they're 0
 //!   or none, so editing one may add the element after the skill's `<def>`);
+//! - each colonist's traits (swap for one the save already uses, or remove), health conditions
+//!   (severity, or cut out whole) and needs (current level);
 //! - silver: every thing with `<def>Silver</def>` and its `<stackCount>`.
 
 use crate::tree::{esc, unique_key, Backend, TreeDoc};
@@ -14,8 +16,8 @@ use std::collections::HashMap;
 use std::sync::Arc;
 
 pub const PASSIONS: [&str; 3] = ["None", "Minor", "Major"];
-/// Vanilla stops at 20; some mods go far past it.
-const MAX_LEVEL: i128 = 1_000_000;
+/// The base game's top skill level.
+const MAX_LEVEL: i128 = 20;
 
 fn find(d: &[u8], pat: &[u8], from: usize) -> Option<usize> {
     let first = pat[0];
@@ -80,13 +82,78 @@ enum Leaf {
     Level { start: usize, end: usize },
     /// A whole `<passion>` element at `start..end` (empty: not in the file).
     Passion { start: usize, end: usize },
+    /// A decimal between `min` and `max` at `start..end`.
+    Float { start: usize, end: usize, min: f64, max: f64 },
+    /// A trait entry: its `<def>` (and `<degree>`) at `def`, or the whole `<li>` (`rem`).
+    Trait { def: (usize, usize), rem: (usize, usize) },
+    /// A list entry that can be cut out whole (with the whitespace before it).
+    Remove { rem: (usize, usize) },
 }
 
-impl Leaf {
-    fn span(&self) -> (usize, usize) {
-        match *self {
-            Leaf::Number { start, end } | Leaf::Level { start, end } | Leaf::Passion { start, end } => (start, end),
+const KEEP: &str = "Keep";
+const REMOVE: &str = "Remove";
+const REMOVE_TRAIT: &str = "Remove trait";
+
+/// The `<li …>` entries directly inside the list element at `list` (a `<tag>` start).
+fn top_items(d: &[u8], list: usize, tag: &str) -> Vec<(usize, usize)> {
+    let mut out = vec![];
+    let Some(end) = elem_end(d, list, tag) else { return out };
+    let mut i = list + tag.len() + 2;
+    while let Some(s) = find(&d[..end], b"<li", i) {
+        if !matches!(d.get(s + 3), Some(b'>' | b' ' | b'/')) {
+            i = s + 1;
+            continue;
         }
+        let Some(e) = li_end(d, s).filter(|&e| e <= end) else { break };
+        out.push((s, e));
+        i = e;
+    }
+    out
+}
+
+/// Start of the pawn's own `<tag>` list in `d[from..to]`: its first `<tag` of any kind, so an
+/// empty `<tag />` means no entries (a later list belongs to a pawn carried or stored inside).
+fn own_list(d: &[u8], tag: &str, from: usize, to: usize) -> Option<usize> {
+    let open = format!("<{tag}");
+    let mut i = from;
+    loop {
+        let s = find(&d[..to], open.as_bytes(), i)?;
+        match d.get(s + open.len()) {
+            Some(b'>') => return Some(s),
+            Some(b' ' | b'/') => return None,
+            _ => i = s + 1,
+        }
+    }
+}
+
+/// `li` start widened back over the whitespace before it.
+fn with_indent(d: &[u8], s: usize) -> usize {
+    let mut k = s;
+    while k > 0 && d[k - 1].is_ascii_whitespace() {
+        k -= 1;
+    }
+    k
+}
+
+/// A trait's def, degree and the span of its `<def>` (with `<degree>` when it has one).
+fn trait_of(d: &[u8], li: usize, le: usize) -> Option<(String, Option<String>, (usize, usize))> {
+    let (def, ds, de) = child(d, "def", li, le)?;
+    let start = ds - "<def>".len();
+    let mut end = de + "</def>".len();
+    let mut degree = None;
+    let next = d[end..le].iter().position(|b| !b.is_ascii_whitespace()).map(|k| end + k);
+    if let Some(r) = next.filter(|&r| d[r..].starts_with(b"<degree>")) {
+        let (v, _, ce) = child(d, "degree", r, le)?;
+        end = ce + "</degree>".len();
+        degree = Some(v.trim().to_string());
+    }
+    Some((def, degree, (start, end)))
+}
+
+fn trait_label(def: &str, degree: &Option<String>) -> String {
+    match degree {
+        Some(g) => format!("{def} ({g})"),
+        None => def.to_string(),
     }
 }
 
@@ -96,24 +163,50 @@ struct RwBackend {
     leaves: Vec<Leaf>,
     /// None, Minor, Major and any modded passions this save uses.
     passions: Arc<Vec<String>>,
+    /// Trait labels this save uses (see `trait_label`), then "Remove trait".
+    traits: Arc<Vec<String>>,
 }
 
 impl RwBackend {
-    fn render(&self, leaf: &Leaf, v: &Value) -> Result<String, String> {
+    /// The span a change replaces and the text that goes there.
+    fn edit(&self, leaf: &Leaf, v: &Value) -> Result<((usize, usize), String), String> {
         Ok(match leaf {
-            Leaf::Number { .. } => crate::tree::int_in(v, 0, i32::MAX as i128, "This value")?.to_string(),
-            Leaf::Level { .. } => {
+            Leaf::Number { start, end } => ((*start, *end), crate::tree::int_in(v, 0, i32::MAX as i128, "This value")?.to_string()),
+            Leaf::Level { start, end } => {
                 let n = crate::tree::int_in(v, 0, MAX_LEVEL, "Skill level")?;
-                if n == 0 {
-                    String::new()
-                } else {
-                    format!("<level>{n}</level>")
-                }
+                ((*start, *end), if n == 0 { String::new() } else { format!("<level>{n}</level>") })
             }
-            Leaf::Passion { .. } => match v.as_str() {
-                Some("None") => String::new(),
-                Some(p) if self.passions.iter().any(|x| x == p) => format!("<passion>{p}</passion>"),
-                _ => return Err("pick a passion from the list".into()),
+            Leaf::Passion { start, end } => (
+                (*start, *end),
+                match v.as_str() {
+                    Some("None") => String::new(),
+                    Some(p) if self.passions.iter().any(|x| x == p) => format!("<passion>{p}</passion>"),
+                    _ => return Err("pick a passion from the list".into()),
+                },
+            ),
+            Leaf::Float { start, end, min, max } => {
+                let n = v.as_f64().filter(|n| n.is_finite() && n >= min && n <= max).ok_or_else(|| format!("Enter a number from {min} to {max}."))?;
+                ((*start, *end), format!("{}", n as f32))
+            }
+            Leaf::Remove { rem } => match v.as_str() {
+                Some(KEEP) => ((rem.0, rem.0), String::new()),
+                Some(REMOVE) => (*rem, String::new()),
+                _ => return Err("pick Keep or Remove".into()),
+            },
+            Leaf::Trait { def, rem } => match v.as_str() {
+                Some(REMOVE_TRAIT) => (*rem, String::new()),
+                Some(l) if self.traits.iter().any(|x| x == l) => {
+                    let (name, degree) = match l.rsplit_once(" (").and_then(|(n, g)| g.strip_suffix(')').map(|g| (n, g))) {
+                        Some((n, g)) => (n, Some(g)),
+                        None => (l, None),
+                    };
+                    let mut t = format!("<def>{}</def>", name);
+                    if let Some(g) = degree {
+                        t.push_str(&format!("<degree>{g}</degree>"));
+                    }
+                    (*def, t)
+                }
+                _ => return Err("pick a trait from the list".into()),
             },
         })
     }
@@ -121,11 +214,15 @@ impl RwBackend {
 
 impl Backend for RwBackend {
     fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
-        let mut edits: Vec<((usize, usize), String)> = changes.iter().map(|(l, v)| Ok((self.leaves[*l].span(), self.render(&self.leaves[*l], v)?))).collect::<Result<_, String>>()?;
+        let mut edits: Vec<((usize, usize), String)> = changes.iter().map(|(l, v)| self.edit(&self.leaves[*l], v)).collect::<Result<_, String>>()?;
         edits.sort_by_key(|e| e.0);
         let mut out = Vec::with_capacity(self.data.len() + 256);
         let mut at = 0;
         for ((s, e), text) in edits {
+            // Inside an entry that was cut out: nothing left to change.
+            if s < at {
+                continue;
+            }
             out.extend_from_slice(&self.data[at..s]);
             out.extend(text.into_bytes());
             at = e;
@@ -135,7 +232,20 @@ impl Backend for RwBackend {
     }
 
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
-        self.render(&self.leaves[leaf], v).map(|_| ())
+        self.edit(&self.leaves[leaf], v).map(|_| ())
+    }
+
+    /// Levels are written as 32-bit floats: show what will be read back.
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match self.leaves.get(leaf) {
+            Some(Leaf::Float { .. }) => crate::tree::round_f32(v),
+            _ => v,
+        }
+    }
+
+    /// Removing a trait or a health condition takes its entry out of the list.
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves.get(leaf), Some(Leaf::Trait { .. } | Leaf::Remove { .. }))
     }
 
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
@@ -147,7 +257,12 @@ impl Backend for RwBackend {
     }
 
     fn choices(&self, leaf: usize, _view: &Value) -> Option<Arc<Vec<String>>> {
-        matches!(self.leaves[leaf], Leaf::Passion { .. }).then(|| self.passions.clone())
+        match self.leaves[leaf] {
+            Leaf::Passion { .. } => Some(self.passions.clone()),
+            Leaf::Trait { .. } => Some(self.traits.clone()),
+            Leaf::Remove { .. } => Some(Arc::new(vec![KEEP.to_string(), REMOVE.to_string()])),
+            _ => None,
+        }
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -213,6 +328,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // from every skills list to that header (other `<faction>` tags, like an injury's
     // attacker, don't follow an `<id>`).
     let mut done = 0;
+    let mut trait_labels: Vec<String> = vec![];
     let mut at = 0;
     while let Some(sk) = find(d, b"<skills>", at) {
         at = sk + 1;
@@ -267,9 +383,17 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let after_def = def_end + "</def>".len();
             let sp = format!("{base}/Skills/{}", esc(&def));
             let mut sk = Map::new();
-            let (lv, lspan) = match find(&d[..le], b"<level>", li) {
+            // A tag that isn't closed inside the entry: a damaged save, the skill is left out.
+            let level = find(&d[..le], b"<level>", li);
+            let level_close = level.map(|ls| find(&d[..le], b"</level>", ls));
+            let passion = find(&d[..le], b"<passion>", li);
+            let passion_close = passion.map(|ps| find(&d[..le], b"</passion>", ps));
+            if matches!(level_close, Some(None)) || matches!(passion_close, Some(None)) {
+                continue;
+            }
+            let (lv, lspan) = match level {
                 Some(ls) => {
-                    let lend = find(&d[..le], b"</level>", ls).unwrap_or(ls) + "</level>".len();
+                    let lend = level_close.flatten().unwrap_or(ls) + "</level>".len();
                     let n: i64 = String::from_utf8_lossy(&d[ls + 7..lend - 8]).trim().parse().unwrap_or(0);
                     (n, (ls, lend))
                 }
@@ -277,9 +401,9 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             };
             sk.insert("Level".into(), Value::from(lv));
             leaf(format!("{sp}/Level"), Leaf::Level { start: lspan.0, end: lspan.1 }, &mut leaves);
-            let (pv, pspan) = match find(&d[..le], b"<passion>", li) {
+            let (pv, pspan) = match passion {
                 Some(ps) => {
-                    let pend = find(&d[..le], b"</passion>", ps).unwrap_or(ps) + "</passion>".len();
+                    let pend = passion_close.flatten().unwrap_or(ps) + "</passion>".len();
                     (String::from_utf8_lossy(&d[ps + 9..pend - 10]).into_owned(), (ps, pend))
                 }
                 // A new passion goes after the level (or the def).
@@ -290,6 +414,64 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             skills.insert(def, Value::Object(sk));
         }
         pawn.insert("Skills".into(), Value::Object(skills));
+
+        // Traits: each entry's def (and degree).
+        let mut traits = Map::new();
+        if let Some(at) = own_list(d, "allTraits", s, e) {
+            for (a, b) in top_items(d, at, "allTraits") {
+                let Some((def, degree, span)) = trait_of(d, a, b) else { continue };
+                let label = trait_label(&def, &degree);
+                if !trait_labels.contains(&label) {
+                    trait_labels.push(label.clone());
+                }
+                let key = format!("Trait {}", traits.len() + 1);
+                leaf(format!("{base}/Traits/{key}"), Leaf::Trait { def: span, rem: (with_indent(d, a), b) }, &mut leaves);
+                traits.insert(key, Value::from(label));
+            }
+        }
+        pawn.insert("Traits".into(), Value::Object(traits));
+
+        // Needs: each one's current level, 0 to 1.
+        let mut needs = Map::new();
+        if let Some(outer) = own_list(d, "needs", s, e) {
+            let at = own_list(d, "needs", outer + 1, e).unwrap_or(outer);
+            for (a, b) in top_items(d, at, "needs") {
+                let Some((def, _, _)) = child(d, "def", a, b) else { continue };
+                let Some((v, cs, ce)) = child(d, "curLevel", a, b) else { continue };
+                // Only the need's own level, not one in a list inside it.
+                if find(&d[..cs], b"<li", find(&d[..cs], b"<def>", a).unwrap_or(a)).is_some() {
+                    continue;
+                }
+                let Ok(n) = v.trim().parse::<f64>() else { continue };
+                let key = unique_key(&needs, &def);
+                leaf(format!("{base}/Needs/{}", esc(&key)), Leaf::Float { start: cs, end: ce, min: 0.0, max: 1.0 }, &mut leaves);
+                needs.insert(key, Value::from(n));
+            }
+        }
+        pawn.insert("Needs".into(), Value::Object(needs));
+
+        // Health conditions: severity, or cut the whole condition out (healing it).
+        let mut health = Map::new();
+        if let Some(hs) = own_list(d, "hediffs", s, e) {
+            for (a, b) in top_items(d, hs, "hediffs") {
+                let Some((def, _, _)) = child(d, "def", a, b) else { continue };
+                let key = unique_key(&health, &def);
+                let hp = format!("{base}/Health/{}", esc(&key));
+                let mut h = Map::new();
+                let class = String::from_utf8_lossy(&d[a..d[a..b].iter().position(|&c| c == b'>').map_or(b, |k| a + k)]).split("Class=\"").nth(1).and_then(|c| c.split('"').next()).unwrap_or("").to_string();
+                h.insert("Type".into(), Value::from(class));
+                if let Some((v, cs, ce)) = child(d, "severity", a, b) {
+                    if let Ok(n) = v.trim().parse::<f64>() {
+                        leaf(format!("{hp}/Severity"), Leaf::Float { start: cs, end: ce, min: 0.0, max: 1_000_000.0 }, &mut leaves);
+                        h.insert("Severity".into(), Value::from(n));
+                    }
+                }
+                leaf(format!("{hp}/Remove"), Leaf::Remove { rem: (with_indent(d, a), b) }, &mut leaves);
+                h.insert("Remove".into(), Value::from(KEEP));
+                health.insert(key, Value::Object(h));
+            }
+        }
+        pawn.insert("Health".into(), Value::Object(health));
         colonists.insert(key, Value::Object(pawn));
         done = e;
     }
@@ -345,7 +527,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             passions.push(c);
         }
     }
-    let backend = RwBackend { data: Arc::new(d.to_vec()), leaves, passions: Arc::new(passions) };
+    trait_labels.push(REMOVE_TRAIT.to_string());
+    let backend = RwBackend { data: Arc::new(d.to_vec()), leaves, passions: Arc::new(passions), traits: Arc::new(trait_labels) };
     Ok(TreeDoc::new(Value::Object(root), editable, "RimWorld save", Box::new(backend)).with_note(
         crate::i18n::tx("Colonists' skills and passions and every silver stack can be changed. The rest of this (very large) save is kept as it is."),
     ))
@@ -383,12 +566,83 @@ mod tests {
         doc.set("/Colonists/Annie/Skills/Shooting/Passion", Value::from("None")).unwrap();
         doc.set("/Silver/Stack at (10, 0, 4)", Value::from(500)).unwrap();
         assert!(doc.set("/Colonists/Annie/Skills/Shooting/Level", Value::from(-1)).is_err());
+        assert!(doc.set("/Colonists/Annie/Skills/Shooting/Level", Value::from(21)).is_err(), "the base game stops at 20");
         assert!(doc.set("/Colonists/Annie/Skills/Shooting/Passion", Value::from("Burning")).is_err());
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
         assert!(out.contains("<li><def>Cooking</def><level>15</level><passion>Minor</passion></li>"));
         assert!(out.contains("<li><def>Shooting</def><level>8</level></li>"));
         assert!(out.contains("<stackCount>500</stackCount>"));
         assert_eq!(parse(out.as_bytes()).unwrap().view, doc.view);
+    }
+
+    const PAWN_EXTRAS: &str = "<?xml version=\"1.0\"?>\n<savegame>\n<meta><gameVersion>1.6</gameVersion></meta>\n<game><world><factionManager><allFactions><li><def>PlayerColony</def><name>X</name><loadID>7</loadID></li></allFactions></factionManager></world>\n\
+        <maps><li><things>\n\
+        <li Class=\"Pawn\"><def>Human</def><id>Human1</id><faction>Faction_7</faction><name Class=\"NameSingle\"><name>Bo</name></name>\n\
+        <story><traits><allTraits>\n\t<li><def>Kind</def></li>\n\t<li><def>Beauty</def><degree>2</degree></li>\n</allTraits></traits></story>\n\
+        <healthTracker><hediffSet><hediffs>\n\t<li Class=\"Hediff_Injury\"><def>Cut</def><severity>4</severity></li>\n\t<li Class=\"Hediff_Addiction\"><def>BeerAddiction</def><severity>0.8</severity></li>\n</hediffs></hediffSet></healthTracker>\n\
+        <needs><needs>\n\t<li Class=\"Need_Food\"><def>Food</def><curLevel>0.25</curLevel></li>\n\t<li Class=\"Need_Mood\"><def>Mood</def><curLevel>0.5</curLevel><thoughts><memories><memories><li><def>Ate</def><age>3</age></li></memories></memories></thoughts></li>\n</needs></needs>\n\
+        <skills><skills><li><def>Shooting</def><level>8</level></li></skills></skills></li>\n\
+        </things></li></maps></game></savegame>";
+
+    /// A colonist with empty lists doesn't pick up a carried pawn's entries.
+    #[test]
+    fn empty_lists_stay_empty() {
+        let d = PAWN_EXTRAS
+            .replace("<allTraits>\n\t<li><def>Kind</def></li>\n\t<li><def>Beauty</def><degree>2</degree></li>\n</allTraits>", "<allTraits /><x><allTraits><li><def>Kind</def></li></allTraits></x>")
+            .replace("<hediffs>\n\t<li Class=\"Hediff_Injury\">", "<hediffs /><x><hediffs><li Class=\"Hediff_Injury\">")
+            .replace("</hediffs></hediffSet>", "</hediffs></x></hediffSet>");
+        let doc = parse(d.as_bytes()).unwrap();
+        let p = &doc.view["Colonists"]["Human1"];
+        assert!(p["Traits"].as_object().unwrap().is_empty() && p["Health"].as_object().unwrap().is_empty(), "{p}");
+    }
+
+    #[test]
+    fn traits_needs_and_health() {
+        let d = PAWN_EXTRAS.as_bytes();
+        let mut doc = parse(d).unwrap();
+        let p = &doc.view["Colonists"]["Human1"];
+        assert_eq!(p["Traits"]["Trait 2"], "Beauty (2)");
+        assert_eq!(p["Needs"]["Food"], 0.25);
+        assert_eq!(p["Needs"]["Mood"], 0.5);
+        assert_eq!(p["Health"]["BeerAddiction"]["Severity"], 0.8);
+        assert_eq!(p["Health"]["Cut"]["Type"], "Hediff_Injury");
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Colonists/Human1/Traits/Trait 1", Value::from("Beauty (2)")).unwrap();
+        doc.set("/Colonists/Human1/Traits/Trait 2", Value::from("Remove trait")).unwrap();
+        doc.set("/Colonists/Human1/Needs/Food", Value::from(1.0)).unwrap();
+        doc.set("/Colonists/Human1/Health/Cut/Remove", Value::from("Remove")).unwrap();
+        doc.set("/Colonists/Human1/Health/Cut/Severity", Value::from(1.0)).unwrap(); // inside the removed entry
+        doc.set("/Colonists/Human1/Health/BeerAddiction/Severity", Value::from(0.5)).unwrap();
+        assert!(doc.set("/Colonists/Human1/Needs/Food", Value::from(1.5)).is_err());
+        // A level with more digits than a 32-bit float holds shows what the file will hold.
+        let mut other = parse(d).unwrap();
+        other.set("/Colonists/Human1/Needs/Mood", Value::from(0.31199985)).unwrap();
+        let mood = other.view["Colonists"]["Human1"]["Needs"]["Mood"].clone();
+        let again = parse(&other.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view["Colonists"]["Human1"]["Needs"]["Mood"], mood);
+        assert!(doc.set("/Colonists/Human1/Traits/Trait 1", Value::from("Nope")).is_err());
+        assert!(doc.set("/Colonists/Human1/Health/Cut/Remove", Value::from("Maybe")).is_err());
+        let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
+        assert!(out.contains("<allTraits>\n\t<li><def>Beauty</def><degree>2</degree></li>\n</allTraits>"), "{out}");
+        assert!(out.contains("<hediffs>\n\t<li Class=\"Hediff_Addiction\"><def>BeerAddiction</def><severity>0.5</severity></li>\n</hediffs>"), "{out}");
+        assert!(out.contains("<curLevel>1</curLevel>") && out.contains("<curLevel>0.5</curLevel>"));
+        let back = parse(out.as_bytes()).unwrap();
+        // What the app checks before writing: the file reads back as edited.
+        assert!(crate::formats::verified(&crate::formats::Content::Tree(Box::new(back.clone())), &crate::formats::Content::Tree(Box::new(doc.clone()))));
+        assert_eq!(back.view["Colonists"]["Human1"]["Health"].as_object().unwrap().len(), 1);
+        assert_eq!(back.view["Colonists"]["Human1"]["Traits"].as_object().unwrap().len(), 1);
+    }
+
+    /// A skill whose level or passion tag isn't closed is left out, not a crash.
+    #[test]
+    fn unclosed_skill_tags_are_skipped() {
+        for (from, to) in [("<level>8</level>", "<level>8</levxl>"), ("<passion>Major</passion>", "<passion>Major</pasxion>")] {
+            let d = SAMPLE.replacen(from, to, 1);
+            let doc = parse(d.as_bytes()).unwrap();
+            let skills = &doc.view["Colonists"]["Annie"]["Skills"];
+            assert!(skills.get("Shooting").is_none() && skills.get("Cooking").is_some(), "{skills}");
+            assert_eq!(doc.to_bytes().unwrap(), d.as_bytes());
+        }
     }
 
     /// Research aid: parses RW_SAVE and lists the colonists.
@@ -403,5 +657,27 @@ mod tests {
             println!("{k}: {}", v["Skills"].as_object().map(|m| m.iter().map(|(s, x)| format!("{s} {} {}", x["Level"], x["Passion"])).collect::<Vec<_>>().join(", ")).unwrap_or_default());
         }
         assert_eq!(doc.to_bytes().unwrap(), d);
+        for (k, v) in doc.view["Colonists"].as_object().unwrap() {
+            println!("{k}: traits {} needs {} health {}", v["Traits"], v["Needs"], v["Health"]);
+        }
+        // Edit the first colonist's first trait, need and condition, then read it back.
+        let mut doc = doc;
+        let first = doc.view["Colonists"].as_object().unwrap().keys().next().cloned().unwrap();
+        let p = format!("/Colonists/{}", crate::tree::esc(&first));
+        let had = (doc.view["Colonists"][&first]["Traits"].as_object().unwrap().len(), doc.view["Colonists"][&first]["Health"].as_object().unwrap().len());
+        if had.0 > 0 {
+            doc.set(&format!("{p}/Traits/Trait 1"), Value::from("Remove trait")).unwrap();
+        }
+        doc.set(&format!("{p}/Needs/Food"), Value::from(1.0)).unwrap();
+        if let Some(h) = doc.view["Colonists"][&first]["Health"].as_object().unwrap().keys().next().cloned() {
+            doc.set(&format!("{p}/Health/{}/Remove", crate::tree::esc(&h)), Value::from("Remove")).unwrap();
+        }
+        let out = doc.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        let b = &back.view["Colonists"][&first];
+        assert_eq!(b["Needs"]["Food"], 1.0);
+        assert_eq!(b["Traits"].as_object().unwrap().len(), had.0.saturating_sub(1));
+        assert_eq!(b["Health"].as_object().unwrap().len(), had.1.saturating_sub(1));
+        println!("edit ok, {} -> {} bytes", d.len(), out.len());
     }
 }

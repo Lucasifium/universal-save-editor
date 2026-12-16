@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Quantità
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Un salvataggio .ess di Oblivion: livello, oro, gli otto attributi, tutte le 21 abilità e salute di base. Verificato su salvataggi pubblici, non ancora provato nel gioco.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Un salvataggio .ess di Oblivion: livello, oro, gli otto attributi, tutte le 21 abilità, salute di base e gli oggetti portati, per nome. Verificato su salvataggi pubblici, non ancora provato nel gioco.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Un salvataggio di avventura (.run) nella cartella dei salvataggi del gioco. Ogni eroe ha il proprio oro. La salute oltre il massimo dell'eroe viene ridotta dal gioco; la riserva di vite indica quante volte il gruppo può ancora essere rianimato.
@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = Il GMP ha un limite di 99.999.999 nel gioco. Chiudi il gioco e disattiva Steam Cloud per il gioco prima di modificare.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Il denaro è conservato in due posti; la checksum del salvataggio viene riscritta.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Il denaro è conservato in due posti; salute, armatura e le armi possedute con le munizioni si possono modificare; la checksum del salvataggio viene riscritta.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Il denaro è conservato in due posti; la checksum del salvataggio viene riscritta.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Il denaro è conservato in due posti; salute, armatura e le armi possedute con le munizioni si possono modificare; la checksum del salvataggio viene riscritta.
 
 Gadgets (count)
 = Gadget (numero)
@@ -27223,8 +27223,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Schermata del gioco per JC Denton: crediti, punti abilità, energia bioelettrica, salute per parte del corpo, munizioni, kit medici e altri conteggi di oggetti, livelli di abilità e potenziamenti (i valori omessi dal gioco non possono essere impostati). Le modifiche non sono ancora state provate nel gioco
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= Schermata del gioco per i personaggi salvati con le versioni di profilo da 33 a 47 (comprese le versioni attuali del gioco): salute, resistenza, abilità, pile di oggetti (l'oro è Coins), qualità e durabilità, con lo SHA-512 riscritto, e un pulsante Materiali di creazione al massimo che porta legno, pietra, minerali, metalli, pelli e altri materiali semplici che trasporti alla dimensione della pila, lasciando invariati i drop dei boss, gli oggetti di evocazione e i frammenti di chiave; un personaggio con una struttura non riconosciuta si apre in sola lettura. Non ancora provato nel gioco
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= Schermata del gioco per i personaggi salvati con le versioni di profilo da 33 a 47 (comprese le versioni attuali del gioco): salute, resistenza, abilità, pile di oggetti (l'oro è Coins), qualità e durabilità, con lo SHA-512 riscritto, e un pulsante Materiali di creazione al massimo che porta legno, pietra, minerali, metalli, pelli e altri materiali semplici che trasporti alla dimensione della pila, lasciando invariati i drop dei boss, gli oggetti di evocazione e i frammenti di chiave; un personaggio con una struttura non riconosciuta si apre in sola lettura. Non ancora provato nel gioco Il pannello «Sblocca» aggiunge alle liste del personaggio tutte le ricette, i materiali, i trofei e i biomi del gioco.
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Schermata del gioco per il file del giardino dei Chao: il livello e i punti di ogni statistica (nuoto, volo, corsa, forza, resistenza, fortuna, intelligenza) di ogni Chao; il checksum del giardino viene riscritto. Il salvataggio principale (anelli, emblemi) non è ancora modificabile. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -27697,8 +27697,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Schermata del gioco: oro e salute, attacco, difesa, potenza, velocità e punti abilità di ogni ufficiale; il cifrario a flusso e il checksum delle parole vengono riscritti. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Schermata del gioco: oro e la dimensione della pila di ogni oggetto impilabile trasportato da ogni compagno (pozioni, frecce, pergamene), dall'archivio di entità compresso del salvataggio, il riepilogo del gruppo (origine, classe, livello, esperienza) e i flag della storia per area e compagno, mantenuti allineati con l'elenco dei flag della storia stessa, e aggiunta di copie di oggetti dalle borse del gruppo alla borsa di un personaggio; il pacchetto viene compresso di nuovo con il suo checksum al salvataggio. Verificato su un centinaio di salvataggi pubblici, non ancora provato nel gioco
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Schermata del gioco: punteggi di caratteristica e punti ferita di ogni personaggio (livello ed esperienza mostrati), oro e la dimensione della pila di ogni oggetto impilabile trasportato da ogni compagno (pozioni, frecce, pergamene), dall'archivio di entità compresso del salvataggio, il riepilogo del gruppo (origine, classe, livello, esperienza) e i flag della storia per area e compagno, mantenuti allineati con l'elenco dei flag della storia stessa, e aggiunta di copie di oggetti dalle borse del gruppo alla borsa di un personaggio; il pacchetto viene compresso di nuovo con il suo checksum al salvataggio. Verificato su un centinaio di salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Schermata del gioco: oro trasportato, livello, salute, magicka e fatica, gli otto attributi, tutte le 35 abilità, resistenze, reputazioni e l'oro nella banca di ogni regione, da SaveData.txt. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -27715,8 +27715,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Schermata del gioco: oro, Bei, fiamme dello chef, punti ricerca e fiducia, e la scorta di ogni ingrediente per sushi. La cifratura XOR del salvataggio viene rimossa e rimessa al salvataggio. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= Schermata del gioco: oro, Qi Gem, Golden Walnut, salute, energia, abilità e dettagli della fattoria, con un pulsante Materiali di creazione al massimo che porta legno, pietra, fibra, argilla, minerali, lingotti e bottino dei mostri nello zaino a 999, lasciando invariati oggetti missione, minerali e manufatti; si possono modificare anche professioni, ricette note, pacchetti del Centro Comunitario e indicatori di posta (verificato su salvataggi pubblici 1.5; non ancora provato nel gioco) Il riepilogo del menu di caricamento (SaveGameInfo) viene mantenuto allineato al salvataggio.
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= Schermata del gioco: oro, Qi Gem, Golden Walnut, salute, energia, abilità e dettagli della fattoria, con un pulsante Materiali di creazione al massimo che porta legno, pietra, fibra, argilla, minerali, lingotti e bottino dei mostri nello zaino a 999, lasciando invariati oggetti missione, minerali e manufatti; si possono modificare anche professioni, ricette note, pacchetti del Centro Comunitario e indicatori di posta (verificato su salvataggi pubblici 1.5; non ancora provato nel gioco) Il riepilogo del menu di caricamento (SaveGameInfo) viene mantenuto allineato al salvataggio. Anche le collezioni di pesci, minerali e manufatti si possono modificare.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Schermata del gioco: oro, esperienza, punteggi di abilità, punti ferita, allineamento, abilità e dimensioni delle pile di oggetti del giocatore (il .sav del modulo, con player.bic mantenuto allineato) o di un personaggio del vault (.bic). Non ancora provato nel gioco
@@ -27874,17 +27874,14 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro (entrambe le copie), salute e armatura, grasso, resistenza, muscoli, rispetto, abilità di guida, volo e armi, armi e munizioni, linea narrativa, giorni trascorsi e alcune opzioni; il checksum viene riscritto. La versione PC del 2005; verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Schermata del gioco: denaro (entrambe le copie), pacchetti nascosti e le statistiche principali (progresso, missioni, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Schermata del gioco: denaro (entrambe le copie), salute, armatura, le armi possedute con le munizioni, pacchetti nascosti e le statistiche principali (progresso, missioni, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Schermata del gioco: denaro (entrambe le copie), pacchetti nascosti e le statistiche principali (progresso, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Schermata del gioco: denaro (entrambe le copie), salute, armatura, le armi possedute con le munizioni, pacchetti nascosti e le statistiche principali (progresso, salti acrobatici, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro (in rame), la stanza di creazione, il piano della taverna e i potenziamenti della cantina, e l'inventario e la barra azioni per id oggetto con le dimensioni delle pile. Verificato su un salvataggio pubblico, non ancora provato nel gioco
-
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= Schermata del gioco: denaro (foglie), livello, EXP, JP e HP/SP attuali degli otto viaggiatori e quantità di oggetti per nome, modificati sul posto
 
 e.g. grape
 = es. grape
@@ -27892,8 +27889,8 @@ e.g. grape
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Sono elencati solo gli oggetti che hai già con te, fino a 99 ciascuno. Preziosi e conoscenze restano invariati.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Schermata del gioco: denaro (foglie), livello, EXP, JP e HP/SP attuali degli otto viaggiatori e quantità di oggetti per nome, modificati sul posto. Letto da un salvataggio di esempio; la loro modifica non è ancora stata provata nel gioco
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= Schermata del gioco: denaro (foglie), livello, EXP, JP e PS/PA attuali degli otto viaggiatori, equipaggiamento, abilità di supporto, abilità del mestiere imparate e quantità di oggetti per nome, modificati sul posto. Letto da salvataggi di esempio; le modifiche non sono ancora state provate nel gioco
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro e punti di scambio (edizione Steam); il salvataggio viene decifrato e il suo checksum rifatto. Il vecchio salvataggio Games for Windows Live non è supportato. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -28012,8 +28009,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Schermata del gioco: pepite, vittorie, morti e partite giocate, e ogni agente, oggetto, tratto e piano con indicazione se è sbloccato e il suo costo. Verificato su un file di sblocchi pubblico, non ancora provato nel gioco
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= Schermata di gioco: una scheda per famiglia con i suoi fondi e, per ogni Sim, bisogni e livelli delle abilità (Massimizza ogni abilità, Riempi ogni bisogno), tratti e lavori. Le modifiche vengono riscritte nei dati di gioco, salvati non compressi, quindi il file cresce. Verificato su salvataggi pubblici delle versioni 1.112-1.124 del gioco, non ancora provato nel gioco
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Schermata di gioco: una scheda per famiglia con i suoi fondi e, per ogni Sim, bisogni e livelli delle abilità (Massimizza ogni abilità, Riempi ogni bisogno), punti soddisfazione, amicizia e romanticismo con gli altri Sim, tratti e lavori. Le modifiche vengono riscritte nei dati di gioco, salvati non compressi, quindi il file cresce. Verificato su salvataggi pubblici delle versioni 1.112-1.124 del gioco, non ancora provato nel gioco
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Schermata del gioco: punteggio complessivo, maschere, livelli e armi sbloccati, le lettere dell'enigma nascosto e grado e punteggio massimo di ogni livello; il pacchetto di file del salvataggio viene conservato com'era, tranne i valori che modifichi. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -29642,8 +29639,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Livello, esperienza, denaro, punti non spesi, i cinque attributi e livelli delle abilità (le abilità mostrano i \n         nomi interni dei record del gioco). Questo file non ha checksum; i valori vengono cambiati sul posto.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Livello, oro, attributi, abilità e salute base di un salvataggio .ess di Oblivion. Verificato su salvataggi pubblici, non ancora provato nel gioco. Fai prima il backup del salvataggio.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Livello, oro, attributi, abilità, salute base e oggetti portati di un salvataggio .ess di Oblivion. Verificato su salvataggi pubblici, non ancora provato nel gioco. Fai prima il backup del salvataggio.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Livello, oro, attributi, abilità, salute, fatica, magicka e quantità dell'inventario di un salvataggio .ess di Morrowind. Verificato su salvataggi pubblici, non ancora provato nel gioco. Fai prima il backup del salvataggio.
@@ -30375,14 +30372,32 @@ Scrap collected
 Crew hired
 = Equipaggio assunto
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= DDDA.sav da Steam\userdata\<account>\367500\remote (un file da 512 KB che contiene l'intero salvataggio in XML). Oro, Cristalli Rift, livello, esperienza, salute e resistenza, e grado ed esperienza di ogni vocazione. Il gioco conserva due volte i dati del Risorto nel salvataggio; vengono scritte entrambe le copie. Chiudere il gioco e disattivare i salvataggi cloud prima.
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= DDDA.sav da Steam\userdata\<account>\367500\remote (un file da 512 KB che contiene l'intero salvataggio in XML). Oro, Cristalli Rift, livello, esperienza, salute e resistenza, grado ed esperienza di ogni vocazione del Risorto e della pedina principale, e le quantità degli oggetti in entrambi gli inventari e nel deposito. Il gioco conserva due volte i dati del Risorto nel salvataggio; vengono scritte entrambe le copie (una quantità solo dove entrambe le copie hanno quell'oggetto). Chiudere il gioco e disattivare i salvataggi cloud prima.
+
+Main pawn
+= Pedina principale
+
+Main pawn base stats
+= Statistiche di base della pedina principale
+
+Main pawn vocation rank
+= Grado di vocazione della pedina principale
+
+Main pawn vocation experience
+= Esperienza di vocazione della pedina principale
+
+Arisen's inventory
+= Inventario del Risorto
+
+Main pawn's inventory
+= Inventario della pedina principale
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = continue.sav da Documents\My Games\FasterThanLight (la partita in corso). Rottami, carburante, missili, parti di drone e scafo della nave, difficoltà, settore e contatori della partita, e salute e record di ogni membro dell'equipaggio. Chiudere prima il gioco.
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= Schermata di gioco: oro, Cristalli Rift, livello, esperienza, salute, resistenza e statistiche di base, e grado ed esperienza di ogni vocazione. L'imballaggio del salvataggio (intestazione, dimensione e checksum) viene aperto e riscritto, e i dati del Risorto, che il salvataggio conserva due volte, vengono scritti in entrambe le copie. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= Schermata di gioco: oro, Cristalli Rift, livello, esperienza, salute, resistenza e statistiche di base, e grado ed esperienza di ogni vocazione del Risorto e della pedina principale, e le quantità degli oggetti in entrambi gli inventari e nel deposito. L'imballaggio del salvataggio (intestazione, dimensione e checksum) viene aperto e riscritto, e i dati del Risorto, che il salvataggio conserva due volte, vengono scritti in entrambe le copie. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = Schermata di gioco: rottami, carburante, missili, parti di drone e scafo, difficoltà, settore e contatori della partita, e salute e record di ogni membro dell'equipaggio, da continue.sav (formato file 11, la versione attuale). Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -33060,8 +33075,8 @@ Guild Points
 Hunter Rank points
 = Punti grado cacciatore
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (un cacciatore ciascuno) da Steam\userdata\<account>\1446780\remote\win64_save (aperti con il tuo account Steam e cifrati di nuovo al salvataggio). Zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, e la cassa oggetti. Un grado oltre quanto sbloccato dai tuoi progressi nelle missioni viene riabbassato dal gioco al caricamento. Chiudi prima il gioco e disattiva Steam Cloud per il gioco.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (un cacciatore ciascuno) da Steam\userdata\<account>\1446780\remote\win64_save (aperti con il tuo account Steam e cifrati di nuovo al salvataggio). Zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, la cassa oggetti, la cassa decorazioni e i talismani nella cassa equipaggiamento. Un grado oltre quanto sbloccato dai tuoi progressi nelle missioni viene riabbassato dal gioco al caricamento. Chiudi prima il gioco e disattiva Steam Cloud per il gioco.
 
 Kamura Points
 = Punti Kamura
@@ -33102,8 +33117,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = Schermata di gioco: oro e cristalli del varco. Decifrato con il tuo account Steam (salvataggi normali e compressi) e cifrato di nuovo al salvataggio. Costruita dai nomi dei campi del gioco; ancora nessun salvataggio pubblico per verificarla, non ancora provata nel gioco
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= Schermata di gioco: zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, e la cassa oggetti con i nomi. Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio; si aprono anche i salvataggi precedenti all'aggiornamento del 2023, che non sono cifrati. Verificata su un salvataggio pubblico, non ancora provata nel gioco
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Schermata di gioco: zenny, Punti Kamura, grado cacciatore, grado maestro e livello ricerca anomalie con i relativi punti, la cassa oggetti con i nomi, la cassa decorazioni (quantità per nome, aggiunta di nuove decorazioni) e i talismani nella cassa equipaggiamento (entrambe le abilità con i livelli, slot). Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio; si aprono anche i salvataggi precedenti all'aggiornamento del 2023, che non sono cifrati. Verificata su un salvataggio pubblico, non ancora provata nel gioco
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Schermata di gioco: zenny, Punti Gilda e punti grado cacciatore di ogni cacciatore, e la cassa oggetti di ogni cacciatore con i nomi. Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio. Verificata su un salvataggio modello pubblico, non ancora provata nel gioco
@@ -33206,11 +33221,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module> (Native per il gioco base)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= Schermata del gioco: oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità del tuo personaggio e degli eroi del tuo gruppo, modificati sul posto (compagni chiamati come nel modulo Native). Viene letto l'intero salvataggio, che deve finire dove finiscono i suoi record. Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Schermata di gioco: oro, esperienza, punti non assegnati, attributi, competenze nelle armi e abilità del tuo personaggio e degli eroi del tuo gruppo, le truppe, i feriti e i prigionieri del tuo gruppo e il tuo inventario, modificati sul posto (oggetti, truppe e compagni con i nomi del modulo Native). Viene letto tutto il salvataggio, che deve finire dove finiscono i suoi record. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non spesi, attributi, competenze nelle armi e abilità, e lo stesso per gli eroi del tuo gruppo (i compagni hanno i nomi del modulo Native). Ogni numero viene modificato sul posto. Solo salvataggi in singolo. Chiudi prima il gioco.
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= Da sg00.sav a sg08.sav in Documents\Mount&Blade Warband Savegames\<module>. Il tuo oro, esperienza, punti non assegnati, attributi, competenze nelle armi e abilità, lo stesso per gli eroi del tuo gruppo, le truppe, i feriti e i prigionieri del tuo gruppo e il tuo inventario (oggetti e truppe con i nomi del modulo Native). I nuovi oggetti sono di qualità normale e vanno negli spazi liberi visibili. Ogni numero viene modificato sul posto. Solo salvataggi in giocatore singolo. Chiudi prima il gioco.
+
+Free inventory slots
+= Spazi liberi nell'inventario
+
+Troops
+= Truppe
+
+Wounded
+= Feriti
+
+Prisoners
+= Prigionieri
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
@@ -35506,6 +35533,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = Schermata del gioco: per ogni slot le vite, i frammenti di stella, le monete, le morti, i Lumas affamati, i cancelli delle Power Star, e ogni Power Star e medaglia cometa per mondo. Apre un GameData.bin decifrato della Wii; con una nuova Power Star la mappa del mondo viene segnata come sbloccata e il controllo del file viene ricalcolato. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= Le abilità vanno da 1 a 60. Il gioco assegna le ricompense di un'abilità (punti vantaggio e bonus) quando sale di livello; cambiare il livello qui non lo fa, e abbassarlo non le toglie.
+
+A skill whose copy in the save doesn't match is shown only.
+= Un'abilità la cui copia nel salvataggio non corrisponde viene solo mostrata.
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= Livelli dei vantaggi acquistati nell'albero di ogni attributo. Solo mostrati: acquista i vantaggi nel gioco, che applica anche i loro effetti; aumenta sopra i punti vantaggio non spesi per averne di più da spendere.
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= Reliquia
+
 Crafting components
 = Componenti di creazione
 
@@ -35536,8 +35587,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = La quantità di ogni oggetto. Sono elencati solo gli oggetti che V possiede già; i progetti di creazione e gli oggetti senza un nome noto sono esclusi.
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Il livello, la credibilità di strada, gli attributi e i punti non spesi di V, gli eurodollari e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa Cerca valore con un numero che conosci.
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Livello, Street Cred, attributi, livelli delle abilità e punti non spesi di V, livelli dei vantaggi acquistati (solo mostrati), eurodollari e ogni oggetto impilabile (componenti di creazione, munizioni, consumabili e il resto) nell'inventario di V e nel deposito. Altri valori: usa la ricerca di valori con un numero che conosci.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -36778,6 +36829,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= Collezioni
+
+Minerals found
+= Minerali trovati
+
+Artifacts found
+= Manufatti trovati
+
+{0}: {1} of {2}
+= {0}: {1} di {2}
+
+Mark every collection complete
+= Completa tutte le collezioni
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Aggiunge ogni pesce, minerale e manufatto che il personaggio non ha ancora pescato o trovato, contato una volta. Le voci già presenti nel salvataggio mantengono quantità e dimensioni.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Una nuova voce conta come pescata o trovata una volta, con la dimensione minima. Pesci e manufatti mostrano anche la dimensione migliore nella pagina delle collezioni del gioco. Donazioni al museo, oggetti spediti e obiettivi non si modificano qui.
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Una ricetta tolta dall'elenco viene dimenticata; una aggiunta compare nel gioco come conosciuta ma mai preparata. Anche le ricette che il gioco insegna più tardi, con l'amicizia o gli eventi, si possono aggiungere qui.
 
@@ -37065,11 +37137,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Schermata del gioco: livello, oro, gli otto attributi, tutte le 21 abilità e la salute di base; il livello viene mantenuto uguale nella schermata di caricamento. Il salvataggio classico dentro il file Unreal viene decompresso e ricompresso (serve la libreria di compressione di un gioco installato su questo PC). Non ancora verificato su un salvataggio reale né nel gioco
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Livello, oro, attributi, abilità e salute di base di un salvataggio di Oblivion Remastered. L'elenco dei salvataggi mostra il vecchio livello finché il gioco non salva di nuovo. Non ancora verificato su un salvataggio reale né nel gioco. Fai prima una copia del salvataggio.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Livello, oro, attributi, abilità, salute di base e oggetti portati di un salvataggio di Oblivion Remastered. L'elenco dei salvataggi mostra il vecchio livello finché il gioco non salva di nuovo. Non ancora verificato su un salvataggio reale né nel gioco. Fai prima una copia del salvataggio.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Un salvataggio .sav di Oblivion Remastered: livello, oro, gli otto attributi, tutte le 21 abilità e la salute di base del salvataggio classico che contiene. Non ancora verificato su un salvataggio reale né nel gioco.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Un salvataggio .sav di Oblivion Remastered: livello, oro, gli otto attributi, tutte le 21 abilità, la salute di base e gli oggetti portati del salvataggio classico che contiene. Non ancora verificato su un salvataggio reale né nel gioco.
 
 # src/game_ui/satisfactory.rs
 
@@ -37206,6 +37278,24 @@ Ender chest
 = Ender chest
 
 # src/fmt/sims4.rs
+
+Satisfaction points
+= Punti soddisfazione
+
+Sim
+= Sim
+
+Friendship
+= Amicizia
+
+Romance
+= Romanticismo
+
+Unknown Sim
+= Sim sconosciuto
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= Amicizia e romanticismo vanno da -100 a 100. Due Sim condividono un solo valore, quindi una modifica si vede per entrambi; etichette come Coniuge non vengono cambiate.
 
 Actor
 = Attore
@@ -37573,8 +37663,8 @@ Young adult
 {0} (level {1})
 = {0} (livello {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= I fondi della famiglia, i bisogni e i livelli delle abilità vengono salvati nei dati di gioco, conservati non compressi nel pacchetto (diventa più grande). Chiudi prima il gioco. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri (scegli solo tratti di pacchetti che possiedi); i lavori sono mostrati ma non modificati.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= I fondi della famiglia, i bisogni e i livelli delle abilità vengono salvati nei dati di gioco, conservati non compressi nel pacchetto (diventa più grande). Chiudi prima il gioco. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri (scegli solo tratti di pacchetti che possiedi); i lavori sono mostrati ma non modificati. Anche i punti soddisfazione e l'amicizia e il romanticismo di ogni coppia vengono salvati.
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = I bisogni vanno da -100 a 100. Le abilità si impostano per livello: il Sim riceve i punti da cui parte quel livello, senza le ricompense che il gioco dà lungo la strada. Le abilità dei pacchetti di cui non si conosce il livello massimo sono elencate ma non modificate, e i lavori sono solo mostrati. I tratti caratteriali di un adolescente o di un adulto si possono scambiare con altri, uno per uno; scegli solo tratti di pacchetti che possiedi. I fondi arrivano a 99.999.999. Al salvataggio i dati di gioco vengono memorizzati non compressi, quindi il file cresce. Chiudi prima il gioco. Non ancora provato nel gioco.
@@ -37753,9 +37843,6 @@ e.g. fire
 
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = Oggetti, armi, armature e accessori che hai già con te, fino a 99 ciascuno.
-
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= I PA di ogni materia non equipaggiata; 16.777.215 la segna come padroneggiata.
 
 Materia
 = Materia
@@ -39252,6 +39339,148 @@ Other flags
 Primary weapon
 = Arma principale
 
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= Vuoto
+
+Weapon materia
+= Materia dell'arma
+
+Armor materia
+= Materia dell'armatura
+
+Each character can hold only their own weapons.
+= Ogni personaggio può portare solo le proprie armi.
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= Le materie che hai e i loro AP; 16.777.215 indica che è padroneggiata. Scegli un tipo in uno spazio vuoto per aggiungere una materia (parte padroneggiata; abbassa gli AP se vuoi).
+
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Biomi
+
+{0} known, {1} not yet
+= {0} noti, {1} non ancora
+
+Add single trophies
+= Aggiungi singoli trofei
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= Lo sblocco scrive i nomi del gioco nelle liste del personaggio. Ricette e materiali risultano scoperti e il gioco smette di nasconderli.
+
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Incantesimi memorizzati
+
+Gestures
+= Gesti
+
+Unlock base game gestures
+= Sblocca i gesti del gioco base
+
+Unlock Shadow of the Erdtree gestures
+= Sblocca i gesti di Shadow of the Erdtree
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Un gesto spuntato è sbloccato, quindi puoi metterlo sulla ruota dei gesti nel gioco. I gesti sulla tua ruota restano spuntati; i gesti del preordine e quelli non usati non sono elencati.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Scegli un incantesimo che possiedi per ogni slot di memoria che hai; ogni Pietra della memoria aggiunge uno slot. Un incantesimo può stare in un solo slot, e uno memorizzato resta tra i tuoi oggetti.
+
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Armature e vestiti
+
+Unlisted items (shown only)
+= Oggetti non catalogati (solo visualizzati)
+
+Potions and ingredients
+= Pozioni e ingredienti
+
+Keys and quest items (shown only)
+= Chiavi e oggetti delle missioni (solo visualizzati)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= I punteggi mostrati nella scheda del personaggio. Una modifica sposta il punteggio acquistato alla creazione del personaggio della stessa quantità (lì da 8 a 20), così ciò che aggiungono razza, livelli e oggetti resta in cima. I compagni non ancora reclutati mostrano i loro in sola lettura. Tieni un backup: non è ancora stato provato nel gioco.
+
+A level-up is waiting in the game.
+= Nel gioco c'è un aumento di livello in attesa.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= I punti ferita si possono impostare da 1 al massimo, che dipende da classe, livello e Costituzione. Livello ed esperienza sono solo mostrati: sali di livello nel gioco.
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= <name>.save da Documenti\Barotrauma\Saves (giocatore singolo). Il denaro della campagna, i livelli superati, la reputazione con ogni fazione e l'esperienza, lo stipendio, i punti talento e le abilità del tuo equipaggio. Il file contiene anche il sottomarino, che viene lasciato com'è. Chiudi prima il gioco.
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= Uno slot di salvataggio di Game Dev Tycoon conservato come file a sé (la copia tenuta da Steam Cloud). Contanti, fan, punti ricerca, limite di personale e livello dell'azienda. Chiudi prima il gioco.
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= Azienda
+
+
+# src/game_ui/octopath.rs
+
+Job skills
+= Abilità del mestiere
+
+Polearm
+= Arma ad asta
+
+Dagger
+= Pugnale
+
+Support skill {0}
+= Abilità di supporto {0}
+
+The game keeps this piece equipped for the story.
+= Il gioco tiene equipaggiato questo pezzo per la storia.
+
+This save has no equipment for this traveller.
+= Questo salvataggio non ha equipaggiamento per questo viaggiatore.
+
+This save has no job skills for this traveller.
+= Questo salvataggio non ha abilità del mestiere per questo viaggiatore.
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= Il pezzo scelto qui viene aggiunto; quello che sostituisce non torna nella borsa. Ogni abilità di supporto si equipaggia una volta sola, tra quelle che questo viaggiatore ha imparato.
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= Ogni mestiere elenca le sue otto abilità, poi le sue quattro abilità di supporto. Spuntare un'abilità la impara senza spendere JP; un'abilità funziona solo finché il viaggiatore ha quel mestiere.
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Dettagli agente
+
+Agent:
+= Agente:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Classe, abilità ed equipaggiamento sono mostrati, non modificati: il gioco li salva come elenchi che questo editor non può allungare senza rischiare il salvataggio.
+
+Learned
+= Appresa
+
+Soldier details
+= Dettagli soldato
+
+Soldier:
+= Soldato:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= Le abilità spuntate sono apprese. Dai al soldato punti abilità qui sopra, poi comprane altre nel Centro di addestramento del gioco.
+
+Primary weapon
+= Arma primaria
+
 Secondary weapon
 = Arma secondaria
 
@@ -39279,4 +39508,135 @@ e.g. blueprint, boss
 
 {0} ({1} of {2})
 = {0} ({1} di {2})
+
+Utility
+= Accessorio
+
+Grenade pocket
+= Tasca granate
+
+Ammo pocket
+= Tasca munizioni
+
+Combat sim
+= Sim da combattimento
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Tutti i privilegi
+
+Caster level {0}
+= Livello dell'incantatore {0}
+
+Feats
+= Talenti
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Talenti e privilegi sono mostrati, non modificati: dipendono dai livelli di classe e dalle scelte fatte a ogni salita di livello.
+
+Gear and other items
+= Equipaggiamento e altri oggetti
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Quanti ce ne sono in ogni pila che il gruppo porta (pozioni, pergamene, gemme, ingredienti), da 1 a 99.999. Non ancora provato nel gioco, quindi tieni il backup che crea l'editor.
+
+Level {0} ({1})
+= Livello {0} ({1})
+
+No known spells in this book.
+= Nessun incantesimo conosciuto in questo libro.
+
+Picked at level-up
+= Scelti alla salita di livello
+
+Spellbook {0}
+= Libro degli incantesimi {0}
+
+Stacks
+= Pile
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Gli incantesimi che conosce ogni libro, per livello di incantesimo. Sono mostrati, non modificati.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Armi, armature, oggetti singoli e tutto ciò che è incantato sono mostrati, non modificati.
+
+e.g. Weapon Focus
+= es. Arma focalizzata
+
+e.g. scroll, potion
+= es. pergamena, pozione
+
+{0} (rank {1})
+= {0} (grado {1})
+
+{0} more without a name in the editor's list.
+= Altri {0} senza nome nell'elenco dell'editor.
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Nessun tratto.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Cambia un tratto con un altro già usato in questo salvataggio, oppure rimuovilo. Aggiungere nuovi tratti non è ancora possibile.
+
+No needs found.
+= Nessun bisogno trovato.
+
+Need
+= Bisogno
+
+From 0 (empty) to 1 (full).
+= Da 0 (vuoto) a 1 (pieno).
+
+Health conditions
+= Condizioni di salute
+
+No health conditions.
+= Nessuna condizione di salute.
+
+Severity
+= Gravità
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Scegli Rimuovi per curare del tutto una condizione (ferita, malattia, dipendenza o parte mancante). Una gravità minore è un recupero parziale.
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= Il livello di un'abilità va da 1 al suo livello massimo. Gli slot si leggono dal più grande al più piccolo (3-2-1 è uno slot di livello 3, uno di livello 2 e uno di livello 1) e si possono cambiare solo se nel talismano non è incastonata nessuna decorazione. Non ancora provato nel gioco.
+
+Decoration to add
+= Decorazione da aggiungere
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= Mette una di questa decorazione nella cassa; imposta poi la quantità nella lista.
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= Imposta quante decorazioni di ogni tipo contiene la cassa, o aggiungine una che non ha ancora. Sono elencate anche le decorazioni di Sunbreak: usale solo in un salvataggio con l'espansione. Non ancora provato nel gioco.
+
+This save has no charms.
+= Questo salvataggio non ha talismani.
+
+e.g. attack
+= es. attacco
+
+e.g. weakness
+= es. punto debole
+
+Charms ({0})
+= Talismani ({0})
+
+Decoration box ({0})
+= Cassa decorazioni ({0})
+
+Decoration {0}
+= Decorazione {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= Cassa equipaggiamento: {0} armi, {1} pezzi d'armatura, {2} talismani, {3} posti liberi.
+
+Skill {0} level
+= Livello dell'abilità {0}
 

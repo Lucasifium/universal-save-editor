@@ -264,9 +264,9 @@ pub fn parse(text: &str) -> Result<TreeDoc, String> {
         };
         let id = leaves.len();
         leaves.push(Leaf { start: vs, end: ve, style, orig: val.to_string() });
-        if let Some(open) = key.find('[') {
+        if let Some(open) = key.find('[').filter(|&o| o + 1 < key.len() && key.ends_with(']')) {
             // `name[3]: v` joins the array `name`; its count line stops being a leaf.
-            let (name, idx) = (&key[..open], &key[open + 1..key.len().saturating_sub(1)]);
+            let (name, idx) = (&key[..open], &key[open + 1..key.len() - 1]);
             if idx.is_empty() || idx.bytes().all(|b| b.is_ascii_digit()) {
                 let slot = map.entry(name.to_string()).or_insert(Value::Null);
                 if !slot.is_array() {
@@ -331,6 +331,14 @@ mod tests {
         assert!(out.contains("fuel_relative: &3f800000"));
         assert!(out.contains("license_plate: \"NEW-1\""));
         assert!(out.contains("companies: 2"), "array counts are untouched");
+    }
+
+    #[test]
+    fn a_damaged_array_key_is_read_as_a_plain_key() {
+        let t = "SiiNunit\n{\nbank : x {\n money[: 5\n loan]: 1\n}\n}\n";
+        let doc = parse(t).unwrap();
+        assert_eq!(doc.view.pointer("/bank/money["), Some(&5.into()));
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
     }
 
     #[test]

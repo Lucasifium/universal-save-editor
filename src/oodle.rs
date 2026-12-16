@@ -119,9 +119,18 @@ pub fn location() -> Option<&'static Path> {
 /// Why Oodle data can't be opened here (shown to the player).
 pub const MISSING: &str = crate::i18n::tx("This save is packed with a compression library that this program doesn't include, and none was found on this computer. It is found automatically when a game that uses it is installed (for example Sekiro or Telltale games); or open the save on a computer that has one.");
 
+/// The most a save may say it unpacks to. The size comes from the file, and a damaged one must
+/// fail to open rather than ask for more memory than there is, which ends the program.
+const MAX_RAW: usize = 1 << 31;
+
 pub fn decompress(src: &[u8], raw_len: usize) -> Option<Vec<u8>> {
+    if raw_len > MAX_RAW {
+        return None;
+    }
     let l = lib()?;
-    let mut out = vec![0u8; raw_len];
+    let mut out = Vec::new();
+    out.try_reserve_exact(raw_len).ok()?;
+    out.resize(raw_len, 0);
     // SAFETY: buffers are valid for the lengths given; Oodle writes at most `raw_len` bytes.
     let n = unsafe {
         (l.decompress)(src.as_ptr(), src.len() as i64, out.as_mut_ptr(), raw_len as i64, 1, 0, 0, std::ptr::null_mut(), 0, std::ptr::null(), std::ptr::null(), std::ptr::null_mut(), 0, 3)

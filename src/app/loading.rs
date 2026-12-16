@@ -222,6 +222,8 @@ impl App {
     /// Shows a decoded file (from `load_with` or the worker thread).
     pub(super) fn finish_load(&mut self, path: &Path, opts: formats::Options, raw_len: usize, p: Prepared) {
         let Prepared { decoded, baseline, names, note, game, model, running, stamp, cjk } = p;
+        // Saving, reloading and reverting read the file back from the entry shown now.
+        let opts = opts.pinned(&decoded.layers);
         // Opened without the game screen (File \u{203A} Open as).
         let game = game.filter(|_| opts.read_as != formats::ReadAs::NoScreen);
         self.need_cjk |= cjk || theme::has_cjk(&path.to_string_lossy());

@@ -10,7 +10,11 @@
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
+use serde_json::{json, Value};
 use std::collections::HashMap;
+
+/// Inventory slots in the order the armory lists them (`eInvSlot_` names).
+const SLOT_ORDER: [&str; 10] = ["PrimaryWeapon", "SecondaryWeapon", "HeavyWeapon", "Armor", "Utility", "GrenadePocket", "AmmoPocket", "CombatSim", "SeptenaryWeapon", "Backpack"];
 
 /// Resources HQ holds as items, in the order the screen shows them.
 pub const RESOURCES: [(&str, &str); 6] = [
@@ -298,6 +302,52 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                 }
             }
         }
+        // War of the Chosen keeps each soldier's own ability tree: AbilityTree[rank].Abilities[branch]
+        // names the ability, and m_SoldierProgressionAbilties lists the (iRank, iBranch) picks
+        // learned. Fields left at 0 aren't written, so a missing iRank or iBranch is 0.
+        if let Some(tree) = get(p, "AbilityTree").filter(|t| !t.sub.is_empty()) {
+            let picks: Vec<(i32, i32)> = get(p, "m_SoldierProgressionAbilties")
+                .map(|a| a.sub.iter().map(|e| (get(e, "iRank").and_then(|x| x.int(d)).unwrap_or(0), get(e, "iBranch").and_then(|x| x.int(d)).unwrap_or(0))).collect())
+                .unwrap_or_default();
+            let ranks: Vec<Value> = tree
+                .sub
+                .iter()
+                .enumerate()
+                .map(|(r, rank)| {
+                    let list = get(rank, "Abilities").map(|a| a.sub.as_slice()).unwrap_or_default();
+                    Value::Array(
+                        list.iter()
+                            .enumerate()
+                            .filter_map(|(b, e)| {
+                                let name = get(e, "AbilityName").and_then(|x| x.name_value(d)).filter(|n| !n.is_empty())?;
+                                Some(json!({ "Ability": name, "Learned": picks.contains(&(r as i32, b as i32)) }))
+                            })
+                            .collect(),
+                    )
+                })
+                .collect();
+            let pp = path("Abilities");
+            let r: Vec<&str> = pp.iter().map(String::as_str).collect();
+            b.info(&r, Value::Array(ranks));
+        }
+        // What the soldier carries: InventoryItems point at item objects with a slot and template.
+        if let Some(inv) = get(p, "InventoryItems") {
+            let mut gear: Vec<(usize, String, String)> = inv
+                .sub
+                .iter()
+                .filter_map(|e| {
+                    let item = by_id.get(&get(e, "ObjectID")?.int(d)?)?;
+                    let t = template(item)?;
+                    let slot = get(item, "InventorySlot").and_then(|s| s.name_value(d)).unwrap_or_default();
+                    let slot = slot.strip_prefix("eInvSlot_").unwrap_or(&slot).to_string();
+                    Some((SLOT_ORDER.iter().position(|s| *s == slot).unwrap_or(SLOT_ORDER.len()), slot, t))
+                })
+                .collect();
+            gear.sort_by(|a, b| (a.0, &a.1).cmp(&(b.0, &b.1)));
+            let pp = path("Equipment");
+            let r: Vec<&str> = pp.iter().map(String::as_str).collect();
+            b.info(&r, Value::Array(gear.into_iter().map(|(_, s, t)| json!({ "Slot": s, "Item": t })).collect()));
+        }
         // CharacterStats[i]: { Type, CurrentValue, MaxValue, BaseMaxValue }. The editor shows
         // MaxValue; Current and BaseMax follow it.
         for st in p.iter().filter(|x| x.name == "CharacterStats" && x.ty == "StructProperty") {
@@ -430,8 +480,36 @@ pub(crate) mod tests {
             name(&mut sol, "CharacterStat");
             sol.extend(s);
         }
+        // Carries item 13; ability tree of one rank (two abilities), first one learned.
+        let mut inv = 1i32.to_le_bytes().to_vec();
+        int(&mut inv, "ObjectID", 13);
+        none(&mut inv);
+        head(&mut sol, "InventoryItems", "ArrayProperty", inv.len(), None);
+        sol.extend(inv);
+        let mut picks = 1i32.to_le_bytes().to_vec();
+        none(&mut picks);
+        head(&mut sol, "m_SoldierProgressionAbilties", "ArrayProperty", picks.len(), None);
+        sol.extend(picks);
+        let mut abil = 2i32.to_le_bytes().to_vec();
+        for a in ["Squadsight", "PistolStandardShot"] {
+            name_prop(&mut abil, "AbilityName", a);
+            none(&mut abil);
+        }
+        let mut tree = 1i32.to_le_bytes().to_vec();
+        head(&mut tree, "Abilities", "ArrayProperty", abil.len(), None);
+        tree.extend(abil);
+        none(&mut tree);
+        head(&mut sol, "AbilityTree", "ArrayProperty", tree.len(), None);
+        sol.extend(tree);
         int(&mut sol, "ObjectID", 20);
-        for body in [hq, supplies, intel, sol] {
+        let mut rifle = vec![];
+        let mut e = vec![];
+        name(&mut e, "eInvSlot_PrimaryWeapon");
+        head(&mut rifle, "InventorySlot", "ByteProperty", e.len(), Some("EInventorySlot"));
+        rifle.extend(e);
+        name_prop(&mut rifle, "m_TemplateName", "SniperRifle_CV");
+        int(&mut rifle, "ObjectID", 13);
+        for body in [hq, supplies, intel, rifle, sol] {
             object(&mut d, body);
         }
         d.extend([0u8; 4096]);
@@ -451,6 +529,8 @@ pub(crate) mod tests {
         assert_eq!(s["Rank"], 2);
         assert_eq!(s["Missions"], 4);
         assert_eq!(s["Stats"]["Aim"], 70.0);
+        assert_eq!(s["Equipment"], serde_json::json!([{ "Slot": "PrimaryWeapon", "Item": "SniperRifle_CV" }]));
+        assert_eq!(s["Abilities"], serde_json::json!([[{ "Ability": "Squadsight", "Learned": true }, { "Ability": "PistolStandardShot", "Learned": false }]]));
         doc.set("/Resources/Supplies", 999.into()).unwrap();
         doc.set("/Soldiers/0020 Ana Test/Stats/HP", 10.0.into()).unwrap();
         let out = doc.to_bytes().unwrap();
@@ -461,6 +541,29 @@ pub(crate) mod tests {
         // Current and base max follow: all three 10.0 now.
         let ten = 10.0f32.to_le_bytes();
         assert_eq!(out.windows(4).filter(|w| *w == ten).count(), 3);
+    }
+
+    /// `XCOM2_WOTC_SAVE=<War of the Chosen save> cargo test --lib xcom2::tests::wotc_tree -- --ignored --nocapture`:
+    /// every promoted soldier has an ability tree with learned abilities in it, and carries gear.
+    #[test]
+    #[ignore]
+    fn wotc_tree() {
+        use crate::formats::{decode_with, Content, Options};
+        let Ok(p) = std::env::var("XCOM2_WOTC_SAVE") else { return };
+        let d = decode_with(&std::fs::read(p).unwrap(), &Options::default());
+        let Content::Tree(doc) = d.content else { panic!("not a tree") };
+        let mut promoted = 0;
+        for (k, s) in doc.view["Soldiers"].as_object().unwrap() {
+            let gear = s["Equipment"].as_array().map(Vec::len).unwrap_or(0);
+            assert!(gear > 0, "{k} carries nothing");
+            if s["Rank"].as_i64().unwrap_or(0) > 0 && s["Class"] != "Rookie" {
+                let learned: Vec<&str> = s["Abilities"].as_array().unwrap().iter().flat_map(|r| r.as_array().unwrap()).filter(|a| a["Learned"] == true).map(|a| a["Ability"].as_str().unwrap()).collect();
+                assert!(!learned.is_empty(), "{k}: no learned abilities");
+                println!("{k} {}: {} | {}", s["Class"], learned.join(", "), s["Equipment"]);
+                promoted += 1;
+            }
+        }
+        assert!(promoted > 0);
     }
 
     /// Research aid: SAVE_EDITOR_XCOM2 = unpacked XCOM 2 data.

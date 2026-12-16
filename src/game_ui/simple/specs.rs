@@ -19,7 +19,7 @@ pub static SPECS: &[Spec] = &[OPENXCOM, XCOM_DOS, RCT2, COTL, FALLOUT_SHELTER, D
     // PlayStation 1 and 2 (ps_specs.rs)
     SOTN, FF8, FFT, RE1, KH2, MK64, GOLDENEYE, BANJO_KAZOOIE, OOT, SMASH64, TORCHLIGHT3, WRECKFEST, EVIL_WITHIN, BORDERLANDS1,
     // PlayStation 1 and 2 (ps_specs.rs), continued
-    CRASH, KH1, GT1, BL4, WUKONG, BOTW, RAYMAN, CTR, THPS, PAYDAY2, FS_FARM, FS_CAREER, FS17, FS15, GAS_STATION_SIM, THIEF_SIM, HOUSE_FLIPPER, TAVERN_MASTER, ROAD_REDEMPTION, SILENT_HILL, SOPHIE, FIRIS, DREDGE, PC_BUILDING_SIM, OUTWARD, SUPRALAND, WARM_SNOW, READY_OR_NOT, SUNSHINE, LUIGI, WINDWAKER, TEKKEN1, TEKKEN2, TEKKEN3, DMC_PS2, WIZARD_OF_LEGEND, MAGICRAFT, KAGERO, AOT1, AOT2, DW7XL, WO3U, SW5, WO1, SAMURAI2, DW4H, GTASA, GTA4, SPT, ARKHAM_CITY, GRANDIA2, DONT_STARVE, MON_BAZOU, DEAD_ISLAND, CHRONO_CROSS, TOV, SA2_CHAO, KIDICARUS, TKC, DQ8, POLICE_SIM, ALIENS_FE, DOT_HACK,
+    CRASH, KH1, GT1, BL4, WUKONG, BOTW, RAYMAN, CTR, THPS, PAYDAY2, FS_FARM, FS17, FS_CAREER, FS15, GAS_STATION_SIM, THIEF_SIM, HOUSE_FLIPPER, TAVERN_MASTER, ROAD_REDEMPTION, SILENT_HILL, SOPHIE, FIRIS, DREDGE, PC_BUILDING_SIM, OUTWARD, SUPRALAND, WARM_SNOW, READY_OR_NOT, SUNSHINE, LUIGI, WINDWAKER, TEKKEN1, TEKKEN2, TEKKEN3, DMC_PS2, WIZARD_OF_LEGEND, MAGICRAFT, KAGERO, AOT1, AOT2, DW7XL, WO3U, SW5, WO1, SAMURAI2, DW4H, GTASA, GTA4, SPT, ARKHAM_CITY, GRANDIA2, DONT_STARVE, MON_BAZOU, DEAD_ISLAND, CHRONO_CROSS, TOV, SA2_CHAO, KIDICARUS, TKC, DQ8, POLICE_SIM, ALIENS_FE, DOT_HACK,
     MAD_MAX,
     RAFT, RAFT_PLAYER,
     MANEATER,
@@ -1263,13 +1263,13 @@ const GTA3: Spec = Spec {
     accent: (210, 120, 60),
     kind: Some(crate::fmt::gta3::KIND),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.",
+    subtitle: "GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {
             title: "Player",
             rows: &[
-                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"),
+                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"), ("Health", "/Player/Health"), ("Armor", "/Player/Armor"),
                 ("Hidden packages collected", "/Player/Hidden packages collected"), ("Hidden packages in the game", "/Player/Hidden packages in the game"),
             ],
         },
@@ -1286,7 +1286,7 @@ const GTA3: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Weapons", path: "/Weapons", name: &[], cols: &[("Weapon", "/Weapon"), ("Ammo", "/Ammo")], only: &[], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Grand Theft Auto: Vice City
@@ -1297,13 +1297,13 @@ const GTAVC: Spec = Spec {
     accent: (240, 110, 170),
     kind: Some(crate::fmt::gta3::KIND_VC),
     markers: &["/Player/Money", "/Statistics/Progress made"],
-    subtitle: "GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.",
+    subtitle: "GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.",
     tiles: &[("Money", "/Player/Money"), ("Progress", "/Statistics/Progress made"), ("Packages", "/Player/Hidden packages collected")],
     sections: &[
         Section {
             title: "Player",
             rows: &[
-                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"),
+                ("Money", "/Player/Money"), ("Money shown on screen", "/Player/Money shown on screen"), ("Health", "/Player/Health"), ("Armor", "/Player/Armor"),
                 ("Hidden packages collected", "/Player/Hidden packages collected"), ("Hidden packages in the game", "/Player/Hidden packages in the game"),
             ],
         },
@@ -1321,7 +1321,7 @@ const GTAVC: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table { title: "Weapons", path: "/Weapons", name: &[], cols: &[("Weapon", "/Weapon"), ("Ammo", "/Ammo")], only: &[], names: &[] }],
 };
 
 // ------------------------------------------------------------------ Bitburner
@@ -4001,20 +4001,31 @@ const MORROWIND: Spec = Spec {
     tables: &[],
 };
 
+/// Carried items, in the sections of the game's own inventory. Keys, quest items and items
+/// without a name are shown only.
+const OBLIVION_ITEMS: &[List] = &[
+    List { title: "Weapons", path: "/Inventory/Weapons", shape: Shape::Map, names: &[], max: None },
+    List { title: "Armor and clothing", path: "/Inventory/Armor and clothing", shape: Shape::Map, names: &[], max: None },
+    List { title: "Potions and ingredients", path: "/Inventory/Potions and ingredients", shape: Shape::Map, names: &[], max: None },
+    List { title: "Misc", path: "/Inventory/Misc", shape: Shape::Map, names: &[], max: None },
+    List { title: "Keys and quest items (shown only)", path: "/Inventory/Keys and quest items", shape: Shape::Map, names: &[], max: None },
+    List { title: "Unlisted items (shown only)", path: "/Inventory/Other", shape: Shape::Map, names: &[], max: None },
+];
+
 const OBLIVION: Spec = Spec {
     name: "The Elder Scrolls IV: Oblivion",
     tab: "Character",
     accent: (120, 150, 80),
     kind: Some(crate::fmt::oblivion::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.",
+    subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.",
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
         Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold"), ("Base health", "/Character/Base health")] },
         Section { title: "Attributes", rows: &[("Strength", "/Attributes/Strength"), ("Intelligence", "/Attributes/Intelligence"), ("Willpower", "/Attributes/Willpower"), ("Agility", "/Attributes/Agility"), ("Speed", "/Attributes/Speed"), ("Endurance", "/Attributes/Endurance"), ("Personality", "/Attributes/Personality"), ("Luck", "/Attributes/Luck")] },
         Section { title: "Skills", rows: &[("Armorer", "/Skills/Armorer"), ("Athletics", "/Skills/Athletics"), ("Blade", "/Skills/Blade"), ("Block", "/Skills/Block"), ("Blunt", "/Skills/Blunt"), ("Hand to Hand", "/Skills/Hand to Hand"), ("Heavy Armor", "/Skills/Heavy Armor"), ("Alchemy", "/Skills/Alchemy"), ("Alteration", "/Skills/Alteration"), ("Conjuration", "/Skills/Conjuration"), ("Destruction", "/Skills/Destruction"), ("Illusion", "/Skills/Illusion"), ("Mysticism", "/Skills/Mysticism"), ("Restoration", "/Skills/Restoration"), ("Acrobatics", "/Skills/Acrobatics"), ("Light Armor", "/Skills/Light Armor"), ("Marksman", "/Skills/Marksman"), ("Mercantile", "/Skills/Mercantile"), ("Security", "/Skills/Security"), ("Sneak", "/Skills/Sneak"), ("Speechcraft", "/Skills/Speechcraft")] },
     ],
-    lists: &[],
+    lists: OBLIVION_ITEMS,
     tables: &[],
 };
 
@@ -4024,10 +4035,10 @@ const OBLIVION_REMASTERED: Spec = Spec {
     accent: (150, 130, 70),
     kind: Some(crate::fmt::oblivion::KIND_REMASTERED),
     markers: &["/Attributes/Strength"],
-    subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game."),
+    subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game."),
     tiles: OBLIVION.tiles,
     sections: OBLIVION.sections,
-    lists: &[],
+    lists: OBLIVION_ITEMS,
     tables: &[],
 };
 

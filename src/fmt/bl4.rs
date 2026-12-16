@@ -187,6 +187,9 @@ impl Backend for YamlBackend {
                 let mut t = value_to_text(&l.orig, v);
                 if l.single {
                     t = t.replace('\'', "''");
+                } else if v.is_string() && plain_text_would_change(&t) {
+                    // Written bare, this text would read back as another kind of value (or none).
+                    t = format!("'{}'", t.replace('\'', "''"));
                 }
                 p.add(l.start, l.end, t.into_bytes());
             }
@@ -232,6 +235,18 @@ impl Backend for YamlBackend {
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
+}
+
+/// Would `t`, written without quotes, read back as something other than that text?
+fn plain_text_would_change(t: &str) -> bool {
+    t.is_empty()
+        || !matches!(text_to_value(t), Value::String(_))
+        || t != t.trim()
+        || t.starts_with(['-', '?', ':', ',', '[', ']', '{', '}', '#', '&', '*', '!', '|', '>', '\'', '"', '%', '@', '`'])
+        || t.contains(": ")
+        || t.contains(" #")
+        || t.ends_with(':')
+        || matches!(t, "~" | "null" | "Null" | "NULL")
 }
 
 struct Line<'a> {
@@ -444,6 +459,18 @@ fn gear_rows(root: &Value, editable: &mut HashMap<String, usize>, b: &mut YamlBa
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn text_that_would_read_back_as_something_else_is_quoted() {
+        let y = "state: \n  char_name: Vex\n  tag: x\n";
+        for (new, shown) in [("", ""), ("true", "true"), ("12", "12"), ("a: b", "a: b"), ("null", "null"), ("it's", "it's")] {
+            let mut doc = parse(y).unwrap();
+            doc.set("/state/tag", Value::from(new)).unwrap();
+            let back = parse(&String::from_utf8(doc.to_bytes().unwrap()).unwrap()).unwrap();
+            assert_eq!(back.view.pointer("/state/tag"), Some(&Value::from(shown)), "{new:?}");
+            assert_eq!(back.view, doc.view, "{new:?}");
+        }
+    }
 
     #[test]
     fn round_trip_and_edit() {

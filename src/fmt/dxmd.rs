@@ -151,7 +151,20 @@ struct Spots {
     xp: usize,
     credits: usize,
     parts: Option<usize>,
+    /// Least the crafting parts may be set to: the player can have more than one stack of the
+    /// group and the biggest is read as the crafting parts, so the edited stack must stay the
+    /// biggest to read back.
+    parts_min: i64,
     ammo: Vec<usize>,
+}
+
+/// Which stack of the group holds the crafting parts (the biggest; the last of equal ones),
+/// and the least it may be set to and still be that stack.
+fn parts_stack(counts: &[u32]) -> Option<(usize, i64)> {
+    let (i, _) = counts.iter().enumerate().max_by_key(|(_, &n)| n)?;
+    let before = counts[..i].iter().map(|&n| i64::from(n)).max().unwrap_or(0);
+    let after = counts[i + 1..].iter().map(|&n| i64::from(n) + 1).max().unwrap_or(0);
+    Some((i, before.max(after)))
 }
 
 fn val(b: &[u8], e: &Entity, i: usize) -> Option<u32> {
@@ -187,9 +200,11 @@ fn locate(b: &[u8]) -> Option<Spots> {
         }
         let owner = owners.iter().max_by_key(|(k, n)| (**n, std::cmp::Reverse(**k))).map(|(k, _)| *k);
         let mine = |rid: u64| stacks.iter().filter(move |e| e.rid == rid && owner.is_some() && val(b, e, 3) == owner);
-        let parts = mine(PARTS).max_by_key(|e| val(b, e, 0).unwrap_or(0)).map(|e| e.vals);
+        let groups: Vec<&&Entity> = mine(PARTS).collect();
+        let counts: Vec<u32> = groups.iter().map(|e| val(b, e, 0).unwrap_or(0)).collect();
+        let (parts, parts_min) = parts_stack(&counts).map_or((None, 0), |(i, min)| (Some(groups[i].vals), min));
         let ammo = mine(AMMO).map(|e| e.vals).collect();
-        return Some(Spots { xp: player.vals + 4 * xp, credits: player.vals + 4 * (inv + 2), parts, ammo });
+        return Some(Spots { xp: player.vals + 4 * xp, credits: player.vals + 4 * (inv + 2), parts, parts_min, ammo });
     }
     None
 }
@@ -281,9 +296,10 @@ impl Backend for B {
     }
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         let max = max_of(leaf);
+        let min = if leaf == PARTS_LEAF { self.0.spots.parts_min.min(max) } else { 0 };
         match v.as_i64() {
-            Some(n) if (0..=max).contains(&n) => Ok(()),
-            _ => Err(format!("Must be a whole number from 0 to {max}")),
+            Some(n) if (min..=max).contains(&n) => Ok(()),
+            _ => Err(format!("Must be a whole number from {min} to {max}")),
         }
     }
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -324,6 +340,17 @@ pub fn parse(d: &[u8]) -> Option<TreeDoc> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn crafting_parts_stack_and_its_floor() {
+        // The biggest stack is read as the crafting parts; 0 there would read back as the 2.
+        assert_eq!(parts_stack(&[915, 2]), Some((0, 3)));
+        assert_eq!(parts_stack(&[4, 1, 30]), Some((2, 4)));
+        // Equal stacks: the last one is read, so it may go down to the earlier one's count.
+        assert_eq!(parts_stack(&[5, 5]), Some((1, 5)));
+        assert_eq!(parts_stack(&[20]), Some((0, 0)));
+        assert_eq!(parts_stack(&[]), None);
+    }
 
     fn ent(rid: u64, subs: &[(u32, u32, u32)], vals: &[u32]) -> Vec<u8> {
         let mut v = rid.to_le_bytes().to_vec();
@@ -443,3 +470,4 @@ mod tests {
         }
     }
 }
+

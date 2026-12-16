@@ -88,7 +88,7 @@ fn verify(bytes: &[u8], opts: &Options, d: &Decoded, ptrs: &[String]) -> Result<
     Ok(())
 }
 
-fn first_diff(a: &Value, b: &Value, at: String) -> Option<String> {
+pub(crate) fn first_diff(a: &Value, b: &Value, at: String) -> Option<String> {
     match (a, b) {
         (Value::Object(x), Value::Object(y)) => {
             for (k, v) in x {

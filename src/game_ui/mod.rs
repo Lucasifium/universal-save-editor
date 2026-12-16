@@ -57,6 +57,13 @@ pub const FIND_SEEN: &str = "game_find_seen";
 pub const FIND_COUNT: &str = "game_find_count";
 
 /// Starts a frame of the screen find box.
+/// What a screen reader says for a value that has no label beside it: its field name, from the
+/// last part of its path that isn't a number ("/hero/max_hp" is "max hp").
+fn spoken_name(p: &str) -> String {
+    let seg = p.rsplit('/').find(|s| !s.is_empty() && !s.bytes().all(|b| b.is_ascii_digit())).unwrap_or("value");
+    seg.replace(['_', '-'], " ")
+}
+
 pub fn begin_find(ctx: &egui::Context, needle: &str, target: usize) {
     let previous = ctx.data(|d| d.get_temp::<usize>(egui::Id::new(FIND_SEEN))).unwrap_or(0);
     ctx.data_mut(|d| {
@@ -116,6 +123,7 @@ mod totalwar;
 mod trucks;
 mod x4;
 mod mgsv;
+mod mhrise;
 mod woh;
 
 use crate::i18n::{tr, tr_any, trf};
@@ -981,6 +989,15 @@ impl GameCtx<'_> {
     /// Editor for one value (drop-down when the field has a fixed list). Nothing is shown
     /// when the value isn't in this save.
     pub fn editor(&mut self, ui: &mut Ui, p: &str, width: f32) {
+        self.editor_as(ui, p, width, &spoken_name(p), false);
+    }
+
+    /// `editor`, whose controls are named `name` for a screen reader.
+    pub fn editor_named(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str) {
+        self.editor_as(ui, p, width, name, true);
+    }
+
+    fn editor_as(&mut self, ui: &mut Ui, p: &str, width: f32, name: &str, copyable: bool) {
         let Some(v) = self.get(p).cloned() else { return };
         if self.modified(p) {
             note_edited(ui);
@@ -988,7 +1005,7 @@ impl GameCtx<'_> {
         let editable = self.can_edit(p);
         let choices = if editable { self.tree.and_then(|t| t.choices(p)) } else { None };
         // One group, so a number's box and its −/+ stay in one cell of a grid.
-        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline), name: None, kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
+        let opts = widgets::EditOpts { tree: self.tree, baseline: Some(self.baseline), name: Some(name).filter(|n| copyable && !n.is_empty()), spoken: Some(name), kind: self.tree.map(|t| t.kind_name.as_str()), show_in_tree: true, reset_button: true };
         // A value shown twice on one screen (a hero tile and its panel row) got the same widget
         // ids for both boxes: they shared focus and the debug build painted ID-clash warnings.
         // The first box keeps its ids; later ones this frame are told apart by their count.
@@ -1012,7 +1029,7 @@ impl GameCtx<'_> {
         };
         let body = |ui: &mut Ui| match (&choices, &v) {
             (Some(list), Value::String(cur)) => {
-                let e = widgets::choice_editor(ui, p, cur, list, width);
+                let e = widgets::choice_editor_named(ui, p, cur, list, width, name);
                 e.or_else(|| widgets::reset_button(ui, p, &v, editable, &opts))
             }
             _ => {
@@ -1053,7 +1070,7 @@ impl GameCtx<'_> {
             return;
         }
         self.label(ui, label, p);
-        ui.horizontal(|ui| self.editor(ui, p, width));
+        ui.horizontal(|ui| self.editor_named(ui, p, width, tr_any(label)));
         ui.end_row();
     }
 
@@ -1080,7 +1097,7 @@ impl GameCtx<'_> {
                     r.on_hover_text(label);
                 }
             });
-            self.editor(ui, p, width);
+            self.editor_named(ui, p, width, label);
         });
     }
 

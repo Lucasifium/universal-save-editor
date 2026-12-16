@@ -3737,8 +3737,8 @@ Ammo and SDUs
 Amount
 = Количество
 
-An Oblivion .ess save: level, gold, the eight attributes, all 21 skills and base health. Checked on public saves, not yet tried in the game.
-= Сохранение Oblivion .ess: уровень, золото, восемь атрибутов, все 21 навыка и базовое здоровье. Проверено на общедоступных сохранениях, в игре пока не испытано.
+An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.
+= Сохранение Oblivion .ess: уровень, золото, восемь атрибутов, все 21 навык, базовое здоровье и носимые предметы по названиям. Проверено на общедоступных сохранениях, в игре пока не испытано.
 
 An adventure save (.run) in the game's save folder. Each hero keeps their own gold. Health above the hero's maximum is cut back by the game; the life pool is how many times the party can still be revived.
 = Сохранение приключения (.run) в папке сохранений игры. У каждого героя своё золото. Здоровье выше максимума героя игра обрезает; запас жизней — это сколько раз отряд ещё может быть воскрешён.
@@ -6288,11 +6288,11 @@ GMP
 GMP is capped at 99,999,999 in the game. Close the game and turn Steam Cloud off for it before editing.
 = GMP ограничено 99 999 999 в игре. Закройте игру и отключите для неё Steam Cloud перед редактированием.
 
-GTA3sf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTA3sf*.b. Деньги хранятся в двух местах; контрольная сумма сохранения перезаписывается.
+GTA3sf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTA3sf*.b. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами; контрольная сумма сохранения перезаписывается.
 
-GTAVCsf*.b. Money is kept in two places; the save's checksum is rewritten.
-= GTAVCsf*.b. Деньги хранятся в двух местах; контрольная сумма сохранения перезаписывается.
+GTAVCsf*.b. Money is kept in two places; health, armor and the weapons held with their ammunition can be set; the save's checksum is rewritten.
+= GTAVCsf*.b. Деньги хранятся в двух местах; можно изменить здоровье, броню и имеющееся оружие с патронами; контрольная сумма сохранения перезаписывается.
 
 Gadgets (count)
 = Гаджеты (кол-во)
@@ -27223,8 +27223,8 @@ Game screen for Devil May Cry 1 (dmc1.sav): red, yellow and blue orbs and play t
 Game screen for JC Denton: credits, skill points, bioelectric energy, health per body part, ammo, medkits and other item counts, skill and augmentation levels (values the game left out can't be set). Edits haven't been tried in the game yet
 = Экран игры для JC Denton: кредиты, очки навыков, биоэлектрическая энергия, здоровье по частям тела, боеприпасы, аптечки и количества прочих предметов, уровни навыков и аугментаций (значения, которые игра пропустила, задать нельзя). Правки в игре ещё не пробовались
 
-Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game
-= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 47 (включая текущие версии игры): здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; персонаж с нераспознанной структурой открывается только для чтения. В игре ещё не пробовалось
+Game screen for characters saved with profile versions 33 to 47, current game builds included: health, stamina, skills, item stacks (gold is Coins), quality and durability, with the SHA-512 written again, and a Max crafting materials button that fills the wood, stone, ores, metals, hides and other plain materials you carry to their stack size, leaving boss drops, summoning items and key fragments alone; a character whose layout isn't recognised opens read-only. Not yet tried in the game The Unlocks panel adds every recipe, material, trophy and biome the game has to the character's lists.
+= Экран игры для персонажей, сохранённых с версиями профиля с 33 по 47 (включая текущие версии игры): здоровье, выносливость, навыки, стопки предметов (золото — это Coins), качество и прочность, с пересчётом SHA-512, и кнопка «Максимум материалов для крафта», которая доводит до размера стопки дерево, камень, руды, металлы, шкуры и прочие обычные материалы, которые у вас есть, не затрагивая трофеи боссов, призывающие предметы и фрагменты ключей; персонаж с нераспознанной структурой открывается только для чтения. В игре ещё не пробовалось Панель «Разблокировать» добавляет в списки персонажа все рецепты, материалы, трофеи и биомы игры.
 
 Game screen for the Chao garden file: the level and the points of every stat (swim, fly, run, power, stamina, luck, intelligence) of each Chao; the garden's checksum is rewritten. The main save (rings, emblems) is not edited yet. Checked on a public save, not yet tried in the game
 = Экран игры для файла сада Chao: уровень и очки каждой характеристики (плавание, полёт, бег, сила, выносливость, удача, интеллект) у каждого Chao; контрольная сумма сада переписывается. Основное сохранение (кольца, эмблемы) пока не редактируется. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -27697,8 +27697,8 @@ Game screen: gold and coins, each party member's level, experience, HP, MP, SP, 
 Game screen: gold and each officer's health, attack, defense, power, speed and skill points; the stream cipher and word checksum are rewritten. Checked on a public save, not yet tried in the game
 = Экран игры: золото, а также здоровье, атака, защита, сила, скорость и очки навыков каждого офицера; потоковый шифр и контрольная сумма слов переписываются. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
-= Экран игры: золото и размер стопки каждого складываемого предмета у каждого спутника (зелья, стрелы, свитки) из упакованного хранилища сущностей сохранения, сводка отряда (происхождение, класс, уровень, опыт) и сюжетные флаги по областям и спутникам, синхронизированные с собственным списком флагов истории, а также добавление копий предметов из сумок отряда в сумку персонажа; пакет при сохранении упаковывается снова с контрольной суммой. Проверено примерно на сотне публичных сохранений, в игре ещё не пробовалось
+Game screen: ability scores and hit points of each character (level and experience shown), gold and the stack size of every stacked item each companion carries (potions, arrows, scrolls), from the save's packed entity store, the party summary (origin, class, level, experience) and story flags by area and companion, kept in step with the story's own flag list, and adding copies of items from the party's bags to a character's bag; the package is packed again with its checksum on save. Checked on about a hundred public saves, not yet tried in the game
+= Экран игры: значения характеристик и очки здоровья каждого персонажа (уровень и опыт показаны), золото и размер стопки каждого складываемого предмета у каждого спутника (зелья, стрелы, свитки) из упакованного хранилища сущностей сохранения, сводка отряда (происхождение, класс, уровень, опыт) и сюжетные флаги по областям и спутникам, синхронизированные с собственным списком флагов истории, а также добавление копий предметов из сумок отряда в сумку персонажа; пакет при сохранении упаковывается снова с контрольной суммой. Проверено примерно на сотне публичных сохранений, в игре ещё не пробовалось
 
 Game screen: gold carried, level, health, magicka and fatigue, the eight attributes, all 35 skills, resistances, reputations and the gold in each region's bank, from SaveData.txt. Checked on a public save, not yet tried in the game
 = Экран игры: носимое золото, уровень, здоровье, магика и усталость, восемь атрибутов, все 35 навыков, сопротивления, репутации и золото в банке каждого региона из SaveData.txt. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -27715,8 +27715,8 @@ Game screen: gold pieces, each character's level, experience, HP, SP and attribu
 Game screen: gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock. The save's XOR encryption is removed and put back on save. Checked on public saves, not yet tried in the game
 = Экран игры: золото, Bei, огоньки шефа, очки исследований и доверия, а также запас каждого ингредиента для суши. Шифрование XOR сохранения снимается и возвращается при сохранении. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save.
-= Экран игры: золото, Qi Gems, Golden Walnuts, здоровье, энергия, навыки и сведения о ферме, с кнопкой «Максимум материалов для крафта», которая доводит до 999 древесину, камень, волокно, глину, руды, слитки и добычу с монстров в рюкзаке, не затрагивая квестовые предметы, минералы и артефакты; также можно менять профессии, известные рецепты, пакеты Общинного центра и почтовые флаги (проверено на публичных сохранениях 1.5; в игре ещё не пробовалось) Сводка в меню загрузки (SaveGameInfo) обновляется вместе с сохранением.
+Game screen: gold, Qi Gems, Golden Walnuts, health, energy, skills and farm details, with a Max crafting materials button that fills the wood, stone, fiber, clay, ores, bars and monster loot in the backpack to 999, leaving quest items, minerals and artifacts alone; professions, known recipes, Community Center bundles and mail flags can be changed too (checked on public 1.5 and 1.6 saves; not yet tried in the game) The Load menu's summary file (SaveGameInfo) is kept in step with the save. Fish, mineral and artifact collections can be edited too.
+= Экран игры: золото, Qi Gems, Golden Walnuts, здоровье, энергия, навыки и сведения о ферме, с кнопкой «Максимум материалов для крафта», которая доводит до 999 древесину, камень, волокно, глину, руды, слитки и добычу с монстров в рюкзаке, не затрагивая квестовые предметы, минералы и артефакты; также можно менять профессии, известные рецепты, пакеты Общинного центра и почтовые флаги (проверено на публичных сохранениях 1.5; в игре ещё не пробовалось) Сводка в меню загрузки (SaveGameInfo) обновляется вместе с сохранением. Коллекции рыб, минералов и артефактов тоже можно редактировать.
 
 Game screen: gold, experience, ability scores, hit points, alignment, skills and item stack sizes of the player (the module .sav, with player.bic kept in step) or a vault character (.bic). Not yet tried in the game
 = Экран игры: золото, опыт, значения способностей, очки здоровья, мировоззрение, навыки и размеры стопок предметов игрока (.sav модуля с синхронизацией player.bic) или персонажа из хранилища (.bic). В игре ещё не пробовалось
@@ -27874,17 +27874,14 @@ Game screen: money (both copies kept equal), unused perk points of each skill an
 Game screen: money (both copies), health and armor, fat, stamina, muscle, respect, driving, flying and weapon skills, weapons and ammunition, story line, days passed and a few options; the checksum is rewritten. The 2005 PC release; checked on a public save, not yet tried in the game
 = Экран игры: деньги (обе копии), здоровье и броня, жир, выносливость, мышцы, уважение, навыки вождения, полёта и оружия, оружие и боеприпасы, сюжетная линия, прошедшие дни и несколько параметров; контрольная сумма переписывается. Версия для ПК 2005 года; проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Экран игры: деньги (обе копии), скрытые пакеты и основная статистика (прогресс, миссии, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, missions, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Экран игры: деньги (обе копии), здоровье, броня, имеющееся оружие с патронами, скрытые пакеты и основная статистика (прогресс, миссии, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen: money (both copies), hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
-= Экран игры: деньги (обе копии), скрытые пакеты и основная статистика (прогресс, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
+Game screen: money (both copies), health, armor, the weapons held with their ammunition, hidden packages and the main statistics (progress, stunt jumps, days, kills); the save's checksum is rewritten. Checked on public saves, not yet tried in the game
+= Экран игры: деньги (обе копии), здоровье, броня, имеющееся оружие с патронами, скрытые пакеты и основная статистика (прогресс, трюковые прыжки, дни, убийства); контрольная сумма сохранения переписывается. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
 Game screen: money (in copper), the crafting room, tavern floor and cellar upgrades, and the inventory and action bar by item id with their stack sizes. Checked on a public save, not yet tried in the game
 = Экран игры: деньги (в меди), улучшения мастерской, этажа таверны и погреба, а также инвентарь и панель действий по id предметов с размерами их стопок. Проверено на публичном сохранении, в игре ещё не пробовалось
-
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place
-= Экран игры: деньги (листья), уровень, опыт, JP и текущие HP/SP восьми путешественников, а также количество предметов по названиям; меняется на месте
 
 e.g. grape
 = напр. grape
@@ -27892,8 +27889,8 @@ e.g. grape
 Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone.
 = Показаны только предметы, которые уже есть у вас, до 99 каждого. Ценности и знания не меняются.
 
-Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, and item counts by name, changed in place. Read from a sample save; changing them hasn't been tried in the game yet
-= Экран игры: деньги (листья), уровень, опыт, JP и текущие HP/SP восьми путешественников, а также количество предметов по названиям; меняется на месте. Прочитано из образца сохранения; изменение этих значений в игре ещё не пробовалось
+Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
+= Экран игры: деньги (листья), уровень, EXP, JP и текущие HP/SP восьми путников, снаряжение, навыки поддержки, выученные навыки профессий и количество предметов по названию, меняются на месте. Прочитано из примеров сохранений; изменения ещё не проверены в игре
 
 Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
 = Экран игры: деньги и очки обмена (версия Steam); сохранение расшифровывается, а контрольная сумма пересчитывается. Старое сохранение Games for Windows Live не поддерживается. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -28012,8 +28009,8 @@ Game screen: newbucks (the load screen's copy follows), health, energy, radiatio
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file, not yet tried in the game
 = Экран игры: самородки, победы, смерти и сыгранные игры, а также каждый агент, предмет, особенность и этаж с отметкой о разблокировке и стоимостью. Проверено на публичном файле разблокировок, в игре пока не проверялось
 
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
-= Экран игры: по вкладке на семью с её средствами и, для каждого сима, потребностями и уровнями навыков (Все навыки на максимум, Заполнить все потребности), чертами и работой. Изменения записываются обратно в данные игры, которые хранятся без сжатия, поэтому файл растёт. Проверено на публичных сохранениях версий игры 1.112–1.124, в игре ещё не проверено
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124, not yet tried in the game
+= Экран игры: по вкладке на семью с её средствами и, для каждого сима, потребностями и уровнями навыков (Все навыки на максимум, Заполнить все потребности), очками удовлетворения, дружбой и романтикой с другими симами, чертами и работой. Изменения записываются обратно в данные игры, которые хранятся без сжатия, поэтому файл растёт. Проверено на публичных сохранениях версий игры 1.112–1.124, в игре ещё не проверено
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save, not yet tried in the game
 = Экран игры: общий счёт, маски, открытые уровни и оружие, буквы скрытой головоломки, а также ранг и рекорд каждого уровня; набор файлов сохранения остаётся прежним, кроме изменённых вами значений. Проверено на публичном сохранении, в игре пока не проверялось
@@ -29640,8 +29637,8 @@ Level, experience, gold, attributes, unspent points and skill points; the file's
 Level, experience, money, unspent points, the five attributes and skill levels (skills show the game's \n         internal record names). This file has no checksum; values are changed in place.
 = Уровень, опыт, деньги, неизрасходованные очки, пять атрибутов и уровни навыков (навыки показаны под внутренними названиями записей игры). \n         У этого файла нет контрольной суммы; значения меняются на месте.
 
-Level, gold, attributes, skills and base health of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
-= Уровень, золото, атрибуты, навыки и базовое здоровье в сохранении Oblivion .ess. Проверено на публичных сохранениях, в игре ещё не опробовано. Сначала сделайте резервную копию сохранения.
+Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
+= Уровень, золото, атрибуты, навыки, базовое здоровье и носимые предметы в сохранении Oblivion .ess. Проверено на публичных сохранениях, в игре ещё не опробовано. Сначала сделайте резервную копию сохранения.
 
 Level, gold, attributes, skills, health, fatigue, magicka and the inventory counts of a Morrowind .ess save. Checked on public saves, not yet tried in the game. Back up the save first.
 = Уровень, золото, атрибуты, навыки, здоровье, усталость, магика и количество предметов в инвентаре в сохранении Morrowind .ess. Проверено на публичных сохранениях, в игре ещё не опробовано. Сначала сделайте резервную копию сохранения.
@@ -30373,14 +30370,32 @@ Scrap collected
 Crew hired
 = Нанято членов экипажа
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= DDDA.sav из Steam\userdata\<account>\367500\remote (файл размером 512 КБ, в котором всё сохранение хранится в виде XML). Золото, кристаллы разломов, уровень, опыт, здоровье и выносливость, а также ранг и опыт каждого призвания. Игра хранит данные Воскресшего в сохранении дважды; записываются обе копии. Сначала закройте игру и отключите облачные сохранения.
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= DDDA.sav из Steam\userdata\<account>\367500\remote (файл размером 512 КБ, в котором всё сохранение хранится в виде XML). Золото, кристаллы разломов, уровень, опыт, здоровье и выносливость, ранг и опыт каждого призвания Воскресшего и главной пешки, а также количество предметов в обоих инвентарях и в хранилище. Игра хранит данные Воскресшего в сохранении дважды; записываются обе копии (количество предмета — только там, где этот предмет есть в обеих копиях). Сначала закройте игру и отключите облачные сохранения.
+
+Main pawn
+= Главная пешка
+
+Main pawn base stats
+= Базовые характеристики главной пешки
+
+Main pawn vocation rank
+= Ранг призвания главной пешки
+
+Main pawn vocation experience
+= Опыт призвания главной пешки
+
+Arisen's inventory
+= Инвентарь Воскресшего
+
+Main pawn's inventory
+= Инвентарь главной пешки
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = continue.sav из Documents\My Games\FasterThanLight (текущее прохождение). Металлолом, топливо, ракеты, детали дронов и корпус вашего корабля, сложность прохождения, сектор и счётчики, а также здоровье и записи каждого члена экипажа. Сначала закройте игру.
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= Игровой экран: золото, кристаллы разломов, уровень, опыт, здоровье, выносливость и базовые характеристики, а также ранг и опыт каждого призвания. Упаковка сохранения (заголовок, размер и контрольная сумма) распаковывается и записывается заново, а данные Воскресшего, которые хранятся в сохранении дважды, записываются в обе копии. Проверено на публичных сохранениях, в игре пока не испытано
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= Игровой экран: золото, кристаллы разломов, уровень, опыт, здоровье, выносливость и базовые характеристики, а также ранг и опыт каждого призвания Воскресшего и главной пешки, а также количество предметов в обоих инвентарях и в хранилище. Упаковка сохранения (заголовок, размер и контрольная сумма) распаковывается и записывается заново, а данные Воскресшего, которые хранятся в сохранении дважды, записываются в обе копии. Проверено на публичных сохранениях, в игре пока не испытано
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = Игровой экран: металлолом, топливо, ракеты, детали дронов и корпус, сложность прохождения, сектор и счётчики, а также здоровье и записи каждого члена экипажа, из continue.sav (формат файла 11, текущая версия). Проверено на публичном сохранении, в игре пока не испытано
@@ -33058,8 +33073,8 @@ Guild Points
 Hunter Rank points
 = Очки ранга охотника
 
-data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
-= data001Slot.bin to data003Slot.bin (по одному охотнику) из Steam\userdata\<account>\1446780\remote\win64_save (открываются вашей учётной записью Steam и снова шифруются при сохранении). Зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов. Ранг выше открытого прогрессом заданий игра при загрузке снова понижает. Сначала закройте игру и отключите для неё Steam Cloud.
+data001Slot.bin to data003Slot.bin (one hunter each) from Steam\\userdata\\<account>\\1446780\\remote\\win64_save (opened with your Steam account and encrypted again on save). Zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box, the decoration box and the charms in the equipment box. A rank above what your quest progress has unlocked is lowered again by the game when it loads. Close the game and turn Steam Cloud off for the game first.
+= data001Slot.bin to data003Slot.bin (по одному охотнику) из Steam\userdata\<account>\1446780\remote\win64_save (открываются вашей учётной записью Steam и снова шифруются при сохранении). Зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов, ящик украшений и талисманы в ящике снаряжения. Ранг выше открытого прогрессом заданий игра при загрузке снова понижает. Сначала закройте игру и отключите для неё Steam Cloud.
 
 Kamura Points
 = Очки Камуры
@@ -33100,8 +33115,8 @@ data000.bin (the last save) or data001Slot.bin (the inn save) from Steam\\userda
 Game screen: gold and Rift Crystals. Decrypted with your Steam account (plain and compressed saves) and encrypted again on save. Built from the game's field names; no public save to check it on yet, not yet tried in the game
 = Экран игры: золото и кристаллы разлома. Расшифровывается вашей учётной записью Steam (обычные и сжатые сохранения) и снова шифруется при сохранении. Построен по именам полей игры; публичного сохранения для проверки пока нет, в игре ещё не проверялся
 
-Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, and the item box with item names. Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
-= Экран игры: зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении; открываются и незашифрованные сохранения до обновления 2023 года. Проверен на публичном сохранении, в игре ещё не проверялся
+Game screen: zenny, Kamura Points, Hunter Rank, Master Rank and Anomaly Research level with their points, the item box with item names, the decoration box (counts by name, add new decorations) and the charms in the equipment box (both skills and their levels, slots). Decrypted with your Steam account and encrypted again on save; saves from before the 2023 update, which aren't encrypted, open too. Checked on a public save, not yet tried in the game
+= Экран игры: зенни, очки Камуры, ранг охотника, мастер-ранг и уровень исследования аномалий с их очками, а также ящик предметов с названиями, ящик украшений (количество по названию, добавление новых украшений) и талисманы в ящике снаряжения (оба навыка с уровнями, ячейки). Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении; открываются и незашифрованные сохранения до обновления 2023 года. Проверен на публичном сохранении, в игре ещё не проверялся
 
 Game screen: each hunter's zenny, Guild Points and Hunter Rank points, and each hunter's item box with item names. Decrypted with your Steam account and encrypted again on save. Checked on a public template save, not yet tried in the game
 = Экран игры: зенни, очки гильдии и очки ранга охотника каждого охотника, а также ящик предметов каждого охотника с названиями. Расшифровывается вашей учётной записью Steam и снова шифруется при сохранении. Проверен на публичном сохранении-шаблоне, в игре ещё не проверялся
@@ -33204,11 +33219,23 @@ Wound Treatment
 Documents\\Mount&Blade Warband Savegames\\<module> (Native for the base game)
 = Documents\Mount&Blade Warband Savegames\<module> (Native для основной игры)
 
-Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, changed in place (companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
-= Экран игры: золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки вашего персонажа и героев в отряде, изменяются на месте (спутники названы по модулю Native). Сохранение читается целиком и должно заканчиваться там, где заканчиваются его записи. Проверено на общедоступных сохранениях, в игре ещё не опробовано
+Game screen: gold, experience, unspent points, attributes, weapon proficiencies and skills of your character and the heroes in your party, your party's troops, wounded and prisoners, and your inventory, changed in place (items, troops and companions named for the Native module). The whole save is read and must end where its records do. Checked on public saves, not yet tried in the game
+= Экран игры: золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки вашего персонажа и героев отряда, войска, раненые и пленники отряда и ваш инвентарь, меняются на месте (предметы, войска и спутники названы по модулю Native). Сохранение читается целиком и должно заканчиваться там, где заканчиваются его записи. Проверено на общедоступных сохранениях, в игре ещё не опробовано
 
-sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, and the same for the heroes in your party (companions are named for the Native module). Every number is changed in place. Singleplayer saves only. Close the game first.
-= sg00.sav — sg08.sav из Documents\Mount&Blade Warband Savegames\<module>. Ваше золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки, и то же для героев в отряде (спутники названы по модулю Native). Каждое число меняется на месте. Только одиночные сохранения. Сначала закройте игру.
+sg00.sav to sg08.sav from Documents\\Mount&Blade Warband Savegames\\<module>. Your gold, experience, unspent points, attributes, weapon proficiencies and skills, the same for the heroes in your party, your party's troops, wounded and prisoners, and your inventory (items and troops are named for the Native module). New items are plain and go into free slots you can see. Every number is changed in place. Singleplayer saves only. Close the game first.
+= sg00.sav – sg08.sav из Documents\Mount&Blade Warband Savegames\<module>. Ваше золото, опыт, нераспределённые очки, атрибуты, владение оружием и навыки, то же для героев отряда, войска, раненые и пленники отряда и ваш инвентарь (предметы и войска названы по модулю Native). Новые предметы обычного качества и кладутся в свободные видимые ячейки. Каждое число меняется на месте. Только одиночные сохранения. Сначала закройте игру.
+
+Free inventory slots
+= Свободные ячейки инвентаря
+
+Troops
+= Войска
+
+Wounded
+= Раненые
+
+Prisoners
+= Пленники
 
 # Marvel's Midnight Suns
 ManualSave_<n>__<name>.sav and the auto saves (not UserProfile.sav, NGPDataSaveSlot.sav or LegalDocsCache.sav)
@@ -35504,6 +35531,30 @@ Game screen: for each slot the lives, Star Bits, coins, deaths, the Hungry Lumas
 = Экран игры: для каждого слота жизни, звёздные осколки, монеты, смерти, Голодные Лумы, врата Силовых звёзд, а также каждая Силовая звезда и медаль кометы по мирам. Открывает расшифрованный GameData.bin от Wii; с новой Силовой звездой карта мира отмечается как открытая, а контрольная сумма файла пересчитывается. Проверено на публичном сохранении, в игре пока не опробовано
 
 # src/fmt/cyberpunk.rs and src/game_ui/screens2.rs (Cyberpunk 2077 inventory)
+Skills go from 1 to 60. The game gives a skill's rewards (perk points and bonuses) as it levels up; changing the level here doesn't, and lowering it doesn't take them back.
+= Навыки идут от 1 до 60. Награды навыка (очки перков и бонусы) игра даёт при повышении уровня; изменение уровня здесь их не даёт, а понижение их не забирает.
+
+A skill whose copy in the save doesn't match is shown only.
+= Навык, копия которого в сохранении не совпадает, только показывается.
+
+Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend.
+= Купленные уровни перков в древе каждого атрибута. Только показ: покупайте перки в игре, она же применяет их эффекты; повысьте выше нераспределённые очки перков, чтобы было что тратить.
+
+Headhunter
+= Headhunter
+
+Netrunner
+= Netrunner
+
+Shinobi
+= Shinobi
+
+Solo
+= Solo
+
+Relic
+= Реликвия
+
 Crafting components
 = Компоненты для создания
 
@@ -35534,8 +35585,8 @@ Shown only: the story checks for these, so their counts aren't changed.
 Each item's count. Only items V already has are listed; crafting specs and items without a known name are left out.
 = Количество каждого предмета. Показаны только предметы, которые у V уже есть; чертежи и предметы без известного названия не показаны.
 
-V's level, street cred, attributes and unspent points, eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
-= Уровень, уличная репутация, характеристики и нераспределённые очки V, евродоллары и каждый складываемый предмет (компоненты для создания, патроны, расходники и прочее) в инвентаре V и в тайнике. Другие значения: используйте поиск значения с известным вам числом.
+V's level, street cred, attributes, skill levels and unspent points, perk levels bought (shown only), eurodollars, and every item that stacks (crafting components, ammo, consumables and the rest) in V's inventory and the stash. Other values: use Value search with a number you know.
+= Уровень, Street Cred, атрибуты, уровни навыков и нераспределённые очки V, купленные уровни перков (только показ), эдди и каждый складываемый предмет (компоненты для создания, патроны, расходники и прочее) в инвентаре V и в тайнике. Другие значения: используйте поиск значения по известному числу.
 
 # Dragon Age: The Veilguard
 <save>.csav from Documents\\BioWare\\Dragon Age The Veilguard\\save games. Rook's level, experience and skill points and the companions' skill points where the save already holds them, the currencies and crafting materials Rook has, and the level shown in the save list (change it with the level). Numbers and switches are edited in place; text and ids stay read-only, and everything else is in the Tree. Cloud saves (EA app, Steam) can bring back the old file. Close the game first.
@@ -36776,6 +36827,27 @@ Game screen: the money kept in each of the four save slots of a profile (a plain
 
 # src/game_ui/stardew.rs
 
+Collections
+= Коллекции
+
+Minerals found
+= Найденные минералы
+
+Artifacts found
+= Найденные артефакты
+
+{0}: {1} of {2}
+= {0}: {1} из {2}
+
+Mark every collection complete
+= Завершить все коллекции
+
+Adds every fish, mineral and artifact the player has not caught or found yet, counted once. Entries already in the save keep their counts and sizes.
+= Добавляет каждую рыбу, минерал и артефакт, которые персонаж ещё не поймал или не нашёл, по одному разу. Записи, уже имеющиеся в сохранении, сохраняют количество и размер.
+
+A new entry counts as caught or found once, with the smallest size. Fish and artifacts also show the best size in the game's collection page. Museum donations, shipped items and achievements are not edited here.
+= Новая запись считается пойманной или найденной один раз, с наименьшим размером. Рыбы и артефакты также показывают лучший размер на странице коллекции в игре. Пожертвования в музей, отправленные предметы и достижения здесь не редактируются.
+
 A recipe taken off the list is forgotten; one added shows in the game as known but never made. Recipes the game learns later, from friendship or events, can be added here too.
 = Рецепт, убранный из списка, забывается; добавленный рецепт отображается в игре как известный, но ни разу не приготовленный. Рецепты, которым игра обучает позже за дружбу или события, тоже можно добавить здесь.
 
@@ -37063,11 +37135,11 @@ Very rare
 Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
 = Экран игры: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье; уровень на экране загрузки остаётся равным. Классическое сохранение внутри файла Unreal распаковывается и упаковывается заново (нужна библиотека сжатия любой игры на этом ПК). Ещё не проверено на настоящем сохранении и в игре
 
-Level, gold, attributes, skills and base health of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Уровень, золото, атрибуты, навыки и базовое здоровье сохранения Oblivion Remastered. Список сохранений показывает старый уровень, пока игра не сохранится снова. Ещё не проверено на настоящем сохранении и в игре. Сначала сделайте копию сохранения.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
+= Уровень, золото, атрибуты, навыки, базовое здоровье и носимые предметы сохранения Oblivion Remastered. Список сохранений показывает старый уровень, пока игра не сохранится снова. Ещё не проверено на настоящем сохранении и в игре. Сначала сделайте копию сохранения.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills and base health of the classic save inside it. Not yet checked on a real save or in the game.
-= Сохранение .sav Oblivion Remastered: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье классического сохранения внутри. Ещё не проверено на настоящем сохранении и в игре.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
+= Сохранение .sav Oblivion Remastered: уровень, золото, восемь атрибутов, все 21 навык, базовое здоровье и носимые предметы классического сохранения внутри. Ещё не проверено на настоящем сохранении и в игре.
 
 # src/game_ui/satisfactory.rs
 
@@ -37204,6 +37276,24 @@ Ender chest
 = Сундук Предела
 
 # src/fmt/sims4.rs
+
+Satisfaction points
+= Очки удовлетворения
+
+Sim
+= Сим
+
+Friendship
+= Дружба
+
+Romance
+= Романтика
+
+Unknown Sim
+= Неизвестный сим
+
+Friendship and romance go from -100 to 100. Two Sims share one value, so a change shows under both; labels such as Spouse aren't changed.
+= Дружба и романтика — от -100 до 100. У двух симов одно общее значение, поэтому изменение видно у обоих; отметки вроде «Супруг» не меняются.
 
 Actor
 = Актёр
@@ -37571,8 +37661,8 @@ Young adult
 {0} (level {1})
 = {0} (уровень {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.
-= Средства семьи, потребности и уровни навыков записываются обратно в данные игры, которые хранятся в пакете без сжатия (он увеличивается). Сначала закройте игру. Черты характера подростка или взрослого можно заменить другими (выбирайте только черты из дополнений, которые у вас есть); работа показывается, но не меняется.
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
+= Средства семьи, потребности и уровни навыков записываются обратно в данные игры, которые хранятся в пакете без сжатия (он увеличивается). Сначала закройте игру. Черты характера подростка или взрослого можно заменить другими (выбирайте только черты из дополнений, которые у вас есть); работа показывается, но не меняется. Очки удовлетворения, а также дружба и романтика каждой пары тоже сохраняются.
 
 Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first. Not yet tried in the game.
 = Потребности — от -100 до 100. Навыки задаются уровнем: симу даются очки, с которых начинается этот уровень, без наград, которые игра выдаёт по пути. Навыки из дополнений, чей максимальный уровень неизвестен, показываются, но не меняются; работа только отображается. Черты характера подростка или взрослого можно заменять другими, одну на одну; выбирайте только черты из дополнений, которые у вас есть. Средства — до 99 999 999. При сохранении данные игры записываются без сжатия, поэтому файл растёт. Сначала закройте игру. В игре ещё не проверено.
@@ -37751,9 +37841,6 @@ e.g. fire
 
 Items, weapons, armor and accessories you already carry, up to 99 of each.
 = Предметы, оружие, броня и аксессуары, которые уже есть у вас, до 99 каждого.
-
-The AP of each materia that isn't equipped; 16,777,215 marks it as mastered.
-= AP каждой неэкипированной материи; 16 777 215 означает, что она освоена.
 
 Materia
 = Материя
@@ -39247,6 +39334,145 @@ Only items the player owns can be equipped, so the game never loads a loadout it
 Other flags
 = Прочие флаги
 
+# src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
+Empty
+= Пусто
+
+Weapon materia
+= Материя оружия
+
+Armor materia
+= Материя брони
+
+Each character can hold only their own weapons.
+= Каждый персонаж может носить только своё оружие.
+
+The materia you carry and their AP; 16,777,215 marks one as mastered. Pick a type on an empty place to add a materia (it starts mastered; lower the AP if you like).
+= Материя, которая у вас есть, и её AP; 16 777 215 означает освоенную. Выберите тип в пустой ячейке, чтобы добавить материю (она начинается освоенной; при желании уменьшите AP).
+
+
+# src/game_ui/survival.rs (Valheim unlocks)
+Biomes
+= Биомы
+
+{0} known, {1} not yet
+= Известно: {0}, ещё нет: {1}
+
+Add single trophies
+= Добавить отдельные трофеи
+
+Unlocking writes the game's own names into the character's lists. Recipes and materials then count as discovered, so the game stops hiding what they are.
+= При разблокировке в списки персонажа записываются названия из самой игры. Рецепты и материалы считаются открытыми, и игра перестаёт их скрывать.
+
+# src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memorised spells
+= Запомненные заклинания
+
+Gestures
+= Жесты
+
+Unlock base game gestures
+= Открыть жесты основной игры
+
+Unlock Shadow of the Erdtree gestures
+= Открыть жесты Shadow of the Erdtree
+
+A ticked gesture is unlocked, so you can put it on your gesture wheel in the game. Gestures on your wheel stay ticked; pre-order and unused gestures aren't listed.
+= Отмеченный жест открыт, и его можно поставить на колесо жестов в игре. Жесты на вашем колесе остаются отмеченными; жесты за предзаказ и неиспользуемые не показаны.
+
+Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items.
+= Выберите заклинание, которое у вас есть, для каждой ячейки памяти; каждый Камень памяти добавляет ячейку. Заклинание может быть только в одной ячейке, а запомненное остаётся в ваших предметах.
+
+# src/game_ui/simple/specs.rs
+
+Armor and clothing
+= Доспехи и одежда
+
+Unlisted items (shown only)
+= Предметы не из списка (только просмотр)
+
+Potions and ingredients
+= Зелья и ингредиенты
+
+Keys and quest items (shown only)
+= Ключи и квестовые предметы (только просмотр)
+
+# src/game_ui/larian.rs (Baldur's Gate 3 character)
+The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet.
+= Значения, которые показывает лист персонажа. Изменение сдвигает значение, купленное при создании персонажа, на ту же величину (там от 8 до 20), поэтому прибавки от расы, повышений уровня и предметов остаются сверху. У ещё не нанятых спутников значения только для чтения. Сделайте резервную копию: в игре это ещё не проверялось.
+
+A level-up is waiting in the game.
+= В игре ждёт повышение уровня.
+
+Hit points can be set from 1 to the maximum, which follows from class, level and Constitution. Level and experience are shown only: level up in the game.
+= Очки здоровья можно задать от 1 до максимума, который зависит от класса, уровня и Телосложения. Уровень и опыт только показываются: повышайте уровень в игре.
+
+# data/games: single-player and cloud-slot screens
+
+<name>.save from Documents\\Barotrauma\\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.
+= <name>.save из Documents\Barotrauma\Saves (одиночная игра). Деньги кампании, пройденные уровни, репутация у каждой фракции, а также опыт, жалованье, очки талантов и навыки вашей команды. В файле есть и подводная лодка; она остаётся как есть. Сначала закройте игру.
+
+A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.
+= Один слот сохранения Game Dev Tycoon в виде отдельного файла (копия, которую хранит Steam Cloud). Наличные, фанаты, очки исследований, лимит персонала и уровень компании. Сначала закройте игру.
+
+{0}  ·  Stellaris
+= {0}  ·  Stellaris
+
+Company
+= Компания
+
+
+# src/game_ui/octopath.rs
+
+Job skills
+= Навыки профессии
+
+Polearm
+= Древковое оружие
+
+Dagger
+= Кинжал
+
+Support skill {0}
+= Навык поддержки {0}
+
+The game keeps this piece equipped for the story.
+= Игра держит этот предмет надетым по сюжету.
+
+This save has no equipment for this traveller.
+= В этом сохранении нет снаряжения для этого путника.
+
+This save has no job skills for this traveller.
+= В этом сохранении нет навыков профессии для этого путника.
+
+A piece picked here is added; the one it replaces is not put back in the bag. Support skills can be equipped once each, from the ones this traveller has learned.
+= Выбранный здесь предмет добавляется; заменённый не возвращается в сумку. Каждый навык поддержки можно надеть один раз, из тех, что этот путник выучил.
+
+Each job lists its eight job skills, then its four support skills. Ticking a skill learns it without spending JP; a skill only works while the traveller has that job.
+= У каждой профессии сначала восемь навыков профессии, затем четыре навыка поддержки. Отметка выучивает навык без траты JP; навык работает, только пока у путника эта профессия.
+
+# src/game_ui/screens2.rs (XCOM 2 soldier details)
+Agent details
+= Сведения об агенте
+
+Agent:
+= Агент:
+
+Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Класс, способности и снаряжение показаны, но не меняются: игра хранит их списками, которые этот редактор не может удлинить, не рискуя сохранением.
+
+Learned
+= Изучена
+
+Soldier details
+= Сведения о бойце
+
+Soldier:
+= Боец:
+
+Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
+= Отмеченные способности изучены. Дайте бойцу очки способностей выше, затем купите новые в Учебном центре игры.
+
 Primary weapon
 = Основное оружие
 
@@ -39277,4 +39503,135 @@ e.g. blueprint, boss
 
 {0} ({1} of {2})
 = {0} ({1} из {2})
+
+Utility
+= Снаряжение
+
+Grenade pocket
+= Карман для гранат
+
+Ammo pocket
+= Карман для боеприпасов
+
+Combat sim
+= Боевой стимулятор
+
+# src/game_ui/pathfinder.rs
+
+All features
+= Все особенности
+
+Caster level {0}
+= Уровень заклинателя {0}
+
+Feats
+= Черты
+
+Feats and features are shown, not changed: they hang together with class levels and the choices made at each level-up.
+= Черты и особенности показаны, но не меняются: они связаны с уровнями классов и выбором при каждом повышении уровня.
+
+Gear and other items
+= Снаряжение и другие предметы
+
+How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes.
+= Сколько в каждой стопке, которую несёт отряд (зелья, свитки, самоцветы, ингредиенты), от 1 до 99 999. В игре ещё не проверено, поэтому сохраните резервную копию, которую делает редактор.
+
+Level {0} ({1})
+= Уровень {0} ({1})
+
+No known spells in this book.
+= В этой книге нет известных заклинаний.
+
+Picked at level-up
+= Выбраны при повышении уровня
+
+Spellbook {0}
+= Книга заклинаний {0}
+
+Stacks
+= Стопки
+
+The spells each spellbook knows, by spell level. They are shown, not changed.
+= Заклинания, известные каждой книге, по кругам. Они показаны, но не меняются.
+
+Weapons, armour, single items and anything enchanted are shown, not changed.
+= Оружие, доспехи, одиночные предметы и всё зачарованное показаны, но не меняются.
+
+e.g. Weapon Focus
+= напр. Фокус на оружии
+
+e.g. scroll, potion
+= напр. свиток, зелье
+
+{0} (rank {1})
+= {0} (ранг {1})
+
+{0} more without a name in the editor's list.
+= Ещё {0} без названия в списке редактора.
+
+# src/game_ui/dashboards.rs (RimWorld traits, needs, health)
+No traits.
+= Нет черт.
+
+Swap a trait for another one this save already uses, or remove it. Adding a new trait isn't possible yet.
+= Замените черту на другую, уже используемую в этом сохранении, или удалите её. Добавлять новые черты пока нельзя.
+
+No needs found.
+= Потребности не найдены.
+
+Need
+= Потребность
+
+From 0 (empty) to 1 (full).
+= От 0 (пусто) до 1 (полно).
+
+Health conditions
+= Состояния здоровья
+
+No health conditions.
+= Нет состояний здоровья.
+
+Severity
+= Тяжесть
+
+Choose Remove to heal a condition completely (an injury, a disease, an addiction or a missing part). A lower severity is a partial recovery.
+= Выберите «Удалить», чтобы полностью вылечить состояние (травму, болезнь, зависимость или отсутствующую часть тела). Меньшая тяжесть означает частичное выздоровление.
+
+# src/game_ui/mhrise.rs
+
+A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game.
+= Уровень навыка — от 1 до его наивысшего уровня. Ячейки читаются от большей к меньшей (3-2-1 — по одной ячейке уровней 3, 2 и 1); их можно менять, только пока в талисман не вставлено ни одно украшение. В игре ещё не проверено.
+
+Decoration to add
+= Украшение для добавления
+
+Puts one of this decoration in the box; set the count in the list afterwards.
+= Кладёт одно такое украшение в ящик; количество задайте потом в списке.
+
+Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game.
+= Задайте, сколько каждого украшения лежит в ящике, или добавьте то, которого ещё нет. Украшения из Sunbreak тоже в списке: используйте их только в сохранении с дополнением. В игре ещё не проверено.
+
+This save has no charms.
+= В этом сохранении нет талисманов.
+
+e.g. attack
+= напр. атака
+
+e.g. weakness
+= напр. слабое место
+
+Charms ({0})
+= Талисманы ({0})
+
+Decoration box ({0})
+= Ящик украшений ({0})
+
+Decoration {0}
+= Украшение {0}
+
+Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
+= Ящик снаряжения: оружие — {0}, доспехи — {1}, талисманы — {2}, свободно — {3}.
+
+Skill {0} level
+= Уровень навыка {0}
 

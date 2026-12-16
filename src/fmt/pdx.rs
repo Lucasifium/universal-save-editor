@@ -1141,9 +1141,12 @@ mod tests {
         let mut doc = parse(t.as_bytes()).unwrap();
         assert_eq!(doc.view["planets"]["planet"]["2"]["new_name"], "");
         assert!(!doc.editable.contains_key("/planets/planet/2/name/key"));
-        for bad in ["", "  ", "a\"b"] {
+        for bad in ["  ", "a\"b"] {
             assert!(doc.set("/planets/planet/2/new_name", Value::from(bad)).is_err(), "{bad}");
         }
+        // Empty is what the save holds (no new name), so it can be put back; nothing is written for it.
+        doc.set("/planets/planet/2/new_name", Value::from("")).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), t.as_bytes());
         doc.set("/planets/planet/2/new_name", Value::from("New Eden")).unwrap();
         doc.set("/galactic_object/0/new_name", Value::from("Haven")).unwrap();
         doc.set("/galactic_object/0/bodies", Value::from("1 2 +pc_toxic:9:90:10")).unwrap();

@@ -23,6 +23,11 @@ pub trait Backend: std::fmt::Debug + Send + Sync {
     fn check(&self, _leaf: usize, _v: &Value) -> Result<(), String> {
         Ok(())
     }
+    /// Like `check`, with the current view, for values whose limit depends on other values
+    /// (e.g. attributes that add up to a level).
+    fn check_with(&self, leaf: usize, v: &Value, _view: &Value) -> Result<(), String> {
+        self.check(leaf, v)
+    }
     /// Number of extra places kept in sync with a leaf (e.g. Ren'Py rollback history).
     fn linked(&self, _leaf: usize) -> usize {
         0
@@ -84,6 +89,12 @@ impl Backend for Limited {
         }
         self.inner.check(leaf, v)
     }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if self.leaves.contains(&leaf) {
+            return self.check(leaf, v);
+        }
+        self.inner.check_with(leaf, v, view)
+    }
     fn linked(&self, leaf: usize) -> usize {
         self.inner.linked(leaf)
     }
@@ -104,6 +115,58 @@ impl Backend for Limited {
     }
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(Limited { inner: self.inner.clone(), leaves: self.leaves.clone(), lo: self.lo, hi: self.hi, extra: self.extra.clone() })
+    }
+}
+
+/// A format's own backend, plus one shown value that is worked out from an edited one.
+#[derive(Debug)]
+struct Follows {
+    inner: Box<dyn Backend>,
+    leaf: usize,
+    source: String,
+    target: String,
+    rule: fn(i64) -> i64,
+}
+
+impl Backend for Follows {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+        self.inner.write(view, changes)
+    }
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        self.inner.normalize(leaf, v)
+    }
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        self.inner.check(leaf, v)
+    }
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.inner.check_with(leaf, v, view)
+    }
+    fn linked(&self, leaf: usize) -> usize {
+        self.inner.linked(leaf)
+    }
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        let mut out = self.inner.derived(leaf, view);
+        if leaf == self.leaf {
+            if let Some(n) = view.pointer(&self.source).and_then(Value::as_i64) {
+                out.push((self.target.clone(), Value::from((self.rule)(n))));
+            }
+        }
+        out
+    }
+    fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
+        self.inner.choices(leaf, view)
+    }
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.inner.reshapes(leaf)
+    }
+    fn attachment(&self) -> Option<Arc<dyn std::any::Any + Send + Sync>> {
+        self.inner.attachment()
+    }
+    fn read_only_reason(&self, view: &Value, ptr: &str) -> Option<String> {
+        self.inner.read_only_reason(view, ptr)
+    }
+    fn clone_box(&self) -> Box<dyn Backend> {
+        Box::new(Follows { inner: self.inner.clone(), leaf: self.leaf, source: self.source.clone(), target: self.target.clone(), rule: self.rule })
     }
 }
 
@@ -181,7 +244,15 @@ impl TreeDoc {
         let v = match leaf {
             Some(leaf) => {
                 let v = self.backend.normalize(leaf, v);
-                self.backend.check(leaf, &v)?;
+                if let Err(e) = self.backend.check_with(leaf, &v, &self.view) {
+                    // The value the file itself held can always be put back (undo, or typing it
+                    // again), even when it is outside the range the format allows for edits:
+                    // otherwise undo after editing such a value would leave the edit in place.
+                    let as_read = self.original.pointer(ptr) == Some(&v) && self.backend.check(leaf, &v).is_err() && !self.reshaped();
+                    if !as_read {
+                        return Err(e);
+                    }
+                }
                 v
             }
             None => v,
@@ -249,6 +320,13 @@ impl TreeDoc {
         self.ranges = Default::default();
     }
 
+    /// Makes the shown whole number at `target` follow the editable number at `source`
+    /// through `rule`, so the screen matches what the saved file will read back as.
+    pub fn follow(&mut self, source: &str, target: &str, rule: fn(i64) -> i64) {
+        let Some(&leaf) = self.editable.get(source) else { return };
+        self.backend = Box::new(Follows { inner: self.backend.clone(), leaf, source: source.into(), target: target.into(), rule });
+    }
+
     /// Hands `extra` to the game screen as `attachment()` (data it draws from that isn't in
     /// the value tree, such as a header's text bytes). Writing is unchanged.
     pub fn attach(&mut self, extra: Arc<dyn std::any::Any + Send + Sync>) {
@@ -310,7 +388,56 @@ impl TreeDoc {
 
     /// Has an edit that changes the file's layout been made?
     pub fn reshaped(&self) -> bool {
-        self.editable.iter().any(|(ptr, &leaf)| self.backend.reshapes(leaf) && self.view.pointer(ptr) != self.original.pointer(ptr))
+        match self.changed_pointers() {
+            Some(changed) => changed.iter().any(|ptr| self.editable.get(ptr).is_some_and(|&leaf| self.backend.reshapes(leaf))),
+            None => self.editable.iter().any(|(ptr, &leaf)| self.backend.reshapes(leaf) && self.view.pointer(ptr) != self.original.pointer(ptr)),
+        }
+    }
+
+    /// Every pointer that exists in both the view and the original with a different value,
+    /// found by walking the two trees together (equal subtrees are skipped in one comparison)
+    /// instead of looking each editable pointer up from the root, which cost minutes on a
+    /// file with millions of values. None when the two trees differ in kind at some node
+    /// (an object where the other has a list), which the caller handles by the slow way.
+    fn changed_pointers(&self) -> Option<Vec<String>> {
+        fn walk(cur: &Value, orig: &Value, ptr: &mut String, out: &mut Vec<String>) -> bool {
+            if cur == orig {
+                return true;
+            }
+            out.push(ptr.clone());
+            let at = ptr.len();
+            match (cur, orig) {
+                (Value::Object(a), Value::Object(b)) => {
+                    for (k, v) in a {
+                        let Some(o) = b.get(k) else { continue };
+                        ptr.push('/');
+                        ptr.push_str(&esc(k));
+                        let ok = walk(v, o, ptr, out);
+                        ptr.truncate(at);
+                        if !ok {
+                            return false;
+                        }
+                    }
+                    true
+                }
+                (Value::Array(a), Value::Array(b)) => {
+                    for (i, (v, o)) in a.iter().zip(b).enumerate() {
+                        ptr.push('/');
+                        ptr.push_str(&i.to_string());
+                        let ok = walk(v, o, ptr, out);
+                        ptr.truncate(at);
+                        if !ok {
+                            return false;
+                        }
+                    }
+                    true
+                }
+                (Value::Object(_), Value::Array(_)) | (Value::Array(_), Value::Object(_)) => false,
+                _ => true,
+            }
+        }
+        let mut out = Vec::new();
+        walk(&self.view, &self.original, &mut String::new(), &mut out).then_some(out)
     }
 
     /// After a layout-changing save: every ordinary value that `other` (the file read back)
@@ -325,10 +452,24 @@ impl TreeDoc {
     pub fn to_bytes(&self) -> Result<Vec<u8>, String> {
         let mut seen = HashSet::new();
         let mut changes: Vec<(usize, Value)> = Vec::new();
-        for (ptr, &leaf) in &self.editable {
-            let (Some(cur), Some(orig)) = (self.view.pointer(ptr), self.original.pointer(ptr)) else { continue };
-            if cur != orig && seen.insert(leaf) {
-                changes.push((leaf, cur.clone()));
+        match self.changed_pointers() {
+            Some(changed) => {
+                for ptr in &changed {
+                    let Some(&leaf) = self.editable.get(ptr) else { continue };
+                    if let Some(cur) = self.view.pointer(ptr) {
+                        if seen.insert(leaf) {
+                            changes.push((leaf, cur.clone()));
+                        }
+                    }
+                }
+            }
+            None => {
+                for (ptr, &leaf) in &self.editable {
+                    let (Some(cur), Some(orig)) = (self.view.pointer(ptr), self.original.pointer(ptr)) else { continue };
+                    if cur != orig && seen.insert(leaf) {
+                        changes.push((leaf, cur.clone()));
+                    }
+                }
             }
         }
         changes.sort_by_key(|(l, _)| *l);
@@ -557,6 +698,31 @@ impl Patches {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn changed_pointers_are_what_a_lookup_of_every_pointer_finds() {
+        use serde_json::json;
+        let a = json!({"A": {"x": 1, "y/z": [1, 2, {"q": "a"}]}, "B": [10, 20], "C": "k"});
+        let mut b = a.clone();
+        b["A"]["y/z"][2]["q"] = json!("b");
+        b["B"][1] = json!(21);
+        b["C"] = json!("k");
+        let mut doc = crate::fmt::xml::parse("<a><b>1</b></a>").unwrap();
+        doc.view = b.clone();
+        doc.original = a.clone();
+        let mut got = doc.changed_pointers().expect("same shapes");
+        got.sort();
+        let mut want = vec!["", "/A", "/A/y~1z", "/A/y~1z/2", "/A/y~1z/2/q", "/B", "/B/1"];
+        want.sort();
+        assert_eq!(got, want);
+        for p in &got {
+            assert_ne!(doc.view.pointer(p), doc.original.pointer(p), "{p}");
+        }
+        // A list where the original had a group: the caller falls back to looking each pointer up.
+        doc.view = json!({"A": [1]});
+        doc.original = json!({"A": {"0": 1}});
+        assert!(doc.changed_pointers().is_none());
+    }
 
     #[test]
     fn a_name_repeated_many_times_gets_numbered_quickly() {

@@ -49,8 +49,10 @@
 <ul>
 <li>Each slot's gil and play time</li>
 <li>Every character's level, experience, kills, limit level and gauge, HP / MP with the base maximum the game builds them from, and the six stats</li>
-<li>The count of every item, weapon, armor and accessory carried, and the AP of the materia not equipped</li>
-</ul><p>Slot checksums are updated.</p><p>L'éditeur affiche ces noms de valeurs en anglais.</p></div>
+<li>Each character's weapon (their own weapons only), armor and accessory and the materia set in their slots (type and AP)</li>
+<li>The count of every item, weapon, armor and accessory carried</li>
+<li>And the materia you carry (type and AP, with free places to add one)</li>
+</ul><p>Slot checksums are updated; checked on a public save, not yet tried in the game.</p><p>L'éditeur affiche ces noms de valeurs en anglais.</p></div>
 <figure class="gshot"><a href="../../shots/final-fantasy-vii-2000.webp"><img src="../../shots/final-fantasy-vii-1200.webp" srcset="../../shots/final-fantasy-vii-640.webp 640w, ../../shots/final-fantasy-vii-1200.webp 1200w, ../../shots/final-fantasy-vii-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="1087" alt="Écran de l'éditeur de sauvegardes de Final Fantasy VII avec une sauvegarde ouverte" loading="lazy" decoding="async"></a><figcaption>L'écran de Final Fantasy VII dans Universal Save Editor, ouvert sur une sauvegarde d'exemple. Cliquez sur l'image pour la voir en taille réelle.</figcaption></figure>
 <h2>Où Final Fantasy VII range ses sauvegardes</h2>
 <div class="card"><p>Dossier : <code>Documents\Square Enix\FINAL FANTASY VII Steam\user_&lt;id&gt;</code></p><p>Fichiers : <code>save00.ff7 …</code></p><p>Pas besoin de le chercher vous-même : dans l'éditeur, choisissez <em>Trouver les sauvegardes de mon jeu</em>, sélectionnez Final Fantasy VII, et il liste les sauvegardes trouvées. (La version navigateur ne peut pas parcourir vos dossiers : ouvrez vous-même le fichier depuis ce dossier.)</p></div>
@@ -65,7 +67,7 @@
 <h3>Où se trouve le fichier de sauvegarde de Final Fantasy VII ?</h3>
 <p>En général dans <code>Documents\Square Enix\FINAL FANTASY VII Steam\user_&lt;id&gt;</code>, dans des fichiers nommés <code>save00.ff7 …</code>. L'éditeur téléchargé le trouve pour vous : choisissez <em>Trouver les sauvegardes de mon jeu</em> et sélectionnez Final Fantasy VII.</p>
 <h3>Final Fantasy VII chargera-t-il toujours une sauvegarde modifiée ?</h3>
-<p>L'éditeur réécrit la sauvegarde dans le même format que celui du jeu et relit le nouveau fichier pour le vérifier avant de remplacer quoi que ce soit. L'original est copié d'abord ; si quelque chose paraît anormal dans le jeu, restaurez-le depuis <em>Copies de secours</em>.</p>
+<p>L'éditeur lit et écrit correctement cette sauvegarde sur les sauvegardes de test avec lesquelles il a été vérifié, mais le chargement d'une sauvegarde modifiée dans le jeu lui-même n'a pas encore été essayé. L'original est copié avant chaque enregistrement ; si le jeu n'accepte pas la modification, restaurez-le depuis <em>Copies de secours</em>.</p>
 <h3>Puis-je modifier les sauvegardes de Final Fantasy VII sur Steam Deck ou sous Linux ?</h3>
 <p>Oui. Il existe une version Linux, et <em>Trouver les sauvegardes de mon jeu</em> cherche aussi dans les préfixes Proton et Wine, où Steam Play range les sauvegardes des jeux Windows.</p>
 <h3>Puis-je modifier ma sauvegarde de Final Fantasy VII dans le navigateur ?</h3>

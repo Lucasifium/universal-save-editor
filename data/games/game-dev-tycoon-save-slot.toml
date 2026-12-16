@@ -1,0 +1,20 @@
+name = "Game Dev Tycoon (save slot)"
+tab = "Company"
+accent = [70, 150, 200]
+markers = ["/company/cash", "/company/fans", "/company/researchPoints"]
+subtitle = '''A single save slot of Game Dev Tycoon kept as a file of its own (the copy Steam Cloud holds). The company's cash, fans, research points, staff limit and level. Close the game first.'''
+tiles = [
+    ["Cash", "/company/cash"],
+    ["Fans", "/company/fans"],
+    ["Research points", "/company/researchPoints"],
+]
+
+[[sections]]
+title = "Company"
+rows = [
+    ["Cash", "/company/cash"],
+    ["Fans", "/company/fans"],
+    ["Research points", "/company/researchPoints"],
+    ["Staff limit", "/company/maxStaff"],
+    ["Company level", "/company/currentLevel"],
+]

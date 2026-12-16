@@ -50,6 +50,9 @@ impl Inventory {
     fn write(&self, out: &mut Vec<u8>, view: &Value, changes: &[(usize, Value)]) -> Result<(), String> {
         each!(self, i => i.write(out, view, changes))
     }
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self, Inventory::DarkSouls2(i) if i.reshapes(leaf))
+    }
 }
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -273,6 +276,7 @@ struct Field {
 #[derive(Clone, Debug)]
 struct LevelRule {
     level_ptr: String,
+    level_leaf: usize,
     attr_ptrs: Vec<String>,
     minus: u64,
 }
@@ -339,6 +343,27 @@ impl Backend for SlotBackend {
         int_in(v, f.min, f.max, f.what).map(|_| ())
     }
 
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        self.check(leaf, v)?;
+        let (Some(rule), Some(n)) = (&self.level, v.as_i64()) else { return Ok(()) };
+        if !self.attr_leaves.contains(&leaf) {
+            return Ok(());
+        }
+        // The level follows the attributes: refuse a value that would push it out of its range.
+        let Some(level_field) = self.fields.get(rule.level_leaf) else { return Ok(()) };
+        let sum: i128 = rule
+            .attr_ptrs
+            .iter()
+            .zip(&self.attr_leaves)
+            .map(|(p, &l)| if l == leaf { n as i128 } else { view.pointer(p).and_then(Value::as_i64).unwrap_or(0) as i128 })
+            .sum();
+        let level = sum - rule.minus as i128;
+        if level < level_field.min || level > level_field.max {
+            return Err(format!("this would make your level {level}; it must stay between {} and {}", level_field.min, level_field.max));
+        }
+        Ok(())
+    }
+
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
         if let Some(inv) = self.inv(leaf) {
             return inv.derived(leaf, view);
@@ -353,6 +378,10 @@ impl Backend for SlotBackend {
 
     fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
         self.inv(leaf)?.choices(leaf, view)
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.inv(leaf).is_some_and(|i| i.reshapes(leaf))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -437,11 +466,12 @@ impl<'a> Builder<'a> {
     fn finish(mut self, game: Game, level: Option<(&str, &str, u64)>, attr_leaves: Vec<usize>, note: &str) -> TreeDoc {
         let level = level.map(|(sec, key, minus)| {
             let p = format!("/{sec}/{key}");
-            if let Some(&leaf) = self.editable.get(&p) {
-                self.fields[leaf].derived = true;
+            let level_leaf = self.editable.get(&p).copied().unwrap_or(usize::MAX);
+            if let Some(f) = self.fields.get_mut(level_leaf) {
+                f.derived = true;
             }
             let attr_ptrs = attr_leaves.iter().filter_map(|l| self.editable.iter().find(|(_, v)| *v == l).map(|(k, _)| k.clone())).collect();
-            LevelRule { level_ptr: p, attr_ptrs, minus }
+            LevelRule { level_ptr: p, level_leaf, attr_ptrs, minus }
         });
         let backend = SlotBackend { raw: self.d.to_vec(), fields: self.fields, level, attr_leaves, inv: self.inv };
         TreeDoc::new(Value::Object(self.root), self.editable, game.name(), Box::new(backend)).with_note(note)
@@ -773,6 +803,64 @@ mod tests {
     }
 
     #[test]
+    fn elden_ring_gestures_and_spells() {
+        use crate::fmt::er_inv::tests::{add, blank, mark_end, spells_wheel_gestures, with_table};
+        let mut d = vec![0u8; ER_SLOT];
+        let base = with_table(&mut d, &[]);
+        for i in 0..8 {
+            put32(&mut d, base + i * 4, 10);
+        }
+        put32(&mut d, base + 0x2C, 1);
+        put_name(&mut d, base + 0x60, "Tarnished");
+        blank(&mut d, base, 0);
+        add(&mut d, base, 0, 0, 4000, 1); // Glintstone Pebble
+        add(&mut d, base, 0, 1, 4070, 1); // Glintstone Arc
+        add(&mut d, base, 0, 2, 6000, 1); // Catch Flame
+        add(&mut d, base, 1, 0, 10030, 1); // one Memory Stone: three slots
+        mark_end(&mut d, base);
+        let (spells, wheel, gestures) = spells_wheel_gestures(&d, base);
+        let gestures = gestures.unwrap();
+        // Slot 1 holds Glintstone Pebble; the rest are empty, as the game writes them.
+        for i in 0..14 {
+            let (id, second) = if i == 0 { (4000, u32::MAX) } else { (u32::MAX, 0) };
+            put32(&mut d, spells + i * 8, id);
+            put32(&mut d, spells + i * 8 + 4, second);
+        }
+        // Bow and Wave unlocked, Polite Bow locked, an unused gesture, then padding; Wave on the wheel.
+        for (i, v) in [1u32, 2, 15, 220].into_iter().chain(std::iter::repeat(0xFFFF_FFFE).take(60)).enumerate() {
+            put32(&mut d, gestures + i * 4, v);
+        }
+        for i in 0..6 {
+            put32(&mut d, wheel + i * 4, if i == 0 { 14 } else { 0xFFFF_FFFE });
+        }
+        let mut doc = parse(&d).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d, "unchanged, it saves byte for byte");
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned().unwrap_or(Value::Null);
+        assert_eq!(v(&doc, "/Gestures"), serde_json::json!({"Bow": true, "Polite Bow": false, "Wave": true}), "unused gestures aren't listed");
+        assert_eq!(v(&doc, "/Memorised spells"), serde_json::json!({"Slot 1": "[Sorcery] Glintstone Pebble", "Slot 2": "(empty)", "Slot 3": "(empty)"}));
+        assert!(doc.set("/Gestures/Wave", Value::Bool(false)).is_err(), "on the gesture wheel");
+        doc.set("/Gestures/Bow", Value::Bool(false)).unwrap();
+        doc.set("/Gestures/Polite Bow", Value::Bool(true)).unwrap();
+        assert!(doc.set("/Memorised spells/Slot 2", Value::from("[Sorcery] Comet")).is_err(), "not carried");
+        assert!(!doc.choices("/Memorised spells/Slot 2").unwrap().contains(&"[Sorcery] Glintstone Pebble".to_string()), "already memorised");
+        doc.set("/Memorised spells/Slot 2", Value::from("[Incantation] Catch Flame")).unwrap();
+        doc.set("/Memorised spells/Slot 1", Value::from("(empty)")).unwrap();
+        assert!(doc.set("/Items/Slot 3/Item", Value::from("(empty)")).is_err(), "a memorised spell stays in the items");
+        // Memorised in this session, then swapped away in the items: refused on save.
+        let mut swap = parse(&d).unwrap();
+        swap.set("/Memorised spells/Slot 2", Value::from("[Sorcery] Glintstone Arc")).unwrap();
+        swap.set("/Items/Slot 2/Item", Value::from("Smithing Stone [1]")).unwrap();
+        assert!(swap.to_bytes().is_err(), "the memorised spell would no longer be carried");
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(parse(&out).unwrap().view, doc.view, "saving reads back exactly what's on screen");
+        assert_eq!([u32_at(&out, gestures), u32_at(&out, gestures + 4), u32_at(&out, gestures + 8)], [0, 3, 15]);
+        assert_eq!([u32_at(&out, spells), u32_at(&out, spells + 4)], [u32::MAX, 0]);
+        assert_eq!([u32_at(&out, spells + 8), u32_at(&out, spells + 12)], [6000, u32::MAX]);
+        let changed = (0..d.len()).filter(|&i| d[i] != out[i]).count();
+        assert_eq!(changed, 2 + 16, "only the gesture and spell bytes change");
+    }
+
+    #[test]
     fn elden_ring_weapons_and_armor() {
         use crate::fmt::er_equip::{ARMOR, TALISMANS, WEAPONS};
         use crate::fmt::er_inv::tests::{add_handle, blank, mark_end, wear, with_table};
@@ -933,6 +1021,11 @@ mod tests {
         assert_eq!(v(&doc, "/Items/Slot 66/Item"), "Titanite Shard");
         doc.set("/Attributes/Strength", Value::from(20)).unwrap();
         assert_eq!(v(&doc, "/Character/Soul level"), 14);
+        // Attributes that would take the level below 1 are refused when set, not at save.
+        assert!(doc.set("/Attributes/Vitality", Value::from(1)).is_ok(), "level 1 is the floor");
+        assert!(doc.set("/Attributes/Endurance", Value::from(1)).is_err());
+        assert_eq!(v(&doc, "/Attributes/Endurance"), 10);
+        doc.set("/Attributes/Vitality", Value::from(14)).unwrap();
         doc.set("/Items/Slot 66/Quantity", Value::from(99)).unwrap();
         doc.set("/Weapons/Slot 65/Level", Value::from(6)).unwrap();
         assert_eq!(v(&doc, "/Weapons/Slot 65/Level"), 5, "+5 at most here");
@@ -1222,3 +1315,4 @@ mod tests {
         }
     }
 }
+

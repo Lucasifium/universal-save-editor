@@ -858,6 +858,9 @@ mod dialog_focus_tests;
 mod save_tests;
 
 #[cfg(test)]
+mod undo_model_tests;
+
+#[cfg(test)]
 mod cairn_label_tests {
     #[test]
     fn labels() {

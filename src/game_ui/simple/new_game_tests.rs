@@ -393,3 +393,30 @@ fn san_andreas_screen_shows_every_part_of_the_save() {
     }
     assert!(spec.tables.iter().any(|t| t.path == "/Garage cars"), "garage cars have their table");
 }
+
+/// Barotrauma single-player campaigns keep the money and crew under `SinglePlayerCampaign`
+/// (multiplayer ones under `MultiPlayerCampaign`); each has its own screen.
+#[test]
+fn barotrauma_single_player_and_multiplayer_have_separate_screens() {
+    let single = crate::formats::decode(
+        br#"<Gamesession submarine="Sub"><SinglePlayerCampaign><Wallet balance="500" /><crew><Character name="Ann" salary="100" /></crew></SinglePlayerCampaign></Gamesession>"#,
+    );
+    let Content::Tree(t) = single.content else { panic!("not read") };
+    assert_eq!(screen_name(&t.kind_name, &t.view), Some("Barotrauma (single player)"));
+    let multi = crate::formats::decode(br#"<Gamesession submarine="Sub"><MultiPlayerCampaign><Wallet balance="500" /></MultiPlayerCampaign></Gamesession>"#);
+    let Content::Tree(t) = multi.content else { panic!("not read") };
+    assert_eq!(screen_name(&t.kind_name, &t.view), Some("Barotrauma"));
+}
+
+/// A Game Dev Tycoon slot kept as its own file (UTF-16 or UTF-8 JSON) opens on the company screen.
+#[test]
+fn game_dev_tycoon_slot_file_has_a_screen() {
+    let slot = r#"{"version":8,"company":{"name":"Acme","cash":70000,"fans":12,"researchPoints":40,"maxStaff":4,"currentLevel":2}}"#;
+    let utf16: Vec<u8> = slot.encode_utf16().flat_map(|u| u.to_le_bytes()).collect();
+    for bytes in [utf16, slot.as_bytes().to_vec()] {
+        let (kind, root) = edit_and_reopen("slot_1", &bytes, "/company/cash", json!(999_999));
+        assert_eq!(screen_name(&kind, &root), Some("Game Dev Tycoon (save slot)"));
+        assert_eq!(root.pointer("/company/cash"), Some(&json!(999_999)));
+        assert_eq!(root.pointer("/company/fans"), Some(&json!(12)));
+    }
+}

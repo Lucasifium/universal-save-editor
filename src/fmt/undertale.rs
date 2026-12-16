@@ -319,11 +319,14 @@ pub fn parse_undertale(text: &str) -> Result<TreeDoc, String> {
     }
     d.add("Progress", "Room", 548, Kind::Num);
     d.add("Progress", "Play time (frames)", 549, Kind::Num);
-    Ok(d.finish(
+    let mut doc = d.finish(
         UNDERTALE,
         "Undertale save: each value is one line of the file. The load menu shows what undertale.ini (in the same folder) says; \
          the game reads this file when you continue. Current HP isn't saved (the game refills it on load).",
-    ))
+    );
+    // The game's levels are 1 to 20; a file with any other LV is no longer read as a save.
+    doc.limit(&["/Character/LV".to_string()], 1, 20);
+    Ok(doc)
 }
 
 /// Deltarune `filechN_S`: 10318 lines (Chapter 1) or 3055 lines (Chapters 2–4).
@@ -420,6 +423,8 @@ mod tests {
         assert_eq!(doc.view.pointer("/Equipment/Weapon").unwrap(), "Toy Knife");
         assert_eq!(doc.view.pointer("/Progress/Play time (frames)").unwrap(), 1801880);
         assert!(doc.choices("/Items/Slot 1").unwrap().contains(&"Real Knife".to_string()));
+        assert!(doc.set("/Character/LV", Value::from(0)).is_err() && doc.set("/Character/LV", Value::from(21)).is_err());
+        doc.clone().set("/Character/LV", Value::from(20)).unwrap();
         doc.set("/Character/Gold", Value::from(99999)).unwrap();
         doc.set("/Character/Name", Value::from("Frisk")).unwrap();
         doc.set("/Items/Slot 3", Value::from("Legendary Hero")).unwrap();

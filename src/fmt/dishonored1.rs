@@ -12,6 +12,8 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Dishonored save";
 pub const COINS_MAX: i64 = 999_999;
+/// The coins are found by a count of at least 100, so a save with fewer would no longer open.
+pub const COINS_MIN: i64 = 100;
 
 fn rec(d: &[u8], o: usize) -> Option<(u16, u32, u8)> {
     let b = d.get(o..o + 7)?;
@@ -54,7 +56,7 @@ fn coins_at(d: &[u8], o: usize) -> Option<usize> {
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let at = coins(d).ok_or("not a Dishonored save")?;
     let mut b = Builder::new(d);
-    b.ranged(&["Corvo", "Coins"], at, Kind::U32, 0, COINS_MAX);
+    b.ranged(&["Corvo", "Coins"], at, Kind::U32, COINS_MIN, COINS_MAX);
     Ok(b.finish(KIND, Checksum::None).with_note(
         crate::i18n::tx("Coins. Tried in the game on a save from the end of a mission. Back up the save first: runes, rewire tools and elixirs aren't located yet."),
     ))
@@ -85,7 +87,10 @@ mod tests {
         let d = sample(77342);
         let at = coins(&d).unwrap();
         assert_eq!(u32::from_le_bytes(d[at..at + 4].try_into().unwrap()), 77342);
-        assert!(parse(&d).is_ok());
+        let mut doc = parse(&d).unwrap();
+        assert!(doc.set("/Corvo/Coins", serde_json::Value::from(99)).is_err(), "a save with fewer coins would not open again");
+        doc.set("/Corvo/Coins", serde_json::Value::from(100)).unwrap();
+        assert_eq!(coins(&doc.to_bytes().unwrap()), Some(at));
     }
 
     #[test]

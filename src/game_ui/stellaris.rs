@@ -55,7 +55,7 @@ pub fn name_of(v: Option<&Value>) -> String {
 
 /// The name of a system, body or empire at `base` as it now reads: a new one typed here, or
 /// the save's.
-fn shown(cx: &GameCtx, base: &str) -> String {
+pub(super) fn shown(cx: &GameCtx, base: &str) -> String {
     match cx.text(&format!("{base}/new_name")).filter(|n| !n.trim().is_empty()) {
         Some(n) => n.trim().to_string(),
         None => {

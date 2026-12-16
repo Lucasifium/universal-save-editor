@@ -1,0 +1,41 @@
+name = "Barotrauma (single player)"
+tab = "Campaign"
+accent = [60, 150, 170]
+kind = "XML"
+markers = ["/Gamesession/SinglePlayerCampaign/Wallet/@balance", "/Gamesession/@submarine"]
+subtitle = '''<name>.save from Documents\Barotrauma\Saves (single player). The campaign's money, levels passed, reputation with each faction, and your crew's experience, salary, talent points and skills. The file holds the submarine as well; it is kept as it is. Close the game first.'''
+tiles = [
+    ["Money", "/Gamesession/SinglePlayerCampaign/Wallet/@balance"],
+    ["Levels passed", "/Gamesession/SinglePlayerCampaign/stats/@totalpassedlevels"],
+]
+
+[[sections]]
+title = "Campaign"
+rows = [
+    ["Money", "/Gamesession/SinglePlayerCampaign/Wallet/@balance"],
+    ["Levels passed", "/Gamesession/SinglePlayerCampaign/stats/@totalpassedlevels"],
+]
+
+[[sections]]
+title = "Reputation (-100 to 100)"
+rows = [
+    ["Coalition", "/Gamesession/SinglePlayerCampaign/Metadata/Data/=reputation.faction.coalition/@value"],
+    ["Separatists", "/Gamesession/SinglePlayerCampaign/Metadata/Data/=reputation.faction.separatists/@value"],
+    ["Husk cult", "/Gamesession/SinglePlayerCampaign/Metadata/Data/=reputation.faction.huskcult/@value"],
+    ["Clowns", "/Gamesession/SinglePlayerCampaign/Metadata/Data/=reputation.faction.clowns/@value"],
+]
+
+[[tables]]
+title = "Crew"
+path = "/Gamesession/SinglePlayerCampaign/crew/Character"
+name = ["/@name"]
+cols = [
+    ["Experience points", "/@experiencepoints"],
+    ["Talent points", "/@additionaltalentpoints"],
+    ["Salary", "/@salary"],
+    ["Electrical", "/job/skill/=electrical/@level"],
+    ["Mechanical", "/job/skill/=mechanical/@level"],
+    ["Weapons", "/job/skill/=weapons/@level"],
+    ["Medical", "/job/skill/=medical/@level"],
+    ["Helm", "/job/skill/=helm/@level"],
+]
