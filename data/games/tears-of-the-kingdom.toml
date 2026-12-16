@@ -3,7 +3,7 @@ tab = "Zelda"
 accent = [214, 178, 70]
 kind = "Tears of the Kingdom save"
 markers = ["/Player/Rupees"]
-subtitle = "progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned."
+subtitle = "progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned."
 tiles = [["Rupees", "/Player/Rupees"], ["Max hearts (4 per heart)", "/Player/Max hearts (4 per heart)"]]
 
 [[sections]]
@@ -366,3 +366,9 @@ title = "Shields"
 path = "/Shields"
 name = ["/Item"]
 cols = [["Durability", "/Durability"], ["Bonus", "/Bonus"], ["Bonus value", "/Bonus value"], ["Fused with", "/Fused with"]]
+
+[[tables]]
+title = "Armour"
+path = "/Armour"
+name = ["/Item"]
+cols = [["Dye colour", "/Dye colour"]]

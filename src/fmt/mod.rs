@@ -311,6 +311,7 @@ pub mod kh2;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
+pub mod totk_armour;
 pub mod totk_names;
 pub mod minishcap;
 pub mod mldt;
