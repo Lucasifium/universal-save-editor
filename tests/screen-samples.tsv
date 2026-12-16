@@ -33,7 +33,7 @@ BalatroMeta	none	no public meta.jkr found; synthetic only
 Banjo-Kazooie	sample	public fixture from the game-tools-collection repository
 Banjo-Tooie	sample	public fixture from the game-tools-collection repository
 Batman: Arkham City	sample	public fixture from the ArkhamSaveParser repository
-BeamNG.drive	none	no public save found
+BeamNG.drive	sample	public career save (maxed-out values) from a GitHub repository
 Bethesda	sample	public saves from a save-sharing site (Skyrim original and Special Edition, Fallout 4)
 Bg3	sample	public fixture from the bg3-savefile-parser repository
 BioShock Infinite	sample	public saves from a save-sharing site

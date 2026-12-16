@@ -692,7 +692,7 @@ const CUPHEAD: Spec = Spec {
     accent: (214, 168, 48),
     kind: None,
     markers: &["/inventories/playerOne/money", "/coinManager", "/statictics/playerOne"],
-    subtitle: "",
+    subtitle: "A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).",
     tiles: &[("Coins (Cuphead)", "/inventories/playerOne/money"), ("Coins (Mugman)", "/inventories/playerTwo/money"), ("Wishes left", "/djimmiWishes")],
     sections: &[
         Section {
@@ -714,7 +714,9 @@ const CUPHEAD: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[
+        Table { title: "Levels", path: "/levelDataManager/levelObjects", name: &["/levelID"], only: &[], cols: &[("Completed", "/completed"), ("Played", "/played"), ("Grade", "/grade"), ("Difficulty beaten", "/difficultyBeaten"), ("Completed as Chalice, player 1", "/completedAsChaliceP1"), ("Completed as Chalice, player 2", "/completedAsChaliceP2")], names: &[("1", "Test"), ("1429603775", "Flying Test"), ("0", "Tutorial"), ("2", "Pirate"), ("3", "Bat"), ("5", "Train"), ("6", "Veggies"), ("7", "Frogs"), ("1429976377", "Bee"), ("1430652919", "Mouse"), ("1432722919", "Dragon"), ("1450266910", "Flower"), ("1450863107", "Slime"), ("1451300935", "Baroness"), ("8", "Airship Jelly"), ("1459338579", "Airship Stork"), ("1459489001", "Airship Crab"), ("1428495827", "Flying Bird"), ("1446558823", "Flying Mermaid"), ("1449745424", "Flying Blimp"), ("1452935394", "Robot"), ("1456125457", "Clown"), ("1456740288", "Sally Stage Play"), ("1458062114", "Dice Palace Domino"), ("1458289179", "Dice Palace Card"), ("1458336090", "Dice Palace Chips"), ("1458551456", "Dice Palace Cigar"), ("1458559869", "Dice Palace Test"), ("1458719430", "Dice Palace Booze"), ("1459105708", "Dice Palace Roulette"), ("1459444983", "Dice Palace Pachinko"), ("1459928905", "Dice Palace Rabbit"), ("1459950766", "Airship Clam"), ("1460200177", "Flying Genie"), ("1463124738", "Dice Palace Light"), ("1463479514", "Dice Palace Flying Horse"), ("1464322003", "Dice Palace Flying Memory"), ("1465296077", "Dice Palace Main"), ("1468483834", "Dice Palace Eight Ball"), ("1466688317", "Devil"), ("1469187579", "Retro Arcade"), ("1481199742", "Mausoleum"), ("1484633053", "House"), ("1495090481", "Dice Gate"), ("1504847973", "Shmup Tutorial"), ("1511943573", "Airplane"), ("1518081307", "Rum Runners"), ("1523429320", "Old Man"), ("1526556188", "Chess Bishop"), ("1527591209", "Snow Cult"), ("1530096313", "Flying Cowboy"), ("1553597811", "Tower Of Power"), ("1557479427", "Chess BOld A"), ("1560339521", "Chess Knight"), ("1560855325", "Chess Rook"), ("1561124831", "Chess Queen"), ("1562078899", "Chess Pawn"), ("1562579243", "Chess King"), ("1566994171", "Kitchen"), ("1571650861", "Chess BOld B"), ("1573044456", "Saltbaker"), ("1580294079", "Chalice Tutorial"), ("1616405510", "Graveyard"), ("1624358789", "Chess Castle"), ("1464969490", "Platforming 1 1"), ("1464969491", "Platforming 1 2"), ("1464969492", "Platforming 3 1"), ("1464969493", "Platforming 3 2"), ("1496818712", "Platforming 2 2"), ("1499704951", "Platforming 2 1")] },
+    ],
 };
 
 // ------------------------------------------------------------------ Antimatter Dimensions
@@ -4756,7 +4758,7 @@ const GUNGEON: Spec = Spec {
     accent: (230, 120, 40),
     kind: None,
     markers: &["/m_characterStats", "/m_flags"],
-    subtitle: "SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.",
+    subtitle: "SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.",
     tiles: &[],
     sections: &[],
     lists: &[],

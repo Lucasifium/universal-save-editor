@@ -11,6 +11,8 @@ use eframe::egui::{self, Color32, Ui};
 use serde_json::Value;
 
 mod choices;
+pub mod cuphead_ids;
+pub mod gungeon_flags;
 pub mod families;
 mod defs;
 #[cfg(test)]
@@ -843,6 +845,12 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                 });
             }
         }
+    }
+    if s.name == "Cuphead" {
+        super::cuphead::show(ui, cx);
+    }
+    if s.name == "Enter the Gungeon" {
+        super::gungeon::show(ui, cx);
     }
     if s.name == "Monster Hunter Rise" {
         super::mhrise::show(ui, cx);

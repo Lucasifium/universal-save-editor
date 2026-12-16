@@ -10148,8 +10148,8 @@ Slot 8
 Slot points
 = スロットポイント
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save（バージョン行に続き、ゲーム固有のキーでXOR処理されたJSON。どちらも自動で処理されます）。各Gungeoneerの統計（Hegemonyクレジットを含む）。解放済みの銃、アイテム、フラグはツリーにあります。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save（バージョン行に続いて、ゲーム固有の鍵でXORされたJSON。どちらも自動で処理されます）。各ガンジョニアの統計（ヘゲモニークレジットを含む）。アンロックフラグは専用のタブでチェックとして表示され、見つけた銃とアイテムはツリーにあります。
 
 Slots destroyed
 = 破壊されたスロット
@@ -27647,9 +27647,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = ゲーム画面: 各セーブスロットのプレイ時間、死亡回数、New Game Plus の回数。スクランブルされたテキストは自動でスクランブルを解除し、再びスクランブルします。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= ゲーム画面: すべての Gungeoneer の Hegemony クレジット、ラン回数、死亡回数、撃破数、所持金、プレイ時間、クリアした階層。セーブの XOR 暗号化は自動で処理されます。公開セーブで確認済みですが、ゲームではまだ試していません
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = ゲーム画面: Mania Mode と Encore Mode のすべてのスロット (状態、キャラクター、ゾーン、ライフ、スコア、カオスエメラルド、コンティニュー、次のスペシャルステージ)。その場で変更します。公開セーブで確認済みですが、ゲームではまだ試していません
 
@@ -36624,8 +36621,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = ゲーム画面: 所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。主な統計 (進行度、ミッション、日数、殺害数) も表示します。セーブのチェックサムは書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> の SGTA4nn (旧バージョン: savegames フォルダー)。所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。統計は表示のみで編集はしません。セーブのチェックサムは書き直されます。Rockstar Games Launcher がクラウドセーブを保持している場合、自身のコピーで上書きすることがあります。
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> の SGTA4nn (旧バージョン: savegames フォルダー)。所持金 (2 つのコピー)、体力、アーマー、所持している各武器の弾薬。統計 (進行度、ミッション、日数、殺害数、逮捕回数、スタントジャンプ) は編集できます。セーブのチェックサムは書き直されます。Rockstar Games Launcher がクラウドセーブを保持している場合、自身のコピーで上書きすることがあります。
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = 先にゲームを閉じてください。セーブのチェックサムは書き直されます。所持金は 2 か所 (金額と画面上の数値) に保持されており、両方が設定されます。
@@ -39366,6 +39363,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> にある <名前>.whs。ヘンリーのスキルを経験値と、それぞれが与えるレベルで表示 (レベル 20 は経験値 6,700)。能力値は経験値として表示のみ。セーブは展開・変更して再びまとめられ、MD5 チェックも作り直されます。先にゲームを閉じてください。
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav（プレーンJSON）。コイン、死亡数、願い、アンロック、各プレイヤーが所持・装備しているウェポン、スーパー、チャーム、各レベルの評価と クリア済みの最高難易度（0はD-、11はA+、12はS、13はP。0はシンプル、1はノーマル、2はエキスパート）。
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= チェックを入れたアイテムはショップの所持品に入ります。ゲーム内で購入するとコインも消費されますが、ここでチェックしても消費されません。
+
+Achievement marks
+= 実績マーク
+
+Charms owned
+= 所持チャーム
+
+Completed
+= クリア済み
+
+Completed as Chalice, player 1
+= ミス・チャリスでクリア、プレイヤー1
+
+Completed as Chalice, player 2
+= ミス・チャリスでクリア、プレイヤー2
+
+Difficulty beaten
+= クリア済み難易度
+
+Equipped, player {0}
+= 装備中、プレイヤー{0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= ゲーム画面：各ガンジョニアのヘゲモニークレジット、挑戦回数、死亡数、撃破数、所持金、プレイ時間、クリアした階層に加え、アンロックフラグ（倒したボス、ショップのアンロック、協力者の進行）をチェックで表示。セーブのXOR暗号は自動で処理されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Helper and quest progress
+= 協力者とクエストの進行
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= 装備できるのはそのプレイヤーが所持しているアイテムだけです。ゲームが持っていない装備を読み込むことはありません。
+
+Other flags
+= その他のフラグ
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = 空
@@ -39509,6 +39547,33 @@ Primary weapon
 = メインウェポン
 
 Secondary weapon
+= サブウェポン
+
+Shop unlocks
+= ショップのアンロック
+
+Super
+= スーパー
+
+Supers owned
+= 所持スーパー
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= 倒したボス、アンロックしたショップのアイテム、出会った協力者についてゲーム自身が使う目印です。チェックの入ったフラグはセーブに入っています。外すとゲームは未到達として扱い、本来はあとでゲームが立てるフラグを入れると場面が飛ぶことがあるので、フラグの働きが分かる場合だけ変更してください。
+
+
+Weapons owned
+= 所持ウェポン
+
+Weapons, supers and charms, player {0}
+= ウェポン、スーパー、チャーム、プレイヤー{0}
+
+e.g. blueprint, boss
+= 例: blueprint, boss
+
+{0} ({1} of {2})
+= {0}（{1}/{2}）
+
 = サイドアーム
 
 Utility

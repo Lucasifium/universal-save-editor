@@ -10120,8 +10120,8 @@ Slot 8
 Slot points
 = Slot puanları
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (bir sürüm satırı, ardından oyunun kendi anahtarıyla XOR'lanmış JSON; ikisi de sizin için işlenir). Hegemony kredileri dahil her Gungeoneer'in istatistikleri. Açılan silahlar, eşyalar ve bayraklar Ağaç'tadır.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (bir sürüm satırı, ardından oyunun kendi anahtarıyla XOR'lanmış JSON; ikisi de sizin için halledilir). Her Gungeoneer'ın istatistikleri, Hegemony kredileri dahil. Açılış bayrakları kendi sekmelerinde işaret kutularıdır; bulunan silahlar ve eşyalar Ağaç'tadır.
 
 Slots destroyed
 = Yok edilen slotlar
@@ -27556,9 +27556,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Oyun ekranı: her kayıt slotunun oynama süresi, ölümleri ve New Game Plus sayısı. Karıştırılmış metin sizin için çözülür ve yeniden karıştırılır; herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Oyun ekranı: her Gungeoneer'ın Hegemony kredileri, turları, ölümleri, öldürmeleri, parası, oynama süresi ve temizlenen katlar. Kaydın XOR şifrelemesi sizin için işlenir. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Oyun ekranı: her Mania Mode ve Encore Mode slotu (durum, karakter, bölge, canlar, skor, Chaos Emerald'lar, devam hakları, sonraki special stage), yerinde değiştirilir. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
@@ -36499,8 +36496,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi, ana istatistikler (ilerleme, görevler, günler, öldürmeler) gösterilir; kaydın sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> içindeki SGTA4nn (eski sürümler: savegames klasörü). Para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi; istatistikler gösterilir, düzenlenmez. Kaydın sağlama toplamı yeniden yazılır. Rockstar Games Launcher bulut kayıtları tutuyorsa kendi kopyasını geri koyabilir.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> içindeki SGTA4nn (eski sürümler: savegames klasörü). Para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi; istatistikler (ilerleme, görevler, günler, öldürmeler, tutuklanmalar, akrobasi atlayışları) düzenlenebilir. Kaydın sağlama toplamı yeniden yazılır. Rockstar Games Launcher bulut kayıtları tutuyorsa kendi kopyasını geri koyabilir.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Önce oyunu kapatın. Kaydın sağlama toplamı yeniden yazılır. Para iki kez tutulur (miktar ve ekrandaki rakam); ikisi de ayarlanır.
@@ -39284,6 +39281,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> içindeki <ad>.whs. Henry'nin becerileri, her birinin verdiği seviyeyle birlikte deneyim olarak (20. seviye 6.700 deneyimdir) ve özellikleri deneyim olarak (yalnızca gösterilir). Kayıt açılır, değiştirilir ve yeniden paketlenir, MD5 denetimi yeniden hesaplanır. Önce oyunu kapatın.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav (düz JSON). Madeni paralar, ölümler, dilekler ve açılanlar, her oyuncunun sahip olduğu ve kuşandığı silahlar, süperler ve tılsımlar, ayrıca her bölümün notu ve yenilen en yüksek zorluk (0 D-, 11 A+, 12 S, 13 P; 0 Basit, 1 Normal, 2 Uzman).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= İşaretli bir eşya mağaza envanterindedir. Oyunda bir eşya satın almak fiyatı kadar madeni para da harcar; burada işaretlemek hiçbir şey harcamaz.
+
+Achievement marks
+= Başarım işaretleri
+
+Charms owned
+= Sahip olunan tılsımlar
+
+Completed
+= Tamamlandı
+
+Completed as Chalice, player 1
+= Bayan Chalice ile tamamlandı, oyuncu 1
+
+Completed as Chalice, player 2
+= Bayan Chalice ile tamamlandı, oyuncu 2
+
+Difficulty beaten
+= Yenilen zorluk
+
+Equipped, player {0}
+= Kuşanılan, oyuncu {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her Gungeoneer'ın Hegemony kredileri, denemeleri, ölümleri, öldürmeleri, parası, oynama süresi ve tamamlanan katları ile açılış bayrakları (yenilen patronlar, mağaza açılışları, yardımcı ilerlemesi) işaret kutuları olarak. Kayıt dosyasının XOR şifrelemesi sizin için halledilir. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+
+Helper and quest progress
+= Yardımcı ve görev ilerlemesi
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Yalnızca oyuncunun sahip olduğu eşyalar kuşanılabilir; böylece oyun hiçbir zaman sahip olmadığı bir donanımı yüklemez.
+
+Other flags
+= Diğer bayraklar
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Boş
@@ -39428,6 +39466,31 @@ Primary weapon
 
 Secondary weapon
 = İkincil silah
+
+Shop unlocks
+= Mağaza açılışları
+
+Super
+= Süper
+
+Supers owned
+= Sahip olunan süperler
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Oyunun yenilen patronlar, açılan mağaza eşyaları ve tanışılan yardımcılar için kullandığı kendi işaretleri. İşaretli bir bayrak kayıtta bulunur. İşaretini kaldırmak oyunun onu henüz ulaşılmamış saymasına yol açar; oyunun ancak sonra kendisinin koyacağı bir bayrağı işaretlemek bir sahneyi atlatabilir, bu yüzden bayrakları yalnızca ne yaptığını biliyorsanız değiştirin.
+
+
+Weapons owned
+= Sahip olunan silahlar
+
+Weapons, supers and charms, player {0}
+= Silahlar, süperler ve tılsımlar, oyuncu {0}
+
+e.g. blueprint, boss
+= örn. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1}/{2})
 
 Utility
 = Yardımcı
