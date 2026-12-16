@@ -40396,3 +40396,9 @@ Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). 
 
 Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
 = Отмечает трофей каждой из 18 головоломок Vasebreaker и I, Zombie как полученный (1). Две бесконечные серии не меняются.
+
+Headspace snacks and toys (kept aside while in Faraway Town)
+= Закуски и игрушки Headspace (отложены, пока вы в Faraway Town)
+
+Faraway Town items (kept aside while in Headspace)
+= Предметы Faraway Town (отложены, пока вы в Headspace)

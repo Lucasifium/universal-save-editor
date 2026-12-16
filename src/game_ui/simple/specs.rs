@@ -2097,6 +2097,10 @@ const OMORI: Spec = Spec {
         List { title: "Snacks, toys and key items", path: "/party/_items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
         List { title: "Weapons", path: "/party/_weapons", shape: Shape::Map, names: OMORI_WEAPONS, max: None },
         List { title: "Charms", path: "/party/_armors", shape: Shape::Map, names: OMORI_CHARMS, max: None },
+        // The other world's bag is kept aside until the party goes back there (the current
+        // world's slot only points at the lists above, so it shows nothing).
+        List { title: "Headspace snacks and toys (kept aside while in Faraway Town)", path: "/party/_worldItemsContainer/1/items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
+        List { title: "Faraway Town items (kept aside while in Headspace)", path: "/party/_worldItemsContainer/2/items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
     ],
     tables: &[Table {
         title: "Friends",

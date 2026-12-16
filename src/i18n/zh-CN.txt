@@ -40447,3 +40447,9 @@ Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). 
 
 Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
 = 把 18 个 Vasebreaker 和 I, Zombie 解谜的奖杯都设为已获胜（1）。两项无尽连胜记录保持不变。
+
+Headspace snacks and toys (kept aside while in Faraway Town)
+= Headspace 的零食和玩具（在 Faraway Town 期间暂存）
+
+Faraway Town items (kept aside while in Headspace)
+= Faraway Town 的物品（在 Headspace 期间暂存）
