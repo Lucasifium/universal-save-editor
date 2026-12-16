@@ -40044,15 +40044,6 @@ SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versio
 Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
 = 请先关闭游戏。这个旧版本游戏的文件没有校验和；槽位 1 到 3 属于存档 SAVE_<n>00 到 SAVE_<n>02。等级只改变游戏显示的数字，不会加上升级所得的属性点。
 
-Slot 1
-= 槽位1
-
-Slot 2
-= 槽位2
-
-Slot 3
-= 槽位3
-
 # src/game_ui/simple/specs_more.rs (Etherlords)
 
 Resources of player 3

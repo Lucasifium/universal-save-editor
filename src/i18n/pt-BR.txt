@@ -39964,15 +39964,6 @@ SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versio
 Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
 = Feche o jogo primeiro. Este arquivo de uma versão antiga do jogo não tem soma de verificação; os slots 1 a 3 pertencem aos saves SAVE_<n>00 a SAVE_<n>02. O nível só muda o número que o jogo mostra; os pontos de atributo que um nível dá não são adicionados.
 
-Slot 1
-= Slot 1
-
-Slot 2
-= Slot 2
-
-Slot 3
-= Slot 3
-
 # src/game_ui/simple/specs_more.rs (Etherlords)
 
 Resources of player 3
