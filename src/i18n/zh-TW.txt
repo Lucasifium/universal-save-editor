@@ -10180,8 +10180,8 @@ Slot 8
 Slot points
 = 槽位點數
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save（一行版本資訊，後接用遊戲自帶金鑰異或處理的JSON；兩者均由程式自動處理）。每位Gungeoneer的統計資料，包括Hegemony點數。已解鎖的槍械、物品和標記位於樹狀檢視中。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save（一行版本號，之後是用遊戲自己的金鑰做過 XOR 的 JSON；兩者都會自動處理）。每位槍牢人的統計資料，包括霸權信用點。解鎖標記以勾選形式顯示在各自的分頁；找到的槍和物品在樹狀檢視中。
 
 Slots destroyed
 = 已摧毀槽位
@@ -12263,8 +12263,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata 中的 SAVEDATA0000.dat。金幣、策略書以及每位武將的五項屬性加成。
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> 中的 SRDR3<nnnn>(故事模式,PC)。存檔會被解密，總和檢查碼會重新寫入，儲存時再加密。可修改鞍囊堆疊，也可新增鞍囊中缺少的補給(新增到鞍囊:會增大存檔的實驗性步驟，請先備份)。武器保留各自已裝填的彈藥，不會被改動。挑戰等級和圖鑑勾選只改變記錄:不會發放獎勵。名稱尚未知的圖鑑條目以編號顯示。榮譽和營地資金也會更新對應的已儲存統計。請先關閉該遊戲的 Steam/Rockstar 雲存檔，否則舊存檔可能會回來。
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> 中的 SRDR3<nnnn>(故事模式,PC)。存檔會被解密，總和檢查碼會重新寫入，儲存時再加密。可修改鞍囊堆疊，也可新增鞍囊中缺少的補給(新增到鞍囊:會增大存檔的實驗性步驟，請先備份)。武器保留各自已裝填的彈藥，不會被改動。挑戰等級和圖鑑勾選只改變記錄:不會發放獎勵。名稱尚未知的圖鑑條目以編號顯示。榮譽和營地資金也會更新對應的已儲存統計。請先關閉該遊戲的 Steam/Rockstar 雲存檔，否則舊存檔可能會回來。 馬匹顯示羈絆經驗（任何馬達到 2,450 即為羈絆等級 4）、髒汙和飢餓，每把槍顯示磨損、鏽蝕、煙灰和髒汙（0 為全新，1 為磨損殆盡）；金條可以修改或新增。尚未在遊戲中試過。
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3 中的 SVDATnnn.SAV 或 Auto*.sav。米拉、耀晶片、角色等級和物品數量。
@@ -27260,8 +27260,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = 遊戲畫面（與 Fallen Order 共用）：技能點（未使用的和總數）、治療針、生命值和原力升級、秘密和地圖進度、死亡次數。經 zlib 壓縮的角色記錄會被解開，並在儲存時重新壓縮。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= 遊戲畫面（故事模式，PC）：現金、榮譽、生命、耐力和死神之眼的核心及經驗、負重、已存生命值、營地資金、挎包中的彈藥、消耗品、草藥和補給、馬匹的汙垢和飢餓度、17 項統計資料和時鐘；會顯示懸賞。缺少的補給可新增到挎包中（實驗性）。九項故事挑戰的挑戰等級，以及圖鑑的已研究、已發現和已擁有勾選項。會解密，重新寫入所有總和檢查碼，並在儲存時加密。已在真實存檔上檢查，尚未在遊戲中測試
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= 遊戲畫面（故事模式，PC）：現金、榮譽、生命、耐力和死神之眼的核心及經驗、負重、已存生命值、營地資金、挎包中的彈藥、消耗品、草藥和補給（含金條）、馬匹的羈絆經驗、汙垢和飢餓度、每把槍的磨損、鏽蝕、煙灰和髒汙、17 項統計資料和時鐘；會顯示懸賞。缺少的補給可新增到挎包中（實驗性）。九項故事挑戰的挑戰等級，以及圖鑑的已研究、已發現和已擁有勾選項。會解密，重新寫入所有總和檢查碼，並在儲存時加密。已在真實存檔上檢查，尚未在遊戲中測試
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = 遊戲畫面（2008 年原版）：共用的 Growth Points，以及每位武將的 Life、Musou、Attack、Defense 和 Speed；總和檢查碼會重新寫入。已在公開存檔上檢查，尚未在遊戲中測試
@@ -27613,9 +27613,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = 遊戲畫面：每個存檔位的遊戲時間、死亡次數和 New Game Plus 次數。被混淆的文字會為你解除混淆並重新混淆；已在公開存檔上檢查，尚未在遊戲中測試
-
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= 遊戲畫面：每位 Gungeoneer 的 Hegemony credits、遊玩次數、死亡次數、擊殺數、金錢、遊戲時間和已通關樓層數。存檔的 XOR 加密會為你處理。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = 遊戲畫面：每個 Mania Mode 和 Encore Mode 存檔位（狀態、角色、關卡區域、生命數、得分、Chaos Emerald、續關次數、下一個特殊關卡），就地修改。已在公開存檔上檢查，尚未在遊戲中測試
@@ -39336,6 +39333,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> 中的 <名稱>.whs。以經驗值顯示亨利的技能及其對應等級（20 級為 6,700 經驗），屬性以經驗值顯示（僅顯示）。存檔會被解包、修改後重新打包，並重新計算其 MD5 校驗。請先關閉遊戲。
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav（純 JSON）。硬幣、死亡次數、願望與解鎖項目，每位玩家擁有並裝備的武器、必殺技與護符，以及每一關的評級和已通關的最高難度（0 為 D-，11 為 A+，12 為 S，13 為 P；0 簡單，1 普通，2 專家）。
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= 勾選的物品會出現在商店庫存中。在遊戲裡購買物品還會花掉相應的硬幣；在這裡勾選則不花硬幣。
+
+Achievement marks
+= 成就標記
+
+Charms owned
+= 擁有的護符
+
+Completed
+= 已通關
+
+Completed as Chalice, player 1
+= 以聖杯小姐通關，玩家 1
+
+Completed as Chalice, player 2
+= 以聖杯小姐通關，玩家 2
+
+Difficulty beaten
+= 已通關難度
+
+Equipped, player {0}
+= 已裝備，玩家 {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= 遊戲介面：每位槍牢人的霸權信用點、嘗試次數、死亡、擊殺、金錢、遊戲時間和已通關層數，以及解鎖標記（已擊敗的 Boss、商店解鎖、幫手進度）以勾選形式顯示。存檔的 XOR 加密會自動處理。已在公開存檔上檢查，尚未在遊戲中試過
+
+Helper and quest progress
+= 幫手和任務進度
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= 只能裝備該玩家已擁有的物品，這樣遊戲就不會載入它沒有的裝備。
+
+Other flags
+= 其他標記
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = 空
@@ -39481,6 +39519,31 @@ Primary weapon
 Secondary weapon
 = 副武器
 
+Shop unlocks
+= 商店解鎖
+
+Super
+= 必殺技
+
+Supers owned
+= 擁有的必殺技
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= 遊戲自己用來記錄已擊敗的 Boss、已解鎖的商店物品和已遇到的幫手的標記。勾選的標記已在存檔中。取消勾選會讓遊戲當作尚未達成，而勾選遊戲本應稍後才會自己設定的標記可能會跳過一段劇情，所以只有在清楚標記作用時才修改。
+
+
+Weapons owned
+= 擁有的武器
+
+Weapons, supers and charms, player {0}
+= 武器、必殺技和護符，玩家 {0}
+
+e.g. blueprint, boss
+= 例如 blueprint、boss
+
+{0} ({1} of {2})
+= {0}（{1}/{2}）
+
 Utility
 = 道具
 
@@ -39611,6 +39674,27 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = 技能 {0} 等級
+
+Horses
+= 馬匹
+
+Bonding XP
+= 羈絆經驗
+
+Dirt
+= 髒汙
+
+Weapon condition (0 like new, 1 worn out)
+= 武器狀態（0 為全新，1 為磨損殆盡）
+
+Wear
+= 磨損
+
+Rust
+= 鏽蝕
+
+Gold bars
+= 金條
 
 # src/game_ui/nightreign.rs
 

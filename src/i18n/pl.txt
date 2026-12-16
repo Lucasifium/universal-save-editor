@@ -10120,8 +10120,8 @@ Slot 8
 Slot points
 = Punkty slotów
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (wiersz wersji, a potem JSON zaszyfrowany XOR kluczem samej gry; oba są obsługiwane automatycznie). Statystyki każdego Gungeonera, w tym kredyty Hegemony. Odblokowane bronie, przedmioty i flagi znajdują się w Drzewie.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (wiersz wersji, potem JSON z XOR kluczem samej gry; oba są obsługiwane za ciebie). Statystyki każdego Gungeonera, w tym kredyty Hegemonii. Flagi odblokowań to pola wyboru na własnych kartach; znalezione bronie i przedmioty są w Drzewie.
 
 Slots destroyed
 = Zniszczone sloty
@@ -12196,8 +12196,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat z Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Złoto, księgi strategii i pięć premii do statystyk każdego oficera.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> w Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (tryb fabularny, PC). Zapis jest odszyfrowywany, jego sumy kontrolne są zapisywane ponownie i jest szyfrowany podczas zapisywania. Stosy w sakwie można zmieniać, a zapasy, których w sakwie brakuje, można dodać (Dodaj do sakwy: eksperymentalny krok, który powiększa zapis; zachowaj kopię zapasową). Broń zachowuje własną załadowaną amunicję, której nie zmieniamy. Rangi wyzwań i odhaczenia w kompendium zmieniają tylko zapis: nie przyznają nagród. Wpisy kompendium, których nazwa nie jest jeszcze znana, są pokazane pod swoim numerem. Honor i fundusze obozu aktualizują też odpowiednią zapisaną statystykę. Najpierw wyłącz dla gry zapisy w chmurze Steam/Rockstar, w przeciwnym razie stary zapis może wrócić.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> w Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (tryb fabularny, PC). Zapis jest odszyfrowywany, jego sumy kontrolne są zapisywane ponownie i jest szyfrowany podczas zapisywania. Stosy w sakwie można zmieniać, a zapasy, których w sakwie brakuje, można dodać (Dodaj do sakwy: eksperymentalny krok, który powiększa zapis; zachowaj kopię zapasową). Broń zachowuje własną załadowaną amunicję, której nie zmieniamy. Rangi wyzwań i odhaczenia w kompendium zmieniają tylko zapis: nie przyznają nagród. Wpisy kompendium, których nazwa nie jest jeszcze znana, są pokazane pod swoim numerem. Honor i fundusze obozu aktualizują też odpowiednią zapisaną statystykę. Najpierw wyłącz dla gry zapisy w chmurze Steam/Rockstar, w przeciwnym razie stary zapis może wrócić. Konie pokazują PD więzi (2450 daje 4. poziom więzi każdemu koniowi), brud i głód, a każda broń palna zużycie, rdzę, sadzę i brud (0 jak nowa, 1 zużyta); sztabki złota można zmienić lub dodać. Jeszcze niesprawdzone w grze.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV lub Auto*.sav z Saved Games\FALCOM\ED_SORA3. Mira, sepith, poziomy postaci i liczby przedmiotów.
@@ -27202,8 +27202,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Ekran gry (wspólny z Fallen Order): punkty umiejętności (niewydane i łącznie), stimy, ulepszenia zdrowia i Mocy, sekrety i postęp mapy, zgony. Rekordy aktorów spakowane zlibem są rozpakowywane i pakowane ponownie przy zapisie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Ekran gry (tryb fabularny, PC): gotówka, honor, rdzenie zdrowia, wytrzymałości i Dead Eye oraz XP, waga, zapisane zdrowie, fundusze obozu, amunicja w sakwie, materiały zużywalne, zioła i prowiant, brud i głód koni, 17 statystyk i zegar; wyświetlane są listy gończe. Brakujące zapasy można dodać do sakwy (eksperymentalne). Rangi wyzwań dla dziewięciu wyzwań fabularnych oraz zaznaczenia kompendium: zbadane, odkryte i posiadane. Odszyfrowane, z ponownie zapisanymi wszystkimi sumami kontrolnymi i szyfrowane przy zapisie. Sprawdzono na prawdziwych zapisach, jeszcze nie wypróbowano w grze
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Ekran gry (tryb fabularny, PC): gotówka, honor, rdzenie zdrowia, wytrzymałości i Dead Eye oraz XP, waga, zapisane zdrowie, fundusze obozu, amunicja w sakwie, materiały zużywalne, zioła i prowiant (także sztabki złota), PD więzi, brud i głód koni, zużycie, rdza, sadza i brud każdej broni palnej, 17 statystyk i zegar; wyświetlane są listy gończe. Brakujące zapasy można dodać do sakwy (eksperymentalne). Rangi wyzwań dla dziewięciu wyzwań fabularnych oraz zaznaczenia kompendium: zbadane, odkryte i posiadane. Odszyfrowane, z ponownie zapisanymi wszystkimi sumami kontrolnymi i szyfrowane przy zapisie. Sprawdzono na prawdziwych zapisach, jeszcze nie wypróbowano w grze
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Ekran gry (oryginalne wydanie z 2008): wspólne Punkty Wzrostu oraz Życie, Musou, Atak, Obrona i Szybkość każdego oficera; suma kontrolna jest zapisywana ponownie. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
@@ -27555,9 +27555,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Ekran gry: czas gry, zgony i liczba New Game Plus każdego slotu zapisu. Pomieszany tekst jest odmieszywany i mieszany ponownie dla Ciebie; sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
-
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Ekran gry: kredyty Hegemony, rozgrywki, zgony, zabójstwa, pieniądze, czas gry i ukończone piętra każdego Gungeonera. Szyfrowanie XOR zapisu jest obsługiwane dla Ciebie. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Ekran gry: każdy slot Mania Mode i Encore Mode (stan, postać, strefa, życia, wynik, Chaos Emeraldy, kontynuacje, następny special stage), zmieniany w miejscu. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
@@ -39286,6 +39283,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nazwa>.whs z Saved Games\kingdomcome\saves\playline<n>. Umiejętności Henryka jako doświadczenie z poziomem, jaki każda daje (poziom 20 to 6700 doświadczenia), oraz jego atrybuty jako doświadczenie (tylko pokazane). Zapis jest rozpakowywany, zmieniany i pakowany ponownie, a jego suma MD5 liczona od nowa. Najpierw zamknij grę.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Plik cuphead_player_data_v1_slot_<n>.sav (zwykły JSON). Monety, zgony, życzenia i odblokowania, bronie, supery i amulety, które ma i nosi każdy gracz, oraz ocena każdego poziomu i najwyższy pokonany poziom trudności (0 to D-, 11 to A+, 12 to S, 13 to P; 0 Prosty, 1 Normalny, 2 Ekspert).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Zaznaczony przedmiot jest w ekwipunku sklepu. Kupno przedmiotu w grze kosztuje też monety; zaznaczenie go tutaj nic nie kosztuje.
+
+Achievement marks
+= Znaczniki osiągnięć
+
+Charms owned
+= Posiadane amulety
+
+Completed
+= Ukończony
+
+Completed as Chalice, player 1
+= Ukończony jako Panna Kielich, gracz 1
+
+Completed as Chalice, player 2
+= Ukończony jako Panna Kielich, gracz 2
+
+Difficulty beaten
+= Pokonany poziom trudności
+
+Equipped, player {0}
+= Wyposażenie, gracz {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Ekran gry: kredyty Hegemonii, podejścia, zgony, zabójstwa, pieniądze, czas gry i ukończone piętra każdego Gungeonera oraz flagi odblokowań (pokonane bossy, odblokowania sklepu, postęp pomocników) jako pola wyboru. Szyfrowanie XOR zapisu jest obsługiwane za ciebie. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Helper and quest progress
+= Postęp pomocników i zadań
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Można wyposażyć tylko przedmioty, które gracz posiada, więc gra nigdy nie wczyta wyposażenia, którego nie ma.
+
+Other flags
+= Pozostałe flagi
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Puste
@@ -39431,6 +39469,31 @@ Primary weapon
 Secondary weapon
 = Broń dodatkowa
 
+Shop unlocks
+= Odblokowania sklepu
+
+Super
+= Super
+
+Supers owned
+= Posiadane supery
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Własne znaczniki gry dla pokonanych bossów, odblokowanych przedmiotów sklepu i spotkanych pomocników. Zaznaczona flaga jest w zapisie. Odznaczenie jej sprawia, że gra uzna ją za nieosiągniętą, a zaznaczenie flagi, którą gra ustawiłaby dopiero później, może pominąć scenę – zmieniaj je tylko wtedy, gdy wiesz, co dana flaga robi.
+
+
+Weapons owned
+= Posiadane bronie
+
+Weapons, supers and charms, player {0}
+= Bronie, supery i amulety, gracz {0}
+
+e.g. blueprint, boss
+= np. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} z {2})
+
 Utility
 = Wyposażenie
 
@@ -39561,6 +39624,27 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Poziom umiejętności {0}
+
+Horses
+= Konie
+
+Bonding XP
+= PD więzi
+
+Dirt
+= Brud
+
+Weapon condition (0 like new, 1 worn out)
+= Stan broni (0 jak nowa, 1 zużyta)
+
+Wear
+= Zużycie
+
+Rust
+= Rdza
+
+Gold bars
+= Sztabki złota
 
 # src/game_ui/nightreign.rs
 

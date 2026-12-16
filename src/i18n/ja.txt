@@ -10148,8 +10148,8 @@ Slot 8
 Slot points
 = スロットポイント
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save（バージョン行に続き、ゲーム固有のキーでXOR処理されたJSON。どちらも自動で処理されます）。各Gungeoneerの統計（Hegemonyクレジットを含む）。解放済みの銃、アイテム、フラグはツリーにあります。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save（バージョン行に続いて、ゲーム固有の鍵でXORされたJSON。どちらも自動で処理されます）。各ガンジョニアの統計（ヘゲモニークレジットを含む）。アンロックフラグは専用のタブでチェックとして表示され、見つけた銃とアイテムはツリーにあります。
 
 Slots destroyed
 = 破壊されたスロット
@@ -12295,8 +12295,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata内のSAVEDATA0000.dat。ゴールド、戦略書、各武将の5つの能力ボーナス。
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>内のSRDR3<nnnn>(ストーリーモード、PC)。セーブは復号され、チェックサムが書き直され、保存時に暗号化されます。サドルバッグのスタックは変更でき、バッグにない物資も追加できます(バッグに追加:セーブが大きくなる試験的な処理です。バックアップを取ってください)。武器は装填済みの弾薬を個別に保持しており、そのまま変更されません。チャレンジランクと図鑑のチェックは記録のみを変更し、報酬は付与されません。名前が未判明の図鑑項目は番号で表示されます。名声とキャンプ資金は、対応する保存済み統計も更新します。先にこのゲームのSteam/Rockstarクラウドセーブをオフにしてください。古いセーブが戻る場合があります。
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>内のSRDR3<nnnn>(ストーリーモード、PC)。セーブは復号され、チェックサムが書き直され、保存時に暗号化されます。サドルバッグのスタックは変更でき、バッグにない物資も追加できます(バッグに追加:セーブが大きくなる試験的な処理です。バックアップを取ってください)。武器は装填済みの弾薬を個別に保持しており、そのまま変更されません。チャレンジランクと図鑑のチェックは記録のみを変更し、報酬は付与されません。名前が未判明の図鑑項目は番号で表示されます。名声とキャンプ資金は、対応する保存済み統計も更新します。先にこのゲームのSteam/Rockstarクラウドセーブをオフにしてください。古いセーブが戻る場合があります。 馬は絆XP（どの馬も2,450で絆レベル4に到達）、汚れ、空腹を表示し、各銃は摩耗、錆、煤、汚れ（0は新品同様、1は劣化）を表示します。金の延べ棒は変更・追加できます。ゲーム内ではまだ試していません。
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3内のSVDATnnn.SAVまたはAuto*.sav。ミラ、セピス、キャラクターレベル、アイテム所持数。
@@ -27293,8 +27293,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Écran de jeu (partagé avec Fallen Order) : points de compétence (non dépensés et total), stims, améliorations de santé et de la Force, secrets et progression de la carte, morts. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions, saleté et faim des chevaux, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions (lingots d'or compris), XP de lien, saleté et faim des chevaux, usure, rouille, suie et saleté de chaque arme à feu, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Écran de jeu (version originale de 2008) : les Growth Points partagés et, pour chaque officier, Life, Musou, Attack, Defense et Speed ; la somme de contrôle est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -27646,9 +27646,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = ゲーム画面: 各セーブスロットのプレイ時間、死亡回数、New Game Plus の回数。スクランブルされたテキストは自動でスクランブルを解除し、再びスクランブルします。公開セーブで確認済みですが、ゲームではまだ試していません
-
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= ゲーム画面: すべての Gungeoneer の Hegemony クレジット、ラン回数、死亡回数、撃破数、所持金、プレイ時間、クリアした階層。セーブの XOR 暗号化は自動で処理されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = ゲーム画面: Mania Mode と Encore Mode のすべてのスロット (状態、キャラクター、ゾーン、ライフ、スコア、カオスエメラルド、コンティニュー、次のスペシャルステージ)。その場で変更します。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -39366,6 +39363,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> にある <名前>.whs。ヘンリーのスキルを経験値と、それぞれが与えるレベルで表示 (レベル 20 は経験値 6,700)。能力値は経験値として表示のみ。セーブは展開・変更して再びまとめられ、MD5 チェックも作り直されます。先にゲームを閉じてください。
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav（プレーンJSON）。コイン、死亡数、願い、アンロック、各プレイヤーが所持・装備しているウェポン、スーパー、チャーム、各レベルの評価と クリア済みの最高難易度（0はD-、11はA+、12はS、13はP。0はシンプル、1はノーマル、2はエキスパート）。
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= チェックを入れたアイテムはショップの所持品に入ります。ゲーム内で購入するとコインも消費されますが、ここでチェックしても消費されません。
+
+Achievement marks
+= 実績マーク
+
+Charms owned
+= 所持チャーム
+
+Completed
+= クリア済み
+
+Completed as Chalice, player 1
+= ミス・チャリスでクリア、プレイヤー1
+
+Completed as Chalice, player 2
+= ミス・チャリスでクリア、プレイヤー2
+
+Difficulty beaten
+= クリア済み難易度
+
+Equipped, player {0}
+= 装備中、プレイヤー{0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= ゲーム画面：各ガンジョニアのヘゲモニークレジット、挑戦回数、死亡数、撃破数、所持金、プレイ時間、クリアした階層に加え、アンロックフラグ（倒したボス、ショップのアンロック、協力者の進行）をチェックで表示。セーブのXOR暗号は自動で処理されます。公開セーブで確認済み、ゲーム内ではまだ試していません
+
+Helper and quest progress
+= 協力者とクエストの進行
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= 装備できるのはそのプレイヤーが所持しているアイテムだけです。ゲームが持っていない装備を読み込むことはありません。
+
+Other flags
+= その他のフラグ
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = 空
@@ -39509,6 +39547,33 @@ Primary weapon
 = メインウェポン
 
 Secondary weapon
+= サブウェポン
+
+Shop unlocks
+= ショップのアンロック
+
+Super
+= スーパー
+
+Supers owned
+= 所持スーパー
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= 倒したボス、アンロックしたショップのアイテム、出会った協力者についてゲーム自身が使う目印です。チェックの入ったフラグはセーブに入っています。外すとゲームは未到達として扱い、本来はあとでゲームが立てるフラグを入れると場面が飛ぶことがあるので、フラグの働きが分かる場合だけ変更してください。
+
+
+Weapons owned
+= 所持ウェポン
+
+Weapons, supers and charms, player {0}
+= ウェポン、スーパー、チャーム、プレイヤー{0}
+
+e.g. blueprint, boss
+= 例: blueprint, boss
+
+{0} ({1} of {2})
+= {0}（{1}/{2}）
+
 = サイドアーム
 
 Utility
@@ -39641,6 +39706,27 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = スキル{0}のレベル
+
+Horses
+= 馬
+
+Bonding XP
+= 絆XP
+
+Dirt
+= 汚れ
+
+Weapon condition (0 like new, 1 worn out)
+= 武器の状態（0は新品同様、1は劣化）
+
+Wear
+= 摩耗
+
+Rust
+= 錆
+
+Gold bars
+= 金の延べ棒
 
 # src/game_ui/nightreign.rs
 
