@@ -40,7 +40,7 @@ Bg3	sample	public fixture from the bg3-savefile-parser repository
 BioShock Infinite	sample	public saves from a save-sharing site
 Bitburner	sample	public exported saves (.json.gz) from a gameplay-scripts repository
 Black Myth: Wukong	sample	public New Game+ save from savegameworld.com (pc-black-myth-wukong-savegame-100; 2024 build 14860)
-Blasphemous	sample	public fixture from the GAMES repository
+Blasphemous	sample	public fixture from the GAMES repository; public saves from a save-sharing site (owned-item lists)
 Borderlands	sample	public fixture from the bl2-save-editor repository
 Borderlands (2009) and Borderlands Game of the Year Enhanced	sample	public saves from a save-sharing site
 Borderlands 4	sample	public fixture from the Borderlands4SaveDataResigner repository
@@ -193,7 +193,7 @@ Hunting Simulator 2	sample	public save from savegame.pro (pc-hunting-simulator-2
 ICARUS	none	no public save found; tested on made-up files
 ICARUS (account)	none	no public save found; tested on made-up files
 InfiniteFusion	none	no public save found
-Infinity	none	no public save found
+Infinity	sample	public saves from a save-sharing site (original Baldur's Gate GAME V1.1, Baldur's Gate II: Throne of Bhaal GAME V2.1 and Icewind Dale GAME V1.1; no Enhanced Edition save found)
 Inscryption	sample	public fixture from the Game-Saves repository
 Into the Breach	sample	public profile from savegameworld.com (pc-into-the-breach-savegame)
 Journey to the Savage Planet	sample	public fixture from the pygvas repository

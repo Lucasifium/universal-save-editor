@@ -18,6 +18,7 @@ mod defs;
 #[cfg(test)]
 mod new_game_tests;
 mod new_specs;
+mod owned;
 mod hardpc_specs;
 mod ps_specs;
 mod ps2_specs;
@@ -59,6 +60,11 @@ pub enum Shape {
     Map,
     /// An object of records keyed by id, each holding its count under `qty_key`.
     Records { qty_key: &'static str },
+    /// An array of text ids, one per thing owned (`["RB01", "RB04"]`), shown as ticks by name
+    /// (see `owned.rs`). `free` are the ids the screen may add or take out; any other owned id
+    /// (a story or quest item) is shown only. `keep` are pointers of arrays (what is worn) whose
+    /// ids can't be taken out.
+    Ids { free: &'static [&'static str], keep: &'static [&'static str] },
 }
 
 /// The "Max crafting materials" button of a list.
@@ -810,8 +816,13 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             }
             if s.kind == Some(crate::fmt::nightreign::KIND) {
                 super::nightreign::relics(ui, cx);
+                super::nightreign::vessels(ui, cx);
             }
             for (li, l) in s.lists.iter().enumerate() {
+                if matches!(l.shape, Shape::Ids { .. }) {
+                    owned::show(ui, cx, i, li, l);
+                    continue;
+                }
                 let list = entries(cx, l);
                 if list.is_empty() {
                     continue;
@@ -839,8 +850,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                     // while it is edited, as names don't change.
                     let unnamed: std::collections::HashSet<&str> = list.iter().filter(|(id, _)| !l.names.is_empty() && id.parse::<f64>().is_ok() && !l.names.iter().any(|(i, _)| i == id)).map(|(_, p)| p.as_str()).collect();
                     shown.sort_by(|a, b| unnamed.contains(a.1.as_str()).cmp(&unnamed.contains(b.1.as_str())).then_with(|| natural_cmp(&a.0, &b.0)));
-                    // In columns where the window is wide, so a long list doesn't leave most of the panel empty.
-                    super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
+                    // In columns where the window is wide, so a long list doesn't leave most of the panel empty;
+                    // a long one scrolls in a box of steady size, as the other screens' lists do.
+                    crate::widgets::ListBox::show_list(egui::ScrollArea::vertical(), ui, ("simple_list_box", i, li), 420.0, |ui| super::row_columns(ui, 380.0, shown.len(), |ui, range, col| {
                         // A long item name is held to the room left of its box and wraps (on a desktop too,
                         // where it otherwise left the panel one half-empty column).
                         let grid = egui::Grid::new(("simple_list", i, li, col)).num_columns(2).spacing([14.0, 4.0]).max_col_width((ui.available_width() - 110.0 - 14.0 - 84.0).max(90.0));
@@ -858,7 +870,7 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                 ui.end_row();
                             }
                         });
-                    });
+                    }));
                 });
             }
         }
@@ -963,6 +975,11 @@ pub(crate) mod tests {
                         .map(|id| (id.to_string(), json!({ *qty_key: if l.max.as_ref().is_some_and(|m| m.ids.contains(id)) { 0 } else { 3 } })))
                         .collect();
                     set_path(&mut root, l.path, Value::Object(o));
+                }
+                // The first free id owned, and a story id; the rest are left to tick.
+                Shape::Ids { free, .. } => {
+                    let own: Vec<Value> = free.iter().take(1).chain(l.names.iter().map(|(i, _)| i).find(|i| !free.contains(i))).map(|i| json!(i)).collect();
+                    set_path(&mut root, l.path, Value::Array(own));
                 }
             }
         }
@@ -1281,6 +1298,7 @@ pub(crate) mod tests {
                             assert_eq!(v[*qty_key].as_i64(), Some(want), "{} {id}", s.name);
                         }
                     }
+                    Shape::Ids { .. } => panic!("{}: an owned-ids list has no Max button", s.name),
                 }
             }
         }
@@ -1332,6 +1350,28 @@ mod trials_of_mana_tests {
         let e = &back.view["InventoryListInfo"]["InventoryList"][at];
         assert_eq!((e["Num"].as_i64(), e["InRingCommandNum"].as_i64()), (Some(42), Some(7)));
         assert_eq!(out.len(), raw.len());
+    }
+}
+
+#[cfg(test)]
+mod mortal_shell_tests {
+    /// MORTAL_SHELL_SAMPLE: a real GPData save opens on its screen, unchanged it writes back byte
+    /// for byte, and an item count changes and reads back.
+    #[test]
+    #[ignore]
+    fn item_counts_sample() {
+        let Ok(f) = std::env::var("MORTAL_SHELL_SAMPLE") else { return };
+        let raw = std::fs::read(f).unwrap();
+        let crate::formats::Content::Tree(mut t) = crate::formats::decode(&raw).content else { panic!("not a tree") };
+        assert_eq!(super::game_name(super::detect(&t.kind_name, &t.view).expect("screen")), "Mortal Shell");
+        assert_eq!(t.to_bytes().unwrap(), raw);
+        let list = "/SaveGameFile/InventoryItems_3_A146AD914BF14E66B6512E99EACB9BB1";
+        let at = t.view.pointer(list).unwrap().as_array().unwrap().iter().position(|e| e["ID_35_21A6C172469948671FD3CB8A1BBED0DB"] == "Mushroom_Red").unwrap();
+        let p = format!("{list}/{at}/Amount_104_5BD0F40343BC83E7582405A59DEF24E8");
+        t.set(&p, 77.into()).unwrap();
+        let out = t.to_bytes().unwrap();
+        let crate::formats::Content::Tree(back) = crate::formats::decode(&out).content else { panic!() };
+        assert_eq!(back.view.pointer(&p).and_then(|v| v.as_i64()), Some(77));
     }
 }
 
