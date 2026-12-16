@@ -27895,8 +27895,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = 遊戲畫面：等級、經驗、能力點、生命和能量單元、keystone、mapstone、死亡次數，以及每項可勾選開關的技能和能力樹升級；讀取選單中的生命和能量副本會同步更新。適用於 Definitive Edition 和原版。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= 遊戲畫面：按點數編輯被動天賦樹和專精技能樹（遵守天賦樹規則），每件物品的固有、詞綴和傳奇數值及鍛造潛能（帶數值調到最高按鈕），以及離線角色的等級、經驗、死亡次數、洗點次數和硬核、受虐標記。存檔的 EPOCH 標頭會保留。已用公開存檔檢查，尚未在遊戲中試過
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= 遊戲畫面：按點數編輯被動天賦樹和專精技能樹（遵守天賦樹規則），每件物品的固有、詞綴和傳奇數值及鍛造潛能（帶數值調到最高按鈕），以及離線角色的等級、經驗、死亡次數、洗點次數和硬核、受虐標記。存檔的 EPOCH 標頭會保留。最新遊戲版本儲存的物品在其格式經真實存檔驗證之前僅供檢視。已用公開存檔檢查，尚未在遊戲中試過
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = 遊戲畫面：等級、經驗、名望、金幣、未分配點數、四項屬性、生命值、法力值和物品堆疊；會連同總和檢查碼重新混淆。不支援較舊的 0x40 格式存檔。尚未在遊戲中測試
@@ -39810,6 +39810,12 @@ Max rolls
 
 Node
 = 節點
+
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= 較新遊戲版本儲存的物品僅供檢視：其格式尚未在真實存檔上驗證。
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= 此物品由較新的遊戲版本儲存，其物品格式尚未在真實存檔上驗證，因此僅供檢視。
 
 Nothing to change on this item.
 = 這件物品沒有可更改的內容。

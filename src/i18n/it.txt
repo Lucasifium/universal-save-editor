@@ -27837,8 +27837,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Schermata del gioco: livello, esperienza, punti abilità, celle di vita ed energia, keystone, mapstone, morti e ogni potenziamento di abilità e dell'albero delle abilità da attivare o disattivare; la copia di vita ed energia nel menu di caricamento viene mantenuta allineata. Definitive Edition e originale. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= Schermata del gioco: l'albero passivo e gli alberi delle abilità specializzate punto per punto (entro le regole degli alberi), i tiri impliciti, di affisso e unici e il potenziale di forgiatura di ogni oggetto con pulsanti per massimizzare i tiri, oltre a livello, esperienza, morti, respec e i segnalini hardcore e masochista di un personaggio offline. L'intestazione EPOCH del salvataggio è mantenuta. Controllato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= Schermata del gioco: l'albero passivo e gli alberi delle abilità specializzate punto per punto (entro le regole degli alberi), i tiri impliciti, di affisso e unici e il potenziale di forgiatura di ogni oggetto con pulsanti per massimizzare i tiri, oltre a livello, esperienza, morti, respec e i segnalini hardcore e masochista di un personaggio offline. L'intestazione EPOCH del salvataggio è mantenuta. Gli oggetti salvati dalle versioni più recenti del gioco vengono solo mostrati finché la loro struttura non è verificata su un salvataggio reale. Controllato su salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = Schermata del gioco: livello, esperienza, fama, oro, punti non spesi, le quattro statistiche, salute, mana e pile di oggetti; rimescolato di nuovo con il suo checksum. I salvataggi nel vecchio formato 0x40 non sono supportati. Non ancora provato nel gioco
@@ -39763,6 +39763,12 @@ Max rolls
 
 Node
 = Nodo
+
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= Gli oggetti salvati da versioni più recenti del gioco vengono solo mostrati: la loro struttura non è ancora stata verificata su un salvataggio reale.
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= Questo oggetto è stato salvato da una versione più recente del gioco la cui struttura degli oggetti non è ancora stata verificata su un salvataggio reale, quindi viene solo mostrato.
 
 Nothing to change on this item.
 = Niente da cambiare in questo oggetto.

@@ -27901,8 +27901,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = 游戏界面：等级、经验、能力点、生命和能量单元、keystone、mapstone、死亡次数，以及每项可勾选开关的技能和能力树升级；读取菜单中的生命和能量副本会同步更新。适用于 Definitive Edition 和原版。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= 游戏界面：按点数编辑被动天赋树和专精技能树（遵守天赋树规则），每件物品的固有、词缀和传奇数值及锻造潜能（带数值调到最高按钮），以及离线角色的等级、经验、死亡次数、洗点次数和硬核、受虐标记。存档的 EPOCH 头会保留。已用公开存档检查，尚未在游戏中试过
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= 游戏界面：按点数编辑被动天赋树和专精技能树（遵守天赋树规则），每件物品的固有、词缀和传奇数值及锻造潜能（带数值调到最高按钮），以及离线角色的等级、经验、死亡次数、洗点次数和硬核、受虐标记。存档的 EPOCH 头会保留。最新游戏版本保存的物品在其格式经真实存档验证之前仅供查看。已用公开存档检查，尚未在游戏中试过
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = 游戏界面：等级、经验、名望、金币、未分配点数、四项属性、生命值、法力值和物品堆叠；会连同校验和重新混淆。不支持较旧的 0x40 格式存档。尚未在游戏中测试
@@ -39809,6 +39809,12 @@ Max rolls
 
 Node
 = 节点
+
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= 较新游戏版本保存的物品仅供查看：其格式尚未在真实存档上验证。
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= 此物品由较新的游戏版本保存，其物品格式尚未在真实存档上验证，因此仅供查看。
 
 Nothing to change on this item.
 = 这件物品没有可更改的内容。
