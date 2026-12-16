@@ -12140,9 +12140,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = 游戏存档文件夹中的 save_auto.bin 及其他 .bin 存档（均为 zip，其中的文本会自动打开）。武器和升级位于“树”选项卡的 PlayerTemplate 下。
 
-savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features (costumes, filters, infinite ammo, figures).
-= Steam 版的 savedata.bin。金钱用于购买和升级武器；兑换点数用于购买奖励功能（服装、滤镜、无限弹药、手办）。
-
 savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
 = savegame_N 文件夹中的 savegame.dsa（SQLite 数据库；旁边的截图和 .nfo 不需要）。队伍位为 0 或更大的英雄在您的队伍中；其余行是过场动画及其他地点的角色。可花费的冒险点数在“Spendable AP”中。物品和金钱位于树视图中。
 
@@ -27959,9 +27956,6 @@ Only items you already carry are listed, up to 99 of each. Valuables and knowled
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
 = 游戏界面：金钱（叶）、八名旅人的等级、EXP、JP 和当前 HP/SP、装备、辅助技能、已学会的职业技能，以及按名称的物品数量，直接修改。读取自示例存档；修改尚未在游戏中试过
 
-Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
-= 游戏界面：金钱和兑换点数（Steam 版）；存档会被解密，并重新生成校验和。不支持旧的 Games for Windows Live 存档。已在公开存档上检查，尚未在游戏中测试
-
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save. Checked on public saves and a real save, not yet tried in the game
 = 游戏界面：金钱以及 face、cop 和 triad 的 XP。存档会被解除混淆，并在保存时连同校验和重新混淆。已在公开存档和真实存档上检查，尚未在游戏中测试
 
@@ -35683,14 +35677,14 @@ Taash
 = 塔什
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 游戏界面：每个角色的暗痕和印记，以及遗物数量。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 游戏界面：每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏会生成的组合）。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
 
 Murks
 = 暗痕
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。存档中每个角色的暗痕和印记；会显示遗物数量。如果联网游玩，修改过的数值或物品可能导致账号被封禁（Easy Anti-Cheat）：只修改离线游玩的存档，并在之后继续离线游玩。遗物、器皿和存档的其余部分保持不变。请先关闭游戏。
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏自身会生成的组合）。如果联网游玩，修改过的数值或物品可能导致账号被封禁（Easy Anti-Cheat）：只修改离线游玩的存档，并在之后继续离线游玩。器皿和存档的其余部分保持不变。请先关闭游戏。
 
 Sigs
 = 印记
@@ -36168,9 +36162,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 = 位于 Documents\Neptunia ReBirth1 的 dataNNNN.sav 及其旁边的 dataNNNN.savslot。点数（credits）以及每位队员的等级、经验、HP 和 SP。.savslot 文件中的 MD5 会自动重新写入。请先关闭游戏。
 
 # Trials of Mana
-Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
-= 游戏界面：Lucre 以及每位队员的等级和总经验。已在公开存档上检查，尚未在游戏中测试
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = 请先关闭游戏。请关闭该游戏的 Steam 云同步，否则云端副本可能会覆盖已编辑的存档。
@@ -36216,9 +36207,6 @@ Lucre
 
 SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 = SDAT00.sav … SDAT11.sav（ADAT.sav 和 DAT.sav 是自动存档和设置）
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= 位于 %LOCALAPPDATA%\Mana\Saved\SaveGames 的 SDAT<nn>.sav。Lucre 以及每位队员的等级和总经验。其他属性不会根据等级重新计算。请先关闭游戏。
 
 # Spiritfarer
 Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
@@ -36562,8 +36550,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = 游戏界面：金钱（两份副本）、生命值、护甲和所持每件武器的弹药，并显示主要统计（进度、任务、天数、击杀）；存档的校验和会重写。已在公开存档上核对，尚未在游戏中试过
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> 中的 SGTA4nn（旧版本：savegames 文件夹）。金钱（两份副本）、生命值、护甲和所持每件武器的弹药；统计仅显示，不可编辑。存档的校验和会重写。如果 Rockstar Games Launcher 保留云存档，它可能会放回自己的副本。
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> 中的 SGTA4nn（旧版本：savegames 文件夹）。金钱（两份副本）、生命值、护甲和所持每件武器的弹药；统计（进度、任务、天数、击杀、被捕次数、特技跳跃）可编辑。存档的校验和会重写。如果 Rockstar Games Launcher 保留云存档，它可能会放回自己的副本。
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = 请先关闭游戏。存档的校验和会重写。金钱保存了两份（金额和屏幕上显示的数字），两者都会设置。
@@ -39623,3 +39611,203 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 技能 {0} 等级
 
+# src/game_ui/nightreign.rs
+
+Colour
+= 颜色
+
+Relic list
+= 遗物列表
+
+Search relics and effects:
+= 搜索遗物和效果：
+
+e.g. Improved Sorceries
+= 例如 Improved Sorceries
+
+Deep
+= 深层
+
+No relic matches.
+= 没有匹配的遗物。
+
+Click a relic to change its effects.
+= 点击遗物可更改其效果。
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= 每个列表只提供游戏会在此遗物上与其现有效果一同生成的效果；互相冲突的效果、或缺少诅咒的深层效果不会出现。保存时，效果会连同各自的诅咒按游戏的顺序排列。
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= 此遗物不在本编辑器所带的游戏数据表中，因此只显示。
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= 共 {0} 个遗物。尚未在游戏中试过；只修改离线游玩的存档。
+
+Effect 1
+= 效果 1
+
+Effect 2
+= 效果 2
+
+Effect 3
+= 效果 3
+
+Curse 1
+= 诅咒 1
+
+Curse 2
+= 诅咒 2
+
+Curse 3
+= 诅咒 3
+
+White
+= 白色
+
+# Resident Evil 5 bonus features, Trials of Mana items
+AK-74
+= AK-74
+
+Albert Wesker
+= Albert Wesker
+
+BSAA
+= BSAA
+
+Chris Redfield
+= Chris Redfield
+
+Chris: BSAA
+= Chris: BSAA
+
+Chris: S.T.A.R.S.
+= Chris: S.T.A.R.S.
+
+Chris: Safari
+= Chris: Safari
+
+Chris: Warrior
+= Chris: Warrior
+
+Dragunov SVD
+= Dragunov SVD
+
+Excella Gionne
+= Excella Gionne
+
+H&K MP5
+= H&K MP5
+
+H&K P8
+= H&K P8
+
+H&K PSG-1
+= H&K PSG-1
+
+History of Resident Evil
+= History of Resident Evil
+
+Hydra
+= Hydra
+
+Ithaca M37
+= Ithaca M37
+
+Jail Breaker
+= Jail Breaker
+
+Jill Valentine
+= Jill Valentine
+
+L. Hawk
+= L. Hawk
+
+M3
+= M3
+
+M92F
+= M92F
+
+M93R
+= M93R
+
+Majini
+= Majini
+
+Ndipaya Tribe
+= Ndipaya Tribe
+
+Ricardo Irving
+= Ricardo Irving
+
+S&W M29
+= S&W M29
+
+S&W M500
+= S&W M500
+
+S75
+= S75
+
+SIG 556
+= SIG 556
+
+SIG P226
+= SIG P226
+
+Sheva Alomar
+= Sheva Alomar
+
+Sheva: BSAA
+= Sheva: BSAA
+
+Sheva: Business
+= Sheva: Business
+
+Sheva: Clubbin'
+= Sheva: Clubbin'
+
+Sheva: Tribal
+= Sheva: Tribal
+
+Tricell
+= Tricell
+
+U-8
+= U-8
+
+VZ61
+= VZ61
+
+Default
+= 默认
+
+Retro
+= 复古
+
+Noise
+= 噪点
+
+Infinite ammo
+= 无限弹药
+
+Library files
+= 资料库文件
+
+Screen filters
+= 画面滤镜
+
+In the ring menu
+= 环形菜单中
+
+savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
+= Steam 版的 savedata.bin。金钱用于购买和强化武器，交换点数用于购买特典。已购买的服装、画面滤镜、无限弹药和资料库文件可在此勾选（人偶除外）。
+
+Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
+= 游戏界面：金钱、交换点数和已购买的特典（服装、画面滤镜、无限弹药、资料库文件）（Steam 版）；存档会被解密并重新计算校验和。不支持旧的 Games for Windows Live 存档。已在公开存档上检查，尚未在游戏中试过
+
+Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= 游戏界面：Lucre、物品数量（按游戏的物品代码）以及每名队员的等级和总经验值。已在公开存档上检查，尚未在游戏中试过
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、携带的每种物品数量（消耗品、硬币和卡片、种子；按游戏的物品代码列出）以及每名队员的等级和总经验值。环形菜单中每种物品最多放 9 个：请让这个数字不超过持有数量。其他属性不会根据等级重新计算。请先关闭游戏。

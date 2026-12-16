@@ -224,7 +224,7 @@ Luigi's Mansion	sample	public fixture from the game-tools-collection repository
 Mad Max	sample	public fixture from the MadMax_Savegame_Editor_Project repository
 Magicraft	none	no public save found
 Maneater	sample	public save from savegameworld.com (pc-maneater-savegame)
-Mario & Luigi: Dream Team	none	no public save found
+Mario & Luigi: Dream Team	sample	public save from a save-editor repository (MIT)
 Mario Kart 64	sample	public fixture from the game-tools-collection repository
 Mario Kart 7	none	no public save found
 MassEffect	sample	public fixture from the trilogy-save-editor repository
@@ -239,10 +239,10 @@ MinecraftBedrock	sample	public example worlds of Bedrock 1.16 to 1.20 (an R pack
 Minecraft Dungeons	sample	public saves from savegame.pro and a public backup repository
 Mon Bazou	sample	public saves from savegame.pro (pc-mon-bazou-savegame)
 Monster Hunter: World	sample	public save-sharing site save from before Iceborne (saves since Iceborne are not supported)
-Monster Train 2	none	no public save found
+Monster Train 2	sample	public metagameSave.json from a save-editor repository (MIT)
 Moonlighter	sample	public save from savegameworld.com (pc-moonlighter-savegame-100)
 Mortal Shell	sample	public saves from savegameworld.com (pc-mortal-shell-savegame)
-Mortal Shell II	none	no public save found
+Mortal Shell II	sample	public save from savegame world (pc-mortal-shell-2-savegame)
 Mutant Year Zero: Road to Eden	sample	public saves from savegame.pro (pc-mutant-year-zero-road-to-eden-savegame)
 My Hero One's Justice	none	no public save found
 My Hero One's Justice 2	sample	public save from savegameworld.com (pc-my-hero-ones-justice-2-savegame)
