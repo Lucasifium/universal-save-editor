@@ -3,7 +3,7 @@ tab = "Characters"
 accent = [120, 110, 200]
 kind = "Elden Ring Nightreign save"
 markers = ["/Characters/0/Murks", "/Characters/0/Sigs"]
-subtitle = '''NR0000.sl2 from %APPDATA%\Nightreign\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.'''
+subtitle = '''NR0000.sl2 from %APPDATA%\Nightreign\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.'''
 
 [[tables]]
 title = "Characters"

@@ -10120,8 +10120,8 @@ Slot 8
 Slot points
 = Очки слота
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (строка версии, затем JSON, зашифрованный XOR собственным ключом игры; оба формата обрабатываются автоматически). Статистика каждого Gungeoneer, включая кредиты Hegemony. Открытое оружие, предметы и флаги находятся в дереве.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (строка версии, затем JSON с XOR по собственному ключу игры; оба обрабатываются за вас). Статистика каждого Ганджонера, включая кредиты Гегемонии. Флаги открытого — галочки на отдельных вкладках; найденные оружие и предметы — в Дереве.
 
 Slots destroyed
 = Слотов уничтожено
@@ -12069,9 +12069,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = save_auto.bin и другие файлы сохранений .bin в папке сохранений игры (каждый из них — zip; текст внутри открывается за вас). Оружие и улучшения находятся на вкладке «Дерево» в разделе PlayerTemplate.
-
-savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features (costumes, filters, infinite ammo, figures).
-= savedata.bin версии для Steam. Деньги нужны для покупки и улучшения оружия; очки обмена покупают бонусные функции (костюмы, фильтры, бесконечные боеприпасы, фигурки).
 
 savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
 = savegame.dsa в папке savegame_N (база данных SQLite; снимок экрана и .nfo рядом не нужны). Герои со слотом в группе 0 или больше входят в вашу группу; остальные строки — персонажи в роликах и других местах. Очки приключений для траты указаны в «Spendable AP». Предметы и деньги находятся в Дереве.
@@ -27559,9 +27556,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Экран игры: время игры, смерти и число New Game Plus каждого слота сохранения. Перемешанный текст восстанавливается и снова перемешивается за вас; проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Экран игры: кредиты Hegemony, забеги, смерти, убийства, деньги, время игры и пройденные этажи каждого Gungeoneer. Шифрование XOR сохранения обрабатывается за вас. Проверено на публичном сохранении, в игре ещё не пробовалось
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Экран игры: каждый слот Mania Mode и Encore Mode (состояние, персонаж, зона, жизни, счёт, Изумруды Хаоса, продолжения, следующий специальный этап), правится на месте. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
@@ -27894,9 +27888,6 @@ Only items you already carry are listed, up to 99 of each. Valuables and knowled
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
 = Экран игры: деньги (листья), уровень, EXP, JP и текущие HP/SP восьми путников, снаряжение, навыки поддержки, выученные навыки профессий и количество предметов по названию, меняются на месте. Прочитано из примеров сохранений; изменения ещё не проверены в игре
-
-Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
-= Экран игры: деньги и очки обмена (версия Steam); сохранение расшифровывается, а контрольная сумма пересчитывается. Старое сохранение Games for Windows Live не поддерживается. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save. Checked on public saves and a real save, not yet tried in the game
 = Экран игры: деньги и опыт лица, полиции и триад. Сохранение перемешивается и снова перемешивается с контрольной суммой при сохранении. Проверено на публичных сохранениях и на настоящем сохранении, в игре ещё не пробовалось
@@ -35632,14 +35623,14 @@ Taash
 = Тааш
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Экран игры: мурки и сиги каждого персонажа и число реликвий. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Экран игры: мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт игра. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Murks
 = Мурки
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа в сохранении; показывается число реликвий. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Реликвии, сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт сама игра. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
 
 Sigs
 = Сиги
@@ -36117,9 +36108,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 = dataNNNN.sav из Documents\Neptunia ReBirth1 и dataNNNN.savslot рядом с ним. Кредиты, а также уровень, опыт, HP и SP каждого участника отряда. MD5 в файле .savslot записывается заново за вас. Сначала закройте игру.
 
 # Trials of Mana
-Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
-= Экран игры: Lucre, а также уровень и общий опыт каждого участника отряда. Проверено на публичных сохранениях, в игре ещё не пробовалось
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Сначала закройте игру. Отключите синхронизацию Steam Cloud для игры, иначе копия из облака может заменить изменённое сохранение.
@@ -36165,9 +36153,6 @@ Lucre
 
 SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 = SDAT00.sav … SDAT11.sav (ADAT.sav и DAT.sav — автосохранение и настройки)
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, а также уровень и общий опыт каждого участника отряда. Остальные характеристики по уровню не пересчитываются. Сначала закройте игру.
 
 # Spiritfarer
 Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
@@ -36511,8 +36496,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства); контрольная сумма сохранения перезаписывается. Проверено на публичном сохранении, в игре ещё не проверялось
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистика показывается, но не редактируется. Контрольная сумма сохранения перезаписывается. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Контрольная сумма сохранения перезаписывается. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Сначала закройте игру. Контрольная сумма сохранения перезаписывается. Деньги хранятся дважды (сумма и число на экране); меняются обе.
@@ -39296,6 +39281,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <имя>.whs из Saved Games\kingdomcome\saves\playline<n>. Навыки Генри в виде опыта с уровнем, который даёт каждый (уровень 20 — это 6 700 опыта), и его характеристики в виде опыта (только показаны). Сохранение распаковывается, изменяется и снова упаковывается, а его проверка MD5 пересчитывается. Сначала закройте игру.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav (обычный JSON). Монеты, смерти, желания и открытое, оружие, супер-атаки и амулеты, которые есть у каждого игрока и надеты на нём, а также оценка каждого уровня и высшая пройденная сложность (0 — D-, 11 — A+, 12 — S, 13 — P; 0 Простая, 1 Обычная, 2 Эксперт).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Отмеченный предмет есть в инвентаре магазина. Покупка в игре стоит ещё и монет; отметка здесь ничего не стоит.
+
+Achievement marks
+= Отметки достижений
+
+Charms owned
+= Имеющиеся амулеты
+
+Completed
+= Пройден
+
+Completed as Chalice, player 1
+= Пройден за мисс Чалис, игрок 1
+
+Completed as Chalice, player 2
+= Пройден за мисс Чалис, игрок 2
+
+Difficulty beaten
+= Пройденная сложность
+
+Equipped, player {0}
+= Экипировка, игрок {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Экран игры: кредиты Гегемонии, забеги, смерти, убийства, деньги, время игры и пройденные этажи каждого Ганджонера, а также флаги открытого (побеждённые боссы, открытое в магазине, прогресс помощников) в виде галочек. XOR-шифрование сохранения обрабатывается за вас. Проверено на публичном сохранении, в игре ещё не опробовано
+
+Helper and quest progress
+= Прогресс помощников и заданий
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Экипировать можно только предметы, которые есть у игрока, поэтому игра никогда не загрузит несуществующую экипировку.
+
+Other flags
+= Прочие флаги
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Пусто
@@ -39441,6 +39467,31 @@ Primary weapon
 Secondary weapon
 = Дополнительное оружие
 
+Shop unlocks
+= Открытое в магазине
+
+Super
+= Супер-атака
+
+Supers owned
+= Имеющиеся супер-атаки
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Собственные метки игры: побеждённые боссы, открытые предметы магазина и встреченные помощники. Отмеченный флаг есть в сохранении. Если снять его, игра сочтёт событие ещё не наступившим, а отметка флага, который игра поставила бы только позже, может пропустить сцену, так что меняйте их, только зная, что делает флаг.
+
+
+Weapons owned
+= Имеющееся оружие
+
+Weapons, supers and charms, player {0}
+= Оружие, супер-атаки и амулеты, игрок {0}
+
+e.g. blueprint, boss
+= напр. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} из {2})
+
 Utility
 = Снаряжение
 
@@ -39572,3 +39623,203 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Уровень навыка {0}
 
+# src/game_ui/nightreign.rs
+
+Colour
+= Цвет
+
+Relic list
+= Список реликвий
+
+Search relics and effects:
+= Поиск реликвий и эффектов:
+
+e.g. Improved Sorceries
+= например, Improved Sorceries
+
+Deep
+= Глубинная
+
+No relic matches.
+= Ни одна реликвия не подходит.
+
+Click a relic to change its effects.
+= Нажмите на реликвию, чтобы изменить её эффекты.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= В каждом списке только эффекты, которые игра даёт этой реликвии вместе с её остальными; несовместимые эффекты и глубинный эффект без проклятия не предлагаются. При сохранении эффекты встают в порядке игры, каждый со своим проклятием.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Этой реликвии нет в таблицах игры, которые есть у редактора, поэтому она только показывается.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= Реликвий: {0}. В игре ещё не проверено; правьте только сохранения, в которые играете офлайн.
+
+Effect 1
+= Эффект 1
+
+Effect 2
+= Эффект 2
+
+Effect 3
+= Эффект 3
+
+Curse 1
+= Проклятие 1
+
+Curse 2
+= Проклятие 2
+
+Curse 3
+= Проклятие 3
+
+White
+= Белый
+
+# Resident Evil 5 bonus features, Trials of Mana items
+AK-74
+= AK-74
+
+Albert Wesker
+= Albert Wesker
+
+BSAA
+= BSAA
+
+Chris Redfield
+= Chris Redfield
+
+Chris: BSAA
+= Chris: BSAA
+
+Chris: S.T.A.R.S.
+= Chris: S.T.A.R.S.
+
+Chris: Safari
+= Chris: Safari
+
+Chris: Warrior
+= Chris: Warrior
+
+Dragunov SVD
+= Dragunov SVD
+
+Excella Gionne
+= Excella Gionne
+
+H&K MP5
+= H&K MP5
+
+H&K P8
+= H&K P8
+
+H&K PSG-1
+= H&K PSG-1
+
+History of Resident Evil
+= History of Resident Evil
+
+Hydra
+= Hydra
+
+Ithaca M37
+= Ithaca M37
+
+Jail Breaker
+= Jail Breaker
+
+Jill Valentine
+= Jill Valentine
+
+L. Hawk
+= L. Hawk
+
+M3
+= M3
+
+M92F
+= M92F
+
+M93R
+= M93R
+
+Majini
+= Majini
+
+Ndipaya Tribe
+= Ndipaya Tribe
+
+Ricardo Irving
+= Ricardo Irving
+
+S&W M29
+= S&W M29
+
+S&W M500
+= S&W M500
+
+S75
+= S75
+
+SIG 556
+= SIG 556
+
+SIG P226
+= SIG P226
+
+Sheva Alomar
+= Sheva Alomar
+
+Sheva: BSAA
+= Sheva: BSAA
+
+Sheva: Business
+= Sheva: Business
+
+Sheva: Clubbin'
+= Sheva: Clubbin'
+
+Sheva: Tribal
+= Sheva: Tribal
+
+Tricell
+= Tricell
+
+U-8
+= U-8
+
+VZ61
+= VZ61
+
+Default
+= Стандартный
+
+Retro
+= Ретро
+
+Noise
+= Шум
+
+Infinite ammo
+= Бесконечные патроны
+
+Library files
+= Файлы библиотеки
+
+Screen filters
+= Фильтры экрана
+
+In the ring menu
+= В кольцевом меню
+
+savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
+= savedata.bin версии Steam. Деньги покупают и улучшают оружие; очки обмена покупают бонусы. Купленные костюмы, фильтры экрана, бесконечные патроны и файлы библиотеки можно отметить здесь (фигурки нельзя).
+
+Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
+= Экран игры: деньги, очки обмена и купленные бонусы (костюмы, фильтры экрана, бесконечные патроны, файлы библиотеки) (версия Steam); сохранение расшифровывается, а его контрольная сумма пересчитывается. Старое сохранение Games for Windows Live не поддерживается. Проверено на публичном сохранении, в игре ещё не опробовано
+
+Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Экран игры: Lucre, количество предметов (по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. Проверено на публичных сохранениях, в игре ещё не опробовано
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
