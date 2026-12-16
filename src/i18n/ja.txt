@@ -12169,9 +12169,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = ゲームのセーブフォルダにある save_auto.bin とその他の .bin セーブ（それぞれ zip で、中のテキストは自動的に開かれます）。武器と強化は「ツリー」タブの PlayerTemplate にあります。
 
-savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features (costumes, filters, infinite ammo, figures).
-= Steam 版の savedata.bin。お金で武器を購入・強化でき、交換ポイントでボーナス機能（コスチューム、フィルター、無限弾薬、フィギュア）を入手できます。
-
 savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
 = savegame_N フォルダ内の savegame.dsa（SQLite データベース。隣のスクリーンショットと .nfo は不要です）。パーティスロットが 0 以上のヒーローはパーティにいます。その他の行はカットシーンなどにいるキャラクターです。使用可能な冒険ポイントは「Spendable AP」にあります。アイテムとお金はツリーにあります。
 
@@ -27986,9 +27983,6 @@ Only items you already carry are listed, up to 99 of each. Valuables and knowled
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
 = ゲーム画面: 所持金（リーフ）、8人の旅人のレベル、EXP、JP、現在のHP/SP、装備、サポートアビリティ、習得済みのジョブアビリティ、名前ごとのアイテム所持数。その場で書き換えます。サンプルのセーブから読み取っており、変更はゲームではまだ試していません
 
-Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
-= ゲーム画面: 所持金と交換ポイント (Steam 版)。セーブは復号し、チェックサムを作り直します。旧 Games for Windows Live のセーブには対応していません。公開セーブで確認済みですが、ゲームではまだ試していません
-
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save. Checked on public saves and a real save, not yet tried in the game
 = ゲーム画面: 所持金と、面子、警察、三合会の XP。セーブはスクランブルを解除し、保存時にチェックサムとともに再びスクランブルします。公開セーブと実際のセーブで確認済みですが、ゲームではまだ試していません
 
@@ -36195,17 +36189,11 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 = Documents\Neptunia ReBirth1 の dataNNNN.sav と、その隣の dataNNNN.savslot。クレジットと、各パーティメンバーのレベル、経験値、HP、SP。.savslot に記録された MD5 は自動的に書き直されます。先にゲームを終了してください。
 
 # Trials of Mana
-Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
-= ゲーム画面：ルクと、各パーティメンバーのレベルおよび総経験値。公開セーブで確認済みで、ゲーム内ではまだ試していません
-
 Lucre
 = ルク
 
 SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 = SDAT00.sav … SDAT11.sav（ADAT.sav と DAT.sav はオートセーブと設定）
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。ルクと、各パーティメンバーのレベルおよび総経験値。その他の能力値はレベルから再計算されません。先にゲームを終了してください。
 
 # Spiritfarer
 Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
@@ -39654,3 +39642,150 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = スキル{0}のレベル
 
+# Resident Evil 5 bonus features, Trials of Mana items
+AK-74
+= AK-74
+
+Albert Wesker
+= Albert Wesker
+
+BSAA
+= BSAA
+
+Chris Redfield
+= Chris Redfield
+
+Chris: BSAA
+= Chris: BSAA
+
+Chris: S.T.A.R.S.
+= Chris: S.T.A.R.S.
+
+Chris: Safari
+= Chris: Safari
+
+Chris: Warrior
+= Chris: Warrior
+
+Dragunov SVD
+= Dragunov SVD
+
+Excella Gionne
+= Excella Gionne
+
+H&K MP5
+= H&K MP5
+
+H&K P8
+= H&K P8
+
+H&K PSG-1
+= H&K PSG-1
+
+History of Resident Evil
+= History of Resident Evil
+
+Hydra
+= Hydra
+
+Ithaca M37
+= Ithaca M37
+
+Jail Breaker
+= Jail Breaker
+
+Jill Valentine
+= Jill Valentine
+
+L. Hawk
+= L. Hawk
+
+M3
+= M3
+
+M92F
+= M92F
+
+M93R
+= M93R
+
+Majini
+= Majini
+
+Ndipaya Tribe
+= Ndipaya Tribe
+
+Ricardo Irving
+= Ricardo Irving
+
+S&W M29
+= S&W M29
+
+S&W M500
+= S&W M500
+
+S75
+= S75
+
+SIG 556
+= SIG 556
+
+SIG P226
+= SIG P226
+
+Sheva Alomar
+= Sheva Alomar
+
+Sheva: BSAA
+= Sheva: BSAA
+
+Sheva: Business
+= Sheva: Business
+
+Sheva: Clubbin'
+= Sheva: Clubbin'
+
+Sheva: Tribal
+= Sheva: Tribal
+
+Tricell
+= Tricell
+
+U-8
+= U-8
+
+VZ61
+= VZ61
+
+Default
+= デフォルト
+
+Retro
+= レトロ
+
+Noise
+= ノイズ
+
+Infinite ammo
+= 弾数無限
+
+Library files
+= ライブラリーのファイル
+
+Screen filters
+= 画面フィルター
+
+In the ring menu
+= リングメニュー内
+
+savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
+= Steam版のsavedata.bin。お金で武器を購入・改造し、交換ポイントでボーナス特典を購入します。購入済みのコスチューム、画面フィルター、弾数無限、ライブラリーのファイルをここでオン・オフできます（フィギュアは対象外）。
+
+Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
+= ゲーム画面：お金、交換ポイント、購入済みのボーナス特典（コスチューム、画面フィルター、弾数無限、ライブラリーのファイル）（Steam版）。セーブは復号され、チェックサムは作り直されます。旧Games for Windows Live版のセーブには対応していません。公開セーブで確認済み、ゲーム内では未確認
+
+Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= ゲーム画面：Lucre、アイテムの所持数（ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。公開セーブで確認済み、ゲーム内では未確認
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
+= %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
