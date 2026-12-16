@@ -40361,3 +40361,9 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = Documents\\My Games\\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 유니언, 아이템, 장비는 아직 편집할 수 없습니다.
+
+Milestone perks
+= 마일스톤 퍽
+
+Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
+= 세이브에 있는 마일스톤 퍽의 구매한 레벨입니다. 0은 열렸지만 구매하지 않은 퍽입니다. 위의 합계처럼 표시만 됩니다.

@@ -1826,7 +1826,7 @@ pub fn witcher3(ui: &mut Ui, cx: &mut GameCtx) {
 // ------------------------------------------------------------------ Cyberpunk 2077
 
 pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
-    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, OTHER, PERKS, QUEST, SKILLS};
+    use crate::fmt::cyberpunk::{AMMO, CHARACTER, COMPONENTS, CONSUMABLES, MILESTONES, MILESTONE_NAMES, OTHER, PERKS, QUEST, SKILLS};
     let accent = Color32::from_rgb(230, 210, 40);
     let ch = join("", CHARACTER);
     let level = cx.int(&join(&ch, "Level")).map(|l| trf("Level {0}", &[&l])).unwrap_or_else(|| "V".to_string());
@@ -1878,6 +1878,14 @@ pub fn cyberpunk(ui: &mut Ui, cx: &mut GameCtx) {
         panel(ui, "Perks", |ui| {
             value_rows(ui, cx, "cp_perks", &rows);
             ui.weak(tr("Perk levels bought in each attribute's tree. Shown only: buy perks in the game, which also applies their effects; raise the unspent perk points above to have more to spend."));
+        });
+    }
+    let ms = join("", MILESTONES);
+    if let Some(Value::Object(m)) = cx.get(&ms) {
+        let rows: Vec<(String, String)> = MILESTONE_NAMES.iter().filter(|(_, k)| m.contains_key(*k)).map(|(_, k)| (k.to_string(), join(&ms, k))).collect();
+        panel(ui, "Milestone perks", |ui| {
+            value_rows(ui, cx, "cp_milestones", &rows);
+            ui.weak(tr("Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above."));
         });
     }
     let groups = [COMPONENTS, AMMO, CONSUMABLES, OTHER, QUEST];

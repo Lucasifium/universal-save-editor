@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Cyberpunk 2077: the twelve milestone perks (Painkiller, Fury Road, Slippery, Stuntjock, Glutton for War, Gearhead, Eye in the Sky, Optimization, Carhacker, Feline Footwork, Killer Instinct, Road Warrior) are listed by name with the level bought (shown only)
 - Car Mechanic Simulator 2021: the unspent skill points can be edited; checked on a public save, not yet tried in the game
 - Prison Architect: the progress of every bureaucracy research item can be edited, with a Finish all research button; checked on two public saves, not yet tried in the game
 - Slay the Spire 2: the cards, relics, potions and events the compendium shows as discovered are listed by name and can be ticked on or off; checked on public saves, not yet tried in the game

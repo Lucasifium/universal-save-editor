@@ -40328,3 +40328,9 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = savegame00 em diante em Documents\\My Games\\The Last Remnant (a versão original para PC). Ouro, rank de batalha e sua experiência, tempo de jogo, monstros derrotados e as tentativas com o Sr. Diggs; o valor de verificação SHA-1 do save é reescrito. Uniões, itens e equipamentos ainda não são editados.
+
+Milestone perks
+= Vantagens marco
+
+Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
+= Níveis comprados das vantagens marco presentes no save; 0 significa que a vantagem está liberada, mas não comprada. Só exibidos, como os totais acima.
