@@ -31,6 +31,7 @@ pub mod prison;
 pub mod dq11;
 pub mod koei;
 pub mod chronicon;
+pub mod lastremnant;
 pub mod dqb2;
 pub mod gothic;
 pub mod saofb;
@@ -1400,6 +1401,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if saofb::looks(d) {
         if let Ok(t) = saofb::parse(d) {
+            return Some(t);
+        }
+    }
+    if lastremnant::looks(d) {
+        if let Ok(t) = lastremnant::parse(d) {
             return Some(t);
         }
     }

@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- The Last Remnant (original PC release): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts can be edited, with the save's SHA-1 check value written again; checked on a public save, not yet tried in the game
 - Last Epoch: new Passives, Skills and Items tabs set the points of each passive and specialised skill node by name (within the tree's own rules), and the implicit, affix and unique rolls and forging potential of every item, with Max rolls for one item or all; checked on public saves, not yet tried in the game
 - Texts built from parts (item counts in Terraria chests, hours and rooms in Hades, played time in LEGO Batman, bench and equipped marks in Wasteland 3 and Valheim, the copied list of changes and a few more) are now translated in every language; a check keeps new ones from slipping through
 - Games list: Castle Flipper, Chronicon, Darkest Dungeon II, Farming Simulator, Final Fantasy VIII Remastered, Gestalt: Steam & Cinder, Gothic II and ONINAKI added to the list of game screens

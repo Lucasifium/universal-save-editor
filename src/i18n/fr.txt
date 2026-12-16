@@ -36491,8 +36491,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Écran de jeu : l'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée, avec les principales statistiques affichées (progression, missions, jours, victimes) ; la somme de contrôle de la sauvegarde est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Écran de jeu : l'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée, avec les principales statistiques affichées (progression, missions, jours, victimes, arrestations, sauts spéciaux) ; la somme de contrôle de la sauvegarde est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn dans Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (anciennes versions : le dossier savegames). L'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée ; les statistiques (progression, missions, jours, morts, arrestations, sauts spéciaux) sont modifiables. La somme de contrôle de la sauvegarde est réécrite. Si le Rockstar Games Launcher garde des sauvegardes dans le cloud, il peut remettre sa propre copie.
@@ -39968,4 +39968,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (compte {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Rang de bataille
+
+Battle Rank experience
+= Expérience du rang de bataille
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Fermez d'abord le jeu. La valeur de contrôle SHA-1 de la sauvegarde est réécrite pour vous.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Écran de jeu (version originale PC) : l'or et l'or gagné au total, le rang de bataille et son expérience, le temps de jeu, les monstres vaincus et les essais de M. Diggs ; la valeur de contrôle SHA-1 est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+Most attempts allowed
+= Nombre maximal d'essais autorisés
+
+Mr. Diggs
+= M. Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 et suivants dans Documents\\My Games\\The Last Remnant (la version originale PC). L'or, le rang de bataille et son expérience, le temps de jeu, les monstres vaincus et les essais de M. Diggs ; la valeur de contrôle SHA-1 est réécrite. Les unions, objets et équipements ne sont pas encore modifiables.
 

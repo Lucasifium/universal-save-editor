@@ -36536,8 +36536,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= 遊戲畫面：金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥，並顯示主要統計（進度、任務、天數、擊殺）；存檔的校驗和會重寫。已在公開存檔上核對，尚未在遊戲中試過
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥，並顯示主要統計（進度、任務、天數、擊殺、被捕次數、特技跳躍）；存檔的校驗和會重寫。已在公開存檔上核對，尚未在遊戲中試過
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> 中的 SGTA4nn（舊版本：savegames 資料夾）。金錢（兩份副本）、生命值、護甲和所持每件武器的彈藥；統計（進度、任務、天數、擊殺、被捕次數、特技跳躍）可編輯。存檔的校驗和會重寫。如果 Rockstar Games Launcher 保留雲端存檔，它可能會放回自己的副本。
@@ -40013,4 +40013,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}（帳號 {1}）
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= 戰鬥等級
+
+Battle Rank experience
+= 戰鬥等級經驗
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= 請先關閉遊戲。存檔的 SHA-1 校驗值會為你重新寫入。
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= 遊戲畫面（PC 原版）：金幣和累計獲得的金幣、戰鬥等級及其經驗、遊戲時間、擊敗的怪物數和迪格斯先生的嘗試次數；存檔的 SHA-1 校驗值會重寫。已在公開存檔上核對，尚未在遊戲中試過
+
+Most attempts allowed
+= 允許的最多嘗試次數
+
+Mr. Diggs
+= 迪格斯先生
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant 中的 savegame00 及之後（PC 原版）。金幣、戰鬥等級及其經驗、遊戲時間、擊敗的怪物數和迪格斯先生的嘗試次數；存檔的 SHA-1 校驗值會重寫。聯盟、物品和裝備暫不可編輯。
 

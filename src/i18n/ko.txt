@@ -36486,8 +36486,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면: 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약과 주요 통계(진행도, 미션, 일수, 처치 수, 체포 횟수, 스턴트 점프) 표시. 세이브의 체크섬을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id>의 SGTA4nn(이전 버전: savegames 폴더). 돈(두 복사본), 체력, 방탄복, 가지고 있는 각 무기의 탄약. 통계(진행도, 미션, 일수, 처치 수, 체포 횟수, 스턴트 점프)는 편집할 수 있습니다. 세이브의 체크섬을 다시 씁니다. Rockstar Games Launcher가 클라우드 세이브를 보관하면 자체 복사본으로 되돌릴 수 있습니다.
@@ -39965,4 +39965,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0}(계정 {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= 배틀 랭크
+
+Battle Rank experience
+= 배틀 랭크 경험치
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= 먼저 게임을 닫으세요. 세이브의 SHA-1 확인 값은 자동으로 다시 기록됩니다.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= 게임 화면(PC 오리지널판): 골드와 누적 획득 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 공개 세이브로 확인했으며 아직 게임에서 시험하지 않았습니다
+
+Most attempts allowed
+= 허용되는 최대 도전 횟수
+
+Mr. Diggs
+= 디그스 씨
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant의 savegame00 이후(PC 오리지널판). 골드, 배틀 랭크와 그 경험치, 플레이 시간, 처치한 몬스터 수, 디그스 씨의 도전 횟수. 세이브의 SHA-1 확인 값을 다시 씁니다. 유니언, 아이템, 장비는 아직 편집할 수 없습니다.
 

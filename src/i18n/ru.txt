@@ -36484,8 +36484,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства); контрольная сумма сохранения перезаписывается. Проверено на публичном сохранении, в игре ещё не проверялось
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства, аресты, трюковые прыжки); контрольная сумма сохранения перезаписывается. Проверено на публичном сохранении, в игре ещё не проверялось
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Контрольная сумма сохранения перезаписывается. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
@@ -39961,4 +39961,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (аккаунт {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Боевой ранг
+
+Battle Rank experience
+= Опыт боевого ранга
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Сначала закройте игру. Контрольное значение SHA-1 сохранения будет записано заново.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Экран игры (оригинальная версия для ПК): золото и всего заработанное золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Проверено на публичном сохранении, в игре пока не пробовано
+
+Most attempts allowed
+= Наибольшее число попыток
+
+Mr. Diggs
+= Мистер Диггс
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 и далее в Documents\\My Games\\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Союзы, предметы и снаряжение пока не редактируются.
 

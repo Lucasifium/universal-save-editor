@@ -36485,8 +36485,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Spielansicht: Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe, dazu die wichtigsten Statistiken (Fortschritt, Missionen, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Spielansicht: Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe, dazu die wichtigsten Statistiken (Fortschritt, Missionen, Tage, Kills, Festnahmen, Stunts); die Prüfsumme des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (ältere Versionen: der Ordner savegames). Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe; die Statistiken (Fortschritt, Missionen, Tage, Tötungen, Festnahmen, Stunts) lassen sich bearbeiten. Die Prüfsumme des Spielstands wird neu geschrieben. Wenn der Rockstar Games Launcher Cloud-Spielstände führt, kann er seine eigene Kopie zurückspielen.
@@ -39962,4 +39962,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (Konto {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Kampfrang
+
+Battle Rank experience
+= Kampfrang-Erfahrung
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Schließe zuerst das Spiel. Der SHA-1-Prüfwert des Spielstands wird für dich neu geschrieben.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Spielansicht (Originalversion für PC): Gold und das insgesamt verdiente Gold, Kampfrang und seine Erfahrung, Spielzeit, besiegte Monster und die Versuche bei Mr. Diggs; der SHA-1-Prüfwert des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+
+Most attempts allowed
+= Höchstzahl der Versuche
+
+Mr. Diggs
+= Mr. Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 und höher in Documents\\My Games\\The Last Remnant (die Originalversion für PC). Gold, Kampfrang und seine Erfahrung, Spielzeit, besiegte Monster und die Versuche bei Mr. Diggs; der SHA-1-Prüfwert des Spielstands wird neu geschrieben. Einheiten, Gegenstände und Ausrüstung sind noch nicht bearbeitbar.
 
