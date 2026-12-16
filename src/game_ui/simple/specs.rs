@@ -6873,7 +6873,7 @@ const PAYDAY2: Spec = Spec {
     accent: (200, 40, 40),
     kind: None,
     markers: &["/MoneyManager/offshore", "/ExperienceManager/level"],
-    subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first.",
+    subtitle: "saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first.",
     tiles: &[("Spending cash", "/MoneyManager/total"), ("Offshore account", "/MoneyManager/offshore"), ("Level", "/ExperienceManager/level")],
     sections: &[
         Section { title: "Money", rows: &[("Spending cash", "/MoneyManager/total"), ("Offshore account", "/MoneyManager/offshore"), ("Total collected", "/MoneyManager/total_collected"), ("Total spent", "/MoneyManager/total_spent")] },
@@ -6881,7 +6881,7 @@ const PAYDAY2: Spec = Spec {
             title: "Progress",
             rows: &[
                 ("Level", "/ExperienceManager/level"), ("Infamy rank", "/ExperienceManager/rank"), ("Infamy points", "/InfamyManager/points"),
-                ("Skill points", "/SkillTreeManager/points"), ("Continental coins", "/CustomSafehouseManager/total"), ("Times skills were reset", "/SkillTreeManager/times_respeced"),
+                ("Skill points", "/SkillTreeManager/points"), ("Perk points", "/SkillTreeManager/specializations/points"), ("Continental coins", "/CustomSafehouseManager/total"), ("Times skills were reset", "/SkillTreeManager/times_respeced"),
             ],
         },
     ],

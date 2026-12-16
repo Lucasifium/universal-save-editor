@@ -3524,8 +3524,8 @@ Amethyst
 Crew
 = 团队
 
-saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first.
-= 来自 %LOCALAPPDATA%\PAYDAY 2\saves\<Steam ID> 的 saveNNN.sav(解包后用新的校验和重新打包)。现金、离岸账户、等级、恶名和技能点。请先关闭游戏。
+saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first.
+= 来自 %LOCALAPPDATA%\PAYDAY 2\saves\<Steam ID> 的 saveNNN.sav(解包后用新的校验和重新打包)。现金、离岸账户、等级、恶名、技能点和未使用的天赋点（游戏会检查天赋点总数，所以它会一起变化）。请先关闭游戏。
 
 Spending cash
 = 现金
@@ -28180,8 +28180,8 @@ Game screen: skill points, experience, level and inventory amounts of each chara
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = 游戏界面：souls、硬币、钥匙、生命药水、骑士们的能力，以及 Strife 和 War 的 wrath 和生命碎片。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: spending cash, offshore account, level, infamy rank and points, skill points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
-= 游戏界面：可用现金、离岸账户、等级、infamy 等级和点数、技能点和 Continental coins。存档的 XOR 加密、区块校验和以及最终哈希都会为你处理。已在公开存档上检查，尚未在游戏中测试
+Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
+= 游戏界面：可用现金、离岸账户、等级、infamy 等级和点数、技能点、未使用的天赋点和 Continental coins。存档的 XOR 加密、区块校验和以及最终哈希都会为你处理。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened. Checked on public saves, not yet tried in the game
 = 游戏界面：来自个人资料文件的 stardust、已花费的 stardust、已完成的 reverie、偏好的 traveler 和难度，以及来自统计文件的每位 traveler 的精通等级、精通点数和战绩。已解锁的物品位于一个加密文件中，不会被打开。已在公开存档上检查，尚未在游戏中测试

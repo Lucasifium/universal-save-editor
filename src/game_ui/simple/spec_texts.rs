@@ -194,7 +194,7 @@ pub fn all() -> Vec<&'static str> {
         tr("Experience (this level)"),
         tr("Experience (total)"),
         tr("Crew"),
-        tr("saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first."),
+        tr("saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first."),
         tr("Spending cash"),
         tr("Offshore account"),
         tr("Total collected"),

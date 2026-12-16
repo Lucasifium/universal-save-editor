@@ -3526,8 +3526,8 @@ Amethyst
 Crew
 = Экипаж
 
-saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first.
-= saveNNN.sav из %LOCALAPPDATA%\PAYDAY 2\saves\<Steam id> (распаковывается и упаковывается снова с новыми контрольными суммами). Наличные, офшорный счёт, уровень, известность и очки навыков. Сначала закройте игру.
+saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first.
+= saveNNN.sav из %LOCALAPPDATA%\PAYDAY 2\saves\<Steam id> (распаковывается и упаковывается снова с новыми контрольными суммами). Наличные, офшорный счёт, уровень, известность, очки навыков и неизрасходованные очки перков (общая сумма очков перков меняется вместе с ними, так как игра её проверяет). Сначала закройте игру.
 
 Spending cash
 = Наличные для трат
@@ -28116,8 +28116,8 @@ Game screen: skill points, experience, level and inventory amounts of each chara
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = Экран игры: души, монеты, ключи, зелья здоровья, силы всадников, а также осколки гнева и здоровья Раздора и Войны. Проверено на публичном сохранении, в игре пока не проверялось
 
-Game screen: spending cash, offshore account, level, infamy rank and points, skill points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
-= Экран игры: наличные, офшорный счёт, уровень, ранг и очки дурной славы, очки навыков и монеты Континенталя. XOR-шифрование сохранения, контрольные суммы блоков и итоговый хеш обрабатываются за вас. Проверено на публичном сохранении, в игре пока не проверялось
+Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
+= Экран игры: наличные, офшорный счёт, уровень, ранг и очки дурной славы, очки навыков, неизрасходованные очки перков и монеты Континенталя. XOR-шифрование сохранения, контрольные суммы блоков и итоговый хеш обрабатываются за вас. Проверено на публичном сохранении, в игре пока не проверялось
 
 Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened. Checked on public saves, not yet tried in the game
 = Экран игры: звёздная пыль, потраченная звёздная пыль, завершённые грёзы, а также предпочитаемый путешественник и сложность из файла профиля, уровень мастерства, очки мастерства и рекорд каждого путешественника из файла статистики. Разблокированные предметы хранятся в зашифрованном файле, который редактор не открывает. Проверено на публичных сохранениях, в игре ещё не пробовалось

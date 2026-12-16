@@ -258,10 +258,37 @@ pub fn open(data: &[u8]) -> Option<(Vec<u8>, Vec<u8>)> {
     Some((plain, json))
 }
 
+/// The game resets every perk deck on load unless the perk point total equals the points spent
+/// in the decks plus the unspent points, and it cuts the points if the total is above the most
+/// the decks can take. So a change to the unspent perk points moves the total by the same amount,
+/// within that most.
+fn keep_perk_total(was: &Value, v: &mut Value) -> Result<(), String> {
+    const P: &str = "/SkillTreeManager/specializations";
+    let int = |x: &Value, k: &str| x.pointer(&format!("{P}/{k}")).and_then(Value::as_i64);
+    let (Some(old), Some(new), Some(old_total), Some(total)) = (int(was, "points"), int(v, "points"), int(was, "total_points"), int(v, "total_points")) else {
+        return Ok(());
+    };
+    if old == new || total != old_total {
+        return Ok(());
+    }
+    if new < 0 {
+        return Err("Perk points can't be below 0".into());
+    }
+    let new_total = old_total + (new - old);
+    if let Some(max) = int(was, "max_points").filter(|&m| new_total > m) {
+        return Err(format!("Perk points: at most {} (the perk decks take {max} in all)", new - (new_total - max)));
+    }
+    v.pointer_mut(&format!("{P}/total_points")).map(|t| *t = Value::from(new_total));
+    Ok(())
+}
+
 pub fn pack(original: &[u8], json: &[u8]) -> Result<Vec<u8>, String> {
     let b = blocks(original).ok_or("The PAYDAY 2 save this was opened from is not valid")?;
     let skel = Rd { d: &b[1], p: 0 }.node(0).ok_or("The PAYDAY 2 save data could not be read")?;
-    let v: Value = serde_json::from_slice(json).map_err(|e| e.to_string())?;
+    let mut v: Value = serde_json::from_slice(json).map_err(|e| e.to_string())?;
+    if let Some(was) = to_json(&skel) {
+        keep_perk_total(&was, &mut v)?;
+    }
     let mut game = Vec::new();
     put(&rebuild(&skel, &v), &mut game);
     let mut out = VERSION.to_le_bytes().to_vec();
@@ -315,5 +342,42 @@ mod tests {
         let v2: Value = serde_json::from_slice(&json2).unwrap();
         assert_eq!(v2["MoneyManager"]["total"], 99999999);
         assert_eq!(v2["3"], 2.5);
+    }
+
+    /// A real save (`PD2_SAVE`): unchanged it packs back byte for byte, and 50 more perk points
+    /// raise the total by 50.
+    #[test]
+    #[ignore]
+    fn real_save_perk_points() {
+        let Ok(p) = std::env::var("PD2_SAVE") else { return };
+        let file = std::fs::read(p).unwrap();
+        let (plain, json) = open(&file).unwrap();
+        assert_eq!(pack(&plain, &json).unwrap(), file);
+        let mut v: Value = serde_json::from_slice(&json).unwrap();
+        let s = &mut v["SkillTreeManager"]["specializations"];
+        let (points, total) = (s["points"].as_i64().unwrap(), s["total_points"].as_i64().unwrap());
+        s["points"] = (points + 50).into();
+        let (_, json2) = open(&pack(&plain, &serde_json::to_vec(&v).unwrap()).unwrap()).unwrap();
+        let v2: Value = serde_json::from_slice(&json2).unwrap();
+        assert_eq!(v2["SkillTreeManager"]["specializations"]["points"], points + 50);
+        assert_eq!(v2["SkillTreeManager"]["specializations"]["total_points"], total + 50);
+        println!("perk points {points} -> {}, total {total} -> {}", points + 50, total + 50);
+    }
+
+    #[test]
+    fn perk_points_move_the_total() {
+        let was = serde_json::json!({"SkillTreeManager": {"specializations": {"points": 406, "total_points": 918, "max_points": 1000}}});
+        let mut v = was.clone();
+        v["SkillTreeManager"]["specializations"]["points"] = 450.into();
+        keep_perk_total(&was, &mut v).unwrap();
+        assert_eq!(v["SkillTreeManager"]["specializations"]["total_points"], 962);
+        v["SkillTreeManager"]["specializations"]["points"] = 500.into();
+        v["SkillTreeManager"]["specializations"]["total_points"] = 918.into();
+        assert!(keep_perk_total(&was, &mut v).is_err(), "above the most the decks take");
+        // A total changed by hand is left as it is.
+        v["SkillTreeManager"]["specializations"]["points"] = 410.into();
+        v["SkillTreeManager"]["specializations"]["total_points"] = 920.into();
+        keep_perk_total(&was, &mut v).unwrap();
+        assert_eq!(v["SkillTreeManager"]["specializations"]["total_points"], 920);
     }
 }

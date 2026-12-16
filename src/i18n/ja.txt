@@ -3524,8 +3524,8 @@ Amethyst
 Crew
 = クルー
 
-saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first.
-= %LOCALAPPDATA%\PAYDAY 2\saves\<Steam ID> の saveNNN.sav(展開し、新しいチェックサムで再び圧縮します)。所持金、オフショア口座、レベル、悪名、スキルポイント。先にゲームを終了してください。
+saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first.
+= %LOCALAPPDATA%\PAYDAY 2\saves\<Steam ID> の saveNNN.sav(展開し、新しいチェックサムで再び圧縮します)。所持金、オフショア口座、レベル、悪名、スキルポイント、未使用のパークポイント (ゲームが確認するため、パークポイントの合計も一緒に変わります)。先にゲームを終了してください。
 
 Spending cash
 = 所持金
@@ -28207,8 +28207,8 @@ Game screen: skill points, experience, level and inventory amounts of each chara
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = ゲーム画面: ソウル、コイン、鍵、体力ポーション、騎士たちの力、Strife と War の怒りと体力のシャード。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: spending cash, offshore account, level, infamy rank and points, skill points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
-= ゲーム画面: 使用可能な現金、オフショア口座、レベル、悪名ランクとポイント、スキルポイント、Continental コイン。セーブの XOR 暗号化、ブロックチェックサム、最終ハッシュは自動で処理されます。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
+= ゲーム画面: 使用可能な現金、オフショア口座、レベル、悪名ランクとポイント、スキルポイント、未使用のパークポイント、Continental コイン。セーブの XOR 暗号化、ブロックチェックサム、最終ハッシュは自動で処理されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened. Checked on public saves, not yet tried in the game
 = ゲーム画面: プロフィールファイルのスターダスト、使用済みスターダスト、完了した夢想、優先するトラベラーと難易度、および stats ファイルのすべてのトラベラーのマスタリーレベル、マスタリーポイント、記録。アンロック済みのアイテムは暗号化されたファイルにあり、開きません。公開セーブで確認済みですが、ゲームではまだ試していません

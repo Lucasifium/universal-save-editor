@@ -3526,8 +3526,8 @@ Amethyst
 Crew
 = Mürettebat
 
-saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first.
-= %LOCALAPPDATA%\PAYDAY 2\saves\<Steam id> içindeki saveNNN.sav (açılır ve yeni sağlama toplamlarıyla yeniden paketlenir). Nakit, offshore hesap, seviye, kötü şöhret ve yetenek puanları. Önce oyunu kapatın.
+saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first.
+= %LOCALAPPDATA%\PAYDAY 2\saves\<Steam id> içindeki saveNNN.sav (açılır ve yeni sağlama toplamlarıyla yeniden paketlenir). Nakit, offshore hesap, seviye, kötü şöhret, yetenek puanları ve harcanmamış perk puanları (oyun denetlediği için perk puanı toplamı da birlikte değişir). Önce oyunu kapatın.
 
 Spending cash
 = Harcanabilir nakit
@@ -28116,8 +28116,8 @@ Game screen: skill points, experience, level and inventory amounts of each chara
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = Oyun ekranı: ruhlar, madeni paralar, anahtarlar, can iksirleri, atlıların güçleri ile Strife ve War'un öfke ve can parçaları. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
 
-Game screen: spending cash, offshore account, level, infamy rank and points, skill points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
-= Oyun ekranı: harcanabilir nakit, offshore hesap, seviye, kötü şöhret rütbesi ve puanları, yetenek puanları ve Continental madeni paraları. Kaydın XOR şifrelemesi, blok sağlama toplamları ve son özet sizin için işlenir. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
+Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
+= Oyun ekranı: harcanabilir nakit, offshore hesap, seviye, kötü şöhret rütbesi ve puanları, yetenek puanları, harcanmamış perk puanları ve Continental madeni paraları. Kaydın XOR şifrelemesi, blok sağlama toplamları ve son özet sizin için işlenir. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
 
 Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened. Checked on public saves, not yet tried in the game
 = Oyun ekranı: yıldız tozu, harcanan yıldız tozu, tamamlanan hayaller ile profil dosyasından tercih edilen yolcu ve zorluk, ayrıca istatistik dosyasından her yolcunun ustalık seviyesi, ustalık puanları ve rekoru. Açılan eşyalar, açılmayan şifreli bir dosyadadır. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi

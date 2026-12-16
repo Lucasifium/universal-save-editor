@@ -3526,8 +3526,8 @@ Amethyst
 Crew
 = Załoga
 
-saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy and skill points. Close the game first.
-= saveNNN.sav z %LOCALAPPDATA%\PAYDAY 2\saves\<Steam id> (rozpakowany i spakowany ponownie ze świeżymi sumami kontrolnymi). Gotówka, konto offshore, poziom, niesława i punkty umiejętności. Najpierw zamknij grę.
+saveNNN.sav from %LOCALAPPDATA%\\PAYDAY 2\\saves\\<Steam id> (unpacked and packed again with fresh checksums). Cash, offshore account, level, infamy, skill points and unspent perk points (the perk point total moves with them, as the game checks it). Close the game first.
+= saveNNN.sav z %LOCALAPPDATA%\PAYDAY 2\saves\<Steam id> (rozpakowany i spakowany ponownie ze świeżymi sumami kontrolnymi). Gotówka, konto offshore, poziom, niesława, punkty umiejętności i niewydane punkty atutów (suma punktów atutów zmienia się razem z nimi, bo gra ją sprawdza). Najpierw zamknij grę.
 
 Spending cash
 = Gotówka do wydania
@@ -28116,8 +28116,8 @@ Game screen: skill points, experience, level and inventory amounts of each chara
 Game screen: souls, coins, keys, health potions, the horsemen's powers, and the wrath and health shards of Strife and War. Checked on a public save, not yet tried in the game
 = Ekran gry: dusze, monety, klucze, mikstury zdrowia, moce jeźdźców oraz odłamki gniewu i zdrowia Strife'a i War. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
-Game screen: spending cash, offshore account, level, infamy rank and points, skill points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
-= Ekran gry: gotówka do wydania, konto offshore, poziom, ranga i punkty niesławy, punkty umiejętności i monety Continental. Szyfrowanie XOR zapisu, sumy kontrolne bloków i końcowy skrót są obsługiwane za Ciebie. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+Game screen: spending cash, offshore account, level, infamy rank and points, skill points, unspent perk points and Continental coins. The save's XOR encryption, block checksums and final hash are handled for you. Checked on a public save, not yet tried in the game
+= Ekran gry: gotówka do wydania, konto offshore, poziom, ranga i punkty niesławy, punkty umiejętności, niewydane punkty atutów i monety Continental. Szyfrowanie XOR zapisu, sumy kontrolne bloków i końcowy skrót są obsługiwane za Ciebie. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
 Game screen: stardust, spent stardust, completed reveries and the preferred traveler and difficulty from the profile file, and the mastery level, mastery points and record of every traveler from the stats file. The unlocked items are in an encrypted file that is not opened. Checked on public saves, not yet tried in the game
 = Ekran gry: gwiezdny pył, wydany gwiezdny pył, ukończone marzenia oraz preferowany podróżnik i poziom trudności z pliku profilu, a także poziom mistrzostwa, punkty mistrzostwa i rekord każdego podróżnika z pliku statystyk. Odblokowane przedmioty są w zaszyfrowanym pliku, który nie jest otwierany. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
