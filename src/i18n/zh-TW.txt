@@ -31557,8 +31557,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = 用你的 Steam 帳戶解密，儲存時重新加密；profile.bin 可用於數值搜尋，game.details 以文字開啟（其總和檢查碼不會重新計算，請不要修改）。關卡存檔（game_duration.dat）內部還經過一次壓縮，不會進一步開啟
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= 遊戲畫面：傑洛特的經驗、未使用的天賦點和奧倫。存檔的 DZIP 容器會被解包並重新打包。已在多個存檔上檢查，尚未在遊戲中試過
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= 遊戲畫面：傑洛特的經驗、未使用的天賦點、奧倫，以及可堆疊物品（材料、陷阱、強化、弩箭、匕首）的數量，按名稱列出。存檔的 DZIP 容器會被解包並重新打包。已在多個存檔上檢查，尚未在遊戲中試過
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = Documents\\Witcher 2\\gamesaves 中的 ManualSave_N.sav、AutoSave_N.sav 或 QuickSave.sav。傑洛特的經驗、未使用的天賦點和奧倫。儲存時會解包並重新打包存檔。請先關閉遊戲。

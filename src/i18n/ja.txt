@@ -31590,8 +31590,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Steamアカウントで復号し、保存時に再び暗号化します。profile.binは値の検索で、game.detailsはテキストとして開きます（チェックサムは計算しないので変更しないでください）。レベルのセーブ（game_duration.dat）は内部でさらに圧縮されており、それ以上は開きません
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= ゲーム画面：ゲラルトの経験値、未使用のタレントポイント、オレン。セーブのDZIPコンテナを展開して再び圧縮します。複数のセーブで確認済み、ゲーム内では未確認
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= ゲーム画面：ゲラルトの経験値、未使用のタレントポイント、オレン、そして積み重ねられるアイテム（素材、材料、罠、強化、ボルト、短剣）の所持数を名前別に表示。セーブのDZIPコンテナを展開して再び圧縮します。複数のセーブで確認済み、ゲーム内では未確認
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = Documents\\Witcher 2\\gamesaves にある ManualSave_N.sav、AutoSave_N.sav、QuickSave.sav。ゲラルトの経験値、未使用のタレントポイント、オレン。保存時にセーブを展開して再び圧縮します。先にゲームを終了してください。

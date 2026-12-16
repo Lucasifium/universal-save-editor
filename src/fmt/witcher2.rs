@@ -250,6 +250,89 @@ fn orens(d: &[u8]) -> Vec<usize> {
     out
 }
 
+/// One item of Geralt's inventory.
+struct Item {
+    name: String,
+    /// Where its quantity (u32) is.
+    qty_at: usize,
+    qty: u32,
+    flags: u16,
+}
+
+/// Flag bit of items that stack (materials, ingredients, traps, bolts, daggers); gear, keys and
+/// quest items do not have it.
+const STACKS: u16 = 4;
+
+fn read_name(d: &[u8], at: usize) -> Option<(String, usize)> {
+    let n = usize::from(*d.get(at)? & 0x7f);
+    let s = d.get(at + 1..at + 1 + n)?;
+    Some((String::from_utf8_lossy(s).into_owned(), at + 1 + n))
+}
+
+/// Geralt's inventory: the `inventory` block after his properties holds an item count and then
+/// that many `item` blocks. Any surprise in the layout gives an empty list.
+fn inventory(d: &[u8], xp: usize) -> Vec<Item> {
+    let mut out = Vec::new();
+    let head = b"BLCK\x89inventory";
+    let Some(rel) = d.get(xp..).and_then(|t| t.windows(head.len()).position(|w| w == head)) else { return out };
+    let p = xp + rel;
+    if rel > 0x10_0000 {
+        return out;
+    }
+    let mut want = b"AVAL".to_vec();
+    want.extend(name("itemCount"));
+    want.extend(name("Uint"));
+    want.extend(4u32.to_le_bytes());
+    let mut q = p + head.len() + 4;
+    if d.get(q..q + want.len()) != Some(&want[..]) {
+        return out;
+    }
+    q += want.len();
+    let Some(count) = u32le(d, q) else { return out };
+    q += 4;
+    if count > 100_000 {
+        return out;
+    }
+    let mut item_head = b"BLCK".to_vec();
+    item_head.extend(name("item"));
+    let mut qty_head = b"AVAL".to_vec();
+    qty_head.extend(name("quantity"));
+    qty_head.extend(name("Uint"));
+    qty_head.extend(4u32.to_le_bytes());
+    let mut flags_head = b"AVAL".to_vec();
+    flags_head.extend(name("flags"));
+    flags_head.extend(name("Uint16"));
+    flags_head.extend(2u32.to_le_bytes());
+    let mut name_head = b"AVAL".to_vec();
+    name_head.extend(name("name"));
+    name_head.extend(name("String"));
+    for _ in 0..count {
+        if d.get(q..q + item_head.len()) != Some(&item_head[..]) {
+            return Vec::new();
+        }
+        let Some(size) = u32le(d, q + item_head.len()) else { return Vec::new() };
+        let start = q + item_head.len() + 4;
+        let Some(end) = start.checked_add(size).filter(|&e| e <= d.len()) else { return Vec::new() };
+        let b = &d[start..end];
+        // name: AVAL name String <len> <name with length byte>
+        let item = (|| {
+            if !b.starts_with(&name_head) {
+                return None;
+            }
+            let (n, _) = read_name(b, name_head.len() + 4)?;
+            let f = b.windows(flags_head.len()).position(|w| w == &flags_head[..])? + flags_head.len();
+            let flags = u16::from_le_bytes(b.get(f..f + 2)?.try_into().ok()?);
+            let qa = b.windows(qty_head.len()).position(|w| w == &qty_head[..])? + qty_head.len();
+            let qty = u32le(b, qa)? as u32;
+            Some(Item { name: n, qty_at: start + qa, qty, flags })
+        })();
+        let Some(item) = item else { return Vec::new() };
+        out.push(item);
+        q = end;
+    }
+    out
+}
+
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if !looks(d) {
         return Err("not a Witcher 2 save".into());
@@ -280,6 +363,25 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             }
         }
     }
+    let items = inventory(&inner, xp);
+    let mut seen = std::collections::HashMap::<String, u32>::new();
+    let mut label = |n: &str| {
+        let c = seen.entry(n.to_string()).or_insert(0);
+        *c += 1;
+        if *c > 1 { format!("{n} ({c})") } else { n.to_string() }
+    };
+    let mut other = std::collections::BTreeMap::<String, u64>::new();
+    for it in items.iter().filter(|i| i.name != "Orens") {
+        if it.flags & STACKS != 0 && it.qty >= 1 {
+            let l = label(&it.name);
+            b.ranged(&["Inventory", &l], it.qty_at, Kind::U32, 1, 9_999);
+        } else {
+            *other.entry(it.name.clone()).or_default() += u64::from(it.qty);
+        }
+    }
+    for (n, q) in other {
+        b.info(&["Other items", &n], q);
+    }
     Ok(b.finish(KIND, Checksum::None))
 }
 
@@ -289,17 +391,39 @@ mod tests {
     use serde_json::Value;
 
     fn item(n: &str, qty: u32) -> Vec<u8> {
+        item_with(n, qty, 7)
+    }
+
+    fn item_with(n: &str, qty: u32, flags: u16) -> Vec<u8> {
         let mut v = b"AVAL".to_vec();
         v.extend(name("name"));
         v.extend(name("String"));
         v.extend((n.len() as u32 + 1).to_le_bytes());
         v.extend(name(n));
-        for (field, ty, data) in [("staticRandomSeed", "Uint16", vec![1u8, 2]), ("flags", "Uint16", vec![7, 0]), ("quantity", "Uint", qty.to_le_bytes().to_vec())] {
+        for (field, ty, data) in [("staticRandomSeed", "Uint16", vec![1u8, 2]), ("flags", "Uint16", flags.to_le_bytes().to_vec()), ("quantity", "Uint", qty.to_le_bytes().to_vec())] {
             v.extend(b"AVAL");
             v.extend(name(field));
             v.extend(name(ty));
             v.extend((data.len() as u32).to_le_bytes());
             v.extend(data);
+        }
+        v
+    }
+
+    fn inventory_block(items: &[Vec<u8>]) -> Vec<u8> {
+        let mut v = b"BLCK".to_vec();
+        v.extend(name("inventory"));
+        v.extend(0u32.to_le_bytes());
+        v.extend(b"AVAL");
+        v.extend(name("itemCount"));
+        v.extend(name("Uint"));
+        v.extend(4u32.to_le_bytes());
+        v.extend((items.len() as u32).to_le_bytes());
+        for i in items {
+            v.extend(b"BLCK");
+            v.extend(name("item"));
+            v.extend((i.len() as u32).to_le_bytes());
+            v.extend(i);
         }
         v
     }
@@ -312,7 +436,7 @@ mod tests {
         v.extend(31_250i32.to_le_bytes());
         v.extend(property("talents", "Int"));
         v.extend(2i32.to_le_bytes());
-        v.extend(item("Orens", 12_345));
+        v.extend(inventory_block(&[item("Orens", 12_345), item("Verbena", 81), item_with("Rusty Key", 1, 3), item("Verbena", 5)]));
         v.extend((0..90_000u32).map(|i| (i * 31 % 251) as u8));
         v.extend(item("Orens", 12_340));
         v
@@ -354,6 +478,16 @@ mod tests {
         assert_eq!(doc.view.pointer("/Geralt/Talent points"), Some(&Value::from(2)));
         assert_eq!(doc.view.pointer("/Geralt/Orens"), Some(&Value::from(12_345)));
         assert_eq!(unpack(&doc.to_bytes().unwrap()).unwrap(), inner, "an untouched save unpacks the same");
+        assert_eq!(doc.view.pointer("/Inventory/Verbena"), Some(&Value::from(81)));
+        assert_eq!(doc.view.pointer("/Inventory/Verbena (2)"), Some(&Value::from(5)));
+        assert_eq!(doc.view.pointer("/Other items/Rusty Key"), Some(&Value::from(1)));
+        assert!(doc.view.pointer("/Inventory/Orens").is_none());
+        doc.set("/Inventory/Verbena", Value::from(999)).unwrap();
+        assert!(doc.set("/Inventory/Verbena (2)", Value::from(0)).is_err(), "a stack cannot be emptied");
+        let mid = unpack(&doc.to_bytes().unwrap()).unwrap();
+        let items = inventory(&mid, player_value(&mid, "experience", "Int").unwrap());
+        assert_eq!(items.iter().map(|i| i.qty).collect::<Vec<_>>(), [12_345, 999, 1, 5]);
+        assert_eq!(mid.len(), inner.len());
         doc.set("/Geralt/Orens", Value::from(5_000)).unwrap();
         doc.set("/Geralt/Talent points", Value::from(7)).unwrap();
         let out = doc.to_bytes().unwrap();
@@ -394,6 +528,13 @@ mod tests {
             let again = unpack(&out).unwrap();
             assert_eq!(again.len(), inner.len());
             assert_eq!(parse(&out).unwrap().view.pointer("/Geralt/Orens"), Some(&Value::from(1234)));
+            let items = inventory(&inner, player_value(&inner, "experience", "Int").unwrap());
+            assert!(items.len() > 100, "the inventory is read");
+            let mut doc = parse(&d).unwrap();
+            doc.set("/Inventory/Iron ore", Value::from(9_999)).unwrap();
+            let edited = unpack(&doc.to_bytes().unwrap()).unwrap();
+            let changed = inner.iter().zip(&edited).filter(|(a, b)| a != b).count();
+            assert!(changed > 0 && changed <= 2, "only the one count changes ({changed} bytes)");
             seen += 1;
         }
         assert!(seen > 0);

@@ -31507,8 +31507,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Decifrato con il tuo account Steam e cifrato di nuovo al salvataggio; profile.bin si apre per la ricerca di valori e game.details come testo (il suo checksum non viene calcolato, quindi lascialo stare). I salvataggi dei livelli (game_duration.dat) vengono reimpacchettati all'interno e non vengono aperti ulteriormente
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Schermata del gioco: esperienza di Geralt, punti talento non spesi e Oren. Il contenitore DZIP del salvataggio viene estratto e reimpacchettato. Verificato su vari salvataggi, non ancora provato nel gioco
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Schermata del gioco: esperienza di Geralt, punti talento non spesi Oren e la quantità dei suoi oggetti impilabili (ingredienti, materiali, trappole, potenziamenti, dardi e pugnali) per nome. Il contenitore DZIP del salvataggio viene estratto e reimpacchettato. Verificato su vari salvataggi, non ancora provato nel gioco
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav o QuickSave.sav da Documents\Witcher 2\gamesaves. Esperienza di Geralt, punti talento non spesi e Oren. Il salvataggio viene estratto e reimpacchettato quando salvi. Chiudi prima il gioco.

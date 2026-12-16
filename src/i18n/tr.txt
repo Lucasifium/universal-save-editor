@@ -31505,8 +31505,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Steam hesabınızla çözüldü ve kaydedilirken yeniden şifrelendi; profile.bin Değer arama için, game.details ise metin olarak açılır (sağlama toplamı hesaplanmaz, bu yüzden ona dokunmayın). Seviye kayıtları (game_duration.dat) içeride yeniden paketlenir ve daha ileri açılmaz
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Oyun ekranı: Geralt'ın deneyimi, harcanmamış yetenek puanları ve Orenler. Kaydın DZIP kapsayıcısı açılır ve yeniden paketlenir. Birkaç kayıtta denendi, oyunda henüz denenmedi
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Oyun ekranı: Geralt'ın deneyimi, harcanmamış yetenek puanları Orenler ve üst üste yığılan eşyalarının (malzemeler, tuzaklar, geliştirmeler, oklar ve hançerler) adet sayıları ada göre. Kaydın DZIP kapsayıcısı açılır ve yeniden paketlenir. Birkaç kayıtta denendi, oyunda henüz denenmedi
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = Documents\Witcher 2\gamesaves içindeki ManualSave_N.sav, AutoSave_N.sav veya QuickSave.sav. Geralt'ın deneyimi, harcanmamış yetenek puanları ve Orenler. Kaydederken kayıt açılır ve yeniden paketlenir. Önce oyunu kapatın.

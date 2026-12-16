@@ -31505,8 +31505,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Расшифровывается вашим аккаунтом Steam и снова шифруется при сохранении; profile.bin открывается для поиска значений, а game.details как текст (его контрольная сумма не вычисляется, поэтому не трогайте его). Сохранения уровней (game_duration.dat) внутри снова упаковываются и дальше не открываются
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Экран игры: опыт Геральта, неиспользованные очки талантов и орены. Контейнер DZIP сохранения распаковывается и снова упаковывается. Проверено на нескольких сохранениях, в игре пока не опробовано
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Экран игры: опыт Геральта, неиспользованные очки талантов орены и количество его складываемых предметов (ингредиенты, материалы, ловушки, улучшения, болты и кинжалы) по названию. Контейнер DZIP сохранения распаковывается и снова упаковывается. Проверено на нескольких сохранениях, в игре пока не опробовано
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav или QuickSave.sav из Documents\Witcher 2\gamesaves. Опыт Геральта, неиспользованные очки талантов и орены. Сохранение распаковывается и снова упаковывается при сохранении. Сначала закройте игру.

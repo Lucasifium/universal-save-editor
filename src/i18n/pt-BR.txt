@@ -31483,8 +31483,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Descriptografado com sua conta Steam e criptografado de novo ao salvar; profile.bin abre para a busca de valores e game.details como texto (a soma de verificação dele não é calculada, então não o altere). Os saves de fase (game_duration.dat) são compactados de novo por dentro e não são abertos além disso
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Tela do jogo: a experiência de Geralt, os pontos de talento não gastos e os orens. O contêiner DZIP do save é descompactado e compactado de novo. Verificado em vários saves, ainda não testado no jogo
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Tela do jogo: a experiência de Geralt, os pontos de talento não gastos e os orens e a quantidade dos seus itens empilháveis (ingredientes, materiais, armadilhas, melhorias, virotes e adagas) por nome. O contêiner DZIP do save é descompactado e compactado de novo. Verificado em vários saves, ainda não testado no jogo
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav ou QuickSave.sav em Documents\\Witcher 2\\gamesaves. A experiência de Geralt, os pontos de talento não gastos e os orens. O save é descompactado e compactado de novo ao salvar. Feche o jogo antes.

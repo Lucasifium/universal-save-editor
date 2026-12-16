@@ -31507,8 +31507,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Odszyfrowano za pomocą Twojego konta Steam i zaszyfrowano ponownie przy zapisie; profile.bin otwiera się do wyszukiwania wartości, a game.details jako tekst (jego suma kontrolna nie jest wyliczana, więc nie ruszaj go). Zapisy poziomów (game_duration.dat) są w środku spakowane ponownie i nie są otwierane głębiej
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Ekran gry: doświadczenie Geralta, niewydane punkty talentów i Orensy. Kontener DZIP zapisu jest rozpakowywany i pakowany ponownie. Sprawdzono na kilku zapisach, jeszcze nie wypróbowano w grze
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Ekran gry: doświadczenie Geralta, niewydane punkty talentów Orensy oraz liczba jego przedmiotów w stosach (składniki, materiały, pułapki, ulepszenia, bełty i sztylety) według nazwy. Kontener DZIP zapisu jest rozpakowywany i pakowany ponownie. Sprawdzono na kilku zapisach, jeszcze nie wypróbowano w grze
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav lub QuickSave.sav z Documents\Witcher 2\gamesaves. Doświadczenie Geralta, niewydane punkty talentów i Orensy. Zapis jest rozpakowywany i pakowany ponownie przy zapisywaniu. Najpierw zamknij grę.
