@@ -135,7 +135,10 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     let names: Vec<String> = members.iter().map(|m| m.0.clone()).collect();
-    let t = tabs(ui, "pf_party", &names);
+    // The party picker is for one member's panels: it is left off the party's inventory and the
+    // save's story flags (a count in a title doesn't matter, so 0 stands for any).
+    let story = crate::i18n::trf("Story flags ({0})", &[&0]);
+    let t = if super::open_tab_is_none_of(ui, &["Inventory", &story]) { tabs(ui, "pf_party", &names) } else { super::selection(ui, "pf_party").unwrap_or(0).min(names.len() - 1) };
     let desc = members[t].1.clone();
     let unit = members[t].2.clone();
     let stats = child(root, &desc, "Stats");

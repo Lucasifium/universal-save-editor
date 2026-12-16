@@ -12169,9 +12169,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = Her mangın karakterleri (özellikler, yetenekler, sağlık) kaydın platoon klasöründedir: Manga ekranı için gruplaşmanızın adını taşıyan dosyayı açın, örneğin platoon\Nameless_0.platoon.
 
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames içindeki GPData_<slot>.sav. Katran BoneShards olarak saklanır; Fırtına Modu oyunu kendi kopyasını tutar. Envanter eşya adları oyun metni olarak saklanır ve gösterilmez.
-
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = Oyunun veri klasöründeki HK GameSlot 1 ... veya HK Autosave Slot (Steam: steamapps\common\SleepingDogsDefinitiveEdition\data). Kayıt çözülür ve kaydederken sağlama toplamıyla yeniden karıştırılır. Her XP yolu 50.000'de son bulur.
 
@@ -16526,8 +16523,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Oyun süresi (saniye)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Oyunun Save klasöründeki bir .savc dosyası. Her oyuncunun element kaynakları ve kalan manası ile kampanyanın puanları ve günü. Kahramanlar ve harita Ağaç'tadır.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Oyunun Save klasöründeki bir .savc dosyası. Her oyuncunun element kaynakları ve kalan manası, her kahramanın seviyesi, deneyimi ve beceri geliştirmeleri, kampanyanın puanı ve günü. Harita ve büyü desteleri Ağaç'tadır.
 
 Campaign points
 = Kampanya puanları
@@ -23411,9 +23408,6 @@ Impossible
 Magic attack
 = Büyü saldırısı
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= Steam remote klasöründeki TLSaveData0_NN. Gald (kayıt listesinde de bulunur) ve dokuz karakterin tamamının seviyesi, tecrübesi, HP, TP ve temel istatistikleri.
-
 Fly
 = Uçma
 
@@ -27331,9 +27325,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Oyun ekranı: Silver Eagles, tuzlar, maymuncuklar ile Sağlık, Kalkan ve Tuz infüzyon seviyeleri; açılır ve kaydın MD5 değeriyle yeniden paketlenir. Oyunda henüz denenmedi
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= Oyun ekranı: Tar, her kabuğun kabuk puanları, azami sağlık, ölümler, New Game+ seviyesi ile Storm Mode turunun Tar ve Glimpses değerleri (envanter eşya adları oyun metnidir ve gösterilmez). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
-
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
 = Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi. Kaydın base64 sarmalı sizin için açılır ve kapatılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
@@ -27535,8 +27526,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, yetenekleri, kabiliyetleri, öğrendiği becerileri, harcanmamış puanları ve altını ile taşınan her eşyanın yığın boyutu ve bir karakterin çantasına eşya ekleme (kayıttaki bir envanterde bulunan her tür); kaydederken paket sağlama toplamıyla yeniden paketlenir. Oyunda henüz denenmedi
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Oyun ekranı: her oyuncunun element kaynakları ve kalan manası ile kampanyanın puanları ve günü. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her oyuncunun element kaynakları ve kalan manası, her kahramanın seviyesi, deneyimi ve beceri geliştirmeleri, kampanyanın puanı ve günü. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her korucunun seviyesi, deneyimi, sağlığı, nitelik, yetenek ve özellik puanları, öldürmeleri ve yedi niteliği; yetenekler ve eşyalar Ağaç'ta. <kayıt adı>.xml dosyasını açın. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -27651,9 +27642,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para, geçen aylar ve günler, zorluk, bilim insanları ve mühendisler, her askerin rütbesi, görevleri, öldürmeleri ve istatistikleri ile ilk üç üssün stokları; bir OpenXcom veya OpenXcom Extended kaydından (The X-Com Files ve X-Piratez'i de oynatır). Dosyanın veri kısmı kaydederken yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= Oyun ekranı: gald (kayıt listesinde de) ile dokuz karakterin tümünün seviyesi, deneyimi, HP'si, TP'si ve temel istatistikleri. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = Oyun ekranı: gald, derece puanları, rekorlar, dokuz karakterin tümü (seviye, deneyim, HP, TP ve istatistikler) ve her eşya. Gald, oyunun tuttuğu her iki yere de yazılır. Gerçek bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -29642,9 +29630,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = Para, seviye, deneyim, harcanmamış puanlar, nitelikler, yetenek rütbeleri ve eşya yığınları. Yetenekler ve eşyalar oyunun \n         dahili kayıt adlarını gösterir (gerçek adlar oyunun kendi veritabanındadır). Kayıt kaydettiğinizde yeniden şifrelenir \n         ve sağlama toplamları güncellenir.
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Munny, seviye ve deneyim, her karakterin HP'si, MP'si ve güçlendirmeleri, sentez malzemeleri ve envanterde zaten bulunan eşyalar. Kazanılan munny, munny ile birlikte taşınır, böylece iki toplam yine tutarlı kalır.
 
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Kaydedilmiş her nesnenin sayıları ve işaretleri düzenlenebilir (asker istatistikleri, para…); adlar ve diğer metin olduğu gibi gösterilir.
@@ -39341,6 +39326,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Kilidi açmak, oyunun kendi adlarını karakterin listelerine yazar. Tarifler ve malzemeler keşfedilmiş sayılır, oyun da onları gizlemeyi bırakır.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Hafıza yuvası {0}
+
 Memorised spells
 = Ezberlenen büyüler
 
@@ -40028,6 +40016,45 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, taşınan her eşyanın sayısı (tüketilebilirler, paralar ve kartlar, tohumlar; oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi. Halka menüsü bir eşyadan en çok 9 tane tutar: bu sayıyı eşya sayısına eşit ya da altında tutun. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
+
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames içindeki GPData_<slot>.sav. Tar, BoneShards olarak saklanır; Storm Mode koşusu kendi kopyasını tutar. Eşyalar, her tüketilebilir eşyanın sayısını oyunun eşya koduyla listeler (yiyecek, tar, heykelcikler, jetonlar, yazıtlar ve benzerleri); her eşya kayıtta kendi sınırını tutar: Intuition ve çoğu tar eşyası için 99, kalanlar için 999. Anahtar eşyalar ve silahlar dışarıda bırakılır.
+
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Tar, her kabuğun kabuk puanları, azami can, ölümler, Yeni Oyun+ seviyesi, Storm Mode koşusunun Tar ve Glimpses değerleri ve her tüketilebilir eşyanın sayısı (oyunun eşya koduyla). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= Oyun ekranı: gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (adıyla). Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Munny, seviye ve deneyim, her karakterin HP, MP ve güçlendirmeleri, sentez malzemeleri, envanterde zaten olan eşyalar ve tüketilebilir eşyalar (eklenebilir). İki toplam tutsun diye kazanılan munny, munny ile birlikte kaydırılır.
+
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= Steam remote klasöründeki TLSaveData0_NN. Gald (kayıt listesinde de), dokuz karakterin seviyesi, deneyimi, HP, TP ve temel değerleri ile partinin taşıdığı her kullanılabilir eşya, yiyecek ve sentez malzemesinin sayısı (0-99; 0'dan ayarlanan eşya eklenir). Grade Shop'taki Max 99 Items bonusu olmadan oyun bir kullanılabilir eşya ya da yiyecekten yalnızca 15 tane tutar.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Oyuncu 3'ün kaynakları
+
+Resources of player 4
+= Oyuncu 4'ün kaynakları
+
+Heroes of player 1
+= Oyuncu 1'in kahramanları
+
+Heroes of player 2
+= Oyuncu 2'nin kahramanları
+
+Heroes of player 3
+= Oyuncu 3'ün kahramanları
+
+Heroes of player 4
+= Oyuncu 4'ün kahramanları
+
+Skill upgrades
+= Beceri geliştirmeleri
 
 # src/game_ui and src/app (texts built with format!)
 
