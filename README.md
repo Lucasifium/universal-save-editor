@@ -3,7 +3,7 @@
 > **Free, and it always will be.** No price, no ads, no account, no paid version, no online service, no
 > rate limits. If anyone is charging you for this, it isn't from here.
 
-An offline save editor and save manager for 670+ (679) PC games (edit saves, and back up, name and restore them): Cairn, Terraria (characters and a world map editor),
+An offline save editor and save manager for 680+ (680) PC games (edit saves, and back up, name and restore them): Cairn, Terraria (characters and a world map editor),
 Oxygen Not Included, RimWorld, Stardew Valley, Stellaris (a galaxy map editor), Onimusha: Way of the Sword, Elden Ring, Dark Souls,
 Cyberpunk 2077, the Persona, Yakuza and Final Fantasy games, Ren'Py visual novels, RPG Maker games
 and more (see the [full list](GAMES.md)). Written in Rust (egui). Nothing is uploaded anywhere, and there are
@@ -95,7 +95,7 @@ There is also a browser version on the project website. There is no ready-made A
 
 ## Supported games
 
-670+ (679) PC games, with a screen of their own for the most popular ones and a value editor for the rest. See the full list with what each screen edits in **[GAMES.md](GAMES.md)**, or find your game on the [website](https://universalsaveeditor.com/#games), which has a page for each one.
+680+ (680) PC games, with a screen of their own for the most popular ones and a value editor for the rest. See the full list with what each screen edits in **[GAMES.md](GAMES.md)**, or find your game on the [website](https://universalsaveeditor.com/#games), which has a page for each one.
 
 The website's pages for Ren'Py, RPG Maker (MV / MZ and XP / VX / Ace) and Unity games carry a guide to where that engine keeps its saves and what the values mean.
 
@@ -126,7 +126,7 @@ binary and stays an ironman save. It isn't converted to a normal one.
 
 ## Find my game's saves
 
-*Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every one of the 670+ (679) PC games the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
+*Find my game's saves* (the big button on the start page, *Find saves* in the toolbar and the File menu) lists every one of the 680+ (680) PC games the editor knows, with where it usually keeps its saves and what the files are called, and finds them on your computer: every Steam library (old and new `libraryfolders.vdf`) and `userdata`, Documents wherever Windows has it (moved to another drive, in OneDrive, or left in the user folder), AppData, LocalLow, Saved Games, Ubisoft Connect, Game Pass, and the install folders of Epic, GOG and other launchers. On Linux, macOS and the Steam Deck it also looks inside Proton, Wine, Heroic, Lutris, Bottles, CrossOver and Whisky prefixes, the native `~/.config`, `~/.local/share` and `Application Support` folders, and the folders of emulators such as DuckStation, PCSX2, Dolphin and Citra. Every search looks at all the usual places again, so a game or profile added since the last search is found without waiting.
 
 The start page lists **Your games**, newest first, each one click away from its newest save. Games found on this computer come first (*Only games found here* hides the rest), then a short *Popular* list of well-known games, then every game under its first letter; a genre drop-down (RPG, Soulslike, Shooter, Strategy and so on) narrows the list, and typing a name opens the letters that hold it. Until a game is picked, the right-hand side says how the window works. Each game has a badge for how far the editor goes with it: *Screen* (a screen of its own), *Values* (every value by name) or *Hex* (hex view and value search). Found folders are remembered and checked first; the whole computer (every fixed drive; USB and network drives only if turned on in Settings) is searched on the first start, about once a week, and whenever you press *Search again*.
 
@@ -364,6 +364,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Paper Mario: The Thousand-Year Door | `.gci` (GameCube, four slots with a byte-sum check and its complement; both are made again for each edited slot) | public sample |
 | Super Mario RPG: Legend of the Seven Stars | `.srm` / `.sav` (SNES, four slots with a byte-sum check; the sum is made again for each edited slot) | public sample |
 | Grand Theft Auto IV | `SGTA400` … `SGTA414` (32 `BLOCK` sections and a byte sum; money, health, armor, ammo and statistics patched in place, the sum moved by the change) | a public save |
+| The Last Remnant | plain `savegame00`… (1,719,936 bytes, `SAVE`; gold, Battle Rank, play time and kills patched in place, the SHA-1 at 0x0C rewritten) | a public save |
 | Mount & Blade: Warband | `sg00.sav` … `sg08.sav` (`WRDR` record stream, read to its end; numbers patched in place) | public samples |
 | Palworld (older) | `.sav` with `PlZ` header | round-trip tests (newer `PlM` saves are covered by the Palworld row) |
 
@@ -434,6 +435,9 @@ right-click any value › *Paste here* for a single value. A paste is one Undo s
   the screen, marked with a dot when it holds a change; the *Advanced* tab at the end has the
   Values, Tree and Raw views (Ctrl+PageDown / Ctrl+PageUp step through the tabs). Save-wide actions (Max crafting materials, Max upgrade materials, fill, unlock)
   sit in one *Quick actions* strip at the top; Ctrl+F finds and highlights a label on the screen.
+  Things a save keeps as a list of ids (Blasphemous's rosary beads, for one) show as an A to Z list
+  of ticks by name: tick to add one, untick to take it out; story and quest items and anything worn
+  are shown without a tick to change.
   The header card at the top names the character or game and, beside the title, when the file was
   last saved and the play time where the save holds it; games of one series (Final Fantasy, Yakuza,
   the FromSoftware games and so on) share one colour.

@@ -160,6 +160,8 @@ pub fn build(s: &Spec) -> Option<Value> {
             ),
             Shape::Map => Value::Object(ids.iter().enumerate().map(|(i, id)| (id.to_string(), json!(3 + i as i64 * 7))).collect()),
             Shape::Records { qty_key } => Value::Object(ids.iter().enumerate().map(|(i, id)| (id.to_string(), json!({ *qty_key: 3 + i as i64 * 7 }))).collect()),
+            // Every other named thing owned.
+            Shape::Ids { .. } => Value::Array(ids.iter().step_by(2).map(|id| json!(id)).collect()),
         };
         if v.pointer(l.path).is_none() {
             set(&mut v, l.path, body);

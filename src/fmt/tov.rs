@@ -1,7 +1,8 @@
 //! Tales of Vesperia: Definitive Edition (PC): `TLSaveData0_NN`, 838,872 bytes. A 0x228-byte menu header (what the
 //! save list shows), then a `TO8SAVE` file of named sections (`PARTY_DATA`, `PC_STATUS1` … `PC_STATUS9`, …).
 //!
-//! The section table and the field positions follow AdmiralCurtiss/HyoutaTools (MIT; see THIRD_PARTY_NOTICES.md).
+//! The section table and the field positions follow AdmiralCurtiss/HyoutaTools (MIT; see THIRD_PARTY_NOTICES.md),
+//! including the 3072 item counts (u32 each) at 0x38 in `PARTY_DATA`, indexed by item id.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -44,6 +45,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     // The save list shows the same number.
     b.mirror(&[g, "Gald"], 0x20);
     b.info(&[g, "Play time (hours)"], format!("{:.1}", f64::from(u32::from_le_bytes(d[party + 0x2c..party + 0x30].try_into().unwrap())) / 216_000.0));
+    // Item counts by id. Only the usable items, food and synthesis materials are offered; gear,
+    // key items and titles keep their counts in the Advanced tab.
+    for (group, list) in [("Items", &super::tov_items::USABLE[..]), ("Food", &super::tov_items::FOOD[..]), ("Synthesis materials", &super::tov_items::MATERIALS[..])] {
+        for (id, name) in list {
+            b.ranged(&[group, name], party + 0x38 + id * 4, Kind::U32, 0, 99);
+        }
+    }
     for (name, at, size) in &secs {
         let Some(n) = name.strip_prefix("PC_STATUS").and_then(|n| n.parse::<usize>().ok()) else { continue };
         if !(1..=9).contains(&n) || *size < 0x90 {
@@ -84,11 +92,17 @@ mod tests {
             assert_eq!(doc.to_bytes().unwrap(), d);
             doc.set("/Party/Gald", 5_000_000.into()).unwrap();
             doc.set("/Characters/Yuri/Level", 99.into()).unwrap();
+            doc.set("/Items/Apple Gel", 12.into()).unwrap();
+            doc.set("/Synthesis materials/Aphid", 0.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             let again = parse(&out).unwrap();
             assert_eq!(again.view.pointer("/Party/Gald"), Some(&serde_json::Value::from(5_000_000)));
             assert_eq!(u32::from_le_bytes(out[0x20..0x24].try_into().unwrap()), 5_000_000);
             assert_eq!(again.view.pointer("/Characters/Yuri/Level"), Some(&serde_json::Value::from(99)));
+            let party = sections(&out).unwrap().into_iter().find(|s| s.0 == "PARTY_DATA").unwrap().1;
+            assert_eq!(u32::from_le_bytes(out[party + 0x38 + 4..party + 0x3c + 4].try_into().unwrap()), 12);
+            assert_eq!(again.view.pointer("/Items/Apple Gel"), Some(&serde_json::Value::from(12)));
+            assert_eq!(again.view.pointer("/Synthesis materials/Aphid"), Some(&serde_json::Value::from(0)));
         }
     }
 }
