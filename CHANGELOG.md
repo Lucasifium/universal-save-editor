@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fixed: The Sims 4 trait slots can be swapped again (they showed as "group of 3"); Baldur's Gate 3 and Pathfinder leave the character picker off the party-wide tabs; drop-downs in the weapon tables of Grand Theft Auto III and Vice City (and other table screens) line up; filter boxes on table screens get a hint; RimWorld saves with an unnamed colony get a title; Final Fantasy VII materia and Elden Ring spell slots are no longer called save slots in German and Chinese; Octopath Traveler II's first traveller moved into the header card
 - Enter the Gungeon: the unlock flags of the save as ticks in groups (bosses defeated, shop unlocks, helper and quest progress, achievement marks), with a filter and tick all / untick all for the shown ones; flags the list doesn't know are shown by their raw name; checked on a public save, not yet tried in the game
 - Cuphead: the weapons, supers and charms each player owns as ticks, the equipped primary and secondary weapon, super and charm as drop-downs limited to what is owned, and a Levels table with each level's completion, grade and hardest difficulty beaten; checked on public saves, not yet tried in the game
 - Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save, not yet tried in the game
