@@ -12096,9 +12096,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = save_auto.bin e os outros saves .bin na pasta de saves do jogo (cada um é um zip; o texto dentro é aberto para você). Armas e melhorias ficam na aba Árvore, em PlayerTemplate.
 
-savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features (costumes, filters, infinite ammo, figures).
-= savedata.bin da edição Steam. Dinheiro compra e melhora armas; pontos de troca compram os Bonus Features (trajes, filtros, munição infinita, figuras).
-
 savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
 = savegame.dsa em uma pasta savegame_N (um banco SQLite; a captura de tela e o .nfo ao lado não são necessários). Heróis com slot de grupo 0 ou mais estão no seu grupo; as outras linhas são os personagens de cenas e outros lugares. Os pontos de aventura a gastar estão em "Spendable AP". Itens e dinheiro estão na Árvore.
 
@@ -27877,9 +27874,6 @@ Only items you already carry are listed, up to 99 of each. Valuables and knowled
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
 = Tela do jogo: dinheiro (folhas), nível, EXP, JP e PV/PH atuais dos oito viajantes, equipamento, habilidades de suporte, habilidades de ofício aprendidas e quantidades de itens por nome, alterados no lugar. Lido de saves de exemplo; as alterações ainda não foram testadas no jogo
 
-Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
-= Tela do jogo: dinheiro e pontos de troca (edição Steam); o save é descriptografado e seu checksum refeito. O antigo save do Games for Windows Live não é suportado. Verificado em um save público, ainda não testado no jogo
-
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save. Checked on public saves and a real save, not yet tried in the game
 = Tela do jogo: dinheiro e XP de face, cop e triad. O save é desembaralhado e embaralhado de novo, com seu checksum, ao salvar. Verificado em saves públicos e em um save real, ainda não testado no jogo
 
@@ -35603,14 +35597,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Tela do jogo: Murks e Sigs de cada personagem, com o número de relíquias. O save criptografado é aberto e suas somas de verificação reescritas. Saves editados podem fazer a conta ser banida online (Easy Anti-Cheat): edite só para jogar offline. Verificado em um save público, ainda não testado no jogo
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Tela do jogo: Murks e Sigs de cada personagem, e os efeitos e maldições de cada relíquia, alterados só para combinações que o jogo cria. O save criptografado é aberto e suas somas de verificação reescritas. Saves editados podem fazer a conta ser banida online (Easy Anti-Cheat): edite só para jogar offline. Verificado em um save público, ainda não testado no jogo
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 de %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs de cada personagem do save; o número de relíquias é mostrado. Atributos ou itens editados podem fazer sua conta ser banida se você jogar online (Easy Anti-Cheat): edite só saves que você joga offline, e jogue offline depois. Relíquias, recipientes e o resto do save ficam como estão. Feche o jogo antes.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 de %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs de cada personagem, e os efeitos e maldições de cada relíquia, alterados só para combinações que o próprio jogo cria. Atributos ou itens editados podem fazer sua conta ser banida se você jogar online (Easy Anti-Cheat): edite só saves que você joga offline, e jogue offline depois. Recipientes e o resto do save ficam como estão. Feche o jogo antes.
 
 Sigs
 = Sigs
@@ -36088,9 +36082,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 = dataNNNN.sav de Documents\Neptunia ReBirth1, com o dataNNNN.savslot ao lado. Os créditos e o nível, a experiência, o PV e o PM de cada membro do grupo. O MD5 do arquivo .savslot é gravado de novo por você. Feche o jogo primeiro.
 
 # Trials of Mana
-Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
-= Tela do jogo: os Lucre e o nível e a experiência total de cada membro do grupo. Verificado em saves públicos, ainda não testado no jogo
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Feche o jogo primeiro. Desative a sincronização do Steam Cloud para o jogo, ou a cópia da nuvem pode substituir um save editado.
@@ -36136,9 +36127,6 @@ Lucre
 
 SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 = SDAT00.sav … SDAT11.sav (ADAT.sav e DAT.sav são o salvamento automático e as configurações)
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Os Lucre e o nível e a experiência total de cada membro do grupo. Os demais atributos não são recalculados a partir do nível. Feche o jogo primeiro.
 
 # Spiritfarer
 Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
@@ -39563,3 +39551,204 @@ Rust
 
 Gold bars
 = Barras de ouro
+
+# src/game_ui/nightreign.rs
+
+Colour
+= Cor
+
+Relic list
+= Lista de relíquias
+
+Search relics and effects:
+= Buscar relíquias e efeitos:
+
+e.g. Improved Sorceries
+= ex.: Improved Sorceries
+
+Deep
+= Profunda
+
+No relic matches.
+= Nenhuma relíquia corresponde.
+
+Click a relic to change its effects.
+= Clique numa relíquia para mudar seus efeitos.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= Cada lista oferece só efeitos que o jogo sorteia nesta relíquia junto com os outros que ela tem; efeitos incompatíveis, ou um efeito profundo sem sua maldição, não são oferecidos. Ao salvar, os efeitos vão para a ordem do jogo, cada um com sua maldição.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Esta relíquia não está nas tabelas do jogo que este editor tem, então só é mostrada.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= {0} relíquias. Ainda não testado no jogo; edite só saves que você joga offline.
+
+Effect 1
+= Efeito 1
+
+Effect 2
+= Efeito 2
+
+Effect 3
+= Efeito 3
+
+Curse 1
+= Maldição 1
+
+Curse 2
+= Maldição 2
+
+Curse 3
+= Maldição 3
+
+White
+= Branco
+
+# Resident Evil 5 bonus features, Trials of Mana items
+AK-74
+= AK-74
+
+Albert Wesker
+= Albert Wesker
+
+BSAA
+= BSAA
+
+Chris Redfield
+= Chris Redfield
+
+Chris: BSAA
+= Chris: BSAA
+
+Chris: S.T.A.R.S.
+= Chris: S.T.A.R.S.
+
+Chris: Safari
+= Chris: Safari
+
+Chris: Warrior
+= Chris: Warrior
+
+Dragunov SVD
+= Dragunov SVD
+
+Excella Gionne
+= Excella Gionne
+
+H&K MP5
+= H&K MP5
+
+H&K P8
+= H&K P8
+
+H&K PSG-1
+= H&K PSG-1
+
+History of Resident Evil
+= History of Resident Evil
+
+Hydra
+= Hydra
+
+Ithaca M37
+= Ithaca M37
+
+Jail Breaker
+= Jail Breaker
+
+Jill Valentine
+= Jill Valentine
+
+L. Hawk
+= L. Hawk
+
+M3
+= M3
+
+M92F
+= M92F
+
+M93R
+= M93R
+
+Majini
+= Majini
+
+Ndipaya Tribe
+= Ndipaya Tribe
+
+Ricardo Irving
+= Ricardo Irving
+
+S&W M29
+= S&W M29
+
+S&W M500
+= S&W M500
+
+S75
+= S75
+
+SIG 556
+= SIG 556
+
+SIG P226
+= SIG P226
+
+Sheva Alomar
+= Sheva Alomar
+
+Sheva: BSAA
+= Sheva: BSAA
+
+Sheva: Business
+= Sheva: Business
+
+Sheva: Clubbin'
+= Sheva: Clubbin'
+
+Sheva: Tribal
+= Sheva: Tribal
+
+Tricell
+= Tricell
+
+U-8
+= U-8
+
+VZ61
+= VZ61
+
+Default
+= Padrão
+
+Retro
+= Retrô
+
+Noise
+= Ruído
+
+Infinite ammo
+= Munição infinita
+
+Library files
+= Arquivos da biblioteca
+
+Screen filters
+= Filtros de tela
+
+In the ring menu
+= No menu em anel
+
+savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
+= savedata.bin da edição Steam. O dinheiro compra e melhora armas; os pontos de troca compram os extras. Os trajes, filtros de tela, munição infinita e arquivos da biblioteca comprados podem ser marcados aqui (as figuras não).
+
+Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
+= Tela do jogo: dinheiro, pontos de troca e os extras comprados (trajes, filtros de tela, munição infinita, arquivos da biblioteca) (edição Steam); o save é descriptografado e sua soma de verificação refeita. O antigo save do Games for Windows Live não é suportado. Verificado em um save público, ainda não testado no jogo
+
+Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Tela do jogo: Lucre, quantidade de itens (pelos códigos de item do jogo) e o nível e a experiência total de cada membro do grupo. Verificado em saves públicos, ainda não testado no jogo
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav em %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, a quantidade de cada item carregado (consumíveis, moedas e cartas, sementes; pelos códigos de item do jogo) e o nível e a experiência total de cada membro do grupo. O menu em anel guarda até 9 de um item: mantenha esse número igual ou abaixo da quantidade. Os outros atributos não são recalculados a partir do nível. Feche o jogo antes.
