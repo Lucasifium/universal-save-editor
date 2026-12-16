@@ -12037,9 +12037,6 @@ pg
 pg (money)
 = pg (pieniądze)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml z folderu save00 (najpierw zamknij grę). Złoto i zdrowie; gra pokazuje zdrowie równe 25-krotności zapisanej wartości. Różdżki, zaklęcia i perki to encje wewnątrz pliku, w Drzewie.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save z folderu profilu gry (zwykły JSON). Najwyższe Wniebowstąpienie każdej postaci, zwycięstwa, porażki, serie zwycięstw i czas gry, a także wynik profilu. Odkryte karty, relikty i reszta to listy w Drzewie.
 
@@ -27706,8 +27703,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Ekran gry: złoto, klejnoty, materiały obiektów i broni oraz atak, obrona, zdrowie i gwiazdki zgodności z bronią każdego oficera. Zaszyfrowany zapis jest otwierany, a obie sumy kontrolne pozostają poprawne. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Ekran gry: złoto, wydane złoto i zdrowie z player.xml. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Ekran gry: złoto, zdrowie, statystyki każdej różdżki (mana, pojemność, przeładowanie, opóźnienie rzutu, rozrzut) i pozostałe użycia jej zaklęć z player.xml. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Ekran gry: złoto, żelazo, stal, krew, jotunjarn, rudy i kamień krwi, znalezione sekrety i ukończone rozgrywki. Zwykły JSON; sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
@@ -31483,8 +31480,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Odszyfrowano za pomocą Twojego konta Steam i zaszyfrowano ponownie przy zapisie; profile.bin otwiera się do wyszukiwania wartości, a game.details jako tekst (jego suma kontrolna nie jest wyliczana, więc nie ruszaj go). Zapisy poziomów (game_duration.dat) są w środku spakowane ponownie i nie są otwierane głębiej
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Ekran gry: doświadczenie Geralta, niewydane punkty talentów i Orensy. Kontener DZIP zapisu jest rozpakowywany i pakowany ponownie. Sprawdzono na kilku zapisach, jeszcze nie wypróbowano w grze
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Ekran gry: doświadczenie Geralta, niewydane punkty talentów Orensy oraz liczba jego przedmiotów w stosach (składniki, materiały, pułapki, ulepszenia, bełty i sztylety) według nazwy. Kontener DZIP zapisu jest rozpakowywany i pakowany ponownie. Sprawdzono na kilku zapisach, jeszcze nie wypróbowano w grze
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav lub QuickSave.sav z Documents\Witcher 2\gamesaves. Doświadczenie Geralta, niewydane punkty talentów i Orensy. Zapis jest rozpakowywany i pakowany ponownie przy zapisywaniu. Najpierw zamknij grę.
@@ -33241,8 +33238,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nazwa>.sav i zapisy automatyczne z Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav i NGPDataSaveSlot.sav są osobno). Połysk, kredyty, trzy esencje, informacje wywiadowcze i liczba każdego posiadanego odczynnika. Obie warstwy kompresji i dwie sumy kontrolne zapisu są tworzone na nowo przy zapisie. Poziomy bohaterów, przyjaźń i karty nie są edytowane. Najpierw zamknij grę.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav z odszyfrowanego zrzutu Switcha lub folderu zapisów emulatora (od slot_00 do slot_05). Rupie, serca, wytrzymałość, bateria, punkty kucyka oraz ilości materiałów i strzał. Bronie, pancerze, jedzenie i przedmioty kluczowe nie są edytowane. Gra online z edytowanym zapisem może skutkować zablokowaniem konsoli.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav z odszyfrowanego zrzutu Switcha lub folderu zapisów emulatora (slot_00 do slot_05). Rupie, serca, wytrzymałość, bateria, punkty kucyka oraz ilości materiałów i strzał. Wytrzymałość i premie broni, łuków i tarcz są edytowalne; zbroje, jedzenie i przedmioty fabularne nie. Gra online z edytowanym zapisem może skutkować banem konsoli.
 
 Battery size
 = Rozmiar baterii
@@ -33253,14 +33250,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Podnosi każdy posiadany materiał (owoce, grzyby, rośliny, ryby, owady, części potworów, rudy i klejnoty) do limitu gry: 999, a dla zonanitu 999999. Jedzenie, strzały, bronie, pancerze i przedmioty kluczowe pozostają bez zmian.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Najpierw zamknij grę lub emulator. Bronie, pancerze, jedzenie, przedmioty kluczowe i mapa nie są edytowane. Nazwy przedmiotów są wyświetlane po angielsku.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Najpierw zamknij grę lub emulator. Zbroje, jedzenie, przedmioty fabularne i mapa nie są edytowane. Nazwy przedmiotów są po angielsku.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (po jednym w folderze slotu, z caption.sav i zrzutem ekranu)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Ekran gry: rupie, maksymalne serca, wytrzymałość i bateria, punkty kucyka oraz ilości materiałów (z przyciskiem „Maksymalna liczba materiałów do wytwarzania” do limitów gry) i strzał, według nazw. Odszyfrowane zapisy Switcha z dowolnej wersji gry. Bronie, pancerze, jedzenie i przedmioty kluczowe pozostają bez zmian. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Ekran gry: rupie, maksymalne serca, wytrzymałość i bateria, punkty kucyka oraz ilości materiałów (z przyciskiem «Maks. materiały do wytwarzania» do limitów gry) i strzał według nazw, a także wytrzymałość i premie broni, łuków i tarcz. Odszyfrowane zapisy Switcha z każdej wersji gry. Zbroje, jedzenie i przedmioty fabularne pozostają nietknięte. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39609,6 +39606,75 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Poziom umiejętności {0}
+
+# src/fmt/totk.rs
+Shields
+= Tarcze
+
+Bonus value
+= Wartość premii
+
+Fused with
+= Połączono z
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Różdżki
+
+Mana max
+= Maks. mana
+
+Mana charge speed
+= Szybkość ładowania many
+
+Capacity (spell slots)
+= Pojemność (miejsca na zaklęcia)
+
+Spells per cast
+= Zaklęcia na rzut
+
+Recharge time (frames)
+= Czas przeładowania (klatki)
+
+Cast delay (frames)
+= Opóźnienie rzutu (klatki)
+
+Spread (degrees)
+= Rozrzut (stopnie)
+
+Shuffle
+= Tasowanie
+
+Uses left (-1: unlimited)
+= Pozostałe użycia (-1: bez limitu)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml z folderu save00 (najpierw zamknij grę). Złoto i zdrowie (gra pokazuje 25 razy zapisaną wartość), statystyki każdej różdżki i pozostałe użycia każdego zaklęcia. Zaklęć różdżki (według jej miejsca wśród noszonych przedmiotów; miejsca z fiolkami pozostają puste) nie można tu dodawać ani usuwać, a jej pojemność musi pozostać co najmniej równa liczbie zaklęć. Dary to byty w pliku, w Drzewie.
+
+Slot 1 spells
+= Zaklęcia z miejsca 1
+
+Slot 2 spells
+= Zaklęcia z miejsca 2
+
+Slot 3 spells
+= Zaklęcia z miejsca 3
+
+Slot 4 spells
+= Zaklęcia z miejsca 4
+
+Slot 5 spells
+= Zaklęcia z miejsca 5
+
+Slot 6 spells
+= Zaklęcia z miejsca 6
+
+Slot 7 spells
+= Zaklęcia z miejsca 7
+
+Slot 8 spells
+= Zaklęcia z miejsca 8
 
 # src/game_ui/last_epoch.rs
 

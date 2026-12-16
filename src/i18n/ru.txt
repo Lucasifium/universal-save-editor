@@ -12037,9 +12037,6 @@ pg
 pg (money)
 = pg (деньги)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml из папки save00 (сначала закройте игру). Золото и здоровье; игра показывает здоровье, умноженное на 25 относительно сохранённого значения. Жезлы, заклинания и перки — это сущности внутри файла, их можно найти в Дереве.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save из папки профиля игры (обычный JSON). Наивысшее Вознесение каждого персонажа, победы, поражения, серии побед и время игры, а также счёт профиля. Открытые карты, реликвии и остальное — списки в Дереве.
 
@@ -27706,8 +27703,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Экран игры: золото, самоцветы, материалы для сооружений и оружия, а также атака, защита, здоровье и звёзды совместимости с оружием каждого офицера. Зашифрованное сохранение открывается, обе контрольные суммы остаются верными. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Экран игры: золото, потраченное золото и здоровье из player.xml. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Экран игры: золото, здоровье, характеристики каждого жезла (мана, вместимость, перезарядка, задержка выстрела, разброс) и оставшиеся использования его заклинаний из player.xml. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Экран игры: золото, железо, сталь, кровь, jotunjarn, руды и bloodstone, найденные секреты и завершённые забеги. Обычный JSON; проверено на публичном сохранении, в игре ещё не пробовалось
@@ -31481,8 +31478,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Расшифровывается вашим аккаунтом Steam и снова шифруется при сохранении; profile.bin открывается для поиска значений, а game.details как текст (его контрольная сумма не вычисляется, поэтому не трогайте его). Сохранения уровней (game_duration.dat) внутри снова упаковываются и дальше не открываются
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Экран игры: опыт Геральта, неиспользованные очки талантов и орены. Контейнер DZIP сохранения распаковывается и снова упаковывается. Проверено на нескольких сохранениях, в игре пока не опробовано
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Экран игры: опыт Геральта, неиспользованные очки талантов орены и количество его складываемых предметов (ингредиенты, материалы, ловушки, улучшения, болты и кинжалы) по названию. Контейнер DZIP сохранения распаковывается и снова упаковывается. Проверено на нескольких сохранениях, в игре пока не опробовано
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav или QuickSave.sav из Documents\Witcher 2\gamesaves. Опыт Геральта, неиспользованные очки талантов и орены. Сохранение распаковывается и снова упаковывается при сохранении. Сначала закройте игру.
@@ -33239,8 +33236,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<имя>.sav и автосохранения из Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav и NGPDataSaveSlot.sav — отдельные файлы). Глянец, кредиты, три эссенции, разведданные и количество каждого вашего реагента. Оба слоя сжатия и две контрольные суммы сохранения создаются заново при сохранении. Уровни героев, дружба и карты не редактируются. Сначала закройте игру.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (от slot_00 до slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Оружие, броня, еда и ключевые предметы не редактируются. Онлайн-игра с изменённым сохранением может привести к бану консоли.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav из расшифрованного дампа Switch или папки сохранений эмулятора (slot_00–slot_05). Рупии, сердца, выносливость, батарея, очки пони и количество материалов и стрел. Прочность и бонусы оружия, луков и щитов можно менять; броню, еду и ключевые предметы нельзя. Онлайн-игра с изменённым сохранением может привести к бану консоли.
 
 Battery size
 = Размер батареи
@@ -33251,14 +33248,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Повышает все материалы, которые у вас уже есть (фрукты, грибы, растения, рыбу, насекомых, части монстров, руду и самоцветы), до предела игры: 999, а для зонита 999999. Еда, стрелы, оружие, броня и ключевые предметы не затрагиваются.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Сначала закройте игру или эмулятор. Оружие, броня, еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Сначала закройте игру или эмулятор. Броня, еда, ключевые предметы и карта не редактируются. Названия предметов показаны на английском.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (по одному в папке каждого слота, вместе с caption.sav и скриншотом)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, а также количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям. Расшифрованные сохранения Switch любой версии игры. Оружие, броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не опробовано
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Экран игры: рупии, максимум сердец, выносливость и батарея, очки пони, количество материалов (с кнопкой «Максимум материалов для крафта» до пределов игры) и стрел по названиям, а также прочность и бонусы оружия, луков и щитов. Расшифрованные сохранения Switch любой версии игры. Броня, еда и ключевые предметы не затрагиваются. Проверено на публичном сохранении, в игре пока не проверялось
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39607,6 +39604,75 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Уровень навыка {0}
+
+# src/fmt/totk.rs
+Shields
+= Щиты
+
+Bonus value
+= Значение бонуса
+
+Fused with
+= Совмещено с
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Жезлы
+
+Mana max
+= Макс. мана
+
+Mana charge speed
+= Скорость восстановления маны
+
+Capacity (spell slots)
+= Вместимость (ячейки заклинаний)
+
+Spells per cast
+= Заклинаний за выстрел
+
+Recharge time (frames)
+= Время перезарядки (кадры)
+
+Cast delay (frames)
+= Задержка выстрела (кадры)
+
+Spread (degrees)
+= Разброс (градусы)
+
+Shuffle
+= Перемешивание
+
+Uses left (-1: unlimited)
+= Осталось использований (-1: без ограничений)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml из папки save00 (сначала закройте игру). Золото и здоровье (игра показывает значение, умноженное на 25), характеристики каждого жезла и оставшиеся использования каждого заклинания. Заклинания жезла (по его слоту среди носимых предметов; слоты с флаконами остаются пустыми) здесь нельзя добавить или убрать, а его вместимость должна оставаться не меньше числа заклинаний. Перки — это сущности внутри файла, в Дереве.
+
+Slot 1 spells
+= Заклинания слота 1
+
+Slot 2 spells
+= Заклинания слота 2
+
+Slot 3 spells
+= Заклинания слота 3
+
+Slot 4 spells
+= Заклинания слота 4
+
+Slot 5 spells
+= Заклинания слота 5
+
+Slot 6 spells
+= Заклинания слота 6
+
+Slot 7 spells
+= Заклинания слота 7
+
+Slot 8 spells
+= Заклинания слота 8
 
 # src/game_ui/last_epoch.rs
 
