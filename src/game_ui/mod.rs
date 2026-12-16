@@ -694,17 +694,22 @@ fn active_section(ctx: &egui::Context) -> Option<String> {
     ctx.data(|d| d.get_temp(egui::Id::new(SEC_ACTIVE)))
 }
 
-/// Whether the open tab of the game screen is one of the panels titled `titles` (in English, or
-/// as drawn; a count at the end of a title doesn't matter). Something drawn outside the panels, such as a
-/// character picker that several panels share, is then shown only above the panels it is for.
-/// Outside a game screen (a dialog, a test) every panel shows, so this is always true there.
-pub fn open_tab_is_one_of(ui: &Ui, titles: &[&str]) -> bool {
+/// Whether the open tab of the game screen is none of the panels titled `titles` (in English, or
+/// as drawn; a count at the end of a title doesn't matter). Something drawn outside the panels,
+/// such as a character picker that several panels share, is then left off the tabs it isn't
+/// for. Outside a game screen (a dialog, a test) every panel shows, so this is always true there.
+pub fn open_tab_is_none_of(ui: &Ui, titles: &[&str]) -> bool {
+    open_tab(ui).map_or(true, |open| !titles.iter().any(|t| same_tab(&open, t) || same_tab(&open, tr_any(t))))
+}
+
+/// The title (as drawn) of the game screen's open tab, as [`tab_body`] picks it; `None` outside
+/// a game screen, where every panel shows.
+fn open_tab(ui: &Ui) -> Option<String> {
     let ctx = ui.ctx();
     let shown = sections(ctx);
     let on_screen = ctx.data(|d| d.get_temp::<usize>(egui::Id::new(SEC_EDITS))).is_some() && section_depth(ctx) == 0;
-    let Some(active) = active_section(ctx).filter(|_| on_screen && !shown.is_empty() && page_tabs(ctx).is_none()) else { return true };
-    let open = shown.iter().find(|s| s.title == active).or_else(|| shown.iter().find(|s| same_tab(&s.title, &active))).unwrap_or(&shown[0]).title.clone();
-    titles.iter().any(|t| same_tab(&open, t) || same_tab(&open, tr_any(t)))
+    let active = active_section(ctx).filter(|_| on_screen && !shown.is_empty() && page_tabs(ctx).is_none())?;
+    Some(shown.iter().find(|s| s.title == active).or_else(|| shown.iter().find(|s| same_tab(&s.title, &active))).unwrap_or(&shown[0]).title.clone())
 }
 
 /// Panels inside a panel are not tabs of their own.
