@@ -35626,14 +35626,14 @@ Taash
 = Тааш
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Экран игры: мурки и сиги каждого персонажа и число реликвий. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Экран игры: мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт игра. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Murks
 = Мурки
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа в сохранении; показывается число реликвий. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Реликвии, сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт сама игра. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
 
 Sigs
 = Сиги
@@ -39559,6 +39559,59 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Уровень навыка {0}
+
+# src/game_ui/nightreign.rs
+
+Colour
+= Цвет
+
+Relic list
+= Список реликвий
+
+Search relics and effects:
+= Поиск реликвий и эффектов:
+
+e.g. Improved Sorceries
+= например, Improved Sorceries
+
+Deep
+= Глубинная
+
+No relic matches.
+= Ни одна реликвия не подходит.
+
+Click a relic to change its effects.
+= Нажмите на реликвию, чтобы изменить её эффекты.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= В каждом списке только эффекты, которые игра даёт этой реликвии вместе с её остальными; несовместимые эффекты и глубинный эффект без проклятия не предлагаются. При сохранении эффекты встают в порядке игры, каждый со своим проклятием.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Этой реликвии нет в таблицах игры, которые есть у редактора, поэтому она только показывается.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= Реликвий: {0}. В игре ещё не проверено; правьте только сохранения, в которые играете офлайн.
+
+Effect 1
+= Эффект 1
+
+Effect 2
+= Эффект 2
+
+Effect 3
+= Эффект 3
+
+Curse 1
+= Проклятие 1
+
+Curse 2
+= Проклятие 2
+
+Curse 3
+= Проклятие 3
+
+White
+= Белый
 
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74

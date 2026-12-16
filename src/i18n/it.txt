@@ -35628,14 +35628,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Schermata del gioco: Murks e Sigs di ogni personaggio, con il numero di reliquie. Il salvataggio cifrato viene aperto e i suoi checksum riscritti. I salvataggi modificati possono far bannare un account online (Easy Anti-Cheat): modifica solo per giocare offline. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Schermata del gioco: Murks e Sigs di ogni personaggio, ed effetti e maledizioni di ogni reliquia, cambiati solo in combinazioni che il gioco crea. Il salvataggio cifrato viene aperto e i suoi checksum riscritti. I salvataggi modificati possono far bannare un account online (Easy Anti-Cheat): modifica solo per giocare offline. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 da %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs di ogni personaggio nel salvataggio; viene mostrato il numero di reliquie. Statistiche o oggetti modificati possono far bannare l'account se giochi online (Easy Anti-Cheat): modifica solo salvataggi che giochi offline, e gioca offline anche dopo. Reliquie, ricettacoli e il resto del salvataggio restano come sono. Chiudi prima il gioco.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 da %APPDATA%\Nightreign\<ID Steam>. Murks e Sigs di ogni personaggio, ed effetti e maledizioni di ogni reliquia, cambiati solo in combinazioni che il gioco stesso crea. Statistiche o oggetti modificati possono far bannare l'account se giochi online (Easy Anti-Cheat): modifica solo salvataggi che giochi offline, e gioca offline anche dopo. Ricettacoli e il resto del salvataggio restano come sono. Chiudi prima il gioco.
 
 Sigs
 = Sigs
@@ -39561,6 +39561,59 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Livello dell'abilità {0}
+
+# src/game_ui/nightreign.rs
+
+Colour
+= Colore
+
+Relic list
+= Elenco reliquie
+
+Search relics and effects:
+= Cerca reliquie ed effetti:
+
+e.g. Improved Sorceries
+= es. Improved Sorceries
+
+Deep
+= Profonda
+
+No relic matches.
+= Nessuna reliquia corrisponde.
+
+Click a relic to change its effects.
+= Fai clic su una reliquia per cambiarne gli effetti.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= Ogni elenco offre solo effetti che il gioco assegna a questa reliquia insieme agli altri che ha; effetti incompatibili, o un effetto profondo senza la sua maledizione, non vengono offerti. Al salvataggio gli effetti passano all'ordine del gioco, ognuno con la sua maledizione.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Questa reliquia non è nelle tabelle di gioco di questo editor, quindi viene solo mostrata.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= {0} reliquie. Non ancora provato nel gioco; modifica solo salvataggi che giochi offline.
+
+Effect 1
+= Effetto 1
+
+Effect 2
+= Effetto 2
+
+Effect 3
+= Effetto 3
+
+Curse 1
+= Maledizione 1
+
+Curse 2
+= Maledizione 2
+
+Curse 3
+= Maledizione 3
+
+White
+= Bianco
 
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74

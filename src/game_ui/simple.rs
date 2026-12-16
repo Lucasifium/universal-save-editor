@@ -789,6 +789,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Borderlands 4" {
                 super::borderlands::gear4(ui, cx);
             }
+            if s.kind == Some(crate::fmt::nightreign::KIND) {
+                super::nightreign::relics(ui, cx);
+            }
             for (li, l) in s.lists.iter().enumerate() {
                 let list = entries(cx, l);
                 if list.is_empty() {
