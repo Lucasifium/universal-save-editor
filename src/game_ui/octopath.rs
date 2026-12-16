@@ -19,9 +19,15 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let money = ot::ptr(root, "", "PlayerBackpack").and_then(|b| ot::ptr(root, &b, "Money"));
     let secs = ot::ptr(root, "", "GamePlaySecond").and_then(|p| cx.int(&p));
     let sub = secs.map_or_else(String::new, |s| trf("{0} played", &[&format!("{}:{:02}", s / 3600, s / 60 % 60)]));
+    // Octopath Traveler II's first traveller is a fact of the save, so it sits in the header card
+    // with the money (it was drawn under the panels, so it showed on every tab).
+    let started = ot::ptr(root, "", "FirstSelectCharacterID").and_then(|p| cx.int(&p)).filter(|_| !first).and_then(|n| ot::character(&kind, n));
     hero(ui, accent, if first { "Octopath Traveler" } else { "Octopath Traveler II" }, &sub, |ui| {
         if let Some(p) = &money {
             cx.tile(ui, "Money (leaves)", p, accent);
+        }
+        if let Some(name) = started {
+            fact(ui, "Started with", name, accent);
         }
     });
     // Slots of the front row, as indexes into the member list.
@@ -91,11 +97,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             egui::ScrollArea::vertical().show_list(ui, "ot_items", 320.0, |ui| value_rows(ui, cx, "ot_items_grid", &rows));
             ui.weak(tr("Only items you already carry are listed, up to 99 of each. Valuables and knowledge are left alone."));
         });
-    }
-    if let Some(n) = ot::ptr(root, "", "FirstSelectCharacterID").and_then(|p| cx.int(&p)).filter(|_| !first) {
-        if let Some(name) = ot::character(&kind, n) {
-            ui.horizontal_wrapped(|ui| fact(ui, "Started with", name, accent));
-        }
     }
 }
 

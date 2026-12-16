@@ -1,6 +1,6 @@
 //! Screens for PC games with packed or checksummed formats (see `crate::fmt`).
 
-use super::{Section, Spec, Table};
+use super::{List, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
 pub const GTASA: Spec = Spec {
@@ -168,12 +168,16 @@ pub const TOV: Spec = Spec {
     accent: (90, 150, 220),
     kind: Some(crate::fmt::tov::KIND),
     markers: &["/Party/Gald", "/Characters/Yuri/Level"],
-    subtitle: tx("TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters."),
+    subtitle: tx("TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food."),
     tiles: &[(tx("Gald"), "/Party/Gald")],
     sections: &[
     Section { title: tx("Party"), rows: &[(tx("Gald"), "/Party/Gald"), (tx("Play time (hours)"), "/Party/Play time (hours)")] },
     ],
-    lists: &[],
+    lists: &[
+        List { title: tx("Items"), path: "/Items", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Food"), path: "/Food", shape: Shape::Map, names: &[], max: None },
+        List { title: tx("Synthesis materials"), path: "/Synthesis materials", shape: Shape::Map, names: &[], max: None },
+    ],
     tables: &[
     Table { title: tx("Characters"), path: "/Characters", name: &[], cols: &[
         (tx("Level"), "/Level"), (tx("Experience"), "/Experience"), (tx("HP"), "/HP"), (tx("Max HP"), "/Max HP"), (tx("TP"), "/TP"), (tx("Max TP"), "/Max TP"),

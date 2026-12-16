@@ -12040,9 +12040,6 @@ pg
 pg (money)
 = pg (Geld)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml aus dem Ordner save00 (Spiel vorher schließen). Gold und Gesundheit; das Spiel zeigt die Gesundheit als das 25-Fache des gespeicherten Werts. Zauberstäbe, Zauber und Perks sind Entitäten in der Datei, im Baum.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save aus dem Profilordner des Spiels (reines JSON). Höchste Aufstiegsstufe, Siege, Niederlagen, Siegesserien und Spielzeit jedes Charakters sowie die Punktzahl des Profils. Entdeckte Karten, Relikte und der Rest sind Listen im Baum.
 
@@ -12174,9 +12171,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = Die Charaktere jedes Trupps (Attribute, Fertigkeiten, Gesundheit) liegen im Platoon-Ordner des Spielstands: Öffnen Sie die nach Ihrer Fraktion benannte Datei, z. B. platoon\Nameless_0.platoon, für den Trupp-Bildschirm.
-
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= GPData_<slot>.sav in Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Tar wird als BoneShards gespeichert; der Storm-Mode-Durchlauf führt eine eigene Kopie. Namen von Inventar-Items werden als Spieltext gespeichert und nicht angezeigt.
 
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = HK GameSlot 1 ... oder HK Autosave Slot im Datenordner des Spiels (Steam: steamapps\common\SleepingDogsDefinitiveEdition\data). Der Spielstand wird entwürfelt und beim Speichern samt Prüfsumme wieder verwürfelt. Jede EP-Leiste endet bei 50.000.
@@ -16535,8 +16529,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Spielzeit (Sekunden)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Eine .savc-Datei aus dem Save-Ordner des Spiels. Die Elementarressourcen und das verbleibende Mana jedes Spielers sowie Punkte und Tag der Kampagne. Helden und die Karte stehen im Baum.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Eine .savc-Datei aus dem Save-Ordner des Spiels. Die Elementarressourcen und das restliche Mana jedes Spielers, Stufe, Erfahrung und Fertigkeitsverbesserungen jedes Helden sowie Punkte und Tag der Kampagne. Karte und Zauberdecks stehen im Baum.
 
 Campaign points
 = Kampagnenpunkte
@@ -23420,9 +23414,6 @@ Impossible
 Magic attack
 = Magischer Angriff
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= TLSaveData0_NN im Steam-Ordner „remote“. Gald (auch in der Speicherliste) sowie Stufe, Erfahrung, HP, TP und die Grundwerte aller neun Charaktere.
-
 Fly
 = Fliegen
 
@@ -27340,9 +27331,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Spielansicht: Silver Eagles, Salze, Dietriche und die Infusionsstufen für Gesundheit, Schild und Salze; wird mit dem MD5 des Spielstands entpackt und wieder gepackt. Noch nicht im Spiel getestet
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= Spielansicht: Tar, die Shell-Punkte jeder Shell, maximale Gesundheit, Tode, New-Game+-Level sowie Tar und Glimpses des Storm-Mode-Runs (Gegenstandsnamen des Inventars sind Spieltext und werden nicht angezeigt). An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
-
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
 = Spielansicht: Tears of Atonement, Gesundheit und Inbrunst, Gallenfläschchen, jedes permanente Werte-Upgrade, Abschlussgrad und Spielzeit. Die base64-Hülle des Spielstands wird für Sie geöffnet und geschlossen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
@@ -27544,8 +27532,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Spielansicht: Erfahrung, Vitalität, Attribute, Fertigkeiten, Talente, gelernte Fertigkeiten, nicht vergebene Punkte und Gold jedes Spielercharakters sowie die Stapelgröße jedes getragenen Gegenstands, und das Hinzufügen von Gegenständen zur Tasche eines Charakters (jede Art, die in einem Inventar des Spielstands vorkommt); wird beim Speichern mit der Paketprüfsumme wieder gepackt. Noch nicht im Spiel getestet
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Spielansicht: Elementarressourcen und verbleibendes Mana jedes Spielers sowie Punkte und Tag der Kampagne. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Elementarressourcen und restliches Mana jedes Spielers, Stufe, Erfahrung und Fertigkeitsverbesserungen jedes Helden sowie Punkte und Tag der Kampagne. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Spielansicht: Level, Erfahrung, Gesundheit, Attribut-, Fertigkeits- und Eigenschaftspunkte, Kills und die sieben Attribute jedes Rangers; Fertigkeiten und Gegenstände stehen im Baum. <save name>.xml öffnen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27661,9 +27649,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = Spielansicht: Geldmittel, vergangene Monate und Tage, Schwierigkeitsgrad, Wissenschaftler und Ingenieure, Rang, Missionen, Kills und Werte jedes Soldaten sowie die Lager der ersten drei Basen, aus einem OpenXcom- oder OpenXcom-Extended-Spielstand (spielt auch The X-Com Files und X-Piratez). Der Datenteil der Datei wird beim Speichern neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= Spielansicht: Gald (auch in der Spielstandliste) sowie Level, Erfahrung, HP, TP und Basiswerte aller neun Charaktere. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
-
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = Spielansicht: Gald, Grade-Punkte, die Rekorde, alle neun Charaktere (Level, Erfahrung, HP, TP und die Werte) und jeder Gegenstand. Gald wird an beiden Stellen geschrieben, an denen das Spiel es führt. An einem echten Spielstand geprüft, noch nicht im Spiel getestet
 
@@ -27718,8 +27703,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Spielansicht: Gold, Gems, Einrichtungs- und Waffenmaterialien sowie Angriff, Verteidigung, Gesundheit und Waffenkompatibilitätssterne jedes Offiziers. Der verschlüsselte Spielstand wird geöffnet und beide Prüfsummen bleiben korrekt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Spielansicht: Gold, ausgegebenes Gold und Gesundheit aus player.xml. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Spielansicht: Gold, Gesundheit, die Werte jedes Zauberstabs (Mana, Kapazität, Nachladen, Wurfverzögerung, Streuung) und die verbleibenden Nutzungen seiner Zauber aus player.xml. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Spielansicht: Gold, Eisen, Stahl, Blut, Jotunjarn, die Erze und Bloodstone, gefundene Geheimnisse und abgeschlossene Runs. Reines JSON; an einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -29654,9 +29639,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = Geld, Stufe, Erfahrung, unausgegebene Punkte, Attribute, Fertigkeitsränge und Gegenstandsstapel. Fertigkeiten und Gegenstände zeigen die \n         internen Datensatznamen des Spiels (die echten Namen stehen in der eigenen Datenbank des Spiels). Der Spielstand wird wieder verschlüsselt \n         und seine Prüfsummen beim Speichern aktualisiert.
 
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Munny, Stufe und Erfahrung, HP, MP und Boosts jedes Charakters, Synthesematerialien und die Gegenstände, die bereits im Inventar sind. Verdientes Munny wird mit Munny verschoben, damit beide Summen weiter übereinstimmen.
-
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Zahlen und Häkchen jedes gespeicherten Objekts lassen sich bearbeiten (Soldatenwerte, Geld…); Namen und anderer Text werden unverändert angezeigt.
 
@@ -31495,8 +31477,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt; profile.bin öffnet sich für die Wertsuche und game.details als Text (seine Prüfsumme wird nicht berechnet, also lass es unverändert). Die Level-Spielstände (game_duration.dat) sind innen nochmals gepackt und werden nicht weiter geöffnet
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Spielbildschirm: Geralts Erfahrung, nicht ausgegebene Talentpunkte und Orens. Der DZIP-Container des Spielstands wird entpackt und wieder gepackt. An mehreren Spielständen geprüft, im Spiel noch nicht ausprobiert
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Spielbildschirm: Geralts Erfahrung, nicht ausgegebene Talentpunkte, Orens und die Anzahl seiner stapelbaren Gegenstände (Zutaten, Materialien, Fallen, Verbesserungen, Bolzen und Dolche) nach Name. Der DZIP-Container des Spielstands wird entpackt und wieder gepackt. An mehreren Spielständen geprüft, im Spiel noch nicht ausprobiert
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav oder QuickSave.sav aus Documents\\Witcher 2\\gamesaves. Geralts Erfahrung, nicht ausgegebene Talentpunkte und Orens. Der Spielstand wird beim Speichern entpackt und wieder gepackt. Schließe zuerst das Spiel.
@@ -33246,8 +33228,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<Name>.sav und die automatischen Spielstände aus Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav und NGPDataSaveSlot.sav sind getrennt). Glanz, Credits, die drei Essenzen, Informationen und die Anzahl jedes Reagenzes, das du hast. Beide komprimierten Schichten und die zwei Prüfsummen des Spielstands werden beim Speichern neu erstellt. Heldenstufen, Freundschaft und Karten werden nicht bearbeitet. Spiel vorher schließen.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav aus einem entschlüsselten Switch-Dump oder dem Speicherordner eines Emulators (slot_00 bis slot_05). Rubine, Herzen, Ausdauer, Akku, Pony-Punkte und die Mengen an Materialien und Pfeilen. Waffen, Rüstungen, Essen und Schlüsselitems werden nicht bearbeitet. Online-Spiel mit einem bearbeiteten Spielstand kann zur Sperre der Konsole führen.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav aus einem entschlüsselten Switch-Dump oder dem Spielstandordner eines Emulators (slot_00 bis slot_05). Rubine, Herzen, Ausdauer, Akku, Pony-Punkte sowie die Mengen an Materialien und Pfeilen. Haltbarkeit und Bonus von Waffen, Bögen und Schilden werden bearbeitet; Rüstungen, Essen und Schlüsselitems nicht. Online-Spiel mit einem bearbeiteten Spielstand kann zur Sperrung der Konsole führen.
 
 Battery size
 = Akkugröße
@@ -33258,14 +33240,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Setzt jedes Material, das du bereits besitzt (Obst, Pilze, Pflanzen, Fische, Insekten, Monsterteile, Erze und Edelsteine), auf das Spiellimit: 999, bei Zonanit 999999. Essen, Pfeile, Waffen, Rüstungen und Schlüsselitems bleiben unverändert.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Schließe zuerst das Spiel oder den Emulator. Waffen, Rüstungen, Essen, Schlüsselitems und die Karte werden nicht bearbeitet. Itemnamen erscheinen auf Englisch.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Rüstungen, Essen, Schlüsselitems und die Karte werden nicht bearbeitet. Itemnamen erscheinen auf Englisch.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (eine pro Slot-Ordner, mit caption.sav und dem Screenshot)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Spielansicht: Rubine, maximale Herzen, Ausdauer und Akku, Pony-Punkte sowie die Mengen an Materialien (mit einer Schaltfläche «Max. Herstellungsmaterialien» bis zu den Spiellimits) und Pfeilen, jeweils mit Namen. Entschlüsselte Switch-Spielstände jeder Spielversion. Waffen, Rüstungen, Essen und Schlüsselitems bleiben unverändert. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Spielansicht: Rubine, maximale Herzen, Ausdauer und Akku, Pony-Punkte sowie die Mengen an Materialien (mit einer Schaltfläche «Max. Herstellungsmaterialien» bis zu den Spiellimits) und Pfeilen, jeweils mit Namen, dazu Haltbarkeit und Bonus von Waffen, Bögen und Schilden. Entschlüsselte Switch-Spielstände jeder Spielversion. Rüstungen, Essen und Schlüsselitems bleiben unangetastet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -37342,7 +37324,7 @@ Clumsy
 = Tollpatschig
 
 Comedy
-= Comedy
+= Komik
 
 Conservationist
 = Umweltschützer
@@ -39345,6 +39327,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Beim Freischalten werden die spieleigenen Namen in die Listen der Figur geschrieben. Rezepte und Materialien gelten dann als entdeckt, das Spiel verbirgt sie also nicht mehr.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Gedächtnisplatz {0}
+
 Memorised spells
 = Eingeprägte Zauber
 
@@ -39614,6 +39599,75 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Stufe von Fertigkeit {0}
+
+# src/fmt/totk.rs
+Shields
+= Schilde
+
+Bonus value
+= Bonuswert
+
+Fused with
+= Fusioniert mit
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Zauberstäbe
+
+Mana max
+= Max. Mana
+
+Mana charge speed
+= Mana-Ladegeschwindigkeit
+
+Capacity (spell slots)
+= Kapazität (Zauberplätze)
+
+Spells per cast
+= Zauber pro Wurf
+
+Recharge time (frames)
+= Nachladezeit (Frames)
+
+Cast delay (frames)
+= Wurfverzögerung (Frames)
+
+Spread (degrees)
+= Streuung (Grad)
+
+Shuffle
+= Mischen
+
+Uses left (-1: unlimited)
+= Verbleibende Nutzungen (-1: unbegrenzt)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml aus dem Ordner save00 (Spiel vorher schließen). Gold und Gesundheit (das Spiel zeigt das 25-Fache des gespeicherten Werts), die Werte jedes Zauberstabs und die verbleibenden Nutzungen jedes Zaubers. Die Zauber eines Stabs (nach seinem Platz unter den getragenen Gegenständen; Plätze mit Flaschen bleiben leer) können hier nicht hinzugefügt oder entfernt werden, und seine Kapazität muss mindestens so groß wie die Zauberzahl bleiben. Vorteile sind Entitäten in der Datei, im Baum.
+
+Slot 1 spells
+= Zauber in Platz 1
+
+Slot 2 spells
+= Zauber in Platz 2
+
+Slot 3 spells
+= Zauber in Platz 3
+
+Slot 4 spells
+= Zauber in Platz 4
+
+Slot 5 spells
+= Zauber in Platz 5
+
+Slot 6 spells
+= Zauber in Platz 6
+
+Slot 7 spells
+= Zauber in Platz 7
+
+Slot 8 spells
+= Zauber in Platz 8
 
 # src/game_ui/last_epoch.rs
 
@@ -39918,6 +39972,45 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav aus %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, die Anzahl jedes mitgeführten Gegenstands (Verbrauchsgüter, Münzen und Karten, Samen; nach den Gegenstandscodes des Spiels) sowie Level und Gesamterfahrung jedes Gruppenmitglieds. Das Ringmenü fasst bis zu 9 Stück eines Gegenstands: diese Zahl nicht über der Anzahl halten. Die übrigen Werte werden nicht aus dem Level neu berechnet. Spiel vorher schließen.
+
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= GPData_<slot>.sav in Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Tar wird als BoneShards gespeichert; der Storm-Mode-Durchlauf führt eine eigene Kopie. Gegenstände zeigt die Anzahl jedes Verbrauchsguts nach dem Gegenstandscode des Spiels (Essen, Tar, Abbilder, Marken, Schriften und Ähnliches); jeder Gegenstand speichert sein eigenes Limit, 99 für Intuition und die meisten Tar-Gegenstände, 999 für den Rest. Schlüsselgegenstände und Waffen sind ausgelassen.
+
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= Spielansicht: Tar, die Shell-Punkte jeder Shell, maximale Gesundheit, Tode, New-Game+-Level, Tar und Glimpses des Storm-Mode-Runs und die Anzahl jedes Verbrauchsguts nach dem Gegenstandscode des Spiels. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= Spielansicht: Gald (auch in der Spielstandliste), Level, Erfahrung, HP, TP und Basiswerte aller neun Charaktere sowie die Anzahl jedes Gebrauchsgegenstands, Nahrungsmittels und Synthesematerials nach Namen. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
+
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Munny, Stufe und Erfahrung, HP, MP und Boosts jedes Charakters, Synthesematerialien, die Gegenstände, die bereits im Inventar sind, und die Verbrauchsgegenstände (die sich hinzufügen lassen). Verdientes Munny wird mit Munny verschoben, damit beide Summen weiter übereinstimmen.
+
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= TLSaveData0_NN im Steam-Ordner „remote“. Gald (auch in der Speicherliste), Stufe, Erfahrung, HP, TP und die Grundwerte aller neun Charaktere sowie wie viele von jedem Gebrauchsgegenstand, Nahrungsmittel und Synthesematerial die Gruppe dabeihat (0 bis 99; ein von 0 aus gesetzter Gegenstand wird hinzugefügt). Ohne den Bonus „Max. 99 Items“ aus dem Grade-Shop hält das Spiel nur 15 Stück eines Gebrauchsgegenstands oder Nahrungsmittels.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Ressourcen von Spieler 3
+
+Resources of player 4
+= Ressourcen von Spieler 4
+
+Heroes of player 1
+= Helden von Spieler 1
+
+Heroes of player 2
+= Helden von Spieler 2
+
+Heroes of player 3
+= Helden von Spieler 3
+
+Heroes of player 4
+= Helden von Spieler 4
+
+Skill upgrades
+= Fertigkeitsverbesserungen
 
 # src/game_ui and src/app (texts built with format!)
 
