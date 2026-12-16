@@ -38891,8 +38891,20 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = Le niveau est modifié dans le personnage lui-même (le jeu recalcule l'expérience nécessaire).
 
-Caps can be changed. Items, SPECIAL and perks can't be changed here.
-= Les capsules peuvent être modifiées. Les objets, le SPECIAL et les atouts ne peuvent pas être modifiés ici.
+Caps can be changed. Items and SPECIAL can't be changed here.
+= Les capsules peuvent être modifiées. Les objets et le SPECIAL ne peuvent pas être modifiés ici.
+
+The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points.
+= Le niveau est modifié dans le personnage lui-même et l'expérience suit (pas encore essayé en jeu) ; les nouveaux niveaux ne donnent pas de points d'avantage.
+
+Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here.
+= Des rangs d'avantages peuvent être ajoutés (pas encore essayé en jeu) ; ils ne coûtent pas de points d'avantage et ne peuvent pas être retirés ici.
+
+Perks can't be changed here.
+= Les avantages ne peuvent pas être modifiés ici.
+
+Items the character doesn't carry can be added under "Add items" (not yet tried in the game).
+= Les objets que le personnage ne porte pas peuvent être ajoutés dans « Ajouter des objets » (pas encore essayé en jeu).
 
 Game year
 = Année du jeu
@@ -39200,8 +39212,8 @@ Tea sets
 Holotapes
 = Holobandes
 
-Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
-= Les capsules et le nombre de chaque objet simple transporté peuvent être modifiés ; les objets avec modifications, état ou nom propre, les clés et les holobandes sont seulement affichés. Les quantités d'objets n'ont pas encore été essayées en jeu. SPECIAL et les aptitudes ne peuvent pas être modifiés ici.
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.
+= Les capsules et le nombre de chaque objet simple transporté peuvent être modifiés ; les objets avec modifications, état ou nom propre, les clés et les holobandes sont seulement affichés. Les quantités d'objets n'ont pas encore été essayées en jeu. Le SPECIAL ne peut pas être modifié ici.
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Combien de chaque objet le personnage transporte. Les objets sans nom (armures, vêtements, modifications d'armes, objets de mods) sont affichés avec le numéro d'objet du jeu. Les objets avec modifications, état ou nom propre, les clés et les holobandes sont affichés mais ne peuvent pas être modifiés.
@@ -39242,11 +39254,11 @@ Next / previous section of a game's screen
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Les valeurs propres du personnage (livres et figurines incluses), de 1 à 100. Les valeurs dérivées comme la santé et la charge maximale suivent dans le jeu. Pas encore essayé en jeu.
 
-Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
-= Les capsules, le S.P.E.C.I.A.L. et le nombre de chaque objet simple transporté peuvent être modifiés ; les objets avec modifications, état ou nom propre, les clés et les holobandes sont seulement affichés. Les quantités d'objets et le S.P.E.C.I.A.L. n'ont pas encore été essayés en jeu. Les aptitudes ne peuvent pas être modifiées ici.
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.
+= Les capsules, le S.P.E.C.I.A.L. et le nombre de chaque objet simple transporté peuvent être modifiés ; les objets avec modifications, état ou nom propre, les clés et les holobandes sont seulement affichés. Les quantités d'objets et le S.P.E.C.I.A.L. n'ont pas encore été essayés en jeu.
 
-Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
-= Les capsules et le S.P.E.C.I.A.L. peuvent être modifiés (S.P.E.C.I.A.L. pas encore essayé en jeu). Les objets et les aptitudes ne peuvent pas être modifiés ici.
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.
+= Les capsules et le S.P.E.C.I.A.L. peuvent être modifiés (S.P.E.C.I.A.L. pas encore essayé en jeu). Les objets ne peuvent pas être modifiés ici.
 
 Magazines
 = Magazines
@@ -39254,8 +39266,11 @@ Magazines
 Bobbleheads
 = Figurines
 
-The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
-= Le rang de chaque avantage du jeu de base que possède le personnage ; pour un magazine, les numéros lus. Seuls les numéros d'un magazine dont tous les numéros améliorent un même avantage peuvent être modifiés (pas encore essayé en jeu). Les avantages des extensions ne sont pas listés, et on ne peut pas ajouter d'avantages ici.
+The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed.
+= Le rang de chaque avantage du jeu de base ; pour un magazine, les numéros lus. Un avantage du tableau S.P.E.C.I.A.L. peut être monté jusqu'à son rang maximal (sans coûter de points d'avantage, et les rangs ne peuvent pas être retirés), de même que les numéros lus d'un magazine dont tous les numéros améliorent un même avantage. Les conditions de niveau et de S.P.E.C.I.A.L. ne sont pas vérifiées. Pas encore essayé en jeu. Les avantages des extensions ne sont pas listés.
+
+Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes.
+= Objets du jeu de base que le personnage ne porte pas. Indiquez une quantité et enregistrez ; les objets rejoignent l'inventaire. Pas encore essayé en jeu : gardez la sauvegarde de secours créée par l'éditeur.
 
 Smithing
 = Forge

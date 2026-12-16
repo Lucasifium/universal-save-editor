@@ -33,9 +33,19 @@ const LEVELED_INVENTORY: u32 = 1 << 27;
 /// encounter zone, created only, game only.
 const EXTRA: u32 = 1 << 6 | 1 << 9 | 1 << 11 | 1 << 17 | 1 << 18 | PROMOTED | 1 << 26 | 1 << 29 | 1 << 30 | 1 << 31;
 
-/// The item stacks of an actor reference. `created`: the reference itself was made
-/// during play (its id is of the "created" kind). `None` when the form holds no item list.
-pub fn inventory(d: &[u8], flags: u32, created: bool) -> Result<Option<Vec<Stack>>, String> {
+/// The item list with where it is: its count (a vsval) at `count_at`, its last stack
+/// ending at `end`.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Inventory {
+    pub stacks: Vec<Stack>,
+    pub count_at: usize,
+    pub end: usize,
+}
+
+/// The item stacks of an actor reference and where the list is. `created`: the reference
+/// itself was made during play (its id is of the "created" kind). `None` when the form
+/// holds no item list.
+pub fn inventory_list(d: &[u8], flags: u32, created: bool) -> Result<Option<Inventory>, String> {
     if flags & (INVENTORY | LEVELED_INVENTORY) == 0 {
         return Ok(None);
     }
@@ -65,6 +75,7 @@ pub fn inventory(d: &[u8], flags: u32, created: bool) -> Result<Option<Vec<Stack
     if flags & EXTRA != 0 {
         extra_list(&mut r)?;
     }
+    let count_at = r.i;
     let n = r.vsval()? as usize;
     // A stack is at least 8 bytes.
     if n > (d.len() - r.i.min(d.len())) / 8 {
@@ -85,7 +96,7 @@ pub fn inventory(d: &[u8], flags: u32, created: bool) -> Result<Option<Vec<Stack
         }
         out.push(Stack { item, count, count_at });
     }
-    Ok(Some(out))
+    Ok(Some(Inventory { stacks: out, count_at, end: r.i }))
 }
 
 fn extra_list(r: &mut R) -> Result<(), String> {
@@ -396,8 +407,9 @@ fn extra4(r: &mut R) -> Option<()> {
 /// Fallout 4's actor values list in the player's form: a counted run of (reference id,
 /// 32-bit float). It is the one run that holds the seven S.P.E.C.I.A.L. values and
 /// Experience (base-game ids 0x2C2..0x2C9); any second such run means nothing is offered.
-/// Returns where the float of each S.P.E.C.I.A.L. value is, and the stored experience.
-pub fn fallout4_special(d: &[u8]) -> Option<([usize; 7], f32)> {
+/// Returns where the float of each S.P.E.C.I.A.L. value is, and where the stored experience
+/// is and its value.
+pub fn fallout4_special(d: &[u8]) -> Option<([usize; 7], usize, f32)> {
     let mut found = None;
     for at in 0..d.len() {
         let mut r = R { d, i: at };
@@ -418,17 +430,17 @@ pub fn fallout4_special(d: &[u8]) -> Option<([usize; 7], f32)> {
             }
             if e[0] == 0x40 && e[1] == 0x02 && (0xC2..=0xC9).contains(&e[2]) {
                 match e[2] {
-                    0xC9 => xp = Some(v),
+                    0xC9 => xp = Some((start + k * 7 + 3, v)),
                     i => special[usize::from(i - 0xC2)] = start + k * 7 + 3,
                 }
             }
         }
         if ok && special.iter().all(|&a| a != usize::MAX) {
-            if let Some(xp) = xp {
+            if let Some((xp_at, xp)) = xp {
                 if found.is_some() {
                     return None;
                 }
-                found = Some((special, xp));
+                found = Some((special, xp_at, xp));
             }
         }
     }
@@ -450,7 +462,8 @@ pub struct Perk4 {
 /// names only perks of the first run. `known` says whether a reference id is a perk the
 /// caller knows; at least half the first run must be known ones. The one place in the form
 /// that reads this way is the list; none or more than one means nothing is offered.
-pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<Vec<Perk4>> {
+/// Also returns where the two runs are: from the first count to the end of the second run.
+pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<(Vec<Perk4>, std::ops::Range<usize>)> {
     let mut found = None;
     for at in 0..d.len() {
         let mut r = R { d, i: at };
@@ -476,9 +489,51 @@ pub fn fallout4_perks(d: &[u8], known: impl Fn([u8; 3]) -> bool) -> Option<Vec<P
         if found.is_some() {
             return None;
         }
-        found = Some(list.chunks(4).enumerate().map(|(k, e)| Perk4 { perk: [e[0], e[1], e[2]], rank: e[3], rank_at: start + k * 4 + 3 }).collect());
+        let perks = list.chunks(4).enumerate().map(|(k, e)| Perk4 { perk: [e[0], e[1], e[2]], rank: e[3], rank_at: start + k * 4 + 3 }).collect();
+        found = Some((perks, at..r.i + m as usize * 3));
     }
     found
+}
+
+/// Fallout 4's two perk runs (`span`, as [`fallout4_perks`] found them) with `added`
+/// perks put at the end of both, each with rank byte 1, as the runs hold every rank of a
+/// chart perk.
+pub fn fallout4_perks_with(d: &[u8], span: std::ops::Range<usize>, added: &[[u8; 3]]) -> Option<Vec<u8>> {
+    let mut r = R { d, i: span.start };
+    let n = r.vsval().ok()? as usize;
+    let first = d.get(r.i..r.i + n * 4)?;
+    let mut r2 = R { d, i: r.i + n * 4 };
+    let m = r2.vsval().ok()? as usize;
+    let second = d.get(r2.i..r2.i + m * 3)?;
+    if r2.i + m * 3 != span.end {
+        return None;
+    }
+    let mut out = d[..span.start].to_vec();
+    put_vsval(&mut out, u32::try_from(n + added.len()).ok()?)?;
+    out.extend_from_slice(first);
+    for p in added {
+        out.extend_from_slice(p);
+        out.push(1);
+    }
+    put_vsval(&mut out, u32::try_from(m + added.len()).ok()?)?;
+    out.extend_from_slice(second);
+    for p in added {
+        out.extend_from_slice(p);
+    }
+    out.extend_from_slice(&d[span.end..]);
+    Some(out)
+}
+
+/// Writes a variable-size number as the saves keep it: the value shifted up by two, the low
+/// two bits saying whether it takes 1, 2 or 4 bytes.
+pub fn put_vsval(out: &mut Vec<u8>, v: u32) -> Option<()> {
+    match v {
+        0..0x40 => out.push((v << 2) as u8),
+        0x40..0x4000 => out.extend_from_slice(&((v << 2 | 1) as u16).to_le_bytes()),
+        0x4000..0x4000_0000 => out.extend_from_slice(&(v << 2 | 2).to_le_bytes()),
+        _ => return None,
+    }
+    Some(())
 }
 
 /// Skyrim's actor values list in the player's form, worked out from public saves: a
@@ -540,9 +595,10 @@ mod tests {
             d.extend_from_slice(&v.to_le_bytes());
         }
         d.extend_from_slice(&[9; 8]);
-        let (places, xp) = fallout4_special(&d).unwrap();
+        let (places, xp_at, xp) = fallout4_special(&d).unwrap();
         assert_eq!(places, at);
         assert_eq!(xp, 1234.5);
+        assert_eq!(xp_at, 6 + 7 * 7 + 3);
         assert_eq!(f32::from_le_bytes(d[places[6]..places[6] + 4].try_into().unwrap()), 7.0);
         // A second copy of the list: nothing.
         let twice = [d.clone(), d.clone()].concat();
@@ -560,8 +616,9 @@ mod tests {
         let mut d = vec![9u8, 9];
         d.extend_from_slice(&[3 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x00, 0, 7, 4]);
         d.extend_from_slice(&[2 << 2, 0x41, 0, 1, 0x00, 0, 7, 0x55]);
-        let list = fallout4_perks(&d, known).unwrap();
+        let (list, span) = fallout4_perks(&d, known).unwrap();
         assert_eq!(list.len(), 3);
+        assert_eq!(span, 2..22);
         assert_eq!((list[2].perk, list[2].rank, list[2].rank_at), ([0, 0, 7], 4, 14));
         // The second run naming a perk that isn't in the first: not the list.
         let mut other = d.clone();
@@ -573,6 +630,24 @@ mod tests {
         let mut twice = d.clone();
         twice.extend_from_slice(&d);
         assert!(fallout4_perks(&twice, known).is_none());
+    }
+
+    #[test]
+    fn added_perks_go_at_the_end_of_both_runs() {
+        let known = |p: [u8; 3]| p[0] == 0x41;
+        let mut d = vec![9u8, 9];
+        d.extend_from_slice(&[2 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1]);
+        d.extend_from_slice(&[1 << 2, 0x41, 0, 1, 0x77]);
+        let (_, span) = fallout4_perks(&d, known).unwrap();
+        let out = fallout4_perks_with(&d, span, &[[0x41, 0, 3]]).unwrap();
+        assert_eq!(out, [9, 9, 3 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 3, 1, 2 << 2, 0x41, 0, 1, 0x41, 0, 3, 0x77]);
+        let (list, _) = fallout4_perks(&out, known).unwrap();
+        assert_eq!(list.len(), 3);
+        // Counts past 63 take two bytes.
+        let mut v = Vec::new();
+        put_vsval(&mut v, 64).unwrap();
+        assert_eq!(R { d: &v, i: 0 }.vsval().unwrap(), 64);
+        assert_eq!(v.len(), 2);
     }
 
     #[test]

@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fallout 4: the character's level can be changed (the experience follows it; no perk points are given), and every perk of the S.P.E.C.I.A.L. chart is listed and can be raised to its top rank. Skyrim: base-game potions, food, ingredients, materials, arrows and bolts the character doesn't carry can be added by name, and the level is now offered on more saves. Checked on public saves, not yet tried in the game
 - Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor
 - Monster Hunter Rise: the decoration box (how many of each decoration by name, and new decorations added in the game's order) and the charms in the equipment box (both skills by name with their levels, and the slots of a charm with no decoration set) can be edited; checked on a public save, not yet tried in the game
 - Dragon's Dogma: Dark Arisen: the main pawn's level, experience, health, stamina, base stats and vocation ranks, and the item counts in the Arisen's and the main pawn's inventories and in storage (by name, 1 to 999 per stack) can be edited; not yet tried in the game
