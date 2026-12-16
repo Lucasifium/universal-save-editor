@@ -39358,6 +39358,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Lo sblocco scrive i nomi del gioco nelle liste del personaggio. Ricette e materiali risultano scoperti e il gioco smette di nasconderli.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Slot di memoria {0}
+
 Memorised spells
 = Incantesimi memorizzati
 

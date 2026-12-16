@@ -39355,6 +39355,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = 해금하면 게임의 고유 이름이 캐릭터 목록에 기록됩니다. 그러면 레시피와 재료가 발견된 것으로 처리되어 게임이 더 이상 숨기지 않습니다.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= 기억 슬롯 {0}
+
 Memorised spells
 = 기억한 마술·기도
 

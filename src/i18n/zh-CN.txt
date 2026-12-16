@@ -39404,6 +39404,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = 解锁会把游戏自己的名称写入角色的列表。之后配方和材料会算作已发现，游戏不再隐藏它们。
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= 记忆栏位 {0}
+
 Memorised spells
 = 已记住的法术
 

@@ -39354,6 +39354,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Beim Freischalten werden die spieleigenen Namen in die Listen der Figur geschrieben. Rezepte und Materialien gelten dann als entdeckt, das Spiel verbirgt sie also nicht mehr.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Gedächtnisplatz {0}
+
 Memorised spells
 = Eingeprägte Zauber
 

@@ -39353,6 +39353,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Kilidi açmak, oyunun kendi adlarını karakterin listelerine yazar. Tarifler ve malzemeler keşfedilmiş sayılır, oyun da onları gizlemeyi bırakır.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Hafıza yuvası {0}
+
 Memorised spells
 = Ezberlenen büyüler
 

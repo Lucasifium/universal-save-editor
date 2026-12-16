@@ -39435,6 +39435,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = 解放すると、ゲーム自身の名前がキャラクターのリストに書き込まれます。レシピと素材は発見済みとして扱われ、ゲームが隠さなくなります。
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= 記憶スロット{0}
+
 Memorised spells
 = 記憶した魔術・祈祷
 
