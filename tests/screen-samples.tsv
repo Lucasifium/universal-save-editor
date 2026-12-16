@@ -347,7 +347,7 @@ Sims2	none	no public save found
 Sims3	sample	public practice/speedrun save pack
 Sims4	sample	public world and blank save files from a modding site (game versions 1.112 to 1.124)
 Single Player Tarkov (SPT)	sample	public example profiles from the tarkov-stash repository (several SPT versions, one empty profile)
-Slay the Spire 2	sample	public progress.save from open-source repositories
+Slay the Spire 2	sample	public progress.save from open-source repositories (discovered lists checked on two)
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
 Slime Rancher	sample	public practice/speedrun save pack
@@ -548,3 +548,4 @@ Slay the Spire unlock progress	sample	public preferences files from a GitHub rep
 Balatro profile	none	no public profile.jkr found; synthetic only
 Nioh 3	sample	public decrypted PC save from alfizari/Nioh-3-Save-Editor (PC/decr_SAVEDATA.BIN, data part after the 0x158 header)
 Kingdom Come: Deliverance	sample	public saves from savegameworld.com (kingdom_come_deliverance_save_pack, 11 saves of one playthrough) and savegame.pro
+Trimps	sample	public exported saves from an open-source repository (MIT)

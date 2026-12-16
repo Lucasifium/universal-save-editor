@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= 遊戲配置資料夾中的 progress.save（純 JSON）。每個角色的最高進階、勝場、敗場、連勝和遊戲時間，配置檔案的分數，以及圖鑑中顯示為已發現的卡牌、遺物、藥水和事件（勾選即可加入或移除）。
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= 遊戲畫面：來自 progress.save 的每位角色的最高和偏好 Ascension、勝場、負場、連勝次數和遊戲時間，個人資料的得分，以及圖鑑中標記為已發現的卡牌、遺物、藥水和事件（勾選即可加入或移除）。已在公開存檔上檢查，尚未在遊戲中測試
+
+Discovered cards
+= 已發現的卡牌
+
+Discovered relics
+= 已發現的遺物
+
+Discovered potions
+= 已發現的藥水
+
+Discovered events
+= 已發現的事件
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save（base64 封裝的 JSON，會自動開啟和關閉）。贖罪之淚、目前生命值和狂熱值、各屬性的升級等級、藥瓶數量和罪孽，以及依名稱列出的持有物品：念珠和劍之心可以加入或移除；祈禱、遺物、骸骨和任務物品僅供顯示，因為太早擁有它們可能破壞劇情。
 
@@ -3221,8 +3239,8 @@ A
 A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
 = 遊戲Games資料夾中的.GM1、.CGM或.GM2存檔（Shadow of Death、Armageddon's Blade和Horn of the Abyss 1.8+）。每位玩家的資源，以及每位英雄的等級、經驗、屬性、法術點、移動力、軍隊和已有技能。
 
-A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
-= .prison存檔。僅顯示銀行餘額和頂層設定；檔案其餘部分逐位元組保持原樣。
+A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.
+= .prison 存檔。顯示銀行餘額、主要設定和行政研究（每項的進度，0 為未開始，1 為完成）；檔案其餘部分逐位元組保持不變。在這裡完成研究不會花費金錢或員工時間。尚未在遊戲中試過。
 
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005年的配置檔案（PC或PlayStation 2）；儲存時會重新生成檔案的MD5
@@ -8454,8 +8472,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = 單個角色的 data.sav；未花費的點數可在遊戲中重新分配
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= FINAL FANTASY I 至 VI 畫素復刻版的一個存檔槽（角色編號即其遊戲內 ID）
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= FINAL FANTASY I 至 VI 畫素復刻版的一個存檔槽
 
 One-handed
 = 單手
@@ -12141,9 +12159,6 @@ pg
 
 pg (money)
 = pg（金錢）
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= 遊戲配置資料夾中的 progress.save（純 JSON）。每個角色的最高進階、勝場、敗場、連勝和遊戲時間，以及配置檔案的分數。已發現的卡牌、遺物等是樹狀檢視中的清單。
 
 quality
 = 品質
@@ -27430,8 +27445,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 遊戲畫面：Terra 代幣、每顆星球的地球化改造等級、你的氧氣、口渴度和生命值、遊戲設定，以及背包中的原材料（帶有「製作材料拉滿」按鈕，會填滿空閒欄位，因為每件物品佔一個欄位）。已在真實的遊戲後期存檔上檢查，尚未在遊戲中測試
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= 遊戲畫面：Will 的金幣、已過天數、銀行家的投資金額，以及樹狀檢視中按名稱列出的背包和已裝備物品及其數量和附魔等級。以 JSON 形式開啟，並以同樣方式寫回。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= 遊戲畫面：Will 的金幣、已過天數、銀行家的投資金額，以及按名稱列出的背包和已裝備物品及其數量和附魔等級。以 JSON 形式開啟，並以同樣方式寫回。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 遊戲畫面：Yagami 的金錢和 HP；會用遊戲的金鑰解密並保持總和檢查碼正確，其他所有數值都在樹狀檢視中。已在 40 個公開存檔上檢查，尚未在遊戲中測試
@@ -27582,9 +27597,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = 遊戲畫面：每位角色的生命值、攻擊、防禦、特殊條和技能槽。加密的存檔會被開啟，並保持其總和檢查碼正確。已在公開存檔上檢查，尚未在遊戲中測試
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= 遊戲畫面：來自 progress.save 的每位角色的最高和偏好 Ascension、勝場、負場、連勝次數和遊戲時間，以及個人資料的得分。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = 遊戲畫面：每位角色的名稱、靈魂等級、souls、humanity 和八項屬性，並顯示 HP 和耐力（此版本的物品清單暫未讀取）。存檔的 MD5 總和檢查碼會重新寫入。已在公開存檔上檢查（角色屬性讀取為合理數值，且修改後的存檔保持總和檢查碼有效），尚未在遊戲中測試
@@ -27895,8 +27907,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = 遊戲畫面：等級、經驗、能力點、生命和能量單元、keystone、mapstone、死亡次數，以及每項可勾選開關的技能和能力樹升級；讀取選單中的生命和能量副本會同步更新。適用於 Definitive Edition 和原版。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= 遊戲畫面：按點數編輯被動天賦樹和專精技能樹（遵守天賦樹規則），每件物品的固有、詞綴和傳奇數值及鍛造潛能（帶數值調到最高按鈕），以及離線角色的等級、經驗、死亡次數、洗點次數和硬核、受虐標記。存檔的 EPOCH 標頭會保留。已用公開存檔檢查，尚未在遊戲中試過
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= 遊戲畫面：按點數編輯被動天賦樹和專精技能樹（遵守天賦樹規則），每件物品的固有、詞綴和傳奇數值及鍛造潛能（帶數值調到最高按鈕），以及離線角色的等級、經驗、死亡次數、洗點次數和硬核、受虐標記。存檔的 EPOCH 標頭會保留。最新遊戲版本儲存的物品在其格式經真實存檔驗證之前僅供檢視。已用公開存檔檢查，尚未在遊戲中試過
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = 遊戲畫面：等級、經驗、名望、金幣、未分配點數、四項屬性、生命值、法力值和物品堆疊；會連同總和檢查碼重新混淆。不支援較舊的 0x40 格式存檔。尚未在遊戲中測試
@@ -28003,8 +28015,8 @@ Game screen: money, house, work hours, your channel (subscribers, views, status)
 Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place). Checked on a public save, not yet tried in the game
 = 遊戲畫面：來自個人資料 GlobalData.dat（一個 .NET BinaryFormatter 檔案，就地讀寫）的金錢、等級和經驗。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses. Checked on a public save, not yet tried in the game
-= 遊戲畫面：金錢、等級、XP 和廢料，個人資料的名稱、遊戲時間和難度，以及已解鎖的停車場層、穀倉和倉庫。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points. Checked on a public save, not yet tried in the game
+= 遊戲畫面：金錢、等級、XP 和廢料，個人資料的名稱、遊戲時間和難度，以及已解鎖的停車場層、穀倉和倉庫，以及未使用的技能點。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint. Checked on a public save, not yet tried in the game
 = 遊戲畫面：來自檢查點的金錢、等級、經驗、技能點、技能等級、彈藥和小工具數量。已在公開存檔上檢查，尚未在遊戲中測試
@@ -28189,8 +28201,8 @@ Game screen: the Watcher's level, health, experience, souls and healing charges,
 Game screen: the account balance, total money earned and orders finished. Large files take a moment to open. Checked on a public save, not yet tried in the game
 = 遊戲畫面：帳戶餘額、累計賺取的金錢和已完成的訂單。大檔案需要稍等片刻才能開啟。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: the bank balance, play time and the main prison settings, changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
-= 遊戲畫面：銀行餘額、遊戲時間和主要的監獄設定，在（通常非常大的）文字存檔中就地修改。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
+= 遊戲畫面：銀行餘額、遊戲時間、主要的監獄設定以及每項官僚研究（附帶「完成全部研究」按鈕），在（通常非常大的）文字存檔中就地修改。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing. Checked on a public save, not yet tried in the game
 = 遊戲畫面：每個任務的最佳評級、最佳時間和完成次數（LevelStats.sav）。純 Unreal GVAS；其他檔案（名冊、解鎖標籤）可在樹狀檢視中編輯。已在公開存檔上檢查，尚未在遊戲中測試
@@ -33323,8 +33335,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名稱>.sav 和自動存檔（UserProfile.sav 和 NGPDataSaveSlot.sav 是另外的檔案）。光彩、信用點、三種精華、情報，以及你擁有的每種試劑的數量。儲存時會重新產生兩層壓縮和存檔的兩個校驗和。英雄等級、友誼和卡牌不會被編輯。請先關閉遊戲。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= 來自已解密的 Switch 轉儲或模擬器存檔資料夾(slot_00 至 slot_05)的 progress.sav。盧比、心、體力、電池、小馬點數,以及材料和箭的數量。可編輯武器、弓和盾的耐久度與加成;防具、食物和關鍵道具不可編輯。使用已編輯的存檔進行線上遊戲可能導致主機被封鎖。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= 來自已解密的 Switch 轉儲或模擬器存檔資料夾(slot_00 至 slot_05)的 progress.sav。盧比、心、體力、電池、小馬點數,以及材料和箭的數量。可編輯武器、弓和盾的耐久度與加成,防具可以染色;食物和關鍵道具不可編輯。耐久度最高可設為存檔能容納的最大數值,請保持在物品自身最大值附近。使用已編輯的存檔進行線上遊戲可能導致主機被封鎖。
 
 Battery size
 = 電池容量
@@ -33335,14 +33347,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = 將你已有的每種材料(水果、蘑菇、植物、魚、昆蟲、怪物零件、礦石和寶石)提高到遊戲上限:999,佐納礦為 999999。食物、箭、武器、護甲和關鍵道具保持不變。
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= 請先關閉遊戲或模擬器。防具、食物、關鍵道具和地圖不會被編輯。物品名稱以英文顯示。
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= 請先關閉遊戲或模擬器。食物、關鍵道具和地圖不會被編輯。物品名稱以英文顯示。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav（每個存檔位資料夾一個，附帶 caption.sav 和截圖）
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= 遊戲介面:盧比、最大心數、體力和電池、小馬點數,以及材料數量(帶有按遊戲上限設定的「最大製作材料」按鈕)和按名稱顯示的箭的數量,另有武器、弓和盾的耐久度與加成。支援任何遊戲版本的已解密 Switch 存檔。防具、食物和關鍵道具保持不變。已在公開存檔上檢查,尚未在遊戲中試過
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= 遊戲介面:盧比、最大心數、體力和電池、小馬點數,以及材料數量(帶有按遊戲上限設定的「最大製作材料」按鈕)和按名稱顯示的箭的數量,另有武器、弓和盾的耐久度與加成,以及防具的染色。支援任何遊戲版本的已解密 Switch 存檔。食物和關鍵道具保持不變。已在公開存檔上檢查,尚未在遊戲中試過
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -35692,8 +35704,8 @@ Taash
 = 塔什
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 遊戲介面：每個角色的暗痕和印記，以及每個遺物的效果和詛咒（只改成遊戲會產生的組合）。可在每位英雄的器皿中放入或取出遺物（只放進合適的槽位）。加密的存檔會被開啟並重寫校驗和。修改過的存檔在連線時可能導致帳號被封禁（Easy Anti-Cheat）：只為離線遊玩而修改。已在公開存檔上檢查，尚未在遊戲中試過
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 遊戲介面：每個角色的暗痕和印記，以及每個遺物的效果和詛咒（只改成遊戲會產生的組合）。可在每位英雄的器皿中放入或取出遺物（只放進合適的槽位），並可改成同一遺物的其他顏色。加密的存檔會被開啟並重寫校驗和。修改過的存檔在連線時可能導致帳號被封禁（Easy Anti-Cheat）：只為離線遊玩而修改。已在公開存檔上檢查，尚未在遊戲中試過
 
 Murks
 = 暗痕
@@ -36509,11 +36521,11 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 請先關閉遊戲。請僅在離線時編輯：Nioh 2 有連線模式，被編輯的數值可能會被標記。存檔會自動解密並重新加密。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。每件物品都依名稱列出，消耗品、鍛造材料和彈藥的數量可以修改。存檔會解密並重新加密。請僅在離線時編輯。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 遊戲畫面：阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。每件物品都依名稱列出，消耗品、鍛造材料和彈藥的數量可以修改；裝備連同等級、熟練度和效果一起顯示。存檔會解密並重新加密。請僅在離線時編輯。已在公開存檔上檢查，尚未在遊戲中測試
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。以及依名稱列出的每件物品：消耗品、鍛造材料和彈藥的數量可修改（1 到 9,999）；武器、防具、魂代和其他物品僅列出。請僅在離線時編輯，並先關閉遊戲。
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= 位於 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿彌陀（Amrita）、金幣、等級、八項屬性，以及每種武器、忍術和陰陽術熟練度的經驗。以及依名稱列出的每件物品：消耗品、鍛造材料和彈藥的數量可修改（1 到 9,999）；武器、防具、魂代和飾品連同等級、熟練度和效果僅列出，其他物品依名稱列出。請僅在離線時編輯，並先關閉遊戲。
 
 Amrita
 = Amrita
@@ -39710,6 +39722,62 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 技能 {0} 等級
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= 手臂
+
+Relic {0}
+= 飾品 {0}
+
+Magic and abilities
+= 魔法與能力
+
+Learn all magic
+= 學會全部魔法
+
+Ability {0}
+= 能力 {0}
+
+Learned (%)
+= 習得度 (%)
+
+Skill level
+= 技能等級
+
+e.g. cure
+= 例如 cure
+
+This character has no magic or abilities in this save.
+= 該角色在此存檔中沒有魔法或能力。
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= 在此選擇的裝備會立即穿上；背包保持不變，所以卸下的裝備不會放回。尚未在遊戲中試過。
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= 習得度 100 % 的魔法即已學會。「學會全部魔法」會把該角色的每個魔法設為 100 %。尚未在遊戲中試過。
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= 技能等級是遊戲儲存的每個魔法的經驗值。尚未在遊戲中試過。
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= 從存檔讀取的已學會魔法與能力。暫不提供新增新的功能。
+
+# src/game_ui/nioh2.rs
+
+Familiarity
+= 熟練度
+
+Gear ({0})
+= 裝備（{0}）
+
+a name or an effect
+= 名稱或效果
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= 裝備僅顯示，不修改：裝備能達到的熟練度取決於稀有度，每種效果也有各自的範圍。效果的數值是存檔保存的值，不一定與遊戲顯示的數字相同。
+
 # src/fmt/totk.rs
 Shields
 = 盾牌
@@ -39826,6 +39894,12 @@ Max rolls
 Node
 = 節點
 
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= 較新遊戲版本儲存的物品僅供檢視：其格式尚未在真實存檔上驗證。
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= 此物品由較新的遊戲版本儲存，其物品格式尚未在真實存檔上驗證，因此僅供檢視。
+
 Nothing to change on this item.
 = 這件物品沒有可更改的內容。
 
@@ -39905,8 +39979,8 @@ No relic matches.
 Click a relic to change its effects.
 = 點擊遺物即可更改其效果。
 
-Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
-= 每個清單只提供遊戲會在此遺物上與其現有效果一同產生的效果；互相衝突的效果、或缺少詛咒的深層效果不會出現。儲存時，效果會連同各自的詛咒依遊戲的順序排列。
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.
+= 每個清單只提供遊戲會在此遺物上與其現有效果一同產生的效果；互相衝突的效果、或缺少詛咒的深層效果不會出現。儲存時，效果會連同各自的詛咒依遊戲的順序排列。遺物可以改成同一遺物的其他顏色，效果不變；放在器皿中的遺物只能改成其槽位接受的顏色。
 
 This relic isn't in the game's tables this editor has, so it is shown only.
 = 此遺物不在本編輯器所帶的遊戲資料表中，因此只顯示。
@@ -39937,6 +40011,9 @@ White
 
 Vessel
 = 器皿
+
+Relic vessels
+= 遺物器皿
 
 Any
 = 任意
@@ -40128,6 +40205,15 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
 
+Research (0 not started, 1 done)
+= 研究（0 為未開始，1 為完成）
+
+Finish all research
+= 完成全部研究
+
+Sets every bureaucracy research item to done (1).
+= 將每個行政研究項目設為完成（1）。
+
 SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
 = AppData\Local\ASTLIBRA\SAVE 中的 SAVE_SYSTEM_<n>.DAT，由舊版本遊戲寫入（其 SAVE_<n>.DAT 檔案為 29,532 位元組，沒有總和檢查碼）。三個存檔的等級、金幣、距下一級的經驗和六種力量：欄位 1 到 3 對應 SAVE_<n>00 到 SAVE_<n>02。該檔案沒有總和檢查碼。
 
@@ -40217,7 +40303,105 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}（帳號 {1}）
 
+# src/fmt/totk.rs
+Dye colour
+= 染色
 
+
+Enchantment level
+= 附魔等級
+
+
+Default colour
+= 預設顏色
+
+Black
+= 黑色
+
+Light blue
+= 淺藍色
+
+Navy
+= 藏青色
+
+Orange
+= 橙色
+
+Crimson
+= 深紅色
+
+Light yellow
+= 淺黃色
+
+Brown
+= 棕色
+
+Grey
+= 灰色
+
+No bonus
+= 無加成
+
+Durability up
+= 耐久提升
+
+Durability up plus
+= 耐久大幅提升
+
+Attack up
+= 攻擊提升
+
+Attack up plus
+= 攻擊大幅提升
+
+Critical hit up
+= 暴擊提升
+
+Throw distance up
+= 投擲距離提升
+
+Quick shot
+= 速射
+
+Five arrows
+= 五連箭
+
+Block up
+= 防禦提升
+
+Block up plus
+= 防禦大幅提升
+
+
+Fragments
+= 碎片
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= 遊戲畫面：食物、木材、金屬、科學、寶石和碎片、氦、氡、骨頭和 Nullifium，每個職業有多少 Trimp，以及每個天賦的等級。開啟遊戲設定中「匯出」的文字（LZString 壓縮會被解開並重新壓縮）。已在公開的匯出存檔上檢查，尚未在遊戲中試過
+
+Helium
+= 氦
+
+Jobs
+= 職業
+
+Metal
+= 金屬
+
+Nullifium
+= Nullifium
+
+Radon
+= 氡
+
+Stockpiles
+= 庫存
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= 遊戲設定中「匯出」的文字（匯出到檔案或複製）。庫存、氦、氡、骨頭和 Nullifium，每個職業有多少 Trimp，以及每個天賦的等級。
+
+wherever you saved the export (Settings > Export)
+= 你儲存匯出檔的位置（設定 > 匯出）
 # src/fmt/lastremnant.rs
 
 Battle Rank

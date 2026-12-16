@@ -19,6 +19,7 @@ mod defs;
 mod new_game_tests;
 mod new_specs;
 mod owned;
+mod sts2_ids;
 mod hardpc_specs;
 mod ps_specs;
 mod ps2_specs;
@@ -814,6 +815,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Borderlands 4" {
                 super::borderlands::gear4(ui, cx);
             }
+            if s.name == "Nioh 2" {
+                super::nioh2::gear(ui, cx);
+            }
             if s.kind == Some(crate::fmt::nightreign::KIND) {
                 super::nightreign::relics(ui, cx);
                 super::nightreign::vessels(ui, cx);
@@ -883,6 +887,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
     }
     if s.name == "Monster Hunter Rise" {
         super::mhrise::show(ui, cx);
+    }
+    if s.name == "Final Fantasy Pixel Remaster (I-VI)" {
+        super::ffpr::show(ui, cx);
     }
 }
 

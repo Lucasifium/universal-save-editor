@@ -100,6 +100,23 @@ mod axiom_verge {
     }
 }
 
+mod moonlighter {
+    use super::*;
+
+    fn save() -> String {
+        r#"{"gameSlot":{"willGold":1500,"willInventory":[{"prefabName":"ItemStack","name":"Fusion Big Sword","quantity":1,"sellingPrize":0,"enchantmentLevel":3},{"prefabName":"ItemStack","name":"HP Potion IV","quantity":5,"sellingPrize":0,"enchantmentLevel":0}],"willEquippedItems":[{"prefabName":"ItemStack","name":"Exeter Bow","quantity":1,"sellingPrize":0,"enchantmentLevel":1}]}}"#.to_string()
+    }
+
+    #[test]
+    fn enchantment_levels_open_on_the_screen_and_edit_in_place() {
+        let (kind, root) = edit_and_reopen("gameslot", save().as_bytes(), "/gameSlot/willInventory/1/enchantmentLevel", json!(2));
+        assert_eq!(screen_name(&kind, &root), Some("Moonlighter"));
+        assert_eq!(root.pointer("/gameSlot/willInventory/1/enchantmentLevel"), Some(&json!(2)));
+        assert_eq!(root.pointer("/gameSlot/willInventory/0/enchantmentLevel"), Some(&json!(3)));
+        assert_eq!(root.pointer("/gameSlot/willEquippedItems/0/enchantmentLevel"), Some(&json!(1)));
+    }
+}
+
 mod nuclear_throne {
     use super::*;
 

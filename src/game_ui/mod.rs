@@ -46,6 +46,7 @@ mod ffr;
 mod fallout3nv;
 mod ff16;
 mod nier;
+mod nioh2;
 mod nightreign;
 mod sims;
 mod screens2;
@@ -126,6 +127,7 @@ mod trucks;
 mod x4;
 mod mgsv;
 mod mhrise;
+mod ffpr;
 mod woh;
 
 use crate::i18n::{tr, tr_any, trf};
