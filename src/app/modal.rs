@@ -11,13 +11,35 @@ pub(super) fn modal(ctx: &egui::Context, title: &str, add: impl FnOnce(&mut egui
         ui.allocate_response(screen.size(), widgets::BLOCK_CLICKS);
         ui.painter().rect_filled(screen, 0.0, Color32::from_black_alpha(140));
     });
-    egui::Window::new(title)
+    let shown = egui::Window::new(title)
         .collapsible(false)
         .resizable(false)
         .max_width(fit(ctx, 640.0))
         .order(egui::Order::Foreground)
         .anchor(egui::Align2::CENTER_CENTER, [0.0, 0.0])
         .show(ctx, add);
+    // A dialog that did not name its own first and last control keeps Tab inside all the same:
+    // round its focusable controls in the order they were drawn.
+    if let Some(shown) = shown {
+        let layer = shown.response.layer_id;
+        let ends = ctx.viewport(|v| {
+            let mut ids = v.this_pass.widgets.get_layer(layer).filter(|w| w.sense.focusable).map(|w| w.id);
+            let first = ids.next()?;
+            Some((first, ids.last().unwrap_or(first)))
+        });
+        if let Some((first, last)) = ends {
+            let inside = ctx.memory(|m| m.focused()).and_then(|id| ctx.read_response(id)).is_some_and(|f| f.layer_id == layer);
+            let chose = ctx.data(|d| d.get_temp::<u64>(egui::Id::new("modal_focus_set"))) == Some(ctx.cumulative_pass_nr());
+            if !inside && !chose {
+                ctx.memory_mut(|m| m.request_focus(first));
+            }
+            ctx.data_mut(|d| {
+                if d.get_temp::<TabRing>(tab_ring_key()).is_none() {
+                    d.insert_temp(tab_ring_key(), TabRing { first, last });
+                }
+            });
+        }
+    }
 }
 
 pub(super) fn modal_key() -> egui::Id {
@@ -100,6 +122,8 @@ pub(crate) fn safe_choice(r: egui::Response) -> egui::Response {
     let inside = focused.filter(|&id| id != r.layer_id.id.with("move")).and_then(|id| r.ctx.read_response(id)).is_some_and(|f| f.layer_id == r.layer_id);
     if !inside {
         r.request_focus();
+        let pass = r.ctx.cumulative_pass_nr();
+        r.ctx.data_mut(|d| d.insert_temp(egui::Id::new("modal_focus_set"), pass));
     }
     r
 }
