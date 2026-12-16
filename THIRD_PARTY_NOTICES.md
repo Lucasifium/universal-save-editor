@@ -6,6 +6,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 
 | What | By | Licence |
 |---|---|---|
+| [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
 | [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
 | [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |
@@ -81,7 +82,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [d2savior (Diablo II: Resurrected item, affix, stat and skill names, taken as facts from the game tables it publishes)](https://github.com/connormclaud/d2savior) | simshi | MIT |
 | [D2CE (Diablo II quest "done" values and the stash gold limit, ported)](https://github.com/WalterCouto/D2CE) | Walter Couto | GPL-3.0 |
 | [Universal Save Editor by DanCarrillo11 (Red Dead Redemption 2 PC save layout, checksum, structure and script-global locations, item names, compendium flags and adding satchel stacks, ported)](https://github.com/DanCarrillo11/UniversalSaveEditor) | DanCarrillo11 | GPL-3.0 |
-| [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture and challenge names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
+| [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture, challenge and weapon names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
 | [RDR Save Crypto (Red Dead Redemption and Red Dead Redemption 2 save keys)](https://github.com/Dxian998/RDR-Save-Crypto) | Dxian998 | MIT |
 | [apollo-patches (Red Dead Redemption money, honor and fame positions)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0 |
 | [CodeX.Games.RDR1 (Red Dead Redemption item names, used to recognise item hashes)](https://github.com/Foxxyyy/CodeX.Games.RDR1) | Foxxyyy | facts only (names), credited |

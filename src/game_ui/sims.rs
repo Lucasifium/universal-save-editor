@@ -127,7 +127,8 @@ pub fn show4(ui: &mut Ui, cx: &mut GameCtx) {
             }
             ui.weak(about.join("  \u{00B7}  ")); // i18n-ok: a name or value from the save, or already translated
             cx.tile(ui, "Satisfaction points", &format!("{s}/Satisfaction points"), accent);
-            if let Some(tr_list) = cx.text(&format!("{s}/Traits")) {
+            // A text of trait names (shown only); a group of trait slots is swapped one by one below.
+            if let Some(Value::String(tr_list)) = cx.get(&format!("{s}/Traits")).cloned() {
                 ui.label(trf("Traits: {0}", &[&levels(tr_list)]));
             } else {
                 let slots = keys(cx, &format!("{s}/Traits"));

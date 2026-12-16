@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Last Epoch Save Editor | Universal Save Editor</title>
-<meta name="description" content="Free, offline Last Epoch save editor for PC. Edit level, experience, deaths, respecs, class id and the hardcore and masochist flags of an offline…">
+<meta name="description" content="Free, offline Last Epoch save editor for PC. Edit the passive tree (base class and mastery) and each specialised skill's tree, node by node with names and more.">
 <link rel="canonical" href="https://universalsaveeditor.com/last-epoch-save-editor/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Universal Save Editor">
 <meta property="og:title" content="Last Epoch Save Editor | Universal Save Editor">
-<meta property="og:description" content="Free, offline Last Epoch save editor for PC. Edit level, experience, deaths, respecs, class id and the hardcore and masochist flags of an offline…">
+<meta property="og:description" content="Free, offline Last Epoch save editor for PC. Edit the passive tree (base class and mastery) and each specialised skill's tree, node by node with names and more.">
 <meta property="og:url" content="https://universalsaveeditor.com/last-epoch-save-editor/">
 <meta property="og:image" content="https://universalsaveeditor.com/social-preview.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0d111f">
 <script>try{if(localStorage.getItem("use-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://universalsaveeditor.com/#website","url":"https://universalsaveeditor.com/","name":"Universal Save Editor","alternateName":["Universal Save Editor (offline)","Offline Universal Save Editor"],"inLanguage":"en"},{"downloadUrl":"https://github.com/Lucasifium/universal-save-editor/releases/latest","@type":"SoftwareApplication","name":"Universal Save Editor (Last Epoch save editor)","description":"Free, offline Last Epoch save editor for PC. Edit level, experience, deaths, respecs, class id and the hardcore and masochist flags of an offline…","url":"https://universalsaveeditor.com/last-epoch-save-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux, macOS, web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"image":"https://universalsaveeditor.com/social-preview.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","isPartOf":{"@id":"https://universalsaveeditor.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Universal Save Editor","item":"https://universalsaveeditor.com/"},{"@type":"ListItem","position":2,"name":"Last Epoch Save Editor","item":"https://universalsaveeditor.com/last-epoch-save-editor/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://universalsaveeditor.com/#website","url":"https://universalsaveeditor.com/","name":"Universal Save Editor","alternateName":["Universal Save Editor (offline)","Offline Universal Save Editor"],"inLanguage":"en"},{"downloadUrl":"https://github.com/Lucasifium/universal-save-editor/releases/latest","@type":"SoftwareApplication","name":"Universal Save Editor (Last Epoch save editor)","description":"Free, offline Last Epoch save editor for PC. Edit the passive tree (base class and mastery) and each specialised skill's tree, node by node with names and more.","url":"https://universalsaveeditor.com/last-epoch-save-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux, macOS, web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"image":"https://universalsaveeditor.com/social-preview.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","isPartOf":{"@id":"https://universalsaveeditor.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Universal Save Editor","item":"https://universalsaveeditor.com/"},{"@type":"ListItem","position":2,"name":"Last Epoch Save Editor","item":"https://universalsaveeditor.com/last-epoch-save-editor/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,10 +39,11 @@
 <h2>What you can edit</h2>
 <div class="card what"><p><em>Character</em>:</p>
 <ul>
-<li>Level, experience, deaths, respecs, class id and the hardcore and masochist flags of an offline character (the <code>EPOCH</code> header is kept)</li>
-<li>Items, passives and the monolith are in the Tree. checked on a public save, not yet tried in the game</li>
-</ul></div>
-<figure class="gshot"><a href="../shots/last-epoch-2000.webp"><img src="../shots/last-epoch-1200.webp" srcset="../shots/last-epoch-640.webp 640w, ../shots/last-epoch-1200.webp 1200w, ../shots/last-epoch-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="696" alt="Last Epoch save editor screen with a save open: level, experience, deaths, respecs, class id and the hardcore" loading="lazy" decoding="async"></a><figcaption>The Last Epoch screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
+<li>The passive tree (base class and mastery) and each specialised skill's tree, node by node with names, kept within the trees' own rules (a node needs its links and the points in its part of the tree first)</li>
+<li>The implicit, affix and unique rolls (0 to 255 across each affix's range) and the forging potential of every item, by name, with <em>Max rolls</em> for one item or all</li>
+<li>Level, experience, deaths, respecs, class, mastery and the hardcore and masochist flags of an offline character (the <code>EPOCH</code> header is kept)</li>
+</ul><p>Checked on public saves, not yet tried in the game.</p></div>
+<figure class="gshot"><a href="../shots/last-epoch-2000.webp"><img src="../shots/last-epoch-1200.webp" srcset="../shots/last-epoch-640.webp 640w, ../shots/last-epoch-1200.webp 1200w, ../shots/last-epoch-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="696" alt="Last Epoch save editor screen with a save open: the passive tree and each specialised skill's tree, node by" loading="lazy" decoding="async"></a><figcaption>The Last Epoch screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Last Epoch keeps its saves</h2>
 <div class="card"><p>Folder: <code>%USERPROFILE%\AppData\LocalLow\Eleventh Hour Games\Last Epoch\Saves</code></p><p>Files: <code>1CHARACTERSLOT_BETA_&lt;n&gt; (and Epoch_Local_Global_Data_Beta, the stash files)</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Last Epoch, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
 <h2>How to edit your Last Epoch save</h2>

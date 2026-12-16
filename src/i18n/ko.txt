@@ -3188,9 +3188,6 @@ A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armaged
 A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
 = .prison 세이브입니다. 은행 잔액과 최상위 설정만 표시되며, 파일의 나머지는 바이트 단위로 그대로 유지됩니다.
 
-A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
-= Last Epoch의 Saves 폴더에 있는 1CHARACTERSLOT 파일(오프라인 캐릭터, EPOCH 헤더는 유지됨). 레벨, 경험치, 사망 횟수, 재분배 횟수를 편집합니다. 아이템, 패시브, 모놀리스는 트리에 있습니다.
-
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = 2005년 프로필(PC 또는 PlayStation 2). 저장할 때 파일의 MD5가 다시 만들어집니다
 
@@ -4689,9 +4686,6 @@ Clash mode unlocked
 
 Class (1 cow puncher, 2 beanslinger, 3 snake oiler)
 = 클래스 (1 cow puncher, 2 beanslinger, 3 snake oiler)
-
-Class id
-= 클래스 ID
 
 Classes
 = 클래스
@@ -9628,9 +9622,6 @@ Selling price
 Sepith
 = Sepith
 
-Sequence number
-= 순번
-
 Serenade of Water
 = Serenade of Water
 
@@ -12046,9 +12037,6 @@ pg
 pg (money)
 = pg (돈)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= save00 폴더의 player.xml입니다(먼저 게임을 종료하세요). 골드와 체력이 들어 있으며, 게임은 저장된 값의 25배를 체력으로 표시합니다. 완드, 주문, 퍽은 파일 안의 엔티티이며 트리에서 볼 수 있습니다.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = 게임 프로필 폴더의 progress.save입니다(일반 JSON). 각 캐릭터의 최고 승천 단계, 승리, 패배, 연승, 플레이 시간과 프로필 점수가 들어 있습니다. 발견한 카드, 유물 등은 트리의 목록에 있습니다.
 
@@ -12196,8 +12184,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata의 SAVEDATA0000.dat입니다. 골드, 전략서, 각 장수의 다섯 가지 능력치 보너스가 들어 있습니다.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>의 SRDR3<nnnn>입니다(스토리 모드, PC). 세이브는 복호화되고 체크섬은 다시 기록되며 저장할 때 암호화됩니다. 새드백 스택은 변경할 수 있고, 새드백에 없는 보급품은 추가할 수 있습니다(Add to satchel: 세이브 크기를 늘리는 실험적 단계이므로 백업을 해 두세요). 무기는 장전된 탄약을 따로 가지고 있으며 건드리지 않습니다. 챌린지 랭크와 컴펜디엄 체크는 기록만 바꾸며 보상을 지급하지 않습니다. 이름을 아직 알 수 없는 컴펜디엄 항목은 번호로 표시됩니다. 명예와 캠프 자금은 해당하는 저장된 통계도 함께 갱신합니다. 먼저 게임의 Steam/Rockstar 클라우드 세이브를 끄세요. 그렇지 않으면 이전 세이브가 돌아올 수 있습니다.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>의 SRDR3<nnnn>입니다(스토리 모드, PC). 세이브는 복호화되고 체크섬은 다시 기록되며 저장할 때 암호화됩니다. 새드백 스택은 변경할 수 있고, 새드백에 없는 보급품은 추가할 수 있습니다(Add to satchel: 세이브 크기를 늘리는 실험적 단계이므로 백업을 해 두세요). 무기는 장전된 탄약을 따로 가지고 있으며 건드리지 않습니다. 챌린지 랭크와 컴펜디엄 체크는 기록만 바꾸며 보상을 지급하지 않습니다. 이름을 아직 알 수 없는 컴펜디엄 항목은 번호로 표시됩니다. 명예와 캠프 자금은 해당하는 저장된 통계도 함께 갱신합니다. 먼저 게임의 Steam/Rockstar 클라우드 세이브를 끄세요. 그렇지 않으면 이전 세이브가 돌아올 수 있습니다. 말은 유대 경험치(어떤 말이든 2,450이면 유대 레벨 4), 더러움, 배고픔을 보여 주고, 각 총기는 마모, 녹, 그을음, 더러움(0은 새것, 1은 낡음)을 보여 줍니다. 금괴는 바꾸거나 추가할 수 있습니다. 아직 게임에서 시험해 보지 않았습니다.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3의 SVDATnnn.SAV 또는 Auto*.sav입니다. 미라, 세피스, 캐릭터 레벨, 아이템 수량이 들어 있습니다.
@@ -16538,8 +16526,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = 게임 시간(초)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= 게임 Save 폴더의 .savc 파일입니다. 각 플레이어의 원소 자원과 남은 마나, 캠페인의 포인트와 일차를 편집합니다. 영웅과 지도는 트리에 있습니다.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= 게임 Save 폴더의 .savc 파일. 각 플레이어의 원소 자원과 남은 마나, 각 영웅의 레벨·경험치·기술 강화, 캠페인 점수와 일수. 지도와 주문 덱은 트리에 있습니다.
 
 Campaign points
 = 캠페인 포인트
@@ -27202,8 +27190,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = 게임 화면(Fallen Order와 공유): 스킬 포인트(미사용 및 전체), 스팀, 체력 및 포스 강화, 비밀과 지도 진행도, 사망 횟수. zlib으로 압축된 액터 기록은 열어서 저장할 때 다시 압축합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= 게임 화면(스토리 모드, PC): 현금, 명예, 체력·스태미나·Dead Eye 코어와 XP, 무게, 저장된 체력, 캠프 자금, 새들백의 탄약, 소모품, 약초, 식량, 말의 오물과 허기, 통계 17개와 시계. 현상금이 표시됩니다. 부족한 보급품은 새들백에 추가할 수 있습니다(실험적). 스토리 도전 9개의 도전 등급, 그리고 도감의 연구함, 발견함, 보유함 표시. 복호화하고 모든 체크섬을 다시 기록하며 저장할 때 암호화합니다. 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= 게임 화면(스토리 모드, PC): 현금, 명예, 체력·스태미나·Dead Eye 코어와 XP, 무게, 저장된 체력, 캠프 자금, 새들백의 탄약, 소모품, 약초, 식량(금괴 포함), 말의 유대 경험치·오물·허기, 각 총기의 마모·녹·그을음·더러움, 통계 17개와 시계. 현상금이 표시됩니다. 부족한 보급품은 새들백에 추가할 수 있습니다(실험적). 스토리 도전 9개의 도전 등급, 그리고 도감의 연구함, 발견함, 보유함 표시. 복호화하고 모든 체크섬을 다시 기록하며 저장할 때 암호화합니다. 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = 게임 화면(2008년 오리지널 출시판): 공유 Growth Points와 각 장수의 Life, Musou, Attack, Defense, Speed. 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -27547,8 +27535,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = 게임 화면: 각 플레이어 캐릭터의 경험치, 활력, 속성, 능력, 재능, 배운 스킬, 미사용 포인트, 골드, 소지한 각 아이템의 스택 크기, 그리고 캐릭터의 가방에 아이템 추가(세이브의 인벤토리에서 발견되는 모든 종류). 저장할 때 패키지 체크섬과 함께 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 캠페인의 포인트와 날짜. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 각 영웅의 레벨·경험치·기술 강화, 캠페인 점수와 일수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = 게임 화면: 각 레인저의 레벨, 경험치, 체력, 속성·스킬·특성 포인트, 처치 수, 일곱 가지 속성. 스킬과 아이템은 트리에 있습니다. <save name>.xml을 여세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -27721,8 +27709,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = 게임 화면: 골드, 보석, 시설 및 무기 재료, 각 장수의 공격, 방어, 체력, 무기 호환 별. 암호화된 세이브를 열고 두 체크섬은 올바르게 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= 게임 화면: player.xml의 골드, 사용한 골드, 체력. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= 게임 화면: player.xml의 골드, 체력, 각 완드의 능력치(마나, 용량, 재충전, 시전 지연, 퍼짐)와 주문의 남은 사용 횟수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = 게임 화면: 골드, 철, 강철, 피, jotunjarn, 광석과 bloodstone, 발견한 비밀, 완료한 런. 일반 JSON이며 공개 세이브로 확인했고 게임에서는 아직 시험하지 않았습니다
@@ -27820,8 +27808,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = 게임 화면: 레벨, 경험치, 능력 포인트, 생명 및 에너지 셀, keystone, mapstone, 사망 횟수, 그리고 켜거나 끌 수 있는 모든 스킬 및 능력 트리 업그레이드. 불러오기 메뉴에 표시되는 생명과 에너지 사본도 함께 맞춥니다. Definitive Edition과 오리지널. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on a public save, not yet tried in the game
-= 게임 화면: 오프라인 캐릭터의 레벨, 경험치, 사망 횟수, 재분배 횟수, 하드코어 및 마조히스트 플래그. 세이브의 EPOCH 헤더는 유지됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
+= 게임 화면: 패시브 트리와 전문화 스킬 트리를 포인트 단위로(트리 규칙 안에서), 모든 아이템의 고유 속성·접사·고유 아이템 롤과 단조 잠재력(롤 최대로 버튼 포함), 오프라인 캐릭터의 레벨, 경험치, 사망 수, 재분배 횟수, 하드코어와 마조히스트 표시. 세이브의 EPOCH 헤더는 유지됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = 게임 화면: 레벨, 경험치, 명성, 골드, 미사용 포인트, 네 가지 능력치, 체력, 마나, 아이템 스택. 체크섬과 함께 다시 스크램블합니다. 이전 0x40 형식의 세이브는 지원하지 않습니다. 게임에서는 아직 시험하지 않았습니다
@@ -31498,8 +31486,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Steam 계정으로 복호화하고 저장할 때 다시 암호화합니다. profile.bin은 값 검색용으로, game.details는 텍스트로 열립니다(체크섬은 계산되지 않으므로 건드리지 마세요). 안에 있는 레벨 세이브(game_duration.dat)는 다시 압축되며 더 이상 열리지 않습니다
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= 게임 화면: 게롤트의 경험치, 미사용 재능 포인트, 오렌. 세이브의 DZIP 컨테이너를 풀었다가 다시 압축합니다. 여러 세이브로 확인했으며 게임에서는 아직 시험해 보지 않았습니다
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= 게임 화면: 게롤트의 경험치, 미사용 재능 포인트, 오렌, 그리고 겹쳐 쌓이는 아이템(재료, 함정, 강화, 볼트, 단검)의 개수를 이름별로 표시합니다. 세이브의 DZIP 컨테이너를 풀었다가 다시 압축합니다. 여러 세이브로 확인했으며 게임에서는 아직 시험해 보지 않았습니다
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = Documents\Witcher 2\gamesaves의 ManualSave_N.sav, AutoSave_N.sav 또는 QuickSave.sav. 게롤트의 경험치, 미사용 재능 포인트, 오렌입니다. 저장할 때 세이브를 풀었다가 다시 압축합니다. 먼저 게임을 종료하세요.
@@ -33256,8 +33244,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames의 ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav와 NGPDataSaveSlot.sav는 별도). 글로스, 크레딧, 세 가지 에센스, 정보, 가진 모든 시약의 개수. 저장할 때 두 압축 층과 세이브의 두 체크섬을 다시 만듭니다. 영웅 레벨, 우정, 카드는 편집하지 않습니다. 먼저 게임을 종료하세요.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= 복호화된 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살의 수량. 무기, 방어구, 음식, 핵심 아이템은 편집하지 않습니다. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= 복호화한 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살 수량. 무기·활·방패의 내구도와 보너스를 편집할 수 있으며 방어구, 음식, 핵심 아이템은 편집할 수 없습니다. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
 
 Battery size
 = 배터리 크기
@@ -33268,14 +33256,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = 이미 가지고 있는 모든 재료(과일, 버섯, 식물, 물고기, 곤충, 몬스터 부위, 광석, 보석)를 게임의 한도(조나이트는 999999, 그 외는 999)까지 올립니다. 음식, 화살, 무기, 방어구, 핵심 아이템은 그대로 둡니다.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= 먼저 게임 또는 에뮬레이터를 종료하세요. 무기, 방어구, 음식, 핵심 아이템, 지도는 편집하지 않습니다. 아이템 이름은 영어로 표시됩니다.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= 먼저 게임 또는 에뮬레이터를 종료하세요. 방어구, 음식, 핵심 아이템, 지도는 편집되지 않습니다. 아이템 이름은 영어로 표시됩니다.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (슬롯 폴더당 하나, caption.sav와 스크린샷 포함)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 이름별 재료(게임 한도까지 올리는 "제작 재료 최대로" 버튼 포함)와 화살의 수량. 모든 게임 버전의 복호화된 Switch 저장 파일. 무기, 방어구, 음식, 핵심 아이템은 그대로 둡니다. 공개된 저장 파일로 확인했으며, 아직 게임에서는 시험하지 않았습니다
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 재료(게임 한도까지 올리는 '제작 재료 최대' 버튼 포함)와 화살 수량(이름 표시), 그리고 무기·활·방패의 내구도와 보너스. 모든 게임 버전의 복호화된 Switch 저장 파일을 지원합니다. 방어구, 음식, 핵심 아이템은 건드리지 않습니다. 공개 저장 파일로 확인했으며 아직 게임에서 시험하지 않았습니다
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39355,6 +39343,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = 해금하면 게임의 고유 이름이 캐릭터 목록에 기록됩니다. 그러면 레시피와 재료가 발견된 것으로 처리되어 게임이 더 이상 숨기지 않습니다.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= 기억 슬롯 {0}
+
 Memorised spells
 = 기억한 마술·기도
 
@@ -39627,6 +39618,178 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 스킬 {0} 레벨
 
+# src/fmt/totk.rs
+Shields
+= 방패
+
+Bonus value
+= 보너스 값
+
+Fused with
+= 합체한 것
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= 완드
+
+Mana max
+= 최대 마나
+
+Mana charge speed
+= 마나 충전 속도
+
+Capacity (spell slots)
+= 용량(주문 슬롯)
+
+Spells per cast
+= 시전당 주문 수
+
+Recharge time (frames)
+= 재충전 시간(프레임)
+
+Cast delay (frames)
+= 시전 지연(프레임)
+
+Spread (degrees)
+= 퍼짐(도)
+
+Shuffle
+= 섞기
+
+Uses left (-1: unlimited)
+= 남은 사용 횟수(-1: 무제한)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 폴더의 player.xml(먼저 게임을 닫으세요). 골드와 체력(게임은 저장된 값의 25배를 표시합니다), 각 완드의 능력치, 각 주문의 남은 사용 횟수. 여기서는 완드의 주문(소지품 안의 슬롯 기준, 플라스크가 있는 슬롯은 비어 있음)을 추가하거나 제거할 수 없으며, 용량은 주문 수 이상으로 유지해야 합니다. 퍽은 파일 안의 엔티티이며 트리에 있습니다.
+
+Slot 1 spells
+= 슬롯 1 주문
+
+Slot 2 spells
+= 슬롯 2 주문
+
+Slot 3 spells
+= 슬롯 3 주문
+
+Slot 4 spells
+= 슬롯 4 주문
+
+Slot 5 spells
+= 슬롯 5 주문
+
+Slot 6 spells
+= 슬롯 6 주문
+
+Slot 7 spells
+= 슬롯 7 주문
+
+Slot 8 spells
+= 슬롯 8 주문
+
+# src/game_ui/last_epoch.rs
+
+A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need. Changing trees hasn't been tried in the game yet.
+= 노드는 연결된 노드 중 하나에 포인트가 있으면(그리고 트리의 그 부분에 포인트가 충분하면) 올릴 수 있습니다. 나중에 찍은 노드가 필요로 하는 값 아래로는 내릴 수 없습니다. 트리 변경은 아직 게임에서 시험해 보지 않았습니다.
+
+A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63. Changing items hasn't been tried in the game yet.
+= 롤은 해당 접사의 티어 범위를 0~255로 나타냅니다. 255가 최댓값입니다. 단조 잠재력은 63까지입니다. 아이템 변경은 아직 게임에서 시험해 보지 않았습니다.
+
+A specialised skill gets one point a skill level, up to level 20 without gear.
+= 전문화한 스킬은 스킬 레벨마다 1포인트를 얻습니다(장비 없이 레벨 20까지).
+
+Affix {0}
+= 접사 {0}
+
+Blessing
+= 축복
+
+Body armour
+= 몸통 방어구
+
+Exalted
+= 승격
+
+Forging potential
+= 단조 잠재력
+
+Idols
+= 우상
+
+Implicit {0}
+= 고유 속성 {0}
+
+Last Epoch
+= Last Epoch
+
+Mastery
+= 전문화
+
+Max all rolls
+= 모든 롤 최대로
+
+Max rolls
+= 롤 최대로
+
+Node
+= 노드
+
+Nothing to change on this item.
+= 이 아이템에는 바꿀 것이 없습니다.
+
+Off-hand
+= 보조 장비
+
+Passives
+= 패시브
+
+Sets every implicit, affix and unique roll of the items listed here to the top of its range (the tiers stay as they are).
+= 여기 나열된 아이템의 고유 속성, 접사, 고유 아이템 롤을 모두 범위의 최댓값으로 설정합니다(티어는 그대로 둡니다).
+
+The game gives one point a level from level 2 and up to 15 more for quests: at most {0} at this level.
+= 게임은 레벨 2부터 레벨마다 1포인트, 퀘스트로 최대 15포인트를 더 줍니다. 이 레벨에서는 최대 {0}입니다.
+
+This save keeps the order its passive points were spent in, which an edit here would not match, so the tree is shown as it is.
+= 이 세이브는 패시브 포인트를 쓴 순서를 저장하는데, 여기서 바꾸면 그 순서와 맞지 않으므로 트리를 있는 그대로 보여 줍니다.
+
+This tree has nodes this editor doesn't know (a newer or older game version), so it is shown as it is.
+= 이 트리에는 이 편집기가 모르는 노드가 있습니다(더 새롭거나 오래된 게임 버전). 그래서 있는 그대로 보여 줍니다.
+
+This tree lists a node twice, so it is shown as it is.
+= 이 트리에는 같은 노드가 두 번 있습니다. 그래서 있는 그대로 보여 줍니다.
+
+Unique roll {0}
+= 고유 롤 {0}
+
+Weaver tree
+= 직조자 트리
+
+{0} points in this part
+= 이 부분에 {0}포인트
+
+{0} points spent, {1} unspent.
+= {0}포인트 사용, {1}포인트 남음.
+Horses
+= 말
+
+Bonding XP
+= 유대 경험치
+
+Dirt
+= 더러움
+
+Weapon condition (0 like new, 1 worn out)
+= 무기 상태 (0은 새것, 1은 낡음)
+
+Wear
+= 마모
+
+Rust
+= 녹
+
+Gold bars
+= 금괴
+
 # src/game_ui/nightreign.rs
 
 Colour
@@ -39842,3 +40005,70 @@ Slot 2
 
 Slot 3
 = 슬롯 3
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= 플레이어 3의 자원
+
+Resources of player 4
+= 플레이어 4의 자원
+
+Heroes of player 1
+= 플레이어 1의 영웅
+
+Heroes of player 2
+= 플레이어 2의 영웅
+
+Heroes of player 3
+= 플레이어 3의 영웅
+
+Heroes of player 4
+= 플레이어 4의 영웅
+
+Skill upgrades
+= 기술 강화
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= 이것은 세이브의 라벨인 SaveInfo.dxs입니다. JC Denton은 같은 Save 폴더의 {0}에 있습니다. 크레딧, 스킬, 인벤토리를 바꾸려면 그 파일을 여세요.
+
+Mastery points: {0}
+= 숙련 포인트: {0}
+
+{0} rooms
+= {0}개 방
+
+{0}: level
+= {0}: 레벨
+
+{0}:{1} played
+= 플레이 시간 {0}:{1}
+
+{0} in this save
+= 이 세이브에 {0}개
+
+1 item
+= 아이템 1개
+
+{0} items
+= 아이템 {0}개
+
+at {0}
+= 위치 {0}
+
+{0} (bench)
+= {0}(대기)
+
+{0} (equipped)
+= {0}(장착 중)
+
+Changes to a {0} save:
+= {0} 세이브의 변경 사항:
+
+Line {0}, column {1}: {2}
+= {0}행 {1}열: {2}
+
+{0} (account {1})
+= {0}(계정 {1})

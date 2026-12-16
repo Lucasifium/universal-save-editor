@@ -241,8 +241,8 @@ pub fn hades(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     let facts: Vec<(&str, String)> = [
-        ("Play time", cx.num("/GameState/GameplayTime").map(|s| format!("{:.1} hours", s / 3600.0))),
-        ("Deepest run", cx.int("/GameState/HighestRunDepthCache").map(|n| format!("{n} rooms"))),
+        ("Play time", cx.num("/GameState/GameplayTime").map(|s| trf("{0} hours", &[&format!("{:.1}", s / 3600.0)]))),
+        ("Deepest run", cx.int("/GameState/HighestRunDepthCache").map(|n| trf("{0} rooms", &[&n]))),
         ("Last killed by", cx.text("/GameState/CauseOfDeathDisplay").or_else(|| cx.text("/GameState/CauseOfDeath"))),
         ("Weapon", cx.text("/GameState/PrimaryWeaponName").map(|w| words(w.trim_start_matches("Weapon")))),
         ("Familiar", cx.text("/GameState/EquippedFamiliar").map(|f| words(f.trim_end_matches("Familiar")))),
@@ -1027,7 +1027,7 @@ pub fn rpg_maker(ui: &mut Ui, cx: &mut GameCtx) {
         for &id in &party {
             let a = format!("/actors/_data/@a/{id}");
             let name = cx.text(&format!("{a}/_name")).unwrap_or_else(|| trf("Actor {0}", &[&id]));
-            cx.tile(ui, &format!("{name}: level"), &format!("{a}/_level"), accent);
+            cx.tile(ui, &trf("{0}: level", &[&name]), &format!("{a}/_level"), accent);
         }
     });
     // Everyone the game has made, party members first.
@@ -1527,7 +1527,8 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
 
 pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(200, 150, 60);
-    let colony = cx.text("/Colony/Faction").unwrap_or_else(|| "Colony".into());
+    // A colony whose faction has no name (older saves keep it empty) is headed by the game's name.
+    let colony = cx.text("/Colony/Faction").filter(|s| !s.trim().is_empty()).unwrap_or_else(|| "RimWorld".into());
     let n = cx.int("/Colony/Colonists").unwrap_or(0);
     let version = cx.text("/Colony/Game version").unwrap_or_default();
     hero(ui, accent, &colony, &trf("{0}  \u{00B7}  RimWorld {1}", &[&if n == 1 { trf("{0} colonist", &[&n]) } else { trf("{0} colonists", &[&n]) }, &version]), |ui| {

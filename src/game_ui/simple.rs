@@ -488,7 +488,14 @@ fn table_row_name(t: &Table, name: String) -> String {
 /// there are some, are the only rows shown.
 fn only_keeps(only: &[&str], names: &[&str]) -> bool {
     let mut keep = only.iter().filter(|o| !o.starts_with('!')).peekable();
-    !only.iter().any(|o| o.strip_prefix('!').is_some_and(|x| names.contains(&x))) && (keep.peek().is_none() || keep.any(|o| names.contains(o)))
+    // `!` plus a name leaves that row out; a name ending in `*` leaves out every row starting with it.
+    let left_out = |o: &&str| {
+        o.strip_prefix('!').is_some_and(|x| match x.strip_suffix('*') {
+            Some(prefix) => names.iter().any(|n| n.starts_with(prefix)),
+            None => names.contains(&x),
+        })
+    };
+    !only.iter().any(left_out) && (keep.peek().is_none() || keep.any(|o| names.contains(o)))
 }
 
 /// Attack on Titan 2's "Equip all skills" button: ticks every skill's Equipped flag in the save
@@ -579,7 +586,8 @@ fn filter(ui: &mut Ui, id: &str, rows: usize) -> String {
     }
     ui.horizontal(|ui| {
         ui.label(tr("Filter:"));
-        ui.add(egui::TextEdit::singleline(&mut q).desired_width(200.0));
+        // As wide as the other screens' filter boxes, with the hint the drop-downs' filters use.
+        ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("Type to filter…")).desired_width(220.0));
     });
     ui.data_mut(|d| d.insert_temp(sid, q.clone()));
     q.to_lowercase()
@@ -745,6 +753,15 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                     nums.iter().any(|&b| b) && nums.iter().any(|&b| !b)
                                 })
                                 .collect();
+                            // A column of drop-downs is as wide as its widest choice, so the column lines up.
+                            let widths: Vec<f32> = t
+                                .cols
+                                .iter()
+                                .map(|(_, k)| {
+                                    let paths: Vec<String> = rows.iter().map(|(_, key, _)| resolve(cx.root, &cell_path(t_path, key, k))).collect();
+                                    cx.choice_width(ui, paths.iter().map(String::as_str)).map_or(64.0, |w| w.max(64.0))
+                                })
+                                .collect();
                             for (r, key, key_name) in rows.iter() {
                                 let (r, raw) = (*r, row_name(cx, key, key_name));
                                 let name = choices::lookup_name(cx.root, s.name, t.path, &raw).unwrap_or_else(|| raw.clone());
@@ -767,9 +784,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
                                     if cx.get(&p).is_some() {
                                         // A column that mixes small and big numbers gets no −/+ at all, so its boxes line up.
                                         if mixed[ci] {
-                                            cx.compact(ui, &p, 64.0);
+                                            cx.compact(ui, &p, widths[ci]);
                                         } else {
-                                            cx.cell(ui, &p, 64.0);
+                                            cx.cell(ui, &p, widths[ci]);
                                         }
                                     } else {
                                         ui.label("");
@@ -1020,6 +1037,7 @@ pub(crate) mod tests {
         assert!(only_keeps(&[], &["anything"]));
         assert!(only_keeps(&["a", "b"], &["a"]) && !only_keeps(&["a", "b"], &["c"]));
         assert!(!only_keeps(&["!0 -1"], &["0 -1"]) && only_keeps(&["!0 -1"], &["0 8"]));
+        assert!(!only_keeps(&["!$*"], &["$item_potion"]) && only_keeps(&["!$*"], &["Rapid bolt wand"]));
         assert!(only_keeps(&["a", "!b"], &["a"]) && !only_keeps(&["a", "!b"], &["b"]) && !only_keeps(&["a", "!b"], &["c"]));
         // A row listed by the name it is shown with (an id with a name table).
         assert!(only_keeps(&["Roubles"], &["5449016a4bdc2d6f028b456f", "Roubles"]));
