@@ -12200,8 +12200,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat depuis Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Or, traités de stratégie et les cinq bonus de stats de chaque officier.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> dans Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (mode histoire, PC). La sauvegarde est déchiffrée, ses sommes de contrôle sont réécrites et elle est chiffrée à l'enregistrement. Les piles de la sacoche peuvent être modifiées, et les provisions qui manquent à la sacoche peuvent être ajoutées (Ajouter à la sacoche : une étape expérimentale qui agrandit la sauvegarde ; faites une copie de secours). Les armes gardent leurs propres munitions chargées, qui ne sont pas touchées. Les rangs de défi et les coches du compendium ne modifient que le registre : ils ne donnent aucune récompense. Les entrées du compendium dont le nom n'est pas encore connu sont affichées par leur numéro. L'honneur et les fonds du camp mettent aussi à jour la statistique enregistrée correspondante. Désactivez d'abord les sauvegardes cloud Steam/Rockstar pour le jeu, sinon l'ancienne sauvegarde risque de revenir.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> dans Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (mode histoire, PC). La sauvegarde est déchiffrée, ses sommes de contrôle sont réécrites et elle est chiffrée à l'enregistrement. Les piles de la sacoche peuvent être modifiées, et les provisions qui manquent à la sacoche peuvent être ajoutées (Ajouter à la sacoche : une étape expérimentale qui agrandit la sauvegarde ; faites une copie de secours). Les armes gardent leurs propres munitions chargées, qui ne sont pas touchées. Les rangs de défi et les coches du compendium ne modifient que le registre : ils ne donnent aucune récompense. Les entrées du compendium dont le nom n'est pas encore connu sont affichées par leur numéro. L'honneur et les fonds du camp mettent aussi à jour la statistique enregistrée correspondante. Désactivez d'abord les sauvegardes cloud Steam/Rockstar pour le jeu, sinon l'ancienne sauvegarde risque de revenir. Les chevaux affichent leur XP de lien (2 450 atteint le niveau de lien 4 pour tout cheval), leur saleté et leur faim, et chaque arme à feu son usure, sa rouille, sa suie et sa saleté (0 comme neuve, 1 usée) ; les lingots d'or peuvent être modifiés ou ajoutés. Pas encore essayé en jeu.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV ou Auto*.sav depuis Saved Games\FALCOM\ED_SORA3. Mira, sepith, niveaux des personnages et quantités d'objets.
@@ -27207,8 +27207,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Écran de jeu (partagé avec Fallen Order) : points de compétence (non dépensés et total), stims, améliorations de santé et de la Force, secrets et progression de la carte, morts. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions, saleté et faim des chevaux, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions (lingots d'or compris), XP de lien, saleté et faim des chevaux, usure, rouille, suie et saleté de chaque arme à feu, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Écran de jeu (version originale de 2008) : les Growth Points partagés et, pour chaque officier, Life, Musou, Attack, Defense et Speed ; la somme de contrôle est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -39703,6 +39703,27 @@ Weaver tree
 
 {0} points spent, {1} unspent.
 = {0} points dépensés, {1} non dépensés.
+Horses
+= Chevaux
+
+Bonding XP
+= XP de lien
+
+Dirt
+= Saleté
+
+Weapon condition (0 like new, 1 worn out)
+= État des armes (0 comme neuve, 1 usée)
+
+Wear
+= Usure
+
+Rust
+= Rouille
+
+Gold bars
+= Lingots d'or
+
 # src/game_ui/nightreign.rs
 
 Colour
@@ -39903,3 +39924,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav dans %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la quantité de chaque objet porté (consommables, pièces et cartes, graines ; par les codes d'objet du jeu), et le niveau et l'expérience totale de chaque membre du groupe. Le menu en anneau contient jusqu'à 9 exemplaires d'un objet : gardez ce nombre inférieur ou égal à la quantité. Les autres statistiques ne sont pas recalculées à partir du niveau. Fermez d'abord le jeu.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Voici SaveInfo.dxs, l'étiquette de la sauvegarde. JC Denton se trouve dans {0}, dans le même dossier Save : ouvrez ce fichier pour modifier ses crédits, compétences et inventaire.
+
+Mastery points: {0}
+= Points de maîtrise : {0}
+
+{0} rooms
+= {0} salles
+
+{0}: level
+= {0} : niveau
+
+{0}:{1} played
+= {0}:{1} de jeu
+
+{0} in this save
+= {0} dans cette sauvegarde
+
+1 item
+= 1 objet
+
+{0} items
+= {0} objets
+
+at {0}
+= en {0}
+
+{0} (bench)
+= {0} (banc)
+
+{0} (equipped)
+= {0} (équipé)
+
+Changes to a {0} save:
+= Modifications d'une sauvegarde {0} :
+
+Line {0}, column {1}: {2}
+= Ligne {0}, colonne {1} : {2}
+
+{0} (account {1})
+= {0} (compte {1})
+

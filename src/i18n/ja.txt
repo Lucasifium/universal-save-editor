@@ -12286,8 +12286,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata内のSAVEDATA0000.dat。ゴールド、戦略書、各武将の5つの能力ボーナス。
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>内のSRDR3<nnnn>(ストーリーモード、PC)。セーブは復号され、チェックサムが書き直され、保存時に暗号化されます。サドルバッグのスタックは変更でき、バッグにない物資も追加できます(バッグに追加:セーブが大きくなる試験的な処理です。バックアップを取ってください)。武器は装填済みの弾薬を個別に保持しており、そのまま変更されません。チャレンジランクと図鑑のチェックは記録のみを変更し、報酬は付与されません。名前が未判明の図鑑項目は番号で表示されます。名声とキャンプ資金は、対応する保存済み統計も更新します。先にこのゲームのSteam/Rockstarクラウドセーブをオフにしてください。古いセーブが戻る場合があります。
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>内のSRDR3<nnnn>(ストーリーモード、PC)。セーブは復号され、チェックサムが書き直され、保存時に暗号化されます。サドルバッグのスタックは変更でき、バッグにない物資も追加できます(バッグに追加:セーブが大きくなる試験的な処理です。バックアップを取ってください)。武器は装填済みの弾薬を個別に保持しており、そのまま変更されません。チャレンジランクと図鑑のチェックは記録のみを変更し、報酬は付与されません。名前が未判明の図鑑項目は番号で表示されます。名声とキャンプ資金は、対応する保存済み統計も更新します。先にこのゲームのSteam/Rockstarクラウドセーブをオフにしてください。古いセーブが戻る場合があります。 馬は絆XP（どの馬も2,450で絆レベル4に到達）、汚れ、空腹を表示し、各銃は摩耗、錆、煤、汚れ（0は新品同様、1は劣化）を表示します。金の延べ棒は変更・追加できます。ゲーム内ではまだ試していません。
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3内のSVDATnnn.SAVまたはAuto*.sav。ミラ、セピス、キャラクターレベル、アイテム所持数。
@@ -27284,8 +27284,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Écran de jeu (partagé avec Fallen Order) : points de compétence (non dépensés et total), stims, améliorations de santé et de la Force, secrets et progression de la carte, morts. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions, saleté et faim des chevaux, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions (lingots d'or compris), XP de lien, saleté et faim des chevaux, usure, rouille, suie et saleté de chaque arme à feu, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Écran de jeu (version originale de 2008) : les Growth Points partagés et, pour chaque officier, Life, Musou, Attack, Defense et Speed ; la somme de contrôle est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -39780,6 +39780,27 @@ Weaver tree
 
 {0} points spent, {1} unspent.
 = {0} ポイント使用、{1} ポイント未使用。
+Horses
+= 馬
+
+Bonding XP
+= 絆XP
+
+Dirt
+= 汚れ
+
+Weapon condition (0 like new, 1 worn out)
+= 武器の状態（0は新品同様、1は劣化）
+
+Wear
+= 摩耗
+
+Rust
+= 錆
+
+Gold bars
+= 金の延べ棒
+
 # src/game_ui/nightreign.rs
 
 Colour
@@ -39980,3 +40001,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= これはセーブのラベルである SaveInfo.dxs です。JC Denton は同じ Save フォルダー内の {0} にいます。クレジット、スキル、所持品を変更するにはそのファイルを開いてください。
+
+Mastery points: {0}
+= 熟練度ポイント: {0}
+
+{0} rooms
+= {0} 部屋
+
+{0}: level
+= {0}: レベル
+
+{0}:{1} played
+= プレイ時間 {0}:{1}
+
+{0} in this save
+= このセーブ内に {0}
+
+1 item
+= 1 個のアイテム
+
+{0} items
+= {0} 個のアイテム
+
+at {0}
+= 位置 {0}
+
+{0} (bench)
+= {0} (控え)
+
+{0} (equipped)
+= {0} (装備中)
+
+Changes to a {0} save:
+= {0} セーブの変更:
+
+Line {0}, column {1}: {2}
+= {0} 行目、{1} 列目: {2}
+
+{0} (account {1})
+= {0} (アカウント {1})
+

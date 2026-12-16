@@ -12187,8 +12187,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata içindeki SAVEDATA0000.dat. Altın, strateji ciltleri ve her subayın beş istatistik bonusu.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> içindeki SRDR3<nnnn> (hikâye modu, PC). Kayıt çözülür, sağlama toplamları yeniden yazılır ve kaydettiğinizde şifrelenir. Çanta yığınları değiştirilebilir ve çantada olmayan malzemeler eklenebilir (Çantaya ekle: kaydı büyüten deneysel bir adım; yedek alın). Silahlar kendi yüklü cephanesini tutar, ona dokunulmaz. Meydan okuma rütbeleri ve kompendiyum işaretleri yalnızca kaydı değiştirir: ödül vermez. Adı henüz bilinmeyen kompendiyum girdileri numaralarıyla gösterilir. Onur ve kamp parası ilgili kayıtlı istatistiği de günceller. Önce oyun için Steam/Rockstar bulut kayıtlarını kapatın, yoksa eski kayıt geri gelebilir.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> içindeki SRDR3<nnnn> (hikâye modu, PC). Kayıt çözülür, sağlama toplamları yeniden yazılır ve kaydettiğinizde şifrelenir. Çanta yığınları değiştirilebilir ve çantada olmayan malzemeler eklenebilir (Çantaya ekle: kaydı büyüten deneysel bir adım; yedek alın). Silahlar kendi yüklü cephanesini tutar, ona dokunulmaz. Meydan okuma rütbeleri ve kompendiyum işaretleri yalnızca kaydı değiştirir: ödül vermez. Adı henüz bilinmeyen kompendiyum girdileri numaralarıyla gösterilir. Onur ve kamp parası ilgili kayıtlı istatistiği de günceller. Önce oyun için Steam/Rockstar bulut kayıtlarını kapatın, yoksa eski kayıt geri gelebilir. Atlar bağ XP'sini (2.450 her atta bağ seviyesi 4'e ulaştırır), kirini ve açlığını, her ateşli silah ise aşınmasını, pasını, isini ve kirini gösterir (0 yeni gibi, 1 yıpranmış); altın külçeler değiştirilebilir veya eklenebilir. Oyunda henüz denenmedi.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3 içindeki SVDATnnn.SAV veya Auto*.sav. Mira, sepith, karakter seviyeleri ve eşya sayıları.
@@ -27193,8 +27193,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Oyun ekranı (Fallen Order ile ortak): yetenek puanları (harcanmamış ve toplam), stim'ler, sağlık ve Force yükseltmeleri, sırlar ve harita ilerlemesi, ölümler. zlib ile paketlenmiş aktör kayıtları açılır ve kaydederken yeniden paketlenir. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Oyun ekranı (hikâye modu, PC): nakit, onur, sağlık, dayanıklılık ve Dead Eye çekirdekleri ile XP, ağırlık, kayıtlı sağlık, kamp parası, heybedeki cephane, tüketilebilirler, otlar ve erzak, atların kiri ve açlığı, 17 istatistik ve saat; ödül avları gösterilir. Eksik malzemeler heybeye eklenebilir (deneysel). Dokuz hikâye görevi için görev dereceleri ile rehberde incelenen, keşfedilen ve sahip olunan işaretler. Şifresi çözülür, her sağlama toplamı yeniden yazılır ve kaydederken şifrelenir. Gerçek kayıtlarda denetlendi, oyunda henüz denenmedi
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Oyun ekranı (hikâye modu, PC): nakit, onur, sağlık, dayanıklılık ve Dead Eye çekirdekleri ile XP, ağırlık, kayıtlı sağlık, kamp parası, heybedeki cephane, tüketilebilirler, otlar ve erzak (altın külçeler dahil), atların bağ XP'si, kiri ve açlığı, her ateşli silahın aşınması, pası, isi ve kiri, 17 istatistik ve saat; ödül avları gösterilir. Eksik malzemeler heybeye eklenebilir (deneysel). Dokuz hikâye görevi için görev dereceleri ile rehberde incelenen, keşfedilen ve sahip olunan işaretler. Şifresi çözülür, her sağlama toplamı yeniden yazılır ve kaydederken şifrelenir. Gerçek kayıtlarda denetlendi, oyunda henüz denenmedi
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Oyun ekranı (2008 orijinal sürümü): ortak Gelişim Puanları ve her subayın Can, Musou, Saldırı, Savunma ve Hız değerleri; sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -39696,6 +39696,27 @@ Weaver tree
 
 {0} points spent, {1} unspent.
 = {0} puan harcandı, {1} harcanmadı.
+Horses
+= Atlar
+
+Bonding XP
+= Bağ XP'si
+
+Dirt
+= Kir
+
+Weapon condition (0 like new, 1 worn out)
+= Silah durumu (0 yeni gibi, 1 yıpranmış)
+
+Wear
+= Aşınma
+
+Rust
+= Pas
+
+Gold bars
+= Altın külçeler
+
 # src/game_ui/nightreign.rs
 
 Colour
@@ -39896,3 +39917,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, taşınan her eşyanın sayısı (tüketilebilirler, paralar ve kartlar, tohumlar; oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi. Halka menüsü bir eşyadan en çok 9 tane tutar: bu sayıyı eşya sayısına eşit ya da altında tutun. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Bu, kaydın etiketi olan SaveInfo.dxs. JC Denton aynı Save klasöründeki {0} dosyasında: kredilerini, becerilerini ve envanterini değiştirmek için o dosyayı aç.
+
+Mastery points: {0}
+= Ustalık puanları: {0}
+
+{0} rooms
+= {0} oda
+
+{0}: level
+= {0}: seviye
+
+{0}:{1} played
+= {0}:{1} oynandı
+
+{0} in this save
+= Bu kayıtta {0}
+
+1 item
+= 1 eşya
+
+{0} items
+= {0} eşya
+
+at {0}
+= {0} konumunda
+
+{0} (bench)
+= {0} (yedek)
+
+{0} (equipped)
+= {0} (kuşanılmış)
+
+Changes to a {0} save:
+= Bir {0} kaydındaki değişiklikler:
+
+Line {0}, column {1}: {2}
+= Satır {0}, sütun {1}: {2}
+
+{0} (account {1})
+= {0} (hesap {1})
+

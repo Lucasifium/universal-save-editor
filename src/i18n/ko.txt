@@ -12187,8 +12187,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata의 SAVEDATA0000.dat입니다. 골드, 전략서, 각 장수의 다섯 가지 능력치 보너스가 들어 있습니다.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>의 SRDR3<nnnn>입니다(스토리 모드, PC). 세이브는 복호화되고 체크섬은 다시 기록되며 저장할 때 암호화됩니다. 새드백 스택은 변경할 수 있고, 새드백에 없는 보급품은 추가할 수 있습니다(Add to satchel: 세이브 크기를 늘리는 실험적 단계이므로 백업을 해 두세요). 무기는 장전된 탄약을 따로 가지고 있으며 건드리지 않습니다. 챌린지 랭크와 컴펜디엄 체크는 기록만 바꾸며 보상을 지급하지 않습니다. 이름을 아직 알 수 없는 컴펜디엄 항목은 번호로 표시됩니다. 명예와 캠프 자금은 해당하는 저장된 통계도 함께 갱신합니다. 먼저 게임의 Steam/Rockstar 클라우드 세이브를 끄세요. 그렇지 않으면 이전 세이브가 돌아올 수 있습니다.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id>의 SRDR3<nnnn>입니다(스토리 모드, PC). 세이브는 복호화되고 체크섬은 다시 기록되며 저장할 때 암호화됩니다. 새드백 스택은 변경할 수 있고, 새드백에 없는 보급품은 추가할 수 있습니다(Add to satchel: 세이브 크기를 늘리는 실험적 단계이므로 백업을 해 두세요). 무기는 장전된 탄약을 따로 가지고 있으며 건드리지 않습니다. 챌린지 랭크와 컴펜디엄 체크는 기록만 바꾸며 보상을 지급하지 않습니다. 이름을 아직 알 수 없는 컴펜디엄 항목은 번호로 표시됩니다. 명예와 캠프 자금은 해당하는 저장된 통계도 함께 갱신합니다. 먼저 게임의 Steam/Rockstar 클라우드 세이브를 끄세요. 그렇지 않으면 이전 세이브가 돌아올 수 있습니다. 말은 유대 경험치(어떤 말이든 2,450이면 유대 레벨 4), 더러움, 배고픔을 보여 주고, 각 총기는 마모, 녹, 그을음, 더러움(0은 새것, 1은 낡음)을 보여 줍니다. 금괴는 바꾸거나 추가할 수 있습니다. 아직 게임에서 시험해 보지 않았습니다.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = Saved Games\FALCOM\ED_SORA3의 SVDATnnn.SAV 또는 Auto*.sav입니다. 미라, 세피스, 캐릭터 레벨, 아이템 수량이 들어 있습니다.
@@ -27193,8 +27193,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = 게임 화면(Fallen Order와 공유): 스킬 포인트(미사용 및 전체), 스팀, 체력 및 포스 강화, 비밀과 지도 진행도, 사망 횟수. zlib으로 압축된 액터 기록은 열어서 저장할 때 다시 압축합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= 게임 화면(스토리 모드, PC): 현금, 명예, 체력·스태미나·Dead Eye 코어와 XP, 무게, 저장된 체력, 캠프 자금, 새들백의 탄약, 소모품, 약초, 식량, 말의 오물과 허기, 통계 17개와 시계. 현상금이 표시됩니다. 부족한 보급품은 새들백에 추가할 수 있습니다(실험적). 스토리 도전 9개의 도전 등급, 그리고 도감의 연구함, 발견함, 보유함 표시. 복호화하고 모든 체크섬을 다시 기록하며 저장할 때 암호화합니다. 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= 게임 화면(스토리 모드, PC): 현금, 명예, 체력·스태미나·Dead Eye 코어와 XP, 무게, 저장된 체력, 캠프 자금, 새들백의 탄약, 소모품, 약초, 식량(금괴 포함), 말의 유대 경험치·오물·허기, 각 총기의 마모·녹·그을음·더러움, 통계 17개와 시계. 현상금이 표시됩니다. 부족한 보급품은 새들백에 추가할 수 있습니다(실험적). 스토리 도전 9개의 도전 등급, 그리고 도감의 연구함, 발견함, 보유함 표시. 복호화하고 모든 체크섬을 다시 기록하며 저장할 때 암호화합니다. 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = 게임 화면(2008년 오리지널 출시판): 공유 Growth Points와 각 장수의 Life, Musou, Attack, Defense, Speed. 체크섬은 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -39700,6 +39700,27 @@ Weaver tree
 
 {0} points spent, {1} unspent.
 = {0}포인트 사용, {1}포인트 남음.
+Horses
+= 말
+
+Bonding XP
+= 유대 경험치
+
+Dirt
+= 더러움
+
+Weapon condition (0 like new, 1 worn out)
+= 무기 상태 (0은 새것, 1은 낡음)
+
+Wear
+= 마모
+
+Rust
+= 녹
+
+Gold bars
+= 금괴
+
 # src/game_ui/nightreign.rs
 
 Colour
@@ -39900,3 +39921,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames의 SDAT<nn>.sav. Lucre, 가지고 있는 각 아이템의 개수(소모품, 코인과 카드, 씨앗. 게임의 아이템 코드로 표시), 각 파티원의 레벨과 총 경험치. 링 메뉴에는 한 아이템을 최대 9개까지 넣을 수 있습니다. 그 수는 소지 개수 이하로 유지하세요. 다른 능력치는 레벨에서 다시 계산되지 않습니다. 먼저 게임을 종료하세요.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= 이것은 세이브의 라벨인 SaveInfo.dxs입니다. JC Denton은 같은 Save 폴더의 {0}에 있습니다. 크레딧, 스킬, 인벤토리를 바꾸려면 그 파일을 여세요.
+
+Mastery points: {0}
+= 숙련 포인트: {0}
+
+{0} rooms
+= {0}개 방
+
+{0}: level
+= {0}: 레벨
+
+{0}:{1} played
+= 플레이 시간 {0}:{1}
+
+{0} in this save
+= 이 세이브에 {0}개
+
+1 item
+= 아이템 1개
+
+{0} items
+= 아이템 {0}개
+
+at {0}
+= 위치 {0}
+
+{0} (bench)
+= {0}(대기)
+
+{0} (equipped)
+= {0}(장착 중)
+
+Changes to a {0} save:
+= {0} 세이브의 변경 사항:
+
+Line {0}, column {1}: {2}
+= {0}행 {1}열: {2}
+
+{0} (account {1})
+= {0}(계정 {1})
+

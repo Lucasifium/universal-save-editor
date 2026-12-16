@@ -5,6 +5,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - Last Epoch: new Passives, Skills and Items tabs set the points of each passive and specialised skill node by name (within the tree's own rules), and the implicit, affix and unique rolls and forging potential of every item, with Max rolls for one item or all; checked on public saves, not yet tried in the game
+- Texts built from parts (item counts in Terraria chests, hours and rooms in Hades, played time in LEGO Batman, bench and equipped marks in Wasteland 3 and Valheim, the copied list of changes and a few more) are now translated in every language; a check keeps new ones from slipping through
+- Games list: Castle Flipper, Chronicon, Darkest Dungeon II, Farming Simulator, Final Fantasy VIII Remastered, Gestalt: Steam & Cinder, Gothic II and ONINAKI added to the list of game screens
+- Red Dead Redemption 2: each horse's bonding XP, dirt and hunger (under the name you gave it), each gun's wear, rust, soot and dirt, and gold bars (changed, or added to the satchel) can be edited; checked on two public saves, not yet tried in the game
 - Enter the Gungeon: the unlock flags of the save as ticks in groups (bosses defeated, shop unlocks, helper and quest progress, achievement marks), with a filter and tick all / untick all for the shown ones; flags the list doesn't know are shown by their raw name; checked on a public save, not yet tried in the game
 - Cuphead: the weapons, supers and charms each player owns as ticks, the equipped primary and secondary weapon, super and charm as drop-downs limited to what is owned, and a Levels table with each level's completion, grade and hardest difficulty beaten; checked on public saves, not yet tried in the game
 - Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save, not yet tried in the game
@@ -54,6 +57,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - "Find my game's saves" also looks in the other folders these games are known to use (Barotrauma, Clicker Heroes, Hitman: Blood Money, Hyperdimension Neptunia Re;Birth1, LEGO Star Wars II, Need for Speed: Underground 2, Nioh 3, Pizza Tower, Road Redemption, Teardown, The Long Drive, Thymesia, Trials of Mana).
 - Updated bundled libraries (JSON, ZIP, Zstandard, SQLite, URL parsing) to their latest fixed releases, and refreshed the third-party notices to list every library in the Windows build with its licence text.
 - Final Fantasy VII (PC): change each character's weapon (their own only), armor and accessory and the type and AP of the materia in their slots; the carried materia list now shows and changes each materia's type and can add new ones; checked on a public save, not yet tried in the game
+- Fixed: Graveyard Keeper saves did not open on the Keeper screen (text with letters outside ASCII threw the reader off); a public save now opens, shows money and health and writes back unchanged, not yet tried in the game
 
 ## 0.9.12
 
