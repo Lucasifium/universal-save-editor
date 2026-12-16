@@ -27378,8 +27378,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Spielansicht: Terra-Token, die Terraforming-Stufen jedes Planeten, Ihr Sauerstoff, Durst und Ihre Gesundheit, die Spieleinstellungen und die Rohstoffe in Ihrem Rucksack (mit einer Schaltfläche Max. Herstellungsmaterialien, die die freien Plätze füllt, da jeder Gegenstand einen Platz belegt). An einem echten Spielstand aus dem späten Spielverlauf geprüft, noch nicht im Spiel getestet
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Spielansicht: Wills Gold, vergangene Tage, das investierte Geld beim Bankier sowie Rucksack und ausgerüstete Gegenstände nach Namen, mit ihren Anzahlen und Verzauberungsstufen im Baum. Öffnet sich als JSON und wird genauso zurückgeschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Spielansicht: Wills Gold, vergangene Tage, das investierte Geld beim Bankier sowie Rucksack und ausgerüstete Gegenstände nach Namen, mit ihren Anzahlen und Verzauberungsstufen. Öffnet sich als JSON und wird genauso zurückgeschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Spielansicht: Yagamis Geld und HP; mit dem Schlüssel des Spiels entschlüsselt und die Prüfsumme bleibt korrekt, jeder andere Wert im Baum. An 40 öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -36458,11 +36458,11 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Spiel zuerst schließen. Nur offline bearbeiten: Nioh 2 hat Online-Spiel, und bearbeitete Werte können markiert werden. Der Spielstand wird für dich entschlüsselt und wieder verschlüsselt.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= Spielansicht: Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Jeder Gegenstand wird mit Namen aufgeführt, und die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition lässt sich ändern. Der Spielstand wird entschlüsselt und wieder verschlüsselt. Nur offline bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Spielansicht: Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Jeder Gegenstand wird mit Namen aufgeführt, und die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition lässt sich ändern; Ausrüstung wird mit Level, Vertrautheit und Effekten angezeigt. Der Spielstand wird entschlüsselt und wieder verschlüsselt. Nur offline bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= SAVEDATA.BIN aus Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Dazu jeder Gegenstand mit Namen: die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition lässt sich ändern (1 bis 9.999); Waffen, Rüstung, Seelenkerne und andere Gegenstände werden aufgeführt. Nur offline bearbeiten und das Spiel vorher schließen.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= SAVEDATA.BIN aus Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, Gold, Level, die acht Attribute und die Erfahrung jeder Waffen-, Ninjutsu- und Onmyo-Fertigkeit. Dazu jeder Gegenstand mit Namen: die Anzahl von Verbrauchsgegenständen, Schmiedematerialien und Munition lässt sich ändern (1 bis 9.999); Waffen, Rüstung, Seelenkerne und Accessoires werden mit Level, Vertrautheit und Effekten aufgeführt, andere Gegenstände mit Namen. Nur offline bearbeiten und das Spiel vorher schließen.
 
 Amrita
 = Amrita
@@ -39686,6 +39686,20 @@ Skill level is each spell's experience as the game keeps it. Not yet tried in th
 Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
 = Gelernte Magie und Fähigkeiten, aus dem Spielstand gelesen. Neue hinzufügen geht noch nicht.
 
+# src/game_ui/nioh2.rs
+
+Familiarity
+= Vertrautheit
+
+Gear ({0})
+= Ausrüstung ({0})
+
+a name or an effect
+= ein Name oder Effekt
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= Ausrüstung wird angezeigt, nicht geändert: Wie viel Vertrautheit ein Teil erreichen kann, hängt von seiner Seltenheit ab, und jeder Effekt hat seinen eigenen Bereich. Die Zahl eines Effekts ist der Wert im Spielstand, nicht immer die Zahl, die das Spiel anzeigt.
+
 # src/fmt/totk.rs
 Shields
 = Schilde
@@ -40205,6 +40219,11 @@ Line {0}, column {1}: {2}
 # src/fmt/totk.rs
 Dye colour
 = Färbung
+
+
+Enchantment level
+= Verzauberungsstufe
+
 
 Default colour
 = Standardfarbe

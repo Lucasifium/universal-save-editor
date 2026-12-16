@@ -46,6 +46,7 @@ mod ffr;
 mod fallout3nv;
 mod ff16;
 mod nier;
+mod nioh2;
 mod nightreign;
 mod sims;
 mod screens2;

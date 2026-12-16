@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 게임 화면: Terra 토큰, 각 행성의 지구화 레벨, 산소, 갈증, 체력, 게임 설정, 배낭 속 원자재(모든 아이템이 슬롯 하나를 차지하므로 빈 슬롯을 채우는 제작 재료 최대로 버튼 포함). 후반부 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= 게임 화면: Will의 골드, 경과 일수, 은행가가 투자한 돈, 그리고 배낭과 장착한 아이템의 이름별 개수와 트리의 마법 부여 레벨. JSON으로 열리며 같은 방식으로 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= 게임 화면: Will의 골드, 경과 일수, 은행가가 투자한 돈, 그리고 배낭과 장착한 아이템의 이름별 개수와 마법 부여 레벨. JSON으로 열리며 같은 방식으로 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 게임 화면: Yagami의 돈과 HP. 게임의 키로 복호화하고 체크섬은 올바르게 유지되며 나머지 값은 모두 트리에 있습니다. 공개 세이브 40개로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -36459,11 +36459,11 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 먼저 게임을 종료하세요. 오프라인에서만 편집하세요. Nioh 2에는 온라인 플레이가 있어 편집한 값이 탐지될 수 있습니다. 저장 파일은 자동으로 복호화 및 다시 암호화됩니다.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= 게임 화면: 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 모든 아이템을 이름으로 표시하며, 소모품, 대장장이 재료, 탄약의 개수를 바꿀 수 있습니다. 저장 파일은 복호화되고 다시 암호화됩니다. 오프라인에서만 편집하세요. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 게임 화면: 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 모든 아이템을 이름으로 표시하며, 소모품, 대장장이 재료, 탄약의 개수를 바꿀 수 있습니다. 장비는 레벨·숙련도·효과와 함께 표시됩니다. 저장 파일은 복호화되고 다시 암호화됩니다. 오프라인에서만 편집하세요. 공개된 저장 파일로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00의 SAVEDATA.BIN. 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 또한 모든 아이템을 이름으로 보여 줍니다. 소모품, 대장장이 재료, 탄약 개수는 바꿀 수 있고(1~9,999), 무기, 방어구, 혼대, 기타 아이템은 목록으로만 나옵니다. 오프라인에서만 편집하고 먼저 게임을 종료하세요.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00의 SAVEDATA.BIN. 아므리타, 골드, 레벨, 능력치 8종, 각 무기·인술·음양술 숙련도 경험치. 또한 모든 아이템을 이름으로 보여 줍니다. 소모품, 대장장이 재료, 탄약 개수는 바꿀 수 있고(1~9,999), 무기, 방어구, 혼대, 장신구는 레벨·숙련도·효과와 함께, 기타 아이템은 이름으로 목록에만 나옵니다. 오프라인에서만 편집하고 먼저 게임을 종료하세요.
 
 Amrita
 = Amrita
@@ -39689,6 +39689,20 @@ Skill level is each spell's experience as the game keeps it. Not yet tried in th
 Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
 = 세이브에서 읽은 습득한 마법과 어빌리티입니다. 새로 추가하는 기능은 아직 없습니다.
 
+# src/game_ui/nioh2.rs
+
+Familiarity
+= 숙련도
+
+Gear ({0})
+= 장비 ({0})
+
+a name or an effect
+= 이름 또는 효과
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= 장비는 보여 주기만 하고 바꾸지 않습니다. 장비가 도달할 수 있는 숙련도는 희귀도에 따라 다르고, 효과마다 범위가 따로 있습니다. 효과의 숫자는 세이브에 저장된 값이며 게임에 표시되는 숫자와 항상 같지는 않습니다.
+
 # src/fmt/totk.rs
 Shields
 = 방패
@@ -40208,6 +40222,11 @@ Line {0}, column {1}: {2}
 # src/fmt/totk.rs
 Dye colour
 = 염색 색상
+
+
+Enchantment level
+= 마법 부여 레벨
+
 
 Default colour
 = 기본 색상

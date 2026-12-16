@@ -2204,11 +2204,11 @@ const MOONLIGHTER: Spec = Spec {
             ("Cultures defeated", "/gameSlot/culturesDefeated"), ("Equipped weapon set", "/gameSlot/equippedWeaponSet"),
         ],
     }],
-    lists: &[
-        List { title: "Backpack", path: "/gameSlot/willInventory", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
-        List { title: "Equipped", path: "/gameSlot/willEquippedItems", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
+    lists: &[],
+    tables: &[
+        Table { title: "Backpack", path: "/gameSlot/willInventory", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Equipped", path: "/gameSlot/willEquippedItems", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
     ],
-    tables: &[],
 };
 
 // ------------------------------------------------------------------ Wasteland 2

@@ -814,6 +814,9 @@ pub fn show(i: u16, ui: &mut Ui, cx: &mut GameCtx) {
             if s.name == "Borderlands 4" {
                 super::borderlands::gear4(ui, cx);
             }
+            if s.name == "Nioh 2" {
+                super::nioh2::gear(ui, cx);
+            }
             if s.kind == Some(crate::fmt::nightreign::KIND) {
                 super::nightreign::relics(ui, cx);
                 super::nightreign::vessels(ui, cx);

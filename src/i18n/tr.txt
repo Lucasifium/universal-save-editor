@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Oyun ekranı: Terra jetonları, her gezegenin terraformasyon seviyeleri, oksijeniniz, susuzluğunuz ve sağlığınız, oyun ayarları ve sırt çantanızdaki ham maddeler (her eşya bir slot kapladığı için boş slotları dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle). Gerçek bir oyun sonu kaydında denetlendi, oyunda henüz denenmedi
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle Ağaç'ta. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Oyun ekranı: Yagami'nin parası ve HP'si; oyunun anahtarıyla şifresi çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta. 40 herkese açık kayıtta denetlendi, oyunda henüz denenmedi
@@ -36457,11 +36457,11 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Önce oyunu kapatın. Yalnızca çevrimdışı düzenleyin: Nioh 2'de çevrimiçi oyun vardır ve düzenlenen değerler işaretlenebilir. Kayıt sizin için çözülür ve yeniden şifrelenir.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= Oyun ekranı: amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Her eşya adıyla listelenir; tüketilebilir eşyaların, demirci malzemelerinin ve cephanenin sayısı değiştirilebilir. Kayıt çözülür ve yeniden şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Oyun ekranı: amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Her eşya adıyla listelenir; tüketilebilir eşyaların, demirci malzemelerinin ve cephanenin sayısı değiştirilebilir; ekipman seviyesi, aşinalığı ve etkileriyle gösterilir. Kayıt çözülür ve yeniden şifrelenir. Yalnızca çevrimdışı düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= Documents\KoeiTecmo\NIOH2\Savedata\<kimlik>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Ayrıca her eşya adıyla: sarf malzemeleri, demircilik malzemeleri ve cephanenin sayısı değiştirilebilir (1 ile 9.999 arası); silahlar, zırhlar, ruh çekirdekleri ve diğer eşyalar listelenir. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= Documents\KoeiTecmo\NIOH2\Savedata\<kimlik>\SAVEDATA00 içindeki SAVEDATA.BIN. Amrita, altın, seviye, sekiz nitelik ve her silah, ninjutsu ve onmyo ustalığının deneyimi. Ayrıca her eşya adıyla: sarf malzemeleri, demircilik malzemeleri ve cephanenin sayısı değiştirilebilir (1 ile 9.999 arası); silahlar, zırhlar, ruh çekirdekleri ve aksesuarlar seviyesi, aşinalığı ve etkileriyle, diğer eşyalar adıyla listelenir. Yalnızca çevrimdışı düzenleyin ve önce oyunu kapatın.
 
 Amrita
 = Amrita
@@ -39685,6 +39685,20 @@ Skill level is each spell's experience as the game keeps it. Not yet tried in th
 Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
 = Kayıttan okunan öğrenilmiş büyüler ve yetenekler. Yenilerini eklemek henüz sunulmuyor.
 
+# src/game_ui/nioh2.rs
+
+Familiarity
+= Aşinalık
+
+Gear ({0})
+= Ekipman ({0})
+
+a name or an effect
+= bir ad ya da etki
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= Ekipman gösterilir, değiştirilmez: bir parçanın ulaşabileceği aşinalık nadirliğine bağlıdır ve her etkinin kendi aralığı vardır. Bir etkinin sayısı kayıtta tutulan değerdir, oyunun gösterdiği sayıyla her zaman aynı değildir.
+
 # src/fmt/totk.rs
 Shields
 = Kalkanlar
@@ -40204,6 +40218,11 @@ Line {0}, column {1}: {2}
 # src/fmt/totk.rs
 Dye colour
 = Boya rengi
+
+
+Enchantment level
+= Büyü seviyesi
+
 
 Default colour
 = Varsayılan renk
