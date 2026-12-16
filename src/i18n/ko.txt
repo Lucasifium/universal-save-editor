@@ -27811,8 +27811,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = 게임 화면: 레벨, 경험치, 능력 포인트, 생명 및 에너지 셀, keystone, mapstone, 사망 횟수, 그리고 켜거나 끌 수 있는 모든 스킬 및 능력 트리 업그레이드. 불러오기 메뉴에 표시되는 생명과 에너지 사본도 함께 맞춥니다. Definitive Edition과 오리지널. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= 게임 화면: 패시브 트리와 전문화 스킬 트리를 포인트 단위로(트리 규칙 안에서), 모든 아이템의 고유 속성·접사·고유 아이템 롤과 단조 잠재력(롤 최대로 버튼 포함), 오프라인 캐릭터의 레벨, 경험치, 사망 수, 재분배 횟수, 하드코어와 마조히스트 표시. 세이브의 EPOCH 헤더는 유지됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= 게임 화면: 패시브 트리와 전문화 스킬 트리를 포인트 단위로(트리 규칙 안에서), 모든 아이템의 고유 속성·접사·고유 아이템 롤과 단조 잠재력(롤 최대로 버튼 포함), 오프라인 캐릭터의 레벨, 경험치, 사망 수, 재분배 횟수, 하드코어와 마조히스트 표시. 세이브의 EPOCH 헤더는 유지됩니다. 최신 게임 버전에서 저장된 아이템은 그 구조가 실제 세이브로 확인될 때까지 표시만 됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않음
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = 게임 화면: 레벨, 경험치, 명성, 골드, 미사용 포인트, 네 가지 능력치, 체력, 마나, 아이템 스택. 체크섬과 함께 다시 스크램블합니다. 이전 0x40 형식의 세이브는 지원하지 않습니다. 게임에서는 아직 시험하지 않았습니다
@@ -39664,6 +39664,12 @@ Max rolls
 
 Node
 = 노드
+
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= 최신 게임 버전에서 저장된 아이템은 표시만 됩니다. 그 구조는 아직 실제 세이브로 확인되지 않았습니다.
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= 이 아이템은 최신 게임 버전에서 저장되었으며 그 아이템 구조가 아직 실제 세이브로 확인되지 않아 표시만 됩니다.
 
 Nothing to change on this item.
 = 이 아이템에는 바꿀 것이 없습니다.

@@ -4,7 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
-- Last Epoch: new Passives, Skills and Items tabs set the points of each passive and specialised skill node by name (within the tree's own rules), and the implicit, affix and unique rolls and forging potential of every item, with Max rolls for one item or all; checked on public saves, not yet tried in the game
+- Last Epoch: new Passives, Skills and Items tabs set the points of each passive and specialised skill node by name (within the tree's own rules), and the implicit, affix and unique rolls and forging potential of every item, with Max rolls for one item or all (items from the newest game versions are only shown until their layout is checked on a real save); checked on public saves, not yet tried in the game
 - Texts built from parts (item counts in Terraria chests, hours and rooms in Hades, played time in LEGO Batman, bench and equipped marks in Wasteland 3 and Valheim, the copied list of changes and a few more) are now translated in every language; a check keeps new ones from slipping through
 - Games list: Castle Flipper, Chronicon, Darkest Dungeon II, Farming Simulator, Final Fantasy VIII Remastered, Gestalt: Steam & Cinder, Gothic II and ONINAKI added to the list of game screens
 - Red Dead Redemption 2: each horse's bonding XP, dirt and hunger (under the name you gave it), each gun's wear, rust, soot and dirt, and gold bars (changed, or added to the satchel) can be edited; checked on two public saves, not yet tried in the game
