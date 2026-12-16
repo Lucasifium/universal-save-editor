@@ -3183,8 +3183,8 @@ A
 A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
 = 游戏Games文件夹中的.GM1、.CGM或.GM2存档（Shadow of Death、Armageddon's Blade和Horn of the Abyss 1.8+）。每位玩家的资源，以及每位英雄的等级、经验、属性、法术点、移动力、军队和已有技能。
 
-A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
-= .prison存档。仅显示银行余额和顶层设置；文件其余部分逐字节保持原样。
+A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.
+= .prison 存档。显示银行余额、主要设置和行政研究（每项的进度，0 为未开始，1 为完成）；文件其余部分逐字节保持不变。在这里完成研究不会花费金钱或员工时间。尚未在游戏中试过。
 
 A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
 = Last Epoch的Saves文件夹中的1CHARACTERSLOT文件（离线角色；保留EPOCH头）。等级、经验、死亡次数和洗点次数。物品、被动技能和巨石在树中。
@@ -39895,3 +39895,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、携带的每种物品数量（消耗品、硬币和卡片、种子；按游戏的物品代码列出）以及每名队员的等级和总经验值。环形菜单中每种物品最多放 9 个：请让这个数字不超过持有数量。其他属性不会根据等级重新计算。请先关闭游戏。
+
+Research (0 not started, 1 done)
+= 研究（0 为未开始，1 为完成）
+
+Finish all research
+= 完成全部研究
+
+Sets every bureaucracy research item to done (1).
+= 将每个行政研究项目设为完成（1）。

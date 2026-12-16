@@ -3183,8 +3183,8 @@ A
 A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
 = 遊戲Games資料夾中的.GM1、.CGM或.GM2存檔（Shadow of Death、Armageddon's Blade和Horn of the Abyss 1.8+）。每位玩家的資源，以及每位英雄的等級、經驗、屬性、法術點、移動力、軍隊和已有技能。
 
-A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
-= .prison存檔。僅顯示銀行餘額和頂層設定；檔案其餘部分逐位元組保持原樣。
+A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.
+= .prison 存檔。顯示銀行餘額、主要設定和行政研究（每項的進度，0 為未開始，1 為完成）；檔案其餘部分逐位元組保持不變。在這裡完成研究不會花費金錢或員工時間。尚未在遊戲中試過。
 
 A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
 = Last Epoch的Saves資料夾中的1CHARACTERSLOT檔案（離線角色；保留EPOCH頭）。等級、經驗、死亡次數和洗點次數。物品、被動技能和巨石在樹中。
@@ -39896,3 +39896,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
+
+Research (0 not started, 1 done)
+= 研究（0 為未開始，1 為完成）
+
+Finish all research
+= 完成全部研究
+
+Sets every bureaucracy research item to done (1).
+= 將每個行政研究項目設為完成（1）。

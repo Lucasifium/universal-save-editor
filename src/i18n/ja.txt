@@ -3183,8 +3183,8 @@ A
 A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
 = ゲームのGamesフォルダーにある.GM1、.CGM、.GM2のセーブ（Shadow of Death、Armageddon's Blade、Horn of the Abyss 1.8以降）。各プレイヤーの資源と、各英雄のレベル、経験値、能力値、呪文ポイント、移動力、軍隊、すでに習得しているスキル。
 
-A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
-= .prisonセーブ。銀行残高と最上位の設定のみ表示され、ファイルの残りの部分は1バイトも変更されません。
+A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.
+= .prison セーブです。銀行残高、主要な設定、官僚制の研究（各項目の進捗、0 は未着手、1 は完了）を表示します。ファイルの他の部分は 1 バイトも変わりません。ここで研究を完了してもお金や職員の時間は使いません。ゲーム内ではまだ試していません。
 
 A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
 = Last EpochのSavesフォルダーにある1CHARACTERSLOTファイル（オフラインキャラクター。EPOCHヘッダーは保持されます）。レベル、経験値、死亡回数、リスペック回数。アイテム、パッシブ、モノリスはツリーにあります。
@@ -39928,3 +39928,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
+
+Research (0 not started, 1 done)
+= 研究（0 は未着手、1 は完了）
+
+Finish all research
+= すべての研究を完了
+
+Sets every bureaucracy research item to done (1).
+= 官僚制の研究項目をすべて完了（1）にします。

@@ -3185,8 +3185,8 @@ A
 A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
 = Oyunun Games klasöründen bir .GM1, .CGM veya .GM2 kaydı (Shadow of Death, Armageddon's Blade ve Horn of the Abyss 1.8+). Her oyuncunun kaynakları ve her kahramanın seviyesi, deneyimi, nitelikleri, büyü puanları, hareketi, ordusu ve zaten sahip olduğu yetenekler.
 
-A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
-= Bir .prison kaydı. Yalnızca banka bakiyesi ve üst düzey ayarlar gösterilir; dosyanın geri kalanı bayt bayt olduğu gibi bırakılır.
+A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.
+= Bir .prison kaydı. Banka bakiyesi, ana ayarlar ve bürokrasi araştırması (her maddenin ilerlemesi, 0 başlanmadı ile 1 tamamlandı arası) gösterilir; dosyanın geri kalanı bayt bayt olduğu gibi kalır. Araştırmayı burada bitirmek para veya personel zamanı harcamaz. Oyunda henüz denenmedi.
 
 A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
 = Last Epoch'un Saves klasöründen bir 1CHARACTERSLOT dosyası (çevrimdışı karakterler; EPOCH başlığı korunur). Seviye, deneyim, ölümler ve yeniden dağıtımlar. Eşyalar, pasifler ve monolit Ağaç'tadır.
@@ -39844,3 +39844,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, taşınan her eşyanın sayısı (tüketilebilirler, paralar ve kartlar, tohumlar; oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi. Halka menüsü bir eşyadan en çok 9 tane tutar: bu sayıyı eşya sayısına eşit ya da altında tutun. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
+
+Research (0 not started, 1 done)
+= Araştırma (0 başlanmadı, 1 tamamlandı)
+
+Finish all research
+= Tüm araştırmaları bitir
+
+Sets every bureaucracy research item to done (1).
+= Her bürokrasi araştırma maddesini tamamlandı (1) yapar.

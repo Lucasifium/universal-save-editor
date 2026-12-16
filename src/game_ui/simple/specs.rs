@@ -1397,7 +1397,7 @@ const PRISON: Spec = Spec {
     accent: (230, 140, 40),
     kind: Some(crate::fmt::prison::KIND),
     markers: &["/Finance/Balance"],
-    subtitle: "A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.",
+    subtitle: "A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.",
     tiles: &[("Balance", "/Finance/Balance")],
     sections: &[Section {
         title: "Settings",
@@ -1411,7 +1411,13 @@ const PRISON: Spec = Spec {
             ("Failure conditions", "/Settings/FailureConditions"),
         ],
     }],
-    lists: &[],
+    lists: &[List {
+        title: "Research (0 not started, 1 done)",
+        path: "/Research",
+        shape: Shape::Map,
+        names: &[],
+        max: Some(Max { ids: &["Warden", "Maintenance", "Security", "Legal", "Mental Health", "Finance", "CCTV", "Remote Access", "Health", "Cleaning", "Grounds Keeping", "Deployment", "Patrols", "Dogs", "Prison Labour", "Education", "Land Expansion", "Contraband", "Policy", "Armoury", "Body Armour", "Tazers", "Tazers For Everyone", "Bank Loans", "Lower Taxes 1", "Lower Taxes 2", "Extra Grant", "Advanced Management", "Deathrow", "Permanent Punishment", "Remove Min Cell Size", "Reduce Execution Liability", "Legal Prep", "Legal Defense", "Guard Towers"], cap: 1, caps: &[], estimate: false, label: "Finish all research", about: "Sets every bureaucracy research item to done (1)." }),
+    }],
     tables: &[],
 };
 

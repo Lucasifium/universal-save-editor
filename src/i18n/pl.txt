@@ -3185,8 +3185,8 @@ A
 A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armageddon's Blade and Horn of the Abyss 1.8+). Each player's resources, and each hero's level, experience, attributes, spell points, movement, army and the skills they already have.
 = Zapis .GM1, .CGM lub .GM2 z folderu Games gry (Shadow of Death, Armageddon's Blade i Horn of the Abyss 1.8+). Zasoby każdego gracza oraz poziom, doświadczenie, atrybuty, punkty zaklęć, ruch, armia i już posiadane umiejętności każdego bohatera.
 
-A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
-= Zapis .prison. Pokazane są tylko saldo konta bankowego i ustawienia najwyższego poziomu; reszta pliku pozostaje bajt po bajcie taka, jaka była.
+A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.
+= Zapis .prison. Pokazywane są saldo konta, główne ustawienia i badania biurokracji (postęp każdej pozycji, od 0 nierozpoczęte do 1 ukończone); reszta pliku pozostaje bajt po bajcie bez zmian. Ukończenie badań tutaj nie kosztuje pieniędzy ani czasu personelu. Jeszcze niesprawdzone w grze.
 
 A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
 = Plik 1CHARACTERSLOT z folderu Saves w Last Epoch (postacie offline; nagłówek EPOCH zostaje zachowany). Poziom, doświadczenie, śmierci i resety umiejętności. Przedmioty, pasywki i monolit są w Drzewie.
@@ -39846,3 +39846,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav z %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, liczba każdego noszonego przedmiotu (przedmioty zużywalne, monety i karty, nasiona; według kodów przedmiotów gry) oraz poziom i całkowite doświadczenie każdego członka drużyny. Menu pierścienia mieści do 9 sztuk przedmiotu: ta liczba nie może przekraczać posiadanej. Pozostałe statystyki nie są przeliczane z poziomu. Najpierw zamknij grę.
+
+Research (0 not started, 1 done)
+= Badania (0 nierozpoczęte, 1 ukończone)
+
+Finish all research
+= Ukończ wszystkie badania
+
+Sets every bureaucracy research item to done (1).
+= Ustawia każdą pozycję badań biurokracji jako ukończoną (1).
