@@ -10126,8 +10126,8 @@ Slot 8
 Slot points
 = Points d'emplacement
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (une ligne de version, puis du JSON chiffré par XOR avec la clé propre au jeu ; les deux sont gérés pour vous). Statistiques de chaque Gungeoneer, y compris les crédits de l'Hégémonie. Les armes, objets et flags débloqués se trouvent dans l'arbre.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (une ligne de version, puis du JSON passé au XOR avec la clé propre au jeu ; les deux sont gérés pour vous). Les statistiques de chaque Gungeoneer, dont les crédits de l'Hégémonie. Les indicateurs de déblocage sont des cases sur leurs propres onglets ; les armes et objets trouvés sont dans l'Arbre.
 
 Slots destroyed
 = Emplacements détruits
@@ -27564,9 +27564,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Écran de jeu : temps de jeu, morts et nombre de New Game Plus de chaque emplacement de sauvegarde. Le texte brouillé est démêlé puis rebrouillé pour vous ; vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Écran de jeu : crédits Hegemony, parties, morts, victimes, argent, temps de jeu et étages terminés de chaque Gungeoneer. Le chiffrement XOR de la sauvegarde est géré pour vous. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Écran de jeu : chaque emplacement du mode Mania et du mode Encore (état, personnage, zone, vies, score, Chaos Emeralds, continues, prochain niveau spécial), modifié sur place. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
@@ -35627,14 +35624,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Écran du jeu : les Murks et les Sigs de chaque personnage, avec le nombre de reliques. La sauvegarde chiffrée est ouverte et ses sommes de contrôle réécrites. Les sauvegardes modifiées peuvent faire bannir un compte en ligne (Easy Anti-Cheat) : modifiez seulement pour jouer hors ligne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Écran du jeu : les Murks et les Sigs de chaque personnage, et les effets et malédictions de chaque relique, modifiés uniquement vers des combinaisons que le jeu crée. La sauvegarde chiffrée est ouverte et ses sommes de contrôle réécrites. Les sauvegardes modifiées peuvent faire bannir un compte en ligne (Easy Anti-Cheat) : modifiez seulement pour jouer hors ligne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 dans %APPDATA%\Nightreign\<ID Steam>. Les Murks et les Sigs de chaque personnage de la sauvegarde ; le nombre de reliques est affiché. Des statistiques ou objets modifiés peuvent faire bannir votre compte si vous jouez en ligne (Easy Anti-Cheat) : ne modifiez que des sauvegardes jouées hors ligne, et jouez hors ligne ensuite. Les reliques, les réceptacles et le reste de la sauvegarde restent tels quels. Fermez d'abord le jeu.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 dans %APPDATA%\Nightreign\<ID Steam>. Les Murks et les Sigs de chaque personnage, ainsi que les effets et malédictions de chaque relique, modifiés uniquement vers des combinaisons que le jeu crée lui-même. Des statistiques ou objets modifiés peuvent faire bannir votre compte si vous jouez en ligne (Easy Anti-Cheat) : ne modifiez que des sauvegardes jouées hors ligne, et jouez hors ligne ensuite. Les réceptacles et le reste de la sauvegarde restent tels quels. Fermez d'abord le jeu.
 
 Sigs
 = Sigs
@@ -36500,8 +36497,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Écran de jeu : l'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée, avec les principales statistiques affichées (progression, missions, jours, victimes) ; la somme de contrôle de la sauvegarde est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn dans Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (anciennes versions : le dossier savegames). L'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée ; les statistiques sont affichées, pas modifiées. La somme de contrôle de la sauvegarde est réécrite. Si le Rockstar Games Launcher garde des sauvegardes dans le cloud, il peut remettre sa propre copie.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn dans Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (anciennes versions : le dossier savegames). L'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée ; les statistiques (progression, missions, jours, morts, arrestations, sauts spéciaux) sont modifiables. La somme de contrôle de la sauvegarde est réécrite. Si le Rockstar Games Launcher garde des sauvegardes dans le cloud, il peut remettre sa propre copie.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Fermez d'abord le jeu. La somme de contrôle de la sauvegarde est réécrite. L'argent est enregistré deux fois (le montant et le chiffre à l'écran) ; les deux sont modifiés.
@@ -39285,6 +39282,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nom>.whs depuis Saved Games\kingdomcome\saves\playline<n>. Les compétences d'Henry en expérience, avec le niveau que chacune donne (le niveau 20 vaut 6 700 d'expérience), et ses attributs en expérience (affichés seulement). La sauvegarde est décompressée, modifiée puis recompressée, et son contrôle MD5 est refait. Fermez d'abord le jeu.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Un cuphead_player_data_v1_slot_<n>.sav (JSON en clair). Pièces, morts, vœux et déblocages, les armes, supers et charmes que chaque joueur possède et équipe, ainsi que la note de chaque niveau et la difficulté la plus haute battue (0 est D-, 11 est A+, 12 est S, 13 est P ; 0 Simple, 1 Normal, 2 Expert).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Un objet coché est dans l'inventaire de la boutique. Dans le jeu, acheter un objet coûte aussi son prix en pièces ; le cocher ici ne coûte rien.
+
+Achievement marks
+= Marqueurs de succès
+
+Charms owned
+= Charmes possédés
+
+Completed
+= Terminé
+
+Completed as Chalice, player 1
+= Terminé avec Mlle Calice, joueur 1
+
+Completed as Chalice, player 2
+= Terminé avec Mlle Calice, joueur 2
+
+Difficulty beaten
+= Difficulté battue
+
+Equipped, player {0}
+= Équipé, joueur {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Écran de jeu : crédits de l'Hégémonie, parties, morts, ennemis tués, argent, temps de jeu et étages terminés de chaque Gungeoneer, et les indicateurs de déblocage (boss vaincus, déblocages de la boutique, progression des aides) sous forme de cases. Le chiffrement XOR de la sauvegarde est géré pour vous. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+Helper and quest progress
+= Progression des aides et des quêtes
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Seuls les objets que le joueur possède peuvent être équipés, afin que le jeu ne charge jamais un équipement qu'il n'a pas.
+
+Other flags
+= Autres indicateurs
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Vide
@@ -39430,6 +39468,31 @@ Primary weapon
 Secondary weapon
 = Arme secondaire
 
+Shop unlocks
+= Déblocages de la boutique
+
+Super
+= Super
+
+Supers owned
+= Supers possédés
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Les marqueurs propres au jeu pour les boss vaincus, les objets de la boutique débloqués et les aides rencontrées. Un indicateur coché est dans la sauvegarde. Le décocher fait traiter l'événement comme non atteint, et en cocher un que le jeu ne poserait que plus tard peut faire sauter une scène ; ne les changez que si vous savez ce qu'ils font.
+
+
+Weapons owned
+= Armes possédées
+
+Weapons, supers and charms, player {0}
+= Armes, supers et charmes, joueur {0}
+
+e.g. blueprint, boss
+= p. ex. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} sur {2})
+
 Utility
 = Accessoire
 
@@ -39560,6 +39623,59 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Niveau du talent {0}
+
+# src/game_ui/nightreign.rs
+
+Colour
+= Couleur
+
+Relic list
+= Liste des reliques
+
+Search relics and effects:
+= Rechercher reliques et effets :
+
+e.g. Improved Sorceries
+= p. ex. Improved Sorceries
+
+Deep
+= Profonde
+
+No relic matches.
+= Aucune relique ne correspond.
+
+Click a relic to change its effects.
+= Cliquez sur une relique pour changer ses effets.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= Chaque liste ne propose que des effets que le jeu tire sur cette relique avec ceux qu'elle a déjà ; les effets incompatibles, ou un effet profond sans sa malédiction, ne sont pas proposés. À l'enregistrement, les effets reprennent l'ordre du jeu, chacun avec sa malédiction.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Cette relique n'est pas dans les tables du jeu dont dispose cet éditeur : elle est seulement affichée.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= {0} reliques. Pas encore essayé en jeu ; ne modifiez que des sauvegardes jouées hors ligne.
+
+Effect 1
+= Effet 1
+
+Effect 2
+= Effet 2
+
+Effect 3
+= Effet 3
+
+Curse 1
+= Malédiction 1
+
+Curse 2
+= Malédiction 2
+
+Curse 3
+= Malédiction 3
+
+White
+= Blanc
 
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74

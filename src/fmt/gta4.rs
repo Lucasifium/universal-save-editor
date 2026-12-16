@@ -24,9 +24,10 @@ const WEAPONS: [(u32, &str); 19] = [
     (14, "Assault rifle"), (15, "Carbine rifle"), (16, "Combat sniper"), (17, "Sniper rifle"), (18, "RPG"), (20, "Minigun"),
 ];
 
-/// Statistics shown on the screen: (label, id). Ids up to 252 are floats, the rest integers.
-const STATS: [(&str, usize); 6] = [
-    ("Progress", 0), ("Missions passed", 253), ("Days passed", 260), ("People killed", 257), ("Times busted", 419), ("Unique stunt jumps found", 269),
+/// Statistics on the screen: (label, id, highest value taken). Ids up to 252 are floats, the rest integers.
+/// Progress is the percentage the game's own completion figure shows; the stunt jumps are the 50 in the city.
+const STATS: [(&str, usize, i64); 6] = [
+    ("Progress", 0, 100), ("Missions passed", 253, 999), ("Days passed", 260, 99_999), ("People killed", 257, 999_999), ("Times busted", 419, 99_999), ("Unique stunt jumps found", 269, 50),
 ];
 
 fn u32_at(d: &[u8], at: usize) -> Option<usize> {
@@ -120,12 +121,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         _ => None,
     };
     if let (Some(start), false) = (start, episode) {
-        for (label, id) in STATS {
+        for (label, id, max) in STATS {
             let at = start + 4 * id;
-            let Some(raw) = d.get(at..at + 4) else { continue };
-            let raw: [u8; 4] = raw.try_into().map_err(|_| "short statistics section")?;
-            let v = if id <= 252 { serde_json::Value::from(f32::from_le_bytes(raw).round() as i64) } else { serde_json::Value::from(i32::from_le_bytes(raw)) };
-            b.info(&["Statistics", label], v);
+            if d.get(at..at + 4).is_none() {
+                continue;
+            }
+            b.ranged(&["Statistics", label], at, if id <= 252 { Kind::F32Int } else { Kind::I32 }, 0, max);
         }
         if let Some(raw) = d.get(start + 4 * 44..start + 4 * 45) {
             let ms = f32::from_le_bytes(raw.try_into().map_err(|_| "short statistics section")?);
@@ -205,12 +206,18 @@ mod tests {
         assert_eq!(doc.to_bytes().unwrap(), d, "an unedited save is written back as it was");
         doc.set("/Player/Money", Value::from(5_000_000)).unwrap();
         doc.set("/Weapons/Slot 2/Ammo", Value::from(999)).unwrap();
+        doc.set("/Statistics/Progress", Value::from(100)).unwrap();
+        doc.set("/Statistics/Missions passed", Value::from(120)).unwrap();
+        assert!(doc.set("/Statistics/Unique stunt jumps found", Value::from(51)).is_err(), "more than the 50 jumps is refused");
         let out = doc.to_bytes().unwrap();
         let (bl, at) = blocks(&out).unwrap();
         let info = bl[1] + 5 + 0x14;
         assert_eq!(u32_at(&out, info + 8), Some(5_000_000));
         assert_eq!(u32_at(&out, info + 0x10), Some(5_000_000), "the on-screen money follows");
         assert_eq!(u16::from_le_bytes([out[info + 0x88], out[info + 0x89]]), 999);
+        let stats = bl[13] + 5 + 0x54;
+        assert_eq!(f32::from_le_bytes(out[stats..stats + 4].try_into().unwrap()), 100.0);
+        assert_eq!(u32_at(&out, stats + 4 * 253), Some(120));
         assert_eq!(u32_at(&out, at).unwrap() as u32, sum(&out[..at]).wrapping_add(17), "the sum keeps the game's own offset");
         assert_eq!(out[at + 4..], d[at + 4..]);
     }
