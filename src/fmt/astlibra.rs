@@ -28,7 +28,8 @@ const LEVEL: usize = 0x14;
 const EXP: usize = 0x34;
 const GOLD: usize = 0x38;
 const FORCE_AT: usize = 0x58;
-const MAX_GOLD: i64 = 99_999_999;
+/// Gold and experience.
+const MAX_AMOUNT: i64 = 99_999_999;
 const MAX_FORCE: i64 = 99_999;
 
 /// The file of older game versions that holds the records of three saves.
@@ -73,8 +74,8 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut b = Builder::new(d);
     b.ranged(&["Hero", "Level"], RECORD_AT + LEVEL, Kind::I32, 1, 999);
-    b.ranged(&["Hero", "Experience towards next level"], RECORD_AT + EXP, Kind::I32, 0, MAX_GOLD);
-    b.ranged(&["Hero", "Gold"], RECORD_AT + GOLD, Kind::I32, 0, MAX_GOLD);
+    b.ranged(&["Hero", "Experience towards next level"], RECORD_AT + EXP, Kind::I32, 0, MAX_AMOUNT);
+    b.ranged(&["Hero", "Gold"], RECORD_AT + GOLD, Kind::I32, 0, MAX_AMOUNT);
     for (name, i) in FORCE {
         b.ranged(&["Force", name], RECORD_AT + FORCE_AT + 4 * i, Kind::I32, 0, MAX_FORCE);
     }
@@ -97,8 +98,8 @@ fn older_record(r: &[u8]) -> Option<bool> {
     let ok = i32_at(r, 0) == 1
         && i32_at(r, 4) > 0
         && (1..=999).contains(&i32_at(r, LEVEL))
-        && (0..=MAX_GOLD).contains(&i32_at(r, EXP))
-        && (0..=MAX_GOLD).contains(&i32_at(r, GOLD))
+        && (0..=MAX_AMOUNT).contains(&i32_at(r, EXP))
+        && (0..=MAX_AMOUNT).contains(&i32_at(r, GOLD))
         && (0..6).all(|i| (0..=MAX_FORCE).contains(&i32_at(r, FORCE_AT + 4 * i)))
         && r[RECORD_USED..].iter().all(|&b| b == 0);
     ok.then_some(true)
@@ -132,8 +133,8 @@ pub fn parse_older(d: &[u8]) -> Result<TreeDoc, String> {
         let slot = format!("Slot {}", k + 1);
         let at = k * TAIL;
         b.ranged(&["Slots", &slot, "Level"], at + LEVEL, Kind::I32, 1, 999);
-        b.ranged(&["Slots", &slot, "Gold"], at + GOLD, Kind::I32, 0, MAX_GOLD);
-        b.ranged(&["Slots", &slot, "Experience towards next level"], at + EXP, Kind::I32, 0, MAX_GOLD);
+        b.ranged(&["Slots", &slot, "Gold"], at + GOLD, Kind::I32, 0, MAX_AMOUNT);
+        b.ranged(&["Slots", &slot, "Experience towards next level"], at + EXP, Kind::I32, 0, MAX_AMOUNT);
         for (name, i) in FORCE {
             b.ranged(&["Slots", &slot, name], at + FORCE_AT + 4 * i, Kind::I32, 0, MAX_FORCE);
         }
