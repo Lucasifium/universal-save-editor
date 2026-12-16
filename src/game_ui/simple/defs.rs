@@ -149,7 +149,7 @@ impl Def {
                 "ids" => l.id_key.is_none() && l.qty_keys.is_empty() && l.qty_key.is_none() && l.empty.is_empty() && l.max.is_none(),
                 _ => false,
             };
-            if !ok || (l.shape != "ids" && !(l.free.is_empty() && l.keep.is_empty())) {
+            if !ok || (l.shape != "ids" && !(l.free.is_empty() && l.keep.is_empty())) || l.keep.iter().any(|k| !k.starts_with('/')) {
                 return bad(&format!("list \"{}\": shape must be array (id_key, qty_keys), map, records (qty_key), or ids (free, keep; no max)", l.title));
             }
         }

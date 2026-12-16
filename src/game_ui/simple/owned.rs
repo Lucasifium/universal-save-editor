@@ -107,6 +107,12 @@ pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
                     if resp.changed() {
                         if let Some(Value::Array(a)) = cx.get(&path) {
                             let next = toggled(a, &r.id, on);
+                            // Back to what the save held: the save's own order too, so it reads unchanged.
+                            let held = |v: &[Value]| v.iter().filter_map(|e| e.as_str().map(str::to_string)).collect::<HashSet<String>>();
+                            let next = match cx.baseline.pointer(&path) {
+                                Some(Value::Array(base)) if held(base) == held(&next) && base.len() == next.len() => base.clone(),
+                                _ => next,
+                            };
                             cx.set(&path, Value::Array(next));
                         }
                     }
