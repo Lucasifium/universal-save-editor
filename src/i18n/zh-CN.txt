@@ -27901,8 +27901,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = 游戏界面：等级、经验、能力点、生命和能量单元、keystone、mapstone、死亡次数，以及每项可勾选开关的技能和能力树升级；读取菜单中的生命和能量副本会同步更新。适用于 Definitive Edition 和原版。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= 游戏界面：按点数编辑被动天赋树和专精技能树（遵守天赋树规则），每件物品的固有、词缀和传奇数值及锻造潜能（带数值调到最高按钮），以及离线角色的等级、经验、死亡次数、洗点次数和硬核、受虐标记。存档的 EPOCH 头会保留。已用公开存档检查，尚未在游戏中试过
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= 游戏界面：按点数编辑被动天赋树和专精技能树（遵守天赋树规则），每件物品的固有、词缀和传奇数值及锻造潜能（带数值调到最高按钮），以及离线角色的等级、经验、死亡次数、洗点次数和硬核、受虐标记。存档的 EPOCH 头会保留。最新游戏版本保存的物品在其格式经真实存档验证之前仅供查看。已用公开存档检查，尚未在游戏中试过
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = 游戏界面：等级、经验、名望、金币、未分配点数、四项属性、生命值、法力值和物品堆叠；会连同校验和重新混淆。不支持较旧的 0x40 格式存档。尚未在游戏中测试
@@ -33322,8 +33322,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名称>.sav 和自动存档（UserProfile.sav 和 NGPDataSaveSlot.sav 是单独的文件）。光彩、信用点、三种精华、情报，以及你拥有的每种试剂的数量。保存时会重新生成两层压缩和存档的两个校验和。英雄等级、友谊和卡牌不会被编辑。请先关闭游戏。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心、体力、电池、小马点数,以及材料和箭的数量。可编辑武器、弓和盾的耐久度与加成;防具、食物和关键道具不可编辑。使用已编辑的存档进行在线游戏可能导致主机被封禁。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心、体力、电池、小马点数,以及材料和箭的数量。可编辑武器、弓和盾的耐久度与加成,防具可以染色;食物和关键道具不可编辑。耐久度最高可设为存档能容纳的最大数值,请保持在物品自身最大值附近。使用已编辑的存档进行在线游戏可能导致主机被封禁。
 
 Battery size
 = 电池容量
@@ -33334,14 +33334,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = 将你已有的每种材料(水果、蘑菇、植物、鱼、昆虫、怪物零件、矿石和宝石)提高到游戏上限:999,佐纳矿为 999999。食物、箭、武器、护甲和关键道具保持不变。
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= 请先关闭游戏或模拟器。防具、食物、关键道具和地图不会被编辑。物品名称以英文显示。
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= 请先关闭游戏或模拟器。食物、关键道具和地图不会被编辑。物品名称以英文显示。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav（每个存档位文件夹一个，附带 caption.sav 和截图）
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= 游戏界面:卢比、最大心数、体力和电池、小马点数,以及材料数量(带有按游戏上限设置的“最大制作材料”按钮)和按名称显示的箭的数量,另有武器、弓和盾的耐久度与加成。支持任何游戏版本的已解密 Switch 存档。防具、食物和关键道具保持不变。已在公开存档上检查,尚未在游戏中试过
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= 游戏界面:卢比、最大心数、体力和电池、小马点数,以及材料数量(带有按游戏上限设置的“最大制作材料”按钮)和按名称显示的箭的数量,另有武器、弓和盾的耐久度与加成,以及防具的染色。支持任何游戏版本的已解密 Switch 存档。食物和关键道具保持不变。已在公开存档上检查,尚未在游戏中试过
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -35691,8 +35691,8 @@ Taash
 = 塔什
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 游戏界面：每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏会生成的组合）。可在每位英雄的器皿中放入或取出遗物（只放进合适的槽位）。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 游戏界面：每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏会生成的组合）。可在每位英雄的器皿中放入或取出遗物（只放进合适的槽位），并可改成同一遗物的其他颜色。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
 
 Murks
 = 暗痕
@@ -39810,6 +39810,12 @@ Max rolls
 Node
 = 节点
 
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= 较新游戏版本保存的物品仅供查看：其格式尚未在真实存档上验证。
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= 此物品由较新的游戏版本保存，其物品格式尚未在真实存档上验证，因此仅供查看。
+
 Nothing to change on this item.
 = 这件物品没有可更改的内容。
 
@@ -39889,8 +39895,8 @@ No relic matches.
 Click a relic to change its effects.
 = 点击遗物可更改其效果。
 
-Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
-= 每个列表只提供游戏会在此遗物上与其现有效果一同生成的效果；互相冲突的效果、或缺少诅咒的深层效果不会出现。保存时，效果会连同各自的诅咒按游戏的顺序排列。
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.
+= 每个列表只提供游戏会在此遗物上与其现有效果一同生成的效果；互相冲突的效果、或缺少诅咒的深层效果不会出现。保存时，效果会连同各自的诅咒按游戏的顺序排列。遗物可以改成同一遗物的其他颜色，效果不变；放在器皿中的遗物只能改成其槽位接受的颜色。
 
 This relic isn't in the game's tables this editor has, so it is shown only.
 = 此遗物不在本编辑器所带的游戏数据表中，因此只显示。
@@ -39921,6 +39927,9 @@ White
 
 Vessel
 = 器皿
+
+Relic vessels
+= 遗物器皿
 
 Any
 = 任意
@@ -40201,11 +40210,105 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}（账号 {1}）
 
+# src/fmt/totk.rs
+Dye colour
+= 染色
 
 
 Enchantment level
 = 附魔等级
 
+
+Default colour
+= 默认颜色
+
+Black
+= 黑色
+
+Light blue
+= 浅蓝色
+
+Navy
+= 藏青色
+
+Orange
+= 橙色
+
+Crimson
+= 深红色
+
+Light yellow
+= 浅黄色
+
+Brown
+= 棕色
+
+Grey
+= 灰色
+
+No bonus
+= 无加成
+
+Durability up
+= 耐久提升
+
+Durability up plus
+= 耐久大幅提升
+
+Attack up
+= 攻击提升
+
+Attack up plus
+= 攻击大幅提升
+
+Critical hit up
+= 暴击提升
+
+Throw distance up
+= 投掷距离提升
+
+Quick shot
+= 速射
+
+Five arrows
+= 五连箭
+
+Block up
+= 防御提升
+
+Block up plus
+= 防御大幅提升
+
+
+Fragments
+= 碎片
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= 游戏界面：食物、木材、金属、科学、宝石和碎片、氦、氡、骨头和 Nullifium，每个职业有多少 Trimp，以及每个天赋的等级。打开游戏设置中“导出”的文本（LZString 压缩会被解开并重新压缩）。已在公开的导出存档上检查，尚未在游戏中试过
+
+Helium
+= 氦
+
+Jobs
+= 职业
+
+Metal
+= 金属
+
+Nullifium
+= Nullifium
+
+Radon
+= 氡
+
+Stockpiles
+= 库存
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= 游戏设置中“导出”的文本（导出到文件或复制）。库存、氦、氡、骨头和 Nullifium，每个职业有多少 Trimp，以及每个天赋的等级。
+
+wherever you saved the export (Settings > Export)
+= 你保存导出文件的位置（设置 > 导出）
 # src/fmt/lastremnant.rs
 
 Battle Rank
