@@ -9,20 +9,41 @@
 //! and the inventory's entry count is 0x5B8 bytes after it, followed by 3065 entries of 14
 //! bytes.
 //!
-//! Only Murks and Sigs are edited, in place: the edited entry gets its MD5 made again and is
-//! encrypted again with the IV it had, so the other entries keep every byte.
+//! A relic's 80 bytes hold its id at +4 (with the top bit set), its three effects at +16, +20 and
+//! +24 and the curse bound to each effect at +56, +60 and +64 (`0xFFFFFFFF` when empty).
+//!
+//! Murks, Sigs and relic effects are edited, in place: the edited entry gets its MD5 made again
+//! and is encrypted again with the IV it had, so the other entries keep every byte.
+//!
+//! Relic effects are only changed to combinations the game itself makes, as checked against the
+//! game's own tables (`nightreign_relics.txt`): every effect can roll in the pool of the slot it
+//! sits in (some order of the three fits), an effect that only rolls on deep relics keeps a
+//! curse, no two effects share a compatibility group, and the effects stay in the game's order
+//! (by sort id, then id). Relics the game has flagged online for breaking these rules are made by
+//! editors that skip them; a relic whose id or effects aren't in the tables isn't edited at all.
 
 use crate::tree::{int_in, Backend, TreeDoc};
 use aes::cipher::{block_padding::NoPadding, BlockDecryptMut, BlockEncryptMut, KeyIvInit};
 use md5::{Digest, Md5};
 use serde_json::{json, Map, Value};
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 const KEY: [u8; 16] = [0x18, 0xF6, 0x32, 0x66, 0x05, 0xBD, 0x17, 0x8A, 0x55, 0x24, 0x52, 0x3A, 0xC0, 0xA0, 0xC6, 0x09];
 const STATES: usize = 5120;
 const ENTRIES: usize = 3065;
 /// The most Murks or Sigs the screen writes (the game's own cap isn't published).
 const MAX_AMOUNT: i128 = 999_999_999;
+/// The kind name the screen matches.
+pub const KIND: &str = "Elden Ring Nightreign save";
+/// An empty effect or curse slot.
+const NONE_ID: u32 = u32::MAX;
+/// How an empty effect or curse slot is shown.
+pub const NO_EFFECT: &str = "(none)";
+/// Where a relic's effects (1 to 3) and their curses (1 to 3) sit in its 80 bytes.
+const FX_AT: [usize; 6] = [16, 20, 24, 56, 60, 64];
+pub const FX_KEYS: [&str; 6] = ["Effect 1", "Effect 2", "Effect 3", "Curse 1", "Curse 2", "Curse 3"];
+/// The game's relic colours, by their number in its tables.
+pub const COLOURS: [&str; 5] = ["Red", "Blue", "Yellow", "Green", "White"];
 
 struct Entry {
     name: String,
@@ -88,13 +109,14 @@ pub fn looks(d: &[u8]) -> bool {
 struct Slot {
     name: String,
     name_at: usize,
-    relics: usize,
+    /// Where each relic's 80 bytes start.
+    relics: Vec<usize>,
     items: u32,
 }
 
 fn slot(p: &[u8]) -> Option<Slot> {
     let mut o = 0x14usize;
-    let mut relics = 0;
+    let mut relics = vec![];
     for _ in 0..STATES {
         let ga = le32(p, o)?;
         o += match ga & 0xF000_0000 {
@@ -102,11 +124,14 @@ fn slot(p: &[u8]) -> Option<Slot> {
             0x8000_0000 => 88,
             0x9000_0000 => 16,
             0xC000_0000 => {
-                relics += 1;
+                relics.push(o);
                 80
             }
             _ => 8,
         };
+    }
+    if p.len() < o {
+        return None;
     }
     let name_at = o + 0x94;
     let units: Vec<u16> = p.get(name_at..name_at + 32)?.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
@@ -121,31 +146,230 @@ fn slot(p: &[u8]) -> Option<Slot> {
     Some(Slot { name, name_at, relics, items })
 }
 
+struct RelicDef {
+    colour: u8,
+    deep: bool,
+    /// The effect pools of effect slots 1 to 3 and curse slots 1 to 3 (-1: no such slot).
+    pools: [i32; 6],
+    name: String,
+}
+
+struct EffectDef {
+    compat: i32,
+    sort: i32,
+    needs_curse: bool,
+}
+
+/// The game's relic and effect tables (`nightreign_relics.txt`).
+struct Tables {
+    relics: HashMap<u32, RelicDef>,
+    effects: HashMap<u32, EffectDef>,
+    pools: HashMap<i32, std::sync::Arc<HashSet<u32>>>,
+    labels: HashMap<u32, String>,
+    by_label: HashMap<String, u32>,
+}
+
+fn tables() -> &'static Tables {
+    static T: std::sync::OnceLock<Tables> = std::sync::OnceLock::new();
+    T.get_or_init(|| {
+        let mut t = Tables { relics: HashMap::new(), effects: HashMap::new(), pools: HashMap::new(), labels: HashMap::new(), by_label: HashMap::new() };
+        let mut sets: HashMap<String, std::sync::Arc<HashSet<u32>>> = HashMap::new();
+        let mut names: Vec<(u32, String)> = vec![];
+        for line in include_str!("nightreign_relics.txt").lines().filter(|l| !l.starts_with('#')) {
+            let f: Vec<&str> = line.split('\t').collect();
+            let int = |i: usize| f.get(i).and_then(|s| s.parse::<i64>().ok());
+            match f[0] {
+                "R" if f.len() == 11 => {
+                    let (Some(id), Some(colour), Some(deep)) = (int(1), int(2), int(3)) else { continue };
+                    let pools: Vec<i32> = (4..10).filter_map(|i| int(i).map(|v| v as i32)).collect();
+                    let Ok(pools) = <[i32; 6]>::try_from(pools) else { continue };
+                    t.relics.insert(id as u32, RelicDef { colour: colour as u8, deep: deep != 0, pools, name: f[10].to_string() });
+                }
+                "E" if f.len() == 6 => {
+                    let (Some(id), Some(compat), Some(sort), Some(needs)) = (int(1), int(2), int(3), int(4)) else { continue };
+                    t.effects.insert(id as u32, EffectDef { compat: compat as i32, sort: sort as i32, needs_curse: needs != 0 });
+                    names.push((id as u32, f[5].to_string()));
+                }
+                "S" if f.len() > 2 => {
+                    sets.insert(format!("S{}", f[1]), std::sync::Arc::new(f[2..].iter().filter_map(|s| s.parse().ok()).collect()));
+                }
+                "P" if f.len() > 2 => {
+                    let Some(pool) = int(1) else { continue };
+                    let set = match sets.get(f[2]) {
+                        Some(s) => s.clone(),
+                        None => std::sync::Arc::new(f[2..].iter().filter_map(|s| s.parse().ok()).collect()),
+                    };
+                    t.pools.insert(pool as i32, set);
+                }
+                _ => {}
+            }
+        }
+        // Effects that share a name (one for plain relics, one for deep ones) are told apart by id.
+        let mut count: HashMap<&str, usize> = HashMap::new();
+        for (_, n) in &names {
+            *count.entry(n.as_str()).or_default() += 1;
+        }
+        for (id, n) in &names {
+            let label = if count[n.as_str()] > 1 { format!("{n} (#{id})") } else { n.clone() };
+            t.by_label.insert(label.clone(), *id);
+            t.labels.insert(*id, label);
+        }
+        t
+    })
+}
+
+fn effect_label(id: u32) -> String {
+    match id {
+        NONE_ID => NO_EFFECT.to_string(),
+        _ => tables().labels.get(&id).cloned().unwrap_or_else(|| format!("Effect #{id}")),
+    }
+}
+
+fn effect_id(label: &str) -> Option<u32> {
+    if label == NO_EFFECT {
+        return Some(NONE_ID);
+    }
+    tables().by_label.get(label).copied()
+}
+
+/// The order the game keeps a relic's effects in: by sort id, then id, empty slots last; each
+/// curse moves with the effect it belongs to.
+fn canonical(fx: [u32; 6]) -> [u32; 6] {
+    let t = tables();
+    let key = |e: u32| if e == NONE_ID { (i64::MAX, e) } else { (t.effects.get(&e).map_or(i64::MAX - 1, |d| d.sort as i64), e) };
+    let mut pairs = [(fx[0], fx[3]), (fx[1], fx[4]), (fx[2], fx[5])];
+    pairs.sort_by_key(|p| key(p.0));
+    [pairs[0].0, pairs[1].0, pairs[2].0, pairs[0].1, pairs[1].1, pairs[2].1]
+}
+
+/// Is this a relic the game itself could make? See the module notes.
+fn legal(relic: u32, fx: [u32; 6]) -> bool {
+    const ORDERS: [[usize; 3]; 6] = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]];
+    let t = tables();
+    let Some(r) = t.relics.get(&relic) else { return false };
+    if fx.iter().any(|&e| e != NONE_ID && !t.effects.contains_key(&e)) {
+        return false;
+    }
+    let rolls = |pool: i32, e: u32| t.pools.get(&pool).is_some_and(|s| s.contains(&e));
+    let needs = |e: u32| e != NONE_ID && t.effects[&e].needs_curse;
+    let fits = ORDERS.iter().any(|o| {
+        (0..3).all(|i| {
+            let (e, c) = (fx[o[i]], fx[o[i] + 3]);
+            let (pe, pc) = (r.pools[i], r.pools[i + 3]);
+            let effect_ok = if pe == -1 { e == NONE_ID } else { e != NONE_ID && rolls(pe, e) };
+            let curse_ok = match (pc, c) {
+                (_, NONE_ID) => !needs(e),
+                (-1, _) => false,
+                _ => e != NONE_ID && rolls(pc, c),
+            };
+            effect_ok && curse_ok
+        })
+    });
+    let mut groups = HashSet::new();
+    let clash = fx.iter().filter(|&&e| e != NONE_ID).map(|e| t.effects[e].compat).any(|g| g != -1 && !groups.insert(g));
+    fits && !clash && canonical(fx) == fx
+}
+
+/// The labels slot `k` (0-2 effects, 3-5 curses) of `relic` can be set to, the others staying as
+/// they are: the current one, and every one that leaves a relic the game could make.
+fn options(relic: u32, fx: [u32; 6], k: usize) -> Vec<String> {
+    let t = tables();
+    let Some(r) = t.relics.get(&relic) else { return vec![effect_label(fx[k])] };
+    let range = if k < 3 { 0..3 } else { 3..6 };
+    let mut cands: HashSet<u32> = r.pools[range].iter().filter_map(|p| t.pools.get(p)).flat_map(|s| s.iter().copied()).collect();
+    if k >= 3 {
+        cands.insert(NONE_ID);
+    }
+    let mut out: Vec<String> = cands
+        .into_iter()
+        .filter(|&e| e != fx[k])
+        .filter(|&e| {
+            let mut n = fx;
+            n[k] = e;
+            legal(relic, canonical(n))
+        })
+        .map(effect_label)
+        .collect();
+    out.push(effect_label(fx[k]));
+    out.sort_by_key(|l| (l != NO_EFFECT, l.to_lowercase()));
+    out.dedup();
+    out
+}
+
+#[derive(Clone, Debug)]
+enum Leaf {
+    /// Murks or Sigs: the entry's offset and size in the file, and the value's offset in its data.
+    Amount { off: usize, size: usize, at: usize },
+    /// One of a relic's six effect slots: the entry, where the relic starts in its data, the
+    /// relic's id, its object in the view and the slot (0-2 effects, 3-5 curses).
+    Effect { off: usize, size: usize, rec: usize, relic: u32, base: String, slot: usize },
+}
+
+/// The decrypted data of the entry at `off`, decrypted once per write.
+fn plain_of<'a>(raw: &[u8], plains: &'a mut HashMap<usize, Vec<u8>>, off: usize, size: usize) -> Result<&'a mut Vec<u8>, String> {
+    Ok(match plains.entry(off) {
+        std::collections::hash_map::Entry::Occupied(o) => o.into_mut(),
+        std::collections::hash_map::Entry::Vacant(slot) => {
+            let e = Entry { name: String::new(), offset: off, size };
+            slot.insert(decrypt(raw, &e).ok_or("the save's character data no longer decrypts")?)
+        }
+    })
+}
+
 #[derive(Clone, Debug)]
 struct NrBackend {
     raw: Vec<u8>,
-    /// Per leaf: the entry's offset and size in the file, and the value's offset in its data.
-    leaves: Vec<(usize, usize, usize)>,
+    leaves: Vec<Leaf>,
+}
+
+impl NrBackend {
+    /// A relic's six effect ids as the view now has them.
+    fn effects_in(view: &Value, base: &str) -> Option<[u32; 6]> {
+        let mut fx = [NONE_ID; 6];
+        for (k, key) in FX_KEYS.iter().enumerate() {
+            if let Some(v) = view.pointer(&format!("{base}/{key}")) {
+                fx[k] = effect_id(v.as_str()?)?;
+            }
+        }
+        Some(fx)
+    }
 }
 
 impl Backend for NrBackend {
-    fn write(&self, _view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
+    fn write(&self, view: &Value, changes: &[(usize, Value)]) -> Result<Vec<u8>, String> {
         if changes.is_empty() {
             return Ok(self.raw.clone());
         }
         let mut out = self.raw.clone();
         let mut plains: HashMap<usize, Vec<u8>> = HashMap::new();
+        let mut done = HashSet::new();
         for (id, v) in changes {
-            let (off, size, at) = *self.leaves.get(*id).ok_or("couldn't locate an edited value")?;
-            let n = int_in(v, 0, MAX_AMOUNT, "this amount")? as u32;
-            let p = match plains.entry(off) {
-                std::collections::hash_map::Entry::Occupied(o) => o.into_mut(),
-                std::collections::hash_map::Entry::Vacant(slot) => {
-                    let e = Entry { name: String::new(), offset: off, size };
-                    slot.insert(decrypt(&self.raw, &e).ok_or("the save's character data no longer decrypts")?)
+            match self.leaves.get(*id).ok_or("couldn't locate an edited value")? {
+                Leaf::Amount { off, size, at } => {
+                    let n = int_in(v, 0, MAX_AMOUNT, "this amount")? as u32;
+                    let p = plain_of(&self.raw, &mut plains, *off, *size)?;
+                    p.get_mut(*at..*at + 4).ok_or("couldn't locate an edited value")?.copy_from_slice(&n.to_le_bytes());
                 }
-            };
-            p.get_mut(at..at + 4).ok_or("couldn't locate an edited value")?.copy_from_slice(&n.to_le_bytes());
+                Leaf::Effect { off, size, rec, relic, base, .. } => {
+                    if !done.insert((*off, *rec)) {
+                        continue;
+                    }
+                    // Written in the game's order (each curse with its effect); the screen keeps the
+                    // order they were picked in, so undo and redo put back exactly what was there.
+                    let fx = canonical(Self::effects_in(view, base).ok_or("a relic effect isn't one the game has")?);
+                    if !legal(*relic, fx) {
+                        return Err("a relic was given effects the game never puts together, so the save wasn't written".into());
+                    }
+                    let p = plain_of(&self.raw, &mut plains, *off, *size)?;
+                    let stored = p.get(*rec + 4..*rec + 8).and_then(|b| b.try_into().ok()).map(u32::from_le_bytes);
+                    if stored.map(|s| s & 0x00FF_FFFF) != Some(*relic) {
+                        return Err("couldn't locate an edited relic".into());
+                    }
+                    for (k, at) in FX_AT.iter().enumerate() {
+                        p.get_mut(rec + at..rec + at + 4).ok_or("couldn't locate an edited relic")?.copy_from_slice(&fx[k].to_le_bytes());
+                    }
+                }
+            }
         }
         for (off, mut p) in plains {
             fix_sum(&mut p);
@@ -157,13 +381,66 @@ impl Backend for NrBackend {
         Ok(out)
     }
 
-    fn check(&self, _leaf: usize, v: &Value) -> Result<(), String> {
-        int_in(v, 0, MAX_AMOUNT, "this amount").map(|_| ())
+    fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
+        match self.leaves.get(leaf) {
+            Some(Leaf::Effect { .. }) => v.as_str().and_then(effect_id).map(|_| ()).ok_or_else(|| "Pick an effect from the list".to_string()),
+            _ => int_in(v, 0, MAX_AMOUNT, "this amount").map(|_| ()),
+        }
+    }
+
+    fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        let Some(Leaf::Effect { relic, base, slot, .. }) = self.leaves.get(leaf) else { return self.check(leaf, v) };
+        self.check(leaf, v)?;
+        let fx = Self::effects_in(view, base).ok_or("Pick an effect from the list")?;
+        if options(*relic, fx, *slot).iter().any(|o| Some(o.as_str()) == v.as_str()) {
+            Ok(())
+        } else {
+            Err("The game never gives this relic that effect alongside the others it has".into())
+        }
+    }
+
+    fn choices(&self, leaf: usize, view: &Value) -> Option<std::sync::Arc<Vec<String>>> {
+        let Some(Leaf::Effect { relic, base, slot, .. }) = self.leaves.get(leaf) else { return None };
+        let fx = Self::effects_in(view, base)?;
+        Some(std::sync::Arc::new(options(*relic, fx, *slot)))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
+}
+
+/// A relic's entry in the view, and the slots that can be edited on it.
+fn relic_view(p: &[u8], rec: usize) -> Option<(u32, [u32; 6], Map<String, Value>, Vec<usize>)> {
+    let t = tables();
+    let relic = le32(p, rec + 4)? & 0x00FF_FFFF;
+    let mut fx = [NONE_ID; 6];
+    for (k, at) in FX_AT.iter().enumerate() {
+        fx[k] = le32(p, rec + at)?;
+    }
+    let def = t.relics.get(&relic);
+    let mut m = Map::new();
+    let name = match def {
+        Some(d) if !d.name.is_empty() => d.name.clone(),
+        _ => format!("Relic {relic}"),
+    };
+    m.insert("Relic".into(), Value::from(name));
+    if let Some(d) = def {
+        m.insert("Colour".into(), Value::from(COLOURS.get(d.colour as usize).copied().unwrap_or("Red")));
+        m.insert("Deep".into(), Value::from(d.deep));
+    }
+    let has_curses = def.is_some_and(|d| d.pools[3..].iter().any(|&p| p != -1));
+    let mut slots = vec![];
+    for k in 0..6 {
+        let shown = if k < 3 { fx[k] != NONE_ID } else { fx[k - 3] != NONE_ID && (has_curses || fx[k] != NONE_ID) };
+        if shown {
+            m.insert(FX_KEYS[k].into(), Value::from(effect_label(fx[k])));
+            slots.push(k);
+        }
+    }
+    // Only relics whose id and effects are all in the game's tables are edited.
+    let known = def.is_some() && !(20_000..=30_035).contains(&relic) && fx.iter().all(|&e| e == NONE_ID || t.labels.contains_key(&e));
+    Some((relic, fx, m, if known { slots } else { vec![] }))
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
@@ -181,23 +458,34 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         let murks = le32(&p, s.name_at + 52).ok_or("the save ends early")?;
         let sigs = le32(&p, s.name_at - 64).ok_or("the save ends early")?;
         editable.insert(format!("/Characters/{i}/Murks"), leaves.len());
-        leaves.push((e.offset, e.size, s.name_at + 52));
+        leaves.push(Leaf::Amount { off: e.offset, size: e.size, at: s.name_at + 52 });
         editable.insert(format!("/Characters/{i}/Sigs"), leaves.len());
-        leaves.push((e.offset, e.size, s.name_at - 64));
+        leaves.push(Leaf::Amount { off: e.offset, size: e.size, at: s.name_at - 64 });
+        let mut list = vec![];
+        for (n, &rec) in s.relics.iter().enumerate() {
+            let Some((relic, _, m, slots)) = relic_view(&p, rec) else { continue };
+            let base = format!("/Characters/{i}/Relic list/{n}");
+            for k in slots {
+                editable.insert(format!("{base}/{}", FX_KEYS[k]), leaves.len());
+                leaves.push(Leaf::Effect { off: e.offset, size: e.size, rec, relic, base: base.clone(), slot: k });
+            }
+            list.push(Value::Object(m));
+        }
         let mut m = Map::new();
         m.insert("Name".into(), Value::from(s.name));
         m.insert("Slot".into(), Value::from(e.name.clone()));
         m.insert("Murks".into(), Value::from(murks));
         m.insert("Sigs".into(), Value::from(sigs));
-        m.insert("Relics".into(), Value::from(s.relics));
+        m.insert("Relics".into(), Value::from(s.relics.len()));
         m.insert("Inventory entries".into(), Value::from(s.items));
+        m.insert("Relic list".into(), Value::Array(list));
         chars.push(Value::Object(m));
     }
     if chars.is_empty() {
         return Err("this Nightreign save holds no character".into());
     }
     let view = json!({ "Characters": chars });
-    Ok(TreeDoc::new(view, editable, "Elden Ring Nightreign save", Box::new(NrBackend { raw: d.to_vec(), leaves })))
+    Ok(TreeDoc::new(view, editable, KIND, Box::new(NrBackend { raw: d.to_vec(), leaves })))
 }
 
 #[cfg(test)]
@@ -213,6 +501,7 @@ mod tests {
             let mut p = vec![0u8; size_plain];
             p[0..4].copy_from_slice(&[0x10, 0x00, 0x10, 0x00]);
             let mut o = 0x14;
+            let mut relic_at = vec![];
             // Two relics and one weapon among the states.
             for s in 0..STATES {
                 let ga: u32 = match s {
@@ -221,6 +510,9 @@ mod tests {
                     _ => 0,
                 };
                 p[o..o + 4].copy_from_slice(&ga.to_le_bytes());
+                if ga & 0xF000_0000 == 0xC000_0000 {
+                    relic_at.push(o);
+                }
                 o += match ga & 0xF000_0000 {
                     _ if ga == 0 => 8,
                     0x8000_0000 => 88,
@@ -228,6 +520,13 @@ mod tests {
                 };
             }
             let name_at = o + 0x94;
+            // The first relic: a deep one the game makes (two effects, no curses).
+            if let Some(&r) = relic_at.first() {
+                let words: [u32; 20] = [0xC080_0064, 0x801E_9043, 0x801E_9043, NONE_ID, 6_642_100, 7_003_400, NONE_ID, NONE_ID, NONE_ID, 0xFF00_0000, 0, 0, NONE_ID, NONE_ID, NONE_ID, NONE_ID, NONE_ID, NONE_ID, 0, 0];
+                for (k, w) in words.iter().enumerate() {
+                    p[r + k * 4..r + k * 4 + 4].copy_from_slice(&w.to_le_bytes());
+                }
+            }
             if i == 0 {
                 for (k, u) in "Player".encode_utf16().enumerate() {
                     p[name_at + k * 2..name_at + k * 2 + 2].copy_from_slice(&u.to_le_bytes());
@@ -290,6 +589,102 @@ mod tests {
         // Only the edited entry changed.
         let es = entries(&d).unwrap();
         assert_eq!(out[es[1].offset..], d[es[1].offset..]);
+    }
+
+    #[test]
+    fn the_game_tables_load() {
+        let t = tables();
+        assert!(t.relics.len() > 1_000 && t.effects.len() > 1_500 && t.pools.len() > 500);
+        assert!(t.relics[&2_003_011].deep);
+        // Every name maps back to its effect.
+        assert!(t.labels.iter().all(|(id, l)| t.by_label[l] == *id));
+    }
+
+    #[test]
+    fn relic_effects_change_only_to_combinations_the_game_makes() {
+        let d = sample(1, 1);
+        let mut doc = parse(&d).unwrap();
+        let base = "/Characters/0/Relic list/0";
+        assert_eq!(doc.view.pointer(&format!("{base}/Colour")).unwrap(), "Red");
+        let first = doc.view.pointer(&format!("{base}/Effect 1")).unwrap().as_str().unwrap().to_string();
+        let second = doc.view.pointer(&format!("{base}/Effect 2")).unwrap().as_str().unwrap().to_string();
+        assert!(doc.view.pointer(&format!("{base}/Effect 3")).is_none(), "an empty third slot isn't shown");
+        assert!(legal(2_003_011, [6_642_100, 7_003_400, NONE_ID, NONE_ID, NONE_ID, NONE_ID]));
+        // The second relic has no id the game knows: shown, not editable.
+        assert!(!doc.editable.keys().any(|k| k.starts_with("/Characters/0/Relic list/1/")));
+        let opts = doc.choices(&format!("{base}/Effect 1")).unwrap();
+        assert!(opts.len() > 5 && opts.contains(&first));
+        assert!(!opts.contains(&second), "two effects of one group are never offered");
+        // Something no deep relic rolls is refused.
+        let plain = effect_label(7_000_000);
+        assert!(!opts.contains(&plain));
+        assert!(doc.set(&format!("{base}/Effect 1"), Value::from(plain)).is_err());
+        // An offered effect is taken, the effects are kept in the game's order, and the save reads back so.
+        let pick = opts.iter().find(|o| **o != first).unwrap().clone();
+        doc.set(&format!("{base}/Effect 1"), Value::from(pick.clone())).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        let fx = |doc: &TreeDoc| canonical(NrBackend::effects_in(&doc.view, base).unwrap());
+        assert_eq!(fx(&back), fx(&doc));
+        // Undo and redo put back exactly what was picked.
+        doc.set(&format!("{base}/Effect 1"), Value::from(first.clone())).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set(&format!("{base}/Effect 1"), Value::from(pick.clone())).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), out);
+        assert!(legal(2_003_011, fx(&back)));
+        assert!([fx(&back)[0], fx(&back)[1]].contains(&effect_id(&pick).unwrap()));
+        let es = entries(&d).unwrap();
+        assert_eq!(out[es[1].offset..], d[es[1].offset..]);
+    }
+
+    /// `NR_SAMPLES=a.sl2,b.sl2 cargo test nightreign_public_saves -- --ignored`: every relic the
+    /// game made reads as one the game makes, and an offered change on each kind saves and reads back.
+    #[test]
+    #[ignore]
+    fn nightreign_public_saves() {
+        let Ok(list) = std::env::var("NR_SAMPLES") else { return };
+        for path in list.split(',') {
+            let d = std::fs::read(path).unwrap();
+            assert!(looks(&d));
+            let mut doc = parse(&d).unwrap();
+            assert_eq!(doc.to_bytes().unwrap(), d);
+            // Every relic the game made, straight from the file.
+            let (mut relics, mut legal_n) = (0, 0);
+            for e in entries(&d).unwrap().iter().filter(|e| e.name.starts_with("USER_DATA") && e.name[9..].parse::<u32>().is_ok_and(|n| n < 10)) {
+                let Some(p) = decrypt(&d, e) else { continue };
+                let Some(s) = slot(&p) else { continue };
+                for &rec in &s.relics {
+                    let (relic, fx, _, _) = relic_view(&p, rec).unwrap();
+                    relics += 1;
+                    legal_n += legal(relic, fx) as usize;
+                }
+            }
+            let mut edited = 0;
+            let ptrs: Vec<String> = doc.editable.keys().filter(|k| k.ends_with("/Effect 1")).cloned().collect();
+            for p in ptrs.iter().step_by(37).take(40) {
+                let cur = doc.view.pointer(p).unwrap().clone();
+                if let Some(o) = doc.choices(p).unwrap().iter().find(|o| Value::from(o.as_str()) != cur) {
+                    doc.set(p, Value::from(o.as_str())).unwrap();
+                    edited += 1;
+                }
+            }
+            eprintln!("{path}: {relics} relics, {legal_n} as the game makes them, {edited} edited");
+            assert!(legal_n * 1000 >= relics * 995);
+            let out = doc.to_bytes().unwrap();
+            let back = parse(&out).unwrap();
+            for c in 0..doc.view["Characters"].as_array().unwrap().len() {
+                let n = doc.view["Characters"][c]["Relic list"].as_array().unwrap().len();
+                for r in 0..n {
+                    let base = format!("/Characters/{c}/Relic list/{r}");
+                    let (a, b) = (NrBackend::effects_in(&doc.view, &base), NrBackend::effects_in(&back.view, &base));
+                    // Unedited relics keep their bytes (the game itself has one with a tie ordered the other way).
+                    assert!(b == a || b == a.map(canonical), "edited relics read back as edited, in the game's order");
+                }
+            }
+            if let Ok(dir) = std::env::var("NR_OUT") {
+                std::fs::write(std::path::Path::new(&dir).join(std::path::Path::new(path).file_name().unwrap()), &out).unwrap();
+            }
+        }
     }
 
     #[test]
