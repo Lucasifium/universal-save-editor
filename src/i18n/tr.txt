@@ -39570,39 +39570,6 @@ Bonus value
 Fused with
 = Birleşik
 
-No bonus
-= Bonus yok
-
-Durability up
-= Dayanıklılık +
-
-Durability up plus
-= Dayanıklılık ++
-
-Attack up
-= Saldırı +
-
-Attack up plus
-= Saldırı ++
-
-Critical hit up
-= Kritik vuruş +
-
-Throw distance up
-= Fırlatma menzili +
-
-Quick shot
-= Hızlı atış
-
-Five arrows
-= Beş ok
-
-Block up
-= Blok +
-
-Block up plus
-= Blok ++
-
 # src/game_ui/nightreign.rs
 
 Colour

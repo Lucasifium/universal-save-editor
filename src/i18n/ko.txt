@@ -39572,39 +39572,6 @@ Bonus value
 Fused with
 = 합체한 것
 
-No bonus
-= 보너스 없음
-
-Durability up
-= 내구도 증가
-
-Durability up plus
-= 내구도 증가 +
-
-Attack up
-= 공격력 증가
-
-Attack up plus
-= 공격력 증가 +
-
-Critical hit up
-= 치명타 증가
-
-Throw distance up
-= 투척 거리 증가
-
-Quick shot
-= 속사
-
-Five arrows
-= 화살 5발
-
-Block up
-= 방어 증가
-
-Block up plus
-= 방어 증가 +
-
 # src/game_ui/nightreign.rs
 
 Colour

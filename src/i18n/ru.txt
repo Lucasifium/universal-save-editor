@@ -39570,39 +39570,6 @@ Bonus value
 Fused with
 = Совмещено с
 
-No bonus
-= Без бонуса
-
-Durability up
-= Прочность +
-
-Durability up plus
-= Прочность ++
-
-Attack up
-= Атака +
-
-Attack up plus
-= Атака ++
-
-Critical hit up
-= Критический удар +
-
-Throw distance up
-= Дальность броска +
-
-Quick shot
-= Быстрый выстрел
-
-Five arrows
-= Пять стрел
-
-Block up
-= Блок +
-
-Block up plus
-= Блок ++
-
 # src/game_ui/nightreign.rs
 
 Colour

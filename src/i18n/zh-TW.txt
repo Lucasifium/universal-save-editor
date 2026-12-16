@@ -39622,39 +39622,6 @@ Bonus value
 Fused with
 = 已融合
 
-No bonus
-= 無加成
-
-Durability up
-= 耐久提升
-
-Durability up plus
-= 耐久大幅提升
-
-Attack up
-= 攻擊提升
-
-Attack up plus
-= 攻擊大幅提升
-
-Critical hit up
-= 暴擊提升
-
-Throw distance up
-= 投擲距離提升
-
-Quick shot
-= 速射
-
-Five arrows
-= 五連箭
-
-Block up
-= 防禦提升
-
-Block up plus
-= 防禦大幅提升
-
 # src/game_ui/nightreign.rs
 
 Colour

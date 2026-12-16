@@ -39572,39 +39572,6 @@ Bonus value
 Fused with
 = Fuso con
 
-No bonus
-= Nessun bonus
-
-Durability up
-= Durata +
-
-Durability up plus
-= Durata ++
-
-Attack up
-= Attacco +
-
-Attack up plus
-= Attacco ++
-
-Critical hit up
-= Colpo critico +
-
-Throw distance up
-= Gittata di lancio +
-
-Quick shot
-= Tiro rapido
-
-Five arrows
-= Cinque frecce
-
-Block up
-= Parata +
-
-Block up plus
-= Parata ++
-
 # src/game_ui/nightreign.rs
 
 Colour
