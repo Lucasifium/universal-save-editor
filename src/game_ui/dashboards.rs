@@ -241,8 +241,8 @@ pub fn hades(ui: &mut Ui, cx: &mut GameCtx) {
         }
     });
     let facts: Vec<(&str, String)> = [
-        ("Play time", cx.num("/GameState/GameplayTime").map(|s| format!("{:.1} hours", s / 3600.0))),
-        ("Deepest run", cx.int("/GameState/HighestRunDepthCache").map(|n| format!("{n} rooms"))),
+        ("Play time", cx.num("/GameState/GameplayTime").map(|s| trf("{0} hours", &[&format!("{:.1}", s / 3600.0)]))),
+        ("Deepest run", cx.int("/GameState/HighestRunDepthCache").map(|n| trf("{0} rooms", &[&n]))),
         ("Last killed by", cx.text("/GameState/CauseOfDeathDisplay").or_else(|| cx.text("/GameState/CauseOfDeath"))),
         ("Weapon", cx.text("/GameState/PrimaryWeaponName").map(|w| words(w.trim_start_matches("Weapon")))),
         ("Familiar", cx.text("/GameState/EquippedFamiliar").map(|f| words(f.trim_end_matches("Familiar")))),
@@ -1027,7 +1027,7 @@ pub fn rpg_maker(ui: &mut Ui, cx: &mut GameCtx) {
         for &id in &party {
             let a = format!("/actors/_data/@a/{id}");
             let name = cx.text(&format!("{a}/_name")).unwrap_or_else(|| trf("Actor {0}", &[&id]));
-            cx.tile(ui, &format!("{name}: level"), &format!("{a}/_level"), accent);
+            cx.tile(ui, &trf("{0}: level", &[&name]), &format!("{a}/_level"), accent);
         }
     });
     // Everyone the game has made, party members first.

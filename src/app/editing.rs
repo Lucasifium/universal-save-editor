@@ -317,7 +317,7 @@ impl App {
                 true
             }
             Err(e) => {
-                self.raw_error = Some(format!("Line {}, column {}: {e}", e.line(), e.column()));
+                self.raw_error = Some(trf("Line {0}, column {1}: {2}", &[&e.line(), &e.column(), &e]));
                 false
             }
         }

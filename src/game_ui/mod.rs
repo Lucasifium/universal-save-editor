@@ -27,6 +27,7 @@ mod indie;
 mod infinity;
 mod kotor;
 mod larian;
+mod last_epoch;
 mod nwn;
 mod lego;
 mod octopath;
@@ -224,6 +225,7 @@ pub enum Game {
     DarkestDungeon,
     DarkestDungeon2,
     Octopath,
+    LastEpoch,
     Dos2,
     Bg3,
     Wasteland3,
@@ -259,6 +261,7 @@ impl Game {
     pub fn name(self) -> Option<&'static str> {
         Some(match self {
             Game::Hades => "Hades",
+            Game::LastEpoch => "Last Epoch",
             Game::InfiniteFusion => "Pok\u{00E9}mon Infinite Fusion",
             Game::Stardew => "Stardew Valley",
             Game::Minecraft => "Minecraft",
@@ -348,6 +351,7 @@ impl Game {
             Game::DarkestDungeon => crate::i18n::tx("Hamlet"),
             Game::DarkestDungeon2 => crate::i18n::tx("Expedition"),
             Game::Octopath => crate::i18n::tx("Travellers"),
+            Game::LastEpoch => crate::i18n::tx("Character"),
             Game::Dos2 | Game::Bg3 => crate::i18n::tx("Party"),
             Game::Wasteland3 => crate::i18n::tx("Rangers"),
             Game::Valheim => crate::i18n::tx("Viking"),
@@ -497,6 +501,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         _ if has("/gameMode") && has("/changeSet") && has("/session") => Game::Subnautica,
         "Stellaris save" | "Hearts of Iron IV save" | "Europa Universalis IV save" | "Europa Universalis III save" | "Crusader Kings II save" | "Crusader Kings III save" | "Paradox save" => Game::Paradox,
         k if k.ends_with(" save (binary)") && crate::fmt::pdxbin::is_kind(k) => Game::Paradox,
+        "JSON" if crate::fmt::last_epoch::is_character(root) => Game::LastEpoch,
         _ => return simple::detect(kind, root).map(Game::Simple),
     })
 }
@@ -896,6 +901,7 @@ fn show_screen(game: Game, ui: &mut Ui, cx: &mut GameCtx) {
         Game::DarkestDungeon => darkest::show_dd1(ui, cx),
         Game::DarkestDungeon2 => darkest::show_dd2(ui, cx),
         Game::Octopath => octopath::show(ui, cx),
+        Game::LastEpoch => last_epoch::show(ui, cx),
         Game::Dos2 => larian::dos2(ui, cx),
         Game::Bg3 => larian::bg3(ui, cx),
         Game::Wasteland3 => survival::wasteland3(ui, cx),
