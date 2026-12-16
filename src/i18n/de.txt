@@ -35633,14 +35633,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Spielbildschirm: Murks und Sigs jedes Charakters mit der Anzahl der Relikte. Der verschlüsselte Spielstand wird geöffnet und seine Prüfsummen neu geschrieben. Bearbeitete Spielstände können online zur Kontosperrung führen (Easy Anti-Cheat): nur für das Offline-Spiel bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Murks und Sigs jedes Charakters sowie Effekte und Flüche jedes Relikts, nur zu Kombinationen geändert, die das Spiel erzeugt. Der verschlüsselte Spielstand wird geöffnet und seine Prüfsummen neu geschrieben. Bearbeitete Spielstände können online zur Kontosperrung führen (Easy Anti-Cheat): nur für das Offline-Spiel bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 aus %APPDATA%\Nightreign\<Steam-ID>. Murks und Sigs jedes Charakters im Spielstand; die Anzahl der Relikte wird angezeigt. Bearbeitete Werte oder Gegenstände können zur Sperrung deines Kontos führen, wenn du online spielst (Easy Anti-Cheat): Bearbeite nur Spielstände, die du offline spielst, und spiele danach offline. Relikte, Gefäße und der Rest des Spielstands bleiben unverändert. Spiel vorher schließen.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 aus %APPDATA%\Nightreign\<Steam-ID>. Murks und Sigs jedes Charakters sowie Effekte und Flüche jedes Relikts, nur zu Kombinationen geändert, die das Spiel selbst erzeugt. Bearbeitete Werte oder Gegenstände können zur Sperrung deines Kontos führen, wenn du online spielst (Easy Anti-Cheat): Bearbeite nur Spielstände, die du offline spielst, und spiele danach offline. Gefäße und der Rest des Spielstands bleiben unverändert. Spiel vorher schließen.
 
 Sigs
 = Sigs
@@ -39573,3 +39573,55 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Stufe von Fertigkeit {0}
 
+# src/game_ui/nightreign.rs
+
+Colour
+= Farbe
+
+Relic list
+= Reliktliste
+
+Search relics and effects:
+= Relikte und Effekte suchen:
+
+e.g. Improved Sorceries
+= z. B. Improved Sorceries
+
+Deep
+= Tief
+
+No relic matches.
+= Kein Relikt passt.
+
+Click a relic to change its effects.
+= Klicke auf ein Relikt, um seine Effekte zu ändern.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= Jede Liste bietet nur Effekte, die das Spiel auf diesem Relikt neben seinen anderen auswürfelt; Effekte, die sich ausschließen, oder ein tiefer Effekt ohne seinen Fluch werden nicht angeboten. Beim Speichern kommen die Effekte in die Reihenfolge des Spiels, jeder mit seinem Fluch.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Dieses Relikt steht nicht in den Spieltabellen dieses Editors, daher wird es nur angezeigt.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= {0} Relikte. Im Spiel noch nicht ausprobiert; bearbeite nur Spielstände, die du offline spielst.
+
+Effect 1
+= Effekt 1
+
+Effect 2
+= Effekt 2
+
+Effect 3
+= Effekt 3
+
+Curse 1
+= Fluch 1
+
+Curse 2
+= Fluch 2
+
+Curse 3
+= Fluch 3
+
+White
+= Weiß
