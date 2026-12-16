@@ -27309,8 +27309,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = 게임 화면: Frank의 레벨, PP, 최대 체력, 스킬(모든 스킬 배우기 및 레벨 50 달성 버튼 포함). 세이브의 블록 체크섬은 다시 기록됩니다. 공개 스피드런 연습 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= 게임 화면: Frank의 레벨, PP, 돈, 공격, 속도, 체력, 아이템 슬롯, 투척 강화(최대로 올리는 버튼 포함). 불러오기 화면의 사본도 함께 맞추며 파일의 CRC-32 다섯 개는 다시 기록됩니다. 공개 스피드런 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= 게임 화면: Frank의 레벨, PP, 돈, 공격, 속도, 체력, 아이템 슬롯, 투척 강화(최대로 올리는 버튼 포함). 불러오기 화면의 사본도 함께 맞추며 파일의 CRC-32는 모두 다시 기록됩니다. 공개 스피드런 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 게임 화면: GMP(및 FOB 지갑), 영웅 포인트와 악마 포인트, 모든 Mother Base 대원(계급, 스킬, 부서, 사기, 숙련도, 능력치 보너스, 전원 S++ 승급 및 사기 최대 버튼 포함), 제작 재료 최대로 버튼이 있는 자원 비축량, 모든 Mother Base 부서를 여는 버튼, Mother Base와 누적 통계 카운터. 세이브의 나머지 모든 변수는 게임 자체의 변수 이름으로 트리에 있습니다. 세이브의 암호화와 체크섬은 기록할 때 다시 처리됩니다. Ground Zeroes 세이브(Steam\userdata\<account>\311340\remote의 mgsv_gz_save_data_gl_en0/1)는 16진수 보기용으로 복호화되며 기록할 때 체크섬을 다시 계산합니다. 실제 세이브로 시험했습니다
@@ -29862,8 +29862,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = 게임 화면: 크레딧, 발사한 탄 수, 발견한 동물, 확인한 흔적, 플레이 시간. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= 게임 화면: 골드, 레벨, 다음 레벨까지의 경험치, 여섯 가지 힘의 풀(불, 대지, 물, 어둠, 바람, 신성). 세이브의 두 체크섬은 다시 기록됩니다. 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= 게임 화면: 골드, 레벨, 다음 레벨까지의 경험치, 여섯 가지 힘의 풀(불, 대지, 물, 어둠, 바람, 신성). 세이브의 두 체크섬은 다시 기록됩니다. 이전 버전의 게임은 이 값들을 SAVE_SYSTEM_<n>.DAT(체크섬 없음)에 저장하며, 이 파일은 별도의 화면에서 열립니다. 이전 버전의 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = 게임 화면: 돈, 길드 등급, 게임이 집계하는 합계(번 돈, 처치한 적, 클리어한 던전, 최장 콤보, 플레이 시간). 공개된 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -40073,6 +40073,12 @@ Finish all research
 
 Sets every bureaucracy research item to done (1).
 = 관료 연구 항목을 모두 완료(1)로 설정합니다.
+
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= AppData\Local\ASTLIBRA\SAVE의 SAVE_SYSTEM_<n>.DAT입니다. 이전 버전의 게임이 기록하는 파일입니다(그 SAVE_<n>.DAT 파일은 29,532바이트이며 체크섬이 없습니다). 세 세이브의 레벨, 골드, 다음 레벨까지의 경험치, 여섯 가지 힘의 풀: 슬롯 1~3은 SAVE_<n>00~SAVE_<n>02입니다. 이 파일에는 체크섬이 없습니다.
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= 먼저 게임을 종료하세요. 이전 게임 버전의 이 파일에는 체크섬이 없습니다. 슬롯 1~3은 세이브 SAVE_<n>00~SAVE_<n>02의 것입니다. 레벨은 게임에 표시되는 숫자만 바꾸며, 레벨이 주는 능력치 포인트는 추가되지 않습니다.
 
 # Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
 GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.

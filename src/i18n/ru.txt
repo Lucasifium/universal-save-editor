@@ -27309,8 +27309,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = Экран игры: уровень Фрэнка, PP, максимум здоровья и навыки (с кнопками «выучить все навыки» и «достичь уровня 50»); контрольные суммы блоков сохранения переписываются. Проверено на публичных тренировочных сохранениях спидраннеров; в игре ещё не пробовалось
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= Экран игры: уровень Фрэнка, PP, деньги и улучшения атаки, скорости, здоровья, слотов предметов и метания (с кнопкой для максимума), а копия на экране загрузки синхронизируется; пять CRC-32 файла переписываются. Проверено на публичных сохранениях спидраннеров; в игре ещё не пробовалось
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= Экран игры: уровень Фрэнка, PP, деньги и улучшения атаки, скорости, здоровья, слотов предметов и метания (с кнопкой для максимума), а копия на экране загрузки синхронизируется; все CRC-32 файла переписываются. Проверено на публичных сохранениях спидраннеров; в игре ещё не пробовалось
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Экран игры: GMP (и кошелёк FOB), очки героизма и демонов, все сотрудники Mother Base (ранг, навык, отдел, мораль, мастерство, бонус к характеристикам; кнопки «повысить всех до S++» и «максимум морали»), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка открытия всех отделов Mother Base и счётчики Mother Base и общей статистики; все остальные переменные сохранения находятся в дереве под собственными именами переменных игры. Шифрование и контрольная сумма сохранения пересчитываются при записи. Сохранения Ground Zeroes (mgsv_gz_save_data_gl_en0/1 в Steam\userdata\<account>\311340\remote) расшифровываются для шестнадцатеричного просмотра, контрольная сумма пересчитывается при записи. Проверено на настоящем сохранении
@@ -29860,8 +29860,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = Экран игры: кредиты, сделанные выстрелы, замеченные животные, осмотренные следы и время игры. Проверено на публичном сохранении, в игре ещё не опробовано
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= Экран игры: золото, уровень, опыт до следующего уровня и шесть пулов силы (огонь, земля, вода, тьма, ветер, свет); две контрольные суммы сохранения записываются заново. Проверено на публичных сохранениях, в игре ещё не опробовано
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= Экран игры: золото, уровень, опыт до следующего уровня и шесть пулов силы (огонь, земля, вода, тьма, ветер, свет); две контрольные суммы сохранения записываются заново. Старые версии игры хранят эти значения в SAVE_SYSTEM_<n>.DAT (без контрольных сумм), который открывается на отдельном экране. Проверено на публичных сохранениях старой версии, в игре ещё не опробовано
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = Экран игры: деньги, ранг гильдии и итоги, которые ведёт игра (заработанные деньги, побеждённые враги, пройденные подземелья, самое длинное комбо, время игры). Проверено на публичном сохранении, в игре ещё не опробовано
@@ -40069,6 +40069,12 @@ Finish all research
 
 Sets every bureaucracy research item to done (1).
 = Отмечает каждый пункт бюрократических исследований как завершённый (1).
+
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= SAVE_SYSTEM_<n>.DAT из AppData\Local\ASTLIBRA\SAVE, который пишут старые версии игры (их файлы SAVE_<n>.DAT занимают 29 532 байта и не имеют контрольных сумм). Уровень, золото, опыт до следующего уровня и шесть пулов силы трёх сохранений: слоты 1–3 — это SAVE_<n>00–SAVE_<n>02. У файла нет контрольной суммы.
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= Сначала закройте игру. У этого файла старой версии игры нет контрольной суммы; слоты 1–3 относятся к сохранениям SAVE_<n>00–SAVE_<n>02. Уровень меняет только число, которое показывает игра; очки характеристик за уровень не добавляются.
 
 # Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
 GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
