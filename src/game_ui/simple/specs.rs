@@ -19,7 +19,7 @@ pub static SPECS: &[Spec] = &[OPENXCOM, XCOM_DOS, RCT2, COTL, FALLOUT_SHELTER, D
     // PlayStation 1 and 2 (ps_specs.rs)
     SOTN, FF8, FFT, RE1, KH2, MK64, GOLDENEYE, BANJO_KAZOOIE, OOT, SMASH64, TORCHLIGHT3, WRECKFEST, EVIL_WITHIN, BORDERLANDS1,
     // PlayStation 1 and 2 (ps_specs.rs), continued
-    CRASH, KH1, GT1, BL4, WUKONG, BOTW, RAYMAN, CTR, THPS, PAYDAY2, FS_FARM, FS17, FS_CAREER, FS15, GAS_STATION_SIM, THIEF_SIM, HOUSE_FLIPPER, TAVERN_MASTER, ROAD_REDEMPTION, SILENT_HILL, SOPHIE, FIRIS, DREDGE, PC_BUILDING_SIM, OUTWARD, SUPRALAND, WARM_SNOW, READY_OR_NOT, SUNSHINE, LUIGI, WINDWAKER, TEKKEN1, TEKKEN2, TEKKEN3, DMC_PS2, WIZARD_OF_LEGEND, MAGICRAFT, KAGERO, AOT1, AOT2, DW7XL, WO3U, SW5, WO1, SAMURAI2, DW4H, GTASA, GTA4, SPT, ARKHAM_CITY, GRANDIA2, DONT_STARVE, MON_BAZOU, DEAD_ISLAND, CHRONO_CROSS, TOV, SA2_CHAO, KIDICARUS, TKC, DQ8, POLICE_SIM, ALIENS_FE, DOT_HACK,
+    CRASH, KH1, GT1, BL4, WUKONG, BOTW, RAYMAN, CTR, THPS, PAYDAY2, FS_FARM, FS17, FS_CAREER, FS15, GAS_STATION_SIM, THIEF_SIM, HOUSE_FLIPPER, TAVERN_MASTER, ROAD_REDEMPTION, SILENT_HILL, SOPHIE, FIRIS, DREDGE, PC_BUILDING_SIM, OUTWARD, SUPRALAND, WARM_SNOW, READY_OR_NOT, SUNSHINE, LUIGI, WINDWAKER, TEKKEN1, TEKKEN2, TEKKEN3, DMC_PS2, WIZARD_OF_LEGEND, MAGICRAFT, KAGERO, AOT1, AOT2, DW7XL, WO3U, SW5, WO1, SAMURAI2, DW4H, GTASA, GTA4, LAST_REMNANT, SPT, ARKHAM_CITY, GRANDIA2, DONT_STARVE, MON_BAZOU, DEAD_ISLAND, CHRONO_CROSS, TOV, SA2_CHAO, KIDICARUS, TKC, DQ8, POLICE_SIM, ALIENS_FE, DOT_HACK,
     MAD_MAX,
     RAFT, RAFT_PLAYER,
     MANEATER,
@@ -973,7 +973,7 @@ const FFPR: Spec = Spec {
     accent: (60, 110, 200),
     kind: None,
     markers: &["/userData/owendGil", "/userData/ownedCharacterList"],
-    subtitle: "One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)",
+    subtitle: "One save slot of FINAL FANTASY I to VI Pixel Remaster",
     tiles: &[("Gil", "/userData/owendGil"), ("Total gil", "/userData/totalGil"), ("Steps", "/userData/steps")],
     sections: &[Section {
         title: "Progress",
@@ -986,7 +986,7 @@ const FFPR: Spec = Spec {
     tables: &[Table {
         title: "Characters",
         path: "/userData/ownedCharacterList/target",
-        name: &["/id"],
+        name: &["/name"],
         cols: &[
             ("Experience", "/currentExp"), ("HP", "/parameter/currentHP"), ("MP", "/parameter/currentMP"), ("Bonus max HP", "/parameter/addtionalMaxHp"), ("Bonus max MP", "/parameter/addtionalMaxMp"),
             ("Bonus power", "/parameter/addtionalPower"), ("Bonus vitality", "/parameter/addtionalVitality"), ("Bonus agility", "/parameter/addtionalAgility"), ("Bonus intelligence", "/parameter/addtionalIntelligence"), ("Bonus spirit", "/parameter/addtionalSpirit"), ("Bonus magic", "/parameter/addtionalMagic"), ("Bonus luck", "/parameter/addtionalLuck"),
@@ -2204,11 +2204,11 @@ const MOONLIGHTER: Spec = Spec {
             ("Cultures defeated", "/gameSlot/culturesDefeated"), ("Equipped weapon set", "/gameSlot/equippedWeaponSet"),
         ],
     }],
-    lists: &[
-        List { title: "Backpack", path: "/gameSlot/willInventory", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
-        List { title: "Equipped", path: "/gameSlot/willEquippedItems", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
+    lists: &[],
+    tables: &[
+        Table { title: "Backpack", path: "/gameSlot/willInventory", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Equipped", path: "/gameSlot/willEquippedItems", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
     ],
-    tables: &[],
 };
 
 // ------------------------------------------------------------------ Wasteland 2

@@ -1,5 +1,5 @@
-//! Baldur's Gate / Icewind Dale (Infinity Engine, Enhanced Editions): the party's gold and
-//! reputation, and each party member's sheet (experience, hit points, levels, abilities,
+//! Baldur's Gate / Icewind Dale (Infinity Engine: the Enhanced Editions and the original
+//! Baldur's Gate, Baldur's Gate II and Icewind Dale): the party's gold and reputation, and each party member's sheet (experience, hit points, levels, abilities,
 //! alignment and item stacks).
 
 use crate::i18n::{tr, trf};
@@ -24,7 +24,14 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(176, 128, 48);
     let members = keys(cx, "/Party members");
     let leader = members.first().cloned().unwrap_or_else(|| "Party".into());
-    let mut sub = vec!["Baldur's Gate / Icewind Dale (Enhanced Edition)".to_string()];
+    use crate::fmt::infinity::{KIND_IWD, KIND_V11, KIND_V21};
+    let edition = match cx.tree.map(|t| t.kind_name.as_str()) {
+        Some(KIND_V11) => tr("Baldur's Gate (original edition)"),
+        Some(KIND_V21) => tr("Baldur's Gate II (original edition)"),
+        Some(KIND_IWD) => tr("Icewind Dale (original edition)"),
+        _ => tr("Baldur's Gate / Icewind Dale (Enhanced Edition)"),
+    };
+    let mut sub = vec![edition.to_string()];
     if let Some(c) = cx.int("/Global variables/CHAPTER") {
         sub.push(trf("Chapter {0}", &[&c]));
     }

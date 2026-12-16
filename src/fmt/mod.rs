@@ -31,6 +31,7 @@ pub mod prison;
 pub mod dq11;
 pub mod koei;
 pub mod chronicon;
+pub mod lastremnant;
 pub mod dqb2;
 pub mod gothic;
 pub mod saofb;
@@ -90,6 +91,7 @@ pub mod hld;
 pub mod payday2;
 pub mod wwz;
 pub mod ffpr;
+pub mod ffpr_names;
 pub mod fantasian;
 pub mod kh3;
 mod kh3_tables;
@@ -309,6 +311,7 @@ pub mod kh2;
 pub mod sm64;
 pub mod botw;
 pub mod totk;
+pub mod totk_armour;
 pub mod totk_names;
 pub mod minishcap;
 pub mod mldt;
@@ -358,6 +361,7 @@ pub mod bayonetta;
 pub mod bloodborne;
 pub mod edf5;
 pub mod nioh2;
+mod nioh2_effects;
 mod nioh2_items;
 pub mod nioh3;
 mod nioh3_items;
@@ -1405,6 +1409,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if lastremnant::looks(d) {
+        if let Ok(t) = lastremnant::parse(d) {
+            return Some(t);
+        }
+    }
     if chronicon::looks(d) {
         if let Ok(t) = chronicon::parse(d) {
             return Some(t);
@@ -1457,6 +1466,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
     }
     if astlibra::looks(d) {
         if let Ok(t) = astlibra::parse(d) {
+            return Some(t);
+        }
+    }
+    if astlibra::looks_older(d) {
+        if let Ok(t) = astlibra::parse_older(d) {
             return Some(t);
         }
     }

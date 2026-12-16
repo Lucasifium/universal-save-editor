@@ -46,6 +46,7 @@ mod ffr;
 mod fallout3nv;
 mod ff16;
 mod nier;
+mod nioh2;
 mod nightreign;
 mod sims;
 mod screens2;
@@ -126,6 +127,7 @@ mod trucks;
 mod x4;
 mod mgsv;
 mod mhrise;
+mod ffpr;
 mod woh;
 
 use crate::i18n::{tr, tr_any, trf};
@@ -457,7 +459,7 @@ pub fn detect(kind: &str, root: &Value) -> Option<Game> {
         "Torchlight II character" => Game::Torchlight2,
         k if k.starts_with("Star Wars: KOTOR") => Game::Kotor,
         k if k.starts_with("Neverwinter Nights") => Game::Nwn,
-        crate::fmt::infinity::KIND => Game::Infinity,
+        crate::fmt::infinity::KIND | crate::fmt::infinity::KIND_V21 | crate::fmt::infinity::KIND_V11 | crate::fmt::infinity::KIND_IWD => Game::Infinity,
         crate::fmt::infinity::KIND_PST => Game::Torment,
         crate::fmt::dragonage::KIND | crate::fmt::dragonage::KIND_2 => Game::DragonAge,
         crate::fmt::half_life::KIND_GOLDSRC => Game::HalfLife,
@@ -2033,6 +2035,9 @@ mod tests {
         assert_eq!(detect("Fallout 2 save", &json!({"Save": {}})), Some(Game::Fallout12));
         assert_eq!(detect("Deus Ex map save", &json!({})), Some(Game::DeusEx));
         assert_eq!(detect(crate::fmt::infinity::KIND, &json!({})), Some(Game::Infinity));
+        for k in [crate::fmt::infinity::KIND_V21, crate::fmt::infinity::KIND_V11, crate::fmt::infinity::KIND_IWD] {
+            assert_eq!(detect(k, &json!({})), Some(Game::Infinity));
+        }
         assert_eq!(detect(crate::fmt::infinity::KIND_PST, &json!({})), Some(Game::Torment));
         assert_eq!(detect(crate::fmt::dragonage::KIND, &json!({})), Some(Game::DragonAge));
         assert_eq!(detect(crate::fmt::dragonage::KIND_2, &json!({})), Some(Game::DragonAge));

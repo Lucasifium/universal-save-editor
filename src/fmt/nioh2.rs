@@ -1,10 +1,13 @@
 //! Nioh 2 (`SAVEDATA.BIN`, 2,715,432 bytes, decrypted by `katana`): named values in the data
 //! after the 0x148-byte header. Offsets (amrita, gold, level, the eight attributes and the
-//! proficiency table) follow alfizari's Nioh 2 save editor (Apache-2.0), which lists them
-//! from the start of the decrypted file; here they are taken from the data after the header.
+//! proficiency table), the item and gear slots and the effect names follow alfizari's Nioh 2
+//! save editor (Apache-2.0), which lists them from the start of the decrypted file; here they are
+//! taken from the data after the header.
 
 use super::fields::{Builder, Checksum, Kind};
+use super::nioh2_effects::EFFECTS;
 use super::nioh2_items::{ITEMS, KINDS};
+use serde_json::{json, Value};
 use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Nioh 2 save";
@@ -37,7 +40,7 @@ const PROFS: [(&str, usize); 9] = [
 ];
 
 /// Item slots: 900 of 0x88 bytes (the item id as a u16, then at +4 the count); gear (weapons,
-/// armour, soul cores, accessories) in 700 slots of 0x90 bytes, laid out the same way. An empty
+/// armour, soul cores, accessories) in 700 slots of 0x90 bytes, starting the same way. An empty
 /// slot has id 0 or 0xFFFF. Slot layout from the same editor.
 const ITEMS_AT: usize = 0x105EC8 - HEADER;
 const ITEM_SIZE: usize = 0x88;
@@ -71,6 +74,63 @@ fn item(id: u16) -> Option<(&'static str, &'static str)> {
 
 /// Labels already used, per group, so repeated names get a number across both lists.
 type Seen = std::collections::HashMap<(&'static str, String), usize>;
+
+/// The name of a gear effect (the save keeps its id as a u32 whose high half is zero).
+fn effect(id: u32) -> String {
+    u16::try_from(id)
+        .ok()
+        .and_then(|i| EFFECTS.binary_search_by_key(&i, |e| e.0).ok())
+        .map_or_else(|| format!("Effect {id:04X}"), |i| EFFECTS[i].1.to_string())
+}
+
+/// Where gear effects start in a gear slot, and how many there are: an effect is its id (u32,
+/// 0xFFFFFFFF when the slot is free), its value (u32) and four bytes not read here.
+const EFFECTS_AT: usize = 0x30;
+const EFFECT_SLOTS: usize = 7;
+const EFFECT_SIZE: usize = 12;
+
+/// Every filled gear slot by group and name, with its level (u16 at +6), familiarity (u32 at
+/// +0xC, a hundred times what the game shows) and effects, all shown only: the most familiarity a
+/// piece can have depends on its rarity, and an effect value's range depends on the effect.
+fn gear(b: &mut Builder, d: &[u8]) {
+    let mut seen = Seen::new();
+    for s in 0..GEAR_SLOTS {
+        let o = GEAR_AT + s * GEAR_SIZE;
+        let Some(rec) = d.get(o..o + GEAR_SIZE) else { break };
+        let id = u16::from_le_bytes([rec[0], rec[1]]);
+        if id == 0 || id == 0xFFFF {
+            continue;
+        }
+        let (name, grp) = match item(id) {
+            Some((name, kind)) => (
+                name.to_string(),
+                match group(kind).0 {
+                    g @ ("Weapons" | "Armour" | "Soul cores" | "Accessories") => g,
+                    _ => "Other gear",
+                },
+            ),
+            None => (format!("Item {:02X}{:02X}", rec[0], rec[1]), "Other gear"),
+        };
+        let k = seen.entry((grp, name.clone())).or_default();
+        *k += 1;
+        let label = if *k > 1 { format!("{name} ({k})") } else { name };
+        let u32_at = |at: usize| u32::from_le_bytes([rec[at], rec[at + 1], rec[at + 2], rec[at + 3]]);
+        let effects: Vec<Value> = (0..EFFECT_SLOTS)
+            .map(|e| EFFECTS_AT + e * EFFECT_SIZE)
+            .filter(|&at| u32_at(at) != u32::MAX)
+            .map(|at| match u32_at(at + 4) {
+                0 => Value::from(effect(u32_at(at))),
+                v => Value::from(format!("{} ({v})", effect(u32_at(at)))),
+            })
+            .collect();
+        let row = json!({
+            "Level": u16::from_le_bytes([rec[6], rec[7]]),
+            "Familiarity": u32_at(0xC) / 100,
+            "Effects": effects,
+        });
+        b.info(&["Gear", grp, &label], row);
+    }
+}
 
 /// Every filled slot of a slot list, by group and name; counts of consumables, smithing
 /// materials and ammunition can be changed (1 to 9,999), the rest is shown.
@@ -123,7 +183,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     let mut seen = Seen::new();
     slots(&mut b, d, &mut seen, ITEMS_AT, ITEM_SIZE, ITEM_SLOTS);
-    slots(&mut b, d, &mut seen, GEAR_AT, GEAR_SIZE, GEAR_SLOTS);
+    gear(&mut b, d);
     Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.")))
 }
 
@@ -175,12 +235,27 @@ mod tests {
         let sword = ITEMS.iter().find(|e| e.1 == "Wooden Sword").unwrap().0;
         d[g..g + 2].copy_from_slice(&sword.to_le_bytes());
         d[g + 4] = 1;
+        d[g + 6..g + 8].copy_from_slice(&150u16.to_le_bytes());
+        d[g + 0xC..g + 0x10].copy_from_slice(&99_900u32.to_le_bytes());
+        let crit = EFFECTS.iter().find(|e| e.1 == "Melee Damage (Critical)").unwrap().0;
+        for e in 0..EFFECT_SLOTS {
+            let at = g + EFFECTS_AT + e * EFFECT_SIZE;
+            d[at..at + 4].copy_from_slice(&u32::MAX.to_le_bytes());
+        }
+        d[g + EFFECTS_AT..g + EFFECTS_AT + 4].copy_from_slice(&u32::from(crit).to_le_bytes());
+        d[g + EFFECTS_AT + 4..g + EFFECTS_AT + 8].copy_from_slice(&86u32.to_le_bytes());
+        let set = g + EFFECTS_AT + EFFECT_SIZE;
+        d[set..set + 4].copy_from_slice(&0xE401u32.to_le_bytes());
+        d[set + 4..set + 8].copy_from_slice(&0u32.to_le_bytes());
         let mut doc = parse(&d).unwrap();
         let p = "/Items/Smithing materials/Highest Quality Wood";
         assert_eq!(doc.view.pointer(p).unwrap(), 12);
         assert!(!doc.editable.contains_key("/Items/Key items/Righteous Jasper"));
-        assert!(!doc.editable.contains_key("/Items/Weapons/Wooden Sword"));
-        assert_eq!(doc.view.pointer("/Items/Weapons/Wooden Sword").unwrap(), 1);
+        let sword = doc.view.pointer("/Gear/Weapons/Wooden Sword").unwrap();
+        assert_eq!(sword["Level"], 150);
+        assert_eq!(sword["Familiarity"], 999);
+        assert_eq!(sword["Effects"], json!(["Melee Damage (Critical) (86)", "Effect E401"]));
+        assert!(!doc.editable.keys().any(|k| k.starts_with("/Gear")), "gear is shown only");
         assert!(doc.set(p, serde_json::Value::from(0)).is_err());
         doc.set(p, serde_json::Value::from(MAX_COUNT)).unwrap();
         let out = doc.to_bytes().unwrap();
@@ -203,6 +278,12 @@ mod tests {
         let items = doc.view.pointer("/Items").unwrap().as_object().unwrap().clone();
         for (g, v) in &items {
             println!("{g}: {}", v.as_object().unwrap().len());
+        }
+        let gear = doc.view.pointer("/Gear").unwrap().as_object().unwrap();
+        for (g, v) in gear {
+            let v = v.as_object().unwrap();
+            let unnamed = v.values().flat_map(|p| p["Effects"].as_array().unwrap()).filter(|e| e.as_str().unwrap().starts_with("Effect ")).count();
+            println!("{g}: {} ({unnamed} effects without a name)", v.len());
         }
         let k = doc.editable.keys().find(|k| k.starts_with("/Items/Consumables/")).unwrap().clone();
         doc.set(&k, serde_json::Value::from(42)).unwrap();
