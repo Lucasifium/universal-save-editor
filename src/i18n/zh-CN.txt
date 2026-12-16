@@ -12334,8 +12334,8 @@ data.sav in %APPDATA%\\Sega\\LikeADragonIshin. Food, seafood and crafting materi
 data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read). Checked on real saves, not yet tried in the game.
 = Steam\userdata\<account>\3357650\remote\win64_save中的data000.bin及槽位文件，需用您自己的Steam账号打开。物品、武器和特性按游戏自身的代码列出（不读取包含名称的文本文件）。已在真实存档上检查，尚未在游戏中测试。
 
-file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry.
-= www\save 中的 file<n>.rpgsave：蛤蜊、Headspace 和 Faraway Town 中每位朋友的等级、爱心和果汁，以及您携带的所有零食、玩具、武器和护符。
+file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry. The other world's bag is stored until you go back there.
+= www\save 中的 file<n>.rpgsave：蛤蜊、Headspace 和 Faraway Town 中每位朋友的等级、爱心和果汁，以及您携带的所有零食、玩具、武器和护符。 另一个世界的背包会被存放，直到你回到那里。
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 中的 save.dloop。存档的 压缩数据会被解包，并用本机任意游戏的 压缩库（游戏自带的即可）重新打包，同时重新生成文件校验和。请先关闭游戏并为其关闭 Steam 云，否则 Steam 可能会恢复旧存档。武器、饰品和石板以数字形式存储，不会列出。
@@ -40448,8 +40448,8 @@ Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). 
 Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
 = 把 18 个 Vasebreaker 和 I, Zombie 解谜的奖杯都设为已获胜（1）。两项无尽连胜记录保持不变。
 
-Headspace snacks and toys (kept aside while in Faraway Town)
-= Headspace 的零食和玩具（在 Faraway Town 期间暂存）
+Stored Headspace bag
+= 存放的 Headspace 背包
 
-Faraway Town items (kept aside while in Headspace)
-= Faraway Town 的物品（在 Headspace 期间暂存）
+Stored Faraway Town bag
+= 存放的 Faraway Town 背包

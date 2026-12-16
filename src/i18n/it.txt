@@ -12261,8 +12261,8 @@ data.sav in %APPDATA%\\Sega\\LikeADragonIshin. Food, seafood and crafting materi
 data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read). Checked on real saves, not yet tried in the game.
 = data000.bin e i file degli slot in Steam\userdata\<account>\3357650\remote\win64_save, aperti con il tuo account Steam. Oggetti, armi e vantaggi sono elencati con i codici del gioco (i suoi file di testo, che contengono i nomi, non vengono letti). Verificato su salvataggi reali, non ancora provato nel gioco.
 
-file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry.
-= file<n>.rpgsave in www\save: Clams, livello, cuore e succo di ogni amico in Headspace e Faraway Town, e ogni snack, giocattolo, arma e ciondolo che porti con te.
+file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry. The other world's bag is stored until you go back there.
+= file<n>.rpgsave in www\save: Clams, livello, cuore e succo di ogni amico in Headspace e Faraway Town, e ogni snack, giocattolo, arma e ciondolo che porti con te. La borsa dell'altro mondo resta da parte finché non ci torni.
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = save.dloop in Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01. I dati compressi del salvataggio vengono decompressi e ricompressi con la libreria di compressione di un qualsiasi gioco presente su questo PC (funziona quella del gioco stesso), e il checksum del file viene rigenerato. Chiudere prima il gioco e disattivare Steam Cloud, altrimenti Steam potrebbe riportare il vecchio salvataggio. Armi, ninnoli e lastre sono memorizzati come numeri e non sono elencati.
@@ -40402,8 +40402,8 @@ Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). 
 Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
 = Imposta a vinto (1) il trofeo di ciascuno dei 18 puzzle Vasebreaker e I, Zombie. Le due serie infinite restano come sono.
 
-Headspace snacks and toys (kept aside while in Faraway Town)
-= Snack e giocattoli di Headspace (messi da parte mentre sei a Faraway Town)
+Stored Headspace bag
+= Borsa di Headspace riposta
 
-Faraway Town items (kept aside while in Headspace)
-= Oggetti di Faraway Town (messi da parte mentre sei in Headspace)
+Stored Faraway Town bag
+= Borsa di Faraway Town riposta

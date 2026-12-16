@@ -12363,8 +12363,8 @@ data.sav in %APPDATA%\\Sega\\LikeADragonIshin. Food, seafood and crafting materi
 data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read). Checked on real saves, not yet tried in the game.
 = Steam\userdata\<account>\3357650\remote\win64_save内のdata000.binとスロットファイル（ご自身のSteamアカウントで開きます）。アイテム、武器、パークはゲーム固有のコードで一覧表示されます（名前を持つテキストファイルは読み込みません）。実際のセーブで確認済みですが、ゲームでは未検証です。
 
-file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry.
-= www\save の file<n>.rpgsave：Headspace と Faraway Town にいる各フレンドのクラム、レベル、ハート、ジュース、および所持しているすべてのスナック、おもちゃ、武器、チャーム。
+file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry. The other world's bag is stored until you go back there.
+= www\save の file<n>.rpgsave：Headspace と Faraway Town にいる各フレンドのクラム、レベル、ハート、ジュース、および所持しているすべてのスナック、おもちゃ、武器、チャーム。 もう一方の世界の持ち物は、そこへ戻るまで保管されます。
 
 save.dloop in Saved Games\\Arkane Studios\\Deathloop\\base\\savegame\\<Steam id>\\SLOT01. The save's compressed data is unpacked and packed again with the compression library of any game on this PC (the game's own works), and the file's checksum is made again. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back. Weapons, trinkets and slabs are stored as numbers and are not listed.
 = Saved Games\Arkane Studios\Deathloop\base\savegame\<Steam id>\SLOT01 の save.dloop。セーブの 圧縮データは展開され、このPCにある任意のゲームの 圧縮ライブラリ（ゲーム自体のもので可）で再圧縮され、ファイルのチェックサムも再作成されます。先にゲームを終了し、そのゲームの Steam クラウドをオフにしてください。そうしないと Steam が古いセーブを戻すことがあります。武器、トリンケット、スラブは数値で保存されるため一覧には表示されません。
@@ -40481,8 +40481,8 @@ Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). 
 Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
 = Vasebreaker と I, Zombie の 18 個のパズルのトロフィーをすべて獲得 (1) にします。2 つのエンドレス記録はそのままです。
 
-Headspace snacks and toys (kept aside while in Faraway Town)
-= Headspace のスナックとおもちゃ (Faraway Town にいる間は保管中)
+Stored Headspace bag
+= 保管中の Headspace の持ち物
 
-Faraway Town items (kept aside while in Headspace)
-= Faraway Town のアイテム (Headspace にいる間は保管中)
+Stored Faraway Town bag
+= 保管中の Faraway Town の持ち物

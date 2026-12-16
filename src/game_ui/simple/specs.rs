@@ -2090,7 +2090,7 @@ const OMORI: Spec = Spec {
     accent: (150, 110, 200),
     kind: None,
     markers: &["/party/_stressEnergyCount", "/party/_blackLetters", "/actors/_data/@a"],
-    subtitle: "file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry.",
+    subtitle: "file<n>.rpgsave in www\\save: Clams, each friend's level, heart and juice in Headspace and Faraway Town, and every snack, toy, weapon and charm you carry. The other world's bag is stored until you go back there.",
     tiles: &[("Clams", "/party/_gold"), ("Steps", "/party/_steps")],
     sections: &[],
     lists: &[
@@ -2099,8 +2099,8 @@ const OMORI: Spec = Spec {
         List { title: "Charms", path: "/party/_armors", shape: Shape::Map, names: OMORI_CHARMS, max: None },
         // The other world's bag is kept aside until the party goes back there (the current
         // world's slot only points at the lists above, so it shows nothing).
-        List { title: "Headspace snacks and toys (kept aside while in Faraway Town)", path: "/party/_worldItemsContainer/1/items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
-        List { title: "Faraway Town items (kept aside while in Headspace)", path: "/party/_worldItemsContainer/2/items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
+        List { title: "Stored Headspace bag", path: "/party/_worldItemsContainer/1/items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
+        List { title: "Stored Faraway Town bag", path: "/party/_worldItemsContainer/2/items", shape: Shape::Map, names: OMORI_ITEMS, max: None },
     ],
     tables: &[Table {
         title: "Friends",
