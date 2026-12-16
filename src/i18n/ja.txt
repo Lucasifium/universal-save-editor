@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = ドライブを再検索
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save（base64 でラップされた JSON。開閉は自動で行われます）。贖罪の涙、現在の体力と熱情、各ステータスの強化レベル、フラスコ数、罪、そして所持品を名前で表示します。ロザリオのビーズと剣の心臓は追加・削除でき、祈り、聖遺物、骨、クエストアイテムは表示のみです（早く手に入れるとストーリーが壊れることがあるため）。
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= ゲーム画面: Tears of Atonement、体力と熱情、胆汁のフラスコ、すべての恒久ステータス強化、達成度、プレイ時間、所持アイテムの名前表示（ロザリオのビーズと剣の心臓は追加・削除可能）。セーブの base64 ラップは自動で開閉されます。公開セーブで確認済みですが、ゲームではまだ試していません
+
+Rosary beads
+= ロザリオのビーズ
+
+Prayers
+= 祈り
+
+Sword hearts
+= 剣の心臓
+
+Bones of the Ossuary
+= 納骨堂の骨
+
+Add all missing
+= 足りないものをすべて追加
+
+Adds the ones you don't have yet; story and quest items are left out.
+= まだ持っていないものを追加します。ストーリーやクエストのアイテムは除きます。
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= チェックされた項目は所持しています。チェックすると拾ったばかりのように追加され、外すとセーブから取り除かれます。
+
+This save can't add or remove entries here.
+= このセーブではここで項目を追加・削除できません。
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= ストーリーまたはクエストのアイテム: 追加や削除でゲームが壊れることがあるため、表示のみです。
+
+Worn or equipped: take it off in the game first.
+= 装備中: 先にゲーム内で外してください。
+
 # src/app/help.rs
 
 Help
@@ -12165,9 +12203,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam の remote フォルダにある savegameN.sav。セーブにチェックサムはありません。先にゲームを終了してください。
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save（base64 でラップされた JSON。開閉は自動で行われます）。贖罪の涙、現在の体力と熱情、各ステータスの強化レベル、フラスコ数、罪。所持しているロザリオのビーズ、祈り、聖遺物、剣の心臓は、ツリー内の ID のリストです。
 
 sells for
 = 売値
@@ -27415,9 +27450,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = ゲーム画面: Silver Eagles、塩、ロックピック、Health、Shield、Salts の注入レベル。セーブの MD5 とともに展開して再び圧縮します。ゲームではまだ試していません
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= ゲーム画面: Tears of Atonement、体力と熱情、胆汁のフラスコ、すべての恒久ステータス強化、達成度、プレイ時間。セーブの base64 ラップは自動で開閉されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = ゲーム画面: Terra トークン、各惑星のテラフォーミングレベル、酸素、渇き、体力、ゲーム設定、バックパック内の原材料 (すべてのアイテムが 1 スロットを使うため、空きスロットを埋める クラフト素材を最大に ボタン付き)。終盤の実際のセーブで確認済みですが、ゲームではまだ試していません

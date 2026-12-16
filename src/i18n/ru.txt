@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Искать на дисках снова
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save (JSON в обёртке base64, открывается и закрывается за вас). Слёзы Покаяния, текущие здоровье и рвение, уровни улучшения каждой характеристики, число фляг и вина, а также то, чем вы владеете, по названиям: чётки и сердца мечей можно добавлять и убирать; молитвы, реликвии, кости и предметы заданий только показаны, так как раннее владение ими может сломать сюжет.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры, а также имеющиеся предметы по названиям (чётки и сердца мечей можно добавлять и убирать). Обёртка base64 сохранения открывается и закрывается за вас. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Rosary beads
+= Чётки
+
+Prayers
+= Молитвы
+
+Sword hearts
+= Сердца мечей
+
+Bones of the Ossuary
+= Кости Оссуария
+
+Add all missing
+= Добавить все недостающие
+
+Adds the ones you don't have yet; story and quest items are left out.
+= Добавляет то, чего у вас ещё нет; сюжетные предметы и предметы заданий не добавляются.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= Отмеченная запись есть у вас. Отметка добавляет её, будто только что найденную; снятие отметки убирает её из сохранения.
+
+This save can't add or remove entries here.
+= В этом сохранении здесь нельзя добавлять или убирать записи.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= Сюжетный предмет или предмет задания: только показан, так как добавление или удаление может сломать игру.
+
+Worn or equipped: take it off in the game first.
+= Надето или экипировано: сначала снимите в игре.
+
 # src/app/help.rs
 
 Help
@@ -12066,9 +12104,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav в удалённой папке Steam. В сохранении нет контрольной суммы; сначала закройте игру.
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save (JSON в обёртке base64, открывается и закрывается за вас). Слёзы Покаяния, текущие здоровье и рвение, уровни улучшения каждой характеристики, число фляг и вина. Имеющиеся чётки, молитвы, реликвии и сердца мечей — списки идентификаторов в Дереве.
 
 sells for
 = продаётся за
@@ -27324,9 +27359,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Экран игры: Silver Eagles, соли, отмычки и уровни настоя Health, Shield и Salts; распаковывается и снова упаковывается с MD5 сохранения. В игре ещё не пробовалось
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= Экран игры: Tears of Atonement, здоровье и пыл, фляги желчи, все постоянные улучшения характеристик, прохождение и время игры. Обёртка base64 сохранения открывается и закрывается за вас. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Экран игры: жетоны Terra, уровни терраформирования каждой планеты, ваш кислород, жажда и здоровье, настройки игры и сырьё в вашем рюкзаке (с кнопкой «Максимум материалов для крафта», которая заполняет свободные слоты, поскольку каждый предмет занимает один слот). Проверено на настоящем сохранении поздней стадии игры, в игре ещё не пробовалось

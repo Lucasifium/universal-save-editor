@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜尋驅動器
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save（base64 封裝的 JSON，會自動開啟和關閉）。贖罪之淚、目前生命值和狂熱值、各屬性的升級等級、藥瓶數量和罪孽，以及依名稱列出的持有物品：念珠和劍之心可以加入或移除；祈禱、遺物、骸骨和任務物品僅供顯示，因為太早擁有它們可能破壞劇情。
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Tears of Atonement、生命值和 fervour、bile flasks、每項永久屬性升級、完成度和遊戲時間，以及依名稱列出的持有物品（念珠和劍之心可以加入或移除）。存檔的 base64 外層會為你解開並重新封裝。已在公開存檔上檢查，尚未在遊戲中測試
+
+Rosary beads
+= 念珠
+
+Prayers
+= 祈禱
+
+Sword hearts
+= 劍之心
+
+Bones of the Ossuary
+= 藏骨堂的骸骨
+
+Add all missing
+= 加入所有缺少的
+
+Adds the ones you don't have yet; story and quest items are left out.
+= 加入你還沒有的；劇情和任務物品不會加入。
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= 勾選的項目表示已擁有。勾選會像剛撿到一樣加入它；取消勾選會把它從存檔中移除。
+
+This save can't add or remove entries here.
+= 此存檔無法在這裡加入或移除項目。
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= 劇情或任務物品：僅供顯示，因為加入或移除它可能破壞遊戲。
+
+Worn or equipped: take it off in the game first.
+= 已穿戴或裝備：請先在遊戲中卸下。
+
 # src/app/help.rs
 
 Help
@@ -12133,9 +12171,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam remote 資料夾中的 savegameN.sav。存檔沒有總和檢查碼；請先關閉遊戲。
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save（base64 封裝的 JSON，會自動開啟和關閉）。贖罪之淚、目前生命值和狂熱值、各屬性的升級等級、藥瓶數量和罪孽。已擁有的念珠、祈禱、遺物和劍之心是樹狀檢視中的 ID 清單。
 
 sells for
 = 售價
@@ -27382,9 +27417,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = 遊戲畫面：Silver Eagles、salts、撬鎖器，以及 Health、Shield 和 Salts 的灌注等級；會解包，並連同存檔的 MD5 重新打包。尚未在遊戲中測試
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= 遊戲畫面：Tears of Atonement、生命值和 fervour、bile flasks、每項永久屬性升級、完成度和遊戲時間。存檔的 base64 外層會為你解開並重新封裝。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 遊戲畫面：Terra 代幣、每顆星球的地球化改造等級、你的氧氣、口渴度和生命值、遊戲設定，以及背包中的原材料（帶有「製作材料拉滿」按鈕，會填滿空閒欄位，因為每件物品佔一個欄位）。已在真實的遊戲後期存檔上檢查，尚未在遊戲中測試
