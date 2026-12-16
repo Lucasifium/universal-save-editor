@@ -38898,8 +38898,20 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = Seviye karakterin kendisinde değiştirilir (oyun gereken deneyimi yeniden hesaplar).
 
-Caps can be changed. Items, SPECIAL and perks can't be changed here.
-= Kapaklar değiştirilebilir. Eşyalar, SPECIAL ve yetenekler burada değiştirilemez.
+Caps can be changed. Items and SPECIAL can't be changed here.
+= Kapaklar değiştirilebilir. Eşyalar ve SPECIAL burada değiştirilemez.
+
+The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points.
+= Seviye karakterin kendisinde değiştirilir ve deneyim onu izler (oyunda henüz denenmedi); yeni seviyeler avantaj puanı vermez.
+
+Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here.
+= Avantaj dereceleri eklenebilir (oyunda henüz denenmedi); avantaj puanı harcamazlar ve burada geri alınamazlar.
+
+Perks can't be changed here.
+= Avantajlar burada değiştirilemez.
+
+Items the character doesn't carry can be added under "Add items" (not yet tried in the game).
+= Karakterin taşımadığı eşyalar "Eşya ekle" altında eklenebilir (oyunda henüz denenmedi).
 
 Game year
 = Oyun yılı
@@ -39207,8 +39219,8 @@ Tea sets
 Holotapes
 = Holobantlar
 
-Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
-= Kapaklar ve taşınan her sade eşyanın sayısı değiştirilebilir; modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar yalnızca gösterilir. Eşya sayıları henüz oyunda denenmedi. S.P.E.C.I.A.L. ve yetenekler burada değiştirilemez.
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.
+= Kapaklar ve taşınan her sade eşyanın sayısı değiştirilebilir; modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar yalnızca gösterilir. Eşya sayıları henüz oyunda denenmedi. SPECIAL burada değiştirilemez.
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = Karakterin her eşyadan kaç tane taşıdığı. Adı olmayan eşyalar (zırh, giysi, silah modları, modlardan gelen eşyalar) oyunun eşya numarasıyla gösterilir. Modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar gösterilir ama değiştirilemez.
@@ -39249,11 +39261,11 @@ Next / previous section of a game's screen
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = Karakterin kendi değerleri (kitaplar ve bobblehead'ler dahil), 1 ile 100 arası. Sağlık ve taşıma kapasitesi gibi türetilmiş değerleri oyun ayarlar. Henüz oyunda denenmedi.
 
-Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
-= Kapaklar, S.P.E.C.I.A.L. ve taşınan her sade eşyanın sayısı değiştirilebilir; modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar yalnızca gösterilir. Eşya sayıları ve S.P.E.C.I.A.L. henüz oyunda denenmedi. Yetenekler burada değiştirilemez.
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.
+= Kapaklar, S.P.E.C.I.A.L. ve taşınan her sade eşyanın sayısı değiştirilebilir; modlu, durumlu ya da kendi adı olan eşyalar, anahtarlar ve holobantlar yalnızca gösterilir. Eşya sayıları ve S.P.E.C.I.A.L. henüz oyunda denenmedi.
 
-Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
-= Kapaklar ve S.P.E.C.I.A.L. değiştirilebilir (S.P.E.C.I.A.L. henüz oyunda denenmedi). Eşyalar ve yetenekler burada değiştirilemez.
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.
+= Kapaklar ve S.P.E.C.I.A.L. değiştirilebilir (S.P.E.C.I.A.L. henüz oyunda denenmedi). Eşyalar burada değiştirilemez.
 
 Magazines
 = Dergiler
@@ -39261,8 +39273,11 @@ Magazines
 Bobbleheads
 = Bobblehead'ler
 
-The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
-= Karakterin sahip olduğu her ana oyun avantajının seviyesi; dergi için okunan sayılar. Yalnızca tüm sayıları aynı avantajı artıran bir derginin sayıları değiştirilebilir (oyunda henüz denenmedi). Eklentilerdeki avantajlar listelenmez ve burada avantaj eklenemez.
+The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed.
+= Her ana oyun avantajının seviyesi; dergi için okunan sayılar. S.P.E.C.I.A.L. tablosundaki bir avantaj en yüksek derecesine kadar yükseltilebilir (avantaj puanı harcamaz ve dereceler geri alınamaz); tüm sayıları aynı avantajı artıran bir derginin okunan sayıları da öyle. Seviye ve S.P.E.C.I.A.L. koşulları denetlenmez. Oyunda henüz denenmedi. Eklentilerdeki avantajlar listelenmez.
+
+Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes.
+= Karakterin taşımadığı ana oyun eşyaları. Bir sayı girip kaydedin; eşyalar envantere eklenir. Oyunda henüz denenmedi, bu yüzden düzenleyicinin oluşturduğu yedeği saklayın.
 
 Smithing
 = Demircilik

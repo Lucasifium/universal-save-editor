@@ -38950,8 +38950,20 @@ Misc stats and global variables (game time, day counters…) can be edited.
 The level is changed in the character itself (the game recalculates the experience needed).
 = 等級在角色本身中變更（遊戲會重新計算所需經驗）。
 
-Caps can be changed. Items, SPECIAL and perks can't be changed here.
-= 可以變更瓶蓋。物品、SPECIAL 和技能無法在此變更。
+Caps can be changed. Items and SPECIAL can't be changed here.
+= 可以變更瓶蓋。物品和 SPECIAL 無法在此變更。
+
+The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points.
+= 等級在角色本身中變更，經驗隨之調整（尚未在遊戲中試過）；新的等級不會給予特技點。
+
+Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here.
+= 可以新增特技等級（尚未在遊戲中試過）；不消耗特技點，也無法在此移除。
+
+Perks can't be changed here.
+= 特技無法在此修改。
+
+Items the character doesn't carry can be added under "Add items" (not yet tried in the game).
+= 角色未攜帶的物品可以在「新增道具」中新增（尚未在遊戲中試過）。
 
 Game year
 = 遊戲內年份
@@ -39259,8 +39271,8 @@ Tea sets
 Holotapes
 = 全像磁帶
 
-Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL and perks can't be changed here.
-= 可以修改瓶蓋和每種普通攜帶物品的數量；帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶只顯示。物品數量尚未在遊戲中試過。SPECIAL 和特技無法在此修改。
+Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.
+= 可以修改瓶蓋和每種普通攜帶物品的數量；帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶只顯示。物品數量尚未在遊戲中試過。SPECIAL 無法在此修改。
 
 How many of each item the character carries. Items without a name (armour, clothing, weapon mods, items from mods) are shown by the game's item number. Items with mods, condition or a name of their own, keys and holotapes are shown but can't be changed.
 = 角色攜帶的每種物品的數量。沒有名稱的物品(護甲、服裝、武器改裝件、模組物品)以遊戲內物品編號顯示。帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶會顯示但無法修改。
@@ -39301,11 +39313,11 @@ Next / previous section of a game's screen
 The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game.
 = 角色自身的數值(含書籍和搖頭娃娃加成),1 到 100。生命值和負重等衍生數值由遊戲隨之調整。尚未在遊戲中試過。
 
-Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game. Perks can't be changed here.
-= 可以修改瓶蓋、S.P.E.C.I.A.L. 和每種普通攜帶物品的數量；帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶只顯示。物品數量和 S.P.E.C.I.A.L. 尚未在遊戲中試過。特技無法在此修改。
+Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.
+= 可以修改瓶蓋、S.P.E.C.I.A.L. 和每種普通攜帶物品的數量；帶改裝、耐久或自訂名稱的物品、鑰匙和全像磁帶只顯示。物品數量和 S.P.E.C.I.A.L. 尚未在遊戲中試過。
 
-Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items and perks can't be changed here.
-= 可以修改瓶蓋和 S.P.E.C.I.A.L.(S.P.E.C.I.A.L. 尚未在遊戲中試過)。物品和特技無法在此修改。
+Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.
+= 可以修改瓶蓋和 S.P.E.C.I.A.L.(S.P.E.C.I.A.L. 尚未在遊戲中試過)。物品無法在此修改。
 
 Magazines
 = 雜誌
@@ -39313,8 +39325,11 @@ Magazines
 Bobbleheads
 = 搖頭娃娃
 
-The rank of each base-game perk the character has; for a magazine, the issues read. Only the issues of a magazine whose issues all raise one perk can be changed (not yet tried in the game). Perks from add-ons aren't listed, and perks can't be added here.
-= 角色擁有的每個本體特長的等級；雜誌則為已讀期數。只有所有期數都提升同一特長的雜誌可以修改期數（尚未在遊戲中試過）。資料片中的特長不會列出，也無法在此新增特長。
+The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed.
+= 每個本體特長的等級；雜誌則為已讀期數。S.P.E.C.I.A.L. 表中的特長可以提升到最高等級（不消耗特技點，等級也無法降低），所有期數都提升同一特長的雜誌的已讀期數也一樣。不檢查等級和 S.P.E.C.I.A.L. 要求。尚未在遊戲中試過。資料片中的特長不會列出。
+
+Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes.
+= 角色未攜帶的本體物品。填寫數量並儲存，物品就會加入物品欄。尚未在遊戲中試過，請保留編輯器建立的備份。
 
 Smithing
 = 鍛造
