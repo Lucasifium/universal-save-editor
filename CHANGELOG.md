@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Trimps: a game screen for the exported save text: the resource stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level; checked on 13 public saves, not yet tried in the game
 - The Witcher 2: Geralt's inventory lists every stackable item by name (ingredients, materials, traps, enhancements, bolts, daggers) and the counts can be edited (1 to 9,999); gear, keys and quest items are listed but not editable; checked on two public saves, not yet tried in the game
 - Last Epoch: new Passives, Skills and Items tabs set the points of each passive and specialised skill node by name (within the tree's own rules), and the implicit, affix and unique rolls and forging potential of every item, with Max rolls for one item or all; checked on public saves, not yet tried in the game
 - Texts built from parts (item counts in Terraria chests, hours and rooms in Hades, played time in LEGO Batman, bench and equipped marks in Wasteland 3 and Valheim, the copied list of changes and a few more) are now translated in every language; a check keeps new ones from slipping through

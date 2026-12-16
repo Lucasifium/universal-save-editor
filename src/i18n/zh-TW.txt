@@ -40014,3 +40014,33 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}（帳號 {1}）
 
+
+Fragments
+= 碎片
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= 遊戲畫面：食物、木材、金屬、科學、寶石和碎片、氦、氡、骨頭和 Nullifium，每個職業有多少 Trimp，以及每個天賦的等級。開啟遊戲設定中「匯出」的文字（LZString 壓縮會被解開並重新壓縮）。已在公開的匯出存檔上檢查，尚未在遊戲中試過
+
+Helium
+= 氦
+
+Jobs
+= 職業
+
+Metal
+= 金屬
+
+Nullifium
+= Nullifium
+
+Radon
+= 氡
+
+Stockpiles
+= 庫存
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= 遊戲設定中「匯出」的文字（匯出到檔案或複製）。庫存、氦、氡、骨頭和 Nullifium，每個職業有多少 Trimp，以及每個天賦的等級。
+
+wherever you saved the export (Settings > Export)
+= 你儲存匯出檔的位置（設定 > 匯出）

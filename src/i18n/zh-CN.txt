@@ -40013,3 +40013,33 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}（账号 {1}）
 
+
+Fragments
+= 碎片
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= 游戏界面：食物、木材、金属、科学、宝石和碎片、氦、氡、骨头和 Nullifium，每个职业有多少 Trimp，以及每个天赋的等级。打开游戏设置中“导出”的文本（LZString 压缩会被解开并重新压缩）。已在公开的导出存档上检查，尚未在游戏中试过
+
+Helium
+= 氦
+
+Jobs
+= 职业
+
+Metal
+= 金属
+
+Nullifium
+= Nullifium
+
+Radon
+= 氡
+
+Stockpiles
+= 库存
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= 游戏设置中“导出”的文本（导出到文件或复制）。库存、氦、氡、骨头和 Nullifium，每个职业有多少 Trimp，以及每个天赋的等级。
+
+wherever you saved the export (Settings > Export)
+= 你保存导出文件的位置（设置 > 导出）

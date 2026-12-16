@@ -4,7 +4,7 @@
 use super::{Section, Spec, Table};
 use crate::i18n::tx;
 
-pub static MORE: &[Spec] = &[STRANDED_DEEP, LOKR, BANNER_SAGA3, PROJECT_WARLOCK, HORIZON_CHASE, DOORKICKERS, DOORKICKERS_DOCTRINE, DOORKICKERS_UNLOCKED, SATELLITE_REIGN, TOOTH_AND_TAIL, CHEF, XREBIRTH, ETHERLORDS, NECROMUNDA, FOOD_TRUCK, WORKSHOP_SIM, PATHWAY, GLADIATOR_GUILD, CAT_GOES_FISHING, THYMESIA, KING_ARTHUR, VOTV, VOTV_STATS, SPACE_ENGINEERS];
+pub static MORE: &[Spec] = &[STRANDED_DEEP, LOKR, BANNER_SAGA3, TRIMPS, PROJECT_WARLOCK, HORIZON_CHASE, DOORKICKERS, DOORKICKERS_DOCTRINE, DOORKICKERS_UNLOCKED, SATELLITE_REIGN, TOOTH_AND_TAIL, CHEF, XREBIRTH, ETHERLORDS, NECROMUNDA, FOOD_TRUCK, WORKSHOP_SIM, PATHWAY, GLADIATOR_GUILD, CAT_GOES_FISHING, THYMESIA, KING_ARTHUR, VOTV, VOTV_STATS, SPACE_ENGINEERS];
 
 // ------------------------------------------------------------------ House Flipper
 
@@ -96,6 +96,36 @@ const BANNER_SAGA3: Spec = Spec {
         cols: &[(tx("Rank"), "/stat_ups/RANK"), (tx("Kills"), "/stat_ups/KILLS"), (tx("Strength"), "/stat_ups/STRENGTH"), (tx("Armor"), "/stat_ups/ARMOR"), (tx("Willpower"), "/stat_ups/WILLPOWER"), (tx("Exertion"), "/stat_ups/EXERTION")],
         names: &[],
     }],
+};
+
+// ------------------------------------------------------------------ Trimps
+
+const TRIMPS: Spec = Spec {
+    name: "Trimps",
+    tab: "Resources",
+    accent: (120, 190, 90),
+    kind: None,
+    markers: &["/global/stringVersion", "/resources/food/owned", "/jobs"],
+    subtitle: tx("The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level."),
+    tiles: &[(tx("Helium"), "/resources/helium/owned"), (tx("Radon"), "/resources/radon/owned"), (tx("Bones"), "/global/b")],
+    sections: &[
+        Section {
+            title: tx("Stockpiles"),
+            rows: &[
+                (tx("Food"), "/resources/food/owned"), (tx("Wood"), "/resources/wood/owned"), (tx("Metal"), "/resources/metal/owned"),
+                (tx("Science"), "/resources/science/owned"), (tx("Gems"), "/resources/gems/owned"), (tx("Fragments"), "/resources/fragments/owned"),
+            ],
+        },
+        Section {
+            title: tx("Portal"),
+            rows: &[(tx("Helium"), "/resources/helium/owned"), (tx("Radon"), "/resources/radon/owned"), (tx("Bones"), "/global/b"), (tx("Nullifium"), "/global/nullifium")],
+        },
+    ],
+    lists: &[],
+    tables: &[
+        Table { title: tx("Jobs"), path: "/jobs", name: &[], only: &[], cols: &[(tx("Owned"), "/owned")], names: &[] },
+        Table { title: tx("Perks"), path: "/portal", name: &[], only: &[], cols: &[(tx("Level"), "/level")], names: &[] },
+    ],
 };
 
 // ------------------------------------------------------------------ Project Warlock

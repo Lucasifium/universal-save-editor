@@ -39966,3 +39966,33 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}(계정 {1})
 
+
+Fragments
+= 파편
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= 게임 화면: 식량, 목재, 금속, 과학, 보석, 파편, 헬륨, 라돈, 뼈, 널리피움, 각 직업에 종사하는 트림프 수, 각 퍽의 레벨. 게임 설정의 '내보내기' 텍스트를 엽니다(LZString 압축을 풀었다가 다시 압축합니다). 공개된 내보내기 세이브로 확인했으며 게임에서는 아직 시험해 보지 않았습니다
+
+Helium
+= 헬륨
+
+Jobs
+= 직업
+
+Metal
+= 금속
+
+Nullifium
+= 널리피움
+
+Radon
+= 라돈
+
+Stockpiles
+= 비축량
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= 게임 설정의 '내보내기' 텍스트(파일로 내보내기 또는 복사). 비축량, 헬륨, 라돈, 뼈, 널리피움, 각 직업에 종사하는 트림프 수, 각 퍽의 레벨.
+
+wherever you saved the export (Settings > Export)
+= 내보내기를 저장한 곳 (설정 > 내보내기)

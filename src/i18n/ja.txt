@@ -40046,3 +40046,33 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (アカウント {1})
 
+
+Fragments
+= フラグメント
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= ゲーム画面：食料、木材、金属、科学、宝石、フラグメント、ヘリウム、ラドン、骨、ヌリフィウム、各職業に就くトリンプの数、各パークのレベル。ゲームの設定の「エクスポート」のテキストを開きます（LZString圧縮を解いて再び圧縮します）。公開されているエクスポートで確認済み、ゲーム内では未確認
+
+Helium
+= ヘリウム
+
+Jobs
+= 職業
+
+Metal
+= 金属
+
+Nullifium
+= ヌリフィウム
+
+Radon
+= ラドン
+
+Stockpiles
+= 備蓄
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= ゲームの設定の「エクスポート」のテキスト（ファイルに出力またはコピー）。備蓄、ヘリウム、ラドン、骨、ヌリフィウム、各職業に就くトリンプの数、各パークのレベル。
+
+wherever you saved the export (Settings > Export)
+= エクスポートを保存した場所（設定 > エクスポート）

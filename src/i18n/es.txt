@@ -39954,3 +39954,33 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (cuenta {1})
 
+
+Fragments
+= Fragmentos
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= Pantalla del juego: comida, madera, metal, ciencia, gemas y fragmentos, helio, radón, huesos y nullifium, cuántos trimps hacen cada trabajo y el nivel de cada ventaja. Abre el texto de «Exportar» en los ajustes del juego (se deshace y se rehace el empaquetado LZString). Comprobado con partidas exportadas públicas, aún no probado en el juego
+
+Helium
+= Helio
+
+Jobs
+= Trabajos
+
+Metal
+= Metal
+
+Nullifium
+= Nullifium
+
+Radon
+= Radón
+
+Stockpiles
+= Reservas
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= El texto de «Exportar» en los ajustes del juego (exportar a archivo o copiar). Las reservas, el helio, el radón, los huesos y el nullifium, cuántos trimps hacen cada trabajo y el nivel de cada ventaja.
+
+wherever you saved the export (Settings > Export)
+= donde guardaste la exportación (Ajustes > Exportar)

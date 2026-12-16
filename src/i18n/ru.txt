@@ -39962,3 +39962,33 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (аккаунт {1})
 
+
+Fragments
+= Фрагменты
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= Экран игры: еда, дерево, металл, наука, самоцветы и фрагменты, гелий, радон, кости и нуллифий, сколько тримпов занято каждой профессией и уровень каждого перка. Открывает текст из «Экспорта» в настройках игры (упаковка LZString снимается и накладывается снова). Проверено на публичных экспортированных сохранениях, в игре пока не опробовано
+
+Helium
+= Гелий
+
+Jobs
+= Профессии
+
+Metal
+= Металл
+
+Nullifium
+= Нуллифий
+
+Radon
+= Радон
+
+Stockpiles
+= Запасы
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= Текст из «Экспорта» в настройках игры (экспорт в файл или копирование). Запасы, гелий, радон, кости и нуллифий, сколько тримпов занято каждой профессией и уровень каждого перка.
+
+wherever you saved the export (Settings > Export)
+= там, где вы сохранили экспорт (Настройки > Экспорт)

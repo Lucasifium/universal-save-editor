@@ -39962,3 +39962,33 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (hesap {1})
 
+
+Fragments
+= Parçalar
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= Oyun ekranı: yiyecek, odun, metal, bilim, mücevherler ve parçalar, helyum, radon, kemikler ve nullifium, her meslekte kaç trimp çalıştığı ve her yeteneğin seviyesi. Oyunun ayarlarındaki «Dışa aktar» metnini açar (LZString paketleme açılır ve yeniden yapılır). Herkese açık dışa aktarılmış kayıtlarda denendi, oyunda henüz denenmedi
+
+Helium
+= Helyum
+
+Jobs
+= Meslekler
+
+Metal
+= Metal
+
+Nullifium
+= Nullifium
+
+Radon
+= Radon
+
+Stockpiles
+= Stoklar
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= Oyunun ayarlarındaki «Dışa aktar» metni (dosyaya aktar veya kopyala). Stoklar, helyum, radon, kemikler ve nullifium, her meslekte kaç trimp çalıştığı ve her yeteneğin seviyesi.
+
+wherever you saved the export (Settings > Export)
+= dışa aktarımı kaydettiğiniz yer (Ayarlar > Dışa aktar)
