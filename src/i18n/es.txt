@@ -27377,8 +27377,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Pantalla del juego: fichas Terra, los niveles de terraformación de cada planeta, su oxígeno, sed y salud, los ajustes del juego y las materias primas de su mochila (con un botón «Materiales de fabricación al máximo» que llena las ranuras libres, ya que cada objeto ocupa una ranura). Comprobado con una partida real de final del juego, aún no probado en el juego
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Pantalla del juego: oro de Will, días transcurridos, dinero invertido del banquero, y la mochila y los objetos equipados por nombre con sus cantidades y niveles de encantamiento en el Árbol. Se abre como JSON y se escribe de nuevo de la misma forma. Comprobado con una partida pública, aún no probado en el juego
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Pantalla del juego: oro de Will, días transcurridos, dinero invertido del banquero, y la mochila y los objetos equipados por nombre con sus cantidades y niveles de encantamiento. Se abre como JSON y se escribe de nuevo de la misma forma. Comprobado con una partida pública, aún no probado en el juego
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Pantalla del juego: dinero y HP de Yagami; descifrado con la clave del juego y con la suma de verificación correcta, cada otro valor en el Árbol. Comprobado con 40 partidas públicas, aún no probado en el juego
@@ -40091,3 +40091,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (cuenta {1})
 
+
+
+Enchantment level
+= Nivel de encantamiento

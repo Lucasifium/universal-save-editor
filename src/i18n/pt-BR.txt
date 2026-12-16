@@ -27354,8 +27354,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Tela do jogo: Terra tokens, os níveis de terraformação de cada planeta, seu oxigênio, sede e saúde, as configurações do jogo, e as matérias-primas na sua mochila (com um botão Materiais de criação no máximo que preenche os slots livres, já que cada item ocupa um slot). Verificado em um save real do fim do jogo, ainda não testado no jogo
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Tela do jogo: ouro de Will, dias passados, o dinheiro investido do banqueiro, e a mochila e os itens equipados por nome com suas quantidades e níveis de encantamento na Árvore. Abre como JSON, gravado de volta da mesma forma. Verificado em um save público, ainda não testado no jogo
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Tela do jogo: ouro de Will, dias passados, o dinheiro investido do banqueiro, e a mochila e os itens equipados por nome com suas quantidades e níveis de encantamento. Abre como JSON, gravado de volta da mesma forma. Verificado em um save público, ainda não testado no jogo
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Tela do jogo: dinheiro e HP de Yagami; descriptografado com a chave do jogo e o checksum mantido correto, todos os outros valores na Árvore. Verificado em 40 saves públicos, ainda não testado no jogo
@@ -40070,3 +40070,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (conta {1})
 
+
+
+Enchantment level
+= Nível de encantamento

@@ -27386,8 +27386,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Écran de jeu : jetons Terra, niveaux de terraformation de chaque planète, votre oxygène, soif et santé, les réglages du jeu, et les matériaux bruts de votre sac à dos (avec un bouton Matériaux d'artisanat au maximum qui remplit les emplacements libres, puisque chaque objet occupe un emplacement). Vérifié sur une vraie sauvegarde de fin de jeu, pas encore essayé dans le jeu
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Écran de jeu : or de Will, jours écoulés, argent investi du banquier, et objets du sac à dos et équipés par leur nom avec leurs quantités et niveaux d'enchantement dans l'Arbre. S'ouvre en JSON, réécrit de la même façon. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Écran de jeu : or de Will, jours écoulés, argent investi du banquier, et objets du sac à dos et équipés par leur nom avec leurs quantités et niveaux d'enchantement. S'ouvre en JSON, réécrit de la même façon. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Écran de jeu : argent et PV de Yagami ; déchiffrée avec la clé du jeu et la somme de contrôle maintenue correcte, toutes les autres valeurs dans l'Arbre. Vérifié sur 40 sauvegardes publiques, pas encore essayé dans le jeu
@@ -40106,3 +40106,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (compte {1})
 
+
+
+Enchantment level
+= Niveau d'enchantement

@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Oyun ekranı: Terra jetonları, her gezegenin terraformasyon seviyeleri, oksijeniniz, susuzluğunuz ve sağlığınız, oyun ayarları ve sırt çantanızdaki ham maddeler (her eşya bir slot kapladığı için boş slotları dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle). Gerçek bir oyun sonu kaydında denetlendi, oyunda henüz denenmedi
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle Ağaç'ta. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Oyun ekranı: Will'in altını, geçen günler, bankacının yatırılmış parası ile sırt çantası ve kuşanılan eşyalar, adlarıyla, sayıları ve büyü seviyeleriyle. JSON olarak açılır, aynı şekilde geri yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Oyun ekranı: Yagami'nin parası ve HP'si; oyunun anahtarıyla şifresi çözülür ve sağlama toplamı doğru tutulur, diğer her değer Ağaç'ta. 40 herkese açık kayıtta denetlendi, oyunda henüz denenmedi
@@ -40099,3 +40099,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (hesap {1})
 
+
+
+Enchantment level
+= Büyü seviyesi

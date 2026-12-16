@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Ekran gry: żetony Terra, poziomy terraformacji każdej planety, Twój tlen, pragnienie i zdrowie, ustawienia gry oraz surowce w plecaku (z przyciskiem Maksymalna liczba materiałów do wytwarzania, który wypełnia wolne sloty, ponieważ każdy przedmiot zajmuje jeden slot). Sprawdzono na prawdziwym zapisie z późnej fazy gry, jeszcze nie wypróbowano w grze
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Ekran gry: złoto Willa, upłynięte dni, zainwestowane pieniądze bankiera oraz plecak i wyposażone przedmioty według nazwy z ich ilościami i poziomami zaklęć w Drzewie. Otwiera się jako JSON i jest zapisywany z powrotem tak samo. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Ekran gry: złoto Willa, upłynięte dni, zainwestowane pieniądze bankiera oraz plecak i wyposażone przedmioty według nazwy z ich ilościami i poziomami zaklęć. Otwiera się jako JSON i jest zapisywany z powrotem tak samo. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Ekran gry: pieniądze i HP Yagamiego; odszyfrowane kluczem gry, a suma kontrolna pozostaje poprawna, każda inna wartość w Drzewie. Sprawdzono na 40 publicznych zapisach, jeszcze nie wypróbowano w grze
@@ -40101,3 +40101,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (konto {1})
 
+
+
+Enchantment level
+= Poziom zaklęcia

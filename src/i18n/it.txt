@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Schermata del gioco: gettoni Terra, i livelli di terraformazione di ogni pianeta, il tuo ossigeno, sete e salute, le impostazioni del gioco e le materie prime nel tuo zaino (con un pulsante Materiali di creazione al massimo che riempie gli slot liberi, dato che ogni oggetto occupa uno slot). Verificato su un salvataggio reale di fine gioco, non ancora provato nel gioco
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Schermata del gioco: oro di Will, giorni trascorsi, il denaro investito del banchiere, e lo zaino e gli oggetti equipaggiati per nome con le loro quantità e i livelli di incantamento nell'Albero. Si apre come JSON, riscritto allo stesso modo. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Schermata del gioco: oro di Will, giorni trascorsi, il denaro investito del banchiere, e lo zaino e gli oggetti equipaggiati per nome con le loro quantità e i livelli di incantamento. Si apre come JSON, riscritto allo stesso modo. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Schermata del gioco: denaro e PV di Yagami; decifrato con la chiave del gioco e il checksum mantenuto corretto, ogni altro valore nell'Albero. Verificato su 40 salvataggi pubblici, non ancora provato nel gioco
@@ -40104,3 +40104,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (account {1})
 
+
+
+Enchantment level
+= Livello di incantamento

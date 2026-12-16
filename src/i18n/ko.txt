@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 게임 화면: Terra 토큰, 각 행성의 지구화 레벨, 산소, 갈증, 체력, 게임 설정, 배낭 속 원자재(모든 아이템이 슬롯 하나를 차지하므로 빈 슬롯을 채우는 제작 재료 최대로 버튼 포함). 후반부 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= 게임 화면: Will의 골드, 경과 일수, 은행가가 투자한 돈, 그리고 배낭과 장착한 아이템의 이름별 개수와 트리의 마법 부여 레벨. JSON으로 열리며 같은 방식으로 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= 게임 화면: Will의 골드, 경과 일수, 은행가가 투자한 돈, 그리고 배낭과 장착한 아이템의 이름별 개수와 마법 부여 레벨. JSON으로 열리며 같은 방식으로 다시 기록됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 게임 화면: Yagami의 돈과 HP. 게임의 키로 복호화하고 체크섬은 올바르게 유지되며 나머지 값은 모두 트리에 있습니다. 공개 세이브 40개로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -40103,3 +40103,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}(계정 {1})
 
+
+
+Enchantment level
+= 마법 부여 레벨

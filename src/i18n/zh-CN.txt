@@ -27436,8 +27436,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 游戏界面：Terra 代币、每颗星球的地球化改造等级、你的氧气、口渴度和生命值、游戏设置，以及背包中的原材料（带有“制作材料拉满”按钮，会填满空闲栏位，因为每件物品占一个栏位）。已在真实的游戏后期存档上检查，尚未在游戏中测试
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及树状视图中按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。已在公开存档上检查，尚未在游戏中测试
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 游戏界面：Yagami 的金钱和 HP；会用游戏的密钥解密并保持校验和正确，其他所有数值都在树状视图中。已在 40 个公开存档上检查，尚未在游戏中测试
@@ -40150,3 +40150,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}（账号 {1}）
 
+
+
+Enchantment level
+= 附魔等级

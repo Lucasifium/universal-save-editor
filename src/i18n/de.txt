@@ -27378,8 +27378,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Spielansicht: Terra-Token, die Terraforming-Stufen jedes Planeten, Ihr Sauerstoff, Durst und Ihre Gesundheit, die Spieleinstellungen und die Rohstoffe in Ihrem Rucksack (mit einer Schaltfläche Max. Herstellungsmaterialien, die die freien Plätze füllt, da jeder Gegenstand einen Platz belegt). An einem echten Spielstand aus dem späten Spielverlauf geprüft, noch nicht im Spiel getestet
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Spielansicht: Wills Gold, vergangene Tage, das investierte Geld beim Bankier sowie Rucksack und ausgerüstete Gegenstände nach Namen, mit ihren Anzahlen und Verzauberungsstufen im Baum. Öffnet sich als JSON und wird genauso zurückgeschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Spielansicht: Wills Gold, vergangene Tage, das investierte Geld beim Bankier sowie Rucksack und ausgerüstete Gegenstände nach Namen, mit ihren Anzahlen und Verzauberungsstufen. Öffnet sich als JSON und wird genauso zurückgeschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Spielansicht: Yagamis Geld und HP; mit dem Schlüssel des Spiels entschlüsselt und die Prüfsumme bleibt korrekt, jeder andere Wert im Baum. An 40 öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -40100,3 +40100,7 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (Konto {1})
 
+
+
+Enchantment level
+= Verzauberungsstufe
