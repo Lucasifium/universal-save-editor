@@ -8404,8 +8404,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = Bir karakterin data.sav dosyası; harcanmamış puanlar oyunda yeniden dağıtım yapmanızı sağlar
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= FINAL FANTASY I to VI Pixel Remaster'ın bir kayıt slotu (bir karakterin numarası oyundaki kimliğidir)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= FINAL FANTASY I to VI Pixel Remaster'ın bir kayıt slotu
 
 One-handed
 = Tek elli
@@ -39572,3 +39572,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Yetenek {0} seviyesi
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Kollar
+
+Relic {0}
+= Kalıntı {0}
+
+Magic and abilities
+= Büyü ve yetenekler
+
+Learn all magic
+= Tüm büyüleri öğren
+
+Ability {0}
+= Yetenek {0}
+
+Learned (%)
+= Öğrenildi (%)
+
+Skill level
+= Beceri seviyesi
+
+e.g. cure
+= ör. cure
+
+This character has no magic or abilities in this save.
+= Bu karakterin bu kayıtta büyüsü veya yeteneği yok.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Burada seçilen parça hemen giyilir; çanta olduğu gibi kalır, yani çıkarılan parça geri konmaz. Oyunda henüz denenmedi.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= %100'deki bir büyü öğrenilmiştir. Tüm büyüleri öğren, bu karakterin her büyüsünü %100 yapar. Oyunda henüz denenmedi.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= Beceri seviyesi, oyunun sakladığı haliyle her büyünün deneyimidir. Oyunda henüz denenmedi.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Kayıttan okunan öğrenilmiş büyüler ve yetenekler. Yenilerini eklemek henüz sunulmuyor.

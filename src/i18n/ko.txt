@@ -8404,8 +8404,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = 한 캐릭터의 data.sav입니다. 사용하지 않은 포인트는 게임에서 다시 분배할 수 있습니다
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= FINAL FANTASY I to VI Pixel Remaster의 세이브 슬롯 하나입니다 (캐릭터 번호는 게임 내 id입니다)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= FINAL FANTASY I to VI Pixel Remaster의 세이브 슬롯 하나입니다
 
 One-handed
 = 한손
@@ -39574,3 +39574,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 스킬 {0} 레벨
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= 팔
+
+Relic {0}
+= 유물 {0}
+
+Magic and abilities
+= 마법과 어빌리티
+
+Learn all magic
+= 모든 마법 습득
+
+Ability {0}
+= 어빌리티 {0}
+
+Learned (%)
+= 습득 (%)
+
+Skill level
+= 스킬 레벨
+
+e.g. cure
+= 예: 케알
+
+This character has no magic or abilities in this save.
+= 이 캐릭터는 이 세이브에 마법도 어빌리티도 없습니다.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= 여기서 고른 장비는 바로 장착됩니다. 가방은 그대로이므로 벗은 장비는 돌아오지 않습니다. 아직 게임에서 시험해 보지 않았습니다.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= 100 %인 마법은 습득한 것입니다. 모든 마법 습득은 이 캐릭터의 모든 마법을 100 %로 만듭니다. 아직 게임에서 시험해 보지 않았습니다.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= 스킬 레벨은 게임이 저장한 각 마법의 경험치입니다. 아직 게임에서 시험해 보지 않았습니다.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= 세이브에서 읽은 습득한 마법과 어빌리티입니다. 새로 추가하는 기능은 아직 없습니다.

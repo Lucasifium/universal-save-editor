@@ -8442,8 +8442,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = O data.sav de um personagem; pontos não gastos permitem redistribuir no jogo
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Um slot de save de FINAL FANTASY I a VI Pixel Remaster (o número de um personagem é o id dele no jogo)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Um slot de save de FINAL FANTASY I a VI Pixel Remaster
 
 One-handed
 = Uma mão
@@ -39543,3 +39543,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Nível da habilidade {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Braços
+
+Relic {0}
+= Relíquia {0}
+
+Magic and abilities
+= Magias e habilidades
+
+Learn all magic
+= Aprender todas as magias
+
+Ability {0}
+= Habilidade {0}
+
+Learned (%)
+= Aprendido (%)
+
+Skill level
+= Nível de habilidade
+
+e.g. cure
+= ex.: cura
+
+This character has no magic or abilities in this save.
+= Este personagem não tem magias nem habilidades neste save.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Uma peça escolhida aqui é equipada na hora; o inventário fica como está, então a peça removida não volta para ele. Ainda não testado no jogo.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Uma magia em 100 % está aprendida. Aprender todas as magias coloca cada magia deste personagem em 100 %. Ainda não testado no jogo.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= O nível de habilidade é a experiência de cada magia como o jogo a guarda. Ainda não testado no jogo.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Magias e habilidades aprendidas, lidas do save. Adicionar novas ainda não é oferecido.

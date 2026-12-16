@@ -8439,8 +8439,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = キャラクター1人のdata.sav。未使用ポイントはゲーム内で振り直しできます
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= FINAL FANTASY I～VI ピクセルリマスターのセーブスロット1つ（キャラクター番号はゲーム内のID）
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= FINAL FANTASY I～VI ピクセルリマスターのセーブスロット1つ
 
 One-handed
 = 片手
@@ -39654,3 +39654,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = スキル{0}のレベル
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= 腕
+
+Relic {0}
+= アクセサリ {0}
+
+Magic and abilities
+= 魔法とアビリティ
+
+Learn all magic
+= 魔法をすべて習得
+
+Ability {0}
+= アビリティ {0}
+
+Learned (%)
+= 習得度 (%)
+
+Skill level
+= スキルレベル
+
+e.g. cure
+= 例: ケアル
+
+This character has no magic or abilities in this save.
+= このキャラクターはこのセーブで魔法もアビリティも持っていません。
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= ここで選んだ装備はすぐに装着されます。持ち物はそのままなので、外した装備は戻りません。ゲーム内ではまだ試していません。
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= 習得度 100 % の魔法は習得済みです。「魔法をすべて習得」はこのキャラクターの全魔法を 100 % にします。ゲーム内ではまだ試していません。
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= スキルレベルはゲームが保存している各魔法の経験値です。ゲーム内ではまだ試していません。
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= 習得済みの魔法とアビリティをセーブから読み取っています。新しく追加する機能はまだありません。

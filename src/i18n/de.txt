@@ -8404,8 +8404,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = data.sav eines Charakters; nicht ausgegebene Punkte erlauben im Spiel eine Neuverteilung
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Ein Spielstand-Slot von FINAL FANTASY I bis VI Pixel Remaster (die Nummer eines Charakters ist seine ID im Spiel)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Ein Spielstand-Slot von FINAL FANTASY I bis VI Pixel Remaster
 
 One-handed
 = Einhändig
@@ -39573,3 +39573,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Stufe von Fertigkeit {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Arme
+
+Relic {0}
+= Relikt {0}
+
+Magic and abilities
+= Magie und Fähigkeiten
+
+Learn all magic
+= Alle Zauber lernen
+
+Ability {0}
+= Fähigkeit {0}
+
+Learned (%)
+= Gelernt (%)
+
+Skill level
+= Fertigkeitsstufe
+
+e.g. cure
+= z. B. Vita
+
+This character has no magic or abilities in this save.
+= Diese Figur hat in diesem Spielstand keine Magie und keine Fähigkeiten.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Ein hier gewähltes Teil wird sofort getragen; das Inventar bleibt, wie es ist, das abgelegte Teil kommt also nicht zurück. Im Spiel noch nicht ausprobiert.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Ein Zauber bei 100 % ist gelernt. „Alle Zauber lernen“ setzt jeden Zauber dieser Figur auf 100 %. Im Spiel noch nicht ausprobiert.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= Die Fertigkeitsstufe ist die Erfahrung jedes Zaubers, so wie das Spiel sie speichert. Im Spiel noch nicht ausprobiert.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Gelernte Magie und Fähigkeiten, aus dem Spielstand gelesen. Neue hinzufügen geht noch nicht.

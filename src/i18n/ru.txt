@@ -8404,8 +8404,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = Данные одного персонажа в data.sav; неизрасходованные очки позволяют перераспределить их в игре
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Один слот сохранения FINAL FANTASY I to VI Pixel Remaster (номер персонажа — его id в игре)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Один слот сохранения FINAL FANTASY I to VI Pixel Remaster
 
 One-handed
 = Одноручное
@@ -39572,3 +39572,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Уровень навыка {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Руки
+
+Relic {0}
+= Реликвия {0}
+
+Magic and abilities
+= Магия и способности
+
+Learn all magic
+= Выучить всю магию
+
+Ability {0}
+= Способность {0}
+
+Learned (%)
+= Изучено (%)
+
+Skill level
+= Уровень навыка
+
+e.g. cure
+= напр. cure
+
+This character has no magic or abilities in this save.
+= У этого персонажа в этом сохранении нет магии и способностей.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Выбранный здесь предмет надевается сразу; сумка остаётся как есть, поэтому снятый предмет в неё не возвращается. В игре ещё не проверено.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Заклинание на 100 % выучено. «Выучить всю магию» ставит каждое заклинание этого персонажа на 100 %. В игре ещё не проверено.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= Уровень навыка — опыт каждого заклинания в том виде, в каком его хранит игра. В игре ещё не проверено.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Выученная магия и способности, прочитанные из сохранения. Добавлять новые пока нельзя.

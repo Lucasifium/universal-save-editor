@@ -8404,8 +8404,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = Plik data.sav jednej postaci; niewydane punkty pozwalają przydzielić je w grze od nowa
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Jeden slot zapisu FINAL FANTASY I to VI Pixel Remaster (numer postaci to jej id w grze)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Jeden slot zapisu FINAL FANTASY I to VI Pixel Remaster
 
 One-handed
 = Jednoręczna
@@ -39574,3 +39574,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Poziom umiejętności {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Ręce
+
+Relic {0}
+= Relikwia {0}
+
+Magic and abilities
+= Magia i umiejętności
+
+Learn all magic
+= Naucz całej magii
+
+Ability {0}
+= Umiejętność {0}
+
+Learned (%)
+= Nauczone (%)
+
+Skill level
+= Poziom umiejętności
+
+e.g. cure
+= np. cure
+
+This character has no magic or abilities in this save.
+= Ta postać nie ma w tym zapisie magii ani umiejętności.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Wybrany tu element jest od razu zakładany; ekwipunek zostaje bez zmian, więc zdjęty element do niego nie wraca. Jeszcze nie sprawdzone w grze.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Czar na 100 % jest nauczony. Naucz całej magii ustawia każdy czar tej postaci na 100 %. Jeszcze nie sprawdzone w grze.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= Poziom umiejętności to doświadczenie każdego czaru, tak jak zapisuje je gra. Jeszcze nie sprawdzone w grze.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Nauczona magia i umiejętności, odczytane z zapisu. Dodawanie nowych nie jest jeszcze dostępne.

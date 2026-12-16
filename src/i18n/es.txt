@@ -8391,8 +8391,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = El data.sav de un personaje; los puntos sin gastar permiten reasignar en el juego
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Una ranura de partida de FINAL FANTASY I a VI Pixel Remaster (el número de un personaje es su id en el juego)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Una ranura de partida de FINAL FANTASY I a VI Pixel Remaster
 
 One-handed
 = A una mano
@@ -39564,3 +39564,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Nivel de la habilidad {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Brazos
+
+Relic {0}
+= Reliquia {0}
+
+Magic and abilities
+= Magia y habilidades
+
+Learn all magic
+= Aprender toda la magia
+
+Ability {0}
+= Habilidad {0}
+
+Learned (%)
+= Aprendido (%)
+
+Skill level
+= Nivel de habilidad
+
+e.g. cure
+= p. ej. cura
+
+This character has no magic or abilities in this save.
+= Este personaje no tiene magia ni habilidades en esta partida.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Una pieza elegida aquí se equipa al momento; el inventario no cambia, así que la pieza que se quita no vuelve a él. Aún no probado en el juego.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Un hechizo al 100 % está aprendido. Aprender toda la magia pone cada hechizo de este personaje al 100 %. Aún no probado en el juego.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= El nivel de habilidad es la experiencia de cada hechizo tal como la guarda el juego. Aún no probado en el juego.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Magia y habilidades aprendidas, leídas de la partida. Aún no se pueden añadir nuevas.

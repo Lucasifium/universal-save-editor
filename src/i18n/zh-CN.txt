@@ -8422,8 +8422,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = 单个角色的 data.sav；未花费的点数可在游戏中重新分配
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= FINAL FANTASY I 至 VI 像素复刻版的一个存档槽（角色编号即其游戏内 ID）
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= FINAL FANTASY I 至 VI 像素复刻版的一个存档槽
 
 One-handed
 = 单手
@@ -39623,3 +39623,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 技能 {0} 等级
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= 手臂
+
+Relic {0}
+= 饰品 {0}
+
+Magic and abilities
+= 魔法与能力
+
+Learn all magic
+= 学会全部魔法
+
+Ability {0}
+= 能力 {0}
+
+Learned (%)
+= 习得度 (%)
+
+Skill level
+= 技能等级
+
+e.g. cure
+= 例如 cure
+
+This character has no magic or abilities in this save.
+= 该角色在此存档中没有魔法或能力。
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= 在此选择的装备会立即穿上；背包保持不变，所以卸下的装备不会放回。尚未在游戏中试过。
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= 习得度 100 % 的魔法即已学会。“学会全部魔法”会把该角色的每个魔法设为 100 %。尚未在游戏中试过。
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= 技能等级是游戏保存的每个魔法的经验值。尚未在游戏中试过。
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= 从存档读取的已学会魔法与能力。暂不提供添加新的功能。

@@ -8404,8 +8404,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = Le data.sav d'un personnage ; les points non dépensés permettent de les redistribuer dans le jeu
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Un emplacement de sauvegarde de FINAL FANTASY I à VI Pixel Remaster (le numéro d'un personnage est son id dans le jeu)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Un emplacement de sauvegarde de FINAL FANTASY I à VI Pixel Remaster
 
 One-handed
 = À une main
@@ -39579,3 +39579,44 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Niveau du talent {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Bras
+
+Relic {0}
+= Relique {0}
+
+Magic and abilities
+= Magie et capacités
+
+Learn all magic
+= Apprendre toute la magie
+
+Ability {0}
+= Capacité {0}
+
+Learned (%)
+= Appris (%)
+
+Skill level
+= Niveau de compétence
+
+e.g. cure
+= p. ex. soin
+
+This character has no magic or abilities in this save.
+= Ce personnage n'a ni magie ni capacités dans cette sauvegarde.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Une pièce choisie ici est portée tout de suite ; l'inventaire reste tel quel, la pièce retirée n'y est donc pas remise. Pas encore essayé en jeu.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Un sort à 100 % est appris. Apprendre toute la magie met chaque sort de ce personnage à 100 %. Pas encore essayé en jeu.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= Le niveau de compétence est l'expérience de chaque sort telle que le jeu la garde. Pas encore essayé en jeu.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Magie et capacités apprises, lues dans la sauvegarde. Ajouter de nouvelles n'est pas encore proposé.
