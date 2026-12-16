@@ -17,12 +17,18 @@
 //!   the skill tracker (13) one entry per skill. A need or skill entry is a tuning id (1) and its
 //!   value as a 32-bit float (2).
 //!
+//! - the Sim's gameplay data (47) keeps the satisfaction points (field 7).
+//! - the save slot (2) holds the gameplay data (8) whose relationship service (13) keeps one
+//!   entry (1) per pair of Sims: their ids (1, 2) and the shared data (3), whose tracks (3) are
+//!   a track id (1) and value (2, a 32-bit float; friendship 16650, romance 16651).
+//!
 //! Tuning ids are the game's own fixed ids (the ones the Sims 4 Community Library lists).
 //! Skill values are skill points; levels 2 to 10 start at 1,540, 3,700, 7,300, 12,580, 19,780,
 //! 29,920, 43,360, 60,460 and 81,580 points (every premade Sim's skill sits on one of them).
 //!
-//! The editor shows a flat form (`S4F2`) of households, their Sims and each Sim's needs, skills,
-//! traits and jobs. On save, needs and skills are written over their 4-byte floats in place (the
+//! The editor shows a flat form (`S4F3`) of households, their Sims and each Sim's needs, skills,
+//! traits, jobs and satisfaction points, and the relationships. On save, needs, skills and
+//! relationship values are written over their 4-byte floats in place (the
 //! message keeps its length and every other byte), and changed funds are put back into the
 //! protobuf (every length around them is written again). The save is then stored uncompressed
 //! in the package; every other resource is copied unchanged.
@@ -36,7 +42,12 @@ use std::collections::{HashMap, HashSet};
 pub const KIND: &str = "The Sims 4 save";
 const HEAD: usize = 96;
 const SAVE: u32 = 0x0D;
-const FLAT: &[u8; 4] = b"S4F2";
+const FLAT: &[u8; 4] = b"S4F3";
+/// The relationship tracks the editor offers: friendship and romance (both -100 to 100).
+const FRIENDSHIP: u64 = 16650;
+const ROMANCE: u64 = 16651;
+/// Highest satisfaction points the editor writes.
+const MAX_POINTS: u32 = 9_999_999;
 
 /// Skill points at which levels 1 to 10 start.
 const LEVELS: [f32; 10] = [0.0, 1540.0, 3700.0, 7300.0, 12580.0, 19780.0, 29920.0, 43360.0, 60460.0, 81580.0];
@@ -474,6 +485,7 @@ struct Spot {
 
 #[derive(Default)]
 struct SimAt {
+    id: u64,
     household: [u8; 8],
     age: u32,
     gender: u32,
@@ -483,13 +495,20 @@ struct SimAt {
     skills: Vec<Spot>,
     traits: Vec<u64>,
     careers: Vec<(u64, u32)>,
+    /// Satisfaction points (gameplay data, field 7), when the save has them.
+    points: Option<u32>,
 }
 
 /// The `(id, value)` entries of a tracker message (field 1 repeated), with the value's offset.
 fn spots(b: &[u8], base: usize, keep: impl Fn(u64) -> bool) -> Vec<Spot> {
+    spots_in(b, base, 1, keep)
+}
+
+/// Like `spots`, for entries kept in field `num`.
+fn spots_in(b: &[u8], base: usize, num: u32, keep: impl Fn(u64) -> bool) -> Vec<Spot> {
     let mut out = vec![];
     let Some(list) = fields(b) else { return out };
-    for e in list.iter().filter(|f| f.num == 1 && f.wire == 2) {
+    for e in list.iter().filter(|f| f.num == num && f.wire == 2) {
         let Some(fs) = fields(e.bytes) else { continue };
         let (Some(id), Some(v)) = (get(&fs, 1), get(&fs, 2)) else { continue };
         if id.wire != 0 || v.wire != 5 || !keep(id.varint) {
@@ -506,6 +525,10 @@ fn spots(b: &[u8], base: usize, keep: impl Fn(u64) -> bool) -> Vec<Spot> {
 fn sim_at(b: &[u8], base: usize) -> Option<SimAt> {
     let fs = fields(b)?;
     let mut s = SimAt {
+        id: get(&fs, 1).filter(|f| f.wire == 1).and_then(|f| f.bytes.try_into().ok()).map_or(0, u64::from_le_bytes),
+        points: get(&fs, 47)
+            .filter(|f| f.wire == 2)
+            .and_then(|g| fields(g.bytes)?.iter().find(|f| f.num == 7 && f.wire == 0).map(|f| f.varint.min(u32::MAX as u64) as u32)),
         household: get(&fs, 4).and_then(|f| f.bytes.try_into().ok()).unwrap_or([0; 8]),
         age: get(&fs, 8).map_or(0, |f| f.varint as u32),
         gender: get(&fs, 7).map_or(0, |f| f.varint as u32),
@@ -554,6 +577,64 @@ fn sim_at(b: &[u8], base: usize) -> Option<SimAt> {
 fn sims_at(body: &[u8]) -> Option<Vec<SimAt>> {
     let top = fields(body)?;
     Some(top.iter().filter(|f| f.num == 6 && f.wire == 2).filter_map(|f| sim_at(f.bytes, f.at)).collect())
+}
+
+/// A relationship between two Sims: their ids and the friendship and romance values (each
+/// relationship is kept once, for both Sims).
+struct RelAt {
+    a: u64,
+    b: u64,
+    friend: Option<Spot>,
+    romance: Option<Spot>,
+}
+
+/// The save slot's relationships (save slot 2, gameplay data 8, relationship service 13, one
+/// entry 1 each: Sim ids 1 and 2, the shared data 3 whose tracks 3 are a track id and value).
+fn rels_at(body: &[u8]) -> Vec<RelAt> {
+    let mut out = vec![];
+    fn find(b: &[u8], n: u32) -> Option<(usize, &[u8])> {
+        fields(b)?.iter().find(|f| f.num == n && f.wire == 2).map(|f| (f.at, f.bytes))
+    }
+    let Some((sa, slot)) = find(body, 2) else { return out };
+    let Some((ga, gp)) = find(slot, 8) else { return out };
+    let Some((ra, svc)) = find(gp, 13) else { return out };
+    let base = sa + ga + ra;
+    for r in fields(svc).unwrap_or_default().iter().filter(|f| f.num == 1 && f.wire == 2) {
+        let Some(rf) = fields(r.bytes) else { continue };
+        let (Some(a), Some(b)) = (get(&rf, 1).filter(|f| f.wire == 0), get(&rf, 2).filter(|f| f.wire == 0)) else { continue };
+        let Some(bi) = get(&rf, 3).filter(|f| f.wire == 2) else { continue };
+        let at = base + r.at + bi.at;
+        let mut tracks = spots_in(bi.bytes, at, 3, |id| id == FRIENDSHIP || id == ROMANCE);
+        let mut take = |id: u64| tracks.iter().position(|t| t.id == id).map(|i| tracks.remove(i));
+        let (friend, romance) = (take(FRIENDSHIP), take(ROMANCE));
+        if friend.is_some() || romance.is_some() {
+            out.push(RelAt { a: a.varint, b: b.varint, friend, romance });
+        }
+    }
+    out
+}
+
+/// `b` with the varint at the field path `path` set to `v`, and every length around it written
+/// again; None when the path isn't there.
+fn set_varint(b: &[u8], path: &[u32], v: u64) -> Option<Vec<u8>> {
+    let mut out = Vec::with_capacity(b.len() + 8);
+    let mut done = false;
+    for f in &fields(b)? {
+        if !done && f.num == path[0] {
+            if path.len() == 1 && f.wire == 0 {
+                encode(f.num, 0, v, &[], &mut out);
+                done = true;
+                continue;
+            }
+            if path.len() > 1 && f.wire == 2 {
+                encode(f.num, 2, 0, &set_varint(f.bytes, &path[1..], v)?, &mut out);
+                done = true;
+                continue;
+            }
+        }
+        encode(f.num, f.wire, f.varint, f.bytes, &mut out);
+    }
+    done.then_some(out)
 }
 
 // ---- the flat form
@@ -615,6 +696,19 @@ fn flat_of(body: &[u8]) -> Option<Vec<u8>> {
             out.extend(c.to_le_bytes());
             out.extend(l.to_le_bytes());
         }
+        out.extend(s.id.to_le_bytes());
+        out.push(s.points.is_some() as u8);
+        out.extend(s.points.unwrap_or(0).to_le_bytes());
+    }
+    let rels = rels_at(body);
+    out.extend((rels.len() as u32).to_le_bytes());
+    for r in &rels {
+        out.extend(r.a.to_le_bytes());
+        out.extend(r.b.to_le_bytes());
+        for t in [&r.friend, &r.romance] {
+            out.push(t.is_some() as u8);
+            out.extend(t.as_ref().map_or(0.0, |t| t.value).to_le_bytes());
+        }
     }
     Some(out)
 }
@@ -643,6 +737,17 @@ struct FlatSim {
     /// (id, offset of the u64 id)
     traits: Vec<(u64, usize)>,
     careers: Vec<(u64, u32)>,
+    id: u64,
+    /// Offset of the u32 satisfaction points, when the save has them.
+    points: Option<usize>,
+}
+
+struct FlatRel {
+    a: u64,
+    b: u64,
+    /// Offsets of the f32 friendship and romance values the save has.
+    friend: Option<usize>,
+    romance: Option<usize>,
 }
 
 struct Reader<'a> {
@@ -671,7 +776,7 @@ impl Reader<'_> {
     }
 }
 
-fn read_flat(d: &[u8]) -> Option<(Vec<FlatHouse>, Vec<FlatSim>)> {
+fn read_flat(d: &[u8]) -> Option<(Vec<FlatHouse>, Vec<FlatSim>, Vec<FlatRel>)> {
     if !looks(d) {
         return None;
     }
@@ -690,7 +795,7 @@ fn read_flat(d: &[u8]) -> Option<(Vec<FlatHouse>, Vec<FlatSim>)> {
         let household = r.u64()?;
         let (age, gender) = (r.u32()?, r.u32()?);
         let (first, last) = (r.str()?, r.str()?);
-        let mut s = FlatSim { household, age, gender, first, last, needs: vec![], skills: vec![], traits: vec![], careers: vec![] };
+        let mut s = FlatSim { household, age, gender, first, last, needs: vec![], skills: vec![], traits: vec![], careers: vec![], id: 0, points: None };
         for _ in 0..r.u16()? {
             let id = r.u64()?;
             s.needs.push((id, r.p));
@@ -711,9 +816,26 @@ fn read_flat(d: &[u8]) -> Option<(Vec<FlatHouse>, Vec<FlatSim>)> {
             let c = r.u64()?;
             s.careers.push((c, r.u32()?));
         }
+        s.id = r.u64()?;
+        let has = r.take(1)?[0] != 0;
+        s.points = has.then_some(r.p);
+        r.u32()?;
         ss.push(s);
     }
-    Some((hs, ss))
+    let nr = r.u32()? as usize;
+    let mut rs = Vec::with_capacity(nr.min(1 << 16));
+    for _ in 0..nr {
+        let (a, b) = (r.u64()?, r.u64()?);
+        let mut track = || -> Option<Option<usize>> {
+            let has = r.take(1)?[0] != 0;
+            let at = r.p;
+            r.u32()?;
+            Some(has.then_some(at))
+        };
+        let (friend, romance) = (track()?, track()?);
+        rs.push(FlatRel { a, b, friend, romance });
+    }
+    (r.p == d.len()).then_some((hs, ss, rs))
 }
 
 fn age(v: u32) -> &'static str {
@@ -746,7 +868,7 @@ fn unique(used: &mut HashSet<String>, label: String, n: usize) -> String {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    let (hs, ss) = read_flat(d).ok_or("damaged Sims 4 data")?;
+    let (hs, ss, rs) = read_flat(d).ok_or("damaged Sims 4 data")?;
     let f32_at = |o: usize| f32::from_le_bytes(d[o..o + 4].try_into().unwrap());
     let mut by_house: HashMap<u64, Vec<&FlatSim>> = HashMap::new();
     for s in &ss {
@@ -756,14 +878,24 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     let mut used = HashSet::new();
     let mut trait_options: Vec<(String, u64)> = TRAITS.iter().map(|&(id, n)| (n.to_string(), id)).collect();
     trait_options.sort();
+    // Every listed Sim's place in the tree (household and Sim labels), by Sim id.
+    let mut shown: Vec<(String, Vec<(String, &FlatSim)>, usize)> = vec![];
     for (i, h) in hs.iter().enumerate() {
         let label = unique(&mut used, if h.name.is_empty() { format!("Household {}", i + 1) } else { h.name.clone() }, i + 1);
-        b.ranged(&["Households", &label, "Funds"], h.money_at, Kind::U32, 0, 99_999_999);
         let mut names = HashSet::new();
-        for (n, s) in by_house.get(&h.id).map_or(&[][..], |v| v.as_slice()).iter().enumerate() {
+        let sims = by_house.get(&h.id).map_or(&[][..], |v| v.as_slice()).iter().enumerate().map(|(n, s)| {
             let who = format!("{} {}", s.first, s.last).trim().to_string();
-            let who = unique(&mut names, if who.is_empty() { format!("Sim {}", n + 1) } else { who }, n + 1);
-            let base = ["Households", &label, "Sims", &who];
+            (unique(&mut names, if who.is_empty() { format!("Sim {}", n + 1) } else { who }, n + 1), *s)
+        });
+        shown.push((label, sims.collect(), h.money_at));
+    }
+    let place: HashMap<u64, (&str, &str)> =
+        shown.iter().flat_map(|(h, sims, _)| sims.iter().filter(|(_, s)| s.id != 0).map(move |(n, s)| (s.id, (h.as_str(), n.as_str())))).collect();
+    let full_name: HashMap<u64, String> = ss.iter().map(|s| (s.id, format!("{} {}", s.first, s.last).trim().to_string())).collect();
+    for (label, sims, money_at) in &shown {
+        b.ranged(&["Households", label, "Funds"], *money_at, Kind::U32, 0, 99_999_999);
+        for (who, s) in sims {
+            let base = ["Households", label.as_str(), "Sims", who.as_str()];
             fn at<'a>(base: &[&'a str], k: &'a str) -> Vec<&'a str> {
                 base.iter().copied().chain([k]).collect()
             }
@@ -808,9 +940,39 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             if !other.is_empty() {
                 b.info(&at(&base, "Other skills"), other.join(", "));
             }
+            if let Some(o) = s.points {
+                b.ranged(&at(&base, "Satisfaction points"), o, Kind::U32, 0, MAX_POINTS as i64);
+            }
         }
     }
-    Ok(b.finish(KIND, Checksum::None).with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed.")))
+    // Relationships, under both Sims: one value shown twice, so a change under one shows under both.
+    let mut rel_names: HashMap<u64, HashSet<String>> = HashMap::new();
+    for r in &rs {
+        let mut first: Option<Vec<String>> = None;
+        for (me, other) in [(r.a, r.b), (r.b, r.a)] {
+            let Some(&(h, who)) = place.get(&me) else { continue };
+            let name = full_name.get(&other).filter(|n| !n.is_empty()).cloned().unwrap_or_else(|| tx("Unknown Sim").to_string());
+            let names = rel_names.entry(me).or_default();
+            let n = names.len() + 1;
+            let name = unique(names, name, n);
+            let here: Vec<String> = ["Households", h, "Sims", who, "Relationships", &name].iter().map(|s| s.to_string()).collect();
+            for (t, track) in [(r.friend, "Friendship"), (r.romance, "Romance")] {
+                let Some(o) = t else { continue };
+                let to: Vec<&str> = here.iter().map(String::as_str).chain([track]).collect();
+                match &first {
+                    Some(f) => {
+                        let from: Vec<&str> = f.iter().map(String::as_str).chain([track]).collect();
+                        b.alias(&from, &to);
+                    }
+                    None => {
+                        b.ranged(&to, o, Kind::F32Int, -100, 100);
+                    }
+                }
+            }
+            first.get_or_insert(here);
+        }
+    }
+    Ok(b.finish(KIND, Checksum::None).with_note(tx("Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.")))
 }
 
 /// Skill level of `max` for the skill `name` (an English name from `SKILLS`).
@@ -827,9 +989,9 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
         return Ok(original.to_vec());
     }
     let damaged = || "the save data is damaged".to_string();
-    let (oh, os) = read_flat(&old).ok_or_else(damaged)?;
-    let (nh, ns) = read_flat(flat).ok_or_else(damaged)?;
-    if oh.len() != nh.len() || os.len() != ns.len() {
+    let (oh, os, or) = read_flat(&old).ok_or_else(damaged)?;
+    let (nh, ns, nr) = read_flat(flat).ok_or_else(damaged)?;
+    if oh.len() != nh.len() || os.len() != ns.len() || or.len() != nr.len() {
         return Err("households and Sims can't be added or removed".into());
     }
     let sims = sims_at(&body).ok_or_else(damaged)?;
@@ -856,6 +1018,38 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
             }
         }
     }
+    // Relationships: the four bytes of each changed friendship or romance value, in place.
+    let rels = rels_at(&body);
+    if rels.len() != or.len() {
+        return Err(damaged());
+    }
+    let rel_value = |d: &[u8], o: Option<usize>| o.map(|o| u32_of(d, o));
+    let mut rel_want = vec![];
+    for ((x, y), at) in or.iter().zip(&nr).zip(&rels) {
+        if (x.a, x.b) != (y.a, y.b) || (x.a, x.b) != (at.a, at.b) || x.friend.is_some() != at.friend.is_some() || x.romance.is_some() != at.romance.is_some() {
+            return Err(damaged());
+        }
+        let mut want = [None, None];
+        for (i, (a, b, spot)) in [(x.friend, y.friend, &at.friend), (x.romance, y.romance, &at.romance)].into_iter().enumerate() {
+            let (was, now) = (rel_value(&old, a), rel_value(flat, b));
+            if was.is_some() != now.is_some() {
+                return Err(damaged());
+            }
+            let (Some(was), Some(now), Some(spot)) = (was, now, spot) else { continue };
+            if was == now {
+                want[i] = Some(was);
+                continue;
+            }
+            let f = f32::from_bits(now);
+            if !f.is_finite() {
+                return Err(damaged());
+            }
+            let f = f.clamp(-100.0, 100.0);
+            body[spot.at..spot.at + 4].copy_from_slice(&f.to_le_bytes());
+            want[i] = Some(f.to_bits());
+        }
+        rel_want.push(want);
+    }
     // Traits: the trait list of each Sim whose traits changed is written again.
     let ids = |v: &[(u64, usize)]| -> Vec<u64> { v.iter().map(|t| t.0).collect() };
     let mut changed = HashMap::new();
@@ -870,6 +1064,36 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     }
     if !changed.is_empty() {
         body = put_traits(&body, &changed).ok_or_else(damaged)?;
+    }
+    // Satisfaction points: each Sim whose points changed is written again.
+    let mut points = HashMap::new();
+    for (i, (a, b)) in os.iter().zip(&ns).enumerate() {
+        match (a.points, b.points) {
+            (Some(x), Some(y)) => {
+                let now = u32_of(flat, y);
+                if now != u32_of(&old, x) {
+                    points.insert(i, now.min(MAX_POINTS));
+                }
+            }
+            (None, None) => {}
+            _ => return Err(damaged()),
+        }
+    }
+    if !points.is_empty() {
+        let mut out = Vec::with_capacity(body.len() + 64);
+        let mut k = 0;
+        for f in &fields(&body).ok_or_else(damaged)? {
+            if f.num == 6 && f.wire == 2 && fields(f.bytes).is_some() {
+                let now = points.get(&k);
+                k += 1;
+                if let Some(&now) = now {
+                    encode(6, 2, 0, &set_varint(f.bytes, &[47, 7], now as u64).ok_or_else(damaged)?, &mut out);
+                    continue;
+                }
+            }
+            encode(f.num, f.wire, f.varint, f.bytes, &mut out);
+        }
+        body = out;
     }
     // Funds: the household messages whose funds changed are written again.
     let money: Vec<(u32, u32)> = oh.iter().zip(&nh).map(|(a, b)| (u32_of(&old, a.money_at), u32_of(flat, b.money_at))).collect();
@@ -901,7 +1125,7 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
     }
     // Read back: what the new save shows must be what was asked for.
     let back = flat_of(&body).ok_or("the edited save can't be read back")?;
-    let (bh, bs) = read_flat(&back).ok_or("the edited save can't be read back")?;
+    let (bh, bs, br) = read_flat(&back).ok_or("the edited save can't be read back")?;
     let same_money = bh.iter().zip(&nh).all(|(a, b)| u32_of(&back, a.money_at) == u32_of(flat, b.money_at));
     let same_sims = bs.iter().zip(&ns).zip(&os).all(|((a, b), o)| {
         a.needs.iter().zip(&b.needs).zip(&o.needs).all(|((x, y), z)| {
@@ -910,8 +1134,18 @@ pub fn rebuild(original: &[u8], flat: &[u8]) -> Result<Vec<u8>, String> {
             u32_of(&back, x.1) == want
         }) && a.skills.iter().zip(&b.skills).all(|(x, y)| back[x.2] == flat[y.2])
             && ids(&a.traits) == ids(&b.traits)
+            && match (a.points, b.points, o.points) {
+                (Some(x), Some(y), Some(z)) => {
+                    let (now, was) = (u32_of(flat, y), u32_of(&old, z));
+                    u32_of(&back, x) == if now == was { was } else { now.min(MAX_POINTS) }
+                }
+                (None, None, None) => true,
+                _ => false,
+            }
     });
-    if bh.len() != nh.len() || bs.len() != ns.len() || !same_money || !same_sims {
+    let same_rels = br.len() == rel_want.len()
+        && br.iter().zip(&rel_want).all(|(r, want)| [r.friend, r.romance].iter().zip(want).all(|(o, w)| o.map(|o| u32_of(&back, o)) == *w));
+    if bh.len() != nh.len() || bs.len() != ns.len() || !same_money || !same_sims || !same_rels {
         return Err("the edited save didn't read back as expected; nothing was written".into());
     }
     // The package: the header, every resource in order (the save stored uncompressed), the index.
@@ -986,8 +1220,30 @@ pub(crate) mod tests {
         sim.extend(fld(7, 0, 8192, &[]));
         sim.extend(fld(8, 0, 16, &[]));
         sim.extend(fld(30, 2, 0, &attrs));
-        let mut valid = fld(5, 2, 0, &hh);
+        sim.extend(fld(47, 2, 0, &fld(7, 0, 120, &[])));
+        // Mortimer, in the same household, and their relationship (friendship 40, romance 80).
+        let mut mort = fld(1, 1, 0, &10u64.to_le_bytes());
+        mort.extend(fld(4, 1, 0, &7u64.to_le_bytes()));
+        mort.extend(fld(5, 2, 0, b"Mortimer"));
+        mort.extend(fld(6, 2, 0, b"Goth"));
+        mort.extend(fld(8, 0, 32, &[]));
+        let track = |id: u64, v: f32| {
+            let mut t = fld(1, 0, id, &[]);
+            t.extend(fld(2, 5, 0, &v.to_le_bytes()));
+            t.extend(fld(3, 0, 1, &[]));
+            fld(3, 2, 0, &t)
+        };
+        let mut shared = fld(1, 2, 0, &[0x88, 0x01]);
+        shared.extend(track(FRIENDSHIP, 40.0));
+        shared.extend(track(ROMANCE, 80.0));
+        let mut rel = fld(1, 0, 9, &[]);
+        rel.extend(fld(2, 0, 10, &[]));
+        rel.extend(fld(3, 2, 0, &shared));
+        let slot = fld(8, 2, 0, &fld(13, 2, 0, &fld(1, 2, 0, &rel)));
+        let mut valid = fld(2, 2, 0, &slot);
+        valid.extend(fld(5, 2, 0, &hh));
         valid.extend(fld(6, 2, 0, &sim));
+        valid.extend(fld(6, 2, 0, &mort));
         for _ in 0..400 {
             valid.extend(fld(99, 0, 1, &[]));
         }
@@ -1111,6 +1367,47 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn satisfaction_points_and_relationships() {
+        let d = package();
+        let mut doc = parse(&flatten(&d).unwrap()).unwrap();
+        let v = |doc: &TreeDoc, p: &str| doc.view.pointer(p).cloned();
+        const MORT: &str = "/Households/Goth/Sims/Mortimer Goth";
+        assert_eq!(v(&doc, &format!("{BELLA}/Satisfaction points")), Some(Value::from(120)));
+        assert_eq!(v(&doc, &format!("{MORT}/Satisfaction points")), None);
+        assert_eq!(v(&doc, &format!("{BELLA}/Relationships/Mortimer Goth/Friendship")), Some(Value::from(40)));
+        assert_eq!(v(&doc, &format!("{BELLA}/Relationships/Mortimer Goth/Romance")), Some(Value::from(80)));
+        assert_eq!(v(&doc, &format!("{MORT}/Relationships/Bella Goth/Romance")), Some(Value::from(80)));
+        assert_eq!(rebuild(&d, &doc.to_bytes().unwrap()).unwrap(), d);
+
+        // A relationship value is written in place, the same for both Sims.
+        doc.set(&format!("{MORT}/Relationships/Bella Goth/Friendship"), Value::from(-35)).unwrap();
+        let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+        let (a, b) = (body_of(&d).unwrap(), body_of(&out).unwrap());
+        assert_eq!(a.len(), b.len());
+        assert!(a.iter().zip(&b).filter(|(x, y)| x != y).count() <= 4);
+        let again = parse(&flatten(&out).unwrap()).unwrap();
+        assert_eq!(v(&again, &format!("{BELLA}/Relationships/Mortimer Goth/Friendship")), Some(Value::from(-35)));
+        assert_eq!(v(&again, &format!("{BELLA}/Relationships/Mortimer Goth/Romance")), Some(Value::from(80)));
+
+        // Satisfaction points grow the varint (120 is one byte, 250,000 three).
+        doc.set(&format!("{BELLA}/Satisfaction points"), Value::from(250_000)).unwrap();
+        doc.set(&format!("{BELLA}/Traits/Trait 1"), Value::from("Bookworm")).unwrap();
+        doc.set("/Households/Goth/Funds", Value::from(30_000)).unwrap();
+        let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+        let again = parse(&flatten(&out).unwrap()).unwrap();
+        assert_eq!(v(&again, &format!("{BELLA}/Satisfaction points")), Some(Value::from(250_000)));
+        assert_eq!(v(&again, &format!("{BELLA}/Traits/Trait 1")), Some(Value::from("Bookworm")));
+        assert_eq!(v(&again, "/Households/Goth/Funds"), Some(Value::from(30_000)));
+        assert_eq!(v(&again, &format!("{MORT}/Relationships/Bella Goth/Friendship")), Some(Value::from(-35)));
+        assert_eq!(again.view, doc.view);
+        assert_eq!(body_of(&out).unwrap().len(), body_of(&d).unwrap().len() + 3);
+        assert_eq!(rebuild(&out, &flatten(&out).unwrap()).unwrap(), out);
+        // Out-of-range values are refused when typed.
+        assert!(doc.set(&format!("{BELLA}/Relationships/Mortimer Goth/Romance"), Value::from(101)).is_err());
+        assert!(doc.set(&format!("{BELLA}/Satisfaction points"), Value::from(MAX_POINTS as i64 + 1)).is_err());
+    }
+
+    #[test]
     fn levels_follow_the_points() {
         assert_eq!(level(0.0), 1);
         assert_eq!(level(1539.9), 1);
@@ -1210,6 +1507,28 @@ pub(crate) mod tests {
             assert_eq!(again.view, doc.view);
             assert_eq!(rebuild(&out, &flatten(&out).unwrap()).unwrap(), out);
             println!("{swapped} Sims got a new first trait: {} -> {} bytes", d.len(), out.len());
+            // Satisfaction points and every relationship value of the first Sim that has both.
+            let mut doc = parse(&f).unwrap();
+            let (rels, points) = (rels_at(&body_of(&d).unwrap()).len(), sims_at(&body_of(&d).unwrap()).unwrap().iter().filter(|s| s.points.is_some()).count());
+            let (h, n, sv) = houses
+                .iter()
+                .flat_map(|(h, hv)| hv["Sims"].as_object().into_iter().flat_map(move |m| m.iter().map(move |(n, s)| (h, n, s))))
+                .find(|(_, _, s)| s.get("Satisfaction points").is_some() && s.get("Relationships").is_some())
+                .expect("a Sim with points and relationships");
+            let base = format!("/Households/{}/Sims/{}", esc(h), esc(n));
+            doc.set(&format!("{base}/Satisfaction points"), Value::from(123_456)).unwrap();
+            let mut edited = 0;
+            for (other, tracks) in sv["Relationships"].as_object().unwrap() {
+                for t in tracks.as_object().unwrap().keys() {
+                    doc.set(&format!("{base}/Relationships/{}/{t}", esc(other)), Value::from(77)).unwrap();
+                    edited += 1;
+                }
+            }
+            let out = rebuild(&d, &doc.to_bytes().unwrap()).unwrap();
+            let again = parse(&flatten(&out).unwrap()).unwrap();
+            assert_eq!(again.view, doc.view);
+            assert_eq!(rebuild(&out, &flatten(&out).unwrap()).unwrap(), out);
+            println!("{rels} relationships, {points} Sims with satisfaction points; {n}: points and {edited} relationship values set: {} -> {} bytes", d.len(), out.len());
         }
     }
 }
