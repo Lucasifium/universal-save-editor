@@ -27373,8 +27373,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = 游戏界面：Frank 的等级、PP、最大生命值和技能（带有学会全部技能或升至 50 级的按钮）；存档的区块校验和会重新写入。已在公开的速通练习存档上检查；尚未在游戏中测试
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= 游戏界面：Frank 的等级、PP、金钱，以及攻击、速度、生命值、物品栏位和投掷升级（带有一键拉满的按钮），读取画面中的副本会同步更新；文件中的五个 CRC-32 会重新写入。已在公开的速通存档上检查；尚未在游戏中测试
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= 游戏界面：Frank 的等级、PP、金钱，以及攻击、速度、生命值、物品栏位和投掷升级（带有一键拉满的按钮），读取画面中的副本会同步更新；文件中的所有 CRC-32 会重新写入。已在公开的速通存档上检查；尚未在游戏中测试
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 游戏界面：GMP（以及 FOB 钱包）、英雄点数和恶魔点数、Mother Base 的每位员工（等级、技能、部门、士气、熟练度、属性加成；带有将所有人晋升为 S++ 和士气拉满的按钮）、带有“制作材料拉满”按钮的资源储备、开放所有 Mother Base 部门的按钮，以及 Mother Base 和累计统计计数器；存档中的其他所有变量都以游戏自身的变量名显示在树状视图中。存档的加密和校验和会在写入时重新处理。已在真实存档上测试。 Ground Zeroes 存档（Steam\userdata\<account>\311340\remote 中的 mgsv_gz_save_data_gl_en0/1）会解密以供十六进制视图查看，写入时重新计算校验和。
@@ -29918,8 +29918,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = 游戏界面：点数、射击次数、发现的动物、已检查的足迹和游戏时间。已在公开存档上验证，尚未在游戏中试过
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= 游戏界面：金币、等级、距下一级的经验以及六种力量（火、地、水、暗、风、圣）；存档的两个校验和会重新写入。已在公开存档上验证，尚未在游戏中试过
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= 游戏界面：金币、等级、距下一级的经验以及六种力量（火、地、水、暗、风、圣）；存档的两个校验和会重新写入。旧版本游戏把这些数值存放在 SAVE_SYSTEM_<n>.DAT 中（没有校验和），该文件在单独的界面中打开。已在旧版本的公开存档上验证，尚未在游戏中试过
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = 游戏界面：金钱、公会等级以及游戏记录的累计数据（累计赚取金钱、击败敌人数、通关地下城数、最长连击、游戏时间）。已在公开存档上验证，尚未在游戏中试过
@@ -36561,8 +36561,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= 游戏界面：金钱（两份副本）、生命值、护甲和所持每件武器的弹药，并显示主要统计（进度、任务、天数、击杀）；存档的校验和会重写。已在公开存档上核对，尚未在游戏中试过
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= 游戏界面：金钱（两份副本）、生命值、护甲和所持每件武器的弹药，并显示主要统计（进度、任务、天数、击杀、被捕次数、特技跳跃）；存档的校验和会重写。已在公开存档上核对，尚未在游戏中试过
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> 中的 SGTA4nn（旧版本：savegames 文件夹）。金钱（两份副本）、生命值、护甲和所持每件武器的弹药；统计（进度、任务、天数、击杀、被捕次数、特技跳跃）可编辑。存档的校验和会重写。如果 Rockstar Games Launcher 保留云存档，它可能会放回自己的副本。
@@ -40115,6 +40115,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、携带的每种物品数量（消耗品、硬币和卡片、种子；按游戏的物品代码列出）以及每名队员的等级和总经验值。环形菜单中每种物品最多放 9 个：请让这个数字不超过持有数量。其他属性不会根据等级重新计算。请先关闭游戏。
 
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= AppData\Local\ASTLIBRA\SAVE 中的 SAVE_SYSTEM_<n>.DAT，由旧版本游戏写入（其 SAVE_<n>.DAT 文件为 29,532 字节，没有校验和）。三个存档的等级、金币、距下一级的经验和六种力量：槽位 1 到 3 对应 SAVE_<n>00 到 SAVE_<n>02。该文件没有校验和。
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= 请先关闭游戏。这个旧版本游戏的文件没有校验和；槽位 1 到 3 属于存档 SAVE_<n>00 到 SAVE_<n>02。等级只改变游戏显示的数字，不会加上升级所得的属性点。
+
 # Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
 GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
 = Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 中的 GPData_<slot>.sav。Tar 以 BoneShards 保存；Storm 模式的一局有自己的副本。物品按游戏的物品代码列出每种消耗品的数量（食物、tar、雕像、代币、经文等）；每种物品在存档中保存自己的上限，Intuition 和大多数 tar 物品为 99，其余为 999。关键物品和武器不列出。
@@ -40198,3 +40204,26 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0}（账号 {1}）
 
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= 战斗等级
+
+Battle Rank experience
+= 战斗等级经验
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= 请先关闭游戏。存档的 SHA-1 校验值会为你重新写入。
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= 游戏界面（PC 原版）：金币和累计获得的金币、战斗等级及其经验、游戏时间、击败的怪物数和迪格斯先生的尝试次数；存档的 SHA-1 校验值会重写。已在公开存档上核对，尚未在游戏中试过
+
+Most attempts allowed
+= 允许的最多尝试次数
+
+Mr. Diggs
+= 迪格斯先生
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant 中的 savegame00 及之后（PC 原版）。金币、战斗等级及其经验、游戏时间、击败的怪物数和迪格斯先生的尝试次数；存档的 SHA-1 校验值会重写。联盟、物品和装备暂不可编辑。

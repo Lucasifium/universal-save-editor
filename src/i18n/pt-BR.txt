@@ -27291,8 +27291,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = Tela do jogo: nível, PP, saúde máxima e habilidades de Frank (com botões para aprender todas as habilidades ou chegar ao nível 50); os checksums dos blocos do save são regravados. Verificado em saves públicos de treino de speedrun; ainda não testado no jogo
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= Tela do jogo: nível, PP, dinheiro de Frank e as melhorias de ataque, velocidade, saúde, slots de item e arremesso (com um botão para maximizá-las), com a cópia da tela de carregamento mantida em sincronia; os cinco CRC-32 do arquivo são regravados. Verificado em saves públicos de speedrun; ainda não testado no jogo
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= Tela do jogo: nível, PP, dinheiro de Frank e as melhorias de ataque, velocidade, saúde, slots de item e arremesso (com um botão para maximizá-las), com a cópia da tela de carregamento mantida em sincronia; todos os CRC-32 do arquivo são regravados. Verificado em saves públicos de speedrun; ainda não testado no jogo
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Tela do jogo: GMP (e a carteira da FOB), pontos de heroísmo e de demônio, cada membro da equipe da Mother Base (rank, habilidade, seção, moral, proficiência, bônus de atributos; botões para promover todos a S++ e maximizar a moral), estoques de recursos com um botão Materiais de criação no máximo, um botão para abrir todas as seções da Mother Base, e os contadores da Mother Base e de estatísticas gerais; todas as outras variáveis do save estão na Árvore com os nomes de variáveis do próprio jogo. A criptografia e o checksum do save são refeitos ao gravar. Testado em um save real. Os saves de Ground Zeroes (mgsv_gz_save_data_gl_en0/1 em Steam\userdata\<account>\311340\remote) são descriptografados para a visualização hexadecimal, com a soma de verificação refeita ao gravar.
@@ -29838,8 +29838,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = Tela do jogo: créditos, tiros disparados, animais avistados, rastros inspecionados e tempo de jogo. Verificado em um save público, ainda não testado no jogo
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= Tela do jogo: ouro, nível, experiência para o próximo nível e as seis reservas de força (fogo, terra, água, trevas, vento, sagrado); as duas somas de verificação são reescritas. Verificado em saves públicos, ainda não testado no jogo
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= Tela do jogo: ouro, nível, experiência para o próximo nível e as seis reservas de força (fogo, terra, água, trevas, vento, sagrado); as duas somas de verificação são reescritas. Versões antigas do jogo guardam esses valores em SAVE_SYSTEM_<n>.DAT (sem somas de verificação), que abre em sua própria tela. Verificado em saves públicos de uma versão antiga, ainda não testado no jogo
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = Tela do jogo: dinheiro, rank da guilda e os totais que o jogo guarda (dinheiro ganho, inimigos derrotados, masmorras concluídas, maior combo, tempo de jogo). Verificado em um save público, ainda não testado no jogo
@@ -36481,8 +36481,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Tela do jogo: dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega, com as principais estatísticas exibidas (progresso, missões, dias, mortes); o checksum do save é reescrito. Verificado em um save público, ainda não testado no jogo
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Tela do jogo: dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega, com as principais estatísticas exibidas (progresso, missões, dias, mortes, prisões, saltos acrobáticos); o checksum do save é reescrito. Verificado em um save público, ainda não testado no jogo
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn em Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versões antigas: a pasta savegames). Dinheiro (as duas cópias), saúde, colete e a munição de cada arma que você carrega; as estatísticas (progresso, missões, dias, mortes, prisões, saltos acrobáticos) podem ser editadas. O checksum do save é reescrito. Se o Rockstar Games Launcher mantiver saves na nuvem, ele pode colocar a própria cópia de volta.
@@ -40035,6 +40035,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav em %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, a quantidade de cada item carregado (consumíveis, moedas e cartas, sementes; pelos códigos de item do jogo) e o nível e a experiência total de cada membro do grupo. O menu em anel guarda até 9 de um item: mantenha esse número igual ou abaixo da quantidade. Os outros atributos não são recalculados a partir do nível. Feche o jogo antes.
 
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= SAVE_SYSTEM_<n>.DAT de AppData\Local\ASTLIBRA\SAVE, gravado por versões antigas do jogo (os arquivos SAVE_<n>.DAT delas têm 29.532 bytes e não têm somas de verificação). Nível, ouro, experiência para o próximo nível e as seis reservas de força de três saves: os slots 1 a 3 são SAVE_<n>00 a SAVE_<n>02. O arquivo não tem soma de verificação.
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= Feche o jogo primeiro. Este arquivo de uma versão antiga do jogo não tem soma de verificação; os slots 1 a 3 pertencem aos saves SAVE_<n>00 a SAVE_<n>02. O nível só muda o número que o jogo mostra; os pontos de atributo que um nível dá não são adicionados.
+
 # Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
 GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
 = GPData_<slot>.sav em Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. O Tar é salvo como BoneShards; a partida do modo Storm guarda sua própria cópia. Itens lista a quantidade de cada consumível pelo código de item do jogo (comida, tar, efígies, fichas, escrituras e afins); cada item guarda seu próprio limite no save, 99 para Intuição e a maioria dos itens de tar e 999 para o resto. Itens-chave e armas ficam de fora.
@@ -40118,3 +40124,26 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (conta {1})
 
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Rank de batalha
+
+Battle Rank experience
+= Experiência do rank de batalha
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Feche o jogo primeiro. O valor de verificação SHA-1 do save é reescrito para você.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Tela do jogo (versão original para PC): ouro e o ouro ganho no total, rank de batalha e sua experiência, tempo de jogo, monstros derrotados e as tentativas com o Sr. Diggs; o valor de verificação SHA-1 do save é reescrito. Verificado em um save público, ainda não testado no jogo
+
+Most attempts allowed
+= Máximo de tentativas permitidas
+
+Mr. Diggs
+= Sr. Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 em diante em Documents\\My Games\\The Last Remnant (a versão original para PC). Ouro, rank de batalha e sua experiência, tempo de jogo, monstros derrotados e as tentativas com o Sr. Diggs; o valor de verificação SHA-1 do save é reescrito. Uniões, itens e equipamentos ainda não são editados.
