@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Przeszukaj dyski ponownie
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save (JSON opakowany w base64, otwierany i zamykany automatycznie). Tears of Atonement, aktualne zdrowie i żarliwość, poziomy ulepszeń każdej statystyki, liczba flaszek i wina oraz to, co posiadasz, z nazwami: paciorki różańca i serca miecza można dodawać lub usuwać; modlitwy, relikwie, kości i przedmioty misji są tylko pokazywane, bo posiadanie ich za wcześnie może zepsuć fabułę.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= Ekran gry: Tears of Atonement, zdrowie i żarliwość, flaszki żółci, każde stałe ulepszenie statystyk, ukończenie i czas gry oraz posiadane przedmioty z nazwami (paciorki różańca i serca miecza można dodawać lub usuwać). Opakowanie base64 zapisu jest otwierane i zamykane dla Ciebie. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+Rosary beads
+= Paciorki różańca
+
+Prayers
+= Modlitwy
+
+Sword hearts
+= Serca miecza
+
+Bones of the Ossuary
+= Kości Ossuarium
+
+Add all missing
+= Dodaj wszystkie brakujące
+
+Adds the ones you don't have yet; story and quest items are left out.
+= Dodaje te, których jeszcze nie masz; przedmioty fabularne i z misji są pomijane.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= Zaznaczony wpis jest posiadany. Zaznaczenie dodaje go jak świeżo znaleziony; odznaczenie usuwa go z zapisu.
+
+This save can't add or remove entries here.
+= Ten zapis nie pozwala tu dodawać ani usuwać wpisów.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= Przedmiot fabularny lub z misji: tylko pokazany, bo dodanie lub usunięcie może zepsuć grę.
+
+Worn or equipped: take it off in the game first.
+= Założony lub wyposażony: najpierw zdejmij go w grze.
+
 # src/app/help.rs
 
 Help
@@ -12067,9 +12105,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav w folderze remote Steam. Zapis nie ma sumy kontrolnej; najpierw zamknij grę.
 
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save (JSON opakowany w base64, otwierany i zamykany automatycznie). Tears of Atonement, aktualne zdrowie i żarliwość, poziomy ulepszeń każdej statystyki, liczba flaszek i wina. Posiadane paciorki różańca, modlitwy, relikwie i serca miecza to listy identyfikatorów w Drzewie.
-
 sells for
 = sprzedaje się za
 
@@ -12738,6 +12773,15 @@ Baldur Shell
 
 Baldur's Gate / Icewind Dale (Enhanced Edition)
 = Baldur's Gate / Icewind Dale (Enhanced Edition)
+
+Baldur's Gate (original edition)
+= Baldur's Gate (wersja oryginalna)
+
+Baldur's Gate II (original edition)
+= Baldur's Gate II (wersja oryginalna)
+
+Icewind Dale (original edition)
+= Icewind Dale (wersja oryginalna)
 
 Banish
 = Wygnaj
@@ -27324,9 +27368,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Ekran gry: Silver Eagles, sole, wytrychy oraz poziomy infuzji Zdrowia, Tarczy i Soli; rozpakowywane i pakowane ponownie z MD5 zapisu. Jeszcze nie wypróbowano w grze
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= Ekran gry: Tears of Atonement, zdrowie i żarliwość, flaszki żółci, każde stałe ulepszenie statystyk, ukończenie i czas gry. Opakowanie base64 zapisu jest otwierane i zamykane dla Ciebie. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Ekran gry: żetony Terra, poziomy terraformacji każdej planety, Twój tlen, pragnienie i zdrowie, ustawienia gry oraz surowce w plecaku (z przyciskiem Maksymalna liczba materiałów do wytwarzania, który wypełnia wolne sloty, ponieważ każdy przedmiot zajmuje jeden slot). Sprawdzono na prawdziwym zapisie z późnej fazy gry, jeszcze nie wypróbowano w grze
