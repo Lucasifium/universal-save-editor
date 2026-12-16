@@ -10123,8 +10123,8 @@ Slot 8
 Slot points
 = Slot-Punkte
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (eine Versionszeile, dann JSON, per XOR mit dem eigenen Schlüssel des Spiels verschlüsselt; beides wird für Sie erledigt). Statistiken jedes Gungeoneers, einschließlich Hegemony-Credits. Freigeschaltete Waffen, Gegenstände und Flags stehen im Baum.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (eine Versionszeile, dann JSON, das mit dem eigenen Schlüssel des Spiels per XOR verschlüsselt ist; beides wird für dich erledigt). Die Statistik jedes Gungeoneers, auch die Hegemonie-Credits. Die Freischalt-Flags sind Häkchen auf eigenen Tabs; die gefundenen Waffen und Gegenstände stehen im Baum.
 
 Slots destroyed
 = Zerstörte Slots
@@ -12196,8 +12196,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat aus Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, Strategiebücher und die fünf Statusboni jedes Offiziers.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> in Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (Story-Modus, PC). Der Spielstand wird entschlüsselt, seine Prüfsummen werden neu geschrieben, und beim Speichern wird er verschlüsselt. Satteltaschen-Stapel lassen sich ändern, und Vorräte, die der Satteltasche fehlen, können hinzugefügt werden (Zur Satteltasche hinzufügen: ein experimenteller Schritt, der den Spielstand vergrößert; erstellen Sie ein Backup). Waffen behalten ihre eigene geladene Munition, die unangetastet bleibt. Herausforderungsränge und Kompendium-Haken ändern nur den Eintrag: Sie verteilen keine Belohnungen. Kompendium-Einträge, deren Name noch nicht bekannt ist, werden mit ihrer Nummer angezeigt. Ehre und Lagerkasse aktualisieren auch die zugehörige gespeicherte Statistik. Schalten Sie zuerst die Steam-/Rockstar-Cloud-Spielstände für das Spiel aus, sonst kann der alte Spielstand zurückkehren.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> in Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (Story-Modus, PC). Der Spielstand wird entschlüsselt, seine Prüfsummen werden neu geschrieben, und beim Speichern wird er verschlüsselt. Satteltaschen-Stapel lassen sich ändern, und Vorräte, die der Satteltasche fehlen, können hinzugefügt werden (Zur Satteltasche hinzufügen: ein experimenteller Schritt, der den Spielstand vergrößert; erstellen Sie ein Backup). Waffen behalten ihre eigene geladene Munition, die unangetastet bleibt. Herausforderungsränge und Kompendium-Haken ändern nur den Eintrag: Sie verteilen keine Belohnungen. Kompendium-Einträge, deren Name noch nicht bekannt ist, werden mit ihrer Nummer angezeigt. Ehre und Lagerkasse aktualisieren auch die zugehörige gespeicherte Statistik. Schalten Sie zuerst die Steam-/Rockstar-Cloud-Spielstände für das Spiel aus, sonst kann der alte Spielstand zurückkehren. Pferde zeigen ihre Bindungs-EP (2.450 erreichen bei jedem Pferd Bindungsstufe 4), Schmutz und Hunger, jede Schusswaffe ihren Verschleiß, Rost, Ruß und Schmutz (0 wie neu, 1 abgenutzt); Goldbarren können geändert oder hinzugefügt werden. Im Spiel noch nicht ausprobiert.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV oder Auto*.sav aus Saved Games\FALCOM\ED_SORA3. Mira, Sepith, Charakterlevel und Gegenstandsanzahlen.
@@ -27202,8 +27202,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Spielansicht (gemeinsam mit Fallen Order): Skillpunkte (nicht ausgegebene und gesamt), Stims, Gesundheits- und Macht-Upgrades, Geheimnisse und Kartenfortschritt, Tode. Die zlib-gepackten Actor-Datensätze werden geöffnet und beim Speichern wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte, Schmutz und Hunger der Pferde, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt. An echten Spielständen geprüft, noch nicht im Spiel getestet
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte (auch Goldbarren), Bindungs-EP, Schmutz und Hunger der Pferde, Verschleiß, Rost, Ruß und Schmutz jeder Schusswaffe, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt. An echten Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht (Originalversion von 2008): die gemeinsamen Growth Points und Life, Musou, Attack, Defense und Speed jedes Offiziers; die Prüfsumme wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27552,9 +27552,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Spielansicht: Spielzeit, Tode und New-Game-Plus-Anzahl jedes Spielstand-Slots. Der verschleierte Text wird für Sie entschleiert und wieder verschleiert; an einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
-
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Spielansicht: Hegemony-Credits, Runs, Tode, Kills, Geld, Spielzeit und abgeschlossene Etagen jedes Gungeoneers. Die XOR-Verschlüsselung des Spielstands wird für Sie erledigt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Spielansicht: jeder Slot des Mania Mode und Encore Mode (Zustand, Charakter, Zone, Leben, Punktzahl, Chaos Emeralds, Continues, nächste Special Stage), direkt geändert. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
@@ -35612,14 +35609,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Spielbildschirm: Murks und Sigs jedes Charakters mit der Anzahl der Relikte. Der verschlüsselte Spielstand wird geöffnet und seine Prüfsummen neu geschrieben. Bearbeitete Spielstände können online zur Kontosperrung führen (Easy Anti-Cheat): nur für das Offline-Spiel bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Murks und Sigs jedes Charakters sowie Effekte und Flüche jedes Relikts, nur zu Kombinationen geändert, die das Spiel erzeugt. Der verschlüsselte Spielstand wird geöffnet und seine Prüfsummen neu geschrieben. Bearbeitete Spielstände können online zur Kontosperrung führen (Easy Anti-Cheat): nur für das Offline-Spiel bearbeiten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 aus %APPDATA%\Nightreign\<Steam-ID>. Murks und Sigs jedes Charakters im Spielstand; die Anzahl der Relikte wird angezeigt. Bearbeitete Werte oder Gegenstände können zur Sperrung deines Kontos führen, wenn du online spielst (Easy Anti-Cheat): Bearbeite nur Spielstände, die du offline spielst, und spiele danach offline. Relikte, Gefäße und der Rest des Spielstands bleiben unverändert. Spiel vorher schließen.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 aus %APPDATA%\Nightreign\<Steam-ID>. Murks und Sigs jedes Charakters sowie Effekte und Flüche jedes Relikts, nur zu Kombinationen geändert, die das Spiel selbst erzeugt. Bearbeitete Werte oder Gegenstände können zur Sperrung deines Kontos führen, wenn du online spielst (Easy Anti-Cheat): Bearbeite nur Spielstände, die du offline spielst, und spiele danach offline. Gefäße und der Rest des Spielstands bleiben unverändert. Spiel vorher schließen.
 
 Sigs
 = Sigs
@@ -36485,8 +36482,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht: Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe, dazu die wichtigsten Statistiken (Fortschritt, Missionen, Tage, Kills); die Prüfsumme des Spielstands wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (ältere Versionen: der Ordner savegames). Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe; die Statistiken werden angezeigt, nicht bearbeitet. Die Prüfsumme des Spielstands wird neu geschrieben. Wenn der Rockstar Games Launcher Cloud-Spielstände führt, kann er seine eigene Kopie zurückspielen.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (ältere Versionen: der Ordner savegames). Geld (beide Kopien), Gesundheit, Panzerung und die Munition jeder getragenen Waffe; die Statistiken (Fortschritt, Missionen, Tage, Tötungen, Festnahmen, Stunts) lassen sich bearbeiten. Die Prüfsumme des Spielstands wird neu geschrieben. Wenn der Rockstar Games Launcher Cloud-Spielstände führt, kann er seine eigene Kopie zurückspielen.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Zuerst das Spiel schließen. Die Prüfsumme des Spielstands wird neu geschrieben. Das Geld steht zweimal im Spielstand (der Betrag und die Zahl auf dem Bildschirm); beide werden gesetzt.
@@ -39270,6 +39267,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <Name>.whs aus Saved Games\kingdomcome\saves\playline<n>. Henrys Fertigkeiten als Erfahrung mit der Stufe, die sie ergibt (Stufe 20 sind 6.700 Erfahrung), und seine Attribute als Erfahrung (nur angezeigt). Der Spielstand wird entpackt, geändert und wieder gepackt, und seine MD5-Prüfung wird neu berechnet. Spiel vorher schließen.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Eine cuphead_player_data_v1_slot_<n>.sav (reines JSON). Münzen, Tode, Wünsche und Freischaltungen, die Waffen, Supers und Talismane, die jeder Spieler besitzt und trägt, sowie Note und höchster besiegter Schwierigkeitsgrad jedes Levels (0 ist D-, 11 ist A+, 12 ist S, 13 ist P; 0 Einfach, 1 Normal, 2 Experte).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Ein angehakter Gegenstand ist im Shop-Inventar. Im Spiel kostet der Kauf eines Gegenstands auch Münzen; hier kostet das Anhaken nichts.
+
+Achievement marks
+= Erfolgsmarkierungen
+
+Charms owned
+= Besitzende Talismane
+
+Completed
+= Abgeschlossen
+
+Completed as Chalice, player 1
+= Als Ms. Chalice abgeschlossen, Spieler 1
+
+Completed as Chalice, player 2
+= Als Ms. Chalice abgeschlossen, Spieler 2
+
+Difficulty beaten
+= Besiegter Schwierigkeitsgrad
+
+Equipped, player {0}
+= Ausgerüstet, Spieler {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Hegemonie-Credits, Runs, Tode, Abschüsse, Geld, Spielzeit und geschaffte Ebenen jedes Gungeoneers sowie die Freischalt-Flags (besiegte Bosse, Shop-Freischaltungen, Fortschritt der Helfer) als Häkchen. Die XOR-Verschlüsselung des Spielstands wird für dich erledigt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+Helper and quest progress
+= Fortschritt von Helfern und Aufgaben
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Nur Gegenstände, die der Spieler besitzt, lassen sich ausrüsten, damit das Spiel nie eine Ausrüstung lädt, die es nicht gibt.
+
+Other flags
+= Weitere Flags
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Leer
@@ -39415,6 +39453,31 @@ Primary weapon
 Secondary weapon
 = Sekundärwaffe
 
+Shop unlocks
+= Shop-Freischaltungen
+
+Super
+= Super
+
+Supers owned
+= Besitzende Supers
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Die eigenen Markierungen des Spiels für besiegte Bosse, freigeschaltete Shop-Gegenstände und getroffene Helfer. Ein angehaktes Flag steht im Spielstand. Wenn du eines abhakst, behandelt das Spiel es als noch nicht erreicht, und ein Flag, das das Spiel erst später selbst setzen würde, kann eine Szene überspringen – ändere sie also nur, wenn du weißt, was ein Flag bewirkt.
+
+
+Weapons owned
+= Besitzende Waffen
+
+Weapons, supers and charms, player {0}
+= Waffen, Supers und Talismane, Spieler {0}
+
+e.g. blueprint, boss
+= z. B. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} von {2})
+
 Utility
 = Ausrüstungsplatz
 
@@ -39545,6 +39608,80 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Stufe von Fertigkeit {0}
+
+Horses
+= Pferde
+
+Bonding XP
+= Bindungs-EP
+
+Dirt
+= Schmutz
+
+Weapon condition (0 like new, 1 worn out)
+= Waffenzustand (0 wie neu, 1 abgenutzt)
+
+Wear
+= Verschleiß
+
+Rust
+= Rost
+
+Gold bars
+= Goldbarren
+
+# src/game_ui/nightreign.rs
+
+Colour
+= Farbe
+
+Relic list
+= Reliktliste
+
+Search relics and effects:
+= Relikte und Effekte suchen:
+
+e.g. Improved Sorceries
+= z. B. Improved Sorceries
+
+Deep
+= Tief
+
+No relic matches.
+= Kein Relikt passt.
+
+Click a relic to change its effects.
+= Klicke auf ein Relikt, um seine Effekte zu ändern.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= Jede Liste bietet nur Effekte, die das Spiel auf diesem Relikt neben seinen anderen auswürfelt; Effekte, die sich ausschließen, oder ein tiefer Effekt ohne seinen Fluch werden nicht angeboten. Beim Speichern kommen die Effekte in die Reihenfolge des Spiels, jeder mit seinem Fluch.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Dieses Relikt steht nicht in den Spieltabellen dieses Editors, daher wird es nur angezeigt.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= {0} Relikte. Im Spiel noch nicht ausprobiert; bearbeite nur Spielstände, die du offline spielst.
+
+Effect 1
+= Effekt 1
+
+Effect 2
+= Effekt 2
+
+Effect 3
+= Effekt 3
+
+Curse 1
+= Fluch 1
+
+Curse 2
+= Fluch 2
+
+Curse 3
+= Fluch 3
+
+White
+= Weiß
 
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
@@ -39709,3 +39846,48 @@ Munny, level and experience, each character's HP, MP and boosts, synthesis mater
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN im Steam-Ordner „remote“. Gald (auch in der Speicherliste), Stufe, Erfahrung, HP, TP und die Grundwerte aller neun Charaktere sowie wie viele von jedem Gebrauchsgegenstand, Nahrungsmittel und Synthesematerial die Gruppe dabeihat (0 bis 99; ein von 0 aus gesetzter Gegenstand wird hinzugefügt). Ohne den Bonus „Max. 99 Items“ aus dem Grade-Shop hält das Spiel nur 15 Stück eines Gebrauchsgegenstands oder Nahrungsmittels.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Das ist SaveInfo.dxs, die Beschriftung des Spielstands. JC Denton steckt in {0} im selben Save-Ordner: Öffne diese Datei, um seine Credits, Fähigkeiten und sein Inventar zu ändern.
+
+Mastery points: {0}
+= Meisterschaftspunkte: {0}
+
+{0} rooms
+= {0} Räume
+
+{0}: level
+= {0}: Stufe
+
+{0}:{1} played
+= {0}:{1} gespielt
+
+{0} in this save
+= {0} in diesem Spielstand
+
+1 item
+= 1 Gegenstand
+
+{0} items
+= {0} Gegenstände
+
+at {0}
+= bei {0}
+
+{0} (bench)
+= {0} (Bank)
+
+{0} (equipped)
+= {0} (angelegt)
+
+Changes to a {0} save:
+= Änderungen an einem {0}-Spielstand:
+
+Line {0}, column {1}: {2}
+= Zeile {0}, Spalte {1}: {2}
+
+{0} (account {1})
+= {0} (Konto {1})
+

@@ -57,7 +57,7 @@ pub const GTA4: Spec = Spec {
     accent: (200, 160, 70),
     kind: Some(crate::fmt::gta4::KIND),
     markers: &["/Player/Money", "/Player/Health"],
-    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
+    subtitle: tx("SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back."),
     tiles: &[(tx("Money"), "/Player/Money"), (tx("Progress"), "/Statistics/Progress"), (tx("Days passed"), "/Statistics/Days passed")],
     sections: &[
     Section { title: tx("Player"), rows: &[

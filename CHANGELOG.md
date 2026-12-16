@@ -4,6 +4,13 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Texts built from parts (item counts in Terraria chests, hours and rooms in Hades, played time in LEGO Batman, bench and equipped marks in Wasteland 3 and Valheim, the copied list of changes and a few more) are now translated in every language; a check keeps new ones from slipping through
+- Games list: Castle Flipper, Chronicon, Darkest Dungeon II, Farming Simulator, Final Fantasy VIII Remastered, Gestalt: Steam & Cinder, Gothic II and ONINAKI added to the list of game screens
+- Red Dead Redemption 2: each horse's bonding XP, dirt and hunger (under the name you gave it), each gun's wear, rust, soot and dirt, and gold bars (changed, or added to the satchel) can be edited; checked on two public saves, not yet tried in the game
+- Enter the Gungeon: the unlock flags of the save as ticks in groups (bosses defeated, shop unlocks, helper and quest progress, achievement marks), with a filter and tick all / untick all for the shown ones; flags the list doesn't know are shown by their raw name; checked on a public save, not yet tried in the game
+- Cuphead: the weapons, supers and charms each player owns as ticks, the equipped primary and secondary weapon, super and charm as drop-downs limited to what is owned, and a Levels table with each level's completion, grade and hardest difficulty beaten; checked on public saves, not yet tried in the game
+- Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save, not yet tried in the game
+- Elden Ring Nightreign: a Relics panel lists each character's relics with their effects and curses, and changes an effect or curse only to one the game itself rolls on that relic alongside the others (clashing effects and deep effects without their curse aren't offered); checked on public saves, not yet tried in the game
 - Dialogs: Tab and Shift+Tab now stay inside every dialog (they used to reach the controls behind some of them), and a dialog opens with keyboard focus on its first control
 - Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor
 - Tales of Vesperia: Definitive Edition: how many of each usable item, food and synthesis material the party carries can be edited by name (0 to 99, including items not yet held); checked on public saves, not yet tried in the game
@@ -52,6 +59,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - "Find my game's saves" also looks in the other folders these games are known to use (Barotrauma, Clicker Heroes, Hitman: Blood Money, Hyperdimension Neptunia Re;Birth1, LEGO Star Wars II, Need for Speed: Underground 2, Nioh 3, Pizza Tower, Road Redemption, Teardown, The Long Drive, Thymesia, Trials of Mana).
 - Updated bundled libraries (JSON, ZIP, Zstandard, SQLite, URL parsing) to their latest fixed releases, and refreshed the third-party notices to list every library in the Windows build with its licence text.
 - Final Fantasy VII (PC): change each character's weapon (their own only), armor and accessory and the type and AP of the materia in their slots; the carried materia list now shows and changes each materia's type and can add new ones; checked on a public save, not yet tried in the game
+- Fixed: Graveyard Keeper saves did not open on the Keeper screen (text with letters outside ASCII threw the reader off); a public save now opens, shows money and health and writes back unchanged, not yet tried in the game
 
 ## 0.9.12
 

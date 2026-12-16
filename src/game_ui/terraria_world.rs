@@ -1,7 +1,7 @@
 //! Terraria world: a map you can pan, zoom and paint (blocks, walls, liquids, the spawn
 //! point), the world's settings, bosses and events, chests, signs and town NPCs.
 
-use crate::i18n::tr;
+use crate::i18n::{tr, trf};
 use crate::widgets::ListBox;
 use super::terraria::slots;
 use super::{fact, hero, panel, select, selection, tabs, GameCtx};
@@ -124,7 +124,7 @@ fn chests_tab(ui: &mut Ui, cx: &mut GameCtx) {
                 }
                 let pos = c.get("Position").and_then(Value::as_str).unwrap_or("");
                 let title = if name.is_empty() { k.clone() } else { format!("{k} \u{201C}{name}\u{201D}") };
-                Some((i, format!("{title}  \u{00B7}  at {pos}  \u{00B7}  {} item{}", items.len(), if items.len() == 1 { "" } else { "s" })))
+                Some((i, format!("{title}  \u{00B7}  {}  \u{00B7}  {}", trf("at {0}", &[&pos]), if items.len() == 1 { tr("1 item").to_string() } else { trf("{0} items", &[&items.len()]) })))
             })
             .collect();
         let sel = selection(ui, "tw_chest");

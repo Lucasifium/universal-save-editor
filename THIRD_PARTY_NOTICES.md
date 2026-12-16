@@ -12,6 +12,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [PKHeX (Pokémon Generation IV–IX save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
+| [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [ER-Save-Editor (Elden Ring item names)](https://github.com/ClayAmore/ER-Save-Editor) | ClayAmore | Apache-2.0 |
 | [elden-ring-weapon-calculator (weapon upgrade levels and affinities)](https://github.com/ThomasJClark/elden-ring-weapon-calculator) | Tom Clark | MIT |
@@ -80,7 +81,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [d2savior (Diablo II: Resurrected item, affix, stat and skill names, taken as facts from the game tables it publishes)](https://github.com/connormclaud/d2savior) | simshi | MIT |
 | [D2CE (Diablo II quest "done" values and the stash gold limit, ported)](https://github.com/WalterCouto/D2CE) | Walter Couto | GPL-3.0 |
 | [Universal Save Editor by DanCarrillo11 (Red Dead Redemption 2 PC save layout, checksum, structure and script-global locations, item names, compendium flags and adding satchel stacks, ported)](https://github.com/DanCarrillo11/UniversalSaveEditor) | DanCarrillo11 | GPL-3.0 |
-| [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture and challenge names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
+| [rdr3_discoveries by femga (Red Dead Redemption 2 compendium texture, challenge and weapon names, facts only)](https://github.com/femga/rdr3_discoveries) | femga | facts only (no licence) |
 | [RDR Save Crypto (Red Dead Redemption and Red Dead Redemption 2 save keys)](https://github.com/Dxian998/RDR-Save-Crypto) | Dxian998 | MIT |
 | [apollo-patches (Red Dead Redemption money, honor and fame positions)](https://github.com/bucanero/apollo-patches) | bucanero and contributors | GPL-3.0 |
 | [CodeX.Games.RDR1 (Red Dead Redemption item names, used to recognise item hashes)](https://github.com/Foxxyyy/CodeX.Games.RDR1) | Foxxyyy | facts only (names), credited |
@@ -282,6 +283,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 Copyright notices of the projects above whose code or tables were used:
 
 - Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
+- Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.

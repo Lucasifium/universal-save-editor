@@ -1193,6 +1193,11 @@ pub fn parse_binary(d: &[u8]) -> Option<TreeDoc> {
             return Some(t);
         }
     }
+    if gk::looks(d) {
+        if let Ok(t) = gk::parse(d) {
+            return Some(t);
+        }
+    }
     if moo2::looks(d) {
         if let Ok(t) = moo2::parse(d) {
             return Some(t);

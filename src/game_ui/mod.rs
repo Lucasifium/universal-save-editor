@@ -7,6 +7,8 @@
 
 mod arpg;
 mod borderlands;
+mod cuphead;
+mod gungeon;
 mod cairn;
 mod coop;
 pub mod crafting;
@@ -43,6 +45,7 @@ mod ffr;
 mod fallout3nv;
 mod ff16;
 mod nier;
+mod nightreign;
 mod sims;
 mod screens2;
 pub mod stellaris;
