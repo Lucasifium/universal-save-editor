@@ -3188,9 +3188,6 @@ A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armaged
 A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
 = Ein .prison-Spielstand. Nur der Kontostand und die Einstellungen der obersten Ebene werden angezeigt; der Rest der Datei bleibt Byte für Byte unverändert.
 
-A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
-= Eine 1CHARACTERSLOT-Datei aus dem Saves-Ordner von Last Epoch (Offline-Charaktere; der EPOCH-Header bleibt erhalten). Stufe, Erfahrung, Tode und Respecs. Gegenstände, Passive und der Monolith stehen im Baum.
-
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Ein Profil von 2005 (PC oder PlayStation 2); der MD5 der Datei wird beim Speichern neu erstellt
 
@@ -4689,9 +4686,6 @@ Clash mode unlocked
 
 Class (1 cow puncher, 2 beanslinger, 3 snake oiler)
 = Klasse (1 Cow Puncher, 2 Beanslinger, 3 Snake Oiler)
-
-Class id
-= Klassen-ID
 
 Classes
 = Klassen
@@ -9628,9 +9622,6 @@ Selling price
 Sepith
 = Sepith
 
-Sequence number
-= Sequenznummer
-
 Serenade of Water
 = Serenade of Water
 
@@ -12048,9 +12039,6 @@ pg
 
 pg (money)
 = pg (Geld)
-
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml aus dem Ordner save00 (Spiel vorher schließen). Gold und Gesundheit; das Spiel zeigt die Gesundheit als das 25-Fache des gespeicherten Werts. Zauberstäbe, Zauber und Perks sind Entitäten in der Datei, im Baum.
 
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save aus dem Profilordner des Spiels (reines JSON). Höchste Aufstiegsstufe, Siege, Niederlagen, Siegesserien und Spielzeit jedes Charakters sowie die Punktzahl des Profils. Entdeckte Karten, Relikte und der Rest sind Listen im Baum.
@@ -16541,8 +16529,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Spielzeit (Sekunden)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Eine .savc-Datei aus dem Save-Ordner des Spiels. Die Elementarressourcen und das verbleibende Mana jedes Spielers sowie Punkte und Tag der Kampagne. Helden und die Karte stehen im Baum.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Eine .savc-Datei aus dem Save-Ordner des Spiels. Die Elementarressourcen und das restliche Mana jedes Spielers, Stufe, Erfahrung und Fertigkeitsverbesserungen jedes Helden sowie Punkte und Tag der Kampagne. Karte und Zauberdecks stehen im Baum.
 
 Campaign points
 = Kampagnenpunkte
@@ -27544,8 +27532,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Spielansicht: Erfahrung, Vitalität, Attribute, Fertigkeiten, Talente, gelernte Fertigkeiten, nicht vergebene Punkte und Gold jedes Spielercharakters sowie die Stapelgröße jedes getragenen Gegenstands, und das Hinzufügen von Gegenständen zur Tasche eines Charakters (jede Art, die in einem Inventar des Spielstands vorkommt); wird beim Speichern mit der Paketprüfsumme wieder gepackt. Noch nicht im Spiel getestet
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Spielansicht: Elementarressourcen und verbleibendes Mana jedes Spielers sowie Punkte und Tag der Kampagne. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Elementarressourcen und restliches Mana jedes Spielers, Stufe, Erfahrung und Fertigkeitsverbesserungen jedes Helden sowie Punkte und Tag der Kampagne. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Spielansicht: Level, Erfahrung, Gesundheit, Attribut-, Fertigkeits- und Eigenschaftspunkte, Kills und die sieben Attribute jedes Rangers; Fertigkeiten und Gegenstände stehen im Baum. <save name>.xml öffnen. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27715,8 +27703,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Spielansicht: Gold, Gems, Einrichtungs- und Waffenmaterialien sowie Angriff, Verteidigung, Gesundheit und Waffenkompatibilitätssterne jedes Offiziers. Der verschlüsselte Spielstand wird geöffnet und beide Prüfsummen bleiben korrekt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Spielansicht: Gold, ausgegebenes Gold und Gesundheit aus player.xml. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Spielansicht: Gold, Gesundheit, die Werte jedes Zauberstabs (Mana, Kapazität, Nachladen, Wurfverzögerung, Streuung) und die verbleibenden Nutzungen seiner Zauber aus player.xml. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Spielansicht: Gold, Eisen, Stahl, Blut, Jotunjarn, die Erze und Bloodstone, gefundene Geheimnisse und abgeschlossene Runs. Reines JSON; an einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -27814,8 +27802,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Spielansicht: Level, Erfahrung, Fähigkeitspunkte, Leben- und Energiezellen, Schlüsselsteine, Kartensteine, Tode sowie jedes Fertigkeits- und Fähigkeitenbaum-Upgrade zum Ein- oder Ausschalten; die Kopie von Leben und Energie im Lade-Menü wird synchron gehalten. Definitive Edition und das Original. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on a public save, not yet tried in the game
-= Spielansicht: Level, Erfahrung, Tode, Respecs und die Hardcore- und Masochist-Flags eines Offline-Charakters. Der EPOCH-Header des Spielstands bleibt erhalten. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
+= Spielbildschirm: der Passivbaum und die Bäume spezialisierter Fertigkeiten Punkt für Punkt (innerhalb der Regeln der Bäume), die impliziten, Affix- und Unikat-Würfe und das Schmiedepotenzial jedes Gegenstands mit Knöpfen zum Maximieren der Würfe, sowie Stufe, Erfahrung, Tode, Respecs und die Hardcore- und Masochist-Markierungen eines Offline-Charakters. Der EPOCH-Header des Spielstands bleibt erhalten. An öffentlichen Spielständen geprüft, im Spiel noch nicht ausprobiert
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = Spielansicht: Level, Erfahrung, Ruhm, Gold, nicht vergebene Punkte, die vier Werte, Gesundheit, Mana und Gegenstandsstapel; wieder verschleiert, mit Prüfsumme. Spielstände im älteren 0x40-Format werden nicht unterstützt. Noch nicht im Spiel getestet
@@ -31489,8 +31477,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Mit deinem Steam-Konto entschlüsselt und beim Speichern wieder verschlüsselt; profile.bin öffnet sich für die Wertsuche und game.details als Text (seine Prüfsumme wird nicht berechnet, also lass es unverändert). Die Level-Spielstände (game_duration.dat) sind innen nochmals gepackt und werden nicht weiter geöffnet
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Spielbildschirm: Geralts Erfahrung, nicht ausgegebene Talentpunkte und Orens. Der DZIP-Container des Spielstands wird entpackt und wieder gepackt. An mehreren Spielständen geprüft, im Spiel noch nicht ausprobiert
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Spielbildschirm: Geralts Erfahrung, nicht ausgegebene Talentpunkte, Orens und die Anzahl seiner stapelbaren Gegenstände (Zutaten, Materialien, Fallen, Verbesserungen, Bolzen und Dolche) nach Name. Der DZIP-Container des Spielstands wird entpackt und wieder gepackt. An mehreren Spielständen geprüft, im Spiel noch nicht ausprobiert
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav oder QuickSave.sav aus Documents\\Witcher 2\\gamesaves. Geralts Erfahrung, nicht ausgegebene Talentpunkte und Orens. Der Spielstand wird beim Speichern entpackt und wieder gepackt. Schließe zuerst das Spiel.
@@ -33240,8 +33228,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<Name>.sav und die automatischen Spielstände aus Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav und NGPDataSaveSlot.sav sind getrennt). Glanz, Credits, die drei Essenzen, Informationen und die Anzahl jedes Reagenzes, das du hast. Beide komprimierten Schichten und die zwei Prüfsummen des Spielstands werden beim Speichern neu erstellt. Heldenstufen, Freundschaft und Karten werden nicht bearbeitet. Spiel vorher schließen.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav aus einem entschlüsselten Switch-Dump oder dem Speicherordner eines Emulators (slot_00 bis slot_05). Rubine, Herzen, Ausdauer, Akku, Pony-Punkte und die Mengen an Materialien und Pfeilen. Waffen, Rüstungen, Essen und Schlüsselitems werden nicht bearbeitet. Online-Spiel mit einem bearbeiteten Spielstand kann zur Sperre der Konsole führen.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav aus einem entschlüsselten Switch-Dump oder dem Spielstandordner eines Emulators (slot_00 bis slot_05). Rubine, Herzen, Ausdauer, Akku, Pony-Punkte sowie die Mengen an Materialien und Pfeilen. Haltbarkeit und Bonus von Waffen, Bögen und Schilden werden bearbeitet; Rüstungen, Essen und Schlüsselitems nicht. Online-Spiel mit einem bearbeiteten Spielstand kann zur Sperrung der Konsole führen.
 
 Battery size
 = Akkugröße
@@ -33252,14 +33240,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Setzt jedes Material, das du bereits besitzt (Obst, Pilze, Pflanzen, Fische, Insekten, Monsterteile, Erze und Edelsteine), auf das Spiellimit: 999, bei Zonanit 999999. Essen, Pfeile, Waffen, Rüstungen und Schlüsselitems bleiben unverändert.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Schließe zuerst das Spiel oder den Emulator. Waffen, Rüstungen, Essen, Schlüsselitems und die Karte werden nicht bearbeitet. Itemnamen erscheinen auf Englisch.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Schließe zuerst das Spiel oder den Emulator. Rüstungen, Essen, Schlüsselitems und die Karte werden nicht bearbeitet. Itemnamen erscheinen auf Englisch.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (eine pro Slot-Ordner, mit caption.sav und dem Screenshot)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Spielansicht: Rubine, maximale Herzen, Ausdauer und Akku, Pony-Punkte sowie die Mengen an Materialien (mit einer Schaltfläche «Max. Herstellungsmaterialien» bis zu den Spiellimits) und Pfeilen, jeweils mit Namen. Entschlüsselte Switch-Spielstände jeder Spielversion. Waffen, Rüstungen, Essen und Schlüsselitems bleiben unverändert. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Spielansicht: Rubine, maximale Herzen, Ausdauer und Akku, Pony-Punkte sowie die Mengen an Materialien (mit einer Schaltfläche «Max. Herstellungsmaterialien» bis zu den Spiellimits) und Pfeilen, jeweils mit Namen, dazu Haltbarkeit und Bonus von Waffen, Bögen und Schilden. Entschlüsselte Switch-Spielstände jeder Spielversion. Rüstungen, Essen und Schlüsselitems bleiben unangetastet. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -37336,7 +37324,7 @@ Clumsy
 = Tollpatschig
 
 Comedy
-= Comedy
+= Komik
 
 Conservationist
 = Umweltschützer
@@ -39339,6 +39327,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Beim Freischalten werden die spieleigenen Namen in die Listen der Figur geschrieben. Rezepte und Materialien gelten dann als entdeckt, das Spiel verbirgt sie also nicht mehr.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Gedächtnisplatz {0}
+
 Memorised spells
 = Eingeprägte Zauber
 
@@ -39609,6 +39600,157 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Stufe von Fertigkeit {0}
 
+# src/fmt/totk.rs
+Shields
+= Schilde
+
+Bonus value
+= Bonuswert
+
+Fused with
+= Fusioniert mit
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Zauberstäbe
+
+Mana max
+= Max. Mana
+
+Mana charge speed
+= Mana-Ladegeschwindigkeit
+
+Capacity (spell slots)
+= Kapazität (Zauberplätze)
+
+Spells per cast
+= Zauber pro Wurf
+
+Recharge time (frames)
+= Nachladezeit (Frames)
+
+Cast delay (frames)
+= Wurfverzögerung (Frames)
+
+Spread (degrees)
+= Streuung (Grad)
+
+Shuffle
+= Mischen
+
+Uses left (-1: unlimited)
+= Verbleibende Nutzungen (-1: unbegrenzt)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml aus dem Ordner save00 (Spiel vorher schließen). Gold und Gesundheit (das Spiel zeigt das 25-Fache des gespeicherten Werts), die Werte jedes Zauberstabs und die verbleibenden Nutzungen jedes Zaubers. Die Zauber eines Stabs (nach seinem Platz unter den getragenen Gegenständen; Plätze mit Flaschen bleiben leer) können hier nicht hinzugefügt oder entfernt werden, und seine Kapazität muss mindestens so groß wie die Zauberzahl bleiben. Vorteile sind Entitäten in der Datei, im Baum.
+
+Slot 1 spells
+= Zauber in Platz 1
+
+Slot 2 spells
+= Zauber in Platz 2
+
+Slot 3 spells
+= Zauber in Platz 3
+
+Slot 4 spells
+= Zauber in Platz 4
+
+Slot 5 spells
+= Zauber in Platz 5
+
+Slot 6 spells
+= Zauber in Platz 6
+
+Slot 7 spells
+= Zauber in Platz 7
+
+Slot 8 spells
+= Zauber in Platz 8
+
+# src/game_ui/last_epoch.rs
+
+A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need. Changing trees hasn't been tried in the game yet.
+= Ein Knoten kann erhöht werden, sobald einer der verbundenen Knoten seine Punkte hat (und sein Teil des Baums genug hat); er kann nicht unter das sinken, was die danach genommenen Knoten brauchen. Das Ändern von Bäumen wurde im Spiel noch nicht ausprobiert.
+
+A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63. Changing items hasn't been tried in the game yet.
+= Ein Wurf reicht von 0 bis 255 über den Bereich, den sein Affix auf seiner Stufe hat: 255 ist das Maximum. Schmiedepotenzial geht bis 63. Das Ändern von Gegenständen wurde im Spiel noch nicht ausprobiert.
+
+A specialised skill gets one point a skill level, up to level 20 without gear.
+= Eine spezialisierte Fertigkeit bekommt einen Punkt pro Fertigkeitsstufe, bis Stufe 20 ohne Ausrüstung.
+
+Affix {0}
+= Affix {0}
+
+Blessing
+= Segen
+
+Body armour
+= Körperrüstung
+
+Exalted
+= Erhaben
+
+Forging potential
+= Schmiedepotenzial
+
+Idols
+= Idole
+
+Implicit {0}
+= Implizit {0}
+
+Last Epoch
+= Last Epoch
+
+Mastery
+= Meisterschaft
+
+Max all rolls
+= Alle Würfe maximieren
+
+Max rolls
+= Würfe maximieren
+
+Node
+= Knoten
+
+Nothing to change on this item.
+= An diesem Gegenstand gibt es nichts zu ändern.
+
+Off-hand
+= Nebenhand
+
+Passives
+= Passive
+
+Sets every implicit, affix and unique roll of the items listed here to the top of its range (the tiers stay as they are).
+= Setzt jeden impliziten, Affix- und Unikat-Wurf der hier aufgeführten Gegenstände auf das Maximum seines Bereichs (die Stufen bleiben, wie sie sind).
+
+The game gives one point a level from level 2 and up to 15 more for quests: at most {0} at this level.
+= Das Spiel gibt ab Stufe 2 einen Punkt pro Stufe und bis zu 15 weitere für Quests: höchstens {0} auf dieser Stufe.
+
+This save keeps the order its passive points were spent in, which an edit here would not match, so the tree is shown as it is.
+= Dieser Spielstand speichert die Reihenfolge, in der seine passiven Punkte ausgegeben wurden, die eine Änderung hier nicht treffen würde, daher wird der Baum so gezeigt, wie er ist.
+
+This tree has nodes this editor doesn't know (a newer or older game version), so it is shown as it is.
+= Dieser Baum hat Knoten, die dieser Editor nicht kennt (eine neuere oder ältere Spielversion), daher wird er so gezeigt, wie er ist.
+
+This tree lists a node twice, so it is shown as it is.
+= Dieser Baum listet einen Knoten doppelt, daher wird er so gezeigt, wie er ist.
+
+Unique roll {0}
+= Unikat-Wurf {0}
+
+Weaver tree
+= Weberbaum
+
+{0} points in this part
+= {0} Punkte in diesem Teil
+
+{0} points spent, {1} unspent.
+= {0} Punkte ausgegeben, {1} offen.
 Horses
 = Pferde
 
@@ -39846,6 +39988,29 @@ Munny, level and experience, each character's HP, MP and boosts, synthesis mater
 
 TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
 = TLSaveData0_NN im Steam-Ordner „remote“. Gald (auch in der Speicherliste), Stufe, Erfahrung, HP, TP und die Grundwerte aller neun Charaktere sowie wie viele von jedem Gebrauchsgegenstand, Nahrungsmittel und Synthesematerial die Gruppe dabeihat (0 bis 99; ein von 0 aus gesetzter Gegenstand wird hinzugefügt). Ohne den Bonus „Max. 99 Items“ aus dem Grade-Shop hält das Spiel nur 15 Stück eines Gebrauchsgegenstands oder Nahrungsmittels.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Ressourcen von Spieler 3
+
+Resources of player 4
+= Ressourcen von Spieler 4
+
+Heroes of player 1
+= Helden von Spieler 1
+
+Heroes of player 2
+= Helden von Spieler 2
+
+Heroes of player 3
+= Helden von Spieler 3
+
+Heroes of player 4
+= Helden von Spieler 4
+
+Skill upgrades
+= Fertigkeitsverbesserungen
 
 # src/game_ui and src/app (texts built with format!)
 

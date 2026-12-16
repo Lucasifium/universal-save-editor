@@ -420,3 +420,41 @@ fn game_dev_tycoon_slot_file_has_a_screen() {
         assert_eq!(root.pointer("/company/fans"), Some(&json!(12)));
     }
 }
+
+/// Noita: a wand's statistics and its spells' uses are edited in place in player.xml.
+#[test]
+fn noita_wand_stats_edit_in_place() {
+    let wand = |name: &str, spells: &str| {
+        format!(
+            r#"<Entity name="" tags="teleportable_NOT,wand,item"><AbilityComponent mana="100" mana_charge_speed="30" mana_max="100" ui_name="{name}"><gun_config actions_per_round="1" deck_capacity="4" reload_time="20" shuffle_deck_when_empty="0"></gun_config><gunaction_config fire_rate_wait="5" spread_degrees="2"></gunaction_config></AbilityComponent>{spells}</Entity>"#
+        )
+    };
+    let spell = |id: &str| format!(r#"<Entity tags="card_action"><ItemActionComponent action_id="{id}"></ItemActionComponent><ItemComponent uses_remaining="-1"></ItemComponent></Entity>"#);
+    let flask = r#"<Entity name="" tags="item"><AbilityComponent mana_max="100" ui_name="$item_potion"><gun_config deck_capacity="0"></gun_config></AbilityComponent></Entity>"#;
+    let xml = format!(
+        r#"<Entity name="DEBUG_NAME:player"><Entity name="arm_r"></Entity><Entity name="cape"></Entity><Entity name="inventory_quick">{}{}{}</Entity><Entity name="inventory_full"></Entity><WalletComponent money="10" money_spent="0"></WalletComponent><DamageModelComponent hp="4" max_hp="4" max_hp_cap="4"></DamageModelComponent><InventoryGuiComponent wallet_money_target="10"></InventoryGuiComponent></Entity>"#,
+        wand("Bolt wand", &(spell("DAMAGE") + &spell("LIGHT"))),
+        wand("Other wand", &spell("HOMING")),
+        flask
+    );
+    let (kind, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity", json!(9));
+    assert_eq!(screen_name(&kind, &root), Some("Noita"));
+    assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(9)));
+    let (_, root) = edit_and_reopen("player.xml", xml.as_bytes(), "/Entity/Entity/2/Entity/0/Entity/1/ItemComponent/@uses_remaining", json!(7));
+    assert_eq!(root.pointer("/Entity/Entity/2/Entity/0/Entity/1/ItemComponent/@uses_remaining"), Some(&json!(7)));
+    assert_eq!(root.pointer("/Entity/Entity/2/Entity/1/AbilityComponent/gun_config/@deck_capacity"), Some(&json!(4)), "the other wand is untouched");
+}
+
+/// Research: the local public player.xml (`NOITA_SAMPLE`) opens on the screen with four wands and is written back byte for byte.
+#[test]
+#[ignore]
+fn noita_sample_round_trip_and_wands() {
+    let Ok(f) = std::env::var("NOITA_SAMPLE") else { return };
+    let raw = std::fs::read(&f).unwrap();
+    let d = decode_with(&raw, &Options::for_path(Path::new("player.xml")));
+    assert_eq!(encode(&d.layers, &d.content).unwrap(), raw);
+    let Content::Tree(t) = &d.content else { panic!("not a tree") };
+    assert_eq!(screen_name(&t.kind_name, &t.view), Some("Noita"));
+    let wands = t.view.pointer("/Entity/Entity/2/Entity").and_then(|v| v.as_array()).unwrap();
+    assert!(wands.iter().filter(|w| w.pointer("/AbilityComponent/gun_config/@deck_capacity").and_then(|v| v.as_i64()).unwrap_or(0) > 0).count() >= 4);
+}
