@@ -105,12 +105,12 @@ const DR2_LAYOUTS: &[Layout] = &[
 /// the other arrangement end after four or five sections.
 const OTR_FULL: &[(usize, usize)] = &[(0, 0x199), (0x6E8, 0x108D), (0x1770, 0x20E1), (0xA028, 0x24AE6), (0x29BF8, 0x3EBAE)];
 const OTR_SHORT: &[(usize, usize)] = &[(0, 0x3D), (0x6E8, 0xF31), (0x1770, 0x1F85), (0xA028, 0x2498A), (0x29BF8, 0x3EA52)];
+const OTR_SHORT4: &[(usize, usize)] = &[(0, 0x3D), (0x6E8, 0xF31), (0x1770, 0x1F85), (0xA028, 0x2498A)];
 const OTR_LAYOUTS: &[Layout] = &[
     Layout { len: 257_294, sections: OTR_FULL, stats: 0x18D0, header: Some(0x161) },
     Layout { len: 256_598, sections: OTR_SHORT, stats: 0x1774, header: Some(0x5) },
     Layout { len: 149_902, sections: OTR_SHORT4, stats: 0x1774, header: Some(0x5) },
 ];
-const OTR_SHORT4: &[(usize, usize)] = &[(0, 0x3D), (0x6E8, 0xF31), (0x1770, 0x1F85), (0xA028, 0x2498A)];
 
 /// CRC-32 with the polynomial 0xEDB88320 run most-significant bit first over bit-reversed
 /// bytes, starting at 0 (what Apollo calls reflected input, unreflected output).
