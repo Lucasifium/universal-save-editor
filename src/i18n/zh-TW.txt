@@ -12205,8 +12205,8 @@ tip
 tool level
 = 工具等級
 
-userN.dat. Money is stored divided by 10; the game's cap is 99,990.
-= userN.dat。金錢以除以 10 的值儲存；遊戲上限為 99,990。
+userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game and puzzle trophies can be ticked one by one or all at once.
+= userN.dat。金錢以除以 10 的值儲存；遊戲上限為 99,990。小遊戲和解謎獎盃可以逐個勾選，也可以一次全部勾選。
 
 {0}  (level {1})
 = {0}（等級 {1}）
@@ -27982,8 +27982,8 @@ Game screen: money and face, cop and triad XP. The save is unscrambled and scram
 Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金錢和各項需求（飢餓、口渴、疲勞、壓力、尿意、髒汙）；Easy Save 2 檔案中的其他所有單個數值按名稱列出。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, and the Zen Garden's plants (mini-game and puzzle trophies are on the Values tab). Checked on a real save, not yet tried in the game
-= 遊戲畫面：金錢、Adventure 等級和通關次數、Crazy Dave 的商店、補給、Survival 進度，以及 Zen Garden 的植物（小遊戲和解謎獎盃在「數值」標籤頁）。已在真實存檔上檢查，尚未在遊戲中測試
+Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons). Checked on a real save, not yet tried in the game
+= 遊戲畫面：金錢、Adventure 等級和通關次數、Crazy Dave 的商店、補給、Survival 進度，Zen Garden 的植物，以及小遊戲和解謎獎盃（帶「全部獲勝」按鈕）。已在真實存檔上檢查，尚未在遊戲中測試
 
 Game screen: money, HP and Kiryu's five experience pools; decrypted, with its checksum kept right. Checked on real saves, not yet tried in the game
 = 遊戲畫面：金錢、HP 和 Kiryu 的五個經驗池；會解密，並保持總和檢查碼正確。已在真實存檔上檢查，尚未在遊戲中測試
@@ -40430,3 +40430,27 @@ Milestone perks
 
 Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
 = 存檔中里程碑技能已購買的等級；0 表示該技能已開放但未購買。與上面的總數一樣僅供查看。
+
+Mini-game trophies (1 = won)
+= 小遊戲獎盃（1 = 已獲勝）
+
+Puzzle trophies (1 = won)
+= 解謎獎盃（1 = 已獲勝）
+
+Win all mini-games
+= 贏得全部小遊戲
+
+Win all puzzles
+= 贏得全部解謎
+
+Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). The hidden Limbo Page entries are left as they are.
+= 把小遊戲頁面上 20 個小遊戲的獎盃都設為已獲勝（1）。隱藏的 Limbo 頁面項目保持不變。
+
+Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
+= 把 18 個 Vasebreaker 和 I, Zombie 解謎的獎盃都設為已獲勝（1）。兩項無盡連勝紀錄保持不變。
+
+Headspace snacks and toys (kept aside while in Faraway Town)
+= Headspace 的零食和玩具（在 Faraway Town 期間暫存）
+
+Faraway Town items (kept aside while in Headspace)
+= Faraway Town 的物品（在 Headspace 期間暫存）

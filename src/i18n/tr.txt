@@ -12138,8 +12138,8 @@ tip
 tool level
 = alet seviyesi
 
-userN.dat. Money is stored divided by 10; the game's cap is 99,990.
-= userN.dat. Para 10'a bölünmüş olarak saklanır; oyunun sınırı 99.990'dır.
+userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game and puzzle trophies can be ticked one by one or all at once.
+= userN.dat. Para 10'a bölünmüş olarak saklanır; oyunun sınırı 99.990'dır. Mini oyun ve bulmaca kupaları tek tek ya da hepsi birden işaretlenebilir.
 
 {0}  (level {1})
 = {0}  (seviye {1})
@@ -27924,8 +27924,8 @@ Game screen: money and face, cop and triad XP. The save is unscrambled and scram
 Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name. Checked on a public save, not yet tried in the game
 = Oyun ekranı: para ve ihtiyaçlar (açlık, susuzluk, yorgunluk, stres, idrar, kirlilik); Easy Save 2 dosyasının diğer her tekil değeri adıyla. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, and the Zen Garden's plants (mini-game and puzzle trophies are on the Values tab). Checked on a real save, not yet tried in the game
-= Oyun ekranı: para, Adventure seviyesi ve tamamlamalar, Crazy Dave'in dükkânı, erzak, Survival ilerlemesi ve Zen Garden'ın bitkileri (mini oyun ve bulmaca kupaları Değerler sekmesinde). Gerçek bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons). Checked on a real save, not yet tried in the game
+= Oyun ekranı: para, Adventure seviyesi ve tamamlamalar, Crazy Dave'in dükkânı, erzak, Survival ilerlemesi Zen Garden'ın bitkileri ile mini oyun ve bulmaca kupaları (Hepsini kazan düğmeleriyle). Gerçek bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: money, HP and Kiryu's five experience pools; decrypted, with its checksum kept right. Checked on real saves, not yet tried in the game
 = Oyun ekranı: para, HP ve Kiryu'nun beş deneyim havuzu; şifresi çözülür, sağlama toplamı doğru tutulur. Gerçek kayıtlarda denetlendi, oyunda henüz denenmedi
@@ -40378,3 +40378,27 @@ Milestone perks
 
 Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
 = Kayıttaki kilometre taşı perklerinin satın alınan seviyeleri; 0, perkin açık ama satın alınmamış olduğu anlamına gelir. Yukarıdaki toplamlar gibi yalnızca gösterilir.
+
+Mini-game trophies (1 = won)
+= Mini oyun kupaları (1 = kazanıldı)
+
+Puzzle trophies (1 = won)
+= Bulmaca kupaları (1 = kazanıldı)
+
+Win all mini-games
+= Tüm mini oyunları kazan
+
+Win all puzzles
+= Tüm bulmacaları kazan
+
+Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). The hidden Limbo Page entries are left as they are.
+= Mini oyunlar sayfasındaki 20 mini oyunun her birinin kupasını kazanıldı (1) yapar. Gizli Limbo sayfası girdileri olduğu gibi kalır.
+
+Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
+= 18 Vasebreaker ve I, Zombie bulmacasının her birinin kupasını kazanıldı (1) yapar. İki sonsuz seri olduğu gibi kalır.
+
+Headspace snacks and toys (kept aside while in Faraway Town)
+= Headspace atıştırmalıkları ve oyuncakları (Faraway Town'dayken kenarda bekler)
+
+Faraway Town items (kept aside while in Headspace)
+= Faraway Town eşyaları (Headspace'teyken kenarda bekler)

@@ -4,6 +4,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- OMORI: the snacks and toys of the other world's bag (Headspace while in Faraway Town, and the other way round) are listed by name and can be edited; checked on a public save, not yet tried in the game
+- Plants vs. Zombies: the mini-game and puzzle trophies are on the game screen as ticks, with Win all mini-games and Win all puzzles buttons; not yet tried in the game
 - PAYDAY 2: the unspent perk points can be edited; the perk point total moves with them, so the game doesn't reset the perk decks on load. Checked on a public save, not yet tried in the game
 - Cyberpunk 2077: the twelve milestone perks (Painkiller, Fury Road, Slippery, Stuntjock, Glutton for War, Gearhead, Eye in the Sky, Optimization, Carhacker, Feline Footwork, Killer Instinct, Road Warrior) are listed by name with the level bought (shown only)
 - Fallout 4: the character's level can be changed (the experience follows it; no perk points are given), and every perk of the S.P.E.C.I.A.L. chart is listed and can be raised to its top rank. Skyrim: base-game potions, food, ingredients, materials, arrows and bolts the character doesn't carry can be added by name, and the level is now offered on more saves. Checked on public saves, not yet tried in the game

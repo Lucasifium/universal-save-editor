@@ -12237,8 +12237,8 @@ tip
 tool level
 = ツールレベル
 
-userN.dat. Money is stored divided by 10; the game's cap is 99,990.
-= userN.dat。お金は 10 で割った値で保存されます。ゲームの上限は 99,990 です。
+userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game and puzzle trophies can be ticked one by one or all at once.
+= userN.dat。お金は 10 で割った値で保存されます。ゲームの上限は 99,990 です。ミニゲームとパズルのトロフィーは 1 つずつ、またはまとめてチェックできます。
 
 {0}  (level {1})
 = {0}（レベル {1}）
@@ -28015,8 +28015,8 @@ Game screen: money and face, cop and triad XP. The save is unscrambled and scram
 Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name. Checked on a public save, not yet tried in the game
 = ゲーム画面: 所持金と欲求 (空腹、渇き、疲労、ストレス、尿意、汚れ)。Easy Save 2 ファイルのその他の単独の値はすべて名前付きで表示されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, and the Zen Garden's plants (mini-game and puzzle trophies are on the Values tab). Checked on a real save, not yet tried in the game
-= ゲーム画面: 所持金、アドベンチャーのレベルとクリア回数、Crazy Dave のショップ、物資、サバイバルの進行状況、禅の庭の植物 (ミニゲームとパズルのトロフィーは「値」タブにあります)。実際のセーブで確認済みですが、ゲームではまだ試していません
+Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons). Checked on a real save, not yet tried in the game
+= ゲーム画面: 所持金、アドベンチャーのレベルとクリア回数、Crazy Dave のショップ、物資、サバイバルの進行状況、禅の庭の植物、ミニゲームとパズルのトロフィー (「すべてクリア」ボタン付き)。実際のセーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: money, HP and Kiryu's five experience pools; decrypted, with its checksum kept right. Checked on real saves, not yet tried in the game
 = ゲーム画面: 所持金、HP、Kiryu の 5 種類の経験値プール。復号して開き、チェックサムを正しく保ちます。実際のセーブで確認済みですが、ゲームではまだ試していません
@@ -40462,3 +40462,27 @@ Milestone perks
 
 Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
 = セーブにあるマイルストーン・パークの購入済みレベル。0 は解放済みで未購入です。上の合計と同じく表示のみです。
+
+Mini-game trophies (1 = won)
+= ミニゲームのトロフィー (1 = 獲得)
+
+Puzzle trophies (1 = won)
+= パズルのトロフィー (1 = 獲得)
+
+Win all mini-games
+= ミニゲームをすべてクリア
+
+Win all puzzles
+= パズルをすべてクリア
+
+Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). The hidden Limbo Page entries are left as they are.
+= ミニゲームページにある 20 個のミニゲームのトロフィーをすべて獲得 (1) にします。リンボページの隠し項目はそのままです。
+
+Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
+= Vasebreaker と I, Zombie の 18 個のパズルのトロフィーをすべて獲得 (1) にします。2 つのエンドレス記録はそのままです。
+
+Headspace snacks and toys (kept aside while in Faraway Town)
+= Headspace のスナックとおもちゃ (Faraway Town にいる間は保管中)
+
+Faraway Town items (kept aside while in Headspace)
+= Faraway Town のアイテム (Headspace にいる間は保管中)
