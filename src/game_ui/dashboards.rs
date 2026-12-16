@@ -1527,7 +1527,8 @@ pub fn paradox(ui: &mut Ui, cx: &mut GameCtx, kind: &str) {
 
 pub fn rimworld(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(200, 150, 60);
-    let colony = cx.text("/Colony/Faction").unwrap_or_else(|| "Colony".into());
+    // A colony whose faction has no name (older saves keep it empty) is headed by the game's name.
+    let colony = cx.text("/Colony/Faction").filter(|s| !s.trim().is_empty()).unwrap_or_else(|| "RimWorld".into());
     let n = cx.int("/Colony/Colonists").unwrap_or(0);
     let version = cx.text("/Colony/Game version").unwrap_or_default();
     hero(ui, accent, &colony, &trf("{0}  \u{00B7}  RimWorld {1}", &[&if n == 1 { trf("{0} colonist", &[&n]) } else { trf("{0} colonists", &[&n]) }, &version]), |ui| {

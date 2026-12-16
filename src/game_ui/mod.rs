@@ -694,6 +694,19 @@ fn active_section(ctx: &egui::Context) -> Option<String> {
     ctx.data(|d| d.get_temp(egui::Id::new(SEC_ACTIVE)))
 }
 
+/// Whether the open tab of the game screen is one of the panels titled `titles` (in English, or
+/// as drawn; a count at the end of a title doesn't matter). Something drawn outside the panels, such as a
+/// character picker that several panels share, is then shown only above the panels it is for.
+/// Outside a game screen (a dialog, a test) every panel shows, so this is always true there.
+pub fn open_tab_is_one_of(ui: &Ui, titles: &[&str]) -> bool {
+    let ctx = ui.ctx();
+    let shown = sections(ctx);
+    let on_screen = ctx.data(|d| d.get_temp::<usize>(egui::Id::new(SEC_EDITS))).is_some() && section_depth(ctx) == 0;
+    let Some(active) = active_section(ctx).filter(|_| on_screen && !shown.is_empty() && page_tabs(ctx).is_none()) else { return true };
+    let open = shown.iter().find(|s| s.title == active).or_else(|| shown.iter().find(|s| same_tab(&s.title, &active))).unwrap_or(&shown[0]).title.clone();
+    titles.iter().any(|t| same_tab(&open, t) || same_tab(&open, tr_any(t)))
+}
+
 /// Panels inside a panel are not tabs of their own.
 fn section_depth(ctx: &egui::Context) -> usize {
     ctx.data(|d| d.get_temp::<usize>(egui::Id::new(SEC_DEPTH))).unwrap_or(0)
@@ -988,6 +1001,20 @@ impl GameCtx<'_> {
     /// when the value isn't in this save.
     pub fn editor(&mut self, ui: &mut Ui, p: &str, width: f32) {
         self.editor_as(ui, p, width, &spoken_name(p), false);
+    }
+
+    /// The width that fits the widest current choice among the drop-downs at `paths`, so a
+    /// column of them lines up; `None` when none of them is a drop-down.
+    pub fn choice_width<'p>(&self, ui: &Ui, paths: impl IntoIterator<Item = &'p str>) -> Option<f32> {
+        let font = egui::TextStyle::Button.resolve(ui.style());
+        let widest = paths
+            .into_iter()
+            .filter(|p| self.can_edit(p) && self.tree.and_then(|t| t.choices(p)).is_some())
+            .filter_map(|p| self.text(p))
+            .map(|t| ui.fonts(|f| f.layout_no_wrap(t, font.clone(), Color32::WHITE).size().x))
+            .reduce(f32::max)?;
+        let sp = ui.spacing();
+        Some((widest + sp.icon_width + sp.icon_spacing + 2.0 * sp.button_padding.x + 4.0).ceil())
     }
 
     /// `editor`, whose controls are named `name` for a screen reader.

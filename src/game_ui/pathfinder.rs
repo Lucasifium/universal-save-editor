@@ -135,7 +135,8 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     let names: Vec<String> = members.iter().map(|m| m.0.clone()).collect();
-    let t = tabs(ui, "pf_party", &names);
+    // The party picker is for one member's panels; the inventory is the party's and the story flags the save's.
+    let t = if super::open_tab_is_one_of(ui, &["Ability scores", "Progression", "Feats", "Spells"]) { tabs(ui, "pf_party", &names) } else { super::selection(ui, "pf_party").unwrap_or(0).min(names.len() - 1) };
     let desc = members[t].1.clone();
     let unit = members[t].2.clone();
     let stats = child(root, &desc, "Stats");

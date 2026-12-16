@@ -252,7 +252,11 @@ fn bg3_carried(ui: &mut Ui, cx: &mut GameCtx, gold: Color32) {
         ui.weak(tr("Gold and items aren't readable in this save, so nothing here can be changed."));
         return;
     }
-    let t = tabs(ui, "bg3_who", &people);
+    // The character picker is shared by the panels below, so it shows only on their tabs.
+    let things_on = |cx: &GameCtx, who: &str| keys(cx, &format!("/Characters/{}/Items", esc(who))).len();
+    let cur = super::selection(ui, "bg3_who").unwrap_or(0).min(people.len() - 1);
+    let stacked = trf("Stacked items ({0})", &[&things_on(cx, &people[cur])]);
+    let t = if super::open_tab_is_one_of(ui, &["Ability scores", "Character", "Gold", &stacked]) { tabs(ui, "bg3_who", &people) } else { cur };
     let base = format!("/Characters/{}", esc(&people[t]));
     bg3_sheet(ui, cx, &base, t);
     let piles = keys(cx, &format!("{base}/Gold"));

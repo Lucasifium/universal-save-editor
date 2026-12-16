@@ -884,7 +884,8 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
             egui::ScrollArea::horizontal().id_salt("xcom2_tree_s").show(ui, |ui| egui::Grid::new("xcom2_tree").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for (r, rank) in tree.iter().enumerate() {
                     // Tree row 0 is what a Squaddie learns.
-                    ui.weak(XCOM2_RANKS.get(r + 1).map(|n| crate::i18n::tr_any(n)).unwrap_or_default());
+                    // Row names as other screens' grids have them; the boxes greyed out are what says read-only.
+                    ui.label(XCOM2_RANKS.get(r + 1).map(|n| crate::i18n::tr_any(n)).unwrap_or_default());
                     for a in rank.as_array().map(Vec::as_slice).unwrap_or_default() {
                         let mut learned = a["Learned"] == true;
                         // A ticked box that can't be clicked: shown, not changed.
@@ -900,7 +901,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
             ui.strong(tr("Equipment"));
             egui::ScrollArea::horizontal().id_salt("xcom2_gear_s").show(ui, |ui| egui::Grid::new("xcom2_gear").striped(true).spacing([14.0, 4.0]).show(ui, |ui| {
                 for g in &gear {
-                    ui.weak(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
+                    ui.label(xcom2_slot(g["Slot"].as_str().unwrap_or_default()));
                     ui.label(template_words(g["Item"].as_str().unwrap_or_default())); // i18n-ok: a name from the save
                     ui.end_row();
                 }
