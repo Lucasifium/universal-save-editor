@@ -109,5 +109,45 @@ mod tests {
         let back = decode(&out);
         let Content::Tree(t2) = &back.content else { panic!() };
         println!("gold after {:?} base {:?}", t2.view.pointer(g), t2.view.pointer(&g.replace("Manual", "Base")));
+        // Unchanged, the save's XML comes back byte for byte (the packing is zlib written again).
+        let d = decode(&raw);
+        assert_eq!(open(&encode(&d.layers, &d.content).unwrap()), open(&raw));
+        let Content::Tree(orig) = &d.content else { panic!() };
+        let orig = orig.view.clone();
+        // Item counts: every filled slot of the inventories and storage, and the main pawn.
+        let mut d = decode(&raw);
+        let Content::Tree(tree) = &mut d.content else { panic!() };
+        let lists = ["/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mItem/0/mItem", "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mItem/1/mItem", "/dd_savedata1018/mPlayerDataManual/mPlGameData/mStorageItem"];
+        let mut edited = vec![];
+        for l in lists {
+            let slots = tree.view.pointer(l).and_then(|v| v.as_array()).unwrap().clone();
+            for (i, e) in slots.iter().enumerate().filter(|(_, e)| e["data.mItemNo"] != -1) {
+                let p = format!("{l}/{i}/data.mNum");
+                let n = 1 + (i as i64 * 7) % 999;
+                tree.set(&p, serde_json::json!(n)).unwrap();
+                edited.push((p, n, e["data.mItemNo"].clone()));
+            }
+        }
+        let pawn = "/dd_savedata1018/mPlayerDataManual/mPlCmcEditAndParam/mCmc/0/mParam";
+        tree.set(&format!("{pawn}/mLevel"), serde_json::json!(50)).unwrap();
+        tree.set(&format!("{pawn}/mJobLevel/0"), serde_json::json!(9)).unwrap();
+        let before = tree.view.clone();
+        let out = encode(&d.layers, &d.content).unwrap();
+        let back = decode(&out);
+        let Content::Tree(t2) = &back.content else { panic!() };
+        assert_eq!(t2.view, before, "the saved file reads back as the edited save");
+        let mut twins = 0;
+        for (p, n, id) in &edited {
+            assert_eq!(t2.view.pointer(p).unwrap(), n);
+            let b = p.replace("Manual", "Base");
+            let b_id = t2.view.pointer(&b.replace("data.mNum", "data.mItemNo")).cloned();
+            if b_id.as_ref() == Some(id) {
+                assert_eq!(t2.view.pointer(&b).unwrap(), n);
+                twins += 1;
+            } else {
+                assert_eq!(t2.view.pointer(&b), orig.pointer(&b), "{b}: another item in the other copy is left alone");
+            }
+        }
+        println!("{} counts edited, {twins} also in the base copy; pawn level {:?}", edited.len(), t2.view.pointer(&format!("{pawn}/mLevel")));
     }
 }

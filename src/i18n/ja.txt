@@ -30458,14 +30458,32 @@ Scrap collected
 Crew hired
 = 雇った乗員
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= Steam\userdata\<アカウント>\367500\remote の DDDA.sav(セーブ全体を XML として収めた 512 KB のファイル)。所持金、リフトクリスタル、レベル、経験値、体力とスタミナ、各ジョブのランクと経験値。ゲームは覚者のデータをセーブ内に二重に持つため、両方のコピーを書き込みます。先にゲームを終了し、クラウドセーブをオフにしてください。
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= Steam\userdata\<アカウント>\367500\remote の DDDA.sav(セーブ全体を XML として収めた 512 KB のファイル)。覚者とメインポーンの所持金、リフトクリスタル、レベル、経験値、体力とスタミナ、各ジョブのランクと経験値、両方の所持品と保管庫のアイテム数。ゲームは覚者のデータをセーブ内に二重に持つため、両方のコピーを書き込みます(アイテム数は両方のコピーに同じアイテムがある場合のみ)。先にゲームを終了し、クラウドセーブをオフにしてください。
+
+Main pawn
+= メインポーン
+
+Main pawn base stats
+= メインポーンの基本ステータス
+
+Main pawn vocation rank
+= メインポーンのジョブランク
+
+Main pawn vocation experience
+= メインポーンのジョブ経験値
+
+Arisen's inventory
+= 覚者の所持品
+
+Main pawn's inventory
+= メインポーンの所持品
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = ドキュメント\My Games\FasterThanLight の continue.sav(進行中のラン)。船のスクラップ、燃料、ミサイル、ドローン部品、船体、ランの難易度、セクター、カウンター、各乗員の体力と記録。先にゲームを終了してください。
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= ゲーム画面:所持金、リフトクリスタル、レベル、経験値、体力、スタミナ、基本能力、各ジョブのランクと経験値。セーブの梱包(ヘッダー、サイズ、チェックサム)を開いて書き直し、セーブ内に二重にある覚者のデータは両方のコピーに書き込みます。公開セーブで確認済み、ゲーム内ではまだ試していません
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= ゲーム画面:所持金、リフトクリスタル、レベル、経験値、体力、スタミナ、基本能力、覚者とメインポーンの各ジョブのランクと経験値、両方の所持品と保管庫のアイテム数。セーブの梱包(ヘッダー、サイズ、チェックサム)を開いて書き直し、セーブ内に二重にある覚者のデータは両方のコピーに書き込みます。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = ゲーム画面:スクラップ、燃料、ミサイル、ドローン部品、船体、ランの難易度、セクター、カウンター、各乗員の体力と記録(continue.sav、ファイル形式 11、現行バージョン)。公開セーブで確認済み、ゲーム内ではまだ試していません

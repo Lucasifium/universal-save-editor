@@ -62,6 +62,10 @@ pub struct ListDef {
     /// `[id, name]` pairs.
     #[serde(default)]
     pub names: Vec<[String; 2]>,
+    /// The title of an earlier list in the file whose names this list uses too (an inventory
+    /// and a storage box of the same items), instead of `names`.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub names_from: Option<String>,
     #[serde(default)]
     pub max: Option<MaxDef>,
 }
@@ -142,6 +146,13 @@ impl Def {
                 return bad(&format!("list \"{}\": shape must be array (id_key, qty_keys), map, or records (qty_key)", l.title));
             }
         }
+        for (k, l) in self.lists.iter().enumerate() {
+            if let Some(from) = &l.names_from {
+                if !l.names.is_empty() || !self.lists[..k].iter().any(|e| &e.title == from && !e.names.is_empty()) {
+                    return bad(&format!("list \"{}\": names_from must name an earlier list that has names, and the list must have none of its own", l.title));
+                }
+            }
+        }
         Ok(())
     }
 
@@ -167,7 +178,7 @@ impl Def {
                             "map" => Shape::Map,
                             _ => Shape::Records { qty_key: leak(l.qty_key.as_deref().unwrap_or("")) },
                         },
-                        names: leak_pairs(&l.names),
+                        names: leak_pairs(l.names_from.as_ref().and_then(|t| self.lists.iter().find(|e| &e.title == t)).map_or(&l.names, |e| &e.names)),
                         max: l.max.as_ref().map(|m| Max {
                             ids: leak_strs(&m.ids),
                             cap: m.cap,
@@ -222,6 +233,7 @@ impl Def {
                         empty,
                         qty_key,
                         names: pairs(l.names),
+                        names_from: None,
                         max: l.max.as_ref().map(|m| MaxDef { ids: strs(m.ids), cap: m.cap, caps: m.caps.iter().map(|(i, c)| (i.to_string(), *c)).collect(), estimate: m.estimate, label: m.label.into(), about: m.about.into() }),
                     }
                 })

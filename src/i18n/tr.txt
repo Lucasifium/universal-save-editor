@@ -30373,14 +30373,32 @@ Scrap collected
 Crew hired
 = İşe alınan mürettebat
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= Steam\userdata\<account>\367500\remote konumundaki DDDA.sav (tüm kaydı XML olarak tutan 512 KB'lık bir dosya). Altın, Rift Kristalleri, seviye, deneyim, sağlık ve dayanıklılık ile her mesleğin derecesi ve deneyimi. Oyun Arisen'in verilerini kayıtta iki kez tutar; her iki kopya da yazılır. Önce oyunu kapatın ve bulut kayıtlarını devre dışı bırakın.
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= Steam\userdata\<account>\367500\remote konumundaki DDDA.sav (tüm kaydı XML olarak tutan 512 KB'lık bir dosya). Arisen ve ana piyonun altını, Rift Kristalleri, seviyesi, deneyimi, sağlığı ve dayanıklılığı, her mesleğin derecesi ve deneyimi ile iki envanterdeki ve depodaki eşya sayıları. Oyun Arisen'in verilerini kayıtta iki kez tutar; her iki kopya da yazılır (eşya sayısı yalnızca iki kopyada da o eşya varsa). Önce oyunu kapatın ve bulut kayıtlarını devre dışı bırakın.
+
+Main pawn
+= Ana piyon
+
+Main pawn base stats
+= Ana piyonun temel istatistikleri
+
+Main pawn vocation rank
+= Ana piyonun meslek derecesi
+
+Main pawn vocation experience
+= Ana piyonun meslek deneyimi
+
+Arisen's inventory
+= Arisen'in envanteri
+
+Main pawn's inventory
+= Ana piyonun envanteri
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = Documents\My Games\FasterThanLight konumundaki continue.sav (devam eden oyun). Geminizin hurdası, yakıtı, füzeleri, drone parçaları ve gövdesi, oyunun zorluğu, sektörü ve sayaçları ile her mürettebat üyesinin sağlığı ve kayıtları. Önce oyunu kapatın.
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= Oyun ekranı: altın, Rift Kristalleri, seviye, deneyim, sağlık, dayanıklılık ve temel özellikler ile her mesleğin derecesi ve deneyimi. Kaydın paketlemesi (başlık, boyut ve sağlama toplamı) açılır ve yeniden yazılır; kaydın iki kez tuttuğu Arisen verileri her iki kopyaya da yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= Oyun ekranı: altın, Rift Kristalleri, seviye, deneyim, sağlık, dayanıklılık ve temel özellikler ile Arisen ve ana piyon için her mesleğin derecesi ve deneyimi ile iki envanterdeki ve depodaki eşya sayıları. Kaydın paketlemesi (başlık, boyut ve sağlama toplamı) açılır ve yeniden yazılır; kaydın iki kez tuttuğu Arisen verileri her iki kopyaya da yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = Oyun ekranı: continue.sav'dan hurda, yakıt, füzeler, drone parçaları ve gövde, oyunun zorluğu, sektörü ve sayaçları ile her mürettebat üyesinin sağlığı ve kayıtları (dosya biçimi 11, güncel sürüm). Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
