@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= progress.save dalla cartella del profilo del gioco (JSON semplice). Ascensione più alta, vittorie, sconfitte, serie di vittorie e tempo di gioco di ogni personaggio, più il punteggio del profilo, e le carte, reliquie, pozioni ed eventi che il compendio mostra come scoperti (spunta per aggiungerne o toglierne uno).
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= Schermata del gioco: Ascensione più alta e preferita di ogni personaggio, vittorie, sconfitte, serie di vittorie e tempo di gioco, il punteggio del profilo e le carte, reliquie, pozioni ed eventi segnati come scoperti nel compendio (spunta per aggiungere o togliere), da progress.save. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Discovered cards
+= Carte scoperte
+
+Discovered relics
+= Reliquie scoperte
+
+Discovered potions
+= Pozioni scoperte
+
+Discovered events
+= Eventi scoperti
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save (JSON racchiuso in base64, aperto e chiuso automaticamente). Tears of Atonement, salute e fervore attuali, i livelli di potenziamento di ogni statistica, numero di fiasche e colpa, e ciò che possiedi per nome: grani del rosario e cuori di spada si possono aggiungere o togliere; preghiere, reliquie, ossa e oggetti delle missioni sono solo mostrati, perché averli troppo presto può rompere la storia.
 
@@ -12074,9 +12092,6 @@ pg
 
 pg (money)
 = pg (denaro)
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= progress.save dalla cartella del profilo del gioco (JSON semplice). Ascensione più alta, vittorie, sconfitte, serie di vittorie e tempo di gioco di ogni personaggio, più il punteggio del profilo. Carte scoperte, reliquie e il resto sono elenchi nell'Albero.
 
 quality
 = qualità
@@ -27515,9 +27530,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = Schermata del gioco: salute, attacco, difesa, barre speciali e slot abilità di ogni personaggio. Il salvataggio cifrato viene aperto e il suo checksum mantenuto corretto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= Schermata del gioco: Ascensione più alta e preferita di ogni personaggio, vittorie, sconfitte, serie di vittorie e tempo di gioco, e il punteggio del profilo, da progress.save. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = Schermata del gioco: nome, livello dell'anima, anime, umanità e gli otto attributi di ogni personaggio, con PV e resistenza mostrati (l'elenco degli oggetti di questa edizione non è ancora letto). I checksum MD5 del salvataggio vengono riscritti. Verificato su un salvataggio pubblico (le statistiche dei personaggi risultano valori plausibili e un salvataggio modificato mantiene i suoi checksum), non ancora provato nel gioco

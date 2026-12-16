@@ -177,15 +177,26 @@ mod tests {
     #[test]
     #[ignore]
     fn blasphemous_saves_add_and_take_out_beads() {
+        add_and_take_out("SAVE_EDITOR_BLASPHEMOUS", "Blasphemous", 0);
+    }
+
+    /// Research: Slay the Spire 2 progress.save files from SAVE_EDITOR_STS2, the same for cards.
+    #[test]
+    #[ignore]
+    fn slay_the_spire_2_saves_add_and_take_out_cards() {
+        add_and_take_out("SAVE_EDITOR_STS2", "Slay the Spire 2", 0);
+    }
+
+    fn add_and_take_out(var: &str, game: &str, li: usize) {
         use crate::formats::{decode_with, encode, Content, Options};
-        let list = std::env::var("SAVE_EDITOR_BLASPHEMOUS").expect("SAVE_EDITOR_BLASPHEMOUS");
-        let spec = super::super::all().iter().find(|s| s.name == "Blasphemous").unwrap();
+        let list = std::env::var(var).expect(var);
+        let spec = super::super::all().iter().find(|s| s.name == game).unwrap();
         for path in list.split('|') {
             let raw = std::fs::read(path).unwrap();
             let opts = Options::for_path(std::path::Path::new(path));
             let mut d = decode_with(&raw, &opts);
             let Content::Json { value, .. } = &mut d.content else { panic!("{path}: opened as {}", d.content.kind()) };
-            assert!(spec.matches("JSON", value), "{path}: not the Blasphemous screen");
+            assert!(spec.matches("JSON", value), "{path}: not the {game} screen");
             let root = value.clone();
             for l in spec.lists {
                 let rows = rows(&cx(&root), l).unwrap_or_else(|| panic!("{path}: {} missing", l.title));
@@ -193,7 +204,7 @@ mod tests {
                 let named = owned.iter().filter(|r| r.name != r.id).count();
                 println!("{path}: {} owned {} named {} rows {}", l.title, owned.len(), named, rows.len());
             }
-            let beads = &spec.lists[0];
+            let beads = &spec.lists[li];
             let rows = rows(&cx(&root), beads).unwrap();
             let add = rows.iter().find(|r| !r.owned && r.locked.is_empty()).expect("a bead to add");
             // A new game owns none to take out.
@@ -211,3 +222,4 @@ mod tests {
         }
     }
 }
+

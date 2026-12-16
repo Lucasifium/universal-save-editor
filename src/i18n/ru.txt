@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= progress.save из папки профиля игры (обычный JSON). Наивысшее Вознесение каждого персонажа, победы, поражения, серии побед и время игры, счёт профиля, а также карты, реликвии, зелья и события, которые компендиум показывает открытыми (отметьте, чтобы добавить или убрать).
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= Экран игры: высшее и предпочитаемое Вознесение каждого персонажа, победы, поражения, серии побед и время игры, счёт профиля, а также карты, реликвии, зелья и события, отмеченные в компендиуме как открытые (отметьте, чтобы добавить или убрать), из progress.save. Проверено на публичных сохранениях, в игре ещё не пробовалось
+
+Discovered cards
+= Открытые карты
+
+Discovered relics
+= Открытые реликвии
+
+Discovered potions
+= Открытые зелья
+
+Discovered events
+= Открытые события
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save (JSON в обёртке base64, открывается и закрывается за вас). Слёзы Покаяния, текущие здоровье и рвение, уровни улучшения каждой характеристики, число фляг и вина, а также то, чем вы владеете, по названиям: чётки и сердца мечей можно добавлять и убирать; молитвы, реликвии, кости и предметы заданий только показаны, так как раннее владение ими может сломать сюжет.
 
@@ -12074,9 +12092,6 @@ pg
 
 pg (money)
 = pg (деньги)
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= progress.save из папки профиля игры (обычный JSON). Наивысшее Вознесение каждого персонажа, победы, поражения, серии побед и время игры, а также счёт профиля. Открытые карты, реликвии и остальное — списки в Дереве.
 
 quality
 = качество
@@ -27515,9 +27530,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = Экран игры: здоровье, атака, защита, особые шкалы и слоты навыков каждого персонажа. Зашифрованное сохранение открывается, а контрольная сумма остаётся верной. Проверено на публичном сохранении, в игре ещё не пробовалось
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= Экран игры: высшее и предпочитаемое Вознесение каждого персонажа, победы, поражения, серии побед и время игры, а также счёт профиля из progress.save. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = Экран игры: имя, уровень души, души, человечность и восемь атрибутов каждого персонажа, с показом HP и выносливости (список предметов этой редакции пока не читается). Контрольные суммы MD5 сохранения переписываются. Проверено на публичном сохранении (характеристики персонажа читаются как правдоподобные значения, а изменённое сохранение сохраняет свои контрольные суммы), в игре ещё не пробовалось

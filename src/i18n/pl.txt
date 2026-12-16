@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= progress.save z folderu profilu gry (zwykły JSON). Najwyższe Wniebowstąpienie każdej postaci, zwycięstwa, porażki, serie zwycięstw i czas gry, wynik profilu oraz karty, relikty, mikstury i wydarzenia, które kompendium pokazuje jako odkryte (zaznacz, aby dodać lub usunąć).
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= Ekran gry: najwyższy i preferowany Ascension każdej postaci, wygrane, przegrane, serie zwycięstw i czas gry, wynik profilu oraz karty, relikty, mikstury i wydarzenia oznaczone w kompendium jako odkryte (zaznacz, aby dodać lub usunąć), z progress.save. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+
+Discovered cards
+= Odkryte karty
+
+Discovered relics
+= Odkryte relikty
+
+Discovered potions
+= Odkryte mikstury
+
+Discovered events
+= Odkryte wydarzenia
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save (JSON opakowany w base64, otwierany i zamykany automatycznie). Tears of Atonement, aktualne zdrowie i żarliwość, poziomy ulepszeń każdej statystyki, liczba flaszek i wina oraz to, co posiadasz, z nazwami: paciorki różańca i serca miecza można dodawać lub usuwać; modlitwy, relikwie, kości i przedmioty misji są tylko pokazywane, bo posiadanie ich za wcześnie może zepsuć fabułę.
 
@@ -12074,9 +12092,6 @@ pg
 
 pg (money)
 = pg (pieniądze)
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= progress.save z folderu profilu gry (zwykły JSON). Najwyższe Wniebowstąpienie każdej postaci, zwycięstwa, porażki, serie zwycięstw i czas gry, a także wynik profilu. Odkryte karty, relikty i reszta to listy w Drzewie.
 
 quality
 = jakość
@@ -27515,9 +27530,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = Ekran gry: zdrowie, atak, obrona, paski specjalne i sloty umiejętności każdej postaci. Zaszyfrowany zapis jest otwierany, a jego suma kontrolna pozostaje poprawna. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= Ekran gry: najwyższy i preferowany Ascension każdej postaci, wygrane, przegrane, serie zwycięstw i czas gry oraz wynik profilu, z progress.save. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = Ekran gry: imię, poziom duszy, dusze, człowieczeństwo i osiem atrybutów każdej postaci, z pokazanymi HP i wytrzymałością (lista przedmiotów tej edycji nie jest jeszcze odczytywana). Sumy kontrolne MD5 zapisu są zapisywane ponownie. Sprawdzono na publicznym zapisie (statystyki postaci odczytują się jako wiarygodne wartości, a zmieniony zapis zachowuje swoje sumy kontrolne), jeszcze nie wypróbowano w grze

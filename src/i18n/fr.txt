@@ -749,6 +749,24 @@ Search the drives again
 
 # src/game_ui/simple/owned.rs
 
+progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score, and the cards, relics, potions and events the compendium shows as discovered (tick to add or take one out).
+= progress.save du dossier de profil du jeu (JSON brut). Ascension la plus haute, victoires, défaites, séries de victoires et temps de jeu de chaque personnage, plus le score du profil, et les cartes, reliques, potions et événements que le compendium montre comme découverts (cochez pour en ajouter ou en retirer un).
+
+Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, the profile's score, and the cards, relics, potions and events marked discovered in the compendium (tick to add or take out), from progress.save. Checked on public saves, not yet tried in the game
+= Écran de jeu : Ascension la plus haute et préférée de chaque personnage, victoires, défaites, séries de victoires et temps de jeu, score du profil, et les cartes, reliques, potions et événements marqués comme découverts dans le compendium (cochez pour ajouter ou retirer), depuis progress.save. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
+
+Discovered cards
+= Cartes découvertes
+
+Discovered relics
+= Reliques découvertes
+
+Discovered potions
+= Potions découvertes
+
+Discovered events
+= Événements découverts
+
 savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
 = savegame_N.save (JSON encapsulé en base64, ouvert et refermé pour vous). Larmes d'Expiation, santé et ferveur actuelles, niveaux d'amélioration de chaque stat, nombre de fioles et culpabilité, et ce que vous possédez par nom : les perles de chapelet et les cœurs d'épée peuvent être ajoutés ou retirés ; les prières, reliques, os et objets de quête sont seulement affichés, car les posséder trop tôt peut casser l'histoire.
 
@@ -12087,9 +12105,6 @@ pg
 
 pg (money)
 = pg (argent)
-
-progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
-= progress.save du dossier de profil du jeu (JSON brut). Ascension la plus haute, victoires, défaites, séries de victoires et temps de jeu de chaque personnage, plus le score du profil. Les cartes découvertes, reliques et le reste sont des listes dans l'Arbre.
 
 quality
 = qualité
@@ -27529,9 +27544,6 @@ Game screen: drachmae, XP, ability points and hard leather. The save is unscramb
 
 Game screen: each character's health, attack, defence, special bars and skill slots. The encrypted save is opened and its checksum kept right. Checked on a public save, not yet tried in the game
 = Écran de jeu : santé, attaque, défense, jauges spéciales et emplacements de compétences de chaque personnage. La sauvegarde chiffrée est ouverte et sa somme de contrôle maintenue correcte. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
-
-Game screen: each character's highest and preferred Ascension, wins, losses, win streaks and play time, and the profile's score, from progress.save. Checked on a public save, not yet tried in the game
-= Écran de jeu : Ascension la plus haute et préférée de chaque personnage, victoires, défaites, séries de victoires et temps de jeu, et score du profil, depuis progress.save. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Game screen: each character's name, soul level, souls, humanity and the eight attributes, with HP and stamina shown (the item list of this edition is not read yet). The save's MD5 checksums are rewritten. Checked on a public save (the character stats read as plausible values and a changed save keeps its checksums), not yet tried in the game
 = Écran de jeu : nom, niveau d'âme, âmes, humanité et huit attributs de chaque personnage, avec PV et endurance affichés (la liste d'objets de cette édition n'est pas encore lue). Les sommes de contrôle MD5 de la sauvegarde sont réécrites. Vérifié sur une sauvegarde publique (les stats du personnage se lisent comme des valeurs plausibles et une sauvegarde modifiée conserve ses sommes de contrôle), pas encore essayé dans le jeu

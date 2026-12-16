@@ -19,6 +19,7 @@ mod defs;
 mod new_game_tests;
 mod new_specs;
 mod owned;
+mod sts2_ids;
 mod hardpc_specs;
 mod ps_specs;
 mod ps2_specs;
