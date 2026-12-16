@@ -12138,8 +12138,8 @@ tip
 tool level
 = 도구 레벨
 
-userN.dat. Money is stored divided by 10; the game's cap is 99,990.
-= userN.dat입니다. 돈은 10으로 나눈 값으로 저장되며 게임의 상한은 99,990입니다.
+userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game and puzzle trophies can be ticked one by one or all at once.
+= userN.dat입니다. 돈은 10으로 나눈 값으로 저장되며 게임의 상한은 99,990입니다. 미니게임과 퍼즐 트로피는 하나씩 또는 한 번에 모두 체크할 수 있습니다.
 
 {0}  (level {1})
 = {0}  (레벨 {1})
@@ -27924,8 +27924,8 @@ Game screen: money and face, cop and triad XP. The save is unscrambled and scram
 Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name. Checked on a public save, not yet tried in the game
 = 게임 화면: 돈과 욕구(허기, 갈증, 피로, 스트레스, 소변, 불결함). Easy Save 2 파일의 나머지 모든 단일 값도 이름별로 표시합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, and the Zen Garden's plants (mini-game and puzzle trophies are on the Values tab). Checked on a real save, not yet tried in the game
-= 게임 화면: 돈, Adventure 레벨과 완료 횟수, Crazy Dave의 상점, 보급품, Survival 진행도, Zen Garden의 식물(미니게임과 퍼즐 트로피는 값 탭에 있음). 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons). Checked on a real save, not yet tried in the game
+= 게임 화면: 돈, Adventure 레벨과 완료 횟수, Crazy Dave의 상점, 보급품, Survival 진행도, Zen Garden의 식물, 미니게임과 퍼즐 트로피('모두 승리' 버튼 포함). 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: money, HP and Kiryu's five experience pools; decrypted, with its checksum kept right. Checked on real saves, not yet tried in the game
 = 게임 화면: 돈, HP, Kiryu의 경험치 풀 다섯 개. 복호화하며 체크섬은 올바르게 유지됩니다. 실제 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -40382,3 +40382,21 @@ Milestone perks
 
 Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
 = 세이브에 있는 마일스톤 퍽의 구매한 레벨입니다. 0은 열렸지만 구매하지 않은 퍽입니다. 위의 합계처럼 표시만 됩니다.
+
+Mini-game trophies (1 = won)
+= 미니게임 트로피(1 = 승리)
+
+Puzzle trophies (1 = won)
+= 퍼즐 트로피(1 = 승리)
+
+Win all mini-games
+= 모든 미니게임 승리
+
+Win all puzzles
+= 모든 퍼즐 승리
+
+Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). The hidden Limbo Page entries are left as they are.
+= 미니게임 페이지에 있는 미니게임 20개의 트로피를 모두 승리(1)로 설정합니다. 숨겨진 Limbo 페이지 항목은 그대로 둡니다.
+
+Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
+= Vasebreaker와 I, Zombie 퍼즐 18개의 트로피를 모두 승리(1)로 설정합니다. 두 엔드리스 연승 기록은 그대로 둡니다.

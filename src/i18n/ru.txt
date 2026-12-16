@@ -12138,8 +12138,8 @@ tip
 tool level
 = уровень инструмента
 
-userN.dat. Money is stored divided by 10; the game's cap is 99,990.
-= userN.dat. Деньги хранятся поделёнными на 10; максимум в игре — 99 990.
+userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game and puzzle trophies can be ticked one by one or all at once.
+= userN.dat. Деньги хранятся поделёнными на 10; максимум в игре — 99 990. Трофеи мини-игр и головоломок можно отмечать по одному или все сразу.
 
 {0}  (level {1})
 = {0}  (уровень {1})
@@ -27924,8 +27924,8 @@ Game screen: money and face, cop and triad XP. The save is unscrambled and scram
 Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name. Checked on a public save, not yet tried in the game
 = Экран игры: деньги и потребности (голод, жажда, усталость, стресс, мочевой пузырь, грязь); все остальные одиночные значения файла Easy Save 2 по именам. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, and the Zen Garden's plants (mini-game and puzzle trophies are on the Values tab). Checked on a real save, not yet tried in the game
-= Экран игры: деньги, уровень и прохождения Adventure, магазин Crazy Dave, припасы, прогресс Survival и растения Zen Garden (трофеи мини-игр и головоломок на вкладке «Значения»). Проверено на настоящем сохранении, в игре ещё не пробовалось
+Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons). Checked on a real save, not yet tried in the game
+= Экран игры: деньги, уровень и прохождения Adventure, магазин Crazy Dave, припасы, прогресс Survival растения Zen Garden, а также трофеи мини-игр и головоломок (с кнопками «Выиграть все»). Проверено на настоящем сохранении, в игре ещё не пробовалось
 
 Game screen: money, HP and Kiryu's five experience pools; decrypted, with its checksum kept right. Checked on real saves, not yet tried in the game
 = Экран игры: деньги, HP и пять пулов опыта Кирю; расшифровывается, контрольная сумма остаётся верной. Проверено на настоящих сохранениях, в игре ещё не пробовалось
@@ -40378,3 +40378,21 @@ Milestone perks
 
 Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
 = Купленные уровни ключевых перков из сохранения; 0 значит, что перк открыт, но не куплен. Только для просмотра, как и суммы выше.
+
+Mini-game trophies (1 = won)
+= Трофеи мини-игр (1 = пройдено)
+
+Puzzle trophies (1 = won)
+= Трофеи головоломок (1 = пройдено)
+
+Win all mini-games
+= Пройти все мини-игры
+
+Win all puzzles
+= Пройти все головоломки
+
+Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). The hidden Limbo Page entries are left as they are.
+= Отмечает трофей каждой из 20 мини-игр со страницы мини-игр как полученный (1). Скрытые записи страницы Limbo не меняются.
+
+Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
+= Отмечает трофей каждой из 18 головоломок Vasebreaker и I, Zombie как полученный (1). Две бесконечные серии не меняются.

@@ -12138,8 +12138,8 @@ tip
 tool level
 = poziom narzędzia
 
-userN.dat. Money is stored divided by 10; the game's cap is 99,990.
-= userN.dat. Pieniądze są przechowywane podzielone przez 10; limit gry to 99 990.
+userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game and puzzle trophies can be ticked one by one or all at once.
+= userN.dat. Pieniądze są przechowywane podzielone przez 10; limit gry to 99 990. Trofea minigier i łamigłówek można zaznaczać pojedynczo lub wszystkie naraz.
 
 {0}  (level {1})
 = {0}  (poziom {1})
@@ -27924,8 +27924,8 @@ Game screen: money and face, cop and triad XP. The save is unscrambled and scram
 Game screen: money and the needs (hunger, thirst, fatigue, stress, urine, dirtiness); every other single value of the Easy Save 2 file by name. Checked on a public save, not yet tried in the game
 = Ekran gry: pieniądze i potrzeby (głód, pragnienie, zmęczenie, stres, mocz, brud); każda inna pojedyncza wartość pliku Easy Save 2 według nazwy. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
-Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, and the Zen Garden's plants (mini-game and puzzle trophies are on the Values tab). Checked on a real save, not yet tried in the game
-= Ekran gry: pieniądze, poziom Adventure i ukończenia, sklep Crazy Dave'a, zapasy, postęp Survival i rośliny w Zen Garden (trofea minigier i łamigłówek są na karcie Wartości). Sprawdzono na prawdziwym zapisie, jeszcze nie wypróbowano w grze
+Game screen: money, Adventure level and completions, Crazy Dave's shop, supplies, Survival progress, the Zen Garden's plants, and the mini-game and puzzle trophies (with Win all buttons). Checked on a real save, not yet tried in the game
+= Ekran gry: pieniądze, poziom Adventure i ukończenia, sklep Crazy Dave'a, zapasy, postęp Survival rośliny w Zen Garden oraz trofea minigier i łamigłówek (z przyciskami Wygraj wszystkie). Sprawdzono na prawdziwym zapisie, jeszcze nie wypróbowano w grze
 
 Game screen: money, HP and Kiryu's five experience pools; decrypted, with its checksum kept right. Checked on real saves, not yet tried in the game
 = Ekran gry: pieniądze, HP i pięć pul doświadczenia Kiryu; odszyfrowane, z zachowaną poprawną sumą kontrolną. Sprawdzono na prawdziwych zapisach, jeszcze nie wypróbowano w grze
@@ -40380,3 +40380,21 @@ Milestone perks
 
 Levels bought of the milestone perks the save holds; 0 means the perk is opened but not bought. Shown only, like the totals above.
 = Kupione poziomy atutów kamieni milowych zapisanych w grze; 0 oznacza atut odblokowany, ale niekupiony. Tylko do podglądu, jak sumy powyżej.
+
+Mini-game trophies (1 = won)
+= Trofea minigier (1 = wygrana)
+
+Puzzle trophies (1 = won)
+= Trofea łamigłówek (1 = wygrana)
+
+Win all mini-games
+= Wygraj wszystkie minigry
+
+Win all puzzles
+= Wygraj wszystkie łamigłówki
+
+Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). The hidden Limbo Page entries are left as they are.
+= Ustawia trofeum każdej z 20 minigier ze strony minigier na wygraną (1). Ukryte pozycje strony Limbo zostają bez zmian.
+
+Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are.
+= Ustawia trofeum każdej z 18 łamigłówek Vasebreaker i I, Zombie na wygraną (1). Dwie serie nieskończone zostają bez zmian.

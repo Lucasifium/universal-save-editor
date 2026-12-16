@@ -767,7 +767,7 @@ const PVZ: Spec = Spec {
     accent: (110, 180, 60),
     kind: Some("Plants vs. Zombies profile"),
     markers: &["/Adventure"],
-    subtitle: "userN.dat. Money is stored divided by 10; the game's cap is 99,990.",
+    subtitle: "userN.dat. Money is stored divided by 10; the game's cap is 99,990. Mini-game and puzzle trophies can be ticked one by one or all at once.",
     tiles: &[("Money ÷ 10", "/Adventure/Money (the game shows this × 10)"), ("Adventure level", "/Adventure/Current level (1–50)")],
     sections: &[
         Section { title: "Adventure", rows: &[("Current level (1–50)", "/Adventure/Current level (1–50)"), ("Money (the game shows this × 10)", "/Adventure/Money (the game shows this × 10)"), ("Times completed", "/Adventure/Times completed"), ("Tree of Wisdom height (feet)", "/Adventure/Tree of Wisdom height (feet)"), ("Seed slot upgrades", "/Adventure/Seed slot upgrades"), ("Mini-games unlocked (1 = yes)", "/Adventure/Mini-games unlocked (1 = yes)"), ("Puzzle mode unlocked (1 = yes)", "/Adventure/Puzzle mode unlocked (1 = yes)")] },
@@ -775,7 +775,22 @@ const PVZ: Spec = Spec {
         Section { title: "Supplies (count + 1000)", rows: &[("Fertilizer", "/Shop/Fertilizer/Amount + 1000 (0 hides it)"), ("Bug spray", "/Shop/Bug spray/Amount + 1000 (0 hides it)"), ("Chocolate", "/Shop/Chocolate/Amount + 1000 (0 hides it)"), ("Tree food", "/Shop/Tree food/Amount + 1000 (0 hides it)"), ("Garden rake uses", "/Shop/Garden rake/Uses left")] },
         Section { title: "Survival: rounds completed", rows: &[("Day", "/Survival/Day: rounds completed"), ("Night", "/Survival/Night: rounds completed"), ("Pool", "/Survival/Pool: rounds completed"), ("Fog", "/Survival/Fog: rounds completed"), ("Roof", "/Survival/Roof: rounds completed"), ("Day (Hard)", "/Survival/Day (Hard): rounds completed"), ("Night (Hard)", "/Survival/Night (Hard): rounds completed"), ("Pool (Hard)", "/Survival/Pool (Hard): rounds completed"), ("Fog (Hard)", "/Survival/Fog (Hard): rounds completed"), ("Roof (Hard)", "/Survival/Roof (Hard): rounds completed")] },
     ],
-    lists: &[],
+    lists: &[
+        List {
+            title: "Mini-game trophies (1 = won)",
+            path: "/Trophies/Mini-games",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max { ids: &["ZomBotany", "Wall-nut Bowling", "Slot Machine", "It's Raining Seeds", "Beghouled", "Invisi-ghoul", "Seeing Stars", "Zombiquarium", "Beghouled Twist", "Big Trouble Little Zombie", "Portal Combat", "Column Like You See 'Em", "Bobsled Bonanza", "Zombie Nimble Zombie Quick", "Whack a Zombie", "Last Stand", "ZomBotany 2", "Wall-nut Bowling 2", "Pogo Party", "Dr. Zomboss's Revenge"], cap: 1, caps: &[], estimate: false, label: "Win all mini-games", about: "Sets the trophy of each of the 20 mini-games on the Mini-games page to won (1). The hidden Limbo Page entries are left as they are." }),
+        },
+        List {
+            title: "Puzzle trophies (1 = won)",
+            path: "/Trophies/Puzzle",
+            shape: Shape::Map,
+            names: &[],
+            max: Some(Max { ids: &["Vasebreaker", "To the Left", "Third Vase", "Chain Reaction", "M is for Metal", "Scary Potter", "Hokey Pokey", "Another Chain Reaction", "Ace of Vase", "I, Zombie", "I, Zombie Too", "Can You Dig It? (puzzle)", "Totally Nuts", "Dead Zeppelin", "Me Smash!", "ZomBoogie", "Three Hit Wonder", "All your brainz"], cap: 1, caps: &[], estimate: false, label: "Win all puzzles", about: "Sets the trophy of each of the 18 Vasebreaker and I, Zombie puzzles to won (1). The two endless streaks are left as they are." }),
+        },
+    ],
     tables: &[],
 };
 
