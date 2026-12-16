@@ -87,7 +87,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         let shown: Vec<&str> = flags.iter().copied().filter(|f| needle.is_empty() || f.to_lowercase().contains(&needle) || nice(f).to_lowercase().contains(&needle)).collect();
         let on = flags.iter().filter(|f| new.iter().any(|h| h == **f)).count();
         panel(ui, &trf("{0} ({1} of {2})", &[&group_title(g), &on, &flags.len()]), |ui| {
-            ui.horizontal(|ui| {
+            ui.horizontal_wrapped(|ui| {
                 ui.label(tr("Filter:"));
                 ui.add(egui::TextEdit::singleline(&mut q).hint_text(tr("e.g. blueprint, boss")).desired_width(180.0));
                 if ui.button(trf("Tick all shown ({0})", &[&shown.len()])).clicked() {

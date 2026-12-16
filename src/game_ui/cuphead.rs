@@ -32,23 +32,35 @@ fn chip(ui: &mut Ui, label: &str, on: bool) -> bool {
 }
 
 /// Ticks for one owned list; clicking adds or removes the id. The list keeps its order, new ids go last.
-fn owned_ticks(ui: &mut Ui, cx: &mut GameCtx, p: &str, all: &[(i64, &str)]) {
+/// `slots` are the loadout entries that may hold an item of this list: unticking an item that is
+/// equipped empties the slot (`None`), except the primary weapon, which can't be empty, so that
+/// item stays ticked while it is equipped.
+fn owned_ticks(ui: &mut Ui, cx: &mut GameCtx, p: &str, all: &[(i64, &str)], slots: &[(String, bool)]) {
     let Some(mut have) = owned(cx, p) else { return };
     let before = have.clone();
+    let mut clear: Vec<&String> = vec![];
     ui.horizontal_wrapped(|ui| {
         for (id, name) in all {
             let on = have.contains(id);
             if chip(ui, name, on) {
-                if on {
-                    have.retain(|h| h != id);
-                } else {
+                if !on {
                     have.push(*id);
+                    continue;
                 }
+                let holding: Vec<&(String, bool)> = slots.iter().filter(|(sp, _)| cx.get(sp).and_then(Value::as_i64) == Some(*id)).collect();
+                if holding.iter().any(|(_, needed)| *needed) {
+                    continue;
+                }
+                have.retain(|h| h != id);
+                clear.extend(holding.iter().map(|(sp, _)| sp));
             }
         }
     });
     if have != before {
         cx.set(p, Value::Array(have.into_iter().map(Value::from).collect()));
+        for sp in clear {
+            cx.set(sp, Value::from(NONE));
+        }
     }
 }
 
@@ -81,19 +93,19 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         if cx.get(&format!("{inv}/_weapons")).is_none() {
             continue;
         }
+        let lo = format!("/loadouts/{player}");
         panel(ui, &trf("Weapons, supers and charms, player {0}", &[&n]), |ui| {
             ui.label(tr("Weapons owned"));
-            owned_ticks(ui, cx, &format!("{inv}/_weapons"), WEAPONS);
+            owned_ticks(ui, cx, &format!("{inv}/_weapons"), WEAPONS, &[(format!("{lo}/primaryWeapon"), true), (format!("{lo}/secondaryWeapon"), false)]);
             ui.add_space(4.0);
             ui.label(tr("Supers owned"));
-            owned_ticks(ui, cx, &format!("{inv}/_supers"), SUPERS);
+            owned_ticks(ui, cx, &format!("{inv}/_supers"), SUPERS, &[(format!("{lo}/super"), false)]);
             ui.add_space(4.0);
             ui.label(tr("Charms owned"));
-            owned_ticks(ui, cx, &format!("{inv}/_charms"), CHARMS);
+            owned_ticks(ui, cx, &format!("{inv}/_charms"), CHARMS, &[(format!("{lo}/charm"), false)]);
             ui.add_space(4.0);
             ui.weak(tr("A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not."));
         });
-        let lo = format!("/loadouts/{player}");
         if cx.get(&lo).is_some() {
             let w = owned(cx, &format!("{inv}/_weapons")).unwrap_or_default();
             let s = owned(cx, &format!("{inv}/_supers")).unwrap_or_default();
