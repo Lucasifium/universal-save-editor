@@ -129,7 +129,7 @@ Fallout Shelter	sample	public fixture from the shelter-editor-gh-pages-wegame re
 Fallout12	sample	public fixture from the fallout-se repository
 Fallout3Nv	sample	public Fallout 3 and New Vegas saves from a save-sharing site
 Farming Simulator 15	sample	public saves from a save-sharing site
-Farming Simulator 17	none	no public save found
+Farming Simulator 17	sample	public save from a save-sharing site (two career saves)
 Farming Simulator 19, 22 and 25	sample	public saves from a save-sharing site
 Farming Simulator 19, 22 and 25: savegame	sample	public saves from a save-sharing site
 Ff16	none	no public save found
@@ -345,7 +345,7 @@ Sims1	none	no public save found
 Sims2	none	no public save found
 Sims3	sample	public practice/speedrun save pack
 Sims4	sample	public world and blank save files from a modding site (game versions 1.112 to 1.124)
-Single Player Tarkov (SPT)	none	no public save found
+Single Player Tarkov (SPT)	sample	public example profiles from the tarkov-stash repository (several SPT versions, one empty profile)
 Slay the Spire 2	sample	public progress.save from open-source repositories
 SlayTheSpire	sample	public fixture from the spireslayer repository
 Sleeping Dogs	sample	public fixture from the Game-Saves repository
@@ -358,7 +358,7 @@ Sons of the Forest: inventory	sample	public fixture from the ZTest repository
 Sons of the Forest: player	sample	public fixture from the ZTest repository
 Sons of the Forest: weather	sample	public weather save files from two GitHub repositories
 Space Engineers	sample	public worlds from an LGPL-3.0 test-fixture repository (Sandbox.sbc of modern worlds)
-Space Haven	none	no public save found
+Space Haven	sample	public sample games from the MIT-licensed Space-Haven-Save-Game-Editor repository (two saves, 1.7 MB each)
 Split Fiction	sample	public saves from savegame.pro
 Star Wars Jedi: Fallen Order / Survivor	sample	public practice/speedrun save pack
 Starbound	sample	public fixture from the starboundSaves repository
@@ -400,7 +400,7 @@ The Forest	sample	public save from a save-sharing site
 The Legend of Heroes: Trails in the Sky the 3rd	sample	public save from a save-sharing site
 The Legend of Heroes: Trails of Cold Steel	sample	public 100% save from a save-sharing site
 The Legend of Zelda: A Link to the Past	sample	public fixture from the game-tools-collection repository
-The Legend of Zelda: Breath of the Wild	none	no public save found
+The Legend of Zelda: Breath of the Wild	sample	public Wii U game_data.sav files from the BOTW-Instant-Start repository (CC BY 4.0) and two editor repositories
 The Legend of Zelda: Majora's Mask	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Ocarina of Time	sample	public fixture from the game-tools-collection repository
 The Legend of Zelda: Tears of the Kingdom	sample	public sample save from the savegame-editors repository (game version 1.1.x)
