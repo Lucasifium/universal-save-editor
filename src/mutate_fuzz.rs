@@ -21,23 +21,23 @@ use std::path::{Path, PathBuf};
 use std::sync::mpsc;
 use std::time::{Duration, Instant};
 
-struct Rng(u64);
+pub(crate) struct Rng(pub(crate) u64);
 
 impl Rng {
-    fn next(&mut self) -> u64 {
+    pub(crate) fn next(&mut self) -> u64 {
         self.0 ^= self.0 << 13;
         self.0 ^= self.0 >> 7;
         self.0 ^= self.0 << 17;
         self.0
     }
 
-    fn below(&mut self, n: usize) -> usize {
+    pub(crate) fn below(&mut self, n: usize) -> usize {
         (self.next() % n.max(1) as u64) as usize
     }
 }
 
 /// A changed copy of `raw`: one to four structured changes.
-fn mutate(raw: &[u8], rng: &mut Rng) -> Vec<u8> {
+pub(crate) fn mutate(raw: &[u8], rng: &mut Rng) -> Vec<u8> {
     let mut c = raw.to_vec();
     for _ in 0..1 + rng.below(4) {
         if c.is_empty() {
@@ -87,7 +87,7 @@ fn mutate(raw: &[u8], rng: &mut Rng) -> Vec<u8> {
     c
 }
 
-fn panic_text(e: &(dyn std::any::Any + Send)) -> String {
+pub(crate) fn panic_text(e: &(dyn std::any::Any + Send)) -> String {
     e.downcast_ref::<String>().cloned().or_else(|| e.downcast_ref::<&str>().map(|s| s.to_string())).unwrap_or_default()
 }
 
@@ -151,42 +151,51 @@ fn check(bytes: &[u8], opts: &Options, exact: bool) -> Option<String> {
     }
 }
 
+/// One case's checks: what went wrong, if anything.
+pub(crate) type Check = fn(&[u8], &Options, bool) -> Option<String>;
+
 /// Runs `check` on a worker thread that lives across cases (the screen's fonts load once), so a
 /// reader that never returns is reported instead of hanging the run; a hung worker is left behind
 /// and a new one started.
-struct Worker {
+pub(crate) struct Worker {
+    run: Check,
     jobs: mpsc::Sender<(Vec<u8>, Options, bool)>,
     done: mpsc::Receiver<(Option<String>, usize)>,
 }
 
 impl Worker {
-    fn new() -> Worker {
+    pub(crate) fn new() -> Worker {
+        Worker::with(check)
+    }
+
+    /// A worker that runs `run` on each case instead of `check`.
+    pub(crate) fn with(run: Check) -> Worker {
         let (jobs, rx) = mpsc::channel::<(Vec<u8>, Options, bool)>();
         let (tx, done) = mpsc::channel();
         std::thread::Builder::new()
             .stack_size(64 << 20)
             .spawn(move || {
                 for (bytes, opts, exact) in rx {
-                    if tx.send(crate::alloc_count::peak(|| check(&bytes, &opts, exact))).is_err() {
+                    if tx.send(crate::alloc_count::peak(|| run(&bytes, &opts, exact))).is_err() {
                         break;
                     }
                 }
             })
             .expect("thread");
-        Worker { jobs, done }
+        Worker { run, jobs, done }
     }
 
     /// What went wrong, if anything, and the most memory the case held at once.
-    fn check(&mut self, bytes: Vec<u8>, opts: Options, exact: bool) -> (Option<String>, usize) {
+    pub(crate) fn check(&mut self, bytes: Vec<u8>, opts: Options, exact: bool) -> (Option<String>, usize) {
         let t0 = Instant::now();
         if self.jobs.send((bytes, opts, exact)).is_err() {
-            *self = Worker::new();
+            *self = Worker::with(self.run);
             return (Some("WORKER LOST".into()), 0);
         }
         match self.done.recv_timeout(Duration::from_secs(10)) {
             Ok((found, peak)) => (found.or_else(|| (t0.elapsed() > Duration::from_secs(5)).then(|| format!("SLOW: {:.1}s", t0.elapsed().as_secs_f32()))), peak),
             Err(_) => {
-                *self = Worker::new();
+                *self = Worker::with(self.run);
                 (Some("HANG: still running after 10s".into()), 0)
             }
         }

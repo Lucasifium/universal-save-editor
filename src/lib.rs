@@ -15,6 +15,8 @@ mod layout_check;
 #[cfg(test)]
 mod mutate_fuzz;
 #[cfg(test)]
+mod roundtrip_fuzz;
+#[cfg(test)]
 mod sample_check;
 #[cfg(test)]
 mod stress;

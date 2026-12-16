@@ -244,7 +244,15 @@ impl TreeDoc {
         let v = match leaf {
             Some(leaf) => {
                 let v = self.backend.normalize(leaf, v);
-                self.backend.check_with(leaf, &v, &self.view)?;
+                if let Err(e) = self.backend.check_with(leaf, &v, &self.view) {
+                    // The value the file itself held can always be put back (undo, or typing it
+                    // again), even when it is outside the range the format allows for edits:
+                    // otherwise undo after editing such a value would leave the edit in place.
+                    let as_read = self.original.pointer(ptr) == Some(&v) && self.backend.check(leaf, &v).is_err() && !self.reshaped();
+                    if !as_read {
+                        return Err(e);
+                    }
+                }
                 v
             }
             None => v,

@@ -114,7 +114,7 @@ fn kind_root(c: &Content) -> Option<(&str, &Value)> {
     }
 }
 
-fn root(c: &Content) -> Option<&Value> {
+pub(crate) fn root(c: &Content) -> Option<&Value> {
     kind_root(c).map(|(_, v)| v)
 }
 
@@ -125,7 +125,7 @@ fn matching_specs(c: &Content) -> Vec<&'static str> {
 }
 
 /// The editable values, spread over the document, at most `n`.
-fn fields(c: &Content, n: usize) -> Vec<String> {
+pub(crate) fn fields(c: &Content, n: usize) -> Vec<String> {
     let mut out: Vec<String> = match c {
         Content::Tree(t) => t.editable.keys().filter(|p| t.view.pointer(p).is_some_and(|v| !v.is_object() && !v.is_array())).cloned().collect(),
         Content::Json { value, .. } => {
@@ -165,12 +165,12 @@ fn set(c: &mut Content, p: &str, v: Value) -> Result<(), String> {
     }
 }
 
-fn get<'a>(c: &'a Content, p: &str) -> Option<&'a Value> {
+pub(crate) fn get<'a>(c: &'a Content, p: &str) -> Option<&'a Value> {
     root(c).and_then(|r| r.pointer(p))
 }
 
 /// A plausible other value (as the edit spread in `bughunt` makes), for the minimal-diff check.
-fn plausible(c: &Content, p: &str) -> Option<Value> {
+pub(crate) fn plausible(c: &Content, p: &str) -> Option<Value> {
     let cur = get(c, p)?;
     if let Content::Tree(t) = c {
         if let Some(list) = t.choices(p) {
@@ -252,7 +252,7 @@ fn edge_values(c: &Content, p: &str) -> Vec<Value> {
 }
 
 /// Do two values say the same thing? Floats stored as 32-bit numbers may round.
-fn same_value(a: &Value, b: &Value) -> bool {
+pub(crate) fn same_value(a: &Value, b: &Value) -> bool {
     if a == b {
         return true;
     }

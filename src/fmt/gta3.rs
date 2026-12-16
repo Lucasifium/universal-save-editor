@@ -209,6 +209,22 @@ mod tests {
         assert_eq!(out[..n].iter().fold(0u32, |a, &b| a.wrapping_add(u32::from(b))), u32_at(&out, n) as u32);
     }
 
+    #[test]
+    fn a_value_outside_the_range_as_read_can_be_put_back() {
+        let mut d = sample();
+        let at = blocks(&d, 22).unwrap()[17] + 8 + 180;
+        d[at..at + 4].copy_from_slice(&50u32.to_le_bytes());
+        fix_sum(&mut d);
+        let mut doc = parse(&d).unwrap();
+        let p = "/Statistics/Total unique stunt jumps";
+        assert_eq!(doc.view.pointer(p), Some(&Value::from(50)));
+        doc.set(p, Value::from(5)).unwrap();
+        assert!(doc.set(p, Value::from(60)).is_err());
+        // Undo puts the value the file held back.
+        doc.set(p, Value::from(50)).unwrap();
+        assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+
     /// A save whose block 1 is a ped block of the real size, holding a pistol, a molotov and a katana-less melee slot.
     fn with_ped(l: &Layout) -> Vec<u8> {
         let mut d = Vec::new();
