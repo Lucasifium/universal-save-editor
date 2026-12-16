@@ -2282,7 +2282,7 @@ const MORTAL_SHELL: Spec = Spec {
     accent: (150, 140, 120),
     kind: Some("Unreal Engine save (ServerSaveGame_C)"),
     markers: &["/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"],
-    subtitle: "GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.",
+    subtitle: "GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.",
     tiles: &[("Tar", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"), ("Max health", "/SaveGameFile/PlayerMaxHealth_7_329129454F2E3E21AAC8A2A0554AEBE1"), ("Deaths", "/SaveGameFile/TotalPlayerDeaths_19_3F1ADF634C3F62BBD1BEC4B7DF4B0301")],
     sections: &[
         Section {
@@ -2319,7 +2319,16 @@ const MORTAL_SHELL: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table {
+        title: "Items",
+        path: "/SaveGameFile/InventoryItems_3_A146AD914BF14E66B6512E99EACB9BB1",
+        name: &["/ID_35_21A6C172469948671FD3CB8A1BBED0DB"],
+        cols: &[("Count", "/Amount_104_5BD0F40343BC83E7582405A59DEF24E8")],
+        // Consumables, tar, effigies, tokens and the like by the game's item codes; key items,
+        // weapons, boss glimpses and gear are left out.
+        only: &["Amulet_Revival", "Bell_Golden", "Bell_Scarlet", "Food_Baguette", "Food_Boiled_Frog", "food_boiled_frog", "Food_Mango", "Food_Small_Roasted_Rat", "Food_Spoiled", "Intuition_0", "Intuition_1", "Intuition_2", "Intuition_3", "Intuition_4", "Intuition_5", "Intuition_6", "Moonshine_Inferior", "Moonshine_Superior", "Mushroom_Brown", "Mushroom_Red", "Scripture_0", "Scripture_1", "Scripture_2", "Scripture_3", "Scripture_4", "Tainted_Nectar", "Tar_0", "Tar_1", "Tar_2", "Tar_3", "Tar_4", "Tar_5", "Tar_6", "Token_Mortal", "Token_Ornate", "Token_Spectral", "ammo_ballistazooka", "effigy_balanced", "effigy_fluted", "effigy_hadern", "effigy_heavy", "effigy_light"],
+        names: &[],
+    }],
 };
 
 // ------------------------------------------------------------------ Mortal Shell II
@@ -4642,7 +4651,7 @@ const BLASPHEMOUS: Spec = Spec {
     accent: (150, 20, 30),
     kind: None,
     markers: &["/commonElements/ID_STATS/currentValues/Purge", "/commonElements/ID_PERSISTENT_MANAGER"],
-    subtitle: "savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.",
+    subtitle: "savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.",
     tiles: &[("Tears of Atonement", "/commonElements/ID_STATS/currentValues/Purge"), ("Health", "/commonElements/ID_STATS/currentValues/Life"), ("Fervour", "/commonElements/ID_STATS/currentValues/Fervour")],
     sections: &[
         Section {
@@ -4680,7 +4689,51 @@ const BLASPHEMOUS: Spec = Spec {
             ],
         },
     ],
-    lists: &[],
+    lists: &[
+        List {
+            title: "Rosary beads",
+            path: "/commonElements/ID_INVENTORY/ownBeads",
+            shape: Shape::Ids { free: &["RB01", "RB02", "RB03", "RB04", "RB05", "RB06", "RB07", "RB08", "RB09", "RB10", "RB11", "RB12", "RB13", "RB14", "RB15", "RB16", "RB28", "RB30", "RB31", "RB32", "RB33", "RB34", "RB35", "RB36", "RB37", "RB101", "RB102", "RB103", "RB104", "RB106", "RB107", "RB108", "RB201", "RB202", "RB204", "RB301"], keep: &["/commonElements/ID_INVENTORY/wearBeads"] },
+            names: &[("RB01", "Dove Skull"), ("RB02", "Ember of the Holy Cremation"), ("RB03", "Silver Grape"), ("RB04", "Uvula of Proclamation"), ("RB05", "Hollow Pearl"), ("RB06", "Knot of Hair"), ("RB07", "Painted Wood Bead"), ("RB08", "Piece of a Golden Mask"), ("RB09", "Moss Preserved in Glass"), ("RB10", "Frozen Olive"), ("RB11", "Quirce's Scorched Bead"), ("RB12", "Wicker Knot"), ("RB13", "Perpetva's Protection"), ("RB14", "Thorned Symbol"), ("RB15", "Piece of a Tombstone"), ("RB16", "Sphere of the Sacred Smoke"), ("RB20", "Little Toe made of Limestone"), ("RB21", "Big Toe made of Limestone"), ("RB22", "Fourth Toe made of Limestone"), ("RB28", "Pelican Effigy"), ("RB30", "Drop of Coagulated Ink"), ("RB31", "Amber Eye"), ("RB32", "Muted Bell"), ("RB33", "Consecrated Amethyst"), ("RB34", "Embers of a Broken Star"), ("RB35", "Scaly Coin"), ("RB36", "Seashell of the Inverted Spiral"), ("RB37", "Calcified Eye of Erudition"), ("RB41", "Weight of True Guilt"), ("RB101", "Reliquary of the Fervent Heart"), ("RB102", "Reliquary of the Suffering Heart"), ("RB103", "Reliquary of the Sorrowful Heart"), ("RB104", "Token of Appreciation"), ("RB105", "Cloistered Ruby"), ("RB106", "Bead of Gold Thread"), ("RB107", "Cloistered Sapphire"), ("RB108", "Fire Enclosed in Enamel"), ("RB201", "Light of the Lady of the Lamp"), ("RB202", "Scale of Burnished Alabaster"), ("RB203", "The Young Mason's Wheel"), ("RB204", "Crown of Gnawed Iron"), ("RB301", "Crimson Heart of a Miura")],
+            max: None,
+        },
+        List {
+            title: "Prayers",
+            path: "/commonElements/ID_INVENTORY/ownPrayers",
+            shape: Shape::Ids { free: &[], keep: &["/commonElements/ID_INVENTORY/wearPrayers"] },
+            names: &[("PR01", "Seguiriya to your Eyes like Stars"), ("PR03", "Debla of the Lights"), ("PR04", "Saeta Dolorosa"), ("PR05", "Campanillero to the Sons of the Aurora"), ("PR07", "Lorquiana"), ("PR08", "Zarabanda of the Safe Haven"), ("PR09", "Taranto to my Sister"), ("PR10", "Solea of Excommunication"), ("PR11", "Tiento to your Thorned Hairs"), ("PR12", "Cante Jondo of the Three Sisters"), ("PR14", "Verdiales of the Forsaken Hamlet"), ("PR15", "Romance to the Crimson Mist"), ("PR16", "Zambra to the Resplendent Crown"), ("PR101", "Aubade of the Nameless Guardian"), ("PR201", "Cantina of the Blue Rose"), ("PR202", "Mirabras of the Return to Port"), ("PR203", "Tirana of the Celestial Bastion")],
+            max: None,
+        },
+        List {
+            title: "Relics",
+            path: "/commonElements/ID_INVENTORY/ownRellics",
+            shape: Shape::Ids { free: &[], keep: &["/commonElements/ID_INVENTORY/wearRellics"] },
+            names: &[("RE01", "Blood Perpetuated in Sand"), ("RE02", "Incorrupt Hand of the Fraternal Master"), ("RE03", "Nail Uprooted from Dirt"), ("RE04", "Shroud of Dreamt Sins"), ("RE05", "Linen of Golden Thread"), ("RE07", "Silvered Lung of Dolphos"), ("RE10", "Three Gnarled Tongues"), ("RE401", "Boots of Pleading"), ("RE402", "Purified Hand of the Nun")],
+            max: None,
+        },
+        List {
+            title: "Sword hearts",
+            path: "/commonElements/ID_INVENTORY/ownSwords",
+            shape: Shape::Ids { free: &["HE01", "HE02", "HE03", "HE04", "HE05", "HE06", "HE07", "HE10", "HE11"], keep: &["/commonElements/ID_INVENTORY/wearSwords"] },
+            names: &[("HE01", "Smoking Heart of Incense"), ("HE02", "Heart of the Virtuous Pain"), ("HE03", "Heart of Saltpeter Blood"), ("HE04", "Heart of Oils"), ("HE05", "Heart of Cerulean Incense"), ("HE06", "Heart of the Holy Purge"), ("HE07", "Molten Heart of Boiling Blood"), ("HE10", "Heart of the Single Tone"), ("HE11", "Heart of the Unnamed Minstrel"), ("HE101", "Brilliant Heart of Dawn"), ("HE201", "Apodictic Heart of Mea Culpa")],
+            max: None,
+        },
+        List {
+            title: "Bones of the Ossuary",
+            path: "/commonElements/ID_INVENTORY/ownCollectibleItems",
+            shape: Shape::Ids { free: &[], keep: &[] },
+            names: &[("CO01", "Parietal bone of Lasser, the Inquisitor"), ("CO02", "Jaw of Ashgan, the Inquisitor"), ("CO03", "Cervical vertebra of Zicher, the Brewmaster"), ("CO04", "Clavicle of Dalhuisen, the Schoolchild"), ("CO05", "Sternum of Vitas, the Performer"), ("CO06", "Ribs of Sabnock, the Guardian"), ("CO07", "Vertebra of John, the Gambler"), ("CO08", "Scapula of Carlos, the Executioner"), ("CO09", "Humerus of McMittens, the Nurse"), ("CO10", "Ulna of Koke, the Troubadour"), ("CO11", "Radius of Helzer, the Poet"), ("CO12", "Frontal of Martinus, the Ropemaker"), ("CO13", "Metacarpus of Hodges, the Blacksmith"), ("CO14", "Phalanx of Arthur, the Sailor"), ("CO15", "Phalanx of Miriam, the Counsellor"), ("CO16", "Phalanx of Brannon, the Gravedigger"), ("CO17", "Coxal of June, the Prostitute"), ("CO18", "Sacrum of the Dark Warlock"), ("CO19", "Coccyx of Daniel, the Possessed"), ("CO20", "Femur of Karpow, the Bounty Hunter"), ("CO21", "Kneecap of Sebastien, the Puppeteer"), ("CO22", "Tibia of Alsahli, the Mystic"), ("CO23", "Fibula of Rysp, the Ranger"), ("CO24", "Temporal of Joel, the Thief"), ("CO25", "Metatarsus of Rikusyo, the Traveller"), ("CO26", "Phalanx of Zeth, the Prisoner"), ("CO27", "Phalanx of William, the Sceptic"), ("CO28", "Phalanx of Aralcarim, the Archivist"), ("CO29", "Occipital of Tequila, the Metalsmith"), ("CO30", "Maxilla of Tarradax, the Cleric"), ("CO31", "Nasal bone of Charles, the Artist"), ("CO32", "Hyoid bone of Senex, the Beggar"), ("CO33", "Vertebra of Lindquist, the Forger"), ("CO34", "Trapezium of Jeremiah, the Hangman"), ("CO35", "Trapezoid of Yeager, the Jeweller"), ("CO36", "Capitate of Barock, the Herald"), ("CO37", "Hamate of Vukelich, the Copyist"), ("CO38", "Pisiform of Hernandez, the Explorer"), ("CO39", "Triquetral of Luca, the Tailor"), ("CO40", "Lunate of Keiya, the Butcher"), ("CO41", "Scaphoid of Fierce, the Leper"), ("CO42", "Anklebone of Weston, the Pilgrim"), ("CO43", "Calcaneum of Persian, the Bandit"), ("CO44", "Navicular of Kahnnyhoo, the Murderer")],
+            max: None,
+        },
+        List {
+            title: "Quest items",
+            path: "/commonElements/ID_INVENTORY/ownQuestItems",
+            shape: Shape::Ids { free: &[], keep: &[] },
+            names: &[("QI01", "Cord of the True Burying"), ("QI02", "Mark of the First Refuge"), ("QI03", "Mark of the Second Refuge"), ("QI04", "Mark of the Third Refuge"), ("QI06", "Tentudia's Carnal Remains"), ("QI07", "Remains of Tentudia's Hair"), ("QI08", "Tentudia's Skeletal Remains"), ("QI10", "Melted Golden Coins"), ("QI11", "Torn Bridal Ribbon"), ("QI12", "Black Grieving Veil"), ("QI13", "Egg of Deformity"), ("QI14", "Hatched Egg of Deformity"), ("QI19", "Bouquet of Rosemary"), ("QI20", "Incense Garlic"), ("QI37", "Olive Seeds"), ("QI38", "Holy Wound of Attrition"), ("QI39", "Holy Wound of Contrition"), ("QI40", "Holy Wound of Compunction"), ("QI57", "Golden Thimble Filled with Burning Oil"), ("QI58", "Key to the Chamber of the Eldest Brother"), ("QI59", "Empty Golden Thimble"), ("QI60", "Deformed Mask of Orestes"), ("QI61", "Mirrored Mask of Dolphos"), ("QI62", "Embossed Mask of Crescente"), ("QI63", "Dried Clove"), ("QI64", "Sooty Garlic"), ("QI65", "Bouquet of Thyme"), ("QI66", "Linen Cloth"), ("QI67", "Severed Hand"), ("QI68", "Dried Flowers bathed in Tears"), ("QI69", "Key of the Secular"), ("QI70", "Key of the Scribe"), ("QI71", "Key of the Inquisitor"), ("QI72", "Key of the High Peaks"), ("QI75", "Chalice of Inverted Verses"), ("QI106", "Petrified Bell"), ("QI201", "Severed Right Eye of the Traitor"), ("QI202", "Broken Left Eye of the Traitor"), ("QI203", "Incomplete Scapular"), ("QI204", "Key Grown from Twisted Wood"), ("QI301", "Holy Wound of Abnegation")],
+            max: None,
+        },
+
+    ],
     tables: &[],
 };
 
@@ -4691,7 +4744,7 @@ const NOITA: Spec = Spec {
     accent: (180, 60, 200),
     kind: Some("XML"),
     markers: &["/Entity/WalletComponent/@money", "/Entity/DamageModelComponent/@hp"],
-    subtitle: "player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.",
+    subtitle: "player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.",
     tiles: &[("Gold", "/Entity/WalletComponent/@money"), ("Health (stored)", "/Entity/DamageModelComponent/@hp"), ("Max health (stored)", "/Entity/DamageModelComponent/@max_hp")],
     sections: &[
         Section {
@@ -4712,7 +4765,91 @@ const NOITA: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[
+        Table {
+            title: "Wands",
+            path: "/Entity/Entity/2/Entity",
+            name: &["/AbilityComponent/@ui_name"],
+            cols: &[
+                ("Mana max", "/AbilityComponent/@mana_max"),
+                ("Mana", "/AbilityComponent/@mana"),
+                ("Mana charge speed", "/AbilityComponent/@mana_charge_speed"),
+                ("Capacity (spell slots)", "/AbilityComponent/gun_config/@deck_capacity"),
+                ("Spells per cast", "/AbilityComponent/gun_config/@actions_per_round"),
+                ("Recharge time (frames)", "/AbilityComponent/gun_config/@reload_time"),
+                ("Cast delay (frames)", "/AbilityComponent/gunaction_config/@fire_rate_wait"),
+                ("Spread (degrees)", "/AbilityComponent/gunaction_config/@spread_degrees"),
+                ("Shuffle", "/AbilityComponent/gun_config/@shuffle_deck_when_empty"),
+            ],
+            // Flasks, powder pouches and runestones share the quick slots; they have no spell slots.
+            only: &["!$*"],
+            names: &[],
+        },
+        Table {
+            title: "Slot 1 spells",
+            path: "/Entity/Entity/2/Entity/0/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 2 spells",
+            path: "/Entity/Entity/2/Entity/1/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 3 spells",
+            path: "/Entity/Entity/2/Entity/2/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 4 spells",
+            path: "/Entity/Entity/2/Entity/3/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 5 spells",
+            path: "/Entity/Entity/2/Entity/4/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 6 spells",
+            path: "/Entity/Entity/2/Entity/5/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 7 spells",
+            path: "/Entity/Entity/2/Entity/6/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 8 spells",
+            path: "/Entity/Entity/2/Entity/7/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+    ],
 };
 
 // ------------------------------------------------------------------ Enter the Gungeon

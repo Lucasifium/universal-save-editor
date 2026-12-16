@@ -605,7 +605,7 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
 fn spells(ui: &mut Ui, cx: &mut GameCtx) {
     let Some(serde_json::Value::Object(m)) = cx.get("/Memorised spells").cloned() else { return };
     panel(ui, "Memorised spells", |ui| {
-        let labels: Vec<(String, String)> = m.keys().enumerate().map(|(i, k)| (trf("Slot {0}", &[&(i + 1).to_string()]), format!("/Memorised spells/{}", pointer_escape(k)))).collect();
+        let labels: Vec<(String, String)> = m.keys().enumerate().map(|(i, k)| (trf("Memory slot {0}", &[&(i + 1)]), format!("/Memorised spells/{}", pointer_escape(k)))).collect();
         egui::Grid::new("er_spells").num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
             for (l, p) in &labels {
                 cx.grid_row(ui, l, p, 260.0);
