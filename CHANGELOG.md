@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Blasphemous: owned rosary beads and sword hearts are listed by name and can be added or taken out (worn ones stay); prayers, relics, bones and quest items are listed by name. Game screens can now show any list of owned ids this way; checked on public saves, not yet tried in the game
 - Dialogs: Tab and Shift+Tab now stay inside every dialog (they used to reach the controls behind some of them), and a dialog opens with keyboard focus on its first control
 - Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor
 - Resident Evil 5: the Bonus Features bought with exchange points (Chris's and Sheva's costumes, screen filters, infinite ammo for each weapon, library files) can be ticked on or off; checked on a public save, not yet tried in the game

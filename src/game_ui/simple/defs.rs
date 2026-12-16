@@ -45,7 +45,7 @@ pub struct SectionDef {
 pub struct ListDef {
     pub title: String,
     pub path: String,
-    /// `array`, `map` or `records`.
+    /// `array`, `map`, `records` or `ids`.
     pub shape: String,
     /// `array`: the key naming each item.
     #[serde(default)]
@@ -66,6 +66,12 @@ pub struct ListDef {
     /// and a storage box of the same items), instead of `names`.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub names_from: Option<String>,
+    /// `ids`: the ids the screen may add or take out (any other owned id is shown only).
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub free: Vec<String>,
+    /// `ids`: pointers of arrays (what is worn) whose ids can't be taken out.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub keep: Vec<String>,
     #[serde(default)]
     pub max: Option<MaxDef>,
 }
@@ -140,10 +146,11 @@ impl Def {
                 "array" => l.id_key.is_some() && !l.qty_keys.is_empty() && l.qty_key.is_none(),
                 "map" => l.id_key.is_none() && l.qty_keys.is_empty() && l.qty_key.is_none() && l.empty.is_empty(),
                 "records" => l.qty_key.is_some() && l.id_key.is_none() && l.qty_keys.is_empty() && l.empty.is_empty(),
+                "ids" => l.id_key.is_none() && l.qty_keys.is_empty() && l.qty_key.is_none() && l.empty.is_empty() && l.max.is_none(),
                 _ => false,
             };
-            if !ok {
-                return bad(&format!("list \"{}\": shape must be array (id_key, qty_keys), map, or records (qty_key)", l.title));
+            if !ok || (l.shape != "ids" && !(l.free.is_empty() && l.keep.is_empty())) {
+                return bad(&format!("list \"{}\": shape must be array (id_key, qty_keys), map, records (qty_key), or ids (free, keep; no max)", l.title));
             }
         }
         for (k, l) in self.lists.iter().enumerate() {
@@ -176,6 +183,7 @@ impl Def {
                         shape: match l.shape.as_str() {
                             "array" => Shape::Array { id_key: leak(l.id_key.as_deref().unwrap_or("")), qty_keys: leak_strs(&l.qty_keys), empty: leak_strs(&l.empty) },
                             "map" => Shape::Map,
+                            "ids" => Shape::Ids { free: leak_strs(&l.free), keep: leak_strs(&l.keep) },
                             _ => Shape::Records { qty_key: leak(l.qty_key.as_deref().unwrap_or("")) },
                         },
                         names: leak_pairs(l.names_from.as_ref().and_then(|t| self.lists.iter().find(|e| &e.title == t)).map_or(&l.names, |e| &e.names)),
@@ -223,6 +231,11 @@ impl Def {
                         Shape::Array { id_key, qty_keys, empty } => ("array", Some(id_key.to_string()), strs(qty_keys), strs(empty), None),
                         Shape::Map => ("map", None, vec![], vec![], None),
                         Shape::Records { qty_key } => ("records", None, vec![], vec![], Some(qty_key.to_string())),
+                        Shape::Ids { .. } => ("ids", None, vec![], vec![], None),
+                    };
+                    let (free, keep) = match &l.shape {
+                        Shape::Ids { free, keep } => (strs(free), strs(keep)),
+                        _ => (vec![], vec![]),
                     };
                     ListDef {
                         title: l.title.into(),
@@ -234,6 +247,8 @@ impl Def {
                         qty_key,
                         names: pairs(l.names),
                         names_from: None,
+                        free,
+                        keep,
                         max: l.max.as_ref().map(|m| MaxDef { ids: strs(m.ids), cap: m.cap, caps: m.caps.iter().map(|(i, c)| (i.to_string(), *c)).collect(), estimate: m.estimate, label: m.label.into(), about: m.about.into() }),
                     }
                 })
@@ -281,6 +296,12 @@ impl Def {
             }
             if let Some(k) = &l.qty_key {
                 o.push_str(&format!("qty_key = {}\n", q(k)));
+            }
+            if !l.free.is_empty() {
+                o.push_str(&format!("free = {}\n", list(&l.free)));
+            }
+            if !l.keep.is_empty() {
+                o.push_str(&format!("keep = {}\n", list(&l.keep)));
             }
             o.push_str(&pairs("names", &l.names));
             if let Some(m) = &l.max {

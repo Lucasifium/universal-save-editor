@@ -1,0 +1,207 @@
+//! Lists of owned things kept as an array of ids (`["RB01", "RB04"]`): one tick per thing, by
+//! name, A to Z. Ticking adds the id to the end of the array and unticking takes it out, as one
+//! edit of the whole array, so Undo and Revert put the list back in one step.
+//!
+//! Only a plain JSON save can grow or shrink an array; in any other save the list is shown
+//! without ticks to change. Ids the spec does not name as free to change (story and quest items,
+//! which can break the game when owned early or lost) are shown only while owned, and an id that
+//! is also in one of the `keep` arrays (worn or equipped) can't be taken out.
+
+use super::{natural_cmp, resolve, tr_text, List, Shape};
+use crate::game_ui::{note_edited, quick_button, GameCtx};
+use crate::i18n::tr;
+use crate::widgets::ListBox;
+use eframe::egui::{self, RichText, Ui};
+use serde_json::Value;
+use std::collections::HashSet;
+
+/// The ids an array holds, or `None` when it isn't an array of text ids.
+pub(super) fn ids_of(v: Option<&Value>) -> Option<Vec<String>> {
+    v?.as_array()?.iter().map(|e| e.as_str().map(str::to_string)).collect()
+}
+
+/// The array with `id` added at the end (`on`) or every copy of it taken out; other entries
+/// keep their order.
+pub(super) fn toggled(arr: &[Value], id: &str, on: bool) -> Vec<Value> {
+    let mut out: Vec<Value> = arr.iter().filter(|e| on || e.as_str() != Some(id)).cloned().collect();
+    if on && !arr.iter().any(|e| e.as_str() == Some(id)) {
+        out.push(Value::from(id));
+    }
+    out
+}
+
+/// One row: the id, the name it is shown with, owned now, and why it can't be changed (empty: it can),
+/// in the language in use.
+pub(super) struct Row {
+    pub id: String,
+    pub name: String,
+    pub owned: bool,
+    pub locked: &'static str,
+}
+
+/// The rows of an owned-ids list: every owned id, then the free ids not owned (when the save
+/// can take them), named ones A to Z and ids without a name after them.
+pub(super) fn rows(cx: &GameCtx, l: &List) -> Option<Vec<Row>> {
+    let Shape::Ids { free, keep } = &l.shape else { return None };
+    let owned = ids_of(cx.get(&resolve(cx.root, l.path)))?;
+    let worn: HashSet<String> = keep.iter().filter_map(|k| ids_of(cx.get(&resolve(cx.root, k)))).flatten().collect();
+    let growable = cx.tree.is_none();
+    let name = |id: &str| l.names.iter().find(|(i, _)| *i == id).map(|(_, n)| n.to_string());
+    let mut seen = HashSet::new();
+    let mut out: Vec<Row> = owned
+        .iter()
+        .filter(|id| !id.is_empty() && seen.insert(id.as_str()))
+        .map(|id| Row {
+            id: id.clone(),
+            name: name(id).unwrap_or_else(|| id.clone()),
+            owned: true,
+            locked: if !growable {
+                tr("This save can't add or remove entries here.")
+            } else if !free.contains(&id.as_str()) {
+                tr("A story or quest item: shown only, as adding or removing it can break the game.")
+            } else if worn.contains(id) {
+                tr("Worn or equipped: take it off in the game first.")
+            } else {
+                ""
+            },
+        })
+        .collect();
+    if growable {
+        for id in free.iter().filter(|id| !seen.contains(**id)) {
+            out.push(Row { id: id.to_string(), name: name(id).unwrap_or_else(|| id.to_string()), owned: false, locked: "" });
+        }
+    }
+    let unnamed = |r: &Row| !l.names.iter().any(|(i, _)| *i == r.id);
+    out.sort_by(|a, b| unnamed(a).cmp(&unnamed(b)).then_with(|| natural_cmp(&a.name, &b.name)));
+    Some(out)
+}
+
+/// Draws one owned-ids list in its own panel. Nothing is drawn when the save lacks the array.
+pub(super) fn show(ui: &mut Ui, cx: &mut GameCtx, i: u16, li: usize, l: &List) {
+    let Some(rows) = rows(cx, l).filter(|r| !r.is_empty()) else { return };
+    let path = resolve(cx.root, l.path);
+    let before: HashSet<String> = ids_of(cx.baseline.pointer(&path)).unwrap_or_default().into_iter().collect();
+    let have = rows.iter().filter(|r| r.owned).count();
+    let title = tr_text(l.title);
+    let missing: Vec<&Row> = rows.iter().filter(|r| !r.owned && r.locked.is_empty()).collect();
+    super::super::panel(ui, &format!("{title} ({have})"), |ui| {
+        if !missing.is_empty() && quick_button(ui, format!("{}: {}", tr("Add all missing"), title), tr("Adds the ones you don't have yet; story and quest items are left out.")) {
+            if let Some(Value::Array(a)) = cx.get(&path).cloned() {
+                let all = missing.iter().fold(a, |acc, r| toggled(&acc, &r.id, true));
+                cx.set(&path, Value::Array(all));
+            }
+        }
+        if cx.modified(&path) {
+            note_edited(ui);
+        }
+        let q = super::filter(ui, &format!("{i}/{li}"), rows.len());
+        let shown: Vec<&Row> = rows.iter().filter(|r| q.is_empty() || r.name.to_lowercase().contains(&q) || r.id.to_lowercase().contains(&q)).collect();
+        egui::ScrollArea::vertical().show_list(ui, ("simple_owned", i, li), 320.0, |ui| {
+            // In columns where the window is wide, as the other lists of this screen are.
+            crate::game_ui::row_columns(ui, 300.0, shown.len(), |ui, range, _| {
+                for r in &shown[range] {
+                    let mut on = r.owned;
+                    let text = if on != before.contains(&r.id) { RichText::new(&r.name).color(crate::theme::fg(ui, crate::theme::MODIFIED)) } else { RichText::new(&r.name) };
+                    let resp = ui.add_enabled_ui(r.locked.is_empty(), |ui| crate::widgets::checkbox(ui, &mut on, text)).inner;
+                    let resp = if r.locked.is_empty() { resp } else { resp.on_disabled_hover_text(r.locked) };
+                    if resp.changed() {
+                        if let Some(Value::Array(a)) = cx.get(&path) {
+                            let next = toggled(a, &r.id, on);
+                            cx.set(&path, Value::Array(next));
+                        }
+                    }
+                }
+            });
+        });
+        ui.weak(tr("A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save."));
+    });
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    const LIST: List = List {
+        title: "Rosary beads",
+        path: "/inv/own",
+        shape: Shape::Ids { free: &["A1", "A2", "A3"], keep: &["/inv/wear"] },
+        names: &[("A1", "Zeta bead"), ("A2", "Alpha bead"), ("A3", "Mid bead"), ("Q1", "Quest thing")],
+        max: None,
+    };
+
+    fn cx(root: &Value) -> GameCtx<'_> {
+        GameCtx { root, baseline: root, tree: None, edits: vec![], archive: None, open_entry: None }
+    }
+
+    #[test]
+    fn ticking_adds_at_the_end_and_unticking_takes_every_copy_out() {
+        let a = vec![json!("A1"), json!("Q1"), json!("A1")];
+        assert_eq!(toggled(&a, "A2", true), vec![json!("A1"), json!("Q1"), json!("A1"), json!("A2")]);
+        assert_eq!(toggled(&a, "A1", true), a, "already owned: unchanged");
+        assert_eq!(toggled(&a, "A1", false), vec![json!("Q1")]);
+        assert_eq!(toggled(&a, "Z9", false), a, "not owned: unchanged");
+    }
+
+    #[test]
+    fn rows_are_a_to_z_with_story_and_worn_items_locked() {
+        let root = json!({"inv": {"own": ["A1", "Q1", "X7", "A3"], "wear": ["A3", ""]}});
+        let rows = rows(&cx(&root), &LIST).unwrap();
+        let names: Vec<&str> = rows.iter().map(|r| r.name.as_str()).collect();
+        // Named A to Z (owned or not), then the id without a name.
+        assert_eq!(names, ["Alpha bead", "Mid bead", "Quest thing", "Zeta bead", "X7"]);
+        let by = |n: &str| rows.iter().find(|r| r.name == n).unwrap();
+        assert!(!by("Alpha bead").owned && by("Alpha bead").locked.is_empty());
+        assert!(by("Zeta bead").owned && by("Zeta bead").locked.is_empty());
+        assert!(!by("Mid bead").locked.is_empty(), "worn: can't be taken out");
+        assert!(!by("Quest thing").locked.is_empty(), "not free: shown only");
+        assert!(!by("X7").locked.is_empty());
+    }
+
+    #[test]
+    fn a_save_that_is_not_an_array_of_ids_shows_nothing() {
+        for v in [json!({"inv": {"own": [1, 2]}}), json!({"inv": {"own": {"A1": 1}}}), json!({"inv": {}})] {
+            assert!(rows(&cx(&v), &LIST).is_none());
+        }
+    }
+
+    /// Research: real Blasphemous saves from SAVE_EDITOR_BLASPHEMOUS (files separated by `|`)
+    /// list their things by name, and a bead added and one taken out survive saving and
+    /// reopening, with nothing else changed.
+    #[test]
+    #[ignore]
+    fn blasphemous_saves_add_and_take_out_beads() {
+        use crate::formats::{decode_with, encode, Content, Options};
+        let list = std::env::var("SAVE_EDITOR_BLASPHEMOUS").expect("SAVE_EDITOR_BLASPHEMOUS");
+        let spec = super::super::all().iter().find(|s| s.name == "Blasphemous").unwrap();
+        for path in list.split('|') {
+            let raw = std::fs::read(path).unwrap();
+            let opts = Options::for_path(std::path::Path::new(path));
+            let mut d = decode_with(&raw, &opts);
+            let Content::Json { value, .. } = &mut d.content else { panic!("{path}: opened as {}", d.content.kind()) };
+            assert!(spec.matches("JSON", value), "{path}: not the Blasphemous screen");
+            let root = value.clone();
+            for l in spec.lists {
+                let rows = rows(&cx(&root), l).unwrap_or_else(|| panic!("{path}: {} missing", l.title));
+                let owned: Vec<&Row> = rows.iter().filter(|r| r.owned).collect();
+                let named = owned.iter().filter(|r| r.name != r.id).count();
+                println!("{path}: {} owned {} named {} rows {}", l.title, owned.len(), named, rows.len());
+            }
+            let beads = &spec.lists[0];
+            let rows = rows(&cx(&root), beads).unwrap();
+            let add = rows.iter().find(|r| !r.owned && r.locked.is_empty()).expect("a bead to add");
+            // A new game owns none to take out.
+            let drop = rows.iter().find(|r| r.owned && r.locked.is_empty()).map_or(String::new(), |r| r.id.clone());
+            let p = beads.path;
+            let next = toggled(&toggled(root.pointer(p).unwrap().as_array().unwrap(), &add.id, true), &drop, false);
+            *value.pointer_mut(p).unwrap() = Value::Array(next.clone());
+            let out = encode(&d.layers, &d.content).expect("writes");
+            let Content::Json { value: back, .. } = decode_with(&out, &opts).content else { panic!("{path}: reopened as something else") };
+            assert_eq!(back.pointer(p), Some(&Value::Array(next)));
+            let mut expect = root.clone();
+            *expect.pointer_mut(p).unwrap() = back.pointer(p).unwrap().clone();
+            assert_eq!(back, expect, "{path}: only the bead list changed");
+            assert!(spec.matches("JSON", &back));
+        }
+    }
+}
