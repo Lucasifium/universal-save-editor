@@ -35618,14 +35618,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Pantalla del juego: los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el juego crea. La partida cifrada se abre y se reescriben sus sumas de comprobación. Las partidas editadas pueden hacer que se bloquee la cuenta en línea (Easy Anti-Cheat): edita solo para jugar sin conexión. Probado con una partida pública, aún no en el juego
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Pantalla del juego: los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el juego crea. Las reliquias se ponen y quitan de los recipientes de cada héroe, solo en ranuras donde encajan. La partida cifrada se abre y se reescriben sus sumas de comprobación. Las partidas editadas pueden hacer que se bloquee la cuenta en línea (Easy Anti-Cheat): edita solo para jugar sin conexión. Probado con una partida pública, aún no en el juego
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 de %APPDATA%\Nightreign\<ID de Steam>. Los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el propio juego crea. Los valores u objetos editados pueden hacer que se bloquee tu cuenta si juegas en línea (Easy Anti-Cheat): edita solo partidas que juegues sin conexión, y juega sin conexión después. Los recipientes y el resto de la partida quedan como están. Cierra el juego antes.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= NR0000.sl2 de %APPDATA%\Nightreign\<ID de Steam>. Los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el propio juego crea. Los valores u objetos editados pueden hacer que se bloquee tu cuenta si juegas en línea (Easy Anti-Cheat): edita solo partidas que juegues sin conexión, y juega sin conexión después. Las reliquias se pueden poner y quitar de los recipientes de cada héroe, solo en ranuras donde encajan. El resto de la partida queda como está. Cierra el juego antes.
 
 Sigs
 = Sigs
@@ -39604,6 +39604,51 @@ Curse 3
 
 White
 = Blanco
+
+Vessel
+= Recipiente
+
+Any
+= Cualquiera
+
+Any colour
+= Cualquier color
+
+Click a vessel to change the relics in it.
+= Haz clic en una recipiente para cambiar sus reliquias.
+
+Relic slot 1
+= Ranura de reliquia 1
+
+Relic slot 2
+= Ranura de reliquia 2
+
+Relic slot 3
+= Ranura de reliquia 3
+
+Deep slot 1
+= Ranura profunda 1
+
+Deep slot 2
+= Ranura profunda 2
+
+Deep slot 3
+= Ranura profunda 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= Cada lista ofrece solo las reliquias de este personaje que encajan en la ranura: su color (un anillo admite cualquiera), reliquias profundas solo en ranuras profundas y ninguna reliquia dos veces en una fila. Cambiar la recipiente que lleva un héroe deja de usar el preajuste de reliquias guardado del que venía.
+
+No relics
+= Sin reliquias
+
+Not yet tried in the game; edit only saves you play offline.
+= Aún no probado en el juego; edita solo partidas que juegues sin conexión.
+
+Slot colours
+= Colores de las ranuras
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= Esta recipiente tiene una reliquia que este editor no sabe nombrar, así que solo se muestra.
 
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74

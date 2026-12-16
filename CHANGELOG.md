@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Elden Ring Nightreign: a Vessels panel puts relics in and takes them out of each hero's vessels, offering only relics that fit the slot (its colour, deep relics in deep slots, no relic twice in a row); checked on public saves, not yet tried in the game
 - Elden Ring Nightreign: a Relics panel lists each character's relics with their effects and curses, and changes an effect or curse only to one the game itself rolls on that relic alongside the others (clashing effects and deep effects without their curse aren't offered); checked on public saves, not yet tried in the game
 - Dialogs: Tab and Shift+Tab now stay inside every dialog (they used to reach the controls behind some of them), and a dialog opens with keyboard focus on its first control
 - Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor

@@ -35677,14 +35677,14 @@ Taash
 = 塔什
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 游戏界面：每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏会生成的组合）。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 游戏界面：每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏会生成的组合）。可在每位英雄的器皿中放入或取出遗物（只放进合适的槽位）。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
 
 Murks
 = 暗痕
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏自身会生成的组合）。如果联网游玩，修改过的数值或物品可能导致账号被封禁（Easy Anti-Cheat）：只修改离线游玩的存档，并在之后继续离线游玩。器皿和存档的其余部分保持不变。请先关闭游戏。
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏自身会生成的组合）。如果联网游玩，修改过的数值或物品可能导致账号被封禁（Easy Anti-Cheat）：只修改离线游玩的存档，并在之后继续离线游玩。可在每位英雄的器皿中放入或取出遗物，只能放进合适的槽位。存档的其余部分保持不变。请先关闭游戏。
 
 Sigs
 = 印记
@@ -39663,6 +39663,51 @@ Curse 3
 
 White
 = 白色
+
+Vessel
+= 器皿
+
+Any
+= 任意
+
+Any colour
+= 任意颜色
+
+Click a vessel to change the relics in it.
+= 点击器皿可更改其中的遗物。
+
+Relic slot 1
+= 遗物槽1
+
+Relic slot 2
+= 遗物槽2
+
+Relic slot 3
+= 遗物槽3
+
+Deep slot 1
+= 深层槽1
+
+Deep slot 2
+= 深层槽2
+
+Deep slot 3
+= 深层槽3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= 每个列表只提供此角色适合该槽的遗物：颜色相符（圆环表示任意颜色），深层遗物只能放入深层槽，同一行中同一遗物不能放两次。更改英雄正在装备的器皿后，它将不再沿用原来保存的遗物预设。
+
+No relics
+= 没有遗物
+
+Not yet tried in the game; edit only saves you play offline.
+= 尚未在游戏中测试；只编辑离线游玩的存档。
+
+Slot colours
+= 槽位颜色
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= 此器皿中有本编辑器无法识别名称的遗物，因此只显示。
 
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
