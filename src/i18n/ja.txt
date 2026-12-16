@@ -16617,8 +16617,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = ゲーム内時間(秒)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= ゲームの Save フォルダーにある .savc ファイル。各プレイヤーの元素リソースと残りマナ、キャンペーンのポイントと日数。ヒーローとマップはツリーにあります。
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= ゲームのSaveフォルダにある.savcファイル。各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数。マップと呪文デッキはツリーにあります。
 
 Campaign points
 = キャンペーンポイント
@@ -27626,8 +27626,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = ゲーム画面: 各プレイヤーキャラクターの経験値、バイタリティ、能力値、アビリティ、タレント、習得済みスキル、未使用のポイント、ゴールド、所持している各アイテムのスタック数、およびキャラクターのバッグへのアイテム追加 (セーブ内のインベントリにある任意の種類)。保存時にパッケージのチェックサムとともに再び圧縮します。ゲームではまだ試していません
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= ゲーム画面: 各プレイヤーの元素資源と残りマナ、キャンペーンのポイントと日数。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= ゲーム画面：各プレイヤーの元素資源と残りマナ、各ヒーローのレベル・経験値・スキル強化、キャンペーンのポイントと日数。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = ゲーム画面: 各レンジャーのレベル、経験値、体力、能力値・スキル・特性のポイント、撃破数、7 つの能力値。スキルとアイテムはツリーにあります。<save name>.xml を開いてください。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -40070,6 +40070,29 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= プレイヤー3の資源
+
+Resources of player 4
+= プレイヤー4の資源
+
+Heroes of player 1
+= プレイヤー1のヒーロー
+
+Heroes of player 2
+= プレイヤー2のヒーロー
+
+Heroes of player 3
+= プレイヤー3のヒーロー
+
+Heroes of player 4
+= プレイヤー4のヒーロー
+
+Skill upgrades
+= スキル強化
 
 # src/game_ui and src/app (texts built with format!)
 
