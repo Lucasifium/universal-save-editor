@@ -3188,9 +3188,6 @@ A .GM1, .CGM or .GM2 save from the game's Games folder (Shadow of Death, Armaged
 A .prison save. Only the bank balance and the top-level settings are shown; the rest of the file is left byte for byte as it was.
 = Une sauvegarde .prison. Seuls le solde bancaire et les réglages de premier niveau sont affichés ; le reste du fichier reste octet pour octet identique.
 
-A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.
-= Un fichier 1CHARACTERSLOT du dossier Saves de Last Epoch (personnages hors ligne ; l'en-tête EPOCH est conservé). Niveau, expérience, morts et respécialisations. Les objets, passifs et le monolithe sont dans l'Arbre.
-
 A 2005 profile (PC or PlayStation 2); the file's MD5 is made again on save
 = Un profil 2005 (PC ou PlayStation 2) ; le MD5 du fichier est recalculé à l'enregistrement
 
@@ -4705,9 +4702,6 @@ Clash mode unlocked
 
 Class (1 cow puncher, 2 beanslinger, 3 snake oiler)
 = Classe (1 Cow Puncher, 2 Beanslinger, 3 Snake Oiler)
-
-Class id
-= ID de classe
 
 Classes
 = Classes
@@ -9631,9 +9625,6 @@ Selling price
 Sepith
 = Sepith
 
-Sequence number
-= Numéro de séquence
-
 Serenade of Water
 = Serenade of Water
 
@@ -10126,8 +10117,8 @@ Slot 8
 Slot points
 = Points d'emplacement
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (une ligne de version, puis du JSON chiffré par XOR avec la clé propre au jeu ; les deux sont gérés pour vous). Statistiques de chaque Gungeoneer, y compris les crédits de l'Hégémonie. Les armes, objets et flags débloqués se trouvent dans l'arbre.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (une ligne de version, puis du JSON passé au XOR avec la clé propre au jeu ; les deux sont gérés pour vous). Les statistiques de chaque Gungeoneer, dont les crédits de l'Hégémonie. Les indicateurs de déblocage sont des cases sur leurs propres onglets ; les armes et objets trouvés sont dans l'Arbre.
 
 Slots destroyed
 = Emplacements détruits
@@ -12080,9 +12071,6 @@ saveFile<n>.sav: level, ability points, life and energy cells, keystones, mapsto
 save_auto.bin and the other .bin saves in the game's save folder (each is a zip; the text inside is opened for you). Weapons and upgrades are in the Tree tab under PlayerTemplate.
 = save_auto.bin et les autres sauvegardes .bin dans le dossier de sauvegarde du jeu (chacune est un zip ; le texte à l'intérieur est ouvert pour vous). Les armes et améliorations sont dans l'onglet Arbre, sous PlayerTemplate.
 
-savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features (costumes, filters, infinite ammo, figures).
-= savedata.bin de l'édition Steam. L'argent achète et améliore les armes ; les points d'échange achètent les Bonus Features (costumes, filtres, munitions infinies, figurines).
-
 savegame.dsa in a savegame_N folder (a SQLite database; the screenshot and .nfo beside it are not needed). Heroes with a party slot of 0 or more are in your party; the other rows are the characters in cutscenes and other places. Adventure points to spend are in "Spendable AP". Items and money are in the Tree.
 = savegame.dsa dans un dossier savegame_N (une base SQLite ; la capture d'écran et le .nfo à côté ne sont pas nécessaires). Les héros dont l'emplacement de groupe vaut 0 ou plus sont dans votre groupe ; les autres lignes sont les personnages des cinématiques et d'autres lieux. Les points d'aventure à dépenser sont dans « Spendable AP ». Les objets et l'argent sont dans l'Arbre.
 
@@ -12209,8 +12197,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat depuis Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Or, traités de stratégie et les cinq bonus de stats de chaque officier.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> dans Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (mode histoire, PC). La sauvegarde est déchiffrée, ses sommes de contrôle sont réécrites et elle est chiffrée à l'enregistrement. Les piles de la sacoche peuvent être modifiées, et les provisions qui manquent à la sacoche peuvent être ajoutées (Ajouter à la sacoche : une étape expérimentale qui agrandit la sauvegarde ; faites une copie de secours). Les armes gardent leurs propres munitions chargées, qui ne sont pas touchées. Les rangs de défi et les coches du compendium ne modifient que le registre : ils ne donnent aucune récompense. Les entrées du compendium dont le nom n'est pas encore connu sont affichées par leur numéro. L'honneur et les fonds du camp mettent aussi à jour la statistique enregistrée correspondante. Désactivez d'abord les sauvegardes cloud Steam/Rockstar pour le jeu, sinon l'ancienne sauvegarde risque de revenir.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> dans Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (mode histoire, PC). La sauvegarde est déchiffrée, ses sommes de contrôle sont réécrites et elle est chiffrée à l'enregistrement. Les piles de la sacoche peuvent être modifiées, et les provisions qui manquent à la sacoche peuvent être ajoutées (Ajouter à la sacoche : une étape expérimentale qui agrandit la sauvegarde ; faites une copie de secours). Les armes gardent leurs propres munitions chargées, qui ne sont pas touchées. Les rangs de défi et les coches du compendium ne modifient que le registre : ils ne donnent aucune récompense. Les entrées du compendium dont le nom n'est pas encore connu sont affichées par leur numéro. L'honneur et les fonds du camp mettent aussi à jour la statistique enregistrée correspondante. Désactivez d'abord les sauvegardes cloud Steam/Rockstar pour le jeu, sinon l'ancienne sauvegarde risque de revenir. Les chevaux affichent leur XP de lien (2 450 atteint le niveau de lien 4 pour tout cheval), leur saleté et leur faim, et chaque arme à feu son usure, sa rouille, sa suie et sa saleté (0 comme neuve, 1 usée) ; les lingots d'or peuvent être modifiés ou ajoutés. Pas encore essayé en jeu.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV ou Auto*.sav depuis Saved Games\FALCOM\ED_SORA3. Mira, sepith, niveaux des personnages et quantités d'objets.
@@ -27216,8 +27204,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Écran de jeu (partagé avec Fallen Order) : points de compétence (non dépensés et total), stims, améliorations de santé et de la Force, secrets et progression de la carte, morts. Les enregistrements d'acteurs compressés en zlib sont ouverts puis recompressés à l'enregistrement. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions, saleté et faim des chevaux, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Écran de jeu (mode histoire, PC) : argent, honneur, les cœurs de santé, d'endurance et de Dead Eye et leur XP, poids, santé sauvegardée, fonds du camp, munitions de la sacoche, consommables, herbes et provisions (lingots d'or compris), XP de lien, saleté et faim des chevaux, usure, rouille, suie et saleté de chaque arme à feu, 17 statistiques et l'horloge ; les primes sont affichées. Les provisions manquantes peuvent être ajoutées à la sacoche (expérimental). Rangs de défi pour les neuf défis de l'histoire, et cases étudié, découvert et possédé du compendium. Déchiffrée, avec chaque somme de contrôle réécrite, et rechiffrée à l'enregistrement. Vérifié sur de vraies sauvegardes, pas encore essayé dans le jeu
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Écran de jeu (version originale de 2008) : les Growth Points partagés et, pour chaque officier, Life, Musou, Attack, Defense et Speed ; la somme de contrôle est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -27570,9 +27558,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Écran de jeu : temps de jeu, morts et nombre de New Game Plus de chaque emplacement de sauvegarde. Le texte brouillé est démêlé puis rebrouillé pour vous ; vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Écran de jeu : crédits Hegemony, parties, morts, victimes, argent, temps de jeu et étages terminés de chaque Gungeoneer. Le chiffrement XOR de la sauvegarde est géré pour vous. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Écran de jeu : chaque emplacement du mode Mania et du mode Encore (état, personnage, zone, vies, score, Chaos Emeralds, continues, prochain niveau spécial), modifié sur place. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
 
@@ -27837,8 +27822,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Écran de jeu : niveau, expérience, points de capacité, cellules de vie et d'énergie, keystones, mapstones, morts, et chaque amélioration de compétence et d'arbre de capacités à cocher ou décocher ; la copie de la vie et de l'énergie du menu de chargement est tenue à jour. Definitive Edition et l'original. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-Game screen: level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on a public save, not yet tried in the game
-= Écran de jeu : niveau, expérience, morts, respécialisations et indicateurs hardcore et masochiste d'un personnage hors ligne. L'en-tête EPOCH de la sauvegarde est conservé. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
+= Écran du jeu : l'arbre passif et les arbres des compétences spécialisées point par point (dans le respect des règles des arbres), les jets implicites, d'affixe et d'unique et le potentiel de forge de chaque objet avec des boutons pour maximiser les jets, ainsi que le niveau, l'expérience, les morts, les réinitialisations et les marqueurs hardcore et masochiste d'un personnage hors ligne. L'en-tête EPOCH de la sauvegarde est conservé. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = Écran de jeu : niveau, expérience, renommée, or, points non dépensés, les quatre stats, santé, mana et piles d'objets ; rebrouillée avec sa somme de contrôle. Les sauvegardes de l'ancien format 0x40 ne sont pas prises en charge. Pas encore essayé dans le jeu
@@ -27905,9 +27890,6 @@ Only items you already carry are listed, up to 99 of each. Valuables and knowled
 
 Game screen: money (leaves), the eight travellers' level, EXP, JP and current HP/SP, equipment, support skills, learned job skills, and item counts by name, changed in place. Read from sample saves; changing them hasn't been tried in the game yet
 = Écran du jeu : argent (feuilles), niveau, EXP, JP et PV/PM actuels des huit voyageurs, équipement, compétences de soutien, compétences de métier apprises et quantités d'objets par nom, modifiés sur place. Lu depuis des sauvegardes d'exemple ; les modifications n'ont pas encore été essayées en jeu
-
-Game screen: money and exchange points (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
-= Écran de jeu : argent et points d'échange (édition Steam) ; la sauvegarde est déchiffrée et sa somme de contrôle refaite. L'ancienne sauvegarde Games for Windows Live n'est pas prise en charge. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Game screen: money and face, cop and triad XP. The save is unscrambled and scrambled again, with its checksum, on save. Checked on public saves and a real save, not yet tried in the game
 = Écran de jeu : argent et XP de face, de flic et de triade. La sauvegarde est démêlée puis rebrouillée, avec sa somme de contrôle, à l'enregistrement. Vérifié sur des sauvegardes publiques et une vraie sauvegarde, pas encore essayé dans le jeu
@@ -31516,8 +31498,8 @@ Sandbox.sbc (with SANDBOX_0_0_0_.sbs beside it)
 Decrypted with your Steam account and encrypted again on save; profile.bin opens for Value search and game.details as text (its checksum isn't worked out, so leave it alone). The level saves (game_duration.dat) are packed again inside and aren't opened further
 = Déchiffré avec votre compte Steam et chiffré à nouveau à l'enregistrement ; profile.bin s'ouvre pour la recherche de valeurs et game.details en texte (sa somme de contrôle n'est pas calculée, n'y touchez donc pas). Les sauvegardes de niveau (game_duration.dat) sont compressées une seconde fois à l'intérieur et ne sont pas ouvertes plus loin
 
-Game screen: Geralt's experience, unspent talent points and Orens. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
-= Écran du jeu : l'expérience de Geralt, ses points de talent non dépensés et ses orens. Le conteneur DZIP de la sauvegarde est décompressé puis recompressé. Vérifié sur plusieurs sauvegardes, pas encore essayé en jeu
+Game screen: Geralt's experience, unspent talent points, Orens and the counts of his stackable items (ingredients, materials, traps, enhancements, bolts and daggers) by name. The save's DZIP container is unpacked and packed again. Checked on several saves, not yet tried in the game
+= Écran du jeu : l'expérience de Geralt, ses points de talent non dépensés et ses orens et le nombre de ses objets empilables (ingrédients, matériaux, pièges, améliorations, carreaux et dagues) par nom. Le conteneur DZIP de la sauvegarde est décompressé puis recompressé. Vérifié sur plusieurs sauvegardes, pas encore essayé en jeu
 
 ManualSave_N.sav, AutoSave_N.sav or QuickSave.sav from Documents\\Witcher 2\\gamesaves. Geralt's experience, unspent talent points and Orens. The save is unpacked and packed again when you save. Close the game first.
 = ManualSave_N.sav, AutoSave_N.sav ou QuickSave.sav dans Documents\\Witcher 2\\gamesaves. L'expérience de Geralt, ses points de talent non dépensés et ses orens. La sauvegarde est décompressée puis recompressée à l'enregistrement. Fermez d'abord le jeu.
@@ -35636,14 +35618,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, with the number of relics. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Écran du jeu : les Murks et les Sigs de chaque personnage, avec le nombre de reliques. La sauvegarde chiffrée est ouverte et ses sommes de contrôle réécrites. Les sauvegardes modifiées peuvent faire bannir un compte en ligne (Easy Anti-Cheat) : modifiez seulement pour jouer hors ligne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Écran du jeu : les Murks et les Sigs de chaque personnage, et les effets et malédictions de chaque relique, modifiés uniquement vers des combinaisons que le jeu crée. La sauvegarde chiffrée est ouverte et ses sommes de contrôle réécrites. Les sauvegardes modifiées peuvent faire bannir un compte en ligne (Easy Anti-Cheat) : modifiez seulement pour jouer hors ligne. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character in the save; the number of relics is shown. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics, vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 dans %APPDATA%\Nightreign\<ID Steam>. Les Murks et les Sigs de chaque personnage de la sauvegarde ; le nombre de reliques est affiché. Des statistiques ou objets modifiés peuvent faire bannir votre compte si vous jouez en ligne (Easy Anti-Cheat) : ne modifiez que des sauvegardes jouées hors ligne, et jouez hors ligne ensuite. Les reliques, les réceptacles et le reste de la sauvegarde restent tels quels. Fermez d'abord le jeu.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
+= NR0000.sl2 dans %APPDATA%\Nightreign\<ID Steam>. Les Murks et les Sigs de chaque personnage, ainsi que les effets et malédictions de chaque relique, modifiés uniquement vers des combinaisons que le jeu crée lui-même. Des statistiques ou objets modifiés peuvent faire bannir votre compte si vous jouez en ligne (Easy Anti-Cheat) : ne modifiez que des sauvegardes jouées hors ligne, et jouez hors ligne ensuite. Les réceptacles et le reste de la sauvegarde restent tels quels. Fermez d'abord le jeu.
 
 Sigs
 = Sigs
@@ -36121,9 +36103,6 @@ dataNNNN.sav from Documents\Neptunia ReBirth1, with the dataNNNN.savslot next to
 = dataNNNN.sav de Documents\Neptunia ReBirth1, avec le dataNNNN.savslot à côté. Les crédits, ainsi que le niveau, l'expérience, les PV et PM de chaque membre du groupe. Le MD5 du fichier .savslot est réécrit pour vous. Fermez d'abord le jeu.
 
 # Trials of Mana
-Game screen: Lucre, and each party member's level and total experience. Checked on public saves, not yet tried in the game
-= Écran de jeu : les Lucre, ainsi que le niveau et l'expérience totale de chaque membre du groupe. Vérifié sur des sauvegardes publiques, pas encore essayé dans le jeu
-
 # Ni no Kuni: Wrath of the White Witch Remastered
 Close the game first. Turn Steam Cloud sync off for the game, or the cloud copy may replace an edited save.
 = Fermez d'abord le jeu. Désactivez la synchronisation Steam Cloud pour le jeu, sinon la copie du cloud peut remplacer une sauvegarde modifiée.
@@ -36169,9 +36148,6 @@ Lucre
 
 SDAT00.sav … SDAT11.sav (ADAT.sav and DAT.sav are the auto-save and settings)
 = SDAT00.sav … SDAT11.sav (ADAT.sav et DAT.sav sont la sauvegarde automatique et les réglages)
-
-SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, and each party member's level and total experience. The other stats are not recalculated from the level. Close the game first.
-= SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Les Lucre, ainsi que le niveau et l'expérience totale de chaque membre du groupe. Les autres statistiques ne sont pas recalculées à partir du niveau. Fermez d'abord le jeu.
 
 # Spiritfarer
 Game screen: Glims, the name, play time, quests done and distance travelled from SF_SAVE_GAME<n>.sav (the game's Odin Serializer data; numbers and text are patched in place, items stay in the Tree). Checked on a public save, not yet tried in the game
@@ -36515,8 +36491,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Écran de jeu : l'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée, avec les principales statistiques affichées (progression, missions, jours, victimes) ; la somme de contrôle de la sauvegarde est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn dans Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (anciennes versions : le dossier savegames). L'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée ; les statistiques sont affichées, pas modifiées. La somme de contrôle de la sauvegarde est réécrite. Si le Rockstar Games Launcher garde des sauvegardes dans le cloud, il peut remettre sa propre copie.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn dans Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (anciennes versions : le dossier savegames). L'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée ; les statistiques (progression, missions, jours, morts, arrestations, sauts spéciaux) sont modifiables. La somme de contrôle de la sauvegarde est réécrite. Si le Rockstar Games Launcher garde des sauvegardes dans le cloud, il peut remettre sa propre copie.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Fermez d'abord le jeu. La somme de contrôle de la sauvegarde est réécrite. L'argent est enregistré deux fois (le montant et le chiffre à l'écran) ; les deux sont modifiés.
@@ -39300,6 +39276,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nom>.whs depuis Saved Games\kingdomcome\saves\playline<n>. Les compétences d'Henry en expérience, avec le niveau que chacune donne (le niveau 20 vaut 6 700 d'expérience), et ses attributs en expérience (affichés seulement). La sauvegarde est décompressée, modifiée puis recompressée, et son contrôle MD5 est refait. Fermez d'abord le jeu.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Un cuphead_player_data_v1_slot_<n>.sav (JSON en clair). Pièces, morts, vœux et déblocages, les armes, supers et charmes que chaque joueur possède et équipe, ainsi que la note de chaque niveau et la difficulté la plus haute battue (0 est D-, 11 est A+, 12 est S, 13 est P ; 0 Simple, 1 Normal, 2 Expert).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Un objet coché est dans l'inventaire de la boutique. Dans le jeu, acheter un objet coûte aussi son prix en pièces ; le cocher ici ne coûte rien.
+
+Achievement marks
+= Marqueurs de succès
+
+Charms owned
+= Charmes possédés
+
+Completed
+= Terminé
+
+Completed as Chalice, player 1
+= Terminé avec Mlle Calice, joueur 1
+
+Completed as Chalice, player 2
+= Terminé avec Mlle Calice, joueur 2
+
+Difficulty beaten
+= Difficulté battue
+
+Equipped, player {0}
+= Équipé, joueur {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Écran de jeu : crédits de l'Hégémonie, parties, morts, ennemis tués, argent, temps de jeu et étages terminés de chaque Gungeoneer, et les indicateurs de déblocage (boss vaincus, déblocages de la boutique, progression des aides) sous forme de cases. Le chiffrement XOR de la sauvegarde est géré pour vous. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+Helper and quest progress
+= Progression des aides et des quêtes
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Seuls les objets que le joueur possède peuvent être équipés, afin que le jeu ne charge jamais un équipement qu'il n'a pas.
+
+Other flags
+= Autres indicateurs
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Vide
@@ -39444,6 +39461,31 @@ Primary weapon
 
 Secondary weapon
 = Arme secondaire
+
+Shop unlocks
+= Déblocages de la boutique
+
+Super
+= Super
+
+Supers owned
+= Supers possédés
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Les marqueurs propres au jeu pour les boss vaincus, les objets de la boutique débloqués et les aides rencontrées. Un indicateur coché est dans la sauvegarde. Le décocher fait traiter l'événement comme non atteint, et en cocher un que le jeu ne poserait que plus tard peut faire sauter une scène ; ne les changez que si vous savez ce qu'ils font.
+
+
+Weapons owned
+= Armes possédées
+
+Weapons, supers and charms, player {0}
+= Armes, supers et charmes, joueur {0}
+
+e.g. blueprint, boss
+= p. ex. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} sur {2})
 
 Utility
 = Accessoire
@@ -39634,4 +39676,352 @@ Slot 7 spells
 
 Slot 8 spells
 = Sorts de l'emplacement 8
+
+# src/game_ui/last_epoch.rs
+
+A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need. Changing trees hasn't been tried in the game yet.
+= Un nœud peut être augmenté dès qu'un des nœuds auxquels il est lié a ses points (et que sa partie de l'arbre en a assez) ; il ne peut pas descendre sous ce dont ont besoin les nœuds pris après lui. Modifier les arbres n'a pas encore été essayé en jeu.
+
+A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63. Changing items hasn't been tried in the game yet.
+= Un jet va de 0 à 255 sur la plage qu'a son affixe à son palier : 255 est le maximum. Le potentiel de forge va jusqu'à 63. Modifier les objets n'a pas encore été essayé en jeu.
+
+A specialised skill gets one point a skill level, up to level 20 without gear.
+= Une compétence spécialisée gagne un point par niveau de compétence, jusqu'au niveau 20 sans équipement.
+
+Affix {0}
+= Affixe {0}
+
+Blessing
+= Bénédiction
+
+Body armour
+= Armure de torse
+
+Exalted
+= Exalté
+
+Forging potential
+= Potentiel de forge
+
+Idols
+= Idoles
+
+Implicit {0}
+= Implicite {0}
+
+Last Epoch
+= Last Epoch
+
+Mastery
+= Maîtrise
+
+Max all rolls
+= Maximiser tous les jets
+
+Max rolls
+= Maximiser les jets
+
+Node
+= Nœud
+
+Nothing to change on this item.
+= Rien à modifier sur cet objet.
+
+Off-hand
+= Main secondaire
+
+Passives
+= Passifs
+
+Sets every implicit, affix and unique roll of the items listed here to the top of its range (the tiers stay as they are).
+= Met chaque jet implicite, d'affixe et d'unique des objets listés ici au maximum de sa plage (les paliers restent tels quels).
+
+The game gives one point a level from level 2 and up to 15 more for quests: at most {0} at this level.
+= Le jeu donne un point par niveau à partir du niveau 2 et jusqu'à 15 de plus pour les quêtes : au plus {0} à ce niveau.
+
+This save keeps the order its passive points were spent in, which an edit here would not match, so the tree is shown as it is.
+= Cette sauvegarde garde l'ordre dans lequel ses points passifs ont été dépensés, qu'une modification ici ne respecterait pas, donc l'arbre est affiché tel quel.
+
+This tree has nodes this editor doesn't know (a newer or older game version), so it is shown as it is.
+= Cet arbre a des nœuds que cet éditeur ne connaît pas (une version du jeu plus récente ou plus ancienne), donc il est affiché tel quel.
+
+This tree lists a node twice, so it is shown as it is.
+= Cet arbre liste un nœud deux fois, donc il est affiché tel quel.
+
+Unique roll {0}
+= Jet d'unique {0}
+
+Weaver tree
+= Arbre du Tisserand
+
+{0} points in this part
+= {0} points dans cette partie
+
+{0} points spent, {1} unspent.
+= {0} points dépensés, {1} non dépensés.
+Horses
+= Chevaux
+
+Bonding XP
+= XP de lien
+
+Dirt
+= Saleté
+
+Weapon condition (0 like new, 1 worn out)
+= État des armes (0 comme neuve, 1 usée)
+
+Wear
+= Usure
+
+Rust
+= Rouille
+
+Gold bars
+= Lingots d'or
+
+# src/game_ui/nightreign.rs
+
+Colour
+= Couleur
+
+Relic list
+= Liste des reliques
+
+Search relics and effects:
+= Rechercher reliques et effets :
+
+e.g. Improved Sorceries
+= p. ex. Improved Sorceries
+
+Deep
+= Profonde
+
+No relic matches.
+= Aucune relique ne correspond.
+
+Click a relic to change its effects.
+= Cliquez sur une relique pour changer ses effets.
+
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
+= Chaque liste ne propose que des effets que le jeu tire sur cette relique avec ceux qu'elle a déjà ; les effets incompatibles, ou un effet profond sans sa malédiction, ne sont pas proposés. À l'enregistrement, les effets reprennent l'ordre du jeu, chacun avec sa malédiction.
+
+This relic isn't in the game's tables this editor has, so it is shown only.
+= Cette relique n'est pas dans les tables du jeu dont dispose cet éditeur : elle est seulement affichée.
+
+{0} relics. Not yet tried in the game; edit only saves you play offline.
+= {0} reliques. Pas encore essayé en jeu ; ne modifiez que des sauvegardes jouées hors ligne.
+
+Effect 1
+= Effet 1
+
+Effect 2
+= Effet 2
+
+Effect 3
+= Effet 3
+
+Curse 1
+= Malédiction 1
+
+Curse 2
+= Malédiction 2
+
+Curse 3
+= Malédiction 3
+
+White
+= Blanc
+
+# Resident Evil 5 bonus features, Trials of Mana items
+AK-74
+= AK-74
+
+Albert Wesker
+= Albert Wesker
+
+BSAA
+= BSAA
+
+Chris Redfield
+= Chris Redfield
+
+Chris: BSAA
+= Chris: BSAA
+
+Chris: S.T.A.R.S.
+= Chris: S.T.A.R.S.
+
+Chris: Safari
+= Chris: Safari
+
+Chris: Warrior
+= Chris: Warrior
+
+Dragunov SVD
+= Dragunov SVD
+
+Excella Gionne
+= Excella Gionne
+
+H&K MP5
+= H&K MP5
+
+H&K P8
+= H&K P8
+
+H&K PSG-1
+= H&K PSG-1
+
+History of Resident Evil
+= History of Resident Evil
+
+Hydra
+= Hydra
+
+Ithaca M37
+= Ithaca M37
+
+Jail Breaker
+= Jail Breaker
+
+Jill Valentine
+= Jill Valentine
+
+L. Hawk
+= L. Hawk
+
+M3
+= M3
+
+M92F
+= M92F
+
+M93R
+= M93R
+
+Majini
+= Majini
+
+Ndipaya Tribe
+= Ndipaya Tribe
+
+Ricardo Irving
+= Ricardo Irving
+
+S&W M29
+= S&W M29
+
+S&W M500
+= S&W M500
+
+S75
+= S75
+
+SIG 556
+= SIG 556
+
+SIG P226
+= SIG P226
+
+Sheva Alomar
+= Sheva Alomar
+
+Sheva: BSAA
+= Sheva: BSAA
+
+Sheva: Business
+= Sheva: Business
+
+Sheva: Clubbin'
+= Sheva: Clubbin'
+
+Sheva: Tribal
+= Sheva: Tribal
+
+Tricell
+= Tricell
+
+U-8
+= U-8
+
+VZ61
+= VZ61
+
+Default
+= Par défaut
+
+Retro
+= Rétro
+
+Noise
+= Bruit
+
+Infinite ammo
+= Munitions illimitées
+
+Library files
+= Dossiers de la bibliothèque
+
+Screen filters
+= Filtres d'écran
+
+In the ring menu
+= Dans le menu en anneau
+
+savedata.bin of the Steam edition. Money buys and upgrades weapons; exchange points buy the Bonus Features. The costumes, screen filters, infinite ammo and library files bought can be ticked here (figures are not).
+= savedata.bin de l'édition Steam. L'argent achète et améliore les armes ; les points d'échange achètent les bonus. Les costumes, filtres d'écran, munitions illimitées et dossiers de la bibliothèque achetés se cochent ici (pas les figurines).
+
+Game screen: money, exchange points and the Bonus Features bought (costumes, screen filters, infinite ammo, library files) (Steam edition); the save is decrypted and its checksum made again. The old Games for Windows Live save isn't supported. Checked on a public save, not yet tried in the game
+= Écran du jeu : argent, points d'échange et bonus achetés (costumes, filtres d'écran, munitions illimitées, dossiers de la bibliothèque) (édition Steam) ; la sauvegarde est déchiffrée et sa somme de contrôle refaite. L'ancienne sauvegarde Games for Windows Live n'est pas prise en charge. Vérifié sur une sauvegarde publique, pas encore essayé en jeu
+
+Game screen: Lucre, item counts (by the game's item codes), and each party member's level and total experience. Checked on public saves, not yet tried in the game
+= Écran du jeu : Lucre, quantités d'objets (par les codes d'objet du jeu), et le niveau et l'expérience totale de chaque membre du groupe. Vérifié sur des sauvegardes publiques, pas encore essayé en jeu
+
+SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
+= SDAT<nn>.sav dans %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la quantité de chaque objet porté (consommables, pièces et cartes, graines ; par les codes d'objet du jeu), et le niveau et l'expérience totale de chaque membre du groupe. Le menu en anneau contient jusqu'à 9 exemplaires d'un objet : gardez ce nombre inférieur ou égal à la quantité. Les autres statistiques ne sont pas recalculées à partir du niveau. Fermez d'abord le jeu.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Voici SaveInfo.dxs, l'étiquette de la sauvegarde. JC Denton se trouve dans {0}, dans le même dossier Save : ouvrez ce fichier pour modifier ses crédits, compétences et inventaire.
+
+Mastery points: {0}
+= Points de maîtrise : {0}
+
+{0} rooms
+= {0} salles
+
+{0}: level
+= {0} : niveau
+
+{0}:{1} played
+= {0}:{1} de jeu
+
+{0} in this save
+= {0} dans cette sauvegarde
+
+1 item
+= 1 objet
+
+{0} items
+= {0} objets
+
+at {0}
+= en {0}
+
+{0} (bench)
+= {0} (banc)
+
+{0} (equipped)
+= {0} (équipé)
+
+Changes to a {0} save:
+= Modifications d'une sauvegarde {0} :
+
+Line {0}, column {1}: {2}
+= Ligne {0}, colonne {1} : {2}
+
+{0} (account {1})
+= {0} (compte {1})
 

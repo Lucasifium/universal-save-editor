@@ -178,7 +178,7 @@ impl App {
         if lines.is_empty() {
             return self.info(tr("No changes to copy yet."));
         }
-        let mut text = format!("Changes to a {} save:\n", self.save_kind());
+        let mut text = format!("{}\n", trf("Changes to a {0} save:", &[&self.save_kind()]));
         for l in &lines {
             text.push_str(&format!("- {}\n", l.plain()));
         }
