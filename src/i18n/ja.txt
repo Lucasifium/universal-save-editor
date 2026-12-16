@@ -35718,8 +35718,8 @@ Taash
 = ターシュ
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= ゲーム画面: 各キャラクターのマークスとシグス、各遺物の効果と呪い（ゲームが作る組み合わせにのみ変更）。各英雄の器への遺物の出し入れ（合うスロットのみ）。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= ゲーム画面: 各キャラクターのマークスとシグス、各遺物の効果と呪い（ゲームが作る組み合わせにのみ変更）。各英雄の器への遺物の出し入れ（合うスロットのみ）と、同じ遺物の別の色への変更。暗号化されたセーブを開いてチェックサムを書き直します。編集したセーブはオンラインでアカウントが BAN される可能性があります（Easy Anti-Cheat）。オフラインで遊ぶ場合だけ編集してください。公開セーブで確認済み、ゲーム内では未確認
 
 Murks
 = マークス
@@ -39922,8 +39922,8 @@ No relic matches.
 Click a relic to change its effects.
 = 遺物をクリックすると効果を変更できます。
 
-Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
-= 各リストには、この遺物に他の効果と一緒にゲームが付ける効果だけが並びます。両立しない効果や、呪いのない深層効果は出てきません。保存時に、効果は呪いと一緒にゲームの並び順になります。
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.
+= 各リストには、この遺物に他の効果と一緒にゲームが付ける効果だけが並びます。両立しない効果や、呪いのない深層効果は出てきません。保存時に、効果は呪いと一緒にゲームの並び順になります。遺物は同じ効果のまま、同じ遺物の別の色にできます。器に入っている遺物は、そのスロットが受け付ける色だけです。
 
 This relic isn't in the game's tables this editor has, so it is shown only.
 = この遺物はこのエディターが持つゲームの表にないため、表示のみです。
@@ -39954,6 +39954,9 @@ White
 
 Vessel
 = 器
+
+Relic vessels
+= 遺物の器
 
 Any
 = 任意

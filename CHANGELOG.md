@@ -4,7 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
-- Elden Ring Nightreign: a Vessels panel puts relics in and takes them out of each hero's vessels, offering only relics that fit the slot (its colour, deep relics in deep slots, no relic twice in a row); checked on public saves, not yet tried in the game
+- Elden Ring Nightreign: a Relic vessels panel puts relics in and takes them out of each hero's vessels, offering only relics that fit the slot (its colour, deep relics in deep slots, no relic twice in a row), and a random relic can take another colour of the same relic, keeping its effects (only colours its vessel slots take); checked on public saves, not yet tried in the game
 - Raft and Terraria call inventory slots item slots (German and Chinese showed them as save slots); long lists on table screens scroll in a box of steady size, as the other screens' lists do
 - Baldur's Gate, Baldur's Gate II with Throne of Bhaal and Icewind Dale (the original editions): their saves now open on the Infinity Engine screen (party gold and reputation, each party member's experience, hit points, levels, abilities, alignment and item stacks, every global variable); other save versions are still refused. Checked on public saves, not yet tried in the game
 - Blasphemous: owned rosary beads and sword hearts are listed by name and can be added or taken out (worn ones stay); prayers, relics, bones and quest items are listed by name. Game screens can now show any list of owned ids this way; checked on public saves, not yet tried in the game
