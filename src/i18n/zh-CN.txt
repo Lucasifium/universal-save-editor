@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = 重新搜索驱动器
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save（base64 封装的 JSON，会自动打开和关闭）。赎罪之泪、当前生命值和狂热值、各属性的升级等级、药瓶数量和罪孽，以及按名称列出的所持物品：念珠和剑之心可以添加或移除；祈祷、遗物、骸骨和任务物品仅作显示，因为过早拥有它们可能破坏剧情。
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= 游戏界面：Tears of Atonement、生命值和 fervour、bile flasks、每项永久属性升级、完成度和游戏时间，以及按名称列出的所持物品（念珠和剑之心可以添加或移除）。存档的 base64 外层会为你解开并重新封装。已在公开存档上检查，尚未在游戏中测试
+
+Rosary beads
+= 念珠
+
+Prayers
+= 祈祷
+
+Sword hearts
+= 剑之心
+
+Bones of the Ossuary
+= 藏骨堂的骸骨
+
+Add all missing
+= 添加所有缺少的
+
+Adds the ones you don't have yet; story and quest items are left out.
+= 添加你还没有的；剧情和任务物品不会添加。
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= 勾选的条目表示已拥有。勾选会像刚拾得一样添加它；取消勾选会把它从存档中移除。
+
+This save can't add or remove entries here.
+= 此存档无法在这里添加或移除条目。
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= 剧情或任务物品：仅作显示，因为添加或移除它可能破坏游戏。
+
+Worn or equipped: take it off in the game first.
+= 已穿戴或装备：请先在游戏中卸下。
+
 # src/app/help.rs
 
 Help
@@ -12137,9 +12175,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam remote 文件夹中的 savegameN.sav。存档没有校验和；请先关闭游戏。
 
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save（base64 封装的 JSON，会自动打开和关闭）。赎罪之泪、当前生命值和狂热值、各属性的升级等级、药瓶数量和罪孽。已拥有的念珠、祈祷、遗物和剑之心是树视图中的 ID 列表。
-
 sells for
 = 售价
 
@@ -12811,6 +12846,15 @@ Baldur Shell
 
 Baldur's Gate / Icewind Dale (Enhanced Edition)
 = Baldur's Gate / Icewind Dale (Enhanced Edition)
+
+Baldur's Gate (original edition)
+= Baldur's Gate (原版)
+
+Baldur's Gate II (original edition)
+= Baldur's Gate II (原版)
+
+Icewind Dale (original edition)
+= Icewind Dale (原版)
 
 Banish
 = 放逐
@@ -27389,9 +27433,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = 游戏界面：Silver Eagles、salts、撬锁器，以及 Health、Shield 和 Salts 的灌注等级；会解包，并连同存档的 MD5 重新打包。尚未在游戏中测试
 
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= 游戏界面：Tears of Atonement、生命值和 fervour、bile flasks、每项永久属性升级、完成度和游戏时间。存档的 base64 外层会为你解开并重新封装。已在公开存档上检查，尚未在游戏中测试
-
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 游戏界面：Terra 代币、每颗星球的地球化改造等级、你的氧气、口渴度和生命值、游戏设置，以及背包中的原材料（带有“制作材料拉满”按钮，会填满空闲栏位，因为每件物品占一个栏位）。已在真实的游戏后期存档上检查，尚未在游戏中测试
 
@@ -29757,6 +29798,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo：此自动存档保存的玩家（游戏从这里加载玩家）。
 
 # src/game_ui/raft.rs
+Item slot {0}
+= 物品栏 {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = 把储物箱里已有的木板、棕榈叶、废料、塑料、绳子、钉子、石头、沙子、黏土、玻璃、矿石、锭、螺栓、铰链、电路板、藤蔓黏液、羽毛、泥土、羊毛和皮革提高到游戏的堆叠上限 20。工具、食物、蓝图、植物和其他物品不受影响。
 
@@ -35647,14 +35691,14 @@ Taash
 = 塔什
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= 游戏界面：每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏会生成的组合）。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= 游戏界面：每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏会生成的组合）。可在每位英雄的器皿中放入或取出遗物（只放进合适的槽位）。加密的存档会被打开并重写校验和。修改过的存档在联网时可能导致账号被封禁（Easy Anti-Cheat）：只为离线游玩而修改。已在公开存档上检查，尚未在游戏中试过
 
 Murks
 = 暗痕
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏自身会生成的组合）。如果联网游玩，修改过的数值或物品可能导致账号被封禁（Easy Anti-Cheat）：只修改离线游玩的存档，并在之后继续离线游玩。器皿和存档的其余部分保持不变。请先关闭游戏。
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> 中的 NR0000.sl2。每个角色的暗痕和印记，以及每个遗物的效果和诅咒（只改成游戏自身会生成的组合）。如果联网游玩，修改过的数值或物品可能导致账号被封禁（Easy Anti-Cheat）：只修改离线游玩的存档，并在之后继续离线游玩。可在每位英雄的器皿中放入或取出遗物，只能放进合适的槽位。存档的其余部分保持不变。请先关闭游戏。
 
 Sigs
 = 印记
@@ -39874,6 +39918,51 @@ Curse 3
 
 White
 = 白色
+
+Vessel
+= 器皿
+
+Any
+= 任意
+
+Any colour
+= 任意颜色
+
+Click a vessel to change the relics in it.
+= 点击器皿可更改其中的遗物。
+
+Relic slot 1
+= 遗物槽1
+
+Relic slot 2
+= 遗物槽2
+
+Relic slot 3
+= 遗物槽3
+
+Deep slot 1
+= 深层槽1
+
+Deep slot 2
+= 深层槽2
+
+Deep slot 3
+= 深层槽3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= 每个列表只提供此角色适合该槽的遗物：颜色相符（圆环表示任意颜色），深层遗物只能放入深层槽，同一行中同一遗物不能放两次。更改英雄正在装备的器皿后，它将不再沿用原来保存的遗物预设。
+
+No relics
+= 没有遗物
+
+Not yet tried in the game; edit only saves you play offline.
+= 尚未在游戏中测试；只编辑离线游玩的存档。
+
+Slot colours
+= 槽位颜色
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= 此器皿中有本编辑器无法识别名称的遗物，因此只显示。
 
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74

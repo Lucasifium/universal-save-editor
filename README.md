@@ -435,6 +435,9 @@ right-click any value › *Paste here* for a single value. A paste is one Undo s
   the screen, marked with a dot when it holds a change; the *Advanced* tab at the end has the
   Values, Tree and Raw views (Ctrl+PageDown / Ctrl+PageUp step through the tabs). Save-wide actions (Max crafting materials, Max upgrade materials, fill, unlock)
   sit in one *Quick actions* strip at the top; Ctrl+F finds and highlights a label on the screen.
+  Things a save keeps as a list of ids (Blasphemous's rosary beads, for one) show as an A to Z list
+  of ticks by name: tick to add one, untick to take it out; story and quest items and anything worn
+  are shown without a tick to change.
   The header card at the top names the character or game and, beside the title, when the file was
   last saved and the play time where the save holds it; games of one series (Final Fantasy, Yakuza,
   the FromSoftware games and so on) share one colour.
