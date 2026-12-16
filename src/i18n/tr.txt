@@ -12046,9 +12046,6 @@ pg
 pg (money)
 = pg (para)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= save00 klasöründeki player.xml (önce oyunu kapatın). Altın ve sağlık; oyun, saklanan değerin 25 katı sağlık gösterir. Asalar, büyüler ve avantajlar dosyanın içindeki varlıklardır, Ağaç'ta bulunur.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = Oyunun profil klasöründeki progress.save (düz JSON). Her karakterin en yüksek Yükselişi, galibiyetleri, mağlubiyetleri, galibiyet serileri ve oynama süresi ile profilin puanı. Keşfedilen kartlar, kalıntılar ve geri kalanı Ağaç'taki listelerdir.
 
@@ -39571,4 +39568,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Yetenek {0} seviyesi
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Asalar
+
+Mana max
+= Maks. mana
+
+Mana charge speed
+= Mana dolum hızı
+
+Capacity (spell slots)
+= Kapasite (büyü yuvaları)
+
+Spells per cast
+= Atış başına büyü
+
+Recharge time (frames)
+= Yeniden dolum süresi (kare)
+
+Cast delay (frames)
+= Atış gecikmesi (kare)
+
+Spread (degrees)
+= Saçılma (derece)
+
+Shuffle
+= Karıştır
+
+Wand 1 spells
+= Asa 1 büyüleri
+
+Wand 2 spells
+= Asa 2 büyüleri
+
+Wand 3 spells
+= Asa 3 büyüleri
+
+Wand 4 spells
+= Asa 4 büyüleri
+
+Uses left (-1: unlimited)
+= Kalan kullanım (-1: sınırsız)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 klasöründeki player.xml (önce oyunu kapatın). Altın ve can (oyun kayıtlı değerin 25 katını gösterir), her asanın değerleri ve her büyünün kalan kullanımı. Bir asanın büyüleri burada eklenemez veya çıkarılamaz ve kapasitesi en az büyü sayısı kadar kalmalıdır. Yetenekler dosyanın içindeki varlıklardır, Ağaç'ta bulunur.
 

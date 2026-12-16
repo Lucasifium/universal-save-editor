@@ -12059,9 +12059,6 @@ pg
 pg (money)
 = pg (argent)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml du dossier save00 (fermez d'abord le jeu). Or et santé ; le jeu affiche la santé à 25 fois la valeur stockée. Les baguettes, sorts et atouts sont des entités dans le fichier, dans l'Arbre.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save du dossier de profil du jeu (JSON brut). Ascension la plus haute, victoires, défaites, séries de victoires et temps de jeu de chaque personnage, plus le score du profil. Les cartes découvertes, reliques et le reste sont des listes dans l'Arbre.
 
@@ -39578,4 +39575,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Niveau du talent {0}
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Baguettes
+
+Mana max
+= Mana max
+
+Mana charge speed
+= Vitesse de recharge du mana
+
+Capacity (spell slots)
+= Capacité (emplacements de sort)
+
+Spells per cast
+= Sorts par lancer
+
+Recharge time (frames)
+= Temps de rechargement (images)
+
+Cast delay (frames)
+= Délai de lancer (images)
+
+Spread (degrees)
+= Dispersion (degrés)
+
+Shuffle
+= Mélanger
+
+Wand 1 spells
+= Sorts de la baguette 1
+
+Wand 2 spells
+= Sorts de la baguette 2
+
+Wand 3 spells
+= Sorts de la baguette 3
+
+Wand 4 spells
+= Sorts de la baguette 4
+
+Uses left (-1: unlimited)
+= Utilisations restantes (-1 : illimité)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml du dossier save00 (fermez d'abord le jeu). Or et santé (le jeu affiche 25 fois la valeur enregistrée), les statistiques de chaque baguette et les utilisations restantes de chaque sort. Les sorts d'une baguette ne peuvent pas être ajoutés ni retirés ici, et sa capacité doit rester au moins égale au nombre de sorts. Les atouts sont des entités dans le fichier, dans l'arborescence.
 

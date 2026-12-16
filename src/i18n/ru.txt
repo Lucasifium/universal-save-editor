@@ -12046,9 +12046,6 @@ pg
 pg (money)
 = pg (деньги)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml из папки save00 (сначала закройте игру). Золото и здоровье; игра показывает здоровье, умноженное на 25 относительно сохранённого значения. Жезлы, заклинания и перки — это сущности внутри файла, их можно найти в Дереве.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save из папки профиля игры (обычный JSON). Наивысшее Вознесение каждого персонажа, победы, поражения, серии побед и время игры, а также счёт профиля. Открытые карты, реликвии и остальное — списки в Дереве.
 
@@ -39571,4 +39568,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Уровень навыка {0}
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Жезлы
+
+Mana max
+= Макс. мана
+
+Mana charge speed
+= Скорость восстановления маны
+
+Capacity (spell slots)
+= Вместимость (ячейки заклинаний)
+
+Spells per cast
+= Заклинаний за выстрел
+
+Recharge time (frames)
+= Время перезарядки (кадры)
+
+Cast delay (frames)
+= Задержка выстрела (кадры)
+
+Spread (degrees)
+= Разброс (градусы)
+
+Shuffle
+= Перемешивание
+
+Wand 1 spells
+= Заклинания жезла 1
+
+Wand 2 spells
+= Заклинания жезла 2
+
+Wand 3 spells
+= Заклинания жезла 3
+
+Wand 4 spells
+= Заклинания жезла 4
+
+Uses left (-1: unlimited)
+= Осталось использований (-1: без ограничений)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml из папки save00 (сначала закройте игру). Золото и здоровье (игра показывает значение, умноженное на 25), характеристики каждого жезла и оставшиеся использования каждого заклинания. Заклинания жезла здесь нельзя добавить или убрать, а его вместимость должна оставаться не меньше числа заклинаний. Перки — это сущности внутри файла, в Дереве.
 

@@ -12116,9 +12116,6 @@ pg
 pg (money)
 = pg（金钱）
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= save00 文件夹中的 player.xml（请先关闭游戏）。金币和生命值；游戏显示的生命值为存储值的 25 倍。法杖、法术和天赋是文件内的实体，位于树视图中。
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = 游戏配置文件夹中的 progress.save（纯 JSON）。每个角色的最高进阶、胜场、败场、连胜和游戏时间，以及配置文件的分数。已发现的卡牌、遗物等是树视图中的列表。
 
@@ -39622,4 +39619,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = 技能 {0} 等级
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= 法杖
+
+Mana max
+= 最大法力
+
+Mana charge speed
+= 法力充能速度
+
+Capacity (spell slots)
+= 容量(法术槽)
+
+Spells per cast
+= 每次施放法术数
+
+Recharge time (frames)
+= 充能时间(帧)
+
+Cast delay (frames)
+= 施放延迟(帧)
+
+Spread (degrees)
+= 散射(度)
+
+Shuffle
+= 乱序
+
+Wand 1 spells
+= 法杖 1 的法术
+
+Wand 2 spells
+= 法杖 2 的法术
+
+Wand 3 spells
+= 法杖 3 的法术
+
+Wand 4 spells
+= 法杖 4 的法术
+
+Uses left (-1: unlimited)
+= 剩余使用次数(-1:无限)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 文件夹中的 player.xml(请先关闭游戏)。金币和生命值(游戏显示的是存储值的 25 倍)、每根法杖的属性以及每个法术的剩余使用次数。此处不能添加或移除法杖的法术,且其容量不得小于法术数量。祝福是文件内的实体,位于树中。
 

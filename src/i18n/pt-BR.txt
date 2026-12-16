@@ -12072,9 +12072,6 @@ pg
 pg (money)
 = pg (dinheiro)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml da pasta save00 (feche o jogo antes). Ouro e vida; o jogo mostra a vida como 25 vezes o valor guardado. Varinhas, feitiços e perks são entidades dentro do arquivo, na Árvore.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save da pasta de perfil do jogo (JSON simples). Maior Ascensão, vitórias, derrotas, sequências de vitórias e tempo de jogo de cada personagem, além da pontuação do perfil. Cartas descobertas, relíquias e o resto são listas na Árvore.
 
@@ -39542,4 +39539,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Nível da habilidade {0}
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Varinhas
+
+Mana max
+= Mana máx.
+
+Mana charge speed
+= Velocidade de recarga de mana
+
+Capacity (spell slots)
+= Capacidade (espaços de feitiço)
+
+Spells per cast
+= Feitiços por lançamento
+
+Recharge time (frames)
+= Tempo de recarga (quadros)
+
+Cast delay (frames)
+= Atraso de lançamento (quadros)
+
+Spread (degrees)
+= Dispersão (graus)
+
+Shuffle
+= Embaralhar
+
+Wand 1 spells
+= Feitiços da varinha 1
+
+Wand 2 spells
+= Feitiços da varinha 2
+
+Wand 3 spells
+= Feitiços da varinha 3
+
+Wand 4 spells
+= Feitiços da varinha 4
+
+Uses left (-1: unlimited)
+= Usos restantes (-1: ilimitado)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml da pasta save00 (feche o jogo antes). Ouro e saúde (o jogo mostra 25 vezes o valor salvo), as estatísticas de cada varinha e os usos restantes de cada feitiço. Os feitiços de uma varinha não podem ser adicionados nem removidos aqui, e a capacidade dela deve continuar pelo menos igual ao número de feitiços. Vantagens são entidades dentro do arquivo, na Árvore.
 

@@ -12145,9 +12145,6 @@ pg
 pg (money)
 = pg（お金）
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= save00 フォルダの player.xml（先にゲームを終了してください）。ゴールドと体力。ゲームでは体力が保存値の 25 倍で表示されます。ワンド、呪文、パークはファイル内のエンティティで、ツリーにあります。
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = ゲームのプロフィールフォルダにある progress.save（プレーンな JSON）。各キャラクターの最高アセンション、勝利数、敗北数、連勝数、プレイ時間、およびプロフィールのスコア。発見済みのカードやレリックなどはツリー内のリストです。
 
@@ -39653,4 +39650,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = スキル{0}のレベル
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= ワンド
+
+Mana max
+= 最大マナ
+
+Mana charge speed
+= マナ回復速度
+
+Capacity (spell slots)
+= 容量(スペルスロット)
+
+Spells per cast
+= 1回の詠唱あたりのスペル数
+
+Recharge time (frames)
+= リチャージ時間(フレーム)
+
+Cast delay (frames)
+= 詠唱ディレイ(フレーム)
+
+Spread (degrees)
+= 拡散(度)
+
+Shuffle
+= シャッフル
+
+Wand 1 spells
+= ワンド1のスペル
+
+Wand 2 spells
+= ワンド2のスペル
+
+Wand 3 spells
+= ワンド3のスペル
+
+Wand 4 spells
+= ワンド4のスペル
+
+Uses left (-1: unlimited)
+= 残り使用回数(-1: 無制限)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 フォルダーの player.xml(先にゲームを閉じてください)。ゴールドと体力(ゲームは保存値の25倍を表示します)、各ワンドのステータス、各スペルの残り使用回数。ここではワンドのスペルの追加や削除はできず、容量はスペル数以上に保つ必要があります。パークはファイル内のエンティティで、ツリーにあります。
 

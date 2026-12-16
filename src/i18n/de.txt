@@ -12049,9 +12049,6 @@ pg
 pg (money)
 = pg (Geld)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml aus dem Ordner save00 (Spiel vorher schließen). Gold und Gesundheit; das Spiel zeigt die Gesundheit als das 25-Fache des gespeicherten Werts. Zauberstäbe, Zauber und Perks sind Entitäten in der Datei, im Baum.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save aus dem Profilordner des Spiels (reines JSON). Höchste Aufstiegsstufe, Siege, Niederlagen, Siegesserien und Spielzeit jedes Charakters sowie die Punktzahl des Profils. Entdeckte Karten, Relikte und der Rest sind Listen im Baum.
 
@@ -39572,4 +39569,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Stufe von Fertigkeit {0}
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Zauberstäbe
+
+Mana max
+= Max. Mana
+
+Mana charge speed
+= Mana-Ladegeschwindigkeit
+
+Capacity (spell slots)
+= Kapazität (Zauberplätze)
+
+Spells per cast
+= Zauber pro Wurf
+
+Recharge time (frames)
+= Nachladezeit (Frames)
+
+Cast delay (frames)
+= Wurfverzögerung (Frames)
+
+Spread (degrees)
+= Streuung (Grad)
+
+Shuffle
+= Mischen
+
+Wand 1 spells
+= Zauber von Stab 1
+
+Wand 2 spells
+= Zauber von Stab 2
+
+Wand 3 spells
+= Zauber von Stab 3
+
+Wand 4 spells
+= Zauber von Stab 4
+
+Uses left (-1: unlimited)
+= Verbleibende Nutzungen (-1: unbegrenzt)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml aus dem Ordner save00 (Spiel vorher schließen). Gold und Gesundheit (das Spiel zeigt das 25-Fache des gespeicherten Werts), die Werte jedes Zauberstabs und die verbleibenden Nutzungen jedes Zaubers. Die Zauber eines Stabs können hier nicht hinzugefügt oder entfernt werden, und seine Kapazität muss mindestens so groß wie die Zauberzahl bleiben. Vorteile sind Entitäten in der Datei, im Baum.
 

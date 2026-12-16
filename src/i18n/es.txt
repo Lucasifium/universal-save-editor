@@ -12080,9 +12080,6 @@ pg
 pg (money)
 = pg (dinero)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml de la carpeta save00 (cierre antes el juego). Oro y salud; el juego muestra la salud como 25 veces el valor guardado. Las varitas, hechizos y ventajas son entidades dentro del archivo, en el Árbol.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save de la carpeta de perfil del juego (JSON simple). Ascensión más alta, victorias, derrotas, rachas de victorias y tiempo de juego de cada personaje, más la puntuación del perfil. Las cartas descubiertas, reliquias y el resto son listas en el Árbol.
 
@@ -39563,4 +39560,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Nivel de la habilidad {0}
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Varitas
+
+Mana max
+= Maná máx.
+
+Mana charge speed
+= Velocidad de carga de maná
+
+Capacity (spell slots)
+= Capacidad (ranuras de hechizo)
+
+Spells per cast
+= Hechizos por lanzamiento
+
+Recharge time (frames)
+= Tiempo de recarga (fotogramas)
+
+Cast delay (frames)
+= Retardo de lanzamiento (fotogramas)
+
+Spread (degrees)
+= Dispersión (grados)
+
+Shuffle
+= Mezclar
+
+Wand 1 spells
+= Hechizos de la varita 1
+
+Wand 2 spells
+= Hechizos de la varita 2
+
+Wand 3 spells
+= Hechizos de la varita 3
+
+Wand 4 spells
+= Hechizos de la varita 4
+
+Uses left (-1: unlimited)
+= Usos restantes (-1: ilimitado)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml de la carpeta save00 (cierra antes el juego). Oro y salud (el juego muestra 25 veces el valor guardado), las estadísticas de cada varita y los usos restantes de cada hechizo. Aquí no se pueden añadir ni quitar hechizos de una varita, y su capacidad debe seguir siendo al menos igual al número de hechizos. Las ventajas son entidades dentro del archivo, en el Árbol.
 

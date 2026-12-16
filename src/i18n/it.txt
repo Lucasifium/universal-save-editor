@@ -12046,9 +12046,6 @@ pg
 pg (money)
 = pg (denaro)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml dalla cartella save00 (chiudere prima il gioco). Oro e salute; il gioco mostra una salute pari a 25 volte il valore memorizzato. Bacchette, incantesimi e vantaggi sono entità all'interno del file, nell'Albero.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save dalla cartella del profilo del gioco (JSON semplice). Ascensione più alta, vittorie, sconfitte, serie di vittorie e tempo di gioco di ogni personaggio, più il punteggio del profilo. Carte scoperte, reliquie e il resto sono elenchi nell'Albero.
 
@@ -39573,4 +39570,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Livello dell'abilità {0}
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Bacchette
+
+Mana max
+= Mana max
+
+Mana charge speed
+= Velocità di ricarica del mana
+
+Capacity (spell slots)
+= Capacità (slot incantesimo)
+
+Spells per cast
+= Incantesimi per lancio
+
+Recharge time (frames)
+= Tempo di ricarica (fotogrammi)
+
+Cast delay (frames)
+= Ritardo di lancio (fotogrammi)
+
+Spread (degrees)
+= Dispersione (gradi)
+
+Shuffle
+= Mescola
+
+Wand 1 spells
+= Incantesimi della bacchetta 1
+
+Wand 2 spells
+= Incantesimi della bacchetta 2
+
+Wand 3 spells
+= Incantesimi della bacchetta 3
+
+Wand 4 spells
+= Incantesimi della bacchetta 4
+
+Uses left (-1: unlimited)
+= Usi rimasti (-1: illimitato)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml dalla cartella save00 (chiudi prima il gioco). Oro e salute (il gioco mostra 25 volte il valore salvato), le statistiche di ogni bacchetta e gli usi rimasti di ogni incantesimo. Gli incantesimi di una bacchetta non si possono aggiungere o rimuovere qui, e la sua capacità deve restare almeno pari al numero di incantesimi. I vantaggi sono entità nel file, nell'Albero.
 

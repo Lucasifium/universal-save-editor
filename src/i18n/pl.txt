@@ -12046,9 +12046,6 @@ pg
 pg (money)
 = pg (pieniądze)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml z folderu save00 (najpierw zamknij grę). Złoto i zdrowie; gra pokazuje zdrowie równe 25-krotności zapisanej wartości. Różdżki, zaklęcia i perki to encje wewnątrz pliku, w Drzewie.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save z folderu profilu gry (zwykły JSON). Najwyższe Wniebowstąpienie każdej postaci, zwycięstwa, porażki, serie zwycięstw i czas gry, a także wynik profilu. Odkryte karty, relikty i reszta to listy w Drzewie.
 
@@ -39573,4 +39570,51 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Poziom umiejętności {0}
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Różdżki
+
+Mana max
+= Maks. mana
+
+Mana charge speed
+= Szybkość ładowania many
+
+Capacity (spell slots)
+= Pojemność (miejsca na zaklęcia)
+
+Spells per cast
+= Zaklęcia na rzut
+
+Recharge time (frames)
+= Czas przeładowania (klatki)
+
+Cast delay (frames)
+= Opóźnienie rzutu (klatki)
+
+Spread (degrees)
+= Rozrzut (stopnie)
+
+Shuffle
+= Tasowanie
+
+Wand 1 spells
+= Zaklęcia różdżki 1
+
+Wand 2 spells
+= Zaklęcia różdżki 2
+
+Wand 3 spells
+= Zaklęcia różdżki 3
+
+Wand 4 spells
+= Zaklęcia różdżki 4
+
+Uses left (-1: unlimited)
+= Pozostałe użycia (-1: bez limitu)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml z folderu save00 (najpierw zamknij grę). Złoto i zdrowie (gra pokazuje 25 razy zapisaną wartość), statystyki każdej różdżki i pozostałe użycia każdego zaklęcia. Zaklęć różdżki nie można tu dodawać ani usuwać, a jej pojemność musi pozostać co najmniej równa liczbie zaklęć. Dary to byty w pliku, w Drzewie.
 
