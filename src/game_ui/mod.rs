@@ -43,6 +43,7 @@ mod ffr;
 mod fallout3nv;
 mod ff16;
 mod nier;
+mod nioh2;
 mod sims;
 mod screens2;
 pub mod stellaris;

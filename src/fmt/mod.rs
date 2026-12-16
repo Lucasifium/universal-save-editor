@@ -356,6 +356,7 @@ pub mod bayonetta;
 pub mod bloodborne;
 pub mod edf5;
 pub mod nioh2;
+mod nioh2_effects;
 mod nioh2_items;
 pub mod nioh3;
 mod nioh3_items;

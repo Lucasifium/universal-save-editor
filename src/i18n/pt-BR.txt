@@ -36429,8 +36429,8 @@ Close the game first. Edit offline only: Nioh 2 has online play, and edited valu
 Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
 = Tela do jogo: amrita, ouro, nível, os oito atributos e a experiência de cada proficiência de arma, ninjutsu e onmyo. Cada item aparece pelo nome, e as quantidades de consumíveis, materiais de forja e munição podem ser alteradas. O save é descriptografado e criptografado de novo. Edite apenas offline. Verificado em um save público, ainda não testado no jogo
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, ouro, nível, os oito atributos e a experiência de cada proficiência de arma, ninjutsu e onmyo. E cada item pelo nome: a quantidade de consumíveis, materiais de forja e munição pode ser alterada (1 a 9.999); armas, armaduras, núcleos de alma e outros itens são listados. Edite apenas offline e feche o jogo antes.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, ouro, nível, os oito atributos e a experiência de cada proficiência de arma, ninjutsu e onmyo. E cada item pelo nome: a quantidade de consumíveis, materiais de forja e munição pode ser alterada (1 a 9.999); armas, armaduras, núcleos de alma e acessórios são listados com nível, familiaridade e efeitos, e os outros itens pelo nome. Edite apenas offline e feche o jogo antes.
 
 Amrita
 = Amrita
@@ -39542,4 +39542,18 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Nível da habilidade {0}
+
+# src/game_ui/nioh2.rs
+
+Familiarity
+= Familiaridade
+
+Gear ({0})
+= Equipamento ({0})
+
+a name or an effect
+= um nome ou um efeito
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= O equipamento é mostrado, não alterado: a familiaridade que uma peça pode alcançar depende da raridade, e cada efeito tem sua própria faixa. O número de um efeito é o valor guardado no save, que nem sempre é o que o jogo mostra.
 
