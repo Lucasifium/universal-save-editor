@@ -520,6 +520,12 @@ impl Backend for WbBackend {
         self.checked(leaf, v).map(|_| ())
     }
 
+    /// Item counts move items between slots: the free-slot count changes, and an item set to 0
+    /// leaves the list.
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.fields.get(leaf), Some(Field::Items { .. }))
+    }
+
     fn clone_box(&self) -> Box<dyn Backend> {
         Box::new(self.clone())
     }
@@ -837,6 +843,8 @@ pub(crate) mod tests {
         assert_eq!(v.pointer("/Inventory/Item 9"), Some(&json!(3)));
         assert_eq!(v.pointer("/Inventory/Item 5"), None);
         assert_eq!(v.pointer("/Free inventory slots"), Some(&json!(33)));
+        // What the app checks before writing: the file reads back as edited.
+        assert!(crate::formats::verified(&crate::formats::Content::Tree(Box::new(again.clone())), &crate::formats::Content::Tree(Box::new(doc.clone()))));
         // The copies are exact (another module: no list to make new ones from) and fill the first free slots.
         let s = read(&out).unwrap();
         let inv = s.troops[0].gold.unwrap() + 16;

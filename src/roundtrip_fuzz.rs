@@ -88,8 +88,8 @@ fn check(bytes: &[u8], opts: &Options, _exact: bool) -> Option<String> {
             }
             match get(&back.content, p) {
                 Some(b) if same_value(b, &stored) => {}
-                // A count of 0 takes the entry off the list it was shown in.
-                None if matches!(&stored, Value::Number(n) if n.as_f64() == Some(0.0)) => continue,
+                // A count of 0, or an emptied slot, takes the entry off the list it was shown in.
+                None if matches!(&stored, Value::Number(n) if n.as_f64() == Some(0.0)) || stored.as_str().is_some_and(|s| s.starts_with('(')) => continue,
                 b => return Some(format!("EDIT READS BACK DIFFERENTLY ({p} = {stored}, read back {})", b.map_or("nothing".into(), Value::to_string))),
             }
             if !verified(&back.content, &c) {

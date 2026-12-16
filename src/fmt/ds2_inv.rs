@@ -224,6 +224,11 @@ impl Inventory {
         self.row(leaf).is_some()
     }
 
+    /// An item in the box, emptied, is no longer listed there (an empty entry has no box flag).
+    pub fn reshapes(&self, leaf: usize) -> bool {
+        self.row(leaf).is_some_and(|(r, f)| f == 0 && r.boxed)
+    }
+
     fn get<'a>(row: &Row, view: &'a Value, f: usize) -> Option<&'a Value> {
         row.ptrs[f].as_ref().and_then(|p| view.pointer(p))
     }
@@ -357,5 +362,35 @@ impl Inventory {
             }
         }
         Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn emptying_a_boxed_item_changes_the_lists() {
+        let mut d = vec![0u8; EQUIP_INDEX + EQUIP_INDEX_COUNT * 2];
+        d[EQUIP_INDEX..].fill(0xFF);
+        for (k, flags) in [(0, IN_BOX), (1, 0)] {
+            let o = MAIN.0 + k * ENTRY;
+            put(&mut d, o, GOODS[k].0);
+            put(&mut d, o + 4, flags);
+            put(&mut d, o + 8, 5);
+        }
+        let (mut root, mut editable) = (Map::new(), HashMap::new());
+        let inv = build(&d, 0, &mut root, &mut editable).unwrap();
+        let boxed = editable["/Item box/Slot 1/Item"];
+        let carried = editable["/Items/Slot 2/Item"];
+        assert!(inv.reshapes(boxed));
+        assert!(!inv.reshapes(carried) && !inv.reshapes(editable["/Item box/Slot 1/Quantity"]));
+        // Emptied, the entry is all zero: it reads back outside the box.
+        let mut view = Value::Object(root);
+        *view.pointer_mut("/Item box/Slot 1/Item").unwrap() = Value::from(EMPTY);
+        inv.write(&mut d, &view, &[(boxed, Value::from(EMPTY))]).unwrap();
+        let (mut root, mut editable) = (Map::new(), HashMap::new());
+        build(&d, 0, &mut root, &mut editable).unwrap();
+        assert!(!editable.contains_key("/Item box/Slot 1/Item"));
     }
 }

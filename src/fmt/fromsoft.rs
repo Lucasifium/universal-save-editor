@@ -50,6 +50,9 @@ impl Inventory {
     fn write(&self, out: &mut Vec<u8>, view: &Value, changes: &[(usize, Value)]) -> Result<(), String> {
         each!(self, i => i.write(out, view, changes))
     }
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self, Inventory::DarkSouls2(i) if i.reshapes(leaf))
+    }
 }
 use crate::tree::{int_in, Backend, TreeDoc};
 use serde_json::{Map, Value};
@@ -375,6 +378,10 @@ impl Backend for SlotBackend {
 
     fn choices(&self, leaf: usize, view: &Value) -> Option<Arc<Vec<String>>> {
         self.inv(leaf)?.choices(leaf, view)
+    }
+
+    fn reshapes(&self, leaf: usize) -> bool {
+        self.inv(leaf).is_some_and(|i| i.reshapes(leaf))
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {

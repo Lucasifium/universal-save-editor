@@ -235,6 +235,19 @@ impl Backend for RwBackend {
         self.edit(&self.leaves[leaf], v).map(|_| ())
     }
 
+    /// Levels are written as 32-bit floats: show what will be read back.
+    fn normalize(&self, leaf: usize, v: Value) -> Value {
+        match self.leaves.get(leaf) {
+            Some(Leaf::Float { .. }) => crate::tree::round_f32(v),
+            _ => v,
+        }
+    }
+
+    /// Removing a trait or a health condition takes its entry out of the list.
+    fn reshapes(&self, leaf: usize) -> bool {
+        matches!(self.leaves.get(leaf), Some(Leaf::Trait { .. } | Leaf::Remove { .. }))
+    }
+
     fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
         if !matches!(self.leaves[leaf], Leaf::Number { .. }) {
             return vec![];
@@ -601,6 +614,12 @@ mod tests {
         doc.set("/Colonists/Human1/Health/Cut/Severity", Value::from(1.0)).unwrap(); // inside the removed entry
         doc.set("/Colonists/Human1/Health/BeerAddiction/Severity", Value::from(0.5)).unwrap();
         assert!(doc.set("/Colonists/Human1/Needs/Food", Value::from(1.5)).is_err());
+        // A level with more digits than a 32-bit float holds shows what the file will hold.
+        let mut other = parse(d).unwrap();
+        other.set("/Colonists/Human1/Needs/Mood", Value::from(0.31199985)).unwrap();
+        let mood = other.view["Colonists"]["Human1"]["Needs"]["Mood"].clone();
+        let again = parse(&other.to_bytes().unwrap()).unwrap();
+        assert_eq!(again.view["Colonists"]["Human1"]["Needs"]["Mood"], mood);
         assert!(doc.set("/Colonists/Human1/Traits/Trait 1", Value::from("Nope")).is_err());
         assert!(doc.set("/Colonists/Human1/Health/Cut/Remove", Value::from("Maybe")).is_err());
         let out = String::from_utf8(doc.to_bytes().unwrap()).unwrap();
@@ -608,6 +627,8 @@ mod tests {
         assert!(out.contains("<hediffs>\n\t<li Class=\"Hediff_Addiction\"><def>BeerAddiction</def><severity>0.5</severity></li>\n</hediffs>"), "{out}");
         assert!(out.contains("<curLevel>1</curLevel>") && out.contains("<curLevel>0.5</curLevel>"));
         let back = parse(out.as_bytes()).unwrap();
+        // What the app checks before writing: the file reads back as edited.
+        assert!(crate::formats::verified(&crate::formats::Content::Tree(Box::new(back.clone())), &crate::formats::Content::Tree(Box::new(doc.clone()))));
         assert_eq!(back.view["Colonists"]["Human1"]["Health"].as_object().unwrap().len(), 1);
         assert_eq!(back.view["Colonists"]["Human1"]["Traits"].as_object().unwrap().len(), 1);
     }
