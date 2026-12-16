@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save, not yet tried in the game
 - Dialogs: Tab and Shift+Tab now stay inside every dialog (they used to reach the controls behind some of them), and a dialog opens with keyboard focus on its first control
 - Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor
 - Monster Hunter Rise: the decoration box (how many of each decoration by name, and new decorations added in the game's order) and the charms in the equipment box (both skills by name with their levels, and the slots of a charm with no decoration set) can be edited; checked on a public save, not yet tried in the game
