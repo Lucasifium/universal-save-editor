@@ -290,7 +290,7 @@ const ETHERLORDS: Spec = Spec {
     accent: (130, 90, 210),
     kind: Some("XML"),
     markers: &["/game/players/player/0/resources/resource", "/game/campaign"],
-    subtitle: tx("A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree."),
+    subtitle: tx("A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree."),
     tiles: &[(tx("Campaign points"), "/game/campaign/@points"), (tx("Day"), "/game/@day")],
     sections: &[
         Section { title: tx("Campaign"), rows: &[(tx("Campaign points"), "/game/campaign/@points"), (tx("Day"), "/game/@day")] },
@@ -300,6 +300,12 @@ const ETHERLORDS: Spec = Spec {
     tables: &[
         Table { title: tx("Resources of player 1"), path: "/game/players/player/0/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
         Table { title: tx("Resources of player 2"), path: "/game/players/player/1/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
+        Table { title: tx("Resources of player 3"), path: "/game/players/player/2/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
+        Table { title: tx("Resources of player 4"), path: "/game/players/player/3/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
+        Table { title: tx("Heroes of player 1"), path: "/game/players/player/0/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
+        Table { title: tx("Heroes of player 2"), path: "/game/players/player/1/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
+        Table { title: tx("Heroes of player 3"), path: "/game/players/player/2/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
+        Table { title: tx("Heroes of player 4"), path: "/game/players/player/3/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
     ],
 };
 

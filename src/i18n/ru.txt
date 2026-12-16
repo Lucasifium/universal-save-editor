@@ -16523,8 +16523,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Игровое время (секунды)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Файл .savc из папки сохранений игры. Стихийные ресурсы и оставшаяся мана каждого игрока, а также очки и день кампании. Герои и карта находятся в дереве.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Файл .savc из папки Save игры. Ресурсы стихий и оставшаяся мана каждого игрока, уровень, опыт и улучшения навыков каждого героя, очки и день кампании. Карта и колоды заклинаний — в Дереве.
 
 Campaign points
 = Очки кампании
@@ -27529,8 +27529,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Экран игры: опыт, жизненная сила, атрибуты, навыки, таланты, изученные умения, нераспределённые очки и золото каждого персонажа игрока, а также размер стопки каждого носимого предмета, и добавление предметов в сумку персонажа (любой вид, найденный в инвентаре сохранения); при сохранении упаковывается снова с контрольной суммой пакета. В игре ещё не пробовалось
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Экран игры: стихийные ресурсы и оставшаяся мана каждого игрока, а также очки и день кампании. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Экран игры: ресурсы стихий и оставшаяся мана каждого игрока, уровень, опыт и улучшения навыков каждого героя, очки и день кампании. Проверено на публичном сохранении, в игре ещё не опробовано
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Экран игры: уровень, опыт, здоровье, очки атрибутов, навыков и черт, убийства и семь атрибутов каждого рейнджера; навыки и предметы в дереве. Откройте <save name>.xml. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -39335,6 +39335,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = При разблокировке в списки персонажа записываются названия из самой игры. Рецепты и материалы считаются открытыми, и игра перестаёт их скрывать.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Ячейка памяти {0}
+
 Memorised spells
 = Запомненные заклинания
 
@@ -40015,6 +40018,29 @@ A story or quest item: shown only, as adding or removing it can break the game.
 
 Worn or equipped: take it off in the game first.
 = Надето или экипировано: сначала снимите в игре.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Ресурсы игрока 3
+
+Resources of player 4
+= Ресурсы игрока 4
+
+Heroes of player 1
+= Герои игрока 1
+
+Heroes of player 2
+= Герои игрока 2
+
+Heroes of player 3
+= Герои игрока 3
+
+Heroes of player 4
+= Герои игрока 4
+
+Skill upgrades
+= Улучшения навыков
 
 # src/game_ui and src/app (texts built with format!)
 

@@ -16525,8 +16525,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Tiempo de juego (segundos)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Un archivo .savc de la carpeta Save del juego. Los recursos elementales y el maná restante de cada jugador, y los puntos y el día de la campaña. Los héroes y el mapa están en el Árbol.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Un archivo .savc de la carpeta Save del juego. Los recursos elementales y el maná restante de cada jugador, el nivel, la experiencia y las mejoras de habilidad de cada héroe, y los puntos y el día de la campaña. El mapa y los mazos de hechizos están en el Árbol.
 
 Campaign points
 = Puntos de campaña
@@ -27534,8 +27534,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Pantalla del juego: la experiencia, vitalidad, atributos, habilidades, talentos, habilidades aprendidas, puntos sin gastar y oro de cada personaje jugador y el tamaño de pila de cada objeto que lleva, y añadir objetos a la bolsa de un personaje (cualquier tipo que se encuentre en un inventario de la partida); se vuelve a empaquetar con la suma de verificación del paquete al guardar. Aún no probado en el juego
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Pantalla del juego: los recursos elementales y el maná restante de cada jugador, y los puntos y el día de la campaña. Comprobado con una partida pública, aún no probado en el juego
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Pantalla de juego: recursos elementales y maná restante de cada jugador, nivel, experiencia y mejoras de habilidad de cada héroe, y puntos y día de la campaña. Comprobado en un guardado público, aún no probado en el juego
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Pantalla del juego: el nivel, experiencia, salud, puntos de atributo, de habilidad y de rasgo, bajas y los siete atributos de cada ranger; las habilidades y los objetos están en el Árbol. Abra <save name>.xml. Comprobado con una partida pública, aún no probado en el juego
@@ -39327,6 +39327,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Al desbloquear se escriben los nombres del propio juego en las listas del personaje. Las recetas y los materiales cuentan entonces como descubiertos y el juego deja de ocultarlos.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Espacio de memoria {0}
+
 Memorised spells
 = Hechizos memorizados
 
@@ -40007,6 +40010,29 @@ A story or quest item: shown only, as adding or removing it can break the game.
 
 Worn or equipped: take it off in the game first.
 = Puesto o equipado: quíteselo primero en el juego.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Recursos del jugador 3
+
+Resources of player 4
+= Recursos del jugador 4
+
+Heroes of player 1
+= Héroes del jugador 1
+
+Heroes of player 2
+= Héroes del jugador 2
+
+Heroes of player 3
+= Héroes del jugador 3
+
+Heroes of player 4
+= Héroes del jugador 4
+
+Skill upgrades
+= Mejoras de habilidad
 
 # src/game_ui and src/app (texts built with format!)
 

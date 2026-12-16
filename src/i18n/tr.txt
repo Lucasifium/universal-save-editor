@@ -16523,8 +16523,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Oyun süresi (saniye)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Oyunun Save klasöründeki bir .savc dosyası. Her oyuncunun element kaynakları ve kalan manası ile kampanyanın puanları ve günü. Kahramanlar ve harita Ağaç'tadır.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Oyunun Save klasöründeki bir .savc dosyası. Her oyuncunun element kaynakları ve kalan manası, her kahramanın seviyesi, deneyimi ve beceri geliştirmeleri, kampanyanın puanı ve günü. Harita ve büyü desteleri Ağaç'tadır.
 
 Campaign points
 = Kampanya puanları
@@ -27529,8 +27529,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Oyun ekranı: her oyuncu karakterinin deneyimi, canlılığı, nitelikleri, yetenekleri, kabiliyetleri, öğrendiği becerileri, harcanmamış puanları ve altını ile taşınan her eşyanın yığın boyutu ve bir karakterin çantasına eşya ekleme (kayıttaki bir envanterde bulunan her tür); kaydederken paket sağlama toplamıyla yeniden paketlenir. Oyunda henüz denenmedi
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Oyun ekranı: her oyuncunun element kaynakları ve kalan manası ile kampanyanın puanları ve günü. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her oyuncunun element kaynakları ve kalan manası, her kahramanın seviyesi, deneyimi ve beceri geliştirmeleri, kampanyanın puanı ve günü. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her korucunun seviyesi, deneyimi, sağlığı, nitelik, yetenek ve özellik puanları, öldürmeleri ve yedi niteliği; yetenekler ve eşyalar Ağaç'ta. <kayıt adı>.xml dosyasını açın. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -39335,6 +39335,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Kilidi açmak, oyunun kendi adlarını karakterin listelerine yazar. Tarifler ve malzemeler keşfedilmiş sayılır, oyun da onları gizlemeyi bırakır.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Hafıza yuvası {0}
+
 Memorised spells
 = Ezberlenen büyüler
 
@@ -40015,6 +40018,29 @@ A story or quest item: shown only, as adding or removing it can break the game.
 
 Worn or equipped: take it off in the game first.
 = Giyili veya kuşanılmış: önce oyunda çıkarın.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Oyuncu 3'ün kaynakları
+
+Resources of player 4
+= Oyuncu 4'ün kaynakları
+
+Heroes of player 1
+= Oyuncu 1'in kahramanları
+
+Heroes of player 2
+= Oyuncu 2'nin kahramanları
+
+Heroes of player 3
+= Oyuncu 3'ün kahramanları
+
+Heroes of player 4
+= Oyuncu 4'ün kahramanları
+
+Skill upgrades
+= Beceri geliştirmeleri
 
 # src/game_ui and src/app (texts built with format!)
 

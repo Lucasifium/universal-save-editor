@@ -16502,8 +16502,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Tempo de jogo (segundos)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Um arquivo .savc da pasta Save do jogo. Os recursos elementais e o mana restante de cada jogador, e os pontos e o dia da campanha. Heróis e o mapa estão na Árvore.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Um arquivo .savc da pasta Save do jogo. Os recursos elementais e o mana restante de cada jogador, o nível, a experiência e as melhorias de habilidade de cada herói, e os pontos e o dia da campanha. O mapa e os baralhos de feitiços estão na Árvore.
 
 Campaign points
 = Pontos da campanha
@@ -27511,8 +27511,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Tela do jogo: experiência, vitalidade, atributos, habilidades, talentos, habilidades aprendidas, pontos não gastos e ouro de cada personagem jogador e o tamanho da pilha de cada item carregado, e adição de itens à bolsa de um personagem (qualquer tipo encontrado em um inventário do save); compactado de novo com o checksum do pacote ao salvar. Ainda não testado no jogo
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Tela do jogo: os recursos elementais e o mana restante de cada jogador e os pontos e o dia da campanha. Verificado em um save público, ainda não testado no jogo
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Tela do jogo: recursos elementais e mana restante de cada jogador, nível, experiência e melhorias de habilidade de cada herói, e pontos e dia da campanha. Verificado em um salvamento público, ainda não testado no jogo
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Tela do jogo: nível, experiência, saúde, pontos de atributo, de habilidade e de traço, abates e os sete atributos de cada ranger; habilidades e itens estão na Árvore. Abra <save name>.xml. Verificado em um save público, ainda não testado no jogo
@@ -39306,6 +39306,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Desbloquear grava os nomes do próprio jogo nas listas do personagem. Receitas e materiais passam a contar como descobertos, e o jogo deixa de escondê-los.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Espaço de memória {0}
+
 Memorised spells
 = Feitiços memorizados
 
@@ -39986,6 +39989,29 @@ A story or quest item: shown only, as adding or removing it can break the game.
 
 Worn or equipped: take it off in the game first.
 = Usado ou equipado: tire-o primeiro no jogo.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Recursos do jogador 3
+
+Resources of player 4
+= Recursos do jogador 4
+
+Heroes of player 1
+= Heróis do jogador 1
+
+Heroes of player 2
+= Heróis do jogador 2
+
+Heroes of player 3
+= Heróis do jogador 3
+
+Heroes of player 4
+= Heróis do jogador 4
+
+Skill upgrades
+= Melhorias de habilidade
 
 # src/game_ui and src/app (texts built with format!)
 

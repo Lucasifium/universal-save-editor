@@ -16523,8 +16523,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = 게임 시간(초)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= 게임 Save 폴더의 .savc 파일입니다. 각 플레이어의 원소 자원과 남은 마나, 캠페인의 포인트와 일차를 편집합니다. 영웅과 지도는 트리에 있습니다.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= 게임 Save 폴더의 .savc 파일. 각 플레이어의 원소 자원과 남은 마나, 각 영웅의 레벨·경험치·기술 강화, 캠페인 점수와 일수. 지도와 주문 덱은 트리에 있습니다.
 
 Campaign points
 = 캠페인 포인트
@@ -27529,8 +27529,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = 게임 화면: 각 플레이어 캐릭터의 경험치, 활력, 속성, 능력, 재능, 배운 스킬, 미사용 포인트, 골드, 소지한 각 아이템의 스택 크기, 그리고 캐릭터의 가방에 아이템 추가(세이브의 인벤토리에서 발견되는 모든 종류). 저장할 때 패키지 체크섬과 함께 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 캠페인의 포인트와 날짜. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= 게임 화면: 각 플레이어의 원소 자원과 남은 마나, 각 영웅의 레벨·경험치·기술 강화, 캠페인 점수와 일수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = 게임 화면: 각 레인저의 레벨, 경험치, 체력, 속성·스킬·특성 포인트, 처치 수, 일곱 가지 속성. 스킬과 아이템은 트리에 있습니다. <save name>.xml을 여세요. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -39337,6 +39337,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = 해금하면 게임의 고유 이름이 캐릭터 목록에 기록됩니다. 그러면 레시피와 재료가 발견된 것으로 처리되어 게임이 더 이상 숨기지 않습니다.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= 기억 슬롯 {0}
+
 Memorised spells
 = 기억한 마술·기도
 
@@ -40019,6 +40022,29 @@ A story or quest item: shown only, as adding or removing it can break the game.
 
 Worn or equipped: take it off in the game first.
 = 착용 또는 장착 중: 먼저 게임에서 벗으세요.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= 플레이어 3의 자원
+
+Resources of player 4
+= 플레이어 4의 자원
+
+Heroes of player 1
+= 플레이어 1의 영웅
+
+Heroes of player 2
+= 플레이어 2의 영웅
+
+Heroes of player 3
+= 플레이어 3의 영웅
+
+Heroes of player 4
+= 플레이어 4의 영웅
+
+Skill upgrades
+= 기술 강화
 
 # src/game_ui and src/app (texts built with format!)
 

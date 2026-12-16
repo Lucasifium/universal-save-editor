@@ -16523,8 +16523,8 @@ A save_NNN.xml (or its .xml.gz) from Documents\\Egosoft\\X Rebirth\\<id>\\save. 
 Game time (seconds)
 = Tempo di gioco (secondi)
 
-A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, and the campaign's points and day. Heroes and the map are in the Tree.
-= Un file .savc dalla cartella Save del gioco. Le risorse elementali e il mana rimasto di ogni giocatore, e i punti e il giorno della campagna. Eroi e mappa sono nell'Albero.
+A .savc file from the game's Save folder. Each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. The map and spell decks are in the Tree.
+= Un file .savc dalla cartella Save del gioco. Le risorse elementali e il mana rimasto di ogni giocatore, livello, esperienza e miglioramenti di abilità di ogni eroe, e i punti e il giorno della campagna. La mappa e i mazzi di incantesimi sono nell'Albero.
 
 Campaign points
 = Punti campagna
@@ -27529,8 +27529,8 @@ Game screen: each party member's level, HP, MP, stats and experience, and the it
 Game screen: each player character's experience, vitality, attributes, abilities, talents, learned skills, unspent points and gold and the stack size of each carried item, and adding items to a character's bag (any kind found in an inventory in the save); packed again with the package checksum on save. Not yet tried in the game
 = Schermata del gioco: esperienza, vitalità, attributi, abilità, talenti, abilità apprese, punti non spesi e oro di ogni personaggio giocatore e la dimensione della pila di ogni oggetto trasportato, e aggiunta di oggetti alla borsa di un personaggio (qualsiasi tipo presente in un inventario nel salvataggio); compresso di nuovo con il checksum del pacchetto al salvataggio. Non ancora provato nel gioco
 
-Game screen: each player's elemental resources and remaining mana and the campaign's points and day. Checked on a public save, not yet tried in the game
-= Schermata del gioco: risorse elementali e mana rimanente di ogni giocatore e i punti e il giorno della campagna. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: each player's elemental resources and remaining mana, each hero's level, experience and skill upgrades, and the campaign's points and day. Checked on a public save, not yet tried in the game
+= Schermata di gioco: risorse elementali e mana rimasto di ogni giocatore, livello, esperienza e miglioramenti di abilità di ogni eroe, punti e giorno della campagna. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 Game screen: each ranger's level, experience, health, attribute, skill and trait points, kills and the seven attributes; skills and items are in the Tree. Open <save name>.xml. Checked on a public save, not yet tried in the game
 = Schermata del gioco: livello, esperienza, salute, punti attributo, abilità e tratto, uccisioni e i sette attributi di ogni ranger; abilità e oggetti sono nell'Albero. Apri <nome salvataggio>.xml. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -39340,6 +39340,9 @@ Unlocking writes the game's own names into the character's lists. Recipes and ma
 = Lo sblocco scrive i nomi del gioco nelle liste del personaggio. Ricette e materiali risultano scoperti e il gioco smette di nasconderli.
 
 # src/game_ui/fromsoft.rs (Elden Ring gestures and memorised spells)
+Memory slot {0}
+= Slot di memoria {0}
+
 Memorised spells
 = Incantesimi memorizzati
 
@@ -40020,6 +40023,29 @@ A story or quest item: shown only, as adding or removing it can break the game.
 
 Worn or equipped: take it off in the game first.
 = Indossato o equipaggiato: toglilo prima nel gioco.
+
+# src/game_ui/simple/specs_more.rs (Etherlords)
+
+Resources of player 3
+= Risorse del giocatore 3
+
+Resources of player 4
+= Risorse del giocatore 4
+
+Heroes of player 1
+= Eroi del giocatore 1
+
+Heroes of player 2
+= Eroi del giocatore 2
+
+Heroes of player 3
+= Eroi del giocatore 3
+
+Heroes of player 4
+= Eroi del giocatore 4
+
+Skill upgrades
+= Miglioramenti di abilità
 
 # src/game_ui and src/app (texts built with format!)
 
