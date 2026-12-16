@@ -1947,6 +1947,7 @@ const CMS21: Spec = Spec {
             rows: &[
                 ("Parking levels unlocked", "/globalDataWrapper/UnlockedParkingLevels"), ("Barns found", "/globalDataWrapper/BarnsAmount"),
                 ("Missions finished", "/globalDataWrapper/MissionsFinished"), ("Warehouses unlocked", "/warehouseData/amountOfUnlockedWarehouses"),
+                ("Unspent skill points", "/upgradeForPointsData/points"),
             ],
         },
     ],

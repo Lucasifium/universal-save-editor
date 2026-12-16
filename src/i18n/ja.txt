@@ -28019,8 +28019,8 @@ Game screen: money, house, work hours, your channel (subscribers, views, status)
 Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place). Checked on a public save, not yet tried in the game
 = ゲーム画面: プロフィールの GlobalData.dat (.NET BinaryFormatter のファイルで、その場で読み書き) の所持金、レベル、経験値。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses. Checked on a public save, not yet tried in the game
-= ゲーム画面: 所持金、レベル、XP、スクラップ、プロフィールの名前、プレイ時間、難易度、アンロック済みの駐車レベル、納屋、倉庫。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points. Checked on a public save, not yet tried in the game
+= ゲーム画面: 所持金、レベル、XP、スクラップ、プロフィールの名前、プレイ時間、難易度、アンロック済みの駐車レベル、納屋、倉庫、未使用のスキルポイント。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint. Checked on a public save, not yet tried in the game
 = ゲーム画面: チェックポイントの所持金、レベル、経験値、スキルポイント、スキルランク、弾薬とガジェットの数。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -28205,8 +28205,8 @@ Game screen: the Watcher's level, health, experience, souls and healing charges,
 Game screen: the account balance, total money earned and orders finished. Large files take a moment to open. Checked on a public save, not yet tried in the game
 = ゲーム画面: 口座残高、総獲得金額、完了した注文数。大きなファイルは開くのに少し時間がかかります。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: the bank balance, play time and the main prison settings, changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
-= ゲーム画面: 銀行残高、プレイ時間、刑務所の主な設定。(非常に大きいことが多い) テキスト形式のセーブ内でその場で変更します。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
+= ゲーム画面: 銀行残高、プレイ時間、刑務所の主な設定、すべての官僚研究項目 (「すべての研究を完了」ボタン付き)。(非常に大きいことが多い) テキスト形式のセーブ内でその場で変更します。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing. Checked on a public save, not yet tried in the game
 = ゲーム画面: 各ミッションのベスト評価、ベストタイム、クリア回数 (LevelStats.sav)。プレーンな Unreal GVAS です。その他のファイル (ロスター、アンロックタグ) はツリー編集で開きます。公開セーブで確認済みですが、ゲームではまだ試していません

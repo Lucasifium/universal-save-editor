@@ -27928,8 +27928,8 @@ Game screen: money, house, work hours, your channel (subscribers, views, status)
 Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place). Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro, livello ed esperienza, da GlobalData.dat del profilo (un file .NET BinaryFormatter, letto e scritto sul posto). Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses. Checked on a public save, not yet tried in the game
-= Schermata del gioco: denaro, livello, XP e rottami, il nome del profilo, tempo di gioco e difficoltà, i livelli di parcheggio, i fienili e i magazzini sbloccati. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points. Checked on a public save, not yet tried in the game
+= Schermata del gioco: denaro, livello, XP e rottami, il nome del profilo, tempo di gioco e difficoltà, i livelli di parcheggio, i fienili e i magazzini sbloccati e i punti abilità non spesi. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint. Checked on a public save, not yet tried in the game
 = Schermata del gioco: denaro, livello, esperienza, punti abilità, gradi delle abilità, munizioni e conteggi dei gadget da un checkpoint. Verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -28114,8 +28114,8 @@ Game screen: the Watcher's level, health, experience, souls and healing charges,
 Game screen: the account balance, total money earned and orders finished. Large files take a moment to open. Checked on a public save, not yet tried in the game
 = Schermata del gioco: il saldo del conto, il denaro totale guadagnato e gli ordini completati. I file di grandi dimensioni richiedono un momento per aprirsi. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: the bank balance, play time and the main prison settings, changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
-= Schermata del gioco: il saldo bancario, il tempo di gioco e le principali impostazioni della prigione, modificati sul posto nel salvataggio di testo (spesso molto grande). Verificato su salvataggi pubblici, non ancora provato nel gioco
+Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
+= Schermata del gioco: il saldo bancario, il tempo di gioco, le principali impostazioni della prigione e ogni ricerca burocratica (con un pulsante Completa tutte le ricerche), modificati sul posto nel salvataggio di testo (spesso molto grande). Verificato su salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing. Checked on a public save, not yet tried in the game
 = Schermata del gioco: la valutazione migliore, il tempo migliore e il numero di completamenti di ogni missione (LevelStats.sav). Unreal GVAS semplice; gli altri file (elenco, tag di sblocco) si aprono per la modifica nell'Albero. Verificato su un salvataggio pubblico, non ancora provato nel gioco

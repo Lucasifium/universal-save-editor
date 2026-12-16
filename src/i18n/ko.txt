@@ -27928,8 +27928,8 @@ Game screen: money, house, work hours, your channel (subscribers, views, status)
 Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place). Checked on a public save, not yet tried in the game
 = 게임 화면: 프로필의 GlobalData.dat(.NET BinaryFormatter 파일, 그 자리에서 읽고 씀)에서 가져온 돈, 레벨, 경험치. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses. Checked on a public save, not yet tried in the game
-= 게임 화면: 돈, 레벨, XP, 고철, 프로필 이름, 플레이 시간, 난이도, 해금된 주차 레벨, 헛간, 창고. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points. Checked on a public save, not yet tried in the game
+= 게임 화면: 돈, 레벨, XP, 고철, 프로필 이름, 플레이 시간, 난이도, 해금된 주차 레벨, 헛간, 창고, 사용하지 않은 스킬 포인트. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint. Checked on a public save, not yet tried in the game
 = 게임 화면: 체크포인트의 돈, 레벨, 경험치, 스킬 포인트, 스킬 등급, 탄약, 가젯 개수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -28114,8 +28114,8 @@ Game screen: the Watcher's level, health, experience, souls and healing charges,
 Game screen: the account balance, total money earned and orders finished. Large files take a moment to open. Checked on a public save, not yet tried in the game
 = 게임 화면: 계좌 잔액, 총 수입, 완료한 주문 수. 큰 파일은 여는 데 시간이 걸립니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
 
-Game screen: the bank balance, play time and the main prison settings, changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
-= 게임 화면: 은행 잔액, 플레이 시간, 주요 교도소 설정. (종종 매우 큰) 텍스트 세이브에서 제자리에서 변경됩니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
+Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
+= 게임 화면: 은행 잔액, 플레이 시간, 주요 교도소 설정, 모든 관료 연구 항목('모든 연구 완료' 버튼 포함). (종종 매우 큰) 텍스트 세이브에서 제자리에서 변경됩니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다
 
 Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing. Checked on a public save, not yet tried in the game
 = 게임 화면: 모든 임무의 최고 평점, 최고 시간, 클리어 횟수(LevelStats.sav). 일반 Unreal GVAS이며, 다른 파일(로스터, 해금 태그)은 트리 편집용으로 열립니다. 공개 세이브로 확인했으며, 게임에서는 아직 시험하지 않았습니다

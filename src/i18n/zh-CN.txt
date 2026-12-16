@@ -27992,8 +27992,8 @@ Game screen: money, house, work hours, your channel (subscribers, views, status)
 Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place). Checked on a public save, not yet tried in the game
 = 游戏界面：来自个人资料 GlobalData.dat（一个 .NET BinaryFormatter 文件，就地读写）的金钱、等级和经验。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses. Checked on a public save, not yet tried in the game
-= 游戏界面：金钱、等级、XP 和废料，个人资料的名称、游戏时间和难度，以及已解锁的停车场层、谷仓和仓库。已在公开存档上检查，尚未在游戏中测试
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points. Checked on a public save, not yet tried in the game
+= 游戏界面：金钱、等级、XP 和废料，个人资料的名称、游戏时间和难度，以及已解锁的停车场层、谷仓和仓库，以及未使用的技能点。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint. Checked on a public save, not yet tried in the game
 = 游戏界面：来自检查点的金钱、等级、经验、技能点、技能等级、弹药和小工具数量。已在公开存档上检查，尚未在游戏中测试
@@ -28178,8 +28178,8 @@ Game screen: the Watcher's level, health, experience, souls and healing charges,
 Game screen: the account balance, total money earned and orders finished. Large files take a moment to open. Checked on a public save, not yet tried in the game
 = 游戏界面：账户余额、累计赚取的金钱和已完成的订单。大文件需要稍等片刻才能打开。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: the bank balance, play time and the main prison settings, changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
-= 游戏界面：银行余额、游戏时间和主要的监狱设置，在（通常非常大的）文本存档中就地修改。已在公开存档上检查，尚未在游戏中测试
+Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
+= 游戏界面：银行余额、游戏时间、主要的监狱设置以及每项官僚研究（附带“完成全部研究”按钮），在（通常非常大的）文本存档中就地修改。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing. Checked on a public save, not yet tried in the game
 = 游戏界面：每个任务的最佳评级、最佳时间和完成次数（LevelStats.sav）。纯 Unreal GVAS；其他文件（名册、解锁标签）可在树状视图中编辑。已在公开存档上检查，尚未在游戏中测试

@@ -27928,8 +27928,8 @@ Game screen: money, house, work hours, your channel (subscribers, views, status)
 Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place). Checked on a public save, not yet tried in the game
 = Экран игры: деньги, уровень и опыт из GlobalData.dat профиля (файл .NET BinaryFormatter, чтение и запись на месте). Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses. Checked on a public save, not yet tried in the game
-= Экран игры: деньги, уровень, XP и металлолом, имя профиля, время игры и сложность, открытые уровни парковки, амбары и склады. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points. Checked on a public save, not yet tried in the game
+= Экран игры: деньги, уровень, XP и металлолом, имя профиля, время игры и сложность, открытые уровни парковки, амбары и склады, а также неизрасходованные очки навыков. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint. Checked on a public save, not yet tried in the game
 = Экран игры: деньги, уровень, опыт, очки навыков, ранги навыков, боеприпасы и количество гаджетов из контрольной точки. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -28114,8 +28114,8 @@ Game screen: the Watcher's level, health, experience, souls and healing charges,
 Game screen: the account balance, total money earned and orders finished. Large files take a moment to open. Checked on a public save, not yet tried in the game
 = Экран игры: баланс счёта, всего заработанных денег и выполненных заказов. Большие файлы открываются не сразу. Проверено на публичном сохранении, в игре пока не проверялось
 
-Game screen: the bank balance, play time and the main prison settings, changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
-= Экран игры: баланс в банке, время игры и основные настройки тюрьмы, изменяются на месте в (часто очень большом) текстовом сохранении. Проверено на публичных сохранениях, в игре пока не проверялось
+Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
+= Экран игры: баланс в банке, время игры, основные настройки тюрьмы и каждое бюрократическое исследование (с кнопкой «Завершить все исследования»), изменяются на месте в (часто очень большом) текстовом сохранении. Проверено на публичных сохранениях, в игре пока не проверялось
 
 Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing. Checked on a public save, not yet tried in the game
 = Экран игры: лучший рейтинг, лучшее время и количество прохождений каждой миссии (LevelStats.sav). Обычный Unreal GVAS; остальные файлы (состав, теги разблокировок) открываются для редактирования в Дереве. Проверено на публичном сохранении, в игре пока не проверялось

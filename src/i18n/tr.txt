@@ -27928,8 +27928,8 @@ Game screen: money, house, work hours, your channel (subscribers, views, status)
 Game screen: money, level and experience, from the profile's GlobalData.dat (a .NET BinaryFormatter file, read and written in place). Checked on a public save, not yet tried in the game
 = Oyun ekranı: profilin GlobalData.dat dosyasından para, seviye ve deneyim (yerinde okunan ve yazılan bir .NET BinaryFormatter dosyası). Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses. Checked on a public save, not yet tried in the game
-= Oyun ekranı: para, seviye, XP ve hurda, profilin adı, oynama süresi ve zorluk, açılan otopark seviyeleri, ahırlar ve depolar. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: money, level, XP and scrap, the profile's name, play time and difficulty, the unlocked parking levels, barns and warehouses, and the unspent skill points. Checked on a public save, not yet tried in the game
+= Oyun ekranı: para, seviye, XP ve hurda, profilin adı, oynama süresi ve zorluk, açılan otopark seviyeleri, ahırlar ve depolar ile harcanmamış yetenek puanları. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: money, level, experience, skill points, skill ranks, ammunition and gadget counts from a checkpoint. Checked on a public save, not yet tried in the game
 = Oyun ekranı: bir kontrol noktasından para, seviye, deneyim, yetenek puanları, yetenek dereceleri, cephane ve alet sayıları. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -28114,8 +28114,8 @@ Game screen: the Watcher's level, health, experience, souls and healing charges,
 Game screen: the account balance, total money earned and orders finished. Large files take a moment to open. Checked on a public save, not yet tried in the game
 = Oyun ekranı: hesap bakiyesi, kazanılan toplam para ve tamamlanan siparişler. Büyük dosyaların açılması biraz zaman alır. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
 
-Game screen: the bank balance, play time and the main prison settings, changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
-= Oyun ekranı: banka bakiyesi, oynama süresi ve ana hapishane ayarları; (çoğunlukla çok büyük) metin kaydında yerinde değiştirilir. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi
+Game screen: the bank balance, play time, the main prison settings and every bureaucracy research item (with a Finish all research button), changed in place in the (often very large) text save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: banka bakiyesi, oynama süresi, ana hapishane ayarları ve her bürokrasi araştırması (Tüm araştırmayı bitir düğmesiyle); (çoğunlukla çok büyük) metin kaydında yerinde değiştirilir. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi
 
 Game screen: the best rating, best time and times completed of every mission (LevelStats.sav). Plain Unreal GVAS; the other files (roster, unlock tags) open for Tree editing. Checked on a public save, not yet tried in the game
 = Oyun ekranı: her görevin en iyi puanı, en iyi süresi ve tamamlanma sayısı (LevelStats.sav). Düz Unreal GVAS; diğer dosyalar (kadro, kilit açma etiketleri) Ağaç'ta düzenlemek için açılır. Herkese açık bir kayıtta denetlendi, henüz oyunda denenmedi
