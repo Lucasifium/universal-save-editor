@@ -252,7 +252,11 @@ fn bg3_carried(ui: &mut Ui, cx: &mut GameCtx, gold: Color32) {
         ui.weak(tr("Gold and items aren't readable in this save, so nothing here can be changed."));
         return;
     }
-    let t = tabs(ui, "bg3_who", &people);
+    // The character picker is shared by the panels below, so it is left off the tabs that are
+    // the whole party's or the save's (a count in a title doesn't matter, so 0 stands for any).
+    let cur = super::selection(ui, "bg3_who").unwrap_or(0).min(people.len() - 1);
+    let story = trf("Story flags ({0})", &[&0]);
+    let t = if super::open_tab_is_none_of(ui, &["Party (read-only)", "Add items", &story]) { tabs(ui, "bg3_who", &people) } else { cur };
     let base = format!("/Characters/{}", esc(&people[t]));
     bg3_sheet(ui, cx, &base, t);
     let piles = keys(cx, &format!("{base}/Gold"));

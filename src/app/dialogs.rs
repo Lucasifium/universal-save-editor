@@ -322,7 +322,7 @@ impl App {
         modal(ctx, tr("Change Steam account in this save"), |ui| {
             ui.label(tr("Steam IDs in this save:"));
             for (i, id) in ids.iter().enumerate() {
-                ui.radio_value(&mut pick, i, format!("{id} (account {})", id - crate::steamid::BASE));
+                ui.radio_value(&mut pick, i, trf("{0} (account {1})", &[&id, &(id - crate::steamid::BASE)]));
             }
             ui.add_space(6.0);
             ui.label(tr("Change it to:"));
