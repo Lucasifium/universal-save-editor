@@ -29740,6 +29740,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: bu otomatik kaydın tuttuğu haliyle oyuncu (oyun oyuncuyu buradan yükler).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= Eşya slotu {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = Depolama kutularınızdaki tahtaları, palmiye yapraklarını, hurdayı, plastiği, ipi, çivileri, taşı, kumu, kili, camı, cevherleri, külçeleri, cıvataları, menteşeleri, devre kartlarını, asma çamurunu, tüyleri, toprağı, yünü ve deriyi oyunun yığın boyutu olan 20'ye çıkarır. Aletler, yiyecek, planlar, bitkiler ve geri kalan her şey olduğu gibi bırakılır.
 

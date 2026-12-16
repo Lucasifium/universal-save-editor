@@ -29742,6 +29742,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: 이 자동 저장이 보관하는 플레이어입니다 (게임은 여기서 플레이어를 불러옵니다).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= 아이템 슬롯 {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = 보관함에 이미 있는 판자, 야자잎, 고철, 플라스틱, 밧줄, 못, 돌, 모래, 점토, 유리, 광석, 주괴, 볼트, 경첩, 회로 기판, 덩굴 점액, 깃털, 흙, 양모, 가죽을 게임의 더미 크기인 20으로 올립니다. 도구, 음식, 설계도, 식물 등 나머지는 그대로 둡니다.
 
