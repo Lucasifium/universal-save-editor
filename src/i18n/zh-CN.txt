@@ -30431,14 +30431,32 @@ Scrap collected
 Crew hired
 = 招募的船员
 
-DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience. The game keeps the Arisen's data twice in the save; both copies are written. Close the game and turn cloud saves off first.
-= Steam\userdata\<账号>\367500\remote 中的 DDDA.sav(一个 512 KB 的文件，以 XML 形式保存整个存档)。金币、裂隙水晶、等级、经验、生命与耐力，以及每个职业的等级与经验。游戏在存档中把觉醒者的数据保存了两份，两份都会写入。请先关闭游戏并关闭云存档。
+DDDA.sav from Steam\\userdata\\<account>\\367500\\remote (a 512 KB file that holds the whole save as XML). Gold, Rift Crystals, level, experience, health and stamina, and every vocation's rank and experience for the Arisen and the main pawn, and the item counts in both inventories and in storage. The game keeps the Arisen's data twice in the save; both copies are written (an item count only where both copies hold that item). Close the game and turn cloud saves off first.
+= Steam\userdata\<账号>\367500\remote 中的 DDDA.sav(一个 512 KB 的文件，以 XML 形式保存整个存档)。觉醒者和主随从的金币、裂隙水晶、等级、经验、生命与耐力，每个职业的等级与经验，以及两个物品栏和仓库中的物品数量。游戏在存档中把觉醒者的数据保存了两份，两份都会写入(物品数量仅在两份中该物品相同时写入)。请先关闭游戏并关闭云存档。
+
+Main pawn
+= 主随从
+
+Main pawn base stats
+= 主随从基础属性
+
+Main pawn vocation rank
+= 主随从职业等级
+
+Main pawn vocation experience
+= 主随从职业经验
+
+Arisen's inventory
+= 觉醒者物品栏
+
+Main pawn's inventory
+= 主随从物品栏
 
 continue.sav from Documents\\My Games\\FasterThanLight (the run in progress). Scrap, fuel, missiles, drone parts and hull of your ship, the run's difficulty, sector and counters, and each crew member's health and records. Close the game first.
 = 文档\My Games\FasterThanLight 中的 continue.sav(进行中的一局)。你飞船的废料、燃料、导弹、无人机零件和船体，本局的难度、星区和计数，以及每名船员的生命与记录。请先关闭游戏。
 
-Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
-= 游戏界面:金币、裂隙水晶、等级、经验、生命、耐力和基础属性，以及每个职业的等级与经验。存档的封装(文件头、大小和校验和)会被打开并重新写入，存档中保存两份的觉醒者数据会写入两份。已在公开存档上检查，尚未在游戏中试过
+Game screen: gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience for the Arisen and the main pawn, and item counts in both inventories and in storage. The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies. Checked on public saves, not yet tried in the game
+= 游戏界面:金币、裂隙水晶、等级、经验、生命、耐力和基础属性，以及觉醒者和主随从每个职业的等级与经验，以及两个物品栏和仓库中的物品数量。存档的封装(文件头、大小和校验和)会被打开并重新写入，存档中保存两份的觉醒者数据会写入两份。已在公开存档上检查，尚未在游戏中试过
 
 Game screen: scrap, fuel, missiles, drone parts and hull, the run's difficulty, sector and counters, and each crew member's health and records, from continue.sav (file format 11, the current version). Checked on a public save, not yet tried in the game
 = 游戏界面:废料、燃料、导弹、无人机零件和船体，本局的难度、星区和计数，以及每名船员的生命与记录，来自 continue.sav(文件格式 11,当前版本)。已在一个公开存档上检查，尚未在游戏中试过

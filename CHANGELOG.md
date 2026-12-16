@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Dragon's Dogma: Dark Arisen: the main pawn's level, experience, health, stamina, base stats and vocation ranks, and the item counts in the Arisen's and the main pawn's inventories and in storage (by name, 1 to 999 per stack) can be edited; not yet tried in the game
 - Translations: French no longer uses "Annuler" for Cancel, Undo and Revert alike (Revert is now "Restaurer"), the Turkish unpacking message differs from "Opening", and Chinese and Japanese texts use full-width punctuation throughout
 - Octopath Traveler and Octopath Traveler II: Equipment and Job skills tabs set each traveller's gear by name, the four equipped support skills, and the learned job and support skills of all twelve jobs (with a Learn all skills button); checked on public saves, not yet tried in the game
 - Octopath Traveler and Octopath Traveler II: the advanced jobs show their names instead of a number

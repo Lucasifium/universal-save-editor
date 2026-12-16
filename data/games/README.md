@@ -40,6 +40,7 @@ qty_keys = ["Count"]                # array: the count's key, then keys of copie
 names = [                           # [id, name]; ids without a name show as "Item <id>"
     ["Base_Carbon", "Carbon"],
 ]
+# names_from = "Stash"              # instead of names: use the names of an earlier list in this file
 
 [lists.max]                         # optional "Max crafting materials" button for this list
 ids = ["Base_Carbon"]               # only these plain materials are raised (never key or story items)
