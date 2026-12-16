@@ -69,7 +69,7 @@ fn equipment(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
             let p = format!("{base}/{slot}/contentId");
             let Some(id) = cx.int(&p) else { continue };
             let label = slot_label(slot, n);
-            ui.label(&label);
+            ui.label(&label); // i18n-ok: a slot name, already translated
             let pieces = names::pieces(game, slot);
             // A few pieces share a name: the later ones get a number.
             let mut seen = std::collections::HashMap::new();
