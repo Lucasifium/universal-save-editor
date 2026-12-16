@@ -12104,9 +12104,6 @@ pg
 pg (money)
 = pg（金錢）
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= save00 資料夾中的 player.xml（請先關閉遊戲）。金幣和生命值；遊戲顯示的生命值為儲存值的 25 倍。法杖、法術和天賦是檔案內的實體，位於樹狀檢視中。
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = 遊戲配置資料夾中的 progress.save（純 JSON）。每個角色的最高進階、勝場、敗場、連勝和遊戲時間，以及配置檔案的分數。已發現的卡牌、遺物等是樹狀檢視中的清單。
 
@@ -27770,8 +27767,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣、寶石、設施和武器材料，以及每位武將的攻擊、防禦、生命和武器適性星級。加密的存檔會被開啟，並保持兩個總和檢查碼正確。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= 遊戲畫面：來自 player.xml 的金幣、已花費金幣和生命值。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= 遊戲畫面:player.xml 中的金幣、生命值、每根法杖的屬性(法力、容量、充能、施放延遲、散射)及其法術的剩餘使用次數。已在公開存檔上檢查,尚未在遊戲中試過
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣、鐵、鋼、血、jotunjarn、礦石和 bloodstone、已發現的秘密以及已完成的遊玩次數。純 JSON；已在公開存檔上檢查，尚未在遊戲中測試
@@ -33297,8 +33294,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名稱>.sav 和自動存檔（UserProfile.sav 和 NGPDataSaveSlot.sav 是另外的檔案）。光彩、信用點、三種精華、情報，以及你擁有的每種試劑的數量。儲存時會重新產生兩層壓縮和存檔的兩個校驗和。英雄等級、友誼和卡牌不會被編輯。請先關閉遊戲。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= 來自已解密的 Switch 轉儲或模擬器存檔資料夾(slot_00 至 slot_05)的 progress.sav。盧比、心數、耐力、電池、小馬點數以及材料和箭的數量。不會編輯武器、護甲、食物和關鍵道具。使用修改過的存檔進行線上遊戲可能導致主機被封鎖。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= 來自已解密的 Switch 轉儲或模擬器存檔資料夾(slot_00 至 slot_05)的 progress.sav。盧比、心、體力、電池、小馬點數,以及材料和箭的數量。可編輯武器、弓和盾的耐久度與加成;防具、食物和關鍵道具不可編輯。使用已編輯的存檔進行線上遊戲可能導致主機被封鎖。
 
 Battery size
 = 電池容量
@@ -33309,14 +33306,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = 將你已有的每種材料(水果、蘑菇、植物、魚、昆蟲、怪物零件、礦石和寶石)提高到遊戲上限:999,佐納礦為 999999。食物、箭、武器、護甲和關鍵道具保持不變。
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= 請先關閉遊戲或模擬器。不會編輯武器、護甲、食物、關鍵道具和地圖。道具名稱以英文顯示。
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= 請先關閉遊戲或模擬器。防具、食物、關鍵道具和地圖不會被編輯。物品名稱以英文顯示。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav（每個存檔位資料夾一個，附帶 caption.sav 和截圖）
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= 遊戲畫面：盧比、最大心數、耐力和電池、小馬點數，以及按名稱列出的材料(帶有提高到遊戲上限的「製作材料拉滿」按鈕)和箭的數量。支援任何遊戲版本的已解密 Switch 存檔。武器、護甲、食物和關鍵道具保持不變。已在公開存檔上檢查，尚未在遊戲中試過
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= 遊戲介面:盧比、最大心數、體力和電池、小馬點數,以及材料數量(帶有按遊戲上限設定的「最大製作材料」按鈕)和按名稱顯示的箭的數量,另有武器、弓和盾的耐久度與加成。支援任何遊戲版本的已解密 Switch 存檔。防具、食物和關鍵道具保持不變。已在公開存檔上檢查,尚未在遊戲中試過
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39668,6 +39665,75 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = 技能 {0} 等級
+
+# src/fmt/totk.rs
+Shields
+= 盾牌
+
+Bonus value
+= 加成值
+
+Fused with
+= 已融合
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= 法杖
+
+Mana max
+= 最大法力
+
+Mana charge speed
+= 法力充能速度
+
+Capacity (spell slots)
+= 容量(法術槽)
+
+Spells per cast
+= 每次施放法術數
+
+Recharge time (frames)
+= 充能時間(影格)
+
+Cast delay (frames)
+= 施放延遲(影格)
+
+Spread (degrees)
+= 散射(度)
+
+Shuffle
+= 亂序
+
+Uses left (-1: unlimited)
+= 剩餘使用次數(-1:無限)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 資料夾中的 player.xml(請先關閉遊戲)。金幣與生命值(遊戲顯示的是儲存值的 25 倍)、每根法杖的屬性以及每個法術的剩餘使用次數。此處不能新增或移除法杖的法術(依其在攜帶物品中的欄位;放藥瓶的欄位為空),且其容量不得小於法術數量。天賦是檔案內的實體,位於樹中。
+
+Slot 1 spells
+= 欄位 1 的法術
+
+Slot 2 spells
+= 欄位 2 的法術
+
+Slot 3 spells
+= 欄位 3 的法術
+
+Slot 4 spells
+= 欄位 4 的法術
+
+Slot 5 spells
+= 欄位 5 的法術
+
+Slot 6 spells
+= 欄位 6 的法術
+
+Slot 7 spells
+= 欄位 7 的法術
+
+Slot 8 spells
+= 欄位 8 的法術
 
 # src/game_ui/last_epoch.rs
 

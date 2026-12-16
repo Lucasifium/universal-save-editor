@@ -12063,9 +12063,6 @@ pg
 pg (money)
 = pg (dinheiro)
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= player.xml da pasta save00 (feche o jogo antes). Ouro e vida; o jogo mostra a vida como 25 vezes o valor guardado. Varinhas, feitiços e perks são entidades dentro do arquivo, na Árvore.
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = progress.save da pasta de perfil do jogo (JSON simples). Maior Ascensão, vitórias, derrotas, sequências de vitórias e tempo de jogo de cada personagem, além da pontuação do perfil. Cartas descobertas, relíquias e o resto são listas na Árvore.
 
@@ -27694,8 +27691,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Tela do jogo: ouro, gemas, materiais de instalações e de armas, e as estrelas de ataque, defesa, saúde e compatibilidade de arma de cada oficial. O save criptografado é aberto e os dois checksums mantidos corretos. Verificado em um save público, ainda não testado no jogo
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Tela do jogo: ouro, ouro gasto e saúde de player.xml. Verificado em um save público, ainda não testado no jogo
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Tela do jogo: ouro, saúde, estatísticas de cada varinha (mana, capacidade, recarga, atraso de lançamento, dispersão) e usos restantes de seus feitiços de player.xml. Verificado em um save público, ainda não testado no jogo
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Tela do jogo: ouro, ferro, aço, sangue, jotunjarn, os minérios e a bloodstone, segredos encontrados e partidas concluídas. JSON simples; verificado em um save público, ainda não testado no jogo
@@ -33216,8 +33213,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nome>.sav e os salvamentos automáticos de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav e NGPDataSaveSlot.sav são separados). Brilho, créditos, as três essências, informações e a quantidade de cada reagente que você tem. As duas camadas comprimidas e as duas somas de verificação do save são refeitas ao salvar. Níveis dos heróis, amizade e cartas não são editados. Feche o jogo antes.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= progress.sav de um dump de Switch descriptografado ou da pasta de saves de um emulador (slot_00 a slot_05). Rupias, corações, vigor, bateria, pontos de pônei e as quantidades de materiais e flechas. Armas, armaduras, comida e itens-chave não são editados. Jogar online com um save editado pode fazer o console ser banido.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= progress.sav de um dump descriptografado do Switch ou da pasta de saves de um emulador (slot_00 a slot_05). Rupees, corações, estamina, bateria, pontos de pônei e quantidades de materiais e flechas. A durabilidade e o bônus de armas, arcos e escudos são editados; armaduras, comida e itens-chave não. Jogar online com um save editado pode banir o console.
 
 Battery size
 = Tamanho da bateria
@@ -33228,14 +33225,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Aumenta cada material que você já tem (frutas, cogumelos, plantas, peixes, insetos, partes de monstros, minérios e gemas) até o limite do jogo: 999, ou 999999 para zonaíta. Comida, flechas, armas, armaduras e itens-chave não são alterados.
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= Feche o jogo ou o emulador primeiro. Armas, armaduras, comida, itens-chave e o mapa não são editados. Os nomes dos itens aparecem em inglês.
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= Feche primeiro o jogo ou o emulador. Armaduras, comida, itens-chave e o mapa não são editados. Os nomes dos itens aparecem em inglês.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (um por pasta de slot, com caption.sav e a captura de tela)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Tela do jogo: rupias, corações máximos, vigor e bateria, pontos de pônei e as quantidades de materiais (com um botão "Materiais de criação no máximo" até os limites do jogo) e flechas, por nome. Saves descriptografados do Switch de qualquer versão do jogo. Armas, armaduras, comida e itens-chave não são alterados. Verificado em um save público, ainda não testado no jogo
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= Tela do jogo: rupees, corações máximos, estamina e bateria, pontos de pônei e as quantidades de materiais (com um botão «Máx. materiais de criação» nos limites do jogo) e flechas por nome, além da durabilidade e do bônus de armas, arcos e escudos. Saves de Switch descriptografados de qualquer versão do jogo. Armaduras, comida e itens-chave não são tocados. Verificado em um save público, ainda não testado no jogo
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39587,6 +39584,75 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = Nível da habilidade {0}
+
+# src/fmt/totk.rs
+Shields
+= Escudos
+
+Bonus value
+= Valor do bônus
+
+Fused with
+= Fundido com
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= Varinhas
+
+Mana max
+= Mana máx.
+
+Mana charge speed
+= Velocidade de recarga de mana
+
+Capacity (spell slots)
+= Capacidade (espaços de feitiço)
+
+Spells per cast
+= Feitiços por lançamento
+
+Recharge time (frames)
+= Tempo de recarga (quadros)
+
+Cast delay (frames)
+= Atraso de lançamento (quadros)
+
+Spread (degrees)
+= Dispersão (graus)
+
+Shuffle
+= Embaralhar
+
+Uses left (-1: unlimited)
+= Usos restantes (-1: ilimitado)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml da pasta save00 (feche o jogo antes). Ouro e saúde (o jogo mostra 25 vezes o valor salvo), as estatísticas de cada varinha e os usos restantes de cada feitiço. Os feitiços de uma varinha (pelo espaço dela entre os itens carregados; espaços com frascos ficam vazios) não podem ser adicionados nem removidos aqui, e a capacidade dela deve continuar pelo menos igual ao número de feitiços. Vantagens são entidades dentro do arquivo, na Árvore.
+
+Slot 1 spells
+= Feitiços do espaço 1
+
+Slot 2 spells
+= Feitiços do espaço 2
+
+Slot 3 spells
+= Feitiços do espaço 3
+
+Slot 4 spells
+= Feitiços do espaço 4
+
+Slot 5 spells
+= Feitiços do espaço 5
+
+Slot 6 spells
+= Feitiços do espaço 6
+
+Slot 7 spells
+= Feitiços do espaço 7
+
+Slot 8 spells
+= Feitiços do espaço 8
 
 # src/game_ui/last_epoch.rs
 

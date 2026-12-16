@@ -488,7 +488,14 @@ fn table_row_name(t: &Table, name: String) -> String {
 /// there are some, are the only rows shown.
 fn only_keeps(only: &[&str], names: &[&str]) -> bool {
     let mut keep = only.iter().filter(|o| !o.starts_with('!')).peekable();
-    !only.iter().any(|o| o.strip_prefix('!').is_some_and(|x| names.contains(&x))) && (keep.peek().is_none() || keep.any(|o| names.contains(o)))
+    // `!` plus a name leaves that row out; a name ending in `*` leaves out every row starting with it.
+    let left_out = |o: &&str| {
+        o.strip_prefix('!').is_some_and(|x| match x.strip_suffix('*') {
+            Some(prefix) => names.iter().any(|n| n.starts_with(prefix)),
+            None => names.contains(&x),
+        })
+    };
+    !only.iter().any(left_out) && (keep.peek().is_none() || keep.any(|o| names.contains(o)))
 }
 
 /// Attack on Titan 2's "Equip all skills" button: ticks every skill's Equipped flag in the save
@@ -1030,6 +1037,7 @@ pub(crate) mod tests {
         assert!(only_keeps(&[], &["anything"]));
         assert!(only_keeps(&["a", "b"], &["a"]) && !only_keeps(&["a", "b"], &["c"]));
         assert!(!only_keeps(&["!0 -1"], &["0 -1"]) && only_keeps(&["!0 -1"], &["0 8"]));
+        assert!(!only_keeps(&["!$*"], &["$item_potion"]) && only_keeps(&["!$*"], &["Rapid bolt wand"]));
         assert!(only_keeps(&["a", "!b"], &["a"]) && !only_keeps(&["a", "!b"], &["b"]) && !only_keeps(&["a", "!b"], &["c"]));
         // A row listed by the name it is shown with (an id with a name table).
         assert!(only_keeps(&["Roubles"], &["5449016a4bdc2d6f028b456f", "Roubles"]));

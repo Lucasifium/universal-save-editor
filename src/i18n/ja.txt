@@ -12136,9 +12136,6 @@ pg
 pg (money)
 = pg（お金）
 
-player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.
-= save00 フォルダの player.xml（先にゲームを終了してください）。ゴールドと体力。ゲームでは体力が保存値の 25 倍で表示されます。ワンド、呪文、パークはファイル内のエンティティで、ツリーにあります。
-
 progress.save from the game's profile folder (plain JSON). Each character's highest Ascension, wins, losses, win streaks and play time, plus the profile's score. Discovered cards, relics and the rest are lists in the Tree.
 = ゲームのプロフィールフォルダにある progress.save（プレーンな JSON）。各キャラクターの最高アセンション、勝利数、敗北数、連勝数、プレイ時間、およびプロフィールのスコア。発見済みのカードやレリックなどはツリー内のリストです。
 
@@ -27803,8 +27800,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = ゲーム画面: ゴールド、ジェム、施設と武器の素材、各武将の攻撃、防御、体力、武器適性の星。暗号化されたセーブを開き、2 つのチェックサムを正しく保ちます。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= ゲーム画面: player.xml のゴールド、使用したゴールド、体力。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= ゲーム画面: player.xml のゴールド、体力、各ワンドのステータス(マナ、容量、リチャージ、詠唱ディレイ、拡散)、スペルの残り使用回数。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = ゲーム画面: ゴールド、鉄、鋼、血、jotunjarn、鉱石と bloodstone、発見したシークレット、完了したラン。プレーンな JSON です。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -33323,8 +33320,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames にある ManualSave_<n>__<名前>.sav とオートセーブ（UserProfile.sav と NGPDataSaveSlot.sav は別ファイル）。グロス、クレジット、3種類のエッセンス、インテル、所持している各試薬の数。保存時に2層の圧縮とセーブの2つのチェックサムを作り直します。ヒーローのレベル、友情、カードは編集しません。先にゲームを閉じてください。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= 復号済みのSwitchダンプ、またはエミュレーターのセーブフォルダー(slot_00～slot_05)のprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数量。武器、防具、料理、キーアイテムは編集しません。編集したセーブでオンラインプレイをすると、本体がBANされる可能性があります。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= 復号したSwitchのダンプ、またはエミュレーターのセーブフォルダ(slot_00〜slot_05)にあるprogress.sav。ルピー、ハート、スタミナ、バッテリー、ポニーポイント、素材と矢の数。武器・弓・盾の耐久度とボーナスを編集できます。防具、料理、大事なものは編集できません。編集したセーブでオンライン対戦をすると本体がBANされることがあります。
 
 Battery size
 = バッテリーの大きさ
@@ -33335,14 +33332,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = すでに持っている素材(果物、キノコ、植物、魚、虫、モンスターの素材、鉱石、宝石)をゲームの上限(ゾナニウムは999999、それ以外は999)にします。料理、矢、武器、防具、キーアイテムはそのままです。
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= 先にゲームまたはエミュレーターを閉じてください。武器、防具、料理、キーアイテム、マップは編集しません。アイテム名は英語で表示されます。
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= 先にゲームまたはエミュレーターを終了してください。防具、料理、大事なもの、マップは編集されません。アイテム名は英語で表示されます。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (スロットフォルダーごとに 1 つ。caption.sav とスクリーンショット付き)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= ゲーム画面：ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「クラフト素材を最大に」ボタン付き)と矢の数量を名前付きで表示。どのバージョンの復号済みSwitchセーブにも対応。武器、防具、料理、キーアイテムはそのままです。公開されたセーブデータで確認済み、ゲーム内ではまだ試していません
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= ゲーム画面:ルピー、最大ハート、スタミナとバッテリー、ポニーポイント、素材(ゲームの上限まで上げる「素材を最大に」ボタン付き)と矢の数(名前付き)、そして武器・弓・盾の耐久度とボーナス。どのバージョンの復号済みSwitchセーブにも対応。防具、料理、大事なものには触れません。公開セーブで確認済み、ゲーム内ではまだ試していません
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39700,6 +39697,75 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 
 Skill {0} level
 = スキル{0}のレベル
+
+# src/fmt/totk.rs
+Shields
+= 盾
+
+Bonus value
+= ボーナス値
+
+Fused with
+= 合体中
+
+# src/game_ui/simple/specs.rs (Noita wands)
+
+Wands
+= ワンド
+
+Mana max
+= 最大マナ
+
+Mana charge speed
+= マナ回復速度
+
+Capacity (spell slots)
+= 容量(スペルスロット)
+
+Spells per cast
+= 1回の詠唱あたりのスペル数
+
+Recharge time (frames)
+= リチャージ時間(フレーム)
+
+Cast delay (frames)
+= 詠唱ディレイ(フレーム)
+
+Spread (degrees)
+= 拡散(度)
+
+Shuffle
+= シャッフル
+
+Uses left (-1: unlimited)
+= 残り使用回数(-1: 無制限)
+
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 フォルダーの player.xml(先にゲームを閉じてください)。ゴールドと体力(ゲームは保存値の25倍を表示します)、各ワンドのステータス、各スペルの残り使用回数。ここではワンドのスペル(所持品内のスロット順。フラスコのスロットは空のまま)の追加や削除はできず、容量はスペル数以上に保つ必要があります。パークはファイル内のエンティティで、ツリーにあります。
+
+Slot 1 spells
+= スロット1のスペル
+
+Slot 2 spells
+= スロット2のスペル
+
+Slot 3 spells
+= スロット3のスペル
+
+Slot 4 spells
+= スロット4のスペル
+
+Slot 5 spells
+= スロット5のスペル
+
+Slot 6 spells
+= スロット6のスペル
+
+Slot 7 spells
+= スロット7のスペル
+
+Slot 8 spells
+= スロット8のスペル
 
 # src/game_ui/last_epoch.rs
 
