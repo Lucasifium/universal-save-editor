@@ -39842,3 +39842,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= これはセーブのラベルである SaveInfo.dxs です。JC Denton は同じ Save フォルダー内の {0} にいます。クレジット、スキル、所持品を変更するにはそのファイルを開いてください。
+
+Mastery points: {0}
+= 熟練度ポイント: {0}
+
+{0} rooms
+= {0} 部屋
+
+{0}: level
+= {0}: レベル
+
+{0}:{1} played
+= プレイ時間 {0}:{1}
+
+{0} in this save
+= このセーブ内に {0}
+
+1 item
+= 1 個のアイテム
+
+{0} items
+= {0} 個のアイテム
+
+at {0}
+= 位置 {0}
+
+{0} (bench)
+= {0} (控え)
+
+{0} (equipped)
+= {0} (装備中)
+
+Changes to a {0} save:
+= {0} セーブの変更:
+
+Line {0}, column {1}: {2}
+= {0} 行目、{1} 列目: {2}
+
+{0} (account {1})
+= {0} (アカウント {1})
+

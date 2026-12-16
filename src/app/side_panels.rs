@@ -536,7 +536,7 @@ impl App {
         match names_action {
             Some(NamesAction::Share) => self.start_share_names(),
             Some(NamesAction::Export) => {
-                let name = self.doc.as_ref().map(|d| format!("{}.names.json", file_name(&d.path)));
+                let name = self.doc.as_ref().map(|d| format!("{}.names.json", file_name(&d.path))); // i18n-ok: file name
                 self.ask(Ask::ExportNames, None, name);
             }
             Some(NamesAction::Import) => self.ask(Ask::ImportNames, None, None),

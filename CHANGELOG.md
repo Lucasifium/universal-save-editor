@@ -4,6 +4,8 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Texts built from parts (item counts in Terraria chests, hours and rooms in Hades, played time in LEGO Batman, bench and equipped marks in Wasteland 3 and Valheim, the copied list of changes and a few more) are now translated in every language; a check keeps new ones from slipping through
+- Games list: Castle Flipper, Chronicon, Darkest Dungeon II, Farming Simulator, Final Fantasy VIII Remastered, Gestalt: Steam & Cinder, Gothic II and ONINAKI added to the list of game screens
 - Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save, not yet tried in the game
 - Elden Ring Nightreign: a Relics panel lists each character's relics with their effects and curses, and changes an effect or curse only to one the game itself rolls on that relic alongside the others (clashing effects and deep effects without their curse aren't offered); checked on public saves, not yet tried in the game
 - Dialogs: Tab and Shift+Tab now stay inside every dialog (they used to reach the controls behind some of them), and a dialog opens with keyboard focus on its first control

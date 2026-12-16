@@ -39760,3 +39760,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav из %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, количество каждого носимого предмета (расходники, монеты и карты, семена; по кодам предметов игры), а также уровень и общий опыт каждого члена отряда. В кольцевом меню помещается до 9 штук предмета: держите это число не больше количества. Остальные характеристики не пересчитываются по уровню. Сначала закройте игру.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Это SaveInfo.dxs, метка сохранения. JC Denton находится в {0} в той же папке Save: откройте этот файл, чтобы изменить его кредиты, навыки и инвентарь.
+
+Mastery points: {0}
+= Очки мастерства: {0}
+
+{0} rooms
+= Комнат: {0}
+
+{0}: level
+= {0}: уровень
+
+{0}:{1} played
+= Время игры {0}:{1}
+
+{0} in this save
+= {0} в этом сохранении
+
+1 item
+= 1 предмет
+
+{0} items
+= Предметов: {0}
+
+at {0}
+= в {0}
+
+{0} (bench)
+= {0} (запас)
+
+{0} (equipped)
+= {0} (экипировано)
+
+Changes to a {0} save:
+= Изменения в сохранении {0}:
+
+Line {0}, column {1}: {2}
+= Строка {0}, столбец {1}: {2}
+
+{0} (account {1})
+= {0} (аккаунт {1})
+

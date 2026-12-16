@@ -39752,3 +39752,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav de %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la cantidad de cada objeto que llevas (consumibles, monedas y cartas, semillas; por los códigos de objeto del juego) y el nivel y la experiencia total de cada miembro del grupo. El menú de anillo guarda hasta 9 de un objeto: mantén ese número igual o por debajo de la cantidad. Las demás estadísticas no se recalculan a partir del nivel. Cierra el juego antes.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Este es SaveInfo.dxs, la etiqueta de la partida. JC Denton está en {0}, en la misma carpeta Save: abre ese archivo para cambiar sus créditos, habilidades e inventario.
+
+Mastery points: {0}
+= Puntos de maestría: {0}
+
+{0} rooms
+= {0} salas
+
+{0}: level
+= {0}: nivel
+
+{0}:{1} played
+= {0}:{1} de juego
+
+{0} in this save
+= {0} en esta partida
+
+1 item
+= 1 objeto
+
+{0} items
+= {0} objetos
+
+at {0}
+= en {0}
+
+{0} (bench)
+= {0} (banquillo)
+
+{0} (equipped)
+= {0} (equipado)
+
+Changes to a {0} save:
+= Cambios en una partida de {0}:
+
+Line {0}, column {1}: {2}
+= Línea {0}, columna {1}: {2}
+
+{0} (account {1})
+= {0} (cuenta {1})
+

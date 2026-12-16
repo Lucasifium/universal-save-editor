@@ -39762,3 +39762,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames의 SDAT<nn>.sav. Lucre, 가지고 있는 각 아이템의 개수(소모품, 코인과 카드, 씨앗. 게임의 아이템 코드로 표시), 각 파티원의 레벨과 총 경험치. 링 메뉴에는 한 아이템을 최대 9개까지 넣을 수 있습니다. 그 수는 소지 개수 이하로 유지하세요. 다른 능력치는 레벨에서 다시 계산되지 않습니다. 먼저 게임을 종료하세요.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= 이것은 세이브의 라벨인 SaveInfo.dxs입니다. JC Denton은 같은 Save 폴더의 {0}에 있습니다. 크레딧, 스킬, 인벤토리를 바꾸려면 그 파일을 여세요.
+
+Mastery points: {0}
+= 숙련 포인트: {0}
+
+{0} rooms
+= {0}개 방
+
+{0}: level
+= {0}: 레벨
+
+{0}:{1} played
+= 플레이 시간 {0}:{1}
+
+{0} in this save
+= 이 세이브에 {0}개
+
+1 item
+= 아이템 1개
+
+{0} items
+= 아이템 {0}개
+
+at {0}
+= 위치 {0}
+
+{0} (bench)
+= {0}(대기)
+
+{0} (equipped)
+= {0}(장착 중)
+
+Changes to a {0} save:
+= {0} 세이브의 변경 사항:
+
+Line {0}, column {1}: {2}
+= {0}행 {1}열: {2}
+
+{0} (account {1})
+= {0}(계정 {1})
+

@@ -39760,3 +39760,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, taşınan her eşyanın sayısı (tüketilebilirler, paralar ve kartlar, tohumlar; oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi. Halka menüsü bir eşyadan en çok 9 tane tutar: bu sayıyı eşya sayısına eşit ya da altında tutun. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= Bu, kaydın etiketi olan SaveInfo.dxs. JC Denton aynı Save klasöründeki {0} dosyasında: kredilerini, becerilerini ve envanterini değiştirmek için o dosyayı aç.
+
+Mastery points: {0}
+= Ustalık puanları: {0}
+
+{0} rooms
+= {0} oda
+
+{0}: level
+= {0}: seviye
+
+{0}:{1} played
+= {0}:{1} oynandı
+
+{0} in this save
+= Bu kayıtta {0}
+
+1 item
+= 1 eşya
+
+{0} items
+= {0} eşya
+
+at {0}
+= {0} konumunda
+
+{0} (bench)
+= {0} (yedek)
+
+{0} (equipped)
+= {0} (kuşanılmış)
+
+Changes to a {0} save:
+= Bir {0} kaydındaki değişiklikler:
+
+Line {0}, column {1}: {2}
+= Satır {0}, sütun {1}: {2}
+
+{0} (account {1})
+= {0} (hesap {1})
+

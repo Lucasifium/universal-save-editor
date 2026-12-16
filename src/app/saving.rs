@@ -520,7 +520,7 @@ impl App {
             Content::Binary(_) => "bin",
         };
         let stem = doc.path.file_stem().map(|s| s.to_string_lossy().into_owned()).unwrap_or("save".into());
-        self.ask(Ask::Export, None, Some(format!("{stem}.decoded.{ext}")));
+        self.ask(Ask::Export, None, Some(format!("{stem}.decoded.{ext}"))); // i18n-ok: file name
     }
 
     pub(super) fn import_from(&mut self, src: &Path) {

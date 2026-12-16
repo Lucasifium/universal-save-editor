@@ -39812,3 +39812,48 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
+
+# src/game_ui and src/app (texts built with format!)
+
+This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.
+= 這是 SaveInfo.dxs，即存檔的標籤。JC Denton 在同一 Save 資料夾的 {0} 中：開啟該檔案可更改他的信用點、技能和物品欄。
+
+Mastery points: {0}
+= 精通點數：{0}
+
+{0} rooms
+= {0} 個房間
+
+{0}: level
+= {0}：等級
+
+{0}:{1} played
+= 已玩 {0}:{1}
+
+{0} in this save
+= 此存檔中有 {0}
+
+1 item
+= 1 件物品
+
+{0} items
+= {0} 件物品
+
+at {0}
+= 位於 {0}
+
+{0} (bench)
+= {0}（替補）
+
+{0} (equipped)
+= {0}（已裝備）
+
+Changes to a {0} save:
+= {0} 存檔的變更：
+
+Line {0}, column {1}: {2}
+= 第 {0} 行，第 {1} 列：{2}
+
+{0} (account {1})
+= {0}（帳號 {1}）
+
