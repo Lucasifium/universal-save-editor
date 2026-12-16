@@ -8474,8 +8474,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = O data.sav de um personagem; pontos não gastos permitem redistribuir no jogo
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Um slot de save de FINAL FANTASY I a VI Pixel Remaster (o número de um personagem é o id dele no jogo)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Um slot de save de FINAL FANTASY I a VI Pixel Remaster
 
 One-handed
 = Uma mão
@@ -27354,8 +27354,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Tela do jogo: Terra tokens, os níveis de terraformação de cada planeta, seu oxigênio, sede e saúde, as configurações do jogo, e as matérias-primas na sua mochila (com um botão Materiais de criação no máximo que preenche os slots livres, já que cada item ocupa um slot). Verificado em um save real do fim do jogo, ainda não testado no jogo
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Tela do jogo: ouro de Will, dias passados, o dinheiro investido do banqueiro, e a mochila e os itens equipados por nome com suas quantidades e níveis de encantamento na Árvore. Abre como JSON, gravado de volta da mesma forma. Verificado em um save público, ainda não testado no jogo
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Tela do jogo: ouro de Will, dias passados, o dinheiro investido do banqueiro, e a mochila e os itens equipados por nome com suas quantidades e níveis de encantamento. Abre como JSON, gravado de volta da mesma forma. Verificado em um save público, ainda não testado no jogo
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Tela do jogo: dinheiro e HP de Yagami; descriptografado com a chave do jogo e o checksum mantido correto, todos os outros valores na Árvore. Verificado em 40 saves públicos, ainda não testado no jogo
@@ -36428,11 +36428,11 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Feche o jogo primeiro. Edite apenas offline: Nioh 2 tem jogo online e os valores editados podem ser sinalizados. O save é descriptografado e criptografado de novo para você.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= Tela do jogo: amrita, ouro, nível, os oito atributos e a experiência de cada proficiência de arma, ninjutsu e onmyo. Cada item aparece pelo nome, e as quantidades de consumíveis, materiais de forja e munição podem ser alteradas. O save é descriptografado e criptografado de novo. Edite apenas offline. Verificado em um save público, ainda não testado no jogo
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Tela do jogo: amrita, ouro, nível, os oito atributos e a experiência de cada proficiência de arma, ninjutsu e onmyo. Cada item aparece pelo nome, e as quantidades de consumíveis, materiais de forja e munição podem ser alteradas; o equipamento aparece com nível, familiaridade e efeitos. O save é descriptografado e criptografado de novo. Edite apenas offline. Verificado em um save público, ainda não testado no jogo
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, ouro, nível, os oito atributos e a experiência de cada proficiência de arma, ninjutsu e onmyo. E cada item pelo nome: a quantidade de consumíveis, materiais de forja e munição pode ser alterada (1 a 9.999); armas, armaduras, núcleos de alma e outros itens são listados. Edite apenas offline e feche o jogo antes.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= SAVEDATA.BIN de Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Amrita, ouro, nível, os oito atributos e a experiência de cada proficiência de arma, ninjutsu e onmyo. E cada item pelo nome: a quantidade de consumíveis, materiais de forja e munição pode ser alterada (1 a 9.999); armas, armaduras, núcleos de alma e acessórios são listados com nível, familiaridade e efeitos, e os outros itens pelo nome. Edite apenas offline e feche o jogo antes.
 
 Amrita
 = Amrita
@@ -39614,6 +39614,62 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Nível da habilidade {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Braços
+
+Relic {0}
+= Relíquia {0}
+
+Magic and abilities
+= Magias e habilidades
+
+Learn all magic
+= Aprender todas as magias
+
+Ability {0}
+= Habilidade {0}
+
+Learned (%)
+= Aprendido (%)
+
+Skill level
+= Nível de habilidade
+
+e.g. cure
+= ex.: cura
+
+This character has no magic or abilities in this save.
+= Este personagem não tem magias nem habilidades neste save.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Uma peça escolhida aqui é equipada na hora; o inventário fica como está, então a peça removida não volta para ele. Ainda não testado no jogo.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Uma magia em 100 % está aprendida. Aprender todas as magias coloca cada magia deste personagem em 100 %. Ainda não testado no jogo.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= O nível de habilidade é a experiência de cada magia como o jogo a guarda. Ainda não testado no jogo.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Magias e habilidades aprendidas, lidas do save. Adicionar novas ainda não é oferecido.
+
+# src/game_ui/nioh2.rs
+
+Familiarity
+= Familiaridade
+
+Gear ({0})
+= Equipamento ({0})
+
+a name or an effect
+= um nome ou um efeito
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= O equipamento é mostrado, não alterado: a familiaridade que uma peça pode alcançar depende da raridade, e cada efeito tem sua própria faixa. O número de um efeito é o valor guardado no save, que nem sempre é o que o jogo mostra.
+
 # src/fmt/totk.rs
 Shields
 = Escudos
@@ -40142,6 +40198,11 @@ Line {0}, column {1}: {2}
 # src/fmt/totk.rs
 Dye colour
 = Cor do tingimento
+
+
+Enchantment level
+= Nível de encantamento
+
 
 Default colour
 = Cor padrão

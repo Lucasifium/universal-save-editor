@@ -8454,8 +8454,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = 单个角色的 data.sav；未花费的点数可在游戏中重新分配
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= FINAL FANTASY I 至 VI 像素复刻版的一个存档槽（角色编号即其游戏内 ID）
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= FINAL FANTASY I 至 VI 像素复刻版的一个存档槽
 
 One-handed
 = 单手
@@ -27436,8 +27436,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = 游戏界面：Terra 代币、每颗星球的地球化改造等级、你的氧气、口渴度和生命值、游戏设置，以及背包中的原材料（带有“制作材料拉满”按钮，会填满空闲栏位，因为每件物品占一个栏位）。已在真实的游戏后期存档上检查，尚未在游戏中测试
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及树状视图中按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。已在公开存档上检查，尚未在游戏中测试
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= 游戏界面：Will 的金币、已过天数、银行家的投资金额，以及按名称列出的背包和已装备物品及其数量和附魔等级。以 JSON 形式打开，并以同样方式写回。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = 游戏界面：Yagami 的金钱和 HP；会用游戏的密钥解密并保持校验和正确，其他所有数值都在树状视图中。已在 40 个公开存档上检查，尚未在游戏中测试
@@ -36508,11 +36508,11 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = 请先关闭游戏。请仅在离线时编辑：Nioh 2 有联机模式，被编辑的数值可能会被标记。存档会自动解密并重新加密。
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= 游戏界面：阿弥陀（Amrita）、金币、等级、八项属性，以及每种武器、忍术和阴阳术熟练度的经验。每件物品都按名称列出，消耗品、锻造材料和弹药的数量可以修改。存档会解密并重新加密。请仅在离线时编辑。已在公开存档上检查，尚未在游戏中测试
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= 游戏界面：阿弥陀（Amrita）、金币、等级、八项属性，以及每种武器、忍术和阴阳术熟练度的经验。每件物品都按名称列出，消耗品、锻造材料和弹药的数量可以修改；装备连同等级、熟练度和效果一起显示。存档会解密并重新加密。请仅在离线时编辑。已在公开存档上检查，尚未在游戏中测试
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= 位于 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿弥陀（Amrita）、金币、等级、八项属性，以及每种武器、忍术和阴阳术熟练度的经验。以及按名称列出的每件物品：消耗品、锻造材料和弹药的数量可修改（1 到 9,999）；武器、防具、魂代和其他物品仅列出。请仅在离线时编辑，并先关闭游戏。
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= 位于 Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00 的 SAVEDATA.BIN。阿弥陀（Amrita）、金币、等级、八项属性，以及每种武器、忍术和阴阳术熟练度的经验。以及按名称列出的每件物品：消耗品、锻造材料和弹药的数量可修改（1 到 9,999）；武器、防具、魂代和饰品连同等级、熟练度和效果仅列出，其他物品按名称列出。请仅在离线时编辑，并先关闭游戏。
 
 Amrita
 = Amrita
@@ -39694,6 +39694,62 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 技能 {0} 等级
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= 手臂
+
+Relic {0}
+= 饰品 {0}
+
+Magic and abilities
+= 魔法与能力
+
+Learn all magic
+= 学会全部魔法
+
+Ability {0}
+= 能力 {0}
+
+Learned (%)
+= 习得度 (%)
+
+Skill level
+= 技能等级
+
+e.g. cure
+= 例如 cure
+
+This character has no magic or abilities in this save.
+= 该角色在此存档中没有魔法或能力。
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= 在此选择的装备会立即穿上；背包保持不变，所以卸下的装备不会放回。尚未在游戏中试过。
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= 习得度 100 % 的魔法即已学会。“学会全部魔法”会把该角色的每个魔法设为 100 %。尚未在游戏中试过。
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= 技能等级是游戏保存的每个魔法的经验值。尚未在游戏中试过。
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= 从存档读取的已学会魔法与能力。暂不提供添加新的功能。
+
+# src/game_ui/nioh2.rs
+
+Familiarity
+= 熟练度
+
+Gear ({0})
+= 装备（{0}）
+
+a name or an effect
+= 名称或效果
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= 装备仅显示，不修改：装备能达到的熟练度取决于稀有度，每种效果也有各自的范围。效果的数值是存档保存的值，不一定与游戏显示的数字相同。
+
 # src/fmt/totk.rs
 Shields
 = 盾牌
@@ -40222,6 +40278,11 @@ Line {0}, column {1}: {2}
 # src/fmt/totk.rs
 Dye colour
 = 染色
+
+
+Enchantment level
+= 附魔等级
+
 
 Default colour
 = 默认颜色

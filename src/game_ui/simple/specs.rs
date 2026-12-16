@@ -973,7 +973,7 @@ const FFPR: Spec = Spec {
     accent: (60, 110, 200),
     kind: None,
     markers: &["/userData/owendGil", "/userData/ownedCharacterList"],
-    subtitle: "One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)",
+    subtitle: "One save slot of FINAL FANTASY I to VI Pixel Remaster",
     tiles: &[("Gil", "/userData/owendGil"), ("Total gil", "/userData/totalGil"), ("Steps", "/userData/steps")],
     sections: &[Section {
         title: "Progress",
@@ -986,7 +986,7 @@ const FFPR: Spec = Spec {
     tables: &[Table {
         title: "Characters",
         path: "/userData/ownedCharacterList/target",
-        name: &["/id"],
+        name: &["/name"],
         cols: &[
             ("Experience", "/currentExp"), ("HP", "/parameter/currentHP"), ("MP", "/parameter/currentMP"), ("Bonus max HP", "/parameter/addtionalMaxHp"), ("Bonus max MP", "/parameter/addtionalMaxMp"),
             ("Bonus power", "/parameter/addtionalPower"), ("Bonus vitality", "/parameter/addtionalVitality"), ("Bonus agility", "/parameter/addtionalAgility"), ("Bonus intelligence", "/parameter/addtionalIntelligence"), ("Bonus spirit", "/parameter/addtionalSpirit"), ("Bonus magic", "/parameter/addtionalMagic"), ("Bonus luck", "/parameter/addtionalLuck"),
@@ -2211,11 +2211,11 @@ const MOONLIGHTER: Spec = Spec {
             ("Cultures defeated", "/gameSlot/culturesDefeated"), ("Equipped weapon set", "/gameSlot/equippedWeaponSet"),
         ],
     }],
-    lists: &[
-        List { title: "Backpack", path: "/gameSlot/willInventory", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
-        List { title: "Equipped", path: "/gameSlot/willEquippedItems", shape: Shape::Array { id_key: "name", qty_keys: &["quantity"], empty: &[] }, names: &[], max: None },
+    lists: &[],
+    tables: &[
+        Table { title: "Backpack", path: "/gameSlot/willInventory", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
+        Table { title: "Equipped", path: "/gameSlot/willEquippedItems", name: &["/name"], only: &[], cols: &[("Quantity", "/quantity"), ("Enchantment level", "/enchantmentLevel")], names: &[] },
     ],
-    tables: &[],
 };
 
 // ------------------------------------------------------------------ Wasteland 2

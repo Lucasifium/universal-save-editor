@@ -8436,8 +8436,8 @@ On the table of the dining room
 One character's data.sav; unspent points let you respec in the game
 = Данные одного персонажа в data.sav; неизрасходованные очки позволяют перераспределить их в игре
 
-One save slot of FINAL FANTASY I to VI Pixel Remaster (a character's number is its id in the game)
-= Один слот сохранения FINAL FANTASY I to VI Pixel Remaster (номер персонажа — его id в игре)
+One save slot of FINAL FANTASY I to VI Pixel Remaster
+= Один слот сохранения FINAL FANTASY I to VI Pixel Remaster
 
 One-handed
 = Одноручное
@@ -27372,8 +27372,8 @@ Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts in
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Экран игры: жетоны Terra, уровни терраформирования каждой планеты, ваш кислород, жажда и здоровье, настройки игры и сырьё в вашем рюкзаке (с кнопкой «Максимум материалов для крафта», которая заполняет свободные слоты, поскольку каждый предмет занимает один слот). Проверено на настоящем сохранении поздней стадии игры, в игре ещё не пробовалось
 
-Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels in the Tree. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
-= Экран игры: золото Уилла, прошедшие дни, вложенные деньги банкира, а также предметы в рюкзаке и надетые предметы по названиям с их количеством и уровнями зачарования в дереве. Открывается как JSON, записывается обратно так же. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: Will's gold, days passed, the banker's invested money, and the backpack and equipped items by name with their counts and enchantment levels. Opens as JSON, written back the same way. Checked on a public save, not yet tried in the game
+= Экран игры: золото Уилла, прошедшие дни, вложенные деньги банкира, а также предметы в рюкзаке и надетые предметы по названиям с их количеством и уровнями зачарования. Открывается как JSON, записывается обратно так же. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Game screen: Yagami's money and HP; decrypted with the game's key and the checksum kept right, every other value in the Tree. Checked on 40 public saves, not yet tried in the game
 = Экран игры: деньги и HP Ягами; расшифровывается ключом игры, контрольная сумма остаётся верной, все остальные значения в дереве. Проверено на 40 публичных сохранениях, в игре ещё не пробовалось
@@ -36457,11 +36457,11 @@ Vows
 Close the game first. Edit offline only: Nioh 2 has online play, and edited values may be flagged. The save is decrypted and encrypted again for you.
 = Сначала закройте игру. Правьте только офлайн: в Nioh 2 есть онлайн-режим, и изменённые значения могут быть замечены. Сохранение автоматически расшифровывается и шифруется заново.
 
-Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
-= Экран игры: амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. Каждый предмет показан по названию, а количество расходников, кузнечных материалов и боеприпасов можно изменить. Сохранение расшифровывается и шифруется заново. Правьте только офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: amrita, gold, level, the eight attributes and the experience of each weapon, ninjutsu and onmyo proficiency. Every item is listed by name, and the counts of consumables, smithing materials and ammunition can be changed; gear is shown with its level, familiarity and effects. The save is decrypted and encrypted again. Edit offline only. Checked on a public save, not yet tried in the game
+= Экран игры: амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. Каждый предмет показан по названию, а количество расходников, кузнечных материалов и боеприпасов можно изменить; снаряжение показано с уровнем, освоенностью и эффектами. Сохранение расшифровывается и шифруется заново. Правьте только офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and other items are listed. Edit offline only, and close the game first.
-= SAVEDATA.BIN из Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. А также каждый предмет по названию: количество расходников, кузнечных материалов и боеприпасов можно менять (от 1 до 9 999); оружие, доспехи, ядра душ и прочие предметы показаны списком. Правьте только офлайн и сначала закройте игру.
+SAVEDATA.BIN from Documents\\KoeiTecmo\\NIOH2\\Savedata\\<id>\\SAVEDATA00. Amrita, gold, level, the eight attributes, the experience of each weapon, ninjutsu and onmyo proficiency, and every item by name: the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999); weapons, armour, soul cores and accessories are listed with their level, familiarity and effects, other items by name. Edit offline only, and close the game first.
+= SAVEDATA.BIN из Documents\KoeiTecmo\NIOH2\Savedata\<ID>\SAVEDATA00. Амрита, золото, уровень, восемь характеристик и опыт каждого мастерства оружия, ниндзюцу и онмё. А также каждый предмет по названию: количество расходников, кузнечных материалов и боеприпасов можно менять (от 1 до 9 999); оружие, доспехи, ядра душ и аксессуары показаны с уровнем, освоенностью и эффектами, прочие предметы — по названию. Правьте только офлайн и сначала закройте игру.
 
 Amrita
 = Amrita
@@ -39643,6 +39643,62 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Уровень навыка {0}
 
+
+# src/game_ui/ffpr.rs
+
+Arms
+= Руки
+
+Relic {0}
+= Реликвия {0}
+
+Magic and abilities
+= Магия и способности
+
+Learn all magic
+= Выучить всю магию
+
+Ability {0}
+= Способность {0}
+
+Learned (%)
+= Изучено (%)
+
+Skill level
+= Уровень навыка
+
+e.g. cure
+= напр. cure
+
+This character has no magic or abilities in this save.
+= У этого персонажа в этом сохранении нет магии и способностей.
+
+A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game.
+= Выбранный здесь предмет надевается сразу; сумка остаётся как есть, поэтому снятый предмет в неё не возвращается. В игре ещё не проверено.
+
+A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game.
+= Заклинание на 100 % выучено. «Выучить всю магию» ставит каждое заклинание этого персонажа на 100 %. В игре ещё не проверено.
+
+Skill level is each spell's experience as the game keeps it. Not yet tried in the game.
+= Уровень навыка — опыт каждого заклинания в том виде, в каком его хранит игра. В игре ещё не проверено.
+
+Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
+= Выученная магия и способности, прочитанные из сохранения. Добавлять новые пока нельзя.
+
+# src/game_ui/nioh2.rs
+
+Familiarity
+= Освоенность
+
+Gear ({0})
+= Снаряжение ({0})
+
+a name or an effect
+= название или эффект
+
+Gear is shown, not changed: how much familiarity a piece can reach depends on its rarity, and each effect has its own range. An effect's number is the value the save keeps, which isn't always the number the game shows.
+= Снаряжение только показывается, не меняется: до какой освоенности дойдёт предмет, зависит от его редкости, а у каждого эффекта свой диапазон. Число эффекта — значение из сохранения, оно не всегда совпадает с тем, что показывает игра.
+
 # src/fmt/totk.rs
 Shields
 = Щиты
@@ -40171,6 +40227,11 @@ Line {0}, column {1}: {2}
 # src/fmt/totk.rs
 Dye colour
 = Цвет краски
+
+
+Enchantment level
+= Уровень зачарования
+
 
 Default colour
 = Исходный цвет
