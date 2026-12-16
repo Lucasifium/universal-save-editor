@@ -12202,8 +12202,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat aus Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Gold, Strategiebücher und die fünf Statusboni jedes Offiziers.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> in Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (Story-Modus, PC). Der Spielstand wird entschlüsselt, seine Prüfsummen werden neu geschrieben, und beim Speichern wird er verschlüsselt. Satteltaschen-Stapel lassen sich ändern, und Vorräte, die der Satteltasche fehlen, können hinzugefügt werden (Zur Satteltasche hinzufügen: ein experimenteller Schritt, der den Spielstand vergrößert; erstellen Sie ein Backup). Waffen behalten ihre eigene geladene Munition, die unangetastet bleibt. Herausforderungsränge und Kompendium-Haken ändern nur den Eintrag: Sie verteilen keine Belohnungen. Kompendium-Einträge, deren Name noch nicht bekannt ist, werden mit ihrer Nummer angezeigt. Ehre und Lagerkasse aktualisieren auch die zugehörige gespeicherte Statistik. Schalten Sie zuerst die Steam-/Rockstar-Cloud-Spielstände für das Spiel aus, sonst kann der alte Spielstand zurückkehren.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> in Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (Story-Modus, PC). Der Spielstand wird entschlüsselt, seine Prüfsummen werden neu geschrieben, und beim Speichern wird er verschlüsselt. Satteltaschen-Stapel lassen sich ändern, und Vorräte, die der Satteltasche fehlen, können hinzugefügt werden (Zur Satteltasche hinzufügen: ein experimenteller Schritt, der den Spielstand vergrößert; erstellen Sie ein Backup). Waffen behalten ihre eigene geladene Munition, die unangetastet bleibt. Herausforderungsränge und Kompendium-Haken ändern nur den Eintrag: Sie verteilen keine Belohnungen. Kompendium-Einträge, deren Name noch nicht bekannt ist, werden mit ihrer Nummer angezeigt. Ehre und Lagerkasse aktualisieren auch die zugehörige gespeicherte Statistik. Schalten Sie zuerst die Steam-/Rockstar-Cloud-Spielstände für das Spiel aus, sonst kann der alte Spielstand zurückkehren. Pferde zeigen ihre Bindungs-EP (2.450 erreichen bei jedem Pferd Bindungsstufe 4), Schmutz und Hunger, jede Schusswaffe ihren Verschleiß, Rost, Ruß und Schmutz (0 wie neu, 1 abgenutzt); Goldbarren können geändert oder hinzugefügt werden. Im Spiel noch nicht ausprobiert.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV oder Auto*.sav aus Saved Games\FALCOM\ED_SORA3. Mira, Sepith, Charakterlevel und Gegenstandsanzahlen.
@@ -27211,8 +27211,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Spielansicht (gemeinsam mit Fallen Order): Skillpunkte (nicht ausgegebene und gesamt), Stims, Gesundheits- und Macht-Upgrades, Geheimnisse und Kartenfortschritt, Tode. Die zlib-gepackten Actor-Datensätze werden geöffnet und beim Speichern wieder gepackt. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte, Schmutz und Hunger der Pferde, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt. An echten Spielständen geprüft, noch nicht im Spiel getestet
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Spielansicht (Story-Modus, PC): Bargeld, Ehre, die Gesundheits-, Ausdauer- und Dead-Eye-Kerne samt XP, Gewicht, gespeicherte Gesundheit, Lagerkasse, Munition der Satteltasche, Verbrauchsgüter, Kräuter und Vorräte (auch Goldbarren), Bindungs-EP, Schmutz und Hunger der Pferde, Verschleiß, Rost, Ruß und Schmutz jeder Schusswaffe, 17 Statistiken und die Uhr; Kopfgelder werden angezeigt. Fehlende Vorräte lassen sich der Satteltasche hinzufügen (experimentell). Herausforderungsränge der neun Story-Herausforderungen sowie Häkchen für studiert, entdeckt und besessen im Kompendium. Entschlüsselt, mit neu geschriebenen Prüfsummen, und beim Speichern verschlüsselt. An echten Spielständen geprüft, noch nicht im Spiel getestet
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Spielansicht (Originalversion von 2008): die gemeinsamen Growth Points und Life, Musou, Attack, Defense und Speed jedes Offiziers; die Prüfsumme wird neu geschrieben. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
@@ -39573,3 +39573,23 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Stufe von Fertigkeit {0}
 
+Horses
+= Pferde
+
+Bonding XP
+= Bindungs-EP
+
+Dirt
+= Schmutz
+
+Weapon condition (0 like new, 1 worn out)
+= Waffenzustand (0 wie neu, 1 abgenutzt)
+
+Wear
+= Verschleiß
+
+Rust
+= Rost
+
+Gold bars
+= Goldbarren

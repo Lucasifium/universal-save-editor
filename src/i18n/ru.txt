@@ -12199,8 +12199,8 @@ SAVEDATA.BIN (original) or SAVEDATAU.BIN (Ultimate) from Documents\\KoeiTecmo\\W
 SAVEDATA0000.dat from Documents\\KoeiTecmo\\SAMURAI WARRIORS 4-II\\Savedata. Gold, strategy tomes and each officer's five stat bonuses.
 = SAVEDATA0000.dat из Documents\KoeiTecmo\SAMURAI WARRIORS 4-II\Savedata. Золото, тактические трактаты и пять бонусов к характеристикам каждого офицера.
 
-SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
-= SRDR3<nnnn> в Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (сюжетный режим, ПК). Сохранение расшифровывается, его контрольные суммы записываются заново, и при сохранении оно снова шифруется. Стопки в сумке можно менять, а недостающие в сумке припасы можно добавить (Add to satchel: экспериментальный шаг, увеличивающий сохранение; сделайте резервную копию). У оружия свои заряженные боеприпасы, которые не затрагиваются. Ранги испытаний и отметки в компендиуме меняют только запись: награды они не выдают. Записи компендиума, название которых пока не известно, показаны по номеру. Честь и средства лагеря также обновляют соответствующую сохранённую статистику. Сначала отключите для игры облачные сохранения Steam/Rockstar, иначе старое сохранение может вернуться.
+SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back.
+= SRDR3<nnnn> в Documents\Rockstar Games\Red Dead Redemption 2\Profiles\<id> (сюжетный режим, ПК). Сохранение расшифровывается, его контрольные суммы записываются заново, и при сохранении оно снова шифруется. Стопки в сумке можно менять, а недостающие в сумке припасы можно добавить (Add to satchel: экспериментальный шаг, увеличивающий сохранение; сделайте резервную копию). У оружия свои заряженные боеприпасы, которые не затрагиваются. Ранги испытаний и отметки в компендиуме меняют только запись: награды они не выдают. Записи компендиума, название которых пока не известно, показаны по номеру. Честь и средства лагеря также обновляют соответствующую сохранённую статистику. Сначала отключите для игры облачные сохранения Steam/Rockstar, иначе старое сохранение может вернуться. Для лошадей показаны опыт связи (2450 дают 4-й уровень связи любой лошади), грязь и голод, для каждого огнестрельного оружия — износ, ржавчина, копоть и грязь (0 как новое, 1 изношено); золотые слитки можно изменить или добавить. В игре ещё не проверено.
 
 SVDATnnn.SAV or Auto*.sav from Saved Games\\FALCOM\\ED_SORA3. Mira, sepith, character levels and the item counts.
 = SVDATnnn.SAV или Auto*.sav из Saved Games\FALCOM\ED_SORA3. Мира, сепит, уровни персонажей и количество предметов.
@@ -27205,8 +27205,8 @@ Game screen (original and Ultimate): Gems, Crystals, Growth Points, Skill Orbs (
 Game screen (shared with Fallen Order): skill points (unspent and total), stims, health and Force upgrades, secrets and map progress, deaths. The zlib-packed actor records are opened and packed again on save. Checked on public saves, not yet tried in the game
 = Экран игры (общий с Fallen Order): очки навыков (неиспользованные и всего), стимуляторы, улучшения здоровья и Силы, секреты и прогресс по карте, смерти. Сжатые zlib записи акторов открываются и снова упаковываются при сохранении. Проверено на публичных сохранениях, в игре ещё не пробовалось
 
-Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions, horses' dirt and hunger, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
-= Экран игры (сюжетный режим, ПК): наличные, честь, ядра здоровья, выносливости и Dead Eye с опытом, вес, сохранённое здоровье, средства лагеря, патроны в седельной сумке, расходные материалы, травы и провизия, грязь и голод лошадей, 17 статистических показателей и часы; награды за поимку показываются. Недостающие припасы можно добавить в седельную сумку (экспериментально). Ранги девяти сюжетных испытаний и отметки «изучено», «обнаружено» и «имеется» в компендиуме. Расшифровывается, все контрольные суммы записываются заново, при сохранении шифруется. Проверено на настоящих сохранениях, в игре ещё не пробовалось
+Game screen (story mode, PC): cash, honor, the health, stamina and Dead Eye cores and XP, weight, saved health, camp funds, the satchel's ammunition, consumables, herbs and provisions (gold bars too), horses' bonding XP, dirt and hunger, every gun's wear, rust, soot and dirt, 17 statistics and the clock; bounties are shown. Missing supplies can be added to the satchel (experimental). Challenge ranks for the nine story challenges, and compendium studied, discovered and owned ticks. Decrypted, with every checksum written again and encrypted on save. Checked on real saves, not yet tried in the game
+= Экран игры (сюжетный режим, ПК): наличные, честь, ядра здоровья, выносливости и Dead Eye с опытом, вес, сохранённое здоровье, средства лагеря, патроны в седельной сумке, расходные материалы, травы и провизия (и золотые слитки), опыт связи, грязь и голод лошадей, износ, ржавчина, копоть и грязь каждого огнестрельного оружия, 17 статистических показателей и часы; награды за поимку показываются. Недостающие припасы можно добавить в седельную сумку (экспериментально). Ранги девяти сюжетных испытаний и отметки «изучено», «обнаружено» и «имеется» в компендиуме. Расшифровывается, все контрольные суммы записываются заново, при сохранении шифруется. Проверено на настоящих сохранениях, в игре ещё не пробовалось
 
 Game screen (the original 2008 release): the shared Growth Points and each officer's Life, Musou, Attack, Defense and Speed; the checksum is rewritten. Checked on a public save, not yet tried in the game
 = Экран игры (оригинальный выпуск 2008 года): общие Growth Points и Life, Musou, Attack, Defense и Speed каждого офицера; контрольная сумма переписывается. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -39572,3 +39572,23 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = Уровень навыка {0}
 
+Horses
+= Лошади
+
+Bonding XP
+= Опыт связи
+
+Dirt
+= Грязь
+
+Weapon condition (0 like new, 1 worn out)
+= Состояние оружия (0 как новое, 1 изношено)
+
+Wear
+= Износ
+
+Rust
+= Ржавчина
+
+Gold bars
+= Золотые слитки
