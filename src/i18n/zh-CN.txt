@@ -10183,8 +10183,8 @@ Slot 8
 Slot points
 = 槽位点数
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save（一行版本信息，后接用游戏自带密钥异或处理的JSON；两者均由程序自动处理）。每位Gungeoneer的统计数据，包括Hegemony点数。已解锁的枪械、物品和标记位于树视图中。
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save（一行版本号，之后是用游戏自己的密钥做过 XOR 的 JSON；两者都会自动处理）。每位枪牢人的统计数据，包括霸权信用点。解锁标记以勾选形式显示在各自的标签页；找到的枪和物品在树状视图中。
 
 Slots destroyed
 = 已摧毁槽位
@@ -27623,9 +27623,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = 游戏界面：每个存档位的游戏时间、死亡次数和 New Game Plus 次数。被混淆的文本会为你解除混淆并重新混淆；已在公开存档上检查，尚未在游戏中测试
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= 游戏界面：每位 Gungeoneer 的 Hegemony credits、游玩次数、死亡次数、击杀数、金钱、游戏时间和已通关楼层数。存档的 XOR 加密会为你处理。已在公开存档上检查，尚未在游戏中测试
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = 游戏界面：每个 Mania Mode 和 Encore Mode 存档位（状态、角色、关卡区域、生命数、得分、Chaos Emerald、续关次数、下一个特殊关卡），就地修改。已在公开存档上检查，尚未在游戏中测试
 
@@ -39259,3 +39256,76 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n> 中的 <名称>.whs。以经验值显示亨利的技能及其对应等级（20 级为 6,700 经验），属性以经验值显示（仅显示）。存档会被解包、修改后重新打包，并重新计算其 MD5 校验。请先关闭游戏。
+
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav（纯 JSON）。硬币、死亡次数、愿望和解锁项，每位玩家拥有并装备的武器、必杀技和护符，以及每一关的评级和已通关的最高难度（0 为 D-，11 为 A+，12 为 S，13 为 P；0 简单，1 普通，2 专家）。
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= 勾选的物品会出现在商店库存中。在游戏里购买物品还会花掉相应的硬币；在这里勾选则不花硬币。
+
+Achievement marks
+= 成就标记
+
+Charms owned
+= 拥有的护符
+
+Completed
+= 已通关
+
+Completed as Chalice, player 1
+= 以圣杯小姐通关，玩家 1
+
+Completed as Chalice, player 2
+= 以圣杯小姐通关，玩家 2
+
+Difficulty beaten
+= 已通关难度
+
+Equipped, player {0}
+= 已装备，玩家 {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= 游戏界面：每位枪牢人的霸权信用点、尝试次数、死亡、击杀、金钱、游戏时间和已通关层数，以及解锁标记（已击败的 Boss、商店解锁、帮手进度）以勾选形式显示。存档的 XOR 加密会自动处理。已在公开存档上检查，尚未在游戏中试过
+
+Helper and quest progress
+= 帮手和任务进度
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= 只能装备该玩家已拥有的物品，这样游戏就不会载入它没有的装备。
+
+Other flags
+= 其他标记
+
+Primary weapon
+= 主武器
+
+Secondary weapon
+= 副武器
+
+Shop unlocks
+= 商店解锁
+
+Super
+= 必杀技
+
+Supers owned
+= 拥有的必杀技
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= 游戏自己用来记录已击败的 Boss、已解锁的商店物品和已遇到的帮手的标记。勾选的标记已在存档中。取消勾选会让游戏当作尚未达成，而勾选游戏本应稍后才会自己设置的标记可能会跳过一段剧情，所以只有在清楚标记作用时才修改。
+
+
+Weapons owned
+= 拥有的武器
+
+Weapons, supers and charms, player {0}
+= 武器、必杀技和护符，玩家 {0}
+
+e.g. blueprint, boss
+= 例如 blueprint、boss
+
+{0} ({1} of {2})
+= {0}（{1}/{2}）
+

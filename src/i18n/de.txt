@@ -10123,8 +10123,8 @@ Slot 8
 Slot points
 = Slot-Punkte
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (eine Versionszeile, dann JSON, per XOR mit dem eigenen Schlüssel des Spiels verschlüsselt; beides wird für Sie erledigt). Statistiken jedes Gungeoneers, einschließlich Hegemony-Credits. Freigeschaltete Waffen, Gegenstände und Flags stehen im Baum.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (eine Versionszeile, dann JSON, das mit dem eigenen Schlüssel des Spiels per XOR verschlüsselt ist; beides wird für dich erledigt). Die Statistik jedes Gungeoneers, auch die Hegemonie-Credits. Die Freischalt-Flags sind Häkchen auf eigenen Tabs; die gefundenen Waffen und Gegenstände stehen im Baum.
 
 Slots destroyed
 = Zerstörte Slots
@@ -27565,9 +27565,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Spielansicht: Spielzeit, Tode und New-Game-Plus-Anzahl jedes Spielstand-Slots. Der verschleierte Text wird für Sie entschleiert und wieder verschleiert; an einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Spielansicht: Hegemony-Credits, Runs, Tode, Kills, Geld, Spielzeit und abgeschlossene Etagen jedes Gungeoneers. Die XOR-Verschlüsselung des Spielstands wird für Sie erledigt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel getestet
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Spielansicht: jeder Slot des Mania Mode und Encore Mode (Zustand, Charakter, Zone, Leben, Punktzahl, Chaos Emeralds, Continues, nächste Special Stage), direkt geändert. An öffentlichen Spielständen geprüft, noch nicht im Spiel getestet
 
@@ -39209,3 +39206,76 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <Name>.whs aus Saved Games\kingdomcome\saves\playline<n>. Henrys Fertigkeiten als Erfahrung mit der Stufe, die sie ergibt (Stufe 20 sind 6.700 Erfahrung), und seine Attribute als Erfahrung (nur angezeigt). Der Spielstand wird entpackt, geändert und wieder gepackt, und seine MD5-Prüfung wird neu berechnet. Spiel vorher schließen.
+
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Eine cuphead_player_data_v1_slot_<n>.sav (reines JSON). Münzen, Tode, Wünsche und Freischaltungen, die Waffen, Supers und Talismane, die jeder Spieler besitzt und trägt, sowie Note und höchster besiegter Schwierigkeitsgrad jedes Levels (0 ist D-, 11 ist A+, 12 ist S, 13 ist P; 0 Einfach, 1 Normal, 2 Experte).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Ein angehakter Gegenstand ist im Shop-Inventar. Im Spiel kostet der Kauf eines Gegenstands auch Münzen; hier kostet das Anhaken nichts.
+
+Achievement marks
+= Erfolgsmarkierungen
+
+Charms owned
+= Besitzende Talismane
+
+Completed
+= Abgeschlossen
+
+Completed as Chalice, player 1
+= Als Ms. Chalice abgeschlossen, Spieler 1
+
+Completed as Chalice, player 2
+= Als Ms. Chalice abgeschlossen, Spieler 2
+
+Difficulty beaten
+= Besiegter Schwierigkeitsgrad
+
+Equipped, player {0}
+= Ausgerüstet, Spieler {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Spielbildschirm: Hegemonie-Credits, Runs, Tode, Abschüsse, Geld, Spielzeit und geschaffte Ebenen jedes Gungeoneers sowie die Freischalt-Flags (besiegte Bosse, Shop-Freischaltungen, Fortschritt der Helfer) als Häkchen. Die XOR-Verschlüsselung des Spielstands wird für dich erledigt. An einem öffentlichen Spielstand geprüft, noch nicht im Spiel ausprobiert
+
+Helper and quest progress
+= Fortschritt von Helfern und Aufgaben
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Nur Gegenstände, die der Spieler besitzt, lassen sich ausrüsten, damit das Spiel nie eine Ausrüstung lädt, die es nicht gibt.
+
+Other flags
+= Weitere Flags
+
+Primary weapon
+= Primärwaffe
+
+Secondary weapon
+= Sekundärwaffe
+
+Shop unlocks
+= Shop-Freischaltungen
+
+Super
+= Super
+
+Supers owned
+= Besitzende Supers
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Die eigenen Markierungen des Spiels für besiegte Bosse, freigeschaltete Shop-Gegenstände und getroffene Helfer. Ein angehaktes Flag steht im Spielstand. Wenn du eines abhakst, behandelt das Spiel es als noch nicht erreicht, und ein Flag, das das Spiel erst später selbst setzen würde, kann eine Szene überspringen – ändere sie also nur, wenn du weißt, was ein Flag bewirkt.
+
+
+Weapons owned
+= Besitzende Waffen
+
+Weapons, supers and charms, player {0}
+= Waffen, Supers und Talismane, Spieler {0}
+
+e.g. blueprint, boss
+= z. B. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} von {2})
+

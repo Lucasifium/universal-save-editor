@@ -10110,8 +10110,8 @@ Slot 8
 Slot points
 = Puntos de ranura
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (una línea de versión y luego JSON con XOR usando la clave propia del juego; ambas cosas se gestionan por usted). Estadísticas de cada Gungeoneer, incluidos los créditos de la Hegemonía. Las armas, objetos y flags desbloqueados están en el árbol.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (una línea de versión y luego JSON con XOR usando la clave propia del juego; ambas cosas se encargan solas). Las estadísticas de cada Gungeoneer, incluidos los créditos de la Hegemonía. Las marcas de desbloqueo son casillas en sus propias pestañas; las armas y objetos encontrados están en el Árbol.
 
 Slots destroyed
 = Ranuras destruidas
@@ -27564,9 +27564,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Pantalla del juego: el tiempo de juego, las muertes y la cantidad de New Game Plus de cada ranura de partida. El texto codificado se decodifica y se vuelve a codificar por usted; comprobado con una partida pública, aún no probado en el juego
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Pantalla del juego: los créditos de Hegemony, partidas, muertes, bajas, dinero, tiempo de juego y pisos superados de cada Gungeoneer. El cifrado XOR de la partida se gestiona por usted. Comprobado con una partida pública, aún no probado en el juego
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Pantalla del juego: cada ranura del Mania Mode y del Encore Mode (estado, personaje, zona, vidas, puntuación, Chaos Emeralds, continuaciones, próxima fase especial), modificada en el sitio. Comprobado con partidas públicas, aún no probado en el juego
 
@@ -39200,3 +39197,76 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nombre>.whs de Saved Games\kingdomcome\saves\playline<n>. Las habilidades de Henry como experiencia, con el nivel que da cada una (el nivel 20 son 6.700 de experiencia), y sus atributos como experiencia (solo se muestran). La partida se desempaqueta, se cambia y se vuelve a empaquetar, y se rehace su comprobación MD5. Cierra antes el juego.
+
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Un cuphead_player_data_v1_slot_<n>.sav (JSON sin cifrar). Monedas, muertes, deseos y desbloqueos, las armas, supers y amuletos que tiene y lleva cada jugador, y la nota de cada nivel y la dificultad más alta superada (0 es D-, 11 es A+, 12 es S, 13 es P; 0 Simple, 1 Normal, 2 Experto).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Un objeto marcado está en el inventario de la tienda. Al comprar un objeto en el juego también se gasta su precio en monedas; marcarlo aquí no cuesta nada.
+
+Achievement marks
+= Marcas de logros
+
+Charms owned
+= Amuletos que tiene
+
+Completed
+= Completado
+
+Completed as Chalice, player 1
+= Completado como Srta. Cáliz, jugador 1
+
+Completed as Chalice, player 2
+= Completado como Srta. Cáliz, jugador 2
+
+Difficulty beaten
+= Dificultad superada
+
+Equipped, player {0}
+= Equipado, jugador {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Pantalla de juego: créditos de la Hegemonía, partidas, muertes, bajas, dinero, tiempo de juego y niveles superados de cada Gungeoneer, y las marcas de desbloqueo (jefes derrotados, desbloqueos de la tienda, progreso de los ayudantes) como casillas. El cifrado XOR del guardado se encarga solo. Comprobado en un guardado público, aún no probado en el juego
+
+Helper and quest progress
+= Progreso de ayudantes y misiones
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Solo se pueden equipar objetos que el jugador posee, así el juego nunca carga un equipamiento que no tiene.
+
+Other flags
+= Otras marcas
+
+Primary weapon
+= Arma principal
+
+Secondary weapon
+= Arma secundaria
+
+Shop unlocks
+= Desbloqueos de la tienda
+
+Super
+= Súper
+
+Supers owned
+= Supers que tiene
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Las marcas propias del juego para jefes derrotados, objetos de la tienda desbloqueados y ayudantes conocidos. Una marca activada está en el guardado. Al desmarcar una, el juego la trata como aún no alcanzada, y marcar una que el juego solo pondría más tarde puede saltarse una escena; cámbialas solo si sabes qué hace cada una.
+
+
+Weapons owned
+= Armas que tiene
+
+Weapons, supers and charms, player {0}
+= Armas, supers y amuletos, jugador {0}
+
+e.g. blueprint, boss
+= p. ej. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} de {2})
+

@@ -10120,8 +10120,8 @@ Slot 8
 Slot points
 = 슬롯 포인트
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (버전 줄 다음에 게임 고유 키로 XOR 처리된 JSON이 이어지며, 둘 다 자동으로 처리됩니다). 각 Gungeoneer의 통계(Hegemony 크레딧 포함)입니다. 해금된 총, 아이템, 플래그는 트리에 있습니다.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (버전 줄 다음에 게임 고유 키로 XOR된 JSON. 둘 다 자동으로 처리됩니다). 각 건저니어의 통계(헤게모니 크레딧 포함). 해금 플래그는 전용 탭의 체크로 표시되고, 발견한 총과 아이템은 트리에 있습니다.
 
 Slots destroyed
 = 파괴한 슬롯 수
@@ -27559,9 +27559,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = 게임 화면: 각 세이브 슬롯의 플레이 시간, 사망 횟수, New Game Plus 횟수. 스크램블된 텍스트는 자동으로 해제했다가 다시 스크램블합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= 게임 화면: 모든 Gungeoneer의 Hegemony 크레딧, 런, 사망, 처치, 돈, 플레이 시간, 클리어한 층. 세이브의 XOR 암호화는 자동으로 처리됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = 게임 화면: 모든 Mania Mode 및 Encore Mode 슬롯(상태, 캐릭터, 존, 목숨, 점수, 카오스 에메랄드, 컨티뉴, 다음 스페셜 스테이지)을 그 자리에서 변경합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
@@ -39210,3 +39207,76 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = Saved Games\kingdomcome\saves\playline<n>의 <이름>.whs. 헨리의 기술을 경험치와 각각이 주는 레벨로 표시하고(레벨 20은 경험치 6,700), 능력치는 경험치로 표시만 합니다. 세이브를 풀어 바꾼 뒤 다시 묶고 MD5 검사를 다시 만듭니다. 먼저 게임을 닫으세요.
+
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= cuphead_player_data_v1_slot_<n>.sav (일반 JSON). 코인, 사망 횟수, 소원, 해금 요소, 각 플레이어가 보유하고 장착한 무기·슈퍼·참, 각 레벨의 등급과 클리어한 최고 난이도 (0은 D-, 11은 A+, 12는 S, 13은 P; 0 심플, 1 노멀, 2 엑스퍼트).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= 체크한 항목은 상점 보유 목록에 들어갑니다. 게임에서 구매하면 가격만큼 코인도 소모되지만, 여기서 체크하는 것은 코인이 들지 않습니다.
+
+Achievement marks
+= 업적 표시
+
+Charms owned
+= 보유한 참
+
+Completed
+= 클리어
+
+Completed as Chalice, player 1
+= 미스 챌리스로 클리어, 플레이어 1
+
+Completed as Chalice, player 2
+= 미스 챌리스로 클리어, 플레이어 2
+
+Difficulty beaten
+= 클리어한 난이도
+
+Equipped, player {0}
+= 장착 중, 플레이어 {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= 게임 화면: 각 건저니어의 헤게모니 크레딧, 도전 횟수, 사망, 처치 수, 돈, 플레이 시간, 클리어한 층, 그리고 해금 플래그(처치한 보스, 상점 해금, 조력자 진행)를 체크로 표시합니다. 세이브의 XOR 암호화는 자동으로 처리됩니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+
+Helper and quest progress
+= 조력자 및 퀘스트 진행
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= 플레이어가 보유한 항목만 장착할 수 있어서, 게임이 없는 장비를 불러오는 일이 없습니다.
+
+Other flags
+= 기타 플래그
+
+Primary weapon
+= 주무기
+
+Secondary weapon
+= 보조 무기
+
+Shop unlocks
+= 상점 해금
+
+Super
+= 슈퍼
+
+Supers owned
+= 보유한 슈퍼
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= 쓰러뜨린 보스, 해금한 상점 아이템, 만난 조력자에 대해 게임이 직접 쓰는 표시입니다. 체크된 플래그는 세이브에 들어 있습니다. 해제하면 게임은 아직 도달하지 않은 것으로 취급하고, 게임이 나중에 직접 설정할 플래그를 체크하면 장면을 건너뛸 수 있으니 플래그의 역할을 알 때만 바꾸세요.
+
+
+Weapons owned
+= 보유한 무기
+
+Weapons, supers and charms, player {0}
+= 무기, 슈퍼, 참, 플레이어 {0}
+
+e.g. blueprint, boss
+= 예: blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1}/{2})
+
