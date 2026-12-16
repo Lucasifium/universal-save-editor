@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Raft and Terraria call inventory slots item slots (German and Chinese showed them as save slots); long lists on table screens scroll in a box of steady size, as the other screens' lists do
 - Fixed: The Sims 4 trait slots can be swapped again (they showed as "group of 3"); Baldur's Gate 3 and Pathfinder leave the character picker off the party-wide tabs; drop-downs in the weapon tables of Grand Theft Auto III and Vice City (and other table screens) line up; filter boxes on table screens get a hint; RimWorld saves with an unnamed colony get a title; Final Fantasy VII materia and Elden Ring spell slots are no longer called save slots in German and Chinese; Octopath Traveler II's first traveller moved into the header card
 - Etherlords: a Heroes table per player (level, experience, skill upgrades) and resources for all four players, wherever the save keeps them; checked on public saves, not yet tried in the game
 - Tears of the Kingdom: new Weapons, Bows and Shields tables with each item's name, durability, bonus (kind and value) and what is fused to it; durability and bonus can be edited. Checked on a public save, not yet tried in the game.

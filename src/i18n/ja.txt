@@ -29799,6 +29799,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo：このオートセーブが保持するプレイヤー（ゲームはここからプレイヤーを読み込みます）。
 
 # src/game_ui/raft.rs
+Item slot {0}
+= アイテムスロット {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = 保管箱にすでにある板、ヤシの葉、スクラップ、プラスチック、ロープ、釘、石、砂、粘土、ガラス、鉱石、インゴット、ボルト、ちょうつがい、回路基板、ツルの粘液、羽根、土、羊毛、革を、ゲームのスタック上限である20まで増やします。道具、食料、設計図、植物など他のものには触れません。
 
