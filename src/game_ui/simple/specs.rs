@@ -4627,7 +4627,7 @@ const NOITA: Spec = Spec {
     accent: (180, 60, 200),
     kind: Some("XML"),
     markers: &["/Entity/WalletComponent/@money", "/Entity/DamageModelComponent/@hp"],
-    subtitle: "player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.",
+    subtitle: "player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.",
     tiles: &[("Gold", "/Entity/WalletComponent/@money"), ("Health (stored)", "/Entity/DamageModelComponent/@hp"), ("Max health (stored)", "/Entity/DamageModelComponent/@max_hp")],
     sections: &[
         Section {
@@ -4669,7 +4669,7 @@ const NOITA: Spec = Spec {
             names: &[],
         },
         Table {
-            title: "Wand 1 spells",
+            title: "Slot 1 spells",
             path: "/Entity/Entity/2/Entity/0/Entity",
             name: &["/ItemActionComponent/@action_id"],
             cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
@@ -4677,7 +4677,7 @@ const NOITA: Spec = Spec {
             names: &[],
         },
         Table {
-            title: "Wand 2 spells",
+            title: "Slot 2 spells",
             path: "/Entity/Entity/2/Entity/1/Entity",
             name: &["/ItemActionComponent/@action_id"],
             cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
@@ -4685,7 +4685,7 @@ const NOITA: Spec = Spec {
             names: &[],
         },
         Table {
-            title: "Wand 3 spells",
+            title: "Slot 3 spells",
             path: "/Entity/Entity/2/Entity/2/Entity",
             name: &["/ItemActionComponent/@action_id"],
             cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
@@ -4693,8 +4693,40 @@ const NOITA: Spec = Spec {
             names: &[],
         },
         Table {
-            title: "Wand 4 spells",
+            title: "Slot 4 spells",
             path: "/Entity/Entity/2/Entity/3/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 5 spells",
+            path: "/Entity/Entity/2/Entity/4/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 6 spells",
+            path: "/Entity/Entity/2/Entity/5/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 7 spells",
+            path: "/Entity/Entity/2/Entity/6/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 8 spells",
+            path: "/Entity/Entity/2/Entity/7/Entity",
             name: &["/ItemActionComponent/@action_id"],
             cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
             only: &[],

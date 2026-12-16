@@ -27724,8 +27724,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Oyun ekranı: altın, mücevherler, tesis ve silah malzemeleri ile her subayın saldırısı, savunması, sağlığı ve silah uyumluluk yıldızları. Şifreli kayıt açılır ve her iki sağlama toplamı doğru tutulur. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Oyun ekranı: player.xml'den altın, harcanan altın ve sağlık. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Oyun ekranı: altın, can, her asanın değerleri (mana, kapasite, yeniden dolum, atış gecikmesi, saçılma) ve büyülerinin kalan kullanımları, player.xml'den. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Oyun ekranı: altın, demir, çelik, kan, jotunjarn, cevherler ve kan taşı, bulunan sırlar ve biten turlar. Düz JSON; herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
@@ -39598,21 +39598,33 @@ Spread (degrees)
 Shuffle
 = Karıştır
 
-Wand 1 spells
-= Asa 1 büyüleri
-
-Wand 2 spells
-= Asa 2 büyüleri
-
-Wand 3 spells
-= Asa 3 büyüleri
-
-Wand 4 spells
-= Asa 4 büyüleri
-
 Uses left (-1: unlimited)
 = Kalan kullanım (-1: sınırsız)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 klasöründeki player.xml (önce oyunu kapatın). Altın ve can (oyun kayıtlı değerin 25 katını gösterir), her asanın değerleri ve her büyünün kalan kullanımı. Bir asanın büyüleri burada eklenemez veya çıkarılamaz ve kapasitesi en az büyü sayısı kadar kalmalıdır. Yetenekler dosyanın içindeki varlıklardır, Ağaç'ta bulunur.
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 klasöründeki player.xml (önce oyunu kapatın). Altın ve can (oyun kayıtlı değerin 25 katını gösterir), her asanın değerleri ve her büyünün kalan kullanımı. Bir asanın büyüleri (taşınan eşyalar arasındaki yuvasına göre; şişe olan yuvalar boş kalır) burada eklenemez veya çıkarılamaz ve kapasitesi en az büyü sayısı kadar kalmalıdır. Yetenekler dosyanın içindeki varlıklardır, Ağaç'ta bulunur.
+
+Slot 1 spells
+= 1. yuvanın büyüleri
+
+Slot 2 spells
+= 2. yuvanın büyüleri
+
+Slot 3 spells
+= 3. yuvanın büyüleri
+
+Slot 4 spells
+= 4. yuvanın büyüleri
+
+Slot 5 spells
+= 5. yuvanın büyüleri
+
+Slot 6 spells
+= 6. yuvanın büyüleri
+
+Slot 7 spells
+= 7. yuvanın büyüleri
+
+Slot 8 spells
+= 8. yuvanın büyüleri
 

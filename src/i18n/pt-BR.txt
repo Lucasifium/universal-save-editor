@@ -27706,8 +27706,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Tela do jogo: ouro, gemas, materiais de instalações e de armas, e as estrelas de ataque, defesa, saúde e compatibilidade de arma de cada oficial. O save criptografado é aberto e os dois checksums mantidos corretos. Verificado em um save público, ainda não testado no jogo
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Tela do jogo: ouro, ouro gasto e saúde de player.xml. Verificado em um save público, ainda não testado no jogo
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Tela do jogo: ouro, saúde, estatísticas de cada varinha (mana, capacidade, recarga, atraso de lançamento, dispersão) e usos restantes de seus feitiços de player.xml. Verificado em um save público, ainda não testado no jogo
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Tela do jogo: ouro, ferro, aço, sangue, jotunjarn, os minérios e a bloodstone, segredos encontrados e partidas concluídas. JSON simples; verificado em um save público, ainda não testado no jogo
@@ -39569,21 +39569,33 @@ Spread (degrees)
 Shuffle
 = Embaralhar
 
-Wand 1 spells
-= Feitiços da varinha 1
-
-Wand 2 spells
-= Feitiços da varinha 2
-
-Wand 3 spells
-= Feitiços da varinha 3
-
-Wand 4 spells
-= Feitiços da varinha 4
-
 Uses left (-1: unlimited)
 = Usos restantes (-1: ilimitado)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml da pasta save00 (feche o jogo antes). Ouro e saúde (o jogo mostra 25 vezes o valor salvo), as estatísticas de cada varinha e os usos restantes de cada feitiço. Os feitiços de uma varinha não podem ser adicionados nem removidos aqui, e a capacidade dela deve continuar pelo menos igual ao número de feitiços. Vantagens são entidades dentro do arquivo, na Árvore.
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml da pasta save00 (feche o jogo antes). Ouro e saúde (o jogo mostra 25 vezes o valor salvo), as estatísticas de cada varinha e os usos restantes de cada feitiço. Os feitiços de uma varinha (pelo espaço dela entre os itens carregados; espaços com frascos ficam vazios) não podem ser adicionados nem removidos aqui, e a capacidade dela deve continuar pelo menos igual ao número de feitiços. Vantagens são entidades dentro do arquivo, na Árvore.
+
+Slot 1 spells
+= Feitiços do espaço 1
+
+Slot 2 spells
+= Feitiços do espaço 2
+
+Slot 3 spells
+= Feitiços do espaço 3
+
+Slot 4 spells
+= Feitiços do espaço 4
+
+Slot 5 spells
+= Feitiços do espaço 5
+
+Slot 6 spells
+= Feitiços do espaço 6
+
+Slot 7 spells
+= Feitiços do espaço 7
+
+Slot 8 spells
+= Feitiços do espaço 8
 

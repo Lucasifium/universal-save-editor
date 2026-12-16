@@ -27782,8 +27782,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣、寶石、設施和武器材料，以及每位武將的攻擊、防禦、生命和武器適性星級。加密的存檔會被開啟，並保持兩個總和檢查碼正確。已在公開存檔上檢查，尚未在遊戲中測試
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= 遊戲畫面：來自 player.xml 的金幣、已花費金幣和生命值。已在公開存檔上檢查，尚未在遊戲中測試
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= 遊戲畫面:player.xml 中的金幣、生命值、每根法杖的屬性(法力、容量、充能、施放延遲、散射)及其法術的剩餘使用次數。已在公開存檔上檢查,尚未在遊戲中試過
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = 遊戲畫面：金幣、鐵、鋼、血、jotunjarn、礦石和 bloodstone、已發現的秘密以及已完成的遊玩次數。純 JSON；已在公開存檔上檢查，尚未在遊戲中測試
@@ -39650,21 +39650,33 @@ Spread (degrees)
 Shuffle
 = 亂序
 
-Wand 1 spells
-= 法杖 1 的法術
-
-Wand 2 spells
-= 法杖 2 的法術
-
-Wand 3 spells
-= 法杖 3 的法術
-
-Wand 4 spells
-= 法杖 4 的法術
-
 Uses left (-1: unlimited)
 = 剩餘使用次數(-1:無限)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 資料夾中的 player.xml(請先關閉遊戲)。金幣與生命值(遊戲顯示的是儲存值的 25 倍)、每根法杖的屬性以及每個法術的剩餘使用次數。此處不能新增或移除法杖的法術,且其容量不得小於法術數量。天賦是檔案內的實體,位於樹中。
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 資料夾中的 player.xml(請先關閉遊戲)。金幣與生命值(遊戲顯示的是儲存值的 25 倍)、每根法杖的屬性以及每個法術的剩餘使用次數。此處不能新增或移除法杖的法術(依其在攜帶物品中的欄位;放藥瓶的欄位為空),且其容量不得小於法術數量。天賦是檔案內的實體,位於樹中。
+
+Slot 1 spells
+= 欄位 1 的法術
+
+Slot 2 spells
+= 欄位 2 的法術
+
+Slot 3 spells
+= 欄位 3 的法術
+
+Slot 4 spells
+= 欄位 4 的法術
+
+Slot 5 spells
+= 欄位 5 的法術
+
+Slot 6 spells
+= 欄位 6 的法術
+
+Slot 7 spells
+= 欄位 7 的法術
+
+Slot 8 spells
+= 欄位 8 的法術
 

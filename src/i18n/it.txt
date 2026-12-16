@@ -27724,8 +27724,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Schermata del gioco: oro, gemme, materiali di strutture e armi, e attacco, difesa, salute e stelle di compatibilità con le armi di ogni ufficiale. Il salvataggio cifrato viene aperto ed entrambi i checksum mantenuti corretti. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Schermata del gioco: oro, oro speso e salute da player.xml. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Schermata di gioco: oro, salute, statistiche di ogni bacchetta (mana, capacità, ricarica, ritardo di lancio, dispersione) e usi rimasti dei suoi incantesimi da player.xml. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Schermata del gioco: oro, ferro, acciaio, sangue, jotunjarn, i minerali e la pietra di sangue, segreti trovati e partite concluse. JSON semplice; verificato su un salvataggio pubblico, non ancora provato nel gioco
@@ -39600,21 +39600,33 @@ Spread (degrees)
 Shuffle
 = Mescola
 
-Wand 1 spells
-= Incantesimi della bacchetta 1
-
-Wand 2 spells
-= Incantesimi della bacchetta 2
-
-Wand 3 spells
-= Incantesimi della bacchetta 3
-
-Wand 4 spells
-= Incantesimi della bacchetta 4
-
 Uses left (-1: unlimited)
 = Usi rimasti (-1: illimitato)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml dalla cartella save00 (chiudi prima il gioco). Oro e salute (il gioco mostra 25 volte il valore salvato), le statistiche di ogni bacchetta e gli usi rimasti di ogni incantesimo. Gli incantesimi di una bacchetta non si possono aggiungere o rimuovere qui, e la sua capacità deve restare almeno pari al numero di incantesimi. I vantaggi sono entità nel file, nell'Albero.
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml dalla cartella save00 (chiudi prima il gioco). Oro e salute (il gioco mostra 25 volte il valore salvato), le statistiche di ogni bacchetta e gli usi rimasti di ogni incantesimo. Gli incantesimi di una bacchetta (in base al suo slot tra gli oggetti trasportati; gli slot con fiasche restano vuoti) non si possono aggiungere o rimuovere qui, e la sua capacità deve restare almeno pari al numero di incantesimi. I vantaggi sono entità nel file, nell'Albero.
+
+Slot 1 spells
+= Incantesimi dello slot 1
+
+Slot 2 spells
+= Incantesimi dello slot 2
+
+Slot 3 spells
+= Incantesimi dello slot 3
+
+Slot 4 spells
+= Incantesimi dello slot 4
+
+Slot 5 spells
+= Incantesimi dello slot 5
+
+Slot 6 spells
+= Incantesimi dello slot 6
+
+Slot 7 spells
+= Incantesimi dello slot 7
+
+Slot 8 spells
+= Incantesimi dello slot 8
 

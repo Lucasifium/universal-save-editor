@@ -27738,8 +27738,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Écran de jeu : or, gemmes, matériaux d'installations et d'armes, et attaque, défense, santé et étoiles de compatibilité d'arme de chaque officier. La sauvegarde chiffrée est ouverte et les deux sommes de contrôle maintenues correctes. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Écran de jeu : or, or dépensé et santé depuis player.xml. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Écran de jeu : or, santé, statistiques de chaque baguette (mana, capacité, rechargement, délai de lancer, dispersion) et utilisations restantes de ses sorts depuis player.xml. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Écran de jeu : or, fer, acier, sang, jotunjarn, minerais et bloodstone, secrets trouvés et parties terminées. JSON simple ; vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
@@ -39605,21 +39605,33 @@ Spread (degrees)
 Shuffle
 = Mélanger
 
-Wand 1 spells
-= Sorts de la baguette 1
-
-Wand 2 spells
-= Sorts de la baguette 2
-
-Wand 3 spells
-= Sorts de la baguette 3
-
-Wand 4 spells
-= Sorts de la baguette 4
-
 Uses left (-1: unlimited)
 = Utilisations restantes (-1 : illimité)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml du dossier save00 (fermez d'abord le jeu). Or et santé (le jeu affiche 25 fois la valeur enregistrée), les statistiques de chaque baguette et les utilisations restantes de chaque sort. Les sorts d'une baguette ne peuvent pas être ajoutés ni retirés ici, et sa capacité doit rester au moins égale au nombre de sorts. Les atouts sont des entités dans le fichier, dans l'arborescence.
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml du dossier save00 (fermez d'abord le jeu). Or et santé (le jeu affiche 25 fois la valeur enregistrée), les statistiques de chaque baguette et les utilisations restantes de chaque sort. Les sorts d'une baguette (selon son emplacement parmi les objets portés ; les emplacements de fioles restent vides) ne peuvent pas être ajoutés ni retirés ici, et sa capacité doit rester au moins égale au nombre de sorts. Les atouts sont des entités dans le fichier, dans l'arborescence.
+
+Slot 1 spells
+= Sorts de l'emplacement 1
+
+Slot 2 spells
+= Sorts de l'emplacement 2
+
+Slot 3 spells
+= Sorts de l'emplacement 3
+
+Slot 4 spells
+= Sorts de l'emplacement 4
+
+Slot 5 spells
+= Sorts de l'emplacement 5
+
+Slot 6 spells
+= Sorts de l'emplacement 6
+
+Slot 7 spells
+= Sorts de l'emplacement 7
+
+Slot 8 spells
+= Sorts de l'emplacement 8
 

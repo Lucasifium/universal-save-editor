@@ -27724,8 +27724,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = 게임 화면: 골드, 보석, 시설 및 무기 재료, 각 장수의 공격, 방어, 체력, 무기 호환 별. 암호화된 세이브를 열고 두 체크섬은 올바르게 유지합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= 게임 화면: player.xml의 골드, 사용한 골드, 체력. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= 게임 화면: player.xml의 골드, 체력, 각 완드의 능력치(마나, 용량, 재충전, 시전 지연, 퍼짐)와 주문의 남은 사용 횟수. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = 게임 화면: 골드, 철, 강철, 피, jotunjarn, 광석과 bloodstone, 발견한 비밀, 완료한 런. 일반 JSON이며 공개 세이브로 확인했고 게임에서는 아직 시험하지 않았습니다
@@ -39600,21 +39600,33 @@ Spread (degrees)
 Shuffle
 = 섞기
 
-Wand 1 spells
-= 완드 1 주문
-
-Wand 2 spells
-= 완드 2 주문
-
-Wand 3 spells
-= 완드 3 주문
-
-Wand 4 spells
-= 완드 4 주문
-
 Uses left (-1: unlimited)
 = 남은 사용 횟수(-1: 무제한)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 폴더의 player.xml(먼저 게임을 닫으세요). 골드와 체력(게임은 저장된 값의 25배를 표시합니다), 각 완드의 능력치, 각 주문의 남은 사용 횟수. 여기서는 완드의 주문을 추가하거나 제거할 수 없으며, 용량은 주문 수 이상으로 유지해야 합니다. 퍽은 파일 안의 엔티티이며 트리에 있습니다.
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 폴더의 player.xml(먼저 게임을 닫으세요). 골드와 체력(게임은 저장된 값의 25배를 표시합니다), 각 완드의 능력치, 각 주문의 남은 사용 횟수. 여기서는 완드의 주문(소지품 안의 슬롯 기준, 플라스크가 있는 슬롯은 비어 있음)을 추가하거나 제거할 수 없으며, 용량은 주문 수 이상으로 유지해야 합니다. 퍽은 파일 안의 엔티티이며 트리에 있습니다.
+
+Slot 1 spells
+= 슬롯 1 주문
+
+Slot 2 spells
+= 슬롯 2 주문
+
+Slot 3 spells
+= 슬롯 3 주문
+
+Slot 4 spells
+= 슬롯 4 주문
+
+Slot 5 spells
+= 슬롯 5 주문
+
+Slot 6 spells
+= 슬롯 6 주문
+
+Slot 7 spells
+= 슬롯 7 주문
+
+Slot 8 spells
+= 슬롯 8 주문
 

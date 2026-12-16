@@ -27788,8 +27788,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = 游戏界面：金币、宝石、设施和武器材料，以及每位武将的攻击、防御、生命和武器适性星级。加密的存档会被打开，并保持两个校验和正确。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= 游戏界面：来自 player.xml 的金币、已花费金币和生命值。已在公开存档上检查，尚未在游戏中测试
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= 游戏界面:player.xml 中的金币、生命值、每根法杖的属性(法力、容量、充能、施放延迟、散射)及其法术的剩余使用次数。已在公开存档上检查,尚未在游戏中试过
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = 游戏界面：金币、铁、钢、血、jotunjarn、矿石和 bloodstone、已发现的秘密以及已完成的游玩次数。纯 JSON；已在公开存档上检查，尚未在游戏中测试
@@ -39649,21 +39649,33 @@ Spread (degrees)
 Shuffle
 = 乱序
 
-Wand 1 spells
-= 法杖 1 的法术
-
-Wand 2 spells
-= 法杖 2 的法术
-
-Wand 3 spells
-= 法杖 3 的法术
-
-Wand 4 spells
-= 法杖 4 的法术
-
 Uses left (-1: unlimited)
 = 剩余使用次数(-1:无限)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= save00 文件夹中的 player.xml(请先关闭游戏)。金币和生命值(游戏显示的是存储值的 25 倍)、每根法杖的属性以及每个法术的剩余使用次数。此处不能添加或移除法杖的法术,且其容量不得小于法术数量。祝福是文件内的实体,位于树中。
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= save00 文件夹中的 player.xml(请先关闭游戏)。金币和生命值(游戏显示的是存储值的 25 倍)、每根法杖的属性以及每个法术的剩余使用次数。此处不能添加或移除法杖的法术(按其在携带物品中的栏位;放药瓶的栏位为空),且其容量不得小于法术数量。祝福是文件内的实体,位于树中。
+
+Slot 1 spells
+= 栏位 1 的法术
+
+Slot 2 spells
+= 栏位 2 的法术
+
+Slot 3 spells
+= 栏位 3 的法术
+
+Slot 4 spells
+= 栏位 4 的法术
+
+Slot 5 spells
+= 栏位 5 的法术
+
+Slot 6 spells
+= 栏位 6 的法术
+
+Slot 7 spells
+= 栏位 7 的法术
+
+Slot 8 spells
+= 栏位 8 的法术
 

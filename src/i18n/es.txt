@@ -27729,8 +27729,8 @@ Game screen: gold, experience, ability scores, hit points, alignment, skills and
 Game screen: gold, gems, facility and weapon materials, and each officer's attack, defence, health and weapon-compatibility stars. The encrypted save is opened and both checksums kept right. Checked on a public save, not yet tried in the game
 = Pantalla del juego: oro, gemas, materiales de instalaciones y de armas, y el ataque, defensa, salud y estrellas de compatibilidad de armas de cada oficial. La partida cifrada se abre y se mantienen correctas ambas sumas de verificación. Comprobado con una partida pública, aún no probado en el juego
 
-Game screen: gold, gold spent and health from player.xml. Checked on a public save, not yet tried in the game
-= Pantalla del juego: oro, oro gastado y salud de player.xml. Comprobado con una partida pública, aún no probado en el juego
+Game screen: gold, health, each wand's statistics (mana, capacity, recharge, cast delay, spread) and its spells' uses left from player.xml. Checked on a public save, not yet tried in the game
+= Pantalla del juego: oro, salud, las estadísticas de cada varita (maná, capacidad, recarga, retardo de lanzamiento, dispersión) y los usos restantes de sus hechizos desde player.xml. Comprobado en una partida pública, aún no probado en el juego
 
 Game screen: gold, iron, steel, blood, jotunjarn, the ores and bloodstone, secrets found and finished runs. Plain JSON; checked on a public save, not yet tried in the game
 = Pantalla del juego: oro, hierro, acero, sangre, jotunjarn, los minerales y la piedra de sangre, secretos encontrados y partidas terminadas. JSON simple; comprobado con una partida pública, aún no probado en el juego
@@ -39590,21 +39590,33 @@ Spread (degrees)
 Shuffle
 = Mezclar
 
-Wand 1 spells
-= Hechizos de la varita 1
-
-Wand 2 spells
-= Hechizos de la varita 2
-
-Wand 3 spells
-= Hechizos de la varita 3
-
-Wand 4 spells
-= Hechizos de la varita 4
-
 Uses left (-1: unlimited)
 = Usos restantes (-1: ilimitado)
 
-player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
-= player.xml de la carpeta save00 (cierra antes el juego). Oro y salud (el juego muestra 25 veces el valor guardado), las estadísticas de cada varita y los usos restantes de cada hechizo. Aquí no se pueden añadir ni quitar hechizos de una varita, y su capacidad debe seguir siendo al menos igual al número de hechizos. Las ventajas son entidades dentro del archivo, en el Árbol.
+player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.
+= player.xml de la carpeta save00 (cierra antes el juego). Oro y salud (el juego muestra 25 veces el valor guardado), las estadísticas de cada varita y los usos restantes de cada hechizo. Aquí no se pueden añadir ni quitar hechizos de una varita (según su hueco entre los objetos que llevas; los huecos con frascos quedan vacíos), y su capacidad debe seguir siendo al menos igual al número de hechizos. Las ventajas son entidades dentro del archivo, en el Árbol.
+
+Slot 1 spells
+= Hechizos del hueco 1
+
+Slot 2 spells
+= Hechizos del hueco 2
+
+Slot 3 spells
+= Hechizos del hueco 3
+
+Slot 4 spells
+= Hechizos del hueco 4
+
+Slot 5 spells
+= Hechizos del hueco 5
+
+Slot 6 spells
+= Hechizos del hueco 6
+
+Slot 7 spells
+= Hechizos del hueco 7
+
+Slot 8 spells
+= Hechizos del hueco 8
 
