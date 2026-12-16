@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Buscar de nuevo en las unidades
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save (JSON envuelto en base64, se abre y cierra por usted). Lágrimas de Expiación, salud y fervor actuales, los niveles de mejora de cada atributo, número de frascos y culpa, y lo que posee por nombre: las cuentas de rosario y los corazones de espada se pueden añadir o quitar; las oraciones, reliquias, huesos y objetos de misión solo se muestran, ya que tenerlos antes de tiempo puede romper la historia.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= Pantalla del juego: Tears of Atonement, salud y fervor, frascos de bilis, cada mejora permanente de estadísticas, porcentaje de completado y tiempo de juego, y los objetos que posee por nombre (las cuentas de rosario y los corazones de espada se pueden añadir o quitar). La envoltura base64 de la partida se abre y se cierra por usted. Comprobado con partidas públicas, aún no probado en el juego
+
+Rosary beads
+= Cuentas de rosario
+
+Prayers
+= Oraciones
+
+Sword hearts
+= Corazones de espada
+
+Bones of the Ossuary
+= Huesos del Osario
+
+Add all missing
+= Añadir todos los que faltan
+
+Adds the ones you don't have yet; story and quest items are left out.
+= Añade los que aún no tiene; se dejan fuera los objetos de historia y de misión.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= Una entrada marcada se posee. Marcarla la añade como si se acabara de encontrar; desmarcarla la quita de la partida.
+
+This save can't add or remove entries here.
+= Esta partida no puede añadir ni quitar entradas aquí.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= Un objeto de historia o de misión: solo se muestra, ya que añadirlo o quitarlo puede romper el juego.
+
+Worn or equipped: take it off in the game first.
+= Puesto o equipado: quíteselo primero en el juego.
+
 # src/app/help.rs
 
 Help
@@ -12100,9 +12138,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = savegameN.sav en la carpeta remote de Steam. La partida no tiene suma de verificación; cierre antes el juego.
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save (JSON envuelto en base64, se abre y cierra por usted). Lágrimas de Expiación, salud y fervor actuales, los niveles de mejora de cada atributo, número de frascos y culpa. Las cuentas de rosario, oraciones, reliquias y corazones de espada que se poseen son listas de ids en el Árbol.
 
 sells for
 = vende por
@@ -27338,9 +27373,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Pantalla del juego: Silver Eagles, sales, ganzúas y los niveles de infusión de Health, Shield y Salts; se desempaqueta y se vuelve a empaquetar con el MD5 de la partida. Aún no probado en el juego
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= Pantalla del juego: Tears of Atonement, salud y fervor, frascos de bilis, cada mejora permanente de estadísticas, porcentaje de completado y tiempo de juego. La envoltura base64 de la partida se abre y se cierra por usted. Comprobado con una partida pública, aún no probado en el juego
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Pantalla del juego: fichas Terra, los niveles de terraformación de cada planeta, su oxígeno, sed y salud, los ajustes del juego y las materias primas de su mochila (con un botón «Materiales de fabricación al máximo» que llena las ranuras libres, ya que cada objeto ocupa una ranura). Comprobado con una partida real de final del juego, aún no probado en el juego

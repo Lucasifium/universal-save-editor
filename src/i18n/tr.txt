@@ -747,6 +747,44 @@ That save was not found at {0}. It was moved or deleted, or its drive is not con
 Search the drives again
 = Sürücüleri yeniden ara
 
+# src/game_ui/simple/owned.rs
+
+savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
+= savegame_N.save (base64 ile sarılmış JSON, sizin için açılır ve kapatılır). Tears of Atonement, mevcut sağlık ve coşku, her istatistiğin yükseltme seviyeleri, şişe sayısı ve suçluluk ile sahip olduklarınız adlarıyla: tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir; dualar, kalıntılar, kemikler ve görev eşyaları yalnızca gösterilir, çünkü bunlara erken sahip olmak hikâyeyi bozabilir.
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves, not yet tried in the game
+= Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi ile sahip olunan eşyalar adlarıyla (tespih taneleri ve kılıç kalpleri eklenip çıkarılabilir). Kaydın base64 sarmalı sizin için açılır ve kapatılır. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+
+Rosary beads
+= Tespih taneleri
+
+Prayers
+= Dualar
+
+Sword hearts
+= Kılıç kalpleri
+
+Bones of the Ossuary
+= Kemikhane kemikleri
+
+Add all missing
+= Eksiklerin tümünü ekle
+
+Adds the ones you don't have yet; story and quest items are left out.
+= Henüz sahip olmadıklarınızı ekler; hikâye ve görev eşyaları dışarıda bırakılır.
+
+A ticked entry is owned. Ticking adds it as if just found; unticking takes it out of the save.
+= İşaretli bir giriş sizindir. İşaretlemek onu yeni bulunmuş gibi ekler; işareti kaldırmak onu kayıttan çıkarır.
+
+This save can't add or remove entries here.
+= Bu kayıt burada giriş ekleyemez veya çıkaramaz.
+
+A story or quest item: shown only, as adding or removing it can break the game.
+= Bir hikâye veya görev eşyası: yalnızca gösterilir, çünkü eklemek veya çıkarmak oyunu bozabilir.
+
+Worn or equipped: take it off in the game first.
+= Giyili veya kuşanılmış: önce oyunda çıkarın.
+
 # src/app/help.rs
 
 Help
@@ -12066,9 +12104,6 @@ savegameN.sav in the Steam remote folder. Each of the four playable characters k
 
 savegameN.sav in the Steam remote folder. The save has no checksum; close the game first.
 = Steam remote klasöründeki savegameN.sav. Kayıtta sağlama toplamı yoktur; önce oyunu kapatın.
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt. Owned rosary beads, prayers, relics and sword hearts are lists of ids in the Tree.
-= savegame_N.save (base64 ile sarılmış JSON, sizin için açılır ve kapatılır). Tears of Atonement, mevcut sağlık ve coşku, her istatistiğin yükseltme seviyeleri, şişe sayısı ve suçluluk. Sahip olunan tespih taneleri, dualar, kalıntılar ve kılıç kalpleri Ağaç'ta kimlik listeleridir.
 
 sells for
 = satış fiyatı
@@ -27333,9 +27368,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Oyun ekranı: Silver Eagles, tuzlar, maymuncuklar ile Sağlık, Kalkan ve Tuz infüzyon seviyeleri; açılır ve kaydın MD5 değeriyle yeniden paketlenir. Oyunda henüz denenmedi
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
-= Oyun ekranı: Tears of Atonement, sağlık ve coşku, safra şişeleri, her kalıcı istatistik yükseltmesi, tamamlanma ve oynama süresi. Kaydın base64 sarmalı sizin için açılır ve kapatılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 Game screen: Terra tokens, each planet's terraformation levels, your oxygen, thirst and health, the game settings, and the raw materials in your backpack (with a Max crafting materials button that fills the free slots, since every item takes one slot). Checked on a real late-game save, not yet tried in the game
 = Oyun ekranı: Terra jetonları, her gezegenin terraformasyon seviyeleri, oksijeniniz, susuzluğunuz ve sağlığınız, oyun ayarları ve sırt çantanızdaki ham maddeler (her eşya bir slot kapladığı için boş slotları dolduran bir Üretim malzemelerini en üste çıkar düğmesiyle). Gerçek bir oyun sonu kaydında denetlendi, oyunda henüz denenmedi
