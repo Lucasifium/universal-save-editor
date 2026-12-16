@@ -53,3 +53,46 @@ fn tab_goes_round_the_dialog_starting_on_cancel() {
     let (x, order) = frame(&ctx, vec![tab(true)]).unwrap();
     assert_eq!((x, order), (cancel, egui::Order::Foreground));
 }
+
+/// A dialog with a text field and two buttons that names no ring of its own.
+fn plain_frame(ctx: &egui::Context, events: Vec<egui::Event>, text: &mut String) -> Option<(f32, egui::Order)> {
+    let mut raw = egui::RawInput { events, screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, egui::vec2(1000.0, 700.0))), ..Default::default() };
+    wrap_dialog_tab(ctx, &mut raw);
+    let _ = ctx.run(raw, |ctx| {
+        begin_dialogs(ctx);
+        egui::CentralPanel::default().show(ctx, |ui| {
+            let _ = ui.button("Behind 1");
+            let _ = ui.button("Behind 2");
+        });
+        modal(ctx, "Name it", |ui| {
+            ui.text_edit_singleline(text);
+            ui.horizontal(|ui| {
+                let _ = ui.button("OK");
+                let _ = ui.button("Close");
+            });
+        });
+    });
+    let id = ctx.memory(|m| m.focused())?;
+    ctx.read_response(id).map(|r| (r.rect.left(), r.layer_id.order))
+}
+
+#[test]
+fn a_dialog_without_its_own_ring_still_keeps_tab_inside() {
+    let ctx = egui::Context::default();
+    let mut text = String::new();
+    for _ in 0..4 {
+        plain_frame(&ctx, vec![], &mut text);
+    }
+    let start = plain_frame(&ctx, vec![], &mut text).expect("the dialog takes focus when it opens");
+    assert_eq!(start.1, egui::Order::Foreground);
+    for _ in 0..8 {
+        let (_, order) = plain_frame(&ctx, vec![tab(false)], &mut text).expect("focus kept");
+        assert_eq!(order, egui::Order::Foreground, "Tab reached a control behind the dialog");
+        plain_frame(&ctx, vec![], &mut text);
+    }
+    for _ in 0..8 {
+        let (_, order) = plain_frame(&ctx, vec![tab(true)], &mut text).expect("focus kept");
+        assert_eq!(order, egui::Order::Foreground, "Shift+Tab reached a control behind the dialog");
+        plain_frame(&ctx, vec![], &mut text);
+    }
+}
