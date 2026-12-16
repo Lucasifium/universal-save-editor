@@ -12236,9 +12236,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = 各小隊的角色(屬性、技能、生命值)位於存檔的 platoon 資料夾:開啟以您的陣營命名的檔案(如 platoon\Nameless_0.platoon)即可檢視其小隊介面。
 
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= 位於 Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 的 GPData_<slot>.sav。Tar 以 BoneShards 形式儲存;Storm Mode 流程保留自己的副本。物品欄中的道具名稱以遊戲文字形式儲存，不會顯示。
-
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = 遊戲資料資料夾中的 HK GameSlot 1 ... 或 HK Autosave Slot(Steam:steamapps\common\SleepingDogsDefinitiveEdition\data)。存檔會被解擾，並在儲存時連同總和檢查碼重新加擾。每條經驗軌道上限為 50,000。
 
@@ -23466,9 +23463,6 @@ Impossible
 Magic attack
 = 魔法攻擊
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= Steam remote 資料夾中的 TLSaveData0_NN。加爾德(存檔清單中也會顯示),以及全部九名角色的等級、經驗值、HP、TP 和基礎屬性。
-
 Fly
 = 飛行
 
@@ -27389,9 +27383,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = 遊戲畫面：Silver Eagles、salts、撬鎖器，以及 Health、Shield 和 Salts 的灌注等級；會解包，並連同存檔的 MD5 重新打包。尚未在遊戲中測試
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= 遊戲畫面：Tar、每個 shell 的 shell 點數、最大生命值、死亡次數、New Game+ 等級，以及 Storm Mode 遊玩的 Tar 和 Glimpses（物品欄物品名稱屬於遊戲文字，不予顯示）。已在公開存檔上檢查，尚未在遊戲中測試
-
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
 = 遊戲畫面：Tears of Atonement、生命值和 fervour、bile flasks、每項永久屬性升級、完成度和遊戲時間。存檔的 base64 外層會為你解開並重新封裝。已在公開存檔上檢查，尚未在遊戲中測試
 
@@ -27709,9 +27700,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = 遊戲畫面：來自 OpenXcom 或 OpenXcom Extended 存檔的資金、已過月數和天數、難度、科學家和工程師、每名士兵的軍銜、任務數、擊殺數和屬性，以及前三個基地的庫存（同樣適用於 The X-Com Files 和 X-Piratez）。儲存時會重寫檔案的資料部分。已在公開存檔上檢查，尚未在遊戲中測試
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= 遊戲畫面：gald（在存檔清單中同樣顯示）以及全部九位角色的等級、經驗、HP、TP 和基礎屬性。已在公開存檔上檢查，尚未在遊戲中測試
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = 遊戲畫面：gald、grade points、記錄、全部九位角色（等級、經驗、HP、TP 和屬性）以及每件物品。Gald 會寫入遊戲儲存它的兩處位置。已在真實存檔上檢查，尚未在遊戲中測試
@@ -29694,9 +29682,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = 金錢、等級、經驗、未分配點數、屬性、技能等級和物品堆。技能和物品顯示遊戲的\n         內部記錄名（真實名稱在遊戲自己的資料庫中）。儲存時存檔會再次加密，\n         並更新其總和檢查碼。
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Munny、等級和經驗、每個角色的 HP、MP 和強化、合成材料以及物品欄中已有的物品。獲得的 Munny 與 munny 一同移動，因此兩個總數仍然一致。
 
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = 每個已儲存物件的數字和刻度都可以編輯（士兵屬性、金錢…）；名稱和其他文字按原樣顯示。
@@ -40041,6 +40026,22 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames 中的 SDAT<nn>.sav。Lucre、攜帶的每種物品數量（消耗品、硬幣和卡片、種子；依遊戲的物品代碼列出）以及每名隊員的等級和總經驗值。環形選單中每種物品最多放 9 個：請讓這個數字不超過持有數量。其他屬性不會依等級重新計算。請先關閉遊戲。
+
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 中的 GPData_<slot>.sav。Tar 以 BoneShards 儲存；Storm 模式的一局有自己的副本。物品依遊戲的物品代碼列出每種消耗品的數量（食物、tar、雕像、代幣、經文等）；每種物品在存檔中保存自己的上限，Intuition 和大多數 tar 物品為 99，其餘為 999。關鍵物品和武器不列出。
+
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= 遊戲畫面：Tar、每個軀殼的軀殼點數、最大生命、死亡次數、新遊戲+等級、Storm 模式的 Tar 和 Glimpses，以及每種消耗品的數量（依遊戲的物品代碼）。已在公開存檔上檢查，尚未在遊戲中試過
+
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= 遊戲畫面：加爾德（也顯示在存檔列表中）、九名角色的等級、經驗值、HP、TP 和基礎屬性，以及每種可用物品、食材和合成素材的數量（依名稱）。已在公開存檔上檢查，尚未在遊戲中試過
+
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Munny、等級和經驗值、每個角色的 HP、MP 和強化、合成素材、已在物品欄中的物品，以及消耗品（可以新增）。獲得的 Munny 會隨 Munny 一起調整，使兩個總數仍然一致。
+
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= Steam remote 資料夾中的 TLSaveData0_NN。加爾德（也顯示在存檔列表中）、九名角色的等級、經驗值、HP、TP 和基礎屬性，以及隊伍攜帶的每種可用物品、食材和合成素材的數量（0 到 99；從 0 設定的物品會被加入）。 沒有等級商店的「物品上限 99」特典時，遊戲中每種可用物品或食材最多只能持有 15 個。
 
 # src/game_ui/simple/specs_more.rs (Etherlords)
 
