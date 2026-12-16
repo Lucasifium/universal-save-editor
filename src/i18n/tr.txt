@@ -27837,8 +27837,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Oyun ekranı: seviye, deneyim, yetenek puanları, can ve enerji hücreleri, keystone'lar, mapstone'lar, ölümler ve açılıp kapatılacak her yetenek ve yetenek ağacı yükseltmesi; yükleme menüsündeki can ve enerji kopyası uyumlu tutulur. Definitive Edition ve orijinal. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= Oyun ekranı: pasif ağaç ve uzmanlaşılmış beceri ağaçları puan puan (ağaçların kuralları içinde), her eşyanın örtük, ek ve benzersiz zarları ile dövme potansiyeli ve zarları en üste çıkarma düğmeleri, ayrıca çevrimdışı bir karakterin seviyesi, deneyimi, ölümleri, sıfırlamaları ve hardcore ve masochist işaretleri. Kaydın EPOCH başlığı korunur. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= Oyun ekranı: pasif ağaç ve uzmanlaşılmış beceri ağaçları puan puan (ağaçların kuralları içinde), her eşyanın örtük, ek ve benzersiz zarları ile dövme potansiyeli ve zarları en üste çıkarma düğmeleri, ayrıca çevrimdışı bir karakterin seviyesi, deneyimi, ölümleri, sıfırlamaları ve hardcore ve masochist işaretleri. Kaydın EPOCH başlığı korunur. En yeni oyun sürümlerinin kaydettiği eşyalar, düzenleri gerçek bir kayıtta denetlenene kadar yalnızca gösterilir. Herkese açık kayıtlarda denetlendi, henüz oyunda denenmedi
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = Oyun ekranı: seviye, deneyim, şöhret, altın, harcanmamış puanlar, dört istatistik, sağlık, mana ve eşya yığınları; sağlama toplamıyla yeniden karıştırılır. Eski 0x40 biçimindeki kayıtlar desteklenmez. Oyunda henüz denenmedi
@@ -29860,8 +29860,8 @@ Game screen: Crypto's DNA, the currency for weapon, saucer and ability upgrades.
 Game screen: credits, shots fired, animals spotted, tracks inspected and time played. Checked on a public save, not yet tried in the game
 = Oyun ekranı: krediler, atılan atışlar, görülen hayvanlar, incelenen izler ve oynama süresi. Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
 
-Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Checked on public saves, not yet tried in the game
-= Oyun ekranı: altın, seviye, sonraki seviyeye kadar deneyim ve altı güç havuzu (ateş, toprak, su, karanlık, rüzgâr, kutsal); kaydın iki sağlama toplamı yeniden yazılır. Herkese açık kayıtlarda denendi, henüz oyunda denenmedi
+Game screen: gold, level, experience towards the next level and the six force pools (fire, earth, water, darkness, wind, holy); the save's two checksums are written again. Older versions of the game keep these values in SAVE_SYSTEM_<n>.DAT instead (no checksums), which opens on its own screen. Checked on public saves of an older version, not yet tried in the game
+= Oyun ekranı: altın, seviye, sonraki seviyeye kadar deneyim ve altı güç havuzu (ateş, toprak, su, karanlık, rüzgâr, kutsal); kaydın iki sağlama toplamı yeniden yazılır. Oyunun eski sürümleri bu değerleri bunun yerine SAVE_SYSTEM_<n>.DAT dosyasında tutar (sağlama toplamı yok); bu dosya kendi ekranında açılır. Eski bir sürümün herkese açık kayıtlarında denendi, henüz oyunda denenmedi
 
 Game screen: money, guild rank, and the totals the game keeps (money earned, enemies defeated, dungeons cleared, longest combo, time played). Checked on a public save, not yet tried in the game
 = Oyun ekranı: para, lonca rütbesi ve oyunun tuttuğu toplamlar (kazanılan para, yenilen düşmanlar, tamamlanan zindanlar, en uzun kombo, oynama süresi). Herkese açık bir kayıtta denendi, henüz oyunda denenmedi
@@ -39773,6 +39773,12 @@ Max rolls
 Node
 = Düğüm
 
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= Daha yeni oyun sürümlerinin kaydettiği eşyalar yalnızca gösterilir: düzenleri henüz gerçek bir kayıtta denetlenmedi.
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= Bu eşya, eşya düzeni henüz gerçek bir kayıtta denetlenmemiş daha yeni bir oyun sürümüyle kaydedildi, bu yüzden yalnızca gösterilir.
+
 Nothing to change on this item.
 = Bu eşyada değiştirilecek bir şey yok.
 
@@ -40075,6 +40081,12 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames içindeki SDAT<nn>.sav. Lucre, taşınan her eşyanın sayısı (tüketilebilirler, paralar ve kartlar, tohumlar; oyunun eşya kodlarıyla) ve her parti üyesinin seviyesi ile toplam deneyimi. Halka menüsü bir eşyadan en çok 9 tane tutar: bu sayıyı eşya sayısına eşit ya da altında tutun. Diğer değerler seviyeden yeniden hesaplanmaz. Önce oyunu kapatın.
 
+SAVE_SYSTEM_<n>.DAT from AppData\\Local\\ASTLIBRA\\SAVE, written by older versions of the game (their SAVE_<n>.DAT files are 29,532 bytes and have no checksums). The level, gold, experience towards the next level and the six force pools of three saves: slots 1 to 3 are SAVE_<n>00 to SAVE_<n>02. The file has no checksum.
+= AppData\Local\ASTLIBRA\SAVE içinden SAVE_SYSTEM_<n>.DAT; oyunun eski sürümleri yazar (onların SAVE_<n>.DAT dosyaları 29.532 bayttır ve sağlama toplamı yoktur). Üç kaydın seviyesi, altını, sonraki seviyeye kadar deneyimi ve altı güç havuzu: 1 ile 3 arasındaki yuvalar SAVE_<n>00 ile SAVE_<n>02'dir. Dosyanın sağlama toplamı yoktur.
+
+Close the game first. This file of an older game version has no checksum; slots 1 to 3 belong to the saves SAVE_<n>00 to SAVE_<n>02. Level only changes the number the game shows; the stat points a level gives are not added.
+= Önce oyunu kapatın. Eski bir oyun sürümüne ait bu dosyanın sağlama toplamı yoktur; 1 ile 3 arasındaki yuvalar SAVE_<n>00 ile SAVE_<n>02 kayıtlarına aittir. Seviye yalnızca oyunun gösterdiği sayıyı değiştirir; bir seviyenin verdiği özellik puanları eklenmez.
+
 # Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
 GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
 = Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames içindeki GPData_<slot>.sav. Tar, BoneShards olarak saklanır; Storm Mode koşusu kendi kopyasını tutar. Eşyalar, her tüketilebilir eşyanın sayısını oyunun eşya koduyla listeler (yiyecek, tar, heykelcikler, jetonlar, yazıtlar ve benzerleri); her eşya kayıtta kendi sınırını tutar: Intuition ve çoğu tar eşyası için 99, kalanlar için 999. Anahtar eşyalar ve silahlar dışarıda bırakılır.
@@ -40181,4 +40193,3 @@ Mr. Diggs
 
 savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
 = Documents\\My Games\\The Last Remnant içinde savegame00 ve sonrası (orijinal PC sürümü). Altın, savaş rütbesi ve deneyimi, oynama süresi, yenilen canavarlar ve Bay Diggs denemeleri; SHA-1 doğrulama değeri yeniden yazılır. Birlikler, eşyalar ve donanım henüz düzenlenmiyor.
-
