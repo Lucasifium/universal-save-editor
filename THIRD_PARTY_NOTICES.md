@@ -13,6 +13,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 | [PKHeX (Pokémon Generation IV–IX save layouts, Pokémon encryption, checksums, stat tables and name lists, ported)](https://github.com/kwsch/PKHeX) | Kurt (kwsch) and contributors | GPL-3.0 |
 | [IdolRecomp-Saints-Row-The-Third save format notes (Saints Row: The Third save offsets and checksum)](https://github.com/PurrsianMilkman/IdolRecomp-Saints-Row-The-Third) | Purrsian | MIT |
 | [Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables)](https://github.com/alfizari/Elden-Ring-Save-Editor) | alfizari | MIT |
+| [Elden Ring Nightreign save editor (save layout; relic, effect and effect pool tables)](https://github.com/alfizari/Elden-Ring-Nightreign-Save-Editor) | alfizari | MIT |
 | [Dark Souls Remastered and Sekiro save editors (item tables)](https://github.com/alfizari/Sekiro-Save-Editor) | alfizari | Apache-2.0 |
 | [ER-Save-Editor (Elden Ring item names)](https://github.com/ClayAmore/ER-Save-Editor) | ClayAmore | Apache-2.0 |
 | [elden-ring-weapon-calculator (weapon upgrade levels and affinities)](https://github.com/ThomasJClark/elden-ring-weapon-calculator) | Tom Clark | MIT |
@@ -283,6 +284,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 Copyright notices of the projects above whose code or tables were used:
 
 - Elden Ring, Dark Souls III, Dark Souls II save editors (item, weapon and flag tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
+- Elden Ring Nightreign save editor (relic, effect and effect pool tables): Copyright (c) 2024 Ahmed. Licensed under MIT.
 - Dark Souls Remastered and Sekiro save editors (item tables): alfizari. Licensed under Apache-2.0.
 - ER-Save-Editor (Elden Ring item names): ClayAmore. Licensed under Apache-2.0.
 - elden-ring-weapon-calculator (weapon upgrade levels and affinities): Copyright (c) 2022 Tom Clark <tom@tclark.io>. Licensed under MIT.
