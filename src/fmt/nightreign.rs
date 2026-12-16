@@ -333,28 +333,64 @@ enum Leaf {
     /// its data, the vessel's object in the view, the character's relics, the slot colours,
     /// and the hero's "current preset" byte when this is the vessel the hero has on.
     Vessel { off: usize, size: usize, at: usize, base: String, ch: usize, colours: [u8; 6], preset_at: Option<usize>, slot: usize },
+    /// A random relic's colour: the entry, where the relic starts, its id as loaded and handle,
+    /// its object in the view and the character.
+    Colour { off: usize, size: usize, rec: usize, relic: u32, handle: u32, base: String, ch: usize },
 }
 
 /// A character's relics as vessel slots offer them.
 #[derive(Debug, Default)]
 struct OwnedRelics {
-    /// (label, handle, deep, colour), in the order the save keeps them.
-    list: Vec<(String, u32, bool, u8)>,
+    /// (label, handle, deep, colour as loaded, the relic's object in the view), in the order the save keeps them.
+    list: Vec<(String, u32, bool, u8, String)>,
     by_label: HashMap<String, u32>,
+    /// Relics sitting in a vessel this editor doesn't edit: their colour stays.
+    locked: HashSet<u32>,
+    /// Whether the hero loadouts were found (if not, no relic changes colour).
+    loadout_known: bool,
+}
+
+/// A relic's colour as the view now has it (its colour can be changed), or as loaded.
+fn colour_now(view: Option<&Value>, base: &str, loaded: u8) -> u8 {
+    view.and_then(|v| v.pointer(&format!("{base}/Colour"))).and_then(Value::as_str).and_then(|n| COLOURS.iter().position(|&c| c == n)).map_or(loaded, |i| i as u8)
 }
 
 /// Can relic `h` sit in slot `k` (0-2 plain, 3-5 deep) of a vessel with these slot colours?
-fn fits(owned: &OwnedRelics, colours: &[u8; 6], k: usize, h: u32) -> bool {
-    h == 0 || owned.list.iter().any(|(_, x, deep, c)| *x == h && *deep == (k >= 3) && (colours[k] == 4 || colours[k] == *c))
+fn fits(owned: &OwnedRelics, colours: &[u8; 6], k: usize, h: u32, view: Option<&Value>) -> bool {
+    h == 0 || owned.list.iter().any(|(_, x, deep, c, base)| *x == h && *deep == (k >= 3) && (colours[k] == 4 || colours[k] == colour_now(view, base, *c)))
+}
+
+/// Only the colour the relic now has (for one that can't change colour).
+fn view_colour(view: &Value, relic: u32, handle: u32, owned: &OwnedRelics) -> Vec<String> {
+    let loaded = tables().relics.get(&relic).map_or(0, |d| d.colour);
+    let c = owned.list.iter().find(|e| e.1 == handle).map_or(loaded, |e| colour_now(Some(view), &e.4, loaded));
+    vec![COLOURS[(c as usize).min(3)].to_string()]
+}
+
+/// Random relics come in families of four, one per colour, that differ only in the hundreds
+/// digit of their id (`1 00 B C V S`: block, colour, variant, size) and share every effect pool.
+fn family(relic: u32) -> u32 {
+    if (1_000_000..3_000_000).contains(&relic) { relic - (relic / 100 % 10) * 100 } else { relic }
+}
+
+/// The relic of `relic`'s family in `colour` (0-3), if the game has one: same pools, same kind.
+fn sibling(relic: u32, colour: u8) -> Option<u32> {
+    let t = tables();
+    let (r, c) = (t.relics.get(&relic)?, colour as u32);
+    if !(1_000_000..3_000_000).contains(&relic) || c > 3 {
+        return None;
+    }
+    let s = family(relic) + c * 100;
+    t.relics.get(&s).filter(|d| d.colour as u32 == c && d.deep == r.deep && d.pools == r.pools).map(|_| s)
 }
 
 /// A vessel the game could hold: every relic fits its slot and none is in two slots of one row.
-fn vessel_ok(owned: &OwnedRelics, colours: &[u8; 6], hs: [u32; 6]) -> bool {
+fn vessel_ok(owned: &OwnedRelics, colours: &[u8; 6], hs: [u32; 6], view: Option<&Value>) -> bool {
     let row_ok = |r: &[u32]| {
         let set: Vec<u32> = r.iter().copied().filter(|&h| h != 0).collect();
         set.iter().collect::<HashSet<_>>().len() == set.len()
     };
-    (0..6).all(|k| fits(owned, colours, k, hs[k])) && row_ok(&hs[..3]) && row_ok(&hs[3..])
+    (0..6).all(|k| fits(owned, colours, k, hs[k], view)) && row_ok(&hs[..3]) && row_ok(&hs[3..])
 }
 
 /// The decrypted data of the entry at `off`, decrypted once per write.
@@ -393,8 +429,29 @@ impl NrBackend {
         let hs = self.handles_in(view, base, ch)?;
         let row = if slot < 3 { 0..3 } else { 3..6 };
         let mut out = vec![EMPTY_SLOT.to_string()];
-        out.extend(owned.list.iter().filter(|(_, h, _, _)| *h == hs[slot] || (fits(owned, colours, slot, *h) && !row.clone().any(|k| k != slot && hs[k] == *h))).map(|(l, ..)| l.clone()));
+        out.extend(owned.list.iter().filter(|(_, h, ..)| *h == hs[slot] || (fits(owned, colours, slot, *h, Some(view)) && !row.clone().any(|k| k != slot && hs[k] == *h))).map(|(l, ..)| l.clone()));
         Some(out)
+    }
+
+    /// Each of a character's vessels: its object in the view and its slot colours.
+    fn vessels_of(&self, ch: usize) -> Vec<(&str, &[u8; 6])> {
+        self.leaves.iter().filter_map(|l| match l { Leaf::Vessel { base, ch: c, colours, slot: 0, .. } if *c == ch => Some((base.as_str(), colours)), _ => None }).collect()
+    }
+
+    /// Does every vessel of the character still hold only relics that fit (colours as the view has them)?
+    fn vessels_fit(&self, view: &Value, ch: usize) -> bool {
+        let Some(owned) = self.chars.get(ch) else { return false };
+        self.vessels_of(ch).into_iter().all(|(b, cs)| self.handles_in(view, b, ch).is_some_and(|hs| vessel_ok(owned, cs, hs, Some(view))))
+    }
+
+    /// The colours a relic can take: its family's, and only ones every vessel slot it is in takes.
+    fn colour_options(&self, view: &Value, relic: u32, handle: u32, ch: usize) -> Vec<String> {
+        let Some(owned) = self.chars.get(ch) else { return vec![] };
+        if !owned.loadout_known || owned.locked.contains(&handle) {
+            return view_colour(view, relic, handle, owned);
+        }
+        let held: Vec<u8> = self.vessels_of(ch).into_iter().filter_map(|(b, cs)| Some((self.handles_in(view, b, ch)?, cs))).flat_map(|(hs, cs)| (0..6).filter(move |&k| hs[k] == handle).map(move |k| cs[k])).collect();
+        (0..4u8).filter(|&c| sibling(relic, c).is_some() && held.iter().all(|&s| s == 4 || s == c)).map(|c| COLOURS[c as usize].to_string()).collect()
     }
 
     /// A relic's six effect ids as the view now has them.
@@ -425,11 +482,11 @@ impl Backend for NrBackend {
                     p.get_mut(*at..*at + 4).ok_or("couldn't locate an edited value")?.copy_from_slice(&n.to_le_bytes());
                 }
                 Leaf::Vessel { off, size, at, base, ch, colours, preset_at, .. } => {
-                    if !done.insert((*off, *at)) {
+                    if !done.insert((*off, *at, 0u8)) {
                         continue;
                     }
                     let hs = self.handles_in(view, base, *ch).ok_or("a vessel slot holds a relic this character doesn't have")?;
-                    if !vessel_ok(&self.chars[*ch], colours, hs) {
+                    if !vessel_ok(&self.chars[*ch], colours, hs, Some(view)) {
                         return Err("a vessel was given a relic that doesn't fit its slot, so the save wasn't written".into());
                     }
                     let p = plain_of(&self.raw, &mut plains, *off, *size)?;
@@ -441,8 +498,28 @@ impl Backend for NrBackend {
                         *b = 0xFF;
                     }
                 }
+                Leaf::Colour { off, size, rec, relic, handle, base, ch } => {
+                    if !done.insert((*off, *rec, 2u8)) {
+                        continue;
+                    }
+                    let name = view.pointer(&format!("{base}/Colour")).and_then(Value::as_str).ok_or("couldn't locate an edited relic")?;
+                    let c = COLOURS.iter().position(|&x| x == name).ok_or("not a relic colour")? as u8;
+                    let new = sibling(*relic, c).ok_or("the game has no relic like this one in that colour")?;
+                    if !self.vessels_fit(view, *ch) || !self.colour_options(view, *relic, *handle, *ch).iter().any(|x| x == name) {
+                        return Err("a relic's new colour doesn't fit a vessel slot it is in, so the save wasn't written".into());
+                    }
+                    let p = plain_of(&self.raw, &mut plains, *off, *size)?;
+                    let word = |p: &Vec<u8>, at: usize| p.get(at..at + 4).and_then(|b| b.try_into().ok()).map(u32::from_le_bytes);
+                    if word(p, *rec) != Some(*handle) || word(p, rec + 4).map(|s| family(s & 0x00FF_FFFF)) != Some(family(*relic)) {
+                        return Err("couldn't locate an edited relic".into());
+                    }
+                    // The id is kept twice in the record.
+                    for at in [rec + 4, rec + 8] {
+                        p.get_mut(at..at + 4).ok_or("couldn't locate an edited relic")?.copy_from_slice(&(new | 0x8000_0000).to_le_bytes());
+                    }
+                }
                 Leaf::Effect { off, size, rec, relic, base, .. } => {
-                    if !done.insert((*off, *rec)) {
+                    if !done.insert((*off, *rec, 1u8)) {
                         continue;
                     }
                     // Written in the game's order (each curse with its effect); the screen keeps the
@@ -453,7 +530,8 @@ impl Backend for NrBackend {
                     }
                     let p = plain_of(&self.raw, &mut plains, *off, *size)?;
                     let stored = p.get(*rec + 4..*rec + 8).and_then(|b| b.try_into().ok()).map(u32::from_le_bytes);
-                    if stored.map(|s| s & 0x00FF_FFFF) != Some(*relic) {
+                    // The colour may be changed in the same save: same family, same pools.
+                    if stored.map(|s| family(s & 0x00FF_FFFF)) != Some(family(*relic)) {
                         return Err("couldn't locate an edited relic".into());
                     }
                     for (k, at) in FX_AT.iter().enumerate() {
@@ -475,6 +553,7 @@ impl Backend for NrBackend {
     fn check(&self, leaf: usize, v: &Value) -> Result<(), String> {
         match self.leaves.get(leaf) {
             Some(Leaf::Effect { .. }) => v.as_str().and_then(effect_id).map(|_| ()).ok_or_else(|| "Pick an effect from the list".to_string()),
+            Some(Leaf::Colour { .. }) => v.as_str().filter(|n| COLOURS[..4].contains(n)).map(|_| ()).ok_or_else(|| "Pick a colour from the list".to_string()),
             Some(Leaf::Vessel { ch, .. }) => match v.as_str() {
                 Some(l) if l == EMPTY_SLOT || self.chars.get(*ch).is_some_and(|o| o.by_label.contains_key(l)) => Ok(()),
                 _ => Err("Pick a relic from the list".to_string()),
@@ -484,6 +563,11 @@ impl Backend for NrBackend {
     }
 
     fn check_with(&self, leaf: usize, v: &Value, view: &Value) -> Result<(), String> {
+        if let Some(Leaf::Colour { relic, handle, ch, .. }) = self.leaves.get(leaf) {
+            self.check(leaf, v)?;
+            let ok = self.colour_options(view, *relic, *handle, *ch).iter().any(|x| Some(x.as_str()) == v.as_str());
+            return if ok { Ok(()) } else { Err("This relic doesn't come in that colour, or a vessel slot it is in doesn't take it".into()) };
+        }
         if let Some(Leaf::Vessel { base, ch, colours, slot, .. }) = self.leaves.get(leaf) {
             self.check(leaf, v)?;
             let ok = self.vessel_options(view, base, *ch, colours, *slot).is_some_and(|o| o.iter().any(|x| Some(x.as_str()) == v.as_str()));
@@ -500,12 +584,25 @@ impl Backend for NrBackend {
     }
 
     fn choices(&self, leaf: usize, view: &Value) -> Option<std::sync::Arc<Vec<String>>> {
+        if let Some(Leaf::Colour { relic, handle, ch, .. }) = self.leaves.get(leaf) {
+            return Some(std::sync::Arc::new(self.colour_options(view, *relic, *handle, *ch)));
+        }
         if let Some(Leaf::Vessel { base, ch, colours, slot, .. }) = self.leaves.get(leaf) {
             return self.vessel_options(view, base, *ch, colours, *slot).map(std::sync::Arc::new);
         }
         let Some(Leaf::Effect { relic, base, slot, .. }) = self.leaves.get(leaf) else { return None };
         let fx = Self::effects_in(view, base)?;
         Some(std::sync::Arc::new(options(*relic, fx, *slot)))
+    }
+
+    fn derived(&self, leaf: usize, view: &Value) -> Vec<(String, Value)> {
+        // A relic of another colour has that colour's name.
+        let Some(Leaf::Colour { relic, base, .. }) = self.leaves.get(leaf) else { return vec![] };
+        let c = view.pointer(&format!("{base}/Colour")).and_then(Value::as_str).and_then(|n| COLOURS.iter().position(|&x| x == n));
+        match c.and_then(|c| sibling(*relic, c as u8)).and_then(|s| tables().relics.get(&s)) {
+            Some(d) if !d.name.is_empty() => vec![(format!("{base}/Relic"), Value::from(d.name.clone()))],
+            _ => vec![],
+        }
     }
 
     fn clone_box(&self) -> Box<dyn Backend> {
@@ -553,6 +650,8 @@ struct VesselAt {
     id: u32,
     at: usize,
     preset_at: Option<usize>,
+    /// A shared vessel in the heroes' own list: its relics are counted, the vessel isn't shown.
+    shown: bool,
 }
 
 /// The vessels of the ten heroes (four shared ones in each hero's block, then each hero's own),
@@ -577,7 +676,7 @@ fn loadout(p: &[u8], inv_end: usize) -> Vec<VesselAt> {
         c += 8;
         for _ in 0..4 {
             let Some(id) = le32(p, c) else { return vec![] };
-            out.push(VesselAt { hero, id, at: c + 4, preset_at: None });
+            out.push(VesselAt { hero, id, at: c + 4, preset_at: None, shown: true });
             c += 28;
         }
     }
@@ -588,9 +687,8 @@ fn loadout(p: &[u8], inv_end: usize) -> Vec<VesselAt> {
             break;
         }
         // A shared vessel in this list belongs to whichever hero the game last filed; it isn't edited.
-        if let Some(v) = t.vessels.get(&id).filter(|v| (1..=10).contains(&v.hero)) {
-            out.push(VesselAt { hero: v.hero, id, at: c + 4, preset_at: None });
-        }
+        let hero = t.vessels.get(&id).map(|v| v.hero).filter(|h| (1..=10).contains(h));
+        out.push(VesselAt { hero: hero.unwrap_or(0), id, at: c + 4, preset_at: None, shown: hero.is_some() });
         c += 28;
     }
     if p.len() < c + 6 * 4 {
@@ -632,6 +730,14 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let Some((relic, _, m, slots)) = relic_view(&p, rec) else { continue };
             list_at.insert(n, list.len());
             let base = format!("/Characters/{i}/Relic list/{}", list.len());
+            // Colour: random relics whose id is kept the same in both places, effects all known.
+            let ids = (le32(&p, rec), le32(&p, rec + 4), le32(&p, rec + 8));
+            if let (false, Some(h), Some(a), Some(b)) = (slots.is_empty(), ids.0, ids.1, ids.2) {
+                if a == b && a >> 24 == 0x80 && (0..4).filter(|&c| sibling(relic, c).is_some()).count() > 1 {
+                    editable.insert(format!("{base}/Colour"), leaves.len());
+                    leaves.push(Leaf::Colour { off: e.offset, size: e.size, rec, relic, handle: h, base: base.clone(), ch: i });
+                }
+            }
             for k in slots {
                 editable.insert(format!("{base}/{}", FX_KEYS[k]), leaves.len());
                 leaves.push(Leaf::Effect { off: e.offset, size: e.size, rec, relic, base: base.clone(), slot: k });
@@ -655,26 +761,35 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let fx: Vec<&str> = FX_KEYS[..3].iter().filter_map(|k| r.get(*k).and_then(Value::as_str)).collect();
             let label = format!("{} #{}: {}", r["Relic"].as_str().unwrap_or_default(), x + 1, fx.join(", "));
             owned.by_label.insert(label.clone(), h);
-            owned.list.push((label, h, def.deep, def.colour));
+            owned.list.push((label, h, def.deep, def.colour, format!("/Characters/{i}/Relic list/{x}")));
         }
         let ch = owned_by_char.len();
         let mut vessels = vec![];
-        for v in loadout(&p, inv + ENTRIES * 14) {
-            let Some(def) = t.vessels.get(&v.id).filter(|d| goods.contains(&d.goods)) else { continue };
+        let all = loadout(&p, inv + ENTRIES * 14);
+        owned.loadout_known = !all.is_empty();
+        for v in all {
+            let held_here = (0..6).filter_map(|k| le32(&p, v.at + k * 4)).filter(|&h| h != 0);
+            let Some(def) = t.vessels.get(&v.id).filter(|d| v.shown && goods.contains(&d.goods)) else {
+                owned.locked.extend(held_here);
+                continue;
+            };
             let hs: Vec<u32> = (0..6).filter_map(|k| le32(&p, v.at + k * 4)).collect();
             let label_of = |h: u32| if h == 0 { Some(EMPTY_SLOT.to_string()) } else { owned.list.iter().find(|(_, x, ..)| *x == h).map(|(l, ..)| l.clone()) };
             let labels: Vec<String> = hs.iter().filter_map(|&h| label_of(h)).collect();
-            let base = format!("/Characters/{i}/Vessels/{}", vessels.len());
+            let base = format!("/Characters/{i}/Relic vessels/{}", vessels.len());
             let mut m = Map::new();
             m.insert("Hero".into(), Value::from(t.heroes.get(v.hero as usize - 1).cloned().unwrap_or_default()));
             m.insert("Vessel".into(), Value::from(def.name.clone()));
             m.insert("Equipped".into(), Value::from(v.preset_at.is_some()));
             m.insert("Slot colours".into(), def.slots.iter().map(|&c| Value::from(if c < 4 { COLOURS[c as usize] } else { "Any" })).collect());
             // A vessel holding something this editor can't name is shown, not edited.
-            let can_edit = labels.len() == 6 && vessel_ok(&owned, &def.slots, <[u32; 6]>::try_from(hs.clone()).unwrap_or_default());
+            let can_edit = labels.len() == 6 && vessel_ok(&owned, &def.slots, <[u32; 6]>::try_from(hs.clone()).unwrap_or_default(), None);
             for (k, key) in VESSEL_KEYS.iter().enumerate() {
                 let shown = labels.get(k).cloned().filter(|_| labels.len() == 6).unwrap_or_else(|| format!("Relic {:#X}", hs.get(k).copied().unwrap_or(0)));
                 m.insert((*key).into(), Value::from(shown));
+                if !can_edit {
+                    owned.locked.extend(hs.get(k).copied().filter(|&h| h != 0));
+                }
                 if can_edit {
                     editable.insert(format!("{base}/{key}"), leaves.len());
                     leaves.push(Leaf::Vessel { off: e.offset, size: e.size, at: v.at, base: base.clone(), ch, colours: def.slots, preset_at: v.preset_at, slot: k });
@@ -692,7 +807,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         m.insert("Inventory entries".into(), Value::from(s.items));
         m.insert("Relic list".into(), Value::Array(list));
         if !vessels.is_empty() {
-            m.insert("Vessels".into(), Value::Array(vessels));
+            m.insert("Relic vessels".into(), Value::Array(vessels));
         }
         chars.push(Value::Object(m));
     }
@@ -897,9 +1012,20 @@ mod tests {
                     edited += 1;
                 }
             }
+            // Colours: another offered colour on a spread of relics.
+            let mut recoloured = 0;
+            let cptrs: Vec<String> = doc.editable.keys().filter(|k| k.ends_with("/Colour")).cloned().collect();
+            for p in cptrs.iter().step_by(23).take(50) {
+                let cur = doc.view.pointer(p).unwrap().clone();
+                if let Some(o) = doc.choices(p).unwrap().iter().find(|o| Value::from(o.as_str()) != cur) {
+                    doc.set(p, Value::from(o.as_str())).unwrap();
+                    recoloured += 1;
+                }
+            }
+            eprintln!("{path}: {} relics can change colour, {recoloured} changed", cptrs.len());
             // Vessel slots: an offered relic on a spread of them.
             let mut moved = 0;
-            let vptrs: Vec<String> = doc.editable.keys().filter(|k| k.contains("/Vessels/")).cloned().collect();
+            let vptrs: Vec<String> = doc.editable.keys().filter(|k| k.contains("/Relic vessels/")).cloned().collect();
             for p in vptrs.iter().step_by(7).take(60) {
                 let cur = doc.view.pointer(p).unwrap().clone();
                 let opts = doc.choices(p).unwrap();
@@ -919,14 +1045,16 @@ mod tests {
                     let (a, b) = (NrBackend::effects_in(&doc.view, &base), NrBackend::effects_in(&back.view, &base));
                     // Unedited relics keep their bytes (the game itself has one with a tie ordered the other way).
                     assert!(b == a || b == a.map(canonical), "edited relics read back as edited, in the game's order");
+                    assert_eq!(doc.view.pointer(&format!("{base}/Colour")), back.view.pointer(&format!("{base}/Colour")));
+                    assert_eq!(doc.view.pointer(&format!("{base}/Relic")), back.view.pointer(&format!("{base}/Relic")));
                 }
             }
             for c in 0..doc.view["Characters"].as_array().unwrap().len() {
-                let (a, b) = (&doc.view["Characters"][c]["Vessels"], &back.view["Characters"][c]["Vessels"]);
+                let (a, b) = (&doc.view["Characters"][c]["Relic vessels"], &back.view["Characters"][c]["Relic vessels"]);
                 for (va, vb) in a.as_array().into_iter().flatten().zip(b.as_array().into_iter().flatten()) {
                     for key in VESSEL_KEYS {
-                        // Labels carry the effects as loaded, so compare the relic each names.
-                        let name = |v: &Value| v[key].as_str().unwrap().split(':').next().unwrap().to_string();
+                        // Labels carry the name and effects as loaded, so compare the relic's number.
+                        let name = |v: &Value| v[key].as_str().unwrap().split(':').next().unwrap().rsplit(" #").next().unwrap().to_string();
                         assert_eq!(name(va), name(vb), "vessel slots read back as set");
                     }
                 }
@@ -941,10 +1069,10 @@ mod tests {
     fn vessels_take_only_relics_that_fit() {
         let d = sample(1, 1);
         let mut doc = parse(&d).unwrap();
-        let base = "/Characters/0/Vessels/0";
+        let base = "/Characters/0/Relic vessels/0";
         assert_eq!(doc.view.pointer(&format!("{base}/Vessel")).unwrap(), "Wylder's Urn");
         assert_eq!(doc.view.pointer(&format!("{base}/Equipped")).unwrap(), true);
-        assert_eq!(doc.view["Characters"][0]["Vessels"].as_array().unwrap().len(), 1, "vessels not owned are left out");
+        assert_eq!(doc.view["Characters"][0]["Relic vessels"].as_array().unwrap().len(), 1, "vessels not owned are left out");
         let held = doc.view.pointer(&format!("{base}/Deep slot 1")).unwrap().as_str().unwrap().to_string();
         assert!(held.starts_with("Deep ") || held.contains(" #1: "), "{held}");
         // A deep relic never goes in a plain slot, nor in a slot of another colour, nor twice in a row.
@@ -971,6 +1099,50 @@ mod tests {
         doc.set(&format!("{base}/Deep slot 2"), Value::from(EMPTY_SLOT)).unwrap();
         doc.set(&format!("{base}/Deep slot 1"), Value::from(held)).unwrap();
         assert_eq!(doc.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn a_relic_changes_colour_only_within_its_family_and_its_vessel_slots() {
+        let d = sample(1, 1);
+        let mut doc = parse(&d).unwrap();
+        let (relic, vessel) = ("/Characters/0/Relic list/0", "/Characters/0/Relic vessels/0");
+        // In Wylder's Urn's red deep slot, it stays red.
+        assert_eq!(*doc.choices(&format!("{relic}/Colour")).unwrap(), vec!["Red".to_string()]);
+        assert!(doc.set(&format!("{relic}/Colour"), Value::from("Blue")).is_err());
+        let held = doc.view.pointer(&format!("{vessel}/Deep slot 1")).unwrap().as_str().unwrap().to_string();
+        doc.set(&format!("{vessel}/Deep slot 1"), Value::from(EMPTY_SLOT)).unwrap();
+        assert_eq!(doc.choices(&format!("{relic}/Colour")).unwrap().len(), 4);
+        doc.set(&format!("{relic}/Colour"), Value::from("Blue")).unwrap();
+        assert_ne!(doc.view.pointer(&format!("{relic}/Relic")).unwrap(), "Deep Grand Burning Scene");
+        // Now it goes in the blue deep slot, not the red one.
+        assert!(!doc.choices(&format!("{vessel}/Deep slot 1")).unwrap().contains(&held));
+        assert!(doc.choices(&format!("{vessel}/Deep slot 3")).unwrap().contains(&held));
+        doc.set(&format!("{vessel}/Deep slot 3"), Value::from(held.clone())).unwrap();
+        // An effect changed too: both are written.
+        let opts = doc.choices(&format!("{relic}/Effect 1")).unwrap();
+        let first = doc.view.pointer(&format!("{relic}/Effect 1")).unwrap().clone();
+        let pick = opts.iter().find(|o| Value::from(o.as_str()) != first).unwrap().clone();
+        doc.set(&format!("{relic}/Effect 1"), Value::from(pick)).unwrap();
+        let out = doc.to_bytes().unwrap();
+        let back = parse(&out).unwrap();
+        assert_eq!(back.view.pointer(&format!("{relic}/Colour")).unwrap(), "Blue");
+        assert_eq!(back.view.pointer(&format!("{relic}/Relic")), doc.view.pointer(&format!("{relic}/Relic")));
+        let es = entries(&out).unwrap();
+        let p = decrypt(&out, &es[0]).unwrap();
+        let rec = slot(&p).unwrap().relics[0];
+        assert_eq!(le32(&p, rec + 4), Some(0x8000_0000 | 2_003_111));
+        assert_eq!(le32(&p, rec + 8), Some(0x8000_0000 | 2_003_111));
+        assert!(legal(2_003_111, NrBackend::effects_in(&back.view, relic).unwrap()));
+        // A relic outside the random families keeps its colour.
+        assert!(sibling(103, 1).is_none());
+    }
+
+    #[test]
+    fn colour_families_share_their_pools() {
+        let t = tables();
+        let random: Vec<u32> = t.relics.keys().copied().filter(|r| (1_000_000..3_000_000).contains(r)).collect();
+        assert!(random.len() > 500);
+        assert!(random.iter().all(|&r| (0..4).all(|c| sibling(r, c).is_some())), "every random relic comes in all four colours");
     }
 
     #[test]
