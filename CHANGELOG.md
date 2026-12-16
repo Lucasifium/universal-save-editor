@@ -4,6 +4,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+- Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor
 - Translations: French no longer uses "Annuler" for Cancel, Undo and Revert alike (Revert is now "Restaurer"), the Turkish unpacking message differs from "Opening", and Chinese and Japanese texts use full-width punctuation throughout
 - Octopath Traveler and Octopath Traveler II: Equipment and Job skills tabs set each traveller's gear by name, the four equipped support skills, and the learned job and support skills of all twelve jobs (with a Learn all skills button); checked on public saves, not yet tried in the game
 - Octopath Traveler and Octopath Traveler II: the advanced jobs show their names instead of a number

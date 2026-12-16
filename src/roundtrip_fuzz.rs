@@ -11,7 +11,8 @@
 //!   value as it was, and the edited file saves again to the same bytes,
 //! - setting the value back (the way undo does, derived values included) saves to the same
 //!   bytes as the unchanged document.
-//! `SAVE_EDITOR_FUZZ_SEED` and `SAVE_EDITOR_FUZZ_OUT=dir` work as in `mutation_fuzz`.
+//! `SAVE_EDITOR_FUZZ_SEED` and `SAVE_EDITOR_FUZZ_OUT=dir` work as in `mutation_fuzz`;
+//! `SAVE_EDITOR_FUZZ_TRACE=1` shows where a panic happened.
 
 use crate::corpus_sweep::{fields, get, plausible, same_value};
 use crate::formats::{decode_with, encode, same_layers, verified, Content, Options};
@@ -147,7 +148,10 @@ fn roundtrip_fuzz() {
     let mut problems = 0;
     let mut worker = Worker::with(check);
     let hook = std::panic::take_hook();
-    std::panic::set_hook(Box::new(|_| {}));
+    // SAVE_EDITOR_FUZZ_TRACE=1 keeps the panic messages (with RUST_BACKTRACE, where they come from).
+    if std::env::var_os("SAVE_EDITOR_FUZZ_TRACE").is_none() {
+        std::panic::set_hook(Box::new(|_| {}));
+    }
     for path in list.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')) {
         let Ok(raw) = std::fs::read(path) else { continue };
         let opts = Options::for_path(Path::new(path));
