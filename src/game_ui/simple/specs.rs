@@ -2280,7 +2280,7 @@ const MORTAL_SHELL: Spec = Spec {
     accent: (150, 140, 120),
     kind: Some("Unreal Engine save (ServerSaveGame_C)"),
     markers: &["/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"],
-    subtitle: "GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.",
+    subtitle: "GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.",
     tiles: &[("Tar", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"), ("Max health", "/SaveGameFile/PlayerMaxHealth_7_329129454F2E3E21AAC8A2A0554AEBE1"), ("Deaths", "/SaveGameFile/TotalPlayerDeaths_19_3F1ADF634C3F62BBD1BEC4B7DF4B0301")],
     sections: &[
         Section {
@@ -2317,7 +2317,16 @@ const MORTAL_SHELL: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table {
+        title: "Items",
+        path: "/SaveGameFile/InventoryItems_3_A146AD914BF14E66B6512E99EACB9BB1",
+        name: &["/ID_35_21A6C172469948671FD3CB8A1BBED0DB"],
+        cols: &[("Count", "/Amount_104_5BD0F40343BC83E7582405A59DEF24E8")],
+        // Consumables, tar, effigies, tokens and the like by the game's item codes; key items,
+        // weapons, boss glimpses and gear are left out.
+        only: &["Amulet_Revival", "Bell_Golden", "Bell_Scarlet", "Food_Baguette", "Food_Boiled_Frog", "food_boiled_frog", "Food_Mango", "Food_Small_Roasted_Rat", "Food_Spoiled", "Intuition_0", "Intuition_1", "Intuition_2", "Intuition_3", "Intuition_4", "Intuition_5", "Intuition_6", "Moonshine_Inferior", "Moonshine_Superior", "Mushroom_Brown", "Mushroom_Red", "Scripture_0", "Scripture_1", "Scripture_2", "Scripture_3", "Scripture_4", "Tainted_Nectar", "Tar_0", "Tar_1", "Tar_2", "Tar_3", "Tar_4", "Tar_5", "Tar_6", "Token_Mortal", "Token_Ornate", "Token_Spectral", "ammo_ballistazooka", "effigy_balanced", "effigy_fluted", "effigy_hadern", "effigy_heavy", "effigy_light"],
+        names: &[],
+    }],
 };
 
 // ------------------------------------------------------------------ Mortal Shell II

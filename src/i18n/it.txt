@@ -12181,9 +12181,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = I personaggi di ogni squadra (attributi, abilità, salute) sono nella cartella platoon del salvataggio: aprire il file che porta il nome della tua fazione, ad esempio platoon\Nameless_0.platoon, per la sua schermata Squadra.
 
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= GPData_<slot>.sav in Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Il catrame è memorizzato come BoneShards; la partita in Modalità Tempesta ha una propria copia. I nomi degli oggetti dell'inventario sono memorizzati come testo del gioco e non vengono mostrati.
-
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = HK GameSlot 1 ... o HK Autosave Slot nella cartella dati del gioco (Steam: steamapps\common\SleepingDogsDefinitiveEdition\data). Il salvataggio viene decodificato e ricodificato, con il suo checksum, al salvataggio. Ogni traccia XP arriva al massimo a 50.000.
 
@@ -23423,9 +23420,6 @@ Impossible
 Magic attack
 = Attacco magico
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= TLSaveData0_NN nella cartella remote di Steam. Gald (anche nell'elenco dei salvataggi), e livello, esperienza, PV, PT e statistiche di base di tutti e nove i personaggi.
-
 Fly
 = Volo
 
@@ -27343,9 +27337,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = Schermata del gioco: Silver Eagle, sali, grimaldelli e i livelli di infusione di Salute, Scudo e Sali; decompresso e compresso di nuovo con l'MD5 del salvataggio. Non ancora provato nel gioco
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= Schermata del gioco: Tar, i punti guscio di ogni guscio, salute massima, morti, livello New Game+ e Tar e Glimpses della partita in Storm Mode (i nomi degli oggetti dell'inventario sono testo del gioco e non vengono mostrati). Verificato su salvataggi pubblici, non ancora provato nel gioco
-
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
 = Schermata del gioco: Tears of Atonement, salute e fervore, fiaschette di bile, ogni potenziamento permanente delle statistiche, completamento e tempo di gioco. L'involucro base64 del salvataggio viene aperto e chiuso per te. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
@@ -27666,9 +27657,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = Schermata del gioco: fondi, mesi e giorni trascorsi, difficoltà, scienziati e ingegneri, grado, missioni, uccisioni e statistiche di ogni soldato, e le scorte delle prime tre basi, da un salvataggio OpenXcom o OpenXcom Extended (riproduce anche The X-Com Files e X-Piratez). La parte dati del file viene riscritta al salvataggio. Verificato su un salvataggio pubblico, non ancora provato nel gioco
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= Schermata del gioco: gald (anche nell'elenco dei salvataggi) e livello, esperienza, PV, TP e statistiche di base di tutti e nove i personaggi. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = Schermata del gioco: gald, punti grado, i record, tutti e nove i personaggi (livello, esperienza, PV, TP e statistiche) e ogni oggetto. Il gald viene scritto in entrambi i posti in cui il gioco lo conserva. Verificato su un salvataggio reale, non ancora provato nel gioco
@@ -29659,9 +29647,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = Denaro, livello, esperienza, punti non spesi, attributi, gradi delle abilità e pile di oggetti. Abilità e oggetti mostrano i \n         nomi interni dei record del gioco (i nomi reali sono nel database del gioco). Il salvataggio viene cifrato di nuovo \n         e i suoi checksum aggiornati quando salvi.
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= Munny, livello ed esperienza, HP, MP e potenziamenti di ogni personaggio, materiali di sintesi e gli oggetti già nell'inventario. Il munny guadagnato si sposta insieme al munny, così i due totali restano concordi.
 
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = Numeri e spunte di ogni oggetto salvato possono essere modificati (statistiche dei soldati, denaro…); nomi e altro testo sono mostrati così come sono.
@@ -39709,3 +39694,19 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = SDAT<nn>.sav da %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, la quantità di ogni oggetto trasportato (consumabili, monete e carte, semi; con i codici oggetto del gioco) e livello ed esperienza totale di ogni membro del gruppo. Il menu ad anello contiene fino a 9 unità di un oggetto: tieni quel numero pari o inferiore alla quantità. Le altre statistiche non vengono ricalcolate dal livello. Chiudi prima il gioco.
+
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= GPData_<slot>.sav in Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames. Il Tar è salvato come BoneShards; la partita in modalità Storm ne tiene una copia propria. Oggetti mostra la quantità di ogni consumabile con il codice oggetto del gioco (cibo, tar, effigi, gettoni, scritture e simili); ogni oggetto conserva il proprio limite nel salvataggio, 99 per Intuizione e la maggior parte degli oggetti di tar, 999 per il resto. Oggetti chiave e armi sono esclusi.
+
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= Schermata del gioco: Tar, i punti di ogni guscio, salute massima, morti, livello Nuova partita+, Tar e Glimpses della partita in modalità Storm e la quantità di ogni consumabile con il codice oggetto del gioco. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= Schermata del gioco: gald (anche nell'elenco dei salvataggi), livello, esperienza, PV, PT e statistiche base dei nove personaggi, e la quantità di ogni oggetto utilizzabile, cibo e materiale di sintesi per nome. Verificato su salvataggi pubblici, non ancora provato nel gioco
+
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= Munny, livello ed esperienza, PS, PM e potenziamenti di ogni personaggio, materiali di sintesi, gli oggetti già nell'inventario e i consumabili (che si possono aggiungere). Il munny guadagnato si sposta con il munny così i due totali restano coerenti.
+
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= TLSaveData0_NN nella cartella remote di Steam. Gald (anche nell'elenco dei salvataggi), livello, esperienza, PV, PT e statistiche base dei nove personaggi, e quanti oggetti utilizzabili, cibi e materiali di sintesi porta il gruppo (da 0 a 99; un oggetto impostato da 0 viene aggiunto). Senza il bonus «Max 99 oggetti» del negozio del Grado, il gioco tiene solo 15 unità di un oggetto utilizzabile o di un cibo.

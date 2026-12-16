@@ -12280,9 +12280,6 @@ DXNGsavegame0000.dat ... in Steam\\userdata\\<account>\\337000\\remote. The game
 Each squad's characters (attributes, skills, health) are in the save's platoon folder: open the file named after your faction, such as platoon\\Nameless_0.platoon, for its Squad screen.
 = 各分隊のキャラクター（能力値、スキル、体力）はセーブの platoon フォルダーにあります。分隊画面を表示するには、platoon\Nameless_0.platoon のように勢力名のファイルを開いてください。
 
-GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.
-= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 内の GPData_<slot>.sav。TarはBoneShardsとして保存され、Storm Modeのプレイは別のコピーを持ちます。所持品の名前はゲーム内テキストとして保存されており、表示されません。
-
 HK GameSlot 1 ... or HK Autosave Slot in the game's data folder (Steam: steamapps\\common\\SleepingDogsDefinitiveEdition\\data). The save is unscrambled and scrambled again, with its checksum, on save. Each XP track tops out at 50,000.
 = ゲームのデータフォルダ内の HK GameSlot 1 ... または HK Autosave Slot(Steam: steamapps\common\SleepingDogsDefinitiveEdition\data)。セーブは復号され、保存時にチェックサムとともに再度スクランブルされます。各XPトラックの上限は50,000です。
 
@@ -23511,9 +23508,6 @@ Impossible
 Magic attack
 = 魔法攻撃力
 
-TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), and level, experience, HP, TP and the base stats of all nine characters.
-= SteamのremoteフォルダにあるTLSaveData0_NN。ガルド(セーブ一覧にも表示)と、9人全員のレベル、経験値、HP、TP、基本ステータス。
-
 Fly
 = 飛行
 
@@ -27434,9 +27428,6 @@ Game screen: S.P.E.C.I.A.L., hit points, level, experience, skill points, skills
 Game screen: Silver Eagles, salts, lockpicks and the Health, Shield and Salts infusion levels; unpacked and packed again with the save's MD5. Not yet tried in the game
 = ゲーム画面: Silver Eagles、塩、ロックピック、Health、Shield、Salts の注入レベル。セーブの MD5 とともに展開して再び圧縮します。ゲームではまだ試していません
 
-Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level and the Storm Mode run's Tar and Glimpses (inventory item names are game text and aren't shown). Checked on public saves, not yet tried in the game
-= ゲーム画面: Tar、各シェルのシェルポイント、最大体力、死亡回数、New Game+ レベル、Storm Mode のラン用の Tar と Glimpses (インベントリのアイテム名はゲーム内テキストのため表示されません)。公開セーブで確認済みですが、ゲームではまだ試していません
-
 Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time. The save's base64 wrapping is opened and closed for you. Checked on a public save, not yet tried in the game
 = ゲーム画面: Tears of Atonement、体力と熱情、胆汁のフラスコ、すべての恒久ステータス強化、達成度、プレイ時間。セーブの base64 ラップは自動で開閉されます。公開セーブで確認済みですが、ゲームではまだ試していません
 
@@ -27757,9 +27748,6 @@ Game screen: funds, hull tier, sanity and catch counts. .NET BinaryFormatter, re
 
 Game screen: funds, months and days passed, difficulty, scientists and engineers, every soldier's rank, missions, kills and stats, and the stores of the first three bases, from an OpenXcom or OpenXcom Extended save (also plays The X-Com Files and X-Piratez). The data part of the file is rewritten on save. Checked on a public save, not yet tried in the game
 = ゲーム画面: 資金、経過した月数と日数、難易度、科学者とエンジニア、すべての兵士のランク、ミッション数、撃破数、ステータス、最初の 3 つの基地の備蓄。OpenXcom または OpenXcom Extended のセーブが対象です (The X-Com Files と X-Piratez でも使えます)。ファイルのデータ部分は保存時に書き直されます。公開セーブで確認済みですが、ゲームではまだ試していません
-
-Game screen: gald (also in the save list) and level, experience, HP, TP and the base stats of all nine characters. Checked on public saves, not yet tried in the game
-= ゲーム画面: ガルド (セーブ一覧にも表示)、および全 9 人のキャラクターのレベル、経験値、HP、TP、基本ステータス。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: gald, grade points, the records, all nine characters (level, experience, HP, TP and the stats) and every item. Gald is written in both places the game keeps it. Checked on a real save, not yet tried in the game
 = ゲーム画面: ガルド、グレードポイント、記録、全 9 人のキャラクター (レベル、経験値、HP、TP、ステータス)、すべてのアイテム。ガルドはゲームが保持している 2 か所の両方に書き込まれます。実際のセーブで確認済みですが、ゲームではまだ試していません
@@ -29742,9 +29730,6 @@ Money, health, rune points, the base attributes, order points, tourists, lumber,
 
 Money, level, experience, unspent points, attributes, skill ranks and item stacks. Skills and items show the \n         game's internal record names (the real names are in the game's own database). The save is encrypted again \n         and its checksums updated when you save.
 = お金、レベル、経験値、未使用ポイント、属性、スキルランク、アイテムスタック。スキルとアイテムは\nゲームの内部レコード名で表示されます（実際の名前はゲーム自身のデータベースにあります）。保存時にセーブは再び暗号化され、\nチェックサムが更新されます。
-
-Munny, level and experience, each character's HP, MP and boosts, synthesis materials and the items already in the inventory. Munny earned is moved with munny so the two totals still agree.
-= マニー、レベル、経験値、各キャラクターの HP、MP、ブースト、合成素材、すでにインベントリにあるアイテム。獲得マニーは所持マニーと一緒に動くため、2つの合計は一致したままです。
 
 Numbers and ticks of every saved object can be edited (soldier stats, money…); names and other text are shown as they are.
 = 保存されたすべてのオブジェクトの数値とティックを編集できます（兵士のステータス、お金など）。名前とその他のテキストはそのまま表示されます。
@@ -39789,3 +39774,19 @@ Game screen: Lucre, item counts (by the game's item codes), and each party membe
 
 SDAT<nn>.sav from %LOCALAPPDATA%\Mana\Saved\SaveGames. Lucre, the count of each item carried (consumables, coins and cards, seeds; listed by the game's item codes), and each party member's level and total experience. The ring menu holds up to 9 of an item: keep its number at or below the count. The other stats are not recalculated from the level. Close the game first.
 = %LOCALAPPDATA%\Mana\Saved\SaveGames の SDAT<nn>.sav。Lucre、所持している各アイテムの数（消費アイテム、コインとカード、種。ゲームのアイテムコード表記）、パーティー各メンバーのレベルと累計経験値。リングメニューには1つのアイテムを最大9個まで入れられます。その数は所持数以下にしてください。ほかの能力値はレベルから再計算されません。先にゲームを終了してください。
+
+# Tales of Vesperia, Mortal Shell and Kingdom Hearts III items
+GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.
+= Documents\My Games\MortalShell\Dungeonhaven\Saved\SaveGames 内の GPData_<slot>.sav。TarはBoneShardsとして保存され、Storm Modeのプレイは別のコピーを持ちます。アイテムには各消費アイテムの数がゲームのアイテムコードで並びます（食べ物、Tar、エフィジー、トークン、聖典など）。各アイテムは自分の上限をセーブに持っていて、Intuitionと大半のTarアイテムは99、残りは999です。大事なものと武器は除外しています。
+
+Game screen: Tar, the shell points of each shell, max health, deaths, New Game+ level, the Storm Mode run's Tar and Glimpses, and the count of each consumable item by the game's item code. Checked on public saves, not yet tried in the game
+= ゲーム画面：Tar、各シェルのシェルポイント、最大体力、死亡回数、強くてニューゲームのレベル、Storm ModeのTarとGlimpses、そして各消費アイテムの数（ゲームのアイテムコード表記）。公開セーブで確認済み、ゲーム内では未確認
+
+Game screen: gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and the count of each usable item, food and synthesis material by name. Checked on public saves, not yet tried in the game
+= ゲーム画面：ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そして各使用アイテム・食材・合成素材の数（名前表示）。公開セーブで確認済み、ゲーム内では未確認
+
+Munny, level and experience, each character's HP, MP and boosts, synthesis materials, the items already in the inventory and the consumables (which can be added). Munny earned is moved with munny so the two totals still agree.
+= マニー、レベルと経験値、各キャラクターのHP・MP・ブースト、合成素材、すでにインベントリにあるアイテム、そして消費アイテム（追加もできます）。2つの合計が合うよう、獲得マニーはマニーと一緒に動かします。
+
+TLSaveData0_NN in the Steam remote folder. Gald (also in the save list), level, experience, HP, TP and the base stats of all nine characters, and how many of each usable item, food and synthesis material the party carries (0 to 99; an item set from 0 is added). Without the Grade Shop's Max 99 Items bonus the game holds only 15 of a usable item or food.
+= Steamのremoteフォルダー内の TLSaveData0_NN。ガルド（セーブ一覧にも表示）、9人全員のレベル、経験値、HP、TP、基本能力値、そしてパーティーが持っている使用アイテム・食材・合成素材の数（0〜99。0から設定したアイテムは追加されます）。 グレードショップの「アイテム最大99個」特典がないと、使用アイテムや食材は15個までしか持てません。
