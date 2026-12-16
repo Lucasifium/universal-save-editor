@@ -12809,6 +12809,15 @@ Baldur Shell
 Baldur's Gate / Icewind Dale (Enhanced Edition)
 = Baldur's Gate / Icewind Dale (Enhanced Edition)
 
+Baldur's Gate (original edition)
+= Baldur's Gate (edición original)
+
+Baldur's Gate II (original edition)
+= Baldur's Gate II (edición original)
+
+Icewind Dale (original edition)
+= Icewind Dale (edición original)
+
 Banish
 = Desterrar
 
@@ -27305,8 +27314,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = Pantalla del juego: nivel, PP, salud máxima y habilidades de Frank (con botones para aprender todas las habilidades o llegar al nivel 50); se reescriben las sumas de verificación de bloque de la partida. Comprobado con partidas públicas de práctica de speedrun; aún no probado en el juego
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= Pantalla del juego: nivel, PP, dinero y mejoras de ataque, velocidad, salud, ranuras de objetos y lanzamiento de Frank (con un botón para llevarlas al máximo), manteniendo sincronizada la copia de la pantalla de carga; se reescriben los cinco CRC-32 del archivo. Comprobado con partidas públicas de speedrun; aún no probado en el juego
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= Pantalla del juego: nivel, PP, dinero y mejoras de ataque, velocidad, salud, ranuras de objetos y lanzamiento de Frank (con un botón para llevarlas al máximo), manteniendo sincronizada la copia de la pantalla de carga; se reescriben todos los CRC-32 del archivo. Comprobado con partidas públicas de speedrun; aún no probado en el juego
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Pantalla del juego: GMP (y la cartera FOB), puntos de heroísmo y de demonio, cada miembro del personal de Mother Base (rango, habilidad, sección, moral, aptitud, bonificación de estadísticas; botones para ascender a todos a S++ y llevar la moral al máximo), reservas de recursos con un botón «Materiales de fabricación al máximo», un botón para abrir todas las secciones de Mother Base, y los contadores de Mother Base y de estadísticas globales; el resto de variables de la partida están en el Árbol con los nombres de variable del propio juego. El cifrado y la suma de verificación de la partida se rehacen al escribir. Probado con una partida real. Las partidas de Ground Zeroes (mgsv_gz_save_data_gl_en0/1 en Steam\userdata\<account>\311340\remote) se descifran para la vista hexadecimal, y la suma de comprobación se rehace al escribir.
@@ -29730,6 +29739,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: el jugador tal como lo guarda este autoguardado (el juego carga al jugador desde aquí).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= Ranura de objeto {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = Sube a 20, el tamaño de pila del juego, las tablas, hojas de palma, chatarra, plástico, cuerdas, clavos, piedra, arena, arcilla, vidrio, minerales, lingotes, pernos, bisagras, placas de circuito, baba de enredadera, plumas, tierra, lana y cuero que ya hay en tus cajas de almacenamiento. Herramientas, comida, planos, plantas y todo lo demás no se tocan.
 
@@ -35620,14 +35632,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Pantalla del juego: los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el juego crea. La partida cifrada se abre y se reescriben sus sumas de comprobación. Las partidas editadas pueden hacer que se bloquee la cuenta en línea (Easy Anti-Cheat): edita solo para jugar sin conexión. Probado con una partida pública, aún no en el juego
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Pantalla del juego: los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el juego crea. Las reliquias se ponen y quitan de los recipientes de cada héroe, solo en ranuras donde encajan. La partida cifrada se abre y se reescriben sus sumas de comprobación. Las partidas editadas pueden hacer que se bloquee la cuenta en línea (Easy Anti-Cheat): edita solo para jugar sin conexión. Probado con una partida pública, aún no en el juego
 
 Murks
 = Murks
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 de %APPDATA%\Nightreign\<ID de Steam>. Los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el propio juego crea. Los valores u objetos editados pueden hacer que se bloquee tu cuenta si juegas en línea (Easy Anti-Cheat): edita solo partidas que juegues sin conexión, y juega sin conexión después. Los recipientes y el resto de la partida quedan como están. Cierra el juego antes.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= NR0000.sl2 de %APPDATA%\Nightreign\<ID de Steam>. Los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el propio juego crea. Los valores u objetos editados pueden hacer que se bloquee tu cuenta si juegas en línea (Easy Anti-Cheat): edita solo partidas que juegues sin conexión, y juega sin conexión después. Las reliquias se pueden poner y quitar de los recipientes de cada héroe, solo en ranuras donde encajan. El resto de la partida queda como está. Cierra el juego antes.
 
 Sigs
 = Sigs
@@ -36490,8 +36502,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Pantalla del juego: dinero (ambas copias), salud, blindaje y la munición de cada arma que llevas, además de las estadísticas principales (progreso, misiones, días, muertes); la suma de comprobación de la partida se reescribe. Comprobado con una partida pública, aún no probado en el juego
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Pantalla del juego: dinero (ambas copias), salud, blindaje y la munición de cada arma que llevas, además de las estadísticas principales (progreso, misiones, días, muertes, arrestos, saltos acrobáticos); la suma de comprobación de la partida se reescribe. Comprobado con una partida pública, aún no probado en el juego
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn en Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versiones antiguas: la carpeta savegames). Dinero (ambas copias), salud, blindaje y la munición de cada arma que llevas; las estadísticas (progreso, misiones, días, muertes, arrestos, saltos acrobáticos) se pueden editar. La suma de comprobación de la partida se reescribe. Si el Rockstar Games Launcher guarda partidas en la nube, puede volver a poner su propia copia.
@@ -39854,6 +39866,51 @@ Curse 3
 White
 = Blanco
 
+Vessel
+= Recipiente
+
+Any
+= Cualquiera
+
+Any colour
+= Cualquier color
+
+Click a vessel to change the relics in it.
+= Haz clic en una recipiente para cambiar sus reliquias.
+
+Relic slot 1
+= Ranura de reliquia 1
+
+Relic slot 2
+= Ranura de reliquia 2
+
+Relic slot 3
+= Ranura de reliquia 3
+
+Deep slot 1
+= Ranura profunda 1
+
+Deep slot 2
+= Ranura profunda 2
+
+Deep slot 3
+= Ranura profunda 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= Cada lista ofrece solo las reliquias de este personaje que encajan en la ranura: su color (un anillo admite cualquiera), reliquias profundas solo en ranuras profundas y ninguna reliquia dos veces en una fila. Cambiar la recipiente que lleva un héroe deja de usar el preajuste de reliquias guardado del que venía.
+
+No relics
+= Sin reliquias
+
+Not yet tried in the game; edit only saves you play offline.
+= Aún no probado en el juego; edita solo partidas que juegues sin conexión.
+
+Slot colours
+= Colores de las ranuras
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= Esta recipiente tiene una reliquia que este editor no sabe nombrar, así que solo se muestra.
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40084,4 +40141,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (cuenta {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Rango de batalla
+
+Battle Rank experience
+= Experiencia del rango de batalla
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Cierra primero el juego. El valor de comprobación SHA-1 de la partida se reescribe por ti.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Pantalla del juego (versión original de PC): oro y el oro ganado en total, rango de batalla y su experiencia, tiempo de juego, monstruos derrotados y los intentos con el Sr. Diggs; el valor de comprobación SHA-1 se reescribe. Comprobado con una partida pública, aún no probado en el juego
+
+Most attempts allowed
+= Máximo de intentos permitidos
+
+Mr. Diggs
+= Sr. Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 y siguientes en Documents\\My Games\\The Last Remnant (la versión original de PC). Oro, rango de batalla y su experiencia, tiempo de juego, monstruos derrotados y los intentos con el Sr. Diggs; el valor de comprobación SHA-1 se reescribe. Las uniones, los objetos y el equipo aún no se editan.
 

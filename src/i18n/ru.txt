@@ -12774,6 +12774,15 @@ Baldur Shell
 Baldur's Gate / Icewind Dale (Enhanced Edition)
 = Baldur's Gate / Icewind Dale (Enhanced Edition)
 
+Baldur's Gate (original edition)
+= Baldur's Gate (оригинальное издание)
+
+Baldur's Gate II (original edition)
+= Baldur's Gate II (оригинальное издание)
+
+Icewind Dale (original edition)
+= Icewind Dale (оригинальное издание)
+
 Banish
 = Изгнание
 
@@ -27300,8 +27309,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = Экран игры: уровень Фрэнка, PP, максимум здоровья и навыки (с кнопками «выучить все навыки» и «достичь уровня 50»); контрольные суммы блоков сохранения переписываются. Проверено на публичных тренировочных сохранениях спидраннеров; в игре ещё не пробовалось
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= Экран игры: уровень Фрэнка, PP, деньги и улучшения атаки, скорости, здоровья, слотов предметов и метания (с кнопкой для максимума), а копия на экране загрузки синхронизируется; пять CRC-32 файла переписываются. Проверено на публичных сохранениях спидраннеров; в игре ещё не пробовалось
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= Экран игры: уровень Фрэнка, PP, деньги и улучшения атаки, скорости, здоровья, слотов предметов и метания (с кнопкой для максимума), а копия на экране загрузки синхронизируется; все CRC-32 файла переписываются. Проверено на публичных сохранениях спидраннеров; в игре ещё не пробовалось
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Экран игры: GMP (и кошелёк FOB), очки героизма и демонов, все сотрудники Mother Base (ранг, навык, отдел, мораль, мастерство, бонус к характеристикам; кнопки «повысить всех до S++» и «максимум морали»), запасы ресурсов с кнопкой «Максимум материалов для крафта», кнопка открытия всех отделов Mother Base и счётчики Mother Base и общей статистики; все остальные переменные сохранения находятся в дереве под собственными именами переменных игры. Шифрование и контрольная сумма сохранения пересчитываются при записи. Сохранения Ground Zeroes (mgsv_gz_save_data_gl_en0/1 в Steam\userdata\<account>\311340\remote) расшифровываются для шестнадцатеричного просмотра, контрольная сумма пересчитывается при записи. Проверено на настоящем сохранении
@@ -29731,6 +29740,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: игрок в том виде, в каком его хранит это автосохранение (игра загружает игрока отсюда).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= Слот предмета {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = Доводит доски, пальмовые листья, металлолом, пластик, верёвку, гвозди, камень, песок, глину, стекло, руды, слитки, болты, петли, печатные платы, лозовую слизь, перья, землю, шерсть и кожу, уже лежащие в ваших ящиках для хранения, до размера стопки в игре — 20. Инструменты, еда, чертежи, растения и всё остальное не затрагиваются.
 
@@ -35628,14 +35640,14 @@ Taash
 = Тааш
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Экран игры: мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт игра. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Экран игры: мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт игра. Реликвии кладутся в сосуды каждого героя и вынимаются из них, только в подходящие слоты. Зашифрованное сохранение открывается, и его контрольные суммы записываются заново. За изменённые сохранения аккаунт могут заблокировать в сети (Easy Anti-Cheat): правьте только для игры офлайн. Проверено на публичном сохранении, в игре ещё не пробовалось
 
 Murks
 = Мурки
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт сама игра. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Сосуды и остальное сохранение остаются как есть. Сначала закройте игру.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= NR0000.sl2 из %APPDATA%\Nightreign\<Steam ID>. Мурки и сиги каждого персонажа, а также эффекты и проклятия каждой реликвии, меняемые только на сочетания, которые создаёт сама игра. За изменённые характеристики или предметы аккаунт могут заблокировать при игре по сети (Easy Anti-Cheat): правьте только сохранения, в которые играете офлайн, и играйте потом офлайн. Реликвии можно класть в сосуды каждого героя и вынимать из них, только в подходящие слоты. Остальное сохранение остаётся как есть. Сначала закройте игру.
 
 Sigs
 = Сиги
@@ -36498,8 +36510,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства); контрольная сумма сохранения перезаписывается. Проверено на публичном сохранении, в игре ещё не проверялось
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Экран игры: деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия, а также основная статистика (прогресс, миссии, дни, убийства, аресты, трюковые прыжки); контрольная сумма сохранения перезаписывается. Проверено на публичном сохранении, в игре ещё не проверялось
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn в Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (старые версии: папка savegames). Деньги (обе копии), здоровье, броня и патроны каждого имеющегося оружия; статистику (прогресс, миссии, дни, убийства, аресты, трюковые прыжки) можно редактировать. Контрольная сумма сохранения перезаписывается. Если Rockstar Games Launcher хранит облачные сохранения, он может вернуть свою копию.
@@ -39862,6 +39874,51 @@ Curse 3
 White
 = Белый
 
+Vessel
+= Сосуд
+
+Any
+= Любой
+
+Any colour
+= Любой цвет
+
+Click a vessel to change the relics in it.
+= Нажмите на сосуд, чтобы изменить реликвии в нём.
+
+Relic slot 1
+= Слот реликвии 1
+
+Relic slot 2
+= Слот реликвии 2
+
+Relic slot 3
+= Слот реликвии 3
+
+Deep slot 1
+= Глубинный слот 1
+
+Deep slot 2
+= Глубинный слот 2
+
+Deep slot 3
+= Глубинный слот 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= Каждый список предлагает только реликвии этого персонажа, подходящие к слоту: по цвету (кольцо принимает любой), глубинные реликвии только в глубинные слоты и ни одной реликвии дважды в одном ряду. Если изменить сосуд, который надет на героя, он отвязывается от сохранённого набора реликвий, из которого пришёл.
+
+No relics
+= Нет реликвий
+
+Not yet tried in the game; edit only saves you play offline.
+= Ещё не проверено в игре; редактируйте только сохранения, в которые играете офлайн.
+
+Slot colours
+= Цвета слотов
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= В этом сосуде реликвия, которую редактор не может назвать, поэтому он только показывается.
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40092,4 +40149,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (аккаунт {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Боевой ранг
+
+Battle Rank experience
+= Опыт боевого ранга
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Сначала закройте игру. Контрольное значение SHA-1 сохранения будет записано заново.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Экран игры (оригинальная версия для ПК): золото и всего заработанное золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Проверено на публичном сохранении, в игре пока не пробовано
+
+Most attempts allowed
+= Наибольшее число попыток
+
+Mr. Diggs
+= Мистер Диггс
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 и далее в Documents\\My Games\\The Last Remnant (оригинальная версия для ПК). Золото, боевой ранг и его опыт, время игры, побеждённые монстры и попытки у мистера Диггса; контрольное значение SHA-1 перезаписывается. Союзы, предметы и снаряжение пока не редактируются.
 

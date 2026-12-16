@@ -144,7 +144,7 @@ fn slot_label(k: &str) -> String {
             "Accessory" => return trf("Accessory {0}", &[&n]),
             "Coin slot" => return trf("Coin slot {0}", &[&n]),
             "Ammo slot" => return trf("Ammo slot {0}", &[&n]),
-            "Slot" => return trf("Slot {0}", &[&n]),
+            "Slot" => return trf("Item slot {0}", &[&n]),
             _ => {}
         }
     }

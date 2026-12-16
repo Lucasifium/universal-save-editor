@@ -75,6 +75,29 @@ pub const GTA4: Spec = Spec {
     ],
 };
 
+// ------------------------------------------------------------------ The Last Remnant
+
+pub const LAST_REMNANT: Spec = Spec {
+    name: "The Last Remnant",
+    tab: "Player",
+    accent: (150, 170, 210),
+    kind: Some(crate::fmt::lastremnant::KIND),
+    markers: &["/Player/Gold", "/Player/Battle Rank"],
+    subtitle: tx("savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet."),
+    tiles: &[(tx("Gold"), "/Player/Gold"), (tx("Battle Rank"), "/Player/Battle Rank"), (tx("Monsters defeated"), "/Player/Monsters defeated")],
+    sections: &[
+    Section { title: tx("Player"), rows: &[
+        (tx("Gold"), "/Player/Gold"), (tx("Gold earned in total"), "/Player/Gold earned in total"), (tx("Battle Rank"), "/Player/Battle Rank"),
+        (tx("Battle Rank experience"), "/Player/Battle Rank experience"), (tx("Play time (seconds)"), "/Player/Play time (seconds)"), (tx("Monsters defeated"), "/Player/Monsters defeated"),
+    ] },
+    Section { title: tx("Mr. Diggs"), rows: &[
+        (tx("Attempts"), "/Mr. Diggs/Attempts"), (tx("Most attempts allowed"), "/Mr. Diggs/Most attempts allowed"),
+    ] },
+    ],
+    lists: &[],
+    tables: &[],
+};
+
 // ------------------------------------------------------------------ Single Player Tarkov (SPT)
 
 pub const SPT: Spec = Spec {

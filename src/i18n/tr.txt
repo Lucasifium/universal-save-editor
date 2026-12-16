@@ -12774,6 +12774,15 @@ Baldur Shell
 Baldur's Gate / Icewind Dale (Enhanced Edition)
 = Baldur's Gate / Icewind Dale (Enhanced Edition)
 
+Baldur's Gate (original edition)
+= Baldur's Gate (orijinal sürüm)
+
+Baldur's Gate II (original edition)
+= Baldur's Gate II (orijinal sürüm)
+
+Icewind Dale (original edition)
+= Icewind Dale (orijinal sürüm)
+
 Banish
 = Sürgün et
 
@@ -27300,8 +27309,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = Oyun ekranı: Frank'in seviyesi, PP'si, azami sağlığı ve yetenekleri (her yeteneği öğrenmek veya 50. seviyeye ulaşmak için düğmelerle); kaydın blok sağlama toplamları yeniden yazılır. Herkese açık hızlı bitirme alıştırma kayıtlarında denetlendi; oyunda henüz denenmedi
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= Oyun ekranı: Frank'in seviyesi, PP'si, parası ile saldırı, hız, sağlık, eşya slotu ve fırlatma yükseltmeleri (hepsini azamiye çıkarmak için bir düğmeyle), yükleme ekranındaki kopya uyumlu tutulur; dosyanın beş CRC-32 değeri yeniden yazılır. Herkese açık hızlı bitirme kayıtlarında denetlendi; oyunda henüz denenmedi
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= Oyun ekranı: Frank'in seviyesi, PP'si, parası ile saldırı, hız, sağlık, eşya slotu ve fırlatma yükseltmeleri (hepsini azamiye çıkarmak için bir düğmeyle), yükleme ekranındaki kopya uyumlu tutulur; dosyanın tüm CRC-32 değerleri yeniden yazılır. Herkese açık hızlı bitirme kayıtlarında denetlendi; oyunda henüz denenmedi
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Oyun ekranı: GMP (ve FOB cüzdanı), kahramanlık ve şeytan puanları, her Mother Base personeli (rütbe, yetenek, bölüm, moral, ustalık, istatistik bonusu; herkesi S++'a terfi ettirmek ve morali azamiye çıkarmak için düğmeler), Üretim malzemelerini en üste çıkar düğmesiyle kaynak stokları, her Mother Base bölümünü açmak için bir düğme ve Mother Base ile ömür boyu istatistik sayaçları; kayıttaki diğer her değişken Ağaç'ta oyunun kendi değişken adlarıyla bulunur. Kaydın şifrelemesi ve sağlama toplamı yazarken yeniden yapılır. Ground Zeroes kayıtları (Steam\userdata\<account>\311340\remote içindeki mgsv_gz_save_data_gl_en0/1) onaltılık görünüm için şifresi çözülür, sağlama toplamı yazarken yeniden yapılır. Gerçek bir kayıtta denendi
@@ -29731,6 +29740,9 @@ pifo.ifo: the player as this auto-save keeps it (the game loads the player from 
 = pifo.ifo: bu otomatik kaydın tuttuğu haliyle oyuncu (oyun oyuncuyu buradan yükler).
 
 # src/game_ui/raft.rs
+Item slot {0}
+= Eşya slotu {0}
+
 Raises the planks, palm leaves, scrap, plastic, rope, nails, stone, sand, clay, glass, ores, ingots, bolts, hinges, circuit boards, vine goo, feathers, dirt, wool and leather already in your storage boxes to the game's stack size of 20. Tools, food, blueprints, plants and everything else are left alone.
 = Depolama kutularınızdaki tahtaları, palmiye yapraklarını, hurdayı, plastiği, ipi, çivileri, taşı, kumu, kili, camı, cevherleri, külçeleri, cıvataları, menteşeleri, devre kartlarını, asma çamurunu, tüyleri, toprağı, yünü ve deriyi oyunun yığın boyutu olan 20'ye çıkarır. Aletler, yiyecek, planlar, bitkiler ve geri kalan her şey olduğu gibi bırakılır.
 
@@ -35628,14 +35640,14 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Oyun ekranı: her karakterin Murk ve Sig miktarı ile her kalıntının etkileri ve lanetleri, yalnızca oyunun oluşturduğu birleşimlere değiştirilir. Şifreli kayıt açılır ve sağlama toplamları yeniden yazılır. Düzenlenmiş kayıtlar çevrim içi hesabın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oyun için düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Oyun ekranı: her karakterin Murk ve Sig miktarı ile her kalıntının etkileri ve lanetleri, yalnızca oyunun oluşturduğu birleşimlere değiştirilir. Kalıntılar her kahramanın kaplarına konup çıkarılır, yalnızca uydukları yuvalara. Şifreli kayıt açılır ve sağlama toplamları yeniden yazılır. Düzenlenmiş kayıtlar çevrim içi hesabın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oyun için düzenleyin. Herkese açık bir kayıtta denendi, oyunda henüz denenmedi
 
 Murks
 = Murk
 
-NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Vessels and the rest of the save stay as they are. Close the game first.
-= %APPDATA%\Nightreign\<Steam ID> içindeki NR0000.sl2. Her karakterin Murk ve Sig miktarı ile her kalıntının etkileri ve lanetleri, yalnızca oyunun kendisinin oluşturduğu birleşimlere değiştirilir. Düzenlenmiş değerler veya eşyalar çevrim içi oynarsanız hesabınızın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oynadığınız kayıtları düzenleyin ve sonrasında da çevrim dışı oynayın. Kaplar ve kaydın geri kalanı olduğu gibi kalır. Önce oyunu kapatın.
+NR0000.sl2 from %APPDATA%\\Nightreign\\<Steam id>. Murks and Sigs of every character, and the effects and curses of each relic, changed only to combinations the game itself makes. Edited stats or items can get your account banned if you play online (Easy Anti-Cheat): edit only saves you play offline, and play offline afterwards. Relics can be moved in and out of each hero's vessels, only into slots they fit. The rest of the save stays as it is. Close the game first.
+= %APPDATA%\Nightreign\<Steam ID> içindeki NR0000.sl2. Her karakterin Murk ve Sig miktarı ile her kalıntının etkileri ve lanetleri, yalnızca oyunun kendisinin oluşturduğu birleşimlere değiştirilir. Düzenlenmiş değerler veya eşyalar çevrim içi oynarsanız hesabınızın yasaklanmasına yol açabilir (Easy Anti-Cheat): yalnızca çevrim dışı oynadığınız kayıtları düzenleyin ve sonrasında da çevrim dışı oynayın. Kalıntılar her kahramanın kaplarına konup çıkarılabilir, yalnızca uydukları yuvalara. Kaydın geri kalanı olduğu gibi kalır. Önce oyunu kapatın.
 
 Sigs
 = Sig
@@ -36498,8 +36510,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Oyun ekranı: para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi, ana istatistikler (ilerleme, görevler, günler, öldürmeler) gösterilir; kaydın sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Oyun ekranı: para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi, ana istatistikler (ilerleme, görevler, günler, öldürmeler, tutuklanmalar, akrobasi atlayışları) gösterilir; kaydın sağlama toplamı yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> içindeki SGTA4nn (eski sürümler: savegames klasörü). Para (iki kopya), sağlık, zırh ve taşınan her silahın cephanesi; istatistikler (ilerleme, görevler, günler, öldürmeler, tutuklanmalar, akrobasi atlayışları) düzenlenebilir. Kaydın sağlama toplamı yeniden yazılır. Rockstar Games Launcher bulut kayıtları tutuyorsa kendi kopyasını geri koyabilir.
@@ -39862,6 +39874,51 @@ Curse 3
 White
 = Beyaz
 
+Vessel
+= Kap
+
+Any
+= Herhangi
+
+Any colour
+= Herhangi bir renk
+
+Click a vessel to change the relics in it.
+= İçindeki kalıntıları değiştirmek için bir kaba tıklayın.
+
+Relic slot 1
+= Kalıntı yuvası 1
+
+Relic slot 2
+= Kalıntı yuvası 2
+
+Relic slot 3
+= Kalıntı yuvası 3
+
+Deep slot 1
+= Derin yuva 1
+
+Deep slot 2
+= Derin yuva 2
+
+Deep slot 3
+= Derin yuva 3
+
+Each list offers only this character's relics that fit the slot: its colour (a ring takes any), deep relics in deep slots only, and no relic twice in one row. Changing the vessel a hero has on lets go of the saved relic preset it came from.
+= Her liste yalnızca bu karakterin yuvaya uyan kalıntılarını sunar: rengi uymalı (halka her rengi alır), derin kalıntılar yalnızca derin yuvalara girer ve bir sırada aynı kalıntı iki kez olmaz. Bir kahramanın kuşandığı kabı değiştirmek, onu geldiği kayıtlı kalıntı ön ayarından ayırır.
+
+No relics
+= Kalıntı yok
+
+Not yet tried in the game; edit only saves you play offline.
+= Henüz oyunda denenmedi; yalnızca çevrimdışı oynadığınız kayıtları düzenleyin.
+
+Slot colours
+= Yuva renkleri
+
+This vessel holds a relic this editor can't name, so it is shown only.
+= Bu kapta, bu düzenleyicinin adlandıramadığı bir kalıntı var; bu yüzden yalnızca gösterilir.
+
 # Resident Evil 5 bonus features, Trials of Mana items
 AK-74
 = AK-74
@@ -40092,4 +40149,28 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (hesap {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Savaş rütbesi
+
+Battle Rank experience
+= Savaş rütbesi deneyimi
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Önce oyunu kapat. Kaydın SHA-1 doğrulama değeri senin için yeniden yazılır.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Oyun ekranı (orijinal PC sürümü): altın ve toplam kazanılan altın, savaş rütbesi ve deneyimi, oynama süresi, yenilen canavarlar ve Bay Diggs denemeleri; SHA-1 doğrulama değeri yeniden yazılır. Herkese açık bir kayıtta denetlendi, oyunda henüz denenmedi
+
+Most attempts allowed
+= İzin verilen en çok deneme
+
+Mr. Diggs
+= Bay Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= Documents\\My Games\\The Last Remnant içinde savegame00 ve sonrası (orijinal PC sürümü). Altın, savaş rütbesi ve deneyimi, oynama süresi, yenilen canavarlar ve Bay Diggs denemeleri; SHA-1 doğrulama değeri yeniden yazılır. Birlikler, eşyalar ve donanım henüz düzenlenmiyor.
 

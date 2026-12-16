@@ -1,14 +1,27 @@
-//! Infinity Engine Enhanced Edition saves: `BALDUR.gam` (Baldur's Gate: EE, Siege of
-//! Dragonspear, Baldur's Gate II: EE) and `ICEWIND.gam` (Icewind Dale: EE), format
-//! `GAMEV2.0`. A fixed header (party gold at 0x18, reputation ×10 at 0x54), a table of
-//! in-party NPC structs (0x160 bytes, each pointing at an embedded `CRE V1.0` creature) and
-//! a table of global variables (0x54 bytes: name, …, value at +0x28).
+//! Infinity Engine saves: `BALDUR.gam` (Baldur's Gate: EE, Siege of Dragonspear, Baldur's
+//! Gate II: EE) and `ICEWIND.gam` (Icewind Dale: EE), format `GAMEV2.0`. A fixed header (party
+//! gold at 0x18, reputation ×10 at 0x54), a table of in-party NPC structs (0x160 bytes, each
+//! pointing at an embedded `CRE V1.0` creature) and a table of global variables (0x54 bytes:
+//! name, …, value at +0x28).
 //!
 //! The creature holds experience (0x18), hit points (0x24 / 0x26), levels (0x234–0x236),
 //! abilities (0x238–0x23E), race / class (0x272 / 0x273), alignment (0x27B) and its item
 //! table (offset / count at 0x2BC / 0x2C0, 0x14 bytes per item: resref, …, three u16
 //! charges). Layouts per IESDP (facts only), checked on sample BG:EE and BG2:EE saves.
 //! Everything here is a fixed-size value, edited in place; no checksum.
+//!
+//! The original editions use the same header fields, NPC structs and variables:
+//! - Baldur's Gate II with Throne of Bhaal writes `GAMEV2.1` (the `GAMEV2.0` layout) with
+//!   `CRE V1.0` creatures;
+//! - Baldur's Gate writes `GAMEV1.1` with 0x160-byte NPC structs and `CRE V1.0` creatures;
+//! - Icewind Dale writes `GAMEV1.1` with 0x180-byte NPC structs (a voice set path added at
+//!   0x160) and `CRE V9.0` creatures, whose header is 0x68 bytes longer from 0x270 on (race,
+//!   class, alignment, death variable and item table each 0x68 further; experience, hit
+//!   points, levels and abilities where `CRE V1.0` has them).
+//!
+//! These are only accepted when every party member's creature has the expected signature, so
+//! Planescape: Torment's own `GAMEV1.1` (`CRE V1.2`), Icewind Dale II (`GAMEV2.2`) and any
+//! other version are refused. Checked on public original-edition saves of all three games.
 //!
 //! Planescape: Torment: Enhanced Edition writes the same `GAMEV2.0` / `CRE V1.0` files
 //! (also named `BALDUR.gam`), checked on real PST:EE saves. It is told apart by the
@@ -19,8 +32,17 @@ use crate::tree::TreeDoc;
 
 pub const KIND: &str = "Infinity Engine save (GAM V2.0)";
 pub const KIND_PST: &str = "Planescape: Torment EE save (GAM V2.0)";
+/// Baldur's Gate II with Throne of Bhaal (original edition).
+pub const KIND_V21: &str = "Infinity Engine save (GAM V2.1)";
+/// Baldur's Gate (original edition).
+pub const KIND_V11: &str = "Infinity Engine save (GAM V1.1)";
+/// Icewind Dale (original edition).
+pub const KIND_IWD: &str = "Icewind Dale save (GAM V1.1)";
 
 const NPC_SIZE: usize = 0x160;
+/// Icewind Dale's `GAMEV1.1` NPC struct (0x20 bytes of voice set path added).
+const NPC_SIZE_IWD: usize = 0x180;
+const CRE_V9_SHIFT: usize = 0x68;
 const VAR_SIZE: usize = 0x54;
 const ITEM_SIZE: usize = 0x14;
 
@@ -38,7 +60,53 @@ fn text(d: &[u8], at: usize, n: usize) -> String {
 }
 
 pub fn looks(d: &[u8]) -> bool {
-    d.len() >= 0xB4 && d.starts_with(b"GAMEV2.0") && table(d, 0x20, NPC_SIZE).is_some_and(|(_, n)| (1..=6).contains(&n))
+    layout(d).is_some()
+}
+
+/// How a save's party is laid out: its kind, NPC struct size and creature version.
+#[derive(Clone, Copy)]
+struct Layout {
+    kind: &'static str,
+    npc: usize,
+    /// `CRE V9.0` (Icewind Dale): race, class, alignment, death variable and item table sit
+    /// 0x68 bytes further than in `CRE V1.0`.
+    shift: usize,
+}
+
+impl Layout {
+    fn cre_sig(self) -> &'static [u8] {
+        if self.shift == 0 { b"CRE V1.0" } else { b"CRE V9.0" }
+    }
+    /// The smallest creature that holds every header field read here.
+    fn cre_min(self) -> usize {
+        0x2D4 + self.shift
+    }
+}
+
+/// The layout of a supported save, or `None`. `GAMEV2.0` keeps its earlier, looser check (a
+/// party member that isn't a creature is skipped); the original editions' versions are only
+/// accepted when every party member is a creature of the expected version.
+fn layout(d: &[u8]) -> Option<Layout> {
+    if d.len() < 0xB4 {
+        return None;
+    }
+    let party = |npc: usize| table(d, 0x20, npc).filter(|(_, n)| (1..=6).contains(n));
+    let strict = |l: Layout| {
+        let (off, n) = party(l.npc)?;
+        (0..n)
+            .all(|i| {
+                let at = off + i * l.npc;
+                let (Some(cre), Some(size)) = (u32_at(d, at + 4).map(|v| v as usize), u32_at(d, at + 8).map(|v| v as usize)) else { return false };
+                size >= l.cre_min() && cre.checked_add(size).is_some_and(|e| e <= d.len()) && d[cre..].starts_with(l.cre_sig())
+            })
+            .then_some(l)
+    };
+    match &d[..8] {
+        b"GAMEV2.0" => party(NPC_SIZE).map(|_| Layout { kind: KIND, npc: NPC_SIZE, shift: 0 }),
+        b"GAMEV2.1" => strict(Layout { kind: KIND_V21, npc: NPC_SIZE, shift: 0 }),
+        b"GAMEV1.1" => strict(Layout { kind: KIND_V11, npc: NPC_SIZE, shift: 0 }).or_else(|| strict(Layout { kind: KIND_IWD, npc: NPC_SIZE_IWD, shift: CRE_V9_SHIFT })),
+        _ => None,
+    }
 }
 
 /// (offset, count) of a table whose header fields are at `at`, if it fits in the file.
@@ -122,7 +190,8 @@ fn pst_race_name(id: u8) -> Option<&'static str> {
 /// A Planescape: Torment: EE save: a party member has the death variable `Nameless`.
 pub fn is_pst(d: &[u8]) -> bool {
     let Some((off, n)) = table(d, 0x20, NPC_SIZE) else { return false };
-    looks(d)
+    d.starts_with(b"GAMEV2.0")
+        && looks(d)
         && (0..n).map(|i| off + i * NPC_SIZE).any(|n| {
             let (Some(cre), Some(size)) = (u32_at(d, n + 4).map(|v| v as usize), u32_at(d, n + 8).map(|v| v as usize)) else { return false };
             size >= 0x2D4 && cre.checked_add(size).is_some_and(|e| e <= d.len()) && d[cre..].starts_with(b"CRE V1.0") && text(d, cre + 0x280, 32).eq_ignore_ascii_case("nameless")
@@ -145,10 +214,11 @@ fn global(d: &[u8], name: &str) -> Option<(usize, i32)> {
 }
 
 pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks(d) {
-        return Err("not a GAM V2.0 save".into());
-    }
+    let Some(lay) = layout(d) else {
+        return Err("not a supported GAM save (V1.1, V2.0 or V2.1)".into());
+    };
     let pst = is_pst(d);
+    let sh = lay.shift;
     let mut b = Builder::new(d);
     b.field(&["Party", "Gold"], 0x18, Kind::U32);
     let reps: Vec<(String, u64)> = (1..=20).map(|r| (r.to_string(), r * 10)).collect();
@@ -176,20 +246,20 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     }
     b.info(&["Party", "Area"], text(d, 0x58, 8));
 
-    let (npc_off, npc_n) = table(d, 0x20, NPC_SIZE).ok_or("party table out of range")?;
-    let mut npcs: Vec<(u16, usize)> = (0..npc_n).map(|i| npc_off + i * NPC_SIZE).map(|n| (u16_at(d, n + 2).unwrap_or(0xFFFF), n)).collect();
+    let (npc_off, npc_n) = table(d, 0x20, lay.npc).ok_or("party table out of range")?;
+    let mut npcs: Vec<(u16, usize)> = (0..npc_n).map(|i| npc_off + i * lay.npc).map(|n| (u16_at(d, n + 2).unwrap_or(0xFFFF), n)).collect();
     npcs.sort_by_key(|x| x.0);
     let mut used: Vec<String> = vec![];
     let mut members = 0;
     for (order, n) in npcs {
         let (Some(cre), Some(size)) = (u32_at(d, n + 4).map(|v| v as usize), u32_at(d, n + 8).map(|v| v as usize)) else { continue };
-        if size < 0x2D4 || cre.checked_add(size).is_none_or(|e| e > d.len()) || !d[cre..].starts_with(b"CRE V1.0") {
+        if size < lay.cre_min() || cre.checked_add(size).is_none_or(|e| e > d.len()) || !d[cre..].starts_with(lay.cre_sig()) {
             continue;
         }
         // The protagonist's name is in the NPC struct; companions are named by their script name.
         let mut name = text(d, n + 0xC0, 32);
         if name.is_empty() {
-            let death = text(d, cre + 0x280, 32);
+            let death = text(d, cre + 0x280 + sh, 32);
             name = if death.is_empty() || death.eq_ignore_ascii_case("none") {
                 format!("Character (name #{})", u32_at(d, cre + 8).unwrap_or(0))
             } else if pst && death.eq_ignore_ascii_case("nameless") {
@@ -212,10 +282,10 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.info(&p("Portrait slot"), order as u64 + 1);
         }
         b.info(&p("Creature"), text(d, n + 0x0C, 8));
-        let class = d[cre + 0x273];
+        let class = d[cre + 0x273 + sh];
         let cname = class_name(class);
         b.info(&p("Class"), cname.map_or_else(|| format!("class #{class}"), str::to_string));
-        let race = d[cre + 0x272];
+        let race = d[cre + 0x272 + sh];
         // PST:EE leaves some party members' race byte at values that aren't theirs (0 for
         // the Nameless One), so only a known entry is shown there.
         match (pst, if pst { pst_race_name(race) } else { race_name(race) }) {
@@ -237,12 +307,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.ranged(&p(label), cre + 0x238 + i, Kind::U8, lo, hi);
         }
         let opts: Vec<(String, u64)> = ALIGNMENTS.iter().map(|(n, v)| (n.to_string(), *v)).collect();
-        if b.pick(&p("Alignment"), cre + 0x27B, Kind::U8, &opts).is_none() {
-            b.info(&p("Alignment"), format!("0x{:02X}", d[cre + 0x27B]));
+        if b.pick(&p("Alignment"), cre + 0x27B + sh, Kind::U8, &opts).is_none() {
+            b.info(&p("Alignment"), format!("0x{:02X}", d[cre + 0x27B + sh]));
         }
         // Items: stack size / charges (the first counter is the stack size of ammunition
         // and potions, a wand's charges otherwise).
-        let (io, ic) = (u32_at(d, cre + 0x2BC).unwrap_or(0) as usize, u32_at(d, cre + 0x2C0).unwrap_or(0) as usize);
+        let (io, ic) = (u32_at(d, cre + 0x2BC + sh).unwrap_or(0) as usize, u32_at(d, cre + 0x2C0 + sh).unwrap_or(0) as usize);
         if ic <= 1000 && io.checked_add(ic * ITEM_SIZE).is_some_and(|e| e <= size) {
             let width = ic.to_string().len().max(2);
             for i in 0..ic {
@@ -267,7 +337,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if members == 0 {
         return Err("no party member found".into());
     }
-    Ok(b.finish(if pst { KIND_PST } else { KIND }, Checksum::None))
+    Ok(b.finish(if pst { KIND_PST } else { lay.kind }, Checksum::None))
 }
 
 #[cfg(test)]
@@ -277,14 +347,20 @@ pub(crate) mod tests {
     /// A synthetic GAM V2.0 with two party members (one named, one by script name) and a
     /// CHAPTER global.
     pub fn sample() -> Vec<u8> {
+        sample_of(b"GAMEV2.0", NPC_SIZE, b"CRE V1.0", 0)
+    }
+
+    /// The same party in another layout: signature, NPC struct size, creature signature and
+    /// the creature's field shift from 0x270 on.
+    fn sample_of(sig: &[u8; 8], npc_size: usize, cre_sig: &[u8; 8], sh: usize) -> Vec<u8> {
         let mut d = vec![0u8; 0xB4];
-        d[..8].copy_from_slice(b"GAMEV2.0");
+        d[..8].copy_from_slice(sig);
         d[0x08..0x0C].copy_from_slice(&3000u32.to_le_bytes());
         d[0x18..0x1C].copy_from_slice(&1234u32.to_le_bytes());
         d[0x54..0x58].copy_from_slice(&120u32.to_le_bytes());
         d[0x58..0x5E].copy_from_slice(b"AR0100");
         let npc_off = d.len();
-        d.resize(npc_off + 2 * NPC_SIZE, 0);
+        d.resize(npc_off + 2 * npc_size, 0);
         let var_off = d.len();
         d.resize(var_off + VAR_SIZE, 0);
         d[var_off..var_off + 7].copy_from_slice(b"CHAPTER");
@@ -294,25 +370,26 @@ pub(crate) mod tests {
         put(&mut d, 0x24, 2);
         put(&mut d, 0x38, var_off as u32);
         put(&mut d, 0x3C, 1);
+        let head = 0x2D4 + sh;
         for (i, (order, name, death, class, xp)) in [(1u16, "", "SKIE", 4u8, 900u32), (0, "Hero", "None", 8, 5000)].into_iter().enumerate() {
             let cre = d.len();
-            let mut c = vec![0u8; 0x2D4 + 2 * ITEM_SIZE];
-            c[..8].copy_from_slice(b"CRE V1.0");
+            let mut c = vec![0u8; head + 2 * ITEM_SIZE];
+            c[..8].copy_from_slice(cre_sig);
             c[0x18..0x1C].copy_from_slice(&xp.to_le_bytes());
             c[0x24..0x26].copy_from_slice(&20u16.to_le_bytes());
             c[0x26..0x28].copy_from_slice(&24u16.to_le_bytes());
             c[0x234..0x237].copy_from_slice(&[3, 2, 1]);
             c[0x238..0x23F].copy_from_slice(&[18, 50, 12, 13, 16, 15, 10]);
-            c[0x272] = 1;
-            c[0x273] = class;
-            c[0x27B] = 0x22;
-            c[0x280..0x280 + death.len()].copy_from_slice(death.as_bytes());
-            c[0x2BC..0x2C0].copy_from_slice(&0x2D4u32.to_le_bytes());
-            c[0x2C0..0x2C4].copy_from_slice(&2u32.to_le_bytes());
-            c[0x2D4..0x2DA].copy_from_slice(b"POTN08");
-            c[0x2D4 + 0x0A..0x2D4 + 0x0C].copy_from_slice(&5u16.to_le_bytes());
-            c[0x2D4 + ITEM_SIZE..0x2D4 + ITEM_SIZE + 6].copy_from_slice(b"SW1H01");
-            let n = npc_off + i * NPC_SIZE;
+            c[0x272 + sh] = 1;
+            c[0x273 + sh] = class;
+            c[0x27B + sh] = 0x22;
+            c[0x280 + sh..0x280 + sh + death.len()].copy_from_slice(death.as_bytes());
+            c[0x2BC + sh..0x2C0 + sh].copy_from_slice(&(head as u32).to_le_bytes());
+            c[0x2C0 + sh..0x2C4 + sh].copy_from_slice(&2u32.to_le_bytes());
+            c[head..head + 6].copy_from_slice(b"POTN08");
+            c[head + 0x0A..head + 0x0C].copy_from_slice(&5u16.to_le_bytes());
+            c[head + ITEM_SIZE..head + ITEM_SIZE + 6].copy_from_slice(b"SW1H01");
+            let n = npc_off + i * npc_size;
             d[n + 2..n + 4].copy_from_slice(&order.to_le_bytes());
             put(&mut d, n + 4, cre as u32);
             put(&mut d, n + 8, c.len() as u32);
@@ -320,6 +397,82 @@ pub(crate) mod tests {
             d.extend(c);
         }
         d
+    }
+
+    /// Reads the sample party, edits gold, a level, an ability, the alignment and a stack, and
+    /// checks that exactly those bytes change and read back.
+    fn check_party(d: &[u8], kind: &str) {
+        assert!(looks(d));
+        let mut doc = parse(d).unwrap();
+        assert_eq!(doc.kind_name, kind);
+        let v = &doc.view;
+        assert_eq!(v.pointer("/Party/Gold"), Some(&1234.into()));
+        assert_eq!(v.pointer("/Party/Reputation"), Some(&"12".into()));
+        assert_eq!(v.pointer("/Global variables/CHAPTER"), Some(&3.into()));
+        let names: Vec<&String> = v["Party members"].as_object().unwrap().keys().collect();
+        assert_eq!(names, ["Hero", "Skie"]);
+        assert_eq!(v.pointer("/Party members/Hero/Class"), Some(&"Fighter/Cleric".into()));
+        assert_eq!(v.pointer("/Party members/Hero/Race"), Some(&"Human".into()));
+        assert_eq!(v.pointer("/Party members/Hero/Cleric level"), Some(&2.into()));
+        assert_eq!(v.pointer("/Party members/Skie/Experience"), Some(&900.into()));
+        assert_eq!(v.pointer("/Party members/Skie/Alignment"), Some(&"True neutral".into()));
+        assert_eq!(v.pointer("/Party members/Skie/Items/01 POTN08/Quantity ~1 charges"), Some(&5.into()));
+        doc.set("/Party/Gold", 1235.into()).unwrap();
+        doc.set("/Party members/Hero/Fighter level", 4.into()).unwrap();
+        doc.set("/Party members/Hero/Constitution", 18.into()).unwrap();
+        doc.set("/Party members/Skie/Alignment", "Chaotic good".into()).unwrap();
+        doc.set("/Party members/Skie/Items/01 POTN08/Quantity ~1 charges", 9.into()).unwrap();
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out.len(), d.len());
+        assert_eq!((0..d.len()).filter(|&i| d[i] != out[i]).count(), 5);
+        let again = parse(&out).unwrap();
+        assert_eq!(again.kind_name, kind);
+        assert_eq!(again.view, doc.view);
+        assert_eq!(again.view.pointer("/Party members/Skie/Alignment"), Some(&"Chaotic good".into()));
+    }
+
+    #[test]
+    fn original_editions_read_and_edit_in_place() {
+        check_party(&sample(), KIND);
+        check_party(&sample_of(b"GAMEV2.1", NPC_SIZE, b"CRE V1.0", 0), KIND_V21);
+        check_party(&sample_of(b"GAMEV1.1", NPC_SIZE, b"CRE V1.0", 0), KIND_V11);
+        check_party(&sample_of(b"GAMEV1.1", NPC_SIZE_IWD, b"CRE V9.0", CRE_V9_SHIFT), KIND_IWD);
+    }
+
+    #[test]
+    fn unknown_layouts_are_refused() {
+        // Versions that aren't read here.
+        for sig in [b"GAMEV2.2", b"GAMEV1.0", b"GAMEV3.0"] {
+            let d = sample_of(sig, NPC_SIZE, b"CRE V1.0", 0);
+            assert!(!looks(&d) && parse(&d).is_err());
+        }
+        // Planescape: Torment's original GAMEV1.1 (CRE V1.2), and creatures that don't fit the
+        // NPC struct size (Icewind Dale's creatures in 0x160-byte structs and the other way).
+        for d in [
+            sample_of(b"GAMEV1.1", NPC_SIZE, b"CRE V1.2", 0),
+            sample_of(b"GAMEV1.1", NPC_SIZE, b"CRE V9.0", CRE_V9_SHIFT),
+            sample_of(b"GAMEV1.1", NPC_SIZE_IWD, b"CRE V1.0", 0),
+            sample_of(b"GAMEV2.1", NPC_SIZE_IWD, b"CRE V9.0", CRE_V9_SHIFT),
+        ] {
+            assert!(!looks(&d) && parse(&d).is_err());
+        }
+        // One party member that isn't the expected creature version refuses the whole save.
+        let mut d = sample_of(b"GAMEV2.1", NPC_SIZE, b"CRE V1.0", 0);
+        let npc_off = u32_at(&d, 0x20).unwrap() as usize;
+        let cre = u32_at(&d, npc_off + NPC_SIZE + 4).unwrap() as usize;
+        d[cre..cre + 8].copy_from_slice(b"CRE V1.2");
+        assert!(!looks(&d) && parse(&d).is_err());
+        // An Icewind Dale creature too short for its longer header.
+        let mut d = sample_of(b"GAMEV1.1", NPC_SIZE_IWD, b"CRE V9.0", CRE_V9_SHIFT);
+        let npc_off = u32_at(&d, 0x20).unwrap() as usize;
+        d[npc_off + 8..npc_off + 12].copy_from_slice(&0x2D4u32.to_le_bytes());
+        assert!(!looks(&d) && parse(&d).is_err());
+        // A Torment-like death variable doesn't make an original-edition save Torment's.
+        let mut d = sample_of(b"GAMEV1.1", NPC_SIZE, b"CRE V1.0", 0);
+        let cre = u32_at(&d, u32_at(&d, 0x20).unwrap() as usize + 4).unwrap() as usize;
+        d[cre + 0x280..cre + 0x2A0].fill(0);
+        d[cre + 0x280..cre + 0x288].copy_from_slice(b"Nameless");
+        assert_eq!(parse(&d).unwrap().kind_name, KIND_V11);
     }
 
     #[test]
@@ -398,8 +551,8 @@ pub(crate) mod tests {
         assert_eq!(again.view.pointer("/Party members/The Nameless One/Experience"), Some(&7000.into()));
     }
 
-    /// Research aid: SAVE_EDITOR_IE = BALDUR.gam files separated by `|`. Each must parse,
-    /// write back byte for byte, and take an edit (gold +1, a member's Dexterity) that reads
+    /// Research aid: SAVE_EDITOR_IE = BALDUR.gam / ICEWIND.gam files separated by `|`. Each must parse,
+    /// write back byte for byte, and take an edit (gold by one, a member's Dexterity) that reads
     /// back with every other value unchanged.
     #[test]
     #[ignore]
@@ -410,17 +563,23 @@ pub(crate) mod tests {
             println!("{path}\n{}", serde_json::to_string_pretty(&doc.view).unwrap());
             assert_eq!(doc.to_bytes().unwrap(), d, "round trip");
             let gold = doc.view["Party"]["Gold"].as_u64().unwrap();
-            doc.set("/Party/Gold", (gold + 1).into()).unwrap();
+            // One byte each: gold to its neighbour that differs only in the lowest bit.
+            doc.set("/Party/Gold", (gold ^ 1).into()).unwrap();
             let first = doc.view["Party members"].as_object().unwrap().keys().next().unwrap().replace('~', "~0").replace('/', "~1");
             let dp = format!("/Party members/{first}/Dexterity");
             let dex = doc.view.pointer(&dp).unwrap().as_u64().unwrap();
             let nd = if dex < 25 { dex + 1 } else { dex - 1 };
+            let kind = doc.kind_name.clone();
             doc.set(&dp, nd.into()).unwrap();
             let out = doc.to_bytes().unwrap();
             assert_eq!(out.len(), d.len());
-            assert_eq!((0..d.len()).filter(|&i| d[i] != out[i]).count(), 2);
+            let diff: Vec<usize> = (0..d.len()).filter(|&i| d[i] != out[i]).collect();
+            assert_eq!(diff.len(), 2);
+            assert_eq!(diff[0], 0x18, "gold");
             let again = parse(&out).unwrap();
+            assert_eq!(again.kind_name, kind);
             assert_eq!(again.view, doc.view);
+            println!("{kind}: unchanged round trip, gold and Dexterity edits read back");
         }
     }
 }

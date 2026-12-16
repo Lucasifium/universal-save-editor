@@ -81,11 +81,11 @@ Dave the Diver	sample	public practice/speedrun save pack
 Dead Island	sample	public fixture from the dead-island-definitive-save-editor repository
 Dead or Alive 2	sample	public fixture from the game-tools-collection repository
 DeadRising	sample	public saves from a save-sharing site
-DeadRising2	none	no public save found
+DeadRising2	sample	public saves of Dead Rising 2 and Off the Record from a save-sharing site
 Death Must Die	sample	public fixture from the DeathMustDieSaveEditor repository
-DeathStranding1	none	no public save found
+DeathStranding1	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
 DeathStranding2	none	no public save found
-Deathloop	none	no public save found
+Deathloop	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
 Deep Rock Galactic	sample	public fixture from the pygvas repository
 Deep Rock Galactic: Survivor	none	no public save found
 Deltarune	sample	public saves from a save-sharing site
@@ -192,7 +192,7 @@ Hunting Simulator 2	sample	public save from savegame.pro (pc-hunting-simulator-2
 ICARUS	none	no public save found; tested on made-up files
 ICARUS (account)	none	no public save found; tested on made-up files
 InfiniteFusion	none	no public save found
-Infinity	none	no public save found
+Infinity	sample	public saves from a save-sharing site (original Baldur's Gate GAME V1.1, Baldur's Gate II: Throne of Bhaal GAME V2.1 and Icewind Dale GAME V1.1; no Enhanced Edition save found)
 Inscryption	sample	public fixture from the Game-Saves repository
 Into the Breach	sample	public profile from savegameworld.com (pc-into-the-breach-savegame)
 Journey to the Savage Planet	sample	public fixture from the pygvas repository
@@ -397,6 +397,7 @@ The Elder Scrolls IV: Oblivion	sample	public saves from a save-sharing site
 The Elder Scrolls IV: Oblivion Remastered	none	no public save found; synthetic saves only
 The Evil Within	sample	public save from a save-sharing site
 The Forest	sample	public save from a save-sharing site
+The Last Remnant	sample	public save from the Game-Saves repository (original PC release)
 The Legend of Heroes: Trails in the Sky the 3rd	sample	public save from a save-sharing site
 The Legend of Heroes: Trails of Cold Steel	sample	public 100% save from a save-sharing site
 The Legend of Zelda: A Link to the Past	sample	public fixture from the game-tools-collection repository
