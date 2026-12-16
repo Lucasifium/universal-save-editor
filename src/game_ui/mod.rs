@@ -7,6 +7,8 @@
 
 mod arpg;
 mod borderlands;
+mod cuphead;
+mod gungeon;
 mod cairn;
 mod coop;
 pub mod crafting;

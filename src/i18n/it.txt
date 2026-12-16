@@ -10111,8 +10111,8 @@ Slot 8
 Slot points
 = Punti slot
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (una riga di versione, poi JSON con XOR applicato con la chiave del gioco; entrambi vengono gestiti automaticamente). Statistiche di ogni Gungeoneer, inclusi i crediti Hegemony. Armi, oggetti e flag sbloccati si trovano nell'Albero.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (una riga di versione, poi JSON con XOR usando la chiave del gioco; entrambe le cose sono gestite per te). Le statistiche di ogni Gungeoneer, compresi i crediti Egemonia. I flag di sblocco sono caselle nelle loro schede; le armi e gli oggetti trovati sono nell'Albero.
 
 Slots destroyed
 = Slot distrutti
@@ -27547,9 +27547,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Schermata del gioco: tempo di gioco, morti e conteggio New Game Plus di ogni slot di salvataggio. Il testo rimescolato viene ricomposto e rimescolato di nuovo per te; verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Schermata del gioco: crediti Hegemony, partite, morti, uccisioni, denaro, tempo di gioco e piani completati di ogni Gungeoneer. La cifratura XOR del salvataggio è gestita per te. Verificato su un salvataggio pubblico, non ancora provato nel gioco
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Schermata del gioco: ogni slot di Mania Mode ed Encore Mode (stato, personaggio, zona, vite, punteggio, Chaos Emerald, continue, prossimo special stage), modificato sul posto. Verificato su salvataggi pubblici, non ancora provato nel gioco
 
@@ -36492,8 +36489,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Schermata di gioco: denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta, con le statistiche principali mostrate (progressi, missioni, giorni, uccisioni); il checksum del salvataggio viene riscritto. Verificato su un salvataggio pubblico, non ancora provato nel gioco
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versioni precedenti: la cartella savegames). Denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta; le statistiche sono mostrate, non modificate. Il checksum del salvataggio viene riscritto. Se il Rockstar Games Launcher conserva salvataggi nel cloud, può rimettere la propria copia.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (versioni precedenti: la cartella savegames). Denaro (entrambe le copie), salute, giubbotto e le munizioni di ogni arma posseduta; le statistiche (progresso, missioni, giorni, uccisioni, arresti, salti acrobatici) si possono modificare. Il checksum del salvataggio viene riscritto. Se il Rockstar Games Launcher conserva salvataggi nel cloud, può rimettere la propria copia.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Chiudi prima il gioco. Il checksum del salvataggio viene riscritto. Il denaro è salvato due volte (l'importo e la cifra sullo schermo); vengono impostati entrambi.
@@ -39277,6 +39274,50 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nome>.whs da Saved Games\kingdomcome\saves\playline<n>. Le abilità di Henry come esperienza, con il livello che ciascuna dà (il livello 20 è 6.700 di esperienza), e i suoi attributi come esperienza (solo mostrati). Il salvataggio viene spacchettato, modificato e reimpacchettato, e il suo controllo MD5 viene rifatto. Chiudi prima il gioco.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Un cuphead_player_data_v1_slot_<n>.sav (JSON in chiaro). Monete, morti, desideri e sblocchi, le armi, i super e i ciondoli che ogni giocatore possiede ed equipaggia, e il voto di ogni livello e la difficoltà più alta superata (0 è D-, 11 è A+, 12 è S, 13 è P; 0 Semplice, 1 Normale, 2 Esperto).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Un oggetto spuntato è nell'inventario del negozio. Nel gioco comprare un oggetto costa anche il suo prezzo in monete; spuntarlo qui non costa nulla.
+
+Achievement marks
+= Segni di obiettivi
+
+Charms owned
+= Ciondoli posseduti
+
+Completed
+= Completato
+
+Completed as Chalice, player 1
+= Completato come Miss Calice, giocatore 1
+
+Completed as Chalice, player 2
+= Completato come Miss Calice, giocatore 2
+
+Difficulty beaten
+= Difficoltà superata
+
+Equipped, player {0}
+= Equipaggiato, giocatore {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Schermata di gioco: crediti Egemonia, partite, morti, uccisioni, denaro, tempo di gioco e piani completati di ogni Gungeoneer, e i flag di sblocco (boss sconfitti, sblocchi del negozio, progressi degli aiutanti) come caselle. La cifratura XOR del salvataggio è gestita per te. Verificato su un salvataggio pubblico, non ancora provato nel gioco
+
+Helper and quest progress
+= Progressi di aiutanti e missioni
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Si possono equipaggiare solo oggetti posseduti dal giocatore, così il gioco non carica mai un equipaggiamento che non ha.
+
+Other flags
+= Altri flag
+
+Primary weapon
+= Arma principale
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Vuoto
@@ -39421,6 +39462,31 @@ Primary weapon
 
 Secondary weapon
 = Arma secondaria
+
+Shop unlocks
+= Sblocchi del negozio
+
+Super
+= Super
+
+Supers owned
+= Super posseduti
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= I segnalini del gioco per boss sconfitti, oggetti del negozio sbloccati e aiutanti incontrati. Un flag spuntato è nel salvataggio. Togliendolo il gioco lo tratta come non ancora raggiunto, e spuntarne uno che il gioco imposterebbe solo più tardi può saltare una scena; cambiali solo se sai cosa fa un flag.
+
+
+Weapons owned
+= Armi possedute
+
+Weapons, supers and charms, player {0}
+= Armi, super e ciondoli, giocatore {0}
+
+e.g. blueprint, boss
+= es. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} di {2})
 
 Utility
 = Accessorio

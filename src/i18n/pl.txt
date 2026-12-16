@@ -10111,8 +10111,8 @@ Slot 8
 Slot points
 = Punkty slotów
 
-SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. Unlocked guns, items and flags are in the Tree.
-= SlotA.save (wiersz wersji, a potem JSON zaszyfrowany XOR kluczem samej gry; oba są obsługiwane automatycznie). Statystyki każdego Gungeonera, w tym kredyty Hegemony. Odblokowane bronie, przedmioty i flagi znajdują się w Drzewie.
+SlotA.save (a version line, then JSON XORed with the game's own key; both are handled for you). Each Gungeoneer's statistics, including Hegemony credits. The unlock flags are ticks on their own tabs; the guns and items found are in the Tree.
+= SlotA.save (wiersz wersji, potem JSON z XOR kluczem samej gry; oba są obsługiwane za ciebie). Statystyki każdego Gungeonera, w tym kredyty Hegemonii. Flagi odblokowań to pola wyboru na własnych kartach; znalezione bronie i przedmioty są w Drzewie.
 
 Slots destroyed
 = Zniszczone sloty
@@ -27547,9 +27547,6 @@ Game screen: each ranger's level, experience, health, attribute, skill and trait
 Game screen: each save slot's play time, deaths and New Game Plus count. The scrambled text is unscrambled and scrambled again for you; checked on a public save, not yet tried in the game
 = Ekran gry: czas gry, zgony i liczba New Game Plus każdego slotu zapisu. Pomieszany tekst jest odmieszywany i mieszany ponownie dla Ciebie; sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
 
-Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
-= Ekran gry: kredyty Hegemony, rozgrywki, zgony, zabójstwa, pieniądze, czas gry i ukończone piętra każdego Gungeonera. Szyfrowanie XOR zapisu jest obsługiwane dla Ciebie. Sprawdzono na publicznym zapisie, jeszcze nie wypróbowano w grze
-
 Game screen: every Mania Mode and Encore Mode slot (state, character, zone, lives, score, Chaos Emeralds, continues, next special stage), changed in place. Checked on public saves, not yet tried in the game
 = Ekran gry: każdy slot Mania Mode i Encore Mode (stan, postać, strefa, życia, wynik, Chaos Emeraldy, kontynuacje, następny special stage), zmieniany w miejscu. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
@@ -36492,8 +36489,8 @@ Bayonetta
 Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
 = Ekran gry: pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni oraz główne statystyki (postęp, misje, dni, zabójstwa); suma kontrolna zapisu jest zapisywana na nowo. Sprawdzone na publicznym zapisie, jeszcze niewypróbowane w grze
 
-SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics are shown, not edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
-= SGTA4nn w Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (starsze wersje: folder savegames). Pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni; statystyki są pokazywane, nie edytowane. Suma kontrolna zapisu jest zapisywana na nowo. Jeśli Rockstar Games Launcher trzyma zapisy w chmurze, może przywrócić własną kopię.
+SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
+= SGTA4nn w Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (starsze wersje: folder savegames). Pieniądze (obie kopie), zdrowie, pancerz i amunicja każdej posiadanej broni; statystyki (postęp, misje, dni, zabici, aresztowania, skoki kaskaderskie) można edytować. Suma kontrolna zapisu jest zapisywana na nowo. Jeśli Rockstar Games Launcher trzyma zapisy w chmurze, może przywrócić własną kopię.
 
 Close the game first. The save's checksum is rewritten. Money is kept twice (the amount and the figure on screen); both are set.
 = Najpierw zamknij grę. Suma kontrolna zapisu jest zapisywana na nowo. Pieniądze są zapisane dwa razy (kwota i liczba na ekranie); ustawiane są obie.
@@ -39277,6 +39274,47 @@ Skills are kept as experience: level 20, the top, is 6,700, and a level n costs 
 <name>.whs from Saved Games\\kingdomcome\\saves\\playline<n>. Henry's skills as experience, with the level each gives (level 20 is 6,700 experience), and his stats as experience (shown only). The save is unpacked, changed and packed again, and its MD5 check is made again. Close the game first.
 = <nazwa>.whs z Saved Games\kingdomcome\saves\playline<n>. Umiejętności Henryka jako doświadczenie z poziomem, jaki każda daje (poziom 20 to 6700 doświadczenia), oraz jego atrybuty jako doświadczenie (tylko pokazane). Zapis jest rozpakowywany, zmieniany i pakowany ponownie, a jego suma MD5 liczona od nowa. Najpierw zamknij grę.
 
+# src/game_ui/gungeon.rs, src/game_ui/cuphead.rs
+
+A cuphead_player_data_v1_slot_<n>.sav (plain JSON). Coins, deaths, wishes and unlocks, the weapons, supers and charms each player owns and has equipped, and each level's grade (0 is D-, 11 is A+, 12 is S, 13 is P) and hardest difficulty beaten (0 Simple, 1 Normal, 2 Expert).
+= Plik cuphead_player_data_v1_slot_<n>.sav (zwykły JSON). Monety, zgony, życzenia i odblokowania, bronie, supery i amulety, które ma i nosi każdy gracz, oraz ocena każdego poziomu i najwyższy pokonany poziom trudności (0 to D-, 11 to A+, 12 to S, 13 to P; 0 Prosty, 1 Normalny, 2 Ekspert).
+
+A ticked item is in the shop inventory. Buying an item in the game also takes its price in coins; ticking one here does not.
+= Zaznaczony przedmiot jest w ekwipunku sklepu. Kupno przedmiotu w grze kosztuje też monety; zaznaczenie go tutaj nic nie kosztuje.
+
+Achievement marks
+= Znaczniki osiągnięć
+
+Charms owned
+= Posiadane amulety
+
+Completed
+= Ukończony
+
+Completed as Chalice, player 1
+= Ukończony jako Panna Kielich, gracz 1
+
+Completed as Chalice, player 2
+= Ukończony jako Panna Kielich, gracz 2
+
+Difficulty beaten
+= Pokonany poziom trudności
+
+Equipped, player {0}
+= Wyposażenie, gracz {0}
+
+Game screen: every Gungeoneer's Hegemony credits, runs, deaths, kills, money, play time and floors cleared, and the unlock flags (bosses defeated, shop unlocks, helper progress) as ticks. The save's XOR encryption is handled for you. Checked on a public save, not yet tried in the game
+= Ekran gry: kredyty Hegemonii, podejścia, zgony, zabójstwa, pieniądze, czas gry i ukończone piętra każdego Gungeonera oraz flagi odblokowań (pokonane bossy, odblokowania sklepu, postęp pomocników) jako pola wyboru. Szyfrowanie XOR zapisu jest obsługiwane za ciebie. Sprawdzone na publicznym zapisie, jeszcze nie wypróbowane w grze
+
+Helper and quest progress
+= Postęp pomocników i zadań
+
+Only items the player owns can be equipped, so the game never loads a loadout it doesn't have.
+= Można wyposażyć tylko przedmioty, które gracz posiada, więc gra nigdy nie wczyta wyposażenia, którego nie ma.
+
+Other flags
+= Pozostałe flagi
+
 # src/game_ui/screens2.rs (Final Fantasy VII equipment and materia)
 Empty
 = Puste
@@ -39421,6 +39459,31 @@ Primary weapon
 
 Secondary weapon
 = Broń dodatkowa
+
+Shop unlocks
+= Odblokowania sklepu
+
+Super
+= Super
+
+Supers owned
+= Posiadane supery
+
+The game's own markers for bosses beaten, shop items unlocked and helpers met. A ticked flag is in the save. Unticking one makes the game treat it as not yet reached, and ticking one the game would only set itself later can skip a scene, so change them only when you know what a flag does.
+= Własne znaczniki gry dla pokonanych bossów, odblokowanych przedmiotów sklepu i spotkanych pomocników. Zaznaczona flaga jest w zapisie. Odznaczenie jej sprawia, że gra uzna ją za nieosiągniętą, a zaznaczenie flagi, którą gra ustawiłaby dopiero później, może pominąć scenę – zmieniaj je tylko wtedy, gdy wiesz, co dana flaga robi.
+
+
+Weapons owned
+= Posiadane bronie
+
+Weapons, supers and charms, player {0}
+= Bronie, supery i amulety, gracz {0}
+
+e.g. blueprint, boss
+= np. blueprint, boss
+
+{0} ({1} of {2})
+= {0} ({1} z {2})
 
 Utility
 = Wyposażenie
