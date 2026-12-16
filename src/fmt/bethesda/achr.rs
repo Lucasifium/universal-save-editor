@@ -636,13 +636,13 @@ mod tests {
     fn added_perks_go_at_the_end_of_both_runs() {
         let known = |p: [u8; 3]| p[0] == 0x41;
         let mut d = vec![9u8, 9];
-        d.extend_from_slice(&[2 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1]);
+        d.extend_from_slice(&[3 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 4, 1]);
         d.extend_from_slice(&[1 << 2, 0x41, 0, 1, 0x77]);
         let (_, span) = fallout4_perks(&d, known).unwrap();
         let out = fallout4_perks_with(&d, span, &[[0x41, 0, 3]]).unwrap();
-        assert_eq!(out, [9, 9, 3 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 3, 1, 2 << 2, 0x41, 0, 1, 0x41, 0, 3, 0x77]);
+        assert_eq!(out, [9, 9, 4 << 2, 0x41, 0, 1, 1, 0x41, 0, 2, 1, 0x41, 0, 4, 1, 0x41, 0, 3, 1, 2 << 2, 0x41, 0, 1, 0x41, 0, 3, 0x77]);
         let (list, _) = fallout4_perks(&out, known).unwrap();
-        assert_eq!(list.len(), 3);
+        assert_eq!(list.len(), 4);
         // Counts past 63 take two bytes.
         let mut v = Vec::new();
         put_vsval(&mut v, 64).unwrap();
