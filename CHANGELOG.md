@@ -5,6 +5,9 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 ## Unreleased
 
 - ASTLIBRA Revision: saves of older game versions (29,532-byte SAVE_<n>.DAT files without checksums) keep the level, gold, experience and force pools in SAVE_SYSTEM_<n>.DAT; that file now opens on its own screen, three saves per file, and anything that doesn't match the layout is refused; checked on public saves of an older version, not yet tried in the game
+- Dead Rising 2 and Dead Rising 2: Off the Record: saves of the second known file arrangement (Off the Record files with four or five checksummed sections) now open on the game screen; checked on public saves, not yet tried in the game
+- Kid Icarus: Uprising: a file of the save's size is only opened on the game screen when its hearts, play times and weapon list fit the game
+- The Last Remnant (original PC release): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts can be edited, with the save's SHA-1 check value written again; checked on a public save, not yet tried in the game
 - Elden Ring Nightreign: a Vessels panel puts relics in and takes them out of each hero's vessels, offering only relics that fit the slot (its colour, deep relics in deep slots, no relic twice in a row); checked on public saves, not yet tried in the game
 - Raft and Terraria call inventory slots item slots (German and Chinese showed them as save slots); long lists on table screens scroll in a box of steady size, as the other screens' lists do
 - Baldur's Gate, Baldur's Gate II with Throne of Bhaal and Icewind Dale (the original editions): their saves now open on the Infinity Engine screen (party gold and reputation, each party member's experience, hit points, levels, abilities, alignment and item stacks, every global variable); other save versions are still refused. Checked on public saves, not yet tried in the game

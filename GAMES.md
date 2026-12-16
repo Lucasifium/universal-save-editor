@@ -126,7 +126,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | Dead Island: Riptide | *Survivor*: the same four values from `save_N.sav`; the layout matched a Dead Island sample, no Riptide save has been checked yet |
 | Dead Rising | *Survivor*: Frank's level, PP, maximum health and skills, with buttons to learn every skill or reach level 50; the save's block checksums are rewritten (checked on public speedrun saves, not yet tried in the game) |
 | Dead Rising 2 | *Survivor*: Chuck's level, PP and money; attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them; the CRC-32 is rewritten (checked on public speedrun saves, not yet tried in the game) |
-| Dead Rising 2: Off the Record | *Survivor*: Frank's level, PP and money (the load screen's copy kept in step); attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them; all five CRC-32s are rewritten (checked on public speedrun saves, not yet tried in the game) |
+| Dead Rising 2: Off the Record | *Survivor*: Frank's level, PP and money (the load screen's copy kept in step); attack, speed, health, item slots and throwing as bars up to the game's maximum, with a button to max them; all the file's CRC-32s are rewritten (checked on public speedrun saves, not yet tried in the game) |
 | Dead Space 2 | *Isaac*: credits, power nodes, health, stasis and air, and the quantity of every item in the inventory by slot (ammo, med packs, stasis packs, power nodes, schematics), from `ds_slot_NN.deadspace2saved` (values written in place and the game's two checksums made again; checked on public saves, not yet tried in the game) |
 | Death Must Die | *Profile*: gold, runs, wins, current and best streak, time in runs and in the game, selected character. The JSON the game keeps inside the save's strings is opened and written back as strings (checked on a public sample save, not yet tried in the game) |
 | Death Stranding (Director's Cut) | *Facilities*: the material stocks (chiral crystals, resins, metals, ceramics, chemicals, special alloys) at every facility you've found, with its connection level. Likes received. Unpacked (XOR, compression) and packed again with the save's MD5 on save, using the compression library a game on your computer already has. Checked on public saves, not yet tried in the game |
@@ -575,7 +575,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 </details>
 
 <details>
-<summary><strong>T</strong> (54)</summary>
+<summary><strong>T</strong> (55)</summary>
 
 | Game | Screen |
 |---|---|
@@ -594,6 +594,7 @@ undo and checksums as everywhere else, and the *Values* and *Tree* tabs still sh
 | The Elder Scrolls IV: Oblivion Remastered | *Character*: level (the load screen's copy is kept equal), gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside the `.sav` (the Unreal file's compressed blocks are unpacked and packed again with the compression library of any game on the PC; not yet checked on a real save or in the game) |
 | The Evil Within | *Sebastian*: green gel, trap parts, weapon upgrade levels and stat upgrades from `inventory.zwei` (checksum written again on save; checked on public saves, not yet tried in the game) |
 | The Forest | *Survivor*: every item the player carries (named from the game's own ids) with its amount and the limit the game stores for it, with a **Max crafting materials** button that raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those stored limits; the Base64 and UnitySerializer wrapping is untouched (checked on public single-player and multiplayer saves, not yet tried in the game) |
+| The Last Remnant | *Player* (original PC release, `savegame00` and up): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is written again (checked on a public save, not yet tried in the game; unions, items and equipment are not edited yet) |
 | The Legend of Heroes: Trails in the Sky the 3rd | *Party*: Mira, the seven kinds of sepith, each character's level and how many of every item, quartz, weapon and meal the party carries, by name (checked on public saves, not yet tried in the game) |
 | The Legend of Heroes: Trails of Cold Steel | *Party*: Mira, the eight kinds of sepith, each party member's level, experience, HP, EP, CP and nine stats, and how many of every item, quartz, weapon and meal is in the bag, by name (checked on a public save, not yet tried in the game) |
 | The Legend of Heroes: Trails of Cold Steel III | *Bag*: how many of every item is in the bag, by item number (the save does not hold the game's item names), from `saveNNN.dat` (checked on public saves, not yet tried in the game) |

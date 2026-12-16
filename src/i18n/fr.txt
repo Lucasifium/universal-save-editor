@@ -27323,8 +27323,8 @@ Game screen: Ezio's florins, smoke bombs, throwing knives, poison and bullets. T
 Game screen: Frank's level, PP, maximum health and skills (with buttons to learn every skill or reach level 50); the save's block checksums are rewritten. Checked on public speedrun practice saves; not yet tried in the game
 = Écran de jeu : niveau, PP, santé maximale et compétences de Frank (avec des boutons pour apprendre toutes les compétences ou atteindre le niveau 50) ; les sommes de contrôle de blocs de la sauvegarde sont réécrites. Vérifié sur des sauvegardes publiques d'entraînement au speedrun ; pas encore essayé dans le jeu
 
-Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; the file's five CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
-= Écran de jeu : niveau, PP, argent de Frank et améliorations d'attaque, de vitesse, de santé, d'emplacements d'objets et de lancer (avec un bouton pour les porter au maximum), la copie de l'écran de chargement étant tenue à jour ; les cinq CRC-32 du fichier sont réécrits. Vérifié sur des sauvegardes publiques de speedrun ; pas encore essayé dans le jeu
+Game screen: Frank's level, PP, money and the attack, speed, health, item-slot and throwing upgrades (with a button to max them), with the load screen's copy kept in step; all the file's CRC-32s are rewritten. Checked on public speedrun saves; not yet tried in the game
+= Écran de jeu : niveau, PP, argent de Frank et améliorations d'attaque, de vitesse, de santé, d'emplacements d'objets et de lancer (avec un bouton pour les porter au maximum), la copie de l'écran de chargement étant tenue à jour ; tous les CRC-32 du fichier sont réécrits. Vérifié sur des sauvegardes publiques de speedrun ; pas encore essayé dans le jeu
 
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = Écran de jeu : GMP (et le portefeuille FOB), points d'héroïsme et de démon, chaque membre du personnel de la Mother Base (rang, compétence, section, moral, maîtrise, bonus de stats ; boutons pour promouvoir tout le monde au rang S++ et porter le moral au maximum), stocks de ressources avec un bouton Matériaux d'artisanat au maximum, un bouton pour ouvrir toutes les sections de la Mother Base, et les compteurs de la Mother Base et des statistiques cumulées ; toutes les autres variables de la sauvegarde se trouvent dans l'Arbre sous les noms de variables propres au jeu. Le chiffrement et la somme de contrôle de la sauvegarde sont refaits à l'écriture. Essayé sur une vraie sauvegarde. Les sauvegardes de Ground Zeroes (mgsv_gz_save_data_gl_en0/1 dans Steam\userdata\<account>\311340\remote) sont déchiffrées pour la vue hexadécimale, et la somme de contrôle est refaite à l'écriture.
@@ -36517,8 +36517,8 @@ Bayonetta
 = Bayonetta
 
 # Grand Theft Auto IV
-Game screen: money (both copies), health, armor and the ammo of each weapon held, with the main statistics shown (progress, missions, days, kills); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
-= Écran de jeu : l'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée, avec les principales statistiques affichées (progression, missions, jours, victimes) ; la somme de contrôle de la sauvegarde est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+Game screen: money (both copies), health, armor and the ammo of each weapon held, and the main statistics (progress, missions, days, kills, times busted, stunt jumps); the save's checksum is rewritten. Checked on a public save, not yet tried in the game
+= Écran de jeu : l'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée, avec les principales statistiques affichées (progression, missions, jours, victimes, arrestations, sauts spéciaux) ; la somme de contrôle de la sauvegarde est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
 
 SGTA4nn in Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (older versions: the savegames folder). Money (both copies), health, armor and the ammo of each weapon held; the statistics (progress, missions, days, kills, arrests, stunt jumps) can be edited. The save's checksum is rewritten. If the Rockstar Games Launcher keeps cloud saves, it may put its own copy back.
 = SGTA4nn dans Documents\\Rockstar Games\\GTA IV\\Profiles\\<id> (anciennes versions : le dossier savegames). L'argent (les deux copies), la santé, le gilet pare-balles et les munitions de chaque arme portée ; les statistiques (progression, missions, jours, morts, arrestations, sauts spéciaux) sont modifiables. La somme de contrôle de la sauvegarde est réécrite. Si le Rockstar Games Launcher garde des sauvegardes dans le cloud, il peut remettre sa propre copie.
@@ -40156,3 +40156,27 @@ Line {0}, column {1}: {2}
 
 {0} (account {1})
 = {0} (compte {1})
+
+
+# src/fmt/lastremnant.rs
+
+Battle Rank
+= Rang de bataille
+
+Battle Rank experience
+= Expérience du rang de bataille
+
+Close the game first. The save's SHA-1 check value is written again for you.
+= Fermez d'abord le jeu. La valeur de contrôle SHA-1 de la sauvegarde est réécrite pour vous.
+
+Game screen (original PC release): gold and the gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Checked on a public save, not yet tried in the game
+= Écran de jeu (version originale PC) : l'or et l'or gagné au total, le rang de bataille et son expérience, le temps de jeu, les monstres vaincus et les essais de M. Diggs ; la valeur de contrôle SHA-1 est réécrite. Vérifié sur une sauvegarde publique, pas encore essayé dans le jeu
+
+Most attempts allowed
+= Nombre maximal d'essais autorisés
+
+Mr. Diggs
+= M. Diggs
+
+savegame00 and up in Documents\\My Games\\The Last Remnant (the original PC release). Gold, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts; the save's SHA-1 check value is rewritten. Unions, items and equipment are not edited yet.
+= savegame00 et suivants dans Documents\\My Games\\The Last Remnant (la version originale PC). L'or, le rang de bataille et son expérience, le temps de jeu, les monstres vaincus et les essais de M. Diggs ; la valeur de contrôle SHA-1 est réécrite. Les unions, objets et équipements ne sont pas encore modifiables.
