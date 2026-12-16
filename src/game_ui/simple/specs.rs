@@ -10,7 +10,7 @@ use super::n64_specs::*;
 use super::{List, Max, Section, Shape, Spec, Table};
 use crate::i18n::tx;
 
-pub static SPECS: &[Spec] = &[OPENXCOM, XCOM_DOS, RCT2, COTL, FALLOUT_SHELTER, DRG, S1_MONEY, S1_RANK, S1_TIME, S1_GAME, SOTF_STATE, SOTF_GAME, SOTF_WEATHER, SOTF_ITEMS, DMD, CUPHEAD, ANTIMATTER, PVZ, CELESTE, DRGS, KH3, RF4S, SKY1ST, KSP, FFPR, MCD, STONESHARD, ROGUE_TRADER, BIOSHOCK_INFINITE, SPACE_HAVEN, SNOWRUNNER, GRAVEYARD_KEEPER, NFSMW, NFSU2, TOS, GTA3, GTAVC, BITBURNER, TERRA_INVICTA, PRISON, FF13, SONIC_MANIA, CAVE_STORY_PLUS, CAVE_STORY, LIES_OF_P, TXR, DAVE, MSC, ULTRAKILL, RPGXP, RE5, ANNO1800, FTK, LEGO_TSS, LEGO_CLASSIC, MYZ, CMS21, MEDIEVAL_DYNASTY, MECHANICUS, ORI, OMORI, ENDER_LILIES, SW2, ES2, MOONLIGHTER, WASTELAND2, ATOM, MORTAL_SHELL, MORTAL_SHELL_2, COTW, BEAMNG, FOREST, YAKUZA3, YAKUZA4, YAKUZA5, ISHIN, SALT, DRAKENSANG, ALPHA, TYRANNY, JEDI_FO, SR3, SR4, WD2, FABLE, WANDERING_SWORD, STELLAR_BLADE, PRAGMATA, SLIME_RANCHER, SUBNAUTICA2, HZD, HFW, SLEEPING_DOGS, DXMD, ATOMIC_HEART, DISHONORED2, GHOST_OF_TSUSHIMA, DEATHLOOP, AC_BROTHERHOOD, AC_REVELATIONS, AC3R, AC_LIBERATION, AC_BLACK_FLAG, AC_ROGUE, AC_UNITY, AC_SYNDICATE, AC_ORIGINS, AC_ODYSSEY, DISHONORED1, RDR1, RDR2, WORLDBOX, COREKEEPER, HOLOCURE, POTION_CRAFT, WWZ, ROBOQUEST, CMS18, LONGDRIVE, LONGDRIVE_PROP, XC3, MLDT, SMASH, MK7, SKC, UTY, DAGGERFALL_UNITY, DMC1, MEWGENICS, MORROWIND, OBLIVION, OBLIVION_REMASTERED, WOL, SOD_PROFILE, SOD_STATS, TRAVELLERS_REST, YOUTUBERS_LIFE, LUCK_LANDLORD, LUNA_NIGHTS, EVERSPACE1, STREETS_OF_ROGUE, DELTATRAVELER, PIZZA_TOWER, TEARDOWN, WOLCEN, BLASPHEMOUS, NOITA, LAST_EPOCH, GUNGEON, DISCO, CLICKER_HEROES, ISAAC, ROR2, STS2, HEROES3, MOO2, YSF, BD2, SKY3, CS1, WO4, SW4II, NIER_REPLICANT, GENZERO,
+pub static SPECS: &[Spec] = &[OPENXCOM, XCOM_DOS, RCT2, COTL, FALLOUT_SHELTER, DRG, S1_MONEY, S1_RANK, S1_TIME, S1_GAME, SOTF_STATE, SOTF_GAME, SOTF_WEATHER, SOTF_ITEMS, DMD, CUPHEAD, ANTIMATTER, PVZ, CELESTE, DRGS, KH3, RF4S, SKY1ST, KSP, FFPR, MCD, STONESHARD, ROGUE_TRADER, BIOSHOCK_INFINITE, SPACE_HAVEN, SNOWRUNNER, GRAVEYARD_KEEPER, NFSMW, NFSU2, TOS, GTA3, GTAVC, BITBURNER, TERRA_INVICTA, PRISON, FF13, SONIC_MANIA, CAVE_STORY_PLUS, CAVE_STORY, LIES_OF_P, TXR, DAVE, MSC, ULTRAKILL, RPGXP, RE5, ANNO1800, FTK, LEGO_TSS, LEGO_CLASSIC, MYZ, CMS21, MEDIEVAL_DYNASTY, MECHANICUS, ORI, OMORI, ENDER_LILIES, SW2, ES2, MOONLIGHTER, WASTELAND2, ATOM, MORTAL_SHELL, MORTAL_SHELL_2, COTW, BEAMNG, FOREST, YAKUZA3, YAKUZA4, YAKUZA5, ISHIN, SALT, DRAKENSANG, ALPHA, TYRANNY, JEDI_FO, SR3, SR4, WD2, FABLE, WANDERING_SWORD, STELLAR_BLADE, PRAGMATA, SLIME_RANCHER, SUBNAUTICA2, HZD, HFW, SLEEPING_DOGS, DXMD, ATOMIC_HEART, DISHONORED2, GHOST_OF_TSUSHIMA, DEATHLOOP, AC_BROTHERHOOD, AC_REVELATIONS, AC3R, AC_LIBERATION, AC_BLACK_FLAG, AC_ROGUE, AC_UNITY, AC_SYNDICATE, AC_ORIGINS, AC_ODYSSEY, DISHONORED1, RDR1, RDR2, WORLDBOX, COREKEEPER, HOLOCURE, POTION_CRAFT, WWZ, ROBOQUEST, CMS18, LONGDRIVE, LONGDRIVE_PROP, XC3, MLDT, SMASH, MK7, SKC, UTY, DAGGERFALL_UNITY, DMC1, MEWGENICS, MORROWIND, OBLIVION, OBLIVION_REMASTERED, WOL, SOD_PROFILE, SOD_STATS, TRAVELLERS_REST, YOUTUBERS_LIFE, LUCK_LANDLORD, LUNA_NIGHTS, EVERSPACE1, STREETS_OF_ROGUE, DELTATRAVELER, PIZZA_TOWER, TEARDOWN, WOLCEN, BLASPHEMOUS, NOITA, GUNGEON, DISCO, CLICKER_HEROES, ISAAC, ROR2, STS2, HEROES3, MOO2, YSF, BD2, SKY3, CS1, WO4, SW4II, NIER_REPLICANT, GENZERO,
     // SNES and N64 emulator saves (retro_specs.rs)
     // New games (new_specs.rs)
     DARKSIDERS_GENESIS, MHOJ1, MHOJ2, VIKINGS_WOLVES, WAS, SEA_OF_STARS, THE_MESSENGER, KR1, KRO, KRA, KR_VENGEANCE,
@@ -2289,7 +2289,7 @@ const MORTAL_SHELL: Spec = Spec {
     accent: (150, 140, 120),
     kind: Some("Unreal Engine save (ServerSaveGame_C)"),
     markers: &["/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"],
-    subtitle: "GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Inventory item names are stored as game text and are not shown.",
+    subtitle: "GPData_<slot>.sav in Documents\\My Games\\MortalShell\\Dungeonhaven\\Saved\\SaveGames. Tar is stored as BoneShards; the Storm Mode run keeps its own copy. Items lists the count of each consumable by the game's item code (food, tar, effigies, tokens, scriptures and the like); each item keeps its own limit in the save, 99 for Intuition and most tar items and 999 for the rest. Key items and weapons are left out.",
     tiles: &[("Tar", "/SaveGameFile/NamedInts_82_CB032F6F45A54ED7B3582AB3AF6AC3F2/BoneShards"), ("Max health", "/SaveGameFile/PlayerMaxHealth_7_329129454F2E3E21AAC8A2A0554AEBE1"), ("Deaths", "/SaveGameFile/TotalPlayerDeaths_19_3F1ADF634C3F62BBD1BEC4B7DF4B0301")],
     sections: &[
         Section {
@@ -2326,7 +2326,16 @@ const MORTAL_SHELL: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
+    tables: &[Table {
+        title: "Items",
+        path: "/SaveGameFile/InventoryItems_3_A146AD914BF14E66B6512E99EACB9BB1",
+        name: &["/ID_35_21A6C172469948671FD3CB8A1BBED0DB"],
+        cols: &[("Count", "/Amount_104_5BD0F40343BC83E7582405A59DEF24E8")],
+        // Consumables, tar, effigies, tokens and the like by the game's item codes; key items,
+        // weapons, boss glimpses and gear are left out.
+        only: &["Amulet_Revival", "Bell_Golden", "Bell_Scarlet", "Food_Baguette", "Food_Boiled_Frog", "food_boiled_frog", "Food_Mango", "Food_Small_Roasted_Rat", "Food_Spoiled", "Intuition_0", "Intuition_1", "Intuition_2", "Intuition_3", "Intuition_4", "Intuition_5", "Intuition_6", "Moonshine_Inferior", "Moonshine_Superior", "Mushroom_Brown", "Mushroom_Red", "Scripture_0", "Scripture_1", "Scripture_2", "Scripture_3", "Scripture_4", "Tainted_Nectar", "Tar_0", "Tar_1", "Tar_2", "Tar_3", "Tar_4", "Tar_5", "Tar_6", "Token_Mortal", "Token_Ornate", "Token_Spectral", "ammo_ballistazooka", "effigy_balanced", "effigy_fluted", "effigy_hadern", "effigy_heavy", "effigy_light"],
+        names: &[],
+    }],
 };
 
 // ------------------------------------------------------------------ Mortal Shell II
@@ -4698,7 +4707,7 @@ const NOITA: Spec = Spec {
     accent: (180, 60, 200),
     kind: Some("XML"),
     markers: &["/Entity/WalletComponent/@money", "/Entity/DamageModelComponent/@hp"],
-    subtitle: "player.xml from the save00 folder (close the game first). Gold and health; the game shows health 25 times the stored value. Wands, spells and perks are entities inside the file, in the Tree.",
+    subtitle: "player.xml from the save00 folder (close the game first). Gold and health (the game shows health 25 times the stored value), each wand's statistics and the uses left of each spell. A wand's spells (by its slot among the carried items; slots holding flasks stay empty) can't be added or removed here, and its capacity must stay at least as large as its spell count. Perks are entities inside the file, in the Tree.",
     tiles: &[("Gold", "/Entity/WalletComponent/@money"), ("Health (stored)", "/Entity/DamageModelComponent/@hp"), ("Max health (stored)", "/Entity/DamageModelComponent/@max_hp")],
     sections: &[
         Section {
@@ -4719,43 +4728,91 @@ const NOITA: Spec = Spec {
         },
     ],
     lists: &[],
-    tables: &[],
-};
-
-// ------------------------------------------------------------------ Last Epoch
-const LAST_EPOCH: Spec = Spec {
-    name: "Last Epoch",
-    tab: "Character",
-    accent: (120, 90, 200),
-    kind: None,
-    markers: &["/characterName", "/level", "/currentExp"],
-    subtitle: "A 1CHARACTERSLOT file from Last Epoch's Saves folder (offline characters; the EPOCH header is kept). Level, experience, deaths and respecs. Items, passives and the monolith are in the Tree.",
-    tiles: &[("Level", "/level"), ("Experience", "/currentExp"), ("Deaths", "/deaths")],
-    sections: &[
-        Section {
-            title: "Character",
-            rows: &[
-                ("Name", "/characterName"),
-                ("Level", "/level"),
-                ("Experience", "/currentExp"),
-                ("Class id", "/characterClass"),
-                ("Deaths", "/deaths"),
-                ("Respecs", "/respecs"),
-                ("Hardcore", "/hardcore"),
-                ("Masochist", "/masochist"),
+    tables: &[
+        Table {
+            title: "Wands",
+            path: "/Entity/Entity/2/Entity",
+            name: &["/AbilityComponent/@ui_name"],
+            cols: &[
+                ("Mana max", "/AbilityComponent/@mana_max"),
+                ("Mana", "/AbilityComponent/@mana"),
+                ("Mana charge speed", "/AbilityComponent/@mana_charge_speed"),
+                ("Capacity (spell slots)", "/AbilityComponent/gun_config/@deck_capacity"),
+                ("Spells per cast", "/AbilityComponent/gun_config/@actions_per_round"),
+                ("Recharge time (frames)", "/AbilityComponent/gun_config/@reload_time"),
+                ("Cast delay (frames)", "/AbilityComponent/gunaction_config/@fire_rate_wait"),
+                ("Spread (degrees)", "/AbilityComponent/gunaction_config/@spread_degrees"),
+                ("Shuffle", "/AbilityComponent/gun_config/@shuffle_deck_when_empty"),
             ],
+            // Flasks, powder pouches and runestones share the quick slots; they have no spell slots.
+            only: &["!$*"],
+            names: &[],
         },
-        Section {
-            title: "Progress",
-            rows: &[
-                ("Portal unlocked", "/portalUnlocked"),
-                ("Reached town", "/reachedTown"),
-                ("Sequence number", "/seqNo"),
-            ],
+        Table {
+            title: "Slot 1 spells",
+            path: "/Entity/Entity/2/Entity/0/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 2 spells",
+            path: "/Entity/Entity/2/Entity/1/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 3 spells",
+            path: "/Entity/Entity/2/Entity/2/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 4 spells",
+            path: "/Entity/Entity/2/Entity/3/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 5 spells",
+            path: "/Entity/Entity/2/Entity/4/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 6 spells",
+            path: "/Entity/Entity/2/Entity/5/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 7 spells",
+            path: "/Entity/Entity/2/Entity/6/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
+        },
+        Table {
+            title: "Slot 8 spells",
+            path: "/Entity/Entity/2/Entity/7/Entity",
+            name: &["/ItemActionComponent/@action_id"],
+            cols: &[("Uses left (-1: unlimited)", "/ItemComponent/@uses_remaining")],
+            only: &[],
+            names: &[],
         },
     ],
-    lists: &[],
-    tables: &[],
 };
 
 // ------------------------------------------------------------------ Enter the Gungeon

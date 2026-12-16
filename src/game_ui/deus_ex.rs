@@ -1,6 +1,6 @@
 //! Deus Ex (2000): JC Denton from a map's .dxs file, or where to find him from SaveInfo.dxs.
 
-use crate::i18n::{tr};
+use crate::i18n::{tr, trf};
 use super::{columns, hero, panel, GameCtx};
 use crate::json_view::pointer_escape;
 use eframe::egui::{self, Color32, RichText, Ui};
@@ -60,7 +60,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        notice(ui, &format!("This is SaveInfo.dxs, the save's label. JC Denton is in {file} in the same Save folder: open that file to change his credits, skills and inventory."));
+        notice(ui, &trf("This is SaveInfo.dxs, the save's label. JC Denton is in {0} in the same Save folder: open that file to change his credits, skills and inventory.", &[&file]));
         return;
     }
     let live = cx.flag("/Save/Live player");
