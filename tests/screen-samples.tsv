@@ -155,13 +155,13 @@ Generation Zero	sample	public saves from a save-sharing site
 Geometry Dash	sample	public CCGameManager.dat from the gmdkit repository (a fresh profile, all counters 0)
 Gestalt: Steam & Cinder	none	no public save found
 Gex 64: Enter the Gecko	sample	public fixture from the game-tools-collection repository
-Ghost of Tsushima	none	no public save found
+Ghost of Tsushima	sample	public saves from a save-sharing site
 Gladiator Guild Manager	sample	public saves from a save-sharing site
 Goemon's Great Adventure	sample	public fixture from the game-tools-collection repository
 GoldenEye 007	sample	public fixture from the game-tools-collection repository
 GoldenSun	sample	public fixture from the game-tools-collection repository
 Gow2018	sample	public fixture from the Game-Saves repository
-GowRagnarok	none	no public save found
+GowRagnarok	sample	public saves from a save-sharing site
 Gran Turismo	sample	public fixture from the game-tools-collection repository
 Grand Theft Auto III	sample	public practice/speedrun save pack
 Grand Theft Auto IV	sample	public 100% save from savegameworld.com (pc-grand-theft-auto-4-savegame-100; older GTA IV 1.0 layout)
@@ -170,14 +170,14 @@ Grand Theft Auto: Vice City	sample	public saves from a save-sharing site
 Grandia	sample	public fixture from the game-tools-collection repository
 Grandia HD Remaster	sample	public fixture from the Game-Saves repository
 Grandia II	sample	public fixture from the game-tools-collection repository
-Graveyard Keeper	none	no public save found
+Graveyard Keeper	sample	public save from a save-sharing site
 GreedFall	sample	public save-sharing pack (six late-game .fsav saves)
 GreenHell	sample	public save from savegame.pro (pc-green-hell-savegame)
 GrimDawn	sample	public fixture from the gd-edit repository
 Hades	sample	public fixture from the Hades-SavesExtractor repository
 HalfLife	sample	public saves from savegameworld.com (pc-half-life-savegame-100; 18 saves)
 HalfLife2	sample	public fixture from the Game-Saves repository
-Heroes of Might and Magic III	none	no public save found
+Heroes of Might and Magic III	sample	test save from a save editor's public repository
 High on Life	sample	public saves from savegame.pro (pc-high-on-life-savegame)
 Hogwarts	sample	public fixture from the pygvas repository
 HogwartsDb	sample	public early saves from savegame.pro (pc-hogwarts-legacy-savegame), whose database is stored uncompressed; current saves pack it with Oodle
@@ -201,7 +201,7 @@ Kagero: Deception II	sample	public fixture from the game-tools-collection reposi
 Kenshi	sample	public save from savegameworld.com (pc-kenshi-savegame)
 KenshiSquad	sample	public squads (.platoon) from savegameworld.com (pc-kenshi-savegame-2)
 Kerbal Space Program	sample	public persistent.sfs fixtures from open-source repositories (KSP 1.12)
-Kid Icarus: Uprising	none	no public save found
+Kid Icarus: Uprising	sample	test save from a save editor's public repository
 King Arthur: Knight's Tale	sample	public saves from a save-sharing site
 Kingdom Hearts	sample	public fixture from the game-tools-collection repository
 Kingdom Hearts II	sample	public fixture from the game-tools-collection repository
@@ -213,7 +213,7 @@ Kingdom Rush and Kingdom Rush Frontiers	sample	public saves from savegame.pro an
 Kiwami	sample	public fixture from the Game-Saves repository
 Kotor	sample	public saves from savegame.pro (pc-star-wars-knights-of-the-old-republic-savegame)
 LEGO Star Wars: The Skywalker Saga	sample	public save from savegame.pro (pc-lego-star-wars-the-skywalker-saga-savegame)
-Last Epoch	sample	public fixture from the dotfiles repository
+LastEpoch	sample	public save from the dotfiles repository (item data version 2) and public character templates from two character-generator repositories (version 5)
 Legends of Kingdom Rush	sample	public save from savegameworld.com (pc-legends-of-kingdom-rush-savegame-100)
 LegoBatman	none	no public save found
 LethalCompany	sample	public fixture from the GreatAsset repository

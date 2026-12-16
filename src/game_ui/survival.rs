@@ -51,11 +51,11 @@ pub fn wasteland3(ui: &mut Ui, cx: &mut GameCtx) {
     // Desert sand and ranger rust.
     let accent = Color32::from_rgb(201, 122, 52);
     let place = cx.text("/Save/Location").unwrap_or_default();
-    let version = cx.text("/Save/Version").map(|v| format!("version {v}")).unwrap_or_default();
+    let version = cx.text("/Save/Version").map(|v| trf("version {0}", &[&v])).unwrap_or_default();
     let sub: Vec<String> = [place, version].into_iter().filter(|s| !s.is_empty()).collect();
     // Rangers in the party first, then any on the bench.
     let mut members: Vec<(String, String)> = keys(cx, "/Rangers").into_iter().map(|k| (k.clone(), join("/Rangers", &k))).collect();
-    members.extend(keys(cx, "/Bench").into_iter().map(|k| (format!("{k} (bench)"), join("/Bench", &k))));
+    members.extend(keys(cx, "/Bench").into_iter().map(|k| (trf("{0} (bench)", &[&k]), join("/Bench", &k))));
     hero(ui, accent, "Wasteland 3", &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Money (scrap)", "/Party/Money", accent);
         fact(ui, "Rangers", &members.len().to_string(), accent);
@@ -248,7 +248,7 @@ pub fn valheim(ui: &mut Ui, cx: &mut GameCtx) {
             for k in items.iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)) {
                 let base = join("/Inventory", k);
                 let equipped = cx.flag(&join(&base, "Equipped"));
-                let label = if equipped { format!("{k} (equipped)") } else { k.clone() };
+                let label = if equipped { trf("{0} (equipped)", &[&k]) } else { k.clone() };
                 let c = if cx.modified(&join(&base, "Stack")) || cx.modified(&join(&base, "Quality")) { crate::theme::fg(ui, crate::theme::MODIFIED) } else { ui.visuals().text_color() };
                 ui.label(RichText::new(label).color(c));
                 cx.compact(ui, &join(&base, "Stack"), 70.0);
