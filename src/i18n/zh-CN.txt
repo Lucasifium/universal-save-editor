@@ -33314,8 +33314,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames 中的 ManualSave_<n>__<名称>.sav 和自动存档（UserProfile.sav 和 NGPDataSaveSlot.sav 是单独的文件）。光彩、信用点、三种精华、情报，以及你拥有的每种试剂的数量。保存时会重新生成两层压缩和存档的两个校验和。英雄等级、友谊和卡牌不会被编辑。请先关闭游戏。
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. Weapons, armour, food and key items are not edited. Online play with an edited save can get the console banned.
-= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心数、耐力、电池、小马积分以及材料和箭的数量。不会编辑武器、护甲、食物和关键道具。使用修改过的存档进行在线游戏可能导致主机被封禁。
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
+= 来自已解密的 Switch 转储或模拟器存档文件夹(slot_00 至 slot_05)的 progress.sav。卢比、心、体力、电池、小马点数,以及材料和箭的数量。可编辑武器、弓和盾的耐久度与加成;防具、食物和关键道具不可编辑。使用已编辑的存档进行在线游戏可能导致主机被封禁。
 
 Battery size
 = 电池容量
@@ -33326,14 +33326,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = 将你已有的每种材料(水果、蘑菇、植物、鱼、昆虫、怪物零件、矿石和宝石)提高到游戏上限:999,佐纳矿为 999999。食物、箭、武器、护甲和关键道具保持不变。
 
-Close the game or emulator first. Weapons, armour, food, key items and the map are not edited. Item names show in English.
-= 请先关闭游戏或模拟器。不会编辑武器、护甲、食物、关键道具和地图。道具名称以英文显示。
+Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
+= 请先关闭游戏或模拟器。防具、食物、关键道具和地图不会被编辑。物品名称以英文显示。
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav（每个存档位文件夹一个，附带 caption.sav 和截图）
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name. Decrypted Switch saves of any game version. Weapons, armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= 游戏界面：卢比、最大心数、耐力和电池、小马积分，以及按名称列出的材料(带有提高到游戏上限的“制作材料拉满”按钮)和箭的数量。支持任何游戏版本的已解密 Switch 存档。武器、护甲、食物和关键道具保持不变。已在公开存档上检查，尚未在游戏中试过
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
+= 游戏界面:卢比、最大心数、体力和电池、小马点数,以及材料数量(带有按游戏上限设置的“最大制作材料”按钮)和按名称显示的箭的数量,另有武器、弓和盾的耐久度与加成。支持任何游戏版本的已解密 Switch 存档。防具、食物和关键道具保持不变。已在公开存档上检查,尚未在游戏中试过
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -39623,3 +39623,45 @@ Equipment box: {0} weapons, {1} armour pieces, {2} charms, {3} free slots.
 Skill {0} level
 = 技能 {0} 等级
 
+# src/fmt/totk.rs
+Shields
+= 盾牌
+
+Bonus value
+= 加成值
+
+Fused with
+= 已融合
+
+No bonus
+= 无加成
+
+Durability up
+= 耐久提升
+
+Durability up plus
+= 耐久大幅提升
+
+Attack up
+= 攻击提升
+
+Attack up plus
+= 攻击大幅提升
+
+Critical hit up
+= 暴击提升
+
+Throw distance up
+= 投掷距离提升
+
+Quick shot
+= 速射
+
+Five arrows
+= 五连箭
+
+Block up
+= 防御提升
+
+Block up plus
+= 防御大幅提升
