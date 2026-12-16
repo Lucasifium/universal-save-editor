@@ -14,7 +14,9 @@
 //! item slots and throwing levels, one 32-bit value each. Sections of the file carry a
 //! CRC-32 (polynomial 0xEDB88320 run most-significant bit first, each byte bit-reversed,
 //! starting at 0) of what's between them, stored before and after. Off the Record also
-//! keeps level, PP and money in the load screen's header at 0x161.
+//! keeps level, PP and money in the load screen's header. Two arrangements of each game's file
+//! are known (one with an extra block of a few hundred bytes); the file's size and its CRCs
+//! decide which, and files that match neither are not opened.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;
@@ -82,14 +84,33 @@ pub fn parse_dr1(d: &[u8]) -> Result<TreeDoc, String> {
 
 // ------------------------------------------------------------------ Dead Rising 2 / Off the Record
 
-const DR2_LEN: usize = 303_724;
-const DR2_SECTIONS: &[(usize, usize)] = &[(0, 0x4A104)];
-const DR2_STATS: usize = 0xD24;
+/// One known arrangement of a Dead Rising 2 / Off the Record file: its size, the sections
+/// that carry a CRC-32 (start, where the copy after it is), where the eight stats start and, for
+/// Off the Record, the load screen's copy of level, PP and money.
+struct Layout {
+    len: usize,
+    sections: &'static [(usize, usize)],
+    stats: usize,
+    header: Option<usize>,
+}
 
-const OTR_LEN: usize = 257_294;
-const OTR_SECTIONS: &[(usize, usize)] = &[(0, 0x199), (0x6E8, 0x108D), (0x1770, 0x20E1), (0xA028, 0x24AE6), (0x29BF8, 0x3EBAE)];
-const OTR_STATS: usize = 0x18D0;
-const OTR_HEADER: usize = 0x161;
+/// Dead Rising 2. The stats start the first of three 100,000-byte blocks that end the CRC
+/// section. One arrangement has 356 more bytes before the blocks and 356 after the section.
+const DR2_LAYOUTS: &[Layout] = &[
+    Layout { len: 303_724, sections: &[(0, 0x4A104)], stats: 0xD24, header: None },
+    Layout { len: 303_012, sections: &[(0, 0x49FA0)], stats: 0xBC0, header: None },
+];
+
+/// Off the Record. One arrangement has 348 more bytes at the start of every section; files of
+/// the other arrangement end after four or five sections.
+const OTR_FULL: &[(usize, usize)] = &[(0, 0x199), (0x6E8, 0x108D), (0x1770, 0x20E1), (0xA028, 0x24AE6), (0x29BF8, 0x3EBAE)];
+const OTR_SHORT: &[(usize, usize)] = &[(0, 0x3D), (0x6E8, 0xF31), (0x1770, 0x1F85), (0xA028, 0x2498A), (0x29BF8, 0x3EA52)];
+const OTR_LAYOUTS: &[Layout] = &[
+    Layout { len: 257_294, sections: OTR_FULL, stats: 0x18D0, header: Some(0x161) },
+    Layout { len: 256_598, sections: OTR_SHORT, stats: 0x1774, header: Some(0x5) },
+    Layout { len: 149_902, sections: OTR_SHORT4, stats: 0x1774, header: Some(0x5) },
+];
+const OTR_SHORT4: &[(usize, usize)] = &[(0, 0x3D), (0x6E8, 0xF31), (0x1770, 0x1F85), (0xA028, 0x2498A)];
 
 /// CRC-32 with the polynomial 0xEDB88320 run most-significant bit first over bit-reversed
 /// bytes, starting at 0 (what Apollo calls reflected input, unreflected output).
@@ -124,20 +145,35 @@ fn fix_sections(out: &mut [u8], sections: &[(usize, usize)]) {
     }
 }
 
+/// The layout of the file's size whose every CRC matches, if any. Files that fit none are not
+/// opened, and neither is a blank file (all its CRCs are 0).
+fn layout_of(d: &[u8], layouts: &'static [Layout]) -> Option<&'static Layout> {
+    layouts
+        .iter()
+        .find(|l| d.len() == l.len && sections_ok(d, l.sections) && l.sections.iter().any(|&(a, _)| d[a..a + 4] != [0; 4]))
+}
+
 pub fn looks_dr2(d: &[u8]) -> bool {
-    d.len() == DR2_LEN && sections_ok(d, DR2_SECTIONS)
+    layout_of(d, DR2_LAYOUTS).is_some()
 }
 
 pub fn looks_otr(d: &[u8]) -> bool {
-    d.len() == OTR_LEN && sections_ok(d, OTR_SECTIONS)
+    layout_of(d, OTR_LAYOUTS).is_some()
+}
+
+/// Rewrites the CRCs of the layout of the file's size (edits never change the size).
+fn fix_by_len(out: &mut [u8], layouts: &[Layout]) {
+    if let Some(l) = layouts.iter().find(|l| l.len == out.len()) {
+        fix_sections(out, l.sections);
+    }
 }
 
 fn fix_dr2(out: &mut Vec<u8>) {
-    fix_sections(out, DR2_SECTIONS);
+    fix_by_len(out, DR2_LAYOUTS);
 }
 
 fn fix_otr(out: &mut Vec<u8>) {
-    fix_sections(out, OTR_SECTIONS);
+    fix_by_len(out, OTR_LAYOUTS);
 }
 
 /// The eight values from level to throwing, with the highest level the game reaches.
@@ -159,24 +195,26 @@ fn stats(b: &mut Builder, who: &str, at: usize) {
 }
 
 pub fn parse_dr2(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks_dr2(d) {
+    let Some(l) = layout_of(d, DR2_LAYOUTS) else {
         return Err("not a Dead Rising 2 save".into());
-    }
+    };
     let mut b = Builder::new(d);
-    stats(&mut b, "Chuck", DR2_STATS);
+    stats(&mut b, "Chuck", l.stats);
     Ok(b.finish(KIND_DR2, Checksum::Custom(fix_dr2)).with_note(
         crate::i18n::tx("Chuck's level, PP, money and the five level-up stats. The checksum is updated when you save."),
     ))
 }
 
 pub fn parse_otr(d: &[u8]) -> Result<TreeDoc, String> {
-    if !looks_otr(d) {
+    let Some(l) = layout_of(d, OTR_LAYOUTS) else {
         return Err("not a Dead Rising 2: Off the Record save".into());
-    }
+    };
     let mut b = Builder::new(d);
-    stats(&mut b, "Frank", OTR_STATS);
-    for (i, k) in ["Level", "PP", "Money"].into_iter().enumerate() {
-        b.mirror(&["Frank", k], OTR_HEADER + 4 * i);
+    stats(&mut b, "Frank", l.stats);
+    if let Some(h) = l.header {
+        for (i, k) in ["Level", "PP", "Money"].into_iter().enumerate() {
+            b.mirror(&["Frank", k], h + 4 * i);
+        }
     }
     Ok(b.finish(KIND_OTR, Checksum::Custom(fix_otr)).with_note(
         crate::i18n::tx("Frank's level, PP, money and the five level-up stats (the load screen's copy is kept in step). The \
@@ -230,40 +268,62 @@ mod tests {
         assert_eq!(&out[raw(0x24)..raw(0x24) + 4], &0x1F_FFFFu32.to_le_bytes());
     }
 
-    fn synthetic(len: usize, sections: &[(usize, usize)]) -> Vec<u8> {
-        let mut d = vec![0u8; len];
+    fn synthetic(l: &Layout) -> Vec<u8> {
+        let mut d = vec![0u8; l.len];
         for (i, x) in d.iter_mut().enumerate().skip(0x2000).step_by(97) {
             *x = (i % 251) as u8;
         }
-        fix_sections(&mut d, sections);
+        fix_sections(&mut d, l.sections);
         d
     }
 
     #[test]
     fn dead_rising_2_stats_and_crc() {
-        let mut d = synthetic(DR2_LEN, DR2_SECTIONS);
-        for (i, v) in [7i32, 9000, 1234, 2, 1, 6, 5, 1].into_iter().enumerate() {
-            d[DR2_STATS + 4 * i..DR2_STATS + 4 * i + 4].copy_from_slice(&v.to_le_bytes());
+        for l in DR2_LAYOUTS {
+            let mut d = synthetic(l);
+            for (i, v) in [7i32, 9000, 1234, 2, 1, 6, 5, 1].into_iter().enumerate() {
+                d[l.stats + 4 * i..l.stats + 4 * i + 4].copy_from_slice(&v.to_le_bytes());
+            }
+            fix_sections(&mut d, l.sections);
+            assert!(!looks_otr(&d));
+            let mut doc = parse_dr2(&d).unwrap();
+            assert_eq!(doc.view.pointer("/Chuck/Money"), Some(&Value::from(1234)), "{}", l.len);
+            assert!(doc.set("/Chuck/Attack", Value::from(8)).is_err());
+            doc.set("/Chuck/Attack", Value::from(7)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert!(looks_dr2(&out));
+            assert_eq!(out[l.stats + 12], 7);
         }
-        fix_sections(&mut d, DR2_SECTIONS);
-        let mut doc = parse_dr2(&d).unwrap();
-        assert_eq!(doc.view.pointer("/Chuck/Money"), Some(&Value::from(1234)));
-        assert!(doc.set("/Chuck/Attack", Value::from(8)).is_err());
-        doc.set("/Chuck/Attack", Value::from(7)).unwrap();
-        let out = doc.to_bytes().unwrap();
-        assert!(looks_dr2(&out));
-        assert_eq!(out[DR2_STATS + 12], 7);
     }
 
     #[test]
     fn off_the_record_keeps_the_header_copy() {
-        let d = synthetic(OTR_LEN, OTR_SECTIONS);
-        let mut doc = parse_otr(&d).unwrap();
-        doc.set("/Frank/PP", Value::from(5_000_000)).unwrap();
-        let out = doc.to_bytes().unwrap();
-        assert!(looks_otr(&out));
-        assert_eq!(&out[OTR_STATS + 4..OTR_STATS + 8], &5_000_000i32.to_le_bytes());
-        assert_eq!(&out[OTR_HEADER + 4..OTR_HEADER + 8], &5_000_000i32.to_le_bytes());
+        for l in OTR_LAYOUTS {
+            let d = synthetic(l);
+            assert!(!looks_dr2(&d));
+            let mut doc = parse_otr(&d).unwrap();
+            doc.set("/Frank/PP", Value::from(5_000_000)).unwrap();
+            let out = doc.to_bytes().unwrap();
+            assert!(looks_otr(&out), "{}", l.len);
+            let h = l.header.unwrap();
+            assert_eq!(&out[l.stats + 4..l.stats + 8], &5_000_000i32.to_le_bytes());
+            assert_eq!(&out[h + 4..h + 8], &5_000_000i32.to_le_bytes());
+        }
+    }
+
+    /// A file of a known size is only opened when every CRC of that size's layout matches.
+    #[test]
+    fn known_sizes_with_wrong_crcs_are_refused() {
+        for l in DR2_LAYOUTS.iter().chain(OTR_LAYOUTS) {
+            let good = synthetic(l);
+            for &(a, z) in l.sections {
+                let mut bad = good.clone();
+                bad[(a + z) / 2] ^= 1;
+                assert!(!looks_dr2(&bad) && !looks_otr(&bad), "{} section {a:#x}", l.len);
+            }
+            // A blank file of the size has matching (zero) CRCs but is no save.
+            assert!(!looks_dr2(&vec![0u8; l.len]) && !looks_otr(&vec![0u8; l.len]));
+        }
     }
 
     /// `DR_SAVES="a|b|c"`: each real save opens and writes back byte for byte.
@@ -283,6 +343,17 @@ mod tests {
             .unwrap_or_else(|e| panic!("{p}: {e}"));
             println!("{p}: {}", doc.view);
             assert_eq!(doc.to_bytes().unwrap(), d, "{p}");
+            // An edit of the money is written, the CRCs follow, and the file opens again.
+            let mut doc = doc;
+            let who = if doc.view.get("Chuck").is_some() { "/Chuck" } else { "/Frank" };
+            if doc.set(&format!("{who}/Money"), Value::from(4321)).is_ok() {
+                let out = doc.to_bytes().unwrap();
+                assert!(looks_dr2(&out) || looks_otr(&out), "{p}");
+                let again = if looks_dr2(&out) { parse_dr2(&out) } else { parse_otr(&out) }.unwrap();
+                assert_eq!(again.view.pointer(&format!("{who}/Money")), Some(&Value::from(4321)), "{p}");
+                let changed = out.iter().zip(&d).filter(|(a, b)| a != b).count();
+                println!("{p}: money edit changed {changed} bytes");
+            }
         }
     }
 }

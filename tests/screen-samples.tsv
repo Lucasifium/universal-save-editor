@@ -81,11 +81,11 @@ Dave the Diver	sample	public practice/speedrun save pack
 Dead Island	sample	public fixture from the dead-island-definitive-save-editor repository
 Dead or Alive 2	sample	public fixture from the game-tools-collection repository
 DeadRising	sample	public saves from a save-sharing site
-DeadRising2	none	no public save found
+DeadRising2	sample	public saves of Dead Rising 2 and Off the Record from a save-sharing site
 Death Must Die	sample	public fixture from the DeathMustDieSaveEditor repository
-DeathStranding1	none	no public save found
+DeathStranding1	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
 DeathStranding2	none	no public save found
-Deathloop	none	no public save found
+Deathloop	none	public saves exist, but their data is Oodle-compressed and could not be opened without the library
 Deep Rock Galactic	sample	public fixture from the pygvas repository
 Deep Rock Galactic: Survivor	none	no public save found
 Deltarune	sample	public saves from a save-sharing site
