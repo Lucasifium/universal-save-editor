@@ -944,12 +944,13 @@ fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String,
 
 /// Skyrim items the character doesn't carry and can be given, by section and name, each
 /// at 0: base-game items of the name table that the character doesn't start with, and not
-/// quest items, gold or lockpicks.
+/// quest items, gold, lockpicks or Azura's Star and the Black Star (quest rewards a quest
+/// still looks for).
 fn skyrim_addable(carried: &std::collections::HashSet<u32>, editable: &mut HashMap<String, usize>, fields: &mut Vec<Field>) -> Map<String, Value> {
     let mut out = Map::new();
     let mut list: Vec<(&str, &str, u32)> = skyrim_items()
         .iter()
-        .filter(|((plugin, id), (_, kind))| plugin.is_empty() && *id < 0x40_0000 && !matches!(*kind, "quest" | "currency" | "tool") && skyrim_start_count(*id) == 0 && !carried.contains(id))
+        .filter(|((plugin, id), (_, kind))| plugin.is_empty() && *id < 0x40_0000 && !matches!(*kind, "quest" | "currency" | "tool") && skyrim_start_count(*id) == 0 && !carried.contains(id) && !matches!(*id, 0x063B27 | 0x063B29))
         .map(|((_, id), (name, kind))| (*kind, *name, *id))
         .collect();
     list.sort_unstable();
