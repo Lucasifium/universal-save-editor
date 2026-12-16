@@ -169,7 +169,7 @@ fn show_players(ui: &mut Ui, cx: &mut GameCtx) {
                 panel(ui, title, |ui| {
                     egui::Grid::new(("raft_player_grid", n, lo)).num_columns(3).spacing([14.0, 4.0]).show(ui, |ui| {
                         for s in rows {
-                            ui.label(trf("Slot {0}", &[&(s.index - lo + 1)]));
+                            ui.label(trf("Item slot {0}", &[&(s.index - lo + 1)]));
                             cx.label(ui, &item_name(s.item), &s.amount_ptr);
                             ui.horizontal(|ui| cx.editor(ui, &s.amount_ptr, 90.0));
                             ui.end_row();
