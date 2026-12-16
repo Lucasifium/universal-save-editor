@@ -96,7 +96,7 @@ fn equipment(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
                 if cx.modified(&p) {
                     super::note_edited(ui);
                 }
-                if let Some(Value::String(pick)) = choice_editor_named(ui, &format!("{p}ffpr"), &current, &list, 240.0, &label) {
+                if let Some(Value::String(pick)) = choice_editor_named(ui, &format!("{p}ffpr"), &current, &list, 240.0, &label) { // i18n-ok: a widget id
                     let v = if pick == empty { none.map(i64::from) } else { shown.iter().position(|l| *l == pick).map(|i| i64::from(pieces[i].0)) };
                     if let Some(v) = v.filter(|v| *v != id) {
                         cx.set(&p, Value::from(v));
