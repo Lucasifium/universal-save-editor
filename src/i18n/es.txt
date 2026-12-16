@@ -27842,8 +27842,8 @@ Game screen: level, XP, hearts and fervour, cult faith, level and doctrine level
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save, not yet tried in the game
 = Pantalla del juego: nivel, experiencia, puntos de habilidad, celdas de vida y de energía, piedras clave, piedras de mapa, muertes, y cada mejora de habilidad y del árbol de habilidades para activar o desactivar; la copia de vida y energía del menú de carga se mantiene sincronizada. Definitive Edition y el original. Comprobado con una partida pública, aún no probado en el juego
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Checked on public saves, not yet tried in the game
-= Pantalla del juego: el árbol pasivo y los árboles de habilidades especializadas punto a punto (dentro de las reglas de los árboles), las tiradas implícitas, de afijo y de único y el potencial de forja de cada objeto con botones para maximizar tiradas, y el nivel, la experiencia, las muertes, los reinicios y las marcas de extremo y masoquista de un personaje sin conexión. Se conserva la cabecera EPOCH de la partida. Comprobado con partidas públicas, aún no probado en el juego
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves, not yet tried in the game
+= Pantalla del juego: el árbol pasivo y los árboles de habilidades especializadas punto a punto (dentro de las reglas de los árboles), las tiradas implícitas, de afijo y de único y el potencial de forja de cada objeto con botones para maximizar tiradas, y el nivel, la experiencia, las muertes, los reinicios y las marcas de extremo y masoquista de un personaje sin conexión. Se conserva la cabecera EPOCH de la partida. Los objetos guardados por las versiones más nuevas del juego solo se muestran hasta comprobar su formato con una partida real. Comprobado con partidas públicas, aún no probado en el juego
 
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported. Not yet tried in the game
 = Pantalla del juego: nivel, experiencia, fama, oro, puntos sin gastar, las cuatro estadísticas, salud, maná y pilas de objetos; se codifica de nuevo con su suma de verificación. No se admiten partidas del formato 0x40 más antiguo. Aún no probado en el juego
@@ -33263,8 +33263,8 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = ManualSave_<n>__<nombre>.sav y los guardados automáticos de Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames (UserProfile.sav y NGPDataSaveSlot.sav son aparte). Brillo, créditos, las tres esencias, información y la cantidad de cada reactivo que tienes. Las dos capas comprimidas y las dos sumas de comprobación de la partida se rehacen al guardar. Los niveles de los héroes, la amistad y las cartas no se editan. Cierra el juego antes.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour, food and key items are not. Online play with an edited save can get the console banned.
-= progress.sav de un volcado descifrado de Switch o de la carpeta de partidas de un emulador (slot_00 a slot_05). Rupias, corazones, aguante, batería, puntos de poni y las cantidades de materiales y flechas. Se editan la durabilidad y la bonificación de armas, arcos y escudos; la armadura, la comida y los objetos clave no. Jugar online con una partida editada puede hacer que bloqueen la consola.
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= progress.sav de un volcado descifrado de Switch o de la carpeta de partidas de un emulador (slot_00 a slot_05). Rupias, corazones, aguante, batería, puntos de poni y las cantidades de materiales y flechas. Se editan la durabilidad y la bonificación de armas, arcos y escudos, y la armadura se puede teñir; la comida y los objetos clave no se editan. La durabilidad puede ponerse hasta el mayor número que admite la partida; mantenla cerca del máximo del objeto. Jugar online con una partida editada puede hacer que bloqueen la consola.
 
 Battery size
 = Tamaño de la batería
@@ -33275,14 +33275,14 @@ Pony points
 Raises every material you already have (fruit, mushrooms, plants, fish, insects, monster parts, ore and gems) to the game's limit: 999, or 999999 for Zonaite. Food, arrows, weapons, armour and key items are left alone.
 = Sube cada material que ya tienes (fruta, setas, plantas, peces, insectos, partes de monstruo, minerales y gemas) al límite del juego: 999, o 999999 para la zonnanita. La comida, las flechas, las armas, las armaduras y los objetos clave no se tocan.
 
-Close the game or emulator first. Armour, food, key items and the map are not edited. Item names show in English.
-= Cierra primero el juego o el emulador. La armadura, la comida, los objetos clave y el mapa no se editan. Los nombres de los objetos aparecen en inglés.
+Close the game or emulator first. Food, key items and the map are not edited. Item names show in English.
+= Cierra primero el juego o el emulador. La comida, los objetos clave y el mapa no se editan. Los nombres de los objetos aparecen en inglés.
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (uno por carpeta de ranura, con caption.sav y la captura de pantalla)
 
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields. Decrypted Switch saves of any game version. Armour, food and key items are left alone. Checked on a public save, not yet tried in the game
-= Pantalla del juego: rupias, corazones máximos, aguante y batería, puntos de poni, y las cantidades de materiales (con un botón «Máx. materiales de fabricación» hasta los límites del juego) y flechas por nombre, además de la durabilidad y la bonificación de armas, arcos y escudos. Partidas de Switch descifradas de cualquier versión del juego. La armadura, la comida y los objetos clave no se tocan. Comprobado con una partida pública, aún no probado en el juego
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save, not yet tried in the game
+= Pantalla del juego: rupias, corazones máximos, aguante y batería, puntos de poni, y las cantidades de materiales (con un botón «Máx. materiales de fabricación» hasta los límites del juego) y flechas por nombre, además de la durabilidad y la bonificación de armas, arcos y escudos y el tinte de la armadura. Partidas de Switch descifradas de cualquier versión del juego. La comida y los objetos clave no se tocan. Comprobado con una partida pública, aún no probado en el juego
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -35632,8 +35632,8 @@ Taash
 = Taash
 
 # Elden Ring Nightreign
-Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
-= Pantalla del juego: los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el juego crea. Las reliquias se ponen y quitan de los recipientes de cada héroe, solo en ranuras donde encajan. La partida cifrada se abre y se reescriben sus sumas de comprobación. Las partidas editadas pueden hacer que se bloquee la cuenta en línea (Easy Anti-Cheat): edita solo para jugar sin conexión. Probado con una partida pública, aún no en el juego
+Game screen: Murks and Sigs of every character, and each relic's effects and curses, changed only to combinations the game makes. Relics move in and out of each hero's vessels, only into slots they fit, and can take another colour of the same relic. The encrypted save is opened and its checksums written again. Edited saves can get an account banned online (Easy Anti-Cheat): edit only for offline play. Checked on a public save, not yet tried in the game
+= Pantalla del juego: los Murks y Sigs de cada personaje, y los efectos y maldiciones de cada reliquia, cambiados solo a combinaciones que el juego crea. Las reliquias se ponen y quitan de los recipientes de cada héroe, solo en ranuras donde encajan, y pueden tomar otro color de la misma reliquia. La partida cifrada se abre y se reescriben sus sumas de comprobación. Las partidas editadas pueden hacer que se bloquee la cuenta en línea (Easy Anti-Cheat): edita solo para jugar sin conexión. Probado con una partida pública, aún no en el juego
 
 Murks
 = Murks
@@ -39751,6 +39751,12 @@ Max rolls
 Node
 = Nodo
 
+Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
+= Los objetos guardados por versiones más nuevas del juego solo se muestran: su formato aún no se ha comprobado con una partida real.
+
+This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
+= Este objeto lo guardó una versión más nueva del juego cuyo formato de objetos aún no se ha comprobado con una partida real, así que solo se muestra.
+
 Nothing to change on this item.
 = No hay nada que cambiar en este objeto.
 
@@ -39830,8 +39836,8 @@ No relic matches.
 Click a relic to change its effects.
 = Haz clic en una reliquia para cambiar sus efectos.
 
-Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.
-= Cada lista ofrece solo efectos que el juego da a esta reliquia junto a los que ya tiene; no se ofrecen efectos incompatibles ni un efecto profundo sin su maldición. Al guardar, los efectos pasan al orden del juego, cada uno con su maldición.
+Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.
+= Cada lista ofrece solo efectos que el juego da a esta reliquia junto a los que ya tiene; no se ofrecen efectos incompatibles ni un efecto profundo sin su maldición. Al guardar, los efectos pasan al orden del juego, cada uno con su maldición. Una reliquia puede tomar otro color de la misma reliquia, con los mismos efectos; si está en un recipiente, solo un color que acepten sus ranuras.
 
 This relic isn't in the game's tables this editor has, so it is shown only.
 = Esta reliquia no está en las tablas del juego que tiene este editor, así que solo se muestra.
@@ -39862,6 +39868,9 @@ White
 
 Vessel
 = Recipiente
+
+Relic vessels
+= Recipientes de reliquias
 
 Any
 = Cualquiera
@@ -40151,7 +40160,100 @@ Line {0}, column {1}: {2}
 {0} (account {1})
 = {0} (cuenta {1})
 
+# src/fmt/totk.rs
+Dye colour
+= Color de tinte
 
+Default colour
+= Color original
+
+Black
+= Negro
+
+Light blue
+= Azul claro
+
+Navy
+= Azul marino
+
+Orange
+= Naranja
+
+Crimson
+= Carmesí
+
+Light yellow
+= Amarillo claro
+
+Brown
+= Marrón
+
+Grey
+= Gris
+
+No bonus
+= Sin bonificación
+
+Durability up
+= Durabilidad +
+
+Durability up plus
+= Durabilidad ++
+
+Attack up
+= Ataque +
+
+Attack up plus
+= Ataque ++
+
+Critical hit up
+= Golpe crítico +
+
+Throw distance up
+= Alcance de lanzamiento +
+
+Quick shot
+= Disparo rápido
+
+Five arrows
+= Cinco flechas
+
+Block up
+= Bloqueo +
+
+Block up plus
+= Bloqueo ++
+
+
+Fragments
+= Fragmentos
+
+Game screen: food, wood, metal, science, gems and fragments, helium, radon, bones and nullifium, how many trimps work each job and each perk's level. Opens the text from Export in the game's settings (the LZString packing is undone and redone). Checked on public exported saves, not yet tried in the game
+= Pantalla del juego: comida, madera, metal, ciencia, gemas y fragmentos, helio, radón, huesos y nullifium, cuántos trimps hacen cada trabajo y el nivel de cada ventaja. Abre el texto de «Exportar» en los ajustes del juego (se deshace y se rehace el empaquetado LZString). Comprobado con partidas exportadas públicas, aún no probado en el juego
+
+Helium
+= Helio
+
+Jobs
+= Trabajos
+
+Metal
+= Metal
+
+Nullifium
+= Nullifium
+
+Radon
+= Radón
+
+Stockpiles
+= Reservas
+
+The text from Export in the game's Settings (Export to file or copy). The stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level.
+= El texto de «Exportar» en los ajustes del juego (exportar a archivo o copiar). Las reservas, el helio, el radón, los huesos y el nullifium, cuántos trimps hacen cada trabajo y el nivel de cada ventaja.
+
+wherever you saved the export (Settings > Export)
+= donde guardaste la exportación (Ajustes > Exportar)
 # src/fmt/lastremnant.rs
 
 Battle Rank

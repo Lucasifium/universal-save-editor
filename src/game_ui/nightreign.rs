@@ -114,21 +114,42 @@ pub fn relics(ui: &mut Ui, cx: &mut GameCtx) {
             ui.horizontal(|ui| {
                 ui.label(RichText::new(text(r, "Relic")).strong());
                 let colour = text(r, "Colour");
-                if let Some(c) = COLOURS.iter().position(|&c| c == colour) {
+                if let Some(c) = COLOURS.iter().position(|&c| c == colour).filter(|_| !cx.can_edit(&format!("{p}/Colour"))) {
                     ui.weak(tr_any(COLOUR_LABELS[c]));
                 }
                 if crate::widgets::small_button(ui, tr("Close")).clicked() {
                     select(ui, &id, None);
                 }
             });
+            let cp = format!("{p}/Colour");
+            let recolour = cx.can_edit(&cp);
             egui::Grid::new(("nr_relic_fx", ci, n)).num_columns(2).spacing([12.0, 6.0]).show(ui, |ui| {
+                // The colours this relic comes in, as a row of choices.
+                if recolour {
+                    let allowed = cx.tree.and_then(|t| t.choices(&cp)).unwrap_or_default();
+                    let now = text(r, "Colour");
+                    cx.label(ui, "Colour", &cp);
+                    ui.horizontal(|ui| {
+                        for (c, name) in COLOURS[..4].iter().enumerate() {
+                            let on = now == *name;
+                            ui.add_enabled_ui(on || allowed.iter().any(|a| a == name), |ui| {
+                                let (dot, _) = ui.allocate_exact_size(egui::vec2(12.0, 12.0), egui::Sense::hover());
+                                ui.painter().circle_filled(dot.center(), 5.0, swatch(name));
+                                if ui.selectable_label(on, tr_any(COLOUR_LABELS[c])).clicked() && !on {
+                                    cx.set(&cp, Value::from(*name));
+                                }
+                            });
+                        }
+                    });
+                    ui.end_row();
+                }
                 for (k, label) in FX_KEYS.iter().zip(SLOT_LABELS) {
                     cx.grid_row(ui, label, &format!("{p}/{k}"), 380.0);
                 }
             });
             let editable = FX_KEYS.iter().any(|k| cx.can_edit(&format!("{p}/{k}")));
             ui.weak(if editable {
-                tr("Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse.")
+                tr("Each list offers only effects the game rolls on this relic alongside the others it has; effects that clash, or a deep effect without its curse, aren't offered. When saved, the effects are put in the game's order, each with its curse. A relic can take another colour of the same relic, with the same effects; one sitting in a vessel only a colour its slots take.")
             } else {
                 tr("This relic isn't in the game's tables this editor has, so it is shown only.")
             });
@@ -141,7 +162,7 @@ pub fn relics(ui: &mut Ui, cx: &mut GameCtx) {
 fn slot_dot(ui: &mut Ui, colour: &str) {
     let (dot, resp) = ui.allocate_exact_size(egui::vec2(12.0, 12.0), egui::Sense::hover());
     if colour == "Any" {
-        ui.painter().circle_stroke(dot.center(), 4.5, egui::Stroke::new(1.5, ui.visuals().weak_text_color()));
+        ui.painter().circle_stroke(dot.center(), 4.5, egui::Stroke::new(1.5_f32, ui.visuals().weak_text_color()));
     } else {
         ui.painter().circle_filled(dot.center(), 5.0, swatch(colour));
     }
@@ -156,7 +177,7 @@ pub fn vessels(ui: &mut Ui, cx: &mut GameCtx) {
         Some(Value::Array(a)) => a
             .iter()
             .enumerate()
-            .filter(|(_, c)| c.get("Vessels").and_then(Value::as_array).is_some_and(|v| !v.is_empty()))
+            .filter(|(_, c)| c.get("Relic vessels").and_then(Value::as_array).is_some_and(|v| !v.is_empty()))
             .map(|(i, c)| (i, c.get("Name").and_then(Value::as_str).unwrap_or_default().to_string()))
             .collect(),
         _ => vec![],
@@ -165,11 +186,11 @@ pub fn vessels(ui: &mut Ui, cx: &mut GameCtx) {
         return;
     }
     let accent = Color32::from_rgb(120, 110, 200);
-    panel(ui, "Vessels", |ui| {
+    panel(ui, "Relic vessels", |ui| {
         let names: Vec<String> = chars.iter().map(|(_, n)| n.clone()).collect();
         let t = if chars.len() > 1 { tabs(ui, "nr_vessel_char", &names) } else { 0 };
         let (ci, _) = chars[t];
-        let base = format!("/Characters/{ci}/Vessels");
+        let base = format!("/Characters/{ci}/Relic vessels");
         let list: Vec<Value> = cx.get(&base).and_then(Value::as_array).cloned().unwrap_or_default();
         let text = |v: &Value, k: &str| v.get(k).and_then(Value::as_str).unwrap_or_default().to_string();
         // Heroes in the game's order, as the save lists them.
