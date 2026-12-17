@@ -27433,8 +27433,8 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
 = ゲーム画面: Growth Points、Gems、各武将の体力、無双、攻撃、防御、速度、所持している武器属性オーブとクラフト素材。公開セーブで確認済みですが、ゲームではまだ試していません
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
-= ゲーム画面: HQ の資源と兵士 (ランク、撃破数、ミッション数、アビリティポイント、アーマーとシールドを含むステータス)。保存時に展開して再び圧縮します。ゲームではまだ試していません
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save. Not yet tried in the game
+= ゲーム画面: HQ の資源と兵士 (ランク、撃破数、ミッション数、アビリティポイント、アーマーとシールドを含むステータス)と、War of the Chosen では各兵士が習得したアビリティ (チェックで習得、外すと忘却)。セーブのサイズが変わることがあり、保存時に展開して再び圧縮します。ゲームではまだ試していません
 
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save, not yet tried in the game
 = ゲーム画面: HoloCoins と、すべての Holo House アップグレードのレベル (ATK、HP、SPD、クリティカル、拾得範囲、ヘイスト、ダメージ耐性、リジェネ、EXP、お金の獲得量、リロールなど)。save_n.dat は base64 の JSON で、展開して再び圧縮します。公開セーブで確認済みですが、ゲームではまだ試していません
@@ -39575,8 +39575,8 @@ Agent details
 Agent:
 = エージェント:
 
-Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= 兵科・アビリティ・装備は表示のみで変更できません。ゲームはこれらをリストとして保存しており、このエディターはセーブを危険にさらさずにリストを伸ばせません。
+Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= クラスと装備は表示のみで変更できません。ゲームはリストとして保存しており、セーブを壊す恐れなしにこのエディターで増やすことはできません。
 
 Learned
 = 習得済み
@@ -39587,8 +39587,8 @@ Soldier details
 Soldier:
 = 兵士:
 
-Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
-= チェックの付いたアビリティは習得済みです。上でアビリティポイントを与え、ゲームのトレーニングセンターで追加のアビリティを購入してください。
+Ticked abilities are learned. Tick one to teach it, untick to forget it (ranks the soldier has reached). Ranks above are shown only.
+= チェック済みのアビリティは習得済みです。チェックで習得、外すと忘却（兵士が到達済みのランクのみ）。上のランクは表示のみです。
 
 Primary weapon
 = メインウェポン
@@ -40486,3 +40486,21 @@ Stored Headspace bag
 
 Stored Faraway Town bag
 = 保管中の Faraway Town の持ち物
+
+Don't learn
+= 習得しない
+
+Forget
+= 忘れる
+
+Forget ability
+= アビリティを忘れる
+
+Keep
+= 残す
+
+Learn
+= 習得する
+
+Learn ability
+= アビリティを習得

@@ -888,13 +888,30 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
                     ui.label(XCOM2_RANKS.get(r + 1).map(|n| crate::i18n::tr_any(n)).unwrap_or_default());
                     for a in rank.as_array().map(Vec::as_slice).unwrap_or_default() {
                         let mut learned = a["Learned"] == true;
-                        // A ticked box that can't be clicked: shown, not changed.
-                        ui.add_enabled(false, egui::Checkbox::new(&mut learned, template_words(a["Ability"].as_str().unwrap_or_default())));
+                        let words = template_words(a["Ability"].as_str().unwrap_or_default());
+                        match a["option"].as_str() {
+                            // Abilities of the ranks the soldier has reached: tick to learn, untick to forget.
+                            Some(label) => {
+                                let key = crate::tree::esc(label);
+                                let (group, on, off) = if learned { ("Forget ability", "Keep", "Forget") } else { ("Learn ability", "Learn", "Don't learn") };
+                                let path = format!("{b}/{group}/{key}");
+                                let now = cx.text(&path).unwrap_or_default();
+                                let mut ticked = if learned { now != off } else { now == on };
+                                if ui.checkbox(&mut ticked, words).changed() {
+                                    let v = if ticked { on } else { off };
+                                    cx.set(&path, Value::from(v));
+                                }
+                            }
+                            // Ranks the soldier hasn't reached yet: shown, not changed.
+                            None => {
+                                ui.add_enabled(false, egui::Checkbox::new(&mut learned, words));
+                            }
+                        }
                     }
                     ui.end_row();
                 }
             }));
-            ui.weak(tr("Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center."));
+            ui.weak(tr("Ticked abilities are learned. Tick one to teach it, untick to forget it (ranks the soldier has reached). Ranks above are shown only."));
         }
         if let Some(Value::Array(gear)) = cx.get(&format!("{b}/Equipment")).cloned() {
             ui.add_space(4.0);
@@ -907,7 +924,7 @@ fn xcom2_details(ui: &mut Ui, cx: &mut GameCtx, soldiers: &[String], chimera: bo
                 }
             }));
         }
-        ui.weak(tr("Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save."));
+        ui.weak(tr("Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save."));
     });
     ui.data_mut(|d| d.insert_temp(sid, pick));
 }

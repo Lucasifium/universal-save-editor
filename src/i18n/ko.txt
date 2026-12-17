@@ -27342,8 +27342,8 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
 = 게임 화면: Growth Points, Gems, 각 장수의 체력, Musou, 공격, 방어, 속도, 그리고 보유한 무기 속성 오브와 제작 재료. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
-= 게임 화면: HQ 자원과 병사(계급, 처치 수, 임무, 능력 포인트, 방어구와 실드를 포함한 능력치). 열 때 압축을 풀고 저장할 때 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save. Not yet tried in the game
+= 게임 화면: HQ 자원과 병사(계급, 처치 수, 임무, 능력 포인트, 방어구와 실드를 포함한 능력치)와 War of the Chosen에서는 각 병사가 습득한 능력(체크하면 습득, 해제하면 잊음). 세이브 크기가 달라질 수 있으며 열 때 압축을 풀고 저장할 때 다시 압축합니다. 게임에서는 아직 시험하지 않았습니다
 
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save, not yet tried in the game
 = 게임 화면: HoloCoins와 모든 Holo House 업그레이드의 레벨(ATK, HP, SPD, 치명타, 획득 범위, 가속, 피해 저항, 재생, EXP, 돈 획득, 리롤 등). save_n.dat은 base64 JSON이며 압축 해제 후 다시 압축합니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
@@ -39495,8 +39495,8 @@ Agent details
 Agent:
 = 요원:
 
-Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= 병과, 능력, 장비는 표시만 되고 변경되지 않습니다. 게임이 이를 목록으로 저장하며, 이 편집기는 세이브를 위험하게 하지 않고는 목록을 늘릴 수 없습니다.
+Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 클래스와 장비는 표시만 되며 변경되지 않습니다. 게임이 목록으로 저장하므로 세이브가 손상될 위험 없이 이 편집기로 늘릴 수 없습니다.
 
 Learned
 = 습득함
@@ -39507,8 +39507,8 @@ Soldier details
 Soldier:
 = 병사:
 
-Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
-= 체크된 능력은 습득한 것입니다. 위에서 병사에게 능력 점수를 준 다음 게임의 훈련 센터에서 더 구매하세요.
+Ticked abilities are learned. Tick one to teach it, untick to forget it (ranks the soldier has reached). Ranks above are shown only.
+= 체크된 능력은 습득한 것입니다. 체크하면 습득, 해제하면 잊습니다(병사가 도달한 계급만). 더 높은 계급은 표시만 됩니다.
 
 Primary weapon
 = 주무기
@@ -40406,3 +40406,21 @@ Stored Headspace bag
 
 Stored Faraway Town bag
 = 보관 중인 Faraway Town 가방
+
+Don't learn
+= 습득 안 함
+
+Forget
+= 잊기
+
+Forget ability
+= 능력 잊기
+
+Keep
+= 유지
+
+Learn
+= 습득
+
+Learn ability
+= 능력 습득

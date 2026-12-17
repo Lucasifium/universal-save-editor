@@ -87,6 +87,9 @@ struct Prop {
     size: usize,
     /// StructProperty: its own tags; ArrayProperty of structs: one list per element.
     sub: Vec<Vec<Prop>>,
+    /// Where the whole tag (its name) starts and where its value ends.
+    start: usize,
+    end: usize,
 }
 
 impl Prop {
@@ -164,21 +167,26 @@ fn tags(d: &[u8], at: usize, limit: usize, depth: usize) -> Option<(Vec<Prop>, u
             }
         }
         let size = if ty == "BoolProperty" { 1 } else { size };
-        out.push(Prop { name, ty, index: index as i32, at: v, size, sub });
+        out.push(Prop { name, ty, index: index as i32, at: v, size, sub, start: p, end });
         p = end;
     }
 }
 
 /// State objects: (ObjectID, tags), the newest copy of each.
 fn objects(d: &[u8]) -> Vec<(i32, Vec<Prop>)> {
-    let mut found: Vec<(i32, Vec<Prop>)> = vec![];
+    scan(d).into_iter().map(|(id, _, _, p)| (id, p)).collect()
+}
+
+/// The newest copy of each state object with where its tags start and end.
+fn scan(d: &[u8]) -> Vec<(i32, usize, usize, Vec<Prop>)> {
+    let mut found: Vec<(i32, usize, usize, Vec<Prop>)> = vec![];
     let mut at = 0;
     while at + 16 < d.len() {
         if ident(d, at).is_some() {
             if let Some((props, end)) = tags(d, at, d.len(), 0) {
                 if props.len() >= 3 {
                     if let Some(id) = get(&props, "ObjectID").and_then(|p| p.int(d)) {
-                        found.push((id, props));
+                        found.push((id, at, end, props));
                         at = end;
                         continue;
                     }
@@ -189,10 +197,119 @@ fn objects(d: &[u8]) -> Vec<(i32, Vec<Prop>)> {
     }
     // A history can keep older copies of an object: the last one is the current state.
     let mut last: HashMap<i32, usize> = HashMap::new();
-    for (i, (id, _)) in found.iter().enumerate() {
+    for (i, (id, ..)) in found.iter().enumerate() {
         last.insert(*id, i);
     }
-    found.into_iter().enumerate().filter(|(i, (id, _))| last[id] == *i).map(|(_, x)| x).collect()
+    found.into_iter().enumerate().filter(|(i, (id, ..))| last[id] == *i).map(|(_, x)| x).collect()
+}
+
+/// A name as the save writes it: FString plus its number 0.
+fn put_name(o: &mut Vec<u8>, s: &str) {
+    o.extend(((s.len() + 1) as i32).to_le_bytes());
+    o.extend(s.as_bytes());
+    o.push(0);
+    o.extend(0i32.to_le_bytes());
+}
+
+fn put_int_prop(o: &mut Vec<u8>, n: &str, v: i32) {
+    put_name(o, n);
+    put_name(o, "IntProperty");
+    o.extend(4i32.to_le_bytes());
+    o.extend(0i32.to_le_bytes());
+    o.extend(v.to_le_bytes());
+}
+
+const PICKS: &str = "m_SoldierProgressionAbilties";
+
+/// The whole `m_SoldierProgressionAbilties` tag: a list of (iRank, iBranch) structs, each
+/// written as its tags with the fields at 0 left out, then "None".
+fn picks_tag(picks: &[(i32, i32)]) -> Vec<u8> {
+    let mut v = (picks.len() as i32).to_le_bytes().to_vec();
+    for &(r, b) in picks {
+        if r != 0 {
+            put_int_prop(&mut v, "iRank", r);
+        }
+        if b != 0 {
+            put_int_prop(&mut v, "iBranch", b);
+        }
+        put_name(&mut v, "None");
+    }
+    let mut o = vec![];
+    put_name(&mut o, PICKS);
+    put_name(&mut o, "ArrayProperty");
+    o.extend((v.len() as i32).to_le_bytes());
+    o.extend(0i32.to_le_bytes());
+    o.extend(v);
+    o
+}
+
+fn picks_of(d: &[u8], p: &[Prop]) -> Vec<(i32, i32)> {
+    get(p, PICKS)
+        .map(|a| a.sub.iter().map(|e| (get(e, "iRank").and_then(|x| x.int(d)).unwrap_or(0), get(e, "iBranch").and_then(|x| x.int(d)).unwrap_or(0))).collect())
+        .unwrap_or_default()
+}
+
+/// Puts `picks` in as the learned abilities of state object `id` (its newest copy). The tag is
+/// replaced, or added in front of the closing "None" when the soldier has none yet; the object
+/// keeps its length in front (the only length that covers it), so it is written again.
+fn set_picks(d: &mut Vec<u8>, id: i32, picks: &[(i32, i32)]) -> Result<(), String> {
+    let bad = || "this soldier could not be found in the save again".to_string();
+    let (_, at, end, props) = scan(d).into_iter().find(|o| o.0 == id).ok_or_else(bad)?;
+    if at < 8 || i32_at(d, at - 4) != Some(-1) {
+        return Err(bad());
+    }
+    let len = i32_at(d, at - 8).ok_or_else(bad)?;
+    if len < 4 || at - 4 + len as usize > d.len() || at - 4 + (len as usize) < end {
+        return Err(bad());
+    }
+    let new = picks_tag(picks);
+    let (from, to) = match get(&props, PICKS) {
+        Some(a) => (a.start, a.end),
+        None => (end - 13, end - 13),
+    };
+    if d.get(end - 13..end).is_none_or(|n| n != b"\x05\0\0\0None\0\0\0\0\0") {
+        return Err(bad());
+    }
+    let delta = new.len() as i64 - (to - from) as i64;
+    d.splice(from..to, new);
+    let len = (i64::from(len) + delta) as i32;
+    d[at - 8..at - 4].copy_from_slice(&len.to_le_bytes());
+    Ok(())
+}
+
+/// Learn and forget requests: tags `L<id>:<rank>:<branch>` and `F<id>:<rank>:<branch>`.
+fn post(out: &mut Vec<u8>, chosen: &[(std::sync::Arc<str>, String)]) -> Result<(), String> {
+    let mut by_id: Vec<(i32, Vec<(bool, i32, i32)>)> = vec![];
+    for (tag, choice) in chosen {
+        let learn = tag.starts_with('L');
+        if choice != "Learn" && choice != "Forget" {
+            continue;
+        }
+        let mut it = tag[1..].split(':').map(|x| x.parse::<i32>().map_err(|_| "bad request".to_string()));
+        let (id, r, b) = (it.next().ok_or("bad request")??, it.next().ok_or("bad request")??, it.next().ok_or("bad request")??);
+        match by_id.iter_mut().find(|x| x.0 == id) {
+            Some(x) => x.1.push((learn, r, b)),
+            None => by_id.push((id, vec![(learn, r, b)])),
+        }
+    }
+    for (id, edits) in by_id {
+        let mut picks = {
+            let objs = scan(out);
+            let (_, _, _, props) = objs.iter().find(|o| o.0 == id).ok_or("this soldier could not be found in the save again")?;
+            picks_of(out, props)
+        };
+        for (learn, r, b) in edits {
+            if learn {
+                if !picks.contains(&(r, b)) {
+                    picks.push((r, b));
+                }
+            } else {
+                picks.retain(|x| *x != (r, b));
+            }
+        }
+        set_picks(out, id, &picks)?;
+    }
+    Ok(())
 }
 
 pub fn looks(d: &[u8]) -> bool {
@@ -309,6 +426,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let picks: Vec<(i32, i32)> = get(p, "m_SoldierProgressionAbilties")
                 .map(|a| a.sub.iter().map(|e| (get(e, "iRank").and_then(|x| x.int(d)).unwrap_or(0), get(e, "iBranch").and_then(|x| x.int(d)).unwrap_or(0))).collect())
                 .unwrap_or_default();
+            let rank_now = get(p, "m_SoldierRank").and_then(|x| x.int(d)).unwrap_or(0);
             let ranks: Vec<Value> = tree
                 .sub
                 .iter()
@@ -320,7 +438,12 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
                             .enumerate()
                             .filter_map(|(b, e)| {
                                 let name = get(e, "AbilityName").and_then(|x| x.name_value(d)).filter(|n| !n.is_empty())?;
-                                Some(json!({ "Ability": name, "Learned": picks.contains(&(r as i32, b as i32)) }))
+                                let learned = picks.contains(&(r as i32, b as i32));
+                                // The abilities of ranks the soldier has reached can be learned or forgotten.
+                                if !chimera && (r as i32) < rank_now {
+                                    return Some(json!({ "Ability": name, "Learned": learned, "option": format!("Rank {}.{}: {name}", r + 1, b + 1) }));
+                                }
+                                Some(json!({ "Ability": name, "Learned": learned }))
                             })
                             .collect(),
                     )
@@ -329,6 +452,21 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             let pp = path("Abilities");
             let r: Vec<&str> = pp.iter().map(String::as_str).collect();
             b.info(&r, Value::Array(ranks));
+            // Abilities of the ranks the soldier has reached can be learned or forgotten.
+            if !chimera {
+                for (r, level) in tree.sub.iter().enumerate().take(rank_now.max(0) as usize) {
+                    for (br, e) in get(level, "Abilities").map(|a| a.sub.as_slice()).unwrap_or_default().iter().enumerate() {
+                        let Some(name) = get(e, "AbilityName").and_then(|x| x.name_value(d)).filter(|n| !n.is_empty()) else { continue };
+                        let label = format!("Rank {}.{}: {name}", r + 1, br + 1);
+                        let (g, tag, choices) = if picks.contains(&(r as i32, br as i32)) {
+                            ("Forget ability", format!("F{id}:{r}:{br}"), vec!["Keep".to_string(), "Forget".to_string()])
+                        } else {
+                            ("Learn ability", format!("L{id}:{r}:{br}"), vec!["Don't learn".to_string(), "Learn".to_string()])
+                        };
+                        b.option(&["Soldiers", key.as_str(), g, label.as_str()], choices, tag);
+                    }
+                }
+            }
         }
         // What the soldier carries: InventoryItems point at item objects with a slot and template.
         if let Some(inv) = get(p, "InventoryItems") {
@@ -374,7 +512,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             crate::i18n::tx("Agents (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base value together. Values the game left at their default aren't written in the save, so they can't be changed here. Credits and intel aren't found yet."),
         ));
     }
-    Ok(b.finish("XCOM 2 game data", Checksum::None).with_note(
+    Ok(b.finish_with("XCOM 2 game data", Checksum::None, Some(post)).with_note(
         crate::i18n::tx("HQ resources and soldiers (rank, kills, missions, stats) can be changed. A stat sets its current, maximum and base \
          value together. Values the game left at their default aren't written in the save, so they can't be changed here."),
     ))
@@ -426,7 +564,8 @@ pub(crate) mod tests {
         name(o, "None");
     }
     fn object(o: &mut Vec<u8>, body: Vec<u8>) {
-        o.extend(7i32.to_le_bytes());
+        // The length covers the -1 marker, the tags and the closing "None" (13 bytes).
+        o.extend(((4 + body.len() + 13) as i32).to_le_bytes());
         o.extend((-1i32).to_le_bytes());
         o.extend(body);
         none(o);
@@ -517,6 +656,64 @@ pub(crate) mod tests {
     }
 
     #[test]
+    fn learning_and_forgetting_an_ability_resizes_the_object() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        let sol = |doc: &TreeDoc| doc.view["Soldiers"].as_object().unwrap().iter().find(|(k, _)| k.contains("Ana")).map(|(k, v)| (k.clone(), v.clone())).unwrap();
+        let (key, s) = sol(&doc);
+        let learn = s["Learn ability"].as_object().unwrap();
+        assert!(learn.contains_key("Rank 1.2: PistolStandardShot"), "{learn:?}");
+        // The first ability (branch 0) isn't a pick yet either: the sample's one pick is (0, 0).
+        assert!(s["Forget ability"].as_object().unwrap().contains_key("Rank 1.1: Squadsight"));
+        doc.set(&format!("/Soldiers/{}/Learn ability/Rank 1.2: PistolStandardShot", crate::tree::esc(&key)), json!("Learn")).unwrap();
+        let grown = doc.to_bytes().unwrap();
+        assert!(grown.len() > d.len());
+        // Only the soldier's own length changed, by what was added: an iBranch tag and a "None".
+        let back = parse(&grown).unwrap();
+        let (_, s2) = sol(&back);
+        assert!(s2["Forget ability"].as_object().unwrap().contains_key("Rank 1.2: PistolStandardShot"));
+        assert_eq!(s2["Abilities"][0][1]["Learned"], true);
+        assert_eq!(s2["Rank"], s["Rank"]);
+        let mut back = back;
+        back.set(&format!("/Soldiers/{}/Forget ability/Rank 1.2: PistolStandardShot", crate::tree::esc(&key)), json!("Forget")).unwrap();
+        assert_eq!(back.to_bytes().unwrap(), d);
+    }
+
+    #[test]
+    fn a_soldier_with_no_picks_gets_the_tag() {
+        let d = sample();
+        let mut doc = parse(&d).unwrap();
+        let key = doc.view["Soldiers"].as_object().unwrap().keys().find(|k| k.contains("Ana")).cloned().unwrap();
+        let e = crate::tree::esc(&key);
+        // Forget the only pick, then learn another: the array goes empty and back.
+        doc.set(&format!("/Soldiers/{e}/Forget ability/Rank 1.1: Squadsight"), json!("Forget")).unwrap();
+        let empty = doc.to_bytes().unwrap();
+        let mut doc = parse(&empty).unwrap();
+        assert_eq!(doc.view["Soldiers"][&key]["Abilities"][0][0]["Learned"], false);
+        doc.set(&format!("/Soldiers/{e}/Learn ability/Rank 1.2: PistolStandardShot"), json!("Learn")).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view["Soldiers"][&key]["Abilities"][0][1]["Learned"], true);
+    }
+
+    #[test]
+    fn a_soldier_without_the_tag_gets_it_added() {
+        let mut d = sample();
+        // Take the whole tag out of the soldier and shorten its length to match.
+        let (id, at, _, props) = scan(&d).into_iter().find(|o| get(&o.3, PICKS).is_some()).unwrap();
+        let a = get(&props, PICKS).unwrap();
+        let (from, to) = (a.start, a.end);
+        d.drain(from..to);
+        let len = i32_at(&d, at - 8).unwrap() - (to - from) as i32;
+        d[at - 8..at - 4].copy_from_slice(&len.to_le_bytes());
+        let mut doc = parse(&d).unwrap();
+        let key = doc.view["Soldiers"].as_object().unwrap().keys().find(|k| k.contains("Ana")).cloned().unwrap();
+        doc.set(&format!("/Soldiers/{}/Learn ability/Rank 1.1: Squadsight", crate::tree::esc(&key)), json!("Learn")).unwrap();
+        let back = parse(&doc.to_bytes().unwrap()).unwrap();
+        assert_eq!(back.view["Soldiers"][&key]["Abilities"][0][0]["Learned"], true);
+        assert_eq!(id, 20);
+    }
+
+    #[test]
     fn reads_hq_and_soldiers() {
         let d = sample();
         assert!(looks(&d));
@@ -530,7 +727,7 @@ pub(crate) mod tests {
         assert_eq!(s["Missions"], 4);
         assert_eq!(s["Stats"]["Aim"], 70.0);
         assert_eq!(s["Equipment"], serde_json::json!([{ "Slot": "PrimaryWeapon", "Item": "SniperRifle_CV" }]));
-        assert_eq!(s["Abilities"], serde_json::json!([[{ "Ability": "Squadsight", "Learned": true }, { "Ability": "PistolStandardShot", "Learned": false }]]));
+        assert_eq!(s["Abilities"], serde_json::json!([[{ "Ability": "Squadsight", "Learned": true, "option": "Rank 1.1: Squadsight" }, { "Ability": "PistolStandardShot", "Learned": false, "option": "Rank 1.2: PistolStandardShot" }]]));
         doc.set("/Resources/Supplies", 999.into()).unwrap();
         doc.set("/Soldiers/0020 Ana Test/Stats/HP", 10.0.into()).unwrap();
         let out = doc.to_bytes().unwrap();
@@ -605,5 +802,55 @@ mod chimera_tests {
         assert!(verified(&back, &content));
         let Content::Tree(t) = back else { panic!() };
         assert_eq!(t.view["Soldiers"][name]["Kills"].as_f64(), Some(77.0));
+    }
+}
+
+#[cfg(test)]
+mod learn_tests {
+    use crate::formats::{decode_with, encode, verified, Content, Options};
+
+    /// `XCOM2_SAVE=<WotC save> cargo test --lib learn_tests -- --ignored --nocapture`: an ability is
+    /// learned (the save grows), re-read, then forgotten (it shrinks to the original data).
+    #[test]
+    #[ignore]
+    fn learn_and_forget_on_a_real_save() {
+        let Ok(p) = std::env::var("XCOM2_SAVE") else { return };
+        let raw = std::fs::read(p).unwrap();
+        let opts = Options::default();
+        let d = decode_with(&raw, &opts);
+        let Content::Tree(doc) = &d.content else { panic!("not a tree") };
+        let original = doc.to_bytes().unwrap();
+        let soldiers = doc.view["Soldiers"].as_object().unwrap().clone();
+        let mut done = 0;
+        for (name, s) in &soldiers {
+            let Some(learn) = s.get("Learn ability").and_then(|v| v.as_object()) else { continue };
+            let Some(label) = learn.keys().next().cloned() else { continue };
+            let (e, l) = (crate::tree::esc(name), crate::tree::esc(&label));
+            let Content::Tree(mut doc) = decode_with(&raw, &opts).content else { panic!() };
+            doc.set(&format!("/Soldiers/{e}/Learn ability/{l}"), serde_json::json!("Learn")).unwrap();
+            let content = Content::Tree(doc);
+            let grown = encode(&d.layers, &content).unwrap();
+            let back = decode_with(&grown, &opts);
+            assert!(verified(&back.content, &content), "{name}");
+            let Content::Tree(t) = &back.content else { panic!() };
+            assert!(t.view["Soldiers"][name]["Forget ability"].get(&label).is_some(), "{name} {label} learned");
+            assert!(t.view["Soldiers"][name]["Learn ability"].get(&label).is_none());
+            for (o, v) in &soldiers {
+                if o != name {
+                    assert_eq!(&t.view["Soldiers"][o], v, "other soldier {o} unchanged");
+                }
+            }
+            let Content::Tree(mut t2) = back.content else { panic!() };
+            t2.set(&format!("/Soldiers/{e}/Forget ability/{l}"), serde_json::json!("Forget")).unwrap();
+            let shrunk = encode(&back.layers, &Content::Tree(t2)).unwrap();
+            let Content::Tree(t3) = decode_with(&shrunk, &opts).content else { panic!() };
+            assert_eq!(t3.to_bytes().unwrap(), original, "{name}: forgetting it restores the original data");
+            println!("{name}: {label} learned, grown by {} bytes, forgotten again", grown.len() as i64 - raw.len() as i64);
+            done += 1;
+            if done == 3 {
+                break;
+            }
+        }
+        assert!(done > 0, "a soldier with a tree was found");
     }
 }

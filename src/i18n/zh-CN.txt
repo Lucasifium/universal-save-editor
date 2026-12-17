@@ -27406,8 +27406,8 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
 = 游戏界面：Growth Points、Gems、每位武将的生命、无双、攻击、防御和速度，以及你拥有的武器属性宝珠和制作材料。已在公开存档上检查，尚未在游戏中测试
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
-= 游戏界面：HQ 资源和士兵（等级、击杀数、任务数、能力点、包括护甲和护盾在内的属性）；保存时会解包并重新打包。尚未在游戏中测试
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save. Not yet tried in the game
+= 游戏界面：HQ 资源和士兵（等级、击杀数、任务数、能力点、包括护甲和护盾在内的属性），以及《战争的选民》中每名士兵已学会的技能（勾选即学会，取消勾选即遗忘）；存档大小可能改变，保存时会解包并重新打包。尚未在游戏中测试
 
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save, not yet tried in the game
 = 游戏界面：HoloCoins 以及每项 Holo House 升级的等级（ATK、HP、SPD、暴击、拾取范围、急速、伤害抗性、回复、EXP、金钱获取、重掷次数等）。save_n.dat 是 base64 JSON，会解包并重新打包。已在公开存档上检查，尚未在游戏中测试
@@ -39544,8 +39544,8 @@ Agent details
 Agent:
 = 特工：
 
-Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= 兵种、技能和装备只显示、不修改：游戏把它们存成列表，本编辑器无法在不危及存档的情况下加长这些列表。
+Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= 职业和装备只显示，不修改：游戏把它们存成列表，本编辑器无法在不危及存档的情况下扩充。
 
 Learned
 = 已习得
@@ -39556,8 +39556,8 @@ Soldier details
 Soldier:
 = 士兵：
 
-Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
-= 打勾的技能已习得。先在上方给士兵技能点，再到游戏的训练中心购买更多技能。
+Ticked abilities are learned. Tick one to teach it, untick to forget it (ranks the soldier has reached). Ranks above are shown only.
+= 勾选的技能表示已学会。勾选即学会，取消勾选即遗忘（仅限士兵已达到的军衔）。更高军衔只显示。
 
 Primary weapon
 = 主武器
@@ -40453,3 +40453,21 @@ Stored Headspace bag
 
 Stored Faraway Town bag
 = 存放的 Faraway Town 背包
+
+Don't learn
+= 不学习
+
+Forget
+= 遗忘
+
+Forget ability
+= 遗忘技能
+
+Keep
+= 保留
+
+Learn
+= 学习
+
+Learn ability
+= 学习技能

@@ -1535,9 +1535,18 @@ fn wrap(layer: &Layer, data: Vec<u8>) -> Result<Vec<u8>, String> {
         Layer::Dbpf4 { original } => fmt::sims4::rebuild(original, &data)?,
         Layer::Dbpf3 { original } => fmt::sims3::rebuild(original, &data)?,
         Layer::Xcom { header, crc_at, xcom2, sizes, block } => {
-            if data.len() != sizes.iter().map(|&n| n as usize).sum::<usize>() {
+            let same = data.len() == sizes.iter().map(|&n| n as usize).sum::<usize>();
+            // XCOM 2 reads its chunks one after the other whatever their sizes, so a save that grew or
+            // shrank is cut into chunks of the block size; the older game's saves keep their sizes.
+            if !same && (!*xcom2 || *block == 0) {
                 return Err("this save's data can't change size".into());
             }
+            let sizes: Vec<u32> = if same {
+                sizes.clone()
+            } else {
+                let b = *block as usize;
+                (0..data.len().div_ceil(b)).map(|i| (data.len() - i * b).min(b) as u32).collect()
+            };
             let mut at = 0;
             let parts: Vec<(usize, u32)> = sizes
                 .iter()

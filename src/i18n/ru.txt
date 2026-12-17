@@ -27342,8 +27342,8 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
 = Экран игры: Growth Points, Gems, здоровье, Musou, атака, защита и скорость каждого офицера, а также сферы атрибутов оружия и материалы для крафта, которыми вы владеете. Проверено на публичном сохранении, в игре ещё не пробовалось
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
-= Экран игры: ресурсы и солдаты штаба (ранг, убийства, задания, очки способностей, характеристики, включая броню и щит); распаковывается и снова упаковывается при сохранении. В игре ещё не пробовалось
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save. Not yet tried in the game
+= Экран игры: ресурсы и солдаты штаба (ранг, убийства, задания, очки способностей, характеристики, включая броню и щит) и, в War of the Chosen, умения, изученные каждым солдатом (отметьте, чтобы выучить, снимите отметку, чтобы забыть); сохранение может менять размер и распаковывается и снова упаковывается при сохранении. В игре ещё не пробовалось
 
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save, not yet tried in the game
 = Экран игры: HoloCoins и уровни всех улучшений Holo House (ATK, HP, SPD, крит, радиус подбора, спешка, сопротивление урону, регенерация, EXP, прирост денег, перебросы и прочее). Файл save_n.dat — это JSON в base64, распаковывается и снова упаковывается. Проверено на публичном сохранении, в игре ещё не пробовалось
@@ -39493,8 +39493,8 @@ Agent details
 Agent:
 = Агент:
 
-Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= Класс, способности и снаряжение показаны, но не меняются: игра хранит их списками, которые этот редактор не может удлинить, не рискуя сохранением.
+Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= Класс и снаряжение только показаны, но не меняются: игра хранит их как списки, которые редактор не может увеличить без риска для сохранения.
 
 Learned
 = Изучена
@@ -39505,8 +39505,8 @@ Soldier details
 Soldier:
 = Боец:
 
-Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
-= Отмеченные способности изучены. Дайте бойцу очки способностей выше, затем купите новые в Учебном центре игры.
+Ticked abilities are learned. Tick one to teach it, untick to forget it (ranks the soldier has reached). Ranks above are shown only.
+= Отмеченные умения изучены. Отметьте, чтобы выучить, снимите отметку, чтобы забыть (достигнутые бойцом звания). Более высокие звания только показаны.
 
 Primary weapon
 = Основное оружие
@@ -40402,3 +40402,21 @@ Stored Headspace bag
 
 Stored Faraway Town bag
 = Отложенная сумка Faraway Town
+
+Don't learn
+= Не изучать
+
+Forget
+= Забыть
+
+Forget ability
+= Забыть умение
+
+Keep
+= Оставить
+
+Learn
+= Изучить
+
+Learn ability
+= Изучить умение

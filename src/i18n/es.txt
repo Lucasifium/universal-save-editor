@@ -27347,8 +27347,8 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save, not yet tried in the game
 = Pantalla del juego: Growth Points, Gems, la salud, Musou, ataque, defensa y velocidad de cada oficial, y los orbes de atributo de arma y materiales de fabricación que posee. Comprobado con una partida pública, aún no probado en el juego
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield); unpacked and packed again on save. Not yet tried in the game
-= Pantalla del juego: recursos y soldados del cuartel general (rango, bajas, misiones, puntos de habilidad, estadísticas incluidas armadura y escudo); se desempaqueta y se vuelve a empaquetar al guardar. Aún no probado en el juego
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save. Not yet tried in the game
+= Pantalla del juego: recursos y soldados del cuartel general (rango, bajas, misiones, puntos de habilidad, estadísticas incluidas armadura y escudo) y, en War of the Chosen, las habilidades que ha aprendido cada soldado (marca para enseñar, desmarca para olvidar); la partida puede cambiar de tamaño y se desempaqueta y se vuelve a empaquetar al guardar. Aún no probado en el juego
 
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save, not yet tried in the game
 = Pantalla del juego: HoloCoins y los niveles de cada mejora de Holo House (ATK, HP, SPD, crítico, alcance de recogida, celeridad, resistencia al daño, regeneración, EXP, ganancia de dinero, repeticiones de sorteo y el resto). El save_n.dat es JSON en base64, desempaquetado y empaquetado de nuevo. Comprobado con una partida pública, aún no probado en el juego
@@ -39485,8 +39485,8 @@ Agent details
 Agent:
 = Agente:
 
-Class, abilities and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= La clase, las habilidades y el equipo se muestran, no se cambian: el juego los guarda como listas que este editor no puede alargar sin poner en riesgo la partida.
+Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
+= La clase y el equipo solo se muestran, no se cambian: el juego los guarda como listas que este editor no puede ampliar sin arriesgar la partida.
 
 Learned
 = Aprendida
@@ -39497,8 +39497,8 @@ Soldier details
 Soldier:
 = Soldado:
 
-Ticked abilities are learned. Give the soldier ability points above, then buy more in the game's Training Center.
-= Las habilidades marcadas están aprendidas. Da puntos de habilidad al soldado arriba y compra más en el Centro de Entrenamiento del juego.
+Ticked abilities are learned. Tick one to teach it, untick to forget it (ranks the soldier has reached). Ranks above are shown only.
+= Las habilidades marcadas están aprendidas. Marca una para enseñarla, desmárcala para olvidarla (rangos que el soldado ya alcanzó). Los rangos superiores solo se muestran.
 
 Primary weapon
 = Arma principal
@@ -40394,3 +40394,21 @@ Stored Headspace bag
 
 Stored Faraway Town bag
 = Bolsa de Faraway Town guardada
+
+Don't learn
+= No aprender
+
+Forget
+= Olvidar
+
+Forget ability
+= Olvidar habilidad
+
+Keep
+= Conservar
+
+Learn
+= Aprender
+
+Learn ability
+= Aprender habilidad
