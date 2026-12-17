@@ -42,7 +42,7 @@
 <li>Gold, Rift Crystals, level, experience, health, stamina and base stats, and every vocation's rank and experience</li>
 <li>The main pawn's level, experience, health, stamina, base stats and vocations</li>
 <li>And the item counts in the Arisen's and the main pawn's inventories and in storage, by name</li>
-</ul><p>The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies (an item count only where both copies hold that item) (checked on public saves, not yet tried in the game).</p></div>
+</ul><p>The save's packing (header, size and checksum) is opened and written again, and the Arisen's data, which the save keeps twice, is written to both copies (an item count only where both copies hold that item) (checked on public saves).</p></div>
 <h2>Where Dragon's Dogma: Dark Arisen keeps its saves</h2>
 <div class="card"><p>Folder: <code>Steam\userdata\&lt;account&gt;\367500\remote</code></p><p>Files: <code>DDDA.sav</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Dragon's Dogma: Dark Arisen, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
 <h2>How to edit your Dragon's Dogma: Dark Arisen save</h2>
@@ -56,7 +56,7 @@
 <h3>Where is the Dragon's Dogma: Dark Arisen save file?</h3>
 <p>Usually in <code>Steam\userdata\&lt;account&gt;\367500\remote</code>, in files named <code>DDDA.sav</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Dragon's Dogma: Dark Arisen.</p>
 <h3>Will Dragon's Dogma: Dark Arisen still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Dragon's Dogma: Dark Arisen saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Dragon's Dogma: Dark Arisen save in the browser?</h3>

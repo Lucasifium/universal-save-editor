@@ -3,7 +3,7 @@ tab = "De Sardet"
 accent = [190, 150, 80]
 kind = "GreedFall save"
 markers = ["/Party/Gold", "/Player/Experience"]
-subtitle = '''Save files (.fsav) from Documents\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Not yet tried in the game; changing experience may not give the points a level-up gives.'''
+subtitle = '''Save files (.fsav) from Documents\GreedFall. Gold, experience, attribute levels and skill points of the hero and each companion, and the stack sizes of the party's and the hero's inventories. The file's two gzip blocks and header are rewritten when you save. Close the game first and keep the backup. Changing experience may not give the points a level-up gives.'''
 tiles = [
     ["Gold", "/Party/Gold"],
     ["Experience", "/Player/Experience"],

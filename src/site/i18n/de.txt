@@ -309,9 +309,6 @@ More save editors
 This page in English
 = Diese Seite auf Englisch
 
-The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.
-= Der Editor liest und schreibt diesen Spielstand korrekt bei den Test-Spielständen, mit denen er geprüft wurde, aber das Laden eines bearbeiteten Spielstands im Spiel selbst wurde noch nicht ausprobiert. Das Original wird vor jedem Speichern gesichert; akzeptiert das Spiel die Änderung nicht, stellst du es unter <em>Sicherungen</em> wieder her.
-
 Confirmed in game
 = Im Spiel bestätigt
 

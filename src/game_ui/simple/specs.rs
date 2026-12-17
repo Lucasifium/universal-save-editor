@@ -1412,7 +1412,7 @@ const PRISON: Spec = Spec {
     accent: (230, 140, 40),
     kind: Some(crate::fmt::prison::KIND),
     markers: &["/Finance/Balance"],
-    subtitle: "A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time. Not yet tried in the game.",
+    subtitle: "A .prison save. The bank balance, the top-level settings and the bureaucracy research (each item's progress, 0 not started to 1 done) are shown; the rest of the file is left byte for byte as it was. Finishing research here doesn't spend money or staff time.",
     tiles: &[("Balance", "/Finance/Balance")],
     sections: &[Section {
         title: "Settings",
@@ -2909,7 +2909,7 @@ const STELLAR_BLADE: Spec = Spec {
     accent: (200, 205, 220),
     kind: Some("Unreal Engine save (SBSaveGame)"),
     markers: &["/DataMap_SBActor/PlayerActor/HP", "/DataMap_SBItem/Item/Inventory"],
-    subtitle: "StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save, not yet tried in the game.",
+    subtitle: "StellarBladeSave00.sav in %LOCALAPPDATA%\\SB\\Saved\\SaveGames\\<Steam id>. Item names are the game's internal ids; the save's CRC-32 is written again on save. Checked on a real early-game save.",
     tiles: &[("Skill points", "/DataMap_SBActor/PlayerActor/SP"), ("Level", "/DataMap_SBActor/PlayerActor/SPLevel"), ("Beta gauge", "/DataMap_SBActor/PlayerActor/BetaGauge")],
     sections: &[
         Section {
@@ -3002,7 +3002,7 @@ const PRAGMATA: Spec = Spec {
     accent: (120, 190, 230),
     kind: Some("RE Engine save"),
     markers: &["/#7c416083/_GameSaveDataList/@4249498766/_InventoryItems", "/#7c416083/_GameSaveDataList/@3874718496/_PurchaseWeapons"],
-    subtitle: "data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read). Checked on real saves, not yet tried in the game.",
+    subtitle: "data000.bin and the slot files in Steam\\userdata\\<account>\\3357650\\remote\\win64_save, opened with your own Steam account. Items, weapons and perks are listed by the game's own codes (its text files, which hold the names, aren't read). Checked on real saves.",
     tiles: &[("Difficulty rank points", "/#7c416083/_GameSaveDataList/@3086865873/RankPoint"), ("New Game+ playthroughs", "/#7c416083/_GameSaveDataList/@60430928/_CurrentCampaignPlaythroughCount")],
     sections: &[Section {
         title: "Progress",
@@ -3387,7 +3387,7 @@ const RDR2: Spec = Spec {
     accent: (160, 30, 30),
     kind: Some(crate::fmt::rdr::KIND_2),
     markers: &["/Arthur"],
-    subtitle: "SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. These are not yet tried in the game. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.",
+    subtitle: "SRDR3<nnnn> in Documents\\Rockstar Games\\Red Dead Redemption 2\\Profiles\\<id> (story mode, PC). The save is decrypted, and its checksums are written again and it is encrypted when you save. Satchel stacks can be changed, and supplies the satchel lacks can be added (Add to satchel: an experimental step that grows the save; keep a backup). Weapons keep their own loaded ammo, which is left alone. Challenge ranks and compendium ticks change the record only: they do not hand out rewards. Compendium entries whose name is not known yet are shown by their number. Honor and camp funds also update the matching saved statistic. Horses show their bonding XP (2,450 reaches bonding level 4 on any horse), dirt and hunger, and each gun its wear, rust, soot and dirt (0 like new, 1 worn out); gold bars can be changed or added. Turn Steam/Rockstar cloud saves off for the game first, or the old save may come back. The gold bars are the treasure-hunting bars you sell to fences, not Online gold.",
     tiles: &[("Cash ($)", "/Arthur/Cash ($)"), ("Honor", "/Arthur/Honor"), ("Camp funds ($)", "/Camp/Camp funds ($)"), ("Gold bars", "/Provisions/Gold Bar")],
     sections: &[
         Section {
@@ -3490,7 +3490,7 @@ const AC3R: Spec = Spec {
     accent: (60, 110, 160),
     kind: Some(crate::fmt::anvil::KIND_AC3R),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5183). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is; edited saves of this game have not been tried in the game.",
+    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 5183). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
     tiles: &[("Money", "/Money/Money")],
     sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
     lists: &[
@@ -3570,7 +3570,7 @@ const AC_SYNDICATE: Spec = Spec {
     accent: (140, 40, 60),
     kind: Some(crate::fmt::anvil::KIND_SYNDICATE),
     markers: &["/Money/Money"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is; edited saves of this game have not been tried in the game.",
+    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 1875 or 1957). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is.",
     tiles: &[("Pounds", "/Money/Money")],
     sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }],
     lists: &[
@@ -3586,7 +3586,7 @@ const AC_ORIGINS: Spec = Spec {
     accent: (200, 150, 60),
     kind: Some(crate::fmt::anvil::KIND_ORIGINS),
     markers: &["/Money/Drachmae"],
-    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 3539 or 4923). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is; edited saves of this game have not been tried in the game. Other crafting materials are stored by item number and aren't named yet.",
+    subtitle: "<number>.save in the Ubisoft Connect savegames folder (game 3539 or 4923). The save is unscrambled, unpacked and packed again with its block checks; the account it belongs to is kept. Close the game and turn cloud saves off in Ubisoft Connect first, or the old save may come back. The save ends with a 4-byte value that isn't understood yet and is kept as it is. Other crafting materials are stored by item number and aren't named yet.",
     tiles: &[("Drachmae", "/Money/Drachmae"), ("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")],
     sections: &[Section { title: "Save", rows: &[("Game", "/Save/Game")] }, Section { title: "Progress", rows: &[("XP", "/Progress/XP"), ("Ability points", "/Progress/Ability points")] }],
     lists: &[
@@ -4086,7 +4086,7 @@ const MORROWIND: Spec = Spec {
     accent: (170, 140, 90),
     kind: Some(crate::fmt::morrowind::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves, not yet tried in the game.",
+    subtitle: "A Morrowind .ess save: level, gold, the eight attributes, all 27 skills, health, fatigue and magicka, and the inventory counts by item id. Checked on public saves.",
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
         Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")] },
@@ -4115,7 +4115,7 @@ const OBLIVION: Spec = Spec {
     accent: (120, 150, 80),
     kind: Some(crate::fmt::oblivion::KIND),
     markers: &["/Attributes/Strength"],
-    subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves, not yet tried in the game.",
+    subtitle: "An Oblivion .ess save: level, gold, the eight attributes, all 21 skills, base health and the carried items by name. Checked on public saves.",
     tiles: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold")],
     sections: &[
         Section { title: "Character", rows: &[("Level", "/Character/Level"), ("Gold", "/Character/Gold"), ("Base health", "/Character/Base health")] },

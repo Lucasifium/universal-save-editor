@@ -309,9 +309,6 @@ More save editors
 This page in English
 = 本页的英文版
 
-The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.
-= 编辑器在用于检查的测试存档上能正确读取和写入该存档，但还没有在游戏本身中尝试加载编辑过的存档。每次保存前都会备份原文件，所以如果游戏不接受修改，可以在<em>备份</em>中还原。
-
 Confirmed in game
 = 已在游戏中确认
 

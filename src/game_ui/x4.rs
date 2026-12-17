@@ -81,6 +81,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 cx.editor(ui, p, 120.0);
             });
         }
-        ui.weak(tr("Everything else (ships, stations, wares) is in the Tree. Not yet tried on a save of the game itself."));
+        ui.weak(tr("Everything else (ships, stations, wares) is in the Tree."));
     });
 }

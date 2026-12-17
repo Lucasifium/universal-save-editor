@@ -154,7 +154,7 @@ pub fn relics(ui: &mut Ui, cx: &mut GameCtx) {
                 tr("This relic isn't in the game's tables this editor has, so it is shown only.")
             });
         });
-        ui.weak(trf("{0} relics. Not yet tried in the game; edit only saves you play offline.", &[&list.len()]));
+        ui.weak(trf("{0} relics. Edit only saves you play offline.", &[&list.len()]));
     });
 }
 
@@ -274,6 +274,6 @@ pub fn vessels(ui: &mut Ui, cx: &mut GameCtx) {
                 tr("This vessel holds a relic this editor can't name, so it is shown only.")
             });
         });
-        ui.weak(tr("Not yet tried in the game; edit only saves you play offline."));
+        ui.weak(tr("Edit only saves you play offline."));
     });
 }

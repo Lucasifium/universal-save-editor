@@ -140,7 +140,7 @@ fn show_bedrock_player(ui: &mut Ui, cx: &mut GameCtx) {
             cx.value_grid(ui, id, &rows);
         });
     }
-    ui.weak(tr("Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game. Not yet tried in the game."));
+    ui.weak(tr("Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game."));
 }
 
 /// A Bedrock world's `level.dat`: game mode, difficulty, cheats, time, spawn and game rules.
@@ -183,7 +183,7 @@ pub fn show_bedrock(ui: &mut Ui, cx: &mut GameCtx) {
         });
     };
     super::columns(ui, 360.0, 2, |ui, k| if k == 0 { left(ui, cx) } else { right(ui, cx) });
-    ui.weak(tr("A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first. Not yet tried in the game."));
+    ui.weak(tr("A Bedrock world keeps its players and their inventories in the world's database (the db folder): export the world as a .mcworld and open that to change the player's stacks. Close the world in the game first."));
 }
 
 /// Where the player's tags are: inside `level.dat`, or at the top of a player file.

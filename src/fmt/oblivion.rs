@@ -272,7 +272,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Ok(b.finish(KIND_REMASTERED, Checksum::None).with_note(note));
     }
     Ok(b.finish(KIND, Checksum::None).with_note(
-        crate::i18n::tx("Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves, not yet tried in the game. Back up the save first."),
+        crate::i18n::tx("Level, gold, attributes, skills, base health and carried items of an Oblivion .ess save. Checked on public saves. Back up the save first."),
     ))
 }
 

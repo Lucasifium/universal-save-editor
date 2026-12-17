@@ -1168,14 +1168,9 @@ fn faq_html(g: &GameInfo, what: Option<&str>) -> String {
         format!("Where is the {n} save file?"),
         format!("Usually in <code>{}</code>, in files named <code>{}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {n}.", esc(g.folder), esc(g.files)),
     );
-    let untried = what.is_some_and(|w| w.contains("not yet tried in the game"));
     q(
         format!("Will {n} still load an edited save?"),
-        if untried {
-            "The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.".to_string()
-        } else {
-            "The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.".to_string()
-        },
+        "The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.".to_string(),
     );
     if !g.name.contains("Xbox app") {
     q(

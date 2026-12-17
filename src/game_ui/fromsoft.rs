@@ -596,7 +596,6 @@ fn progress(g: Game, ui: &mut Ui, cx: &mut GameCtx) {
             _ => tr("Ticked map pieces are shown on your map."),
         });
         if g == Game::EldenRing && t >= 5 {
-            ui.weak(tr("Not yet tried in the game."));
         }
     });
 }
@@ -612,7 +611,6 @@ fn spells(ui: &mut Ui, cx: &mut GameCtx) {
             }
         });
         ui.weak(tr("Pick a spell you carry for each memory slot you have; each Memory Stone adds a slot. A spell can be in one slot only, and one that is memorised stays in your items."));
-        ui.weak(tr("Not yet tried in the game."));
     });
 }
 

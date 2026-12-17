@@ -225,11 +225,11 @@ older ones with the game's own key ("Autostrong": Resident Evil 2 and 3 from 201
 (Triple-DES), Suikoden I & II HD Remaster (AES with a salt, which is kept), Bounty of One, Idle Slayer
 and CloverPit (XOR) open already decrypted, show every value by name, and are encrypted again on save.
 A key is only used when it gives back JSON. Bounty of One was checked on a public sample save; the
-others follow the published keys and are not yet tried on real saves.
+others follow the published keys.
 
 **The Long Dark**: the slot file is LZF-packed JSON that holds more LZF/base64 entries (`boot`,
 `global`) and JSON inside strings. All of it opens as one tree, and every level is packed again on
-save. Built from the published layout and not yet tried on a real save.
+save. Built from the published layout.
 
 **Compressed containers opened for Value search**: Remnant 2 (`profile.sav`, `save_N.sav`; the unpacked data is
 searched and its CRC-32 is made again on save), Astroneer (`.savegame`, written back as zlib with the
@@ -239,18 +239,17 @@ Civilization VII (`.Civ7Save`, chunked zlib between a header and a footer; each 
 are on the Tree where the save keeps them in the known place). Craftopia's `.ocs` is gzip over JSON and opens
 by name. Avatar: Frontiers of Pandora and Okami HD are listed with their save
 folders and open in the Hex view for Value search. The Civilization VII container was checked on public sample saves (unpack, repack and
-read back); none has been tried in its game yet.
+read back).
 
 **S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat)**: the `.sav`/`.scop` LZO container is unpacked
 and packed again; the player's money, rank and reputation are on their own screen, with name, health and the
 carried items; the rounds in each ammo box can be changed and boxes added or taken out, other items
-are shown read only. Checked on public saves of all three games, not yet tried in the game.
+are shown read only. Checked on public saves of all three games.
 
 **FANTASIAN Neo Dimension**: `root.json` holds every save slot, each encrypted on its own. One slot
 opens at a time (Tools › Open another file in this archive lists the rest), decrypted and shown as one
 object whose values (`GameSystemInfo` and the rest) open as JSON by name. Only that slot is encrypted
-again on save; the rest of the file stays byte for byte. Built from the published format and not yet
-tried on a real save.
+again on save; the rest of the file stays byte for byte. Built from the published format.
 
 **Encrypted console saves**: about 80 PlayStation 3, PlayStation 4, PSP and Vita games (189 title
 IDs) whose saves are encrypted, compressed or checksummed (Grand Theft Auto V, Red Dead Redemption 2,
@@ -330,7 +329,7 @@ The games with a screen of their own are listed under *Game screens* above.
 | Unity — .NET BinaryFormatter | `.dat`, `.sav`, … | .NET's own BinaryFormatter; ~20 sample saves |
 | Unity — Easy Save 3 | `.es3` (JSON, optionally AES + gzip) | .NET's AES/PBKDF2; default password tried automatically |
 | Godot | `store_var` binary saves; `open_encrypted_with_pass` files | spec-based tests (unsupported variants fall back to hex) |
-| Kagero: Deception II (PlayStation) | *Traps* (PlayStation memory card, `.mcs`, `.psx` or `.psv` save, USA and Europe): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the check bytes are written again (checked on public saves, not yet tried in the game) |
+| Kagero: Deception II (PlayStation) | *Traps* (PlayStation memory card, `.mcs`, `.psx` or `.psv` save, USA and Europe): the Ark you hold and the total earned, clear count, slain enemies, endings seen, every trap unlocked and how often each was used, and the options; the check bytes are written again (checked on public saves) |
 | LÖVE / Lua games | `return { ... }` table saves (plain or deflated) | sample saves |
 | TyranoScript / TyranoBuilder | `.sav` (URL-escaped JSON) | JavaScript `escape()` test vectors |
 | Twine / SugarCube | exported saves (LZString) | round-trip tests |

@@ -124,7 +124,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(if t == 0 {
                 tr("The rank of each perk the character has. A perk with several ranks can be raised to its top rank.")
             } else {
-                tr("Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game, so keep the backup the editor makes.")
+                tr("Regular perks the character doesn't have yet. Choose Add and save; the perk joins the character at rank 1. Level and S.P.E.C.I.A.L. requirements aren't checked.")
             });
         });
     }

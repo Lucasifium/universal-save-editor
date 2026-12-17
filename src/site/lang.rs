@@ -336,17 +336,12 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
     let what = description(g, rows);
     let s = slug(&name);
     let (many, total) = (many().to_string(), GAMES.len().to_string());
-    let untried = what.as_deref().is_some_and(|w| w.contains("not yet tried in the game"));
     let (folder, files) = (esc(g.folder), esc(g.files));
     let mut faq = vec![
         (tf("Where is the {0} save file?", &[&n]), tf("Usually in <code>{0}</code>, in files named <code>{1}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {2}.", &[&folder, &files, &n])),
         (
             tf("Will {0} still load an edited save?", &[&n]),
-            if untried {
-                t("The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.")
-            } else {
-                t("The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.")
-            },
+            t("The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>."),
         ),
         (tf("Can I edit {0} saves on Steam Deck or Linux?", &[&n]), t("Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.")),
         (

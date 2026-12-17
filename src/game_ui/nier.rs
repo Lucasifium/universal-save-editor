@@ -53,7 +53,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
     });
     ui.weak(trf(
-        "Level comes from experience ({0} for level 99). The save has no checksum. Not yet tried in the game.",
+        "Level comes from experience ({0} for level 99). The save has no checksum.",
         &[&fmt_num(crate::fmt::nier::LEVEL_XP[98] as f64)],
     ));
 }

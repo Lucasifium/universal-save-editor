@@ -73,7 +73,7 @@ fn decorations(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
         }
-        ui.weak(tr("Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion. Not yet tried in the game."));
+        ui.weak(tr("Set how many of each decoration the box holds, or add one it doesn't have yet. Sunbreak decorations are listed too: use them only in a save with the expansion."));
     });
 }
 
@@ -153,7 +153,7 @@ fn charms(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             });
         });
-        ui.weak(tr("A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm. Not yet tried in the game."));
+        ui.weak(tr("A skill's level goes from 1 to that skill's highest level. Slots read largest first (3-2-1 is one level 3, one level 2 and one level 1 slot) and can be changed only while no decoration is set in the charm."));
     });
 }
 

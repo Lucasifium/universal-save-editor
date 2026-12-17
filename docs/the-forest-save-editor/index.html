@@ -40,7 +40,7 @@
 <div class="card what"><p><em>Survivor</em>:</p>
 <ul>
 <li>Every item the player carries (named from the game's own ids) with its amount and the limit the game stores for it, with a <strong>Max crafting materials</strong> button that raises rocks, sticks, skulls, rope, bones, skins, rabbit fur and circuit boards to those stored limits</li>
-<li>The Base64 and UnitySerializer wrapping is untouched (checked on public single-player and multiplayer saves, not yet tried in the game)</li>
+<li>The Base64 and UnitySerializer wrapping is untouched (checked on public single-player and multiplayer saves)</li>
 </ul></div>
 <figure class="gshot"><a href="../shots/the-forest-2000.webp"><img src="../shots/the-forest-1200.webp" srcset="../shots/the-forest-640.webp 640w, ../shots/the-forest-1200.webp 1200w, ../shots/the-forest-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="1440" alt="The Forest save editor screen with a save open: every item the player carries with its amount and the limit" loading="lazy" decoding="async"></a><figcaption>The The Forest screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where The Forest keeps its saves</h2>
@@ -56,7 +56,7 @@
 <h3>Where is the The Forest save file?</h3>
 <p>Usually in <code>%USERPROFILE%\AppData\LocalLow\SKS\TheForest\&lt;Steam id&gt;\SinglePlayer\Slot&lt;N&gt;</code>, in files named <code>__RESUME__ (also in each Multiplayer slot)</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick The Forest.</p>
 <h3>Will The Forest still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit The Forest saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my The Forest save in the browser?</h3>

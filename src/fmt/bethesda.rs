@@ -1347,34 +1347,34 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     use crate::i18n::tx;
     let mut note = vec![tx("Misc stats and global variables (game time, day counters\u{2026}) can be edited.")];
     if level_note && fo4 {
-        note.push(tx("The level is changed in the character itself and the experience follows it (not yet tried in the game); the new levels give no perk points."));
+        note.push(tx("The level is changed in the character itself and the experience follows it; the new levels give no perk points."));
     } else if level_note {
         note.push(tx("The level is changed in the character itself (the game recalculates the experience needed)."));
     }
     note.push(if fo4_list && has_special {
-        tx("Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts and S.P.E.C.I.A.L. are not yet tried in the game.")
+        tx("Caps, S.P.E.C.I.A.L. and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only.")
     } else if has_special {
-        tx("Caps and S.P.E.C.I.A.L. can be changed (S.P.E.C.I.A.L. is not yet tried in the game). Items can't be changed here.")
+        tx("Caps and S.P.E.C.I.A.L. can be changed. Items can't be changed here.")
     } else if fo4_list {
-        tx("Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. Item counts are not yet tried in the game. SPECIAL can't be changed here.")
+        tx("Caps and the number of each plain carried item can be changed; items with mods, condition or a name of their own, keys and holotapes are shown only. SPECIAL can't be changed here.")
     } else if has_items && fo4 {
         tx("Caps can be changed. Items and SPECIAL can't be changed here.")
     } else if has_skills && has_gold {
-        tx("Gold, skills and the number of each carried item can be changed (skills are not yet tried in the game). Perks can't be changed here.")
+        tx("Gold, skills and the number of each carried item can be changed. Perks can't be changed here.")
     } else if has_skills {
-        tx("Skills can be changed (not yet tried in the game). Items, gold and perks can't be read in this save.")
+        tx("Skills can be changed. Items, gold and perks can't be read in this save.")
     } else if has_items {
         tx("Gold and the number of each carried item can be changed. Skills and perks can't be changed here.")
     } else {
         tx("Items, gold and skills can't be read in this save, so they can't be changed here; the game's console can change them.")
     });
     if fo4 && fo4_perks {
-        note.push(tx("Perk ranks can be added (not yet tried in the game); they use no perk points and can't be taken away here."));
+        note.push(tx("Perk ranks can be added; they use no perk points and can't be taken away here."));
     } else if fo4 {
         note.push(tx("Perks can't be changed here."));
     }
     if has_add {
-        note.push(tx("Items the character doesn't carry can be added under \"Add items\" (not yet tried in the game)."));
+        note.push(tx("Items the character doesn't carry can be added under \"Add items\"."));
     }
     // Joined here, so each part is put in the player's language first.
     Ok(doc.with_note(note.into_iter().map(crate::i18n::tr_any).collect::<Vec<_>>().join(" ")))

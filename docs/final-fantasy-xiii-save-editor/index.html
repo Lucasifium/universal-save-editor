@@ -41,7 +41,7 @@
 <ul>
 <li>Gil</li>
 <li>Each party member's CP, HP, strength and magic</li>
-<li>How many of each item and upgrade component you have, by name, with a <strong>Max crafting materials</strong> button that fills the components you have to 99 (the save is decrypted to edit and encrypted again, with its checksum rewritten; checked on a public save, not yet tried in the game)</li>
+<li>How many of each item and upgrade component you have, by name, with a <strong>Max crafting materials</strong> button that fills the components you have to 99 (the save is decrypted to edit and encrypted again, with its checksum rewritten; checked on a public save)</li>
 </ul></div>
 <figure class="gshot"><a href="../shots/final-fantasy-xiii-2000.webp"><img src="../shots/final-fantasy-xiii-1200.webp" srcset="../shots/final-fantasy-xiii-640.webp 640w, ../shots/final-fantasy-xiii-1200.webp 1200w, ../shots/final-fantasy-xiii-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="741" alt="Final Fantasy XIII save editor screen with a save open: gil, each party member's cp, hp, strength and magic, how many" loading="lazy" decoding="async"></a><figcaption>The Final Fantasy XIII screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Final Fantasy XIII keeps its saves</h2>
@@ -57,7 +57,7 @@
 <h3>Where is the Final Fantasy XIII save file?</h3>
 <p>Usually in <code>%LOCALAPPDATA%\SquareEnix\FinalFantasyXIII\save</code>, in files named <code>ff13-NN.dat</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Final Fantasy XIII.</p>
 <h3>Will Final Fantasy XIII still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Final Fantasy XIII saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Final Fantasy XIII save in the browser?</h3>

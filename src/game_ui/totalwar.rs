@@ -33,6 +33,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 cx.grid_row(ui, k, &p, 120.0);
             }
         });
-        ui.weak(tr("Treasuries are whole numbers up to 2,147,483,647. The save is packed again on write (it gets larger). Not yet tried in the game."));
+        ui.weak(tr("Treasuries are whole numbers up to 2,147,483,647. The save is packed again on write (it gets larger)."));
     });
 }

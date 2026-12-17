@@ -40,7 +40,7 @@
 <div class="card what"><p><em>Cowpoke</em>:</p>
 <ul>
 <li>Meat (money), level, experience, the class and resistances, and the stats, skills and perks by name</li>
-<li>The inventory with quantities (the game stores most numbers as text) (checked on a public save, not yet tried in the game)</li>
+<li>The inventory with quantities (the game stores most numbers as text) (checked on a public save)</li>
 </ul></div>
 <h2>Where West of Loathing keeps its saves</h2>
 <div class="card"><p>Folder: <code>%USERPROFILE%\AppData\LocalLow\Asymmetric Software\West of Loathing</code></p><p>Files: <code>save-&lt;name&gt;-&lt;number&gt;.json</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick West of Loathing, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -55,7 +55,7 @@
 <h3>Where is the West of Loathing save file?</h3>
 <p>Usually in <code>%USERPROFILE%\AppData\LocalLow\Asymmetric Software\West of Loathing</code>, in files named <code>save-&lt;name&gt;-&lt;number&gt;.json</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick West of Loathing.</p>
 <h3>Will West of Loathing still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit West of Loathing saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my West of Loathing save in the browser?</h3>

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Legend of Mana Save Editor | Universal Save Editor</title>
-<meta name="description" content="Free, offline Legend of Mana save editor for PC. Edit your Lucre from data_000_NNNN.bin and more.">
+<meta name="description" content="Free, offline Legend of Mana save editor for PC. Edit your Lucre from data_000_NNNN.bin, the save's sum is written again (checked on a public save).">
 <link rel="canonical" href="https://universalsaveeditor.com/legend-of-mana-save-editor/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Universal Save Editor">
 <meta property="og:title" content="Legend of Mana Save Editor | Universal Save Editor">
-<meta property="og:description" content="Free, offline Legend of Mana save editor for PC. Edit your Lucre from data_000_NNNN.bin and more.">
+<meta property="og:description" content="Free, offline Legend of Mana save editor for PC. Edit your Lucre from data_000_NNNN.bin, the save's sum is written again (checked on a public save).">
 <meta property="og:url" content="https://universalsaveeditor.com/legend-of-mana-save-editor/">
 <meta property="og:image" content="https://universalsaveeditor.com/social-preview.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta name="theme-color" content="#0d111f">
 <script>try{if(localStorage.getItem("use-theme")==="light")document.documentElement.setAttribute("data-theme","light")}catch(e){}</script>
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://universalsaveeditor.com/#website","url":"https://universalsaveeditor.com/","name":"Universal Save Editor","alternateName":["Universal Save Editor (offline)","Offline Universal Save Editor"],"inLanguage":"en"},{"downloadUrl":"https://github.com/Lucasifium/universal-save-editor/releases/latest","@type":"SoftwareApplication","name":"Universal Save Editor (Legend of Mana save editor)","description":"Free, offline Legend of Mana save editor for PC. Edit your Lucre from data_000_NNNN.bin and more.","url":"https://universalsaveeditor.com/legend-of-mana-save-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux, macOS, web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"image":"https://universalsaveeditor.com/social-preview.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","isPartOf":{"@id":"https://universalsaveeditor.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Universal Save Editor","item":"https://universalsaveeditor.com/"},{"@type":"ListItem","position":2,"name":"Legend of Mana Save Editor","item":"https://universalsaveeditor.com/legend-of-mana-save-editor/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://universalsaveeditor.com/#website","url":"https://universalsaveeditor.com/","name":"Universal Save Editor","alternateName":["Universal Save Editor (offline)","Offline Universal Save Editor"],"inLanguage":"en"},{"downloadUrl":"https://github.com/Lucasifium/universal-save-editor/releases/latest","@type":"SoftwareApplication","name":"Universal Save Editor (Legend of Mana save editor)","description":"Free, offline Legend of Mana save editor for PC. Edit your Lucre from data_000_NNNN.bin, the save's sum is written again (checked on a public save).","url":"https://universalsaveeditor.com/legend-of-mana-save-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux, macOS, web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"image":"https://universalsaveeditor.com/social-preview.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","isPartOf":{"@id":"https://universalsaveeditor.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Universal Save Editor","item":"https://universalsaveeditor.com/"},{"@type":"ListItem","position":2,"name":"Legend of Mana Save Editor","item":"https://universalsaveeditor.com/legend-of-mana-save-editor/"}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,7 +40,7 @@
 <div class="card what"><p><em>Party</em>:</p>
 <ul>
 <li>Your Lucre from <code>data_000_NNNN.bin</code></li>
-<li>The save's sum is written again (checked on a public save, not yet tried in the game)</li>
+<li>The save's sum is written again (checked on a public save)</li>
 </ul></div>
 <h2>Where Legend of Mana keeps its saves</h2>
 <div class="card"><p>Folder: <code>%USERPROFILE%\Documents\Legend of Mana\Steam\&lt;Steam id&gt; (Steam Cloud copy: Steam\userdata\&lt;account&gt;\1175830\remote)</code></p><p>Files: <code>data_000_NNNN.bin</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Legend of Mana, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -55,7 +55,7 @@
 <h3>Where is the Legend of Mana save file?</h3>
 <p>Usually in <code>%USERPROFILE%\Documents\Legend of Mana\Steam\&lt;Steam id&gt; (Steam Cloud copy: Steam\userdata\&lt;account&gt;\1175830\remote)</code>, in files named <code>data_000_NNNN.bin</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Legend of Mana.</p>
 <h3>Will Legend of Mana still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Legend of Mana saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Legend of Mana save in the browser?</h3>

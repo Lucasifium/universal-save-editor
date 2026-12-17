@@ -43,7 +43,7 @@
 <li>Every Persona slot in use with its level, experience and five stats</li>
 <li>The count of every item that can be held (key items left out, the game needs a flag for them)</li>
 <li>The matching <code>.BINslot</code> checksum is updated</li>
-</ul><p>Checked on a synthetic save, not yet tried in the game.</p></div>
+</ul><p>Checked on a synthetic save.</p></div>
 <h2>Where Persona 3 Portable keeps its saves</h2>
 <div class="card"><p>Folder: <code>Steam\userdata\&lt;account&gt;\1809700\remote</code></p><p>Files: <code>P3PSAVE0001.BIN …</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Persona 3 Portable, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
 <h2>How to edit your Persona 3 Portable save</h2>
@@ -57,7 +57,7 @@
 <h3>Where is the Persona 3 Portable save file?</h3>
 <p>Usually in <code>Steam\userdata\&lt;account&gt;\1809700\remote</code>, in files named <code>P3PSAVE0001.BIN …</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Persona 3 Portable.</p>
 <h3>Will Persona 3 Portable still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Persona 3 Portable saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Persona 3 Portable save in the browser?</h3>

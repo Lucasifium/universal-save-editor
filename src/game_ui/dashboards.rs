@@ -119,13 +119,13 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
     if cx.get("/S.P.E.C.I.A.L.").is_some() {
         panel(ui, "S.P.E.C.I.A.L.", |ui| {
             object_columns(ui, cx, "beth_special", "/S.P.E.C.I.A.L.", |k| crate::i18n::tr_any(k).to_string());
-            ui.weak(tr("The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game. Not yet tried in the game."));
+            ui.weak(tr("The character's own values (books and bobbleheads included), 1 to 100. Derived values such as health and carry weight follow in the game."));
         });
     }
     if cx.get("/Skills").is_some() {
         panel(ui, "Skills", |ui| {
             object_columns(ui, cx, "beth_skills", "/Skills", |k| crate::i18n::tr_any(k).to_string());
-            ui.weak(tr("Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change. Not yet tried in the game."));
+            ui.weak(tr("Each skill's level, 15 to 100. The Skill Increases statistic moves with it; the character's level and perk points don't change."));
         });
     }
     let mut groups = keys(cx, "/Perks");
@@ -148,7 +148,7 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_perks_s", t), 300.0, |ui| super::fit_rows(ui, cx, ("beth_pk", t), &rows, 90.0, 84.0));
-            ui.weak(tr("The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Not yet tried in the game. Perks from add-ons aren't listed."));
+            ui.weak(tr("The rank of each base-game perk; for a magazine, the issues read. A perk of the S.P.E.C.I.A.L. chart can be raised to its top rank (it uses no perk points, and ranks can't be taken away), and so can the issues read of a magazine whose issues all raise one perk. Level and S.P.E.C.I.A.L. requirements aren't checked. Perks from add-ons aren't listed."));
         });
     }
     let mut parts = keys(cx, "/Items");
@@ -200,7 +200,7 @@ pub fn bethesda(ui: &mut Ui, cx: &mut GameCtx) {
             let mut rows: Vec<(String, String)> = keys(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
             super::sort_by_name(&mut rows);
             egui::ScrollArea::vertical().show_list(ui, ("beth_add_s", t), 380.0, |ui| super::fit_rows(ui, cx, ("beth_ad", t), &rows, 90.0, 84.0));
-            ui.weak(tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory. Not yet tried in the game, so keep the backup the editor makes."));
+            ui.weak(tr("Base-game items the character doesn't carry. Set a count and save; the items join the inventory."));
         });
     }
     if cx.get("/Game time").is_some() {

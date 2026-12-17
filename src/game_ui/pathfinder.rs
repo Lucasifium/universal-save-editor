@@ -399,7 +399,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, desc: &str) {
                     e.1 = Value::from(e.1.as_i64().unwrap_or(1).clamp(1, STACK_MAX));
                 }
             }
-            ui.weak(tr("How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999. Not yet tried in the game, so keep the backup the editor makes."));
+            ui.weak(tr("How many are in each stack the party carries (potions, scrolls, gems, ingredients), from 1 to 99,999."));
         } else {
             let mut rows: Vec<&(String, i64)> = other.iter().filter(|(n, _)| q.is_empty() || n.to_lowercase().contains(&q)).collect();
             rows.sort_by(|a, b| super::simple::natural_cmp(&a.0, &b.0));

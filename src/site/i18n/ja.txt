@@ -309,9 +309,6 @@ More save editors
 This page in English
 = このページの英語版
 
-The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.
-= このセーブデータは、確認に使ったテスト用のセーブデータでは正しく読み書きできていますが、編集したセーブデータをゲーム内で読み込む確認はまだ行っていません。保存のたびに元のファイルをバックアップするので、ゲームが変更を受け付けない場合は<em>バックアップ</em>から元に戻せます。
-
 Confirmed in game
 = ゲーム内で動作確認済み
 

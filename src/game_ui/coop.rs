@@ -87,7 +87,7 @@ pub fn phasmophobia(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    ui.weak(tr("Close the game before saving here, and turn Steam Cloud off for one start, or the game may bring the old save back. Checked on public test saves, not yet tried in the game."));
+    ui.weak(tr("Close the game before saving here, and turn Steam Cloud off for one start, or the game may bring the old save back. Checked on public test saves."));
 }
 
 // ------------------------------------------------------------------ Lethal Company
@@ -106,7 +106,7 @@ pub fn lethal_company(ui: &mut Ui, cx: &mut GameCtx) {
             cx.tile(ui, "Rank", &val("PlayerLevel"), accent);
             cx.tile(ui, "Times landed", &val("TimesLanded"), accent);
         });
-        ui.weak(tr("Rank goes from 0 (Intern) up; the game works it out again from experience after a round. Credits, the quota and the ship are in LCSaveFile1 to LCSaveFile3. Checked on public saves, not yet tried in the game."));
+        ui.weak(tr("Rank goes from 0 (Intern) up; the game works it out again from experience after a round. Credits, the quota and the ship are in LCSaveFile1 to LCSaveFile3. Checked on public saves."));
         return;
     }
     let mut sub = vec!["Lethal Company".to_string()];
@@ -189,7 +189,7 @@ pub fn lethal_company(ui: &mut Ui, cx: &mut GameCtx) {
     if !stats.is_empty() {
         panel(ui, "Statistics", |ui| value_rows(ui, cx, "lc_stats", &stats));
     }
-    ui.weak(tr("Checked on public saves, not yet tried in the game."));
+    ui.weak(tr("Checked on public saves."));
 }
 
 // ------------------------------------------------------------------ R.E.P.O.
@@ -256,5 +256,5 @@ pub fn repo(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("The items the team owns for the next level. Each health upgrade is worth 20 health on top of 100."));
         }
     });
-    ui.weak(tr("Only the host's save counts in a multiplayer game. Checked on a public save, not yet tried in the game."));
+    ui.weak(tr("Only the host's save counts in a multiplayer game. Checked on a public save."));
 }

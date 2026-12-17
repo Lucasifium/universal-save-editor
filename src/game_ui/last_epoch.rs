@@ -142,7 +142,7 @@ fn tree_editor(ui: &mut Ui, cx: &mut GameCtx, a: &Alloc, section: Option<u8>, id
             cx.set(&p, x);
         }
     }
-    ui.weak(tr("A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need. Changing trees hasn't been tried in the game yet."));
+    ui.weak(tr("A node can be raised once one of the nodes it links to has its points (and its part of the tree has enough); it can't drop below what the nodes taken after it need."));
 }
 
 fn items_panel(ui: &mut Ui, cx: &mut GameCtx, items: &[Item]) {
@@ -175,7 +175,7 @@ fn items_panel(ui: &mut Ui, cx: &mut GameCtx, items: &[Item]) {
     if shown.iter().any(|it| !it.editable()) {
         ui.weak(tr("Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet."));
     }
-    ui.weak(tr("A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63. Changing items hasn't been tried in the game yet."));
+    ui.weak(tr("A roll goes from 0 to 255 across the range its affix has at its tier: 255 is the top. Forging potential goes up to 63."));
 }
 
 fn item_body(ui: &mut Ui, cx: &mut GameCtx, it: &Item) {

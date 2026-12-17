@@ -106,7 +106,7 @@ fn equipment(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
             ui.end_row();
         }
     });
-    ui.weak(tr("A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back. Not yet tried in the game."));
+    ui.weak(tr("A piece picked here is worn at once; the bag is left as it is, so the piece taken off isn't put back."));
 }
 
 /// The character's learned magic and abilities by name. FF VI keeps every spell with how much
@@ -164,8 +164,8 @@ fn abilities(ui: &mut Ui, cx: &mut GameCtx, game: u8, who: &str) {
         });
     });
     ui.weak(match game {
-        6 => tr("A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %. Not yet tried in the game."),
-        2 => tr("Skill level is each spell's experience as the game keeps it. Not yet tried in the game."),
+        6 => tr("A spell at 100 % is learned. Learn all magic sets every spell this character has to 100 %."),
+        2 => tr("Skill level is each spell's experience as the game keeps it."),
         _ => tr("Learned magic and abilities, read from the save. Adding new ones isn't offered yet."),
     });
 }

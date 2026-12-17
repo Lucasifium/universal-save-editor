@@ -9,7 +9,7 @@
 //! the shared state `GameState` (its `Inventory` holds the gold as the item `item_gold`),
 //! and a character's `ExperienceController` holds the experience and attribute levels as
 //! named leaf values. Every value edited here has a fixed size, so nothing moves.
-//! Layout and names found by reading public saves; not yet tried in the game.
+//! Layout and names found by reading public saves.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

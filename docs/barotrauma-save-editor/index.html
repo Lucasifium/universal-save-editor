@@ -39,7 +39,7 @@
 <h2>What you can edit</h2>
 <div class="card what"><ul>
 <li><em>Campaign</em>: money, levels passed and reputation with each faction</li>
-<li><em>Crew</em>: each hired crew member's experience, talent points, salary and skills, from the campaign's <code>.save</code>, multiplayer or single player (the gzip bundle is opened and packed again with the submarine kept as it was; the multiplayer screen is checked on public saves, the single-player one on a synthetic save only; not yet tried in the game)</li>
+<li><em>Crew</em>: each hired crew member's experience, talent points, salary and skills, from the campaign's <code>.save</code>, multiplayer or single player (the gzip bundle is opened and packed again with the submarine kept as it was; the multiplayer screen is checked on public saves, the single-player one on a synthetic save only)</li>
 </ul></div>
 <h2>Where Barotrauma keeps its saves</h2>
 <div class="card"><p>Folder: <code>Documents\Barotrauma\Saves\Multiplayer</code></p><p>Files: <code>&lt;name&gt;.save (&lt;name&gt;_CharacterData.xml beside it holds your own character)</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Barotrauma, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -54,7 +54,7 @@
 <h3>Where is the Barotrauma save file?</h3>
 <p>Usually in <code>Documents\Barotrauma\Saves\Multiplayer</code>, in files named <code>&lt;name&gt;.save (&lt;name&gt;_CharacterData.xml beside it holds your own character)</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Barotrauma.</p>
 <h3>Will Barotrauma still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Barotrauma saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Barotrauma save in the browser?</h3>

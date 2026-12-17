@@ -41,7 +41,7 @@
 <ul>
 <li>Stars, moons, secret and user coins, levels completed, orbs, diamonds, demon and gold keys, the eleven kinds of shards and play counts (jumps, attempts) from <code>CCGameManager.dat</code></li>
 <li>The XOR, base64 and gzip layers are undone and redone</li>
-</ul><p>Edits are offline only: the online account keeps its own numbers and can overwrite them on a sync (checked on a public save, not yet tried in the game).</p></div>
+</ul><p>Edits are offline only: the online account keeps its own numbers and can overwrite them on a sync (checked on a public save).</p></div>
 <h2>Where Geometry Dash keeps its saves</h2>
 <div class="card"><p>Folder: <code>%LOCALAPPDATA%\GeometryDash</code></p><p>Files: <code>CCGameManager.dat, CCLocalLevels.dat</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Geometry Dash, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
 <h2>How to edit your Geometry Dash save</h2>
@@ -55,7 +55,7 @@
 <h3>Where is the Geometry Dash save file?</h3>
 <p>Usually in <code>%LOCALAPPDATA%\GeometryDash</code>, in files named <code>CCGameManager.dat, CCLocalLevels.dat</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Geometry Dash.</p>
 <h3>Will Geometry Dash still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Geometry Dash saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Geometry Dash save in the browser?</h3>

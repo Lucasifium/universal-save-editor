@@ -2,7 +2,7 @@ name = "Attack on Titan 3"
 tab = "Regiment"
 accent = [170, 120, 60]
 markers = ["/0/9A4299A5", "/0/F9F252DF", "/0/Items"]
-subtitle = '''00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Not yet tried in the game. Close the game first.'''
+subtitle = '''00000005.bin in a SAVEDATA folder from %LOCALAPPDATA%\KoeiTecmo\AOT3\<Steam id> (the save's encryption is undone and redone for you). Money, renown and the count of every item by name. Renown only moves your rank and skill capacity: the combat arts and improvements a real rank-up gives are not granted. Items we have not named show as Item N under Other items. Close the game first.'''
 tiles = [
     ["Money", "/0/9A4299A5"],
     ["Renown", "/0/F9F252DF"],

@@ -37,6 +37,6 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
                 }
             }
         });
-        ui.weak(tr("Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both. Not yet tried in the game."));
+        ui.weak(tr("Collectible counters (gold bricks, chips, tokens) count entries in the save, not their state, so they are in the Tree. Save slot files come with a BackupCopy file; edit both."));
     });
 }

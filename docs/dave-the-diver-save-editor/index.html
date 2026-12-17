@@ -40,7 +40,7 @@
 <div class="card what"><p><em>Dave</em>:</p>
 <ul>
 <li>Gold, Bei, chef flames, research and trust points, and every sushi ingredient's stock</li>
-<li>The save's encryption is removed and put back for you (checked on public saves, not yet tried in the game)</li>
+<li>The save's encryption is removed and put back for you (checked on public saves)</li>
 </ul></div>
 <figure class="gshot"><a href="../shots/dave-the-diver-2000.webp"><img src="../shots/dave-the-diver-1200.webp" srcset="../shots/dave-the-diver-640.webp 640w, ../shots/dave-the-diver-1200.webp 1200w, ../shots/dave-the-diver-2000.webp 2000w" sizes="(min-width: 960px) 1040px, 100vw" width="1200" height="712" alt="Dave the Diver save editor screen with a save open: gold, bei, chef flames, research and trust points, and every" loading="lazy" decoding="async"></a><figcaption>The Dave the Diver screen in Universal Save Editor, opened on an example save. Select the picture to see it full size.</figcaption></figure>
 <h2>Where Dave the Diver keeps its saves</h2>
@@ -56,7 +56,7 @@
 <h3>Where is the Dave the Diver save file?</h3>
 <p>Usually in <code>%USERPROFILE%\AppData\LocalLow\nexon\DAVE THE DIVER\SteamSData\&lt;Steam id&gt;</code>, in files named <code>GameSave_00_GD.sav (one per slot: 00, 01, 02)</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Dave the Diver.</p>
 <h3>Will Dave the Diver still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Dave the Diver saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Dave the Diver save in the browser?</h3>

@@ -109,7 +109,7 @@ pub fn dos2(ui: &mut Ui, cx: &mut GameCtx) {
             );
         });
     }
-    add_items(ui, cx, tr("Every kind of item found in an inventory in this save can be added, as a copy of one the game made. Items go into the chosen character's bag when you save; where they already carry a stack of the same item, that stack grows instead. Keys, containers and story items aren't offered. Keep a backup: this hasn't been tried in the game yet."));
+    add_items(ui, cx, tr("Every kind of item found in an inventory in this save can be added, as a copy of one the game made. Items go into the chosen character's bag when you save; where they already carry a stack of the same item, that stack grows instead. Keys, containers and story items aren't offered."));
 }
 
 
@@ -241,7 +241,7 @@ pub fn bg3(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("From the save's own summary."));
     });
     bg3_carried(ui, cx, gold);
-    add_items(ui, cx, tr("Every kind of item in your party's bags can be added, as a copy of one the game made. The copies go into the chosen character's bag when you save. Items kept in a stack, worn gear, containers, keys and story items aren't offered; a stack's size can be changed under Stacked items. Keep a backup: this hasn't been tried in the game yet."));
+    add_items(ui, cx, tr("Every kind of item in your party's bags can be added, as a copy of one the game made. The copies go into the chosen character's bag when you save. Items kept in a stack, worn gear, containers, keys and story items aren't offered; a stack's size can be changed under Stacked items."));
     bg3_story(ui, cx, gold);
 }
 
@@ -300,7 +300,7 @@ fn bg3_sheet(ui: &mut Ui, cx: &mut GameCtx, base: &str, t: usize) {
     if scores.iter().any(|(_, p)| cx.num(p).is_some()) {
         panel(ui, "Ability scores", |ui| {
             cx.open_attributes(ui, &scores);
-            ui.weak(tr("The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only. Keep a backup: this hasn't been tried in the game yet."));
+            ui.weak(tr("The scores the character sheet shows. A change moves the score bought at character creation by the same amount (8 to 20 there), so what race, level-ups and items add stays on top. Companions not yet recruited show theirs read-only."));
         });
     }
     if ["Hit points", "Level", "Experience"].iter().any(|k| cx.get(&at(k)).is_some()) {

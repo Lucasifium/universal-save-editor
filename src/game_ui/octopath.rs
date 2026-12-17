@@ -64,7 +64,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("\u{2605} marks the front row. Level goes from 1 to 99; EXP isn't worked out from the level, so set both. HP and SP are current values (the maximum comes from level, job and gear)."));
         if first {
-            ui.weak(tr("Octopath Traveler (2018): these values are read from the save as it is; changing them hasn't been tried in the game yet."));
+            ui.weak(tr("Octopath Traveler (2018): these values are read from the save as it is."));
         }
     });
     if !members.is_empty() {

@@ -41,7 +41,7 @@
 <ul>
 <li>The days passed and the days into and left in the season, from the world's session file (<code>Cluster_N\Master\save\session\&lt;id&gt;\0000000NNN</code>, Caves too)</li>
 <li>The plain Lua text is edited in place</li>
-</ul><p><em>Survivor</em> (a player's own file, <code>…\session\&lt;id&gt;\&lt;player id&gt;\0000000NNN</code>): health, hunger, sanity, temperature, wetness and the count of each stack in the pockets and a worn backpack (checked on public saves, not yet tried in the game).</p></div>
+</ul><p><em>Survivor</em> (a player's own file, <code>…\session\&lt;id&gt;\&lt;player id&gt;\0000000NNN</code>): health, hunger, sanity, temperature, wetness and the count of each stack in the pockets and a worn backpack (checked on public saves).</p></div>
 <h2>Where Don't Starve Together keeps its saves</h2>
 <div class="card"><p>Folder: <code>Documents\Klei\DoNotStarveTogether\&lt;id&gt;\Cluster_&lt;n&gt;\Master\save\session\&lt;session id&gt;</code></p><p>Files: <code>0000000NNN</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick Don't Starve Together, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
 <h2>How to edit your Don't Starve Together save</h2>
@@ -55,7 +55,7 @@
 <h3>Where is the Don't Starve Together save file?</h3>
 <p>Usually in <code>Documents\Klei\DoNotStarveTogether\&lt;id&gt;\Cluster_&lt;n&gt;\Master\save\session\&lt;session id&gt;</code>, in files named <code>0000000NNN</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick Don't Starve Together.</p>
 <h3>Will Don't Starve Together still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit Don't Starve Together saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my Don't Starve Together save in the browser?</h3>

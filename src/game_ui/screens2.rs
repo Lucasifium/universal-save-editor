@@ -2186,7 +2186,7 @@ pub fn p4g(ui: &mut Ui, cx: &mut GameCtx) {
             let base = join("/Items", &cats[i]);
             let rows: Vec<(String, String)> = keys_of(cx, &base).into_iter().filter(|k| q.is_empty() || k.to_lowercase().contains(&q)).map(|k| (k.clone(), join(&base, &k))).collect();
             egui::ScrollArea::vertical().show_list(ui, ("p4g_items", i), 320.0, |ui| value_rows(ui, cx, "p4g_items_grid", &rows));
-            ui.weak(tr("The count of each item you can carry, from 0 to 99. Key items are left out. Not yet tried in the game."));
+            ui.weak(tr("The count of each item you can carry, from 0 to 99. Key items are left out."));
         });
     }
 }
@@ -2301,7 +2301,7 @@ fn p5r_bonds(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 });
             });
-            ui.weak(tr("Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock. Not yet tried in the game."));
+            ui.weak(tr("Only Confidants already met are listed. Ranks go to 10; ranks the story raises (Igor, Morgana, Caroline and Justine, Mishima, Yoshida and Sae) are shown, not changed. Raising a rank skips its scenes and the abilities they give may not unlock."));
         });
     }
 }
@@ -2338,7 +2338,7 @@ fn p5r_items(ui: &mut Ui, cx: &mut GameCtx) {
             _ => vec![],
         };
         egui::ScrollArea::vertical().show_list(ui, "p5r_items_s", 380.0, |ui| value_rows(ui, cx, &format!("p5r_it{t}"), &rows));
-        ui.weak(tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number. Not yet tried in the game."));
+        ui.weak(tr("How many of each item you carry (up to 99; outfits 0 or 1). Key items are shown, not changed. Items the name list doesn't know show by their item number."));
     });
 }
 
@@ -2415,7 +2415,7 @@ fn p5r_party(ui: &mut Ui, cx: &mut GameCtx) {
                     }
                 });
             });
-            ui.weak(tr("Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables. Not yet tried in the game."));
+            ui.weak(tr("Changing a Persona's name leaves its level, stats, skills and trait as they are: set those as well. Names, skills and traits come from the game's own tables."));
         });
     }
 }
@@ -2796,7 +2796,6 @@ pub fn ffxv(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Item names come from the game's data; an item the editor doesn't know yet shows as Item and its number. 999 is the most the editor lets you set."));
         });
     }
-    ui.weak(tr("Not yet tried in the game."));
 }
 
 // ------------------------------------------------------------------ Death Stranding 2
@@ -2845,7 +2844,7 @@ pub fn death_stranding2(ui: &mut Ui, cx: &mut GameCtx) {
         ui.weak(tr("Facilities you have found or connected, with the materials stored at each. Connection level runs 0\u{2013}5."));
         super::crafting::offer(super::Game::DeathStranding2, ui, cx);
     });
-    ui.weak(tr("The save's MD5 is written again when you save. Not yet tried in the game."));
+    ui.weak(tr("The save's MD5 is written again when you save."));
 }
 
 // ------------------------------------------------------------------ Death Stranding
@@ -2885,7 +2884,7 @@ pub fn death_stranding1(ui: &mut Ui, cx: &mut GameCtx) {
         });
         ui.weak(tr("Facilities you have found or connected, with the materials stored at each. Connection level runs 0\u{2013}5."));
     });
-    ui.weak(tr("Needs the compression library that many games install (found automatically). The save's MD5 is written again when you save. Not yet tried in the game."));
+    ui.weak(tr("Needs the compression library that many games install (found automatically). The save's MD5 is written again when you save."));
 }
 
 // ------------------------------------------------------------------ Mass Effect: Andromeda
@@ -2945,7 +2944,7 @@ pub fn andromeda(ui: &mut Ui, cx: &mut GameCtx) {
             ui.weak(tr("Research data, minerals, salvage and the other stacks in Ryder's inventory, named from the save itself."));
         });
     }
-    ui.weak(tr("A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again. Both checksums are written again on save. Not yet tried in the game."));
+    ui.weak(tr("A level change is copied to the character's progression too; the load screen keeps showing the old level until the game saves again. Both checksums are written again on save."));
 }
 
 // ------------------------------------------------------------------ God of War (2018)

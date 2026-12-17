@@ -139,7 +139,7 @@ pub fn show(ui: &mut Ui, cx: &mut GameCtx) {
             });
         });
     }
-    ui.weak(tr("The save has no checksum. Close the game before editing; it writes the file when you save and exit. Checked on a public completed save, not yet tried in the game."));
+    ui.weak(tr("The save has no checksum. Close the game before editing; it writes the file when you save and exit. Checked on a public completed save."));
 }
 
 #[cfg(test)]

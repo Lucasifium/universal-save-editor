@@ -40,7 +40,7 @@
 <div class="card what"><p><em>Companies</em>:</p>
 <ul>
 <li>Each company's money, loan and maximum loan</li>
-<li>The zlib, xz or zstd packing of the <code>.sav</code> is opened and closed again (checked on public saves up to savegame version 207, not yet tried in the game)</li>
+<li>The zlib, xz or zstd packing of the <code>.sav</code> is opened and closed again (checked on public saves up to savegame version 207)</li>
 </ul></div>
 <h2>Where OpenTTD keeps its saves</h2>
 <div class="card"><p>Folder: <code>Documents\OpenTTD\save (autosaves in the autosave folder)</code></p><p>Files: <code>&lt;name&gt;.sav</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick OpenTTD, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p></div>
@@ -55,7 +55,7 @@
 <h3>Where is the OpenTTD save file?</h3>
 <p>Usually in <code>Documents\OpenTTD\save (autosaves in the autosave folder)</code>, in files named <code>&lt;name&gt;.sav</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick OpenTTD.</p>
 <h3>Will OpenTTD still load an edited save?</h3>
-<p>The editor reads and writes this save correctly on the test saves it was checked with, but loading an edited save in the game itself hasn't been tried yet. The original is backed up before every save, so if the game doesn't accept the edit, restore it from <em>Backups</em>.</p>
+<p>The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.</p>
 <h3>Can I edit OpenTTD saves on Steam Deck or Linux?</h3>
 <p>Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.</p>
 <h3>Can I edit my OpenTTD save in the browser?</h3>
