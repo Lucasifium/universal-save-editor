@@ -63,12 +63,82 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
             b.pick(&["Races", sec, n], *at, Kind::U8, &place);
         }
     }
-    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. Cars and tuning parts are not edited yet.")))
+    garage(&mut b, d);
+    Ok(b.finish(KIND, Checksum::Custom(fix)).with_note(crate::i18n::tx("Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.")))
+}
+
+const CARS: &str = include_str!("data/gt1_cars.tsv");
+
+/// (name, colour names) of the car with this id in the game's own list.
+fn car(id: u8) -> Option<(&'static str, Vec<&'static str>)> {
+    CARS.lines().find_map(|l| {
+        let mut f = l.split('\t');
+        (f.next()?.parse::<u8>().ok()? == id).then(|| (f.next().unwrap_or(""), f.next().unwrap_or("").split('|').collect()))
+    })
+}
+
+/// The garage: slot count at 0x21a, then 0x60 bytes per car (id, colour, dirtiness: 0 clean to 4096 filthy).
+fn garage(b: &mut Builder, d: &[u8]) {
+    let n = d.get(0x21a..0x21c).map_or(0, |x| u16::from_le_bytes([x[0], x[1]]) as usize);
+    if n == 0 || n > 100 || d.len() < 0x406 + 0x60 * (n - 1) + 2 {
+        return;
+    }
+    for i in 0..n {
+        let Some((name, colours)) = car(d[0x3ac + 0x60 * i]) else { continue };
+        let slot = format!("{:02} {name}", i + 1);
+        // value 0 is "-" unless the car's first colour has a name; the others are index << 4
+        let mut o = vec![(colours.first().filter(|c| !c.is_empty()).unwrap_or(&"-").to_string(), 0u64)];
+        o.extend(colours.iter().enumerate().skip(1).filter(|(_, c)| !c.is_empty()).map(|(k, c)| (c.to_string(), (k as u64) << 4)));
+        // an unknown colour byte stays as it is (shown by the picker as a raw value)
+        b.pick(&["Garage", &slot, "Colour"], 0x3ad + 0x60 * i, Kind::U8, &o);
+        b.ranged(&["Garage", &slot, "Dirtiness (0 clean, 4096 filthy)"], 0x406 + 0x60 * i, Kind::U16, 0, 4096);
+    }
 }
 
 fn fix(d: &mut Vec<u8>) {
     if d.len() >= 0x6da8 {
         let c = sum(d);
         d[0x6da4..0x6da8].copy_from_slice(&c.to_le_bytes());
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// A 5-block save with a one-car garage (car 109, colour index 4).
+    fn save() -> Vec<u8> {
+        let mut d = vec![0u8; 5 * 0x2000];
+        d[..2].copy_from_slice(b"SC");
+        d[4..6].copy_from_slice(b"GT");
+        d[0x21a] = 1;
+        d[0x3ac] = 109;
+        d[0x3ad] = 0x40;
+        fix(&mut d);
+        d
+    }
+
+    #[test]
+    fn garage_colour_and_dirtiness_edit_and_the_checksum_follows() {
+        let d = save();
+        let mut doc = parse(&d).unwrap();
+        let slot = "/Garage/01 EG Civic '93 Si-R II";
+        assert_eq!(doc.view.pointer(&format!("{slot}/Colour")).cloned(), Some("Captiva Blue Pearl".into()));
+        doc.set(&format!("{slot}/Colour"), "Milano Red".into()).unwrap();
+        doc.set(&format!("{slot}/Dirtiness (0 clean, 4096 filthy)"), 2048.into()).unwrap();
+        assert!(doc.set(&format!("{slot}/Dirtiness (0 clean, 4096 filthy)"), 4097.into()).is_err());
+        let out = doc.to_bytes().unwrap();
+        assert_eq!(out[0x3ad], 0x20);
+        assert_eq!(u16::from_le_bytes([out[0x406], out[0x407]]), 2048);
+        assert!(looks(&out));
+    }
+
+    #[test]
+    fn a_car_id_the_list_does_not_know_is_left_out() {
+        let mut d = save();
+        d[0x3ac] = 250;
+        fix(&mut d);
+        let doc = parse(&d).unwrap();
+        assert!(doc.view.pointer("/Garage").is_none());
     }
 }

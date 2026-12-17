@@ -2997,8 +2997,8 @@ Days
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race. The save's checksum is written again.
 = 1997 年游戏的 PlayStation 存档（存储卡、.mcs、.psx 或 .psv）。积分、天数、每项驾照测试的奖牌，以及每个联赛、特别赛事和单场赛的成绩。存档的校验和会重新写入。
 
-Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. Cars and tuning parts are not edited yet.
-= 请先关闭模拟器。驾照测试和赛事成绩显示你获得的奖牌或名次；存档的校验和会重新写入。车辆和改装部件暂时无法编辑。
+Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
+= 请先关闭模拟器。驾照测试和赛事成绩显示你获得的奖牌或名次；存档的校验和会重新写入。车库会列出你的车辆，可以修改它们的颜色和脏污程度。改装部件暂时无法编辑。
 
 Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.
 = 等级(最高300)、空闲技能点和空闲精通点。角色的其余部分尚未解析。
@@ -27568,8 +27568,8 @@ Game screen: credits and the minerals, player and class ranks with their XP, sta
 Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = 游戏界面：credits、Praxis 套件、制作部件和弹药堆叠；会显示经验。游戏状态会被解包，并在保存时重新打包。已在真实存档和游戏中检查。请先关闭游戏并为其关闭 Steam 云存档，否则 Steam 可能会恢复旧存档
 
-Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
-= 游戏界面：credits、天数、每个驾照测试的奖牌，以及每个联赛、特别赛事和单场比赛的成绩；存档的校验和会重新写入。车辆和改装部件暂不支持编辑。已在公开存档上检查，尚未在游戏中测试
+Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet. Checked on public saves, not yet tried in the game
+= 游戏界面：credits、天数、每个驾照测试的奖牌，以及每个联赛、特别赛事和单场比赛的成绩；存档的校验和会重新写入。车库车辆：可修改颜色和脏污程度。改装部件暂不支持编辑。已在公开存档上检查，尚未在游戏中测试
 
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = 游戏界面：来自 career.cres 的 credits、经验和锦标赛名望（区块压缩的文件会被解包、编辑，并连同新的校验和重新打包）。车库和部件文件以十六进制打开。已在公开的全新个人资料上检查，尚未在游戏中测试

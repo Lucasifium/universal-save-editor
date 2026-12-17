@@ -2997,8 +2997,8 @@ Days
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race. The save's checksum is written again.
 = 1997년 게임의 PlayStation 세이브(메모리 카드, .mcs, .psx 또는 .psv)입니다. 크레딧, 일수, 모든 라이선스 테스트 메달, 모든 리그, 스페셜 이벤트, 스팟 레이스의 결과를 편집합니다. 세이브의 체크섬이 다시 기록됩니다.
 
-Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. Cars and tuning parts are not edited yet.
-= 먼저 에뮬레이터를 닫으세요. 라이선스 테스트와 레이스 결과에는 획득한 메달 또는 순위가 표시되며, 세이브의 체크섬이 다시 기록됩니다. 자동차와 튜닝 부품은 아직 편집할 수 없습니다.
+Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
+= 먼저 에뮬레이터를 닫으세요. 라이선스 테스트와 레이스 결과에는 획득한 메달 또는 순위가 표시되며, 세이브의 체크섬이 다시 기록됩니다. 차고에 보유한 자동차가 표시되며 색상과 오염도를 바꿀 수 있습니다. 튜닝 부품은 아직 편집할 수 없습니다.
 
 Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.
 = 레벨(최대 300), 남은 스킬 포인트, 남은 숙련 포인트입니다. 캐릭터의 나머지 부분은 아직 분석되지 않았습니다.
@@ -27504,8 +27504,8 @@ Game screen: credits and the minerals, player and class ranks with their XP, sta
 Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = 게임 화면: 크레딧, Praxis 키트, 제작 부품, 탄약 스택. 경험치는 표시됩니다. 게임 상태는 압축 해제 후 저장할 때 다시 압축합니다. 실제 세이브와 게임에서 확인했습니다. 먼저 게임을 닫고 해당 게임의 Steam Cloud를 끄세요. 그렇지 않으면 Steam이 예전 세이브를 되돌릴 수 있습니다
 
-Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
-= 게임 화면: 크레딧, 일수, 모든 면허 시험 메달, 모든 리그, 특별 이벤트, 스팟 레이스의 결과. 세이브의 체크섬은 다시 기록됩니다. 자동차와 튜닝 부품은 아직 편집하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
+Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet. Checked on public saves, not yet tried in the game
+= 게임 화면: 크레딧, 일수, 모든 면허 시험 메달, 모든 리그, 특별 이벤트, 스팟 레이스의 결과. 세이브의 체크섬은 다시 기록됩니다. 차고의 자동차: 색상과 오염도를 바꿀 수 있습니다. 튜닝 부품은 아직 편집하지 않습니다. 공개 세이브로 확인했으며 게임에서는 아직 시험하지 않았습니다
 
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = 게임 화면: career.cres의 크레딧, 경험치, 토너먼트 명성(블록 압축 파일을 압축 해제해 편집하고 새 체크섬과 함께 다시 압축). 차고와 부품 파일은 16진수로 열립니다. 공개된 새 프로필로 확인했으며 게임에서는 아직 시험하지 않았습니다

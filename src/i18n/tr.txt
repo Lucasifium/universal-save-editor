@@ -2997,8 +2997,8 @@ Days
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race. The save's checksum is written again.
 = 1997 tarihli oyunun bir PlayStation kaydı (hafıza kartı, .mcs, .psx veya .psv). Krediler, günler, her ehliyet testi madalyası ve her lig, özel etkinlik ve nokta yarışının sonucu. Kaydın sağlama toplamı yeniden yazılır.
 
-Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. Cars and tuning parts are not edited yet.
-= Önce emülatörü kapatın. Ehliyet testleri ve yarış sonuçları aldığınız madalyayı veya sırayı gösterir; kaydın sağlama toplamı yeniden yazılır. Arabalar ve ayar parçaları henüz düzenlenmez.
+Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
+= Önce emülatörü kapatın. Ehliyet testleri ve yarış sonuçları aldığınız madalyayı veya sırayı gösterir; kaydın sağlama toplamı yeniden yazılır. Garaj arabalarınızı listeler; renkleri ve kirlilik düzeyleri değiştirilebilir. Ayar parçaları henüz düzenlenmez.
 
 Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.
 = Seviye (en fazla 300), boş yetenek puanları ve boş ustalık puanları. Karakterin geri kalanı henüz haritalanmadı.
@@ -27504,8 +27504,8 @@ Game screen: credits and the minerals, player and class ranks with their XP, sta
 Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Oyun ekranı: krediler, Praxis kitleri, üretim parçaları ve cephane yığınları; deneyim gösterilir. Oyun durumu kaydederken açılır ve yeniden paketlenir. Gerçek kayıtlarda ve oyunda denetlendi. Önce oyunu kapatın ve onun için Steam Cloud'u kapatın, yoksa Steam eski kaydı geri getirebilir
 
-Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
-= Oyun ekranı: krediler, günler, her ehliyet sınavı madalyası ve her lig, özel etkinlik ve spot yarışının sonucu; kaydın sağlama toplamı yeniden yazılır. Arabalar ve ayar parçaları henüz düzenlenmiyor. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
+Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet. Checked on public saves, not yet tried in the game
+= Oyun ekranı: krediler, günler, her ehliyet sınavı madalyası ve her lig, özel etkinlik ve spot yarışının sonucu; kaydın sağlama toplamı yeniden yazılır. Garajdaki arabalar: renk ve kirlilik değiştirilebilir. Ayar parçaları henüz düzenlenmiyor. Herkese açık kayıtlarda denetlendi, oyunda henüz denenmedi
 
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = Oyun ekranı: career.cres'ten krediler, deneyim ve turnuva şöhreti (blok sıkıştırmalı dosya açılır, düzenlenir ve yeni sağlama toplamlarıyla yeniden paketlenir). Garaj ve parça dosyaları onaltılık olarak açılır. Herkese açık yeni bir profilde denetlendi, oyunda henüz denenmedi

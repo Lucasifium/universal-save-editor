@@ -2997,8 +2997,8 @@ Days
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race. The save's checksum is written again.
 = Zapis PlayStation (karta pamięci, .mcs, .psx lub .psv) gry z 1997 roku. Kredyty, dni, każdy medal testów licencyjnych oraz wynik każdej ligi, wydarzenia specjalnego i wyścigu punktowego. Suma kontrolna zapisu jest zapisywana ponownie.
 
-Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. Cars and tuning parts are not edited yet.
-= Najpierw zamknij emulator. Testy licencyjne i wyniki wyścigów pokazują zdobyty medal lub miejsce; suma kontrolna zapisu jest zapisywana ponownie. Samochody i części tuningowe nie są jeszcze edytowane.
+Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
+= Najpierw zamknij emulator. Testy licencyjne i wyniki wyścigów pokazują zdobyty medal lub miejsce; suma kontrolna zapisu jest zapisywana ponownie. Garaż wyświetla twoje samochody; można zmienić ich kolor i zabrudzenie. Części tuningowe nie są jeszcze edytowane.
 
 Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.
 = Poziom (do 300), wolne punkty umiejętności i wolne punkty mistrzostwa. Reszta postaci nie jest jeszcze zmapowana.
@@ -27504,8 +27504,8 @@ Game screen: credits and the minerals, player and class ranks with their XP, sta
 Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Ekran gry: kredyty, zestawy Praxis, części do wytwarzania i stosy amunicji; doświadczenie jest pokazywane. Stan gry jest rozpakowywany i pakowany ponownie przy zapisie. Sprawdzono na prawdziwych zapisach i w grze. Najpierw zamknij grę i wyłącz dla niej Steam Cloud, bo w przeciwnym razie Steam może przywrócić stary zapis
 
-Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
-= Ekran gry: kredyty, dni, każdy medal testów licencyjnych oraz wynik każdej ligi, wydarzenia specjalnego i wyścigu spot; suma kontrolna zapisu jest zapisywana ponownie. Samochody i części tuningowe nie są jeszcze edytowane. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
+Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet. Checked on public saves, not yet tried in the game
+= Ekran gry: kredyty, dni, każdy medal testów licencyjnych oraz wynik każdej ligi, wydarzenia specjalnego i wyścigu spot; suma kontrolna zapisu jest zapisywana ponownie. Samochody w garażu: można zmienić kolor i zabrudzenie. Części tuningowe nie są jeszcze edytowane. Sprawdzono na publicznych zapisach, jeszcze nie wypróbowano w grze
 
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = Ekran gry: kredyty, doświadczenie i sława turniejowa z career.cres (plik kompresowany blokowo jest rozpakowywany, edytowany i pakowany ponownie ze świeżymi sumami kontrolnymi). Pliki garażu i części otwierają się jako szesnastkowe. Sprawdzono na publicznym nowym profilu, jeszcze nie wypróbowano w grze

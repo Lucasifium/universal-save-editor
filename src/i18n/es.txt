@@ -2997,8 +2997,8 @@ Days
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race. The save's checksum is written again.
 = Una partida de PlayStation (tarjeta de memoria, .mcs, .psx o .psv) del juego de 1997. Créditos, días, cada medalla de las pruebas de licencia y el resultado de cada liga, evento especial y carrera rápida. La suma de comprobación de la partida se vuelve a escribir.
 
-Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. Cars and tuning parts are not edited yet.
-= Cierra primero el emulador. Las pruebas de licencia y los resultados de carrera muestran la medalla o el puesto conseguido; la suma de comprobación de la partida se vuelve a escribir. Los coches y las piezas de ajuste aún no se editan.
+Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
+= Cierra primero el emulador. Las pruebas de licencia y los resultados de carrera muestran la medalla o el puesto conseguido; la suma de comprobación de la partida se vuelve a escribir. El garaje muestra tus coches; se pueden cambiar su color y su suciedad. Las piezas de ajuste aún no se editan.
 
 Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.
 = Nivel (hasta 300), puntos de habilidad libres y puntos de maestría libres. El resto del personaje aún no está mapeado.
@@ -27509,8 +27509,8 @@ Game screen: credits and the minerals, player and class ranks with their XP, sta
 Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = Pantalla del juego: créditos, kits de Praxis, piezas de fabricación y pilas de munición; se muestra la experiencia. El estado del juego se desempaqueta y se vuelve a empaquetar al guardar. Comprobado con partidas reales y en el juego. Cierre antes el juego y desactive Steam Cloud para él, o Steam podría recuperar la partida antigua
 
-Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
-= Pantalla del juego: créditos, días, cada medalla de las pruebas de licencia y el resultado de cada liga, evento especial y carrera puntual; se reescribe la suma de verificación de la partida. Los coches y las piezas de ajuste aún no se editan. Comprobado con partidas públicas, aún no probado en el juego
+Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet. Checked on public saves, not yet tried in the game
+= Pantalla del juego: créditos, días, cada medalla de las pruebas de licencia y el resultado de cada liga, evento especial y carrera puntual; se reescribe la suma de verificación de la partida. Coches del garaje: se pueden cambiar el color y la suciedad. Las piezas de ajuste aún no se editan. Comprobado con partidas públicas, aún no probado en el juego
 
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = Pantalla del juego: créditos, experiencia y fama de torneo de career.cres (el archivo comprimido por bloques se desempaqueta, se edita y se vuelve a empaquetar con sumas de verificación nuevas). Los archivos del garaje y de las piezas se abren como hexadecimal. Comprobado con un perfil nuevo público, aún no probado en el juego

@@ -2997,8 +2997,8 @@ Days
 A PlayStation save (memory card, .mcs, .psx or .psv) of the 1997 game. Credits, days, every licence test medal and the result of every league, special event and spot race. The save's checksum is written again.
 = 1997年のゲームのPlayStationセーブデータ（メモリーカード、.mcs、.psx、.psv）。クレジット、日数、ライセンステストのメダル、各リーグ・スペシャルイベント・スポットレースの結果。セーブのチェックサムは書き込み時に再計算されます。
 
-Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. Cars and tuning parts are not edited yet.
-= 先にエミュレーターを閉じてください。ライセンステストとレース結果には獲得したメダルまたは順位が表示されます。セーブのチェックサムは書き込み時に再計算されます。車とチューニングパーツはまだ編集できません。
+Close the emulator first. The licence tests and race results show the medal or place you got; the save's checksum is written again. The garage lists your cars; their colour and dirtiness can be changed. Tuning parts are not edited yet.
+= 先にエミュレーターを閉じてください。ライセンステストとレース結果には獲得したメダルまたは順位が表示されます。セーブのチェックサムは書き込み時に再計算されます。ガレージには所有車が一覧表示され、色と汚れを変更できます。チューニングパーツはまだ編集できません。
 
 Level (up to 300), free skill points and free mastery points. The rest of the character is not mapped yet.
 = レベル(最大300)、未使用のスキルポイントとマスタリーポイント。キャラクターのそれ以外の部分はまだ解析されていません。
@@ -27595,8 +27595,8 @@ Game screen: credits and the minerals, player and class ranks with their XP, sta
 Game screen: credits, Praxis kits, crafting parts and ammo stacks; experience is shown. The game state is unpacked and packed again on save. Checked on real saves and in the game. Close the game and turn Steam Cloud off for it first, or Steam may bring the old save back
 = ゲーム画面: クレジット、Praxis キット、クラフト部品、弾薬のスタック。経験値は表示されます。ゲームの状態は展開し、保存時に再び圧縮します。実際のセーブとゲームで確認済みです。先にゲームを終了し、そのゲームの Steam Cloud をオフにしてください。そうしないと Steam が古いセーブを戻すことがあります
 
-Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Cars and tuning parts are not edited yet. Checked on public saves, not yet tried in the game
-= ゲーム画面: クレジット、日数、すべてのライセンステストのメダル、すべてのリーグ、スペシャルイベント、スポットレースの結果。セーブのチェックサムは書き直されます。車とチューニングパーツはまだ編集できません。公開セーブで確認済みですが、ゲームではまだ試していません
+Game screen: credits, days, every licence test medal and the result of every league, special event and spot race; the save's checksum is written again. Garage cars: colour and dirtiness can be changed. Tuning parts are not edited yet. Checked on public saves, not yet tried in the game
+= ゲーム画面: クレジット、日数、すべてのライセンステストのメダル、すべてのリーグ、スペシャルイベント、スポットレースの結果。セーブのチェックサムは書き直されます。ガレージの車：色と汚れを変更できます。チューニングパーツはまだ編集できません。公開セーブで確認済みですが、ゲームではまだ試していません
 
 Game screen: credits, experience and tournament fame from career.cres (the block-compressed file is unpacked, edited and packed again with fresh checksums). The garage and parts files open as hex. Checked on a public fresh profile, not yet tried in the game
 = ゲーム画面: career.cres のクレジット、経験値、トーナメントの名声 (ブロック圧縮されたファイルは展開、編集し、新しいチェックサムとともに再び圧縮します)。ガレージとパーツのファイルは 16 進で開きます。公開されている新規プロフィールで確認済みですが、ゲームではまだ試していません
