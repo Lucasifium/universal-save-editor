@@ -338,7 +338,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
     let (many, total) = (many().to_string(), GAMES.len().to_string());
     let untried = what.as_deref().is_some_and(|w| w.contains("not yet tried in the game"));
     let (folder, files) = (esc(g.folder), esc(g.files));
-    let faq = [
+    let mut faq = vec![
         (tf("Where is the {0} save file?", &[&n]), tf("Usually in <code>{0}</code>, in files named <code>{1}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {2}.", &[&folder, &files, &n])),
         (
             tf("Will {0} still load an edited save?", &[&n]),
@@ -353,9 +353,12 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
             tf("Can I edit my {0} save in the browser?", &[&n]),
             tf("Yes. <a href=\"{0}\">The browser version</a> runs on your own computer and never uploads the save. Open the file yourself and keep a copy, because saving downloads the edited file instead of backing up the old one. In Chrome and Edge it can also save back to the same file, keeping the original in the browser first.", &["../../app/"]),
         ),
-        (t("Is it safe to use with online play?"), t("Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.")),
         (t("Does it cost anything?"), t("No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.")),
     ];
+    if !super::single_player_only(g.name) {
+        let at = faq.len() - 1;
+        faq.insert(at, (t("Is it safe to use with online play?"), t("Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.")));
+    }
     let faq_html: String = faq.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
     let shot = {
         let shows = String::new();
@@ -387,7 +390,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
 <div class="card">{did_ok}<p>{did_p}</p></div>
 <h2>{why_h}</h2>
 {why}
-<p>{online}</p>
+{online}
 <h2>{more_h}</h2>
 <ul class="grid more">{more}</ul>
 <p><a href="../../{s}-save-editor/">{english_page}</a> · <a href="../../#games">{all_games}</a></p>
@@ -419,7 +422,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
         did_p = tf("Tried an edit in {0}? <a href=\"{1}\">Tell us whether it worked</a>. It takes a minute, and no save is sent.", &[&n, &format!("{IN_GAME_REPORT}&amp;game={}", url_encode(g.name))]),
         why_h = t("Why use it"),
         why = why_html(l),
-        online = t("Edited saves are for single-player play. Don't use them in online or multiplayer modes."),
+        online = if super::single_player_only(g.name) { String::new() } else { format!("<p>{}</p>", t("Edited saves are for single-player play. Don't use them in online or multiplayer modes.")) },
         more_h = t("More save editors"),
         more = game_cards(l, skip, &more, true),
         english_page = t("This page in English"),

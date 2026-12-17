@@ -166,6 +166,13 @@ fn readme_row(g: &GameInfo, rows: &[(String, String)]) -> Option<(usize, String)
     best.map(|(s, d)| (s, d.clone()))
 }
 
+/// Games with no online or multiplayer mode: the "don't use edited saves online" notes are left
+/// off their pages. Games not listed keep the note.
+pub(crate) fn single_player_only(name: &str) -> bool {
+    static LIST: std::sync::OnceLock<std::collections::HashSet<&'static str>> = std::sync::OnceLock::new();
+    LIST.get_or_init(|| include_str!("site/single_player_only.txt").lines().filter(|l| !l.is_empty()).collect()).contains(name)
+}
+
 /// Games whose saves need the downloaded app.
 fn needs_app(g: &GameInfo) -> bool {
     matches!(g.name, "Palworld" | "Hogwarts Legacy")
@@ -1184,10 +1191,12 @@ fn faq_html(g: &GameInfo, what: Option<&str>) -> String {
             format!(r#"Yes. <a href="../{WEB_APP}">The browser version</a> runs on your own computer and never uploads the save. Open the file yourself and keep a copy, because saving downloads the edited file instead of backing up the old one. In Chrome and Edge it can also save back to the same file, keeping the original in the browser first."#)
         },
     );
-    q(
-        "Is it safe to use with online play?".to_string(),
-        "Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.".to_string(),
-    );
+    if !single_player_only(g.name) {
+        q(
+            "Is it safe to use with online play?".to_string(),
+            "Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.".to_string(),
+        );
+    }
     q("Does it cost anything?".to_string(), "No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.".to_string());
     out
 }
@@ -1510,8 +1519,9 @@ fn build_site() {
 </ol>
 {guide}{faq}{in_game}<h2>Why use it</h2>
 {why}
-<p>Edited saves are for single-player play. Don't use them in online or multiplayer modes.</p>
+{online}
 {related}"#,
+            online = if single_player_only(g.name) { "" } else { "<p>Edited saves are for single-player play. Don't use them in online or multiplayer modes.</p>" },
             why = why_short(),
             confirmed = if confirmed_in_game(g.name) { r#"<span class="badge ok">Confirmed in game</span>"# } else { "" },
             in_game = in_game_html(g.name),
@@ -2152,4 +2162,21 @@ fn related_lists_are_stable() {
     let names = |s: &str| s.split("<li><a href").skip(1).map(|x| x.to_string()).collect::<std::collections::HashSet<_>>();
     let overlap = names(&first).intersection(&names(&after)).count();
     assert!(overlap >= 5, "adding one game reshuffled the list ({overlap}/6 kept)");
+}
+
+#[cfg(test)]
+mod single_player_list_tests {
+    use super::*;
+
+    /// Every name in the single-player list is a real game, and games with an online mode are not on it.
+    #[test]
+    fn single_player_list_names_real_games() {
+        for name in include_str!("site/single_player_only.txt").lines().filter(|l| !l.is_empty()) {
+            assert!(GAMES.iter().any(|g| g.name == name), "{name} is not a game");
+        }
+        for online in ["Red Dead Redemption 2", "Elden Ring", "Palworld", "Terraria (characters)"] {
+            assert!(!single_player_only(online), "{online} has an online mode");
+        }
+        assert!(single_player_only("Deltarune"));
+    }
 }
