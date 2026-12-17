@@ -36613,11 +36613,11 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 <name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
 = Oyunun savedgames klasöründeki <name>.sav (Shadow of Chernobyl, Clear Sky) ya da <name>.scop (Call of Pripyat). Paran; taşınan eşyalar oyundaki adlarıyla listelenir. Kayıt senin için açılıp yeniden sıkıştırılır. Önce oyunu kapat.
 
-Close the game first. The save is packed again for you; only the money, rank and reputation are changed.
-= Önce oyunu kapat. Kayıt senin için yeniden paketlenir; yalnızca para, rütbe ve itibar değiştirilir.
+Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
+= Önce oyunu kapat. Kayıt senin için yeniden paketlenir; yalnızca para, rütbe, itibar ve cephane (mermi sayısı, eklenen veya çıkarılan kutular) değiştirilir.
 
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items (items read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
-= Oyun ekranı: karakterin parası, rütbesi ve itibarı; adı, sağlığı ve taşıdığı eşyalarla (eşyalar salt okunur). Kayıt açılıp yeniden sıkıştırılır (LZO). Üç oyunun da herkese açık kayıtlarında denetlendi, henüz oyunda denenmedi
+Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games, not yet tried in the game
+= Oyun ekranı: karakterin parası, rütbesi ve itibarı; adı, sağlığı ve taşıdığı eşyalarla; her cephane kutusundaki mermi sayısı değiştirilebilir, kutular eklenip çıkarılabilir (diğer eşyalar salt okunur). Kayıt açılıp yeniden sıkıştırılır (LZO) ve boyutu değişebilir. Üç oyunun da herkese açık kayıtlarında denetlendi, henüz oyunda denenmedi
 
 Health (%)
 = Sağlık (%)

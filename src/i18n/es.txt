@@ -36605,11 +36605,11 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 <name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
 = <name>.sav (Shadow of Chernobyl, Clear Sky) o <name>.scop (Call of Pripyat) de la carpeta savedgames del juego. Tu dinero; los objetos que llevas se listan con sus nombres del juego. La partida se descomprime y se vuelve a comprimir por ti. Cierra el juego primero.
 
-Close the game first. The save is packed again for you; only the money, rank and reputation are changed.
-= Cierra primero el juego. La partida se vuelve a empaquetar por ti; solo se cambian el dinero, el rango y la reputación.
+Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
+= Cierra primero el juego. La partida se vuelve a empaquetar por ti; solo se cambian el dinero, el rango, la reputación y la munición (cartuchos, cajas añadidas o quitadas).
 
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items (items read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
-= Pantalla del juego: el dinero, el rango y la reputación del personaje, con nombre, salud y los objetos que lleva (objetos de solo lectura). La partida se descomprime y se vuelve a comprimir (LZO). Comprobado con partidas públicas de los tres juegos, aún no probado en el juego
+Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games, not yet tried in the game
+= Pantalla del juego: el dinero, el rango y la reputación del personaje, con nombre, salud y los objetos que lleva; se pueden cambiar los cartuchos de cada caja de munición y añadir o quitar cajas (otros objetos de solo lectura). La partida se descomprime y se vuelve a comprimir (LZO) y puede cambiar de tamaño. Comprobado con partidas públicas de los tres juegos, aún no probado en el juego
 
 Health (%)
 = Salud (%)

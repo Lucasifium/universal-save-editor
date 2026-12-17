@@ -36664,11 +36664,11 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 <name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
 = 游戏 savedgames 文件夹中的 <name>.sav（Shadow of Chernobyl、Clear Sky）或 <name>.scop（Call of Pripyat）。你的金钱；随身物品按游戏内名称列出。存档会为你解包并重新打包。请先关闭游戏。
 
-Close the game first. The save is packed again for you; only the money, rank and reputation are changed.
-= 请先关闭游戏。存档会自动重新打包；只修改金钱、等级和声望。
+Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
+= 请先关闭游戏。存档会自动重新打包；只修改金钱、等级、声望和弹药（子弹数、添加或移除弹药盒）。
 
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items (items read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
-= 游戏界面：主角的金钱、等级和声望，以及名字、生命值和随身物品（物品只读）。存档会解包并重新打包（LZO）。已用三部游戏的公开存档检查，尚未在游戏中试过
+Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games, not yet tried in the game
+= 游戏界面：主角的金钱、等级和声望，以及名字、生命值和随身物品；每个弹药盒里的子弹数可以修改，也可以添加或移除弹药盒（其他物品只读）。存档会解包并重新打包（LZO），大小可能改变。已用三部游戏的公开存档检查，尚未在游戏中试过
 
 Health (%)
 = 生命值 (%)

@@ -36584,11 +36584,11 @@ Numbered .save files in the Ubisoft Connect save folder (420, 856 or 969). Ajay'
 <name>.sav (Shadow of Chernobyl, Clear Sky) or <name>.scop (Call of Pripyat) from the game's savedgames folder. Your money; the carried items are listed by their game names. The save is unpacked and packed again for you. Close the game first.
 = <name>.sav (Shadow of Chernobyl, Clear Sky) ou <name>.scop (Call of Pripyat) da pasta savedgames do jogo. Seu dinheiro; os itens carregados aparecem com os nomes do jogo. O save é descompactado e compactado de novo para você. Feche o jogo primeiro.
 
-Close the game first. The save is packed again for you; only the money, rank and reputation are changed.
-= Feche o jogo primeiro. O save é empacotado de novo para você; só dinheiro, patente e reputação são alterados.
+Close the game first. The save is packed again for you; only the money, rank, reputation and ammo (rounds, boxes added or taken out) are changed.
+= Feche o jogo primeiro. O save é empacotado de novo para você; só dinheiro, patente, reputação e munição (balas, caixas adicionadas ou removidas) são alterados.
 
-Game screen: the money, rank and reputation of the player's character, with name, health and the carried items (items read only). The save is unpacked and packed again (LZO). Checked on public saves of all three games, not yet tried in the game
-= Tela do jogo: dinheiro, patente e reputação do personagem, com nome, saúde e os itens carregados (itens só leitura). O save é descompactado e compactado de novo (LZO). Verificado em saves públicos dos três jogos, ainda não testado no jogo
+Game screen: the money, rank and reputation of the player's character, with name, health and the carried items; the rounds in each ammo box can be changed and boxes added or taken out (other items read only). The save is unpacked and packed again (LZO) and may change size. Checked on public saves of all three games, not yet tried in the game
+= Tela do jogo: dinheiro, patente e reputação do personagem, com nome, saúde e os itens carregados; as balas de cada caixa de munição podem ser alteradas e caixas adicionadas ou removidas (outros itens só leitura). O save é descompactado e compactado de novo (LZO) e pode mudar de tamanho. Verificado em saves públicos dos três jogos, ainda não testado no jogo
 
 Health (%)
 = Saúde (%)
