@@ -242,8 +242,8 @@ folders and open in the Hex view for Value search. The Civilization VII containe
 read back); none has been tried in its game yet.
 
 **S.T.A.L.K.E.R. (Shadow of Chernobyl, Clear Sky, Call of Pripyat)**: the `.sav`/`.scop` LZO container is unpacked
-and packed again; the player's money is on its own screen, with name, health, rank, reputation and the carried
-items shown read only. Checked on public saves of all three games, not yet tried in the game.
+and packed again; the player's money, rank and reputation are on their own screen, with name, health and the
+carried items shown read only. Checked on public saves of all three games, not yet tried in the game.
 
 **FANTASIAN Neo Dimension**: `root.json` holds every save slot, each encrypted on its own. One slot
 opens at a time (Tools › Open another file in this archive lists the rest), decrypted and shown as one

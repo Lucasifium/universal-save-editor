@@ -165,8 +165,8 @@ fn objects(raw: &[u8], at: usize, n: usize) -> Option<Vec<Object>> {
 struct Actor {
     health: Option<f32>,
     money_at: usize,
-    rank: Option<i32>,
-    reputation: Option<i32>,
+    rank: Option<(usize, i32)>,
+    reputation: Option<(usize, i32)>,
     name: Option<String>,
 }
 
@@ -200,8 +200,8 @@ fn actor(raw: &[u8], o: &Object) -> Option<Actor> {
     r.skip(4)?;
     r.sz()?;
     r.skip(4)?; // community
-    let rank = Some(r.u32()? as i32);
-    let reputation = Some(r.u32()? as i32);
+    let rank = Some((o.state + r.p, r.u32()? as i32));
+    let reputation = Some((o.state + r.p, r.u32()? as i32));
     let name = r.sz().map(super::bethesda::legacy_text).filter(|s| !s.is_empty());
     Some(Actor { health, money_at, rank, reputation, name })
 }
@@ -253,11 +253,13 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     if let Some(h) = st.health {
         b.info(&["Actor", "Health (%)"], (h as f64 * 100.0).round());
     }
-    if let Some(r) = st.rank {
-        b.info(&["Actor", "Rank"], r);
+    // Rank and reputation are plain points the game compares with its own thresholds, so any value in
+    // a wide range is read back correctly (the rank titles follow the points).
+    if let Some((at, _)) = st.rank {
+        b.ranged(&["Actor", "Rank"], at, Kind::I32, 0, 100_000);
     }
-    if let Some(r) = st.reputation {
-        b.info(&["Actor", "Reputation"], r);
+    if let Some((at, _)) = st.reputation {
+        b.ranged(&["Actor", "Reputation"], at, Kind::I32, -100_000, 100_000);
     }
     let mut items: Vec<(String, u32)> = vec![];
     for o in objs.iter().filter(|o| o.parent == a.id && o.id != a.id) {
@@ -271,7 +273,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         b.info(&["Inventory", name.as_str()], n);
     }
     b.inside(d, put);
-    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The save is packed again for you; only the money is changed.")))
+    Ok(b.finish(KIND, Checksum::None).with_note(crate::i18n::tx("Close the game first. The save is packed again for you; only the money, rank and reputation are changed.")))
 }
 
 #[cfg(test)]
@@ -355,14 +357,18 @@ mod tests {
         assert_eq!(doc.view.pointer("/Actor/Rank").unwrap(), 250);
         assert_eq!(doc.view.pointer("/Inventory/wpn_pm").unwrap(), 1);
         assert_eq!(doc.to_bytes().unwrap(), d);
+        doc.set("/Actor/Rank", serde_json::Value::from(1_500)).unwrap();
+        doc.set("/Actor/Reputation", serde_json::Value::from(-40)).unwrap();
         doc.set("/Actor/Money", serde_json::Value::from(500_000)).unwrap();
         let out = doc.to_bytes().unwrap();
         assert_eq!(&out[..8], &d[..8]);
         let back = parse(&out).unwrap();
         assert_eq!(back.view.pointer("/Actor/Money").unwrap(), 500_000);
+        assert_eq!(back.view.pointer("/Actor/Rank").unwrap(), 1_500);
+        assert_eq!(back.view.pointer("/Actor/Reputation").unwrap(), -40);
         let (a, b) = (unpack(&d).unwrap(), unpack(&out).unwrap());
         assert_eq!(a.len(), b.len());
-        assert!((1..=4).contains(&a.iter().zip(&b).filter(|(x, y)| x != y).count()));
+        assert!((1..=12).contains(&a.iter().zip(&b).filter(|(x, y)| x != y).count()));
     }
 
     #[test]

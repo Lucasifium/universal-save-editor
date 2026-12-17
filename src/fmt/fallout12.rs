@@ -446,7 +446,11 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
     b.info(&["Character", "Max hit points"], i64::from(i32_at(d, stat(7)).unwrap_or(0) + bonus(7)));
     b.ranged(&["Character", "Radiation"], crit + 36, Kind::I32, 0, 2000);
     b.ranged(&["Character", "Poison"], crit + 40, Kind::I32, 0, 2000);
-    b.info(&["Character", "Age"], i64::from(i32_at(d, stat(33)).unwrap_or(0)));
+    if i32_at(d, stat(33)).is_some_and(|a| (1..=200).contains(&a)) {
+        b.ranged(&["Character", "Age"], stat(33), Kind::I32, 16, 120);
+    } else {
+        b.info(&["Character", "Age"], i64::from(i32_at(d, stat(33)).unwrap_or(0)));
+    }
     b.info(&["Character", "Gender"], if i32_at(d, stat(34)) == Some(1) { "Female" } else { "Male" });
 
     for (i, name) in SPECIAL.iter().enumerate() {
