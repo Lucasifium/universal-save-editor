@@ -3,9 +3,9 @@
 // kept or answered; everything else goes to the network as usual. web/finish.py fills in the
 // cache name (the app version and a hash of the files) and the files with their SHA-256.
 'use strict';
-const CACHE = "save-editor-app-0.9.14-e9320e73ff76";
+const CACHE = "save-editor-app-0.9.14-79aef1f02ad7";
 const FILES = {
-  "./": "6f31572ec2325ca27dbd3b8f214af97776ecf61b616cac4bb58a5caae6622b46",
+  "./": "f79254e911cd668bbf5d1b266b72874249d8a5a76eddbe8c67790d01672a1de5",
   "universal_save_editor.js": "f0e56c8326f7a288be919a66e2ad8ef2f925a00208293fab61e5c3c7dd0af7b0",
   "universal_save_editor_bg.wasm": "b08874517866ac4b1fd115f7c6ab1712768c1cd15099ac536951961cab1871a9",
   "fsa.js": "75b4e9cf552f6b3deb5ed49ec363198694f4af34c48d661911d0c4cbf2486999"
