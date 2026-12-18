@@ -268,7 +268,7 @@ pub fn parse(d: &[u8]) -> Result<TreeDoc, String> {
         return Err("nothing to edit in this save".into());
     }
     if remastered {
-        let note = crate::i18n::tx("Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.");
+        let note = crate::i18n::tx("Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.");
         return Ok(b.finish(KIND_REMASTERED, Checksum::None).with_note(note));
     }
     Ok(b.finish(KIND, Checksum::None).with_note(

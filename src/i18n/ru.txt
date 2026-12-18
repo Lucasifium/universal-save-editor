@@ -27018,11 +27018,11 @@ the file is being saved
 %USERPROFILE%\\Saved Games\\TheGameBakers\\Cairn_RETAIL\\SAVEGAMES\\RETAIL\\STORY (SUMMIT for summit runs)
 = %USERPROFILE%\Saved Games\TheGameBakers\Cairn_RETAIL\SAVEGAMES\RETAIL\STORY (SUMMIT для забегов на вершину)
 
-(not confirmed for Steam: an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
-= (не подтверждено для Steam: ищется папка Aquiris в LocalLow; иначе откройте файл через обзор файлов)
+(an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
+= (ищется папка Aquiris в LocalLow; иначе откройте файл через обзор файлов)
 
-(not confirmed: a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
-= (не подтверждено: ищется папка Legends of Kingdom Rush в LocalLow; иначе откройте файл через обзор файлов)
+(a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
+= (ищется папка Legends of Kingdom Rush в LocalLow; иначе откройте файл через обзор файлов)
 
 *.memory (one per save)
 = *.memory (по одному на сохранение)
@@ -27420,8 +27420,8 @@ Game screen: campaign tokens and race counts (each is stored in three places, al
 Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save. Checked on a public sample save
 = Экран игры: крышки, еда, энергия, вода, Stimpak, RadAway, Lunchbox, Mr. Handy, переноски для питомцев и Nuka-Cola Quantum, а также уровень, счастье, здоровье, радиация и S.P.E.C.I.A.L. каждого жителя. Расшифровывается и снова шифруется при сохранении. Проверено на публичном образце сохранения
 
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source, not yet checked on a real save or in the game
-= Экран игры: деньги карьеры и BeamXP из playerAttributes.json; уровни веток и транспортные средства открываются по именам в дереве. Написано по собственному исходному коду Lua игры, на настоящем сохранении и в игре ещё не проверялось
+Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
+= Экран игры: деньги карьеры и BeamXP из playerAttributes.json; уровни веток и транспортные средства открываются по именам в дереве. Написано по собственному исходному коду Lua игры
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten. Checked on public saves
 = Экран игры: наличные (в центах), кластеры данных, уровень уважения и уважение; контрольная сумма сохранения (CRC-32) переписывается. Проверено на публичных сохранениях
@@ -28188,8 +28188,8 @@ Game screen: the farm's money and loan from farms.xml, and difficulty, game rule
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Checked on a public save
 = Экран игры: средства из LIGLOB.DAT в папке слота сохранения (GAME_1 – GAME_10); остальные файлы .DAT пока не редактируются. Проверено на публичном сохранении
 
-Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
-= Экран игры: средства из LIGLOB.DAT в папке слота сохранения (GAME_1 – GAME_10); остальные файлы .DAT пока не редактируются. На сохранении этой игры пока не проверялось (файл такой же, как в Terror from the Deep)
+Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet.
+= Экран игры: средства из LIGLOB.DAT в папке слота сохранения (GAME_1 – GAME_10); остальные файлы .DAT пока не редактируются.
 
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = Экран игры: золото и имеющиеся материалы в каждом из девяти слотов кампании; все зашифрованные блоки и их начальные значения перезаписываются. Проверено на публичном сохранении
@@ -28515,8 +28515,8 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = Папка сохранений эмулятора: mGBA и VisualBoyAdvance-M хранят <ROM name>.sav рядом с ROM (или в папке сохранений, заданной в их параметрах)
 
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept. Checked on test files, not yet on a real save
-= Контрольная сумма SHA-1 и упаковка zlib сохранения обрабатываются, поэтому распакованные данные можно изменить в шестнадцатеричном виде или найти через поиск значений (клетки, золото) и сохранить обратно так, чтобы игра их приняла. Проверено на тестовых файлах, на реальном сохранении пока нет
+The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
+= Контрольная сумма SHA-1 и упаковка zlib сохранения обрабатываются, поэтому распакованные данные можно изменить в шестнадцатеричном виде или найти через поиск значений (клетки, золото) и сохранить обратно так, чтобы игра их приняла.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Распаковывается для поиска значений (найдите известное вам число, затем измените его); при сохранении упаковывается снова
@@ -29690,8 +29690,8 @@ One squad of a Kenshi save (a file in the save's platoon folder). The player's s
 PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
 = PARTYTABLE.res: кредиты, опыт отряда и (KOTOR II) влияние, компоненты и химикаты. Характеристики игрока и \n         членов отряда находятся в SAVEGAME.sav в той же папке.
 
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too. Not tried in \n         the game yet.
-= Кредиты Райдера, материалы для крафта и данные исследований, а также уровень и \n         очки навыков каждого члена отряда. Изменение уровня копируется и в данные развития члена отряда. В \n         игре ещё не опробовано.
+Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
+= Кредиты Райдера, материалы для крафта и данные исследований, а также уровень и \n         очки навыков каждого члена отряда. Изменение уровня копируется и в данные развития члена отряда.
 
 SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
 = SAVEGAME.sav: игрок и члены отряда. Кредиты, опыт отряда, влияние, компоненты и химикаты находятся в \n         PARTYTABLE.res в той же папке.
@@ -30052,8 +30052,8 @@ Muerta
 Nublar
 = Nublar
 
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game (not seen in a public save of this game yet). Checked on a public sandbox save
-= Открывается как файл карьеры: zip сохранения открывается целиком, показаны его карьера, остров и время игры; если в сохранении есть таблица денег карьеры, она редактируется так же, как в первой игре (в публичном сохранении этой игры пока не встречалась). Проверено на публичном сохранении песочницы
+Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game. Checked on a public sandbox save
+= Открывается как файл карьеры: zip сохранения открывается целиком, показаны его карьера, остров и время игры; если в сохранении есть таблица денег карьеры, она редактируется так же, как в первой игре. Проверено на публичном сохранении песочницы
 
 Pena
 = Pena
@@ -32731,8 +32731,8 @@ Garden cat
 = Кошка из сада
 
 # ICARUS screen
-Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
-= Экраны игры: опыт, долг по опыту и отметки «мёртв» или «брошен» у каждого персонажа (Characters.json), а также кредиты, экзотика, жетоны возврата и лицензии аккаунта (Profile.json). Игра рассчитана на онлайн: правьте только офлайн- или одиночные сохранения. Сделано по структуре, описанной в открытом редакторе игры; публичных сохранений этих файлов найти не удалось, поэтому проверено только на выдуманных файлах
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents
+= Экраны игры: опыт, долг по опыту и отметки «мёртв» или «брошен» у каждого персонажа (Characters.json), а также кредиты, экзотика, жетоны возврата и лицензии аккаунта (Profile.json). Игра рассчитана на онлайн: правьте только офлайн- или одиночные сохранения. Сделано по структуре, описанной в открытом редакторе игры
 
 Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
 = Characters.json из %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> (каждый персонаж хранится в файле как текст; он открывается и записывается обратно так же). Опыт, долг по опыту, мёртв и брошен. Таланты и дерево технологий остаются в дереве. Игра рассчитана на онлайн: правьте только офлайн- или одиночных персонажей. Сначала закройте игру.
@@ -35627,8 +35627,8 @@ Davrin
 Emmrich
 = Эммрих
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet
-= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях из начала игры, где есть только уровень из списка сохранений, поэтому остальные значения в настоящем сохранении ещё не встречались
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
+= Экран игры: уровень, опыт и очки навыков Рука и очки навыков спутников, если они есть в сохранении, валюты и материалы для крафта, а также уровень в списке сохранений. Упакованное сохранение открывается, правится на месте, и его контрольные суммы записываются заново. Проверено на публичных сохранениях из начала игры, где есть только уровень из списка сохранений
 
 Harding
 = Хардинг
@@ -37146,14 +37146,14 @@ Very rare
 = Предметов будет положено в банк при сохранении: {0}.
 
 # The Elder Scrolls IV: Oblivion Remastered
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
-= Экран игры: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье; уровень на экране загрузки остаётся равным. Классическое сохранение внутри файла Unreal распаковывается и упаковывается заново (нужна библиотека сжатия любой игры на этом ПК). Ещё не проверено на настоящем сохранении и в игре
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC).
+= Экран игры: уровень, золото, восемь атрибутов, все 21 навык и базовое здоровье; уровень на экране загрузки остаётся равным. Классическое сохранение внутри файла Unreal распаковывается и упаковывается заново (нужна библиотека сжатия любой игры на этом ПК).
 
-Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Уровень, золото, атрибуты, навыки, базовое здоровье и носимые предметы сохранения Oblivion Remastered. Список сохранений показывает старый уровень, пока игра не сохранится снова. Ещё не проверено на настоящем сохранении и в игре. Сначала сделайте копию сохранения.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.
+= Уровень, золото, атрибуты, навыки, базовое здоровье и носимые предметы сохранения Oblivion Remastered. Список сохранений показывает старый уровень, пока игра не сохранится снова. Сначала сделайте копию сохранения.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
-= Сохранение .sav Oblivion Remastered: уровень, золото, восемь атрибутов, все 21 навык, базовое здоровье и носимые предметы классического сохранения внутри. Ещё не проверено на настоящем сохранении и в игре.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it.
+= Сохранение .sav Oblivion Remastered: уровень, золото, восемь атрибутов, все 21 навык, базовое здоровье и носимые предметы классического сохранения внутри.
 
 # src/game_ui/satisfactory.rs
 

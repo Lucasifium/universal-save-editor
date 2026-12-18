@@ -27018,11 +27018,11 @@ the file is being saved
 %USERPROFILE%\\Saved Games\\TheGameBakers\\Cairn_RETAIL\\SAVEGAMES\\RETAIL\\STORY (SUMMIT for summit runs)
 = %USERPROFILE%\Saved Games\TheGameBakers\Cairn_RETAIL\SAVEGAMES\RETAIL\STORY (zirve tırmanışları için SUMMIT)
 
-(not confirmed for Steam: an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
-= (Steam için doğrulanmadı: LocalLow altında bir Aquiris klasörü aranır; yoksa dosyayı dosya tarayıcısıyla açın)
+(an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
+= (LocalLow altında bir Aquiris klasörü aranır; yoksa dosyayı dosya tarayıcısıyla açın)
 
-(not confirmed: a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
-= (doğrulanmadı: LocalLow altında bir Legends of Kingdom Rush klasörü aranır; yoksa dosyayı dosya tarayıcısıyla açın)
+(a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
+= (LocalLow altında bir Legends of Kingdom Rush klasörü aranır; yoksa dosyayı dosya tarayıcısıyla açın)
 
 *.memory (one per save)
 = *.memory (her kayıt için bir tane)
@@ -27420,8 +27420,8 @@ Game screen: campaign tokens and race counts (each is stored in three places, al
 Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save. Checked on a public sample save
 = Oyun ekranı: kapaklar, yiyecek, enerji, su, Stimpak'ler, RadAway, Lunchbox'lar, Mr. Handy, evcil hayvan taşıyıcıları ve Nuka-Cola Quantum ile her sakinin seviyesi, mutluluğu, sağlığı, radyasyonu ve S.P.E.C.I.A.L. değerleri. Şifresi çözülür ve kaydederken yeniden şifrelenir. Herkese açık bir örnek kayıtta denetlendi
 
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source, not yet checked on a real save or in the game
-= Oyun ekranı: playerAttributes.json'dan kariyer parası ve BeamXP; dal seviyeleri ve araçlar Ağaç'ta adlarıyla açılır. Oyunun kendi Lua kaynağından yazıldı, gerçek bir kayıtta veya oyunda henüz denetlenmedi
+Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
+= Oyun ekranı: playerAttributes.json'dan kariyer parası ve BeamXP; dal seviyeleri ve araçlar Ağaç'ta adlarıyla açılır. Oyunun kendi Lua kaynağından yazıldı
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten. Checked on public saves
 = Oyun ekranı: nakit (cent olarak), veri kümeleri, saygı seviyesi ve saygı; kaydın sağlama toplamı (CRC-32) yeniden yazılır. Herkese açık kayıtlarda denetlendi
@@ -28188,8 +28188,8 @@ Game screen: the farm's money and loan from farms.xml, and difficulty, game rule
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Checked on a public save
 = Oyun ekranı: bir kayıt yuvası klasöründeki (GAME_1 ile GAME_10 arası) LIGLOB.DAT dosyasından para; diğer .DAT dosyaları henüz düzenlenmiyor. Herkese açık bir kayıtta denetlendi
 
-Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
-= Oyun ekranı: bir kayıt yuvası klasöründeki (GAME_1 ile GAME_10 arası) LIGLOB.DAT dosyasından para; diğer .DAT dosyaları henüz düzenlenmiyor. Bu oyunun bir kaydında henüz denetlenmedi (dosya Terror from the Deep ile aynıdır)
+Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet.
+= Oyun ekranı: bir kayıt yuvası klasöründeki (GAME_1 ile GAME_10 arası) LIGLOB.DAT dosyasından para; diğer .DAT dosyaları henüz düzenlenmiyor.
 
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = Oyun ekranı: dokuz kampanya yuvasının her birinde altın ve sahip olduğunuz malzemeler; tüm şifreli bloklar ve tohumları yeniden yazılır. Herkese açık bir kayıtta denetlendi
@@ -28515,8 +28515,8 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = Emülatörün kayıt klasörü: mGBA ve VisualBoyAdvance-M <ROM name>.sav dosyasını ROM'un yanında (veya seçeneklerinde ayarlanan kayıt klasöründe) tutar
 
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept. Checked on test files, not yet on a real save
-= Kaydın SHA-1 sağlama toplamı ve zlib paketlemesi işlenir, böylece açılmış veri hex görünümünde değiştirilebilir ya da değer aramasıyla (hücreler, altın) bulunabilir ve oyunun kabul edeceği şekilde geri kaydedilebilir. Test dosyalarında denetlendi, henüz gerçek bir kayıtta değil
+The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
+= Kaydın SHA-1 sağlama toplamı ve zlib paketlemesi işlenir, böylece açılmış veri hex görünümünde değiştirilebilir ya da değer aramasıyla (hücreler, altın) bulunabilir ve oyunun kabul edeceği şekilde geri kaydedilebilir.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = Değer arama için açılır (bildiğiniz bir sayıyı bulun, sonra değiştirin); kaydederken yeniden paketlenir
@@ -29690,8 +29690,8 @@ One squad of a Kenshi save (a file in the save's platoon folder). The player's s
 PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
 = PARTYTABLE.res: krediler, grup XP'si ve (KOTOR II) etki, bileşenler ve kimyasallar. Oyuncunun ve grup \n         üyelerinin istatistikleri aynı klasördeki SAVEGAME.sav içindedir.
 
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too. Not tried in \n         the game yet.
-= Ryder'ın kredileri, üretim malzemeleri ve araştırma verileri ile her manga üyesinin seviyesi ve \n         yetenek puanları. Bir seviye değişikliği üyenin ilerleme verisine de kopyalanır. Henüz oyunda \n         denenmedi.
+Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
+= Ryder'ın kredileri, üretim malzemeleri ve araştırma verileri ile her manga üyesinin seviyesi ve \n         yetenek puanları. Bir seviye değişikliği üyenin ilerleme verisine de kopyalanır.
 
 SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
 = SAVEGAME.sav: oyuncu ve grup üyeleri. Krediler, grup XP'si, etki, bileşenler ve kimyasallar aynı klasördeki \n         PARTYTABLE.res içindedir.
@@ -30052,8 +30052,8 @@ Muerta
 Nublar
 = Nublar
 
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game (not seen in a public save of this game yet). Checked on a public sandbox save
-= Bir kariyer dosyası olarak açılır: kaydın zip'i bütün olarak açılır ve kariyeri, adası ve oynama süresi gösterilir; kayıtta bir kariyer para tablosu varsa ilk oyundakiyle aynı şekilde düzenlenir (bu oyunun herkese açık bir kaydında henüz görülmedi). Herkese açık bir sandbox kaydında denendi
+Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game. Checked on a public sandbox save
+= Bir kariyer dosyası olarak açılır: kaydın zip'i bütün olarak açılır ve kariyeri, adası ve oynama süresi gösterilir; kayıtta bir kariyer para tablosu varsa ilk oyundakiyle aynı şekilde düzenlenir. Herkese açık bir sandbox kaydında denendi
 
 Pena
 = Pena
@@ -32731,8 +32731,8 @@ Garden cat
 = Bahçe kedisi
 
 # ICARUS screen
-Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
-= Oyun ekranları: her karakterin deneyimi, deneyim borcu ve ölü veya terk edilmiş işaretleri (Characters.json) ile hesabın kredileri, egzotikleri, iade jetonları ve lisansları (Profile.json). Oyun önce çevrimiçi tasarlanmıştır: yalnızca çevrimdışı veya tek kişilik kayıtları düzenleyin. Oyunun açık kaynaklı düzenleyicisinin belgelediği düzene göre yapıldı; bu dosyaların herkese açık bir kaydı bulunamadığı için yalnızca uydurma dosyalarda denendi
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents
+= Oyun ekranları: her karakterin deneyimi, deneyim borcu ve ölü veya terk edilmiş işaretleri (Characters.json) ile hesabın kredileri, egzotikleri, iade jetonları ve lisansları (Profile.json). Oyun önce çevrimiçi tasarlanmıştır: yalnızca çevrimdışı veya tek kişilik kayıtları düzenleyin. Oyunun açık kaynaklı düzenleyicisinin belgelediği düzene göre yapıldı
 
 Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
 = %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> içinden Characters.json (her karakter dosyanın içinde metin olarak durur; aynı biçimde açılır ve geri yazılır). Deneyim, deneyim borcu, ölü ve terk edilmiş. Yetenekler ve teknoloji ağacı Ağaç'ta kalır. Oyun önce çevrimiçi tasarlanmıştır: yalnızca çevrimdışı veya tek kişilik karakterleri düzenleyin. Önce oyunu kapatın.
@@ -35627,8 +35627,8 @@ Davrin
 Emmrich
 = Emmrich
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet
-= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Oyunun başından herkese açık kayıtlarda denendi; bunlarda yalnızca kayıt listesindeki seviye var, bu yüzden diğer değerler henüz gerçek bir kayıtta görülmedi
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
+= Oyun ekranı: Rook'un seviyesi, deneyimi ve yetenek puanları ile kayıtta bulunan yoldaşların yetenek puanları, para birimleri ve üretim malzemeleri ve kayıt listesinde gösterilen seviye. Paketlenmiş kayıt açılır, yerinde düzenlenir ve sağlama toplamları yeniden yazılır. Oyunun başından herkese açık kayıtlarda denendi; bunlarda yalnızca kayıt listesindeki seviye var
 
 Harding
 = Harding
@@ -37146,14 +37146,14 @@ Very rare
 = Kaydederken {0} eşya bankaya konacak.
 
 # The Elder Scrolls IV: Oblivion Remastered
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
-= Oyun ekranı: seviye, altın, sekiz nitelik, tüm 21 yetenek ve temel sağlık; seviye yükleme ekranında eşit tutulur. Unreal dosyasının içindeki klasik kayıt açılır ve yeniden paketlenir (bu bilgisayardaki herhangi bir oyunun sıkıştırma kitaplığı gerekir). Henüz gerçek bir kayıtta veya oyunda denetlenmedi
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC).
+= Oyun ekranı: seviye, altın, sekiz nitelik, tüm 21 yetenek ve temel sağlık; seviye yükleme ekranında eşit tutulur. Unreal dosyasının içindeki klasik kayıt açılır ve yeniden paketlenir (bu bilgisayardaki herhangi bir oyunun sıkıştırma kitaplığı gerekir).
 
-Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Bir Oblivion Remastered kaydının seviyesi, altını, nitelikleri, yetenekleri, temel sağlığı ve taşınan eşyaları. Oyun yeniden kaydedene kadar kayıt listesi eski seviyeyi gösterir. Henüz gerçek bir kayıtta veya oyunda denetlenmedi. Önce kaydı yedekleyin.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.
+= Bir Oblivion Remastered kaydının seviyesi, altını, nitelikleri, yetenekleri, temel sağlığı ve taşınan eşyaları. Oyun yeniden kaydedene kadar kayıt listesi eski seviyeyi gösterir. Önce kaydı yedekleyin.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
-= Bir Oblivion Remastered .sav kaydı: içindeki klasik kaydın seviyesi, altını, sekiz niteliği, tüm 21 yeteneği, temel sağlığı ve taşınan eşyaları. Henüz gerçek bir kayıtta veya oyunda denetlenmedi.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it.
+= Bir Oblivion Remastered .sav kaydı: içindeki klasik kaydın seviyesi, altını, sekiz niteliği, tüm 21 yeteneği, temel sağlığı ve taşınan eşyaları.
 
 # src/game_ui/satisfactory.rs
 

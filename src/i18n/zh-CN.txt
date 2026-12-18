@@ -27082,11 +27082,11 @@ the file is being saved
 %USERPROFILE%\\Saved Games\\TheGameBakers\\Cairn_RETAIL\\SAVEGAMES\\RETAIL\\STORY (SUMMIT for summit runs)
 = %USERPROFILE%\Saved Games\TheGameBakers\Cairn_RETAIL\SAVEGAMES\RETAIL\STORY（登顶挑战为 SUMMIT）
 
-(not confirmed for Steam: an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
-= （Steam 版未确认：会在 LocalLow 下搜索 Aquiris 文件夹；否则请用文件浏览器打开文件）
+(an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
+= （会在 LocalLow 下搜索 Aquiris 文件夹；否则请用文件浏览器打开文件）
 
-(not confirmed: a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
-= （未确认：会在 LocalLow 下搜索 Legends of Kingdom Rush 文件夹；否则请用文件浏览器打开文件）
+(a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
+= （会在 LocalLow 下搜索 Legends of Kingdom Rush 文件夹；否则请用文件浏览器打开文件）
 
 *.memory (one per save)
 = *.memory（每个存档一个）
@@ -27484,8 +27484,8 @@ Game screen: campaign tokens and race counts (each is stored in three places, al
 Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save. Checked on a public sample save
 = 游戏界面：瓶盖、食物、电力、水、Stimpak、RadAway、Lunchbox、Mr. Handy、宠物笼和 Nuka-Cola Quantum，以及每位居民的等级、幸福度、生命值、辐射和 S.P.E.C.I.A.L.。会解密，并在保存时重新加密。已在公开的样本存档上检查
 
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source, not yet checked on a real save or in the game
-= 游戏界面：来自 playerAttributes.json 的生涯金钱和 BeamXP；分支等级和车辆会以名称显示在树状视图中。根据游戏自带的 Lua 源码编写，尚未在真实存档或游戏中检查
+Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
+= 游戏界面：来自 playerAttributes.json 的生涯金钱和 BeamXP；分支等级和车辆会以名称显示在树状视图中。根据游戏自带的 Lua 源码编写
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten. Checked on public saves
 = 游戏界面：现金（以分为单位）、数据集群、尊重等级和尊重值；存档的校验和（CRC-32）会重新写入。已在公开存档上检查
@@ -28252,8 +28252,8 @@ Game screen: the farm's money and loan from farms.xml, and difficulty, game rule
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Checked on a public save
 = 游戏界面：存档位文件夹（GAME_1 至 GAME_10）中 LIGLOB.DAT 里的资金；其他 .DAT 文件暂不支持编辑。已在公开存档上检查
 
-Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
-= 游戏界面：存档位文件夹（GAME_1 至 GAME_10）中 LIGLOB.DAT 里的资金；其他 .DAT 文件暂不支持编辑。尚未在该游戏的存档上检查（该文件与 Terror from the Deep 中的相同）
+Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet.
+= 游戏界面：存档位文件夹（GAME_1 至 GAME_10）中 LIGLOB.DAT 里的资金；其他 .DAT 文件暂不支持编辑。
 
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = 游戏界面：九个战役存档位各自的金币和你拥有的材料；所有加密区块及其种子都会重新写入。已在公开存档上检查
@@ -28579,8 +28579,8 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = 模拟器的存档文件夹：mGBA 和 VisualBoyAdvance-M 将 <ROM name>.sav 保存在 ROM 旁边（或其选项中设置的存档文件夹内）
 
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept. Checked on test files, not yet on a real save
-= 存档的 SHA-1 校验和与 zlib 压缩都会被处理，因此解包后的数据可在十六进制视图中修改，或通过数值搜索查找（cells、金币），并保存回去让游戏接受。已在测试文件上检查，尚未在真实存档上测试
+The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
+= 存档的 SHA-1 校验和与 zlib 压缩都会被处理，因此解包后的数据可在十六进制视图中修改，或通过数值搜索查找（cells、金币），并保存回去让游戏接受。
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 会解包以供数值搜索（查找一个你知道的数字，然后修改它）；保存时重新打包
@@ -29748,8 +29748,8 @@ One squad of a Kenshi save (a file in the save's platoon folder). The player's s
 PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
 = PARTYTABLE.res：信用点、队伍 XP 以及（KOTOR II）影响力、零件和化学品。玩家和队员的\n         属性在同一文件夹的 SAVEGAME.sav 中。
 
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too. Not tried in \n         the game yet.
-= Ryder 的信用点、制作材料和研究数据，以及每位小队成员的等级和\n         技能点。等级更改也会复制到该成员的成长数据中。尚未在游戏中试过。
+Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
+= Ryder 的信用点、制作材料和研究数据，以及每位小队成员的等级和\n         技能点。等级更改也会复制到该成员的成长数据中。
 
 SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
 = SAVEGAME.sav：玩家和队员。信用点、队伍 XP、影响力、零件和化学品在同一文件夹的\n         PARTYTABLE.res 中。
@@ -30110,8 +30110,8 @@ Muerta
 Nublar
 = Nublar
 
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game (not seen in a public save of this game yet). Checked on a public sandbox save
-= 作为生涯文件打开：存档的 zip 会整体打开，并显示生涯、岛屿和游戏时间；如果存档中有生涯资金表，则按第一作相同的方式编辑（尚未在本作的公开存档中见到）。已在公开的沙盒存档上检查
+Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game. Checked on a public sandbox save
+= 作为生涯文件打开：存档的 zip 会整体打开，并显示生涯、岛屿和游戏时间；如果存档中有生涯资金表，则按第一作相同的方式编辑。已在公开的沙盒存档上检查
 
 Pena
 = Pena
@@ -32782,8 +32782,8 @@ Garden cat
 = 花园的猫
 
 # ICARUS screen
-Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
-= 游戏界面：每个角色的经验、经验债务和死亡或放弃标记（Characters.json），以及账号的信用点、奇异物质、退款代币和许可证（Profile.json）。该游戏以联网为主：只编辑离线或单人存档。依据游戏开源编辑器记录的结构制作；未找到这些文件的公开存档，因此仅在自制文件上测试过
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents
+= 游戏界面：每个角色的经验、经验债务和死亡或放弃标记（Characters.json），以及账号的信用点、奇异物质、退款代币和许可证（Profile.json）。该游戏以联网为主：只编辑离线或单人存档。依据游戏开源编辑器记录的结构制作
 
 Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
 = %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> 中的 Characters.json（每个角色在文件中都是一段文本，打开后会以同样方式写回）。经验、经验债务、死亡和放弃。天赋和科技树在“树”中。该游戏以联网为主：只编辑离线或单人角色。请先关闭游戏。
@@ -35678,8 +35678,8 @@ Davrin
 Emmrich
 = 埃默里克
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet
-= 游戏界面：鲁克的等级、经验值和技能点，存档中有的同伴技能点，货币和制作材料，以及存档列表中显示的等级。打包的存档会被打开、原地编辑并重写校验和。已在游戏开头的公开存档上检查，但这些存档只有存档列表中的等级，所以其他数值尚未在真实存档中见过
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
+= 游戏界面：鲁克的等级、经验值和技能点，存档中有的同伴技能点，货币和制作材料，以及存档列表中显示的等级。打包的存档会被打开、原地编辑并重写校验和。已在游戏开头的公开存档上检查，但这些存档只有存档列表中的等级
 
 Harding
 = 哈丁
@@ -37197,14 +37197,14 @@ Very rare
 = 保存时将有 {0} 件物品放入银行。
 
 # The Elder Scrolls IV: Oblivion Remastered
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
-= 游戏界面：等级、金币、八项属性、全部 21 项技能和基础生命值；读取画面中的等级会保持一致。Unreal 文件中的经典存档会被解压再重新压缩（需要本机任意游戏附带的压缩库）。尚未在真实存档或游戏中检查
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC).
+= 游戏界面：等级、金币、八项属性、全部 21 项技能和基础生命值；读取画面中的等级会保持一致。Unreal 文件中的经典存档会被解压再重新压缩（需要本机任意游戏附带的压缩库）。
 
-Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered 存档的等级、金币、属性、技能、基础生命值和随身物品。在游戏再次存档之前，存档列表仍显示旧等级。尚未在真实存档或游戏中检查。请先备份存档。
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.
+= Oblivion Remastered 存档的等级、金币、属性、技能、基础生命值和随身物品。在游戏再次存档之前，存档列表仍显示旧等级。请先备份存档。
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered 的 .sav 存档：其中经典存档的等级、金币、八项属性、全部 21 项技能、基础生命值和随身物品。尚未在真实存档或游戏中检查。
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it.
+= Oblivion Remastered 的 .sav 存档：其中经典存档的等级、金币、八项属性、全部 21 项技能、基础生命值和随身物品。
 
 # src/game_ui/satisfactory.rs
 

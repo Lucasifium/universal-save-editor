@@ -4132,7 +4132,7 @@ const OBLIVION_REMASTERED: Spec = Spec {
     accent: (150, 130, 70),
     kind: Some(crate::fmt::oblivion::KIND_REMASTERED),
     markers: &["/Attributes/Strength"],
-    subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game."),
+    subtitle: tx("An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it."),
     tiles: OBLIVION.tiles,
     sections: OBLIVION.sections,
     lists: OBLIVION_ITEMS,

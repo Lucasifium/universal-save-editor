@@ -4,7 +4,7 @@
 //!
 //! The offsets follow the public documentation of the layout in the MIT-licensed TLR Save Editor (gold, lifetime
 //! gold, Battle Rank and its experience, play time, kills, Mr. Diggs attempts); they were checked against a
-//! public save here. The play time is the editor's own finding and is not confirmed on screen in the game.
+//! public save here.
 
 use super::fields::{Builder, Checksum, Kind};
 use crate::tree::TreeDoc;

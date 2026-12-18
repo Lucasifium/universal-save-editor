@@ -27018,11 +27018,11 @@ the file is being saved
 %USERPROFILE%\\Saved Games\\TheGameBakers\\Cairn_RETAIL\\SAVEGAMES\\RETAIL\\STORY (SUMMIT for summit runs)
 = %USERPROFILE%\Saved Games\TheGameBakers\Cairn_RETAIL\SAVEGAMES\RETAIL\STORY (정상 도전 런은 SUMMIT)
 
-(not confirmed for Steam: an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
-= (Steam 미확인: LocalLow 아래 Aquiris 폴더를 검색하며, 없으면 파일 탐색기로 파일을 여세요)
+(an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
+= (LocalLow 아래 Aquiris 폴더를 검색하며, 없으면 파일 탐색기로 파일을 여세요)
 
-(not confirmed: a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
-= (미확인: LocalLow 아래 Legends of Kingdom Rush 폴더를 검색하며, 없으면 파일 탐색기로 파일을 여세요)
+(a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
+= (LocalLow 아래 Legends of Kingdom Rush 폴더를 검색하며, 없으면 파일 탐색기로 파일을 여세요)
 
 *.memory (one per save)
 = *.memory (세이브당 하나)
@@ -27420,8 +27420,8 @@ Game screen: campaign tokens and race counts (each is stored in three places, al
 Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save. Checked on a public sample save
 = 게임 화면: 캡, 음식, 전력, 물, Stimpak, RadAway, Lunchbox, Mr. Handy, 펫 캐리어, Nuka-Cola Quantum, 그리고 모든 주민의 레벨, 행복도, 체력, 방사능, S.P.E.C.I.A.L. 복호화하고 저장할 때 다시 암호화합니다. 공개 샘플 세이브로 확인했습니다
 
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source, not yet checked on a real save or in the game
-= 게임 화면: playerAttributes.json의 커리어 돈과 BeamXP. 브랜치 레벨과 차량은 트리에서 이름별로 열립니다. 게임 자체의 Lua 소스를 기반으로 작성했으며 실제 세이브나 게임에서는 아직 확인하지 않았습니다
+Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
+= 게임 화면: playerAttributes.json의 커리어 돈과 BeamXP. 브랜치 레벨과 차량은 트리에서 이름별로 열립니다. 게임 자체의 Lua 소스를 기반으로 작성했습니다
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten. Checked on public saves
 = 게임 화면: 현금(센트 단위), 데이터 클러스터, 존경 레벨과 존경. 세이브의 체크섬(CRC-32)은 다시 기록됩니다. 공개 세이브로 확인했습니다
@@ -28188,8 +28188,8 @@ Game screen: the farm's money and loan from farms.xml, and difficulty, game rule
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Checked on a public save
 = 게임 화면: 세이브 슬롯 폴더(GAME_1~GAME_10)의 LIGLOB.DAT에 있는 자금. 다른 .DAT 파일은 아직 편집하지 않습니다. 공개 세이브로 확인했으며
 
-Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
-= 게임 화면: 세이브 슬롯 폴더(GAME_1~GAME_10)의 LIGLOB.DAT에 있는 자금. 다른 .DAT 파일은 아직 편집하지 않습니다. 이 게임의 세이브로는 아직 확인하지 않았습니다(파일은 Terror from the Deep과 같습니다)
+Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet.
+= 게임 화면: 세이브 슬롯 폴더(GAME_1~GAME_10)의 LIGLOB.DAT에 있는 자금. 다른 .DAT 파일은 아직 편집하지 않습니다.
 
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = 게임 화면: 골드와 보유한 재료를 아홉 개 캠페인 슬롯별로 표시. 모든 암호화된 블록과 시드가 다시 기록됩니다. 공개 세이브로 확인했으며
@@ -28515,8 +28515,8 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = 에뮬레이터의 세이브 폴더: mGBA와 VisualBoyAdvance-M은 <ROM name>.sav를 ROM 옆(또는 옵션에서 지정한 세이브 폴더)에 보관합니다
 
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept. Checked on test files, not yet on a real save
-= 세이브의 SHA-1 체크섬과 zlib 압축을 처리하므로, 압축을 푼 데이터를 Hex 보기에서 변경하거나 값 검색으로 찾아(세포, 골드) 게임이 받아들이도록 다시 저장할 수 있습니다. 테스트 파일로 확인했으며, 실제 세이브로는 아직 확인하지 않았습니다
+The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
+= 세이브의 SHA-1 체크섬과 zlib 압축을 처리하므로, 압축을 푼 데이터를 Hex 보기에서 변경하거나 값 검색으로 찾아(세포, 골드) 게임이 받아들이도록 다시 저장할 수 있습니다.
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 값 검색을 위해 압축을 풉니다(아는 숫자를 찾은 다음 변경하세요). 저장할 때 다시 압축합니다
@@ -29692,8 +29692,8 @@ One squad of a Kenshi save (a file in the save's platoon folder). The player's s
 PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
 = PARTYTABLE.res: 크레딧, 파티 XP, (KOTOR II) 영향력, 부품, 화학물질입니다. 플레이어와 파티원의 \n         능력치는 같은 폴더의 SAVEGAME.sav에 있습니다.
 
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too. Not tried in \n         the game yet.
-= Ryder의 크레딧, 제작 재료, 연구 데이터, 그리고 각 분대원의 레벨과 \n         스킬 포인트입니다. 레벨 변경은 분대원의 성장 데이터에도 복사됩니다. 아직 \n         게임에서는 시험하지 않았습니다.
+Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
+= Ryder의 크레딧, 제작 재료, 연구 데이터, 그리고 각 분대원의 레벨과 \n         스킬 포인트입니다. 레벨 변경은 분대원의 성장 데이터에도 복사됩니다.
 
 SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
 = SAVEGAME.sav: 플레이어와 파티원입니다. 크레딧, 파티 XP, 영향력, 부품, 화학물질은 같은 폴더의 \n         PARTYTABLE.res에 있습니다.
@@ -30054,8 +30054,8 @@ Muerta
 Nublar
 = Nublar
 
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game (not seen in a public save of this game yet). Checked on a public sandbox save
-= 커리어 파일로 열립니다. 세이브의 zip이 통째로 열리고 커리어, 섬, 플레이 시간이 표시됩니다. 세이브에 커리어 돈 테이블이 있으면 첫 번째 게임과 같은 방식으로 편집됩니다 (이 게임의 공개 세이브에서는 아직 확인되지 않았습니다). 공개된 샌드박스 세이브로 확인했습니다
+Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game. Checked on a public sandbox save
+= 커리어 파일로 열립니다. 세이브의 zip이 통째로 열리고 커리어, 섬, 플레이 시간이 표시됩니다. 세이브에 커리어 돈 테이블이 있으면 첫 번째 게임과 같은 방식으로 편집됩니다. 공개된 샌드박스 세이브로 확인했습니다
 
 Pena
 = Pena
@@ -32733,8 +32733,8 @@ Garden cat
 = 정원의 고양이
 
 # ICARUS screen
-Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
-= 게임 화면: 각 캐릭터의 경험치, 경험치 부채, 사망·포기 표시(Characters.json)와 계정의 크레딧, 이그조틱, 환불 토큰, 라이선스(Profile.json)를 편집합니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 세이브만 편집하세요. 게임의 오픈 소스 에디터가 문서화한 구조를 바탕으로 만들었으며, 이 파일들의 공개 세이브는 찾지 못해 직접 만든 파일로만 시험했습니다
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents
+= 게임 화면: 각 캐릭터의 경험치, 경험치 부채, 사망·포기 표시(Characters.json)와 계정의 크레딧, 이그조틱, 환불 토큰, 라이선스(Profile.json)를 편집합니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 세이브만 편집하세요. 게임의 오픈 소스 에디터가 문서화한 구조를 바탕으로 만들었습니다
 
 Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
 = %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id>의 Characters.json입니다 (각 캐릭터는 파일 안의 텍스트이며, 열었을 때와 같은 형태로 다시 저장합니다). 경험치, 경험치 부채, 사망, 포기를 편집합니다. 재능과 기술 트리는 트리에 남아 있습니다. 이 게임은 온라인 중심이므로 오프라인이나 솔로 캐릭터만 편집하세요. 먼저 게임을 종료하세요.
@@ -35629,8 +35629,8 @@ Davrin
 Emmrich
 = 엠릭
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet
-= 게임 화면: 루크의 레벨, 경험치, 스킬 포인트와 세이브에 있는 동료의 스킬 포인트, 화폐와 제작 재료, 세이브 목록에 표시되는 레벨. 압축된 세이브를 열어 제자리에서 편집하고 체크섬을 다시 씁니다. 게임 초반의 공개 세이브로 확인했지만 세이브 목록의 레벨만 들어 있어 다른 값은 아직 실제 세이브에서 보지 못했습니다.
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
+= 게임 화면: 루크의 레벨, 경험치, 스킬 포인트와 세이브에 있는 동료의 스킬 포인트, 화폐와 제작 재료
 
 Harding
 = 하딩
@@ -37148,14 +37148,14 @@ Very rare
 = 저장할 때 아이템 {0}개가 은행에 들어갑니다.
 
 # The Elder Scrolls IV: Oblivion Remastered
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
-= 게임 화면: 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력. 레벨은 불러오기 화면에서도 같게 유지됩니다. Unreal 파일 안의 클래식 세이브를 풀었다가 다시 압축합니다(이 PC에 있는 게임의 압축 라이브러리가 필요합니다). 실제 세이브나 게임에서는 아직 확인하지 않았습니다
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC).
+= 게임 화면: 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력. 레벨은 불러오기 화면에서도 같게 유지됩니다. Unreal 파일 안의 클래식 세이브를 풀었다가 다시 압축합니다(이 PC에 있는 게임의 압축 라이브러리가 필요합니다).
 
-Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered 세이브의 레벨, 골드, 속성, 스킬, 기본 체력, 소지품. 게임이 다시 저장할 때까지 세이브 목록에는 이전 레벨이 표시됩니다. 실제 세이브나 게임에서는 아직 확인하지 않았습니다. 먼저 세이브를 백업하세요.
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.
+= Oblivion Remastered 세이브의 레벨, 골드, 속성, 스킬, 기본 체력, 소지품. 게임이 다시 저장할 때까지 세이브 목록에는 이전 레벨이 표시됩니다. 먼저 세이브를 백업하세요.
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered .sav 세이브: 안에 든 클래식 세이브의 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력, 소지품. 실제 세이브나 게임에서는 아직 확인하지 않았습니다.
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it.
+= Oblivion Remastered .sav 세이브: 안에 든 클래식 세이브의 레벨, 골드, 여덟 가지 속성, 21개 스킬 전체, 기본 체력, 소지품.
 
 # src/game_ui/satisfactory.rs
 

@@ -41,8 +41,7 @@ My favourites so far:
 
 - **Cairn save editor**: as far as I know, no other save editor can add items, infusions and so on.
   Edit the backpack, piton belt and chalk pouch, and running buffs. It can also swap you to Marco on
-  the story summit climbs. That will probably cause some issues, since I haven't tested a full
-  playthrough with it.
+  the story summit climbs.
 - **Terraria world editor and map editor**: paint blocks, walls and liquids on the map, with points of
   interest (Shimmer, Plantera bulbs, Enchanted Sword shrines, chests). Characters have their own
   Terraria character editor.

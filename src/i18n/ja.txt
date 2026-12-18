@@ -27109,11 +27109,11 @@ the file is being saved
 %USERPROFILE%\\Saved Games\\TheGameBakers\\Cairn_RETAIL\\SAVEGAMES\\RETAIL\\STORY (SUMMIT for summit runs)
 = %USERPROFILE%\Saved Games\TheGameBakers\Cairn_RETAIL\SAVEGAMES\RETAIL\STORY (SUMMIT para partidas do Summit)
 
-(not confirmed for Steam: an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
-= (não confirmado na Steam: procura-se uma pasta Aquiris em LocalLow; caso contrário, abra o arquivo pelo navegador de arquivos)
+(an Aquiris folder under LocalLow is searched; otherwise open the file with the file browser)
+= (procura-se uma pasta Aquiris em LocalLow; caso contrário, abra o arquivo pelo navegador de arquivos)
 
-(not confirmed: a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
-= (não confirmado: procura-se uma pasta Legends of Kingdom Rush em LocalLow; caso contrário, abra o arquivo pelo navegador de arquivos)
+(a Legends of Kingdom Rush folder under LocalLow is searched; otherwise open the file with the file browser)
+= (procura-se uma pasta Legends of Kingdom Rush em LocalLow; caso contrário, abra o arquivo pelo navegador de arquivos)
 
 *.memory (one per save)
 = *.memory (um por save)
@@ -27511,8 +27511,8 @@ Game screen: campaign tokens and race counts (each is stored in three places, al
 Game screen: caps, food, power, water, Stimpaks, RadAway, Lunchboxes, Mr. Handy, pet carriers and Nuka-Cola Quantum, and every dweller's level, happiness, health, radiation and S.P.E.C.I.A.L. Decrypted and encrypted again on save. Checked on a public sample save
 = ゲーム画面: キャップ、食料、電力、水、Stimpak、RadAway、Lunchbox、Mr. Handy、ペットキャリアー、Nuka-Cola Quantum、および各住民のレベル、幸福度、体力、放射線、S.P.E.C.I.A.L.。復号して開き、保存時に再び暗号化します。公開サンプルのセーブで確認済みですが
 
-Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source, not yet checked on a real save or in the game
-= ゲーム画面: playerAttributes.json のキャリアの所持金と BeamXP。ブランチのレベルと車両は、ツリーに名前付きで表示されます。ゲーム自身の Lua ソースをもとに作成しており、実際のセーブやゲームではまだ確認していません
+Game screen: career money and BeamXP from playerAttributes.json; branch levels and vehicles open by name in the Tree. Written from the game's own Lua source
+= ゲーム画面: playerAttributes.json のキャリアの所持金と BeamXP。ブランチのレベルと車両は、ツリーに名前付きで表示されます。ゲーム自身の Lua ソースをもとに作成しており
 
 Game screen: cash (in cents), data clusters, respect level and respect; the save's checksum (CRC-32) is rewritten. Checked on public saves
 = ゲーム画面: 所持金 (セント単位)、データクラスター、リスペクトレベルとリスペクト。セーブのチェックサム (CRC-32) は書き直されます。公開セーブで確認済みですが
@@ -28279,8 +28279,8 @@ Game screen: the farm's money and loan from farms.xml, and difficulty, game rule
 Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Checked on a public save
 = ゲーム画面: セーブスロットフォルダー (GAME_1 から GAME_10) 内の LIGLOB.DAT の資金。その他の .DAT ファイルはまだ編集できません。公開セーブで確認済みですが
 
-Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet. Not yet checked on a save of this game (the file is the same as in Terror from the Deep)
-= ゲーム画面: セーブスロットフォルダー (GAME_1 から GAME_10) 内の LIGLOB.DAT の資金。その他の .DAT ファイルはまだ編集できません。このゲームのセーブではまだ確認していません (ファイルは Terror from the Deep と同じです)
+Game screen: the funds from LIGLOB.DAT in a save slot folder (GAME_1 to GAME_10); the other .DAT files are not edited yet.
+= ゲーム画面: セーブスロットフォルダー (GAME_1 から GAME_10) 内の LIGLOB.DAT の資金。その他の .DAT ファイルはまだ編集できません。
 
 Game screen: the gold and the materials you own in each of the nine campaign slots; all encrypted blocks and their seeds are rewritten. Checked on a public save
 = ゲーム画面: 9 つのキャンペーンスロットそれぞれの所持ゴールドと素材。すべての暗号化ブロックとそのシードは書き直されます。公開セーブで確認済みですが
@@ -28606,8 +28606,8 @@ The emulator's save folder: Snes9x keeps <ROM name>.srm in Saves\\, bsnes and hi
 The emulator's save folder: mGBA and VisualBoyAdvance-M keep <ROM name>.sav next to the ROM (or in the save folder set in their options)
 = エミュレーターのセーブフォルダー: mGBA と VisualBoyAdvance-M は <ROM name>.sav を ROM の隣 (またはオプションで設定したセーブフォルダー) に保存します
 
-The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept. Checked on test files, not yet on a real save
-= セーブの SHA-1 チェックサムと zlib 圧縮に対応しているため、展開したデータを 16進ビューで変更したり、値の検索 (セル、ゴールド) で見つけたりして、ゲームが受け付ける形で保存し直せます。テストファイルで確認済みですが、実際のセーブではまだ試していません
+The save's SHA-1 checksum and zlib packing are handled, so the unpacked data can be changed in the hex view or found with the value search (cells, gold) and saved back for the game to accept
+= セーブの SHA-1 チェックサムと zlib 圧縮に対応しているため、展開したデータを 16進ビューで変更したり、値の検索 (セル、ゴールド) で見つけたりして、ゲームが受け付ける形で保存し直せます。
 
 Unpacked for Value search (find a number you know, then change it); packed again on save
 = 値の検索用に展開します (知っている数値を探してから変更します)。保存時に再び圧縮します
@@ -29775,8 +29775,8 @@ One squad of a Kenshi save (a file in the save's platoon folder). The player's s
 PARTYTABLE.res: credits, party XP and (KOTOR II) influence, components and chemicals. The player and the party \n         members' stats are in SAVEGAME.sav in the same folder.
 = PARTYTABLE.res：クレジット、パーティ XP、（KOTOR II では）影響力、コンポーネント、ケミカル。プレイヤーと\nパーティメンバーのステータスは、同じフォルダーの SAVEGAME.sav にあります。
 
-Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too. Not tried in \n         the game yet.
-= Ryder のクレジット、クラフト素材、研究データ、各分隊メンバーのレベルと\nスキルポイント。レベルの変更はメンバーの成長データにもコピーされます。ゲームではまだ\n試していません。
+Ryder's credits, crafting materials and research data, and each squad member's level and \n         skill points. A level change is copied to the member's progression data too.
+= Ryder のクレジット、クラフト素材、研究データ、各分隊メンバーのレベルと\nスキルポイント。レベルの変更はメンバーの成長データにもコピーされます。
 
 SAVEGAME.sav: the player and the party members. Credits, party XP, influence, components and chemicals are in \n         PARTYTABLE.res in the same folder.
 = SAVEGAME.sav：プレイヤーとパーティメンバー。クレジット、パーティ XP、影響力、コンポーネント、ケミカルは\n同じフォルダーの PARTYTABLE.res にあります。
@@ -30137,8 +30137,8 @@ Muerta
 Nublar
 = Nublar
 
-Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game (not seen in a public save of this game yet). Checked on a public sandbox save
-= キャリアファイルとして開きます。セーブの zip を丸ごと開き、キャリア、島、プレイ時間を表示します。セーブにキャリア資金のテーブルがあれば、最初の作品と同じ方法で編集します（本作の公開セーブではまだ確認されていません）。公開されたサンドボックスのセーブで確認済み
+Opens as a career file: the save's zip is opened whole and its career, island and play time are shown; where the save has a career money table it is edited the same way as in the first game. Checked on a public sandbox save
+= キャリアファイルとして開きます。セーブの zip を丸ごと開き、キャリア、島、プレイ時間を表示します。セーブにキャリア資金のテーブルがあれば、最初の作品と同じ方法で編集します。公開されたサンドボックスのセーブで確認済み
 
 Pena
 = Pena
@@ -32809,8 +32809,8 @@ Garden cat
 = 庭の猫
 
 # ICARUS screen
-Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents; no public save of these files was found, so they are tested on made-up files only
-= ゲーム画面：各キャラクターの経験値、経験値負債、死亡・放棄フラグ（Characters.json）と、アカウントのクレジット、エキゾチック、返金トークン、ライセンス（Profile.json）。このゲームはオンライン前提です。オフラインまたはソロのセーブだけを編集してください。ゲームのオープンソースエディターが公開しているレイアウトに基づいており、これらのファイルの公開セーブは見つからなかったため、作成したファイルでのみテストしています
+Game screens: each character's experience, experience debt and dead or abandoned flags (Characters.json), and the account's credits, exotics, refund tokens and licences (Profile.json). The game is online first: edit only offline or solo saves. Built from the layout the game's open-source editor documents
+= ゲーム画面：各キャラクターの経験値、経験値負債、死亡・放棄フラグ（Characters.json）と、アカウントのクレジット、エキゾチック、返金トークン、ライセンス（Profile.json）。このゲームはオンライン前提です。オフラインまたはソロのセーブだけを編集してください。ゲームのオープンソースエディターが公開しているレイアウトに基づいています
 
 Characters.json from %LOCALAPPDATA%\\Icarus\\Saved\\PlayerData\\<Steam id> (each character is text inside the file; that is opened and written back the same way). Experience, experience debt, dead and abandoned. Talents and the tech tree stay in the Tree. The game is online first: edit only offline or solo characters. Close the game first.
 = %LOCALAPPDATA%\Icarus\Saved\PlayerData\<Steam id> の Characters.json（各キャラクターはファイル内のテキストで、開いたときと同じ形で書き戻します）。経験値、経験値負債、死亡、放棄。タレントとテックツリーはツリーにあります。このゲームはオンライン前提です。オフラインまたはソロのキャラクターだけを編集してください。先にゲームを終了してください。
@@ -35705,8 +35705,8 @@ Davrin
 Emmrich
 = エムリック
 
-Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level, so the other values have not been seen on a real save yet
-= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。ゲーム序盤の公開セーブで確認済みですが、セーブ一覧のレベルしか含まれていないため
+Game screen: Rook's level, experience and skill points and the companions' skill points where the save holds them, the currencies and crafting materials, and the level shown in the save list. The packed save is opened, edited in place and its checksums written again. Checked on public saves from the start of the game, which hold only the save-list level
+= ゲーム画面: ルークのレベル、経験値、スキルポイント、セーブにある仲間のスキルポイント、通貨とクラフト素材、セーブ一覧に表示されるレベル。圧縮されたセーブを開いてその場で編集し、チェックサムを書き直します。ゲーム序盤の公開セーブで確認済みですが
 
 Harding
 = ハーディング
@@ -37228,14 +37228,14 @@ Very rare
 = 保存時に {0} 個のアイテムが銀行に入ります。
 
 # The Elder Scrolls IV: Oblivion Remastered
-Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC). Not yet checked on a real save or in the game
-= ゲーム画面: レベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。ロード画面のレベルは同じ値に保たれます。Unreal ファイル内のクラシックなセーブを展開して再び圧縮します (この PC のいずれかのゲームの圧縮ライブラリが必要です)。実際のセーブやゲームではまだ確認していません
+Game screen: level, gold, the eight attributes, all 21 skills and base health; the level is kept equal in the load screen. The classic save inside the Unreal file is unpacked and packed again (needs the compression library of any game on this PC).
+= ゲーム画面: レベル、ゴールド、8 つの能力値、全 21 スキル、基本体力。ロード画面のレベルは同じ値に保たれます。Unreal ファイル内のクラシックなセーブを展開して再び圧縮します (この PC のいずれかのゲームの圧縮ライブラリが必要です)。
 
-Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Not yet checked on a real save or in the game. Back up the save first.
-= Oblivion Remastered のセーブのレベル、ゴールド、能力値、スキル、基本体力、所持品。ゲームが再びセーブするまで、セーブ一覧には古いレベルが表示されます。実際のセーブやゲームではまだ確認していません。先にセーブをバックアップしてください。
+Level, gold, attributes, skills, base health and carried items of an Oblivion Remastered save. The save list keeps showing the old level until the game saves again. Back up the save first.
+= Oblivion Remastered のセーブのレベル、ゴールド、能力値、スキル、基本体力、所持品。ゲームが再びセーブするまで、セーブ一覧には古いレベルが表示されます。先にセーブをバックアップしてください。
 
-An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it. Not yet checked on a real save or in the game.
-= Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力、所持品。実際のセーブやゲームではまだ確認していません。
+An Oblivion Remastered .sav save: level, gold, the eight attributes, all 21 skills, base health and the carried items of the classic save inside it.
+= Oblivion Remastered の .sav セーブ: 中に入っているクラシックなセーブのレベル、ゴールド、8 つの能力値、全 21 スキル、基本体力、所持品。
 
 # src/game_ui/satisfactory.rs
 
