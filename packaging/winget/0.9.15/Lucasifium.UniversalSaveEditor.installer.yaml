@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+PackageIdentifier: Lucasifium.UniversalSaveEditor
+PackageVersion: 0.9.15
+InstallerType: portable
+Commands:
+- UniversalSaveEditor
+ReleaseDate: 2026-12-18
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.15/UniversalSaveEditor-0.9.15-windows-x64.exe
+  InstallerSha256: DE27786A8EB34341BF694E4581B6954BC88EFAD63AE3BB9B041845FCF44929EA
+- Architecture: arm64
+  InstallerUrl: https://github.com/Lucasifium/universal-save-editor/releases/download/v0.9.15/UniversalSaveEditor-0.9.15-windows-arm64.exe
+  InstallerSha256: 9933126A60081E9DD3239F62024D9B239FE0612E70FF537D3B859FE10BE9DFCF
+ManifestType: installer
+ManifestVersion: 1.9.0

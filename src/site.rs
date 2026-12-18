@@ -505,7 +505,7 @@ impl Chrome {
             dark: "Dark theme".into(),
             to_light: "Switch to light theme".into(),
             to_dark: "Switch to dark theme".into(),
-            footer: format!(r#"Universal Save Editor is free, with no ads, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.<br><a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
+            footer: format!(r#"Universal Save Editor is free, with no ads or tracking, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.<br><a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
             og_alt: format!("Universal Save Editor: free, offline save editor for {}+ ({}) games", GAMES.len() / 10 * 10, GAMES.len()),
             dl_windows: "Download for Windows".into(),
             dl_version: "Version {0}:".into(),
@@ -1581,7 +1581,7 @@ fn build_site() {
     let questions_html: String = questions.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
     let body = format!(
         r#"<section class="hero"><div><h1>Free save editor for {many}+ ({n}) games, online or offline</h1>
-<p class="lead">Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be.</p>
+<p class="lead">Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be. Use the offline download or the browser version: neither has ads or tracking.</p>
 <div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Browser</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
 <section class="feature"><div><h2>Save manager built in</h2><p>Every time you save, the editor backs up the file first, automatically. Make a named backup before a boss or a big choice, restore any backup with one click, compare two of them, or put a save aside to start a new game and come back to it later. Backups stay next to your saves, on your computer.</p><a class="btn alt" href="save-manager/">How the save manager works</a></div></section>

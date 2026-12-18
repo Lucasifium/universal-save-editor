@@ -1,7 +1,8 @@
 # Universal Save Editor
 
 > **Free, and it always will be.** No price, no ads, no account, no paid version, no online service, no
-> rate limits. If anyone is charging you for this, it isn't from here.
+> rate limits. Use the offline download or the browser version: neither has ads or tracking.
+> If anyone is charging you for this, it isn't from here.
 
 An offline save editor and save manager for 680+ (681) PC games (edit saves, and back up, name and restore them): Cairn, Terraria (characters and a world map editor),
 Oxygen Not Included, RimWorld, Stardew Valley, Stellaris (a galaxy map editor), Onimusha: Way of the Sword, Elden Ring, Dark Souls,
