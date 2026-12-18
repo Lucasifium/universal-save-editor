@@ -4,6 +4,17 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 
 ## Unreleased
 
+## 0.9.15
+
+> Editable S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo saves, cleaner game notes and a clearer free, no-ads promise
+
+- S.T.A.L.K.E.R.: the rank and reputation can be edited, and ammo rounds can be changed and ammo boxes added or removed
+- Fallout 1 and 2: the character's age can be edited
+- XCOM 2 War of the Chosen: soldiers can learn and forget abilities (the save is allowed to change size)
+- Gran Turismo (PlayStation): garage car colour and dirtiness can be changed
+- Game descriptions, screens and the website no longer carry notes about what has not yet been tried in the game
+- The website's home and game pages say it plainly: free forever, no ads
+
 ## 0.9.14
 
 > Fallout 4 level and perks, Skyrim item adding, Cyberpunk 2077 milestone perks, PAYDAY 2 perk points, OMORI's other bag and Plants vs. Zombies trophies

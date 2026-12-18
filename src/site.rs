@@ -505,7 +505,7 @@ impl Chrome {
             dark: "Dark theme".into(),
             to_light: "Switch to light theme".into(),
             to_dark: "Switch to dark theme".into(),
-            footer: format!(r#"Universal Save Editor is free, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.<br><a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
+            footer: format!(r#"Universal Save Editor is free, with no ads, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.<br><a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
             og_alt: format!("Universal Save Editor: free, offline save editor for {}+ ({}) games", GAMES.len() / 10 * 10, GAMES.len()),
             dl_windows: "Download for Windows".into(),
             dl_version: "Version {0}:".into(),
@@ -700,7 +700,7 @@ fn save_manager_body() -> String {
     format!(
         r#"<section class="hero game"><div><h1>Save manager for your game saves</h1>
 <p class="lead">Universal Save Editor keeps backups of your saves on your own computer. Make a named backup before a hard fight or a big choice, restore any backup in one click, or put a save aside to start a new game and come back to it later. It works for every game the editor opens, whether or not you edit anything.</p>
-<div class="badges"><span class="badge free">Free forever</span><span class="badge">Offline</span><span class="badge">Open source</span></div>
+<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a></div>
 <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="row"><div class="k"><span>Before the final boss</span><b>Named</b></div></div><div class="row"><div class="k"><span>Today 14:02</span><b>Automatic</b></div></div><div class="row"><div class="k"><span>Today 13:47</span><b>Automatic</b></div></div><div class="row"><div class="k"><span>Restore this backup</span><b>&#8634;</b></div></div></div></section>
 <h2>What it does</h2>
@@ -831,7 +831,7 @@ fn guide_page_body(g: &guides::Guide) -> String {
     format!(
         r#"<section class="hero game"><div><h1>{engine} save editor</h1>
 <p class="lead">{lead}</p>
-<div class="badges"><span class="badge free">Free forever</span><span class="badge">Offline</span><span class="badge">Open source</span></div>
+<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span></div>
 {DOWNLOAD_BUTTON}<a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2 id="{anchor}">Where {engine} saves live</h2>
 {where_list}{body}
@@ -873,7 +873,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
     format!(
         r#"<section class="hero game"><div><h1>Pokémon save editor</h1>
 <p class="lead">Edit the mainline Pokémon games of every generation, from Red and Blue to Scarlet and Violet, with Universal Save Editor: a free, offline save editor that runs on your own computer. Change your trainer, money and badges, fill your bag, and edit any Pokémon in your party or PC boxes. The games' encryption and checksums are handled for you.</p>
-<div class="badges"><span class="badge free">Free forever</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Game screen</span></div>
+<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Game screen</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2>Generations I to III</h2>
 <p>Red, Blue and Yellow; Gold, Silver and Crystal; Ruby, Sapphire, Emerald, FireRed and LeafGreen.</p>
@@ -1499,7 +1499,7 @@ fn build_site() {
             body,
             r#"<section class="hero game"><div><h1>{h} save editor</h1>
 <p class="lead">Edit your {n} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {many}+ ({total}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.</p>
-<div class="badges"><span class="badge free">Free forever</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">{lvl}</span>{confirmed}</div>
+<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">{lvl}</span>{confirmed}</div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2>What you can edit</h2>
 <div class="card what">{what}</div>
@@ -1582,7 +1582,7 @@ fn build_site() {
     let body = format!(
         r#"<section class="hero"><div><h1>Free save editor for {many}+ ({n}) games, online or offline</h1>
 <p class="lead">Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be.</p>
-<div class="badges"><span class="badge free">Free forever</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Browser</span></div>
+<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Browser</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
 <section class="feature"><div><h2>Save manager built in</h2><p>Every time you save, the editor backs up the file first, automatically. Make a named backup before a boss or a big choice, restore any backup with one click, compare two of them, or put a save aside to start a new game and come back to it later. Backups stay next to your saves, on your computer.</p><a class="btn alt" href="save-manager/">How the save manager works</a></div></section>
 <div class="card"><strong>Save editor online.</strong> Don't want to run a program? <a href="{WEB_APP}">The browser version</a> is the same editor, running inside the web page on your own computer: your save is never uploaded. It can't search your folders for saves or back them up for you, so open the file yourself and keep a copy; saving downloads the edited file (Chrome and Edge can also save back to the same file, keeping the original in the browser first). After the first visit it opens without a connection too. A few saves need the downloaded app (SQLite saves, and Palworld or Hogwarts Legacy saves).</div>
