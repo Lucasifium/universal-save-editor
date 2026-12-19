@@ -12,50 +12,20 @@ The {0} screen in Universal Save Editor, with a save open
 {0} in the editor
 = {0} no editor
 
-Is it safe to edit a save file?
-= É seguro editar um arquivo de save?
-
-The downloaded app backs up the old file before every save, then reads the new file back and checks it before replacing anything. If the game doesn't like an edit, restore the backup from <em>Backups</em>. In the browser version, keep a copy of the original yourself (in Chrome and Edge, <em>Open to save in place</em> also keeps one in the browser before the first save).
-= O app baixado faz um backup do arquivo antigo antes de cada gravação, depois lê o arquivo novo de volta e o confere antes de substituir qualquer coisa. Se o jogo não aceitar uma alteração, restaure o backup em <em>Backups</em>. Na versão para navegador, guarde você mesmo uma cópia do original (no Chrome e no Edge, <em>Abrir para salvar no próprio arquivo</em> também guarda uma cópia no navegador antes da primeira gravação).
-
 Do I have to upload my save?
 = Preciso enviar meu save para algum lugar?
-
-No. The editor is a program on your own computer and works offline. <a href="{0}">The browser version</a> also runs on your computer, inside the page, and never uploads the save.
-= Não. O editor é um programa no seu próprio computador e funciona offline. <a href="{0}">A versão para navegador</a> também roda no seu computador, dentro da página, e nunca envia o save.
-
-Which games does it work with?
-= Com quais jogos funciona?
-
-{1}+ ({2}) games are <a href="{3}">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search.
-= {1}+ ({2}) jogos estão <a href="{3}">na página inicial em inglês</a>, cada um com uma página que diz o que pode ser alterado e onde ficam seus saves. Saves de jogos que não estão na lista muitas vezes também abrem: como valores com nome, quando o formato é comum, ou pela busca de valores.
 
 Does it work on Steam Deck, Linux and Mac?
 = Funciona no Steam Deck, no Linux e no Mac?
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.
-= Sim. Há downloads para Windows, Linux e macOS. No Linux e no Steam Deck, <em>Encontrar os saves do meu jogo</em> também procura dentro dos prefixos do Proton e do Wine, onde o Steam Play guarda os saves de jogos de Windows.
-
 Can I use edited saves online?
 = Posso usar saves editados online?
-
-Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.
-= Saves editados são para jogar sozinho. Não os use em modos online ou multijogador, onde podem violar regras ou fazer sua conta ser sinalizada.
 
 Does it cost anything?
 = Custa alguma coisa?
 
-No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.
-= Não. É gratuito e sempre será: sem anúncios, sem conta e sem limites. O código é aberto, sob a GPL-3.0.
-
 Free offline save editor for {0}+ ({1}) games
 = Editor de saves gratuito e offline para {0}+ ({1}) jogos
-
-Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be.
-= O Universal Save Editor é um editor e gerenciador de saves para jogos de PC. Abra um arquivo de save, altere dinheiro, níveis, itens e atributos e salve de volta. Ele roda no seu próprio computador: sem envios, sem contas, sem limites, e o app baixado faz um backup de cada save antes de alterá-lo. É gratuito e sempre será.
-
-Free forever
-= Grátis para sempre
 
 Offline
 = Offline
@@ -81,9 +51,6 @@ Every time you save, the editor backs up the file first, automatically. Make a n
 How the save manager works
 = Como o gerenciador de saves funciona
 
-<strong>Don't want to run a program?</strong> <a href="{0}">The browser version</a> is the same editor, running inside the web page on your own computer: your save is never uploaded. It can't search your folders for saves or back them up for you, so open the file yourself and keep a copy; saving downloads the edited file (Chrome and Edge can also save back to the same file, keeping the original in the browser first). After the first visit it opens without a connection too.
-= <strong>Não quer executar um programa?</strong> <a href="{0}">A versão para navegador</a> é o mesmo editor, rodando dentro da página web no seu próprio computador: seu save nunca é enviado. Ela não consegue procurar saves nas suas pastas nem fazer backups por você, então abra o arquivo você mesmo e guarde uma cópia; ao salvar, o arquivo editado é baixado (o Chrome e o Edge também podem salvar no mesmo arquivo, guardando antes o original no navegador). Depois da primeira visita, ela também abre sem conexão.
-
 What is a save editor?
 = O que é um editor de saves?
 
@@ -101,36 +68,6 @@ In the downloaded app, choose <em>Find my game's saves</em> and pick your game. 
 
 Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.
 = Altere o que quiser. {0} jogos abrem em uma tela feita para eles, com cada valor nomeado; os outros saves abrem como uma lista de valores ou pela busca de valores.
-
-Save. The downloaded app backs up the old file first and reads the new one back to check it before replacing anything; the browser version downloads the edited file (or, in Chrome and Edge, can write it back to the same file), so keep a copy of the original. Then load the save in your game.
-= Salve. O app baixado faz primeiro um backup do arquivo antigo e lê o novo de volta para conferir antes de substituir qualquer coisa; a versão para navegador baixa o arquivo editado (no Chrome e no Edge, também pode gravar no mesmo arquivo), então guarde uma cópia do original. Depois carregue o save no seu jogo.
-
-Why download a save editor?
-= Por que baixar um editor de saves?
-
-<li><strong>Free, forever.</strong> No price, no ads, no account, no paid tier.</li>
-= <li><strong>Grátis para sempre.</strong> Sem preço, sem anúncios, sem conta, sem plano pago.</li>
-
-<li><strong>Offline.</strong> Your save never leaves your computer: nothing is uploaded, so there are no file size limits, queues or rate limits.</li>
-= <li><strong>Offline.</strong> Seu save nunca sai do seu computador: nada é enviado, então não há limite de tamanho de arquivo, filas nem limites de uso.</li>
-
-<li><strong>Safe.</strong> Every save is checked by reading it back before it's written, and the old file is backed up first (Backups &rsaquo; Open save manager).</li>
-= <li><strong>Seguro.</strong> Cada save é conferido por releitura antes de ser gravado, e o arquivo antigo recebe um backup primeiro (Backups &rsaquo; Abrir o gerenciador de saves).</li>
-
-<li><strong>Works on games it doesn't know.</strong> Value search finds a number you know, or one you don't (a health bar, a hidden counter): scan, play, save, then keep what increased, decreased, changed or stayed the same.</li>
-= <li><strong>Funciona em jogos que ele não conhece.</strong> A busca de valores encontra um número que você sabe, ou um que você não sabe (uma barra de vida, um contador oculto): escaneie, jogue, salve e fique com o que aumentou, diminuiu, mudou ou ficou igual.</li>
-
-<li><strong>Linux and Steam Deck.</strong> <em>Find my game's saves</em> also looks inside Proton and Wine prefixes, where Windows games run through Steam Play keep their saves.</li>
-= <li><strong>Linux e Steam Deck.</strong> <em>Encontrar os saves do meu jogo</em> também procura dentro dos prefixos do Proton e do Wine, onde os jogos de Windows executados pelo Steam Play guardam seus saves.</li>
-
-<li><strong>In your language.</strong> Menus and messages in English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese, following the system language.</li>
-= <li><strong>No seu idioma.</strong> Menus e mensagens em inglês, alemão, espanhol, francês, italiano, polonês, turco, russo, português do Brasil, japonês, coreano, chinês simplificado e chinês tradicional, de acordo com o idioma do sistema.</li>
-
-<li><strong>Save manager (toolbar button).</strong> Automatic and named backups kept in a folder next to each save, where no game loads them. Restore any backup (the current save is backed up first), compare it, or back up and start a new game on a one-save game and restore the old one later. Every backup is flushed to disk and checked before anything is replaced.</li>
-= <li><strong>Gerenciador de saves (botão da barra de ferramentas).</strong> Backups automáticos e com nome guardados em uma pasta ao lado de cada save, onde nenhum jogo os carrega. Restaure qualquer backup (o save atual recebe um backup antes), compare-o, ou faça um backup e comece um jogo novo em um jogo de save único e restaure o antigo depois. Cada backup é gravado no disco e conferido antes de substituir qualquer coisa.</li>
-
-<li><strong>Open source.</strong> Anyone can read the code (GPL-3.0).</li>
-= <li><strong>Código aberto.</strong> Qualquer pessoa pode ler o código (GPL-3.0).</li>
 
 Questions about save editing
 = Perguntas sobre a edição de saves
@@ -183,9 +120,6 @@ Switch to light theme
 Switch to dark theme
 = Mudar para o tema escuro
 
-Universal Save Editor is free, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.
-= O Universal Save Editor é gratuito e sempre será. Código aberto sob a GPL-3.0. Sem ligação com nenhuma desenvolvedora ou publicadora de jogos; nomes de jogos e marcas pertencem aos seus donos. Mantenha sempre um backup dos seus saves.
-
 Questions and ideas
 = Perguntas e ideias
 
@@ -216,32 +150,8 @@ Free, offline {0} save editor for PC. Change your values, with a backup before e
 {0} save editor: free and offline | Universal Save Editor
 = Editor de saves de {0}: grátis e offline | Universal Save Editor
 
-Where is the {0} save file?
-= Onde fica o arquivo de save de {0}?
-
-Usually in <code>{0}</code>, in files named <code>{1}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {2}.
-= Normalmente em <code>{0}</code>, em arquivos chamados <code>{1}</code>. O editor baixado encontra para você: escolha <em>Encontrar os saves do meu jogo</em> e selecione {2}.
-
-Will {0} still load an edited save?
-= {0} ainda vai carregar um save editado?
-
-The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.
-= O editor grava o save de volta no mesmo formato que o jogo usa e lê o arquivo novo de volta para conferir antes de substituir qualquer coisa. O original recebe um backup antes; se algo parecer errado no jogo, restaure-o em <em>Backups</em>.
-
-Can I edit {0} saves on Steam Deck or Linux?
-= Posso editar saves de {0} no Steam Deck ou no Linux?
-
-Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.
-= Sim. Há uma versão para Linux, e <em>Encontrar os saves do meu jogo</em> também procura dentro dos prefixos do Proton e do Wine, onde o Steam Play guarda os saves de jogos de Windows.
-
 Can I edit my {0} save in the browser?
 = Posso editar meu save de {0} no navegador?
-
-Yes. <a href="{0}">The browser version</a> runs on your own computer and never uploads the save. Open the file yourself and keep a copy, because saving downloads the edited file instead of backing up the old one. In Chrome and Edge it can also save back to the same file, keeping the original in the browser first.
-= Sim. <a href="{0}">A versão para navegador</a> roda no seu próprio computador e nunca envia o save. Abra o arquivo você mesmo e guarde uma cópia, porque ao salvar o arquivo editado é baixado em vez de fazer um backup do antigo. No Chrome e no Edge, ela também pode salvar no mesmo arquivo, guardando antes o original no navegador.
-
-Is it safe to use with online play?
-= É seguro usar no jogo online?
 
 {0} save editor screen with a save open
 = Tela do editor de saves de {0} com um save aberto
@@ -251,9 +161,6 @@ The {0} screen in Universal Save Editor, opened on an example save. Select the p
 
 {0} save editor
 = Editor de saves de {0}
-
-Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ ({2}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.
-= Edite seu save de {0} no seu próprio PC com o Universal Save Editor, um editor e gerenciador de saves gratuito e offline para {1}+ ({2}) jogos. Faça backups, restaure e comece novas partidas na mesma janela. Nada é enviado e não há limites.
 
 What you can edit
 = O que você pode editar
@@ -270,14 +177,8 @@ Folder:
 Files:
 = Arquivos:
 
-You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick {0}, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)
-= Você não precisa procurar sozinho: no editor, escolha <em>Encontrar os saves do meu jogo</em>, selecione {0} e ele lista os saves que encontrar. (A versão para navegador não consegue vasculhar suas pastas: abra você mesmo o arquivo desta pasta.)
-
 How to edit your {0} save
 = Como editar seu save de {0}
-
-<a href="{0}">Download Universal Save Editor</a> for Windows, macOS or Linux; just run it. Rather not install anything? <a href="{1}">Use it in your browser</a> instead: it runs on your computer too, and saving downloads the edited file (Chrome and Edge can save back to the same file).
-= <a href="{0}">Baixe o Universal Save Editor</a> para Windows, macOS ou Linux e é só executar. Prefere não instalar nada? <a href="{1}">Use-o no navegador</a>: ele também roda no seu computador, e ao salvar o arquivo editado é baixado (o Chrome e o Edge podem salvar no mesmo arquivo).
 
 Close the game, so it doesn't write over your changes.
 = Feche o jogo para que ele não sobrescreva suas alterações.
@@ -297,12 +198,6 @@ Did it work in your game?
 Tried an edit in {0}? <a href="{1}">Tell us whether it worked</a>. It takes a minute, and no save is sent.
 = Testou uma edição em {0}? <a href="{1}">Conte-nos se funcionou</a>. Leva um minuto, e nenhum save é enviado.
 
-Why use it
-= Por que usar
-
-Edited saves are for single-player play. Don't use them in online or multiplayer modes.
-= Saves editados são para jogar sozinho. Não os use em modos online ou multijogador.
-
 More save editors
 = Mais editores de saves
 
@@ -315,6 +210,170 @@ Confirmed in game
 Edited saves of this game have been reported to load and work in the game.
 = Foi relatado que saves editados deste jogo carregam e funcionam no jogo.
 
-# Skip link
 Skip to content
 = Pular para o conteúdo
+
+No. There's no price, no ads, no account and no paid version. The code is open source under the GPL-3.0.
+= Não. Não tem preço, anúncios, conta nem versão paga. O código é aberto sob a GPL-3.0.
+
+No. The download is a program that runs on your own computer, offline. <a href="{0}">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere.
+= Não. O download é um programa que roda offline no seu próprio computador. <a href="{0}">A versão para navegador</a> roda dentro da página, também no seu computador, e nunca envia o save para lugar nenhum.
+
+Will the game still load an edited save?
+= O jogo ainda vai carregar um save editado?
+
+The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
+= O editor grava o save de volta no formato do próprio jogo e lê o arquivo novo para conferir antes de substituir qualquer coisa. O download também faz antes um backup do arquivo antigo, então se o jogo não gostar de uma mudança, restaure em <em>Backups</em>. Mesmo assim um jogo pode se confundir com um valor que nunca espera, como um item que você ainda não pode ter, então mude um pouco de cada vez.
+
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
+= Sim. Há downloads para Windows, Linux e macOS. No Linux e no Steam Deck, <em>Encontrar os saves do meu jogo</em> também procura nas pastas do Proton e do Wine onde o Steam Play guarda os saves dos jogos de Windows.
+
+It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.
+= Ele lista os jogos com saves no seu computador, os mais recentes primeiro. Também procura em bibliotecas da Steam em outros discos e nas pastas do Proton e do Wine usadas no Linux e no Steam Deck.
+
+If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
+= Se o jogo ou uma sincronização na nuvem mudar um save depois que você o abrir, o editor pergunta antes de sobrescrevê-lo.
+
+For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.
+= Para jogos sem tela própria, a busca de valores encontra um número que você conhece, como seu ouro, ou um que não conhece, como uma barra de vida: salve, jogue, salve de novo e fique com o que subiu ou desceu.
+
+You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
+= Você pode dar nome aos valores que encontrou e usar esses nomes em todo save daquele jogo, ou compartilhá-los como um pequeno arquivo de modelo.
+
+Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.
+= Saves do app Xbox e do PC Game Pass abrem com as mesmas telas dos saves da Steam, e podem ser copiados para onde a versão Steam do jogo os procura.
+
+You can open several saves in tabs and copy a value, or a whole inventory, from one to another.
+= Você pode abrir vários saves em abas e copiar um valor, ou um inventário inteiro, de um para outro.
+
+It can set, add to or multiply many values at once, and keep a set of changes as a preset for your next save.
+= Ele pode definir, somar ou multiplicar muitos valores de uma vez, e guardar um conjunto de mudanças como predefinição para o próximo save.
+
+Menus and messages come in 13 languages and follow your system language.
+= Menus e mensagens estão em 13 idiomas e seguem o idioma do seu sistema.
+
+Universal Save Editor opens the save files of PC games so you can change money, levels, items and stats, then save them back. It runs on your own computer, as a download or in your browser.
+= O Universal Save Editor abre os arquivos de save de jogos de PC para você mudar dinheiro, níveis, itens e atributos e salvar de volta. Ele roda no seu próprio computador, como download ou no navegador.
+
+Free
+= Grátis
+
+Save editor online
+= Editor de saves online
+
+Don't want to install anything? <a href="{0}">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
+= Não quer instalar nada? <a href="{0}">A versão para navegador</a> é o mesmo editor, rodando dentro da página no seu próprio computador. Ela não consegue procurar nas suas pastas nem guardar backups, então abra o save você mesmo e guarde uma cópia. Salvar baixa o arquivo editado, e o Chrome e o Edge também podem gravá-lo no mesmo lugar.
+
+Save, then load the save in your game. In the browser version, keep a copy of the original yourself.
+= Salve e carregue o save no jogo. Na versão para navegador, guarde você mesmo uma cópia do original.
+
+What else it does
+= O que mais ele faz
+
+How games are checked
+= Como os jogos são conferidos
+
+{0} game screens have been tried on real saves from public collections, with their values checked one by one.
+= {0} telas de jogos foram testadas com saves reais de coleções públicas, com os valores conferidos um por um.
+
+When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
+= Quando você testar uma mudança no seu jogo, o formulário no fim da página do jogo permite contar se funcionou.
+
+More questions, from Windows warnings to Scoop, are answered in the <a href="{0}">FAQ</a>.
+= Mais perguntas, dos avisos do Windows ao Scoop, são respondidas nas <a href="{0}">perguntas frequentes</a>.
+
+Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners.
+= O Universal Save Editor é grátis e de código aberto sob a GPL-3.0. Não tem ligação com nenhum desenvolvedor ou distribuidora de jogos, e os nomes e marcas dos jogos pertencem a seus donos.
+
+FAQ
+= Perguntas frequentes
+
+What can't the browser version do?
+= O que a versão para navegador não faz?
+
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download.
+= <a href="{0}">A versão para navegador</a> não consegue procurar saves nas suas pastas nem fazer backup deles, então abra o save você mesmo e guarde uma cópia. Salvar baixa o arquivo editado. No Chrome e no Edge ela pode gravar no mesmo arquivo. Depois da primeira visita funciona sem conexão. Saves de Palworld e Hogwarts Legacy, e outros saves SQLite, precisam do download.
+
+Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
+= Use só no modo para um jogador. Em modos online ou multijogador, um save editado pode quebrar as regras do jogo ou fazer sua conta ser marcada.
+
+My game isn't listed. Can I still edit it?
+= Meu jogo não está na lista. Ainda posso editá-lo?
+
+Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href="{1}">ask for the game</a>.
+= Muitas vezes, sim. Saves em formatos comuns abrem como uma lista de valores com nome. Para o resto, a busca de valores encontra um número que você conhece, como seu ouro, para você mudar. Você também pode <a href="{1}">pedir o jogo</a>.
+
+Why does Windows warn me about the download?
+= Por que o Windows avisa sobre o download?
+
+The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href="{2}">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux.
+= Os downloads ainda não têm assinatura de código, então o Windows não os reconhece. Clique em <em>Mais informações</em> e depois em <em>Executar assim mesmo</em>. Para conferir um download, compare com o <code>SHA256SUMS.txt</code> da <a href="{2}">página de versões</a>, usando <code>certutil -hashfile &lt;file&gt; SHA256</code> no Windows, <code>shasum -a 256 &lt;file&gt;</code> no macOS ou <code>sha256sum &lt;file&gt;</code> no Linux.
+
+Can I install it with Scoop?
+= Posso instalar com o Scoop?
+
+Yes. Run <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code>. Scoop checks the download and adds a Start menu shortcut, and <code>scoop update universal-save-editor</code> gets new versions.
+= Sim. Rode <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code>. O Scoop confere o download e cria um atalho no menu Iniciar, e <code>scoop update universal-save-editor</code> instala as versões novas.
+
+Does the program connect to the internet?
+= O programa se conecta à internet?
+
+Only to check for updates, and only if you say yes when it asks on first launch. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>.
+= Só para procurar atualizações, e só se você disser sim quando ele perguntar na primeira vez que abrir. Aí ele pergunta ao GitHub ao iniciar se há uma versão mais nova e mostra um link se houver. Nada mais é enviado. Você pode desligar isso em <em>Preferências</em>.
+
+How do I get a backup back?
+= Como recupero um backup?
+
+In the download, press <em>Save manager</em> in the toolbar and pick the backup. The save you have now is backed up before it's replaced, so you can go back again. <a href="{3}">More about the save manager</a>.
+= No download, clique em <em>Gerenciador de saves</em> na barra de ferramentas e escolha o backup. O save atual ganha um backup antes de ser substituído, então dá para voltar de novo. <a href="{3}">Mais sobre o gerenciador de saves</a>.
+
+Which languages does it come in?
+= Em quais idiomas ele está?
+
+English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese. It follows your system language, and you can change it in <em>Preferences</em>.
+= Inglês, alemão, espanhol, francês, italiano, polonês, turco, russo, português do Brasil, japonês, coreano, chinês simplificado e chinês tradicional. Ele segue o idioma do seu sistema, e você pode mudar em <em>Preferências</em>.
+
+Questions about Universal Save Editor
+= Perguntas sobre o Universal Save Editor
+
+These answers apply to every game. Each game's own page says where its saves are and what you can change.
+= Estas respostas valem para todos os jogos. A página de cada jogo diz onde ficam os saves e o que você pode mudar.
+
+Universal Save Editor
+= Universal Save Editor
+
+Answers about Universal Save Editor that apply to every game: cost, uploads, backups, Steam Deck and Linux, the browser version, online play and Windows warnings.
+= Respostas sobre o Universal Save Editor que valem para todos os jogos: preço, envio de arquivos, backups, Steam Deck e Linux, a versão para navegador, jogo online e avisos do Windows.
+
+Save Editor FAQ: Cost, Safety, Steam Deck and More | Universal Save Editor
+= Perguntas frequentes do editor de saves: preço, segurança, Steam Deck e mais | Universal Save Editor
+
+Can I use an edited {0} save online?
+= Posso usar online um save editado de {0}?
+
+Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account.
+= Use só no modo para um jogador. Modos online ou multijogador podem tratar um save editado como trapaça e marcar sua conta.
+
+Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
+= O Universal Save Editor tem uma tela feita para {0}, com nomes para itens e valores. Abra seu save, mude o que quiser e carregue no jogo.
+
+In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.
+= No editor baixado, <em>Encontrar os saves do meu jogo</em> lista os saves para você. Na versão para navegador, abra o arquivo desta pasta você mesmo.
+
+<a href="{0}">Download the editor</a> and run it, or <a href="{1}">open it in your browser</a>.
+= <a href="{0}">Baixe o editor</a> e abra, ou <a href="{1}">use no navegador</a>.
+
+Questions that apply to every game are answered in the <a href="{0}">FAQ</a>.
+= Perguntas que valem para todos os jogos são respondidas nas <a href="{0}">perguntas frequentes</a>.
+
+No. The browser version can't open {0} saves. Use the download for Windows, macOS or Linux.
+= Não. A versão para navegador não abre saves de {0}. Use o download para Windows, macOS ou Linux.
+
+Will Steam Cloud undo my {0} edits?
+= O Steam Cloud pode desfazer minhas mudanças em {0}?
+
+It can. {0} keeps its saves in Steam's cloud folder. Close the game and wait for Steam to finish syncing before you edit. If Steam reports a cloud conflict the next time you play, keep the files on this computer.
+= Pode. {0} guarda os saves na pasta de nuvem da Steam. Feche o jogo e espere a Steam terminar de sincronizar antes de editar. Se a Steam avisar de um conflito na nuvem da próxima vez que você jogar, fique com os arquivos deste computador.
+
+Players have confirmed {0} games so far.
+= Os jogadores já confirmaram {0} jogos.

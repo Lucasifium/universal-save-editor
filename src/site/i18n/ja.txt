@@ -12,50 +12,20 @@ The {0} screen in Universal Save Editor, with a save open
 {0} in the editor
 = エディターでの {0}
 
-Is it safe to edit a save file?
-= セーブデータを編集しても安全ですか？
-
-The downloaded app backs up the old file before every save, then reads the new file back and checks it before replacing anything. If the game doesn't like an edit, restore the backup from <em>Backups</em>. In the browser version, keep a copy of the original yourself (in Chrome and Edge, <em>Open to save in place</em> also keeps one in the browser before the first save).
-= ダウンロード版のアプリは、保存のたびに元のファイルをバックアップし、新しいファイルを読み直して確認してから置き換えます。ゲームが変更を受け付けないときは、<em>バックアップ</em>から元に戻せます。ブラウザ版では元のファイルを自分で保管してください（ChromeとEdgeでは、<em>同じファイルに保存できるように開く</em>を使うと、最初の保存の前にブラウザ内にも1つ保管されます）。
-
 Do I have to upload my save?
 = セーブデータをアップロードする必要はありますか？
-
-No. The editor is a program on your own computer and works offline. <a href="{0}">The browser version</a> also runs on your computer, inside the page, and never uploads the save.
-= いいえ。エディターはお使いのパソコン上で動くプログラムで、オフラインで使えます。<a href="{0}">ブラウザ版</a>もページの中でパソコン上で動作し、セーブデータを送信することはありません。
-
-Which games does it work with?
-= どのゲームに対応していますか？
-
-{1}+ ({2}) games are <a href="{3}">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search.
-= {1}本以上（{2}本）のゲームが<a href="{3}">英語のトップページ</a>に載っており、それぞれに、変更できる内容とセーブデータの場所を説明したページがあります。載っていないゲームのセーブデータも、一般的な形式なら名前付きの値として、またはデータ検索で開けることがよくあります。
 
 Does it work on Steam Deck, Linux and Mac?
 = Steam Deck、Linux、Macで使えますか？
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.
-= はい。Windows、Linux、macOS向けのダウンロードがあります。LinuxとSteam Deckでは、<em>自分のゲームのセーブデータを探す</em>が、Steam PlayがWindowsゲームのセーブデータを置くProtonやWineのプレフィックスの中も探します。
-
 Can I use edited saves online?
 = 編集したセーブデータをオンラインで使えますか？
-
-Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.
-= 編集したセーブデータは一人用のプレイ専用です。オンラインやマルチプレイのモードでは、規約違反になったりアカウントが制裁を受けたりするおそれがあるため、使わないでください。
 
 Does it cost anything?
 = 料金はかかりますか？
 
-No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.
-= いいえ。無料で、これからもずっと無料です。広告もアカウントも制限もありません。コードはGPL-3.0のオープンソースです。
-
 Free offline save editor for {0}+ ({1}) games
 = {0}本以上（{1}本）のゲームに対応した無料のオフラインセーブデータエディター
-
-Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be.
-= Universal Save Editor は、PCゲーム用のセーブデータエディター兼セーブマネージャーです。セーブデータのファイルを開き、お金やレベル、アイテム、ステータスを変更して、保存し直せます。お使いのパソコン上で動作し、アップロードもアカウントも制限もありません。ダウンロード版のアプリは、変更の前に必ずセーブデータをバックアップします。無料で、これからもずっと無料です。
-
-Free forever
-= ずっと無料
 
 Offline
 = オフライン
@@ -81,9 +51,6 @@ Every time you save, the editor backs up the file first, automatically. Make a n
 How the save manager works
 = セーブマネージャーの仕組み
 
-<strong>Don't want to run a program?</strong> <a href="{0}">The browser version</a> is the same editor, running inside the web page on your own computer: your save is never uploaded. It can't search your folders for saves or back them up for you, so open the file yourself and keep a copy; saving downloads the edited file (Chrome and Edge can also save back to the same file, keeping the original in the browser first). After the first visit it opens without a connection too.
-= <strong>プログラムを実行したくない場合は？</strong> <a href="{0}">ブラウザ版</a>は同じエディターが、お使いのパソコン上でウェブページの中で動くものです。セーブデータがアップロードされることはありません。フォルダ内のセーブデータの検索やバックアップはできないので、ファイルを自分で開き、コピーを取っておいてください。保存すると編集後のファイルがダウンロードされます（ChromeとEdgeでは同じファイルへの保存もでき、その前にブラウザ内に元のファイルを保管します）。初回の訪問後は、接続なしでも開けます。
-
 What is a save editor?
 = セーブデータエディターとは？
 
@@ -101,36 +68,6 @@ In the downloaded app, choose <em>Find my game's saves</em> and pick your game. 
 
 Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.
 = 好きなところを変更します。{0}本のゲームは専用に作られた画面で開き、すべての値に名前が付いています。それ以外のセーブデータは、値の一覧として、またはデータ検索で開きます。
-
-Save. The downloaded app backs up the old file first and reads the new one back to check it before replacing anything; the browser version downloads the edited file (or, in Chrome and Edge, can write it back to the same file), so keep a copy of the original. Then load the save in your game.
-= 保存します。ダウンロード版のアプリは、先に元のファイルをバックアップし、新しいファイルを読み直して確認してから置き換えます。ブラウザ版は編集後のファイルをダウンロードするので（ChromeとEdgeでは同じファイルへの書き戻しもできます）、元のファイルのコピーを取っておいてください。そのあと、ゲームでセーブデータを読み込みます。
-
-Why download a save editor?
-= セーブデータエディターをダウンロードする理由
-
-<li><strong>Free, forever.</strong> No price, no ads, no account, no paid tier.</li>
-= <li><strong>ずっと無料。</strong>料金も広告もアカウントも有料プランもありません。</li>
-
-<li><strong>Offline.</strong> Your save never leaves your computer: nothing is uploaded, so there are no file size limits, queues or rate limits.</li>
-= <li><strong>オフライン。</strong>セーブデータがパソコンの外に出ることはありません。何もアップロードしないので、ファイルサイズの上限も順番待ちも利用制限もありません。</li>
-
-<li><strong>Safe.</strong> Every save is checked by reading it back before it's written, and the old file is backed up first (Backups &rsaquo; Open save manager).</li>
-= <li><strong>安全。</strong>どのセーブデータも、書き込む前に読み直して確認し、元のファイルを先にバックアップします（バックアップ &rsaquo; セーブマネージャーを開く）。</li>
-
-<li><strong>Works on games it doesn't know.</strong> Value search finds a number you know, or one you don't (a health bar, a hidden counter): scan, play, save, then keep what increased, decreased, changed or stayed the same.</li>
-= <li><strong>未対応のゲームでも使えます。</strong>データ検索で、わかっている数値や、わからない数値（体力バーや隠しカウンターなど）を探せます。スキャンして、プレイし、保存して、増えたもの、減ったもの、変わったもの、変わらなかったものに絞り込みます。</li>
-
-<li><strong>Linux and Steam Deck.</strong> <em>Find my game's saves</em> also looks inside Proton and Wine prefixes, where Windows games run through Steam Play keep their saves.</li>
-= <li><strong>LinuxとSteam Deck。</strong><em>自分のゲームのセーブデータを探す</em>は、Steam Playで動くWindowsゲームがセーブデータを置くProtonやWineのプレフィックスの中も探します。</li>
-
-<li><strong>In your language.</strong> Menus and messages in English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese, following the system language.</li>
-= <li><strong>日本語に対応。</strong>メニューとメッセージは、英語、ドイツ語、スペイン語、フランス語、イタリア語、ポーランド語、トルコ語、ロシア語、ブラジルポルトガル語、日本語、韓国語、簡体字中国語、繁体字中国語で、システムの言語に合わせて表示されます。</li>
-
-<li><strong>Save manager (toolbar button).</strong> Automatic and named backups kept in a folder next to each save, where no game loads them. Restore any backup (the current save is backed up first), compare it, or back up and start a new game on a one-save game and restore the old one later. Every backup is flushed to disk and checked before anything is replaced.</li>
-= <li><strong>セーブマネージャー（ツールバーのボタン）。</strong>自動バックアップと名前付きバックアップを、各セーブデータの隣のフォルダに保存します。ゲームがそこを読み込むことはありません。好きなバックアップに戻したり（現在のセーブデータは先にバックアップされます）、比較したりできます。セーブデータが1つしかないゲームでは、バックアップして新しいゲームを始め、あとで元のセーブデータに戻すこともできます。どのバックアップも、置き換える前にディスクへ書き込み、確認します。</li>
-
-<li><strong>Open source.</strong> Anyone can read the code (GPL-3.0).</li>
-= <li><strong>オープンソース。</strong>誰でもコードを読めます（GPL-3.0）。</li>
 
 Questions about save editing
 = セーブデータの編集についてのよくある質問
@@ -183,9 +120,6 @@ Switch to light theme
 Switch to dark theme
 = ダークテーマに切り替える
 
-Universal Save Editor is free, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.
-= Universal Save Editor は無料で、これからもずっと無料です。GPL-3.0のオープンソースです。ゲームの開発元や販売元とは一切関係がなく、ゲーム名や商標はそれぞれの所有者に帰属します。セーブデータのバックアップは必ず取っておいてください。
-
 Questions and ideas
 = 質問とアイデア
 
@@ -216,32 +150,8 @@ Free, offline {0} save editor for PC. Change your values, with a backup before e
 {0} save editor: free and offline | Universal Save Editor
 = {0} セーブデータエディター：無料・オフライン | Universal Save Editor
 
-Where is the {0} save file?
-= {0} のセーブデータはどこにありますか？
-
-Usually in <code>{0}</code>, in files named <code>{1}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {2}.
-= たいてい <code>{0}</code> にあり、ファイル名は <code>{1}</code> です。ダウンロード版のエディターなら自動で見つけます。<em>自分のゲームのセーブデータを探す</em>を選び、{2} を選んでください。
-
-Will {0} still load an edited save?
-= {0} は編集したセーブデータを読み込めますか？
-
-The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.
-= エディターは、ゲームが使うのと同じ形式でセーブデータを書き戻し、置き換える前に新しいファイルを読み直して確認します。元のファイルは先にバックアップされるので、ゲーム内で何かおかしければ<em>バックアップ</em>から元に戻せます。
-
-Can I edit {0} saves on Steam Deck or Linux?
-= Steam DeckやLinuxで {0} のセーブデータを編集できますか？
-
-Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.
-= はい。Linux版があり、<em>自分のゲームのセーブデータを探す</em>は、Steam PlayがWindowsゲームのセーブデータを置くProtonやWineのプレフィックスの中も探します。
-
 Can I edit my {0} save in the browser?
 = ブラウザで {0} のセーブデータを編集できますか？
-
-Yes. <a href="{0}">The browser version</a> runs on your own computer and never uploads the save. Open the file yourself and keep a copy, because saving downloads the edited file instead of backing up the old one. In Chrome and Edge it can also save back to the same file, keeping the original in the browser first.
-= はい。<a href="{0}">ブラウザ版</a>はお使いのパソコン上で動作し、セーブデータをアップロードすることはありません。ファイルは自分で開き、コピーを取っておいてください。保存すると、古いファイルのバックアップではなく編集後のファイルがダウンロードされます。ChromeとEdgeでは同じファイルへの保存もでき、その前にブラウザ内に元のファイルを保管します。
-
-Is it safe to use with online play?
-= オンラインプレイで使っても安全ですか？
 
 {0} save editor screen with a save open
 = セーブデータを開いた {0} のセーブデータエディター画面
@@ -251,9 +161,6 @@ The {0} screen in Universal Save Editor, opened on an example save. Select the p
 
 {0} save editor
 = {0} セーブデータエディター
-
-Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ ({2}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.
-= Universal Save Editor で、お使いのPC上で {0} のセーブデータを編集できます。{1}本以上（{2}本）のゲームに対応した、無料のオフラインセーブデータエディター兼マネージャーです。バックアップ、復元、新しいプレイの開始も同じウィンドウで行えます。アップロードはなく、制限もありません。
 
 What you can edit
 = 編集できる内容
@@ -270,14 +177,8 @@ Folder:
 Files:
 = ファイル：
 
-You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick {0}, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)
-= 自分で探す必要はありません。エディターで<em>自分のゲームのセーブデータを探す</em>を選び、{0} を選ぶと、見つかったセーブデータが一覧表示されます。（ブラウザ版はフォルダの中を調べられないので、このフォルダにあるファイルを自分で開いてください。）
-
 How to edit your {0} save
 = {0} のセーブデータの編集のしかた
-
-<a href="{0}">Download Universal Save Editor</a> for Windows, macOS or Linux; just run it. Rather not install anything? <a href="{1}">Use it in your browser</a> instead: it runs on your computer too, and saving downloads the edited file (Chrome and Edge can save back to the same file).
-= Windows、macOS、Linux向けの <a href="{0}">Universal Save Editor をダウンロード</a>して実行するだけです。何もインストールしたくない場合は、<a href="{1}">ブラウザで使う</a>こともできます。こちらもパソコン上で動作し、保存すると編集後のファイルがダウンロードされます（ChromeとEdgeでは同じファイルへの保存もできます）。
 
 Close the game, so it doesn't write over your changes.
 = ゲームを終了してください。起動したままだと、変更が上書きされてしまいます。
@@ -297,12 +198,6 @@ Did it work in your game?
 Tried an edit in {0}? <a href="{1}">Tell us whether it worked</a>. It takes a minute, and no save is sent.
 = {0} で編集を試しましたか？<a href="{1}">うまくいったかどうかを教えてください</a>。1分ほどで済み、セーブデータは送信されません。
 
-Why use it
-= 選ばれる理由
-
-Edited saves are for single-player play. Don't use them in online or multiplayer modes.
-= 編集したセーブデータは一人用のプレイ専用です。オンラインやマルチプレイのモードでは使わないでください。
-
 More save editors
 = ほかのセーブデータエディター
 
@@ -315,6 +210,170 @@ Confirmed in game
 Edited saves of this game have been reported to load and work in the game.
 = このゲームの編集済みセーブデータが、ゲーム内で読み込めて正常に動作したという報告があります。
 
-# Skip link
 Skip to content
 = 本文へスキップ
+
+No. There's no price, no ads, no account and no paid version. The code is open source under the GPL-3.0.
+= いいえ。料金も広告もアカウントも有料版もありません。コードはGPL-3.0のオープンソースです。
+
+No. The download is a program that runs on your own computer, offline. <a href="{0}">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere.
+= いいえ。ダウンロード版は、お使いのパソコン上でオフラインで動くプログラムです。<a href="{0}">ブラウザー版</a>もページの中で同じくお使いのパソコン上で動き、セーブデータをどこにも送りません。
+
+Will the game still load an edited save?
+= 編集したセーブデータをゲームは読み込めますか？
+
+The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
+= エディターはセーブデータをゲーム本来の形式で書き戻し、何かを置き換える前に新しいファイルを読み直して確認します。ダウンロード版は先に古いファイルもバックアップするので、ゲームが変更を受け付けなければ<em>バックアップ</em>から元に戻せます。それでも、まだ手に入らないはずのアイテムのように、ゲームが想定していない値でつまずくことはあるので、少しずつ変更してください。
+
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
+= はい。Windows、Linux、macOS向けのダウンロードがあります。LinuxとSteam Deckでは、<em>自分のゲームのセーブデータを探す</em>がSteam PlayでWindowsゲームのセーブデータが置かれるProtonとWineのフォルダーも探します。
+
+It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.
+= パソコンにセーブデータがあるゲームを、新しい順に一覧にします。ほかのドライブにあるSteamライブラリや、LinuxとSteam DeckのProtonとWineのフォルダーも探します。
+
+If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
+= 開いた後でゲームやクラウド同期がセーブデータを変更した場合、エディターは上書きする前に確認します。
+
+For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.
+= 専用画面のないゲームでは、値の検索で、所持金のように分かっている数値や、体力ゲージのように分からない数値を見つけられます。セーブして遊び、もう一度セーブして、増えた値や減った値を残していきます。
+
+You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
+= 見つけた値に名前を付けて、そのゲームのすべてのセーブデータで使ったり、小さなテンプレートファイルとしてほかの人と共有したりできます。
+
+Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.
+= XboxアプリやPC Game Passのセーブデータも、Steam版と同じ画面で開けます。Steam版のゲームが探す場所へコピーすることもできます。
+
+You can open several saves in tabs and copy a value, or a whole inventory, from one to another.
+= 複数のセーブデータをタブで開き、値や持ち物一式を別のセーブデータへコピーできます。
+
+It can set, add to or multiply many values at once, and keep a set of changes as a preset for your next save.
+= 多くの値をまとめて設定、加算、乗算でき、変更のセットをプリセットとして次のセーブデータに使えます。
+
+Menus and messages come in 13 languages and follow your system language.
+= メニューとメッセージは13言語に対応し、システムの言語に合わせて表示されます。
+
+Universal Save Editor opens the save files of PC games so you can change money, levels, items and stats, then save them back. It runs on your own computer, as a download or in your browser.
+= Universal Save Editor はPCゲームのセーブデータを開き、お金、レベル、アイテム、ステータスを変更して保存し直せるツールです。お使いのパソコン上で、ダウンロード版またはブラウザーで動きます。
+
+Free
+= 無料
+
+Save editor online
+= オンラインのセーブデータエディター
+
+Don't want to install anything? <a href="{0}">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
+= 何もインストールしたくない場合は、<a href="{0}">ブラウザー版</a>をどうぞ。同じエディターがページの中で、お使いのパソコン上で動きます。フォルダーを探したりバックアップを取ったりはできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは元の場所に書き戻すこともできます。
+
+Save, then load the save in your game. In the browser version, keep a copy of the original yourself.
+= 保存して、ゲームでセーブデータを読み込みます。ブラウザー版では、元のファイルのコピーを自分で取っておいてください。
+
+What else it does
+= そのほかの機能
+
+How games are checked
+= ゲームの確認方法
+
+{0} game screens have been tried on real saves from public collections, with their values checked one by one.
+= {0}個のゲーム画面を、公開されている実際のセーブデータで試し、値を1つずつ確認しています。
+
+When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
+= ゲームで編集を試したら、そのゲームのページの最後にあるフォームで、うまくいったかどうか教えてください。
+
+More questions, from Windows warnings to Scoop, are answered in the <a href="{0}">FAQ</a>.
+= Windowsの警告からScoopまで、そのほかの質問は<a href="{0}">よくある質問</a>で答えています。
+
+Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners.
+= Universal Save Editor は無料で、GPL-3.0のオープンソースです。ゲームの開発元や販売元とは関係がなく、ゲーム名や商標はそれぞれの所有者に帰属します。
+
+FAQ
+= よくある質問
+
+What can't the browser version do?
+= ブラウザー版でできないことは？
+
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download.
+= <a href="{0}">ブラウザー版</a>はフォルダーからセーブデータを探したり、バックアップを取ったりできないので、セーブデータは自分で開き、コピーを取っておいてください。保存すると編集したファイルがダウンロードされます。ChromeとEdgeでは同じファイルに書き込むこともできます。一度開けば、その後は接続なしでも使えます。PalworldとHogwarts Legacyのセーブデータや、そのほかのSQLiteのセーブデータにはダウンロード版が必要です。
+
+Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
+= シングルプレイだけで使ってください。オンラインやマルチプレイのモードでは、編集したセーブデータがゲームのルールに反したり、アカウントが目を付けられたりすることがあります。
+
+My game isn't listed. Can I still edit it?
+= 自分のゲームが一覧にありません。それでも編集できますか？
+
+Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href="{1}">ask for the game</a>.
+= 多くの場合はできます。よくある形式のセーブデータは、名前付きの値の一覧として開きます。それ以外は、値の検索で所持金のように分かっている数値を見つけて変更できます。<a href="{1}">ゲームの対応をリクエスト</a>することもできます。
+
+Why does Windows warn me about the download?
+= ダウンロードしたファイルにWindowsが警告を出すのはなぜですか？
+
+The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href="{2}">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux.
+= ダウンロード版にはまだコード署名がないため、Windowsが認識できません。<em>詳細情報</em>をクリックし、<em>実行</em>を選んでください。ダウンロードしたファイルを確かめるには、<code>SHA256SUMS.txt</code>（<a href="{2}">リリースページ</a>にあります）と照合します。Windowsでは<code>certutil -hashfile &lt;file&gt; SHA256</code>、macOSでは<code>shasum -a 256 &lt;file&gt;</code>、Linuxでは<code>sha256sum &lt;file&gt;</code>を使います。
+
+Can I install it with Scoop?
+= Scoopでインストールできますか？
+
+Yes. Run <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code>. Scoop checks the download and adds a Start menu shortcut, and <code>scoop update universal-save-editor</code> gets new versions.
+= はい。<code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code>を実行してください。Scoopがダウンロードを確認してスタートメニューにショートカットを追加し、<code>scoop update universal-save-editor</code>で新しいバージョンを入手できます。
+
+Does the program connect to the internet?
+= プログラムはインターネットに接続しますか？
+
+Only to check for updates, and only if you say yes when it asks on first launch. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>.
+= 更新の確認だけです。それも、初回起動時の質問に「はい」と答えた場合に限ります。その場合は起動時にGitHubへ新しいバージョンがあるかを問い合わせ、あればリンクを表示します。ほかには何も送信しません。<em>環境設定</em>でオフにできます。
+
+How do I get a backup back?
+= バックアップを戻すには？
+
+In the download, press <em>Save manager</em> in the toolbar and pick the backup. The save you have now is backed up before it's replaced, so you can go back again. <a href="{3}">More about the save manager</a>.
+= ダウンロード版でツールバーの<em>セーブマネージャー</em>を押し、戻したいバックアップを選びます。今のセーブデータは置き換える前にバックアップされるので、また元に戻せます。<a href="{3}">セーブマネージャーについて詳しく</a>。
+
+Which languages does it come in?
+= どの言語に対応していますか？
+
+English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese. It follows your system language, and you can change it in <em>Preferences</em>.
+= 英語、ドイツ語、スペイン語、フランス語、イタリア語、ポーランド語、トルコ語、ロシア語、ブラジルポルトガル語、日本語、韓国語、簡体字中国語、繁体字中国語です。システムの言語に合わせて表示され、<em>環境設定</em>で変更できます。
+
+Questions about Universal Save Editor
+= Universal Save Editor についての質問
+
+These answers apply to every game. Each game's own page says where its saves are and what you can change.
+= ここの答えはどのゲームにも当てはまります。セーブデータの場所や変更できる内容は、各ゲームのページに書いてあります。
+
+Universal Save Editor
+= Universal Save Editor
+
+Answers about Universal Save Editor that apply to every game: cost, uploads, backups, Steam Deck and Linux, the browser version, online play and Windows warnings.
+= どのゲームにも当てはまる Universal Save Editor についての答え：料金、アップロード、バックアップ、Steam DeckとLinux、ブラウザー版、オンラインプレイ、Windowsの警告。
+
+Save Editor FAQ: Cost, Safety, Steam Deck and More | Universal Save Editor
+= セーブデータエディターのよくある質問：料金、安全性、Steam Deckなど | Universal Save Editor
+
+Can I use an edited {0} save online?
+= 編集した{0}のセーブデータをオンラインで使えますか？
+
+Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account.
+= シングルプレイだけで使ってください。オンラインやマルチプレイのモードでは、編集したセーブデータが不正と見なされ、アカウントに印が付くことがあります。
+
+Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
+= Universal Save Editor には{0}専用の画面があり、アイテムや値に名前が付いています。セーブデータを開いて好きなように変更し、ゲームで読み込んでください。
+
+In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.
+= ダウンロード版では、<em>自分のゲームのセーブデータを探す</em>が一覧にしてくれます。ブラウザー版では、このフォルダーからファイルを自分で開いてください。
+
+<a href="{0}">Download the editor</a> and run it, or <a href="{1}">open it in your browser</a>.
+= <a href="{0}">エディターをダウンロード</a>して起動するか、<a href="{1}">ブラウザーで開いて</a>ください。
+
+Questions that apply to every game are answered in the <a href="{0}">FAQ</a>.
+= どのゲームにも当てはまる質問は<a href="{0}">よくある質問</a>で答えています。
+
+No. The browser version can't open {0} saves. Use the download for Windows, macOS or Linux.
+= いいえ。ブラウザー版では{0}のセーブデータを開けません。Windows、macOS、Linux向けのダウンロード版を使ってください。
+
+Will Steam Cloud undo my {0} edits?
+= Steamクラウドで{0}の編集が元に戻ることはありますか？
+
+It can. {0} keeps its saves in Steam's cloud folder. Close the game and wait for Steam to finish syncing before you edit. If Steam reports a cloud conflict the next time you play, keep the files on this computer.
+= あります。{0}はセーブデータをSteamのクラウド用フォルダーに保存します。編集する前にゲームを閉じ、Steamの同期が終わるのを待ってください。次に遊ぶときにSteamがクラウドの競合を知らせてきたら、このパソコンのファイルを残してください。
+
+Players have confirmed {0} games so far.
+= これまでにプレイヤーが{0}本のゲームで動作を確認しています。
