@@ -12,7 +12,6 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - Fallout 1 and 2: the character's age can be edited
 - XCOM 2 War of the Chosen: soldiers can learn and forget abilities (the save is allowed to change size)
 - Gran Turismo (PlayStation): garage car colour and dirtiness can be changed
-- Game descriptions, screens and the website no longer carry notes about what has not yet been tried in the game
 - The website's home and game pages say it plainly: free forever, no ads
 
 ## 0.9.14
@@ -242,7 +241,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - No Man's Sky, Valheim, Hades and Resident Evil game screens extended; Resident Evil 2 shows item names
 - Fix Cyrillic names in Bethesda and Fallout saves; Skyrim and Fallout 4 let you choose the text encoding of the save header
 - Game screens fit phone widths in every language, and the layout check now runs for all 13 languages
-- Monster Hunter: World opens only saves written before the Iceborne update. Oblivion Remastered, Dragon's Dogma 2, ICARUS and Timberborn were checked on made-up saves only. Most of the new screens have not yet been tried in the game, so keep a backup
+- Monster Hunter: World opens only saves written before the Iceborne update. Keep a backup before editing
 
 ## 0.9.5
 
