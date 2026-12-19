@@ -45,7 +45,14 @@ pub const GTASA: Spec = Spec {
     lists: &[],
     tables: &[
     Table { title: tx("Weapons"), path: "/Weapons", name: &[], cols: &[(tx("Weapon"), "/Weapon"), (tx("Ammo"), "/Ammo")], only: &[], names: &[] },
-    Table { title: tx("Garage cars"), path: "/Garage cars", name: &[], cols: &[(tx("Vehicle"), "/Vehicle"), (tx("Primary colour"), "/Primary colour"), (tx("Secondary colour"), "/Secondary colour")], only: &[], names: &[] },
+    Table {
+        title: tx("Garage cars"),
+        path: "/Garage cars",
+        name: &[],
+        cols: &[(tx("Vehicle"), "/Vehicle"), (tx("Primary colour"), "/Primary colour"), (tx("Secondary colour"), "/Secondary colour")],
+        only: &[],
+        names: &[],
+    },
     ],
 };
 
@@ -200,8 +207,38 @@ pub const SA2_CHAO: Spec = Spec {
     sections: &[],
     lists: &[],
     tables: &[
-    Table { title: tx("Stat levels"), path: "", name: &[], cols: &[(tx("Swim"), "/Swim level"), (tx("Fly"), "/Fly level"), (tx("Run"), "/Run level"), (tx("Power"), "/Power level"), (tx("Stamina"), "/Stamina level"), (tx("Luck"), "/Luck level"), (tx("Intelligence"), "/Intelligence level")], only: &[], names: &[] },
-    Table { title: tx("Stat points"), path: "", name: &[], cols: &[(tx("Swim"), "/Swim points"), (tx("Fly"), "/Fly points"), (tx("Run"), "/Run points"), (tx("Power"), "/Power points"), (tx("Stamina"), "/Stamina points"), (tx("Luck"), "/Luck points"), (tx("Intelligence"), "/Intelligence points")], only: &[], names: &[] },
+    Table {
+        title: tx("Stat levels"),
+        path: "",
+        name: &[],
+        cols: &[
+            (tx("Swim"), "/Swim level"),
+            (tx("Fly"), "/Fly level"),
+            (tx("Run"), "/Run level"),
+            (tx("Power"), "/Power level"),
+            (tx("Stamina"), "/Stamina level"),
+            (tx("Luck"), "/Luck level"),
+            (tx("Intelligence"), "/Intelligence level"),
+        ],
+        only: &[],
+        names: &[],
+    },
+    Table {
+        title: tx("Stat points"),
+        path: "",
+        name: &[],
+        cols: &[
+            (tx("Swim"), "/Swim points"),
+            (tx("Fly"), "/Fly points"),
+            (tx("Run"), "/Run points"),
+            (tx("Power"), "/Power points"),
+            (tx("Stamina"), "/Stamina points"),
+            (tx("Luck"), "/Luck points"),
+            (tx("Intelligence"), "/Intelligence points"),
+        ],
+        only: &[],
+        names: &[],
+    },
     ],
 };
 

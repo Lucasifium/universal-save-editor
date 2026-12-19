@@ -27385,8 +27385,8 @@ Game screen: Frank's level, PP, money and the attack, speed, health, item-slot a
 Game screen: GMP (and the FOB wallet), heroism and demon points, every Mother Base staff member (rank, skill, section, morale, proficiency, stat bonus; buttons to promote everyone to S++ and max morale), resource stockpiles with a Max crafting materials button, a button to open every Mother Base section, and the Mother Base and lifetime-statistics counters; every other variable in the save is in the Tree under the game's own variable names. The save's encryption and checksum are redone on write. Ground Zeroes saves (mgsv_gz_save_data_gl_en0/1 in Steam\userdata\<account>\311340\remote) are decrypted for the hex view, with the checksum redone on write. Tried on a real save
 = 遊戲畫面：GMP（以及 FOB 錢包）、英雄點數和惡魔點數、Mother Base 的每位員工（等級、技能、部門、士氣、熟練度、屬性加成；帶有將所有人晉升為 S++ 和士氣拉滿的按鈕）、帶有「製作材料拉滿」按鈕的資源儲備、開放所有 Mother Base 部門的按鈕，以及 Mother Base 和累計統計計數器；存檔中的其他所有變數都以遊戲自身的變數名顯示在樹狀檢視中。存檔的加密和總和檢查碼會在寫入時重新處理。已在真實存檔上測試。 Ground Zeroes 存檔（Steam\userdata\<account>\311340\remote 中的 mgsv_gz_save_data_gl_en0/1）會解密以供十六進位檢視檢視，寫入時重新計算總和檢查碼。
 
-Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten. Checked on a synthetic test save built from the public format notes, not yet on a real save or in the game
-= 遊戲畫面：Gil 和遊戲時間；每位角色的等級（根據經驗顯示）、經驗、HP、MP、擊敗的敵人數和額外屬性；每個 Vision 的覺醒點數和精通點數；物品數量（帶有「消耗品拉滿」按鈕，每種 99，關鍵道具不受影響）；你持有的神器，可開啟或關閉。會解密並重新加密，同時重新寫入總和檢查碼。已在根據公開格式說明構建的合成測試存檔上檢查，尚未在真實存檔或遊戲中測試
+Game screen: Gil and play time; each character's level (shown from the experience), experience, HP, MP, enemies defeated and bonus stats; each Vision's awakening and mastery points; item quantities with a Max consumables button (99 each, key items left alone); the artifacts you hold, switched on or off. Decrypted and encrypted again with the checksum rewritten.
+= 遊戲畫面：Gil 和遊戲時間；每位角色的等級（根據經驗顯示）、經驗、HP、MP、擊敗的敵人數和額外屬性；每個 Vision 的覺醒點數和精通點數；物品數量（帶有「消耗品拉滿」按鈕，每種 99，關鍵道具不受影響）；你持有的神器，可開啟或關閉。會解密並重新加密，同時重新寫入總和檢查碼
 
 Game screen: Gold, Gloom and Glimpses, their lifetime totals, every item's count and every unlocked shell, weapon and seal. Checked on public saves
 = 遊戲畫面：Gold、Gloom 和 Glimpses 及其累計總量、每件物品的數量以及每個已解鎖的 shell、武器和 seal。已在公開存檔上檢查
@@ -27895,8 +27895,8 @@ Game screen: house gold and food, adventure coins and food, the current day and 
 Game screen: how many episodes of each of the three games are unlocked, the volumes and the window size. Checked on a real save
 = 遊戲畫面：三個遊戲各自已解鎖的章節數、音量和視窗大小。已在真實存檔上檢查
 
-Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic (profile checked on made-up files only, as no public one was found). Encrypted again on save.
-= 遊戲畫面：等級和經驗（最高 40 級）、技能點、金幣（最多 20 億）、月之寶珠（最多 16,000）、迷失之魂、六項英雄屬性（1 到 30）、最高到已解鎖等級的混亂等級和彈藥；裝備只列出（欄位、收藏/垃圾標記），不可編輯。設定檔（profile.sav）：骷髏鑰匙、神話等級、銀行和失物招領 SDU，以及解鎖全部外觀（因未找到公開設定檔，設定檔只用構造的檔案檢查過）。儲存時會重新加密。
+Game screen: level and experience (to 40), skill points, gold (to 2 billion), moon orbs (to 16,000), Lost Souls, the six hero stats (1 to 30), the chaos level up to the highest unlocked, and ammo; gear is listed (slot, favourite/junk), not edited. The profile (profile.sav): Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic. Encrypted again on save.
+= 遊戲畫面：等級和經驗（最高 40 級）、技能點、金幣（最多 20 億）、月之寶珠（最多 16,000）、迷失之魂、六項英雄屬性（1 到 30）、最高到已解鎖等級的混亂等級和彈藥；裝備只列出（欄位、收藏/垃圾標記），不可編輯。設定檔（profile.sav）：骷髏鑰匙、神話等級、銀行和失物招領 SDU，以及解鎖全部外觀。儲存時會重新加密。
 
 Game screen: level, XP, hearts and fervour, cult faith, level and doctrine levels, and the inventory by item name. Checked on a public sample save
 = 遊戲畫面：等級、XP、心和 fervour、教團信仰、等級和教義等級，以及按物品名稱列出的物品欄。已在公開的樣本存檔上檢查

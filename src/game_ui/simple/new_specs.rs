@@ -156,7 +156,14 @@ pub const KR1: Spec = Spec {
         Section { title: "Game", rows: &[("Gems", "/gems")] },
         Section {
             title: "Upgrade ranks",
-            rows: &[("Archers", "/upgrades/archers"), ("Barracks", "/upgrades/barracks"), ("Mages", "/upgrades/mages"), ("Engineers", "/upgrades/engineers"), ("Rain of Fire", "/upgrades/rain"), ("Reinforcements", "/upgrades/reinforcements")],
+            rows: &[
+                ("Archers", "/upgrades/archers"),
+                ("Barracks", "/upgrades/barracks"),
+                ("Mages", "/upgrades/mages"),
+                ("Engineers", "/upgrades/engineers"),
+                ("Rain of Fire", "/upgrades/rain"),
+                ("Reinforcements", "/upgrades/reinforcements"),
+            ],
         },
     ],
     lists: &[List {
@@ -184,7 +191,14 @@ pub const KRO: Spec = Spec {
         Section { title: "Game", rows: &[("Gems", "/gems")] },
         Section {
             title: "Upgrade ranks",
-            rows: &[("Archers", "/upgrades/archers"), ("Barracks", "/upgrades/barracks"), ("Mages", "/upgrades/mages"), ("Rocks", "/upgrades/rocks"), ("Thunder", "/upgrades/thunder"), ("Reinforcements", "/upgrades/reinforcements")],
+            rows: &[
+                ("Archers", "/upgrades/archers"),
+                ("Barracks", "/upgrades/barracks"),
+                ("Mages", "/upgrades/mages"),
+                ("Rocks", "/upgrades/rocks"),
+                ("Thunder", "/upgrades/thunder"),
+                ("Reinforcements", "/upgrades/reinforcements"),
+            ],
         },
     ],
     lists: &[List {
@@ -225,7 +239,18 @@ pub const KRA: Spec = Spec {
             title: "Consumables",
             path: "/items/status",
             shape: Shape::Map,
-            names: &[("cluster_bomb", "Cluster bomb"), ("deaths_touch", "Death's touch"), ("loot_box", "Loot box"), ("medical_kit", "Medical kit"), ("portable_coil", "Portable coil"), ("scroll_of_spaceshift", "Scroll of space shift"), ("second_breath", "Second breath"), ("summon_blackburn", "Summon Blackburn"), ("veznan_wrath", "Veznan's wrath"), ("winter_age", "Winter age")],
+            names: &[
+                ("cluster_bomb", "Cluster bomb"),
+                ("deaths_touch", "Death's touch"),
+                ("loot_box", "Loot box"),
+                ("medical_kit", "Medical kit"),
+                ("portable_coil", "Portable coil"),
+                ("scroll_of_spaceshift", "Scroll of space shift"),
+                ("second_breath", "Second breath"),
+                ("summon_blackburn", "Summon Blackburn"),
+                ("veznan_wrath", "Veznan's wrath"),
+                ("winter_age", "Winter age"),
+            ],
             max: None,
         }],
     tables: &[],
