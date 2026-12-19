@@ -1995,3 +1995,8 @@ mod console_tests {
         }
     }
 }
+
+/// The game count as shown to people: rounded down to ten with a plus ("680+").
+pub fn count_label() -> String {
+    format!("{}+", GAMES.len() / 10 * 10)
+}

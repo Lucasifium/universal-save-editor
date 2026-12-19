@@ -333,7 +333,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         games_h = t("Popular games"),
         games_p = tf("{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.", &[&full]),
         cards = game_cards(l, skip, &top, false),
-        all_games = tf("See all {0} supported games (English)", &[&n]),
+        all_games = tf("See all {0} supported games (English)", &[&crate::games::count_label()]),
         unlisted = tf("No game on the list? The editor can still open saves of games that aren't listed: try it, or <a href=\"{0}\">ask for the game</a>.", &[&format!("{REPO}/issues")]),
     )
 }
@@ -346,7 +346,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
     let n = esc(&name);
     let what = description(g, rows);
     let s = slug(&name);
-    let total = GAMES.len().to_string();
+    let total = crate::games::count_label();
     let (folder, files) = (esc(g.folder), esc(g.files));
     let qa: Vec<(String, String)> = game_questions(g).iter().map(|(q, a)| (tf(q, &[&n]), tf(a, &[&n]))).collect();
     let faq = if qa.is_empty() { String::new() } else { format!("<h2>{}</h2>\n{}", tf("Questions about {0} saves", &[&n]), qa_html(&qa)) };
@@ -431,7 +431,7 @@ fn faq_page(l: &SiteLang) -> (String, String) {
         browser = t("Use it in your browser"),
         qa = qa_html(&qa),
         home = t("Universal Save Editor"),
-        all_games = tlf(l, "See all {0} supported games (English)", &[&GAMES.len().to_string()]),
+        all_games = tlf(l, "See all {0} supported games (English)", &[&crate::games::count_label()]),
     );
     let desc = t(FAQ_DESC);
     let mut sch: serde_json::Value = serde_json::from_str(&website_schema(&schema("Universal Save Editor (FAQ)", &desc, &url), Some(("FAQ", &url)))).unwrap();

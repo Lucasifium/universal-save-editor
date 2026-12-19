@@ -727,7 +727,7 @@ fn save_manager_body() -> String {
 <p>The save manager is part of the downloaded app for Windows, macOS and Linux. <a href="../{WEB_APP}">The browser version</a> can edit saves but has no save manager (in Chrome and Edge it keeps only the original of a file it saves in place), so keep your own copy when you use it.</p>
 <p><a href="../#games">See all {n} supported games</a></p>
 "#,
-        n = GAMES.len(),
+        n = crate::games::count_label(),
     )
 }
 
@@ -787,7 +787,7 @@ fn whats_new_body(log: &str) -> String {
         }
     }
     let _ = write!(out, r#"<p><a href="{RELEASES}">All versions and release notes</a> · <a href="../#games">See all {} supported games</a></p>
-"#, GAMES.len());
+"#, crate::games::count_label());
     out
 }
 
@@ -850,7 +850,7 @@ fn guide_page_body(g: &guides::Guide) -> String {
         anchor = g.anchor,
         where_list = guide_where_html(g),
         body = g.body,
-        total = GAMES.len(),
+        total = crate::games::count_label(),
     )
 }
 
@@ -894,7 +894,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 "#,
         gen13 = row("Pokémon (Gen I"),
         gen49 = row("Pokémon (Gen IV"),
-        n = GAMES.len(),
+        n = crate::games::count_label(),
     )
 }
 
@@ -1301,7 +1301,7 @@ fn related_html(g: &GameInfo, pages: &[(&str, String)]) -> String {
     }
     let links: String = picked.iter().map(|&i| format!(r#"<li><a href="../{}/">{}</a></li>"#, pages[i].1, esc(pages[i].0))).collect();
     let hub = genre_of(g.name).map(|x| format!(r#"<a href="../{}/">All {} save editors</a> · "#, x.1, x.2)).unwrap_or_default();
-    format!("<h2>More save editors</h2>\n<ul class=\"grid more\">{links}</ul>\n<p>{hub}<a href=\"../#games\">See all {} supported games</a></p>\n", GAMES.len())
+    format!("<h2>More save editors</h2>\n<ul class=\"grid more\">{links}</ul>\n<p>{hub}<a href=\"../#games\">See all {} supported games</a></p>\n", crate::games::count_label())
 }
 
 /// Game names added by each commit, newest commit first, from `git log -p` output of src/games.rs
@@ -1659,7 +1659,7 @@ fn build_site() {
 <p class="empty" id="none">No game matches. The editor can still open saves of games that aren't listed: try it, or <a href="{REPO}/issues">ask for the game</a>.</p>
 <script>var all=document.getElementById('all');if(location.hash==='#games')all.open=true;window.addEventListener('hashchange',function(){{if(location.hash==='#games')all.open=true}});function fold(s){{s=s.toLowerCase();return s.normalize?s.normalize('NFD').replace(/[̀-ͯ]/g,''):s}}document.getElementById('q').addEventListener('input',function(){{var q=fold(this.value).trim(),n=0,words=q.split(/\s+/),short=q.replace(/[^a-z0-9]/g,'');if(q)all.open=true;document.querySelectorAll('#list details.letter').forEach(function(d){{var h=0;d.querySelectorAll('li').forEach(function(li){{var name=fold(li.querySelector('span').textContent),keys=fold(li.getAttribute('data-k')||'').split(' ');var hit=words.every(function(w){{return name.indexOf(w)>=0}})||(short.length>=2&&keys.some(function(k){{return k.indexOf(short)>=0}}));li.style.display=hit?'':'none';if(hit){{h++;n++}}}});d.style.display=h?'':'none';d.open=!!q&&h>0}});document.getElementById('none').style.display=n?'none':'block';var ch=document.getElementById('consoles');if(ch){{var v=false;for(var e=ch.nextElementSibling;e;e=e.nextElementSibling)if(e.style.display!=='none')v=true;ch.style.display=v?'':'none'}}}});document.getElementById('q').addEventListener('keydown',function(e){{if(e.key!=='Enter'||!this.value.trim())return;var a=[].find.call(document.querySelectorAll('#list li'),function(li){{return li.style.display!=='none'}});if(a){{e.preventDefault();a.querySelector('a').focus()}}}})</script>
 "#,
-        n = GAMES.len(),
+        n = crate::games::count_label(),
         lead = format!("{HOME_LEAD} {FREE_LINE}"),
         online = BROWSER_TEXT.replace("{0}", WEB_APP),
         how4 = HOW_SAVE,
@@ -1711,7 +1711,7 @@ fn build_site() {
 <p><a href="../#games">See all {total} supported games</a></p>
 "#,
             n = items.len(),
-            total = GAMES.len(),
+            total = crate::games::count_label(),
         );
         let dir = out.join(slug);
         std::fs::create_dir_all(&dir).unwrap();
@@ -1740,7 +1740,7 @@ fn build_site() {
 {}<p><a href="../#games">See all {} supported games</a></p>
 "#,
             qa_html(&qa),
-            GAMES.len(),
+            crate::games::count_label(),
         );
         let mut sch: serde_json::Value = serde_json::from_str(&website_schema(&schema("Universal Save Editor (FAQ)", FAQ_DESC, &url), Some(("FAQ", &url)))).unwrap();
         sch["@graph"].as_array_mut().unwrap().push(faq_schema(&url, &qa));
@@ -2214,6 +2214,8 @@ fn every_published_game_count_matches_the_catalog() {
             continue;
         }
         let Ok(text) = std::fs::read_to_string(&f) else { continue };
+        let exact = format!("{} supported games", GAMES.len());
+        assert!(!text.contains(&exact), "{}: exact game count in a link: run `cargo test --release --lib build_site -- --ignored`", f.display());
         for (at, n) in counts(&text) {
             panic!("{}: exact game count {n} at byte {at}: run `cargo test --release --lib build_site -- --ignored`", f.display());
         }
