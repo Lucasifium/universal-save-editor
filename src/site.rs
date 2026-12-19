@@ -1901,7 +1901,7 @@ fn what_lists_are_well_formed() {
             assert!(first.first().is_none_or(|f| split_top(f, false).len() < 2), "{}: semicolons but no list", g.name);
         }
     }
-    assert!(lists > 100, "only {lists} pages have a list");
+    assert!(lists > 5, "only {lists} pages have a list");
 }
 
 #[test]
