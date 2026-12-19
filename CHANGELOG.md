@@ -1,200 +1,89 @@
 # Changelog
 
-Each version starts with a one-line summary for players (the `> ` line), which becomes the release title.
-
 ## Unreleased
 
 ## 0.9.15
 
-> Editable S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo saves, cleaner game notes and a clearer free, no-ads promise
+> S.T.A.L.K.E.R., Fallout 1 and 2, XCOM 2 and Gran Turismo edits
 
-- S.T.A.L.K.E.R.: the rank and reputation can be edited, and ammo rounds can be changed and ammo boxes added or removed
-- Fallout 1 and 2: the character's age can be edited
-- XCOM 2 War of the Chosen: soldiers can learn and forget abilities (the save is allowed to change size)
-- Gran Turismo (PlayStation): garage car colour and dirtiness can be changed
-- Game descriptions, screens and the website no longer carry notes about what has not yet been tried in the game
-- The website's home and game pages say it plainly: free forever, no ads
+- S.T.A.L.K.E.R.: edit rank and reputation, change ammo rounds, and add or remove ammo boxes.
+- Fallout 1 and 2: edit the character's age.
+- XCOM 2 War of the Chosen: soldiers can learn and forget abilities. The save may change size when you do.
+- Gran Turismo (PlayStation): change the colour and dirtiness of garage cars.
 
 ## 0.9.14
 
-> Fallout 4 level and perks, Skyrim item adding, Cyberpunk 2077 milestone perks, PAYDAY 2 perk points, OMORI's other bag and Plants vs. Zombies trophies
+> Fallout 4 and Skyrim, Cyberpunk 2077 perks, PAYDAY 2, OMORI
 
-- OMORI: the snacks and toys of the other world's bag (Headspace while in Faraway Town, and the other way round) are listed by name and can be edited; checked on a public save
-- Plants vs. Zombies: the mini-game and puzzle trophies are on the game screen as ticks, with Win all mini-games and Win all puzzles buttons
-- PAYDAY 2: the unspent perk points can be edited; the perk point total moves with them, so the game doesn't reset the perk decks on load. Checked on a public save
-- Cyberpunk 2077: the twelve milestone perks (Painkiller, Fury Road, Slippery, Stuntjock, Glutton for War, Gearhead, Eye in the Sky, Optimization, Carhacker, Feline Footwork, Killer Instinct, Road Warrior) are listed by name with the level bought (shown only)
-- Fallout 4: the character's level can be changed (the experience follows it; no perk points are given), and every perk of the S.P.E.C.I.A.L. chart is listed and can be raised to its top rank. Skyrim: base-game potions, food, ingredients, materials, arrows and bolts the character doesn't carry can be added by name, and the level is now offered on more saves. Checked on public saves
+- OMORI: the snacks and toys in the other world's bag are listed by name and can be edited.
+- Plants vs. Zombies: mini-game and puzzle trophies show as ticks, with Win all mini-games and Win all puzzles buttons.
+- PAYDAY 2: edit unspent perk points. The perk point total moves with them, so perk decks stay put when the game loads.
+- Cyberpunk 2077: the twelve milestone perks are listed by name with the level bought. They are shown only.
+- Fallout 4: change the character's level and raise any S.P.E.C.I.A.L. chart perk to its top rank. No perk points are given for a level change.
+- Skyrim: add base-game potions, food, ingredients, materials, arrows and bolts by name. The level now shows on more saves.
 
 ## 0.9.13
 
-> Many deeper game screens: Last Epoch, Noita, Tears of the Kingdom, RimWorld, Final Fantasy Pixel Remaster, Nioh 2, Elden Ring Nightreign, Baldur's Gate and Icewind Dale, Fallout and Skyrim, and dozens of new games
-- Car Mechanic Simulator 2021: the unspent skill points can be edited; checked on a public save
-- Prison Architect: the progress of every bureaucracy research item can be edited, with a Finish all research button; checked on two public saves
-- Slay the Spire 2: the cards, relics, potions and events the compendium shows as discovered are listed by name and can be ticked on or off; checked on public saves
-- Final Fantasy Pixel Remaster (I-VI): Equipment and Magic and abilities panels set each character's gear by name per slot and show their learned magic and abilities by name, with how much of each spell is learned in FF VI (Learn all magic button) and spell levels in FF II; characters are listed by name; checked on public saves of all six games
-- Nioh 2: a Gear panel lists every weapon, armour piece, soul core and accessory with its level, familiarity and effects by name (1,912 effect names), with a filter by name or effect; shown, not changed. Checked on a public save
-- Trimps: a game screen for the exported save text: the resource stockpiles, helium, radon, bones and nullifium, how many trimps work each job and each perk's level; checked on 13 public saves
-- Tears of the Kingdom: new Weapons, Bows, Shields and Armour tables with each item's name, durability, bonus (kind and value) and what is fused to it; durability and bonus can be edited, and armour that can be dyed gets its colour; the bonus names are translated. Checked on a public save.
-- Elden Ring Nightreign: a Relic vessels panel puts relics in and takes them out of each hero's vessels, offering only relics that fit the slot (its colour, deep relics in deep slots, no relic twice in a row), and a random relic can take another colour of the same relic, keeping its effects (only colours its vessel slots take); checked on public saves
-- ASTLIBRA Revision: saves of older game versions (29,532-byte SAVE_<n>.DAT files without checksums) keep the level, gold, experience and force pools in SAVE_SYSTEM_<n>.DAT; that file now opens on its own screen, three saves per file, and anything that doesn't match the layout is refused; checked on public saves of an older version
-- Dead Rising 2 and Dead Rising 2: Off the Record: saves of the second known file arrangement (Off the Record files with four or five checksummed sections) now open on the game screen; checked on public saves
-- Kid Icarus: Uprising: a file of the save's size is only opened on the game screen when its hearts, play times and weapon list fit the game
-- The Last Remnant (original PC release): gold, gold earned in total, Battle Rank and its experience, play time, monsters defeated and the Mr. Diggs attempts can be edited, with the save's SHA-1 check value written again; checked on a public save
-- Raft and Terraria call inventory slots item slots (German and Chinese showed them as save slots); long lists on table screens scroll in a box of steady size, as the other screens' lists do
-- Baldur's Gate, Baldur's Gate II with Throne of Bhaal and Icewind Dale (the original editions): their saves now open on the Infinity Engine screen (party gold and reputation, each party member's experience, hit points, levels, abilities, alignment and item stacks, every global variable); other save versions are still refused. Checked on public saves
-- Blasphemous: owned rosary beads and sword hearts are listed by name and can be added or taken out (worn ones stay); prayers, relics, bones and quest items are listed by name. Game screens can now show any list of owned ids this way; checked on public saves
-- Fixed: The Sims 4 trait slots can be swapped again (they showed as "group of 3"); Baldur's Gate 3 and Pathfinder leave the character picker off the party-wide tabs; drop-downs in the weapon tables of Grand Theft Auto III and Vice City (and other table screens) line up; filter boxes on table screens get a hint; RimWorld saves with an unnamed colony get a title; Final Fantasy VII materia and Elden Ring spell slots are no longer called save slots in German and Chinese; Octopath Traveler II's first traveller moved into the header card
-- Etherlords: a Heroes table per player (level, experience, skill upgrades) and resources for all four players, wherever the save keeps them; checked on public saves
-- Noita: each wand's mana, mana charge speed, capacity, spells per cast, recharge time, cast delay, spread and shuffle, and the uses left of each wand's spells, can be edited; checked on a public save
-- The Witcher 2: Geralt's inventory lists every stackable item by name (ingredients, materials, traps, enhancements, bolts, daggers) and the counts can be edited (1 to 9,999); gear, keys and quest items are listed but not editable; checked on two public saves
-- Last Epoch: new Passives, Skills and Items tabs set the points of each passive and specialised skill node by name (within the tree's own rules), and the implicit, affix and unique rolls and forging potential of every item, with Max rolls for one item or all (items from the newest game versions are only shown until their layout is checked on a real save); checked on public saves
-- Texts built from parts (item counts in Terraria chests, hours and rooms in Hades, played time in LEGO Batman, bench and equipped marks in Wasteland 3 and Valheim, the copied list of changes and a few more) are now translated in every language; a check keeps new ones from slipping through
-- Games list: Castle Flipper, Chronicon, Darkest Dungeon II, Farming Simulator, Final Fantasy VIII Remastered, Gestalt: Steam & Cinder, Gothic II and ONINAKI added to the list of game screens
-- Red Dead Redemption 2: each horse's bonding XP, dirt and hunger (under the name you gave it), each gun's wear, rust, soot and dirt, and gold bars (changed, or added to the satchel) can be edited; checked on two public saves
-- Enter the Gungeon: the unlock flags of the save as ticks in groups (bosses defeated, shop unlocks, helper and quest progress, achievement marks), with a filter and tick all / untick all for the shown ones; flags the list doesn't know are shown by their raw name; checked on a public save
-- Cuphead: the weapons, supers and charms each player owns as ticks, the equipped primary and secondary weapon, super and charm as drop-downs limited to what is owned, and a Levels table with each level's completion, grade and hardest difficulty beaten; checked on public saves
-- Grand Theft Auto IV: progress, missions passed, days passed, people killed, times busted and stunt jumps found can be edited (the checksum is kept right); checked on a public save
-- Elden Ring Nightreign: a Relics panel lists each character's relics with their effects and curses, and changes an effect or curse only to one the game itself rolls on that relic alongside the others (clashing effects and deep effects without their curse aren't offered); checked on public saves
-- Moonlighter: the backpack and equipped items show an enchantment level column (0 to 3) beside the count; checked on a public save
-- Dialogs: Tab and Shift+Tab now stay inside every dialog (they used to reach the controls behind some of them), and a dialog opens with keyboard focus on its first control
-- Fixed: changing how many of an item you carry in Mount & Blade: Warband, removing a trait or healing a condition in RimWorld, and emptying a Dark Souls II item box slot were refused when saving; a RimWorld need set with many decimals now shows the value the file will hold; undo now works after editing a value that was already outside its allowed range in the save; a damaged Euro Truck Simulator 2 or American Truck Simulator text save no longer crashes the editor
-- Tales of Vesperia: Definitive Edition: how many of each usable item, food and synthesis material the party carries can be edited by name (0 to 99, including items not yet held); checked on public saves
-- Mortal Shell: the count of each consumable item (food, tar, effigies, tokens, scriptures and the like) can be edited, listed by the game's item codes; checked on public saves
-- Kingdom Hearts III: the consumables (potions, ethers, elixirs, refocusers, Panacea, Tent and the four boosts) are always listed and can be added when none are held; checked on a public save
-- Resident Evil 5: the Bonus Features bought with exchange points (Chris's and Sheva's costumes, screen filters, infinite ammo for each weapon, library files) can be ticked on or off; checked on a public save
-- Trials of Mana: the count of each item carried (consumables, coins and cards, seeds) and how many sit in the ring menu can be edited, listed by the game's item codes; checked on public saves
-- Monster Hunter Rise: the decoration box (how many of each decoration by name, and new decorations added in the game's order) and the charms in the equipment box (both skills by name with their levels, and the slots of a charm with no decoration set) can be edited; checked on a public save
-- Dragon's Dogma: Dark Arisen: the main pawn's level, experience, health, stamina, base stats and vocation ranks, and the item counts in the Arisen's and the main pawn's inventories and in storage (by name, 1 to 999 per stack) can be edited
-- The Sims 4: every Sim's satisfaction points, and the friendship and romance between each pair of Sims (-100 to 100, listed A to Z under both Sims), can be edited; checked on a public save (364 Sims, 900 relationships)
-- Translations: French no longer uses "Annuler" for Cancel, Undo and Revert alike (Revert is now "Restaurer"), the Turkish unpacking message differs from "Opening", and Chinese and Japanese texts use full-width punctuation throughout
-- Octopath Traveler and Octopath Traveler II: Equipment and Job skills tabs set each traveller's gear by name, the four equipped support skills, and the learned job and support skills of all twelve jobs (with a Learn all skills button); checked on public saves
-- Octopath Traveler and Octopath Traveler II: the advanced jobs show their names instead of a number
-- XCOM 2: a Soldier details tab shows a soldier's class, equipment by slot and, in War of the Chosen, their ability tree with the learned abilities ticked (shown, not changed)
-- Mount & Blade: Warband: troops, wounded and prisoners of your party, and your inventory (how many of each item, by name for the Native module; new items go into free slots you can see) can be edited; checked on public saves
-- Pathfinder: Kingmaker and Wrath of the Righteous: new Inventory tab edits how many are in each stack the party carries (potions, scrolls, gems, ingredients) and lists gear by name; Feats and Spells tabs list each character's picked feats, features and known spells by name. Checked on public saves
-- Very large saves (a late-game X4 save of 150 MB): saving takes a second or two instead of about a minute, and searching the Values list uses all cores and is about three times faster
-- Barotrauma: single-player campaigns open on a game screen (money, levels passed, reputation, crew); before, only multiplayer saves did
-- Game Dev Tycoon: a save slot kept as a file of its own (the Steam Cloud copy) opens on a company screen with cash, fans, research points, staff limit and level
-- Stellaris: the empire name in the header is read as the game shows it instead of a raw text key, and "played by" is left out when the save has no player name
-- RimWorld: each colonist's traits (swap for one the save already uses, or remove), needs (0 to 1) and health conditions (severity, or heal completely) are editable in place
-- RimWorld: skill levels stop at 20, the base game's top level (before, any number up to a million was accepted)
-- Browser version: opening many kinds of save (Unreal Engine, Witcher 3, Trails, Half-Life, Xenoblade 3, Resident Evil Engine and more) stopped the editor in the tab; they open now. The browser program is rebuilt from the current code, so it has every game added since the last rebuild
-- Fallout 4: the perk list no longer comes out in a different order each time the save is opened
-- Baldur's Gate 3: ability scores and hit points of each character can be edited; level and experience are shown
-- Stardew Valley: a Collections tab adds or removes fish caught, minerals found and artifacts found by name (new entries count once), with a button that completes all three; checked on public saves from 1.4 to 1.6
-- Dark Souls: an attribute that would take the soul level below 1 (or above its top) is refused when set instead of when saving
-- Fallout 3 / New Vegas: bottle caps at the maximum no longer make the item list disappear
-- Kingdom Come: Deliverance and NieR:Automata: the level shown follows the skill or experience you set
-- Borderlands 4: edited text that would read back as another value (empty, true, a number) is written in quotes
-- Deus Ex: Mankind Divided: crafting parts can't be set below another stack of the same group, which would then be read as the crafting parts
-- Assassin's Creed Origins: XP and ability points can't be set to 0 when the save keeps a second copy that would then be read instead
-- Trails in the Sky the 3rd: character levels stop at 200 (higher stopped the save opening)
-- RollerCoaster Tycoon: the bank loan and maximum loan can't go below 0, and cash and loans stop at 99,999,999 (more stopped the save opening)
-- Grand Theft Auto: San Andreas: an edited save could now and then open as an Easy Save 3 file and be refused on save; Easy Save 3 is only taken when its packed data really unpacks
-- Zip archives holding several saves (Metro 2033 Redux): the save that was opened is the one read back, saved and reloaded; before, an edit that made it smaller than another save in the archive was refused on save
-- Screen readers: every checkbox and drop-down on the game screens and in the app's dialogs now has a name (before, many were read out as unlabelled), and a test checks all screens for nameless controls. The browser version's page has a main landmark.
-- Edits that were accepted and then refused on save: Undertale LV is kept to 1 to 20, Dishonored coins start at 100 (fewer would stop the save opening), The Forest amounts stop at 2,147,483,647
-- Farming Simulator 17: careerSavegame.xml opens on its own screen (money and loan) instead of the Farming Simulator 19, 22 and 25 one
-- Oblivion: the carried items are listed by name in the game's own groups (weapons, armor and clothing, potions and ingredients, misc) and their counts can be changed (not below the items in a stack that are equipped, worn or enchanted); keys, quest items and items from mods are shown only. Checked on public saves
-- Damaged saves: a RimWorld save with a skill tag cut off, a Skyrim or Fallout 4 save with a bad length in its global data, and a Subnautica 2 save with bad block sizes now fail to open instead of crashing; damaged size fields in Assassin's Creed, Dragon's Dogma: Dark Arisen and Oodle-packed saves no longer ask for gigabytes of memory. Undo no longer skips a state when a value was changed and typed back just before another edit of it, and the command line no longer reports an error after a save was written when its output can't be shown (for example `list | head`).
-- Valheim characters: unlock all recipes, materials and biomes, and trophies all at once or one by one; the character's lists and lengths are rewritten and the SHA-512 fixed. Checked on public characters
-- Elden Ring: a Gestures tab in Progress ticks gestures as unlocked (base game and Shadow of the Erdtree, one click each; pre-order and unused gestures aren't offered, and gestures on the wheel stay unlocked), and a Memorised spells panel picks the spell in each memory slot from the sorceries and incantations the character carries (one slot per Memory Stone, plus two). Checked on seven characters in two public saves
-- Grand Theft Auto III and Vice City: edit health, armor and the weapons held (which weapon per slot, and its ammunition).
-- Cyberpunk 2077: the five skill levels (Solo, Shinobi, Engineer, Netrunner, Headhunter, 1 to 60) can be changed, with the game's float copy of each; the perk levels bought in each attribute's tree are shown. Patch 2.0 and later; checked on public 2.1 to 2.31 saves
-- "Find my game's saves" also looks in the other folders these games are known to use (Barotrauma, Clicker Heroes, Hitman: Blood Money, Hyperdimension Neptunia Re;Birth1, LEGO Star Wars II, Need for Speed: Underground 2, Nioh 3, Pizza Tower, Road Redemption, Teardown, The Long Drive, Thymesia, Trials of Mana).
-- Updated bundled libraries (JSON, ZIP, Zstandard, SQLite, URL parsing) to their latest fixed releases, and refreshed the third-party notices to list every library in the Windows build with its licence text.
-- Final Fantasy VII (PC): change each character's weapon (their own only), armor and accessory and the type and AP of the materia in their slots; the carried materia list now shows and changes each materia's type and can add new ones; checked on a public save
-- Fixed: Graveyard Keeper saves did not open on the Keeper screen (text with letters outside ASCII threw the reader off); a public save now opens, shows money and health and writes back unchanged
+> Deeper screens for Last Epoch, Noita, Tears of the Kingdom and more
+
+- Last Epoch: edit passive and skill points by name, and item rolls and forging potential, with a Max rolls button.
+- Noita: edit each wand's stats and the uses left on its spells.
+- Tears of the Kingdom: new weapon, bow, shield and armour tables with durability, bonus and fused items.
+- Final Fantasy Pixel Remaster (I-VI): set each character's gear by name and see learned magic and abilities.
+- Nioh 2: a Gear panel lists every weapon, armour piece, soul core and accessory with its effects. It is shown only.
+- Elden Ring Nightreign: edit relics, their effects and curses, and fill each hero's vessels with relics that fit.
+- Elden Ring: unlock gestures and pick the spell in each memory slot.
+- Baldur's Gate, Baldur's Gate II and Icewind Dale (original editions): party gold, reputation, experience, abilities and item stacks.
+- Red Dead Redemption 2: edit horse bonding, dirt and hunger, gun wear, and gold bars.
+- New screens for Trimps, Cuphead, Enter the Gungeon, Etherlords, Prison Architect and Slay the Spire 2, plus many more edits in games already supported (see GAMES.md).
+- Large saves, such as late-game X4, now save in a second or two, and searching the Values list is about three times faster.
+- Screen readers now read a name for every checkbox and drop-down.
+- Many saves that were refused after an edit, or crashed the editor when damaged, now work or fail cleanly.
+- The browser version opens many more kinds of save and has every game added since its last rebuild.
+
+For the full list of games and what each screen edits, see GAMES.md.
 
 ## 0.9.12
 
-> Kingdom Come: Deliverance skills screen, Final Fantasy VIII Remastered, XCOM: Chimera Squad agents, and a Skyrim skills read-back fix
+> Kingdom Come: Deliverance skills, Final Fantasy VIII Remastered, XCOM: Chimera Squad
 
-- Kingdom Come: Deliverance has a game screen: Henry's skills as experience with the level each gives, editable up to level 20, and his stats as experience.
-- XCOM: Chimera Squad has a game screen for its agents: rank, kills, missions and stats (Aim, HP, Will and the rest); credits and intel are not found yet; checked on public saves
-- Skyrim: while the Skills panel is shown, the Skill Increases statistic follows the skills and can't be changed on its own (a change of its own would make the save fail its read-back check)
-- Final Fantasy VIII Remastered (and the 2000 PC release): a game screen for the .ff8 saves with gil, story progression, Triple Triad record, party experience, HP and stat bonuses, magic, Guardian Forces, bag and cards; the packed save is unpacked and packed again and its CRC rewritten; checked on public saves
+- Kingdom Come: Deliverance: edit Henry's skills up to level 20, and his stats.
+- XCOM: Chimera Squad: edit each agent's rank, kills, missions and stats such as Aim, HP and Will. Credits and intel aren't found yet.
+- Final Fantasy VIII Remastered, and the 2000 PC release: edit gil, story progress, Triple Triad record, party experience, HP and stat bonuses, magic, Guardian Forces, the bag and cards.
+- Skyrim: while the Skills panel is shown, the Skill Increases statistic follows the skills and can't be changed on its own.
 
 ## 0.9.11
 
-> Fallout 3, New Vegas, Fallout 4 and Skyrim get inventories, perks and skills; new Nioh 3 screen, Nioh 2 items, Persona 5 Royal Confidants, Minecraft Bedrock worlds, Civilization VI gold, and fixes for edits that were refused on save
+> Fallout 3, New Vegas, Fallout 4 and Skyrim inventories and perks, Nioh 3
 
-- Skyrim: a Skills panel with the 18 skill levels (15 to 100) to change; the Skill Increases statistic moves with them. They are read from the character's actor values and only offered when they add up with that statistic (every race starts with 305 levels in all), which holds on 6 of 13 public saves (characters with legendary skills or console changes show no panel). Edits read back on all 6; the character's level and perk points don't change
-- Fallout 4: a Perks panel shows the rank of each base-game perk the character has, with tabs for magazines, bobbleheads and companion perks (about 310 perks named). The issues read of a magazine whose issues all raise one perk can be changed. The list is only offered when every ranked perk holds all its lower ranks. Checked on 8 public saves; perks from add-ons aren't listed and perks can't be added
-- Nioh 3 has a game screen: amrita, gold, the seven attributes, and every item by name (1,183 names). The counts of consumables and materials you carry or keep in the storehouse can be changed; weapons, armour, soul cores and accessories are listed with their level. The save's data checksum is made again on save. Checked on one public save (later game versions may use other layouts).
-- Game screens: Ctrl+PageDown / Ctrl+PageUp step through a screen's tabs and Advanced; a long description under a game's title shows its first sentence with a More button, so the values stay in sight on small windows
-- Find my game's saves has the close button in its title bar like the other windows
-- Balatro collection: entries show a readable name ("Greedy Joker") beside the game's id
-- Elden Ring's file note, the level in FromSoft screen titles and the Skyrim / Fallout 4 file notes are now translated
-- Fallout 4: a S.P.E.C.I.A.L. panel with the character's seven values (1 to 100) to change. They are read from the character's actor values, which are only trusted when the experience stored there is exactly what the level and progress in the header add up to. Checked on 6 of 8 public saves (the other two stored other experience totals and show no panel)
-- Nioh 2: every item and piece of gear is listed by name in groups (2,043 names); the counts of consumables, smithing materials and ammunition can be changed (1 to 9,999), and weapons, armour, soul cores, tea sets and key items are shown. Checked on a public save
-- Civilization VI: each civilisation's gold can be set on the game screen. The gold sits in the packed game state, which is unpacked on open and packed again (and read back) only when gold changed; the place of each player's gold is found the way the open-source civ6-cheat tool finds it, and must read the same way for every player or no gold is shown. Checked on 12 public saves from launch-era to Gathering Storm
-- Fallout 4: an Items panel lists everything the character carries by name (about 1,450 items named across the game and its add-ons, the rest by item number), in tabs for junk, ammo, weapons, aid, misc, holotapes and keys; the count of plain stacks can be changed, while items with mods, condition or a name of their own, keys and holotapes are shown only. The list is only offered when it reads to its end and agrees with the caps. Checked on 8 public saves
-- Fallout 3 and New Vegas: a save from a Russian (or other non-Western) Windows shows the character's name, karma title and place in the right letters, with the same Text encoding choice as Skyrim and Fallout 4 for other languages (only how the text is shown; the save isn't changed). Checked on 7 public Russian saves
-- Fallout 3 and Fallout: New Vegas: a Perks panel lists the character's perks by name with their ranks (a perk with several ranks can be raised), and an Add perks tab adds regular perks the character doesn't have yet (level and S.P.E.C.I.A.L. requirements aren't checked). Checked on 7 public saves
-- Dragon's Dogma: Dark Arisen: every edit on a real save was refused as "didn't read back identically" because the player's data the save keeps twice (Manual and Base) showed the edit in only one copy; both copies now change together in the view. Kerbal Space Program: a node's own name line is shown but no longer editable (it is part of the row's key). Checked on public saves
-- Grand Theft Auto: San Andreas: the collectible counters and garage cars now show on the game screen (they were only in the Advanced tab)
-- The Sims 4: a save with many households picks them from a drop-down with a search box instead of rows of tabs above the page; any game screen with more than 12 choices does the same
-- Skyrim, Fallout 3 and New Vegas inventories are in A to Z order, and the last few Skyrim statistics have readable names
-- Tables leave out columns no row has a value in (Balatro stakes no deck has won at), so the rest fit
-- Minecraft Bedrock Edition: an exported world (`.mcworld`) opens on the local player, with level, health and hunger shown and the count of each existing stack in the inventory and ender chest editable. The player is read from and written to the world's database inside the file (all other entries and database keys are kept), and the new file is read back before it is saved; level.dat in the same file opens on the world screen. Checked on public worlds from Bedrock 1.16 to 1.20
-- X Rebirth: saves no longer open on the X4 screen (X4 saves are told apart by their game id)
-- Fixed saves that were refused as "didn't read back identically" after an edit: item stack counts in Star Wars: KOTOR and Neverwinter Nights saves, and the CHAPTER value in Planescape: Torment and Infinity Engine saves (a second copy shown beside the edited value went stale). Checked on public saves
-- Fallout 3 and Fallout: New Vegas: an Inventory panel lists everything the character carries by name (about 3,000 items named across both games and their add-ons, the rest by item number), in tabs; the count of plain stacks (ammo, Stimpaks, food, chems, junk) can be changed, while stacks with a condition and keys are shown only. Checked on 7 public saves
-- Persona 5 Royal: new Confidants and social stats page (the five social stats, and the rank of every Confidant met so far; ranks the story raises are shown only) and Items page (the count of every item by name in nine lists, up to 99; outfits owned or not; key items shown only). Checked on public saves
-- Kingdom Hearts III: changing munny on a real save was refused as "didn't read back identically" because the earned/spent totals shown beside it went stale; those two display rows are gone (they still move with munny). Checked on a public real save
-- Fallout 4: bottle caps can now be changed; checked on public saves
-- Minecraft Bedrock Edition: a world's `level.dat` opens on its own screen with the game mode, difficulty, cheats, time, spawn point and the game rules stored there (keep inventory, daylight and weather cycle, mob griefing and about 25 more) as switches. Checked on public worlds from Bedrock 1.16 to 1.20
-- The Sims 4: a teen's or grown-up's personality traits can be swapped one for one (Trait 1, 2, 3 on each Sim, from about 60 named traits); a trait twice or a pair the game rules out, such as Good and Evil, is refused. Checked on a public save (364 Sims)
-- Lies of P: a Weapons table with the blade level of each weapon (the checked save has 10 on regular weapons and 5 on special ones; the game's own limits are not enforced)
-- Grand Theft Auto: San Andreas: new Collectibles section (horseshoe, oyster, snapshot and unique-jump counters, written to both copies of the statistics) and Garage cars section (vehicle model and the two colours of every stored car); checked on public 100% saves
-- X4: Foundations: a save too big for the tree view (late-game saves pass 150 MB) now opens on the game screen with the player's credits instead of as hex, and only those numbers are rewritten. The screen also finds the faction account and statistic where real saves keep them (`universe/factions`, `stats`). Checked on public saves
-- Skyrim (original, Special and Anniversary Edition): gold and the number of each carried item can now be changed, with about 700 items named (materials, ingredients, potions, food, arrows) and the rest listed by item number; checked on public saves
-- Wreckfest: older career files (header number 4, one block without a checksum) now open on the Career screen and are written back in the same form. Checked on a public save
-- Terraria: a player or world saved before 1.4, which opens as hex, now says so and how to bring it up to date (load it in the current game and let it save once)
-- Don't Starve Together: a player's own file opens on a Survivor screen with health, hunger, sanity, temperature, wetness and the count of every stack in the pockets and a worn backpack. Checked on public saves
-- Slay the Spire: the preferences folder opens on two screens: each character's file (STSDataVagabond, STSDataTheSilent, STSDataDefect, STSDataWatcher: highest Ascension unlocked, wins, losses, win streaks, floors climbed, play time) and STSUnlockProgress (each character's unlock level, progress and cost). Built from the game's documented keys
-- Balatro: profile.jkr opens on a Profile screen (career totals, best runs, each deck's runs and wins at every stake, jokers, consumables and hands used) and meta.jkr on a Collection screen (tick what is unlocked, discovered and seen, or unlock and discover everything the file lists; the game's Steam achievements are earned in play and are not awarded). Built from an open-source editor's file description
-- Elden Ring: Summoning pools and Colosseums join the Progress ticks (unlock the base game's or the Land of Shadow's pools in one click), and the Scadutree Blessing (up to 20) and Revered Spirit Ash Blessing (up to 10) levels can be edited. The blessing levels were read on a public save from the Shadow of the Erdtree patches (one character at the maximum, 20). Every pool and colosseum reads as not yet unlocked on that save, so those flag positions come from ER-Save-Editor.
-- Atomic Heart: saves from the early-2023 builds (zlib blocks, no SHA-1 at the end) now open and edit; Alpha Protocol: checkpoint saves with a different header number now open
-- Divinity: Original Sin 2: each character's combat and civil abilities can be changed, talents can be given or taken away with ticks, and the skills they have learned are listed by name
-- Resident Evil 4 (2023): every item in the attaché case is shown by name (221 weapons, ammo, herbs, treasures, key items and charms instead of 21)
-- Kingdom Come: Deliverance II: everything Henry carries is listed by name in groups (weapons, clothing and armour, herbs, food and potions, documents and more), and the counts of ammunition, herbs, food and potions and crafting materials can be changed
-- Kingdom Come: Deliverance II: with more than one stack of groschen, each stack stays on its own row after an edit (lowering the first one below another stack no longer swaps them)
-- Borderlands 4: a Loot panel lists every piece of gear (backpack, equipped, lost loot machine, and the bank in `profile.sav`) by kind and level; change one item's level or bring all gear to the character's level (1 to 70), copy an item's code, or paste another code to swap the item.
-- Salt and Sanctuary: characters above level 400 (the game goes up to 549) now open on the game screen
-- The Messenger: saves with Windows line endings now open on the game screen and keep their ending when written back
-- The note about an opened file (encrypted data, a battery or memory card save, an all-zero file and others) now shows in your language
-- An empty (0-byte) file, or a .json file that isn't valid JSON, now says so and why, with the line and column where the JSON breaks
-- The notes shown when a game's save opens (Sims, Kingdom Hearts III, Hogwarts Legacy, memory cards, Apollo console saves and about 55 more) are now in your language too
-- An empty (0-byte) file no longer shows the value search tools; it offers Open a file… and the Save manager instead
-- Start page: when no saves are found, the Your games card no longer repeats the Open a file… button; Search everything suggests short names when nothing is found
-- Find my game's saves: when no game matches, an "ask for this game" link opens a request with the name you typed
-- New game screens: Dragon Age II (money, level, experience, attributes, unspent points, friendship and rivalry, backpack stacks of Hawke and the companions) and GreedFall (gold, experience, attribute levels, skill points and inventory stacks); both checked on public saves
-- Game screens: lists of items and materials are in A to Z order, short lists no longer show a filter box, the "/ 99" limit after a field no longer runs into the next column's names, play time isn't shown twice in a game's header, and long header notes are easier to read
-- In a small window the Find on this screen box moves to its own line instead of being cut off, and Preferences scrolls instead of running off the window
-- "Couldn't open …" now says in your language when the file isn't there or can't be read; Fallout 4 and Skyrim game-time labels, the hex view's "Selected" line and Elden Ring / Dark Souls notes are translated where some words were still English
-- Backup space no longer shows "0 bytes in all: 0 backups of 0 saves" when there are no backups
-- Kingdom Rush and Kingdom Rush Frontiers: a save without a gems entry (the Frontiers PC version) now opens on the game screen
-- Phasmophobia: an older save that keeps its experience as myTotalExp now opens on the game screen
-- Max crafting materials: the button is also removed for Octopath Traveler, Red Dead Redemption 2, Samurai Warriors 5, Warriors All-Stars and Warriors Orochi 3, whose stack size no public source states
+- Skyrim: edit the 18 skill levels, gold, and the count of each carried item, with about 700 items named.
+- Fallout 4: new Perks, S.P.E.C.I.A.L. and Items panels, and bottle caps can be changed.
+- Fallout 3 and New Vegas: new Perks and Inventory panels, and saves from a Russian Windows show names in the right letters.
+- Nioh 3 has a game screen with amrita, gold, attributes and every item by name. Nioh 2 lists every item by name too.
+- Persona 5 Royal: new Confidants, social stats and Items pages.
+- Civilization VI: set each civilisation's gold.
+- Minecraft Bedrock: world settings from level.dat, and the player's inventory from exported worlds.
+- The Sims 4: swap personality traits, and pick households from a drop-down.
+- Dragon Age II, GreedFall, Balatro, Don't Starve Together, Slay the Spire and Lies of P get game screens or new tabs.
+- Edits that the editor refused on save now work in Dragon's Dogma: Dark Arisen, Kingdom Hearts III, Star Wars: KOTOR, Neverwinter Nights, Planescape: Torment and Infinity Engine saves.
+- Ctrl+PageDown and Ctrl+PageUp step through a screen's tabs, and file notes appear in your language.
+- The Max crafting materials button is removed for games whose stack size no public source states.
 
 ## 0.9.10
 
-> Stellaris galaxy editing: change planets, deposits and hyperlanes, add star systems, planets and moons, plus deeper Black Myth: Wukong, Persona 4 Golden, Slime Rancher and Borderlands 3 / Wonderlands screens
+> Stellaris galaxy editing, Black Myth: Wukong, Persona 4 Golden
 
-- Stellaris: a Systems tab with a clickable galaxy map you can zoom and drag around (systems, hyperlanes and each empire's territory, with system names when zoomed in) and a searchable system list; for each system, change its planets' class and size (a planet with its own model takes the new class's model, as in the game), add planets and moons, remove ordinary bodies, swap their deposits or add new ones (resource deposits only where they are mined, not round a colony; a new body is surveyed by the empires that surveyed its system), rename systems and bodies (and the empire, on the Empire tab, which also renames the save in the game's load menu), and add or cut hyperlanes (both ends at once, with the length the game would give); add new star systems by clicking a spot on the map and picking the star, name and hyperlanes. A Leaders tab sets your leaders' level (1 to 10) and age. Tried in game version 4.6. Every system and planet is read, however big the galaxy
-- Max crafting materials: the button is now only offered where a public source states the game's stack size. It is removed for games with no stated cap (Cult of the Lamb, Deep Rock Galactic, Everspace 2, Generation Zero, God of War and Ragnarök, Half-Life: Alyx, Hogwarts Legacy, KOTOR II, Lies of P, Medieval Dynasty, Mortal Shell II, Mutant Year Zero, Potion Craft, Journey to the Savage Planet, Dave the Diver, Atomic Heart, Dishonored 2, Deus Ex: Mankind Divided, Clair Obscur: Expedition 33, ENDER LILIES, Death Stranding and Assassin's Creed Syndicate and Odyssey); Stellar Blade now raises to 1,000 and Ghost of Tsushima leaves supplies alone
-- Stardew Valley: the Load menu's summary (SaveGameInfo beside the save) is updated with the save, so edited gold, name and the like show there; the Friendships and Community Center tabs say so when a save has nothing for them
-- Hades: keepsakes show their in-game names, and the chamber counts have the −/+ buttons
-- The Save changes list keeps its rows in place when a change is ticked or unticked, and an error from a failed save is cleared once a later save works
-- Slime Rancher: the vacpack upgrades (health, energy, tank size, jetpack, run, treasure cracker and more) can be switched on or off, and the items and counts in the vacpack slots and the ranch's storage slots can be changed by item name
-- Persona 4 Golden: every Persona slot in use (level, experience, stats and skills by name) and item counts by name in tabs by category
-- Fixed: Persona 4 Golden saves from the PC game now open on the Persona 4 Golden screen (they were not recognised before)
-- Black Myth: Wukong: item counts with names, a Max crafting materials button for herbs and materials (limit 999), and spirits, curios, gourds and vessels you don't have yet can be added
-- Borderlands 3 profile: unlock every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket, kind by kind
-- Tiny Tina's Wonderlands: hero stats, Lost Souls and the chaos level (up to the highest unlocked); gold and moon orbs stop at the game's own caps
-- Tiny Tina's Wonderlands profile (profile.sav) opens: Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic
+- Stellaris: a Systems tab with a galaxy map you can zoom and drag, showing systems, hyperlanes and each empire's territory, and a searchable system list.
+- Stellaris: change a system's planets and moons, swap or add deposits, rename systems and bodies, and add or cut hyperlanes.
+- Stellaris: add new star systems by clicking a spot on the map. A Leaders tab sets your leaders' level and age.
+- Black Myth: Wukong: item counts with names, a Max crafting materials button for herbs and materials, and spirits, curios, gourds and vessels you can add.
+- Persona 4 Golden: edit every Persona in use (level, experience, stats and skills) and item counts by name. Saves from the PC game now open on this screen.
+- Slime Rancher: switch vacpack upgrades on or off, and change the items in the vacpack and ranch storage slots.
+- Borderlands 3 profile: unlock every skin, head, ECHO theme, emote, room decoration, weapon skin and trinket.
+- Tiny Tina's Wonderlands: edit hero stats, Lost Souls and the chaos level. Profile saves open too, with Skeleton Keys, Myth Rank and cosmetic unlocks.
+- Hades: keepsakes show their in-game names.
+- Stardew Valley: the Load menu summary updates with the save, so edited gold and name show there.
+- The Max crafting materials button is now only offered for games whose stack size a public source states.
 
 ## 0.9.9
 
@@ -242,7 +131,7 @@ Each version starts with a one-line summary for players (the `> ` line), which b
 - No Man's Sky, Valheim, Hades and Resident Evil game screens extended; Resident Evil 2 shows item names
 - Fix Cyrillic names in Bethesda and Fallout saves; Skyrim and Fallout 4 let you choose the text encoding of the save header
 - Game screens fit phone widths in every language, and the layout check now runs for all 13 languages
-- Monster Hunter: World opens only saves written before the Iceborne update. Oblivion Remastered, Dragon's Dogma 2, ICARUS and Timberborn were checked on made-up saves only. Most of the new screens have not yet been tried in the game, so keep a backup
+- Monster Hunter: World opens only saves written before the Iceborne update. Keep a backup before editing
 
 ## 0.9.5
 
