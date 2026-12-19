@@ -846,7 +846,7 @@ fn guide_page_body(g: &guides::Guide) -> String {
 <p><a href="../#games">See all {total} supported games</a></p>
 "#,
         engine = esc(g.engine),
-        lead = g.lead,
+        lead = format!("{} {FREE_LINE}", g.lead),
         anchor = g.anchor,
         where_list = guide_where_html(g),
         body = g.body,
@@ -863,7 +863,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
     let fusion = pages.iter().find(|p| p.0.starts_with("Pokémon Infinite Fusion")).map(|p| format!(r#"<p>Looking for the fan game? <a href="../{}/">Pokémon Infinite Fusion save editor</a>.</p>"#, p.1)).unwrap_or_default();
     format!(
         r#"<section class="hero game"><div><h1>Pokémon save editor</h1>
-<p class="lead">Edit the mainline Pokémon games of every generation, from Red and Blue to Scarlet and Violet, with Universal Save Editor. Change your trainer, money and badges, fill your bag, and edit any Pokémon in your party or PC boxes.</p>
+<p class="lead">Edit the mainline Pokémon games of every generation, from Red and Blue to Scarlet and Violet, with Universal Save Editor. Change your trainer, money and badges, fill your bag, and edit any Pokémon in your party or PC boxes. {FREE_LINE}</p>
 <div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Game screen</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2>Generations I to III</h2>
@@ -900,7 +900,7 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 
 /// The questions the home page answers, from the FAQ page's list: (question, answer as HTML).
 fn home_questions() -> Vec<(String, String)> {
-    FAQ[..HOME_FAQ].iter().map(|(q, a)| (q.to_string(), faq_answer(a, ""))).collect()
+    FAQ[HOME_FAQ].iter().map(|(q, a)| (q.to_string(), faq_answer(a, ""))).collect()
 }
 
 /// Counts for "How games are checked": (screens opened on a public save, games confirmed by players).
@@ -932,6 +932,9 @@ pub(super) fn checked_html(t: &dyn Fn(&str) -> String) -> String {
 
 /// The home page's first lines.
 pub(super) const HOME_LEAD: &str = "Universal Save Editor opens the save files of PC games so you can change money, levels, items and stats, then save them back. It runs on your own computer, as a download or in your browser.";
+
+/// Said once on the home page and on each game page.
+pub(super) const FREE_LINE: &str = "The offline download and the browser version are both free, with no ads or tracking.";
 
 /// The home page's text about the browser version, with `{0}` for its address.
 pub(super) const BROWSER_TEXT: &str = "Don't want to install anything? <a href=\"{0}\">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.";
@@ -1001,8 +1004,9 @@ pub(super) const FAQ_DESC: &str = "Answers about Universal Save Editor that appl
 pub(super) const FAQ_H1: &str = "Questions about Universal Save Editor";
 pub(super) const FAQ_LEAD: &str = "These answers apply to every game. Each game's own page says where its saves are and what you can change.";
 
-/// The questions the home page answers itself; the rest are on the FAQ page.
-pub(super) const HOME_FAQ: usize = 4;
+/// The questions the home page answers itself; the rest are on the FAQ page. The first one (cost)
+/// is left out because the home page's first lines already say it.
+pub(super) const HOME_FAQ: std::ops::Range<usize> = 1..4;
 
 /// An FAQ answer with its links filled in; `up` is the way from the page to the site's root.
 pub(super) fn faq_answer(a: &str, up: &str) -> String {
@@ -1558,7 +1562,7 @@ fn build_site() {
 <li>Change what you want, then <em>Save</em>. The editor checks the new file and backs up the old one first.</li>
 </ol>
 {guide}{faq}{in_game}{related}"#,
-            lead = game_lead(g).replace("{0}", &esc(g.name)),
+            lead = format!("{} {FREE_LINE}", game_lead(g).replace("{0}", &esc(g.name))),
             find = if needs_app(g) {
                 "In the downloaded editor, <em>Find my game's saves</em> lists them for you.".to_string()
             } else {
@@ -1656,7 +1660,7 @@ fn build_site() {
 <script>var all=document.getElementById('all');if(location.hash==='#games')all.open=true;window.addEventListener('hashchange',function(){{if(location.hash==='#games')all.open=true}});function fold(s){{s=s.toLowerCase();return s.normalize?s.normalize('NFD').replace(/[̀-ͯ]/g,''):s}}document.getElementById('q').addEventListener('input',function(){{var q=fold(this.value).trim(),n=0,words=q.split(/\s+/),short=q.replace(/[^a-z0-9]/g,'');if(q)all.open=true;document.querySelectorAll('#list details.letter').forEach(function(d){{var h=0;d.querySelectorAll('li').forEach(function(li){{var name=fold(li.querySelector('span').textContent),keys=fold(li.getAttribute('data-k')||'').split(' ');var hit=words.every(function(w){{return name.indexOf(w)>=0}})||(short.length>=2&&keys.some(function(k){{return k.indexOf(short)>=0}}));li.style.display=hit?'':'none';if(hit){{h++;n++}}}});d.style.display=h?'':'none';d.open=!!q&&h>0}});document.getElementById('none').style.display=n?'none':'block';var ch=document.getElementById('consoles');if(ch){{var v=false;for(var e=ch.nextElementSibling;e;e=e.nextElementSibling)if(e.style.display!=='none')v=true;ch.style.display=v?'':'none'}}}});document.getElementById('q').addEventListener('keydown',function(e){{if(e.key!=='Enter'||!this.value.trim())return;var a=[].find.call(document.querySelectorAll('#list li'),function(li){{return li.style.display!=='none'}});if(a){{e.preventDefault();a.querySelector('a').focus()}}}})</script>
 "#,
         n = GAMES.len(),
-        lead = HOME_LEAD,
+        lead = format!("{HOME_LEAD} {FREE_LINE}"),
         online = BROWSER_TEXT.replace("{0}", WEB_APP),
         how4 = HOW_SAVE,
         features = features_html(&FEATURES.iter().map(|f| f.to_string()).collect::<Vec<_>>()),

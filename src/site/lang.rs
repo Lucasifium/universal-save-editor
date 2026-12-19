@@ -221,6 +221,11 @@ fn many() -> usize {
     GAMES.len() / 10 * 10
 }
 
+/// What goes between two sentences: nothing in Japanese and Chinese, a space elsewhere.
+fn gap(l: &SiteLang) -> &'static str {
+    if l.html == "ja" || l.html.starts_with("zh") { "" } else { " " }
+}
+
 /// How many of the home page's `FEATURES` the translated home pages show.
 pub(super) const FEATURES_SHOWN: usize = 8;
 
@@ -269,7 +274,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         )
     });
     let app = "../app/";
-    let questions_html = qa_html(&faq_in(l, &FAQ[..HOME_FAQ], "../"));
+    let questions_html = qa_html(&faq_in(l, &FAQ[HOME_FAQ], "../"));
     let features: Vec<String> = FEATURES[..FEATURES_SHOWN].iter().map(|f| t(f)).collect();
     format!(
         r#"<section class="hero"><div><h1>{h1}</h1>
@@ -299,7 +304,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
 <p>{unlisted}</p>
 "#,
         h1 = tf("Free offline save editor for {0}+ ({1}) games", &[&many, &n]),
-        lead = t(HOME_LEAD),
+        lead = format!("{}{}{}", t(HOME_LEAD), gap(l), t(FREE_LINE)),
         free = t("Free"),
         offline = t("Offline"),
         open = t("Open source"),
@@ -378,7 +383,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
 <p><a href="../../{s}-save-editor/">{english_page}</a> · <a href="../../#games">{all_games}</a></p>
 "#,
         h1 = tf("{0} save editor", &[&n]),
-        lead = tf(game_lead(g), &[&n]),
+        lead = format!("{}{}{}", tf(game_lead(g), &[&n]), gap(l), t(FREE_LINE)),
         free = t("Free"),
         offline = t("Offline"),
         screen = t("Game screen"),
