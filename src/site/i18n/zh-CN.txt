@@ -1,10 +1,10 @@
 # Texts of the translated website pages (src/site/lang.rs). English line, "= " translation, blank line.
 
-Free offline save editor for PC games: change money, items and stats in the saves of {0}+ ({1}) games. Nothing is uploaded, and every save is backed up first.
-= 免费的离线 PC 游戏存档编辑器：可修改 {0}+（{1}）款游戏存档中的金钱、物品和属性。不会上传任何内容，每次保存前都会先备份。
+Free offline save editor for PC games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.
+= 免费的离线 PC 游戏存档编辑器：可修改 {0}+款游戏存档中的金钱、物品和属性。不会上传任何内容，每次保存前都会先备份。
 
-Free offline save editor for {0}+ ({1}) games | Universal Save Editor
-= 免费离线存档编辑器，支持 {0}+（{1}）款游戏 | Universal Save Editor
+Free offline save editor for {0}+ games | Universal Save Editor
+= 免费离线存档编辑器，支持 {0}+款游戏 | Universal Save Editor
 
 The {0} screen in Universal Save Editor, with a save open
 = Universal Save Editor 中已打开存档的 {0} 界面
@@ -27,8 +27,8 @@ No. The editor is a program on your own computer and works offline. <a href="{0}
 Which games does it work with?
 = 支持哪些游戏？
 
-{1}+ ({2}) games are <a href="{3}">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search.
-= {1}+（{2}）款游戏列在<a href="{3}">英文首页</a>上，每款都有一个页面说明可以修改什么以及存档在哪里。未列出的游戏的存档通常也能打开：格式常见时显示为带名称的数值，否则可用数值搜索。
+{1}+ games are <a href="{3}">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search.
+= {1}+款游戏列在<a href="{3}">英文首页</a>上，每款都有一个页面说明可以修改什么以及存档在哪里。未列出的游戏的存档通常也能打开：格式常见时显示为带名称的数值，否则可用数值搜索。
 
 Does it work on Steam Deck, Linux and Mac?
 = 能在 Steam Deck、Linux 和 Mac 上使用吗？
@@ -48,8 +48,8 @@ Does it cost anything?
 No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.
 = 不需要。它免费，而且永远免费：没有广告，无需账号，没有限制。代码以 GPL-3.0 开源。
 
-Free offline save editor for {0}+ ({1}) games
-= 免费离线存档编辑器，支持 {0}+（{1}）款游戏
+Free offline save editor for {0}+ games
+= 免费离线存档编辑器，支持 {0}+款游戏
 
 Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be.
 = Universal Save Editor 是面向 PC 游戏的存档编辑器和存档管理器。打开存档文件，修改金钱、等级、物品和属性，再保存回去。它在你自己的电脑上运行：不上传、无需账号、没有限制，下载版应用会在修改前先备份存档。它免费，而且永远免费。
@@ -87,8 +87,8 @@ How the save manager works
 What is a save editor?
 = 什么是存档编辑器？
 
-A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ ({1}) games in one program and writes the file back the way the game expects it.
-= 存档编辑器会打开游戏保存时写出的文件，让你修改其中存储的内容：金钱、经验、物品、属性、解锁项。游戏的存档格式多种多样，往往经过压缩、加密或带有校验和保护，所以每款游戏都需要单独处理。Universal Save Editor 用一个程序为 {0}+（{1}）款游戏完成这些工作，并按游戏期望的方式把文件写回去。
+A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ games in one program and writes the file back the way the game expects it.
+= 存档编辑器会打开游戏保存时写出的文件，让你修改其中存储的内容：金钱、经验、物品、属性、解锁项。游戏的存档格式多种多样，往往经过压缩、加密或带有校验和保护，所以每款游戏都需要单独处理。Universal Save Editor 用一个程序为 {0}+款游戏完成这些工作，并按游戏期望的方式把文件写回去。
 
 How to edit a save file
 = 如何编辑存档文件
@@ -201,8 +201,8 @@ Source code on GitHub
 Code signing policy
 = 代码签名政策
 
-Universal Save Editor: free, offline save editor for {0}+ ({1}) games
-= Universal Save Editor：支持 {0}+（{1}）款游戏的免费离线存档编辑器
+Universal Save Editor: free, offline save editor for {0}+ games
+= Universal Save Editor：支持 {0}+款游戏的免费离线存档编辑器
 
 Download for Windows
 = 下载 Windows 版
@@ -252,8 +252,8 @@ The {0} screen in Universal Save Editor, opened on an example save. Select the p
 {0} save editor
 = {0} 存档编辑器
 
-Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ ({2}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.
-= 使用 Universal Save Editor 在你自己的电脑上编辑 {0} 的存档。这是一款免费的离线存档编辑器和管理器，支持 {1}+（{2}）款游戏。备份、还原和开始新周目都可以在同一个窗口里完成。不上传任何内容，没有限制。
+Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.
+= 使用 Universal Save Editor 在你自己的电脑上编辑 {0} 的存档。这是一款免费的离线存档编辑器和管理器，支持 {1}+款游戏。备份、还原和开始新周目都可以在同一个窗口里完成。不上传任何内容，没有限制。
 
 What you can edit
 = 可以编辑的内容

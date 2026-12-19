@@ -1,10 +1,10 @@
 # Texts of the translated website pages (src/site/lang.rs). English line, "= " translation, blank line.
 
-Free offline save editor for PC games: change money, items and stats in the saves of {0}+ ({1}) games. Nothing is uploaded, and every save is backed up first.
-= PCゲーム用の無料のオフラインセーブデータエディター。{0}本以上（{1}本）のゲームのセーブデータで、お金やアイテム、ステータスを変更できます。アップロードは一切なく、保存前に必ずバックアップを作成します。
+Free offline save editor for PC games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.
+= PCゲーム用の無料のオフラインセーブデータエディター。{0}本以上のゲームのセーブデータで、お金やアイテム、ステータスを変更できます。アップロードは一切なく、保存前に必ずバックアップを作成します。
 
-Free offline save editor for {0}+ ({1}) games | Universal Save Editor
-= {0}本以上（{1}本）のゲームに対応した無料のオフラインセーブデータエディター | Universal Save Editor
+Free offline save editor for {0}+ games | Universal Save Editor
+= {0}本以上のゲームに対応した無料のオフラインセーブデータエディター | Universal Save Editor
 
 The {0} screen in Universal Save Editor, with a save open
 = セーブデータを開いた Universal Save Editor の {0} 画面
@@ -27,8 +27,8 @@ No. The editor is a program on your own computer and works offline. <a href="{0}
 Which games does it work with?
 = どのゲームに対応していますか？
 
-{1}+ ({2}) games are <a href="{3}">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search.
-= {1}本以上（{2}本）のゲームが<a href="{3}">英語のトップページ</a>に載っており、それぞれに、変更できる内容とセーブデータの場所を説明したページがあります。載っていないゲームのセーブデータも、一般的な形式なら名前付きの値として、またはデータ検索で開けることがよくあります。
+{1}+ games are <a href="{3}">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search.
+= {1}本以上のゲームが<a href="{3}">英語のトップページ</a>に載っており、それぞれに、変更できる内容とセーブデータの場所を説明したページがあります。載っていないゲームのセーブデータも、一般的な形式なら名前付きの値として、またはデータ検索で開けることがよくあります。
 
 Does it work on Steam Deck, Linux and Mac?
 = Steam Deck、Linux、Macで使えますか？
@@ -48,8 +48,8 @@ Does it cost anything?
 No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.
 = いいえ。無料で、これからもずっと無料です。広告もアカウントも制限もありません。コードはGPL-3.0のオープンソースです。
 
-Free offline save editor for {0}+ ({1}) games
-= {0}本以上（{1}本）のゲームに対応した無料のオフラインセーブデータエディター
+Free offline save editor for {0}+ games
+= {0}本以上のゲームに対応した無料のオフラインセーブデータエディター
 
 Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be.
 = Universal Save Editor は、PCゲーム用のセーブデータエディター兼セーブマネージャーです。セーブデータのファイルを開き、お金やレベル、アイテム、ステータスを変更して、保存し直せます。お使いのパソコン上で動作し、アップロードもアカウントも制限もありません。ダウンロード版のアプリは、変更の前に必ずセーブデータをバックアップします。無料で、これからもずっと無料です。
@@ -87,8 +87,8 @@ How the save manager works
 What is a save editor?
 = セーブデータエディターとは？
 
-A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ ({1}) games in one program and writes the file back the way the game expects it.
-= セーブデータエディターは、ゲームが保存時に書き出すファイルを開き、お金や経験値、アイテム、ステータス、アンロックなど、中身を変更できるようにするツールです。ゲームごとに保存形式が異なり、圧縮や暗号化、チェックサムによる保護がされていることも多いため、1本ずつ専用の処理が必要です。Universal Save Editor は、{0}本以上（{1}本）のゲームのそれを1つのプログラムで行い、ゲームが期待する形でファイルを書き戻します。
+A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ games in one program and writes the file back the way the game expects it.
+= セーブデータエディターは、ゲームが保存時に書き出すファイルを開き、お金や経験値、アイテム、ステータス、アンロックなど、中身を変更できるようにするツールです。ゲームごとに保存形式が異なり、圧縮や暗号化、チェックサムによる保護がされていることも多いため、1本ずつ専用の処理が必要です。Universal Save Editor は、{0}本以上のゲームのそれを1つのプログラムで行い、ゲームが期待する形でファイルを書き戻します。
 
 How to edit a save file
 = セーブデータの編集のしかた
@@ -201,8 +201,8 @@ Source code on GitHub
 Code signing policy
 = コード署名ポリシー
 
-Universal Save Editor: free, offline save editor for {0}+ ({1}) games
-= Universal Save Editor：{0}本以上（{1}本）のゲームに対応した無料のオフラインセーブデータエディター
+Universal Save Editor: free, offline save editor for {0}+ games
+= Universal Save Editor：{0}本以上のゲームに対応した無料のオフラインセーブデータエディター
 
 Download for Windows
 = Windows版をダウンロード
@@ -252,8 +252,8 @@ The {0} screen in Universal Save Editor, opened on an example save. Select the p
 {0} save editor
 = {0} セーブデータエディター
 
-Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ ({2}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.
-= Universal Save Editor で、お使いのPC上で {0} のセーブデータを編集できます。{1}本以上（{2}本）のゲームに対応した、無料のオフラインセーブデータエディター兼マネージャーです。バックアップ、復元、新しいプレイの開始も同じウィンドウで行えます。アップロードはなく、制限もありません。
+Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.
+= Universal Save Editor で、お使いのPC上で {0} のセーブデータを編集できます。{1}本以上のゲームに対応した、無料のオフラインセーブデータエディター兼マネージャーです。バックアップ、復元、新しいプレイの開始も同じウィンドウで行えます。アップロードはなく、制限もありません。
 
 What you can edit
 = 編集できる内容

@@ -192,7 +192,7 @@ fn chrome(l: &SiteLang, depth: usize) -> Chrome {
             t("Source code on GitHub"),
             t("Code signing policy"),
         ),
-        og_alt: tlf(l, "Universal Save Editor: free, offline save editor for {0}+ ({1}) games", &[&many().to_string(), &GAMES.len().to_string()]),
+        og_alt: tlf(l, "Universal Save Editor: free, offline save editor for {0}+ games", &[&many().to_string(), &GAMES.len().to_string()]),
         dl_windows: t("Download for Windows"),
         dl_version: t("Version {0}:"),
         dl_for: for_label,
@@ -264,7 +264,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
     let questions = [
         ("Is it safe to edit a save file?", "The downloaded app backs up the old file before every save, then reads the new file back and checks it before replacing anything. If the game doesn't like an edit, restore the backup from <em>Backups</em>. In the browser version, keep a copy of the original yourself (in Chrome and Edge, <em>Open to save in place</em> also keeps one in the browser before the first save)."),
         ("Do I have to upload my save?", "No. The editor is a program on your own computer and works offline. <a href=\"{0}\">The browser version</a> also runs on your computer, inside the page, and never uploads the save."),
-        ("Which games does it work with?", "{1}+ ({2}) games are <a href=\"{3}\">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search."),
+        ("Which games does it work with?", "{1}+ games are <a href=\"{3}\">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search."),
         ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves."),
         ("Can I use edited saves online?", "Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged."),
         ("Does it cost anything?", "No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0."),
@@ -296,7 +296,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
 <p><a href="../#games">{all_games}</a></p>
 <p>{unlisted}</p>
 "#,
-        h1 = tf("Free offline save editor for {0}+ ({1}) games", &[&many, &n]),
+        h1 = tf("Free offline save editor for {0}+ games", &[&many, &n]),
         lead = t("Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be."),
         free = t("Free forever"),
         offline = t("Offline"),
@@ -310,7 +310,7 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         sm_b = t("How the save manager works"),
         browser_card = tf("<strong>Don't want to run a program?</strong> <a href=\"{0}\">The browser version</a> is the same editor, running inside the web page on your own computer: your save is never uploaded. It can't search your folders for saves or back them up for you, so open the file yourself and keep a copy; saving downloads the edited file (Chrome and Edge can also save back to the same file, keeping the original in the browser first). After the first visit it opens without a connection too.", &[app]),
         what_h = t("What is a save editor?"),
-        what_p = tf("A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ ({1}) games in one program and writes the file back the way the game expects it.", &[&many, &n]),
+        what_p = tf("A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ games in one program and writes the file back the way the game expects it.", &[&many, &n]),
         how_h = t("How to edit a save file"),
         how1 = tf("<a href=\"{0}\">Download the editor</a>, or open <a href=\"{1}\">the browser version</a>.", &[DOWNLOAD, app]),
         how2 = t("In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself."),
@@ -391,7 +391,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
 <p><a href="../../{s}-save-editor/">{english_page}</a> · <a href="../../#games">{all_games}</a></p>
 "#,
         h1 = tf("{0} save editor", &[&n]),
-        lead = tf("Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ ({2}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.", &[&n, &many, &total]),
+        lead = tf("Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.", &[&n, &many, &total]),
         free = t("Free forever"),
         offline = t("Offline"),
         open = t("Open source"),
@@ -431,8 +431,8 @@ pub(super) fn pages(skip: &[String], rows: &[(String, String)]) -> Vec<(String, 
     for l in LANGS {
         if !skip.contains(&queue_name(l, None)) {
             let path = format!("{}/", l.dir);
-            let desc = tlf(l, "Free offline save editor for PC games: change money, items and stats in the saves of {0}+ ({1}) games. Nothing is uploaded, and every save is backed up first.", &[&many().to_string(), &GAMES.len().to_string()]);
-            let title = tlf(l, "Free offline save editor for {0}+ ({1}) games | Universal Save Editor", &[&many().to_string(), &GAMES.len().to_string()]);
+            let desc = tlf(l, "Free offline save editor for PC games: change money, items and stats in the saves of {0}+ games. Nothing is uploaded, and every save is backed up first.", &[&many().to_string(), &GAMES.len().to_string()]);
+            let title = tlf(l, "Free offline save editor for {0}+ games | Universal Save Editor", &[&many().to_string(), &GAMES.len().to_string()]);
             let body = home_body(l, skip);
             let alts = alternates(skip, None);
             let sch = website_schema(&schema("Universal Save Editor", &desc, &format!("{SITE}/{path}")), None);

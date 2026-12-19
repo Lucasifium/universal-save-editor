@@ -506,7 +506,7 @@ impl Chrome {
             to_light: "Switch to light theme".into(),
             to_dark: "Switch to dark theme".into(),
             footer: format!(r#"Universal Save Editor is free, with no ads or tracking, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.<br><a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
-            og_alt: format!("Universal Save Editor: free, offline save editor for {}+ ({}) games", GAMES.len() / 10 * 10, GAMES.len()),
+            og_alt: format!("Universal Save Editor: free, offline save editor for {}+ games", GAMES.len() / 10 * 10),
             dl_windows: "Download for Windows".into(),
             dl_version: "Version {0}:".into(),
             dl_for: "Download for ".into(),
@@ -922,7 +922,7 @@ fn home_questions() -> Vec<(String, String)> {
         ),
         (
             "Which games does it work with?".to_string(),
-            format!(r##"{many}+ ({n}) games are <a href="#games">listed below</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search."##),
+            format!(r##"{many}+ games are <a href="#games">listed below</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search."##),
         ),
         (
             "Does it work on Steam Deck, Linux and Mac?".to_string(),
@@ -990,7 +990,7 @@ fn why_short() -> String {
     format!("<ul>\n{items}</ul>")
 }
 
-/// Rewrites "N+ (M) PC games" (or "N+ PC games") to the current registry numbers.
+/// Rewrites "N+ PC games" (and the older "N+ (M) PC games") to the catalog count rounded down to ten.
 fn with_game_count(text: &str) -> String {
     const TAIL: &str = " PC games";
     let mut out = String::new();
@@ -1000,7 +1000,7 @@ fn with_game_count(text: &str) -> String {
         let start = head.rfind(|c: char| !(c.is_ascii_digit() || "+ ()".contains(c))).map(|k| k + 1).unwrap_or(0);
         let start = start + head[start..].len() - head[start..].trim_start_matches(' ').len();
         out.push_str(&rest[..start]);
-        let _ = write!(out, "{}+ ({}){TAIL}", GAMES.len() / 10 * 10, GAMES.len());
+        let _ = write!(out, "{}+{TAIL}", GAMES.len() / 10 * 10);
         rest = &rest[i + TAIL.len()..];
     }
     out.push_str(rest);
@@ -1498,7 +1498,7 @@ fn build_site() {
         let _ = write!(
             body,
             r#"<section class="hero game"><div><h1>{h} save editor</h1>
-<p class="lead">Edit your {n} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {many}+ ({total}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.</p>
+<p class="lead">Edit your {n} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {many}+ games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.</p>
 <div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">{lvl}</span>{confirmed}</div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2>What you can edit</h2>
@@ -1526,7 +1526,6 @@ fn build_site() {
             related = related_html(g, &pages),
             h = esc(&search),
             many = GAMES.len() / 10 * 10,
-            total = GAMES.len(),
             n = esc(g.name),
             what = what.as_deref().map(what_html).unwrap_or_else(|| format!("<p>{}</p>", esc(lvl_note))),
             folder = esc(g.folder),
@@ -1576,11 +1575,11 @@ fn build_site() {
     }
     let full = GAMES.iter().filter(|g| has_screen(g)).count();
     let many = GAMES.len() / 10 * 10;
-    let desc = format!("Free save editor for {many}+ ({}) PC games, online in your browser or as an offline download. Elden Ring, Skyrim, Stardew Valley and more: change money, items and stats. Nothing is uploaded.", GAMES.len());
+    let desc = format!("Free save editor for {many}+ PC games, online in your browser or as an offline download. Elden Ring, Skyrim, Stardew Valley and more: change money, items and stats. Nothing is uploaded.");
     let questions = home_questions();
     let questions_html: String = questions.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
     let body = format!(
-        r#"<section class="hero"><div><h1>Free save editor for {many}+ ({n}) games, online or offline</h1>
+        r#"<section class="hero"><div><h1>Free save editor for {many}+ games, online or offline</h1>
 <p class="lead">Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be. Use the offline download or the browser version: neither has ads or tracking.</p>
 <div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Browser</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
@@ -1590,7 +1589,7 @@ fn build_site() {
 <p><strong>Install with Scoop (Windows):</strong> <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code> installs it with a Start menu shortcut and checks the download for you; <code>scoop update universal-save-editor</code> gets new releases.</p>
 <figure class="shot"><picture><source media="(max-width: 600px)" type="image/webp" srcset="screenshot-phone.webp" width="780" height="1500"><source media="(max-width: 600px)" srcset="screenshot-phone.png" width="780" height="1500"><source type="image/webp" srcset="screenshot.webp"><img src="screenshot.png" width="2000" height="1322" alt="The editor with a save open: named values in groups, with number fields, text fields and switches" loading="lazy" decoding="async"></picture><figcaption>A save open in the editor: every value has a name, and numbers, text and switches are edited in place.</figcaption></figure>
 <h2>What is a save editor?</h2>
-<p>A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {many}+ ({n}) games in one program and writes the file back the way the game expects it.</p>
+<p>A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {many}+ games in one program and writes the file back the way the game expects it.</p>
 <h2>How to edit a save file</h2>
 <ol>
 <li><a href="{DOWNLOAD}">Download the editor</a>, or open <a href="{WEB_APP}">the browser version</a>.</li>
@@ -1603,7 +1602,7 @@ fn build_site() {
 <h2 id="questions">Questions about save editing</h2>
 {questions_html}{newest}{engine_guides}<h2>Browse by genre</h2>
 <ul class="grid genres">{genre_links}</ul>
-<h2 id="games">Games ({n})</h2>
+<h2 id="games">Games</h2>
 <p>{full} games open on a screen made for them; the rest can be edited value by value. Type to find yours, or open the full list:</p>
 <input id="q" type="search" placeholder="Find a game" aria-label="Find a game">
 <details id="all"><summary>Show all {n} supported games</summary>
@@ -1618,7 +1617,7 @@ fn build_site() {
         hero_shots = hero_shots_html(),
         genre_links = GENRES.iter().filter(|g| genre_items.contains_key(g.0)).map(|g| format!(r#"<li><a href="{}/"><span>{}</span><small>{} games</small></a></li>"#, g.1, g.2, genre_items[g.0].len())).collect::<String>(),
     );
-    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {many}+ ({}) Games, Online or Offline | Universal Save Editor", GAMES.len()), &desc, "", &body, &home_schema(&desc, &questions), &lang::alternates(&skip, None))).unwrap();
+    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {many}+ Games, Online or Offline | Universal Save Editor"), &desc, "", &body, &home_schema(&desc, &questions), &lang::alternates(&skip, None))).unwrap();
 
     // Pages about one feature or one series rather than one game; engine guides join them once
     // they are out of the page queue.
@@ -1994,19 +1993,14 @@ fn bracketed_counts(text: &str) -> Vec<(usize, usize)> {
 #[test]
 fn readme_games_and_cargo_state_the_same_game_count() {
     let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    let many = GAMES.len() / 10 * 10;
     for f in ["README.md", "GAMES.md", "Cargo.toml"] {
         let text = std::fs::read_to_string(root.join(f)).unwrap();
-        let counts = bracketed_counts(&text);
+        assert!(bracketed_counts(&text).is_empty(), "{f} states an exact game count next to the rounded one");
         if f != "GAMES.md" {
-            assert!(!counts.is_empty(), "{f} states no game count");
-        }
-        for (n, m) in counts {
-            assert_eq!((n, m), (GAMES.len() / 10 * 10, GAMES.len()), "{f} states an old game count: run `cargo test build_site -- --ignored`");
+            assert!(text.contains(&format!("{many}+ ")), "{f} states no game count of {many}+: run `cargo test build_site -- --ignored`");
         }
     }
-    // The bare phrase the README used to carry without "PC" must not come back with another number.
-    let readme = std::fs::read_to_string(root.join("README.md")).unwrap();
-    assert!(!readme.contains("+ (") || readme.matches("PC games").count() >= readme.matches("+ (").count(), "a game count in the README is not followed by \"PC games\", so it isn't kept current");
 }
 
 #[test]
@@ -2015,9 +2009,7 @@ fn pages_bracketed_counts_match_the_catalog() {
     let mut pages = lang::pages(&[], &rows);
     pages.push(("save-manager/".into(), page("t", "d", "save-manager/", &save_manager_body(), "{}")));
     for (path, html) in &pages {
-        for (n, m) in bracketed_counts(html) {
-            assert_eq!((n, m), (GAMES.len() / 10 * 10, GAMES.len()), "{path}: states an old game count");
-        }
+        assert!(bracketed_counts(html).is_empty(), "{path}: states an exact game count next to the rounded one");
     }
 }
 
@@ -2038,12 +2030,12 @@ fn pages_state_the_current_game_count() {
             }
         }
         let alt = html.split("og:image:alt\" content=\"").nth(1).and_then(|s| s.split('"').next()).unwrap_or("");
-        assert!(alt.contains(&GAMES.len().to_string()), "{path}: the preview picture's text has no game count: {alt:?}");
+        assert!(alt.contains(&many.to_string()), "{path}: the preview picture's text has no game count: {alt:?}");
     }
     // A translated home page's description has the count too.
     let de = &pages.iter().find(|p| p.0 == "de/").unwrap().1;
     let desc = de.split("name=\"description\" content=\"").nth(1).and_then(|s| s.split('"').next()).unwrap_or("");
-    assert!(desc.contains(&format!("{many}+ ({})", GAMES.len())), "{desc}");
+    assert!(desc.contains(&format!("{many}+")), "{desc}");
 }
 
 #[test]
@@ -2097,8 +2089,8 @@ fn queued_names_with_a_live_page_are_not_skipped() {
     assert!(live_queue_names(&queue, &|_| false).is_empty());
 }
 
-/// Every "N+ (M)" game count in the README, GAMES.md, Cargo.toml and the published pages equals
-/// the number of games in the catalog (the one source), whatever the words around it.
+/// The README, GAMES.md, Cargo.toml and the published pages state the game count only as the
+/// catalog count rounded down to ten ("680+"), never with the exact number next to it.
 #[test]
 fn every_published_game_count_matches_the_catalog() {
     fn counts(text: &str) -> Vec<(usize, usize)> {
@@ -2137,7 +2129,7 @@ fn every_published_game_count_matches_the_catalog() {
         }
         let Ok(text) = std::fs::read_to_string(&f) else { continue };
         for (at, n) in counts(&text) {
-            assert_eq!(n, GAMES.len(), "{}: stale game count {n} at byte {at}: run `cargo test --release --lib build_site -- --ignored`", f.display());
+            panic!("{}: exact game count {n} at byte {at}: run `cargo test --release --lib build_site -- --ignored`", f.display());
         }
     }
 }
