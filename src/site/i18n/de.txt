@@ -12,50 +12,20 @@ The {0} screen in Universal Save Editor, with a save open
 {0} in the editor
 = {0} im Editor
 
-Is it safe to edit a save file?
-= Ist es sicher, einen Spielstand zu bearbeiten?
-
-The downloaded app backs up the old file before every save, then reads the new file back and checks it before replacing anything. If the game doesn't like an edit, restore the backup from <em>Backups</em>. In the browser version, keep a copy of the original yourself (in Chrome and Edge, <em>Open to save in place</em> also keeps one in the browser before the first save).
-= Die heruntergeladene App sichert die alte Datei vor jedem Speichern, liest die neue Datei dann wieder ein und prüft sie, bevor etwas ersetzt wird. Gefällt dem Spiel eine Änderung nicht, stellst du die Sicherung unter <em>Sicherungen</em> wieder her. In der Browser-Version bewahrst du das Original selbst auf (in Chrome und Edge legt <em>Zum Speichern an Ort und Stelle öffnen</em> vor dem ersten Speichern zusätzlich eine Kopie im Browser ab).
-
 Do I have to upload my save?
 = Muss ich meinen Spielstand hochladen?
-
-No. The editor is a program on your own computer and works offline. <a href="{0}">The browser version</a> also runs on your computer, inside the page, and never uploads the save.
-= Nein. Der Editor ist ein Programm auf deinem eigenen Computer und arbeitet offline. <a href="{0}">Die Browser-Version</a> läuft ebenfalls auf deinem Computer, innerhalb der Seite, und lädt den Spielstand nie hoch.
-
-Which games does it work with?
-= Mit welchen Spielen funktioniert es?
-
-{1}+ ({2}) games are <a href="{3}">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search.
-= {1}+ ({2}) Spiele stehen <a href="{3}">auf der englischen Startseite</a>, jeweils mit einer Seite dazu, was sich ändern lässt und wo die Spielstände liegen. Auch Spielstände nicht aufgeführter Spiele lassen sich oft öffnen: als benannte Werte, wenn das Format verbreitet ist, oder über die Wertsuche.
 
 Does it work on Steam Deck, Linux and Mac?
 = Funktioniert es auf Steam Deck, Linux und Mac?
 
-Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.
-= Ja. Es gibt Downloads für Windows, Linux und macOS. Unter Linux und auf dem Steam Deck sucht <em>Spielstände meines Spiels finden</em> auch in den Proton- und Wine-Präfixen, in denen Steam Play die Spielstände von Windows-Spielen ablegt.
-
 Can I use edited saves online?
 = Kann ich bearbeitete Spielstände online verwenden?
-
-Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.
-= Bearbeitete Spielstände sind für den Einzelspielermodus gedacht. Verwende sie nicht in Online- oder Mehrspielermodi, wo sie gegen Regeln verstoßen oder zur Markierung eines Kontos führen können.
 
 Does it cost anything?
 = Kostet es etwas?
 
-No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.
-= Nein. Es ist kostenlos und bleibt es: keine Werbung, kein Konto, keine Einschränkungen. Der Code ist Open Source unter der GPL-3.0.
-
 Free offline save editor for {0}+ ({1}) games
 = Kostenloser Offline-Spielstand-Editor für {0}+ ({1}) Spiele
-
-Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be.
-= Universal Save Editor ist ein Spielstand-Editor und eine Spielstand-Verwaltung für PC-Spiele. Öffne eine Spielstand-Datei, ändere Geld, Level, Gegenstände und Werte und speichere sie wieder. Das Programm läuft auf deinem eigenen Computer: keine Uploads, keine Konten, keine Begrenzungen, und die heruntergeladene App sichert jeden Spielstand, bevor sie ihn ändert. Es ist kostenlos und bleibt es.
-
-Free forever
-= Dauerhaft kostenlos
 
 Offline
 = Offline
@@ -81,9 +51,6 @@ Every time you save, the editor backs up the file first, automatically. Make a n
 How the save manager works
 = So funktioniert die Spielstand-Verwaltung
 
-<strong>Don't want to run a program?</strong> <a href="{0}">The browser version</a> is the same editor, running inside the web page on your own computer: your save is never uploaded. It can't search your folders for saves or back them up for you, so open the file yourself and keep a copy; saving downloads the edited file (Chrome and Edge can also save back to the same file, keeping the original in the browser first). After the first visit it opens without a connection too.
-= <strong>Du willst kein Programm ausführen?</strong> <a href="{0}">Die Browser-Version</a> ist derselbe Editor, der innerhalb der Webseite auf deinem eigenen Computer läuft: Dein Spielstand wird nie hochgeladen. Sie kann weder deine Ordner nach Spielständen durchsuchen noch sie sichern, also öffne die Datei selbst und behalte eine Kopie; beim Speichern wird die bearbeitete Datei heruntergeladen (Chrome und Edge können auch in dieselbe Datei zurückschreiben und behalten vorher das Original im Browser). Nach dem ersten Besuch öffnet sie sich auch ohne Verbindung.
-
 What is a save editor?
 = Was ist ein Spielstand-Editor?
 
@@ -101,36 +68,6 @@ In the downloaded app, choose <em>Find my game's saves</em> and pick your game. 
 
 Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.
 = Ändere, was du möchtest. {0} Spiele öffnen sich auf einer eigens gestalteten Oberfläche, in der jeder Wert einen Namen hat; andere Spielstände öffnen sich als Werteliste oder über die Wertsuche.
-
-Save. The downloaded app backs up the old file first and reads the new one back to check it before replacing anything; the browser version downloads the edited file (or, in Chrome and Edge, can write it back to the same file), so keep a copy of the original. Then load the save in your game.
-= Speichern. Die heruntergeladene App sichert zuerst die alte Datei und liest die neue zur Prüfung wieder ein, bevor etwas ersetzt wird; die Browser-Version lädt die bearbeitete Datei herunter (in Chrome und Edge kann sie auch in dieselbe Datei zurückschreiben), also behalte eine Kopie des Originals. Lade den Spielstand dann in deinem Spiel.
-
-Why download a save editor?
-= Warum einen Spielstand-Editor herunterladen?
-
-<li><strong>Free, forever.</strong> No price, no ads, no account, no paid tier.</li>
-= <li><strong>Dauerhaft kostenlos.</strong> Kein Preis, keine Werbung, kein Konto, keine Bezahlstufe.</li>
-
-<li><strong>Offline.</strong> Your save never leaves your computer: nothing is uploaded, so there are no file size limits, queues or rate limits.</li>
-= <li><strong>Offline.</strong> Dein Spielstand verlässt deinen Computer nie: Nichts wird hochgeladen, also gibt es keine Dateigrößenlimits, Warteschlangen oder Begrenzungen.</li>
-
-<li><strong>Safe.</strong> Every save is checked by reading it back before it's written, and the old file is backed up first (Backups &rsaquo; Open save manager).</li>
-= <li><strong>Sicher.</strong> Jeder Spielstand wird vor dem Schreiben durch erneutes Einlesen geprüft, und die alte Datei wird zuerst gesichert (Sicherungen &rsaquo; Spielstand-Verwaltung öffnen).</li>
-
-<li><strong>Works on games it doesn't know.</strong> Value search finds a number you know, or one you don't (a health bar, a hidden counter): scan, play, save, then keep what increased, decreased, changed or stayed the same.</li>
-= <li><strong>Funktioniert auch bei unbekannten Spielen.</strong> Die Wertsuche findet eine Zahl, die du kennst, oder eine, die du nicht kennst (eine Lebensanzeige, einen versteckten Zähler): suchen, spielen, speichern und dann behalten, was gestiegen, gesunken, anders oder gleich geblieben ist.</li>
-
-<li><strong>Linux and Steam Deck.</strong> <em>Find my game's saves</em> also looks inside Proton and Wine prefixes, where Windows games run through Steam Play keep their saves.</li>
-= <li><strong>Linux und Steam Deck.</strong> <em>Spielstände meines Spiels finden</em> sucht auch in Proton- und Wine-Präfixen, wo Windows-Spiele über Steam Play ihre Spielstände ablegen.</li>
-
-<li><strong>In your language.</strong> Menus and messages in English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese, following the system language.</li>
-= <li><strong>In deiner Sprache.</strong> Menüs und Meldungen auf Englisch, Deutsch, Spanisch, Französisch, Italienisch, Polnisch, Türkisch, Russisch, brasilianischem Portugiesisch, Japanisch, Koreanisch, vereinfachtem und traditionellem Chinesisch, passend zur Systemsprache.</li>
-
-<li><strong>Save manager (toolbar button).</strong> Automatic and named backups kept in a folder next to each save, where no game loads them. Restore any backup (the current save is backed up first), compare it, or back up and start a new game on a one-save game and restore the old one later. Every backup is flushed to disk and checked before anything is replaced.</li>
-= <li><strong>Spielstand-Verwaltung (Schaltfläche in der Werkzeugleiste).</strong> Automatische und benannte Sicherungen in einem Ordner neben jedem Spielstand, wo kein Spiel sie lädt. Stelle jede Sicherung wieder her (der aktuelle Spielstand wird zuvor gesichert), vergleiche sie, oder sichere und beginne bei einem Spiel mit nur einem Spielstand ein neues Spiel und stelle den alten später wieder her. Jede Sicherung wird auf die Festplatte geschrieben und geprüft, bevor etwas ersetzt wird.</li>
-
-<li><strong>Open source.</strong> Anyone can read the code (GPL-3.0).</li>
-= <li><strong>Open Source.</strong> Jeder kann den Code lesen (GPL-3.0).</li>
 
 Questions about save editing
 = Fragen zum Bearbeiten von Spielständen
@@ -183,9 +120,6 @@ Switch to light theme
 Switch to dark theme
 = Zum dunklen Design wechseln
 
-Universal Save Editor is free, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.
-= Universal Save Editor ist kostenlos und bleibt es. Open Source unter der GPL-3.0. Keine Verbindung zu Spieleentwicklern oder Publishern; Spielnamen und Marken gehören ihren Eigentümern. Behalte immer eine Sicherung deiner Spielstände.
-
 Questions and ideas
 = Fragen und Ideen
 
@@ -216,32 +150,8 @@ Free, offline {0} save editor for PC. Change your values, with a backup before e
 {0} save editor: free and offline | Universal Save Editor
 = {0} Spielstand-Editor: kostenlos und offline | Universal Save Editor
 
-Where is the {0} save file?
-= Wo liegt der Spielstand von {0}?
-
-Usually in <code>{0}</code>, in files named <code>{1}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {2}.
-= Meist in <code>{0}</code>, in Dateien namens <code>{1}</code>. Der heruntergeladene Editor findet ihn für dich: Wähle <em>Spielstände meines Spiels finden</em> und dann {2}.
-
-Will {0} still load an edited save?
-= Lädt {0} einen bearbeiteten Spielstand trotzdem?
-
-The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.
-= Der Editor schreibt den Spielstand im selben Format zurück, das das Spiel verwendet, und liest die neue Datei zur Prüfung wieder ein, bevor etwas ersetzt wird. Das Original wird zuvor gesichert; sieht im Spiel etwas falsch aus, stellst du es unter <em>Sicherungen</em> wieder her.
-
-Can I edit {0} saves on Steam Deck or Linux?
-= Kann ich Spielstände von {0} auf dem Steam Deck oder unter Linux bearbeiten?
-
-Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.
-= Ja. Es gibt eine Linux-Version, und <em>Spielstände meines Spiels finden</em> sucht auch in den Proton- und Wine-Präfixen, in denen Steam Play die Spielstände von Windows-Spielen ablegt.
-
 Can I edit my {0} save in the browser?
 = Kann ich meinen {0}-Spielstand im Browser bearbeiten?
-
-Yes. <a href="{0}">The browser version</a> runs on your own computer and never uploads the save. Open the file yourself and keep a copy, because saving downloads the edited file instead of backing up the old one. In Chrome and Edge it can also save back to the same file, keeping the original in the browser first.
-= Ja. <a href="{0}">Die Browser-Version</a> läuft auf deinem eigenen Computer und lädt den Spielstand nie hoch. Öffne die Datei selbst und behalte eine Kopie, denn beim Speichern wird die bearbeitete Datei heruntergeladen, statt die alte zu sichern. In Chrome und Edge kann sie auch in dieselbe Datei zurückschreiben und behält zuvor das Original im Browser.
-
-Is it safe to use with online play?
-= Ist die Nutzung beim Online-Spielen sicher?
 
 {0} save editor screen with a save open
 = Die Oberfläche von {0} mit einem geöffneten Spielstand
@@ -251,9 +161,6 @@ The {0} screen in Universal Save Editor, opened on an example save. Select the p
 
 {0} save editor
 = {0} Spielstand-Editor
-
-Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ ({2}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.
-= Bearbeite deinen {0}-Spielstand auf deinem eigenen PC mit Universal Save Editor, einem kostenlosen Offline-Spielstand-Editor und -Verwalter für {1}+ ({2}) Spiele. Sichere, stelle wieder her und beginne neue Durchgänge im selben Fenster. Nichts wird hochgeladen, und es gibt keine Einschränkungen.
 
 What you can edit
 = Was du bearbeiten kannst
@@ -270,14 +177,8 @@ Folder:
 Files:
 = Dateien:
 
-You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick {0}, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)
-= Du musst ihn nicht selbst suchen: Wähle im Editor <em>Spielstände meines Spiels finden</em>, dann {0}, und er listet die gefundenen Spielstände auf. (Die Browser-Version kann deine Ordner nicht durchsuchen: Öffne die Datei aus diesem Ordner selbst.)
-
 How to edit your {0} save
 = So bearbeitest du deinen {0}-Spielstand
-
-<a href="{0}">Download Universal Save Editor</a> for Windows, macOS or Linux; just run it. Rather not install anything? <a href="{1}">Use it in your browser</a> instead: it runs on your computer too, and saving downloads the edited file (Chrome and Edge can save back to the same file).
-= <a href="{0}">Lade Universal Save Editor herunter</a> für Windows, macOS oder Linux und starte es einfach. Du willst nichts installieren? <a href="{1}">Nutze es stattdessen im Browser</a>: Es läuft ebenfalls auf deinem Computer, und beim Speichern wird die bearbeitete Datei heruntergeladen (Chrome und Edge können in dieselbe Datei zurückschreiben).
 
 Close the game, so it doesn't write over your changes.
 = Schließe das Spiel, damit es deine Änderungen nicht überschreibt.
@@ -297,12 +198,6 @@ Did it work in your game?
 Tried an edit in {0}? <a href="{1}">Tell us whether it worked</a>. It takes a minute, and no save is sent.
 = Hast du eine Änderung in {0} ausprobiert? <a href="{1}">Sag uns, ob sie funktioniert hat</a>. Das dauert eine Minute, und es wird kein Spielstand gesendet.
 
-Why use it
-= Warum ihn verwenden
-
-Edited saves are for single-player play. Don't use them in online or multiplayer modes.
-= Bearbeitete Spielstände sind für den Einzelspielermodus gedacht. Verwende sie nicht in Online- oder Mehrspielermodi.
-
 More save editors
 = Weitere Spielstand-Editoren
 
@@ -315,6 +210,173 @@ Confirmed in game
 Edited saves of this game have been reported to load and work in the game.
 = Bearbeitete Spielstände dieses Spiels wurden als im Spiel ladbar und funktionsfähig gemeldet.
 
-# Skip link
 Skip to content
 = Zum Inhalt springen
+
+No. There's no price, no ads, no account and no paid version. The code is open source under the GPL-3.0.
+= Nein. Es gibt keinen Preis, keine Werbung, kein Konto und keine Bezahlversion. Der Code ist Open Source unter der GPL-3.0.
+
+No. The download is a program that runs on your own computer, offline. <a href="{0}">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere.
+= Nein. Die Download-Version ist ein Programm, das offline auf deinem eigenen Computer läuft. <a href="{0}">Die Browser-Version</a> läuft in der Seite, ebenfalls auf deinem Computer, und schickt den Spielstand nirgendwohin.
+
+Will the game still load an edited save?
+= Lädt das Spiel einen bearbeiteten Spielstand noch?
+
+The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time.
+= Der Editor schreibt den Spielstand im eigenen Format des Spiels zurück und liest die neue Datei zur Prüfung wieder ein, bevor etwas ersetzt wird. Die Download-Version sichert außerdem zuerst die alte Datei. Gefällt dem Spiel eine Änderung nicht, stellst du sie unter <em>Sicherungen</em> wieder her. Ein Spiel kann trotzdem über einen Wert stolpern, mit dem es nie rechnet, etwa einen Gegenstand, den du noch gar nicht haben kannst. Ändere deshalb lieber wenig auf einmal.
+
+Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games.
+= Ja. Es gibt Downloads für Windows, Linux und macOS. Unter Linux und auf dem Steam Deck sucht <em>Spielstände meines Spiels finden</em> auch in den Proton- und Wine-Ordnern, in denen Steam Play die Spielstände von Windows-Spielen ablegt.
+
+It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.
+= Es listet die Spiele auf, deren Spielstände auf deinem Computer liegen, die neuesten zuerst. Dabei sucht es auch in Steam-Bibliotheken auf anderen Laufwerken und in den Proton- und Wine-Ordnern unter Linux und auf dem Steam Deck.
+
+If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.
+= Ändert das Spiel oder eine Cloud-Synchronisierung einen Spielstand, nachdem du ihn geöffnet hast, fragt der Editor, bevor er ihn überschreibt.
+
+For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.
+= Für Spiele ohne eigene Oberfläche findet die Wertsuche eine Zahl, die du kennst, etwa dein Gold, oder eine, die du nicht kennst, etwa eine Lebensleiste: speichern, spielen, wieder speichern und behalten, was gestiegen oder gesunken ist.
+
+You can name the values you found and use those names for every save of that game, or share them with others as a small template file.
+= Du kannst gefundenen Werten Namen geben und diese für jeden Spielstand des Spiels verwenden oder sie als kleine Vorlagendatei mit anderen teilen.
+
+Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.
+= Spielstände aus der Xbox-App und dem PC Game Pass öffnen sich mit denselben Oberflächen wie Steam-Spielstände und lassen sich dorthin kopieren, wo die Steam-Version des Spiels sie sucht.
+
+You can open several saves in tabs and copy a value, or a whole inventory, from one to another.
+= Du kannst mehrere Spielstände in Tabs öffnen und einen Wert oder ein ganzes Inventar von einem in den anderen kopieren.
+
+It can set, add to or multiply many values at once, and keep a set of changes as a preset for your next save.
+= Es kann viele Werte auf einmal setzen, erhöhen oder multiplizieren und eine Reihe von Änderungen als Vorlage für deinen nächsten Spielstand speichern.
+
+Menus and messages come in 13 languages and follow your system language.
+= Menüs und Meldungen gibt es in 13 Sprachen, passend zur Sprache deines Systems.
+
+Universal Save Editor opens the save files of PC games so you can change money, levels, items and stats, then save them back. It runs on your own computer, as a download or in your browser.
+= Universal Save Editor öffnet die Spielstände von PC-Spielen, damit du Geld, Stufen, Gegenstände und Werte ändern und sie wieder speichern kannst. Er läuft auf deinem eigenen Computer, als Download oder im Browser.
+
+Free
+= Kostenlos
+
+Save editor online
+= Spielstand-Editor online
+
+Don't want to install anything? <a href="{0}">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.
+= Du willst nichts installieren? <a href="{0}">Die Browser-Version</a> ist derselbe Editor und läuft in der Seite auf deinem eigenen Computer. Sie kann deine Ordner nicht durchsuchen und keine Sicherungen anlegen, also öffne den Spielstand selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen, und Chrome und Edge können sie auch direkt zurückschreiben.
+
+Save, then load the save in your game. In the browser version, keep a copy of the original yourself.
+= Speichern und den Spielstand im Spiel laden. In der Browser-Version behältst du selbst eine Kopie des Originals.
+
+What else it does
+= Was er sonst noch kann
+
+How games are checked
+= Wie die Spiele geprüft werden
+
+{0} game screens have been tried on real saves from public collections, with their values checked one by one.
+= {0} Spiel-Oberflächen wurden mit echten Spielständen aus öffentlichen Sammlungen ausprobiert und ihre Werte einzeln geprüft.
+
+When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.
+= Wenn du eine Änderung in deinem Spiel ausprobierst, kannst du uns mit dem Formular am Ende der Seite des Spiels sagen, ob sie funktioniert hat.
+
+More questions, from Windows warnings to Scoop, are answered in the <a href="{0}">FAQ</a>.
+= Weitere Fragen, von Windows-Warnungen bis Scoop, beantworten die <a href="{0}">FAQ</a>.
+
+Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners.
+= Universal Save Editor ist kostenlos und Open Source unter der GPL-3.0. Er steht in keiner Verbindung zu Spieleentwicklern oder Publishern, und Spielnamen und Marken gehören ihren Inhabern.
+
+FAQ
+= FAQ
+
+What can't the browser version do?
+= Was kann die Browser-Version nicht?
+
+<a href="{0}">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download.
+= <a href="{0}">Die Browser-Version</a> kann deine Ordner nicht nach Spielständen durchsuchen und sie nicht sichern. Öffne den Spielstand also selbst und behalte eine Kopie. Beim Speichern wird die bearbeitete Datei heruntergeladen. In Chrome und Edge kann sie stattdessen in dieselbe Datei schreiben. Nach dem ersten Besuch funktioniert sie auch ohne Verbindung. Spielstände von Palworld und Hogwarts Legacy und andere SQLite-Spielstände brauchen die Download-Version.
+
+Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged.
+= Nur im Einzelspielermodus. In Online- oder Mehrspielermodi kann ein bearbeiteter Spielstand gegen die Regeln des Spiels verstoßen oder dein Konto auffällig machen.
+
+My game isn't listed. Can I still edit it?
+= Mein Spiel ist nicht aufgeführt. Kann ich es trotzdem bearbeiten?
+
+Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href="{1}">ask for the game</a>.
+= Oft ja. Spielstände in verbreiteten Formaten öffnen sich als Liste benannter Werte. Für den Rest findet die Wertsuche eine Zahl, die du kennst, etwa dein Gold, damit du sie ändern kannst. Du kannst auch <a href="{1}">nach dem Spiel fragen</a>.
+
+Why does Windows warn me about the download?
+= Warum warnt Windows vor dem Download?
+
+The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href="{2}">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux.
+= Die Downloads sind noch nicht codesigniert, deshalb kennt Windows sie nicht. Klicke auf <em>Weitere Informationen</em> und dann auf <em>Trotzdem ausführen</em>. Um einen Download zu prüfen, vergleiche ihn mit <code>SHA256SUMS.txt</code> auf der <a href="{2}">Release-Seite</a>, mit <code>certutil -hashfile &lt;file&gt; SHA256</code> unter Windows, <code>shasum -a 256 &lt;file&gt;</code> unter macOS oder <code>sha256sum &lt;file&gt;</code> unter Linux.
+
+Can I install it with Scoop?
+= Kann ich es mit Scoop installieren?
+
+Yes. Run <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code>. Scoop checks the download and adds a Start menu shortcut, and <code>scoop update universal-save-editor</code> gets new versions.
+= Ja. Führe <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code> aus. Scoop prüft den Download und legt eine Verknüpfung im Startmenü an, und <code>scoop update universal-save-editor</code> holt neue Versionen.
+
+Does the program connect to the internet?
+= Geht das Programm ins Internet?
+
+Only to check for updates, and only if you say yes when it asks on first launch. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>.
+= Nur, um nach Updates zu suchen, und nur, wenn du beim ersten Start zustimmst. Dann fragt es beim Start bei GitHub nach, ob es eine neuere Version gibt, und zeigt gegebenenfalls einen Link. Sonst wird nichts gesendet. Du kannst es in den <em>Einstellungen</em> abschalten.
+
+How do I get a backup back?
+= Wie hole ich eine Sicherung zurück?
+
+In the download, press <em>Save manager</em> in the toolbar and pick the backup. The save you have now is backed up before it's replaced, so you can go back again. <a href="{3}">More about the save manager</a>.
+= Drücke in der Download-Version in der Werkzeugleiste auf <em>Spielstand-Verwaltung</em> und wähle die Sicherung. Der aktuelle Spielstand wird gesichert, bevor er ersetzt wird, du kannst also wieder zurück. <a href="{3}">Mehr zur Spielstand-Verwaltung</a>.
+
+Which languages does it come in?
+= In welchen Sprachen gibt es das Programm?
+
+English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese. It follows your system language, and you can change it in <em>Preferences</em>.
+= Englisch, Deutsch, Spanisch, Französisch, Italienisch, Polnisch, Türkisch, Russisch, brasilianisches Portugiesisch, Japanisch, Koreanisch, vereinfachtes und traditionelles Chinesisch. Es richtet sich nach der Sprache deines Systems, und du kannst sie in den <em>Einstellungen</em> ändern.
+
+Questions about Universal Save Editor
+= Fragen zu Universal Save Editor
+
+These answers apply to every game. Each game's own page says where its saves are and what you can change.
+= Diese Antworten gelten für jedes Spiel. Auf der Seite jedes Spiels steht, wo seine Spielstände liegen und was du ändern kannst.
+
+Universal Save Editor
+= Universal Save Editor
+
+Answers about Universal Save Editor that apply to every game: cost, uploads, backups, Steam Deck and Linux, the browser version, online play and Windows warnings.
+= Antworten zu Universal Save Editor, die für jedes Spiel gelten: Kosten, Uploads, Sicherungen, Steam Deck und Linux, die Browser-Version, Online-Spiel und Windows-Warnungen.
+
+Save Editor FAQ: Cost, Safety, Steam Deck and More | Universal Save Editor
+= FAQ zum Spielstand-Editor: Kosten, Sicherheit, Steam Deck und mehr | Universal Save Editor
+
+Can I use an edited {0} save online?
+= Kann ich einen bearbeiteten {0}-Spielstand online nutzen?
+
+Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account.
+= Nutze ihn nur im Einzelspielermodus. Online- oder Mehrspielermodi können einen bearbeiteten Spielstand als Schummeln werten und dein Konto markieren.
+
+Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.
+= Universal Save Editor hat eine eigene Oberfläche für {0}, mit Namen für Gegenstände und Werte. Öffne deinen Spielstand, ändere, was du willst, und lade ihn im Spiel.
+
+In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.
+= In der heruntergeladenen Version listet <em>Spielstände meines Spiels finden</em> sie für dich auf. In der Browser-Version öffnest du die Datei selbst aus diesem Ordner.
+
+<a href="{0}">Download the editor</a> and run it, or <a href="{1}">open it in your browser</a>.
+= <a href="{0}">Lade den Editor herunter</a> und starte ihn, oder <a href="{1}">öffne ihn im Browser</a>.
+
+Questions that apply to every game are answered in the <a href="{0}">FAQ</a>.
+= Fragen, die für jedes Spiel gelten, beantworten die <a href="{0}">FAQ</a>.
+
+No. The browser version can't open {0} saves. Use the download for Windows, macOS or Linux.
+= Nein. Die Browser-Version kann Spielstände von {0} nicht öffnen. Nutze die Download-Version für Windows, macOS oder Linux.
+
+Will Steam Cloud undo my {0} edits?
+= Macht Steam Cloud meine Änderungen an {0} rückgängig?
+
+It can. {0} keeps its saves in Steam's cloud folder. Close the game and wait for Steam to finish syncing before you edit. If Steam reports a cloud conflict the next time you play, keep the files on this computer.
+= Das kann passieren. {0} legt seine Spielstände im Cloud-Ordner von Steam ab. Schließe das Spiel und warte, bis Steam fertig synchronisiert hat, bevor du etwas änderst. Meldet Steam beim nächsten Spielen einen Cloud-Konflikt, behalte die Dateien auf diesem Computer.
+
+Players have confirmed {0} games so far.
+= Spieler haben bisher {0} Spiele bestätigt.
+
+The offline download and the browser version are both free, with no ads or tracking.
+= Die Offline-Version zum Herunterladen und die Browser-Version sind beide kostenlos, ohne Werbung und ohne Tracking.

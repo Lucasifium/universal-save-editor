@@ -505,7 +505,7 @@ impl Chrome {
             dark: "Dark theme".into(),
             to_light: "Switch to light theme".into(),
             to_dark: "Switch to dark theme".into(),
-            footer: format!(r#"Universal Save Editor is free, with no ads or tracking, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves.<br><a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
+            footer: format!(r#"Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners.<br><a href="{root}faq/">FAQ</a> · <a href="{DISCUSSIONS}">Questions and ideas</a> · <a href="{REPORT}">Report a problem</a> · <a href="{root}whats-new/">What's new</a> · <a href="{RELEASES}">All versions and release notes</a> · <a href="{REPO}">Source code on GitHub</a> · <a href="{root}code-signing/">Code signing policy</a>"#),
             og_alt: format!("Universal Save Editor: free, offline save editor for {}+ ({}) games", GAMES.len() / 10 * 10, GAMES.len()),
             dl_windows: "Download for Windows".into(),
             dl_version: "Version {0}:".into(),
@@ -656,43 +656,31 @@ fn website_schema(app: &str, crumb: Option<(&str, &str)>) -> String {
     .replace("</", "<\\/")
 }
 
-const WHY: &str = r#"<ul>
-<li><strong>Free, forever.</strong> No price, no ads, no account, no paid tier.</li>
-<li><strong>Offline.</strong> Your save never leaves your computer: nothing is uploaded, so there are no file size limits, queues or rate limits.</li>
-<li><strong>Optional update alert.</strong> Asked once on the first launch (Yes is the default; change it any time in Preferences). When on, the program asks GitHub once at startup whether a newer release exists and shows a banner with a download link; nothing else is sent.</li>
-<li><strong>Safe.</strong> Every save is checked by reading it back before it's written, and the old file is backed up first (Backups &rsaquo; Open save manager).</li>
-<li><strong>Works on games it doesn't know.</strong> Value search finds a number you know, or one you don't (a health bar, a hidden counter): scan, play, save, then keep what increased, decreased, changed or stayed the same.</li>
-<li><strong>Linux and Steam Deck.</strong> <em>Find my game's saves</em> also looks inside Proton and Wine prefixes, where Windows games run through Steam Play keep their saves.</li>
-<li><strong>Xbox app and PC Game Pass.</strong> Saves hidden in the Xbox app's container are listed under the names the game gave them and open with the same screens as the Steam saves. <em>Copy to the Steam version</em> puts a copy where the same game's Steam version looks for it, backing up any Steam save it replaces.</li>
-<li><strong>Who is in each save.</strong> <em>Find my game's saves</em> shows the characters and levels of Souls games and Diablo II, a Pokémon trainer's name and play time, and what each slot of a multi-slot save holds.</li>
-<li><strong>Copy a slot.</strong> Duplicate an Elden Ring character or a slot of Final Fantasy VII, Super Mario 64, Ocarina of Time, A Link to the Past, Super Metroid, Chrono Trigger or Final Fantasy VI, read back and backed up before it's written.</li>
-<li><strong>Unity PlayerPrefs.</strong> Coins and unlocks that Unity games keep in the Windows registry (or prefs files on Linux and macOS) open by name and are written back on save.</li>
-<li><strong>Flash and Haxe saves.</strong> Flash and AIR <code>.sol</code> files and the Haxe saves of OpenFL and HaxeFlixel games (Friday Night Funkin' among them) open with every value by name.</li>
-<li><strong>Emulator memory cards.</strong> PlayStation and PlayStation 2 memory card images open one save at a time and are written back into the card, with the PS2 card's error-correction codes made again. Single saves exported by cheat devices and PC tools (.mcs, .psu, .max, .cbs, .xps and PS3 .psv) open too and are packed back in their own format.</li>
-<li><strong>Checksum finder.</strong> For a save it doesn't know, the editor looks for a CRC, sum or hash near the start or end of the file and writes it again every time you save.</li>
-<li><strong>Find a value, step by step.</strong> On a game it doesn't know, a short guide walks you through finding a number and changing it, and the search can refine by itself each time the game saves.</li>
-<li><strong>Your own templates.</strong> Name the values you found and press <em>Use for every save</em>, or write a small JSON file saying where each value is; matching saves then open as a list of those values, with the checksum kept right. Names and templates are easy to share.</li>
-<li><strong>Made for phones too.</strong> On a phone-size screen the toolbar is one line, and a game screen's sections are tabs that wrap onto extra lines, marked where you made changes.</li>
-<li><strong>Pinned values.</strong> Pin the values you change most and they stay at the top of the list for every save of that game; saves without a game screen also get a <em>Common edits</em> group with the money, level, experience and item counts it finds by name.</li>
-<li><strong>Your call when it guesses wrong.</strong> <em>File &rsaquo; Open as</em> opens a file again without the game screen, as the unpacked data, as text or as its own bytes.</li>
-<li><strong>Choose what gets saved.</strong> The <em>Save changes?</em> list has a tick box on each change: untick one to leave it out of this save, and Undo brings it back.</li>
-<li><strong>Bulk edit and presets.</strong> Tick many values and set, add to or multiply them all at once; keep a set of changes as a preset and make it again on another save or slot. A few ready-made presets (such as max gold for RPG Maker MV / MZ) come with the program and only ever raise numbers.</li>
-<li><strong>Console cheat patches.</strong> About 2,400 PlayStation 1 to 4, PSP, Vita and Dreamcast games have ready-made cheats from the Apollo patch collection built in: pick the codes and apply them. Encrypted saves from about 80 PS3, PS4, PSP and Vita games open already decrypted, and are encrypted again on save.</li>
-<li><strong>Dreamcast saves.</strong> VMU <code>.vms</code> files and Nexus <code>.dci</code> files open with their header CRC and byte order handled, and are written back the same way.</li>
-<li><strong>Sega Saturn saves.</strong> Single <code>.bup</code>, <code>.sro</code>, <code>.xml</code>, <code>.b64</code> and <code>.cms</code> saves, and whole backup RAM images from Mednafen, Beetle, Yabause, Kronos and SAROO, one save at a time.</li>
-<li><strong>In your language.</strong> Menus and messages in English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese, following the system language.</li>
-<li><strong>Search everything.</strong> Press Ctrl+K (Cmd+K on a Mac), or pick <em>Edit &rsaquo; Search everything</em>, and one box finds a menu command, a game, a recent file or a value on the open save; Enter runs the command, opens the file or shows the value.</li>
-<li><strong>Several saves in tabs.</strong> Open more than one save at a time and copy a value, or a whole group such as an inventory, from one save to another.</li>
-<li><strong>Steam account switch.</strong> Finds the Steam IDs inside a save and changes them to another account, for saves copied between accounts or co-op hosts.</li>
-<li><strong>Remembers where your saves are.</strong> Folders that held saves are remembered and checked first, so starting the editor doesn't search the whole computer again; <em>Search again</em> looks for newly added games on every fixed drive, including Steam libraries elsewhere and a moved Documents folder.</li>
-<li><strong>Finds your games.</strong> The start page lists the games whose saves are on this computer, newest first, one click from the latest save; <em>Find my game's saves</em> shows them first, then a short list of popular games and every game from A to Z, with a genre filter and a badge for how much of each game can be edited.</li>
-<li><strong>Never writes over a newer save.</strong> If the game or a cloud sync saved the file after you opened it (even with the same size and time), saving stops and asks (reload, or save anyway with the newer file backed up first).</li>
-<li><strong>Japanese, Chinese and Korean names.</strong> Shown with your computer's own fonts in the downloaded app.</li>
-<li><strong>Save manager (toolbar button).</strong> Automatic and named backups kept in a folder next to each save, where no game loads them. Restore any backup (the current save is backed up first), compare it, or back up and start a new game on a one-save game and restore the old one later. Every backup is flushed to disk and checked before anything is replaced.</li>
-<li><strong>Command line too.</strong> <code>info</code>, <code>list</code>, <code>get</code>, <code>set</code>, <code>decode</code>, <code>encode</code>, <code>backup</code>, <code>restore</code> and <code>apply</code> (a preset) work from scripts and Steam Deck launch options, with the same checks and backups as the window.</li>
-<li><strong>Portable mode.</strong> An empty <code>portable</code> file next to the program keeps settings, templates and presets in a folder beside it, for a USB stick or a games drive.</li>
-<li><strong>Open source.</strong> Anyone can read the code (GPL-3.0).</li>
-</ul>"#;
+/// What the editor does besides the game screens, for the home page. The translated home pages
+/// show the first `lang::FEATURES_SHOWN` items.
+pub(super) const FEATURES: &[&str] = &[
+    "It lists the games whose saves are on your computer, newest first. It also looks in Steam libraries on other drives, and in the Proton and Wine folders used by Linux and the Steam Deck.",
+    "If the game or a cloud sync changes a save after you open it, the editor asks before writing over it.",
+    "For games without a screen, value search finds a number you know, like your gold, or one you don't, like a health bar: save, play, save again and keep what went up or down.",
+    "You can name the values you found and use those names for every save of that game, or share them with others as a small template file.",
+    "Saves from the Xbox app and PC Game Pass open with the same screens as Steam saves, and can be copied to where the Steam version of the game looks for them.",
+    "You can open several saves in tabs and copy a value, or a whole inventory, from one to another.",
+    "It can set, add to or multiply many values at once, and keep a set of changes as a preset for your next save.",
+    "Menus and messages come in 13 languages and follow your system language.",
+    "Unity games that keep coins and unlocks in PlayerPrefs, Flash <code>.sol</code> files and Haxe saves open with every value by name.",
+    "PlayStation 1 and 2 memory cards, Dreamcast VMU files and Sega Saturn saves open one save at a time and are written back into the card.",
+    "About 2,400 PlayStation, PSP, Vita and Dreamcast games have cheat patches from the Apollo collection built in, and encrypted saves from about 80 PS3, PS4, PSP and Vita games open ready to edit.",
+    "You can copy a slot inside a save, such as an Elden Ring character or a Final Fantasy VII file.",
+    "It can move a save to another Steam account by changing the Steam IDs inside it.",
+    "The <em>Save changes?</em> list lets you untick a change to leave it out of this save.",
+    "Ctrl+K (Cmd+K on a Mac) searches menu commands, games, recent files and the values of the open save.",
+    "There's a command line with the same checks and backups, and a portable mode for a USB stick.",
+];
+
+fn features_html(items: &[String]) -> String {
+    let items: String = items.iter().map(|i| format!("<li>{i}</li>\n")).collect();
+    format!("<ul>\n{items}</ul>\n")
+}
 
 const SAVE_MANAGER_DESC: &str = "Free, offline save manager for PC games: automatic and named backups, one-click restore, compare, and start a new game without losing your old save.";
 
@@ -700,23 +688,32 @@ fn save_manager_body() -> String {
     format!(
         r#"<section class="hero game"><div><h1>Save manager for your game saves</h1>
 <p class="lead">Universal Save Editor keeps backups of your saves on your own computer. Make a named backup before a hard fight or a big choice, restore any backup in one click, or put a save aside to start a new game and come back to it later. It works for every game the editor opens, whether or not you edit anything.</p>
-<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span></div>
+<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a></div>
 <div class="mock" aria-hidden="true"><div class="bar"><i></i><i></i><i></i></div><div class="row"><div class="k"><span>Before the final boss</span><b>Named</b></div></div><div class="row"><div class="k"><span>Today 14:02</span><b>Automatic</b></div></div><div class="row"><div class="k"><span>Today 13:47</span><b>Automatic</b></div></div><div class="row"><div class="k"><span>Restore this backup</span><b>&#8634;</b></div></div></div></section>
 <h2>What it does</h2>
-<ul>
-<li><strong>Automatic backups.</strong> Every time the editor saves a file, it first backs up the file as it was. The last 30 are kept, and you can change that number in <em>Edit › Preferences</em>.</li>
-<li><strong>Named backups.</strong> <em>Backups › Back up now…</em> makes a backup with a name you choose, such as "before the final boss". It's kept until you delete it.</li>
-<li><strong>Restore.</strong> The <em>Save manager</em> button in the toolbar (or <em>Backups › Save manager…</em>) lists every backup of the open save. <em>Restore this backup</em> puts it back, and the current file is backed up first, so a restore can be undone too.</li>
-<li><strong>Quick restore.</strong> <em>Backups › Quick restore</em> puts back a recent backup without opening the list.</li>
-<li><strong>Compare.</strong> See what changed between a backup and the current save, byte by byte or value by value.</li>
-<li><strong>Start a new game, keep the old one.</strong> Many games only have one save. <em>Back up and start a new game…</em> makes a named backup and then moves the current save out of the way, so the game starts fresh. Restore the backup whenever you want your old game back.</li>
-<li><strong>Save gone?</strong> <em>Recent files</em> offers <em>Restore a backup…</em> even when the save itself no longer exists.</li>
-<li><strong>Whole save folders.</strong> For games that keep one save as several files or a folder, <em>Whole save folder</em> in the save manager backs up every file in the save's folder as one backup, and restoring puts the folder back exactly as it was (the folder as it is now is backed up first). These backups are kept in the editor's own folder, never in the game's save folder.</li>
-<li><strong>Check my backups.</strong> <em>Check backups</em> reads every backup of the open save and marks any that are damaged or read differently from the save, so you know they can still be restored.</li>
-<li><strong>Move them to a new PC.</strong> <em>Export backups…</em> puts every backup of a save into one zip file, and <em>Import backups…</em> adds them back on another computer. Importing never replaces a backup or touches the save.</li>
-<li><strong>See and limit the space.</strong> <em>Backups › Backup space…</em> shows how much room the backups of every save take, deletes automatic backups older than an age you pick, and can keep all backups under a size limit. Named backups and the newest automatic backup of each save are always kept.</li>
-</ul>
+<h3>Automatic backups</h3>
+<p>Every time the editor saves a file, it first backs up the file as it was. The last 30 are kept, and you can change that number in <em>Edit › Preferences</em>.</p>
+<h3>Named backups</h3>
+<p><em>Backups › Back up now…</em> makes a backup with a name you choose, such as "before the final boss". It's kept until you delete it.</p>
+<h3>Restore</h3>
+<p>The <em>Save manager</em> button in the toolbar (or <em>Backups › Save manager…</em>) lists every backup of the open save. <em>Restore this backup</em> puts it back, and the current file is backed up first, so a restore can be undone too.</p>
+<h3>Quick restore</h3>
+<p><em>Backups › Quick restore</em> puts back a recent backup without opening the list.</p>
+<h3>Compare</h3>
+<p>See what changed between a backup and the current save, byte by byte or value by value.</p>
+<h3>Start a new game, keep the old one</h3>
+<p>Many games only have one save. <em>Back up and start a new game…</em> makes a named backup and then moves the current save out of the way, so the game starts fresh. Restore the backup whenever you want your old game back.</p>
+<h3>If the save is gone</h3>
+<p><em>Recent files</em> offers <em>Restore a backup…</em> even when the save itself no longer exists.</p>
+<h3>Whole save folders</h3>
+<p>For games that keep one save as several files or a folder, <em>Whole save folder</em> in the save manager backs up every file in the save's folder as one backup, and restoring puts the folder back exactly as it was (the folder as it is now is backed up first). These backups are kept in the editor's own folder, never in the game's save folder.</p>
+<h3>Check your backups</h3>
+<p><em>Check backups</em> reads every backup of the open save and marks any that are damaged or read differently from the save, so you know they can still be restored.</p>
+<h3>Move them to a new PC</h3>
+<p><em>Export backups…</em> puts every backup of a save into one zip file, and <em>Import backups…</em> adds them back on another computer. Importing never replaces a backup or touches the save.</p>
+<h3>See and limit the space</h3>
+<p><em>Backups › Backup space…</em> shows how much room the backups of every save take, deletes automatic backups older than an age you pick, and can keep all backups under a size limit. Named backups and the newest automatic backup of each save are always kept.</p>
 <h2>Where the backups are kept</h2>
 <div class="card"><p>Next to each save, in a folder of its own: <code>Save Editor Backups/&lt;file name&gt;/</code>. The backups have a <code>.sebak</code> extension, so no game loads them or writes over them. If the save's folder can't be written to, they go to the editor's own folder instead. Saves from the Xbox app (PC Game Pass) are backed up in the editor's own folder, so nothing is added to the folder the Xbox app syncs. You can also choose another folder, such as a synced folder or another drive.</p></div>
 <h2>Why you can trust it with your saves</h2>
@@ -820,6 +817,7 @@ fn guide_block(g: &guides::Guide) -> String {
 /// edit one, in the layout of a game page.
 fn guide_page_body(g: &guides::Guide) -> String {
     let faq: String = g.faq.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
+    let faq = if faq.is_empty() { faq } else { format!("<h2>Questions about {} saves</h2>\n{faq}", esc(g.engine)) };
     let others: String = guides::GUIDES
         .iter()
         .filter(|o| o.anchor != g.anchor)
@@ -831,34 +829,27 @@ fn guide_page_body(g: &guides::Guide) -> String {
     format!(
         r#"<section class="hero game"><div><h1>{engine} save editor</h1>
 <p class="lead">{lead}</p>
-<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span></div>
+<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span></div>
 {DOWNLOAD_BUTTON}<a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2 id="{anchor}">Where {engine} saves live</h2>
 {where_list}{body}
 <h2>How to edit a {engine} save</h2>
 <ol>
-<li><a href=#download>Download Universal Save Editor</a> for Windows, macOS or Linux; just run it. Rather not install anything? <a href="../{WEB_APP}">Use it in your browser</a> instead: it runs on your computer too, and saving downloads the edited file.</li>
+<li><a href=#download>Download the editor</a> and run it, or <a href="../{WEB_APP}">open it in your browser</a>.</li>
 <li>Close the game, so it doesn't write over your changes.</li>
 <li>Choose <em>Find my game's saves</em> and pick your game, or open the file yourself (or drag it onto the window).</li>
 <li>Change what you want, then <em>Save</em>. The editor checks the new file and backs up the old one first.</li>
 </ol>
-<h2>Questions about {engine} saves</h2>
-{faq}<h3>Is it safe to use with online play?</h3>
-<p>Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.</p>
-<h3>Does it cost anything?</h3>
-<p>No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.</p>
-<h2>Why use it</h2>
-{why}
+{faq}<p>Questions that apply to every game are answered in the <a href="../faq/">FAQ</a>.</p>
 <h2>More guides</h2>
 <ul class="grid more">{others}</ul>
 <p><a href="../#games">See all {total} supported games</a></p>
 "#,
         engine = esc(g.engine),
-        lead = g.lead,
+        lead = format!("{} {FREE_LINE}", g.lead),
         anchor = g.anchor,
         where_list = guide_where_html(g),
         body = g.body,
-        why = why_short(),
         total = GAMES.len(),
     )
 }
@@ -872,8 +863,8 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
     let fusion = pages.iter().find(|p| p.0.starts_with("Pokémon Infinite Fusion")).map(|p| format!(r#"<p>Looking for the fan game? <a href="../{}/">Pokémon Infinite Fusion save editor</a>.</p>"#, p.1)).unwrap_or_default();
     format!(
         r#"<section class="hero game"><div><h1>Pokémon save editor</h1>
-<p class="lead">Edit the mainline Pokémon games of every generation, from Red and Blue to Scarlet and Violet, with Universal Save Editor: a free, offline save editor that runs on your own computer. Change your trainer, money and badges, fill your bag, and edit any Pokémon in your party or PC boxes. The games' encryption and checksums are handled for you.</p>
-<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Game screen</span></div>
+<p class="lead">Edit the mainline Pokémon games of every generation, from Red and Blue to Scarlet and Violet, with Universal Save Editor. Change your trainer, money and badges, fill your bag, and edit any Pokémon in your party or PC boxes. {FREE_LINE}</p>
+<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Game screen</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2>Generations I to III</h2>
 <p>Red, Blue and Yellow; Gold, Silver and Crystal; Ruby, Sapphire, Emerald, FireRed and LeafGreen.</p>
@@ -893,11 +884,10 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
 <h3>Which games does it open?</h3>
 <p>The mainline games listed above. It recognises the game from the save itself, so you don't pick it from a list.</p>
 <h3>Will the game still accept the save?</h3>
-<p>The editor rewrites the checksums and encryption the games use, and keeps linked values in step: a Pokémon's level sets its experience and stats. Always keep a copy of the original anyway.</p>
+<p>Yes. The editor saves the file the way the game expects it, and keeps linked values in step: a Pokémon's level sets its experience and stats. Keep a copy of the original anyway.</p>
 <h3>Can I use edited Pokémon online?</h3>
 <p>No. Edited saves are for single-player play. Don't trade or battle online with edited Pokémon.</p>
-<h3>Is it free?</h3>
-<p>Yes, and it always will be: no ads, no account, no upload, no limits. The code is open source under the GPL-3.0.</p>
+<p>Questions that apply to every game are answered in the <a href="../faq/">FAQ</a>.</p>
 {fusion}
 <p>Pokémon is a trademark of its owners. This editor is not affiliated with or endorsed by them.</p>
 <p><a href="../#games">See all {n} supported games</a></p>
@@ -908,33 +898,52 @@ fn pokemon_body(rows: &[(String, String)], pages: &[(&str, String)]) -> String {
     )
 }
 
-/// The home page's questions about save editing: (question, answer as HTML).
+/// The questions the home page answers, from the FAQ page's list: (question, answer as HTML).
 fn home_questions() -> Vec<(String, String)> {
-    let (many, n) = (GAMES.len() / 10 * 10, GAMES.len());
-    vec![
-        (
-            "Is it safe to edit a save file?".to_string(),
-            "The downloaded app backs up the old file before every save, then reads the new file back and checks it before replacing anything. If the game doesn't like an edit, restore the backup from <em>Backups</em>. In the browser version, keep a copy of the original yourself (in Chrome and Edge, <em>Open to save in place</em> also keeps one in the browser before the first save).".to_string(),
-        ),
-        (
-            "Do I have to upload my save?".to_string(),
-            format!(r#"No. The editor is a program on your own computer and works offline. <a href="{WEB_APP}">The browser version</a> also runs on your computer, inside the page, and never uploads the save."#),
-        ),
-        (
-            "Which games does it work with?".to_string(),
-            format!(r##"{many}+ ({n}) games are <a href="#games">listed below</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search."##),
-        ),
-        (
-            "Does it work on Steam Deck, Linux and Mac?".to_string(),
-            "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.".to_string(),
-        ),
-        (
-            "Can I use edited saves online?".to_string(),
-            "Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.".to_string(),
-        ),
-        ("Does it cost anything?".to_string(), "No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.".to_string()),
-    ]
+    FAQ[HOME_FAQ].iter().map(|(q, a)| (q.to_string(), faq_answer(a, ""))).collect()
 }
+
+/// Counts for "How games are checked": (screens opened on a public save, games confirmed by players).
+pub(super) fn checked_counts() -> (usize, usize) {
+    let checked = include_str!("../tests/screen-samples.tsv").lines().filter(|l| !l.starts_with('#')).filter(|l| l.split('\t').nth(1) == Some("sample")).count();
+    let confirmed = CONFIRMED_IN_GAME.lines().map(str::trim).filter(|l| !l.is_empty() && !l.starts_with('#')).count();
+    (checked, confirmed)
+}
+
+/// The texts of "How games are checked": heading, the screens tried on real saves (`{0}`), the
+/// players' reports, and how many games players confirmed (`{0}`, shown once there are any).
+pub(super) const CHECKED: [&str; 4] = [
+    "How games are checked",
+    "{0} game screens have been tried on real saves from public collections, with their values checked one by one.",
+    "When you try an edit in your game, the form at the end of that game's page lets you tell us whether it worked.",
+    "Players have confirmed {0} games so far.",
+];
+
+/// "How games are checked" as HTML, with its texts passed through `t` (a translation).
+pub(super) fn checked_html(t: &dyn Fn(&str) -> String) -> String {
+    let (checked, confirmed) = checked_counts();
+    let mut out = format!("<p>{}</p>\n<p>{}", t(CHECKED[1]).replace("{0}", &checked.to_string()), t(CHECKED[2]));
+    if confirmed > 0 {
+        let _ = write!(out, " {}", t(CHECKED[3]).replace("{0}", &confirmed.to_string()));
+    }
+    out.push_str("</p>\n");
+    out
+}
+
+/// The home page's first lines.
+pub(super) const HOME_LEAD: &str = "Universal Save Editor opens the save files of PC games so you can change money, levels, items and stats, then save them back. It runs on your own computer, as a download or in your browser.";
+
+/// Said once on the home page and on each game page.
+pub(super) const FREE_LINE: &str = "The offline download and the browser version are both free, with no ads or tracking.";
+
+/// The home page's text about the browser version, with `{0}` for its address.
+pub(super) const BROWSER_TEXT: &str = "Don't want to install anything? <a href=\"{0}\">The browser version</a> is the same editor, running inside the page on your own computer. It can't look through your folders or keep backups, so open the save yourself and keep a copy. Saving downloads the edited file, and Chrome and Edge can also write it back in place.";
+
+/// The last step of "How to edit a save file".
+pub(super) const HOW_SAVE: &str = "Save, then load the save in your game. In the browser version, keep a copy of the original yourself.";
+
+/// The line under the home page's questions, with `{0}` for the FAQ page.
+pub(super) const MORE_QUESTIONS: &str = "More questions, from Windows warnings to Scoop, are answered in the <a href=\"{0}\">FAQ</a>.";
 
 /// The home page's list of engine guides (the ones whose own pages are still queued are left out).
 fn engine_guides_html(skip: &[String]) -> String {
@@ -953,7 +962,7 @@ fn engine_guides_html(skip: &[String]) -> String {
 }
 
 /// The home page's structured data: the app with what it does, and the questions answered on the page.
-fn home_schema(desc: &str, questions: &[(String, String)]) -> String {
+fn home_schema(desc: &str) -> String {
     let mut app: serde_json::Value = serde_json::from_str(&schema("Universal Save Editor", desc, &format!("{SITE}/"))).unwrap();
     app["applicationSubCategory"] = "Game save editor".into();
     app["screenshot"] = format!("{SITE}/screenshot.png").into();
@@ -967,27 +976,74 @@ fn home_schema(desc: &str, questions: &[(String, String)]) -> String {
         "Runs on Windows, Linux, macOS and in the browser",
     ]);
     let mut all: serde_json::Value = serde_json::from_str(&website_schema(&app.to_string(), None)).unwrap();
-    all["@graph"].as_array_mut().unwrap().push(serde_json::json!({
-        "@type": "FAQPage",
-        "@id": format!("{SITE}/#questions"),
-        "mainEntity": questions.iter().map(|(q, a)| serde_json::json!({
-            "@type": "Question",
-            "name": q,
-            "acceptedAnswer": {"@type": "Answer", "text": a.replace(r#"href="app/""#, &format!(r#"href="{SITE}/app/""#)).replace(r##"href="#games""##, &format!(r##"href="{SITE}/#games""##))}
-        })).collect::<Vec<_>>()
-    }));
+    all["@graph"].as_array_mut().unwrap().push(faq_schema(&format!("{SITE}/"), &home_questions()));
     all.to_string().replace("</", "<\\/")
 }
 
-/// A short list of reasons for a game's page; the home page keeps the full list.
-fn why_short() -> String {
-    let keep = ["Free, forever.", "Offline.", "Safe.", "Works on games it doesn't know.", "Linux and Steam Deck.", "Save manager", "In your language.", "Open source."];
-    let items: String = WHY
-        .lines()
-        .filter(|l| keep.iter().any(|k| l.starts_with(&format!("<li><strong>{k}"))))
-        .map(|l| format!("{l}\n"))
-        .collect();
-    format!("<ul>\n{items}</ul>")
+/// The questions every game shares, answered once on the FAQ page: (question, answer as HTML).
+/// In the answers `{0}` is the browser version, `{1}` the place to ask for a game, `{2}` the
+/// releases page and `{3}` the save manager page, each as seen from the page.
+pub(super) const FAQ: &[(&str, &str)] = &[
+    ("Does it cost anything?", "No. There's no price, no ads, no account and no paid version. The code is open source under the GPL-3.0."),
+    ("Do I have to upload my save?", "No. The download is a program that runs on your own computer, offline. <a href=\"{0}\">The browser version</a> runs inside the page, also on your computer, and never sends the save anywhere."),
+    ("Will the game still load an edited save?", "The editor writes the save back in the game's own format and reads the new file back to check it before anything is replaced. The download also backs up the old file first, so if the game doesn't like a change, restore it from <em>Backups</em>. A game can still trip over a value it never expects, like an item you can't have yet, so change a little at a time."),
+    ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks in the Proton and Wine folders where Steam Play keeps the saves of Windows games."),
+    ("What can't the browser version do?", "<a href=\"{0}\">The browser version</a> can't search your folders for saves or back them up, so open the save yourself and keep a copy. Saving downloads the edited file. In Chrome and Edge it can write to the same file instead. After the first visit it works without a connection. Palworld and Hogwarts Legacy saves, and other SQLite saves, need the download."),
+    ("Can I use edited saves online?", "Keep them to single-player. In online or multiplayer modes an edited save can break the game's rules or get your account flagged."),
+    ("My game isn't listed. Can I still edit it?", "Often, yes. Saves in common formats open as a list of named values. For the rest, value search finds a number you know, like your gold, so you can change it. You can also <a href=\"{1}\">ask for the game</a>."),
+    ("Why does Windows warn me about the download?", "The downloads aren't code-signed yet, so Windows doesn't recognise them. Click <em>More info</em>, then <em>Run anyway</em>. To check a download, compare it with <code>SHA256SUMS.txt</code> on the <a href=\"{2}\">releases page</a>, using <code>certutil -hashfile &lt;file&gt; SHA256</code> on Windows, <code>shasum -a 256 &lt;file&gt;</code> on macOS or <code>sha256sum &lt;file&gt;</code> on Linux."),
+    ("Can I install it with Scoop?", "Yes. Run <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code>. Scoop checks the download and adds a Start menu shortcut, and <code>scoop update universal-save-editor</code> gets new versions."),
+    ("Does the program connect to the internet?", "Only to check for updates, and only if you say yes when it asks on first launch. It then asks GitHub at startup whether there's a newer version and shows a link if there is. Nothing else is sent. You can turn it off in <em>Preferences</em>."),
+    ("How do I get a backup back?", "In the download, press <em>Save manager</em> in the toolbar and pick the backup. The save you have now is backed up before it's replaced, so you can go back again. <a href=\"{3}\">More about the save manager</a>."),
+    ("Which languages does it come in?", "English, German, Spanish, French, Italian, Polish, Turkish, Russian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese and Traditional Chinese. It follows your system language, and you can change it in <em>Preferences</em>."),
+];
+
+/// The FAQ page's title, description, heading and first line.
+pub(super) const FAQ_TITLE: &str = "Save Editor FAQ: Cost, Safety, Steam Deck and More | Universal Save Editor";
+pub(super) const FAQ_DESC: &str = "Answers about Universal Save Editor that apply to every game: cost, uploads, backups, Steam Deck and Linux, the browser version, online play and Windows warnings.";
+pub(super) const FAQ_H1: &str = "Questions about Universal Save Editor";
+pub(super) const FAQ_LEAD: &str = "These answers apply to every game. Each game's own page says where its saves are and what you can change.";
+
+/// The questions the home page answers itself; the rest are on the FAQ page. The first one (cost)
+/// is left out because the home page's first lines already say it.
+pub(super) const HOME_FAQ: std::ops::Range<usize> = 1..4;
+
+/// An FAQ answer with its links filled in; `up` is the way from the page to the site's root.
+pub(super) fn faq_answer(a: &str, up: &str) -> String {
+    a.replace("{0}", &format!("{up}{WEB_APP}")).replace("{1}", &format!("{REPO}/issues")).replace("{2}", RELEASES).replace("{3}", &format!("{up}save-manager/"))
+}
+
+/// Questions and answers as HTML.
+pub(super) fn qa_html(qa: &[(String, String)]) -> String {
+    qa.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect()
+}
+
+/// HTML as plain text: tags dropped, the few entities the answers use turned back into characters.
+fn plain_text(html: &str) -> String {
+    let mut out = String::new();
+    let mut in_tag = false;
+    for c in html.chars() {
+        match c {
+            '<' => in_tag = true,
+            '>' if in_tag => in_tag = false,
+            c if !in_tag => out.push(c),
+            _ => {}
+        }
+    }
+    out.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+}
+
+/// Structured data for a page of questions, with the answers as plain text.
+pub(super) fn faq_schema(url: &str, qa: &[(String, String)]) -> serde_json::Value {
+    serde_json::json!({
+        "@type": "FAQPage",
+        "@id": format!("{url}#questions"),
+        "mainEntity": qa.iter().map(|(q, a)| serde_json::json!({
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": {"@type": "Answer", "text": plain_text(a)}
+        })).collect::<Vec<_>>()
+    })
 }
 
 /// Rewrites "N+ (M) PC games" (or "N+ PC games") to the current registry numbers.
@@ -1156,44 +1212,37 @@ fn hero_shots_html() -> String {
     )
 }
 
-/// Common questions about one game's saves, answered only from what the catalog and the
-/// supported-games list say about that game.
-fn faq_html(g: &GameInfo, what: Option<&str>) -> String {
-    let n = esc(g.name);
-    let mut out = format!("<h2>Questions about {n} saves</h2>\n");
-    let mut q = |question: String, answer: String| {
-        let _ = write!(out, "<h3>{question}</h3>\n<p>{answer}</p>\n");
-    };
-    q(
-        format!("Where is the {n} save file?"),
-        format!("Usually in <code>{}</code>, in files named <code>{}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {n}.", esc(g.folder), esc(g.files)),
-    );
-    q(
-        format!("Will {n} still load an edited save?"),
-        "The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>.".to_string(),
-    );
-    if !g.name.contains("Xbox app") {
-    q(
-        format!("Can I edit {n} saves on Steam Deck or Linux?"),
-        "Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.".to_string(),
-    );
+/// The questions about one game that only some games raise: (question, answer), with `{0}` for
+/// the game's name. Questions every game shares are on the FAQ page.
+pub(super) fn game_questions(g: &GameInfo) -> Vec<(&'static str, &'static str)> {
+    let mut v = vec![];
+    if needs_app(g) {
+        v.push(("Can I edit my {0} save in the browser?", "No. The browser version can't open {0} saves. Use the download for Windows, macOS or Linux."));
     }
-    q(
-        format!("Can I edit my {n} save in the browser?"),
-        if needs_app(g) {
-            "Not this one: the browser version can't open this game's saves. Use the downloaded app for Windows, macOS or Linux.".to_string()
-        } else {
-            format!(r#"Yes. <a href="../{WEB_APP}">The browser version</a> runs on your own computer and never uploads the save. Open the file yourself and keep a copy, because saving downloads the edited file instead of backing up the old one. In Chrome and Edge it can also save back to the same file, keeping the original in the browser first."#)
-        },
-    );
+    if g.folder.contains(r"Steam\userdata") && g.folder.contains(r"\remote") {
+        v.push(("Will Steam Cloud undo my {0} edits?", "It can. {0} keeps its saves in Steam's cloud folder. Close the game and wait for Steam to finish syncing before you edit. If Steam reports a cloud conflict the next time you play, keep the files on this computer."));
+    }
     if !single_player_only(g.name) {
-        q(
-            "Is it safe to use with online play?".to_string(),
-            "Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.".to_string(),
-        );
+        v.push(("Can I use an edited {0} save online?", "Use it in single-player only. Online or multiplayer modes can treat an edited save as cheating and flag your account."));
     }
-    q("Does it cost anything?".to_string(), "No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.".to_string());
-    out
+    v
+}
+
+/// The first line of a game page: what the editor offers for the game, with `{0}` for its name.
+pub(super) fn game_lead(g: &GameInfo) -> &'static str {
+    match level(g).0 {
+        "Game screen" => "Universal Save Editor has a screen made for {0}, with names for its items and values. Open your save, change what you want and load it in the game.",
+        "Value search" => "Change the numbers in your {0} save, like money or ammo, with the value search in Universal Save Editor.",
+        _ => "Universal Save Editor opens your {0} save as a list of every value by name, so you can find the one you want and change it.",
+    }
+}
+
+/// The game's own questions, then a line pointing to the FAQ page.
+fn faq_html(g: &GameInfo) -> String {
+    let n = esc(g.name);
+    let qa: Vec<(String, String)> = game_questions(g).iter().map(|(q, a)| (q.replace("{0}", &n), a.replace("{0}", &n))).collect();
+    let head = if qa.is_empty() { String::new() } else { format!("<h2>Questions about {n} saves</h2>\n{}", qa_html(&qa)) };
+    format!("{head}<p>Questions that apply to every game are answered in the <a href=\"../faq/\">FAQ</a>.</p>\n")
 }
 
 /// Genre pages: (key, page slug, heading, short description).
@@ -1498,39 +1547,37 @@ fn build_site() {
         let _ = write!(
             body,
             r#"<section class="hero game"><div><h1>{h} save editor</h1>
-<p class="lead">Edit your {n} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {many}+ ({total}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.</p>
-<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">{lvl}</span>{confirmed}</div>
+<p class="lead">{lead}</p>
+<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">{lvl}</span>{confirmed}</div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
 <h2>What you can edit</h2>
 <div class="card what">{what}</div>
 {shot}<h2>Where {n} keeps its saves</h2>
-<div class="card"><p>Folder: <code>{folder}</code></p><p>Files: <code>{files}</code></p><p>You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick {n}, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)</p>{browser}</div>
+<div class="card"><p>Folder: <code>{folder}</code></p><p>Files: <code>{files}</code></p><p>{find}</p></div>
 <h2>How to edit your {n} save</h2>
 <ol>
-<li><a href=#download>Download Universal Save Editor</a> for Windows, macOS or Linux; just run it. Rather not install anything? <a href="../{WEB_APP}">Use it in your browser</a> instead: it runs on your computer too, and saving downloads the edited file (Chrome and Edge can save back to the same file).</li>
+<li><a href=#download>Download the editor</a> and run it, or <a href="../{WEB_APP}">open it in your browser</a>.</li>
 <li>Close the game, so it doesn't write over your changes.</li>
 <li>Choose <em>Find my game's saves</em>, pick <strong>{n}</strong> and open your save (or drag the save file onto the window).</li>
 <li>Change what you want, then <em>Save</em>. The editor checks the new file and backs up the old one first.</li>
 </ol>
-{guide}{faq}{in_game}<h2>Why use it</h2>
-{why}
-{online}
-{related}"#,
-            online = if single_player_only(g.name) { "" } else { "<p>Edited saves are for single-player play. Don't use them in online or multiplayer modes.</p>" },
-            why = why_short(),
+{guide}{faq}{in_game}{related}"#,
+            lead = format!("{} {FREE_LINE}", game_lead(g).replace("{0}", &esc(g.name))),
+            find = if needs_app(g) {
+                "In the downloaded editor, <em>Find my game's saves</em> lists them for you.".to_string()
+            } else {
+                "In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself.".to_string()
+            },
             confirmed = if confirmed_in_game(g.name) { r#"<span class="badge ok">Confirmed in game</span>"# } else { "" },
             in_game = in_game_html(g.name),
             guide = guides::guide_for(g.name).map(guide_block).unwrap_or_default(),
-            faq = faq_html(g, what.as_deref()),
+            faq = faq_html(g),
             shot = shot_html(&s, g.name, what.as_deref()),
             related = related_html(g, &pages),
             h = esc(&search),
-            many = GAMES.len() / 10 * 10,
-            total = GAMES.len(),
             n = esc(g.name),
             what = what.as_deref().map(what_html).unwrap_or_else(|| format!("<p>{}</p>", esc(lvl_note))),
             folder = esc(g.folder),
-            browser = if needs_app(g) { "<p><strong>Use the downloaded app for this game:</strong> the browser version can't open its saves.</p>" } else { "" },
             files = esc(g.files),
         );
         let path = format!("{s}/");
@@ -1578,16 +1625,15 @@ fn build_site() {
     let many = GAMES.len() / 10 * 10;
     let desc = format!("Free save editor for {many}+ ({}) PC games, online in your browser or as an offline download. Elden Ring, Skyrim, Stardew Valley and more: change money, items and stats. Nothing is uploaded.", GAMES.len());
     let questions = home_questions();
-    let questions_html: String = questions.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
+    let questions_html = qa_html(&questions);
     let body = format!(
         r#"<section class="hero"><div><h1>Free save editor for {many}+ ({n}) games, online or offline</h1>
-<p class="lead">Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be. Use the offline download or the browser version: neither has ads or tracking.</p>
-<div class="badges"><span class="badge free">Free forever, no ads</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Browser</span></div>
+<p class="lead">{lead}</p>
+<div class="badges"><span class="badge free">Free</span><span class="badge">Offline</span><span class="badge">Open source</span><span class="badge">Windows · Linux · macOS · Browser</span></div>
 <a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="{WEB_APP}">Use it in your browser</a></div>{hero_shots}</section>
 <section class="feature"><div><h2>Save manager built in</h2><p>Every time you save, the editor backs up the file first, automatically. Make a named backup before a boss or a big choice, restore any backup with one click, compare two of them, or put a save aside to start a new game and come back to it later. Backups stay next to your saves, on your computer.</p><a class="btn alt" href="save-manager/">How the save manager works</a></div></section>
-<div class="card"><strong>Save editor online.</strong> Don't want to run a program? <a href="{WEB_APP}">The browser version</a> is the same editor, running inside the web page on your own computer: your save is never uploaded. It can't search your folders for saves or back them up for you, so open the file yourself and keep a copy; saving downloads the edited file (Chrome and Edge can also save back to the same file, keeping the original in the browser first). After the first visit it opens without a connection too. A few saves need the downloaded app (SQLite saves, and Palworld or Hogwarts Legacy saves).</div>
-<p><strong>Verify your download:</strong> every release has a <code>SHA256SUMS.txt</code>. Compare it with <code>sha256sum UniversalSaveEditor-&lt;version&gt;-linux-x64.tar.gz</code> (Linux), <code>shasum -a 256 UniversalSaveEditor-&lt;version&gt;-macos.zip</code> (macOS) or <code>certutil -hashfile UniversalSaveEditor-&lt;version&gt;-windows-x64.exe SHA256</code> (Windows). The builds are not code-signed, so Windows may warn about a new file; a matching checksum shows it is the one published here. If Windows shows "Windows protected your PC", the file is new and unsigned, not harmful: click <em>More info</em>, then <em>Run anyway</em>.</p>
-<p><strong>Install with Scoop (Windows):</strong> <code>scoop install https://raw.githubusercontent.com/Lucasifium/universal-save-editor/main/packaging/scoop/universal-save-editor.json</code> installs it with a Start menu shortcut and checks the download for you; <code>scoop update universal-save-editor</code> gets new releases.</p>
+<h2>Save editor online</h2>
+<p>{online}</p>
 <figure class="shot"><picture><source media="(max-width: 600px)" type="image/webp" srcset="screenshot-phone.webp" width="780" height="1500"><source media="(max-width: 600px)" srcset="screenshot-phone.png" width="780" height="1500"><source type="image/webp" srcset="screenshot.webp"><img src="screenshot.png" width="2000" height="1322" alt="The editor with a save open: named values in groups, with number fields, text fields and switches" loading="lazy" decoding="async"></picture><figcaption>A save open in the editor: every value has a name, and numbers, text and switches are edited in place.</figcaption></figure>
 <h2>What is a save editor?</h2>
 <p>A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {many}+ ({n}) games in one program and writes the file back the way the game expects it.</p>
@@ -1596,12 +1642,13 @@ fn build_site() {
 <li><a href="{DOWNLOAD}">Download the editor</a>, or open <a href="{WEB_APP}">the browser version</a>.</li>
 <li>In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself.</li>
 <li>Change what you want. {full} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.</li>
-<li>Save. The downloaded app backs up the old file first and reads the new one back to check it before replacing anything; the browser version downloads the edited file (or, in Chrome and Edge, can write it back to the same file), so keep a copy of the original. Then load the save in your game.</li>
+<li>{how4}</li>
 </ol>
-<h2>Why download a save editor?</h2>
-{WHY}
-<h2 id="questions">Questions about save editing</h2>
-{questions_html}{newest}{engine_guides}<h2>Browse by genre</h2>
+<h2>What else it does</h2>
+{features}<h2>{checked_h}</h2>
+{checked}<h2 id="questions">Questions about save editing</h2>
+{questions_html}<p>{more_q}</p>
+{newest}{engine_guides}<h2>Browse by genre</h2>
 <ul class="grid genres">{genre_links}</ul>
 <h2 id="games">Games ({n})</h2>
 <p>{full} games open on a screen made for them; the rest can be edited value by value. Type to find yours, or open the full list:</p>
@@ -1613,12 +1660,19 @@ fn build_site() {
 <script>var all=document.getElementById('all');if(location.hash==='#games')all.open=true;window.addEventListener('hashchange',function(){{if(location.hash==='#games')all.open=true}});function fold(s){{s=s.toLowerCase();return s.normalize?s.normalize('NFD').replace(/[̀-ͯ]/g,''):s}}document.getElementById('q').addEventListener('input',function(){{var q=fold(this.value).trim(),n=0,words=q.split(/\s+/),short=q.replace(/[^a-z0-9]/g,'');if(q)all.open=true;document.querySelectorAll('#list details.letter').forEach(function(d){{var h=0;d.querySelectorAll('li').forEach(function(li){{var name=fold(li.querySelector('span').textContent),keys=fold(li.getAttribute('data-k')||'').split(' ');var hit=words.every(function(w){{return name.indexOf(w)>=0}})||(short.length>=2&&keys.some(function(k){{return k.indexOf(short)>=0}}));li.style.display=hit?'':'none';if(hit){{h++;n++}}}});d.style.display=h?'':'none';d.open=!!q&&h>0}});document.getElementById('none').style.display=n?'none':'block';var ch=document.getElementById('consoles');if(ch){{var v=false;for(var e=ch.nextElementSibling;e;e=e.nextElementSibling)if(e.style.display!=='none')v=true;ch.style.display=v?'':'none'}}}});document.getElementById('q').addEventListener('keydown',function(e){{if(e.key!=='Enter'||!this.value.trim())return;var a=[].find.call(document.querySelectorAll('#list li'),function(li){{return li.style.display!=='none'}});if(a){{e.preventDefault();a.querySelector('a').focus()}}}})</script>
 "#,
         n = GAMES.len(),
+        lead = format!("{HOME_LEAD} {FREE_LINE}"),
+        online = BROWSER_TEXT.replace("{0}", WEB_APP),
+        how4 = HOW_SAVE,
+        features = features_html(&FEATURES.iter().map(|f| f.to_string()).collect::<Vec<_>>()),
+        checked_h = CHECKED[0],
+        checked = checked_html(&|t: &str| t.to_string()),
+        more_q = MORE_QUESTIONS.replace("{0}", "faq/"),
         newest = newest_html(&newest_games(&skip, 10)),
         engine_guides = engine_guides_html(&skip),
         hero_shots = hero_shots_html(),
         genre_links = GENRES.iter().filter(|g| genre_items.contains_key(g.0)).map(|g| format!(r#"<li><a href="{}/"><span>{}</span><small>{} games</small></a></li>"#, g.1, g.2, genre_items[g.0].len())).collect::<String>(),
     );
-    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {many}+ ({}) Games, Online or Offline | Universal Save Editor", GAMES.len()), &desc, "", &body, &home_schema(&desc, &questions), &lang::alternates(&skip, None))).unwrap();
+    std::fs::write(out.join("index.html"), page_in(&Chrome::english(""), &format!("Free Save Editor for {many}+ ({}) Games, Online or Offline | Universal Save Editor", GAMES.len()), &desc, "", &body, &home_schema(&desc), &lang::alternates(&skip, None))).unwrap();
 
     // Pages about one feature or one series rather than one game; engine guides join them once
     // they are out of the page queue.
@@ -1675,6 +1729,28 @@ fn build_site() {
         urls.push(format!("{SITE}/{path}"));
     }
 
+    // The questions every game shares, in one place.
+    {
+        let qa: Vec<(String, String)> = FAQ.iter().map(|(q, a)| (q.to_string(), faq_answer(a, "../"))).collect();
+        let url = format!("{SITE}/faq/");
+        let body = format!(
+            r#"<section class="hero game"><div><h1>{FAQ_H1}</h1>
+<p class="lead">{FAQ_LEAD}</p>
+<a class="btn" href="{DOWNLOAD}">Download for free</a><a class="btn alt" href="../{WEB_APP}">Use it in your browser</a></div></section>
+{}<p><a href="../#games">See all {} supported games</a></p>
+"#,
+            qa_html(&qa),
+            GAMES.len(),
+        );
+        let mut sch: serde_json::Value = serde_json::from_str(&website_schema(&schema("Universal Save Editor (FAQ)", FAQ_DESC, &url), Some(("FAQ", &url)))).unwrap();
+        sch["@graph"].as_array_mut().unwrap().push(faq_schema(&url, &qa));
+        let dir = out.join("faq");
+        std::fs::create_dir_all(&dir).unwrap();
+        let sch = sch.to_string().replace("</", "<\\/");
+        std::fs::write(dir.join("index.html"), page_in(&Chrome::english("faq/"), FAQ_TITLE, FAQ_DESC, "faq/", &body, &sch, &lang::alternates_of("faq/"))).unwrap();
+        urls.push(url);
+    }
+
     // GitHub Pages serves this for unknown addresses.
     let nf = page("Page not found | Universal Save Editor", "That page doesn't exist. Find your game on the Universal Save Editor home page.", "", "<section class=\"hero game\"><div><h1>Page not found</h1>\n<p class=\"lead\">That address doesn't exist. Every supported game is listed on the <a href=\"/#games\">home page</a>.</p></div></section>", &schema("Universal Save Editor", "Free, offline save editor and manager for PC games.", &format!("{SITE}/")))
         .replace("<meta charset=\"utf-8\">", "<meta charset=\"utf-8\">\n<meta name=\"robots\" content=\"noindex\">")
@@ -1690,7 +1766,7 @@ fn build_site() {
 <li>Approvers: <a href="https://github.com/Lucasifium">Lucasifium</a></li>
 </ul>
 <h2>Privacy</h2>
-<p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. It edits save files on your own computer and makes no network connections of its own; the Help menu only opens web pages in your browser when you choose to.</p>"#;
+<p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. It edits save files on your own computer. Its only connection is the optional update check, which it asks about on first launch. The Help menu opens web pages in your browser when you pick them.</p>"#;
     let dir = out.join("code-signing");
     std::fs::create_dir_all(&dir).unwrap();
     std::fs::write(dir.join("index.html"), page("Code signing policy | Universal Save Editor", "How the Universal Save Editor downloads are built and signed.", "code-signing/", signing, &schema("Universal Save Editor", "Free, offline save editor and manager for PC games.", &format!("{SITE}/")))).unwrap();
@@ -1893,14 +1969,23 @@ fn translated_pages_have_every_text_translated() {
     let _ = lang::take_used();
     let pages = lang::pages(&[], &rows);
     assert_eq!(lang::take_missing(), Vec::<String>::new(), "texts without a translation");
-    assert_eq!(pages.len(), lang::LANGS.len() * (1 + lang::TOP.len()));
+    // The home page, the FAQ page and the top games' pages.
+    assert_eq!(pages.len(), lang::LANGS.len() * (2 + lang::TOP.len()));
     let used: std::collections::HashSet<String> = lang::take_used().into_iter().collect();
     // Shown only for a game that was reported to work in the game.
-    let conditional = ["Confirmed in game", "Edited saves of this game have been reported to load and work in the game."];
+    // Shown only for some games, or once players have confirmed a game.
+    let mut conditional = vec!["Confirmed in game", "Edited saves of this game have been reported to load and work in the game.", CHECKED[3]];
+    for g in GAMES {
+        for (q, a) in game_questions(g) {
+            conditional.extend([q, a]);
+        }
+    }
+    conditional.sort();
+    conditional.dedup();
     for l in lang::LANGS {
         let cat = lang::catalog_of(l);
-        for en in conditional {
-            assert!(cat.contains_key(en), "{}: no translation of {en:?}", l.dir);
+        for en in &conditional {
+            assert!(cat.contains_key(*en), "{}: no translation of {en:?}", l.dir);
         }
         let stale: Vec<&String> = cat.keys().filter(|k| !used.contains(*k) && !conditional.contains(&k.as_str())).collect();
         assert!(stale.is_empty(), "{}: translations of texts the pages no longer use: {stale:?}", l.dir);
@@ -2062,7 +2147,7 @@ fn translated_pages_wait_in_the_queue_under_unique_names() {
     let rows = readme_rows();
     let skip = vec![lang::queue_name(&lang::LANGS[0], None), lang::queue_name(&lang::LANGS[0], Some(lang::top_games()[0]))];
     let pages = lang::pages(&skip, &rows);
-    assert_eq!(pages.len(), lang::LANGS.len() * (1 + lang::TOP.len()) - 2);
+    assert_eq!(pages.len(), lang::LANGS.len() * (2 + lang::TOP.len()) - 2);
     assert!(!pages.iter().any(|p| p.0 == "de/" || p.0 == "de/elden-ring-save-editor/"));
     let de = pages.iter().find(|p| p.0 == "de/the-witcher-3-save-editor/").map(|p| &p.1).unwrap();
     assert!(!de.contains("href=\"../elden-ring-save-editor/\"") || de.contains("../../elden-ring-save-editor/"));

@@ -154,6 +154,15 @@ pub(super) fn alternates(skip: &[String], game: Option<&GameInfo>) -> Vec<(Strin
     v
 }
 
+/// A page that every language has, whatever the queue holds (the FAQ page): `(hreflang, address)`
+/// for the English page, each language and the default. `tail` is the page's path from a root.
+pub(super) fn alternates_of(tail: &str) -> Vec<(String, String)> {
+    let mut v = vec![("en".to_string(), format!("{SITE}/{tail}"))];
+    v.extend(LANGS.iter().map(|l| (l.html.to_string(), format!("{SITE}/{}/{tail}", l.dir))));
+    v.push(("x-default".to_string(), format!("{SITE}/{tail}")));
+    v
+}
+
 /// The name of a language by its hreflang, for the language links in the footer.
 pub(super) fn display_name(hreflang: &str) -> Option<&'static str> {
     if hreflang == "en" {
@@ -183,8 +192,9 @@ fn chrome(l: &SiteLang, depth: usize) -> Chrome {
         to_light: t("Switch to light theme"),
         to_dark: t("Switch to dark theme"),
         footer: format!(
-            r#"{}<br><a href="{DISCUSSIONS}">{}</a> · <a href="{REPORT}">{}</a> · <a href="{root}whats-new/">{}</a> · <a href="{RELEASES}">{}</a> · <a href="{REPO}">{}</a> · <a href="{root}code-signing/">{}</a>"#,
-            t("Universal Save Editor is free, and always will be. Open source under the GPL-3.0. Not affiliated with any game developer or publisher; game names and trademarks belong to their owners. Always keep a backup of your saves."),
+            r#"{}<br><a href="{own}faq/">{}</a> · <a href="{DISCUSSIONS}">{}</a> · <a href="{REPORT}">{}</a> · <a href="{root}whats-new/">{}</a> · <a href="{RELEASES}">{}</a> · <a href="{REPO}">{}</a> · <a href="{root}code-signing/">{}</a>"#,
+            t("Universal Save Editor is free and open source under the GPL-3.0. It isn't affiliated with any game developer or publisher, and game names and trademarks belong to their owners."),
+            t("FAQ"),
             t("Questions and ideas"),
             t("Report a problem"),
             t("What's new"),
@@ -211,15 +221,17 @@ fn many() -> usize {
     GAMES.len() / 10 * 10
 }
 
-/// The `<li>` lines of the short list of reasons (the game pages' "Why use it").
-fn why_items() -> Vec<&'static str> {
-    let keep = ["Free, forever.", "Offline.", "Safe.", "Works on games it doesn't know.", "Linux and Steam Deck.", "Save manager", "In your language.", "Open source."];
-    WHY.lines().filter(|l| keep.iter().any(|k| l.starts_with(&format!("<li><strong>{k}")))).collect()
+/// What goes between two sentences: nothing in Japanese and Chinese, a space elsewhere.
+fn gap(l: &SiteLang) -> &'static str {
+    if l.html == "ja" || l.html.starts_with("zh") { "" } else { " " }
 }
 
-fn why_html(l: &SiteLang) -> String {
-    let items: String = why_items().iter().map(|i| format!("{}\n", tl(l, i))).collect();
-    format!("<ul>\n{items}</ul>")
+/// How many of the home page's `FEATURES` the translated home pages show.
+pub(super) const FEATURES_SHOWN: usize = 8;
+
+/// The questions every game shares, in a language, with links from `up`.
+fn faq_in(l: &SiteLang, list: &[(&str, &str)], up: &str) -> Vec<(String, String)> {
+    list.iter().map(|(q, a)| (tl(l, q), faq_answer(&tl(l, a), up))).collect()
 }
 
 /// A link to the translated page of a top game, or to the English page while the translation waits in the queue.
@@ -261,23 +273,17 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
             tf("{0} in the editor", &[&name]),
         )
     });
-    let questions = [
-        ("Is it safe to edit a save file?", "The downloaded app backs up the old file before every save, then reads the new file back and checks it before replacing anything. If the game doesn't like an edit, restore the backup from <em>Backups</em>. In the browser version, keep a copy of the original yourself (in Chrome and Edge, <em>Open to save in place</em> also keeps one in the browser before the first save)."),
-        ("Do I have to upload my save?", "No. The editor is a program on your own computer and works offline. <a href=\"{0}\">The browser version</a> also runs on your computer, inside the page, and never uploads the save."),
-        ("Which games does it work with?", "{1}+ ({2}) games are <a href=\"{3}\">listed on the English home page</a>, each with a page saying what can be changed and where its saves are. Saves of games that aren't listed often open too: as named values when the format is a common one, or through value search."),
-        ("Does it work on Steam Deck, Linux and Mac?", "Yes. There are downloads for Windows, Linux and macOS. On Linux and the Steam Deck, <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves."),
-        ("Can I use edited saves online?", "Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged."),
-        ("Does it cost anything?", "No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0."),
-    ];
     let app = "../app/";
-    let questions_html: String = questions.iter().map(|(q, a)| format!("<h3>{}</h3>\n<p>{}</p>\n", t(q), tf(a, &[app, &many, &n, "../#games"]))).collect();
+    let questions_html = qa_html(&faq_in(l, &FAQ[HOME_FAQ], "../"));
+    let features: Vec<String> = FEATURES[..FEATURES_SHOWN].iter().map(|f| t(f)).collect();
     format!(
         r#"<section class="hero"><div><h1>{h1}</h1>
 <p class="lead">{lead}</p>
 <div class="badges"><span class="badge free">{free}</span><span class="badge">{offline}</span><span class="badge">{open}</span><span class="badge">{platforms}</span></div>
 {DOWNLOAD_BUTTON_OPEN}{download}</a><a class="btn alt" href="{app}">{browser}</a></div>{hero}</section>
 <section class="feature"><div><h2>{sm_h}</h2><p>{sm_p}</p><a class="btn alt" href="../save-manager/">{sm_b}</a></div></section>
-<div class="card">{browser_card}</div>
+<h2>{online_h}</h2>
+<p>{online}</p>
 <h2>{what_h}</h2>
 <p>{what_p}</p>
 <h2>{how_h}</h2>
@@ -287,18 +293,19 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
 <li>{how3}</li>
 <li>{how4}</li>
 </ol>
-<h2>{why_h}</h2>
-{why}
-<h2 id="questions">{q_h}</h2>
-{questions_html}<h2 id="games">{games_h}</h2>
+<h2>{features_h}</h2>
+{features}<h2>{checked_h}</h2>
+{checked}<h2 id="questions">{q_h}</h2>
+{questions_html}<p>{more_q}</p>
+<h2 id="games">{games_h}</h2>
 <p>{games_p}</p>
 <ul class="grid">{cards}</ul>
 <p><a href="../#games">{all_games}</a></p>
 <p>{unlisted}</p>
 "#,
         h1 = tf("Free offline save editor for {0}+ ({1}) games", &[&many, &n]),
-        lead = t("Universal Save Editor is a save editor and save manager for PC games. Open a save file, change money, levels, items and stats, and save it back. It runs on your own computer: no uploads, no accounts, no rate limits, and the downloaded app backs up every save before changing it. It's free, and always will be."),
-        free = t("Free forever"),
+        lead = format!("{}{}{}", t(HOME_LEAD), gap(l), t(FREE_LINE)),
+        free = t("Free"),
         offline = t("Offline"),
         open = t("Open source"),
         platforms = platforms(l),
@@ -308,17 +315,21 @@ fn home_body(l: &SiteLang, skip: &[String]) -> String {
         sm_h = t("Save manager built in"),
         sm_p = t("Every time you save, the editor backs up the file first, automatically. Make a named backup before a boss or a big choice, restore any backup with one click, compare two of them, or put a save aside to start a new game and come back to it later. Backups stay next to your saves, on your computer."),
         sm_b = t("How the save manager works"),
-        browser_card = tf("<strong>Don't want to run a program?</strong> <a href=\"{0}\">The browser version</a> is the same editor, running inside the web page on your own computer: your save is never uploaded. It can't search your folders for saves or back them up for you, so open the file yourself and keep a copy; saving downloads the edited file (Chrome and Edge can also save back to the same file, keeping the original in the browser first). After the first visit it opens without a connection too.", &[app]),
+        online_h = t("Save editor online"),
+        online = tf(BROWSER_TEXT, &[app]),
         what_h = t("What is a save editor?"),
         what_p = tf("A save editor opens the file a game writes when you save and lets you change what is stored in it: money, experience, items, stats, unlocks. Games keep their saves in many formats, often compressed, encrypted or guarded by a checksum, so each one needs its own handling. Universal Save Editor does that for {0}+ ({1}) games in one program and writes the file back the way the game expects it.", &[&many, &n]),
         how_h = t("How to edit a save file"),
         how1 = tf("<a href=\"{0}\">Download the editor</a>, or open <a href=\"{1}\">the browser version</a>.", &[DOWNLOAD, app]),
         how2 = t("In the downloaded app, choose <em>Find my game's saves</em> and pick your game. In the browser, open the save file yourself."),
         how3 = tf("Change what you want. {0} games open on a screen made for them, with every value named; other saves open as a list of values, or through value search.", &[&full]),
-        how4 = t("Save. The downloaded app backs up the old file first and reads the new one back to check it before replacing anything; the browser version downloads the edited file (or, in Chrome and Edge, can write it back to the same file), so keep a copy of the original. Then load the save in your game."),
-        why_h = t("Why download a save editor?"),
-        why = why_html(l),
+        how4 = t(HOW_SAVE),
+        features_h = t("What else it does"),
+        features = features_html(&features),
+        checked_h = t(CHECKED[0]),
+        checked = checked_html(&|x: &str| tl(l, x)),
         q_h = t("Questions about save editing"),
+        more_q = tf(MORE_QUESTIONS, &["faq/"]),
         games_h = t("Popular games"),
         games_p = tf("{0} games open on a screen made for them; the rest can be edited value by value. These are some of the most popular. The game pages are in English, apart from the ones that are translated.", &[&full]),
         cards = game_cards(l, skip, &top, false),
@@ -335,26 +346,10 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
     let n = esc(&name);
     let what = description(g, rows);
     let s = slug(&name);
-    let (many, total) = (many().to_string(), GAMES.len().to_string());
+    let total = GAMES.len().to_string();
     let (folder, files) = (esc(g.folder), esc(g.files));
-    let mut faq = vec![
-        (tf("Where is the {0} save file?", &[&n]), tf("Usually in <code>{0}</code>, in files named <code>{1}</code>. The downloaded editor finds it for you: choose <em>Find my game's saves</em> and pick {2}.", &[&folder, &files, &n])),
-        (
-            tf("Will {0} still load an edited save?", &[&n]),
-            t("The editor writes the save back in the same format the game uses and reads the new file back to check it before replacing anything. The original is backed up first, so if anything looks wrong in the game, restore it from <em>Backups</em>."),
-        ),
-        (tf("Can I edit {0} saves on Steam Deck or Linux?", &[&n]), t("Yes. There's a Linux build, and <em>Find my game's saves</em> also looks inside the Proton and Wine prefixes where Steam Play keeps Windows games' saves.")),
-        (
-            tf("Can I edit my {0} save in the browser?", &[&n]),
-            tf("Yes. <a href=\"{0}\">The browser version</a> runs on your own computer and never uploads the save. Open the file yourself and keep a copy, because saving downloads the edited file instead of backing up the old one. In Chrome and Edge it can also save back to the same file, keeping the original in the browser first.", &["../../app/"]),
-        ),
-        (t("Does it cost anything?"), t("No. It's free and always will be: no ads, no account and no limits. The code is open source under the GPL-3.0.")),
-    ];
-    if !super::single_player_only(g.name) {
-        let at = faq.len() - 1;
-        faq.insert(at, (t("Is it safe to use with online play?"), t("Edited saves are for single-player play. Don't use them in online or multiplayer modes, where they can break rules or get an account flagged.")));
-    }
-    let faq_html: String = faq.iter().map(|(q, a)| format!("<h3>{q}</h3>\n<p>{a}</p>\n")).collect();
+    let qa: Vec<(String, String)> = game_questions(g).iter().map(|(q, a)| (tf(q, &[&n]), tf(a, &[&n]))).collect();
+    let faq = if qa.is_empty() { String::new() } else { format!("<h2>{}</h2>\n{}", tf("Questions about {0} saves", &[&n]), qa_html(&qa)) };
     let shot = {
         let shows = String::new();
         let alt = tf("{0} save editor screen with a save open", &[&n]) + &shows;
@@ -367,7 +362,7 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
     format!(
         r#"<section class="hero game"><div><h1>{h1}</h1>
 <p class="lead">{lead}</p>
-<div class="badges"><span class="badge free">{free}</span><span class="badge">{offline}</span><span class="badge">{open}</span><span class="badge">{screen}</span>{confirmed_badge}</div>
+<div class="badges"><span class="badge free">{free}</span><span class="badge">{offline}</span><span class="badge">{screen}</span>{confirmed_badge}</div>
 {DOWNLOAD_BUTTON_OPEN}{download}</a><a class="btn alt" href="../../app/">{browser}</a></div></section>
 <h2>{what_h}</h2>
 <div class="card what">{what}<p>{what_note}</p></div>
@@ -380,21 +375,17 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
 <li>{how3}</li>
 <li>{how4}</li>
 </ol>
-<h2>{faq_h}</h2>
-{faq_html}<h2>{did_h}</h2>
+{faq}<p>{faq_link}</p>
+<h2>{did_h}</h2>
 <div class="card">{did_ok}<p>{did_p}</p></div>
-<h2>{why_h}</h2>
-{why}
-{online}
 <h2>{more_h}</h2>
 <ul class="grid more">{more}</ul>
 <p><a href="../../{s}-save-editor/">{english_page}</a> · <a href="../../#games">{all_games}</a></p>
 "#,
         h1 = tf("{0} save editor", &[&n]),
-        lead = tf("Edit your {0} save on your own PC with Universal Save Editor, a free, offline save editor and manager for {1}+ ({2}) games. Back up, restore and start new runs from the same window. Nothing is uploaded and there are no limits.", &[&n, &many, &total]),
-        free = t("Free forever"),
+        lead = format!("{}{}{}", tf(game_lead(g), &[&n]), gap(l), t(FREE_LINE)),
+        free = t("Free"),
         offline = t("Offline"),
-        open = t("Open source"),
         screen = t("Game screen"),
         confirmed_badge = if confirmed { format!(r#"<span class="badge ok">{}</span>"#, t("Confirmed in game")) } else { String::new() },
         download = t("Download for free"),
@@ -405,24 +396,48 @@ fn game_body(l: &SiteLang, skip: &[String], g: &GameInfo, rows: &[(String, Strin
         where_h = tf("Where {0} keeps its saves", &[&n]),
         folder_l = t("Folder:"),
         files_l = t("Files:"),
-        find = tf("You don't need to find it yourself: choose <em>Find my game's saves</em> in the editor, pick {0}, and it lists the saves it finds. (The browser version can't look through your folders: open the file from this folder yourself.)", &[&n]),
+        find = t("In the downloaded editor, <em>Find my game's saves</em> lists them for you. In the browser version, open the file from this folder yourself."),
         how_h = tf("How to edit your {0} save", &[&n]),
-        how1 = tf("<a href=\"{0}\">Download Universal Save Editor</a> for Windows, macOS or Linux; just run it. Rather not install anything? <a href=\"{1}\">Use it in your browser</a> instead: it runs on your computer too, and saving downloads the edited file (Chrome and Edge can save back to the same file).", &["#download", "../../app/"]),
+        how1 = tf("<a href=\"{0}\">Download the editor</a> and run it, or <a href=\"{1}\">open it in your browser</a>.", &["#download", "../../app/"]),
         how2 = t("Close the game, so it doesn't write over your changes."),
         how3 = tf("Choose <em>Find my game's saves</em>, pick <strong>{0}</strong> and open your save (or drag the save file onto the window).", &[&n]),
         how4 = t("Change what you want, then <em>Save</em>. The editor checks the new file and backs up the old one first."),
-        faq_h = tf("Questions about {0} saves", &[&n]),
+        faq_link = tf("Questions that apply to every game are answered in the <a href=\"{0}\">FAQ</a>.", &["../faq/"]),
         did_h = t("Did it work in your game?"),
         did_ok = if confirmed { format!("<p>{}</p>", t("Edited saves of this game have been reported to load and work in the game.")) } else { String::new() },
         did_p = tf("Tried an edit in {0}? <a href=\"{1}\">Tell us whether it worked</a>. It takes a minute, and no save is sent.", &[&n, &format!("{IN_GAME_REPORT}&amp;game={}", url_encode(g.name))]),
-        why_h = t("Why use it"),
-        why = why_html(l),
-        online = if super::single_player_only(g.name) { String::new() } else { format!("<p>{}</p>", t("Edited saves are for single-player play. Don't use them in online or multiplayer modes.")) },
         more_h = t("More save editors"),
         more = game_cards(l, skip, &more, true),
         english_page = t("This page in English"),
         all_games = tf("See all {0} supported games (English)", &[&total]),
     )
+}
+
+/// The FAQ page in a language. It isn't held in the page queue: every language has it.
+fn faq_page(l: &SiteLang) -> (String, String) {
+    let t = |s: &str| tl(l, s);
+    let path = format!("{}/faq/", l.dir);
+    let url = format!("{SITE}/{path}");
+    let qa = faq_in(l, FAQ, "../../");
+    let body = format!(
+        r#"<section class="hero game"><div><h1>{h1}</h1>
+<p class="lead">{lead}</p>
+{DOWNLOAD_BUTTON_OPEN}{download}</a><a class="btn alt" href="../../app/">{browser}</a></div></section>
+{qa}<p><a href="../">{home}</a> · <a href="../../#games">{all_games}</a></p>
+"#,
+        h1 = t(FAQ_H1),
+        lead = t(FAQ_LEAD),
+        download = t("Download for free"),
+        browser = t("Use it in your browser"),
+        qa = qa_html(&qa),
+        home = t("Universal Save Editor"),
+        all_games = tlf(l, "See all {0} supported games (English)", &[&GAMES.len().to_string()]),
+    );
+    let desc = t(FAQ_DESC);
+    let mut sch: serde_json::Value = serde_json::from_str(&website_schema(&schema("Universal Save Editor (FAQ)", &desc, &url), Some(("FAQ", &url)))).unwrap();
+    sch["@graph"].as_array_mut().unwrap().push(faq_schema(&url, &qa));
+    let sch = sch.to_string().replace("</", "<\\/");
+    (path.clone(), page_in(&chrome(l, 2), &t(FAQ_TITLE), &desc, &path, &body, &sch, &alternates_of("faq/")))
 }
 
 /// The translated pages that are out of the queue, as (path, full HTML). `skip` is the page queue.
@@ -438,6 +453,7 @@ pub(super) fn pages(skip: &[String], rows: &[(String, String)]) -> Vec<(String, 
             let sch = website_schema(&schema("Universal Save Editor", &desc, &format!("{SITE}/{path}")), None);
             out.push((path.clone(), page_in(&chrome(l, 1), &title, &desc, &path, &body, &sch, &alts)));
         }
+        out.push(faq_page(l));
         for g in top_games().into_iter().filter(|g| !skip.contains(&queue_name(l, Some(g)))) {
             let search = search_name(g.name);
             let path = format!("{}/{}-save-editor/", l.dir, slug(&search));
