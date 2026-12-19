@@ -47,10 +47,10 @@ For the full list of games and what each screen edits, see GAMES.md.
 
 > Kingdom Come: Deliverance skills, Final Fantasy VIII Remastered, XCOM: Chimera Squad
 
-- Kingdom Come: Deliverance has a game screen: Henry's skills as experience with the level each gives, editable up to level 20, and his stats as experience.
-- XCOM: Chimera Squad has a game screen for its agents: rank, kills, missions and stats (Aim, HP, Will and the rest); credits and intel are not found yet; checked on public saves
-- Skyrim: while the Skills panel is shown, the Skill Increases statistic follows the skills and can't be changed on its own (a change of its own would make the save fail its read-back check)
-- Final Fantasy VIII Remastered (and the 2000 PC release): a game screen for the .ff8 saves with gil, story progression, Triple Triad record, party experience, HP and stat bonuses, magic, Guardian Forces, bag and cards; the packed save is unpacked and packed again and its CRC rewritten; checked on public saves
+- Kingdom Come: Deliverance: edit Henry's skills up to level 20, and his stats.
+- XCOM: Chimera Squad: edit each agent's rank, kills, missions and stats such as Aim, HP and Will. Credits and intel aren't found yet.
+- Final Fantasy VIII Remastered, and the 2000 PC release: edit gil, story progress, Triple Triad record, party experience, HP and stat bonuses, magic, Guardian Forces, the bag and cards.
+- Skyrim: while the Skills panel is shown, the Skill Increases statistic follows the skills and can't be changed on its own.
 
 ## 0.9.11
 
@@ -73,18 +73,17 @@ For the full list of games and what each screen edits, see GAMES.md.
 
 > Stellaris galaxy editing, Black Myth: Wukong, Persona 4 Golden
 
-- Stellaris: a Systems tab with a clickable galaxy map you can zoom and drag around (systems, hyperlanes and each empire's territory, with system names when zoomed in) and a searchable system list; for each system, change its planets' class and size (a planet with its own model takes the new class's model, as in the game), add planets and moons, remove ordinary bodies, swap their deposits or add new ones (resource deposits only where they are mined, not round a colony; a new body is surveyed by the empires that surveyed its system), rename systems and bodies (and the empire, on the Empire tab, which also renames the save in the game's load menu), and add or cut hyperlanes (both ends at once, with the length the game would give); add new star systems by clicking a spot on the map and picking the star, name and hyperlanes. A Leaders tab sets your leaders' level (1 to 10) and age. Tried in game version 4.6. Every system and planet is read, however big the galaxy
-- Max crafting materials: the button is now only offered where a public source states the game's stack size. It is removed for games with no stated cap (Cult of the Lamb, Deep Rock Galactic, Everspace 2, Generation Zero, God of War and Ragnarök, Half-Life: Alyx, Hogwarts Legacy, KOTOR II, Lies of P, Medieval Dynasty, Mortal Shell II, Mutant Year Zero, Potion Craft, Journey to the Savage Planet, Dave the Diver, Atomic Heart, Dishonored 2, Deus Ex: Mankind Divided, Clair Obscur: Expedition 33, ENDER LILIES, Death Stranding and Assassin's Creed Syndicate and Odyssey); Stellar Blade now raises to 1,000 and Ghost of Tsushima leaves supplies alone
-- Stardew Valley: the Load menu's summary (SaveGameInfo beside the save) is updated with the save, so edited gold, name and the like show there; the Friendships and Community Center tabs say so when a save has nothing for them
-- Hades: keepsakes show their in-game names, and the chamber counts have the −/+ buttons
-- The Save changes list keeps its rows in place when a change is ticked or unticked, and an error from a failed save is cleared once a later save works
-- Slime Rancher: the vacpack upgrades (health, energy, tank size, jetpack, run, treasure cracker and more) can be switched on or off, and the items and counts in the vacpack slots and the ranch's storage slots can be changed by item name
-- Persona 4 Golden: every Persona slot in use (level, experience, stats and skills by name) and item counts by name in tabs by category
-- Fixed: Persona 4 Golden saves from the PC game now open on the Persona 4 Golden screen (they were not recognised before)
-- Black Myth: Wukong: item counts with names, a Max crafting materials button for herbs and materials (limit 999), and spirits, curios, gourds and vessels you don't have yet can be added
-- Borderlands 3 profile: unlock every character skin, head, ECHO theme, emote, room decoration, weapon skin and trinket, kind by kind
-- Tiny Tina's Wonderlands: hero stats, Lost Souls and the chaos level (up to the highest unlocked); gold and moon orbs stop at the game's own caps
-- Tiny Tina's Wonderlands profile (profile.sav) opens: Skeleton Keys, Myth Rank, bank and lost loot SDUs, and unlocking every cosmetic
+- Stellaris: a Systems tab with a galaxy map you can zoom and drag, showing systems, hyperlanes and each empire's territory, and a searchable system list.
+- Stellaris: change a system's planets and moons, swap or add deposits, rename systems and bodies, and add or cut hyperlanes.
+- Stellaris: add new star systems by clicking a spot on the map. A Leaders tab sets your leaders' level and age.
+- Black Myth: Wukong: item counts with names, a Max crafting materials button for herbs and materials, and spirits, curios, gourds and vessels you can add.
+- Persona 4 Golden: edit every Persona in use (level, experience, stats and skills) and item counts by name. Saves from the PC game now open on this screen.
+- Slime Rancher: switch vacpack upgrades on or off, and change the items in the vacpack and ranch storage slots.
+- Borderlands 3 profile: unlock every skin, head, ECHO theme, emote, room decoration, weapon skin and trinket.
+- Tiny Tina's Wonderlands: edit hero stats, Lost Souls and the chaos level. Profile saves open too, with Skeleton Keys, Myth Rank and cosmetic unlocks.
+- Hades: keepsakes show their in-game names.
+- Stardew Valley: the Load menu summary updates with the save, so edited gold and name show there.
+- The Max crafting materials button is now only offered for games whose stack size a public source states.
 
 ## 0.9.9
 
