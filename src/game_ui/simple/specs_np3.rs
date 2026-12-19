@@ -19,9 +19,19 @@ const ONINAKI: Spec = Spec {
     sections: &[
         Section {
             title: "Watcher",
-            rows: &[("Level", "/playerData/level"), ("Experience", "/playerData/exp"), ("Health", "/playerData/hp"), ("Souls held", "/globalOnitamaNum"), ("Healing charges", "/healData/num"), ("Maximum healing charges", "/healData/max")],
+            rows: &[
+                ("Level", "/playerData/level"),
+                ("Experience", "/playerData/exp"),
+                ("Health", "/playerData/hp"),
+                ("Souls held", "/globalOnitamaNum"),
+                ("Healing charges", "/healData/num"),
+                ("Maximum healing charges", "/healData/max"),
+            ],
         },
-        Section { title: "Record", rows: &[("Time played (seconds)", "/playTime"), ("Enemies defeated for souls", "/spiritDropKillEnemyNum"), ("Enemies transmuted", "/transmutationData/enemyKillNum")] },
+        Section {
+            title: "Record",
+            rows: &[("Time played (seconds)", "/playTime"), ("Enemies defeated for souls", "/spiritDropKillEnemyNum"), ("Enemies transmuted", "/transmutationData/enemyKillNum")],
+        },
     ],
     lists: &[],
     tables: &[Table { title: "Daemons", path: "/kamishiroDatas", name: &[], only: &[], cols: &[("Rank", "/rank"), ("Souls", "/onitamaNum"), ("Soul experience", "/onitamaExp"), ("Active", "/active")], names: &[] }],
@@ -39,7 +49,13 @@ const CASTLE_FLIPPER: Spec = Spec {
     tiles: &[("Money", "/MyDataSaver/0/MyMoneyAmount/0"), ("Stone", "/MyDataSaver/0/MyRockAmount/0"), ("Wood", "/MyDataSaver/0/MyWoodAmount/0")],
     sections: &[Section {
         title: "Builder",
-        rows: &[("Money", "/MyDataSaver/0/MyMoneyAmount/0"), ("Stone", "/MyDataSaver/0/MyRockAmount/0"), ("Wood", "/MyDataSaver/0/MyWoodAmount/0"), ("Skill points", "/MyDataSaver/0/MySkillPoints/0"), ("Current mission", "/MyDataSaver/0/MyCurrentMission/0")],
+        rows: &[
+            ("Money", "/MyDataSaver/0/MyMoneyAmount/0"),
+            ("Stone", "/MyDataSaver/0/MyRockAmount/0"),
+            ("Wood", "/MyDataSaver/0/MyWoodAmount/0"),
+            ("Skill points", "/MyDataSaver/0/MySkillPoints/0"),
+            ("Current mission", "/MyDataSaver/0/MyCurrentMission/0"),
+        ],
     }],
     lists: &[],
     tables: &[],
@@ -54,7 +70,11 @@ const GESTALT: Spec = Spec {
     kind: None,
     markers: &["/m_list/=game/data/statsAletheia/experience/currentLevel", "/m_list/=game/data/totalPlaytime"],
     subtitle: tx("save_N.dat from the game's save folder under AppData\\LocalLow (the save's own copy of each room is left alone). Level, experience, level points, health, energy and the attributes of Aletheia and Thirty-Four. Close the game first."),
-    tiles: &[("Level", "/m_list/=game/data/statsAletheia/experience/currentLevel"), ("Experience", "/m_list/=game/data/statsAletheia/experience/currentExperience"), ("Level points", "/m_list/=game/data/statsAletheia/experience/levelPoints")],
+    tiles: &[
+        ("Level", "/m_list/=game/data/statsAletheia/experience/currentLevel"),
+        ("Experience", "/m_list/=game/data/statsAletheia/experience/currentExperience"),
+        ("Level points", "/m_list/=game/data/statsAletheia/experience/levelPoints"),
+    ],
     sections: &[
         Section {
             title: "Aletheia",
@@ -74,7 +94,14 @@ const GESTALT: Spec = Spec {
                 ("Synergy", "/m_list/=game/data/statsThirtyFour/core/synergy"),
             ],
         },
-        Section { title: "Record", rows: &[("Time played (seconds)", "/m_list/=game/data/totalPlaytime"), ("Deaths", "/m_list/=game/data/persistentData/numDeaths"), ("Enemies defeated", "/m_list/=game/data/persistentData/numKills")] },
+        Section {
+            title: "Record",
+            rows: &[
+                ("Time played (seconds)", "/m_list/=game/data/totalPlaytime"),
+                ("Deaths", "/m_list/=game/data/persistentData/numDeaths"),
+                ("Enemies defeated", "/m_list/=game/data/persistentData/numKills"),
+            ],
+        },
     ],
     lists: &[],
     tables: &[],

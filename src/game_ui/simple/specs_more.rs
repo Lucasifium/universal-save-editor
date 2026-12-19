@@ -63,7 +63,14 @@ const LOKR: Spec = Spec {
     tiles: &[(tx("Gems"), "/run/guildData/gems"), (tx("Stars"), "/run/guildData/stars"), (tx("Fame"), "/run/guildData/fame")],
     sections: &[Section {
         title: tx("Run in progress"),
-        rows: &[(tx("Gems"), "/run/guildData/gems"), (tx("Stars"), "/run/guildData/stars"), (tx("Fame"), "/run/guildData/fame"), (tx("Food"), "/run/guildData/food"), (tx("Loot"), "/run/guildData/loot"), (tx("Guild experience"), "/run/guildData/xp")],
+        rows: &[
+            (tx("Gems"), "/run/guildData/gems"),
+            (tx("Stars"), "/run/guildData/stars"),
+            (tx("Fame"), "/run/guildData/fame"),
+            (tx("Food"), "/run/guildData/food"),
+            (tx("Loot"), "/run/guildData/loot"),
+            (tx("Guild experience"), "/run/guildData/xp"),
+        ],
     }],
     lists: &[],
     tables: &[Table { title: tx("Heroes"), path: "/heroRosterData/data", name: &["/id"], only: &[], cols: &[(tx("Experience"), "/xp"), (tx("Unlocked"), "/unlocked")], names: &[] }],
@@ -93,7 +100,14 @@ const BANNER_SAGA3: Spec = Spec {
         path: "/cast_info",
         name: &[],
         only: &[],
-        cols: &[(tx("Rank"), "/stat_ups/RANK"), (tx("Kills"), "/stat_ups/KILLS"), (tx("Strength"), "/stat_ups/STRENGTH"), (tx("Armor"), "/stat_ups/ARMOR"), (tx("Willpower"), "/stat_ups/WILLPOWER"), (tx("Exertion"), "/stat_ups/EXERTION")],
+        cols: &[
+            (tx("Rank"), "/stat_ups/RANK"),
+            (tx("Kills"), "/stat_ups/KILLS"),
+            (tx("Strength"), "/stat_ups/STRENGTH"),
+            (tx("Armor"), "/stat_ups/ARMOR"),
+            (tx("Willpower"), "/stat_ups/WILLPOWER"),
+            (tx("Exertion"), "/stat_ups/EXERTION"),
+        ],
         names: &[],
     }],
 };
@@ -203,7 +217,14 @@ const DOORKICKERS: Spec = Spec {
         path: "/Roster/Trooper",
         name: &["/Id/@name"],
         only: &[],
-        cols: &[(tx("Experience"), "/Stats/@XP"), (tx("Kills"), "/Stats/@Kills"), (tx("Injuries"), "/Stats/@Injuries"), (tx("1-star wins"), "/Stats/@MissionsWon1Star"), (tx("2-star wins"), "/Stats/@MissionsWon2Star"), (tx("3-star wins"), "/Stats/@MissionsWon3Star")],
+        cols: &[
+            (tx("Experience"), "/Stats/@XP"),
+            (tx("Kills"), "/Stats/@Kills"),
+            (tx("Injuries"), "/Stats/@Injuries"),
+            (tx("1-star wins"), "/Stats/@MissionsWon1Star"),
+            (tx("2-star wins"), "/Stats/@MissionsWon2Star"),
+            (tx("3-star wins"), "/Stats/@MissionsWon3Star"),
+        ],
         names: &[],
     }],
 };
@@ -332,10 +353,38 @@ const ETHERLORDS: Spec = Spec {
         Table { title: tx("Resources of player 2"), path: "/game/players/player/1/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
         Table { title: tx("Resources of player 3"), path: "/game/players/player/2/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
         Table { title: tx("Resources of player 4"), path: "/game/players/player/3/resources/resource", name: &["/@type"], only: &[], cols: &[(tx("Amount"), "/@amount")], names: &[] },
-        Table { title: tx("Heroes of player 1"), path: "/game/players/player/0/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
-        Table { title: tx("Heroes of player 2"), path: "/game/players/player/1/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
-        Table { title: tx("Heroes of player 3"), path: "/game/players/player/2/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
-        Table { title: tx("Heroes of player 4"), path: "/game/players/player/3/heroes/hero", name: &["/name"], only: &[], cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")], names: &[] },
+        Table {
+            title: tx("Heroes of player 1"),
+            path: "/game/players/player/0/heroes/hero",
+            name: &["/name"],
+            only: &[],
+            cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")],
+            names: &[],
+        },
+        Table {
+            title: tx("Heroes of player 2"),
+            path: "/game/players/player/1/heroes/hero",
+            name: &["/name"],
+            only: &[],
+            cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")],
+            names: &[],
+        },
+        Table {
+            title: tx("Heroes of player 3"),
+            path: "/game/players/player/2/heroes/hero",
+            name: &["/name"],
+            only: &[],
+            cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")],
+            names: &[],
+        },
+        Table {
+            title: tx("Heroes of player 4"),
+            path: "/game/players/player/3/heroes/hero",
+            name: &["/name"],
+            only: &[],
+            cols: &[(tx("Level"), "/level"), (tx("Experience"), "/experience"), (tx("Skill upgrades"), "/skills_upgrade/number")],
+            names: &[],
+        },
     ],
 };
 
@@ -575,7 +624,11 @@ const VOTV_STATS: Spec = Spec {
     kind: Some("Unreal Engine save (save_main_C)"),
     markers: &["/Stats/total_points_42_5882D7C84CDB852804872490B83B3C93", "/Stats/days_total_4_B21A445D449FFAFF37B54F9F5FB9FFE5"],
     subtitle: tx("data.sav from %LOCALAPPDATA%\\VotV\\Saved\\SaveGames: the lifetime statistics shared by every save. Points, food and upgrades are in the s_<name>.sav of each save. Close the game first."),
-    tiles: &[(tx("Total points"), "/Stats/total_points_42_5882D7C84CDB852804872490B83B3C93"), (tx("Days"), "/Stats/days_total_4_B21A445D449FFAFF37B54F9F5FB9FFE5"), (tx("Signals found"), "/Stats/signals_found_10_0DFA5A30426EDB4E3F862399E9F958F5")],
+    tiles: &[
+        (tx("Total points"), "/Stats/total_points_42_5882D7C84CDB852804872490B83B3C93"),
+        (tx("Days"), "/Stats/days_total_4_B21A445D449FFAFF37B54F9F5FB9FFE5"),
+        (tx("Signals found"), "/Stats/signals_found_10_0DFA5A30426EDB4E3F862399E9F958F5"),
+    ],
     sections: &[Section {
         title: tx("Statistics"),
         rows: &[
@@ -614,9 +667,17 @@ const SPACE_ENGINEERS: Spec = Spec {
     tab: "World",
     accent: (90, 150, 220),
     kind: Some("XML"),
-    markers: &["/MyObjectBuilder_Checkpoint/Settings/GameMode", "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier", "/MyObjectBuilder_Checkpoint/SessionComponents/MyObjectBuilder_SessionComponent/=MyObjectBuilder_BankingSystem/Accounts/MyObjectBuilder_AccountEntry"],
+    markers: &[
+        "/MyObjectBuilder_Checkpoint/Settings/GameMode",
+        "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier",
+        "/MyObjectBuilder_Checkpoint/SessionComponents/MyObjectBuilder_SessionComponent/=MyObjectBuilder_BankingSystem/Accounts/MyObjectBuilder_AccountEntry",
+    ],
     subtitle: tx("Sandbox.sbc from a world folder of %APPDATA%\\SpaceEngineers\\Saves\\<id>. The world's rules (inventory, assembler, refinery, welder and grinder multipliers) and the credits of each identity; ships, blocks and inventories are in the Tree and in SANDBOX_0_0_0_.sbs. Close the game first."),
-    tiles: &[(tx("Inventory size multiplier"), "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier"), (tx("Assembler speed multiplier"), "/MyObjectBuilder_Checkpoint/Settings/AssemblerSpeedMultiplier"), (tx("Refinery speed multiplier"), "/MyObjectBuilder_Checkpoint/Settings/RefinerySpeedMultiplier")],
+    tiles: &[
+        (tx("Inventory size multiplier"), "/MyObjectBuilder_Checkpoint/Settings/InventorySizeMultiplier"),
+        (tx("Assembler speed multiplier"), "/MyObjectBuilder_Checkpoint/Settings/AssemblerSpeedMultiplier"),
+        (tx("Refinery speed multiplier"), "/MyObjectBuilder_Checkpoint/Settings/RefinerySpeedMultiplier"),
+    ],
     sections: &[Section {
         title: tx("World rules"),
         rows: &[
