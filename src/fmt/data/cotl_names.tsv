@@ -1,0 +1,874 @@
+# Cult of the Lamb names, from cotl-api (MIT): kind, id, rule, name, and for some kinds one more column.
+# Rule: empty = the screen may add it; d = with the Woolhaven expansion; s, h, p, c = with the Sinful, Heretic,
+# Pilgrim or Cultist pack; - = shown only when the save has it.
+# trait: the last column is the trait it can't be held with. doctrine: category, step (1 to 4), u<upgrade> or t<cult trait> it brings.
+item	1		Lumber
+item	2		Stone
+item	6		Meat
+item	8		Berry Bush Seed
+item	9		Bone
+item	10	-	Devotion
+item	12	-	Red Heart
+item	13	-	Half Red Heart
+item	14	-	Blue Heart
+item	15	-	Half Blue Heart
+item	20		Coin
+item	21		Berry
+item	22	-	Heart of a Heretic
+item	26	-	Tarot Card
+item	28		Salmon
+item	29		Menticide Mushroom
+item	32	-	Paltry Pumpkin Soup
+item	33		Minnow
+item	34		Tuna
+item	35		Grass
+item	39		Fertilizer
+item	40	-	Blueprint
+item	43		Small Gift
+item	44		Big Gift
+item	45		Flower Necklace
+item	46		Feather Necklace
+item	47		Skull Necklace
+item	48		Nature's Necklace
+item	49		Moon Necklace
+item	50		Pumpkin
+item	51		Pumpkin Seed
+item	52	-	Follower Form
+item	53	-	Diseased Heart
+item	55		Camellia
+item	56		Snowdrop
+item	57	-	Grassy Gruel
+item	58	-	Hearty Meat Broth
+item	59	-	Splendid Vegetable Feast
+item	60	-	Tasty Fish Meal
+item	62		Follower Meat
+item	63	-	Follower Meat Rotten
+item	65	-	Minced Follower Meat
+item	69	-	Bowl of Poop
+item	70		Menticide Mushroom Spore
+item	72		Camellia Seed
+item	77		Forget-Me-Not
+item	80	-	Mushroom Meal
+item	81		Wooden Planks
+item	82		Stone Blocks
+item	83		Gold Nugget
+item	85	-	Followers
+item	86		Gold Bars
+item	89		Crystal Shards
+item	90		Spider Silk
+item	91		Crab
+item	92		Lobster
+item	93		Octopus
+item	94		Squid
+item	95		Swordfish
+item	96		Blowfish
+item	97		Beetroot
+item	98		Beetroot Seed
+item	99	-	Delicious Fish Feast
+item	100	-	Pungent Fish Stew
+item	101		Eye of the Witness
+item	102		Cauliflower
+item	103		Cauliflower Seed
+item	105		Morsel
+item	106	-	Basic Berry Bowl
+item	107	-	Cheery Cauliflower Chowder
+item	108	-	Meager Mixed Meal
+item	109	-	Modest Mixed Meal
+item	110	-	Magnificent Mixed Meal
+item	111	-	Deadly Dish
+item	112	-	Stringy Meat Gruel
+item	113	-	Mighty Meat Feast
+item	114		Holy Talisman
+item	115	-	Burnt Meal
+item	116	-	Commandment Stone Fragment
+item	117		Shell
+item	119		God Tear
+item	121	-	Forgotten Commandment Stone
+item	122		Loyalty Necklace
+item	123		Demonic Necklace
+item	124		Dark Necklace
+item	125		Light Necklace
+item	126		Missionary Necklace
+item	127		Gold Skull Necklace
+item	128		God Tear Fragment
+item	130	d	Snow Chunk
+item	131	d	Charcoal
+item	132		Silk Thread
+item	133		Cotton
+item	134	-	Hot Chilli Mash
+item	139	d	Charged Shard
+item	140		Cotton Seed
+item	141	-	Ancient Tablet
+item	142		Golden Fertiliser
+item	143		Rainbow Fertiliser
+item	144		Glowing Fertiliser
+item	145	-	Brog Brew
+item	146	-	Grape Nectar
+item	147	-	Fruit Elixir
+item	148	-	Eggnog
+item	149	-	Poop Juice
+item	150		Hops
+item	151		Grapes
+item	152		Hop Seed
+item	153		Grape Seed
+item	154		Sin
+item	156	-	Juniper Drink
+item	158	-	Shroom Shake
+item	159		Yolk
+item	160	-	Seed of Sozo
+item	161	-	Egg Meal
+item	162		Devoted Fertiliser
+item	165	d	Wool
+item	166	d	Snow Fruit Seed
+item	167	d	Snow Fruit
+item	168	d	Chilli
+item	169	d	Chilli Seed
+item	170	-	Yakish
+item	171	-	Snow Fruit Sundae
+item	172	d	Rotburn
+item	173	d	Charged Rotburn
+item	174	-	Molten Heart
+item	175	-	Frozen Heart
+item	176	-	Turtleish
+item	177	-	Crabish
+item	178	-	Spiderish
+item	179	-	Snailish
+item	180	d	Regrowth Necklace
+item	181	d	Winter Necklace
+item	182	d	Warming Necklace
+item	183	d	Abnormal Necklace
+item	184	d	Unlucky Necklace
+item	186	d	Rotgrit
+item	187	d	Rotburn Fertiliser
+item	188	-	Cowish
+item	189	-	Llamaish
+item	190	-	Spiced Brew
+item	191	-	Spark Squash
+item	192	-	Sin Shot
+item	193	-	Organic Smoothie
+item	194	-	Sacred Flame
+item	195	-	Rusted Hammer
+item	196	-	Snapped Sword
+item	197	d	Milk
+item	198	-	Spoiled Milk Curd
+item	199	-	Cheese Fondue
+item	200	-	Shepherd's Pie
+item	201	-	Blunt Dagger
+item	202	-	Stiffened Gauntlets
+item	203	-	Lambs' Slaughter
+item	205	-	Shattered Flail
+item	206	-	Illegible Letter
+item	207	-	Illegible Letter
+item	208	-	Fishing Rod
+item	209	-	Lost Souls
+item	210	-	Scourge of Svargod
+item	211	-	Golden End
+item	212	-	Ruin of Nirah
+item	213	-	Claws of the Wolf
+item	215	-	Yngya's Torment
+item	216	-	Wool of the Rancher
+item	217	-	Wool of the Scholar
+item	218	-	Wool of the Charred
+item	219	-	Wool of the Stargazer
+item	220	-	Wool of the Shrewd
+item	221	-	Wool of the Resolute
+item	222	-	Wool of the Warrior
+item	223	-	Wool of the Harbinger
+item	224	-	Wool of the Pretender
+item	225	-	Wool of the Innocent
+item	228	d	Bop
+item	230	-	Cursed Yewbark
+item	231	-	Pure Yewbark
+item	232	-	Rotten Eye of the Witness
+item	233	-	Legendary Weapon Fragment
+item	235	-	Wool of the Knight
+item	236	-	Milkshake
+trait	1		Natural Skeptic	2
+trait	2		Naturally Obedient	1
+trait	3		Belief in Afterlife	4
+trait	4		Terrified of Death	3
+trait	5		Cannibal
+trait	6		Grass Eater
+trait	7		Belief in Original Sin	8
+trait	8		Absolution	7
+trait	9		Belief in Sacrifice	10
+trait	10		Against Sacrifice	9
+trait	11		Faithful	12
+trait	12		Faithless	11
+trait	13		Fear of the Sick	14
+trait	14		Believes Illness is Divine Punishment	13
+trait	15		Sickly	16
+trait	16		Strong Constitution	15
+trait	17		Zealous
+trait	18		Materialistic
+trait	19		False Idols
+trait	20		Cynical	21
+trait	21		Gullible	20
+trait	22		Germaphobe	23
+trait	23		Coprophiliac	22
+trait	24		Industrious	25
+trait	25		Sloth	24
+trait	26		Devotee
+trait	27		Sacral Architecture
+trait	28		Substances Encouraged	29
+trait	29		Prohibitionist	28
+trait	30		Respect Your Elders	31
+trait	31		Good Die Young	30
+trait	32	-	Immortal
+trait	33	-	Don't Starve
+trait	34	-	Ex-Cult Leader
+trait	35	-	Disciple
+trait	36		Jerk
+trait	37		Coward
+trait	38		Hot Tempered	108
+trait	39		Royal Pooper
+trait	40	-	Terrified
+trait	41		Celibate	42
+trait	42		Lustful	41
+trait	43		Fashionable
+trait	44		Doctrinal Extremist
+trait	45		Violent Extremist
+trait	46		Born of Sin
+trait	47		Blind Allegiance
+trait	48		Hedonist	49
+trait	49		Ascetic	48
+trait	50		Virtuous	51
+trait	51		Unrepentant	50
+trait	52		Snorer
+trait	53	-	Pedigree I
+trait	54	-	Pedigree II
+trait	55	-	Pedigree III
+trait	56	-	Pedigree
+trait	57	-	Chosen Child
+trait	58		Unlawful
+trait	59		Night Owl
+trait	60		Poet
+trait	61	-	Scarred Criminal
+trait	62	-	Reformed Criminal	25
+trait	63	-	Hardened Criminal
+trait	65	-	Inspired by Mission
+trait	66	-	Excited by Mission
+trait	67	-	Disturbed by Mission
+trait	68		Drowsy	24
+trait	69		Pettable
+trait	70	-	Happily Married	71
+trait	71	-	Unhappily Married	70
+trait	72	-	Cursed
+trait	73	-	Proud Parent	74
+trait	74	-	Overwhelmed Parent	73
+trait	75	-	Jealous Spouse
+trait	77	-	Lethally Jealous Spouse
+trait	78	-	Catatonic
+trait	79		Polyamorous
+trait	80	-	Spy
+trait	81	-	Bishop of the Old Faith
+trait	82	d	Cold Blooded	83
+trait	83	-	Warm Blooded	82
+trait	84	-	Chionophile
+trait	86	d	Winter Worshipper
+trait	87	d	Snowplower
+trait	88	d	Thick Skinned
+trait	89	d	Chionophile
+trait	90	-	Rotten	91
+trait	91	-	Unalterable	92
+trait	92	-	Slightly Rotten	90
+trait	93	d	Rotburn Pooper
+trait	94	d	Hibernation	95
+trait	95	d	Aestivation	94
+trait	96	d	Invigorated by Cold
+trait	97	d	Animal Lover
+trait	98	d	Conductive
+trait	99	d	Hates Snowlambs
+trait	100	d	Guard
+trait	101	-	Happily Widowed	102
+trait	102	-	Grieving Widow	101
+trait	103	-	Jilted Lover
+trait	104	d	Deep Sleeper
+trait	105	d	Perfect Prisoner	106
+trait	106	d	Masochistic	105
+trait	107	d	Pure of Heart
+trait	108	d	Pacifist	38
+trait	109	d	Heavyweight	110
+trait	110	d	Lightweight	109
+trait	111	d	Sculptor
+trait	112		Cremation of Followers
+trait	113		Cremation of Animals
+trait	114	d	Embrace the Rot	115
+trait	115	d	Purge the Rot	114
+trait	116		Heal the Decay
+trait	117		Nudist
+trait	118		Music Lover
+trait	119		Flautist
+trait	120	-	Blind
+trait	121	-	Woolly
+trait	122	-	Permafrost
+trait	123	-	Worshipper of Rot
+trait	124	-	Perfect Snowlamb	125
+trait	125	-	Shoddy Snowlamb	124
+tarot	0		The Hearts I
+tarot	1		The Hearts II
+tarot	2		The Hearts III
+tarot	3		The Lovers I
+tarot	4		The Lovers II
+tarot	5		All Seeing Sun
+tarot	6		Weeping Moon
+tarot	7		Gift From Below
+tarot	8		The Arachnid
+tarot	9		Diseased Heart
+tarot	10		True Sight
+tarot	11		Fervour's Host
+tarot	12		Death's Door
+tarot	13		The Deal
+tarot	14		Telescope
+tarot	15		Hands of Rage
+tarot	16		Nature's Boon
+tarot	17		The Burning Dead
+tarot	18		Ambrosia
+tarot	31		The Path
+tarot	32		Divine Strength
+tarot	33		Master of the Art
+tarot	34		Fervour's Harvest
+tarot	35		Soul Snatcher
+tarot	36		Shield of Faith
+tarot	37		The Bomb
+tarot	38		Ichor Earned
+tarot	39		Ichor Lingered
+tarot	40		Mithridatism
+tarot	41		Blazing Trail
+tarot	42		Fortune's Blessing
+tarot	44		Divine Curse
+tarot	45		Strength from Within
+tarot	46		Strength from Without
+tarot	47		Neptune's Curse
+tarot	48		Rabbits Foot
+tarot	51		The Collector
+tarot	52		Kin of Turua
+tarot	53		Godly Moment
+tarot	54		Retribution
+tarot	55		The Intangible
+tarot	57		Wraith's Will
+tarot	58		Consecrated Oil of Renewal
+tarot	59	-	The Reaching Tree
+tarot	60	-	Spirit Salvager
+tarot	61	-	Blind Wrath
+tarot	62	-	The Vanquisher
+tarot	63	-	Usurper Blessed
+tarot	64	-	Order of Purity
+tarot	65	-	Temptation's Fate
+tarot	68	-	Favourable Winds
+tarot	69	-	The Labyrinth
+tarot	70	-	Reckoning
+tarot	71	-	Mortal Oath
+tarot	72	-	Blighted Core
+tarot	73	-	The Loathed
+tarot	74	-	The Hoarder
+tarot	75	-	Renegade Victorious
+tarot	76	-	Poison Taster
+tarot	77	-	Sullied Oil
+tarot	78	-	Ichor Drained
+tarot	79	-	The Comrades
+tarot	80	-	The Rivals
+tarot	81	-	Bonds of Battle
+tarot	82	-	The Synchronous
+tarot	83	-	Flint and Steel
+tarot	84	d	Frozen Heart
+tarot	85	d	Molten Heart
+tarot	86	d	Shearing Blade
+tarot	87	d	Verglas Shard
+tarot	88	d	Winter Welcomed
+tarot	90	d	Frost's Bite
+tarot	91	d	The Joker
+tarot	92	d	False Eyes
+tarot	93	d	Lost Bones
+tarot	94	d	Bared Teeth
+tarot	95	d	Stolen Bile
+tarot	96	d	Unbent Spirit
+tarot	97	d	Wayward Dreams
+tarot	98	d	The Faithless
+tarot	99	d	As Above, So Below
+tarot	100	d	The Alchemist
+tarot	101	d	The Stray
+tarot	102	d	The Bellwether
+tarot	103	d	Solstice Night
+relic	1		Ala's Teeth
+relic	2		Damned Ala's Teeth
+relic	3		Blessed Ala's Teeth
+relic	4		Clauneck's Hair
+relic	5		Damned Clauneck's Hair
+relic	6		Blessed Clauneck's Hair
+relic	7		Heket's Throat
+relic	13		Exorcist's Finger
+relic	14		Damned Exorcist's Finger
+relic	15		Blessed Exorcist's Finger
+relic	16		Clauneck's Mirror
+relic	17		Damned Clauneck's Mirror
+relic	18		Blessed Clauneck's Mirror
+relic	19		Laplace's Dice
+relic	20		Damned Laplace's Dice
+relic	21		Blessed Laplace's Dice
+relic	22		Stihi's Tongue
+relic	23		Shamura's Skull
+relic	26		Toe of the Icegore
+relic	27		Tail of the Slythor
+relic	28		Shunrue's Charm
+relic	29		Galvar's Charm
+relic	30		Damned Tears of the Merciful Mother
+relic	31		Blessed Tears of the Vengeful Father
+relic	32		Kudaai's Fingernail
+relic	33		Kudaai's Toenail
+relic	36		Beads of the Anchorite
+relic	37		Blessed Beads of the Anchorite
+relic	38		Damned Beads of the Anchorite
+relic	39		Balm of the Anchorite
+relic	40		Blessed Balm of the Anchorite
+relic	41		Damned Balm of the Anchorite
+relic	42		Kallamar's Ear
+relic	43		Aethrile's Powder Box
+relic	44		Blessed Aethrile's Powder Box
+relic	45		Damned Aethrile's Powder Box
+relic	46		Warracka's Right Fist
+relic	47		Beak of the Fowler
+relic	49		Turua's Tentacle
+relic	50		Clauneck's Shoe
+relic	51		The Transmogricon
+relic	54		Eye of Leshy
+relic	55		Eye of the Fervant
+relic	56		Eye of the Icegore
+relic	57		Eye of the Slythor
+relic	58		Seal of the Bishops
+relic	59		Grand Mancer's Bomb
+relic	60		Narinder's Claw
+relic	61		Nectar of the Crowns
+relic	62	-	Ewer of the Widow
+relic	63	-	Knuckle of the Tachach
+relic	64	-	Scales of the Anchorite
+relic	65	-	Little Yaca's Doll
+relic	66	-	Pouch of the Kephomite
+relic	67	-	Kudaai's Lost Tooth
+relic	68	-	Wishbone of the Marbais
+relic	69	-	The Clasped Hands
+relic	70	-	Cross Eye of the Crow
+relic	71	-	Ashes of the Mercurial Mun
+relic	72	-	Bones of the Fowler
+relic	73	-	Fang of the Starved
+relic	74	-	Laplace's Coin
+relic	75	d	Eye of the Cinderfolk
+relic	76	d	Spine of the Cinderfolk
+relic	77	d	Ember's Amber
+relic	78	d	Idol of the Immolated
+relic	79	d	First Head of Din
+relic	80	d	Pelt of the Lost Kin
+relic	81	d	Veil of the Unmoved
+relic	82	d	Second Head of Din
+relic	83	d	Husk of the Tundrane
+relic	84	d	Snout of the Trapper
+weapon	0		Crusader's Blade
+weapon	1		Bane Sword
+weapon	2		Merciless Sword
+weapon	3		Vampiric Sword
+weapon	4		Zealous Sword
+weapon	5		Godly Sword
+weapon	6		Necromantic Sword
+weapon	7	-	Golden End
+weapon	8	-	Ratau's Staff
+weapon	100		Apostate's Cleaver
+weapon	101		Bane Axe
+weapon	102		Merciless Axe
+weapon	103		Vampiric Axe
+weapon	104		Zealous Axe
+weapon	105		Godly Axe
+weapon	106		Necromantic Axe
+weapon	107	-	Lambs' Slaughter
+weapon	200		Warmaker's Hammer
+weapon	201		Bane Hammer
+weapon	202		Merciless Hammer
+weapon	203		Vampiric Hammer
+weapon	204		Zealous Hammer
+weapon	205		Godly Hammer
+weapon	206		Necromantic Hammer
+weapon	207	-	Scourge of Svarog
+weapon	300		Traitor's Razor
+weapon	301		Bane Dagger
+weapon	302		Merciless Dagger
+weapon	303		Vampiric Dagger
+weapon	304		Zealous Dagger
+weapon	305		Godly Dagger
+weapon	306		Necromantic Dagger
+weapon	307	-	Ruin of Nirah
+weapon	400		Tempest's Gauntlets
+weapon	401		Bane Gauntlet
+weapon	402		Merciless Gauntlet
+weapon	403		Vampiric Gauntlet
+weapon	404		Zealous Gauntlet
+weapon	405		Godly Gauntlet
+weapon	406		Necromantic Gauntlet
+weapon	407	-	Defiler of the Divine
+weapon	450		Mayhem's Cannon
+weapon	451		Bane Blunderbuss
+weapon	452		Merciless Blunderbuss
+weapon	453		Vampiric Blunderbuss
+weapon	454		Zealous Blunderbuss
+weapon	455		Godly Blunderbuss
+weapon	456		Necromantic Blunderbuss
+weapon	457	-	Fate of Plimbo the First
+weapon	460	-	Conviction's Guard
+weapon	461	-	Bane Shield
+weapon	462	-	Merciless Shield
+weapon	463	-	Vampiric Shield
+weapon	464	-	Zealous Shield
+weapon	465	-	Godly Shield
+weapon	466	-	Necromantic Shield
+weapon	470		Battler's Bludgeon
+weapon	471		Bane Flail
+weapon	472		Merciless Flail
+weapon	473		Vampiric Flail
+weapon	474		Zealous Flail
+weapon	475		Godly Flail
+weapon	476		Necromantic Flail
+weapon	477	-	Yngya's Torment
+curse	500		Touch of Turua
+curse	503		Maelstrom
+curse	504		Touch of Ithaqua
+curse	505		Touch of the Revenant
+curse	506	d	Touch of Yig
+curse	600		Divine Blast
+curse	601		Divine Guardian
+curse	602		Divine Blizzard
+curse	603		Divine Blight
+curse	604	d	Divine Pyre
+curse	700		Ichor Thrown
+curse	701		Point of Corruption
+curse	703		Path of the Righteous
+curse	704		Call of the Crown
+curse	800		Flaming Shot
+curse	801		Hounds of Fate
+curse	803		Cleansing Fire
+curse	804		Strike of the Crown
+curse	900		Death's Sweep
+curse	902		Death's Attendant
+curse	903		Death's Squall
+curse	904		Oath of the Crown
+curse	905	d	Death's Blaze
+curse	1000	-	Godly Stride
+curse	1002	-	The Enfolding
+curse	1003	-	Shards of Solitude
+curse	1004	-	Ichor Forsaken
+curse	1100	-	Sanctuary Raised
+curse	1101	-	Divine Barricade
+curse	1102	-	Sanctuary Grown
+curse	1103	-	Hungering Gate
+fleece	0		Fleece of the Lamb
+fleece	1		Golden Fleece
+fleece	2		Fleece of the Glass Cannon
+fleece	3		Fleece of the Diseased Heart
+fleece	4		Fleece of the Fates
+fleece	5		Fleece of Fragile Fortitude
+fleece	6		Fleece of a Cursed Crusade
+fleece	7		Fleece of the Berserker
+fleece	8		Fleece of Fervour's Favour
+fleece	9		Fleece of the Hobbled Heels
+fleece	11	-	Ratau's Cloak
+fleece	12	-	Ratau's Cloak
+fleece	666	-	Fleece of the Resolute
+fleece	667	-	Fleece of the Innocent
+fleece	668	-	Fleece of the Stargazer
+fleece	669	-	Fleece of the Knight
+fleece	670	-	Fleece of the Rancher
+fleece	671	-	Fleece of the Harbinger
+fleece	672	-	Fleece of the Charred
+fleece	673	-	Fleece of the Shrewd
+fleece	674	-	Fleece of the Scholar
+fleece	675	-	Fleece of the Pretender
+fleece	676		Cowboy
+fleece	678	-	Yngya's Fleece
+fleece	679	-	Fleece of Youth
+fleece	681	-	Fleece of the Warrior
+fleece	999	h	Fleece of the Heretics
+fleece	1000	-	God of Death Fleece
+fleece	1001	s	Fleece of the Natural
+fleece	1002	p	Fleece of the Silken Touch
+fleece	1003		The Goat
+outfit	7	-	Wedding Dress
+outfit	8	-	Warrior's Cuirass
+outfit	10	-	Wedding Suit
+outfit	11	c	Spring Tunic
+outfit	12	c	Flowering Frock
+outfit	13	h	Acolyte of the Old Faith
+outfit	14	h	Enforcer of the Old Faith
+outfit	15	s	Garb of the Kawaii
+outfit	16	s	Yeoman Coat
+outfit	17	s	Gothic Dress
+outfit	18	s	Mystic Robes
+outfit	19	s	Officer Suit
+outfit	20		Chef's Jacket
+outfit	21		Knight Armour
+outfit	22		Ceremonial Robes
+outfit	23		Maid Dress
+outfit	24		Fancy Robes
+outfit	25		Drinktender Vest
+outfit	26		Jester Costume
+outfit	27		Peasant Blouse
+outfit	28		Labourer Tunic
+outfit	29		Ragged Robes
+outfit	30		Scholar Shirt
+outfit	31		Modest Robes
+outfit	32		Sensible Dress
+outfit	33		Grass Skirt
+outfit	34		Night Shirt
+outfit	35		Picnic Attire
+outfit	36		Merchant Shirt
+outfit	37		Evening Frock
+outfit	38		Genteel Jacket
+outfit	39	-	Naked
+outfit	41	s	Olympian
+outfit	42	p	Jalala's Coat
+outfit	43	p	Rinor's Robes
+outfit	44	d	Fluffy Jumper
+outfit	45	d	Acolyte Sweater
+outfit	46	d	Cosy Shawl
+outfit	47	d	Padded Tunic
+outfit	48	d	Rugged Coat
+outfit	49	d	Wool Lined Robes
+outfit	50	-	Convict Uniform
+outfit	51	d	Bathing Suit
+outfit	52	-	Leopard Print Dress
+outfit	53	-	Bandages
+outfit	54	-	Layered Jacket
+outfit	55	d	Poop Costume
+form	Abomination	-	Abomination
+form	Anglerfish	-	Anglerfish
+form	Anteater	-	Anteater
+form	Armadillo	-	Armadillo
+form	Axolotl		Axolotl
+form	Badger		Badger
+form	Bat		Bat
+form	BatDemon	-	Bat Demon
+form	Bear		Bear
+form	Beaver	-	Beaver
+form	Bee	-	Bee
+form	Beetle		Beetle
+form	Beluga	-	Beluga
+form	Bison		Bison
+form	Boss Aym	-	Boss Aym
+form	Boss Baal	-	Boss Baal
+form	Boss Beholder 1	-	Boss Beholder 1
+form	Boss Beholder 2	-	Boss Beholder 2
+form	Boss Beholder 3	-	Boss Beholder 3
+form	Boss Beholder 4	-	Boss Beholder 4
+form	Boss Beholder 5	-	Boss Beholder 5
+form	Boss Beholder 6	-	Boss Beholder 6
+form	Boss Burrow Worm	-	Boss Burrow Worm
+form	Boss Charger	-	Boss Charger
+form	Boss Death Cat	-	Boss Death Cat
+form	Boss Dog 1	-	Boss Dog 1
+form	Boss Dog 2	-	Boss Dog 2
+form	Boss Dog 3	-	Boss Dog 3
+form	Boss Dog 4	-	Boss Dog 4
+form	Boss Dog 5	-	Boss Dog 5
+form	Boss Dog 6	-	Boss Dog 6
+form	Boss Egg Hopper	-	Boss Egg Hopper
+form	Boss Flying Burp Frog	-	Boss Flying Burp Frog
+form	Boss Mama Maggot	-	Boss Mama Maggot
+form	Boss Mama Worm	-	Boss Mama Worm
+form	Boss Millipede Poisoner	-	Boss Millipede Poisoner
+form	Boss Mortar Hopper	-	Boss Mortar Hopper
+form	Boss Rot 1	-	Boss Rot 1
+form	Boss Rot 2	-	Boss Rot 2
+form	Boss Rot 3	-	Boss Rot 3
+form	Boss Rot 4	-	Boss Rot 4
+form	Boss Scorpion	-	Boss Scorpion
+form	Boss Scuttle Turret	-	Boss Scuttle Turret
+form	Boss Spider Jump	-	Boss Spider Jump
+form	Boss Spiker	-	Boss Spiker
+form	Bug	-	Bug
+form	BugFive	-	Bug 5
+form	BugFour	-	Bug 4
+form	BugThree	-	Bug 3
+form	BugTwo	-	Bug 2
+form	Butterfly		Butterfly
+form	Camel	-	Camel
+form	Capybara		Capybara
+form	Cat		Cat
+form	Caterpillar		Caterpillar
+form	Chameleon	-	Chameleon
+form	Chicken		Chicken
+form	ChosenChild	-	Chosen Child
+form	Cow		Cow
+form	Crab		Crab
+form	Crocodile		Crocodile
+form	Crow	-	Crow
+form	Cthulhu	-	Cthulhu
+form	CultLeader 1	-	Cult Leader 1
+form	CultLeader 1 Healed	-	Cult Leader 1 Healed
+form	CultLeader 2	-	Cult Leader 2
+form	CultLeader 2 Healed	-	Cult Leader 2 Healed
+form	CultLeader 3	-	Cult Leader 3
+form	CultLeader 3 Healed	-	Cult Leader 3 Healed
+form	CultLeader 4	-	Cult Leader 4
+form	CultLeader 4 Healed	-	Cult Leader 4 Healed
+form	Deer		Deer
+form	DeerSkull	-	Deer Skull
+form	Deer_ritual		Deer Ritual
+form	Dog		Dog
+form	DogTeddy	-	Dog Teddy
+form	Dragon	-	Dragon
+form	DragonFive	-	Dragon 5
+form	DragonFour	-	Dragon 4
+form	DragonThree	-	Dragon 3
+form	DragonTwo	-	Dragon 2
+form	Duck		Duck
+form	Eagle		Eagle
+form	Elephant		Elephant
+form	Enchida	-	Enchida
+form	Executioner	-	Executioner
+form	Fennec Fox		Fennec Fox
+form	Fish		Fish
+form	Fly	-	Fly
+form	Fox		Fox
+form	Frog		Frog
+form	Giraffe		Giraffe
+form	Goldfish	-	Goldfish
+form	Gorilla	-	Gorilla
+form	Hammerhead	-	Hammerhead
+form	Hedgehog		Hedgehog
+form	Hippo		Hippo
+form	Horse		Horse
+form	Hyena	-	Hyena
+form	Ibex	-	Ibex
+form	IceGore	-	Ice Gore
+form	Jackalope	-	Jackalope
+form	Jalala	-	Jalala
+form	Jellyfish	-	Jellyfish
+form	Kiwi	-	Kiwi
+form	Koala		Koala
+form	LadyBug	-	Lady Bug
+form	Lamb	-	Lamb
+form	Leech	-	Leech
+form	Lemur		Lemur
+form	Leopard	-	Leopard
+form	Lion	-	Lion
+form	Lizard	-	Lizard
+form	LizardTongue	-	Lizard Tongue
+form	Llama	-	Llama
+form	Lobster	-	Lobster
+form	Maggot	-	Maggot
+form	Mammoth	-	Mammoth
+form	MassiveMonster		Massive Monster
+form	Midas	-	Midas
+form	Mole	-	Mole
+form	Monkey	-	Monkey
+form	Moose	-	Moose
+form	Mosquito	-	Mosquito
+form	Moth	-	Moth
+form	Mushroom	-	Mushroom
+form	NakedMoleRat	-	Naked Mole Rat
+form	Narayana	-	Narayana
+form	Narwal	-	Narwal
+form	Nightwolf		Night Wolf
+form	Orangutan	-	Orangutan
+form	Orca	-	Orca
+form	Otter		Otter
+form	Owl		Owl
+form	PalworldFive	-	Palworld 5
+form	PalworldFour	-	Palworld 4
+form	PalworldOne	-	Palworld 1
+form	PalworldThree	-	Palworld 3
+form	PalworldTwo	-	Palworld 2
+form	Panda	-	Panda
+form	Pangolin		Pangolin
+form	Pelican	-	Pelican
+form	Penguin	-	Penguin
+form	Pig		Pig
+form	PolarBear	-	Polar Bear
+form	Poop		Poop
+form	Poppy		Poppy
+form	Possum	-	Possum
+form	Pudding	-	Pudding
+form	Rabbit		Rabbit
+form	Raccoon		Raccoon
+form	Red Panda		Red Panda
+form	Reindeer	-	Reindeer
+form	Rhino		Rhino
+form	Rinor	-	Rinor
+form	Robin	-	Robin
+form	SeaButterfly	-	Sea Butterfly
+form	Seahorse		Seahorse
+form	Seal		Seal
+form	Shrew		Shrew
+form	Shrimp		Shrimp
+form	Skunk	-	Skunk
+form	Snail		Snail
+form	Snake		Snake
+form	SnowMonkey	-	Snow Monkey
+form	Snowman Good 1	-	Snowman Good 1
+form	Snowman Good 2	-	Snowman Good 2
+form	Snowman Good 3	-	Snowman Good 3
+form	Sozo	-	Sozo
+form	Sphynx	-	Sphynx
+form	Squirrel		Squirrel
+form	StarBunny	-	Star Bunny
+form	Starfish		Starfish
+form	Tapir	-	Tapir
+form	Tiger	-	Tiger
+form	Trout	-	Trout
+form	Turtle	-	Turtle
+form	TwitchCat	-	Twitch Cat
+form	TwitchDog	-	Twitch Dog
+form	TwitchDogAlt	-	Twitch Dog Alt
+form	TwitchMouse	-	Twitch Mouse
+form	TwitchPoggers	-	Twitch Poggers
+form	Unicorn		Unicorn
+form	Volvy	-	Volvy
+form	Vulture	-	Vulture
+form	Webber	-	Webber
+form	Wombat	-	Wombat
+form	Worm		Worm
+form	Yngya	-	Yngya
+doctrine	10		Faithful	WorkAndWorship	1	t11
+doctrine	11		Industrious	WorkAndWorship	1	t24
+doctrine	6		Inspire	WorkAndWorship	2	none
+doctrine	7		Intimidate	WorkAndWorship	2	none
+doctrine	8		The Glory of Construction	WorkAndWorship	3	u100
+doctrine	9		Ritual of Enlightenment	WorkAndWorship	3	u101
+doctrine	12		Glory Through Toil Ritual	WorkAndWorship	4	u102
+doctrine	13		Holy Day Ritual	WorkAndWorship	4	u103
+doctrine	14		Extort Tithes	Possession	1	none
+doctrine	15		Bribe Follower	Possession	1	none
+doctrine	18		Belief in Materialism	Possession	2	t18
+doctrine	19		Belief in False Idols	Possession	2	t19
+doctrine	20		Alms for the Poor Ritual	Possession	3	u104
+doctrine	21		Ritual of Enrichment	Possession	3	u105
+doctrine	16		Sacral Architecture	Possession	4	t27
+doctrine	17		Devotee	Possession	4	t26
+doctrine	22		Ritual Fast	Food	1	u106
+doctrine	23		Feasting Ritual	Food	1	u107
+doctrine	26		Cannibal	Food	2	t5
+doctrine	27		Grass Eater	Food	2	t6
+doctrine	28		Ritual of the Harvest	Food	3	u108
+doctrine	29		Ritual of the Ocean's Bounty	Food	3	u109
+doctrine	24		Substances Encouraged	Food	4	t28
+doctrine	25		Belief in Prohibitionism	Food	4	t29
+doctrine	30		Belief in Sacrifice	Afterlife	1	t9
+doctrine	31		Belief in Afterlife	Afterlife	1	t3
+doctrine	32		Ritual of Resurrection	Afterlife	2	u110
+doctrine	33		Funeral	Afterlife	2	u111
+doctrine	34		Respect Your Elders	Afterlife	3	t30
+doctrine	35		Good Die Young	Afterlife	3	t31
+doctrine	36		Return to the Earth	Afterlife	4	u53
+doctrine	37		Grieve the Fallen	Afterlife	4	u57
+doctrine	38		Murder Follower	LawAndOrder	1	none
+doctrine	39		Ascend Follower Ritual	LawAndOrder	1	u154
+doctrine	40		Ritualistic Fight Pit	LawAndOrder	2	u112
+doctrine	41		Wedding	LawAndOrder	2	u113
+doctrine	44		Belief in Original Sin	LawAndOrder	3	t7
+doctrine	45		Belief in Absolution	LawAndOrder	3	t8
+doctrine	42		Loyalty Enforcer	LawAndOrder	4	u114
+doctrine	43		Tax Enforcer	LawAndOrder	4	u115
+doctrine	53		Rite of Lust	Pleasure	1	u268
+doctrine	54		Rite of Wrath	Pleasure	1	u267
+doctrine	60		Sinner's Pride	Pleasure	2	u277
+doctrine	59		Gluttony of Cannibals	Pleasure	2	u276
+doctrine	55		Doctrinal Extremist	Pleasure	3	t44
+doctrine	56		Violent Extremist	Pleasure	3	t45
+doctrine	57		Born of Sin	Pleasure	4	t46
+doctrine	58		Blind Allegiance	Pleasure	4	t47
