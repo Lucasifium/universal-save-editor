@@ -329,17 +329,15 @@ pub fn undertale(ui: &mut Ui, cx: &mut GameCtx) {
 
 pub fn deltarune(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(60, 110, 235);
-    let ch1 = cx.get("/Inventory").is_some();
+    let ch1 = cx.get("/Party/Noelle").is_none();
     let name = cx.text("/Player/Name").filter(|n| !n.is_empty()).unwrap_or_else(|| "Vessel".into());
-    let mut sub = vec![if ch1 { crate::i18n::tr("Chapter 1").to_string() } else { crate::i18n::tr("Chapter 2, 3 or 4").to_string() }];
+    let mut sub = vec![if ch1 { crate::i18n::tr("Chapter 1").to_string() } else { crate::i18n::tr("Chapter 2 or later").to_string() }];
     if let Some(t) = cx.num("/Progress/Play time (frames)") {
         sub.push(crate::i18n::trf("{0} played", &[&hours(t, 30.0)]));
     }
     hero(ui, accent, &name, &sub.join("  \u{00B7}  "), |ui| {
         cx.tile(ui, "Dark Dollars", "/Player/Dark Dollars", accent);
-        if ch1 {
-            cx.tile(ui, "TP", "/Tension/TP", accent);
-        }
+        cx.tile(ui, "TP", "/Tension/TP", accent);
     });
     panel(ui, "Party", |ui| {
         // Side by side where there is room, one under the other on a phone.
@@ -368,54 +366,60 @@ pub fn deltarune(ui: &mut Ui, cx: &mut GameCtx) {
             rows(ui, cx, &format!("dr_{i}"), &list, 90.0);
         });
     });
-    if ch1 {
-        panel(ui, "Inventory", |ui| {
-            let kinds = [crate::i18n::tx("Items"), crate::i18n::tx("Key items"), crate::i18n::tx("Weapons"), crate::i18n::tx("Armor")];
-            // The slots in two halves side by side where there is room.
-            super::row_columns(ui, 300.0, 13, |ui, range, col| {
-                super::fit_grid(ui, ("dr_inv", col), 5, [10.0, 3.0]).striped(true).show(ui, |ui| {
-                    ui.label("");
-                    for kind in kinds {
-                        super::grid_head(ui, &crate::i18n::tr_any(kind));
-                    }
-                    ui.end_row();
-                    for n in range.start + 1..=range.end {
-                        ui.weak(n.to_string());
-                        for kind in kinds {
-                            cx.compact(ui, &format!("/Inventory/{kind}/Slot {n}"), 56.0);
-                        }
-                        ui.end_row();
-                    }
-                });
+    panel(ui, "Inventory", |ui| {
+        let kinds: Vec<String> = ["Items", "Key items", "Weapons", "Armor", "Storage"]
+            .into_iter()
+            .filter(|k| cx.get(&format!("/Inventory/{k}")).is_some())
+            .map(str::to_string)
+            .collect();
+        let shown: Vec<String> = kinds.iter().map(|k| crate::i18n::tr_any(k).to_string()).collect();
+        let t = super::tabs(ui, "dr_inv_tab", &shown);
+        let Some(kind) = kinds.get(t) else { return };
+        dr_slots(ui, cx, ("dr_inv", t), &format!("/Inventory/{kind}"), if ch1 || kind == "Items" || kind == "Key items" { 12 } else { 99 });
+        if kind == "Storage" {
+            ui.weak(tr("Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5."));
+        } else if kind == "Key items" {
+            ui.weak(tr("Changing key items can stop the story from moving on."));
+        } else {
+            ui.weak(tr("Pick things that exist in the chapter you are playing."));
+        }
+    });
+    panel(ui, "Spells", |ui| {
+        let shown: Vec<String> = members.clone();
+        let t = super::tabs(ui, "dr_spell_tab", &shown);
+        let Some(who) = members.get(t) else { return };
+        dr_slots(ui, cx, ("dr_spells", t), &join("/Spells", who), 12);
+    });
+    columns(ui, 330.0, 3, |ui, i| match i {
+        0 => panel(ui, "Light World", |ui| {
+            let list: Vec<(&str, String)> = ["LV", "EXP", "Money", "HP", "Max HP", "AT", "DF", "Weapon", "Armor"].iter().map(|n| (*n, join("/Light World", n))).collect();
+            rows(ui, cx, "dr_light", &list, 100.0);
+        }),
+        1 => panel(ui, "Light World items", |ui| {
+            dr_slots(ui, cx, ("dr_light_items", 0), "/Light World items", 8);
+        }),
+        _ => {
+            panel(ui, "Phone numbers", |ui| {
+                dr_slots(ui, cx, ("dr_phone", 0), "/Phone numbers", 8);
             });
-            ui.weak(tr("Game item numbers; 0 is an empty slot."));
-        });
-        columns(ui, 330.0, 2, |ui, i| {
-            if i == 0 {
-                panel(ui, "Light World", |ui| {
-                    let list: Vec<(&str, String)> =
-                        ["LV", "EXP", "Money", "HP", "Max HP", "AT", "DF", "Weapon", "Armor"].iter().map(|n| (*n, join("/Light World", n))).collect();
-                    rows(ui, cx, "dr_light", &list, 100.0);
-                });
-            } else {
-                panel(ui, "Light World items", |ui| {
-                    let list: Vec<(String, String)> = (1..=8).map(|n| (format!("{n}"), format!("/Light World items/Slot {n}"))).collect();
-                    let list: Vec<(&str, String)> = list.iter().map(|(a, b)| (a.as_str(), b.clone())).collect();
-                    rows(ui, cx, "dr_light_items", &list, 100.0);
-                });
-                panel(ui, "Tension", |ui| {
-                    rows(ui, cx, "dr_tp", &[("TP", "/Tension/TP".into()), ("Max TP", "/Tension/Max TP".into())], 100.0);
-                });
-            }
-        });
-    }
+            panel(ui, "Tension", |ui| {
+                rows(ui, cx, "dr_tp", &[("TP", "/Tension/TP".into()), ("Max TP", "/Tension/Max TP".into())], 100.0);
+            });
+        }
+    });
     panel(ui, "Progress", |ui| {
         rows(ui, cx, "dr_progress", &[("Plot", "/Progress/Plot".into()), ("Room", "/Progress/Room".into()), ("Play time (frames)", "/Progress/Play time (frames)".into())], 120.0);
     });
-    if !ch1 {
-        ui.weak(tr("Chapters 2\u{2013}4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced)."));
-    }
+    ui.weak(tr("Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one."));
     ui.weak(tr("The load menu shows what dr.ini (same folder) says; the game itself loads this file."));
+}
+
+/// The numbered slots under `base`, the first `count` of them, in as many columns as fit.
+fn dr_slots(ui: &mut Ui, cx: &mut GameCtx, id: (&str, usize), base: &str, count: usize) {
+    let slots: Vec<(String, String)> = (1..=count).map(|n| (n.to_string(), format!("{base}/Slot {n}"))).filter(|(_, p)| cx.get(p).is_some()).collect();
+    egui::ScrollArea::vertical().show_list(ui, id, 330.0, |ui| {
+        super::fit_rows(ui, cx, id, &slots, 28.0, 90.0);
+    });
 }
 
 // ------------------------------------------------------------------ Vampire Survivors

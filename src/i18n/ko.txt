@@ -4629,9 +4629,6 @@ Chapter
 Chapters
 = 챕터
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= 챕터 2~4: 인벤토리의 파일 내 위치가 아직 파악되지 않았으며, 모든 줄이 기타 줄(고급)에 있습니다.
-
 Chapters unlocked
 = 해금된 챕터
 
@@ -6358,9 +6355,6 @@ Gambling
 
 Game clock
 = 게임 시계
-
-Game item numbers; 0 is an empty slot.
-= 게임 아이템 번호이며, 0은 빈 슬롯입니다.
 
 Game mode
 = 게임 모드
@@ -13025,9 +13019,6 @@ Chain
 
 Chapter 1
 = 1장
-
-Chapter 2, 3 or 4
-= 2, 3 또는 4장
 
 Character & ship
 = 캐릭터 및 함선
@@ -27282,9 +27273,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = 게임 화면: Candles of Hope(프로필), Relics, 횃불, 인벤토리(run.json), 영웅의 HP와 스트레스(actors.json). Kingdoms 업데이트 이전에 만든 세이브로 확인했으며 Kingdoms 자체 파일은 지원하지 않습니다
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= 게임 화면: 챕터 1 전체(파티, 아이템 번호로 표시된 인벤토리, 빛의 세계), 챕터 2~4: 다크 달러와 파티의 능력치 및 장비. 파일의 모든 줄을 편집할 수 있습니다.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = 게임 화면: Chris 또는 Jill, 체력, 독, 사용한 잉크 리본, 인벤토리 슬롯 8개와 아이템 상자 슬롯 48개 전체의 아이템과 수량(Director's Cut 세이브 포함). 공개 세이브로 확인했습니다
 
@@ -28569,8 +28557,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9는 사본, undertale.ini는 불러오기 메뉴)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (챕터와 슬롯, dr.ini는 불러오기 메뉴)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (챕터와 슬롯, dr.ini는 불러오기 메뉴)
 
 game (no extension)
 = game (확장자 없음)
@@ -40556,3 +40544,24 @@ XP progress
 
 Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
 = 게임 화면: 체력, 음식, 경험치, 게임 모드, 위치, 세계 설정, 게임 규칙과 인벤토리, 방어구, 엔더 상자의 모든 슬롯. 빈 슬롯을 채우고, 아이템을 바꾸거나 제거하고, 개수를 정하고, 도구를 수리하고, 마법 부여를 추가하거나 제거할 수 있습니다. level.dat, 세계의 플레이어 파일, game_rules.dat을 엽니다. 제작 재료 최대로 버튼은 이미 가진 주괴, 원석, 보석, 실, 가죽 등의 재료를 64개로 채우며, 엔더 진주, 엔더의 눈 등 진행 아이템은 그대로 둡니다. Bedrock Edition도 열립니다: 세계의 level.dat(게임 모드, 난이도, 치트, 게임 규칙)과 내보낸 .mcworld(플레이어의 아이템, 체력, 경험치, 위치)
+
+Chapter 2 or later
+= 챕터 2 이후
+
+Changing key items can stop the story from moving on.
+= 중요한 물건을 바꾸면 이야기가 진행되지 않을 수 있습니다.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= 무기나 방어구 칸을 바꿔도 장비 보너스는 그대로입니다. 게임 안에서 소지품에서 장착하면 새 보너스가 적용됩니다.
+
+Pick things that exist in the chapter you are playing.
+= 플레이 중인 챕터에 있는 것을 고르세요.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= 창고에는 챕터 2와 3에서 24개, 챕터 4에서 36개, 챕터 5에서 48개가 들어갑니다.
+
+Phone numbers
+= 전화번호
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= 게임 화면: 챕터 1~5의 파티 능력치, 장비, 주문과 다크 월드의 아이템, 중요한 물건, 무기, 방어구, 창고를 이름으로 보여 주고 다크 달러와 라이트 월드도 편집합니다. 파일의 모든 줄을 편집할 수 있습니다.

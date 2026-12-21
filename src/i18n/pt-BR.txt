@@ -4629,9 +4629,6 @@ Chapter
 Chapters
 = Capítulos
 
-Chapters 2–4: the inventory's place in the file isn't mapped yet; every line is under Other lines (Advanced).
-= Capítulos 2–4: o lugar do inventário no arquivo ainda não foi mapeado; todas as linhas estão em Outras linhas (Avançado).
-
 Chapters unlocked
 = Capítulos desbloqueados
 
@@ -6328,9 +6325,6 @@ Gambling
 
 Game clock
 = Relógio do jogo
-
-Game item numbers; 0 is an empty slot.
-= Números de itens do jogo; 0 é um slot vazio.
 
 Game mode
 = Modo de jogo
@@ -13103,9 +13097,6 @@ Chain
 
 Chapter 1
 = Capítulo 1
-
-Chapter 2, 3 or 4
-= Capítulo 2, 3 ou 4
 
 Character & ship
 = Personagem e navio
@@ -27264,9 +27255,6 @@ Game screen: CP (money) and its limit, PP, garage size and the race records. Che
 Game screen: Candles of Hope (profile), Relics, torch and inventory (run.json), heroes' HP and stress (actors.json). Checked on saves made before the Kingdoms update; Kingdoms' own files aren't covered
 = Tela do jogo: Candles of Hope (perfil), Relics, tocha e inventário (run.json), HP e estresse dos heróis (actors.json). Verificado em saves feitos antes da atualização Kingdoms; os arquivos próprios do Kingdoms não são cobertos
 
-Game screen: Chapter 1 fully (party, inventory as item numbers, Light World); Chapters 2–4: dark dollars and the party's stats and equipment. Every line of the file can be edited.
-= Tela do jogo: Capítulo 1 por completo (grupo, inventário como números de itens, Light World); Capítulos 2–4: dark dollars e os atributos e equipamentos do grupo. Todas as linhas do arquivo podem ser editadas.
-
 Game screen: Chris or Jill, health, poison, ink ribbons used, the eight inventory slots and all 48 item box slots with item and quantity (Director's Cut saves too). Checked on public saves
 = Tela do jogo: Chris ou Jill, saúde, veneno, fitas de tinta usadas, os oito slots de inventário e todos os 48 slots do baú de itens com item e quantidade (saves do Director's Cut também). Verificado em saves públicos
 
@@ -28551,8 +28539,8 @@ data000.sav (and the other slots)
 file0 (file9 is a copy; undertale.ini is the load menu)
 = file0 (file9 é uma cópia; undertale.ini é o menu de carregamento)
 
-filech1_0 … filech4_2 (chapter and slot; dr.ini is the load menu)
-= filech1_0 … filech4_2 (capítulo e slot; dr.ini é o menu de carregamento)
+filech1_0 … filech5_2 (chapter and slot; dr.ini is the load menu)
+= filech1_0 … filech5_2 (capítulo e slot; dr.ini é o menu de carregamento)
 
 game (no extension)
 = game (sem extensão)
@@ -40523,3 +40511,24 @@ XP progress
 
 Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
 = Tela do jogo: vida, comida, XP, modo de jogo, posição, configurações do mundo e regras do jogo, além de cada espaço do inventário, da armadura e do baú do Fim. Preencha espaços vazios, troque ou remova itens, ajuste quantidades, repare ferramentas e adicione ou remova encantamentos. Abre level.dat, os arquivos de jogador de um mundo e game_rules.dat, com um botão Materiais de criação no máximo que enche até 64 os lingotes, minérios brutos, gemas, linha, couro e outros materiais já carregados, sem mexer em pérolas do ender, olhos do ender e outros itens de progresso. A Bedrock Edition também abre: o level.dat de um mundo (modo de jogo, dificuldade, trapaças, regras do jogo) e um .mcworld exportado (os itens, a vida, a XP e a posição do jogador)
+
+Chapter 2 or later
+= Capítulo 2 ou posterior
+
+Changing key items can stop the story from moving on.
+= Alterar itens-chave pode travar a história.
+
+Changing a Weapon or Armor box keeps the old gear bonus. Equip from the inventory in the game to get the new one.
+= Mudar a caixa de arma ou armadura mantém o bônus antigo. Equipe pelo inventário no jogo para receber o novo.
+
+Pick things that exist in the chapter you are playing.
+= Escolha coisas que existem no capítulo que você está jogando.
+
+Storage holds 24 items in Chapters 2 and 3, 36 in Chapter 4 and 48 in Chapter 5.
+= O depósito guarda 24 itens nos capítulos 2 e 3, 36 no 4 e 48 no 5.
+
+Phone numbers
+= Números de telefone
+
+Game screen: party stats, gear and spells, Dark World items, key items, weapons, armor and storage by name, dark dollars and the Light World, in Chapters 1 to 5. Every line of the file can be edited.
+= Tela do jogo: atributos, equipamentos e magias do grupo, itens do Mundo Sombrio, itens-chave, armas, armaduras e depósito por nome, dólares sombrios e o Mundo da Luz, nos capítulos 1 a 5. Todas as linhas do arquivo podem ser editadas.

@@ -166,7 +166,7 @@ fn position_rows(p: &str) -> Vec<(&'static str, String, f32)> {
 fn show_bedrock_player(ui: &mut Ui, cx: &mut GameCtx) {
     let accent = Color32::from_rgb(100, 160, 70);
     let at = |cx: &GameCtx, n: &str| bedrock_attribute(cx, n);
-    let (level, health, food) = (at(cx, "minecraft:player.level"), at(cx, "minecraft:health"), at(cx, "minecraft:player.hunger")); // i18n-ok: ids
+    let (level, health, food) = (at(cx, "minecraft:player.level"), at(cx, "minecraft:health"), at(cx, "minecraft:player.hunger"));
     hero(ui, accent, tr("Minecraft player"), tr("Bedrock Edition"), |ui| {
         for (caption, p) in [("XP level", &level), ("Health", &health), ("Food", &food)] {
             if !p.is_empty() {
@@ -174,7 +174,7 @@ fn show_bedrock_player(ui: &mut Ui, cx: &mut GameCtx) {
             }
         }
     });
-    let rows = [("XP progress", at(cx, "minecraft:player.experience"), 120.0), ("Saturation", at(cx, "minecraft:player.saturation"), 120.0)]; // i18n-ok: ids
+    let rows = [("XP progress", at(cx, "minecraft:player.experience"), 120.0), ("Saturation", at(cx, "minecraft:player.saturation"), 120.0)];
     let rows: Vec<_> = rows.into_iter().filter(|r| !r.1.is_empty()).collect();
     panel(ui, "Player", |ui| {
         cx.difficulty(ui, "Game mode", "/PlayerGameMode", &[("World's game mode", 5.into()), ("Survival", 0.into()), ("Creative", 1.into()), ("Adventure", 2.into()), ("Spectator", 6.into())]);
@@ -252,15 +252,8 @@ fn item_cell(cx: &GameCtx, row: &str) -> Cell {
     Cell { title: name_of(&item), count: cx.int(&join(row, "Count")), empty: item.is_empty(), modified: cx.modified(row), tint: None }
 }
 
-/// The armour rows of the tree and the names shown for them.
-#[rustfmt::skip]
-const ARMOUR: [(&str, &str); 5] = [
-    ("Head", tx("Head")),
-    ("Chest", tx("Torso")), // i18n-ok: the tree's row
-    ("Legs", tx("Legs")),
-    ("Feet", tx("Feet")),
-    ("Off hand", tx("Off hand")),
-];
+/// The armour rows named the same in the tree and on screen.
+const ARMOUR: [&str; 4] = [tx("Head"), tx("Legs"), tx("Feet"), tx("Off hand")];
 
 /// The inventory (with armour and the off hand) and the ender chest, each with the details of
 /// the slot clicked last, and the buttons that work on all of them.
@@ -340,7 +333,9 @@ fn slot_name(id: &str, row: &str) -> String {
     match last.parse::<usize>() {
         Ok(n) if id == "mc_inv" && n < 9 => trf("Hotbar {0}", &[&(n + 1)]),
         Ok(n) => trf("Item slot {0}", &[&(n + 1)]),
-        Err(_) => ARMOUR.iter().find(|a| a.0 == last).map_or(last, |a| tr_any(a.1)).to_string(),
+        // Not "Chest", which on a Minecraft screen reads as the container.
+        Err(_) if last.ends_with("Chest") => tr("Torso").to_string(),
+        Err(_) => ARMOUR.iter().find(|a| **a == last).map_or(last, |a| tr_any(a)).to_string(),
     }
 }
 

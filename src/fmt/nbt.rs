@@ -885,13 +885,13 @@ pub(crate) mod tests {
                 })
                 .collect()
         };
-        let attribute = |name: &str, now: f64, max: f64| serde_json::json!({"Name": format!("minecraft:{name}"), "Min": 0.0, "Current": now, "Max": max});
+        let attr = |name: &str, now: f64, max: f64| serde_json::json!({"Name": format!("minecraft:{name}"), "Min": 0.0, "Current": now, "Max": max});
         from_view(
             true,
             false,
             &serde_json::json!({
                 "identifier": "minecraft:player", "PlayerGameMode": 5, "PlayerLevel": 9, "PlayerLevelProgress": 0.5, "Pos": [12.5, 65.5, -30.5], "DimensionId": 0,
-                "Attributes": [attribute("player.level", 9.0, 24791.0), attribute("player.experience", 0.5, 1.0), attribute("health", 20.0, 20.0), attribute("player.hunger", 18.0, 20.0), attribute("player.saturation", 4.5, 20.0)],
+                "Attributes": [attr("player.level", 9.0, 24791.0), attr("player.experience", 0.5, 1.0), attr("health", 20.0, 20.0), attr("player.hunger", 18.0, 20.0), attr("player.saturation", 4.5, 20.0)],
                 "Inventory": slots(36, &[(0, "minecraft:iron_pickaxe", 1), (3, "minecraft:diamond", 12)]),
                 "EnderChestInventory": slots(27, &[(1, "minecraft:coal", 30)]), "Armor": slots(4, &[(0, "minecraft:iron_helmet", 1)]), "Offhand": slots(1, &[])
             }),
