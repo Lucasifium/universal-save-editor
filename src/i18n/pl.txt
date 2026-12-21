@@ -5097,9 +5097,6 @@ Click a square to change it.
 Click an artifact to switch it on or off.
 = Kliknij artefakt, aby go włączyć lub wyłączyć.
 
-Click an item to change it. Empty slots can't be filled from here (use the Tree tab).
-= Kliknij przedmiot, aby go zmienić. Pustych slotów nie można tu wypełnić (użyj karty Drzewo).
-
 Click damage
 = Obrażenia od kliknięcia
 
@@ -6676,9 +6673,6 @@ Game clock
 
 Game mode
 = Tryb gry
-
-Game mode: 0 Survival, 1 Creative, 2 Adventure, 3 Spectator. Health and food go up to 20.
-= Tryb gry: 0 Przetrwanie, 1 Kreatywny, 2 Przygodowy, 3 Obserwator. Zdrowie i jedzenie sięgają 20.
 
 Game settings
 = Ustawienia gry
@@ -28101,9 +28095,6 @@ Game screen: health, armour, suit power, ammo by type and each weapon's magazine
 Game screen: health, armour, suit power, ammo by type and each weapon's magazines, changed in place. Values the game left out because they're zero (no armour, an empty magazine) can't be set. The 20th-anniversary build hasn't been checked
 = Ekran gry: zdrowie, pancerz, energia skafandra, amunicja według typu i magazynki każdej broni, zmieniane w miejscu. Wartości pominięte przez grę, ponieważ wynoszą zero (brak pancerza, pusty magazynek), nie mogą być ustawione.
 
-Game screen: health, food, XP, game mode, world settings, inventory and ender chest with the enchantments and damage of each item, from level.dat or a world's player files, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the count of each stack the player carries)
-= Ekran gry: zdrowie, jedzenie, XP, tryb gry, ustawienia świata, ekwipunek i skrzynia endu z zaklęciami i uszkodzeniami każdego przedmiotu, z level.dat lub plików graczy świata, z przyciskiem Maksymalna liczba materiałów do wytwarzania, który uzupełnia do 64 sztabki, surowe rudy, klejnoty, nici, skórę i inne materiały już noszone, pomijając perły endu, oczy endu i inne przedmioty postępu. Otwiera się też Bedrock Edition: level.dat świata (tryb gry, poziom trudności, kody, zasady gry) i wyeksportowany . mcworld (liczba każdego stosu, który niesie gracz)
-
 Game screen: health, food, water, sleep, the five skills and the day count. Checked on a public save
 = Ekran gry: zdrowie, jedzenie, woda, sen, pięć umiejętności i liczba dni. Sprawdzono na publicznym zapisie
 
@@ -37546,17 +37537,11 @@ Minecraft player
 Enchantments
 = Zaklęcia
 
-Stored enchantments
-= Zapisane zaklęcia
-
 Enchantment {0}
 = Zaklęcie {0}
 
 This world keeps its players in separate files. Open one from the world's playerdata folder (players/data in the newest versions) to edit a player.
 = Ten świat trzyma swoich graczy w osobnych plikach. Otwórz jeden z folderu playerdata świata (w najnowszych wersjach players/data), aby edytować gracza.
-
-Enchantment levels from 1 to 255 are accepted, and levels above the game's usual limit work. Adding or removing an enchantment isn't possible here (use the Tree tab).
-= Poziomy zaklęć od 1 do 255 są akceptowane, a poziomy powyżej zwykłego limitu działają w grze. Dodawanie i usuwanie zaklęć nie jest tu możliwe (użyj karty Drzewo).
 
 Ender chest
 = Skrzynia endu
@@ -39466,12 +39451,6 @@ Minecraft (Bedrock)
 World's game mode
 = Tryb gry świata
 
-{0} (slot {1})
-= {0} (miejsce {1})
-
-Only the number in each stack can be changed; empty slots stay empty. Most stacks hold up to 64, some (eggs, snowballs, ender pearls, signs) 16, and tools and armour 1. The world's database is written again inside the .mcworld when you save; import the edited .mcworld into the game.
-= Można zmienić tylko liczbę w każdym stosie; puste miejsca zostają puste. Większość stosów mieści do 64, niektóre (jajka, śnieżki, perły Kresu, tabliczki) 16, a narzędzia i zbroje 1. Przy zapisie baza danych świata jest zapisywana na nowo w pliku .mcworld; zaimportuj edytowany .mcworld do gry.
-
 # data/games/nioh-2.toml (items)
 Smithing materials
 = Materiały kowalskie
@@ -40683,6 +40662,162 @@ Learn
 
 Learn ability
 = Naucz umiejętności
+
+Add an enchantment
+= Dodaj zaklęcie
+
+Advancement messages
+= Komunikaty o postępach
+
+Angry mobs calm down when you die
+= Rozzłoszczone moby uspokajają się po twojej śmierci
+
+Armour and off hand
+= Pancerz i druga ręka
+
+Torso
+= Tułów
+
+Click a slot to change it. An empty slot can be given an item.
+= Kliknij miejsce, aby je zmienić. W pustym miejscu można umieścić przedmiot.
+
+Day time
+= Pora dnia
+
+Dimension
+= Wymiar
+
+Ender pearls vanish on death
+= Perły endu znikają po śmierci
+
+Feet
+= Stopy
+
+Fire spread distance
+= Zasięg rozprzestrzeniania ognia
+
+Food goes up to 20. XP progress runs from 0 to 1, the next level.
+= Jedzenie sięga 20. Postęp PD biegnie od 0 do 1, czyli do następnego poziomu.
+
+Game mode for new players
+= Tryb gry dla nowych graczy
+
+Hotbar {0}
+= Pasek szybkiego dostępu {0}
+
+Import the edited .mcworld into the game after saving. Building blocks can't be added on Bedrock, but tools, armour, food, materials and other items can.
+= Po zapisaniu zaimportuj zmieniony plik .mcworld do gry. W Bedrock nie da się dodać bloków budowlanych, ale narzędzia, pancerz, jedzenie, materiały i inne przedmioty tak.
+
+Inside it
+= Zawartość
+
+Items can only be added to saves from Java 1.13 or later.
+= Przedmioty można dodawać tylko do zapisów z Javy 1.13 lub nowszej.
+
+Lava sources form
+= Powstają źródła lawy
+
+Legs
+= Nogi
+
+Levels go up to 255. The game keeps levels above its usual limit.
+= Poziomy sięgają 255. Gra zachowuje poziomy powyżej zwykłego limitu.
+
+Locator bar
+= Pasek lokalizacji
+
+Max enchantment levels
+= Zaklęcia na najwyższy poziom
+
+Mob crowding limit
+= Limit stłoczenia mobów
+
+Monster spawning
+= Pojawianie się potworów
+
+Nether
+= Nether
+
+Nether portals work
+= Portale do Netheru działają
+
+No enchantment is below its highest level.
+= Żadne zaklęcie nie jest poniżej najwyższego poziomu.
+
+Nothing is damaged.
+= Nic nie jest uszkodzone.
+
+Off hand
+= Druga ręka
+
+Overworld
+= Nadziemie
+
+Patrols
+= Patrole
+
+Pick a spot with room to stand. A player inside a block takes damage.
+= Wybierz miejsce, w którym da się stanąć. Gracz wewnątrz bloku otrzymuje obrażenia.
+
+Raids
+= Najazdy
+
+Raids turned off
+= Najazdy wyłączone
+
+Raining
+= Deszcz
+
+Raises every enchantment already on an item to the highest level the game gives it, such as Sharpness 5. Higher levels stay as they are.
+= Podnosi każde zaklęcie, które przedmiot już ma, do najwyższego poziomu dostępnego w grze, na przykład Ostrość 5. Wyższe poziomy zostają bez zmian.
+
+Remove item
+= Usuń przedmiot
+
+Repair all items
+= Napraw wszystkie przedmioty
+
+Respawn point
+= Punkt odrodzenia
+
+Sets the damage of every tool, weapon and armour piece in the inventory, armour slots and ender chest to 0.
+= Ustawia na 0 uszkodzenie każdego narzędzia, broni i części pancerza w ekwipunku, miejscach na pancerz i skrzyni endu.
+
+Snow layers
+= Warstwy śniegu
+
+Spawner blocks work
+= Spawnery działają
+
+The End
+= Kres
+
+The bed or respawn anchor the player used last. Without one there, they return to the world's spawn point.
+= Łóżko lub kotwica odrodzenia użyte przez gracza jako ostatnie. Jeśli już ich tam nie ma, gracz wraca do punktu startowego świata.
+
+The game rules are in data/minecraft/game_rules.dat in the world's folder. Open that file to change them.
+= Zasady gry są w pliku data/minecraft/game_rules.dat w folderze świata. Otwórz ten plik, aby je zmienić.
+
+Thundering
+= Burza
+
+Vines spread
+= Pnącza się rozrastają
+
+Wandering traders
+= Wędrowni handlarze
+
+Wardens
+= Strażnicy głębin
+
+Water sources form
+= Powstają źródła wody
+
+XP progress
+= Postęp PD
+
+Game screen: health, food, XP, game mode, position, world settings and game rules, plus every slot of the inventory, armour and ender chest. Fill empty slots, swap or remove items, set counts, repair tools, and add or remove enchantments. Opens level.dat, a world's player files and game_rules.dat, with a Max crafting materials button that fills the ingots, raw ores, gems, string, leather and other materials already carried to 64, leaving ender pearls, eyes of ender and other progression items alone. Bedrock Edition opens too: a world's level.dat (game mode, difficulty, cheats, game rules) and an exported .mcworld (the player's items, health, XP and position)
+= Ekran gry: zdrowie, jedzenie, PD, tryb gry, pozycja, ustawienia świata i zasady gry, a także każde miejsce w ekwipunku, pancerzu i skrzyni endu. Zapełniaj puste miejsca, zamieniaj lub usuwaj przedmioty, ustawiaj ilości, naprawiaj narzędzia oraz dodawaj i usuwaj zaklęcia. Otwiera level.dat, pliki graczy świata i game_rules.dat, z przyciskiem Maksymalna liczba materiałów do wytwarzania, który uzupełnia do 64 sztabki, surowe rudy, klejnoty, nici, skórę i inne niesione już materiały, nie ruszając pereł endu, oczu endu i innych przedmiotów postępu. Otwiera się też Bedrock Edition: level.dat świata (tryb gry, trudność, kody, zasady gry) i wyeksportowany .mcworld (przedmioty, zdrowie, PD i pozycja gracza)
 
 Chapter 2 or later
 = Rozdział 2 lub późniejszy
