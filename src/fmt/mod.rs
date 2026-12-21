@@ -94,6 +94,7 @@ pub mod hld;
 pub mod payday2;
 pub mod wwz;
 pub mod ffpr;
+pub mod ffpr_magic;
 pub mod ffpr_names;
 pub mod fantasian;
 pub mod kh3;

@@ -373,7 +373,7 @@ fn inventory(ui: &mut Ui, cx: &mut GameCtx, id: &str, p: &str, items: bool) {
                     if ptr.is_empty() {
                         ui.label("");
                     } else {
-                        ui.horizontal(|ui| cx.editor(ui, ptr, 80.0));
+                        ui.horizontal(|ui| cx.editor_named(ui, ptr, 80.0, name));
                     }
                     if *damaged {
                         ui.weak(tr("Damaged"));

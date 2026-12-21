@@ -8,6 +8,7 @@ Universal Save Editor is free. It builds on other people's work, listed here wit
 |---|---|---|
 | [Star Wars: Zero Company Save Editor (where the campaign values, gear, focus points and bonds are kept)](https://github.com/starmast/zero-company-save-editor) | Zero Company Save Editor contributors | MIT |
 | [LastEpochBuilder (Last Epoch save and item layout notes; item, affix, unique and skill names and passive and skill tree shapes)](https://github.com/weksil/LastEpochBuilder) | Kirill Mamontov | MIT |
+| [le-save-editor (Last Epoch item layout and test vectors)](https://github.com/IgorBabayan/le-save-editor) | Igor Babayan | MIT |
 | [CyberCAT-SimpleGUI (Cyberpunk 2077 item names and item classes) and CyberCAT (inventory layout)](https://github.com/Deweh/CyberCAT-SimpleGUI) | DeweySalt, Mathies Föls | MIT |
 | [WolvenKit (Cyberpunk 2077 save item layout, read for facts)](https://github.com/WolvenKit/WolvenKit) | WolvenKit contributors | GPL-3.0 |
 | [cp2077-save-editor (Cyberpunk 2077 object package reader, ported; where V's level, street cred, attributes and points are kept)](https://github.com/niposch/cp2077-save-editor) | niposch | MIT |

@@ -927,7 +927,8 @@ fn fallout4_perk_groups(data: &[u8], ids: &[u32], editable: &mut HashMap<String,
         let have = ranks.get(name).map_or(0, Vec::len);
         // Every rank known, one form each, or the perk is shown only.
         let whole = forms.iter().map(|f| f.0).eq(1..=forms.len() as u8);
-        if whole && forms.len() > have {
+        // A perk already at its top rank keeps a box too, so it reads "/ 5" like the others.
+        if whole && (forms.len() > have || (have > 1 && forms.len() == have)) {
             let refs = forms.iter().map(|&(_, id)| [0x40 | (id >> 16) as u8, (id >> 8) as u8, id as u8]).collect();
             new_fields.push((format!("/Perks/Perks/{}", crate::tree::esc(name)), Field::PerkChart { ranks: refs, have: have as u8 }));
         }

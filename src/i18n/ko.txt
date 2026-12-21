@@ -1109,6 +1109,79 @@ Zone Krill
 Zone Leth
 = Leth 구역
 
+# src/game_ui/ffpr.rs, src/formats.rs
+
+The Sims 4 save: the file grows when you save. Close the game first.
+= 심즈 4 세이브: 저장하면 파일이 커집니다. 먼저 게임을 닫으세요.
+
+The only spell of its kind this character knows. Learn another one first.
+= 이 캐릭터가 아는 이 종류의 유일한 마법입니다. 먼저 다른 마법을 배우세요.
+
+# src/game_ui: spells, armour and weapon tiers, job levels
+
+Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget). Weapons and armour can move to another tier. The save may change size
+= 게임 화면: HQ 자원과 병사(계급, 처치 수, 임무, 능력 포인트, 방어구와 실드를 포함한 능력치)와 War of the Chosen에서는 각 병사가 습득한 능력(체크하면 습득, 해제하면 잊음). 무기와 방어구를 다른 단계로 바꿀 수 있습니다. 세이브 크기가 달라질 수 있습니다
+
+Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads, prayers, relics and sword hearts can be added or taken out)
+= 게임 화면: Tears of Atonement, 체력과 열정, 담즙 플라스크, 모든 영구 능력치 강화, 완료율, 플레이 시간, 보유 아이템 이름 표시(묵주 구슬, 기도, 유물, 검의 심장은 추가하거나 뺄 수 있음)
+
+Game screen: level, experience, money, unspent points, the five attributes, skill levels, kills and deaths (stash files aren't read).
+= 게임 화면: 레벨, 경험치, 돈, 미사용 포인트, 다섯 가지 속성, 스킬 레벨, 처치 수, 사망 횟수(보관함 파일은 읽지 않음).
+
+Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and job levels. The file grows when saved. Game versions 1.112 to 1.124
+= 게임 화면: 가구마다 탭 하나에 자금과 각 심의 욕구와 기술 레벨(모든 기술 최대, 모든 욕구 채우기), 만족 포인트, 다른 심과의 우정과 로맨스, 특성, 직업 레벨을 표시합니다. 저장하면 파일이 커집니다. 게임 버전 1.112~1.124
+
+Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour and upgrade of armour. Decrypted Switch saves of any game version. Food and key items are left alone
+= 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 재료(게임 한도까지 올리는 '제작 재료 최대' 버튼 포함)와 화살 수량(이름 표시), 그리고 무기·활·방패의 내구도와 보너스, 방어구 염색과 강화. 모든 게임 버전의 복호화된 Switch 저장 파일을 지원합니다. 음식과 핵심 아이템은 건드리지 않습니다.
+
+Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character.
+= 게임 화면: 패시브 트리와 전문화 스킬 트리를 포인트 단위로(트리 규칙 안에서), 모든 아이템의 고유 속성·접사·고유 아이템 롤과 단조 잠재력(롤 최대로 버튼 포함), 오프라인 캐릭터의 레벨, 경험치, 사망 수, 재분배 횟수, 하드코어와 마조히스트 표시.
+
+Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have). Satisfaction points and each pair's friendship and romance are saved back too.
+= 가구 자금, 욕구, 기술 레벨은 게임 데이터에 다시 저장되며, 데이터는 패키지에 압축되지 않은 상태로 저장됩니다(파일이 커집니다). 먼저 게임을 종료하세요. 십대 이상 심의 성격 특성은 다른 특성으로 바꿀 수 있습니다(가지고 있는 팩의 특성만 고르세요). 만족 포인트와 각 쌍의 우정과 로맨스도 저장됩니다.
+
+Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. A job's level stays on the career's current track or branch, and gives no promotion rewards. Skills and jobs from packs whose highest level isn't known are listed but not changed. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
+= 욕구는 -100에서 100까지입니다. 기술은 레벨로 설정합니다. 심은 해당 레벨이 시작되는 포인트를 받지만, 그 과정에서 게임이 주는 보상은 받지 않습니다. 직업 레벨은 현재 경력의 트랙이나 분야 안에서만 바뀌며 승진 보상은 주지 않습니다. 최고 레벨을 알 수 없는 팩의 기술과 직업은 목록에만 표시되고 변경되지 않습니다. 십대 이상 심의 성격 특성은 하나씩 다른 특성으로 바꿀 수 있습니다. 가지고 있는 팩의 특성만 고르세요. 자금은 99,999,999까지입니다. 저장할 때 게임 데이터가 압축되지 않은 상태로 저장되므로 파일이 커집니다. 먼저 게임을 종료하세요.
+
+progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed and upgraded (0 to 4); food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
+= 복호화한 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살 수량. 무기·활·방패의 내구도와 보너스를 편집하고 방어구를 염색하고 강화(0~4)할 수 있으며 음식과 핵심 아이템은 편집할 수 없습니다. 내구도는 저장 파일이 담을 수 있는 가장 큰 수까지 설정할 수 있으니 아이템 본래 최대치에 가깝게 유지하세요. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
+
+Tears of Atonement, current health and fervour, the upgrade levels of each stat and the flask count. Rosary beads, prayers, relics and sword hearts can be added or taken out. Bones and quest items are shown only, because owning them early can break the story.
+= 속죄의 눈물, 현재 체력과 열정, 각 능력치의 강화 레벨, 플라스크 수. 묵주 구슬, 기도, 유물, 검의 심장은 추가하거나 뺄 수 있습니다. 뼈와 퀘스트 아이템은 일찍 가지면 스토리가 깨질 수 있어 표시만 합니다.
+
+Learned magic and abilities, shown only.
+= 배운 마법과 어빌리티이며 표시만 됩니다.
+
+This character already knows three spells of this level.
+= 이 캐릭터는 이 레벨의 마법을 이미 세 개 알고 있습니다.
+
+Tick a spell to learn it. A character can know three spells of each level, so untick one first when a level is full.
+= 마법을 체크하면 배웁니다. 한 캐릭터는 레벨마다 마법을 세 개까지 알 수 있으니, 레벨이 가득 찼다면 먼저 하나를 해제하세요.
+
+Tick a spell to learn it. Only the kinds of magic this character already uses are listed.
+= 마법을 체크하면 배웁니다. 이 캐릭터가 이미 쓰는 종류의 마법만 표시됩니다.
+
+Weapons and armour with a drop-down can move to another tier. Change them in a save made at base, not during a mission. The soldier's class is shown only.
+= 드롭다운이 있는 무기와 방어구는 다른 단계로 바꿀 수 있습니다. 임무 중이 아니라 기지에서 저장한 세이브에서 바꾸세요. 병사의 병과는 표시만 됩니다.
+
+Conventional
+= 재래식
+
+Magnetic
+= 자기
+
+Beam
+= 빔
+
+Basic
+= 기본
+
+Plated
+= 판금
+
+Powered
+= 동력
+
 # src/game_ui/simple/specs/part_02.rs
 
 A .sav in %USERPROFILE%\\AppData\\LocalLow\\Monomi Park\\Slime Rancher (the first game). The load screen's newbucks are changed with yours. Energy above your maximum is cut back by the game. Pick an item for a slot by name, then set its count. Pick Empty slot to empty one. Counts above your tank's size may be cut back by the game. In the plort market, 0 pays the full price.
@@ -1443,12 +1516,6 @@ Discovered potions
 
 Discovered events
 = 발견한 이벤트
-
-savegame_N.save (base64-wrapped JSON, opened and closed for you). Tears of Atonement, current health and fervour, the upgrade levels of each stat, flask count and guilt, and what you own by name: rosary beads and sword hearts can be added or taken out; prayers, relics, bones and quest items are shown only, as owning them early can break the story.
-= savegame_N.save입니다(base64로 감싼 JSON이며 자동으로 열고 닫힙니다). 속죄의 눈물, 현재 체력과 열정, 각 능력치의 강화 레벨, 플라스크 수, 죄책감, 그리고 보유한 것을 이름으로 보여 줍니다. 묵주 구슬과 검의 심장은 추가하거나 뺄 수 있고, 기도, 유물, 뼈, 퀘스트 아이템은 일찍 가지면 스토리가 깨질 수 있어 표시만 합니다.
-
-Game screen: Tears of Atonement, health and fervour, bile flasks, every permanent stat upgrade, completion and play time, and owned items by name (rosary beads and sword hearts can be added or taken out). The save's base64 wrapping is opened and closed for you. Checked on public saves
-= 게임 화면: Tears of Atonement, 체력과 열정, 담즙 플라스크, 모든 영구 능력치 강화, 완료율, 플레이 시간, 보유 아이템 이름 표시(묵주 구슬과 검의 심장은 추가하거나 뺄 수 있음). 세이브의 base64 래핑은 자동으로 열고 닫습니다. 공개 세이브로 확인했습니다
 
 Rosary beads
 = 묵주 구슬
@@ -12695,9 +12762,6 @@ career/playerAttributes.json inside a career save slot's newest autosave folder 
 carried
 = 소지 중
 
-chest name or item
-= 상자 이름 또는 아이템
-
 count
 = 개수
 
@@ -12724,12 +12788,6 @@ generalprogress.bepis in the save slot folder. Each weapon variant is 1 when own
 
 in hand
 = 손에 든 것
-
-item
-= 아이템
-
-item name
-= 아이템 이름
 
 level {0} at {1}
 = 레벨 {0} / {1}
@@ -27992,9 +28050,6 @@ Game screen: Gold, the five strategy tomes and every officer's Health, Attack, D
 Game screen: Growth Points, Gems, each officer's health, Musou, attack, defense and speed, and the weapon attribute orbs and crafting materials you own. Checked on a public save
 = 게임 화면: Growth Points, Gems, 각 장수의 체력, Musou, 공격, 방어, 속도, 그리고 보유한 무기 속성 오브와 제작 재료. 공개 세이브로 확인했습니다
 
-Game screen: HQ resources and soldiers (rank, kills, missions, ability points, stats including armour and shield) and, in War of the Chosen, the abilities each soldier has learned (tick to teach, untick to forget); the save may change size, and is unpacked and packed again on save.
-= 게임 화면: HQ 자원과 병사(계급, 처치 수, 임무, 능력 포인트, 방어구와 실드를 포함한 능력치)와 War of the Chosen에서는 각 병사가 습득한 능력(체크하면 습득, 해제하면 잊음). 세이브 크기가 달라질 수 있으며 열 때 압축을 풀고 저장할 때 다시 압축합니다.
-
 Game screen: HoloCoins and the levels of every Holo House upgrade (ATK, HP, SPD, crit, pickup range, haste, damage resistance, regen, EXP, money gain, rerolls and the rest). The save_n.dat is base64 JSON, unpacked and packed again. Checked on a public save
 = 게임 화면: HoloCoins와 모든 Holo House 업그레이드의 레벨(ATK, HP, SPD, 치명타, 획득 범위, 가속, 피해 저항, 재생, EXP, 돈 획득, 리롤 등). save_n.dat은 base64 JSON이며 압축 해제 후 다시 압축합니다. 공개 세이브로 확인했습니다
 
@@ -28493,17 +28548,11 @@ Game screen: level and experience (to 40), skill points, gold (to 2 billion), mo
 Game screen: level, experience, ability points, life and energy cells, keystones, mapstones, deaths, and every skill and ability-tree upgrade to tick on or off; the load menu's copy of life and energy is kept in step. Definitive Edition and the original. Checked on a public save
 = 게임 화면: 레벨, 경험치, 능력 포인트, 생명 및 에너지 셀, keystone, mapstone, 사망 횟수, 그리고 켜거나 끌 수 있는 모든 스킬 및 능력 트리 업그레이드. 불러오기 메뉴에 표시되는 생명과 에너지 사본도 함께 맞춥니다. Definitive Edition과 오리지널. 공개 세이브로 확인했습니다
 
-Game screen: the passive tree and specialised skill trees point by point (kept within the trees' own rules), the implicit, affix and unique rolls and forging potential of every item with Max rolls buttons, and level, experience, deaths, respecs and the hardcore and masochist flags of an offline character. The save's EPOCH header is kept. Items saved by the newest game versions are only shown until their layout is checked on a real save. Checked on public saves
-= 게임 화면: 패시브 트리와 전문화 스킬 트리를 포인트 단위로(트리 규칙 안에서), 모든 아이템의 고유 속성·접사·고유 아이템 롤과 단조 잠재력(롤 최대로 버튼 포함), 오프라인 캐릭터의 레벨, 경험치, 사망 수, 재분배 횟수, 하드코어와 마조히스트 표시. 세이브의 EPOCH 헤더는 유지됩니다. 최신 게임 버전에서 저장된 아이템은 그 구조가 실제 세이브로 확인될 때까지 표시만 됩니다. 공개 세이브로 확인했습니다
-
 Game screen: level, experience, fame, gold, unspent points, the four stats, health, mana and item stacks; scrambled again with its checksum. Saves in the older 0x40 format aren't supported.
 = 게임 화면: 레벨, 경험치, 명성, 골드, 미사용 포인트, 네 가지 능력치, 체력, 마나, 아이템 스택. 체크섬과 함께 다시 스크램블합니다. 이전 0x40 형식의 세이브는 지원하지 않습니다.
 
 Game screen: level, experience, money, crystal points, perk points, health, mana, rage and every kind of ammunition; weapons and upgrades are in the Tree. Each .bin is a zip whose text is opened and packed again for you. Checked on a public save
 = 게임 화면: 레벨, 경험치, 돈, 크리스털 포인트, 퍽 포인트, 체력, 마나, 분노, 모든 종류의 탄약. 무기와 업그레이드는 트리에 있습니다. 각 .bin은 zip이며 그 안의 텍스트를 자동으로 열고 다시 압축합니다. 공개 세이브로 확인했습니다
-
-Game screen: level, experience, money, unspent points, the five attributes and skill levels (stash files aren't read).
-= 게임 화면: 레벨, 경험치, 돈, 미사용 포인트, 다섯 가지 속성, 스킬 레벨(보관함 파일은 읽지 않음).
 
 Game screen: level, experience, skill points, money, skill levels and ammunition of each character save. Items and weapons are left as they are. Checked on public saves
 = 게임 화면: 각 캐릭터 세이브의 레벨, 경험치, 스킬 포인트, 돈, 스킬 레벨, 탄약. 아이템과 무기는 그대로 둡니다. 공개 세이브로 확인했습니다
@@ -28669,9 +28718,6 @@ Game screen: name, gold, experience, play time, party members and the item, weap
 
 Game screen: nuggets, wins, deaths and games played, and every agent, item, trait and floor with whether it is unlocked and its cost. Checked on a public unlocks file
 = 게임 화면: 너깃, 승리, 사망, 플레이한 게임 수, 그리고 모든 요원, 아이템, 특성, 층의 해금 여부와 비용. 공개된 해금 파일로 확인했으며
-
-Game screen: one tab per household with its funds and, for every Sim, needs and skill levels (Max every skill, Fill every need), satisfaction points, friendship and romance with other Sims, traits and jobs. Edits are written back into the game data, which is stored uncompressed, so the file grows. Checked on public saves from game versions 1.112 to 1.124
-= 게임 화면: 가구마다 탭 하나에 자금과 각 심의 욕구와 기술 레벨(모든 기술 최대, 모든 욕구 채우기), 만족 포인트, 다른 심과의 우정과 로맨스, 특성, 직업을 표시합니다. 수정 내용은 게임 데이터에 다시 기록되며, 데이터가 압축되지 않은 상태로 저장되므로 파일이 커집니다. 게임 버전 1.112~1.124의 공개 세이브로 확인했으며
 
 Game screen: overall score, masks, levels and weapons unlocked, the hidden puzzle's letters, and each level's rank and high score; the save's file bundle is kept as it was apart from the values you change. Checked on a public save
 = 게임 화면: 전체 점수, 마스크, 해금한 레벨과 무기, 숨겨진 퍼즐의 글자, 각 레벨의 랭크와 최고 점수. 바꾼 값을 제외하고 세이브의 파일 번들은 그대로 유지됩니다. 공개 세이브로 확인했으며
@@ -33917,9 +33963,6 @@ ManualSave_<n>__<name>.sav and the auto saves from Documents\\My Games\\Marvel's
 = Documents\My Games\Marvel's Midnight Suns\Saved_Steam_<Steam id>\SaveGames의 ManualSave_<n>__<이름>.sav와 자동 저장 파일(UserProfile.sav와 NGPDataSaveSlot.sav는 별도). 글로스, 크레딧, 세 가지 에센스, 정보, 가진 모든 시약의 개수. 저장할 때 두 압축 층과 세이브의 두 체크섬을 다시 만듭니다. 영웅 레벨, 우정, 카드는 편집하지 않습니다. 먼저 게임을 종료하세요.
 
 # Tears of the Kingdom
-progress.sav from a decrypted Switch dump or an emulator's save folder (slot_00 to slot_05). Rupees, hearts, stamina, battery, pony points and the amounts of materials and arrows. The durability and bonus of weapons, bows and shields are edited; armour can be dyed; food and key items are not edited. Durability can be set up to the largest number the save holds, so keep it near the item's own maximum. Online play with an edited save can get the console banned.
-= 복호화한 Switch 덤프 또는 에뮬레이터 저장 폴더(slot_00~slot_05)의 progress.sav. 루피, 하트, 스태미나, 배터리, 포니 포인트, 재료와 화살 수량. 무기·활·방패의 내구도와 보너스를 편집하고 방어구를 염색할 수 있으며 음식과 핵심 아이템은 편집할 수 없습니다. 내구도는 저장 파일이 담을 수 있는 가장 큰 수까지 설정할 수 있으니 아이템 본래 최대치에 가깝게 유지하세요. 편집한 저장 파일로 온라인 플레이를 하면 콘솔이 차단될 수 있습니다.
-
 Battery size
 = 배터리 크기
 
@@ -33934,9 +33977,6 @@ Close the game or emulator first. Food, key items and the map are not edited. It
 
 progress.sav (one per slot folder, with caption.sav and the screenshot)
 = progress.sav (슬롯 폴더당 하나, caption.sav와 스크린샷 포함)
-
-Game screen: rupees, max hearts, stamina and battery, pony points, and the amounts of materials (with a Max crafting materials button at the game's limits) and arrows by name, plus the durability and bonus of weapons, bows and shields, and the dye colour of armour. Decrypted Switch saves of any game version. Food and key items are left alone. Checked on a public save
-= 게임 화면: 루피, 최대 하트, 스태미나와 배터리, 포니 포인트, 재료(게임 한도까지 올리는 '제작 재료 최대' 버튼 포함)와 화살 수량(이름 표시), 그리고 무기·활·방패의 내구도와 보너스, 방어구 염색. 모든 게임 버전의 복호화된 Switch 저장 파일을 지원합니다. 음식과 핵심 아이템은 건드리지 않습니다. 공개 저장 파일로 확인했습니다
 
 # The Minish Cap
 An emulator's 8 KiB .sav save (a Wii U virtual console dump works too). Per slot: health, heart pieces, rupees and wallet, bombs and arrows with their bags, the items, bottles, quest items, tiger scrolls and dungeon keys, and the options.
@@ -37130,9 +37170,6 @@ Hatchet
 Onmyo magic
 = 음양술
 
-Proficiency experience
-= 숙련도 경험치
-
 Samurai
 = 사무라이
 
@@ -38294,12 +38331,6 @@ Young adult
 {0} (level {1})
 = {0} (레벨 {1})
 
-Household funds, needs and skill levels are saved back into the game data, which is stored uncompressed in the package (it gets bigger). Close the game first. A teen's or grown-up's personality traits can be swapped for others (pick only traits from packs you have); jobs are shown but not changed. Satisfaction points and each pair's friendship and romance are saved back too.
-= 가구 자금, 욕구, 기술 레벨은 게임 데이터에 다시 저장되며, 데이터는 패키지에 압축되지 않은 상태로 저장됩니다(파일이 커집니다). 먼저 게임을 종료하세요. 십대 이상 심의 성격 특성은 다른 특성으로 바꿀 수 있습니다(가지고 있는 팩의 특성만 고르세요). 직업은 표시만 되고 변경되지 않습니다. 만족 포인트와 각 쌍의 우정과 로맨스도 저장됩니다.
-
-Needs go from -100 to 100. Skills are set by level: the Sim gets the points that level starts at, without the rewards the game hands out on the way. Skills from packs whose highest level isn't known are listed but not changed, and jobs are shown only. A teen's or grown-up's personality traits can be swapped for others, one for one; pick only traits from packs you have. Funds go up to 99,999,999. The game data is stored uncompressed when you save, so the file grows. Close the game first.
-= 욕구는 -100에서 100까지입니다. 기술은 레벨로 설정합니다. 심은 해당 레벨이 시작되는 포인트를 받지만, 그 과정에서 게임이 주는 보상은 받지 않습니다. 최고 레벨을 알 수 없는 팩 기술은 목록에만 표시되고 변경되지 않으며, 직업은 표시만 됩니다. 십대 이상 심의 성격 특성은 하나씩 다른 특성으로 바꿀 수 있습니다. 가지고 있는 팩의 특성만 고르세요. 자금은 99,999,999까지입니다. 저장할 때 게임 데이터가 압축되지 않은 상태로 저장되므로 파일이 커집니다. 먼저 게임을 종료하세요.
-
 Persona
 = 페르소나
 
@@ -39277,9 +39308,6 @@ Nothing found. Try fewer letters, or a short name such as bg3 or ff7.
 {0} ({1}) save: decrypted with the codes from its Apollo patch file, and packed again the same way when you save.
 = {0} ({1}) 세이브: Apollo 패치 파일의 코드로 복호화했으며, 저장할 때 같은 방식으로 다시 압축합니다.
 
-The Sims 4 save: households, their funds and each Sim's needs, skills, traits and jobs are shown; funds, needs and skill levels are written back into the game data, which is stored uncompressed (the file grows). Close the game first.
-= 심즈 4 세이브: 가구, 자금과 각 심의 욕구, 기술, 특성, 직업이 표시됩니다. 자금, 욕구, 기술 레벨은 게임 데이터에 다시 쓰이며 압축하지 않고 저장됩니다(파일이 커짐). 먼저 게임을 닫으세요.
-
 The Sims 3 save: households, funds, Sims, lifetime reward points and skills are shown; the game data is stored uncompressed when you save (the file grows). Close the game first.
 = 심즈 3 세이브: 가구, 자금, 심, 평생 보상 포인트, 기술이 표시됩니다. 저장할 때 게임 데이터는 압축하지 않고 저장됩니다(파일이 커짐). 먼저 게임을 닫으세요.
 
@@ -39814,9 +39842,6 @@ World's game mode
 = 월드의 게임 모드
 
 # data/games/nioh-2.toml (items)
-Smithing materials
-= 대장장이 재료
-
 Soul cores
 = 혼대
 
@@ -40100,9 +40125,6 @@ Agent details
 Agent:
 = 요원:
 
-Class and equipment are shown, not changed: the game stores them as lists this editor can't grow without risking the save.
-= 클래스와 장비는 표시만 되며 변경되지 않습니다. 게임이 목록으로 저장하므로 세이브가 손상될 위험 없이 이 편집기로 늘릴 수 없습니다.
-
 Learned
 = 습득함
 
@@ -40226,9 +40248,6 @@ No needs found.
 Need
 = 욕구
 
-From 0 (empty) to 1 (full).
-= 0(비어 있음)에서 1(가득)까지.
-
 Health conditions
 = 건강 상태
 
@@ -40318,9 +40337,6 @@ A spell at 100 % is learned. Learn all magic sets every spell this character has
 Skill level is each spell's experience as the game keeps it.
 = 스킬 레벨은 게임이 저장한 각 마법의 경험치입니다.
 
-Learned magic and abilities, read from the save. Adding new ones isn't offered yet.
-= 세이브에서 읽은 습득한 마법과 어빌리티입니다. 새로 추가하는 기능은 아직 없습니다.
-
 # src/game_ui/nioh2.rs
 
 Familiarity
@@ -40328,9 +40344,6 @@ Familiarity
 
 Gear ({0})
 = 장비 ({0})
-
-a name or an effect
-= 이름 또는 효과
 
 # src/fmt/totk.rs
 Shields
@@ -40447,12 +40460,6 @@ Max rolls
 
 Node
 = 노드
-
-Items saved by newer game versions are only shown: their layout hasn't been checked against a real save yet.
-= 최신 게임 버전에서 저장된 아이템은 표시만 됩니다. 그 구조는 아직 실제 세이브로 확인되지 않았습니다.
-
-This item was saved by a newer game version whose item layout hasn't been checked against a real save, so it is only shown.
-= 이 아이템은 최신 게임 버전에서 저장되었으며 그 아이템 구조가 아직 실제 세이브로 확인되지 않아 표시만 됩니다.
 
 Nothing to change on this item.
 = 이 아이템에는 바꿀 것이 없습니다.
@@ -41027,6 +41034,15 @@ Learn
 Learn ability
 = 능력 습득
 
+This save is a database, which the browser version can't open. The downloaded app can.
+= 이 세이브는 데이터베이스 형식이라 브라우저 버전에서는 열 수 없습니다. 다운로드한 앱에서는 열 수 있습니다.
+
+This is a Flash save (.sol), which the browser version can't open. The downloaded app can.
+= 이것은 Flash 세이브(.sol)라서 브라우저 버전에서는 열 수 없습니다. 다운로드한 앱에서는 열 수 있습니다.
+
+This save is packed with a compression library that the browser version can't use. The downloaded app can open it when a game that has the library is installed (for example Sekiro or a Telltale game).
+= 이 세이브는 브라우저 버전에서 사용할 수 없는 압축 라이브러리로 압축되어 있습니다. 해당 라이브러리가 있는 게임(예: Sekiro 또는 Telltale 게임)이 설치되어 있으면 다운로드한 앱에서 열 수 있습니다.
+
 # src/game_ui/fromsoft.rs (Elden Ring flasks, Great Rune, bell bearings)
 
 Flask of Crimson Tears charges
@@ -41395,3 +41411,48 @@ This save ({0} MB) is too big to open as a tree in the browser version, so it is
 
 it is too big for the browser version ({0} MB, and the most is {1} MB). Use the desktop app for this one.
 = 브라우저 버전에서 열기에는 너무 큽니다({0} MB, 최대 {1} MB). 데스크톱 앱에서 여세요.
+
+From 0% (empty) to 100% (full).
+= 0%(비어 있음)부터 100%(가득 참)까지.
+
+Grade (0-4)
+= 등급 (0-4)
+
+Move {0}
+= 기술 {0}
+
+Under construction
+= 건설 중
+
+Level comes from experience ({0} for level 99).
+= 레벨은 경험치로 정해집니다(레벨 99는 {0}).
+
+Drinking
+= 음주
+
+Reading
+= 독서
+
+Horsemanship
+= 승마
+
+Pickpocketing
+= 소매치기
+
+Mace
+= 철퇴
+
+{0} by enemies
+= 적에게 {0}회
+
+{0} by players
+= 플레이어에게 {0}회
+
+Backpack slots
+= 배낭 칸 수
+
+House upgrades
+= 집 업그레이드
+
+Deepest mine level
+= 광산 최하층
